@@ -1694,9 +1694,9 @@ window.PREP = {
     const needs = false;
     const last = i === cards.length - 1;
     const allSeen = cards.every((x) => st.seen.includes(x.id));
-    const foot = `${i > 0 ? `<a class="btn ghost" href="#/session/1/study/${i - 1}">${icon('left', 'flip')}<span>${t('prev')}</span></a>` : '<span></span>'}
+    const foot = `${i > 0 ? `<a class="btn ghost" href="#/session/1/lecture/${i - 1}">${icon('left', 'flip')}<span>${t('prev')}</span></a>` : '<span></span>'}
       ${last ? `<button class="btn primary" type="button" data-act="lecture-finish" ${!allSeen ? 'disabled' : ''}>${t('finishStudy')}</button>`
-             : needs ? `<button class="btn primary" type="button" disabled>${t('mustAnswer')}</button>` : `<a class="btn primary" href="#/session/1/study/${i + 1}"><span>${t('next')}</span>${icon('right', 'flip')}</a>`}`;
+             : needs ? `<button class="btn primary" type="button" disabled>${t('mustAnswer')}</button>` : `<a class="btn primary" href="#/session/1/lecture/${i + 1}"><span>${t('next')}</span>${icon('right', 'flip')}</a>`}`;
     return EL.shell('lecture', `<p class="eyebrow">${t('cardOf', { a: i + 1, b: cards.length })} ${srcTag(c.src)}</p>${studyCard(c)}${c.noteSrc ? `<p class="muted xs">${esc(L(c.noteSrc))}</p>` : ''}${c.note ? `<p class="muted xs">${esc(L(c.note))}</p>` : ''}`, foot, (i + 1) / cards.length);
   };
 
