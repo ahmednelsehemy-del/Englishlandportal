@@ -524,6 +524,15 @@ details.tr .tr-b .tr-line+ .tr-line{margin-top:6px}
 .opt.dim{opacity:.55}
 
 /* the recording stays reachable while the student answers: it never scrolls away from its questions */.stick-audio{position:sticky;top:0;z-index:8;background:var(--paper);padding:6px 0 4px;margin:0 0 4px;box-shadow:0 6px 10px -8px rgba(16,23,58,.35)}.stick-audio .player{margin:0}
+/* the survey's Check sits above the form, so it is on screen without scrolling */
+.sv-bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:4px 0 14px;position:sticky;top:0;z-index:7;background:var(--paper);padding:8px 0}
+.sv-q.ok .why{color:#065c42}
+.sv-o.ok .box{background:var(--ok);border-color:var(--ok)}
+.sv-o.no .box{background:var(--bad);border-color:var(--bad)}
+.sv-o.ok{color:#065c42;font-weight:600}
+.sv-o.no{color:var(--bad)}
+.sv-o:disabled{opacity:1}
+
 </style>
 </head>
 <body>
@@ -621,12 +630,19 @@ window.STUDY = [
     lead: { en: 'Please answer the questions. You can check more than one answer.', ar: 'أجب عن الأسئلة. يمكنك اختيار أكثر من إجابة.' },
     form: { name: 'Robert Acosta', job: 'Student' },
     qs: [
-      { q: 'How often do you go out?', o: ['every night', 'once or twice a week', 'other'] },
-      { q: 'When do you usually go out?', o: ['on weeknights', 'on weekends'] },
-      { q: 'Where do you go?', o: ['to the movies', 'to clubs', 'to restaurants', 'to the gym', 'other'] },
-      { q: 'Who do you go out with?', o: ['my family', 'my friends', 'my girlfriend / boyfriend', 'other'] },
-      { q: 'How often does your family eat out together?', o: ['once or twice a week', 'two or three times a month', 'only on special occasions', 'other'] },
-      { q: 'What do you do in your free time at home?', o: ['go on the Internet', 'relax in front of the TV', 'rent movies', 'other'] }
+      { q: 'How often do you go out?', o: ['every night', 'once or twice a week', 'other'], a: [1],
+        why: { en: 'Robert says, "I guess I go out once or twice a week."' } },
+      { q: 'When do you usually go out?', o: ['on weeknights', 'on weekends'], a: [1],
+        why: { en: 'He says "On weekends", and no to weeknights.' } },
+      { q: 'Where do you go?', o: ['to the movies', 'to clubs', 'to restaurants', 'to the gym', 'other'], a: [0, 2],
+        why: { en: 'He says "not the gym, that is for sure", and Rebecca ticks movies and restaurants.' } },
+      { q: 'Who do you go out with?', o: ['my family', 'my friends', 'my girlfriend / boyfriend', 'other'], a: [1],
+        why: { en: 'He answers "my friends". He has no girlfriend right now.' } },
+      { q: 'How often does your family eat out together?', o: ['once or twice a week', 'two or three times a month', 'only on special occasions', 'other'], a: [3],
+        why: { en: 'He says "Only once a month", which is none of the first three answers, so it goes in other.' } },
+      { q: 'What do you do in your free time at home?', o: ['go on the Internet', 'relax in front of the TV', 'rent movies', 'other'], a: [3],
+        why: { en: 'His answer is "I do surveys in magazines", so none of the three fits and other is right.' } }
+    ] },
     ] },
 
   { id: 'grammar', type: 'grammar', src: 'auth',
@@ -1736,7 +1752,26 @@ window.PREP = {
       <h2 class="h3 sec">${esc(L(c.rulesTitle))}</h2><ol class="rules">${c.rules.map((r) => `<li>${esc(L(r))}</li>`).join('')}</ol>`;
     if (c.type === 'vocab') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><div class="vgrid">${c.items.map((v) => `<figure class="vcard"><img src="${v.img}" alt="" loading="lazy"><figcaption>${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}${en('<small>' + esc(v.ex) + '</small>', 'ex')}</figcaption></figure>`).join('')}</div>`;
     if (c.type === 'phrases') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><ul class="phr">${c.items.map((v) => `<li>${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}</li>`).join('')}</ul>`;
-    if (c.type === 'survey') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><div class="survey" dir="ltr" lang="en"><div class="sv-h"><b>Free Time Survey</b><span>Name: ${c.form.name}</span><span>Occupation: ${c.form.job}</span></div>${c.qs.map((q, i) => `<div class="sv-q"><b>${i + 1}. ${esc(q.q)}</b><ul>${q.o.map((o) => `<li><span class="box"></span>${esc(o)}</li>`).join('')}</ul></div>`).join('')}</div>`;
+    if (c.type === 'survey') {
+      /* the survey is the book's listen-and-tick form: real ticks, graded per question on Check */
+      const sv = (S().stages.lecture.survey || {})[c.id] || {}, gr = !!(S().stages.lecture.svGraded || {})[c.id];
+      const picked = (i) => (Array.isArray(sv[i]) ? sv[i] : []);
+      const rightN = gr ? c.qs.filter((q, i) => { const p = picked(i); return p.length === q.a.length && q.a.every((x) => p.includes(x)); }).length : 0;
+      return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
+      <div class="sv-bar">${gr ? `<button class="btn ghost small" type="button" data-svagain="${c.id}">Try again</button><span class="muted sm">${rightN}/${c.qs.length} right</span>` : `<button class="btn primary" type="button" data-svcheck="${c.id}">Check answers</button><span class="muted sm">Tick the answers, then check</span>`}</div>
+      <div class="survey" dir="ltr" lang="en"><div class="sv-h"><b>Free Time Survey</b><span>Name: ${c.form.name}</span><span>Occupation: ${c.form.job}</span></div>${c.qs.map((q, i) => {
+        const p = picked(i), isRight = p.length === q.a.length && q.a.every((x) => p.includes(x));
+        return `<div class="sv-q ${gr ? (isRight ? 'ok' : 'no') : ''}"><b>${i + 1}. ${esc(q.q)}</b><ul>${q.o.map((o, oi) => { const on = p.includes(oi), okOpt = gr && q.a.includes(oi), badOpt = gr && on && !q.a.includes(oi); return `<li><button type="button" class="sv-o ${on ? 'on' : ''} ${okOpt ? 'ok' : ''} ${badOpt ? 'no' : ''}" data-sv="${c.id}:${i}:${oi}" aria-pressed="${on}" ${gr ? 'disabled' : ''}><span class="box">${on ? icon('check') : ''}</span>${esc(o)}</button></li>`; }).join('')}</ul>${gr ? `<p class="why ${isRight ? 'ok' : 'no'}"><b>${isRight ? t('correct') : t('wrong')}.</b> ${esc(q.why.en)}</p>${EL.tutor(isRight ? 'celebrating' : 'correcting', isRight ? 'rightL' : 'wrongL', null, { size: 48, cls: 'mini', seed: c.id + i })}` : ''}</div>`;
+      }).join('')}</div>`;
+    }
+    if (c.type === 'grammar') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
+      <div class="qa" dir="ltr" lang="en">${c.rows.map((r) => `<div class="qa-r"><div class="q">${esc(r.q)}</div><div class="a">${esc(r.a)}</div></div>`).join('')}</div>
+      <ul class="notes">${c.rules.map((r) => `<li>${esc(L(r))}</li>`).join('')}</ul>`;
+    if (c.type === 'audio') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
+      <div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Listening', dur: 167 })}</div>
+      <p class="muted xs">${esc(L(c.audioNote))}</p>
+      ${lectureChecks(c)}
+      <details class="tr"><summary>${t('showTranscript')}</summary><div class="tr-b" dir="ltr" lang="en">${c.transcript.map(([w, x]) => `<p><b>${w}:</b> ${esc(x)}</p>`).join('')}<p class="muted xs">${esc(L(c.transcriptNote))}</p></div></details>`;
     if (c.type === 'grammar') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
       <div class="qa" dir="ltr" lang="en">${c.rows.map((r) => `<div class="qa-r"><div class="q">${esc(r.q)}</div><div class="a">${esc(r.a)}</div></div>`).join('')}</div>
       <ul class="notes">${c.rules.map((r) => `<li>${esc(L(r))}</li>`).join('')}</ul>`;
@@ -2263,6 +2298,16 @@ window.PREP = {
     if (d.act === 'listen-finish') { EL.complete('listen'); location.hash = '#/session/1'; EL.render(); return; }
     if (d.act === 'lecture-finish') { EL.complete('lecture'); EL.toast(t('saved')); location.hash = '#/session/1'; EL.render(); return; }
     /* lecture listening checks: answered on the card that plays the recording */
+    if (d.sv) { const lec = STG().lecture; lec.survey = lec.survey || {}; const p = d.sv.split(':'); const card = p[0], qi = +p[1], oi = +p[2]; lec.survey[card] = lec.survey[card] || {}; const cur = Array.isArray(lec.survey[card][qi]) ? lec.survey[card][qi] : []; lec.survey[card][qi] = cur.includes(oi) ? cur.filter((x) => x !== oi) : cur.concat([oi]); EL.save(); keep(EL.render); return; }
+    if (d.svcheck) {
+      const lec = STG().lecture, card = window.STUDY.find((x) => x.id === d.svcheck), sv = (lec.survey || {})[d.svcheck] || {};
+      const allRight = card.qs.every((q, i) => { const p = Array.isArray(sv[i]) ? sv[i] : []; return p.length === q.a.length && q.a.every((x) => p.includes(x)); });
+      lec.svGraded = lec.svGraded || {}; lec.svGraded[d.svcheck] = true;
+      EL.sfx(allRight ? 'correct' : 'wrong'); EL.save(); keep(EL.render); return;
+    }
+    if (d.svagain) { const lec = STG().lecture; if (lec.svGraded) delete lec.svGraded[d.svagain]; EL.save(); keep(EL.render); return; }
+    if (d.lopt) { const lec = STG().lecture; if (lec.graded) return; lec.checks = lec.checks || {}; const parts = d.lopt.split(':'); lec.checks[parts[0]] = +parts[1]; EL.save(); keep(EL.render); return; }
+
     if (d.lopt) { const lec = STG().lecture; if (lec.graded) return; lec.checks = lec.checks || {}; const parts = d.lopt.split(':'); lec.checks[parts[0]] = +parts[1]; EL.save(); keep(EL.render); return; }
     if (d.lcheck) {
       const lec = STG().lecture, card = window.STUDY.find((x) => x.type === 'audio');
