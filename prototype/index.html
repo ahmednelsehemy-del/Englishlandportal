@@ -494,6 +494,23 @@ details.tr .tr-b .tr-line+ .tr-line{margin-top:6px}
 .el-facts li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px;font-size:16px}
 .el-facts b{color:var(--ink2);font-weight:600}
 
+/* lecture listening checks: the recording's own questions, on the card that plays it */
+.lq{margin:22px 0 8px;border-top:1px solid var(--line);padding-top:18px}
+.lqlist{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:18px;counter-reset:none}
+.lq-i{padding:0 0 14px;border-bottom:1px solid var(--line)}
+.lq-i:last-child{border-bottom:0}
+.lq-q{margin:0 0 10px;font-size:16.5px;line-height:1.4;font-weight:600;color:var(--ink)}
+.lq-q .src{margin-inline-start:6px;vertical-align:1px}
+.lq .opt{min-height:50px;font-size:16px}
+.lq .opt:disabled{opacity:1}
+.lq .opt.ok{border-color:var(--ok);background:var(--okbg)}
+.lq .opt.no{border-color:var(--bad);background:var(--badbg)}
+.lq-fb{margin:10px 0 0;font-size:15px;color:var(--ink2)}
+.lq-fb .fb-ok{color:var(--ok)}
+.lq-fb .fb-no{color:var(--bad)}
+.lq-why{margin:6px 0 0;font-size:15px;color:var(--muted)}
+.lq-foot{display:flex;align-items:center;gap:12px;margin-top:16px;flex-wrap:wrap}
+
 </style>
 </head>
 <body>
@@ -1023,7 +1040,7 @@ window.PREP = {
       { label: 'L1 test', score: 72, seed: true }
     ],
     stages: {
-      lecture: { seen: [], done: false },
+      lecture: { seen: [], done: false, checks: {}, graded: false },
       grammar: { attempts: [], run: null, last: null, done: false },
       vocab: { attempts: [], run: null, last: null, done: false },
       listen: { pre: false, heard: false, ans: {}, done: false },
@@ -1669,6 +1686,25 @@ window.PREP = {
   const SRC = { deck: { en: 'From the deck', ar: 'من العرض' }, 'deck-t': { en: 'From a picture in the deck, typed out', ar: 'من صورة في العرض، مكتوب نصاً' }, auth: { en: 'Written for this prototype', ar: 'كُتب لهذا النموذج' } };
   const srcTag = (s) => `<span class="src ${s}" title="${esc(t('source'))}">${esc(SRC[s][EL.S.lang] || SRC[s].en)}</span>`;
   const ARG = (v) => (EL.enOnly ? '' : '<span class="ar-gloss" lang="ar" dir="rtl">' + esc(v.ar) + '</span>');
+  /* The recording and its questions are one unit: the five checks sit on the card that plays the audio.
+     This block is content, so its labels are fixed English and do not follow the interface toggle. */
+  function lectureChecks(c) {
+    const st = S().stages.lecture, ans = st.checks || {}, graded = !!st.graded;
+    const answered = c.checks.filter((q) => ans[q.id] != null).length;
+    return `<div class="lq"><h2 class="h3 sec">Listening checks</h2>
+      <p class="muted sm">The questions are about this recording. Play it again if you need to, then answer all five.</p>
+      <ol class="lqlist">${c.checks.map((q, i) => {
+        const picked = ans[q.id], ok = graded && picked === q.a;
+        return `<li class="lq-i ${graded ? (ok ? 'ok' : 'no') : ''}">
+          <p class="lq-q"><b>${i + 1}.</b> ${esc(q.q.en)} <span class="src ${q.src}">${esc(SRC[q.src].en)}</span></p>
+          <div class="opts" role="radiogroup" aria-label="Question ${i + 1}">${q.o.map((o, oi) => `<button type="button" role="radio" aria-checked="${picked === oi}" class="opt ${picked === oi ? 'sel' : ''} ${graded ? (oi === q.a ? 'ok' : picked === oi ? 'no' : '') : ''}" data-lopt="${q.id}:${oi}" ${graded ? 'disabled' : ''}><span dir="ltr" lang="en">${esc(o)}</span></button>`).join('')}</div>
+          ${graded ? `<p class="lq-fb">${ok ? '<b class="fb-ok">Correct</b>' : `<b class="fb-no">Not quite</b> · Your answer: ${picked != null ? esc(q.o[picked]) : '—'} · Correct answer: <b>${esc(q.o[q.a])}</b>`}</p><p class="lq-why"><b>Why.</b> ${esc(q.why.en)}</p>` : ''}
+        </li>`;
+      }).join('')}</ol>
+      <div class="lq-foot">${graded ? `<button class="btn ghost" type="button" data-lagain="1">Try again</button><span class="muted sm">${c.checks.filter((q) => ans[q.id] === q.a).length}/5 correct</span>` : `<button class="btn primary" type="button" data-lcheck="1">Check answers</button><span class="muted sm">${answered}/5 answered</span>`}</div>
+    </div>`;
+  }
+
   const STUTOR = { how: ['greeting', 'study'], vocab: ['pointing', 'cVocab'], grammar: ['thinking', 'cGrammar'], audio: ['pointing', 'cListen'], home: ['thinking', 'cHome'] };
   function studyCard(c) { const x = studyCard0(c); const tt = STUTOR[c.type]; return x.replace(/<\/h1>/, '</h1>' + (tt ? EL.tutor(tt[0], tt[1], null, { size: 66, cls: 'mini' }) : '')); }
   function studyCard0(c) {
@@ -1683,6 +1719,7 @@ window.PREP = {
     if (c.type === 'audio') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
       ${EL.player(c.audio, { speed: true, label: 'Listening', dur: 167 })}
       <p class="muted xs">${esc(L(c.audioNote))}</p>
+      ${lectureChecks(c)}
       <details class="tr"><summary>${t('showTranscript')}</summary><div class="tr-b" dir="ltr" lang="en">${c.transcript.map(([w, x]) => `<p><b>${w}:</b> ${esc(x)}</p>`).join('')}<p class="muted xs">${esc(L(c.transcriptNote))}</p></div></details>`;
     if (c.type === 'class') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><h2 class="h3">${t('ask1')}</h2><ol class="qlist" dir="ltr" lang="en">${c.ask.map((q) => `<li>${esc(q)}</li>`).join('')}</ol><h2 class="h3 sec">${t('tell1')}</h2><ol class="qlist" dir="ltr" lang="en">${c.tell.map((q) => `<li>${esc(q)}</li>`).join('')}</ol>`;
     if (c.type === 'home') return `<h1>${esc(L(c.title))}</h1>${c.days.map((d) => `<h2 class="h3 sec">${esc(L(d.d))}</h2><ul class="tasks">${d.t.map((x) => `<li><span>${esc(L(x))}</span>${x.link ? `<a class="btn small ghost" href="${x.link}" target="_blank" rel="noopener">${icon('link')} ${esc(L(x.linkLabel))}</a>` : ''}</li>`).join('')}</ul>`).join('')}`;
@@ -1693,11 +1730,12 @@ window.PREP = {
     const cards = window.STUDY.filter((c) => c.type !== 'listen'), i = Math.min(Math.max(+idx || 0, 0), cards.length - 1), c = cards[i];
     const st = S().stages.lecture;
     if (!st.seen.includes(c.id)) { st.seen.push(c.id); EL.save(); }
-    const needs = false;
+    /* the card that plays the recording does not open the next card until its questions are checked */
+    const needs = c.type === 'audio' && !st.graded;
     const last = i === cards.length - 1;
     const allSeen = cards.every((x) => st.seen.includes(x.id));
     const foot = `${i > 0 ? `<a class="btn ghost" href="#/session/1/lecture/${i - 1}">${icon('left', 'flip')}<span>${t('prev')}</span></a>` : '<span></span>'}
-      ${last ? `<button class="btn primary" type="button" data-act="lecture-finish" ${!allSeen ? 'disabled' : ''}>${t('finishStudy')}</button>`
+      ${last ? `<button class="btn primary" type="button" data-act="lecture-finish" ${(!allSeen || !st.graded) ? 'disabled' : ''}>${t('finishStudy')}</button>`
              : needs ? `<button class="btn primary" type="button" disabled>${t('mustAnswer')}</button>` : `<a class="btn primary" href="#/session/1/lecture/${i + 1}"><span>${t('next')}</span>${icon('right', 'flip')}</a>`}`;
     /* the card itself is English content: it stays left to right even when the interface is Arabic */
     return EL.shell('lecture', `<p class="eyebrow">${t('cardOf', { a: i + 1, b: cards.length })} ${srcTag(c.src)}</p><div class="lec-body" dir="ltr" lang="en">${studyCard(c)}${c.noteSrc ? `<p class="muted xs">${esc(L(c.noteSrc))}</p>` : ''}${c.note ? `<p class="muted xs">${esc(L(c.note))}</p>` : ''}</div>`, foot, (i + 1) / cards.length);
@@ -2182,6 +2220,15 @@ window.PREP = {
     if (d.heard) { STG().listen.heard = true; EL.save(); location.hash = '#/session/1/listen/q'; EL.render(); return; }
     if (d.act === 'listen-finish') { EL.complete('listen'); location.hash = '#/session/1'; EL.render(); return; }
     if (d.act === 'lecture-finish') { EL.complete('lecture'); EL.toast(t('saved')); location.hash = '#/session/1'; EL.render(); return; }
+    /* lecture listening checks: answered on the card that plays the recording */
+    if (d.lopt) { const lec = STG().lecture; if (lec.graded) return; lec.checks = lec.checks || {}; const parts = d.lopt.split(':'); lec.checks[parts[0]] = +parts[1]; EL.save(); keep(EL.render); return; }
+    if (d.lcheck) {
+      const lec = STG().lecture, card = window.STUDY.find((x) => x.type === 'audio');
+      lec.checks = lec.checks || {};
+      if (card.checks.some((q) => lec.checks[q.id] == null)) { EL.toast('Answer all five questions first'); return; }
+      lec.graded = true; EL.save(); keep(EL.render); return;
+    }
+    if (d.lagain) { const lec = STG().lecture; lec.checks = {}; lec.graded = false; EL.save(); keep(EL.render); return; }
     if (d.bstart) { startBank(d.bstart); EL.render(); }
     else if (d.qans != null) { const run = st.grammar.run || st.vocab.run; if (!run) return; const it = window.PRACTICE.bank.find((x) => x.id === run.ids[run.idx]); run.ans[it.id] = it.o[+d.qans]; EL.save(); keep(EL.render); }
     else if (d.qnav) { const run = st.grammar.run || st.vocab.run; saveFill(); run.idx = Math.max(0, Math.min(run.ids.length - 1, run.idx + +d.qnav)); EL.save(); EL.render(); }
