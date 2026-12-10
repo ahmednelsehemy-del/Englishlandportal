@@ -1,0 +1,379 @@
+/* English Land prototype: practice, reading, writing, speaking, shadowing */
+(function () {
+  const EL = window.EL, { t, L, esc, en, icon } = EL;
+  const V = EL.views, S = () => EL.S, STG = () => EL.S.stages;
+  Object.assign(EL.T.en, { micOn: 'Microphone is on', tryMic: 'Try the microphone again', notScored: 'Not scored', mistakesN: '{n} to review', rKey: 'Key and reasons', writeNow: 'Write', keepGoing: 'Keep going', ofN: 'of', yourText: 'Your text', noRecYet: 'No recording yet', nowRec: 'Recording…', recAfter: 'Record your answer. Tap Stop when you finish.', stopFirst: 'Stop the recording first.', goOn: 'Go on', allLines: 'Finish shadowing', needTakes: 'Take {n} takes of every line to finish.', pickTake: 'Compare take', playBoth: 'Play model, then you', youLabel: 'You', nextQ: 'Next question', gIntro: 'Grammar questions', gBody: 'Every item here tests grammar only: do and does, word order, prepositions, short answers. Set in a cafe, a gym, a phone call, a family dinner. The key and the reason come after you submit.', vIntro: 'Vocabulary questions', vBody: 'Every item here tests words and phrases only: go out, eat out, on weeknights, once a month, special occasions. The key and the reason come after you submit.', orUpload: 'Or upload a recording from your phone', upHint: 'Record with your phone\'s voice recorder, then choose the file here. It counts the same way.', upTooShort: 'That file is {s} seconds. You need {n}.', upOk: 'Uploaded · {s} seconds', chooseFile: 'Choose the file', reviewTxt: 'See the key', toTeacherNote: 'Your teacher can listen to every recording you keep.' });
+  Object.assign(EL.T.ar, { micOn: 'الميكروفون يعمل', tryMic: 'جرّب الميكروفون مرة أخرى', notScored: 'بدون درجة', mistakesN: '{n} للمراجعة', rKey: 'الإجابات والأسباب', writeNow: 'اكتب', keepGoing: 'واصل', ofN: 'من', yourText: 'نصك', noRecYet: 'لا يوجد تسجيل بعد', nowRec: 'جارٍ التسجيل…', recAfter: 'سجّل إجابتك. اضغط إيقاف عند الانتهاء.', stopFirst: 'أوقف التسجيل أولاً.', goOn: 'تابع', allLines: 'إنهاء التقليد الصوتي', needTakes: 'سجّل {n} محاولتين لكل جملة للإنهاء.', pickTake: 'قارن المحاولة', playBoth: 'شغّل النموذج ثم صوتك', youLabel: 'أنت', nextQ: 'السؤال التالي', gIntro: 'أسئلة القواعد', gBody: 'كل سؤال هنا يقيس القواعد فقط: do و does وترتيب الكلمات وحروف الجر والإجابات القصيرة، في مقهى ونادٍ ومكالمة وعشاء عائلي. تظهر الإجابات والأسباب بعد الإرسال.', vIntro: 'أسئلة المفردات', vBody: 'كل سؤال هنا يقيس الكلمات والعبارات فقط: go out و eat out و on weeknights و once a month و special occasions. تظهر الإجابات والأسباب بعد الإرسال.', orUpload: 'أو ارفع تسجيلاً من هاتفك', upHint: 'سجّل بتطبيق المسجّل في هاتفك ثم اختر الملف هنا. يُحتسب بنفس الطريقة.', upTooShort: 'الملف مدته {s} ثانية. تحتاج {n}.', upOk: 'تم الرفع · {s} ثانية', chooseFile: 'اختر الملف', reviewTxt: 'اعرض الإجابات', toTeacherNote: 'يستطيع معلمك الاستماع إلى كل تسجيل تحتفظ به.' });
+
+  const upBox = (id, key, minSec) => `<details class="up"><summary>${icon('link')} ${t('orUpload')}</summary><p class="muted sm">${t('upHint')}</p><label class="btn ghost block" for="${id}">${t('chooseFile')}</label><input id="${id}" data-up="${key}" data-min="${minSec}" type="file" accept="audio/*" class="upfile"><p class="upmsg" id="${id}Msg"></p></details>`;
+  const blank = (q) => esc(q).replace(/___/g, '<span class="blank">&nbsp;</span>');
+  const wc = (s) => (String(s).trim().match(/\S+/g) || []).length;
+  const keep = (fn) => { const y = window.scrollY; fn(); window.scrollTo(0, y); };
+
+  /* ================= QUIZ ENGINE (practice + reading) ================= */
+  function qView(stage, run, items) {
+    const it = items[run.idx], total = items.length;
+    const getKind = () => it.kind;
+    const ans = run.ans[it.id];
+    run.rev = run.rev || {};
+    /* correction happens the moment the student answers, on this screen, not at the end */
+    const revealed = !!run.rev[it.id];
+    const right = revealed && isRight(it, ans);
+    const whyObj = typeof it.why === 'string' ? { en: it.why, ar: it.ar } : (it.why || { en: '' });
+    const whyTxt = L(whyObj);
+    let body = '';
+    if (getKind() === 'mc') {
+      const order = run.order[it.id];
+      body = `<div class="opts" role="radiogroup" aria-label="${esc(t('chooseOne'))}">${order.map((oi) => {
+        const picked = ans === it.o[oi];
+        const cls = revealed ? (oi === it.a ? 'ok' : picked ? 'no' : 'dim') : (picked ? 'sel' : '');
+        return `<button type="button" role="radio" aria-checked="${picked}" class="opt ${cls}" data-qans="${oi}" ${revealed ? 'disabled' : ''}><span dir="ltr" lang="en">${esc(it.o[oi])}</span>${revealed && oi === it.a ? icon('check') : revealed && picked ? icon('x') : ''}</button>`;
+      }).join('')}</div>`;
+    } else {
+      body = `<label class="fill"><span class="muted sm">${t('typeAnswer')}</span><input id="fillIn" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" dir="ltr" lang="en" value="${esc(ans || '')}" ${revealed ? 'disabled' : ''}></label>`;
+    }
+    const fb = revealed ? `<div class="qfb ${right ? 'ok' : 'no'}" role="status">
+      ${EL.tutor(right ? 'celebrating' : 'correcting', right ? 'rightL' : 'wrongL', null, { size: 56, cls: 'mini', seed: it.id })}
+      <p class="qfb-h">${right ? t('correct') : t('wrong')}</p>
+      ${right ? '' : `<p class="qfb-a">${t('correctAnswer')}: <b dir="ltr" lang="en">${esc(correctText(it))}</b></p>`}
+      ${whyTxt ? `<p class="qfb-w"><b>${t('why')}.</b> ${esc(whyTxt)}</p>` : ''}</div>` : '';
+    const last = run.idx === total - 1;
+    const answeredN = Object.values(run.ans).filter((x) => x != null && String(x).trim() !== '').length;
+    const navBtn = run.idx > 0 ? `<button class="btn ghost" type="button" data-qnav="-1">${icon('left', 'flip')}<span>${t('prev')}</span></button>` : '<span></span>';
+    const checkBtn = `<button class="btn primary" type="button" data-qcheck="1">${t('checkNow')}</button>`;
+    const nextBtn = last ? `<button class="btn primary" type="button" data-qsubmit="${stage}" ${answeredN < total ? `data-act="locked" data-msg="${esc(t('answerAll'))}"` : ''}>${t('submitAll')}</button>` : `<button class="btn primary" type="button" data-qnav="1"><span>${t('next')}</span>${icon('right', 'flip')}</button>`;
+    const foot = `${navBtn}${revealed ? nextBtn : checkBtn}`;
+    return EL.shell(stage, `<p class="eyebrow">${t('question')} ${run.idx + 1} ${t('ofN')} ${total}${it.ctx ? ` · <span class="ctx">${esc(it.ctx)}</span>` : ''}</p>
+      <h1 class="q" dir="ltr" lang="en">${blank(it.q)}</h1>${body}${fb}
+      <div class="dots" aria-hidden="true">${items.map((x, i) => `<i class="${run.ans[x.id] != null && String(run.ans[x.id]).trim() !== '' ? 'on' : ''} ${i === run.idx ? 'cur' : ''}"></i>`).join('')}</div>`, foot, (run.idx + 1) / total);
+  }
+  const correctText = (it) => (it.kind === 'fill' ? it.acc[0] : it.o[it.a]);
+  const isRight = (it, a) => (it.kind === 'fill' ? it.acc.map(EL.norm).includes(EL.norm(a)) : a === it.o[it.a]);
+  let showOnly = 'all';
+  function review(items, att, stage) {
+    const list = items.map((it) => ({ it, r: att.items.find((x) => x.id === it.id) })).filter((x) => x.r);
+    const wrong = list.filter((x) => !x.r.ok);
+    const shown = showOnly === 'wrong' ? wrong : list;
+    return `<div class="filter"><button type="button" class="${showOnly === 'all' ? 'on' : ''}" data-filter="all">${t('showAll')} (${list.length})</button><button type="button" class="${showOnly === 'wrong' ? 'on' : ''}" data-filter="wrong">${t('showMistakes')} (${wrong.length})</button></div>
+    ${shown.length ? '' : `<p class="muted">${t('noMistakes')}</p>`}
+    <ol class="review">${shown.map(({ it, r }) => {
+      const why = typeof it.why === 'string' ? { en: it.why, ar: it.ar } : it.why;
+      const primary = L(why), other = EL.S.lang === 'ar' ? why.en : why.ar, otherLabel = EL.S.lang === 'ar' ? t('inEnglish') : t('inArabic');
+      return `<li class="rv ${r.ok ? 'ok' : 'no'}"><div class="rv-h"><span class="rv-i">${r.ok ? icon('check') : icon('x')}</span><span class="muted sm">${it.ctx ? esc(it.ctx) + ' · ' : ''}${r.ok ? t('correct') : t('wrong')}</span></div>
+        <p class="rv-q" dir="ltr" lang="en">${blank(it.q)}</p>
+        <dl class="rv-a"><div><dt>${t('yourAnswer')}</dt><dd class="${r.ok ? 'ok' : 'no'}" dir="ltr" lang="en">${r.ans ? esc(r.ans) : '<i class="muted">' + t('unanswered') + '</i>'}</dd></div>${r.ok ? '' : `<div><dt>${t('correctAnswer')}</dt><dd class="ok" dir="ltr" lang="en">${esc(correctText(it))}</dd></div>`}</dl>
+        <p class="rv-why"><b>${t('why')}.</b> <span ${EL.S.lang === 'en' ? 'dir="ltr" lang="en"' : ''}>${esc(primary)}</span></p>
+        ${other ? `<details class="alt"><summary>${otherLabel}</summary><p ${EL.S.lang === 'ar' ? 'dir="ltr" lang="en"' : 'dir="rtl" lang="ar"'}>${esc(other)}</p></details>` : ''}</li>`;
+    }).join('')}</ol>`;
+  }
+  const wrongTip = (items, att) => {
+    const grp = { do: ['p5', 'p9', 'p18', 'p23', 'p27', 'p29'], wh: ['p1', 'p2', 'p3', 'p14', 'p19', 'p20', 'p21', 'p22', 'p32'], prep: ['p6', 'p13', 'p28'] };
+    const bad = att.items.filter((x) => !x.ok).map((x) => x.id);
+    if (!bad.length) return 'cleanSheet';
+    const c = Object.keys(grp).map((k) => [k, bad.filter((id) => grp[k].includes(id)).length]).sort((a, b) => b[1] - a[1])[0];
+    return c[1] >= 2 ? { do: 'tipDo', wh: 'tipWh', prep: 'tipPrep' }[c[0]] : 'tipGen';
+  };
+  const resultTutor = (att, pass, kind, items) => {
+    const ok = att.pct >= pass * 100;
+    const isBank = kind === 'bank';
+    const key = ok ? (att.items.some((x) => !x.ok) && isBank ? wrongTip(items, att) : isBank ? 'passPractice' : 'passReading') : (isBank ? wrongTip(items, att) : 'failReading');
+    const main = EL.tutor(ok ? (att.items.every((x) => x.ok) ? 'celebrating' : 'pleased') : 'correcting', key, {}, { size: 78, seed: att.at });
+    const head = ok ? '' : EL.tutor('correcting', isBank ? 'failPractice' : 'failReading', { p: att.pct, p2: Math.round(pass * 100) }, { size: 0, cls: 'hide' });
+    return main;
+  };
+  const resultHead = (att, pass, retryHtml, extra) => `<div class="score ${att.pct >= pass * 100 ? 'pass' : 'fail'}">
+      <div class="sc-n"><b>${att.correct}</b><span>/${att.total}</span></div><div class="sc-t"><b>${att.pct}%</b><small>${att.pct >= pass * 100 ? t('passed') : t('notYet')} · ${t('passMark')} ${Math.round(pass * 100)}%</small></div>
+      <div class="sc-bar"><i style="width:${att.pct}%"></i><u style="inset-inline-start:${pass * 100}%"></u></div></div>
+    <p class="gate-msg ${att.pct >= pass * 100 ? 'ok' : 'no'}">${att.pct >= pass * 100 ? t('gateOpen') : t('gateShut', { p: Math.round(pass * 100) })}</p>${extra || ''}${retryHtml}`;
+
+  /* ================= BANK STAGES (grammar, vocabulary) ================= */
+  function startBank(id) {
+    const P = window.PRACTICE, st = STG()[id];
+    const ids = id === 'grammar' ? P.grammarIds : P.vocabIds;
+    const prev = new Set(st.attempts.flatMap((a) => a.items.map((x) => x.id)));
+    const all = ids.map((x) => P.bank.find((b) => b.id === x)).filter(Boolean);
+    const fresh = EL.shuffle(all.filter((x) => !prev.has(x.id))), old = EL.shuffle(all.filter((x) => prev.has(x.id)));
+    const items = EL.shuffle(fresh.concat(old).slice(0, Math.min(P.draw, all.length)));
+    const order = {}; items.forEach((it) => { if (it.kind === 'mc') order[it.id] = EL.shuffle(it.o.map((_, i) => i)); });
+    st.run = { stage: id, ids: items.map((x) => x.id), order, ans: {}, idx: 0 }; EL.save();
+  }
+  EL.bankStage = (id, sub) => {
+    const P = window.PRACTICE, st = STG()[id], byId = (x) => P.bank.find((b) => b.id === x);
+    if (st.run) return qView(id, st.run, st.run.ids.map(byId));
+    if (sub === 'results' && st.last) {
+      const att = st.last, items = att.items.map((x) => byId(x.id)), pass = att.pct >= P.pass * 100;
+      return EL.shell(id, `<p class="eyebrow">${t('attemptN', { n: st.attempts.length })}</p><h1>${t('rKey')}</h1>${resultHead(att, P.pass, '')}${resultTutor(att, P.pass, 'bank', items)}${review(items, att, id)}`,
+        pass ? `<a class="btn ghost" href="#/session/1/${id}">${t('retry')}</a><a class="btn primary" href="#/session/1">${t('continue')}</a>` : `<a class="btn ghost" href="#/session/1">${t('backToSession')}</a><button class="btn primary" type="button" data-bstart="${id}">${icon('retry')}<span>${t('retry')}</span></button>`);
+    }
+    const best = st.attempts.length ? Math.max(...st.attempts.map((a) => a.pct)) : null;
+    const n = STAGES.indexOf(id) + 1;
+    const intro = id === 'grammar' ? t('gIntro') : t('vIntro');
+    const body = id === 'grammar' ? t('gBody') : t('vBody');
+    return EL.shell(id, `<p class="eyebrow">${t('stageOf', { n })}</p><h1>${intro}</h1>${EL.tutor('greeting', id, null, { size: 72, cls: 'mini' })}<p class="lead">${body}</p>
+      <ul class="facts-l"><li><b>${P.draw}</b> ${t('question')}</li><li><b>${Math.round(P.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')} · ${st.attempts.length} ${t('attempts')}</li>` : ''}</ul>${st.last ? `<a class="btn ghost" href="#/session/1/${id}/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
+      `<span></span><button class="btn primary" type="button" data-bstart="${id}"><span>${st.attempts.length ? t('retry') : t('start')}</span>${icon('right', 'flip')}</button>`);
+  };
+
+  /* ================= READING ================= */
+  function startReading() { const R = window.READING; const order = {}; R.qs.forEach((q) => (order[q.id] = EL.shuffle(q.o.map((_, i) => i)))); STG().reading.run = { ids: R.qs.map((q) => q.id), order, ans: {}, idx: 0, personal: false }; EL.save(); }
+  V.reading = (sub) => {
+    const R = window.READING, st = STG().reading;
+    const textHtml = `<h1>${esc(L(R.title))}</h1><div class="passage" dir="ltr" lang="en">${R.text.map((p) => `<p>${esc(p)}</p>`).join('')}</div>`;
+    if (st.run && st.run.personal) {
+      const n = wc(st.personal);
+      return EL.shell('reading', `<p class="eyebrow">${t('rPersonal')}</p><h1 class="q">${esc(L(R.personal.q))}</h1><p class="muted sm">${t('rPersonalHint', { n: R.personal.minWords })}</p>
+        <textarea id="personalIn" class="area" rows="8" dir="auto" placeholder="${esc(t('wPlaceholder'))}">${esc(st.personal)}</textarea><p class="counter"><span id="pw">${n}</span> ${t('words')}</p>`,
+        `<button class="btn ghost" type="button" data-rback="1">${icon('left', 'flip')}<span>${t('prev')}</span></button><button class="btn primary" id="rsubmit" type="button" data-rsubmit="1" ${n < R.personal.minWords ? 'disabled' : ''}>${t('submitAll')}</button>`, 1);
+    }
+    if (st.run) {
+      const run = st.run, items = R.qs;
+      const it = items[run.idx], ans = run.ans[it.id], last = run.idx === items.length - 1;
+      return EL.shell('reading', `<p class="eyebrow">${t('question')} ${run.idx + 1} ${t('ofN')} ${items.length}</p><h1 class="q" dir="ltr" lang="en">${esc(it.q)}</h1>
+        <div class="opts" role="radiogroup">${run.order[it.id].map((oi) => { const picked = ans === it.o[oi], rev = !!(run.rev && run.rev[it.id]); const cls = rev ? (oi === it.a ? 'ok' : picked ? 'no' : 'dim') : (picked ? 'sel' : ''); return `<button type="button" role="radio" aria-checked="${picked}" class="opt ${cls}" data-rans="${oi}" ${rev ? 'disabled' : ''}>${en(esc(it.o[oi]))}${rev && oi === it.a ? icon('check') : rev && picked ? icon('x') : ''}</button>`; }).join('')}</div>
+        ${(run.rev && run.rev[it.id]) ? `<div class="qfb ${ans === it.o[it.a] ? 'ok' : 'no'}" role="status">${EL.tutor(ans === it.o[it.a] ? 'celebrating' : 'correcting', ans === it.o[it.a] ? 'rightL' : 'wrongL', null, { size: 56, cls: 'mini', seed: it.id })}<p class="qfb-h">${ans === it.o[it.a] ? t('correct') : t('wrong')}</p>${ans === it.o[it.a] ? '' : `<p class="qfb-a">${t('correctAnswer')}: <b dir="ltr" lang="en">${esc(it.o[it.a])}</b></p>`}<p class="qfb-w"><b>${t('why')}.</b> ${esc(L(it.why))}</p></div>` : ''}
+        <details class="tr"><summary>${t('rTextBack')}</summary><div class="tr-b passage" dir="ltr" lang="en">${R.text.map((p) => `<p>${esc(p)}</p>`).join('')}</div></details>
+        <div class="dots">${items.map((x, i) => `<i class="${run.ans[x.id] != null ? 'on' : ''} ${i === run.idx ? 'cur' : ''}"></i>`).join('')}</div>`,
+        `${run.idx > 0 ? `<button class="btn ghost" type="button" data-rnav="-1">${icon('left', 'flip')}<span>${t('prev')}</span></button>` : '<span></span>'}
+         ${last ? `<button class="btn primary" type="button" data-rnav="1" ${Object.keys(run.ans).length < items.length ? `data-act="locked" data-msg="${esc(t('answerAll'))}"` : ''}><span>${t('rPersonal')}</span>${icon('right', 'flip')}</button>` : `<button class="btn primary" type="button" data-rnav="1"><span>${t('next')}</span>${icon('right', 'flip')}</button>`}`, (run.idx + 1) / (items.length + 1));
+    }
+    if (sub === 'results' && st.last) {
+      const att = st.last, items = R.qs.map((q) => ({ id: q.id, kind: 'mc', q: q.q, o: q.o, a: q.a, why: q.why }));
+      const pass = att.pct >= R.pass * 100, words = wc(st.personal);
+      return EL.shell('reading', `<p class="eyebrow">${t('attemptN', { n: st.attempts.length })}</p><h1>${t('rKey')}</h1>${resultHead(att, R.pass, '')}${resultTutor(att, R.pass, 'reading', items)}${review(items, att, 'reading')}
+        <section class="card pad"><h2 class="h3">${t('rPersonal')}</h2><p class="muted sm">${esc(L(R.personal.q))}</p><p class="yours" dir="auto">${esc(st.personal)}</p><p class="muted xs">${t('toTeacherNote')}</p><details class="alt"><summary>${t('wModel')}</summary><p dir="ltr" lang="en">${esc(R.personal.model.en)}</p></details></section>`,
+        pass ? `<a class="btn ghost" href="#/session/1/reading">${t('retry')}</a><a class="btn primary" href="#/session/1">${t('continue')}</a>` : `<a class="btn ghost" href="#/session/1">${t('backToSession')}</a><button class="btn primary" type="button" data-rstart="1">${icon('retry')}<span>${t('retry')}</span></button>`);
+    }
+    const best = st.attempts.length ? Math.max(...st.attempts.map((a) => a.pct)) : null;
+    return EL.shell('reading', `<p class="eyebrow">${t('stageOf', { n: 3 })}</p><h1>${t('rIntro')}</h1>${EL.tutor('greeting', 'reading', null, { size: 72, cls: 'mini' })}<p class="lead">${t('rIntroBody')}</p>${textHtml}<ul class="facts-l"><li><b>${R.qs.length}</b> ${t('question')} + 1 ${t('rPersonal')}</li><li><b>${Math.round(R.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')}</li>` : ''}</ul>${st.last ? `<a class="btn ghost" href="#/session/1/reading/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
+      `<span></span><button class="btn primary" type="button" data-rstart="1"><span>${st.attempts.length ? t('retry') : t('toQuestions')}</span>${icon('right', 'flip')}</button>`);
+  };
+
+  /* ================= WRITING ================= */
+  function analyse(text) {
+    const W = window.WRITING;
+    const sents = (text.match(/[^.!?]+[.!?]*/g) || []).map((s) => s.trim()).filter((s) => s.split(/\s+/).length >= 2);
+    const words = wc(text), low = text.toLowerCase();
+    const used = W.phrases.filter((p) => low.includes(p));
+    const caps = sents.filter((s) => !/^[A-Z]/.test(s)).length, dots = sents.filter((s) => !/[.!?]$/.test(s)).length, lowI = /(^|[^A-Za-z'])i([^A-Za-z']|$)/.test(text);
+    const issues = [];
+    if (sents.length < W.sentences) issues.push(t('wNeedSent', { n: W.sentences, c: sents.length }));
+    if (words < W.minWords) issues.push(t('wNeedWords', { n: W.minWords, c: words }));
+    if (used.length < W.needPhrases) issues.push(t('wNeedPhr', { n: W.needPhrases, c: used.length }));
+    if (caps) issues.push(t('wCap')); if (dots) issues.push(t('wDot')); if (lowI) issues.push(t('wI'));
+    return { sents, words, used, issues, ok: !issues.length };
+  }
+  V.writing = (sub) => {
+    const W = window.WRITING, st = STG().writing;
+    if (sub === 'feedback' && st.result) {
+      const a = analyse(st.text);
+      return EL.shell('writing', `<p class="eyebrow">${t('stageOf', { n: 4 })}</p><h1>${t('wSent')}</h1>${EL.tutor('pleased', 'writingDone', null, { size: 72, cls: 'mini' })}<p class="muted sm">${t('wAuto')}</p>
+        <ul class="checks"><li class="ok">${icon('check')}${t('wCount')}: <b>${a.sents.length}</b> / ${W.sentences}</li><li class="ok">${icon('check')}${t('wWords')}: <b>${a.words}</b></li><li class="ok">${icon('check')}${t('wPhrases')}: <b>${a.used.length}</b><small dir="ltr" lang="en"> ${a.used.slice(0, 6).map(esc).join(' · ')}</small></li></ul>
+        <h2 class="h3 sec">${t('wYours')}</h2><ol class="sent" dir="ltr" lang="en">${a.sents.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
+        <h2 class="h3 sec">${t('wModel')}</h2><ol class="sent model" dir="ltr" lang="en">${W.model.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
+        <h2 class="h3">${t('wModelWhy')}</h2><ul class="notes"><li>${t('wWhy1')}</li><li>${t('wWhy2')}</li><li>${t('wWhy3')}</li><li>${t('wWhy4')}</li></ul>`,
+        `<a class="btn ghost" href="#/session/1/writing">${t('wYours')}</a><a class="btn primary" href="#/session/1">${t('continue')}</a>`);
+    }
+    const a = analyse(st.text);
+    return EL.shell('writing', `<p class="eyebrow">${t('stageOf', { n: 4 })}</p><h1 class="q">${esc(L(W.prompt))}</h1>
+      ${st.text ? '' : EL.tutor('greeting', 'writing', null, { size: 66, cls: 'mini' })}<ul class="hints">${W.help.map((h) => `<li>${esc(L(h))}</li>`).join('')}</ul>
+      <details class="tr"><summary>${t('wStarters')}</summary><ul class="starters" dir="ltr" lang="en">${W.starters.map((s) => `<li>${esc(s)}</li>`).join('')}</ul></details>
+      <textarea id="writeIn" class="area tall" rows="12" dir="ltr" lang="en" spellcheck="true" placeholder="${esc(t('wPlaceholder'))}">${esc(st.text)}</textarea>
+      <div class="meters"><div><b id="wc1">${a.sents.length}</b>/${W.sentences}<small>${t('wCount')}</small></div><div><b id="wc2">${a.words}</b><small>${t('wWords')}</small></div><div><b id="wc3">${a.used.length}</b>/${W.needPhrases}<small>${t('wPhrases')}</small></div></div>
+      <div id="wIssues">${st.tries && st.lastIssues && st.lastIssues.length ? `<div class="callout bad"><b>${t('wIssues')}</b><ul>${st.lastIssues.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}</div>`,
+      `<span></span><button class="btn primary" type="button" data-wsubmit="1">${t('wCheck')}</button>`);
+  };
+
+  /* ================= SPEAKING ================= */
+  const RS = { mode: 'idle', err: false, dur: 0, q: null };
+  const need = () => (S().demoShort ? window.SPEAKING.fastSeconds : window.SPEAKING.minSeconds);
+  V.speaking = (sub) => {
+    const Sp = window.SPEAKING, st = STG().speaking, qs = Sp.qs;
+    const answered = qs.filter((q) => st.answers[q.id]).length;
+    if (sub === 'feedback') {
+      return EL.shell('speaking', `<p class="eyebrow">${t('stageOf', { n: 5 })}</p><h1>${t('spSentTeacher')}</h1>${EL.tutor('pleased', 'speakingDone', null, { size: 72, cls: 'mini' })}<p class="muted sm">${t('toTeacherNote')}</p>
+        <ol class="review sp">${qs.map((q, i) => `<li class="rv ok"><p class="rv-q" dir="ltr" lang="en">${i + 1}. ${esc(q.q)}</p>
+          <p class="muted sm">${t('spYourRec')} · ${Math.round(st.answers[q.id].dur)} ${t('spSeconds')}</p>${EL.player('rec:sp-' + q.id, { compact: true, dur: st.answers[q.id].dur })}
+          <details class="alt" open><summary>${t('spModel')}</summary><p dir="ltr" lang="en">${esc(q.model)}</p></details></li>`).join('')}</ol>`,
+        `<span></span><a class="btn primary" href="#/session/1">${t('continue')}</a>`);
+    }
+    if (sub && /^s\d$/.test(sub)) {
+      const q = qs.find((x) => x.id === sub), i = qs.indexOf(q), a = st.answers[q.id], n = need();
+      const draft = EL.blobs.get('sp-draft');
+      let rec = '';
+      if (RS.mode === 'rec' && RS.q === q.id) rec = `<div class="recbox on"><div class="rec-t"><span class="dot"></span><b id="rtime">0:00</b><span class="muted">· ${t('spAtLeast')} ${EL.fmt(n)}</span></div><div class="meter"><i id="rbar" class="now" style="width:0%"></i></div><p class="muted sm" id="rmsg">${t('spMin', { s: n })}</p><button class="btn rec stop" type="button" data-rec="stop" disabled>${icon('pause')}<span>${t('spStop')}</span></button></div>`;
+      else if (RS.mode === 'review' && RS.q === q.id && draft) {
+        const okLen = RS.dur >= n;
+        rec = `<div class="recbox"><p class="${okLen ? 'ok' : 'no'}"><b>${Math.round(RS.dur)} ${t('spSeconds')}</b> · ${okLen ? t('spLong') : t('spShort', { s: n })}</p>${EL.player('rec:sp-draft', { compact: true, dur: RS.dur })}<div class="row"><button class="btn ghost" type="button" data-rec="start">${icon('mic')}<span>${t('spAgain')}</span></button><button class="btn primary" type="button" data-rec="keep" ${okLen ? '' : 'disabled'}>${t('spKeep')}</button></div></div>`;
+      } else if (a) rec = `<div class="recbox"><p class="ok"><b>${icon('check')} ${Math.round(a.dur)} ${t('spSeconds')}</b> · ${t('spAnswered')}</p>${EL.player('rec:sp-' + q.id, { compact: true, dur: a.dur })}<button class="btn ghost" type="button" data-rec="start">${icon('mic')}<span>${t('spAgain')}</span></button></div>`;
+      else rec = `<div class="recbox">${RS.err ? `<p class="callout bad">${t('spMic')}</p>` : ''}<button class="btn rec lg" type="button" data-rec="start">${icon('mic')}<span>${RS.err ? t('tryMic') : t('spRec')}</span></button><p class="muted sm">${t('spMin', { s: n })}</p>${upBox('spUp', 'sp:' + q.id, n)}</div>`;
+      return EL.shell('speaking', `<p class="eyebrow">${t('question')} ${i + 1} ${t('ofN')} ${qs.length}</p><h1 class="q" dir="ltr" lang="en">${esc(q.q)}</h1>
+        <div class="say"><b>${t('spSay')}</b><ul dir="ltr" lang="en">${q.use.map((u) => `<li>${esc(u)}</li>`).join('')}</ul></div>${rec}
+        <p class="muted sm">${t('spTips')}: ${esc(L(Sp.tips[i % 3]))}</p>`,
+        `<a class="btn ghost" href="#/session/1/speaking">${icon('left', 'flip')}<span>${t('back')}</span></a>${i < qs.length - 1 && a ? `<a class="btn primary" href="#/session/1/speaking/s${i + 2}"><span>${t('nextQ')}</span>${icon('right', 'flip')}</a>` : a ? `<a class="btn primary" href="#/session/1/speaking">${t('continue')}</a>` : '<span></span>'}`);
+    }
+    return EL.shell('speaking', `<p class="eyebrow">${t('stageOf', { n: 5 })}</p><h1>${t('spIntro')}</h1>${EL.tutor('greeting', 'speaking', null, { size: 72, cls: 'mini' })}<p class="lead">${t('spIntroBody')}</p>
+      <ul class="tips">${Sp.tips.map((x) => `<li>${esc(L(x))}</li>`).join('')}</ul>
+      <ol class="qrows">${qs.map((q, i) => `<li><a class="qrow ${st.answers[q.id] ? 'done' : ''}" href="#/session/1/speaking/${q.id}"><span class="sn ${st.answers[q.id] ? 'done' : 'ready'}">${st.answers[q.id] ? icon('check') : i + 1}</span><span class="sr-main"><b dir="ltr" lang="en">${esc(q.q)}</b><small>${st.answers[q.id] ? Math.round(st.answers[q.id].dur) + ' ' + t('spSeconds') : t('noRecYet')}</small></span>${icon('right', 'flip')}</a></li>`).join('')}</ol>
+      ${S().demoShort ? `<p class="muted xs">5 ${t('spSeconds')} (prototype)</p>` : ''}`,
+      `<span class="muted sm">${answered}/${qs.length}</span><button class="btn primary" type="button" data-spsubmit="1" ${answered < qs.length ? `data-act="locked" data-msg="${esc(t('spNeed'))}"` : ''}>${t('spSubmit')}</button>`, answered / qs.length);
+  };
+
+  /* ================= SHADOWING ================= */
+  const SH = { mode: 'idle', err: false, pick: null };
+  V.shadowing = (sub) => {
+    const Sh = window.SHADOW, st = STG().shadowing, lines = Sh.lines, min = Sh.minTakes;
+    const total = lines.length, doneLines = lines.filter((l) => (st.takes[l.id] || 0) >= min).length;
+    if (sub && /^l\d\d$/.test(sub)) {
+      const l = lines.find((x) => x.id === sub), i = lines.indexOf(l), n = st.takes[l.id] || 0;
+      const pick = SH.pick && SH.pick.line === l.id ? SH.pick.k : n;
+      const mine = n ? EL.blobs.get(`sh-${l.id}-${pick}`) : null;
+      const rec = SH.mode === 'rec' ? `<button class="btn rec stop lg" type="button" data-sh="stop">${icon('pause')}<span>${t('spStop')}</span> <b id="rtime">0:00</b></button>`
+        : `<button class="btn rec lg" type="button" data-sh="start">${icon('mic')}<span>${n ? t('spAgain') : t('shRecord')}</span></button>${SH.err ? `<p class="callout bad">${t('spMic')}</p>` : ''}`;
+      return EL.shell('shadowing', `<p class="eyebrow">${t('shLine', { a: i + 1, b: total })}</p><h1 class="q" dir="ltr" lang="en">${esc(l.text)}</h1>
+        ${SH.err ? EL.tutor('correcting', 'micErr', null, { size: 58, cls: 'mini' }) : n >= min ? EL.tutor('pleased', 'shGood', null, { size: 58, cls: 'mini', seed: l.id }) : n === 1 ? EL.tutor('pointing', 'shMore', null, { size: 58, cls: 'mini' }) : ''}
+        <p class="tip"><b>${t('shTipTitle')}.</b> ${esc(L(l.tip))}</p>
+        <div class="cmp"><div class="cmp-r"><span class="cmp-l">${t('shModel')}</span>${EL.player(l.audio, { compact: true, speed: true, label: 'model' })}</div>
+          <div class="cmp-r"><span class="cmp-l">${t('shYou')}${n > 1 ? ` · ${t('shTake')} ${pick}` : ''}</span>${mine ? EL.player('rec:' + `sh-${l.id}-${pick}`, { compact: true, label: 'you' }) : `<p class="muted sm">${t('shNoTake')}</p>`}</div></div>
+        ${n > 1 ? `<div class="takes" role="group" aria-label="${esc(t('pickTake'))}">${Array.from({ length: n }, (_, k) => `<button type="button" class="chip ${pick === k + 1 ? 'on' : ''}" data-takepick="${k + 1}">${k + 1}</button>`).join('')}</div>` : ''}
+        ${mine ? `<button class="btn ghost block" type="button" data-both="1">${icon('play')}<span>${t('playBoth')}</span></button>` : ''}
+        <div class="recbox">${rec}${upBox('shUp', 'sh:' + l.id, 2)}<p class="muted sm">${t('shTakes', { a: n, b: min })}</p></div>`,
+        `<a class="btn ghost" href="#/session/1/shadowing">${icon('left', 'flip')}<span>${t('back')}</span></a>${n >= min ? (i < total - 1 ? `<a class="btn primary" href="#/session/1/shadowing/${lines[i + 1].id}"><span>${t('next')}</span>${icon('right', 'flip')}</a>` : `<a class="btn primary" href="#/session/1/shadowing">${t('continue')}</a>`) : '<span></span>'}`);
+    }
+    return EL.shell('shadowing', `<p class="eyebrow">${t('stageOf', { n: 6 })}</p><h1>${t('shIntro')}</h1>${EL.tutor('greeting', 'shadowing', null, { size: 72, cls: 'mini' })}<p class="lead">${t('shIntroBody', { n: min })}</p>
+      <ol class="qrows">${lines.map((l, i) => { const n = st.takes[l.id] || 0; const ok = n >= min; return `<li><a class="qrow ${ok ? 'done' : ''}" href="#/session/1/shadowing/${l.id}"><span class="sn ${ok ? 'done' : 'ready'}">${ok ? icon('check') : i + 1}</span><span class="sr-main"><b dir="ltr" lang="en">${esc(l.text)}</b><small>${t('shTakes', { a: Math.min(n, min), b: min })}</small></span>${icon('right', 'flip')}</a></li>`; }).join('')}</ol>
+      <p class="muted xs">${esc(L(Sh.src))}</p>`,
+      `<span class="muted sm">${doneLines}/${total}</span><button class="btn primary" type="button" data-shfinish="1" ${doneLines < total ? `data-act="locked" data-msg="${esc(t('needTakes', { n: min }))}"` : ''}>${t('allLines')}</button>`, doneLines / total);
+  };
+
+  /* ================= EVENTS ================= */
+  document.addEventListener('click', async (e) => {
+    const b = e.target.closest('button, [data-filter]');
+    if (!b) return;
+    const d = b.dataset, st = STG();
+    if (b.dataset.act === 'locked' && !d.qsubmit) return;
+    if (d.la) { const LQ = window.LISTEN.qs.find((q) => q.id === d.la); STG().listen.ans[d.la] = +d.i; EL.sfx(LQ && +d.i === LQ.a ? 'correct' : 'wrong'); EL.save(); keep(EL.render); return; }
+    if (d.login) { location.hash = '#/home'; EL.render(); return; }
+    if (d.predone) { STG().listen.pre = true; EL.save(); location.hash = '#/session/1/listen/audio'; EL.render(); return; }
+    if (d.heard) { STG().listen.heard = true; EL.save(); location.hash = '#/session/1/listen/q'; EL.render(); return; }
+    if (d.act === 'listen-finish') { EL.complete('listen'); location.hash = '#/session/1'; EL.render(); return; }
+    if (d.act === 'lecture-finish') { EL.complete('lecture'); EL.toast(t('saved')); location.hash = '#/session/1'; EL.render(); return; }
+    /* lecture listening checks: answered on the card that plays the recording */
+    if (d.vf) { const lec = STG().lecture; lec.vf = lec.vf || {}; const p = d.vf.split(':'); lec.vf[+p[0]] = +p[1]; EL.save(); keep(EL.render); return; }
+    if (d.sv) { const lec = STG().lecture; lec.survey = lec.survey || {}; const p = d.sv.split(':'); const card = p[0], qi = +p[1], oi = +p[2]; lec.survey[card] = lec.survey[card] || {}; const cur = Array.isArray(lec.survey[card][qi]) ? lec.survey[card][qi] : []; lec.survey[card][qi] = cur.includes(oi) ? cur.filter((x) => x !== oi) : cur.concat([oi]); EL.save(); keep(EL.render); return; }
+    if (d.svcheck) {
+      const lec = STG().lecture, card = window.STUDY.find((x) => x.id === d.svcheck), sv = (lec.survey || {})[d.svcheck] || {};
+      const allRight = (card.survey || []).every((q, i) => { const p = Array.isArray(sv[i]) ? sv[i] : []; return p.length === q.a.length && q.a.every((x) => p.includes(x)); });
+      lec.svGraded = lec.svGraded || {}; lec.svGraded[d.svcheck] = true;
+      EL.sfx(allRight ? 'correct' : 'wrong'); EL.save(); keep(EL.render); return;
+    }
+    if (d.svagain) { const lec = STG().lecture; if (lec.svGraded) delete lec.svGraded[d.svagain]; EL.save(); keep(EL.render); return; }
+    if (d.lopt) { const lec = STG().lecture; if (lec.graded) return; lec.checks = lec.checks || {}; const parts = d.lopt.split(':'); lec.checks[parts[0]] = +parts[1]; EL.save(); keep(EL.render); return; }
+    if (d.lcheck) {
+      const lec = STG().lecture, card = window.STUDY.find((x) => x.type === 'audio');
+      lec.checks = lec.checks || {};
+      if (card.checks.some((q) => lec.checks[q.id] == null)) { EL.toast('Answer all five questions first'); return; }
+      lec.graded = true; EL.save(); keep(EL.render); return;
+    }
+    if (d.lagain) { const lec = STG().lecture; lec.checks = {}; lec.graded = false; EL.save(); keep(EL.render); return; }
+    if (d.bstart) { startBank(d.bstart); EL.render(); }
+    else if (d.qans != null) { const run = st.grammar.run || st.vocab.run; if (!run) return; const it = window.PRACTICE.bank.find((x) => x.id === run.ids[run.idx]); run.ans[it.id] = it.o[+d.qans]; run.rev = run.rev || {}; run.rev[it.id] = true; EL.sfx(isRight(it, run.ans[it.id]) ? 'correct' : 'wrong'); EL.save(); keep(EL.render); }
+    else if (d.qcheck) { const run = st.grammar.run || st.vocab.run; if (!run) return; saveFill(); const it = window.PRACTICE.bank.find((x) => x.id === run.ids[run.idx]); const a = run.ans[it.id]; if (a == null || String(a).trim() === '') { EL.toast(t('answerAll')); return; } run.rev = run.rev || {}; run.rev[it.id] = true; EL.sfx(isRight(it, a) ? 'correct' : 'wrong'); EL.save(); keep(EL.render); }
+    else if (d.qnav) { const run = st.grammar.run || st.vocab.run; saveFill(); run.idx = Math.max(0, Math.min(run.ids.length - 1, run.idx + +d.qnav)); EL.save(); EL.render(); }
+    else if (d.qsubmit) {
+      saveFill(); const run = st.grammar.run || st.vocab.run, P = window.PRACTICE, sid = run.stage;
+      const missing = run.ids.filter((id) => { const v = run.ans[id]; return v == null || String(v).trim() === ''; });
+      if (missing.length) { EL.toast(t('answerAll')); return; }
+      const items = run.ids.map((id) => P.bank.find((x) => x.id === id));
+      const res = items.map((it) => ({ id: it.id, ans: run.ans[it.id] || '', ok: isRight(it, run.ans[it.id] || '') }));
+      const correct = res.filter((r) => r.ok).length, pct = EL.pct(correct, res.length);
+      const att = { pct, correct, total: res.length, at: Date.now(), items: res };
+      st[sid].attempts.push(att); st[sid].last = att; st[sid].run = null;
+      EL.pushScore('S1 ' + sid, pct); if (pct >= P.pass * 100) EL.complete(sid); EL.save(); showOnly = 'all'; location.hash = '#/session/1/' + sid + '/results'; EL.render();
+    }
+    else if (d.filter) { showOnly = d.filter; keep(EL.render); }
+    /* reading */
+    else if (d.rstart) { startReading(); EL.render(); }
+    else if (d.rans != null) { const run = st.reading.run, it = window.READING.qs[run.idx]; run.ans[it.id] = it.o[+d.rans]; run.rev = run.rev || {}; run.rev[it.id] = true; EL.sfx(run.ans[it.id] === it.o[it.a] ? 'correct' : 'wrong'); EL.save(); keep(EL.render); }
+    else if (d.rnav) { const run = st.reading.run; const nx = run.idx + +d.rnav; if (nx >= window.READING.qs.length) run.personal = true; else run.idx = Math.max(0, nx); EL.save(); EL.render(); }
+    else if (d.rback) { st.reading.run.personal = false; EL.save(); EL.render(); }
+    else if (d.rsubmit) {
+      const R = window.READING, run = st.reading.run;
+      const res = R.qs.map((q) => ({ id: q.id, ans: run.ans[q.id] || '', ok: run.ans[q.id] === q.o[q.a] }));
+      const correct = res.filter((r) => r.ok).length, pct = EL.pct(correct, res.length);
+      const att = { pct, correct, total: res.length, at: Date.now(), items: res };
+      st.reading.attempts.push(att); st.reading.last = att; st.reading.run = null;
+      EL.pushScore('S1 Reading', pct); if (pct >= R.pass * 100 && wc(st.reading.personal) >= R.personal.minWords) EL.complete('reading'); EL.save(); showOnly = 'all'; location.hash = '#/session/1/reading/results'; EL.render();
+    }
+    /* writing */
+    else if (d.wsubmit) {
+      const w = st.writing, ta = document.getElementById('writeIn'); w.text = ta.value; w.tries++;
+      const a = analyse(w.text); w.lastIssues = a.issues;
+      if (a.ok) { w.result = { score: Math.min(100, 70 + a.used.length * 5), sent: a.sents.length, words: a.words, phrases: a.used.length }; EL.complete('writing'); EL.pushScore('S1 Writing', w.result.score); EL.save(); location.hash = '#/session/1/writing/feedback'; EL.render(); }
+      else { EL.save(); document.getElementById('wIssues').innerHTML = `<div class="callout bad"><b>${t('wIssues')}</b><ul>${a.issues.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>`; document.getElementById('wIssues').scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+    }
+    /* speaking */
+    else if (d.rec) {
+      const q = EL.route()[3];
+      if (d.rec === 'start') {
+        try {
+          RS.q = q; RS.err = false; RS.mode = 'rec'; EL.stopAudio();
+          await EL.rec.start((s) => { const el = document.getElementById('rtime'); if (el) el.textContent = EL.fmt(s); const bar = document.getElementById('rbar'); if (bar) bar.style.width = Math.min(100, (s / need()) * 100) + '%'; const stp = document.querySelector('[data-rec="stop"]'); if (stp && stp.disabled && s >= need()) { stp.disabled = false; const msg = document.getElementById('rmsg'); if (msg) msg.textContent = t('spMinOk'); } });
+          EL.render(); tickBar();
+        } catch (err) { RS.mode = 'idle'; RS.err = true; EL.render(); }
+      } else if (d.rec === 'stop') {
+        const r = await EL.rec.stop(); RS.mode = 'review'; RS.dur = r ? r.dur : 0;
+        if (r) EL.putBlob('sp-draft', r.blob, r.dur); EL.render();
+      } else if (d.rec === 'keep') {
+        const dr = EL.blobs.get('sp-draft'); EL.putBlob('sp-' + q, dr.blob, RS.dur); st.speaking.answers[q] = { dur: RS.dur, at: Date.now() }; RS.mode = 'idle'; EL.save();
+        const nxt = window.SPEAKING.qs.findIndex((x) => x.id === q); EL.toast(t('saved')); EL.render();
+      }
+    }
+    else if (d.spsubmit) { if (window.SPEAKING.qs.every((q) => st.speaking.answers[q.id])) { st.speaking.submitted = true; EL.complete('speaking'); location.hash = '#/session/1/speaking/feedback'; EL.render(); } }
+    /* shadowing */
+    else if (d.sh) {
+      const line = EL.route()[3];
+      if (d.sh === 'start') {
+        try { SH.mode = 'rec'; SH.err = false; EL.stopAudio(); await EL.rec.start((s) => { const el = document.getElementById('rtime'); if (el) el.textContent = EL.fmt(s); }); EL.render(); }
+        catch (err) { SH.mode = 'idle'; SH.err = true; EL.render(); }
+      } else {
+        const r = await EL.rec.stop(); SH.mode = 'idle';
+        if (r && r.dur >= 1) { const n = (st.shadowing.takes[line] || 0) + 1; st.shadowing.takes[line] = n; EL.putBlob(`sh-${line}-${n}`, r.blob, r.dur); SH.pick = { line, k: n }; EL.save(); }
+        EL.render();
+      }
+    }
+    else if (d.takepick) { SH.pick = { line: EL.route()[3], k: +d.takepick }; EL.render(); }
+    else if (d.both) {
+      const ps = document.querySelectorAll('.cmp .player'); if (ps.length === 2) { const [m, y] = ps; m._audio.currentTime = 0; y._audio.currentTime = 0; m.addEventListener('plended', () => y._audio.play(), { once: true }); m._audio.play(); }
+    }
+    else if (d.shfinish) { if (window.SHADOW.lines.every((l) => (st.shadowing.takes[l.id] || 0) >= window.SHADOW.minTakes)) { EL.complete('shadowing'); location.hash = '#/session/1'; EL.render(); } }
+  });
+  const tickBar = () => {};
+  function saveFill() { const el = document.getElementById('fillIn'); const run = STG().grammar.run || STG().vocab.run; if (el && run) { run.ans[run.ids[run.idx]] = el.value; EL.save(); } }
+  document.addEventListener('input', (e) => {
+    if (e.target.id === 'fillIn') { saveFill(); const run = STG().grammar.run || STG().vocab.run;
+      if (run) { const left = run.ids.filter((id) => { const v = run.ans[id]; return v == null || String(v).trim() === ''; });
+        const sb = document.querySelector('[data-qsubmit]'); if (sb && !left.length) { sb.removeAttribute('data-act'); sb.removeAttribute('data-msg'); } } }
+    if (e.target.id === 'personalIn') { STG().reading.personal = e.target.value; EL.save(); const n = wc(e.target.value); document.getElementById('pw').textContent = n; document.getElementById('rsubmit').disabled = n < window.READING.personal.minWords; }
+    if (e.target.id === 'writeIn') { const W = window.WRITING; STG().writing.text = e.target.value; const a = analyse(e.target.value); document.getElementById('wc1').textContent = a.sents.length; document.getElementById('wc2').textContent = a.words; document.getElementById('wc3').textContent = a.used.length; EL.save(); }
+  });
+  document.addEventListener('change', async (e) => {
+    const inp = e.target.closest('input[type=file][data-up]');
+    if (!inp || !inp.files || !inp.files[0]) return;
+    const raw = inp.dataset.up, minSec = +inp.dataset.min, msg = document.getElementById(inp.id + 'Msg');
+    const kind = raw.slice(0, 2), key = raw.slice(3);
+    const r = await EL.uploadAudio(inp.files[0]);
+    const secs = Math.round(r.dur);
+    const needS = (kind === 'sp' ? need() : minSec);
+    if (!r.dur || r.dur + 0.6 < needS) { msg.textContent = t('upTooShort', { s: secs || '?', n: Math.round(needS) }); msg.className = 'upmsg no'; return; }
+    const st = STG();
+    if (kind === 'sp') { EL.putBlob('sp-' + key, r.blob, r.dur); st.speaking.answers[key] = { dur: r.dur, at: Date.now(), uploaded: true }; }
+    else { const n = (st.shadowing.takes[key] || 0) + 1; st.shadowing.takes[key] = n; EL.putBlob(`sh-${key}-${n}`, r.blob, r.dur); SH.pick = { line: key, k: n }; }
+    EL.save(); EL.toast(t('upOk', { s: secs })); EL.render();
+  });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.id === 'fillIn') { e.preventDefault(); const btn = document.querySelector('[data-qnav="1"], [data-qsubmit]'); btn && btn.click(); } });
+  EL.binders.push((root, p) => {
+    if (EL.rec.active() && !(p[2] === 'speaking' || p[2] === 'shadowing')) EL.rec.stop();
+    if (p[2] === 'speaking' && !/^s\d$/.test(p[3] || '') ) { RS.mode = 'idle'; }
+    if (p[2] !== 'shadowing') SH.mode = 'idle';
+  });
+})();

@@ -1,0 +1,590 @@
+/* English Land prototype: map, session, study, prep, teacher, tools */
+(function () {
+  const EL = window.EL, { t, L, esc, en, icon } = EL;
+  const C = window.COURSE, STAGES = window.STAGES;
+  Object.assign(EL.T.en, {
+    unrel: 'Not released yet', unrelBody: 'Your teacher opens each lecture after the live class, so nobody works ahead. You will see it here as soon as it is released.', unrelPeek: 'What is in this session', released: 'Released', ready: 'Not yet started', waiting: 'Waiting for your teacher',
+    s2Prepared: 'You are prepared. Your teacher releases Session 2 before the class.', lockedPrev: 'Opens after the session before it',
+    release: 'Release lectures', releaseSub: 'Open a lecture to a group by hand. Students cannot enter before.', group: 'Group', groupName: 'Level 2 · Thursday evening', releaseNow: 'Release to the group', holdBack: 'Hold back', releasedOn: 'Released to the group', notReleased: 'Not released', roster: 'Students in this group', since: 'Since release', students: 'students',
+    stagesShort: 'stages', notOpened: 'Has not opened it', finished: 'Finished', lastDone: 'Last: {s}', you: 'you', tracker: 'Tracker', sampleRoster: 'The other students are sample data.',
+    prVideoQs: 'Questions on the video', prWatchFirst: 'Watch the video first, then answer.', tabsPath: 'Path', stageNow: 'Next: {s}', openSession: 'Open session', sessionReady: 'Released. Not started.', sessionUnrel: 'Not released yet', sessionLockedPrev: 'Locked', waitingRel: 'Waiting for release', viewTeacher: 'Teacher', back2map: 'Map', gatesDone: '{n} of 9',
+    s2Pending: 'Session 2 is prepared but your teacher has not released it yet.', teacherTitle: 'Teacher', releaseTab: 'Release', trackerTab: 'Tracker', released2: 'Released',
+    lsStep: 'Step {a} of {b}', lsPreTitle: 'How words join', lsPreSub: 'Two short points, with sound', lsAudioTitle: 'The conversation', lsAudioSub: 'About one minute, two speakers', lsQTitle: '{n} questions', lsQSub: '{a} of {b} answered', lsStart: 'Start', lsHear: 'Hear the conversation', lsTwice: 'Play it twice: first with your eyes closed, then with the transcript.', lsQuestions: 'Go to the questions', lsHeard: 'I heard it', lsPoint: 'Point {a} of {b}', lsNextPoint: 'Next point', lsTryFirst: 'The transcript is here if you need it, but try the questions first.', lsPreDone: 'Play the conversation', lsAllAnswered: 'Answer all seven to finish.', lsDlgNote: 'You do not have to understand every word. Listen for the two things you just learned.', devOnly: 'Progress is saved on this device only for now.', encHow: 'How points, streak and seals work', encPts: 'Points: 20 for the lecture, 10 for each of the other eight parts. A whole lecture is 100.', encStreak: 'Streak: a day counts when you finish at least one part. Miss a day and it goes back to one.', encSeals: 'Seals: one for finishing a lecture, one for finishing a level, one for a seven-day streak.', wlEyebrow: 'English Land Academy', wlH1: 'English, in the order your class actually runs.', wlLead: 'Sixteen levels from A1 to B2. Each lecture opens after the live class, so nobody works ahead.', wlSignin: 'Sign in', wlDemo: 'See a lecture', wlBands: 'The path', wlP1: 'A live class first, then the lecture opens.', wlP2: 'Every answer shows the reason.', wlP3: 'Your teacher sees what you finished.', wlFoot: 'Design prototype. Sample data, not a live class.',
+      lgH1: 'Sign in', lgSub: 'Your teacher gives you your login.', lgEmail: 'Email', lgPass: 'Password', lgGo: 'Sign in', lgHint: 'Forgot it? Ask your teacher.',
+      hbTitle: 'My class', hbHi: 'Welcome back', hbLevelSub: 'Second of four levels in A1', hbNext: 'Next', hbGo: 'Continue', hbClass: 'Live class', hbClassV: 'Thursday, 7 pm', hbThisWeek: 'This week', hbThisWeekV: '{n} parts finished'
+  });
+  Object.assign(EL.T.ar, {
+    unrel: 'لم تُفتح بعد', unrelBody: 'يفتح معلمك كل محاضرة بعد الحصة المباشرة حتى لا يتقدم أحد على الصف. ستظهر لك هنا فور فتحها.', unrelPeek: 'ما في هذه الجلسة', released: 'مفتوحة', ready: 'لم تبدأ بعد', waiting: 'بانتظار معلمك',
+    s2Prepared: 'أنت مستعد. سيفتح معلمك الجلسة 2 قبل الحصة.', lockedPrev: 'تفتح بعد الجلسة التي قبلها',
+    release: 'فتح المحاضرات', releaseSub: 'افتح محاضرة لمجموعة بيدك. لا يستطيع الطلاب الدخول قبل ذلك.', group: 'المجموعة', groupName: 'المستوى 2 · مساء الخميس', releaseNow: 'افتح للمجموعة', holdBack: 'أوقف الفتح', releasedOn: 'مفتوحة للمجموعة', notReleased: 'لم تُفتح', roster: 'طلاب هذه المجموعة', since: 'منذ الفتح', students: 'طلاب',
+    stagesShort: 'مراحل', notOpened: 'لم يفتحها', finished: 'أنهى', lastDone: 'آخر مرحلة: {s}', you: 'أنت', tracker: 'المتابعة', sampleRoster: 'باقي الطلاب بيانات تجريبية.',
+    prVideoQs: 'أسئلة على الفيديو', prWatchFirst: 'شاهد الفيديو أولاً ثم أجب.', tabsPath: 'المسار', stageNow: 'التالي: {s}', openSession: 'افتح الجلسة', sessionReady: 'مفتوحة. لم تبدأ.', sessionUnrel: 'لم تُفتح بعد', sessionLockedPrev: 'مغلقة', waitingRel: 'بانتظار الفتح', viewTeacher: 'المعلم', back2map: 'الخريطة', gatesDone: 'أُنجز {n} من 9',
+    s2Pending: 'الجلسة 2 جاهزة لكن معلمك لم يفتحها بعد.', teacherTitle: 'المعلم', releaseTab: 'الفتح', trackerTab: 'المتابعة', released2: 'مفتوحة',
+    lsStep: 'الخطوة {a} من {b}', lsPreTitle: 'كيف تتصل الكلمات', lsPreSub: 'نقطتان قصيرتان مع الصوت', lsAudioTitle: 'المحادثة', lsAudioSub: 'دقيقة تقريباً، متحدثان', lsQTitle: '{n} أسئلة', lsQSub: 'تمت الإجابة عن {a} من {b}', lsStart: 'ابدأ', lsHear: 'استمع إلى المحادثة', lsTwice: 'شغّلها مرتين: الأولى وأعينك مغلقة، والثانية مع النص.', lsQuestions: 'إلى الأسئلة', lsHeard: 'سمعتها', lsPoint: 'النقطة {a} من {b}', lsNextPoint: 'النقطة التالية', lsTryFirst: 'النص موجود إن احتجته، لكن جرّب الأسئلة أولاً.', lsPreDone: 'شغّل المحادثة', lsAllAnswered: 'أجب عن الأسئلة السبعة لتنهي.', lsDlgNote: 'لا يجب أن تفهم كل كلمة. استمع إلى الشيئين اللذين تعلمتهما الآن.', devOnly: 'يُحفظ تقدمك على هذا الجهاز فقط في الوقت الحالي.', encHow: 'كيف تعمل النقاط والأيام والأختام', encPts: 'النقاط: 20 للمحاضرة و10 لكل جزء من الأجزاء الثمانية الأخرى. المحاضرة كاملة 100.', encStreak: 'الأيام: يُحسب اليوم إذا أنهيت جزءاً واحداً على الأقل. لو فاتك يوم يعود العداد إلى واحد.', encSeals: 'الأختام: ختم للمحاضرة وختم للمستوى وختم لسبعة أيام متتالية.', wlEyebrow: 'أكاديمية إنجلش لاند', wlH1: 'إنجليزي بترتيب حصتك.', wlLead: 'ستة عشر مستوى من A1 إلى B2. تُفتح كل محاضرة بعد الحصة المباشرة حتى لا يتقدم أحد.', wlSignin: 'تسجيل الدخول', wlDemo: 'شاهد محاضرة', wlBands: 'المسار', wlP1: 'حصة مباشرة أولاً، ثم تُفتح المحاضرة.', wlP2: 'كل إجابة معها سببها.', wlP3: 'معلمك يرى ما أنهيته.', wlFoot: 'نموذج تصميم. بيانات تجريبية وليست حصة فعلية.',
+      lgH1: 'تسجيل الدخول', lgSub: 'معلمك هو من يعطيك بيانات الدخول.', lgEmail: 'البريد', lgPass: 'كلمة المرور', lgGo: 'دخول', lgHint: 'نسيتها؟ اسأل معلمك.',
+      hbTitle: 'فصلي', hbHi: 'أهلاً بعودتك', hbLevelSub: 'الثاني من أربعة مستويات في A1', hbNext: 'التالي', hbGo: 'متابعة', hbClass: 'الحصة المباشرة', hbClassV: 'الخميس، 7 مساءً', hbThisWeek: 'هذا الأسبوع', hbThisWeekV: 'أنهيت {n} أجزاء'
+  });
+
+  const V = EL.views;
+  const S = () => EL.S;
+  const stageList = () => STAGES;
+  const pctStr = (n) => n + '%';
+
+  /* ---------- skills & learned ---------- */
+  const BASE = { speaking: 44, writing: 40, reading: 52, listening: 50 };
+  const best = (st) => (S().stages[st].attempts.length ? Math.max(...S().stages[st].attempts.map((a) => a.pct)) : null);
+  EL.skills = () => {
+    const st = S().stages, ls = window.LISTEN.qs;
+    const ans = Object.keys(st.listen.ans).length;
+    const lcorrect = ls.filter((c) => st.listen.ans[c.id] === c.a).length;
+    const ev = {
+      listening: (ans ? EL.pct(lcorrect, ls.length) : null),
+      reading: (() => { const xs = [best('reading'), best('grammar'), best('vocab')].filter((x) => x != null); return xs.length ? Math.round(xs.reduce((a, b) => a + b, 0) / xs.length) : null; })(),
+      writing: st.writing.result ? st.writing.result.score : null,
+      speaking: (() => {
+        const n = Object.keys(st.speaking.answers).length, sh = Object.values(st.shadowing.takes).reduce((a, b) => a + Math.min(b, 2), 0);
+        return n || sh ? Math.min(100, 50 + Math.round(25 * n / 6) + Math.round(20 * sh / 6)) : null;
+      })()
+    };
+    const out = {};
+    for (const k in BASE) out[k] = { base: BASE[k], now: ev[k] == null ? BASE[k] : Math.round(0.4 * BASE[k] + 0.6 * ev[k]) };
+    return out;
+  };
+  const LEARNED = [
+    ['lecture', { en: 'I can name four things people do for fun: go to the movies, eat out, go to a club, go on the Internet.', ar: 'أستطيع تسمية أربعة أشياء يفعلها الناس للترفيه: الذهاب إلى السينما والأكل خارج المنزل والذهاب إلى نادٍ وتصفح الإنترنت.' }],
+    ['vocab', { en: 'I can say how often: every night, once or twice a week, only on special occasions.', ar: 'أستطيع أن أقول كم مرة: كل ليلة، مرة أو مرتين في الأسبوع، في المناسبات الخاصة فقط.' }],
+    ['grammar', { en: 'I can ask "How often…?", "When…?", "Where…?" and "Who…with?" using do and does.', ar: 'أستطيع أن أسأل بـ How often وWhen وWhere وWho…with باستخدام do وdoes.' }],
+    ['reading', { en: 'I can read a short text and work out what the writer means without it being said.', ar: 'أستطيع قراءة نص قصير واستنتاج ما يقصده الكاتب دون أن يقوله صراحة.' }],
+    ['writing', { en: 'I can write a paragraph of ten sentences about my free time.', ar: 'أستطيع كتابة فقرة من عشر جمل عن وقت فراغي.' }],
+    ['speaking', { en: 'I can talk about my week for twenty seconds or more.', ar: 'أستطيع الحديث عن أسبوعي لمدة دقيقة كاملة.' }],
+    ['shadowing', { en: 'I can say "How often do you go out?" with natural rhythm.', ar: 'أستطيع قول "How often do you go out?" بإيقاع طبيعي.' }],
+    ['prep', { en: 'I know five frequency words, from always to never, and the video for Session 2.', ar: 'أعرف خمس كلمات للتكرار، من always إلى never.' }]
+  ];
+
+  /* ---------- WELCOME / LOGIN / HOME ---------- */
+  V.welcome = () => `<main class="el-land">
+    <header class="el-land-top"><span class="brand">${EL.logo()}</span>${EL.langBtn()}</header>
+    <section class="el-hero">
+      <p class="eyebrow">${t('wlEyebrow')}</p>
+      <h1 class="el-hero-h">${t('wlH1')}</h1>
+      <p class="lead">${t('wlLead')}</p>
+      <div class="el-actions">
+        <a class="btn primary lg" href="#/login"><span>${t('wlSignin')}</span>${icon('right', 'flip')}</a>
+        <a class="btn ghost lg" href="#/map">${t('wlDemo')}</a>
+      </div>
+    </section>
+    <section class="el-bands" aria-label="${esc(t('wlBands'))}">
+      ${C.bands.map((b) => `<div class="el-band ${b.now ? 'now' : ''}"><b>${b.band}</b><small>${b.levels}</small></div>`).join('')}
+    </section>
+    <ul class="el-points">
+      <li><span class="el-dot"></span><span>${t('wlP1')}</span></li>
+      <li><span class="el-dot"></span><span>${t('wlP2')}</span></li>
+      <li><span class="el-dot"></span><span>${t('wlP3')}</span></li>
+    </ul>
+    <p class="muted xs el-foot">${t('wlFoot')}</p>
+  </main>`;
+
+  V.login = () => `<main class="el-login">
+    <a class="icon-btn el-back" href="#/welcome" aria-label="${esc(t('back'))}">${icon('left', 'flip')}</a>
+    <div class="el-login-card">
+      <span class="brand">${EL.logo()}</span>
+      <h1>${t('lgH1')}</h1>
+      <p class="muted sm">${t('lgSub')}</p>
+      <label class="el-field"><span>${t('lgEmail')}</span><input type="email" autocomplete="username" placeholder="name@example.com" dir="ltr"></label>
+      <label class="el-field"><span>${t('lgPass')}</span><input type="password" autocomplete="current-password" placeholder="........" dir="ltr"></label>
+      <button class="btn primary lg block" type="button" data-login="1">${t('lgGo')}</button>
+      <p class="muted xs">${t('lgHint')}</p>
+    </div>
+    ${EL.langBtn()}
+  </main>`;
+
+  V.home = () => {
+    const cur = EL.currentStage(), n = EL.doneCount();
+    const next = cur || 'prep';
+    return `${EL.bar({ title: `<span>${t('hbTitle')}</span>` })}
+    <main class="page">
+      <h1 class="el-hi">${t('hbHi')}</h1>
+      <section class="card pad el-level">
+        <div class="el-level-top"><span class="el-badge">A1</span><div><b>${t('level2')}</b><small class="muted">${t('hbLevelSub')}</small></div></div>
+        <div class="el-meter"><i style="width:${EL.pct(n, STAGES.length)}%"></i></div>
+        <p class="muted sm">${t('stagesDone', { n })}</p>
+      </section>
+      <section class="card pad el-next">
+        <p class="eyebrow">${t('hbNext')}</p>
+        <h2 class="h3">${EL.stageName(next)}</h2>
+        <p class="muted sm">${esc(t('sd_' + next))}</p>
+        <a class="btn primary" href="#/session/1${EL.doneCount() ? '/' + next : ''}"><span>${t('hbGo')}</span>${icon('right', 'flip')}</a>
+      </section>
+      <ul class="el-facts">
+        <li><b>${t('hbClass')}</b><span>${t('hbClassV')}</span></li>
+        <li><b>${t('hbThisWeek')}</b><span>${t('hbThisWeekV', { n })}</span></li>
+      </ul>
+      <a class="btn ghost block" href="#/map">${t('toMap')}</a>
+    </main>`;
+  };
+
+  /* ---------- MAP ---------- */
+  const tabs = (cur) => `<nav class="tabs" aria-label="Map">${['path', 'progress', 'learned'].map((k) => `<a class="tab ${cur === k ? 'on' : ''}" href="#/map/${k}" ${cur === k ? 'aria-current="page"' : ''}>${t(k === 'path' ? 'path' : k === 'progress' ? 'progress' : 'learned')}</a>`).join('')}</nav>`;
+
+  function cefr() {
+    return `<ol class="bands" aria-label="CEFR">${C.bands.map((b) => {
+      const tag = b.now ? t('bandNow', { n: b.now }) : b.sixMonth ? t('band6') : b.goal ? t('bandGoal') : '';
+      const cls = b.now ? 'now' : b.sixMonth ? 'goal6' : b.goal ? 'goal' : 'next';
+      return `<li class="bd ${cls}"><div class="bd-h"><b>${b.band}</b><small>${esc(tag)}</small></div>
+        <div class="bd-l">${b.levels.map((n) => `<span class="lv ${b.now === n ? 'on' : ''} ${b.now && n < b.now ? 'past' : ''}">${n}</span>`).join('')}</div></li>`;
+    }).join('')}</ol>`;
+  }
+  const gatesBar = (n) => { const done = n === 1 ? EL.doneCount() : 0; return `<span class="gates" aria-label="${esc(t('gatesDone', { n: done }))}">${STAGES.map((s, i) => `<i class="${i < done ? 'on' : ''}"></i>`).join('')}</span>`; };
+  function sessionRow(s) {
+    const st = EL.sessionState(s.n);
+    const label = { unreleased: t('sessionUnrel'), locked: t('sessionLockedPrev'), ready: t('sessionReady'), progress: t('inProgress'), done: t('done') }[st];
+    const rowIcon = st === 'done' ? icon('check') : st === 'locked' || st === 'unreleased' ? icon('lock') : String(s.n);
+    const href = s.n <= 2 ? `#/session/${s.n}` : '';
+    const inner = `<span class="sn ${st}">${rowIcon}</span><span class="sr-main"><b>${esc(L(s.title))}</b><small>${esc(label)}${s.n === 2 && st === 'unreleased' ? ' · ' + t('waitingRel') : ''}</small>${s.n === 1 && st !== 'unreleased' ? gatesBar(1) : ''}</span><span class="sr-end">${icon('right', 'flip')}</span>`;
+    if (!href) return `<li><button class="srow disabled" type="button" data-act="locked" data-msg="${esc(t('opensAfter', { n: s.n - 1 }))}">${inner}</button></li>`;
+    return `<li><a class="srow ${st}" href="${href}">${inner}</a></li>`;
+  }
+  function chart() {
+    const pts = S().hist.slice(-9), W = 340, H = 170, pad = 28;
+    const x = (i) => pad + (i * (W - pad * 2)) / Math.max(1, pts.length - 1);
+    const y = (v) => H - 24 - ((v - 30) / 70) * (H - 48);
+    const line = pts.map((p, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(p.score).toFixed(1)}`).join(' ');
+    const pass = y(70);
+    const last = pts[pts.length - 1];
+    return `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t('scoreTrend'))}" dir="ltr">
+      <line x1="${pad}" x2="${W - pad}" y1="${pass}" y2="${pass}" class="pass"/><text x="${W - pad}" y="${pass - 5}" text-anchor="end" class="ct">${esc(t('passMark'))} 70</text>
+      <path d="${line}" class="ln"/>
+      ${pts.map((p, i) => `<circle cx="${x(i)}" cy="${y(p.score)}" r="${i === pts.length - 1 ? 5 : 3.5}" class="${p.seed ? 'pt seed' : 'pt'}"/>`).join('')}
+      <text x="${x(pts.length - 1)}" y="${y(last.score) - 11}" text-anchor="end" class="ct strong">${last.score}</text>
+      ${pts.map((p, i) => `<text x="${x(i)}" y="${H - 6}" text-anchor="middle" class="ct">${esc(p.label.length > 8 ? p.label.slice(0, 8) : p.label)}</text>`).join('')}
+    </svg>`;
+  }
+  V.map = (tab) => {
+    tab = ['path', 'progress', 'learned'].includes(tab) ? tab : 'path';
+    const cur = EL.currentStage();
+    const sess = EL.sessionState(1);
+    let cta = '';
+    if (sess === 'unreleased') cta = `<a class="btn primary lg" href="#/session/1">${icon('lock')}<span>${t('unrel')}</span></a>`;
+    else if (EL.sessionDone()) cta = `<a class="btn primary lg" href="#/session/1/complete"><span>${t('doneTitle')}</span>${icon('right', 'flip')}</a>`;
+    else cta = `<a class="btn primary lg" href="#/session/1${cur && EL.doneCount() ? '/' + cur : ''}"><span>${EL.doneCount() ? t('stageNow', { s: EL.stageName(cur) }) : t('start') + ' · ' + t('session') + ' 1'}</span>${icon('right', 'flip')}</a>`;
+    let body = '';
+    if (tab === 'path') {
+      body = `<section class="card pad"><h2 class="h3">${t('yourPath')}</h2>${cefr()}<p class="muted sm">${t('levelNowSub')}</p></section>
+      <div class="stats quiet"><div><b>${S().points}</b><small>${t('points')}</small></div><div><b>${S().streakN || 0}</b><small>${t('streak')}</small></div><div><b>${S().seals.length}/3</b><small>${t('seals')}</small></div></div>
+      <details class="tr quiet"><summary>${t('encHow')}</summary><div class="tr-b"><p>${t('encPts')}</p><p>${t('encStreak')}</p><p>${t('encSeals')}</p></div></details>
+      <section><h2 class="h3 sec">${t('sevenSessions')}</h2><ol class="sessions">${C.sessions.map(sessionRow).join('')}
+</ol></section>`;
+    } else if (tab === 'progress') {
+      const sk = EL.skills();
+      body = `<section class="card pad"><h2 class="h3">${t('scoreTrend')}</h2><p class="muted sm">${t('scoreTrendSub')}</p>${chart()}<p class="muted xs">${t('sample')}</p></section>
+      <section class="card pad"><h2 class="h3">${t('skills')}</h2><p class="muted sm">${t('skillSub')}</p><ul class="skills">${['listening', 'speaking', 'reading', 'writing'].map((k) => {
+        const s = sk[k], d = s.now - s.base;
+        return `<li><div class="sk-h"><span class="sk-i">${icon({ speaking: 'mic', writing: 'pen', reading: 'read', listening: 'ear' }[k])}</span><b>${t(k)}</b><span class="sk-v">${s.now}<small>/100</small></span></div><div class="meter"><i class="base" style="width:${s.base}%"></i><i class="now" style="width:${s.now}%"></i></div><small class="muted">${d > 0 ? '+' + d : d === 0 ? '0' : d} ${t('sinceStart')}</small></li>`;
+      }).join('')}</ul></section>
+      <section class="card pad assess"><span class="sk-i">${icon('flag')}</span><div><h2 class="h3">${t('assessment')}</h2><p class="muted sm">${t('assessmentSub')}</p><span class="pill">${icon('lock')} ${t('assessmentLocked')}</span></div></section>`;
+    } else {
+      body = `<section class="card pad"><h2 class="h3">${t('learnedSoFar')}</h2><p class="muted sm">${t('learnedSub')}</p><ul class="learned">${LEARNED.map(([k, txt]) => {
+        const ok = EL.stageDone(k);
+        return `<li class="${ok ? 'ok' : 'soon'}"><span class="lb">${ok ? icon('check') : icon('lock')}</span><span>${esc(L(txt))}${ok ? '' : `<small class="muted"> · ${t('coming')}</small>`}</span></li>`;
+      }).join('')}</ul></section>`;
+    }
+    return `${EL.bar({ title: '', end: '' })}
+    <main class="page">
+      <section class="hero"><p class="eyebrow">${t('level2')} · A1 · ${t('stageOf', { n: Math.min(EL.doneCount() + 1, STAGES.length) })}</p><h1>${t('yourPath')}</h1>
+
+        ${cta}</section>
+      ${EL.tutor(sess === 'unreleased' ? 'waiting' : EL.sessionDone() ? 'celebrating' : EL.doneCount() ? 'pointing' : 'greeting', sess === 'unreleased' ? 'unreleased' : EL.sessionDone() ? 'mapDone' : EL.doneCount() ? 'mapMid' : 'mapNew', { n: C.student.name, s: cur ? EL.stageNameAr(cur) : '' }, { size: 76, cls: 'after-hero' })}
+      ${tabs(tab)}
+      <div class="stack">${body}</div>
+      <footer class="foot"><button class="linkbtn" type="button" data-act="tools">${icon('gear')} ${t('toolsBtn')}</button></footer>
+    </main>`;
+  };
+
+  /* ---------- UNRELEASED / SESSION 2 ---------- */
+  V.unreleased = (n) => `${EL.bar({ back: '#/map', title: `<span>${t('session')} ${n}</span>` })}
+    <main class="page narrow center">
+      <div class="big-mc">${EL.mascot('waiting', 150)}</div>
+      <p class="eyebrow" style="justify-content:center">${t('session')} ${n} · ${t('waiting')}</p>
+      <h1>${esc(L(C.sessions[n - 1].title))}</h1>
+      <p class="lead">${t('unrelBody')}</p>
+      ${EL.tutor('waiting', n === 2 ? 'preparedS2' : 'unreleased', null, { size: 64, cls: 'left' })}
+      <section class="card pad left"><h2 class="h3">${t('unrelPeek')}</h2><ol class="peek">${STAGES.map((s) => `<li><span class="sk-i">${icon(EL.stageIcon[s])}</span><span><b>${EL.stageName(s)}</b><small class="muted">${t('sd_' + s)}</small></span></li>`).join('')}</ol></section>
+    </main>`;
+  V.session2 = (n) => {
+    const st = EL.sessionState(n);
+    if (n > 2 || st === 'locked') return `${EL.bar({ back: '#/map', title: `<span>${t('session')} ${n}</span>` })}<main class="page narrow center"><div class="big-mc">${EL.mascot('waiting', 150)}</div><h1>${t('session')} ${n}</h1><p class="lead">${n === 2 ? t('s2Locked') : t('opensAfter', { n: n - 1 })}</p></main>`;
+    if (st === 'unreleased') return V.unreleased(2).replace(`<p class="lead">${t('unrelBody')}</p>`, `<p class="lead">${t('s2Pending')}</p><p class="muted">${t('s2Prepared')}</p>`);
+    return `${EL.bar({ back: '#/map', title: `<span>${t('session')} 2</span>` })}<main class="page narrow center"><div class="big-ic ok">${icon('check')}</div><p class="eyebrow">${t('released')}</p><h1>${esc(L(C.sessions[1].title))}</h1><p class="lead">${t('s2Body')}</p><a class="btn primary" href="#/map">${t('toMap')}</a></main>`;
+  };
+
+  /* ---------- SESSION OVERVIEW ---------- */
+  V.session = () => {
+    const cur = EL.currentStage(), n = EL.doneCount();
+    const rows = STAGES.map((id, i) => {
+      const st = EL.stageStatus(id);
+      const prevName = EL.stageName(STAGES[i - 1] || '');
+      const stateTxt = st === 'done' ? t('done') : st === 'open' ? (id === 'lecture' && !S().stages.lecture.seen.length ? t('ready') : t('inProgress')) : t('lockedHint', { s: prevName });
+      const tick = st === 'done' ? icon('check') : st === 'locked' ? icon('lock') : icon(EL.stageIcon[id]);
+      const inner = `<span class="st-ic ${st}">${tick}</span><span class="st-main"><small class="muted">${t('stageOf', { n: i + 1 })}</small><b>${EL.stageName(id)}</b><small class="${st === 'locked' ? 'muted' : ''}">${st === 'locked' ? esc(stateTxt) : esc(t('sd_' + id))}</small></span><span class="st-end ${st}">${st === 'locked' ? '' : st === 'done' ? esc(t('done')) : icon('right', 'flip')}</span>`;
+      if (st === 'locked') return `<li><button type="button" class="strow locked" data-act="locked" data-msg="${esc(t('lockedToast', { s: prevName }))}">${inner}</button></li>`;
+      return `<li><a class="strow ${st}" href="#/session/1/${id}">${inner}</a></li>`;
+    }).join('');
+    let flash = '';
+    if (S().flash && EL.stageDone(S().flash)) { flash = EL.tutor('celebrating', 'stageDone', { s: EL.stageNameAr(S().flash) }, { size: 78, cls: 'flash' }); S().flash = null; EL.save(); }
+    const nextTxt = EL.sessionDone() ? (EL.released(2) ? t('nextOpen') : t('s2Pending')) : t('nextLocked');
+    return `${EL.bar({ back: '#/map', title: `<span>${t('level2')}</span>` })}
+    <main class="page">
+      <section class="s-head"><p class="eyebrow">${t('session')} 1 · ${esc(L(C.session.unit))}</p><h1>${esc(L(C.session.title))}</h1>
+        <div class="ring-row"><div class="meter big"><i class="now" style="width:${EL.pct(n, STAGES.length)}%"></i></div><small>${t('stagesDone', { n })}</small></div></section>
+      ${flash}
+      <ol class="stages">${rows}</ol>
+      <p class="muted xs">${t('devOnly')}</p>
+      <div class="next-lock ${EL.sessionDone() ? 'open' : ''}"><span class="sn ${EL.sessionDone() ? 'ready' : 'locked'}">${EL.sessionDone() ? icon('check') : icon('lock')}</span><span><b>${t('session')} 2 · ${esc(L(C.sessions[1].title))}</b><small>${esc(nextTxt)}</small></span></div>
+      ${EL.sessionDone() ? `<a class="btn primary" href="#/session/1/complete">${t('doneTitle')}</a>` : ''}
+    </main>`;
+  };
+  V.complete = () => `${EL.bar({ back: '#/map', title: '' })}
+    <main class="page narrow center">
+      <div class="seal">${icon('seal')}</div>
+      <p class="eyebrow">${t('session')} 1 · ${t('done')}</p><h1>${t('doneTitle')}</h1><p class="lead">${t('doneBody')}</p>${EL.tutor('celebrating', 'readyNext', null, { size: 96, cls: 'left' })}
+      <p>${EL.released(2) ? t('doneNext') : t('s2Pending')}</p>
+      <a class="btn primary lg" href="#/map">${t('toMap')}</a>
+      ${EL.released(2) ? `<a class="btn ghost" href="#/session/2">${t('toS2')}</a>` : ''}
+    </main>`;
+
+  /* ---------- STAGE SHELL ---------- */
+  EL.shell = (stage, inner, foot, progress) => `${EL.bar({ back: '#/session/1', title: `<span class="tb-stage">${icon(EL.stageIcon[stage])}<span>${EL.stageName(stage)}</span></span>`, progress })}
+    <main class="page flow">${inner}</main>${foot ? `<div class="dock"><div class="dock-in">${foot}</div></div>` : ''}`;
+
+  /* ---------- STUDY ---------- */
+  const SRC = { deck: { en: 'From the deck', ar: 'من العرض' }, 'deck-t': { en: 'From a picture in the deck, typed out', ar: 'من صورة في العرض، مكتوب نصاً' }, auth: { en: 'Written for this prototype', ar: 'كُتب لهذا النموذج' } };
+  /* provenance labels are for the design review, not the student: kept defined, not rendered in any view */
+  const srcTag = (s) => `<span class="src ${s}" title="${esc(t('source'))}">${esc(SRC[s][EL.S.lang] || SRC[s].en)}</span>`;
+  /* Arabic gloss under a lecture word: gone in the lecture, kept everywhere else */
+  const ARG = (v) => (EL.enOnly ? '' : '<span class="ar-gloss" lang="ar" dir="rtl">' + esc(v.ar) + '</span>');
+  /* The recording and the book's survey are one card: listen, tick, check, and see what Robert really said.
+     This block is content, so its labels are fixed English and do not follow the interface toggle. */
+  function surveyForm(c) {
+    const lec = S().stages.lecture, sv = (lec.survey || {})[c.id] || {}, gr = !!(lec.svGraded || {})[c.id];
+    const qs = c.survey || [], picked = (i) => (Array.isArray(sv[i]) ? sv[i] : []);
+    const rightN = gr ? qs.filter((q, i) => { const p = picked(i); return p.length === q.a.length && q.a.every((x) => p.includes(x)); }).length : 0;
+    return `<div class="lq"><h2 class="h3 sec">Answer the survey as Robert</h2>
+      <p class="muted sm">Listen again if you need to. Tick every answer that is true for Robert, then check. Some questions have more than one right answer.</p>
+      <div class="sv-bar">${gr ? `<button class="btn ghost small" type="button" data-svagain="${c.id}">Try again</button><span class="muted sm">${rightN}/${qs.length} right</span>` : `<button class="btn primary" type="button" data-svcheck="${c.id}">Check answers</button><span class="muted sm">Tick, then check</span>`}</div>
+      <div class="survey" dir="ltr" lang="en"><div class="sv-h"><b>Free Time Survey</b><span>Name: ${c.form.name}</span><span>Occupation: ${c.form.job}</span></div>${qs.map((q, i) => {
+        const p = picked(i), isRight = p.length === q.a.length && q.a.every((x) => p.includes(x));
+        return `<div class="sv-q ${gr ? (isRight ? 'ok' : 'no') : ''}"><b>${i + 1}. ${esc(q.q)}</b><ul>${q.o.map((o, oi) => { const on = p.includes(oi), okOpt = gr && q.a.includes(oi), badOpt = gr && on && !q.a.includes(oi); return `<li><button type="button" class="sv-o ${on ? 'on' : ''} ${okOpt ? 'ok' : ''} ${badOpt ? 'no' : ''}" data-sv="${c.id}:${i}:${oi}" aria-pressed="${on}" ${gr ? 'disabled' : ''}><span class="box">${on ? icon('check') : ''}</span>${esc(o)}</button></li>`; }).join('')}</ul>${gr ? `<p class="why ${isRight ? 'ok' : 'no'}"><b>${isRight ? 'Correct' : 'Not quite'}.</b> ${esc(q.why.en)}</p>${EL.tutor(isRight ? 'celebrating' : 'correcting', isRight ? 'rightL' : 'wrongL', null, { size: 48, cls: 'mini', seed: c.id + i })}` : ''}</div>`;
+      }).join('')}</div></div>`;
+  }
+
+  /* the deck's lead-in asks how often the student does these; a personal answer, nothing graded */
+  const vfBlock = (c) => {
+    const st = (S().stages.lecture.vf) || {};
+    return `<div class="vf"><p class="vf-q">${esc(L(c.lead))}</p><ul class="vf-list">${c.items.map((v, i) => `<li class="vf-i"><p class="vf-n">${esc(v.en)}</p><div class="vf-b">${(c.ask || []).map((k, oi) => `<button class="vf-btn${st[i] === oi ? ' on' : ''}" type="button" data-vf="${i}:${oi}" aria-pressed="${st[i] === oi}">${esc(k)}</button>`).join('')}</div></li>`).join('')}</ul><p class="vf-note">${esc('There is no right answer. Your answers are saved so your teacher can see them.')}</p></div>`;
+  };
+  const STUTOR = { how: ['greeting', 'study'], vocab: ['pointing', 'cVocab'], grammar: ['thinking', 'cGrammar'], audio: ['pointing', 'cListen'], home: ['thinking', 'cHome'] };
+  function studyCard(c) { const x = studyCard0(c); const tt = STUTOR[c.type]; return x.replace(/<\/h1>/, '</h1>' + (tt ? EL.tutor(tt[0], tt[1], null, { size: 66, cls: 'mini' }) : '')); }
+  function studyCard0(c) {
+    if (c.type === 'how') return `<h1>${esc(L(c.title))}</h1><dl class="facts">${c.facts.map((f) => `<div><dt>${esc(L(f.k))}</dt><dd>${esc(L(f.v))}</dd></div>`).join('')}</dl>
+      <h2 class="h3 sec">${esc(L(c.rulesTitle))}</h2><ol class="rules">${c.rules.map((r) => `<li>${esc(L(r))}</li>`).join('')}</ol>`;
+    if (c.type === 'vocab') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><div class="vgrid">${c.items.map((v) => `<figure class="vcard"><img src="${v.img}" alt="" loading="lazy"><figcaption>${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}${en('<small>' + esc(v.ex) + '</small>', 'ex')}</figcaption></figure>`).join('')}</div>${vfBlock(c)}`;
+    if (c.type === 'phrases') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><ul class="phr">${c.items.map((v) => `<li>${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}</li>`).join('')}</ul>`;
+    if (c.type === 'survey') {
+      /* the survey is the book's listen-and-tick form: real ticks, graded per question on Check */
+      const sv = (S().stages.lecture.survey || {})[c.id] || {}, gr = !!(S().stages.lecture.svGraded || {})[c.id];
+      const picked = (i) => (Array.isArray(sv[i]) ? sv[i] : []);
+      const rightN = gr ? c.qs.filter((q, i) => { const p = picked(i); return p.length === q.a.length && q.a.every((x) => p.includes(x)); }).length : 0;
+      return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
+      <div class="sv-bar">${gr ? `<button class="btn ghost small" type="button" data-svagain="${c.id}">Try again</button><span class="muted sm">${rightN}/${c.qs.length} right</span>` : `<button class="btn primary" type="button" data-svcheck="${c.id}">Check answers</button><span class="muted sm">Tick the answers, then check</span>`}</div>
+      <div class="survey" dir="ltr" lang="en"><div class="sv-h"><b>Free Time Survey</b><span>Name: ${c.form.name}</span><span>Occupation: ${c.form.job}</span></div>${c.qs.map((q, i) => {
+        const p = picked(i), isRight = p.length === q.a.length && q.a.every((x) => p.includes(x));
+        return `<div class="sv-q ${gr ? (isRight ? 'ok' : 'no') : ''}"><b>${i + 1}. ${esc(q.q)}</b><ul>${q.o.map((o, oi) => { const on = p.includes(oi), okOpt = gr && q.a.includes(oi), badOpt = gr && on && !q.a.includes(oi); return `<li><button type="button" class="sv-o ${on ? 'on' : ''} ${okOpt ? 'ok' : ''} ${badOpt ? 'no' : ''}" data-sv="${c.id}:${i}:${oi}" aria-pressed="${on}" ${gr ? 'disabled' : ''}><span class="box">${on ? icon('check') : ''}</span>${esc(o)}</button></li>`; }).join('')}</ul>${gr ? `<p class="why ${isRight ? 'ok' : 'no'}"><b>${isRight ? t('correct') : t('wrong')}.</b> ${esc(q.why.en)}</p>${EL.tutor(isRight ? 'celebrating' : 'correcting', isRight ? 'rightL' : 'wrongL', null, { size: 48, cls: 'mini', seed: c.id + i })}` : ''}</div>`;
+      }).join('')}</div>`;
+    }
+    if (c.type === 'grammar') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
+      <div class="qa" dir="ltr" lang="en">${c.rows.map((r) => `<div class="qa-r"><div class="q">${esc(r.q)}</div><div class="a">${esc(r.a)}</div></div>`).join('')}</div>
+      <ul class="notes">${c.rules.map((r) => `<li>${esc(L(r))}</li>`).join('')}</ul>`;
+    if (c.type === 'audio') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
+      <div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Listening', dur: 167 })}</div>
+      <p class="muted xs">${esc(L(c.audioNote))}</p>
+      ${surveyForm(c)}
+      <details class="tr"><summary>${t('showTranscript')}</summary><div class="tr-b" dir="ltr" lang="en">${c.transcript.map(([w, x]) => `<p><b>${w}:</b> ${esc(x)}</p>`).join('')}<p class="muted xs">${esc(L(c.transcriptNote))}</p></div></details>`;
+    if (c.type === 'class') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><h2 class="h3">${t('ask1')}</h2><ol class="qlist" dir="ltr" lang="en">${c.ask.map((q) => `<li>${esc(q)}</li>`).join('')}</ol><h2 class="h3 sec">${t('tell1')}</h2><ol class="qlist" dir="ltr" lang="en">${c.tell.map((q) => `<li>${esc(q)}</li>`).join('')}</ol>`;
+    if (c.type === 'home') return `<h1>${esc(L(c.title))}</h1>${c.days.map((d) => `<h2 class="h3 sec">${esc(L(d.d))}</h2><ul class="tasks">${d.t.map((x) => `<li><span>${esc(L(x))}</span>${x.link ? `<a class="btn small ghost" href="${x.link}" target="_blank" rel="noopener">${icon('link')} ${esc(L(x.linkLabel))}</a>` : ''}</li>`).join('')}</ul>`).join('')}`;
+    return '';
+  }
+  V.lecture = (idx) => { const __prev = EL.enOnly; EL.enOnly = true; try { return V.lecture0(idx); } finally { EL.enOnly = __prev; } };
+  V.lecture0 = (idx) => {
+    const cards = window.STUDY.filter((c) => c.type !== 'listen'), i = Math.min(Math.max(+idx || 0, 0), cards.length - 1), c = cards[i];
+    const st = S().stages.lecture;
+    if (!st.seen.includes(c.id)) { st.seen.push(c.id); EL.save(); }
+    /* the card that plays the recording does not open the next card until its questions are checked */
+    const needs = c.type === 'audio' && !((S().stages.lecture.svGraded || {})[c.id]);
+    const last = i === cards.length - 1;
+    const allSeen = cards.every((x) => st.seen.includes(x.id));
+    const aCard = cards.find((x) => x.type === 'audio');
+    const gradedAll = !aCard || !!((S().stages.lecture.svGraded || {})[aCard.id]);
+    const foot = `${i > 0 ? `<a class="btn ghost" href="#/session/1/lecture/${i - 1}">${icon('left', 'flip')}<span>${t('prev')}</span></a>` : '<span></span>'}
+      ${last ? `<button class="btn primary" type="button" data-act="lecture-finish" ${(!allSeen || !gradedAll) ? 'disabled' : ''}>${t('finishStudy')}</button>`
+             : needs ? `<button class="btn primary" type="button" disabled>${t('mustAnswer')}</button>` : `<a class="btn primary" href="#/session/1/lecture/${i + 1}"><span>${t('next')}</span>${icon('right', 'flip')}</a>`}`;
+    /* the card itself is English content: it stays left to right even when the interface is Arabic */
+    return EL.shell('lecture', `<p class="eyebrow">${t('cardOf', { a: i + 1, b: cards.length })}</p><div class="lec-body" dir="ltr" lang="en">${studyCard(c)}${c.noteSrc ? `<p class="muted xs">${esc(L(c.noteSrc))}</p>` : ''}${c.note ? `<p class="muted xs">${esc(L(c.note))}</p>` : ''}</div>`, foot, (i + 1) / cards.length);
+  };
+
+  /* ---------- LISTENING ---------- */
+  V.listen = (sub) => {
+    const D = window.LISTEN, st = S().stages.listen, r = EL.route(), step = sub || 'home';
+    const answered = D.qs.filter((q) => st.ans[q.id] != null).length, all = answered === D.qs.length;
+    const steps = [
+      { k: 'pre', href: '#/session/1/listen/pre/1', title: t('lsPreTitle'), sub: t('lsPreSub'), done: !!st.pre },
+      { k: 'audio', href: '#/session/1/listen/audio', title: t('lsAudioTitle'), sub: t('lsAudioSub'), done: !!st.heard },
+      { k: 'q', href: '#/session/1/listen/q', title: t('lsQTitle', { n: D.qs.length }), sub: t('lsQSub', { a: answered, b: D.qs.length }), done: all }
+    ];
+    const doneN = steps.filter((s) => s.done).length;
+
+    if (step === 'pre') {
+      const n = Math.min(Math.max(+r[4] || 1, 1), D.points.length), p = D.points[n - 1], last = n === D.points.length;
+      const right = last
+        ? `<button class="btn primary" type="button" data-predone="1"><span>${t('lsPreDone')}</span>${icon('right', 'flip')}</button>`
+        : `<a class="btn primary" href="#/session/1/listen/pre/${n + 1}"><span>${t('lsNextPoint')}</span>${icon('right', 'flip')}</a>`;
+      return EL.shell('listen', `<p class="eyebrow">${t('lsStep', { a: 1, b: 3 })} · ${t('lsPoint', { a: n, b: D.points.length })}</p>
+        <h1>${esc(L(p.head))}</h1>${EL.tutor('pointing', 'cListen', null, { size: 66, cls: 'mini' })}
+        <p class="lead">${esc(L(p.body))}</p>
+        <p class="phrase-big" dir="ltr" lang="en">${esc(p.phrase)}</p>
+        <div class="cmp"><div class="cmp-r"><span class="cmp-l">${esc(L(p.careful.label))}</span>${EL.player(p.careful.audio, { compact: true, label: 'careful' })}</div>
+          <div class="cmp-r"><span class="cmp-l">${esc(L(p.natural.label))}</span>${EL.player(p.natural.audio, { compact: true, label: 'natural' })}</div></div>
+        <p class="tip">${esc(L(p.where))}</p>`,
+        `<a class="btn ghost" href="#/session/1/listen">${icon('left', 'flip')}<span>${t('back')}</span></a>${right}`, st.pre ? 1 / 3 : 0);
+    }
+
+    if (step === 'audio') {
+      const lines = D.dlg.lines;
+      return EL.shell('listen', `<p class="eyebrow">${t('lsStep', { a: 2, b: 3 })} · ${t('lsHear')}</p>
+        <h1>${esc(L(D.title))}</h1>
+        <p class="lead">${esc(L(D.dlg.note))}</p>
+        ${EL.player(D.dlg.audio, { speed: true, label: 'Dialogue' })}
+        <p class="tip">${t('lsDlgNote')} ${t('lsTwice')}</p>
+        <details class="tr"><summary>${t('showTranscript')}</summary><div class="tr-b">${lines.map((l) => `<p class="tr-line" dir="ltr" lang="en"><b>${esc(L(D.people[l.who]))}:</b> ${esc(l.text)}</p>`).join('')}</div></details>
+        <p class="muted xs">${esc(L(D.src))}</p>`,
+        `<a class="btn ghost" href="#/session/1/listen">${icon('left', 'flip')}<span>${t('back')}</span></a><button class="btn primary" type="button" data-heard="1"><span>${t('lsQuestions')}</span>${icon('right', 'flip')}</button>`, st.pre ? 1 / 3 : 0);
+    }
+
+    if (step === 'q') {
+      return EL.shell('listen', `<p class="eyebrow">${t('lsStep', { a: 3, b: 3 })} · ${t('lsQTitle', { n: D.qs.length })}</p>
+        <h1>${esc(L(D.title))}</h1>${EL.tutor('greeting', 'listening', null, { size: 62, cls: 'mini' })}
+        <div class="stick-audio">${EL.player(D.dlg.audio, { compact: true, speed: true, label: 'Dialogue' })}</div>
+        <p class="muted sm">${t('lsTryFirst')}</p>
+        ${D.qs.map((q, qi) => `<div class="lq"><p class="qn">${qi + 1}. ${esc(L(q.q))}</p><div class="opts">${q.o.map((o, i) => {
+          const sel = st.ans[q.id]; const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim';
+          return `<button type="button" class="opt ${cls}" data-la="${q.id}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`;
+        }).join('')}</div>${st.ans[q.id] != null ? `<p class="why ${st.ans[q.id] === q.a ? 'ok' : 'no'}"><b>${st.ans[q.id] === q.a ? t('correct') : t('wrong')}.</b> ${esc(L(q.why))}</p>${EL.tutor(st.ans[q.id] === q.a ? 'celebrating' : 'correcting', st.ans[q.id] === q.a ? 'rightL' : 'wrongL', null, { size: 56, cls: 'mini', seed: q.id })}` : ''}</div>`).join('')}
+        <details class="tr"><summary>${t('showTranscript')}</summary><div class="tr-b">${D.dlg.lines.map((l) => `<p class="tr-line" dir="ltr" lang="en"><b>${esc(L(D.people[l.who]))}:</b> ${esc(l.text)}</p>`).join('')}</div></details>`,
+        `<a class="btn ghost" href="#/session/1/listen/audio">${icon('left', 'flip')}<span>${t('back')}</span></a><span class="muted sm">${answered}/${D.qs.length}</span><button class="btn primary" type="button" data-act="listen-finish" ${all ? '' : 'disabled'}>${t('finish')}</button>`, 2 / 3);
+    }
+
+    const next = steps.find((s) => !s.done) || steps[0];
+    return EL.shell('listen', `<p class="eyebrow">${t('stageOf', { n: 4 })}</p><h1>${esc(L(D.title))}</h1>
+      ${EL.tutor('greeting', 'listening', null, { size: 70, cls: 'mini' })}
+      <p class="lead">${esc(L(D.lead))}</p>
+      <ol class="qrows">${steps.map((s, i) => `<li><a class="qrow ${s.done ? 'done' : ''}" href="${s.href}"><span class="sn ${s.done ? 'done' : 'ready'}">${s.done ? icon('check') : i + 1}</span><span class="sr-main"><b>${esc(s.title)}</b><small>${esc(s.sub)}</small></span>${icon('right', 'flip')}</a></li>`).join('')}</ol>
+      <p class="muted xs">${esc(L(D.src))}</p>`,
+      `<a class="btn primary" href="${next.href}"><span>${t(doneN ? 'continue' : 'lsStart')}</span>${icon('right', 'flip')}</a>`, doneN / 3);
+  };
+
+  /* ---------- BANK STAGES: grammar and vocabulary ---------- */
+  V.grammar = (sub) => EL.bankStage('grammar', sub);
+  V.vocab = (sub) => EL.bankStage('vocab', sub);
+
+  /* ---------- PREP ---------- */
+  V.prep = (step) => {
+    const P = window.PREP, st = S().stages.prep;
+    /* prep is the one place Arabic is allowed, so prep content follows the language toggle
+       even though lesson content stays English in Arabic chrome */
+    const LP = (x) => (x == null ? '' : typeof x === 'string' ? x : (EL.S.lang === 'ar' && x.ar ? x.ar : x.en || ''));
+    const steps = ['words', 'quiz', 'read', 'video'];
+    const s = steps.includes(step) ? step : 'words';
+    const k = steps.indexOf(s);
+    const stepDone = { words: st.flipped.length >= P.vocab.length, quiz: st.quiz && st.quiz.pass, read: st.readAns != null, video: st.videoDone && P.videoQs.every((x) => st.vq[x.id] != null) };
+    let inner = '';
+    if (s === 'words') inner = `<p class="eyebrow">${t('stageOf', { n: 7 })} · ${k + 1}/4</p><h1>${t('prVocab')}</h1>${EL.tutor('greeting', 'prep', null, { size: 66, cls: 'mini' })}<p class="lead">${t('prVocabHint')}</p>
+      <ul class="flips">${P.vocab.map((v, i) => { const on = st.flipped.includes(i);
+        return `<li><button type="button" class="flip-c ${on ? 'open' : ''}" data-flip="${i}" aria-expanded="${on}"><span class="fw">${en(esc(v.en))}<span class="scale"><i style="width:${v.pct}%"></i></span></span>${on ? `<span class="fb"><span class="ar-gloss" lang="ar" dir="rtl">${esc(v.ar)}</span>${en('<small>' + esc(v.ex) + '</small>', 'ex')}</span>` : `<span class="muted sm">${t('tapEnlarge')}</span>`}</button></li>`; }).join('')}</ul>
+      <p class="callout"><b>${t('prError')}.</b> ${esc(EL.S.lang === 'ar' && P.errorNote.ar ? P.errorNote.ar : P.errorNote.en)}</p>`;
+    if (s === 'quiz') {
+      const q = st.quizAns || {};
+      inner = `<p class="eyebrow">${t('stageOf', { n: 7 })} · 2/4</p><h1>${t('prQuiz')}</h1>${P.quiz.map((x, qi) => `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + x.q))}</p><div class="opts">${x.o.map((o, i) => { const sel = q[x.id]; const cls = sel == null ? '' : i === x.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-pq="${x.id}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === x.a ? icon('check') : ''}</button>`; }).join('')}</div>${q[x.id] != null ? `<p class="why ${q[x.id] === x.a ? 'ok' : 'no'}"><b>${q[x.id] === x.a ? t('correct') : t('wrong')}.</b> ${esc(LP(x.why))}</p>${EL.tutor(q[x.id] === x.a ? 'celebrating' : 'correcting', q[x.id] === x.a ? 'rightL' : 'wrongL', null, { size: 52, cls: 'mini', seed: x.id })}` : ''}</div>`).join('')}
+        ${st.quiz ? `<div class="result ${st.quiz.pass ? 'pass' : 'fail'}"><b>${st.quiz.correct} / ${P.quiz.length}</b> ${st.quiz.pass ? t('passed') : t('notYet')}${st.quiz.pass ? '' : `<button class="btn small" type="button" data-act="prep-retry">${icon('retry')} ${t('retry')}</button>`}</div>` : ''}`;
+    }
+    if (s === 'read') {
+      const mark = (txt) => { let o = esc(txt); P.marks.forEach((m) => { o = o.replace(new RegExp('\\b' + m + '\\b', 'gi'), (x) => `<mark>${x}</mark>`); }); return o; };
+      const q = P.readQ;
+      inner = `<p class="eyebrow">${t('stageOf', { n: 7 })} · 3/4</p><h1>${esc(LP(P.readingTitle))}</h1>
+        <p class="muted sm">${t('prTapLine')}</p>
+        <div class="dlg" dir="ltr" lang="en">${P.dialogue.map((l, i) => `<div class="dl-line"><b>${esc(l.who)}</b><span>${mark(l.text)}</span><span class="l-aud">${EL.player(l.audio, { compact: true, label: l.who + ' line ' + (i + 1) })}</span></div>`).join('')}</div>
+        <div class="lq"><p class="qn">${en(esc(q.q))}</p><div class="opts">${q.o.map((o, i) => { const sel = st.readAns; const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-pr="1" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`; }).join('')}</div>${st.readAns != null ? `<p class="why ${st.readAns === q.a ? 'ok' : 'no'}"><b>${st.readAns === q.a ? t('correct') : t('wrong')}.</b> ${esc(LP(q.why))}</p>` : ''}</div>`;
+    }
+    if (s === 'video') {
+      const vd = P.video, answered = P.videoQs.filter((x) => st.vq[x.id] != null).length;
+      inner = `<p class="eyebrow">${t('stageOf', { n: 9 })} · 4/4</p><h1>${esc(LP(vd.title))}</h1>
+        <div class="vid"><video class="vid-el" controls playsinline preload="metadata" poster="vid-poster.jpg" onended="EL.prepVidEnded()" ontimeupdate="EL.prepVidTick(this)"><source src="prep-video.mp4" type="video/mp4"></video></div>
+        <h2 class="h3">${t('prCovers')}</h2><ul class="notes">${vd.covers.map((c) => `<li>${esc(LP(c))}</li>`).join('')}</ul>
+        <p class="muted sm">${t('prVideoHint')}</p>
+        <button class="btn ${st.videoDone ? 'ghost' : 'primary'} block" type="button" data-act="prep-video" ${st.videoDone ? 'disabled' : ''}>${st.videoDone ? icon('check') : ''}${t('prWatched')}</button>
+        <h2 class="h3 sec">${t('prVideoQs')}</h2>${st.videoDone ? '' : `<p class="muted sm">${t('prWatchFirst')}</p>`}
+        ${P.videoQs.map((x, qi) => `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + x.q))}</p><div class="opts">${x.o.map((o, i) => {
+          const sel = st.vq[x.id]; const cls = sel == null ? '' : i === x.a ? 'right' : i === sel ? 'wrong' : 'dim';
+          return `<button type="button" class="opt ${cls}" data-vq="${x.id}" data-i="${i}" ${sel != null || !st.videoDone ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === x.a ? icon('check') : ''}</button>`;
+        }).join('')}</div>${st.vq[x.id] != null ? `<p class="why ${st.vq[x.id] === x.a ? 'ok' : 'no'}"><b>${st.vq[x.id] === x.a ? t('correct') : t('wrong')}.</b> ${esc(LP(x.why))}</p>` : ''}</div>`).join('')}
+        <p class="muted sm">${answered}/${P.videoQs.length}</p>`;
+    }
+    const firstOpen = steps.findIndex((x) => !stepDone[x]);
+    const reachable = (i) => firstOpen < 0 || i <= firstOpen;
+    const dots = `<div class="substeps">${steps.map((x, i) => (reachable(i)
+      ? `<a class="${x === s ? 'on' : ''} ${stepDone[x] ? 'ok' : ''}" href="#/session/1/prep/${x}" aria-label="${i + 1}">${i + 1}</a>`
+      : `<span class="off" aria-disabled="true" aria-label="${i + 1}">${i + 1}</span>`)).join('')}</div>`;
+    const nextStep = steps[k + 1];
+    const allDone = steps.every((x) => stepDone[x]);
+    const missing = steps.filter((x) => !stepDone[x]);
+    const stepName = { words: t('prVocab'), quiz: t('prQuiz'), read: t('prRead'), video: t('prVideo') };
+    const foot = `${k > 0 ? `<a class="btn ghost" href="#/session/1/prep/${steps[k - 1]}">${icon('left', 'flip')}</a>` : '<span></span>'}
+      ${nextStep ? `<a class="btn primary ${stepDone[s] || s === 'read' ? '' : 'off'}" ${stepDone[s] || s === 'read' ? `href="#/session/1/prep/${nextStep}"` : `data-act="locked" data-msg="${esc(s === 'words' ? t('prAllFlipped') : t('mustAnswer'))}"`}><span>${t('next')}</span>${icon('right', 'flip')}</a>`
+        : `${allDone ? '' : `<p class="muted sm">${t('prToFinish')} ${missing.map((x) => stepName[x]).join(' · ')}</p>`}<button class="btn primary" type="button" data-act="prep-finish" ${allDone ? '' : 'disabled'}>${t('finish')}</button>`}`;
+    return EL.shell('prep', dots + inner, foot, (k + 1) / 4);
+  };
+
+  /* ---------- TOOLS SHEET ---------- */
+  EL.openTools = () => {
+    let d = document.getElementById('tools');
+    if (d) d.remove();
+    d = document.createElement('dialog'); d.id = 'tools'; d.className = 'sheet';
+    d.innerHTML = `<div class="sheet-in"><div class="sheet-h"><h2 class="h3">${t('tools')}</h2><button class="icon-btn" type="button" data-sheet="close" aria-label="${esc(t('close'))}">${icon('x')}</button></div>
+      <p class="muted sm">${t('toolsNote')}</p>
+      <a class="btn ghost block" href="#/teacher" data-sheet="close">${icon('user')} ${t('teacherView')}</a>
+      <label class="switch"><input type="checkbox" data-sheet="short" ${S().demoShort ? 'checked' : ''}><span>${t('demoShort')}</span></label>
+      <h3 class="h4">${t('ffTitle')}</h3><p class="muted sm">${t('ffNote')}</p>
+      <div class="row"><select id="ffSel" aria-label="${esc(t('ffTitle'))}">${STAGES.map((s) => `<option value="${s}">${EL.stageName(s)}</option>`).join('')}</select><button class="btn small" type="button" data-sheet="ff">${t('ffGo')}</button></div>
+      <button class="btn danger block" type="button" data-sheet="reset">${icon('retry')} ${t('resetAll')}</button></div>`;
+    document.body.appendChild(d); d.showModal();
+    d.addEventListener('click', (e) => {
+      const a = e.target.closest('[data-sheet]');
+      if (e.target === d) return d.close();
+      if (!a) return;
+      const k = a.dataset.sheet;
+      if (k === 'close') d.close();
+      if (k === 'short') { S().demoShort = a.checked; EL.save(); }
+      if (k === 'reset') { EL.reset(); d.close(); location.hash = '#/map'; EL.render(); }
+      if (k === 'ff') {
+        const target = document.getElementById('ffSel').value, ti = STAGES.indexOf(target);
+        const x = EL.S.stages;
+        STAGES.slice(0, ti).forEach((s) => { EL.ffDone(s); });
+        EL.save(); d.close(); location.hash = '#/session/1/' + target; EL.render();
+      }
+    });
+  };
+  EL.prepVidTick = (v) => { if (v && v.duration && v.currentTime >= v.duration - 0.6) EL.prepVidEnded(); };
+  EL.prepVidEnded = () => { const st = EL.S.stages.prep; if (!st.videoDone) { st.videoDone = true; EL.save(); EL.render(); } };
+  EL.ffDone = (s) => {
+    const x = EL.S.stages;
+    if (s === 'lecture') { window.STUDY.forEach((c) => { if (!x.lecture.seen.includes(c.id)) x.lecture.seen.push(c.id); }); }
+    if ((s === 'grammar' || s === 'vocab') && !x[s].attempts.length) { x[s].attempts.push({ pct: 87, correct: 13, total: 15, at: Date.now(), items: [] }); EL.pushScore('S1 ' + s, 87); }
+    if (s === 'listen') { window.LISTEN.qs.forEach((c) => (x.listen.ans[c.id] = c.a)); x.listen.pre = true; x.listen.heard = true; }
+    if (s === 'reading' && !x.reading.attempts.length) { x.reading.attempts.push({ pct: 83, correct: 5, total: 6, at: Date.now(), items: [] }); x.reading.personal = x.reading.personal || 'My busy days are Sunday to Tuesday because I work. On Fridays I relax with my family and I go on the Internet.'; EL.pushScore('S1 Reading', 83); }
+    if (s === 'writing' && !x.writing.result) { x.writing.text = window.WRITING.model.join(' '); x.writing.result = { score: 85, sent: 10, words: 105, phrases: 6 }; }
+    if (s === 'speaking') { x.speaking.submitted = true; }
+    if (s === 'shadowing') { window.SHADOW.lines.forEach((l) => (x.shadowing.takes[l.id] = 2)); }
+    if (s === 'prep') { x.prep.flipped = window.PREP.vocab.map((v, i) => i); x.prep.quiz = { correct: 4, pass: true }; x.prep.readAns = window.PREP.readQ.a; x.prep.videoDone = true; window.PREP.videoQs.forEach((q) => (x.prep.vq[q.id] = q.a)); }
+    x[s].done = true;
+    EL.S.approvals = EL.S.approvals.filter((a) => a.stage !== s);
+  };
+
+  /* ---------- TEACHER ---------- */
+  const ROSTER = [
+    { n: 'Sara Hassan', done: 5, last: 'speaking', ago: { en: '2 h ago', ar: 'قبل ساعتين' } },
+    { n: 'Mahmoud Adel', done: 7, last: 'prep', ago: { en: 'yesterday', ar: 'أمس' } },
+    { n: 'Nada Samir', done: 2, last: 'grammar', ago: { en: '5 h ago', ar: 'قبل 5 ساعات' } },
+    { n: 'Youssef Nabil', done: 0, last: null, ago: { en: '', ar: '' } }
+  ];
+  function teacherTracker() {
+    const stg = S().stages;
+    const rows = STAGES.map((s) => {
+      const st = EL.stageStatus(s);
+      let detail = '';
+      if (s === 'lecture') detail = `${stg.lecture.seen.length}/${window.STUDY.length} cards`;
+      if (s === 'listen') detail = `${Object.keys(stg.listen.ans).length}/${window.LISTEN.qs.length}`;
+      if (s === 'grammar' || s === 'vocab') detail = stg[s].attempts.length ? `${stg[s].attempts.length} ${t('attempts')} · ${t('best')} ${Math.max(...stg[s].attempts.map((a) => a.pct))}%` : '';
+      if (s === 'reading') detail = stg.reading.attempts.length ? `${stg.reading.attempts.length} ${t('attempts')} · ${t('best')} ${Math.max(...stg.reading.attempts.map((a) => a.pct))}%` : '';
+      if (s === 'writing') detail = stg.writing.result ? `${stg.writing.result.sent} · ${stg.writing.result.words} ${t('words')}` : '';
+      if (s === 'speaking') detail = `${Object.keys(stg.speaking.answers).length}/6`;
+      if (s === 'shadowing') detail = Object.values(stg.shadowing.takes).reduce((a, b) => a + b, 0) + ' ' + t('takes');
+      if (s === 'prep') detail = stg.prep.quiz ? `${stg.prep.quiz.correct}/${window.PREP.quiz.length}` : '';
+      const ap = EL.approvalStatus(s);
+      return `<li><span class="st-ic ${st} sm">${st === 'done' ? icon('check') : st === 'locked' ? icon('lock') : icon(EL.stageIcon[s])}</span><span class="tr-main"><b>${EL.stageName(s)}</b><small class="muted">${esc(detail)}</small></span>${ap === 'approved' ? `<span class="pill ok">${t('approved')}</span>` : ap === 'pending' ? `<span class="pill warn">${t('pending')}</span>` : ap === 'redo' ? `<span class="pill bad">${t('redo')}</span>` : ''}</li>`;
+    }).join('');
+    // submitted work
+    const w = [];
+    if (stg.reading.personal) w.push(`<div class="work"><b>${t('st_reading')} · ${t('rPersonal')}</b><p dir="auto">${esc(stg.reading.personal)}</p></div>`);
+    if (stg.writing.text) w.push(`<div class="work"><b>${t('st_writing')}</b><p dir="auto">${esc(stg.writing.text)}</p></div>`);
+    window.SPEAKING.qs.forEach((q, i) => { const a = stg.speaking.answers[q.id]; if (a && EL.blobs.get('sp-' + q.id)) w.push(`<div class="work"><b>${t('st_speaking')} ${i + 1}</b><p class="muted sm" lang="en" dir="ltr">${esc(q.q)}</p>${EL.player('rec:sp-' + q.id, { compact: true, dur: a.dur })}</div>`); else if (a) w.push(`<div class="work"><b>${t('st_speaking')} ${i + 1}</b><p class="muted sm">${Math.round(a.dur)} ${t('spSeconds')}</p></div>`); });
+    window.SHADOW.lines.forEach((l) => { const n = stg.shadowing.takes[l.id]; for (let k = 1; k <= (n || 0); k++) { const key = `sh-${l.id}-${k}`; if (EL.blobs.get(key)) w.push(`<div class="work"><b>${t('st_shadowing')} · ${esc(l.text)}</b><small class="muted"> ${t('shTake')} ${k}</small>${EL.player('rec:' + key, { compact: true })}</div>`); } });
+    const reqs = S().approvals.filter((a) => a.status === 'pending');
+    return { rows, work: w.join('') || `<p class="muted">${t('none')}</p>`, reqs };
+  }
+  /* what the student said about their own free time, for the teacher to use in class */
+  const vfTeacher = () => {
+    const card = (window.STUDY || []).find((c) => c.type === 'vocab');
+    const st = S().stages.lecture.vf || {};
+    if (!card || !Object.keys(st).length) return '';
+    const rows = card.items.map((it, i) => (st[i] == null ? '' : `<div class="work"><b>${esc(it.en)}</b><p class="muted sm">${esc((card.ask || [])[st[i]] || '')}</p></div>`)).join('');
+    if (!rows) return '';
+    return `<h3 class="h4">${t('st_vocab')} · ${esc(C.student.name)}</h3><div class="works">${rows}</div>`;
+  };
+  V.teacher = () => {
+    const tr = teacherTracker();
+    const rel = [1, 2].map((n) => {
+      const on = EL.released(n), title = L(C.sessions[n - 1].title);
+      const roster = [{ n: C.student.name + ' (' + t('you') + ')', done: n === 1 ? EL.doneCount() : 0, last: EL.currentStage(), live: true }]
+        .concat(n === 1 ? ROSTER : ROSTER.map((r) => ({ n: r.n, done: 0, last: null, sample: true })));
+      return `<section class="card pad"><div class="rel-h"><div><p class="eyebrow">${t('session')} ${n}</p><h2 class="h3">${esc(title)}</h2></div><span class="pill ${on ? 'ok' : ''}">${on ? t('released') : t('notReleased')}</span></div>
+        <p class="muted sm">${t('group')}: ${t('groupName')}</p>
+        <button class="btn ${on ? 'ghost' : 'primary'} block" type="button" data-rel="${n}">${on ? t('holdBack') : t('releaseNow')}</button>
+        <h3 class="h4">${t('roster')} · ${roster.length} ${t('students')}</h3>
+        <ul class="roster">${roster.map((r) => {
+          const d = r.sample && n === 2 ? 0 : r.done;
+          const txt = !on ? '' : d === 0 && !r.live ? t('notOpened') : d === 7 ? t('finished') : `${d} ${t('stagesShort')}`;
+          return `<li class="${r.live ? 'live' : ''}"><span class="av">${esc(r.n[0])}</span><span class="tr-main"><b>${esc(r.n)}</b><small class="muted">${on ? esc(txt) + (r.last && d < 7 && d > 0 ? ' · ' + t('lastDone', { s: EL.stageName(r.live ? STAGES[Math.max(0, d - 1)] : r.last) }) : '') : t('notOpened')}</small></span>${on ? `<span class="gates">${STAGES.map((s, i) => `<i class="${i < d ? 'on' : ''}"></i>`).join('')}</span>` : ''}</li>`;
+        }).join('')}</ul>${n === 1 ? vfTeacher() : ''}</section>`;
+    }).join('');
+    return `${EL.bar({ back: '#/map', title: `<span>${t('teacher')}</span>` })}
+    <main class="page"><section class="s-head"><p class="eyebrow">${t('teacher')}</p><h1>${t('teacherSub')}</h1></section>
+      <div class="stack">
+      <h2 class="h3 sec">${t('release')}</h2><p class="muted sm">${t('releaseSub')}</p>${rel}<p class="muted xs">${t('sampleRoster')}</p>
+      <h2 class="h3 sec">${t('tracker')} · ${esc(C.student.name)}</h2><section class="card pad"><ul class="trk">${tr.rows}</ul></section>
+      <h2 class="h3 sec">${t('submitted')}</h2><section class="card pad works">${tr.work}</section>
+      </div></main>`;
+  };
+
+  /* ---------- actions for views.js ---------- */
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('button, [data-lq], [data-flip]');
+    if (!b) return;
+    const st = S().stages;
+    if (b.dataset.lq) {
+      st.study.listen[b.dataset.lq] = +b.dataset.i; EL.save();
+      const y = window.scrollY; EL.render(); window.scrollTo(0, y);
+    } else if (b.dataset.flip != null) {
+      const i = +b.dataset.flip; if (!st.prep.flipped.includes(i)) st.prep.flipped.push(i); EL.save(); const y = window.scrollY; EL.render(); window.scrollTo(0, y);
+    } else if (b.dataset.pq) {
+      st.prep.quizAns = st.prep.quizAns || {}; st.prep.quizAns[b.dataset.pq] = +b.dataset.i; { const PQ = window.PREP.quiz.find((q) => q.id === b.dataset.pq); EL.sfx(PQ && +b.dataset.i === PQ.a ? 'correct' : 'wrong'); }
+      const P = window.PREP;
+      if (Object.keys(st.prep.quizAns).length === P.quiz.length) { const c = P.quiz.filter((q) => st.prep.quizAns[q.id] === q.a).length; st.prep.quiz = { correct: c, pass: c / P.quiz.length >= P.pass }; }
+      EL.save(); const y = window.scrollY; EL.render(); window.scrollTo(0, y);
+    } else if (b.dataset.vq) { st.prep.vq[b.dataset.vq] = +b.dataset.i; { const VQ = window.PREP.videoQs.find((q) => q.id === b.dataset.vq); EL.sfx(VQ && +b.dataset.i === VQ.a ? 'correct' : 'wrong'); } EL.save(); const y = window.scrollY; EL.render(); window.scrollTo(0, y); }
+    else if (b.dataset.pr) { st.prep.readAns = +b.dataset.i; { const RQ = window.PREP.readQ; EL.sfx(+b.dataset.i === RQ.a ? 'correct' : 'wrong'); } EL.save(); const y = window.scrollY; EL.render(); window.scrollTo(0, y); }
+    else if (b.dataset.act === 'prep-retry') { st.prep.quizAns = {}; st.prep.quiz = null; EL.save(); EL.render(); }
+    else if (b.dataset.act === 'prep-video') { st.prep.videoDone = true; EL.save(); EL.render(); }
+    else if (b.dataset.act === 'study-finish') { EL.complete('study'); EL.toast(t('saved')); location.hash = '#/session/1'; }
+    else if (b.dataset.act === 'prep-finish') { EL.complete('prep'); location.hash = '#/session/1/complete'; EL.render(); }
+    else if (b.dataset.rel) { const n = b.dataset.rel; S().release[n] = !S().release[n]; EL.save(); const y = window.scrollY; EL.render(); window.scrollTo(0, y); }
+    else if (b.dataset.ap) { const a = S().approvals.filter((x) => x.stage === b.dataset.st && x.status === 'pending').pop(); if (a) { a.status = b.dataset.ap; if (a.status === 'approved') EL.award(b.dataset.st, 30); EL.save(); EL.render(); } }
+  });
+})();

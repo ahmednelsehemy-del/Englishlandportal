@@ -1,0 +1,424 @@
+/* English Land platform: the shell.
+
+   The shell owns the frames a student moves between: the welcome, the sign-in, the home screen that
+   says what to do next, the sixteen-level path, one session page, and the teacher's screen. It does not
+   know how a stage works. A stage is a row in STAGE_REGISTRY, and the stage itself is rendered by the
+   stage engine (engine/), which is loaded only when a student opens a session that has content.
+
+   Why it is split this way: a stage can be replaced without the shell moving, and a session's content
+   is one file fetched when it is opened, so the phone downloads the lecture it is about to do and
+   nothing else.
+*/
+(function () {
+  const SH = (window.SHELL = {});
+  const view = () => document.getElementById('view');
+
+  /* ---------- the nine stages, in order, with the name the sheet uses for each ---------- */
+  const STAGES = [
+    { key: 'lecture', sheet: 'lecture', icon: 'book' },
+    { key: 'grammar', sheet: 'grammar', icon: 'list' },
+    { key: 'vocab', sheet: 'vocabulary', icon: 'spark' },
+    { key: 'listen', sheet: 'listening', icon: 'ear' },
+    { key: 'reading', sheet: 'reading', icon: 'read' },
+    { key: 'writing', sheet: 'writing', icon: 'pen' },
+    { key: 'speaking', sheet: 'speaking', icon: 'mic' },
+    { key: 'shadowing', sheet: 'shadowing', icon: 'wave' },
+    { key: 'prep', sheet: 'prep', icon: 'video' }
+  ];
+  SH.STAGES = STAGES;
+  const stageBy = (k) => STAGES.find((s) => s.key === k) || null;
+  SH.sheetStage = (k) => (stageBy(k) || {}).sheet || k;
+
+  /* ---------- words ---------- */
+  const T = {
+    en: {
+      appName: 'English Land', wlEyebrow: 'English Land Academy',
+      wlH1: 'English, in the order your class actually runs.', wlLead: 'Sixteen levels, A1 to B2. A lecture opens after the live class, so nobody works ahead.',
+      wlSignin: 'Sign in', wlFoot: 'Your teacher gives you your login.',
+      lgH1: 'Sign in', lgSub: 'Use the ID and password your teacher gave you.', lgId: 'Your ID', lgPass: 'Password', lgGo: 'Sign in', lgErr: 'That ID and password did not match. Check them and try again.', lgNeed: 'Write your ID and password.',
+      hbHi: 'Welcome back', hbNext: 'Next', hbGo: 'Continue', hbClass: 'Your class', hbCourse: 'Course', hbGroup: 'Group', hbSchedule: 'Class time', hbTeacher: 'Teacher', hbProgress: '{n} of 9 parts done', hbSync: 'Saved here, sending…', hbOffline: 'Saved here. It will send when you are back online.', hbAll: 'You finished this session.', hbPath: 'Your path', hbTeacher2: 'Teacher screen', hbNone: 'Nothing to open yet', hbNoneBody: 'Your level does not have a lecture on the platform yet. The lecture built so far is Level 2, Session 1.', hbPreview: 'Open Level 2, Session 1', hbPreviewOn: 'Preview: Level 2, Session 1. Your own level is not built yet.',
+      pthTitle: 'Your path to B2', pthSub: 'Sixteen levels. Four in each band.', pthNow: 'You are here', lvl: 'Level', sess: 'Session',
+      stOpen: 'Open', stLocked: 'Locked', stDone: 'Done', stDeck: 'Not built yet', stNone: 'No material yet', stWhy: 'Opens after the session before it',
+      sesTitle: 'Session', sesBack: 'Path', sesNotOpen: 'Your teacher has not opened this lecture yet.', sesLocked: 'This session has no material on the platform yet.', sesStageLocked: 'Finish "{s}" first.', sesParts: '{n} of 9 parts done',
+      tTitle: 'Teacher', tStudents: 'Your students', tNote: 'Attendance and grades come from the sheet. Part-by-part progress arrives with the new script.',
+      signOut: 'Sign out', back: 'Back', soon: 'Coming', retry: 'Try again', none: 'Nothing yet', netErr: 'No connection to the school server right now.'
+    },
+    ar: {
+      appName: 'إنجلش لاند', wlEyebrow: 'أكاديمية إنجلش لاند',
+      wlH1: 'إنجليزي بترتيب حصتك.', wlLead: 'ستة عشر مستوى من A1 إلى B2. تُفتح المحاضرة بعد الحصة المباشرة حتى لا يتقدم أحد.',
+      wlSignin: 'تسجيل الدخول', wlFoot: 'معلمك هو من يعطيك بيانات الدخول.',
+      lgH1: 'تسجيل الدخول', lgSub: 'استخدم الـ ID وكلمة المرور من معلمك.', lgId: 'الـ ID', lgPass: 'كلمة المرور', lgGo: 'دخول', lgErr: 'الـ ID أو كلمة المرور غير صحيحة. راجعها وحاول مرة أخرى.', lgNeed: 'اكتب الـ ID وكلمة المرور.',
+      hbHi: 'أهلاً بعودتك', hbNext: 'التالي', hbGo: 'متابعة', hbClass: 'فصلك', hbCourse: 'الكورس', hbGroup: 'المجموعة', hbSchedule: 'موعد الحصة', hbTeacher: 'المعلم', hbProgress: 'أُنجز {n} من 9 أجزاء', hbSync: 'محفوظ هنا، جارٍ الإرسال…', hbOffline: 'محفوظ هنا. سيُرسل عند عودة الاتصال.', hbAll: 'أنهيت هذه الجلسة.', hbPath: 'المسار', hbTeacher2: 'شاشة المعلم', hbNone: 'لا يوجد ما يُفتح بعد', hbNoneBody: 'مستواك ليس له محاضرة على المنصة بعد. المحاضرة المبنية حتى الآن هي المستوى 2، الجلسة 1.', hbPreview: 'افتح المستوى 2، الجلسة 1', hbPreviewOn: 'معاينة: المستوى 2، الجلسة 1. مستواك لم يُبنَ بعد.',
+      pthTitle: 'طريقك إلى B2', pthSub: 'ستة عشر مستوى، أربعة في كل نطاق.', pthNow: 'أنت هنا', lvl: 'المستوى', sess: 'الجلسة',
+      stOpen: 'مفتوحة', stLocked: 'مغلقة', stDone: 'تم', stDeck: 'لم تُبنَ بعد', stNone: 'لا يوجد محتوى بعد', stWhy: 'تفتح بعد الجلسة التي قبلها',
+      sesTitle: 'الجلسة', sesBack: 'المسار', sesNotOpen: 'معلمك لم يفتح هذه المحاضرة بعد.', sesLocked: 'هذه الجلسة ليس لها محتوى على المنصة بعد.', sesStageLocked: 'أنهِ "{s}" أولاً.', sesParts: 'أُنجز {n} من 9 أجزاء',
+      tTitle: 'المعلم', tStudents: 'طلابك', tNote: 'الحضور والدرجات من الشيت. تقدم المراحل يصل مع السكربت الجديد.',
+      signOut: 'خروج', back: 'رجوع', soon: 'قريباً', retry: 'حاول مرة أخرى', none: 'لا شيء بعد', netErr: 'لا اتصال بخادم المدرسة الآن.'
+    }
+  };
+  const L = () => SH.S.lang;
+  const t = (k, v) => {
+    let s = (T[L()] && T[L()][k]) || (T.en[k] || k);
+    if (v) Object.keys(v).forEach((x) => { s = s.replace('{' + x + '}', v[x]); });
+    return s;
+  };
+  SH.t = t;
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  /* a Latin name or line inside an Arabic sentence: keep it Latin, keep the direction right */
+  const en = (s) => '<span class="en" dir="ltr">' + esc(s) + '</span>';
+  SH.esc = esc; SH.en = en;
+
+  const P = {
+    book: '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20"/>',
+    list: '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>',
+    spark: '<path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>',
+    ear: '<path d="M7 9.5a5 5 0 0 1 10 0c0 3-3 3.5-3 6.5a2.5 2.5 0 0 1-5 0"/><path d="M10 9.5a2 2 0 0 1 4 0"/>',
+    read: '<path d="M4 5h7v14H4zM13 5h7v14h-7z"/>',
+    pen: '<path d="M4 20l4-1 10-10-3-3L5 16z"/><path d="M14 6l3 3"/>',
+    mic: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/>',
+    wave: '<path d="M3 12h1.5M7 8v8M11 4.5v15M15 8v8M19 10.5v3M21 12h-.5"/>',
+    video: '<rect x="3.5" y="6" width="12" height="12" rx="2"/><path d="M15.5 10.5l5-2.5v8l-5-2.5z"/>',
+    right: '<path d="M9 5l7 7-7 7"/>', left: '<path d="M15 5l-7 7 7 7"/>',
+    lock: '<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+    check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+    globe: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.5 3.5 5.3 3.5 8.5s-1 6-3.5 8.5c-2.5-2.5-3.5-5.3-3.5-8.5s1-6 3.5-8.5z"/>',
+    user: '<circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/>',
+    chart: '<path d="M4 19.5h16M6.5 16l4-5 3 3 5-7"/>',
+    cloud: '<path d="M7 18a4 4 0 0 1 .6-7.95A5.5 5.5 0 0 1 18 11.5a3.5 3.5 0 0 1-.5 6.5z"/>'
+  };
+  const icon = (n, cls) => '<svg class="ic ' + (cls || '') + '" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + (P[n] || '') + '</svg>';
+  SH.icon = icon;
+  const logo = () => '<img class="logo" src="img-logo.jpg" alt="English Land" width="88" height="34">';
+  const langBtn = () => '<button class="chip-btn" type="button" data-act="lang" aria-label="Language">' + icon('globe') + '<span>' + (L() === 'en' ? 'العربية' : 'English') + '</span></button>';
+  const bar = (o) => '<header class="topbar">' +
+    (o.back ? '<a class="icon-btn" href="' + o.back + '" aria-label="' + esc(t('back')) + '">' + icon('left', 'flip') + '</a>' : '<span class="brand">' + logo() + '</span>') +
+    '<div class="tb-title">' + (o.title || '') + '</div>' +
+    '<div class="tb-end">' + (o.end || '') + langBtn() + '</div></header>';
+  SH.bar = bar;
+
+  /* ---------- state ---------- */
+  SH.S = { lang: (function () { try { return localStorage.getItem('el-plat-lang') || 'en'; } catch (e) { return 'en'; } })() };
+  const saveLang = () => { try { localStorage.setItem('el-plat-lang', SH.S.lang); } catch (e) {} };
+  const auth = () => API.auth();
+  const isStudent = () => { const a = auth(); return !!(a && a.role === 'student'); };
+  const isTeacher = () => { const a = auth(); return !!(a && a.role && a.role !== 'student'); };
+  SH.auth = auth;
+
+  /* ---------- which session a student is in ---------- */
+  /* A student's own level. While the platform has one built lecture, the review opens it as a preview:
+     the level switches, and the screens say so, instead of pretending a Level 8 student is in Level 2. */
+  const PKEY = 'el-plat-preview';
+  SH.preview = () => { try { return +localStorage.getItem(PKEY) || 0; } catch (e) { return 0; } };
+  SH.setPreview = (lvl) => { try { localStorage.setItem(PKEY, String(lvl)); } catch (e) {} };
+  SH.clearPreview = () => { try { localStorage.removeItem(PKEY); } catch (e) {} };
+  SH.ownLevel = () => { const a = auth(); return (a && a.student && LEVELS.levelOf(a.student.course)) || 1; };
+  SH.level = () => SH.preview() || SH.ownLevel();
+  SH.sessionNow = () => LEVELS.firstBuilt(SH.level()) || 1;
+  SH.lectureKey = (n) => 'L' + n;
+
+  /* the stages the sheet says are finished for this session */
+  SH.doneStages = () => {
+    const a = auth(); if (!a || a.role !== 'student') return {};
+    const course = String(a.student.course || '').toLowerCase();
+    const lecture = SH.lectureKey(SH.sessionNow());
+    const out = {};
+    (API.tasks(a.student.id) || []).forEach((row) => {
+      const c = String(row['Course'] || row.course || '').toLowerCase();
+      const l = String(row['Lecture'] || row.lecture || '');
+      const st = String(row['Stage'] || row.stage || '').toLowerCase();
+      const status = String(row['Status'] || row.status || '').toLowerCase();
+      if (c === course && l === lecture && status === 'done') out[st] = row;
+    });
+    return out;
+  };
+  SH.doneCount = () => { const d = SH.doneStages(); return STAGES.filter((s) => d[s.sheet]).length; };
+  SH.nextStage = () => { const d = SH.doneStages(); return (STAGES.find((s) => !d[s.sheet]) || {}).key || null; };
+
+  /* ---------- content and engine, loaded on demand ---------- */
+  const loaded = { content: {}, engine: null };
+  const inject = (src) => new Promise((res, rej) => {
+    const s = document.createElement('script');
+    s.src = src; s.async = false;
+    s.onload = () => res(true); s.onerror = () => rej(new Error('load ' + src));
+    document.head.appendChild(s);
+  });
+  const ensureContent = async (key) => {
+    if (loaded.content[key]) return;
+    await inject(key + '.js');
+    loaded.content[key] = true;
+  };
+  const ensureEngine = async (key) => {
+    if (loaded.engine === key) return;
+    if (loaded.engine && loaded.engine !== key) { location.reload(); return; }
+    for (const f of ['core', 'views', 'flows', 'mascot', 'guide']) await inject(f + '.js');
+    if (window.EL && EL.S) { EL.S.lang = SH.S.lang; EL.save(); } /* one language for the shell and the stages */
+    loaded.engine = key;
+  };
+  SH.openSession = async (n) => {
+    const key = LEVELS.key(SH.level(), n);
+    if (LEVELS.session(SH.level(), n).state !== 'built') return;
+    try { await ensureContent(key); await ensureEngine(key); SH.render(); }
+    catch (e) { SH.toast(t('netErr')); }
+  };
+
+  /* ---------- routing ---------- */
+  SH.route = () => location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
+  SH.go = (h) => { if (location.hash === h) SH.render(); else location.hash = h; };
+
+  /* the stage routes are handed to the engine; everything else is the shell's own screen */
+  const stageRoute = (p) => p[0] === 'session' && p[2] && p[2] !== 'complete';
+
+  SH.html = () => {
+    const p = SH.route();
+    if (!p.length || p[0] === 'welcome') return SH.welcome();
+    if (p[0] === 'login') return SH.login();
+    if (p[0] === 'home') return SH.home();
+    if (p[0] === 'path') return SH.path();
+    if (p[0] === 'teacher') return SH.teacher();
+    if (p[0] === 'session') return SH.session(p[1]);
+    return SH.welcome();
+  };
+
+  SH.render = () => {
+    const root = view(); if (!root) return;
+    /* a deep link without a session goes to the sign-in, never to a half-loaded page */
+    const r0 = SH.route();
+    if (!auth() && r0.length && ['welcome', 'login'].indexOf(r0[0]) < 0) { location.replace('#/login'); return; }
+    document.documentElement.lang = L();
+    document.documentElement.dir = L() === 'ar' ? 'rtl' : 'ltr';
+    const p = SH.route();
+    if (stageRoute(p) && window.EL && window.EL.paint) {
+      /* the engine paints: it has to keep recordings and audio alive across its own re-renders */
+      if (!EL.S.stages || !EL.S.stages[stageBy(p[2]) ? p[2] : '']) { SH.go('#/session/' + p[1]); return; }
+      if (EL.stageStatus(p[2]) === 'locked') {
+        const before = STAGES[STAGES.findIndex((s) => !EL.stageDone(s.key))];
+        SH.toast(t('sesStageLocked', { s: before ? before.key : '' }));
+        SH.go('#/session/' + p[1]); return;
+      }
+      /* the stage views bring their own top bar and their own back link, so the shell adds nothing here */
+      EL.paint(EL.stageHtml(p[2], p[3]));
+      return;
+    }
+    root.innerHTML = SH.html();
+    root.classList.remove('enter'); void root.offsetWidth; root.classList.add('enter');
+    window.scrollTo(0, 0);
+  };
+
+  SH.toast = (msg) => {
+    let d = document.getElementById('sh-toast');
+    if (!d) { d = document.createElement('div'); d.id = 'sh-toast'; d.className = 'sh-toast'; document.body.appendChild(d); }
+    d.textContent = msg; d.classList.add('on');
+    clearTimeout(SH._tt); SH._tt = setTimeout(() => d.classList.remove('on'), 2600);
+  };
+
+  /* ---------- the welcome ---------- */
+  SH.welcome = () => '<main class="el-land">' +
+    '<header class="el-land-top"><span class="brand">' + logo() + '</span>' + langBtn() + '</header>' +
+    '<section class="el-hero"><p class="eyebrow">' + t('wlEyebrow') + '</p>' +
+    '<h1 class="el-hero-h">' + t('wlH1') + '</h1><p class="lead">' + t('wlLead') + '</p>' +
+    '<div class="el-actions"><a class="btn primary lg" href="#/login"><span>' + t('wlSignin') + '</span>' + icon('right', 'flip') + '</a></div></section>' +
+    '<section class="el-bands" aria-label="' + esc(t('pthTitle')) + '">' +
+    LEVELS.bands.map((b) => '<div class="el-band"><b>' + b.band + '</b><small>' + b.levels[0] + '–' + b.levels[3] + '</small></div>').join('') +
+    '</section><p class="muted xs el-foot">' + t('wlFoot') + '</p></main>';
+
+  /* ---------- the sign-in ---------- */
+  SH.login = () => '<main class="el-login">' +
+    '<a class="icon-btn el-back" href="#/welcome" aria-label="' + esc(t('back')) + '">' + icon('left', 'flip') + '</a>' +
+    '<div class="el-login-card"><span class="brand">' + logo() + '</span>' +
+    '<h1>' + t('lgH1') + '</h1><p class="muted sm">' + t('lgSub') + '</p>' +
+    '<label class="el-field"><span>' + t('lgId') + '</span><input id="lg-id" type="text" inputmode="text" autocomplete="username" autocapitalize="characters" placeholder="S100" dir="ltr"></label>' +
+    '<label class="el-field"><span>' + t('lgPass') + '</span><input id="lg-pass" type="password" autocomplete="current-password" placeholder="........" dir="ltr"></label>' +
+    '<p class="sh-err" id="lg-err" hidden></p>' +
+    '<button class="btn primary lg block" type="button" data-act="signin">' + t('lgGo') + '</button>' +
+    '<p class="muted xs">' + t('wlFoot') + '</p></div>' + langBtn() + '</main>';
+
+  /* ---------- the home: what to do next ---------- */
+  SH.home = () => {
+    if (!auth()) { SH.go('#/welcome'); return ''; }
+    const a = auth();
+    if (a.role !== 'student') return SH.teacher();
+    const s = a.student || {};
+    const n = SH.sessionNow();
+    const nextKey = SH.nextStage();
+    const next = nextKey ? stageBy(nextKey) : null;
+    const done = SH.doneCount();
+    const pend = API.pending();
+    const sessionTitle = (LEVELS.session(SH.level(), n).title || {});
+    return bar({ title: '<span>' + esc(t('hbHi')) + '</span>', end: '<button class="icon-btn" type="button" data-act="signout" aria-label="' + esc(t('signOut')) + '">' + icon('user') + '</button>' }) +
+      '<main class="page">' +
+      '<h1 class="el-hi">' + esc(s.name || '') + '</h1>' +
+      '<p class="muted sm">' + esc(t('lvl')) + ' ' + SH.level() + ' · ' + LEVELS.bandOf(SH.level()) + '</p>' +
+      (pend ? '<p class="sh-sync">' + icon('cloud') + '<span>' + (navigator.onLine ? t('hbSync') : t('hbOffline')) + '</span></p>' : '') +
+      ((next || SH.preview() || LEVELS.firstBuilt(SH.ownLevel())) ? '<section class="card pad el-level"><div class="el-level-top"><span class="el-badge">' + LEVELS.bandOf(SH.level()) + '</span>' +
+      '<div><b>' + esc(t('sesTitle')) + ' ' + n + (sessionTitle[L()] ? ' · ' + esc(sessionTitle[L()]) : '') + '</b>' +
+      '<small class="muted">' + esc(t('hbProgress', { n: done })) + '</small></div></div>' +
+      '<div class="el-meter"><i style="width:' + Math.round(done / 9 * 100) + '%"></i></div></section>' : '') +
+      (next
+        ? '<section class="card pad el-next"><p class="eyebrow">' + t('hbNext') + '</p><h2 class="h3">' + icon(next.icon) + ' ' + esc(SH.stageName(next.key)) + '</h2>' +
+          '<a class="btn primary" href="#/session/' + n + '/' + next.key + '"><span>' + t('hbGo') + '</span>' + icon('right', 'flip') + '</a></section>'
+        : '<section class="card pad el-next"><p class="eyebrow">' + t('hbNext') + '</p><h2 class="h3">' + t('hbAll') + '</h2></section>') +
+      (!SH.preview() && !LEVELS.firstBuilt(SH.ownLevel())
+        ? '<section class="card pad"><p class="eyebrow">' + t('hbNone') + '</p><p class="muted sm">' + t('hbNoneBody') + '</p>' +
+          '<button class="btn ghost" type="button" data-act="preview" data-level="2">' + t('hbPreview') + '</button></section>'
+        : '') +
+      (SH.preview() ? '<p class="sh-sync">' + icon('chart') + '<span>' + t('hbPreviewOn') + '</span></p>' : '') +
+      '<section class="card pad"><p class="eyebrow">' + t('hbClass') + '</p><ul class="el-facts">' +
+      '<li><b>' + t('hbCourse') + '</b><span>' + esc(s.course || '') + '</span></li>' +
+      (s.group ? '<li><b>' + t('hbGroup') + '</b><span>' + esc(s.group) + '</span></li>' : '') +
+      (s.schedule ? '<li><b>' + t('hbSchedule') + '</b><span>' + esc(s.schedule) + '</span></li>' : '') +
+      (s.teacher ? '<li><b>' + t('hbTeacher') + '</b><span>' + esc(s.teacher) + '</span></li>' : '') +
+      '</ul></section>' +
+      '<div class="el-actions"><a class="btn ghost" href="#/path">' + icon('chart') + '<span>' + t('hbPath') + '</span></a></div>' +
+      '</main>';
+  };
+  SH.stageName = (key) => {
+    if (window.EL && EL.stageName) { try { return EL.stageName(key); } catch (e) {} }
+    const s = stageBy(key);
+    const names = { en: { lecture: 'The lecture', grammar: 'Grammar', vocab: 'Vocabulary', listen: 'Listening', reading: 'Reading', writing: 'Writing', speaking: 'Speaking', shadowing: 'Shadowing', prep: 'Preparation for the next session' },
+      ar: { lecture: 'المحاضرة', grammar: 'القواعد', vocab: 'المفردات', listen: 'الاستماع', reading: 'القراءة', writing: 'الكتابة', speaking: 'التحدث', shadowing: 'التقليد الصوتي', prep: 'التحضير للجلسة القادمة' } };
+    return (names[L()] || names.en)[key] || key;
+  };
+
+  /* ---------- the sixteen-level path ---------- */
+  SH.path = () => {
+    const lvl = SH.level();
+    const done = SH.doneStages();
+    const rows = LEVELS.path(lvl, done);
+    const chip = (lv, s) => {
+      const cls = s.state === 'open' ? 'on' : s.state === 'done' ? 'done' : 'off';
+      const label = s.state === 'done' ? icon('check') : s.state === 'open' ? String(s.n) : icon('lock');
+      const title = s.state === 'nomaterial' ? t('stDeck') : s.state === 'none' ? t('stNone') : s.state === 'locked' ? t('stWhy') : t('stOpen');
+      const href = s.state === 'open' ? ' href="#/session/' + s.n + '"' : '';
+      return '<a class="sh-chip ' + cls + '"' + href + ' aria-label="' + esc(t('sess') + ' ' + s.n + ' · ' + title) + '" title="' + esc(title) + '">' + label + '</a>';
+    };
+    return bar({ back: '#/home', title: '<span>' + t('pthTitle') + '</span>' }) +
+      '<main class="page"><p class="muted sm">' + t('pthSub') + '</p>' +
+      LEVELS.bands.map((b) => '<section class="sh-band"><h2 class="sh-band-h">' + b.band + '</h2>' +
+        rows.filter((r) => r.band === b.band).map((r) => '<div class="sh-lvl ' + (r.now ? 'now' : '') + '">' +
+          '<div class="sh-lvl-h"><b>' + esc(t('lvl')) + ' ' + r.level + '</b>' + (r.now ? '<span class="sh-now">' + t('pthNow') + '</span>' : '') + '</div>' +
+          '<div class="sh-chips">' + r.sessions.map((s) => chip(r.level, s)).join('') + '</div></div>').join('') +
+        '</section>').join('') + '</main>';
+  };
+
+  /* ---------- one session ---------- */
+  SH.session = (nArg) => {
+    const n = +nArg || SH.sessionNow();
+    const lvl = SH.level();
+    const meta = LEVELS.session(lvl, n);
+    const title = (meta.title || {});
+    const head = bar({ back: '#/path', title: '<span>' + esc(t('sesTitle')) + ' ' + n + (title[L()] ? ' · ' + esc(title[L()]) : '') + '</span>' });
+    if (meta.state !== 'built') {
+      return head + '<main class="page"><section class="card pad"><h1 class="h3">' + esc(t('sesTitle')) + ' ' + n + '</h1>' +
+        '<p class="muted">' + (meta.state === 'deck' ? t('stDeck') : t('sesLocked')) + '</p>' +
+        '<a class="btn ghost" href="#/path">' + t('sesBack') + '</a></section></main>';
+    }
+    if (!API.isReleased(LEVELS.course(lvl), SH.lectureKey(n))) {
+      return head + '<main class="page"><section class="card pad"><h1 class="h3">' + esc(t('sesTitle')) + ' ' + n + '</h1>' +
+        '<p class="muted">' + t('sesNotOpen') + '</p><a class="btn ghost" href="#/path">' + t('sesBack') + '</a></section></main>';
+    }
+    if (!window.EL) { SH.openSession(n); return head + '<main class="page"><p class="muted">…</p></main>'; }
+    const done = STAGES.filter((s) => EL.stageDone(s.key)).length;
+    return head + '<main class="page">' + (SH.preview() ? '<p class="sh-sync">' + icon('chart') + '<span>' + t('hbPreviewOn') + '</span></p>' : '') + '<p class="sh-parts">' + esc(t('sesParts', { n: done })) + '</p>' +
+      '<div class="el-meter"><i style="width:' + Math.round(done / 9 * 100) + '%"></i></div><ul class="sh-stages">' +
+      STAGES.map((s, i) => {
+        const st = EL.stageStatus(s.key);
+        const before = STAGES.find((x) => !EL.stageDone(x.key));
+        const gate = (before || {}).key === s.key; /* the first locked part is the one that explains the lock */
+        const note = st === 'done' ? t('stDone') : st === 'locked' ? (gate ? t('sesStageLocked', { s: SH.stageName((before || {}).key || '') }) : '') : t('stOpen');
+        const inner = '<span class="sh-n">' + (i + 1) + '</span>' + icon(s.icon) + '<b>' + esc(SH.stageName(s.key)) + '</b>' +
+          '<span class="sh-state ' + st + '">' + (st === 'done' ? icon('check') : st === 'locked' ? icon('lock') : icon('right', 'flip')) + '</span>';
+        return '<li>' + (st === 'locked'
+          ? '<div class="sh-stage locked" aria-label="' + esc(note) + '">' + inner + '</div>'
+          : '<a class="sh-stage ' + st + '" href="#/session/' + n + '/' + s.key + '" aria-label="' + esc(SH.stageName(s.key) + ' · ' + note) + '">' + inner + '</a>') +
+          (note ? '<p class="sh-note">' + esc(note) + '</p>' : '') + '</li>';
+      }).join('') + '</ul></main>';
+  };
+
+  /* ---------- the teacher ---------- */
+  SH.teacher = () => {
+    const a = auth();
+    if (!a) { SH.go('#/welcome'); return ''; }
+    if (a.role === 'student') { SH.go('#/home'); return ''; }
+    const students = (a.payload && a.payload.students) || [];
+    return bar({ back: '#/home', title: '<span>' + t('tTitle') + '</span>', end: '<button class="icon-btn" type="button" data-act="signout" aria-label="' + esc(t('signOut')) + '">' + icon('user') + '</button>' }) +
+      '<main class="page"><h1 class="el-hi">' + esc(a.teacher || a.payload.name || '') + '</h1>' +
+      '<p class="muted sm">' + t('tNote') + '</p>' +
+      '<section class="card pad"><p class="eyebrow">' + t('tStudents') + ' · ' + students.length + '</p>' +
+      (students.length ? '<ul class="sh-people">' + students.map((s) => '<li><b>' + esc(s.name || s.Name || '') + '</b>' +
+        '<span class="muted xs">' + en(s.id || s['Student ID'] || '') + ' · ' + esc(s.course || s.Course || '') + '</span></li>').join('') + '</ul>'
+        : '<p class="muted">' + t('none') + '</p>') +
+      '</section></main>';
+  };
+
+  /* a stage finished: write it down here and queue it for the sheet. The score is the best attempt,
+     when the stage has one; the lecture has none, so it goes in without a score. */
+  SH.onStageDone = (key) => {
+    const a = auth(); if (!a || a.role !== 'student') return;
+    /* a preview walk is a review, not classwork: it stays on this device and never reaches his sheet */
+    if (SH.preview()) return;
+    const st = stageBy(key); if (!st) return;
+    let score = null, max = null;
+    try {
+      const rec = (window.EL && EL.S && EL.S.stages) ? EL.S.stages[key] : null;
+      const tries = (rec && rec.attempts) || [];
+      if (tries.length) { score = Math.max.apply(null, tries.map((x) => x.pct)); max = 100; }
+    } catch (e) {}
+    API.saveTask({
+      course: a.student.course || '', lecture: SH.lectureKey(SH.sessionNow()),
+      stage: st.sheet, status: 'done', score: score, max: max,
+      detail: JSON.stringify({ level: SH.level(), session: SH.sessionNow(), at: new Date().toISOString() })
+    });
+  };
+
+  /* the engine has its own language switch inside a stage; it tells the shell, so the two never disagree */
+  SH.setLang = (l) => {
+    SH.S.lang = (l === 'ar') ? 'ar' : 'en';
+    saveLang();
+    if (window.EL && EL.S) { EL.S.lang = SH.S.lang; EL.save(); }
+    SH.render();
+  };
+
+  /* ---------- events ---------- */
+  const err = (msg) => { const e = document.getElementById('lg-err'); if (e) { e.textContent = msg; e.hidden = false; } };
+
+  const signIn = async () => {
+    const id = (document.getElementById('lg-id') || {}).value || '';
+    const pass = (document.getElementById('lg-pass') || {}).value || '';
+    if (!id.trim() || !pass) { err(t('lgNeed')); return; }
+    const btn = document.querySelector('[data-act="signin"]');
+    if (btn) { btn.disabled = true; btn.textContent = '…'; }
+    let out;
+    try { out = await API.login(id, pass); } catch (e) { out = { error: 'offline' }; }
+    if (btn) { btn.disabled = false; btn.textContent = t('lgGo'); }
+    if (!out || out.error) { err(out && out.error === 'offline' ? t('netErr') : t('lgErr')); return; }
+    API.rememberPass(String(id).trim(), String(pass).trim());
+    const a = out.auth;
+    SH.go(a.role === 'student' ? '#/home' : '#/teacher');
+    API.pullTasks();
+  };
+
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-act]');
+    if (!b) return;
+    const act = b.getAttribute('data-act');
+    if (act === 'lang') { SH.setLang(L() === 'en' ? 'ar' : 'en'); }
+    else if (act === 'signin') { signIn(); }
+    else if (act === 'signout') { API.signOut(); SH.clearPreview(); SH.go('#/welcome'); }
+    else if (act === 'preview') { SH.setPreview(+b.getAttribute('data-level') || 2); SH.go('#/home'); }
+    else if (act === 'ownlevel') { SH.clearPreview(); SH.go('#/home'); }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && document.getElementById('lg-pass') && document.activeElement && document.activeElement.id === 'lg-pass') signIn();
+  });
+
+  SH.boot = () => {
+    document.documentElement.lang = L();
+    document.documentElement.dir = L() === 'ar' ? 'rtl' : 'ltr';
+    API.onChange = () => { if (!stageRoute(SH.route())) SH.render(); };
+    window.addEventListener('hashchange', () => SH.render());
+    if (!location.hash) location.replace('#/' + (auth() ? 'home' : 'welcome'));
+    SH.render();
+    API.flush();
+    if (auth() && auth().role === 'student') { API.pullTasks(); }
+  };
+})();

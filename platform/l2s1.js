@@ -1,0 +1,505 @@
+/* Level 2, Session 1. The content file for one session, fetched when a student opens it.
+   Loaded by the shell before the stage engine, so the engine always has exactly one session in front of it. */
+window.SESSION_KEY = 'l2s1';
+window.SESSION_LEVEL = 2;
+window.SESSION_N = 1;
+/* English Land, Level 2, Session 1. Content module.
+   src: "deck" = taken from Level2 - Session1.pptx (or Level2 - Session2.pptx for the preparation stage)
+        "deck-t" = transcribed from a picture in the deck
+        "auth" = written for this prototype, not in the deck */
+window.COURSE = {
+  student: { name: 'Omar' },
+  cefr: ['A1', 'A2', 'B1', 'B2'],
+  bands: [
+    { band: 'A1', levels: [1, 2, 3, 4], now: 2 },
+    { band: 'A2', levels: [5, 6, 7, 8] },
+    { band: 'B1', levels: [9, 10, 11, 12], sixMonth: true },
+    { band: 'B2', levels: [13, 14, 15, 16], goal: true }
+  ],
+  levelNow: 2,
+  session: {
+    n: 1,
+    title: { en: 'Free time: going out', ar: 'وقت الفراغ: الخروج' },
+    unit: { en: 'Unit 5, Lesson A', ar: 'الوحدة 5، الدرس A' }
+  },
+  sessions: [
+    { n: 1, title: { en: 'Free time: going out', ar: 'وقت الفراغ: الخروج' }, src: 'deck' },
+    { n: 2, title: { en: 'TV shows and frequency adverbs', ar: 'برامج التلفاز وظروف التكرار' }, src: 'deck' },
+    { n: 3, title: { en: 'After class: what people usually do', ar: 'بعد الحصة: ماذا يفعل الناس عادة' }, src: 'deck' },
+    { n: 4, title: { en: 'Session 4', ar: 'الجلسة 4' } },
+    { n: 5, title: { en: 'Session 5', ar: 'الجلسة 5' } },
+    { n: 6, title: { en: 'Session 6', ar: 'الجلسة 6' } },
+    { n: 7, title: { en: 'Session 7', ar: 'الجلسة 7' } }
+  ]
+};
+
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
+window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
+
+/* ---------- 1. STUDY ---------- */
+window.STUDY = [
+  { id: 'how', type: 'how', src: 'deck',
+    title: { en: 'How this level works', ar: 'كيف يعمل هذا المستوى' },
+    facts: [
+      { k: { en: 'Course length', ar: 'مدة الدورة' }, v: { en: 'One year', ar: 'سنة واحدة' } },
+      { k: { en: 'Final goal of the path', ar: 'نهاية المسار' }, v: { en: 'B2, level 16', ar: 'B2، المستوى 16' } },
+      { k: { en: 'Goal for the next six months', ar: 'هدف الأشهر الستة القادمة' }, v: { en: 'B1, around level 9', ar: 'B1، قرب المستوى 9' } },
+      { k: { en: 'Each level', ar: 'كل مستوى' }, v: { en: '4 units, 7 sessions and an exam session', ar: '4 وحدات و7 جلسات وجلسة امتحان' } },
+      { k: { en: 'To sit the level test', ar: 'لدخول اختبار المستوى' }, v: { en: 'Attend at least 5 sessions', ar: 'حضور 5 جلسات على الأقل' } },
+      { k: { en: 'Tasks', ar: 'المهام' }, v: { en: 'Do them every session, by the deadline', ar: 'تُنجَز في كل جلسة وقبل الموعد النهائي' } }
+    ],
+    rulesTitle: { en: 'Class rules', ar: 'قواعد الحصة' },
+    rules: [
+      { en: 'Do not be more than 15 minutes late.', ar: 'لا تتأخر أكثر من 15 دقيقة.' },
+      { en: 'Speak only English in the class.', ar: 'تحدث بالإنجليزية فقط في الحصة.' },
+      { en: 'Do the tasks by the deadline.', ar: 'أنجز المهام قبل الموعد النهائي.' },
+      { en: 'Respect each other.', ar: 'احترموا بعضكم بعضاً.' },
+      { en: 'Try to say everything in English, even in the break and on WhatsApp.', ar: 'حاول أن تقول كل شيء بالإنجليزية، حتى في الاستراحة وعلى واتساب.' },
+      { en: 'Turn on your camera in the session.', ar: 'شغّل الكاميرا أثناء الجلسة.' }
+    ] },
+
+  { id: 'vocab', type: 'vocab', src: 'deck',
+    title: { en: 'Things we do in our free time', ar: 'ما نفعله في وقت فراغنا' },
+    lead: { en: 'Do you do these things every day? Every week? Once a month?', ar: 'هل تفعل هذه الأشياء كل يوم؟ كل أسبوع؟ مرة في الشهر؟' },
+    ask: ['every day', 'every week', 'once a month'],
+    items: [
+      { img: 'img-go-movies.jpg', en: 'go to the movies', ar: 'الذهاب إلى السينما', ex: 'I go to the movies once a month.' },
+      { img: 'img-eat-out.jpg', en: 'eat out', ar: 'تناول الطعام خارج المنزل', ex: 'We eat out on special occasions.' },
+      { img: 'img-go-club.jpg', en: 'go to a club', ar: 'الذهاب إلى نادٍ ليلي', ex: 'She goes to a club on weekends.' },
+      { img: 'img-go-internet.jpg', en: 'go on the Internet', ar: 'تصفّح الإنترنت', ex: 'I go on the Internet every night.' }
+    ],
+    note: { en: 'Photos: the four pictures on the lead-in slide of the deck. Example sentences were written for this prototype.', ar: '' } },
+
+  { id: 'freq', type: 'phrases', src: 'deck-t',
+    title: { en: 'How often? When?', ar: 'كم مرة؟ متى؟' },
+    lead: { en: 'Phrases from the Free Time Survey. You will need them to answer "How often…?" and "When…?".', ar: 'عبارات من استبيان وقت الفراغ. ستحتاجها للإجابة عن "How often…?" و"When…?".' },
+    items: [
+      { en: 'every night', ar: 'كل ليلة' },
+      { en: 'once or twice a week', ar: 'مرة أو مرتين في الأسبوع' },
+      { en: 'two or three times a month', ar: 'مرتين أو ثلاث مرات في الشهر' },
+      { en: 'once a month', ar: 'مرة في الشهر' },
+      { en: 'only on special occasions', ar: 'في المناسبات الخاصة فقط' },
+      { en: 'on weekends', ar: 'في عطلة نهاية الأسبوع' },
+      { en: 'on weeknights', ar: 'في ليالي أيام الأسبوع' }
+    ] },
+
+  { id: 'grammar', type: 'grammar', src: 'auth',
+    title: { en: 'Grammar: asking about free time', ar: 'القواعد: السؤال عن وقت الفراغ' },
+    lead: { en: 'Put a question word first, then do or does, then the person, then the verb.', ar: 'ضع كلمة السؤال أولاً، ثم do أو does، ثم الشخص، ثم الفعل.' },
+    rows: [
+      { q: 'How often do you go out?', a: 'Once or twice a week.' },
+      { q: 'When do you usually go out?', a: 'On weekends.' },
+      { q: 'Where do you go?', a: 'To the movies.' },
+      { q: 'Who do you go out with?', a: 'With my friends.' },
+      { q: 'What do you do in your free time?', a: 'I go on the Internet.' },
+      { q: 'How often does your family eat out together?', a: 'Twice a month.' }
+    ],
+    rules: [
+      { en: 'Use do with I, you, we and they.', ar: 'استخدم do مع I وyou وwe وthey.' },
+      { en: 'Use does with he, she, it and one person or thing, like "your family". The verb has no -s: "does your family eat", not "does your family eats".', ar: 'استخدم does مع he وshe وit وأي شخص واحد أو شيء واحد مثل "your family". لا تضف -s إلى الفعل: does your family eat.' },
+      { en: 'The answer starts with the time or the place: "On weekends." "To the movies."', ar: 'تبدأ الإجابة بالوقت أو المكان: "On weekends." "To the movies."' }
+    ],
+    noteSrc: { en: 'The deck has no grammar slide for this session. This card was written from the survey questions and the word-order exercise on slide 14.', ar: '' } },
+
+  { id: 'listen', type: 'audio', src: 'deck',
+    title: { en: 'Hear it: Robert does the survey', ar: 'اسمعها: روبرت يجيب عن الاستبيان' },
+    lead: { en: 'This is the conversation from your book. Play it twice. The first time, just listen. The second time, read the transcript under it.', ar: 'هذه المحادثة من كتابك. شغّلها مرتين. في المرة الأولى استمع فقط، وفي الثانية اقرأ النص أسفلها.' },
+    form: { name: 'Robert Acosta', job: 'Student' },
+    survey: [
+      { q: 'How often do you go out?', o: ['every night', 'once or twice a week', 'other'], a: [1],
+        why: { en: 'Robert says, "I guess I go out once or twice a week."' } },
+      { q: 'When do you usually go out?', o: ['on weeknights', 'on weekends'], a: [1],
+        why: { en: 'He says "On weekends", and no to weeknights.' } },
+      { q: 'Where do you go?', o: ['to the movies', 'to clubs', 'to restaurants', 'to the gym', 'other'], a: [0, 2],
+        why: { en: 'He says "not the gym, that is for sure", and Rebecca ticks movies and restaurants.' } },
+      { q: 'Who do you go out with?', o: ['my family', 'my friends', 'my girlfriend / boyfriend', 'other'], a: [1],
+        why: { en: 'He answers "my friends". He has no girlfriend right now.' } },
+      { q: 'How often does your family eat out together?', o: ['once or twice a week', 'two or three times a month', 'only on special occasions', 'other'], a: [3],
+        why: { en: 'He says "Only once a month", which is none of the first three answers, so it goes in other.' } },
+      { q: 'What do you do in your free time at home?', o: ['go on the Internet', 'relax in front of the TV', 'rent movies', 'other'], a: [3],
+        why: { en: 'His answer is "I do surveys in magazines", so none of the three fits and other is right.' } }
+    ],
+    audio: 'au-lesson.mp3',
+    audioNote: { en: 'The book recording for this lesson, from the course audio folder.', ar: 'تسجيل الكتاب لهذا الدرس من مجلد الصوتيات.' },
+    checks: [
+      { id: 'l1', src: 'deck', q: { en: 'How many people are there?', ar: 'كم شخصاً هناك؟' }, o: ['One', 'Two', 'Three', 'Four'], a: 1,
+        why: { en: 'Two people talk: Robert and his friend Rebecca.', ar: 'يتحدث شخصان: روبرت وصديقته ريبيكا.' } },
+      { id: 'l2', src: 'deck', q: { en: 'What are they talking about?', ar: 'عمّ يتحدثان؟' }, o: ['A survey about free time', 'A film at the cinema', 'A job interview', 'Homework'], a: 0,
+        why: { en: 'Rebecca says, "It\'s a survey in my magazine… It\'s about your free time."', ar: 'تقول ريبيكا: "It\'s a survey in my magazine… It\'s about your free time."' } },
+      { id: 'l3', src: 'auth', q: { en: 'How often does Robert go out?', ar: 'كم مرة يخرج روبرت؟' }, o: ['Every night', 'Once or twice a week', 'Once a month', 'Only on special occasions'], a: 1,
+        why: { en: 'He says, "I guess I go out once or twice a week."', ar: 'يقول: "I guess I go out once or twice a week."' } },
+      { id: 'l4', src: 'auth', q: { en: 'Where does Robert go?', ar: 'إلى أين يذهب روبرت؟' }, o: ['The movies and restaurants', 'Clubs and the gym', 'The gym and restaurants', 'Clubs and the movies'], a: 0,
+        why: { en: 'He says "not the gym, that\'s for sure", and Rebecca checks movies and restaurants.', ar: 'يقول إنه لا يذهب إلى النادي الرياضي، وتختار ريبيكا السينما والمطاعم.' } },
+      { id: 'l5', src: 'auth', q: { en: 'Who does Robert go out with?', ar: 'مع من يخرج روبرت؟' }, o: ['His family', 'His friends', 'His girlfriend', 'Nobody'], a: 1,
+        why: { en: 'He answers, "my friends". He has no girlfriend right now.', ar: 'يجيب: "my friends". وليست لديه صديقة حالياً.' } }
+    ],
+    transcript: [
+      ['Rebecca', 'Hey Robert, listen to this. It\'s a survey in my magazine.'],
+      ['Robert', 'What\'s it about?'],
+      ['Rebecca', 'It\'s about your free time. Ask me the questions.'],
+      ['Rebecca', 'Okay. One. How often do you go out? Every night? Once or twice a week? Other?'],
+      ['Robert', 'Um, I guess I go out once or twice a week.'],
+      ['Rebecca', 'Two. When do you usually go out? On weeknights? On weekends?'],
+      ['Robert', 'On weekends.'],
+      ['Rebecca', 'How about weeknights?'],
+      ['Robert', 'No.'],
+      ['Rebecca', 'Three. Where do you go? To the movies? To clubs? To restaurants? To the gym?'],
+      ['Robert', 'Well, not the gym, that\'s for sure. Check movies and restaurants.'],
+      ['Rebecca', 'Four. Who do you go out with? Your family? Your friends? Your girlfriend?'],
+      ['Robert', 'Um, my friends.'],
+      ['Rebecca', 'Friends? No girlfriend?'],
+      ['Robert', 'No, not right now.'],
+      ['Rebecca', 'Five. How often does your family eat out together?'],
+      ['Robert', 'No way. Only once a month.'],
+      ['Rebecca', 'Last question. Six. What do you do in your free time at home? Do you go on the Internet? Relax in front of the TV? Rent movies?'],
+      ['Robert', 'Yeah. I do surveys in magazines.']
+    ],
+    transcriptNote: { en: 'Transcript written from the recording for this prototype. The deck has the audio only.', ar: '' } },
+
+  { id: 'class', type: 'class', src: 'deck',
+    title: { en: 'In class: ask a partner, then tell the class', ar: 'في الحصة: اسأل زميلك ثم أخبر الصف' },
+    lead: { en: 'You will do this with a partner in the live session. Read the questions now so you are ready.', ar: 'ستفعل هذا مع زميلك في الحصة المباشرة. اقرأ الأسئلة الآن لتكون مستعداً.' },
+    ask: ['What\'s your name?', 'What do you do for a living?', 'How old are you?', 'What\'s your favorite food?', 'What\'s your favorite color?', 'What\'s your favorite movie?', 'Where are you from?', 'Where do you live?'],
+    tell: ['What\'s their name?', 'What do they do?', 'How old are they?', 'What\'s their favorite food?', 'What\'s their favorite color?', 'What\'s their favorite movie?', 'Where are they from?', 'Where do they live?'] },
+
+  { id: 'home', type: 'home', src: 'deck',
+    title: { en: 'Tasks at home', ar: 'مهام المنزل' },
+    days: [
+      { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
+        { en: 'Prepare a presentation introducing yourself to give in class.', ar: 'حضّر عرضاً تقديمياً تعرّف فيه بنفسك لتقدمه في الحصة.' },
+        { en: 'Study the video.', ar: 'ادرس الفيديو.', link: 'https://www.youtube.com/watch?v=0k0Uc9uAJwk', linkLabel: { en: 'Open the video', ar: 'افتح الفيديو' } },
+        { en: 'Prepare a presentation about your free time activities.', ar: 'حضّر عرضاً عن أنشطة وقت فراغك.' }
+      ] },
+      { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
+        { en: 'Revise the presentation.', ar: 'راجع العرض التقديمي.' },
+        { en: 'Read the article about free time activities.', ar: 'اقرأ المقال عن أنشطة وقت الفراغ.', link: 'https://drive.google.com/file/d/1DKyzNc7WBy7SuPkZyCnpoLAgi7WFoymr/view?usp=sharing', linkLabel: { en: 'Open the article', ar: 'افتح المقال' } }
+      ] }
+    ] }
+];
+
+/* ---------- 2. PRACTICE BANK (36 items, 24 drawn per attempt) ---------- */
+const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, ar });
+const fl = (id, ctx, q, acc, why, ar) => ({ id, kind: 'fill', ctx, q, acc, why, ar });
+window.PRACTICE = {
+  pass: 0.7, draw: 15,
+  grammarIds: ['p1','p2','p3','p4','p5','p6','p7','p8','p9','p12','p13','p16','p18','p19','p21','p22','p23','p24','p27','p28','p29','p30','p31','p32','p35','p36'],
+  vocabIds: ['p10','p11','p14','p15','p17','p20','p25','p26','p33','p34','v1','v2','v3','v4','v5','v6'],
+  bank: [
+    mc('p1', 'At a café', '___ do you meet your friends? "Once or twice a week."', ['How often', 'How many', 'How long', 'Who'], 0,
+      '"Once or twice a week" says how many times, so the question is How often.', '"Once or twice a week" تدل على عدد المرات، لذلك السؤال هو How often.'),
+    mc('p2', 'New colleague', '___ do you usually have lunch? "At two o\'clock."', ['When', 'Where', 'Who', 'How often'], 0,
+      'A time answer needs When. Where asks about a place.', 'الإجابة بوقت تحتاج إلى When، أما Where فتسأل عن المكان.'),
+    mc('p3', 'At the gym', '___ do you go to the gym with? "My brother."', ['Who', 'Where', 'What', 'When'], 0,
+      'Who asks about a person. Notice that "with" stays at the end of the question.', 'Who يسأل عن شخص. لاحظ أن "with" تبقى في آخر السؤال.'),
+    mc('p4', 'Neighbours talking', 'How often does your family eat out? Choose the best answer.', ['Only on special occasions.', 'At a restaurant.', 'With my cousins.', 'Yesterday.'], 0,
+      'How often needs a frequency answer. The other three answer where, who or when.', 'How often تحتاج إجابة عن التكرار. الخيارات الأخرى تجيب عن المكان أو الشخص أو الوقت.'),
+    mc('p5', 'After school', 'Where ___ your sister go after class?', ['do', 'does', 'is', 'are'], 1,
+      '"Your sister" is one person (she), so we use does.', '"Your sister" شخص واحد (she)، لذلك نستخدم does.'),
+    mc('p6', 'Weekend plans', 'I usually go to the beach ___ weekends.', ['on', 'in', 'at', 'by'], 0,
+      'We say on weekends, on Fridays, on weeknights.', 'نقول on weekends وon Fridays وon weeknights.'),
+    mc('p7', 'Phone call', 'Do you go on the Internet every day? Choose the correct short answer.', ['Yes, I do.', 'Yes, I does.', 'Yes, I am.', 'Yes, I go do.'], 0,
+      'A question with Do is answered with do: "Yes, I do." or "No, I don\'t."', 'السؤال الذي يبدأ بـ Do يُجاب عنه بـ do: "Yes, I do." أو "No, I don\'t."'),
+    mc('p8', 'Online chat', 'Which sentence is correct?', ['I go out with my friends on weekends.', 'I am go out with my friends on weekends.', 'I goes out with my friends on weekends.', 'I go out on with my friends weekends.'], 0,
+      'With I we use the base verb: go. There is no am and no -es.', 'مع I نستخدم الفعل بصيغته الأساسية go. لا نستخدم am ولا -es.'),
+    mc('p9', 'Family dinner', '___ your brother like going to the movies?', ['Do', 'Does', 'Is', 'Are'], 1,
+      '"Your brother" is he, so the question starts with Does.', '"Your brother" تعني he، لذلك يبدأ السؤال بـ Does.'),
+    mc('p10', 'Planning Friday', '"We eat out on Fridays" means we eat…', ['at a restaurant', 'at home', 'in the car', 'alone'], 0,
+      'To eat out is to eat in a restaurant, not at home.', 'eat out تعني تناول الطعام في مطعم وليس في البيت.'),
+    mc('p11', 'Cinema queue', '"We go to the movies once a month." This is the same as…', ['twelve times a year', 'every week', 'every day', 'never'], 0,
+      'Once a month × 12 months = twelve times a year.', 'مرة في الشهر × 12 شهراً = اثنتا عشرة مرة في السنة.'),
+    mc('p12', 'Talking about a friend', 'My cousin ___ out every Friday.', ['goes', 'go', 'going', 'is go'], 0,
+      'My cousin is he or she, so the verb takes -es: goes.', 'My cousin تعني he أو she، لذلك يأخذ الفعل -es: goes.'),
+    mc('p13', 'A text to a friend', 'I go out ___ my cousins on Saturdays.', ['with', 'to', 'at', 'in'], 0,
+      '"Go out with" + a person. We use "to" for places.', 'نقول go out with + شخص. أما to فنستخدمها مع الأماكن.'),
+    mc('p14', 'Holiday talk', 'Where do you go on vacation? Choose the best answer.', ['To Alexandria.', 'In July.', 'With my family.', 'Twice a year.'], 0,
+      'Where needs a place. "In July" is when, "with my family" is who.', 'Where تحتاج إلى مكان. "In July" وقت و"with my family" شخص.'),
+    mc('p15', 'Evening at home', 'What do you do in your free time at home? Choose the best answer.', ['I relax in front of the TV.', 'At home.', 'On weekends.', 'Every night.'], 0,
+      'What … do asks about an activity, so the answer is an action.', 'What … do تسأل عن نشاط، لذلك الإجابة تكون فعلاً.'),
+    mc('p16', 'Chat with a classmate', 'A: "Do you go out on weeknights?" B: "No, I ___."', ["don't", "doesn't", "am not", "not"], 0,
+      'The question uses Do with you, so the short answer uses don\'t.', 'السؤال يستخدم Do مع you، لذلك الإجابة القصيرة تستخدم don\'t.'),
+    mc('p17', 'Waiting room', 'How often do you exercise? Which answer is NOT possible?', ['At the gym.', 'Every morning.', 'Twice a week.', 'Once a month.'], 0,
+      '"At the gym" says where. The other answers say how often.', '"At the gym" تقول أين. الإجابات الأخرى تقول كم مرة.'),
+    mc('p18', 'Neighbours', 'Where ___ they live?', ['do', 'does', 'is', 'am'], 0,
+      '"They" takes do.', 'الضمير they يأخذ do.'),
+    mc('p19', 'New student', 'Which question asks about a place?', ['Where do you go on Fridays?', 'When do you go on Fridays?', 'Who do you go with on Fridays?', 'How often do you go on Fridays?'], 0,
+      'Where = place, When = time, Who = person, How often = frequency.', 'Where = مكان، When = وقت، Who = شخص، How often = تكرار.'),
+    mc('p20', 'Online survey', 'You answer "two or three times a month". Which question did you read?', ['How often do you eat out?', 'Where do you eat out?', 'Who do you eat out with?', 'What do you eat out?'], 0,
+      '"Two or three times a month" is a frequency, so the question is How often.', '"Two or three times a month" تكرار، لذلك السؤال هو How often.'),
+    fl('p21', 'At a café', 'How ___ do you drink coffee? "Twice a day."', ['often'],
+      'How often asks about frequency.', 'How often تسأل عن التكرار.'),
+    fl('p22', 'New neighbour', '___ do you live? "In Maadi."', ['where'],
+      'The answer is a place, so the question word is Where.', 'الإجابة مكان، لذلك كلمة السؤال Where.'),
+    fl('p23', 'Cinema', 'Who ___ you go to the movies with? "My cousins."', ['do'],
+      'With you we use do. The verb stays "go".', 'مع you نستخدم do. ويبقى الفعل go.'),
+    fl('p24', 'Morning routine', 'My sister ___ to the gym every morning. (go)', ['goes'],
+      'He, she and it need the verb with -es: goes.', 'مع he وshe وit يأخذ الفعل -es: goes.'),
+    fl('p25', 'Family dinner', 'We eat ___ at a restaurant on special occasions.', ['out'],
+      'Eat out = eat in a restaurant.', 'eat out تعني الأكل في مطعم.'),
+    fl('p26', 'Cinema', 'I go to the movies ___ a month. (one time)', ['once'],
+      '"Once" means one time.', '"Once" تعني مرة واحدة.'),
+    fl('p27', 'Family', 'My brother ___ not like clubs. (do / does)', ['does'],
+      '"My brother" = he, so does not.', '"My brother" = he، لذلك does not.'),
+    fl('p28', 'Weekend', 'I go out with my friends ___ weekends.', ['on'],
+      'We say on weekends.', 'نقول on weekends.'),
+    fl('p29', 'Chat', 'What ___ she do in her free time?', ['does'],
+      '"She" takes does.', 'الضمير she يأخذ does.'),
+    fl('p30', 'Phone call', 'Do you go on the Internet every day? "No, I ___."', ["don't", 'do not', 'dont'],
+      'A short negative answer to a Do question: No, I don\'t.', 'الإجابة القصيرة المنفية لسؤال Do هي: No, I don\'t.'),
+    fl('p31', 'Work', 'I go out ___ or twice a week.', ['once'],
+      'The phrase is "once or twice a week".', 'العبارة هي "once or twice a week".'),
+    fl('p32', 'Phone call', '___ do you usually go out? "On weeknights."', ['when'],
+      '"On weeknights" is a time, so the question word is When.', '"On weeknights" وقت، لذلك كلمة السؤال When.'),
+    fl('p33', 'At home', 'They relax in front of the ___ every night.', ['tv', 'television'],
+      'Relax in front of the TV is a phrase from the survey.', 'relax in front of the TV عبارة من الاستبيان.'),
+    fl('p34', 'Survey', 'How often do you eat out? "___ on special occasions."', ['only'],
+      'The survey option is "only on special occasions".', 'الخيار في الاستبيان هو "only on special occasions".'),
+    fl('p35', 'Friday plans', 'My friends ___ to restaurants on Fridays. (go)', ['go'],
+      '"My friends" = they, so the verb has no -es.', '"My friends" = they، لذلك لا نضيف -es.'),
+    fl('p36', 'Club night', 'I ___ to a club twice a month because I love dancing. (go)', ['go'],
+      'With I, the verb stays as it is.', 'مع I يبقى الفعل كما هو.'),
+    mc('v1', 'Talking about the weekend', 'We ___ at a restaurant on Friday. We do not cook.', ['eat out', 'eat in', 'eat up', 'eat off'], 0,
+      'Eat out means eat in a restaurant.', 'eat out تعني الأكل في مطعم.'),
+    mc('v2', 'Evening at home', 'After work I ___ in front of the TV.', ['relax', 'rent', 'check', 'guess'], 0,
+      'Relax in front of the TV is the phrase from the survey.', 'relax in front of the TV هي العبارة من الاستبيان.'),
+    mc('v3', 'Making plans', 'Which phrase means Monday to Friday evenings?', ['On weeknights', 'On weekends', 'Every night', 'Once a month'], 0,
+      'Weeknights are the evenings of the working week.', 'weeknights هي أمسيات أيام العمل.'),
+    mc('v4', 'Birthday', 'We go to a restaurant only on ___ occasions.', ['special', 'usual', 'every', 'often'], 0,
+      'Only on special occasions means not very often, for a birthday or a wedding.', 'only on special occasions تعني ليس كثيراً، في عيد ميلاد أو فرح.'),
+    mc('v5', 'Music', 'My sister loves dancing, so she goes to a ___ every month.', ['club', 'gym', 'survey', 'movie'], 0,
+      'People dance at a club.', 'الناس يرقصون في club.'),
+    mc('v6', 'Free time', 'I ___ on the Internet for an hour every night.', ['go', 'make', 'do', 'play'], 0,
+      'The phrase is go on the Internet.', 'العبارة هي go on the Internet.')
+  ]
+};
+
+/* ---------- 3. READING ---------- */
+window.READING = {
+  pass: 0.6,
+  title: { en: 'Nour\'s week', ar: 'أسبوع نور' },
+  text: [
+    'Nour works at a bank in Cairo from Sunday to Thursday. Her weeks are busy, so Friday is her favorite day. In the morning she sleeps late and has breakfast with her mother. In the afternoon she meets her two best friends, Salma and Dina.',
+    'They don\'t eat out very often. Dina is learning to cook, and she wants to try her new dishes on her friends. Once a month they go to the movies, but only to see a comedy. "I have enough serious things at work," Nour says.',
+    'On weeknights Nour is usually tired. She relaxes in front of the TV for an hour and then goes to bed early. Her brother, Karim, thinks this is boring. He goes out every night and he doesn\'t cook at all. "My sister likes her small routine," he says, "and honestly, she is the one who always has a plan for the weekend."'
+  ],
+  qs: [
+    { id: 'r1', q: 'Why do Nour and her friends not eat out very often?', o: ['Restaurants are too expensive for them.', 'They often eat Dina\'s cooking instead.', 'Nour does not like restaurants.', 'They are too busy on Fridays.'], a: 1,
+      why: { en: 'The text never says "because of money". It says Dina is learning to cook and wants to try her dishes on her friends. So the friends eat Dina\'s food.', ar: 'النص لا يذكر المال. يقول إن دينا تتعلم الطبخ وتريد تجربة أطباقها على صديقاتها، أي أنهن يأكلن طعام دينا.' } },
+    { id: 'r2', q: 'Why does Nour choose a comedy at the movies?', o: ['Comedies are shorter.', 'She wants to relax after a serious job.', 'Her friends only like comedies.', 'Tickets for comedies are cheaper.'], a: 1,
+      why: { en: '"I have enough serious things at work" means her job is serious, so she wants something light in her free time.', ar: '"I have enough serious things at work" تعني أن عملها جاد، فهي تريد شيئاً خفيفاً في وقت فراغها.' } },
+    { id: 'r3', q: 'Which days does Nour probably NOT work?', o: ['Sunday and Monday', 'Friday and Saturday', 'Tuesday and Wednesday', 'Thursday and Friday'], a: 1,
+      why: { en: 'She works Sunday to Thursday. The two days left in the week are Friday and Saturday.', ar: 'تعمل من الأحد إلى الخميس. اليومان المتبقيان هما الجمعة والسبت.' } },
+    { id: 'r4', q: 'Who goes out more often, Nour or Karim?', o: ['Nour', 'Karim', 'They go out the same', 'The text does not help us decide'], a: 1,
+      why: { en: 'Karim goes out every night. Nour relaxes at home on weeknights and goes out mostly on Fridays and Saturdays.', ar: 'كريم يخرج كل ليلة. أما نور فتبقى في البيت في أيام الأسبوع وتخرج غالباً يومي الجمعة والسبت.' } },
+    { id: 'r5', q: 'How does Karim probably feel about his sister?', o: ['He thinks she is lazy and he is angry.', 'He teases her, but he respects her.', 'He does not know her very well.', 'He wants to live with her friends.'], a: 1,
+      why: { en: 'He says her routine is boring, which is teasing. Then he says she always has a plan for the weekend, which is a compliment.', ar: 'يقول إن روتينها ممل، وهذا مزاح. ثم يقول إنها دائماً لديها خطة لعطلة الأسبوع، وهذا مدح.' } },
+    { id: 'r6', q: 'What is the main idea of the text?', o: ['Cooking is better than going out.', 'Nour has a quiet, planned routine that makes her happy.', 'Karim is a better brother than friend.', 'Banks are very busy in Cairo.'], a: 1,
+      why: { en: 'Every paragraph shows Nour\'s calm routine: a relaxed Friday, simple weeknights, and a plan for the weekend.', ar: 'كل فقرة تُظهر روتين نور الهادئ: جمعة مريحة وأمسيات بسيطة وخطة لعطلة الأسبوع.' } }
+  ],
+  personal: {
+    q: { en: 'Think about your own week. Which days are busy for you, and what do you do to relax? Write 3 or 4 sentences.', ar: 'فكّر في أسبوعك أنت. ما الأيام المزدحمة عندك، وماذا تفعل لتسترخي؟ اكتب 3 أو 4 جمل.' },
+    minWords: 25,
+    model: { en: 'My busy days are Sunday, Monday and Tuesday because I have classes and work. On Wednesday evening I go out with my friends and we eat pizza. On Fridays I sleep late and relax in front of the TV. I think I am like Nour because I need a quiet day after a long week.', ar: '' }
+  }
+};
+
+/* ---------- 4. WRITING ---------- */
+window.WRITING = {
+  sentences: 10, minWords: 60, needPhrases: 3,
+  prompt: { en: 'Write a paragraph of ten sentences about your free time.', ar: 'اكتب فقرة من عشر جمل عن وقت فراغك.' },
+  help: [
+    { en: 'Say what you do, where you go and who you go with.', ar: 'قل ماذا تفعل وأين تذهب ومع من.' },
+    { en: 'Say how often and when.', ar: 'قل كم مرة ومتى.' },
+    { en: 'Finish with one sentence about why free time is important to you.', ar: 'اختم بجملة عن سبب أهمية وقت الفراغ بالنسبة لك.' }
+  ],
+  starters: ['In my free time I …', 'I go out with …', 'I go to … once or twice a week.', 'On weekends I …', 'My family … only on special occasions.'],
+  phrases: ['every night', 'every day', 'every week', 'once or twice a week', 'once a week', 'twice a week', 'once a month', 'twice a month', 'times a month', 'on weekends', 'on weeknights', 'special occasions', 'with my', 'go out', 'go to', 'go on the internet', 'eat out', 'relax'],
+  model: [
+    'My name is Omar and I love my free time.',
+    'On weeknights I relax at home in front of the TV.',
+    'I go on the Internet every night for about an hour.',
+    'On Fridays I go out with my friends.',
+    'We go to the movies once or twice a month.',
+    'We eat out two or three times a month, mostly at a pizza place.',
+    'My family eats out together only on special occasions.',
+    'I do not go to clubs because I do not like loud music.',
+    'On Saturdays I visit my grandparents and we have lunch together.',
+    'I think free time is important because it makes me happy.'
+  ]
+};
+
+/* ---------- 5. SPEAKING ---------- */
+window.SPEAKING = {
+  minSeconds: 20, fastSeconds: 5,
+  qs: [
+    { id: 's1', q: 'What do you usually do in your free time? Say how often you do each thing.',
+      use: ['I go to … once a week.', 'I go on the Internet every night.', 'On weekends I …'],
+      model: 'In my free time I go on the Internet every night, and I watch videos or talk to friends. I go to the movies once a month with my brother. On weekends I go out with my friends and we sometimes eat out. I also relax in front of the TV on weeknights. I like my free time because it makes me feel good.' },
+    { id: 's2', q: 'Tell me about your best friend. What do you do together?',
+      use: ['My best friend is …', 'We go to … together.', 'We meet … times a month.'],
+      model: 'My best friend is Ahmed. We meet two or three times a month. We go to a restaurant or we go to the movies. He likes comedies and I like action films, so we choose together. We talk a lot and we laugh a lot. He is a very good friend.' },
+    { id: 's3', q: 'How often do you eat out? Where do you go, and who do you go with?',
+      use: ['I eat out … a month.', 'I go to …', 'I go with my …'],
+      model: 'I eat out about twice a month. I usually go to a small restaurant near my house. I go with my family on special occasions, like birthdays. With my friends I go for pizza on weekends. I like eating out because I do not need to cook or clean.' },
+    { id: 's4', q: 'Describe your perfect weekend.',
+      use: ['On Friday I …', 'On Saturday I …', 'I go out with …'],
+      model: 'My perfect weekend starts on Friday morning. I sleep late and have a big breakfast with my family. In the afternoon I meet my friends and we go to the movies. On Saturday I visit my grandparents and we eat lunch together. In the evening I relax at home. It is a quiet weekend, but I love it.' },
+    { id: 's5', q: 'What do you do at home in the evening to relax?',
+      use: ['I relax in front of …', 'I go on the Internet and …', 'Sometimes I …'],
+      model: 'In the evening I relax in front of the TV for an hour. Then I go on the Internet and read the news. Sometimes I rent a movie and watch it with my sister. I do not go out on weeknights because I am tired after work. I go to bed early.' },
+    { id: 's6', q: 'Which do you like more, going out or staying at home? Why?',
+      use: ['I like … more because …', 'When I go out, I …', 'When I stay at home, I …'],
+      model: 'I like going out more, but only on weekends. When I go out, I meet my friends and we talk and eat. When I stay at home, I relax, but I sometimes feel bored. On weeknights I am tired, so I stay at home. I think both are good.' }
+  ],
+  tips: [
+    { en: 'Answer in full sentences, not one word.', ar: 'أجب بجمل كاملة وليس بكلمة واحدة.' },
+    { en: 'Use how often and when: "once a week", "on weekends".', ar: 'استخدم كم مرة ومتى: "once a week" و"on weekends".' },
+    { en: 'If you stop, say what you do next. Keep going until the minute is over.', ar: 'إذا توقفت فقل ماذا تفعل بعد ذلك. واصل حتى تنتهي الدقيقة.' }
+  ]
+};
+
+/* ---------- 5b. LISTENING (written for this prototype) ---------- */
+window.LISTEN = {
+  title: { en: 'Listening: Moving day', ar: 'الاستماع: يوم الانتقال' },
+  lead: { en: 'Salma meets Omar outside his building on moving day. First learn how two words join together. Then hear the whole conversation. Then answer seven questions.', ar: 'سلمى تقابل عمر أمام العمارة يوم انتقاله. أولاً تعلّم كيف تتصل كلمتان. ثم اسمع المحادثة كلها. ثم أجب عن سبعة أسئلة.' },
+  src: { en: 'Written and recorded for this prototype. Not from the coursebook.', ar: 'كُتبت وسُجلت لهذا النموذج، وليست من كتاب المقرر.' },
+  people: { Salma: { en: 'Salma', ar: 'سلمى' }, Omar: { en: 'Omar', ar: 'عمر' } },
+  points: [
+    { id: 'p1',
+      head: { en: 'Two words can sound like one', ar: 'كلمتان قد تبدوان كلمة واحدة' },
+      body: { en: 'In real speech the words do not stop. When a word ends with a consonant and the next word starts with a vowel, they join. Say pick, it, up on their own, then listen to the same three words at real speed.', ar: 'في الكلام الطبيعي لا تتوقف الكلمات. إذا انتهت كلمة بحرف ساكن وبدأت التالية بحرف متحرك فإنهما تتصلان. قل pick وit وup منفصلة، ثم استمع إلى الكلمات الثلاث نفسها بسرعة طبيعية.' },
+      phrase: 'pick it up',
+      careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'dlg-d1a.mp3' },
+      natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'dlg-d1b.mp3' },
+      where: { en: 'Omar says it when he asks Salma for help with the box. In the dialogue it sounds like "pi-ki-tup".', ar: 'يقولها عمر عندما يطلب من سلمى المساعدة في الصندوق. في المحادثة تُسمع مثل pi-ki-tup.' } },
+    { id: 'p2',
+      head: { en: '"going to" becomes "gonna"', ar: '"going to" تصبح "gonna"' },
+      body: { en: 'When people speak fast, "going to" loses two sounds. Listen to the same sentence twice: once slowly, once at real speed.', ar: 'عندما يتكلم الناس بسرعة تفقد going to بعض الأصوات. استمع إلى الجملة نفسها مرتين: مرة ببطء ومرة بسرعة طبيعية.' },
+      phrase: 'Are you going to help me?',
+      careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'dlg-d2a.mp3' },
+      natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'dlg-d2b.mp3' },
+      where: { en: 'Omar asks this about tomorrow, and Salma answers "Tomorrow I am going to sleep". Both are "gonna" in real speech.', ar: 'يسأل عمر عن الغد، وتجيب سلمى: Tomorrow I am going to sleep. الاثنتان تُنطقان gonna في الكلام الطبيعي.' } }
+  ],
+  dlg: {
+    audio: 'dlg-full.mp3',
+    note: { en: 'Two speakers. Salma helps Omar carry his boxes to the third floor.', ar: 'متحدثان. سلمى تساعد عمر في حمل صناديقه إلى الطابق الثالث.' },
+    lines: [
+    { id: 'l01', who: 'Salma', text: 'Hi Omar! Are you moving today?', audio: 'dlg-l01.mp3', tip: { en: 'Say "Hi Omar" as one word. Your voice goes up at the end.', ar: 'قل Hi Omar ككلمة واحدة. ارفع صوتك في النهاية.' } },
+    { id: 'l02', who: 'Omar', text: 'Yes! The new flat is on the third floor.', audio: 'dlg-l02.mp3', tip: { en: 'Stress "third floor". Do not stop after "flat".', ar: 'شدّ على third floor. لا تتوقف بعد flat.' } },
+    { id: 'l03', who: 'Salma', text: 'Third floor, and no lift?', audio: 'dlg-l03.mp3', tip: { en: 'Your voice goes up on "floor", down on "lift".', ar: 'صوتك يرتفع عند floor وينخفض عند lift.' } },
+    { id: 'l04', who: 'Omar', text: 'No lift. That\'s the problem.', audio: 'dlg-l04.mp3', tip: { en: '"That\'s the" runs together: "thats-thuh".', ar: 'That\'s the تُنطق متصلة: thats-thuh.' } },
+    { id: 'l05', who: 'Salma', text: 'Do you need help?', audio: 'dlg-l05.mp3', tip: { en: '"Do you" sounds like "dya".', ar: 'Do you تُنطق قريبة من dya.' } },
+    { id: 'l06', who: 'Omar', text: 'Yes, please. Can you pick it up?', audio: 'dlg-l06.mp3', tip: { en: 'Join "pick it up": "pi-ki-tup".', ar: 'صِل pick it up لتصبح pi-ki-tup.' } },
+    { id: 'l07', who: 'Salma', text: 'Sure. Oh, it\'s heavy! What\'s in it?', audio: 'dlg-l07.mp3', tip: { en: 'Stress "heavy". "What\'s in it" runs together.', ar: 'شدّ على heavy. What\'s in it تُنطق متصلة.' } },
+    { id: 'l08', who: 'Omar', text: 'My books. Sorry.', audio: 'dlg-l08.mp3', tip: { en: 'Short and flat. Stress "books".', ar: 'قصيرة وهادئة. شدّ على books.' } },
+    { id: 'l09', who: 'Salma', text: 'Put it down. Let\'s carry the small boxes first.', audio: 'dlg-l09.mp3', tip: { en: '"Put it down" sounds like "pu-i-down". Stress "small".', ar: 'Put it down تُنطق pu-i-down. شدّ على small.' } },
+    { id: 'l10', who: 'Omar', text: 'Good idea. Can I borrow your car for one hour?', audio: 'dlg-l10.mp3', tip: { en: 'Stress "borrow" and "car". "for one hour" sounds like "fer-wun-our".', ar: 'شدّ على borrow وcar. for one hour تُنطق fer-wun-our.' } },
+    { id: 'l11', who: 'Salma', text: 'Yes, but give me the keys back tonight.', audio: 'dlg-l11.mp3', tip: { en: '"give me" sounds like "gimme". Stress "keys" and "tonight".', ar: 'give me تُنطق gimme. شدّ على keys وtonight.' } },
+    { id: 'l12', who: 'Omar', text: 'Of course. And can you lend me a lamp? The flat is dark.', audio: 'dlg-l12.mp3', tip: { en: 'Stress "lend" and "lamp". "lend me a" runs together.', ar: 'شدّ على lend وlamp. lend me a تُنطق متصلة.' } },
+    { id: 'l13', who: 'Salma', text: 'I have two. You can borrow one.', audio: 'dlg-l13.mp3', tip: { en: 'Stress "two" and "borrow".', ar: 'شدّ على two وborrow.' } },
+    { id: 'l14', who: 'Omar', text: 'Thank you! Are you going to help me tomorrow too?', audio: 'dlg-l14.mp3', tip: { en: '"going to" becomes "gonna". Your voice goes up at the end.', ar: 'going to تصبح gonna. ارفع صوتك في النهاية.' } },
+    { id: 'l15', who: 'Salma', text: 'Tomorrow? No! Tomorrow I\'m going to sleep.', audio: 'dlg-l15.mp3', tip: { en: 'Strong "No!". "I\'m going to" becomes "I\'m gonna".', ar: 'قل No! بقوة. I\'m going to تصبح I\'m gonna.' } },
+    { id: 'l16', who: 'Omar', text: 'Ha! Okay. Come up and see the flat when we finish.', audio: 'dlg-l16.mp3', tip: { en: '"Come up and see" runs together: "co-mu-pan-see".', ar: 'Come up and see تُنطق متصلة: co-mu-pan-see.' } }
+    ]
+  },
+  qs: [
+    { id: 'q1', item: 'flat',
+      q: { en: 'Where is Omar\'s new flat?', ar: 'أين شقة عمر الجديدة؟' },
+      o: ['On the first floor', 'On the third floor', 'In a house'],
+      a: 1,
+      why: { en: 'Salma asks "Third floor, and no lift?" and Omar says "No lift. That\'s the problem."', ar: 'تسأل سلمى: Third floor, and no lift? فيجيب عمر: No lift. That\'s the problem.' } },
+    { id: 'q2', item: 'heavy',
+      q: { en: 'What is in the heavy box?', ar: 'ما الذي في الصندوق الثقيل؟' },
+      o: ['Books', 'Clothes', 'Plates'],
+      a: 0,
+      why: { en: 'Salma says "It\'s heavy!" and Omar answers "My books. Sorry."', ar: 'تقول سلمى: It\'s heavy! فيجيب عمر: My books. Sorry.' } },
+    { id: 'q3', item: 'carry',
+      q: { en: 'What does Salma say to carry first?', ar: 'ما الذي تطلب سلمى حمله أولاً؟' },
+      o: ['The small boxes', 'The books', 'The lamp'],
+      a: 0,
+      why: { en: 'She says "Put it down. Let\'s carry the small boxes first."', ar: 'تقول: Put it down. Let\'s carry the small boxes first.' } },
+    { id: 'q4', item: 'borrow',
+      q: { en: 'What does Omar want to borrow?', ar: 'ماذا يريد عمر أن يستعير؟' },
+      o: ['A car', 'A lamp', 'A box'],
+      a: 0,
+      why: { en: 'He asks "Can I borrow your car for one hour?" Borrow means take something and give it back later.', ar: 'يسأل: Can I borrow your car for one hour? معنى borrow أن تأخذ شيئاً وتعيده بعدين.' } },
+    { id: 'q5', item: 'give back',
+      q: { en: 'What must Omar give back tonight?', ar: 'ماذا يجب أن يعيد عمر الليلة؟' },
+      o: ['The lamp', 'The keys', 'The car'],
+      a: 1,
+      why: { en: 'Salma says "give me the keys back tonight".', ar: 'تقول سلمى: give me the keys back tonight.' } },
+    { id: 'q6', item: 'lend',
+      q: { en: 'Which word means give something to someone for a short time?', ar: 'أي كلمة تعني أن تعطي شيئاً لشخص لفترة قصيرة؟' },
+      o: ['borrow', 'lend', 'carry'],
+      a: 1,
+      why: { en: 'Omar asks "can you lend me a lamp?" and Salma answers "I have two. You can borrow one." Lend is the person who gives. Borrow is the person who takes.', ar: 'يسأل عمر: can you lend me a lamp? فتجيب سلمى: I have two. You can borrow one. lend لمن يعطي، وborrow لمن يأخذ.' } },
+    { id: 'q7', item: 'going to',
+      q: { en: 'What is Salma going to do tomorrow?', ar: 'ماذا ستفعل سلمى غداً؟' },
+      o: ['Help Omar again', 'Sleep', 'Go to work'],
+      a: 1,
+      why: { en: 'She says "Tomorrow? No! Tomorrow I\'m going to sleep." In fast speech "going to" sounds like "gonna".', ar: 'تقول: Tomorrow? No! Tomorrow I\'m going to sleep. وفي الكلام السريع تُنطق going to كأنها gonna.' } }
+  ]
+};
+
+/* ---------- 6. SHADOWING (same dialogue, line by line) ---------- */
+window.SHADOW = {
+  minTakes: 1,
+  lines: window.LISTEN.dlg.lines,
+  src: { en: 'The model lines are the same recording you heard in Listening. One take of each line is enough to finish; take two if you want to compare.', ar: 'سطور النموذج هي نفس التسجيل الذي سمعته في الاستماع. تسجيل واحد لكل سطر يكفي لإنهاء المرحلة، وسجّل مرتين إن أردت المقارنة.' }
+};
+
+/* ---------- 7. PREPARATION FOR SESSION 2 (from Level2 - Session2.pptx) ---------- */
+window.PREP = {
+  next: 2,
+  vocab: [
+    { en: 'always', ar: 'دائماً', pct: 100, ex: 'You always have dinner in front of the TV.', src: 'deck-t' },
+    { en: 'usually', ar: 'عادةً', pct: 82, ex: 'I usually watch the late movie.', src: 'deck-t' },
+    { en: 'sometimes', ar: 'أحياناً', pct: 35, ex: 'Sometimes I watch the morning shows.', src: 'deck-t' },
+    { en: 'hardly ever', ar: 'نادراً جداً', pct: 10, ex: 'Oh, I hardly ever watch TV.', src: 'deck-t' },
+    { en: 'never', ar: 'أبداً', pct: 0, ex: 'You never talk to me.', src: 'deck-t' }
+  ],
+  errorNote: { en: 'Do not put always, hardly ever or never before the subject. Say "I always watch the news", not "Always I watch the news".', ar: 'لا تضع always أو hardly ever أو never قبل الفاعل. قل "I always watch the news" وليس "Always I watch the news".' },
+  quiz: [
+    { id: 'q1', q: 'Which word means "not at any time"?', o: ['always', 'never', 'sometimes', 'usually'], a: 1, why: { en: 'Never is 0 percent: it does not happen.', ar: 'never تعني 0 بالمئة: لا يحدث أبداً.' } },
+    { id: 'q2', q: '"I ___ watch TV. Maybe two times a year." Which word fits best?', o: ['always', 'usually', 'hardly ever', 'sometimes'], a: 2, why: { en: 'Two times a year is very rare, so hardly ever.', ar: 'مرتان في السنة نادر جداً، لذلك hardly ever.' } },
+    { id: 'q3', q: 'Which sentence is correct?', o: ['Always I watch the news.', 'I always watch the news.', 'I watch always the news.', 'I am always watch the news.'], a: 1, why: { en: 'Always goes before the main verb, not before "I".', ar: 'always تأتي قبل الفعل الرئيسي وليس قبل "I".' } },
+    { id: 'q4', q: 'Put the words from the most to the least often.', o: ['sometimes, usually, always, never', 'always, usually, sometimes, never', 'never, sometimes, usually, always', 'usually, always, never, sometimes'], a: 1, why: { en: 'always, usually, sometimes, hardly ever, never.', ar: 'always ثم usually ثم sometimes ثم hardly ever ثم never.' } }
+  ],
+  pass: 0.75,
+  readingTitle: { en: 'Read: Karim and Dina at the bus stop', ar: 'اقرأ: كريم ودينا في موقف الأتوبيس' },
+  dialogue: [
+    { who: 'Karim', text: "You're early today.", audio: 'dg-p01.mp3' },
+    { who: 'Dina', text: 'I usually take the seven o\'clock bus. Today I missed it.', audio: 'dg-p02.mp3' },
+    { who: 'Karim', text: 'I hardly ever see you here. Do you always start this early?', audio: 'dg-p03.mp3' },
+    { who: 'Dina', text: 'Not always. Sometimes I start at ten. But I never finish before six.', audio: 'dg-p04.mp3' },
+    { who: 'Karim', text: 'And the bus? Is it usually late?', audio: 'dg-p05.mp3' },
+    { who: 'Dina', text: 'Always. It\'s always late. Last week I waited half an hour.', audio: 'dg-p06.mp3' },
+    { who: 'Karim', text: 'So you sometimes walk to work?', audio: 'dg-p07.mp3' },
+    { who: 'Dina', text: 'I hardly ever walk. I\'m too slow in the morning.', audio: 'dg-p08.mp3' },
+    { who: 'Karim', text: 'I always walk. It takes twenty minutes.', audio: 'dg-p09.mp3' },
+    { who: 'Dina', text: 'Twenty minutes? Then you\'re never late.', audio: 'dg-p10.mp3' },
+    { who: 'Karim', text: 'Never. But I\'m always tired.', audio: 'dg-p11.mp3' }
+  ],
+  marks: ['sometimes', 'hardly ever', 'usually', 'always', 'never'],
+  readQ: { q: 'How often does Dina walk to work?', o: ['Always', 'Usually', 'Sometimes', 'Hardly ever'], a: 3,
+    why: { en: 'Dina says "I hardly ever walk. I am too slow in the morning." Karim is the one who always walks.', ar: 'تقول دينا "I hardly ever walk. I am too slow in the morning". أما كريم فهو الذي يمشي دائماً.' } },
+  videoQs: [
+    { id: 'v1', q: 'In the video, where does the frequency word go?', o: ['Before the main verb', 'At the end of the sentence', 'Before the subject', 'Nowhere, it is optional'], a: 0,
+      why: { en: 'I always watch the news. The word sits before the verb, after the subject.', ar: 'I always watch the news. الكلمة تأتي قبل الفعل وبعد الفاعل.' } },
+    { id: 'v2', q: 'Which word is more often: usually or sometimes?', o: ['usually', 'sometimes', 'They are the same', 'It depends on the verb'], a: 0,
+      why: { en: 'usually is about 80 percent, sometimes about 30.', ar: 'usually نحو 80 بالمئة، وsometimes نحو 30.' } },
+    { id: 'v3', q: 'The video says one of these asks about frequency. Which one?', o: ['Do you watch TV?', 'How often do you watch TV?', 'Where do you watch TV?', 'Who do you watch TV with?'], a: 1,
+      why: { en: 'How often asks about frequency. "Do you watch TV?" only asks yes or no.', ar: 'How often تسأل عن التكرار. أما "Do you watch TV?" فإجابتها نعم أو لا.' } },
+    { id: 'v4', q: 'Which sentence is correct?', o: ['I never watch TV in the morning.', 'Never I watch TV in the morning.', 'I watch never TV in the morning.', 'I am never watch TV in the morning.'], a: 0,
+      why: { en: 'never goes after the subject and before the verb.', ar: 'never تأتي بعد الفاعل وقبل الفعل.' } }
+  ],
+  video: {
+    title: { en: 'Preparation video: frequency adverbs', ar: 'فيديو التحضير: ظروف التكرار' },
+    minutes: 3,
+    covers: [
+      { en: 'The five words from always to never on one scale', ar: 'الكلمات الخمس من always إلى never على مقياس واحد' },
+      { en: 'Where the word goes in the sentence, and how to ask with How often', ar: 'مكان الكلمة في الجملة، وإزاي تسأل بـ How often' },
+      { en: 'What eats class time, and how to come ready', ar: 'اللي بياكل وقت الحصة، وإزاي تيجي محضّر' },
+      { en: 'Four things to do before the next lecture', ar: 'أربع حاجات تعملها قبل المحاضرة الجاية' }
+    ]
+  }
+};
