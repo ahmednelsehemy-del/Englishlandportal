@@ -523,6 +523,7 @@ details.tr .tr-b .tr-line+ .tr-line{margin-top:6px}
 .qfb-w{margin:8px 0 0;font-size:15px;color:var(--ink2)}
 .opt.dim{opacity:.55}
 
+/* the recording stays reachable while the student answers: it never scrolls away from its questions */.stick-audio{position:sticky;top:0;z-index:8;background:var(--paper);padding:6px 0 4px;margin:0 0 4px;box-shadow:0 6px 10px -8px rgba(16,23,58,.35)}.stick-audio .player{margin:0}
 </style>
 </head>
 <body>
@@ -1740,7 +1741,7 @@ window.PREP = {
       <div class="qa" dir="ltr" lang="en">${c.rows.map((r) => `<div class="qa-r"><div class="q">${esc(r.q)}</div><div class="a">${esc(r.a)}</div></div>`).join('')}</div>
       <ul class="notes">${c.rules.map((r) => `<li>${esc(L(r))}</li>`).join('')}</ul>`;
     if (c.type === 'audio') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
-      ${EL.player(c.audio, { speed: true, label: 'Listening', dur: 167 })}
+      <div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Listening', dur: 167 })}</div>
       <p class="muted xs">${esc(L(c.audioNote))}</p>
       ${lectureChecks(c)}
       <details class="tr"><summary>${t('showTranscript')}</summary><div class="tr-b" dir="ltr" lang="en">${c.transcript.map(([w, x]) => `<p><b>${w}:</b> ${esc(x)}</p>`).join('')}<p class="muted xs">${esc(L(c.transcriptNote))}</p></div></details>`;
@@ -1805,7 +1806,7 @@ window.PREP = {
     if (step === 'q') {
       return EL.shell('listen', `<p class="eyebrow">${t('lsStep', { a: 3, b: 3 })} · ${t('lsQTitle', { n: D.qs.length })}</p>
         <h1>${esc(L(D.title))}</h1>${EL.tutor('greeting', 'listening', null, { size: 62, cls: 'mini' })}
-        ${EL.player(D.dlg.audio, { compact: true, speed: true, label: 'Dialogue' })}
+        <div class="stick-audio">${EL.player(D.dlg.audio, { compact: true, speed: true, label: 'Dialogue' })}</div>
         <p class="muted sm">${t('lsTryFirst')}</p>
         ${D.qs.map((q, qi) => `<div class="lq"><p class="qn">${qi + 1}. ${esc(L(q.q))}</p><div class="opts">${q.o.map((o, i) => {
           const sel = st.ans[q.id]; const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim';
