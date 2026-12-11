@@ -181,7 +181,7 @@
 
   /* ---------- gating ---------- */
   const STAGES = window.STAGES;
-  const stageDone = (id) => !!EL.S.stages[id].done || approvalStatus(id) === 'approved';
+  const stageDone = (id) => !!EL.S.stages[id].done || approvalStatus(id) === 'approved' || !!(window.SH && SH.sheetDone && SH.sheetDone(id));
   const approvalStatus = (id) => { const a = EL.S.approvals.filter((x) => x.stage === id).pop(); return a ? a.status : null; };
   EL.stageDone = stageDone; EL.approvalStatus = approvalStatus;
   EL.stageStatus = (id) => {
