@@ -388,6 +388,13 @@
   /* What the sheet holds is one row per Course + Lecture: yes or no. The panel reads the same cache the
      student's gate reads, so what the teacher sees is what the student's browser will honour. */
   SH.rel = { course: '', lecture: 'L1', note: '', busy: false };
+  /* the id the teacher signed in with: the sheet checks that id and its password */
+  SH.teacherId = () => {
+    const a = auth(); const p = (a && a.payload) || {};
+    const own = String(p.id || p.teacherId || p.ID || '').trim();
+    if (own) return own;
+    try { return sessionStorage.getItem('el-plat-tid') || ''; } catch (e) { return ''; }
+  };
   SH.relCourses = () => {
     const a = auth(); const out = {};
     ((a && a.payload && a.payload.students) || []).forEach((s) => {
@@ -406,7 +413,7 @@
     if (!SH.rel.course && courses.length) SH.rel.course = courses[0].course;
     const course = SH.rel.course, lecture = SH.rel.lecture;
     const open = SH.relIsOpen(course, lecture);
-    const hasPass = !!API.passFor(String((auth() && auth().payload && auth().payload.id) || ''));
+    const hasPass = !!API.passFor(SH.teacherId());
     const cOpts = courses.length
       ? courses.map((c) => '<option value="' + esc(c.course) + '"' + (c.course === course ? ' selected' : '') + '>' + esc(c.course) + ' · ' + c.n + '</option>').join('')
       : '<option value="">' + esc(t('none')) + '</option>';
@@ -425,7 +432,7 @@
   SH.setRelease = async (yes) => {
     const a = auth();
     if (!a || a.role === 'student') return;
-    const id = String((a.payload && (a.payload.id || a.payload.teacherId || a.payload.ID)) || '');
+    const id = SH.teacherId();
     const course = SH.rel.course, lecture = SH.rel.lecture;
     if (!course || !lecture) return;
     SH.rel.busy = true; SH.rel.note = t('tRelSending'); SH.render();
@@ -498,6 +505,7 @@
     if (btn) { btn.disabled = false; btn.textContent = t('lgGo'); }
     if (!out || out.error) { err(out && out.error === 'offline' ? t('netErr') : t('lgErr')); return; }
     API.rememberPass(String(id).trim(), String(pass).trim());
+    try { sessionStorage.setItem('el-plat-tid', String(id).trim()); } catch (e) {}
     const a = out.auth;
     SH.go(a.role === 'student' ? '#/home' : '#/teacher');
     API.pullTasks();
