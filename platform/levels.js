@@ -24,7 +24,7 @@
   /* the sessions that exist on the platform, keyed "level-session" */
   const S = {
     '2-1': { state: 'built', key: 'l2s1', title: { en: 'Free time: going out', ar: 'وقت الفراغ: الخروج' } },
-    '2-2': { state: 'deck', title: { en: 'TV shows and frequency adverbs', ar: 'برامج التلفاز وظروف التكرار' } },
+    '2-2': { state: 'built', key: 'l2s2', title: { en: 'TV shows and frequency adverbs', ar: 'برامج التلفاز وظروف التكرار' } },
     '6-1': { state: 'deck', title: { en: 'Level 6, Session 1', ar: 'المستوى 6، الجلسة 1' } },
     '6-3': { state: 'deck', title: { en: 'Level 6, Session 3', ar: 'المستوى 6، الجلسة 3' } }
   };
