@@ -437,7 +437,7 @@
     const kind = raw.slice(0, 2), key = raw.slice(3);
     const r = await EL.uploadAudio(inp.files[0]);
     /* if this browser cannot read the file's length, the server reads it where the bytes land */
-    if (!r.dur && window.SH && SH.probeSeconds) { r.dur = await SH.probeSeconds(inp.files[0]); }
+    if (!r.dur && window.SHELL && SHELL.probeSeconds) { r.dur = await SHELL.probeSeconds(inp.files[0]); }
     const secs = Math.round(r.dur);
     const needS = (kind === 'sp' ? need() : minSec);
     if (!r.dur) { msg.textContent = t('upUnreadable'); msg.className = 'upmsg no'; return; }
