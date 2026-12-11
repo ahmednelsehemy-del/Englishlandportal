@@ -555,3 +555,9 @@ details.tr .tr-b .tr-line+ .tr-line{margin-top:6px}
 .pic { margin: 0 0 14px; }
 .pic img { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--line, #e6e2d8); background: #fff; }
 .pic figcaption { margin-top: 8px; font-size: 13px; line-height: 1.5; color: var(--ink-2, #5a5750); }
+
+/* the closing line of a part: one hint, and a button that keeps drawing the eye until it is pressed */
+.callout.tip{background:#e9f2ff;border:1px solid #c3d8f6;color:#12234a}
+@keyframes elPulse{0%,100%{box-shadow:0 0 0 0 rgba(18,35,74,.42)}50%{box-shadow:0 0 0 9px rgba(18,35,74,0)}}
+.btn.pulse{animation:elPulse 1.9s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.btn.pulse{animation:none;outline:2px solid rgba(18,35,74,.45);outline-offset:2px}}
