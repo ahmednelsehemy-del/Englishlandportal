@@ -411,7 +411,7 @@
     const k = steps.indexOf(s);
     const stepDone = { words: st.flipped.length >= P.vocab.length, quiz: st.quiz && st.quiz.pass, read: st.readAns != null, video: st.videoDone && P.videoQs.every((x) => st.vq[x.id] != null) };
     let inner = '';
-    if (s === 'words') inner = `<p class="eyebrow">${t('stageOf', { n: 7 })} · ${k + 1}/${steps.length}</p><h1>${t('prVocab')}</h1>${EL.tutor('greeting', 'prep', null, { size: 66, cls: 'mini' })}<p class="lead">${t('prVocabHint')}</p>
+    if (s === 'words') inner = `<p class="eyebrow">${t('stageOf', { n: 7 })} · ${k + 1}/${steps.length}</p><h1>${t('prVocab')}</h1>${EL.tutor('greeting', 'prep', null, { size: 66, cls: 'mini' })}<p class="lead">${t('prVocabHint', { n: P.vocab.length })}</p>
       <ul class="flips">${P.vocab.map((v, i) => { const on = st.flipped.includes(i);
         return `<li><button type="button" class="flip-c ${on ? 'open' : ''}" data-flip="${i}" aria-expanded="${on}"><span class="fw">${en(esc(v.en))}<span class="scale"><i style="width:${v.pct}%"></i></span></span>${on ? `<span class="fb"><span class="ar-gloss" lang="ar" dir="rtl">${esc(v.ar)}</span>${en('<small>' + esc(v.ex) + '</small>', 'ex')}</span>` : `<span class="muted sm">${t('tapEnlarge')}</span>`}</button></li>`; }).join('')}</ul>
       <p class="callout"><b>${t('prError')}.</b> ${esc(EL.S.lang === 'ar' && P.errorNote.ar ? P.errorNote.ar : P.errorNote.en)}</p>`;
@@ -454,7 +454,7 @@
     const missing = steps.filter((x) => !stepDone[x]);
     const stepName = { words: t('prVocab'), quiz: t('prQuiz'), read: t('prRead'), video: t('prVideo') };
     const foot = `${k > 0 ? `<a class="btn ghost" href="#/session/${EL.SKEY}/prep/${steps[k - 1]}">${icon('left', 'flip')}</a>` : '<span></span>'}
-      ${nextStep ? `<a class="btn primary ${stepDone[s] || s === 'read' ? '' : 'off'}" ${stepDone[s] || s === 'read' ? `href="#/session/${EL.SKEY}/prep/${nextStep}"` : `data-act="locked" data-msg="${esc(s === 'words' ? t('prAllFlipped') : t('mustAnswer'))}"`}><span>${t('next')}</span>${icon('right', 'flip')}</a>`
+      ${nextStep ? `<a class="btn primary ${stepDone[s] || s === 'read' ? '' : 'off'}" ${stepDone[s] || s === 'read' ? `href="#/session/${EL.SKEY}/prep/${nextStep}"` : `data-act="locked" data-msg="${esc(s === 'words' ? t('prAllFlipped', { n: P.vocab.length }) : t('mustAnswer'))}"`}><span>${t('next')}</span>${icon('right', 'flip')}</a>`
         : `${allDone ? '' : `<p class="muted sm">${t('prToFinish')} ${missing.map((x) => stepName[x]).join(' · ')}</p>`}<button class="btn primary" type="button" data-act="prep-finish" ${allDone ? '' : 'disabled'}>${t('finish')}</button>`}`;
     return EL.shell('prep', dots + inner, foot, (k + 1) / steps.length);
   };
