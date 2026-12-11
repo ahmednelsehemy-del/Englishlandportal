@@ -213,7 +213,7 @@
       const att = st.last, items = R.qs.map((q) => ({ id: q.id, kind: 'mc', q: q.q, o: q.o, a: q.a, why: q.why }));
       const pass = att.pct >= R.pass * 100, words = wc(st.personal);
       return EL.shell('reading', `<p class="eyebrow">${t('attemptN', { n: st.attempts.length })}</p><h1>${t('rKey')}</h1>${resultHead(att, R.pass, '')}${resultTutor(att, R.pass, 'reading', items)}${review(items, att, 'reading')}
-        <section class="card pad"><h2 class="h3">${t('rPersonal')}</h2><p class="muted sm">${esc(L(R.personal.q))}</p><p class="yours" dir="auto">${esc(st.personal)}</p><p class="muted xs">${t('toTeacherNote')}</p><details class="alt"><summary>${t('wModel')}</summary><p dir="ltr" lang="en">${esc(R.personal.model.en)}</p></details></section>`,
+        <section class="card pad"><h2 class="h3">${t('rPersonal')}</h2><p class="muted sm">${esc(L(R.personal.q))}</p><p class="yours" dir="auto">${esc(st.personal)}</p><p class="muted xs">${t('toTeacherNote')}</p><details class="alt"><summary>${t('wModel')}</summary><p dir="ltr" lang="en">${esc((R.personal.model || {}).en || '')}</p></details></section>`,
         pass ? `<a class="btn ghost" href="#/session/${EL.SKEY}/reading">${t('retry')}</a><a class="btn primary" href="#/session/${EL.SKEY}">${t('continue')}</a>` : `<a class="btn ghost" href="#/session/${EL.SKEY}">${t('backToSession')}</a><button class="btn primary" type="button" data-rstart="1">${icon('retry')}<span>${t('retry')}</span></button>`);
     }
     const best = st.attempts.length ? Math.max(...st.attempts.map((a) => a.pct)) : null;
@@ -371,7 +371,8 @@
     else if (d.rback) { st.reading.run.personal = false; EL.save(); EL.render(); }
     else if (d.rsubmit) {
       const R = window.READING, run = st.reading.run;
-      const res = R.qs.map((q) => ({ id: q.id, ans: run.ans[q.id] || '', ok: run.ans[q.id] === q.o[q.a] }));
+      const ansMap = (run && run.ans) || {};
+      const res = R.qs.map((q) => ({ id: q.id, ans: ansMap[q.id] || '', ok: ansMap[q.id] === q.o[q.a] }));
       const correct = res.filter((r) => r.ok).length, pct = EL.pct(correct, res.length);
       const att = { pct, correct, total: res.length, at: Date.now(), items: res };
       st.reading.attempts.push(att); st.reading.last = att; st.reading.run = null;
