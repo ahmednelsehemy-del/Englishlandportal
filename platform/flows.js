@@ -177,10 +177,12 @@
     }
     const best = st.attempts.length ? Math.max(...st.attempts.map((a) => a.pct)) : null;
     const n = STAGES.indexOf(id) + 1;
-    const intro = id === 'grammar' ? t('gIntro') : t('vIntro');
-    const body = id === 'grammar' ? t('gBody') : t('vBody');
+    /* the session can say what its own questions are about; the default copy is Level 2's */
+    const pick = (x, d) => (x == null ? d : (typeof x === 'string' ? x : L(x)));
+    const intro = pick(id === 'grammar' ? P.gIntro : P.vIntro, id === 'grammar' ? t('gIntro') : t('vIntro'));
+    const body = pick(id === 'grammar' ? P.gBody : P.vBody, id === 'grammar' ? t('gBody') : t('vBody'));
     const gameCard = (id === 'grammar' && window.GAME_HO) ? hoCard() : '';
-    return EL.shell(id, `<p class="eyebrow">${t('stageOf', { n })}</p><h1>${intro}</h1>${EL.tutor('greeting', id, null, { size: 72, cls: 'mini' })}<p class="lead">${body}</p>
+    return EL.shell(id, `<p class="eyebrow">${t('stageOf', { n })}</p><h1>${esc(intro)}</h1>${EL.tutor('greeting', id, null, { size: 72, cls: 'mini' })}<p class="lead">${esc(body)}</p>
       <ul class="facts-l"><li><b>${P.draw}</b> ${t('question')}</li><li><b>${Math.round(P.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')} · ${st.attempts.length} ${t('attempts')}</li>` : ''}</ul>${gameCard}${st.last ? `<a class="btn ghost" href="#/session/${EL.SKEY}/${id}/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
       `<span></span><button class="btn primary" type="button" data-bstart="${id}"><span>${st.attempts.length ? t('retry') : t('start')}</span>${icon('right', 'flip')}</button>`);
   };
