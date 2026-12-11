@@ -192,7 +192,7 @@ window.LISTEN = {
   title: { en: 'Listening: Mandy and Eric', ar: 'الاستماع: ماندى وإريك' },
   lead: { en: 'Mandy and Eric are at home. Listen once for the five questions below, then listen again in class and choose the frequency words on the deck page.', ar: 'ماندى وإريك في البيت. اسمع مرة واحدة للأسئلة الخمسة، ثم اسمع مرة أخرى في الحصة واختر ظروف التكرار في صفحة العرض.' },
   src: { en: 'The recording and the five questions are from the deck, pages 14 and 15.', ar: 'التسجيل والأسئلة الخمسة من العرض، صفحتا 14 و15.' },
-  people: { Mandy: { en: 'Mandy', ar: 'ماندى' }, Eric: { en: 'Eric', ar: 'إريك' } },
+  people: { Clips: { en: 'Eight TV clips', ar: 'ثمانية مقاطع تلفازية' }, Mandy: { en: 'Mandy', ar: 'ماندى' }, Eric: { en: 'Eric', ar: 'إريك' } },
   points: [
     { id: 'p1',
       head: { en: 'Listen for the situation first', ar: 'اسمع الموقف أولاً' },
@@ -212,7 +212,16 @@ window.LISTEN = {
   dlg: {
     audio: 'au-s2-media6.mp3',
     note: { en: 'Two speakers, Mandy and Eric, at home in the evening. The conversation is printed in your book, page 18.', ar: 'متحدثان، ماندى وإريك، في البيت مساءً. المحادثة مطبوعة في كتابك صفحة 18.' },
-    lines: []
+    lines: [
+      { who: 'Clips', text: '1. Oh, no. What is that?' },
+      { who: 'Clips', text: '2. Oh, I am sorry. That is the wrong answer. Now it is Cecilia\'s turn.' },
+      { who: 'Clips', text: '3. Music only, no words.' },
+      { who: 'Clips', text: '4. Good evening. Tonight\'s top story: 20,000 new jobs.' },
+      { who: 'Clips', text: '5. But Diane, I love you.' },
+      { who: 'Clips', text: '6. Okay, welcome to the show. My guest tonight is an actor. Her latest movie is just out this week. Ladies and gentlemen, please welcome ...' },
+      { who: 'Clips', text: '7. The groundhog sleeps through the winter and comes out in the spring. It lets us know ...' },
+      { who: 'Clips', text: '8. Okay, you have 30 seconds. Are you ready? Yeah, I am ready.' }
+    ]
   },
   qs: [
     { id: 'q1', item: 'people',
