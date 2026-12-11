@@ -503,11 +503,12 @@
     return bar({ back: '#/home', title: '<span>' + t('tTitle') + '</span>', end: '<button class="icon-btn" type="button" data-act="signout" aria-label="' + esc(t('signOut')) + '">' + icon('user') + '</button>' }) +
       '<main class="page"><h1 class="el-hi">' + esc(a.teacher || a.payload.name || '') + '</h1>' +
       '<p class="muted sm">' + t('tNote') + '</p>' +
+      SH.relHtml() + SH.trkHtml() +
       '<section class="card pad"><p class="eyebrow">' + t('tStudents') + ' · ' + students.length + '</p>' +
       (students.length ? '<ul class="sh-people">' + students.map((s) => '<li><b>' + esc(s.name || s.Name || '') + '</b>' +
         '<span class="muted xs">' + en(s.id || s['Student ID'] || '') + ' · ' + esc(s.course || s.Course || '') + '</span></li>').join('') + '</ul>'
         : '<p class="muted">' + t('none') + '</p>') +
-      '</section>' + SH.relHtml() + SH.trkHtml() + '</main>';
+      '</section></main>';
   };
 
   /* a stage finished: write it down here and queue it for the sheet. The score is the best attempt,
