@@ -40,6 +40,37 @@ async function isStudent(id, pass) {
   } catch (e) { return false; }
 }
 
+
+/* how long is this recording: read here, where the file lands, so the browser never has to decode it.
+   mp3 by its frame header (our files are constant bitrate), wav by its header. Anything else returns 0
+   and the caller says plainly that the file could not be read. */
+function audioSeconds(buf) {
+  try {
+    let i = 0;
+    if (buf.length > 10 && buf.slice(0, 3).toString('latin1') === 'ID3') {
+      const size = ((buf[6] & 0x7f) << 21) | ((buf[7] & 0x7f) << 14) | ((buf[8] & 0x7f) << 7) | (buf[9] & 0x7f);
+      i = 10 + size;
+    }
+    if (buf.slice(0, 4).toString('latin1') === 'RIFF' && buf.slice(8, 12).toString('latin1') === 'WAVE') {
+      const byteRate = buf.readUInt32LE(28), dataSize = buf.readUInt32LE(40);
+      if (byteRate > 0 && dataSize > 0) return Math.round((dataSize / byteRate) * 10) / 10;
+      return 0;
+    }
+    for (let k = i; k < Math.min(buf.length - 4, i + 200000); k++) {
+      if (buf[k] !== 0xff || (buf[k + 1] & 0xe0) !== 0xe0) continue;
+      const ver = (buf[k + 1] >> 3) & 3, layer = (buf[k + 1] >> 1) & 3;
+      if (ver === 1 || layer === 0) continue;
+      const brIdx = (buf[k + 2] >> 4) & 15, srIdx = (buf[k + 2] >> 2) & 3;
+      if (brIdx === 0 || brIdx === 15 || srIdx === 3) continue;
+      const v1 = [[0,32,40,48,56,64,80,96,112,128,160,192,224,256,320],[0,8,16,24,32,40,48,56,64,80,96,112,128,144,160]][ver === 3 ? 0 : 1];
+      const kbps = v1[brIdx];
+      const audio = buf.length - k;
+      if (kbps > 0 && audio > 0) return Math.round(((audio * 8) / (kbps * 1000)) * 10) / 10;
+    }
+    return 0;
+  } catch (e) { return 0; }
+}
+
 module.exports = async function handler(req, res) {
   if (!TOKEN) { res.status(500).json({ error: 'no_token' }); return; }
   try {
@@ -74,6 +105,8 @@ module.exports = async function handler(req, res) {
     if (!data) { res.status(400).json({ error: 'no_data' }); return; }
     if (!(await isStudent(String(b.id || ''), String(b.pass || '')))) { res.status(401).json({ error: 'not_signed_in' }); return; }
     const buf = Buffer.from(data, 'base64');
+    /* a probe reads the length and stores nothing, so the browser never has to decode the file */
+    if (b.probe) { res.status(200).json({ ok: true, probe: true, seconds: audioSeconds(buf), size: buf.length }); return; }
     if (!buf.length) { res.status(400).json({ error: 'empty' }); return; }
     if (buf.length > MAX) { res.status(413).json({ error: 'too_big', size: buf.length }); return; }
     const type = String(b.type || 'audio/webm').slice(0, 60);
@@ -90,7 +123,7 @@ module.exports = async function handler(req, res) {
     });
     const out = await put.json().catch(() => ({}));
     if (!put.ok) { res.status(put.status).json({ error: 'put_failed', detail: out }); return; }
-    res.status(200).json({ ok: true, path: out.pathname || p, url: out.url || '', size: buf.length, type: type, raw: out });
+    res.status(200).json({ ok: true, path: out.pathname || p, url: out.url || '', size: buf.length, type: type, seconds: audioSeconds(buf), raw: out });
   } catch (e) {
     res.status(500).json({ error: 'failed', detail: String((e && e.message) || e) });
   }
