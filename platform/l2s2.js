@@ -198,29 +198,29 @@ window.LISTEN = {
       head: { en: 'Listen for the situation first', ar: 'اسمع الموقف أولاً' },
       body: { en: 'You do not need every word. First answer: who, where, what are they doing? The answers are on the deck page, so you can check yourself.', ar: 'لا تحتاج كل كلمة. أجب أولاً: من، وأين، وماذا يفعلون؟ الإجابات في صفحة العرض، فتحقق منها بنفسك.' },
       phrase: 'two people, at home, watching TV',
-      careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s2-media6.mp3' },
-      natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s2-media6.mp3' },
+      careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s2-media4.mp3' },
+      natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s2-media4.mp3' },
       where: { en: 'Listen to the whole conversation here, then read it in your book on page 18.', ar: 'اسمع المحادثة كلها هنا، ثم اقرأها في كتابك صفحة 18.' } },
     { id: 'p2',
       head: { en: 'Listen for how often', ar: 'اسمع كم مرة' },
       body: { en: 'The second time, listen for always, usually, sometimes, hardly ever and never. In class you choose the right word for each sentence on the deck page.', ar: 'في المرة الثانية اسمع always وusually وsometimes وhardly ever وnever. في الحصة تختار الكلمة الصحيحة لكل جملة في صفحة العرض.' },
       phrase: 'How often does Mandy watch TV?',
-      careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s2-media6.mp3' },
-      natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s2-media6.mp3' },
+      careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s2-media4.mp3' },
+      natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s2-media4.mp3' },
       where: { en: 'The answers to the frequency choices are checked in class, with your teacher and the recording.', ar: 'إجابات ظروف التكرار تُراجع في الحصة مع معلمك والتسجيل.' } }
   ],
   dlg: {
-    audio: 'au-s2-media6.mp3',
-    note: { en: 'Two speakers, Mandy and Eric, at home in the evening. The conversation is printed in your book, page 18.', ar: 'متحدثان، ماندى وإريك، في البيت مساءً. المحادثة مطبوعة في كتابك صفحة 18.' },
+    audio: 'au-s2-media4.mp3',
+    note: { en: 'Two speakers, Mandy and Eric, at home in the evening. The conversation is printed in your book, page 46.', ar: 'متحدثان، ماندى وإريك، في البيت مساءً. المحادثة مطبوعة في كتابك صفحة 46.' },
     lines: [
-      { who: 'Clips', text: '1. Oh, no. What is that?' },
-      { who: 'Clips', text: '2. Oh, I am sorry. That is the wrong answer. Now it is Cecilia\'s turn.' },
-      { who: 'Clips', text: '3. Music only, no words.' },
-      { who: 'Clips', text: '4. Good evening. Tonight\'s top story: 20,000 new jobs.' },
-      { who: 'Clips', text: '5. But Diane, I love you.' },
-      { who: 'Clips', text: '6. Okay, welcome to the show. My guest tonight is an actor. Her latest movie is just out this week. Ladies and gentlemen, please welcome ...' },
-      { who: 'Clips', text: '7. The groundhog sleeps through the winter and comes out in the spring. It lets us know ...' },
-      { who: 'Clips', text: '8. Okay, you have 30 seconds. Are you ready? Yeah, I am ready.' }
+      { who: 'Eric', text: 'This soup is delicious. What is in it? Mandy? Mandy?' },
+      { who: 'Mandy', text: 'I am sorry. What?' },
+      { who: 'Eric', text: 'You know, sometimes I think you watch too much TV.' },
+      { who: 'Mandy', text: 'Oh, I hardly ever watch TV.' },
+      { who: 'Eric', text: 'Are you serious?' },
+      { who: 'Mandy', text: 'Well, sometimes I watch the morning shows, and I usually watch the late movie.' },
+      { who: 'Eric', text: 'And you always have dinner in front of the TV. I mean, you never talk to me.' },
+      { who: 'Mandy', text: 'Yes, I do. I talk to you during the commercials.' }
     ]
   },
   qs: [
@@ -324,7 +324,7 @@ window.SPEAKING = {
 window.SHADOW = {
   minTakes: 1,
   lines: [
-    { id: 'l01', who: 'Mandy and Eric', text: 'The whole conversation, from the beginning to the end.', audio: 'au-s2-media6.mp3',
+    { id: 'l01', who: 'Mandy and Eric', text: 'The whole conversation, from the beginning to the end.', audio: 'au-s2-media4.mp3',
       tip: { en: 'Play the recording and speak with it at the same time, like a shadow. One full take is enough. You do not need to be perfect; you need to keep moving with the voices.', ar: 'شغّل التسجيل وتحدث معه في نفس الوقت كالظل. تسجيل واحد كامل يكفي. لا تحتاج أن تكون مثالياً، بل أن تتحرك مع الأصوات.' } }
   ],
   src: { en: 'The recording is the same conversation you heard in Listening, from the deck.', ar: 'التسجيل هو نفس المحادثة التي سمعتها في الاستماع، من العرض.' }
@@ -354,7 +354,7 @@ window.PREP = {
   pass: 0.75,
   readingTitle: { en: 'Listen again: Mandy and Eric', ar: 'اسمع مرة أخرى: ماندى وإريك' },
   dialogue: [
-    { who: 'Mandy and Eric', text: 'Listen again to the conversation from this session before the next class. You do not need to read every word. Listen for the frequency words: always, usually, sometimes, hardly ever and never.', audio: 'au-s2-media6.mp3' }
+    { who: 'Mandy and Eric', text: 'Listen again to the conversation from this session before the next class. You do not need to read every word. Listen for the frequency words: always, usually, sometimes, hardly ever and never.', audio: 'au-s2-media4.mp3' }
   ],
   marks: ['always', 'usually', 'sometimes', 'hardly ever', 'never'],
   readQ: { q: 'In the conversation, which word tells you something does not happen at any time?', o: ['always', 'never', 'sometimes', 'usually'], a: 1,
