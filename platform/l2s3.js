@@ -345,6 +345,22 @@ window.PREP = {
   marks: ['I mean, …', 'for a living', 'hang out with', 'straight home', 'take a break'],
   readQ: { q: 'In the conversation, which words introduce Stan\'s second question?', o: ['I mean,', 'By the way,', 'For example,', 'In fact,'], a: 0,
     why: { en: 'He says "I mean, do you go somewhere nice?".', ar: 'يقول I mean, do you go somewhere nice?.' } },
-  videoQs: [],
-  video: {}
+  videoQs: [
+    { id: 'v1', q: 'Which sentence about your neighborhood is correct?', o: ['There is a small park near my house.', 'There are a small park near my house.', 'There have a small park near my house.', 'It is a small park near my house.'], a: 0,
+      why: { en: 'One park takes there is: there is a small park.', ar: 'الحديقة الواحدة تأخذ there is: there is a small park.' } },
+    { id: 'v2', q: 'How do you say "two or three" with there are?', o: ['There are a couple of cafes.', 'There are a lot of cafes.', 'There is a couple of cafes.', 'There are no cafes.'], a: 0,
+      why: { en: 'A couple of means two or three.', ar: 'a couple of تعني اثنين أو ثلاثة.' } },
+    { id: 'v3', q: 'Where does the adjective go?', o: ['There is a big supermarket.', 'There is a supermarket big.', 'There is big a supermarket.', 'There are a big supermarket.'], a: 0,
+      why: { en: 'The adjective comes before the noun: a big supermarket.', ar: 'الصفة قبل الاسم: a big supermarket.' } }
+  ],
+  video: {
+    title: { en: 'Watch before Session 4: there is, there are, and the places in a neighborhood', ar: 'شاهد قبل الجلسة 4: there is وthere are وأماكن الحي' },
+    file: 'prep-s4.mp4',
+    minutes: 4,
+    covers: [
+      { en: 'The places in a neighborhood, from the mall to the swimming pool', ar: 'أماكن الحي، من المول إلى المسبح' },
+      { en: 'There is and there are, with a, some, a couple of, a lot of and no', ar: 'there is وthere are مع a وsome وa couple of وa lot of وno' },
+      { en: 'Where the adjective goes, and three questions to check yourself', ar: 'مكان الصفة، وثلاثة أسئلة تختبر بها نفسك' }
+    ]
+  }
 };
