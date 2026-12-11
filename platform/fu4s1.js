@@ -45,7 +45,9 @@ window.COURSE = {
   ]
 };
 
-window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
+/* the two audio parts (listening, shadowing) are held back until the eleven recorded lines exist,
+   so the session never shows a player that cannot play. */
+window.STAGES = ['lecture', 'grammar', 'vocab', 'reading', 'writing', 'speaking', 'prep'];
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
 
 /* ---------- 1. STUDY: the cards a child reads before anything else ---------- */
@@ -55,7 +57,7 @@ window.STUDY = [
     facts: [
       { k: { en: 'Your level', ar: 'مستواك' }, v: { en: 'A1 for children, level 4 (FU4)', ar: 'A1 للأطفال، المستوى 4 (FU4)' } },
       { k: { en: 'Sessions', ar: 'الجلسات' }, v: { en: 'Seven sessions, one story at the end', ar: 'سبع جلسات، وقصة في النهاية' } },
-      { k: { en: 'Each session', ar: 'كل جلسة' }, v: { en: 'Nine small parts. Finish one to open the next', ar: 'تسعة أجزاء صغيرة. أنهِ جزءاً ليُفتح التالي' } },
+      { k: { en: 'Each session', ar: 'كل جلسة' }, v: { en: 'Seven small parts. Finish one to open the next', ar: 'سبعة أجزاء صغيرة. أنهِ جزءاً ليُفتح التالي' } },
       { k: { en: 'To finish a session', ar: 'لإنهاء الجلسة' }, v: { en: 'Do every part, and say your answers out loud', ar: 'أنجز كل جزء، وقُل إجاباتك بصوت عالٍ' } }
     ],
     rulesTitle: { en: 'In our class', ar: 'في حصتنا' },
@@ -66,66 +68,70 @@ window.STUDY = [
       { en: 'If you do not know, say "I do not know yet".', ar: 'إذا لم تعرف قل: "I do not know yet".' }
     ]
   },
-  { id: 'family', type: 'vocab', src: 'book',
+  { id: 'family', type: 'phrases', src: 'book',
     title: { en: 'My family', ar: 'عائلتي' },
-    note: { en: 'These are the people in Rosy\'s family, from the picture on page 5.', ar: 'هؤلاء هم أفراد عائلة روزي، من الصورة في صفحة 5.' },
+    lead: { en: 'These are the people in Rosy\'s family, from the picture on page 5. Point at each one and say the word.', ar: 'هؤلاء أفراد عائلة روزي، من الصورة في صفحة 5. أشر إلى كل واحد وقل الكلمة.' },
     items: [
-      { en: 'mum', ar: 'ماما', ex: 'This is Rosy\'s mum.' },
-      { en: 'dad', ar: 'بابا', ex: 'This is Rosy\'s dad.' },
-      { en: 'brother', ar: 'أخ', ex: 'Tim is Rosy\'s brother.' },
-      { en: 'sister', ar: 'أخت', ex: 'She is my sister.' },
-      { en: 'grandma', ar: 'جدة', ex: 'This is my grandma.' },
-      { en: 'grandpa', ar: 'جد', ex: 'This is my grandpa.' },
-      { en: 'aunt', ar: 'خالة / عمة', ex: 'My aunt is here.' },
-      { en: 'uncle', ar: 'خال / عم', ex: 'My uncle is here.' },
-      { en: 'cousin', ar: 'ابن/بنت الخال أو العم', ex: 'This is my cousin, Tim.' }
+      { en: 'mum', ar: 'ماما' }, { en: 'dad', ar: 'بابا' },
+      { en: 'brother', ar: 'أخ' }, { en: 'sister', ar: 'أخت' },
+      { en: 'grandma', ar: 'جدة' }, { en: 'grandpa', ar: 'جد' },
+      { en: 'aunt', ar: 'خالة / عمة' }, { en: 'uncle', ar: 'خال / عم' },
+      { en: 'cousin', ar: 'ابن/بنت الخال أو العم' }
     ]
   },
   { id: 'got', type: 'grammar', src: 'book',
-    title: { en: 'I\'ve got … He\'s got …', ar: 'أنا عندي … هو عنده …' },
-    note: { en: 'We use have got to say what someone has. Listen to how it joins: I\'ve got, He\'s got, She\'s got.', ar: 'نستخدم have got للحديث عما يملكه شخص. لاحظ كيف تتصل: I\'ve got وHe\'s got وShe\'s got.' },
+    title: { en: 'I\'ve got ... He\'s got ...', ar: 'أنا عندي ... هو عنده ...' },
+    lead: { en: 'We use have got to say what someone has. Read each line aloud twice.', ar: 'نستخدم have got للحديث عما يملكه شخص. اقرأ كل سطر بصوت عالٍ مرتين.' },
     rows: [
-      { a: 'I\'ve got brown hair.', b: 'أنا عندي شعر بني.' },
-      { a: 'He\'s got green eyes.', b: 'هو عنده عيون خضراء.' },
-      { a: 'She\'s got curly hair.', b: 'هي عندها شعر مجعد.' },
-      { a: 'Billy\'s got lots of teddy bears.', b: 'بيلي عنده دببة كثيرة.' }
+      { q: 'I\'ve got brown hair.', a: 'أنا عندي شعر بني.' },
+      { q: 'He\'s got green eyes.', a: 'هو عنده عيون خضراء.' },
+      { q: 'She\'s got curly hair.', a: 'هي عندها شعر مجعد.' },
+      { q: 'Billy\'s got lots of teddy bears.', a: 'بيلي عنده دببة كثيرة.' }
     ],
-    tip: { en: 'He\'s got and She\'s got, never "He have got".', ar: 'نقول He\'s got وShe\'s got، ولا نقول "He have got".' }
+    rules: [
+      { en: "I have got = I\'ve got.", ar: 'أقول I\'ve got وليس I have got في الكلام العادي.' },
+      { en: "He has got = He\'s got. She has got = She\'s got.", ar: 'مع he و she نقول He\'s got و She\'s got، ولا نقول He have got.' }
+    ]
   },
   { id: 'where', type: 'phrases', src: 'deck',
     title: { en: 'Where\'s Billy?', ar: 'أين بيلي؟' },
-    note: { en: 'This is the question from the game in the lesson. The answer is short.', ar: 'هذا سؤال اللعبة في الدرس. الإجابة قصيرة.' },
-    rows: [
-      { a: 'Where\'s Billy?', b: 'أين بيلي؟' },
-      { a: 'Is he under the bed?', b: 'هل هو تحت السرير؟' },
-      { a: 'Yes, he is.', b: 'نعم.' },
-      { a: 'No, he isn\'t.', b: 'لا.' }
-    ],
-    words: [
+    lead: { en: 'This is the question from the game in the lesson. The answer is short: Yes, he is. / No, he isn\'t.', ar: 'هذا سؤال اللعبة في الدرس. الإجابة قصيرة.' },
+    items: [
+      { en: 'Where\'s Billy?', ar: 'أين بيلي؟' },
+      { en: 'Is he under the bed?', ar: 'هل هو تحت السرير؟' },
+      { en: 'Yes, he is.', ar: 'نعم.' },
+      { en: 'No, he isn\'t.', ar: 'لا.' },
       { en: 'bed', ar: 'سرير' }, { en: 'table', ar: 'ترابيزة' },
       { en: 'chair', ar: 'كرسي' }, { en: 'bag', ar: 'شنطة' }
     ]
   },
   { id: 'comic', type: 'class', src: 'book',
     title: { en: 'The video tour: six pictures', ar: 'جولة الفيديو: ست صور' },
-    note: { en: 'Rosy films her family. Read the six pictures from page 4 in order.', ar: 'روزي تصوّر عائلتها. اقرأ الصور الست من صفحة 4 بالترتيب.' },
-    panels: [
-      { n: 1, who: 'Rosy', en: 'Hello. My name\'s Rosy. I\'ve got brown hair.', ar: 'مرحباً. اسمي روزي. عندي شعر بني.' },
-      { n: 2, who: 'Rosy', en: 'This is my cousin, Tim. He\'s got green eyes.', ar: 'هذا ابن عمي تيم. عنده عيون خضراء.' },
-      { n: 3, who: 'Rosy', en: 'I\'ve got a little brother. His name\'s Billy. He\'s two. He\'s got curly hair.', ar: 'عندي أخ صغير. اسمه بيلي. عمره سنتان. عنده شعر مجعد.' },
-      { n: 4, who: 'Billy', en: 'This is Billy\'s bedroom. He\'s got lots of teddy bears.', ar: 'هذه غرفة بيلي. عنده دببة كثيرة.' },
-      { n: 5, who: 'Rosy', en: 'Where\'s Billy? Is he under the bed? — No, he isn\'t.', ar: 'أين بيلي؟ هل هو تحت السرير؟ — لا.' },
-      { n: 6, who: 'Billy', en: 'Look! This isn\'t a teddy bear. It\'s me! Billy!', ar: 'انظر! هذا ليس دباً. إنه أنا! بيلي!' }
+    lead: { en: 'Rosy films her family. Read the six pictures from page 4 in order, then answer the questions out loud.', ar: 'روزي تصوّر عائلتها. اقرأ الصور الست من صفحة 4 بالترتيب، ثم أجب بصوت عالٍ.' },
+    tell: [
+      '1. Rosy: Hello. My name\'s Rosy. I\'ve got brown hair.',
+      '2. Rosy: This is my cousin, Tim. He\'s got green eyes.',
+      '3. Rosy: I\'ve got a little brother. His name\'s Billy. He\'s two. He\'s got curly hair.',
+      '4. Rosy: This is Billy\'s bedroom. He\'s got lots of teddy bears.',
+      '5. Rosy: Where\'s Billy? Is he under the bed? - No, he isn\'t.',
+      '6. Billy: Look! This isn\'t a teddy bear. It\'s me! Billy!'
+    ],
+    ask: [
+      'Who is in picture 1?',
+      'Who is Tim? What has he got?',
+      'How old is Billy?',
+      'Where is Billy in picture 5?',
+      'What is under the bed in picture 6?'
     ]
   },
-  { id: 'song', type: 'audio', src: 'book',
+  { id: 'song', type: 'phrases', src: 'book',
     title: { en: 'The welcome song', ar: 'أغنية الترحيب' },
-    note: { en: 'The class sings this together. Say it with the rhythm: strong, weak, strong, weak.', ar: 'الصف يغني هذه معاً. قلها بإيقاع: قوي، ضعيف، قوي، ضعيف.' },
-    lines: [
-      'Welcome back, to all our friends.',
-      'Fun and learning never end!',
-      'Welcome back, it\'s a happy day.',
-      'A day for learning, a day for play!'
+    lead: { en: 'The class sings this together. Say it with the rhythm: strong, weak, strong, weak.', ar: 'الصف يغني هذه معاً. قلها بإيقاع: قوي، ضعيف، قوي، ضعيف.' },
+    items: [
+      { en: 'Welcome back, to all our friends.', ar: '' },
+      { en: 'Fun and learning never end!', ar: '' },
+      { en: 'Welcome back, it\'s a happy day.', ar: '' },
+      { en: 'A day for learning, a day for play!', ar: '' }
     ]
   }
 ];
