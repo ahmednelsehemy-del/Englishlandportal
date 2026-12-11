@@ -184,6 +184,17 @@
     return String(lecture || '') === 'L1';
   };
 
+  /* ---------- the review layer ----------
+     The prototype tools sheet, the "saved on this device" note and the preview banner exist for the
+     design review. A student must never meet them, so they stay off unless this browser opts in:
+     open any page once with ?dev=1, or set localStorage['el-plat-dev'] = '1'. */
+  API.dev = () => {
+    try {
+      if (/[?&]dev=1(&|$)/.test(location.search)) { localStorage.setItem('el-plat-dev', '1'); return true; }
+      return localStorage.getItem('el-plat-dev') === '1';
+    } catch (e) { return false; }
+  };
+
   /* ---------- teacher ---------- */
   API.classProgress = async (course, lecture) => {
     const a = API.auth();
