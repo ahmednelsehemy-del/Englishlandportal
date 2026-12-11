@@ -1,0 +1,432 @@
+/* Level 2, Session 5. The content file for one session, fetched when a student opens it.
+   Loaded by the shell before the stage engine, so the engine always has exactly one session in front of it. */
+window.SESSION_KEY = 'l2s5';
+window.SESSION_LEVEL = 2;
+window.SESSION_N = 5;
+/* English Land, Level 2, Session 5. Content module.
+   src: "deck" = from Session5.pptx, "deck-t" = transcribed from a picture in the deck,
+        "auth" = written for this session, not in the deck. */
+window.COURSE = {
+  student: { name: 'Omar' },
+  cefr: ['A1', 'A2', 'B1', 'B2'],
+  bands: [
+    { band: 'A1', levels: [1, 2, 3, 4], now: 2 },
+    { band: 'A2', levels: [5, 6, 7, 8] },
+    { band: 'B1', levels: [9, 10, 11, 12], sixMonth: true },
+    { band: 'B2', levels: [13, 14, 15, 16], goal: true }
+  ],
+  levelNow: 2,
+  session: {
+    n: 5,
+    title: { en: 'Time and events: me too, me neither', ar: 'الوقت والمناسبات: أنا أيضاً' },
+    unit: { en: 'Unit 6, Lessons B and C: What time is it? / Me too, me neither', ar: 'الوحدة 6، الدرسان B وC: كم الساعة؟ / أنا أيضاً' }
+  },
+  sessions: [
+    { n: 1, title: { en: 'Free time: going out', ar: 'وقت الفراغ: الخروج' }, src: 'deck' },
+    { n: 2, title: { en: 'TV shows and frequency adverbs', ar: 'برامج التلفاز وظروف التكرار' }, src: 'deck' },
+    { n: 3, title: { en: 'After class: what people usually do', ar: 'بعد الحصة: ماذا يفعل الناس عادة' }, src: 'deck' },
+    { n: 4, title: { en: 'Neighborhoods: nice places', ar: 'الأحياء: أماكن جميلة' }, src: 'deck' },
+    { n: 5, title: { en: 'Time and events: me too, me neither', ar: 'الوقت والمناسبات: أنا أيضاً' }, src: 'deck' },
+    { n: 6, title: { en: 'Session 6', ar: 'الجلسة 6' } },
+    { n: 7, title: { en: 'Session 7', ar: 'الجلسة 7' } }
+  ]
+};
+
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
+window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
+
+/* ---------- 1. STUDY (the lecture) ---------- */
+window.STUDY = [
+  { id: 'warm', type: 'class', src: 'deck',
+    title: { en: 'Warm-up: let us play', ar: 'التحضير: لنلعب' },
+    lead: { en: 'We start with a game in class. Then, in pairs: what is on in your city this weekend? Say one event you would like to go to, and what time it starts.', ar: 'نبدأ بلعبة في الحصة. ثم في أزواج: ما الفعاليات في مدينتك هذا الأسبوع؟ قل فعالية واحدة تود الذهاب إليها، ووقت بدايتها.' },
+    ask: ['What time do you usually go out?', 'What is on in your city this weekend?', 'Do you like to arrive early, on time, or late?'],
+    tell: ['Tell the class one thing your partner does at the weekend.'],
+    link: 'https://www.baamboozle.com/game/1705267',
+    linkLabel: { en: 'Open the game', ar: 'افتح اللعبة' } },
+
+  { id: 'clock', type: 'pics', src: 'deck',
+    title: { en: 'What time is it?', ar: 'كم الساعة؟' },
+    lead: { en: 'Eight clocks. In class you read them one by one: It is eleven o clock. It is ten thirty. The next card gives you the words for every time you need.', ar: 'ثماني ساعات. في الحصة تقرأها واحدة واحدة: إنها الحادية عشرة تماماً. إنها العاشرة والنصف. البطاقة التالية تعطيك كلمات كل وقت تحتاجه.' },
+    figs: [
+      { img: 'img-s5-image3.jpg',
+        cap: { en: 'Four clocks: two digital, an alarm clock and a tablet.', ar: 'أربع ساعات: ساعتان رقميتان، وساعة منبه، وجهاز لوحي.' } },
+      { img: 'img-s5-image4.jpg',
+        cap: { en: 'Four more: a pocket watch, a phone, a bedside clock and a wall clock.', ar: 'أربع أخرى: ساعة جيب، وهاتف، وساعة بجوار السرير، وساعة حائط.' } }
+    ],
+    noteSrc: { en: 'Pictures from the deck, slides 3 and 5.', ar: 'الصور من العرض، الشريحتان 3 و5.' } },
+
+  { id: 'times', type: 'phrases', src: 'deck-t',
+    title: { en: 'Saying the time', ar: 'قول الوقت' },
+    lead: { en: 'Most times have two ways: the number, or past and to. The words here are transcribed from the deck. In class you say each one, then use it in a sentence about your own week.', ar: 'لمعظم الأوقات طريقتان: الرقم، أو past و to. الكلمات هنا منقولة من العرض. في الحصة تقول كل واحدة، ثم تستخدمها في جملة عن أسبوعك.' },
+    items: [
+      { en: 'It is eleven (o clock).', ar: 'إنها الحادية عشرة تماماً.', ex: 'The play starts at eleven o clock.' },
+      { en: 'It is two-oh-five. / It is five after two.', ar: 'إنها الثانية وخمس دقائق.', ex: 'It is two-oh-five. We are late.' },
+      { en: 'It is four-fifteen. / It is a quarter after four.', ar: 'إنها الرابعة والربع.', ex: 'The cafe opens at four-fifteen.' },
+      { en: 'It is ten-thirty.', ar: 'إنها العاشرة والنصف.', ex: 'I finish work at ten-thirty.' },
+      { en: 'It is six-forty-five. / It is a quarter to seven.', ar: 'إنها السادسة وخمس وأربعون دقيقة، أي السابعة إلا ربعاً.', ex: 'It is a quarter to seven. The concert starts in fifteen minutes.' },
+      { en: 'It is eight-fifty. / It is ten to nine.', ar: 'إنها الثامنة وخمسون، أي التاسعة إلا عشر دقائق.', ex: 'It is ten to nine. We must go now.' },
+      { en: 'It is twelve a.m. / It is midnight.', ar: 'إنها الثانية عشرة ليلاً، أي منتصف الليل.', ex: 'The club closes at midnight.' },
+      { en: 'It is twelve p.m. / It is noon.', ar: 'إنها الثانية عشرة ظهراً، أي الظهر.', ex: 'The exhibit opens at noon.' }
+    ] },
+
+  { id: 'asktime', type: 'pics', src: 'deck-t',
+    title: { en: 'Ask a partner about the time', ar: 'اسأل زميلك عن الوقت' },
+    lead: { en: 'Exercise B, pair work. The eight clocks show 5:15, 8:30, 7:00, 12:00 p.m., 1:05, 12:00 a.m., 9:45 and 3:40. In class you take turns: What time is it? It is a quarter after five.', ar: 'التمرين B، عمل في أزواج. الساعات الثماني تُظهر 5:15 و8:30 و7:00 و12:00 ظهراً و1:05 و12:00 ليلاً و9:45 و3:40. في الحصة تتبادلان السؤال: كم الساعة؟ إنها الخامسة والربع.' },
+    figs: [
+      { img: 'img-s5-image14.jpg',
+        cap: { en: 'The eight clocks of exercise B, from the deck.', ar: 'الساعات الثماني للتمرين B، من العرض.' } }
+    ],
+    noteSrc: { en: 'The times are transcribed from the picture. In class you say each one twice: the number, then with past or to.', ar: 'الأوقات منقولة من الصورة. في الحصة تقول كل وقت مرتين: بالرقم، ثم بـ past أو to.' } },
+
+  { id: 'weekend', type: 'pics', src: 'deck',
+    title: { en: 'What is on this weekend?', ar: 'ما الفعاليات هذا الأسبوع؟' },
+    lead: { en: 'Listen to the radio show and complete the chart. The answers, from the recording: the concert is at the park and starts at 5:30 p.m. The art exhibit is at the museum, all afternoon on Sunday, and starts at 12:00 noon. The soccer match is at the stadium at 3:30, not at 3:00. The play is at the city theatre on Saturday night and starts at 7:45.', ar: 'اسمع البرنامج الإذاعي وأكمل الجدول. الإجابات من التسجيل: الحفل في الحديقة ويبدأ 5:30 مساءً. معرض الفنون في المتحف طوال عصر الأحد ويبدأ 12:00 ظهراً. مباراة كرة القدم في الاستاد 3:30 وليس 3:00. المسرحية في مسرح المدينة ليلة السبت وتبدأ 7:45.' },
+    figs: [
+      { img: 'img-s5-image15.jpg',
+        cap: { en: 'The chart: event, where it is, what time it starts.', ar: 'الجدول: الفعالية، مكانها، ووقت بدايتها.' } }
+    ],
+    noteSrc: { en: 'Chart from the deck, page 56. The answers are transcribed from the recording.', ar: 'الجدول من العرض صفحة 56. الإجابات منقولة من التسجيل.' } },
+
+  { id: 'concert', type: 'pics', src: 'deck',
+    title: { en: 'What time is the concert?', ar: 'في أي ساعة الحفل؟' },
+    lead: { en: 'Kyle invites Erin to a free concert at the park. Watch how they find a time that works for both: the concert starts at 7:30, it is 5:30 now, she finishes at about 6:00, so they meet at 7:00, and then earlier, around 6:45, because there are not usually many seats.', ar: 'كايل يدعو إيرين إلى حفل مجاني في الحديقة. لاحظ كيف وجدا وقتاً يناسب الاثنين: الحفل يبدأ 7:30، والساعة الآن 5:30، وهي تنتهي حوالي 6:00، فيتقابلان 7:00، ثم يقدمان الموعد إلى 6:45 لأن المقاعد لا تكون كثيرة عادة.' },
+    figs: [
+      { img: 'img-s5-image17.jpg',
+        cap: { en: 'The conversation from page 57, with the times underlined in your book.', ar: 'المحادثة من صفحة 57، والأوقات مسطّرة في كتابك.' } }
+    ],
+    noteSrc: { en: 'Picture from the deck, page 57. The times are transcribed from the recording.', ar: 'الصورة من العرض صفحة 57. الأوقات منقولة من التسجيل.' } },
+
+  { id: 'metoo', type: 'phrases', src: 'deck-t',
+    title: { en: 'Me too and me neither', ar: 'أنا أيضاً' },
+    lead: { en: 'Me too answers a positive sentence. Me neither answers a negative one. Two more lines from the cafe conversation, both useful every day.', ar: 'me too ترد على جملة مثبتة، وme neither ترد على جملة منفية. وفي البطاقة سطران آخران من محادثة المقهى، كلاهما مفيد كل يوم.' },
+    items: [
+      { en: 'I am starving. / Me too.', ar: 'أنا جائع جداً. / وأنا أيضاً.', ex: 'Positive sentence, so me too.' },
+      { en: 'I do not usually have breakfast. / No, me neither.', ar: 'لا أفطر عادة. / ولا أنا.', ex: 'Negative sentence, so me neither.' },
+      { en: 'I do not have a lot of money with me. / No, me neither.', ar: 'ليس معي مال كثير. / ولا أنا.', ex: 'Negative, so me neither.' },
+      { en: 'I really like outdoor cafes. / Me too.', ar: 'أحب المقاهي المفتوحة جداً. / وأنا أيضاً.', ex: 'Positive, so me too.' },
+      { en: 'It is on me today.', ar: 'الحساب عليّ اليوم.', ex: 'You say this when you pay for your friend.' },
+      { en: 'In that case, let us go there.', ar: 'في هذه الحالة، لنذهب إلى هناك.', ex: 'You say this when you agree after hearing a reason.' }
+    ] },
+
+  { id: 'metooex', type: 'pics', src: 'deck-t',
+    title: { en: 'Write me too or me neither', ar: 'اكتب me too أو me neither' },
+    lead: { en: 'Exercise D. The answers, in order: me too, me neither, me neither, me too, me neither, me too. Read each first sentence and ask: is it positive or negative?', ar: 'التمرين D. الإجابات بالترتيب: me too، me neither، me neither، me too، me neither، me too. اقرأ الجملة الأولى واسأل: هل هي مثبتة أم منفية؟' },
+    figs: [
+      { img: 'img-s5-image19.jpg',
+        cap: { en: 'Exercise D, six short conversations, from the deck.', ar: 'التمرين D، ست محادثات قصيرة، من العرض.' } }
+    ],
+    noteSrc: { en: 'The answers are transcribed from the exercise picture.', ar: 'الإجابات منقولة من صورة التمرين.' } },
+
+  { id: 'plan', type: 'class', src: 'deck-t',
+    title: { en: 'Plan with a partner', ar: 'خطّط مع زميلك' },
+    lead: { en: 'Pair work C in your book. Choose one of the three situations, make suggestions and choose a place to go together. In class you do the same with a partner, out loud, using the times you have just practised. The three situations are transcribed from the deck picture.', ar: 'العمل في أزواج C في كتابك. اختر واحدة من المواقف الثلاثة، واقترح، واختارا معاً مكاناً للذهاب. في الحصة تفعل الشيء نفسه مع زميلك بصوت عالٍ، مستخدماً الأوقات التي تدربت عليها. المواقف الثلاثة منقولة من صورة العرض.' },
+    ask: [
+      'It is a beautiful day. Choose a place to sit in the sun.',
+      'It is Friday night. Choose a place to have some fun.',
+      'It is noon and you are hungry. Choose a place to eat together.'
+    ],
+    tell: ['Say what time you will meet, and why you chose that place.'] },
+
+  { id: 'goth', type: 'pics', src: 'deck-t',
+    title: { en: 'Let us go there', ar: 'لنذهب إلى هناك' },
+    lead: { en: 'Three pairs of people choose a place to go. The answers: 1 a, to shop. 2 a, to have fun. 3 b, to eat. Listen for the reason each time: big department stores are always busy, Jen is not a fan of jazz, and Michael never eats fast food.', ar: 'ثلاثة أزواج يختارون مكاناً للذهاب. الإجابات: 1 a للتسوق، 2 a للترفيه، 3 b للأكل. اسمع السبب في كل مرة: المتاجر الكبيرة دائماً مزدحمة، وجين لا تحب الجاز، ومايكل لا يأكل الطعام السريع أبداً.' },
+    figs: [
+      { img: 'img-s5-image20.jpg',
+        cap: { en: 'Exercise A: circle a or b for each pair.', ar: 'التمرين A: ضع دائرة حول a أو b لكل زوج.' } }
+    ],
+    noteSrc: { en: 'Exercise from the deck, page 59. The answers are transcribed from the recording.', ar: 'التمرين من العرض صفحة 59. الإجابات منقولة من التسجيل.' } },
+
+  { id: 'discuss', type: 'class', src: 'auth',
+    title: { en: 'In class: discuss with a partner', ar: 'في الحصة: ناقش مع زميلك' },
+    lead: { en: 'You will do this in pairs in the live session. Read the questions now so you are ready. The deck gives a picture of the questions for this slide, but the picture is the one from Session 4, about neighborhoods, so the questions here are written for this session.', ar: 'ستفعل هذا في أزواج في الحصة. اقرأ الأسئلة الآن لتكون مستعداً. العرض يضع صورة لأسئلة هذه الشريحة، لكن الصورة هي صورة الجلسة 4 عن الأحياء، لذلك الأسئلة هنا مكتوبة لهذه الجلسة.' },
+    ask: [
+      'What time do you usually wake up?',
+      'Are you a morning person or a night owl?',
+      'Do you like to sleep in at the weekend?',
+      'Do you always arrive on time, or do you sometimes oversleep?',
+      'If you can go to an event this weekend, where will you go, and what time does it start?',
+      'What was the last event you went to? Who did you go with?'
+    ],
+    tell: ['Tell the class about your partner\'s plan for the weekend.', 'Which answer from your partner was different from yours?'] },
+
+  { id: 'home', type: 'home', src: 'deck',
+    title: { en: 'Tasks at home', ar: 'مهام المنزل' },
+    days: [
+      { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
+        { en: 'Workbook pages 54, 55, 56 and 57.', ar: 'كتاب التمارين الصفحات 54 و55 و56 و57.' },
+        { en: 'Say the time out loud every time you look at a clock today. Use the two ways: the number, and past or to.', ar: 'قل الوقت بصوت عالٍ كل مرة تنظر فيها إلى ساعة اليوم. استخدم الطريقتين: الرقم، وpast أو to.' }
+      ] },
+      { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
+        { en: 'Shadowing: listen again and speak with the recording.', ar: 'التظليل الصوتي: اسمع مرة أخرى وتحدث مع التسجيل.' },
+        { en: 'Prepare a short talk about what you are doing right now. You will give it in class.', ar: 'حضّر حديثاً قصيراً عما تفعله الآن. ستقدمه في الحصة.' }
+      ] }
+    ] }
+];
+
+/* ---------- 2. PRACTICE BANK ---------- */
+const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, ar });
+const fl = (id, ctx, q, acc, why, ar) => ({ id, kind: 'fill', ctx, q, acc, why, ar });
+window.PRACTICE = {
+  pass: 0.7, draw: 15,
+  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
+  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
+  bank: [
+    mc('g1', 'Telling the time', '___ time does the concert start?', ['What', 'Which', 'How', 'Who'], 0,
+      'We ask What time ... ? for the clock time.', 'نسأل What time ... ? عن الساعة.'),
+    mc('g2', 'Prepositions of time', 'The concert starts ___ 7:30.', ['at', 'in', 'on', 'to'], 0,
+      'A clock time takes at: at 7:30, at noon, at midnight.', 'الساعة تأخذ at: at 7:30، at noon، at midnight.'),
+    mc('g3', 'Prepositions of time', 'The match is ___ Saturday.', ['on', 'in', 'at', 'to'], 0,
+      'A day takes on: on Saturday, on Friday night.', 'اليوم يأخذ on: on Saturday، on Friday night.'),
+    mc('g4', 'Prepositions of time', 'The exhibit is open ___ the afternoon.', ['in', 'on', 'at', 'to'], 0,
+      'A part of the day takes in: in the morning, in the afternoon, in the evening. But at night.', 'جزء اليوم يأخذ in: in the morning، in the afternoon، in the evening، لكن at night.'),
+    mc('g5', 'Telling the time', 'It is 6:45. It is a quarter ___ seven.', ['to', 'after', 'past', 'at'], 0,
+      'Before the hour we say to: a quarter to seven is 6:45.', 'قبل الساعة نقول to: a quarter to seven هي 6:45.'),
+    mc('g6', 'Telling the time', 'It is 4:15. It is a quarter ___ four.', ['after', 'to', 'before', 'at'], 0,
+      'After the hour we say after, as in the deck: a quarter after four. Past is also correct.', 'بعد الساعة نقول after كما في العرض: a quarter after four، وpast صحيحة أيضاً.'),
+    mc('g7', 'Me too / me neither', 'A: I am really hungry. B: ___', ['Me too.', 'Me neither.', 'Me not.', 'Not me.'], 0,
+      'The sentence is positive, so we answer Me too.', 'الجملة مثبتة، لذلك نجيب Me too.'),
+    mc('g8', 'Me too / me neither', 'A: I do not have a lot of money with me. B: ___', ['Me neither.', 'Me too.', 'So do I.', 'Me no.'], 0,
+      'The sentence is negative, so we answer Me neither.', 'الجملة منفية، لذلك نجيب Me neither.'),
+    mc('g9', 'Me too / me neither', 'A: I never eat fast food. B: No, ___', ['me neither.', 'me too.', 'I do.', 'me either.'], 0,
+      'Never makes the sentence negative, so No, me neither.', 'never تجعل الجملة منفية، فنقول No, me neither.'),
+    mc('g10', 'Telling the time', 'It is 12:00 at night. It is ___.', ['midnight', 'noon', 'the afternoon', 'the morning'], 0,
+      'Twelve at night is twelve a.m., or midnight.', 'الثانية عشرة ليلاً هي twelve a.m. أو midnight.'),
+    mc('g11', 'Telling the time', 'It is 12:00 in the day. It is ___.', ['noon', 'midnight', 'the evening', 'night'], 0,
+      'Twelve in the day is twelve p.m., or noon.', 'الثانية عشرة نهاراً هي twelve p.m. أو noon.'),
+    mc('g12', 'Questions', 'What time ___ they meet?', ['do', 'does', 'is', 'are'], 0,
+      'They takes do: What time do they meet?', 'they تأخذ do: What time do they meet?'),
+    mc('g13', 'Prepositions of time', 'She finishes work ___ 6:00.', ['at', 'on', 'in', 'of'], 0,
+      'A clock time takes at: at 6:00.', 'الساعة تأخذ at: at 6:00.'),
+    mc('g14', 'Telling the time', '8:50 is ten ___ nine.', ['to', 'after', 'past', 'of'], 0,
+      'Ten minutes before the hour: ten to nine.', 'عشر دقائق قبل الساعة: ten to nine.'),
+    mc('g15', 'Me too / me neither', 'A: I love rock music. B: ___', ['Me too.', 'Me neither.', 'Me not.', 'No, me neither.'], 0,
+      'I love is positive, so Me too.', 'I love مثبتة، فنقول Me too.'),
+    mc('v1', 'Events', 'You listen to music here. It is an event.', ['a concert', 'an exhibit', 'a match', 'a play'], 0,
+      'A concert is a music event.', 'concert فعالية موسيقية.'),
+    mc('v2', 'Events', 'A show of art or objects in a museum is an ___.', ['exhibit', 'concert', 'match', 'seat'], 0,
+      'An exhibit shows art or objects.', 'exhibit معرض يعرض الفن أو الأشياء.'),
+    mc('v3', 'Events', 'A football game is a ___.', ['match', 'play', 'band', 'club'], 0,
+      'A match is a sports game.', 'match هي المباراة.'),
+    mc('v4', 'Events', 'You watch actors on a stage. It is a ___.', ['play', 'match', 'concert', 'exhibit'], 0,
+      'A play is a story acted on a stage.', 'play مسرحية يُمثلها الممثلون على المسرح.'),
+    mc('v5', 'Places', 'You watch a play at the city ___.', ['theatre', 'stadium', 'museum', 'mall'], 0,
+      'A theatre is the building for plays.', 'theatre هو مبنى المسرحيات.'),
+    mc('v6', 'Places', 'You sit on a ___ at the concert.', ['seat', 'ticket', 'stage', 'band'], 0,
+      'A seat is the chair you sit on.', 'seat هو المقعد.'),
+    mc('v7', 'Music', 'Three people play music together. They are a ___.', ['band', 'seat', 'play', 'club'], 0,
+      'A band is a group of musicians.', 'band هي الفرقة الموسيقية.'),
+    mc('v8', 'Music', 'A kind of music with a lot of freedom and feeling. Jen is not a fan of it.', ['jazz', 'a seat', 'a ticket', 'a match'], 0,
+      'The deck says Jen is not a fan of jazz.', 'يقول العرض إن جين لا تحب الجاز.'),
+    mc('v9', 'Places', 'People go there at night to dance or hear music.', ['a club', 'a museum', 'a stadium', 'a theatre'], 0,
+      'A club is a place for music and dancing at night.', 'club مكان للموسيقى والرقص ليلاً.'),
+    mc('v10', 'Useful words', 'You are very, very hungry. You say: I am ___.', ['starving', 'full', 'sleepy', 'thirsty'], 0,
+      'Starving means very hungry, as in the cafe conversation.', 'starving تعني جائع جداً، كما في محادثة المقهى.'),
+    mc('v11', 'Useful words', 'You arrive at 7:00 for a concert that starts at 7:00. You arrive ___.', ['on time', 'late', 'early', 'at midnight'], 0,
+      'On time means exactly at the right time.', 'on time تعني في الوقت المحدد تماماً.'),
+    mc('v12', 'Useful words', 'You sleep too long and wake up late. You ___.', ['oversleep', 'sleep in', 'wake up', 'stay up'], 0,
+      'Oversleep means you sleep longer than you wanted.', 'oversleep تعني أن تنام أكثر مما أردت.'),
+    mc('v13', 'Useful words', 'Do not worry, it is ___ me today.', ['on', 'at', 'in', 'to'], 0,
+      'It is on me today: I pay.', 'It is on me today: أنا أدفع.'),
+    mc('v14', 'Events', 'You pay for a concert with a ___.', ['ticket', 'seat', 'band', 'stage'], 0,
+      'You buy a ticket to enter.', 'تشتري ticket للدخول.'),
+    fl('v15', 'Useful words', 'Ten minutes before nine is ten ___ nine.', ['to'], 'Ten to nine is 8:50.', 'ten to nine هي 8:50.'),
+    fl('v16', 'Events', 'A music event in the park is a c___.', ['concert'], 'Concert.', 'concert.')
+  ]
+};
+
+/* ---------- 3. LISTENING ---------- */
+window.LISTEN = {
+  title: { en: 'Listening: what is on this weekend', ar: 'الاستماع: ما الفعاليات هذا الأسبوع' },
+  lead: { en: 'Ross Williams reads the weekend events on the radio. Listen once for the five questions below, then listen again and read the conversation in your book.', ar: 'روس ويليامز يقرأ فعاليات نهاية الأسبوع في الإذاعة. اسمع مرة واحدة للأسئلة الخمسة أدناه، ثم اسمع مرة أخرى واقرأ المحادثة في كتابك.' },
+  src: { en: 'The recording and the questions are from the deck, page 56. The four recordings of this session are all here: the radio show, the concert plan, the cafe and the three pairs choosing a place.', ar: 'التسجيل والأسئلة من العرض صفحة 56. تسجيلات الجلسة الأربعة كلها هنا: البرنامج الإذاعي، وخطة الحفل، والمقهى، والأزواج الثلاثة الذين يختارون مكاناً.' },
+  people: { Ross: { en: 'Ross Williams, KYMZ 98.6', ar: 'روس ويليامز، كي واي إم زد 98.6' } },
+  points: [
+    { id: 'p1',
+      head: { en: 'Listen for the four events', ar: 'اسمع الفعاليات الأربع' },
+      body: { en: 'One man, one radio show, four things to do this weekend: a concert, an art exhibit, a soccer match and a play. Do not write yet. Just find the four.', ar: 'رجل واحد، وبرنامج إذاعي واحد، وأربعة أشياء لفعلها هذا الأسبوع: حفل، ومعرض فنون، ومباراة كرة قدم، ومسرحية. لا تكتب بعد. اكتفِ بإيجاد الأربعة.' },
+      phrase: 'What is on this weekend?',
+      careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s5-media1.mp3' },
+      natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s5-media1.mp3' },
+      where: { en: 'Listen to the whole recording here, then fill the chart in your book on page 56.', ar: 'اسمع التسجيل كله هنا، ثم أكمل الجدول في كتابك صفحة 56.' } },
+    { id: 'p2',
+      head: { en: 'Listen for the times', ar: 'اسمع الأوقات' },
+      body: { en: 'Four times, four events: 5:30 p.m., 12:00 noon, 3:30 and 7:45. One of them changed. Which one? The match was at 3:00 and it is now at 3:30.', ar: 'أربعة أوقات، أربع فعاليات: 5:30 مساءً، و12:00 ظهراً، و3:30، و7:45. أحدها تغيّر. أيهما؟ المباراة كانت 3:00 وأصبحت 3:30.' },
+      phrase: 'It starts at 7:45.',
+      careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s5-media1.mp3' },
+      natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s5-media1.mp3' },
+      where: { en: 'Times are on the chart in your book, page 56.', ar: 'الأوقات في الجدول في كتابك صفحة 56.' } },
+    { id: 'p3',
+      head: { en: 'Listen for two people finding a time', ar: 'اسمع شخصين يجدان وقتاً' },
+      body: { en: 'Kyle and Erin want to go to a concert together. Listen to how the time moves: the concert starts at 7:30, it is 5:30 now, she finishes at about 6:00, they say 7:00, and then 6:45.', ar: 'كايل وإيرين يريدان الذهاب إلى حفل معاً. اسمع كيف يتغير الوقت: الحفل يبدأ 7:30، والساعة الآن 5:30، وهي تنتهي حوالي 6:00، فيقولان 7:00، ثم 6:45.' },
+      phrase: 'Let us get there early, say, around 6:45?',
+      careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s5-media2.mp3' },
+      natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s5-media2.mp3' },
+      where: { en: 'The conversation is printed in your book, page 57.', ar: 'المحادثة مطبوعة في كتابك صفحة 57.' } },
+    { id: 'p4',
+      head: { en: 'Listen for me too and me neither', ar: 'اسمع me too وme neither' },
+      body: { en: 'Two people, one cafe, and two short answers that show they agree. Listen for what comes before each one: a positive sentence takes me too, a negative sentence takes me neither.', ar: 'شخصان، ومقهى واحد، وجوابان قصيران يظهران الاتفاق. اسمع ما يأتي قبل كل جواب: الجملة المثبتة تأخذ me too، والمنفية تأخذ me neither.' },
+      phrase: 'I am starving. / Me too.',
+      careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s5-media3.mp3' },
+      natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s5-media3.mp3' },
+      where: { en: 'The conversation is printed in your book, page 58.', ar: 'المحادثة مطبوعة في كتابك صفحة 58.' } },
+    { id: 'p5',
+      head: { en: 'Listen for the reason', ar: 'اسمع السبب' },
+      body: { en: 'Three pairs choose where to go, and each choice has a reason: big department stores are always busy, Jen is not a fan of jazz, and Michael never eats fast food. Listen for the reason, not only the place.', ar: 'ثلاثة أزواج يختارون مكاناً، ولكل اختيار سبب: المتاجر الكبيرة مزدحمة دائماً، وجين لا تحب الجاز، ومايكل لا يأكل الطعام السريع أبداً. اسمع السبب، لا المكان فقط.' },
+      phrase: 'I am not a big fan of jazz.',
+      careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s5-media4.mp3' },
+      natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s5-media4.mp3' },
+      where: { en: 'The exercise is printed in your book, page 59.', ar: 'التمرين مطبوع في كتابك صفحة 59.' } }
+  ],
+  dlg: {
+    audio: 'au-s5-media1.mp3',
+    note: { en: 'One speaker: Ross Williams on KYMZ 98.6. The recording is printed in your book, page 56.', ar: 'متحدث واحد: روس ويليامز على كي واي إم زد 98.6. التسجيل مطبوع في كتابك صفحة 56.' },
+    lines: [
+      { who: 'Ross', text: 'Hi everybody. You are listening to KYMZ on 98.6. My name is Ross Williams. So, what is on this weekend?' },
+      { who: 'Ross', text: 'Okay, now on Saturday night there is a children concert at the park. There is music, dancing, and games. Sounds like a lot of fun. The concert starts at 5:30 p.m. So, that is 5:30 p.m. tomorrow at the park.' },
+      { who: 'Ross', text: 'On Sunday, there is an art exhibit at the museum all afternoon. The exhibit is called Computer Crazy. There is work from local artists, so go down to the museum on Sunday. Um, it starts at 12:00 noon. That is 12:00 on Sunday.' },
+      { who: 'Ross', text: 'Okay, soccer fans, listen up. The 3:00 match on Saturday at the stadium is now at 3:30. That is 3:30 there at the stadium.' },
+      { who: 'Ross', text: 'Finally, if you like theater, go and see the play Are You Okay? It is on Saturday night at the city theater. They say it is very funny. It starts at 7:45.' },
+      { who: 'Ross', text: 'So, have a great weekend, folks. There is a lot to do in town here this weekend.' }
+    ]
+  },
+  qs: [
+    { id: 'q1', item: 'events',
+      q: { en: 'How many events does Ross Williams talk about?', ar: 'كم فعالية يتحدث عنها روس ويليامز؟' },
+      o: ['Four', 'Three', 'Five'], a: 0,
+      why: { en: 'Four: a concert at the park, an art exhibit at the museum, a soccer match at the stadium and a play at the city theatre.', ar: 'أربع: حفل في الحديقة، ومعرض فنون في المتحف، ومباراة في الاستاد، ومسرحية في مسرح المدينة.' } },
+    { id: 'q2', item: 'concert',
+      q: { en: 'Where is the children concert, and what time does it start?', ar: 'أين حفل الأطفال، وفي أي ساعة يبدأ؟' },
+      o: ['At the park, at 5:30 p.m.', 'At the stadium, at 3:30', 'At the museum, at 12:00 noon'], a: 0,
+      why: { en: 'There is a children concert at the park on Saturday night, and it starts at 5:30 p.m.', ar: 'هناك حفل للأطفال في الحديقة ليلة السبت، ويبدأ 5:30 مساءً.' } },
+    { id: 'q3', item: 'match',
+      q: { en: 'What time is the soccer match on Saturday now?', ar: 'في أي ساعة مباراة السبت الآن؟' },
+      o: ['3:30', '3:00', '5:30'], a: 0,
+      why: { en: 'The 3:00 match at the stadium is now at 3:30.', ar: 'مباراة 3:00 في الاستاد أصبحت 3:30.' } },
+    { id: 'q4', item: 'exhibit',
+      q: { en: 'What is the name of the art exhibit at the museum?', ar: 'ما اسم معرض الفنون في المتحف؟' },
+      o: ['Computer Crazy', 'Are You Okay?', 'Local Artists'], a: 0,
+      why: { en: 'The exhibit is called Computer Crazy, and there is work from local artists.', ar: 'اسم المعرض Computer Crazy، وفيه أعمال من فنانين محليين.' } },
+    { id: 'q5', item: 'play',
+      q: { en: 'Which event is at the city theatre, and when?', ar: 'أي فعالية في مسرح المدينة، ومتى؟' },
+      o: ['The play Are You Okay?, Saturday night at 7:45', 'The art exhibit, Sunday afternoon', 'The concert, Saturday at 5:30'], a: 0,
+      why: { en: 'The play Are You Okay? is at the city theatre on Saturday night and it starts at 7:45.', ar: 'المسرحية Are You Okay? في مسرح المدينة ليلة السبت وتبدأ 7:45.' } }
+  ]
+};
+
+/* ---------- 4. READING (written for this session) ---------- */
+window.READING = {
+  pass: 0.6,
+  title: { en: 'A Friday in the city', ar: 'ليلة جمعة في المدينة' },
+  text: [
+    'Maya and Dina finish work at 6:00 on Friday. "What time is it now?" Maya asks. "It is a quarter to six," Dina says. "We have fifteen minutes." There is a free concert at the park tonight, and it starts at 7:30. They want to get there early because there are not usually many seats.',
+    'Dina is hungry. "I am starving," she says. "Me too," Maya says. "I do not usually have lunch on Fridays." "No, me neither." There is a new cafe next to the park, but Dina thinks it is expensive. "Do not worry," Maya says. "It is on me today."',
+    'They get to the park at 7:00 and find two seats near the front. The band plays for two hours. At 9:30 they are tired but happy. "I love this kind of music," Dina says. "Me too," says Maya. "Let us come every Friday."',
+    'On Saturday there is a football match at the stadium at 3:30. Dina does not like football. "I am not a big fan," she says. "Me neither," Maya says. "Let us go to the art exhibit at the museum. It opens at noon and it is open all afternoon." They agree to meet at the museum at 2:00.'
+  ],
+  qs: [
+    { id: 'r1', q: 'What time is it when Dina says "It is a quarter to six"?', o: ['5:45', '6:15', '6:00', '5:30'], a: 0,
+      why: { en: 'A quarter to six is fifteen minutes before 6:00, so 5:45.', ar: 'a quarter to six هي خمس عشرة دقيقة قبل السادسة، أي 5:45.' } },
+    { id: 'r2', q: 'Why do they want to get to the park early?', o: ['There are not usually many seats', 'The concert is expensive', 'They are hungry', 'The park closes early'], a: 0,
+      why: { en: 'The first paragraph says there are not usually many seats.', ar: 'الفقرة الأولى تقول إن المقاعد لا تكون كثيرة عادة.' } },
+    { id: 'r3', q: 'Who pays at the cafe?', o: ['Maya', 'Dina', 'They pay together', 'Nobody pays'], a: 0,
+      why: { en: 'Maya says "It is on me today", so Maya pays.', ar: 'تقول مايا It is on me today، أي مايا تدفع.' } },
+    { id: 'r4', q: 'What does Dina say about football?', o: ['She is not a big fan', 'She loves it', 'She plays every week', 'She wants to go to the match'], a: 0,
+      why: { en: 'She says "I am not a big fan", and Maya answers "Me neither".', ar: 'تقول I am not a big fan، وتجيب مايا Me neither.' } },
+    { id: 'r5', q: 'What time does the concert start, and how long does the band play?', o: ['7:30, two hours', '7:00, two hours', '7:30, one hour', '6:45, three hours'], a: 0,
+      why: { en: 'The concert starts at 7:30 and the band plays for two hours.', ar: 'الحفل يبدأ 7:30 والفرقة تعزف ساعتين.' } },
+    { id: 'r6', q: 'Where do they agree to meet on Saturday, and what time?', o: ['At the museum, at 2:00', 'At the stadium, at 3:30', 'At the park, at 7:00', 'At the cafe, at noon'], a: 0,
+      why: { en: 'The last paragraph says they agree to meet at the museum at 2:00.', ar: 'الفقرة الأخيرة تقول إنهما اتفقا على اللقاء في المتحف الساعة 2:00.' } }
+  ],
+  personal: {
+    q: { en: 'Think about next weekend. Write 3 or 4 sentences about one plan. Give a time, and use me too or me neither once.', ar: 'فكّر في نهاية الأسبوع القادمة. اكتب 3 أو 4 جمل عن خطة واحدة. اذكر وقتاً، واستخدم me too أو me neither مرة واحدة.' },
+    minWords: 25,
+    model: 'On Friday there is a concert in the park and it starts at 7:30. My friend says "I love this band" and I say "Me too". We meet at the gate at 7:00. I do not like to arrive late.'
+  }
+};
+
+/* ---------- 5. WRITING ---------- */
+window.WRITING = {
+  sentences: 8, minWords: 60, needPhrases: 3,
+  prompt: { en: 'Write a paragraph of eight sentences about your plans for this weekend.', ar: 'اكتب فقرة من ثماني جمل عن خططك لنهاية هذا الأسبوع.' },
+  help: [
+    { en: 'Say what you will do, and give the time of every event.', ar: 'قل ما ستفعله، واذكر وقت كل فعالية.' },
+    { en: 'Use at least three of: at 7:30, a quarter to, o clock, it starts at, let us meet, me too, me neither.', ar: 'استخدم ثلاثة على الأقل من: at 7:30 وa quarter to وo clock وit starts at وlet us meet وme too وme neither.' },
+    { en: 'Finish with one thing you are not a big fan of, and say what you will do instead.', ar: 'اختم بشيء لا تحبه كثيراً، وقل ما ستفعله بدلاً منه.' }
+  ],
+  starters: ['On Friday evening I …', 'It starts at …', 'My friend says … and I say me too.', 'We meet at …', 'I am not a big fan of …', 'Instead, we …'],
+  phrases: ['at', 'a quarter', 'o clock', 'it starts', 'let us meet', 'me too', 'me neither', 'on saturday', 'on friday', 'in the afternoon'],
+  model: [
+    'This weekend I have two plans.',
+    'On Friday evening there is a concert at the park and it starts at 7:30.',
+    'My friend Dina says she loves this band, and I say me too.',
+    'We meet at the gate at a quarter to seven because there are not usually many seats.',
+    'On Saturday morning I sleep in, and I do not have breakfast.',
+    'In the afternoon there is a football match at 3:30, but I am not a big fan of football.',
+    'My friend says she is not a fan either, so she says me neither.',
+    'Instead, we go to the art exhibit at the museum at 2:00 on Sunday.'
+  ]
+};
+
+/* ---------- 6. SPEAKING ---------- */
+window.SPEAKING = {
+  minSeconds: 20, fastSeconds: 5,
+  qs: [
+    { id: 's1', q: 'What time do you usually wake up, and what time do you go out?',
+      use: ['I usually wake up at …', 'I go out at about …'] },
+    { id: 's2', q: 'Are you a morning person or a night owl? Why?',
+      use: ['I am a morning person because …', 'I work best at night …'] },
+    { id: 's3', q: 'What is on in your city this weekend? Say one event and its time.',
+      use: ['There is a … at …', 'It starts at …', 'It is at the …'] },
+    { id: 's4', q: 'Tell me about the last event you went to. What time did it start?',
+      use: ['Last month I went to …', 'It started at …', 'I went with …'] },
+    { id: 's5', q: 'Your friend says: I do not like fast food. What do you answer? Then say one thing you both like.',
+      use: ['Me neither. I …', 'Me too. I love …'] },
+    { id: 's6', q: 'Do you always arrive on time, or do you sometimes oversleep?',
+      use: ['I always arrive on time because …', 'Sometimes I oversleep and …'] }
+  ]
+};
+
+/* ---------- 7. SHADOWING ---------- */
+window.SHADOW = {
+  minTakes: 1,
+  lines: [
+    { id: 'l01', who: 'Ross Williams', text: 'The whole radio show, from the beginning to the end.', audio: 'au-s5-media1.mp3',
+      tip: { en: 'Play the recording and speak with it at the same time, like a shadow. Copy the music of the times: the stress falls on the number, as in five THIRTY. One full take is enough.', ar: 'شغّل التسجيل وتحدث معه في نفس الوقت كالظل. قلّد نغمة الأوقات: النبر على الرقم، مثل five THIRTY. تسجيل واحد كامل يكفي.' } }
+  ],
+  src: { en: 'The recording is the same one you heard in Listening, from the deck.', ar: 'التسجيل هو نفسه الذي سمعته في الاستماع، من العرض.' }
+};
+
+/* ---------- 8. PREPARATION FOR SESSION 6 ---------- */
+window.PREP = {
+  next: 6,
+  vocab: [
+    { en: 'What are you doing?', ar: 'ماذا تفعل الآن؟', pct: 100, ex: 'What are you doing right now?', src: 'deck' },
+    { en: 'I am watching TV.', ar: 'أشاهد التلفاز الآن.', pct: 85, ex: 'I am watching TV, so I cannot come.', src: 'auth' },
+    { en: 'He is working these days.', ar: 'هو يعمل هذه الأيام.', pct: 70, ex: 'My brother is working these days.', src: 'deck' },
+    { en: 'twenty to eleven', ar: 'العاشرة إلا عشرين دقيقة (10:40)', pct: 55, ex: 'It is twenty to eleven.', src: 'deck-t' },
+    { en: 'ten to ten', ar: 'العاشرة إلا عشر دقائق (9:50)', pct: 40, ex: 'It is ten to ten.', src: 'deck-t' }
+  ],
+  errorNote: { en: 'Session 6 starts the present continuous: be + verb-ing. Say "I am watching", not "I watching", and "she is working", not "she working". For the time, the hour comes after to and after past.', ar: 'الجلسة 6 تبدأ المضارع المستمر: be + الفعل مع ing. قل I am watching وليس I watching، وshe is working وليس she working. وفي الوقت، الساعة تأتي بعد to وبعد past.' },
+  quiz: [
+    { id: 'q1', q: 'Look! She ___ TV.', o: ['is watching', 'watches', 'watching', 'is watch'], a: 0,
+      why: { en: 'Present continuous: she is watching. We use it for something happening now.', ar: 'المضارع المستمر: she is watching، ونستخدمه لشيء يحدث الآن.' } },
+    { id: 'q2', q: 'What ___ you doing now?', o: ['are', 'do', 'is', 'be'], a: 0,
+      why: { en: 'You takes are: What are you doing?', ar: 'you تأخذ are: What are you doing?' } },
+    { id: 'q3', q: '10:40 is ___.', o: ['twenty to eleven', 'twenty after ten', 'ten to eleven', 'forty to ten'], a: 0,
+      why: { en: 'Twenty minutes before eleven: twenty to eleven.', ar: 'عشرون دقيقة قبل الحادية عشرة: twenty to eleven.' } },
+    { id: 'q4', q: 'It is 8:45. It is a quarter ___ nine.', o: ['to', 'after', 'past', 'at'], a: 0,
+      why: { en: 'A quarter before the hour takes to: a quarter to nine.', ar: 'الربع قبل الساعة يأخذ to: a quarter to nine.' } }
+  ],
+  pass: 0.75,
+  readingTitle: { en: 'Listen again: a concert at the park', ar: 'اسمع مرة أخرى: حفل في الحديقة' },
+  dialogue: [
+    { who: 'Kyle and Erin', text: 'Listen again to the plan for the concert, and hear how the time moves from 7:00 to 6:45.', audio: 'au-s5-media2.mp3' },
+    { who: 'Omar and Carly', text: 'Listen again to the cafe. Notice me too and me neither, and then the answer It is on me today.', audio: 'au-s5-media3.mp3' }
+  ],
+  marks: ['What time', 'starts', 'finish', 'meet', 'early'],
+  readQ: { q: 'What time do Kyle and Erin agree to meet?', o: ['6:45', '7:00', '7:30', '5:30'], a: 0,
+    why: { en: 'They first say 7:00, then change it to 6:45 because there are not usually many seats.', ar: 'يقولان 7:00 أولاً، ثم يغيرانه إلى 6:45 لأن المقاعد لا تكون كثيرة عادة.' } },
+  videoQs: [],
+  video: {}
+};
