@@ -419,6 +419,22 @@ window.PREP = {
   marks: ['What are you doing', 'right now', 'is working', 'are playing', 'how much'],
   readQ: { q: 'What is Carl doing right now?', o: ['Watching a baseball game', 'Studying for his exams', 'Working very hard'], a: 0,
     why: { en: 'He says he is working hard this semester, but right now he is watching the Yankees and the Red Sox.', ar: 'يقول إنه يعمل بجد هذا الفصل، لكنه الآن يشاهد اليانكيز وريد سوكس.' } },
-  videoQs: [],
-  video: {}
+  videoQs: [
+    { id: 'v1', q: 'How much ___ these shoes?', o: ['are', 'is', 'do', 'am'], a: 0,
+      why: { en: 'Shoes is plural, so how much are these shoes?', ar: 'shoes جمع، فالسؤال how much are these shoes?' } },
+    { id: 'v2', q: '___ bag here is twenty pounds.', o: ['This', 'These', 'Those', 'That'], a: 0,
+      why: { en: 'Near you and one thing: this bag.', ar: 'قريب منك وشيء واحد: this bag.' } },
+    { id: 'v3', q: 'In fast speech, "wanna" means ___.', o: ['want to', 'have to', 'going to', 'need to'], a: 0,
+      why: { en: 'Wanna is want to in speech. Hafta is have to.', ar: 'wanna هي want to في الكلام، وhafta هي have to.' } }
+  ],
+  video: {
+    title: { en: 'Watch before Session 7: clothes, prices and how much', ar: 'شاهد قبل الجلسة 7: الملابس والأسعار وhow much' },
+    file: 'final-prep-s7.mp4',
+    minutes: 3.35,
+    covers: [
+      { en: 'The ten things to buy, and the colour before the noun: a black belt, white socks', ar: 'الأشياء العشرة للشراء، واللون قبل الاسم: a black belt وwhite socks' },
+      { en: 'How much is it and how much are they, with this, these, that and those', ar: 'how much is it وhow much are they مع this وthese وthat وthose' },
+      { en: 'have to and wanna, and the five sentences to repeat aloud', ar: 'have to وwanna، والجمل الخمس التي تكررها بصوت عالٍ' }
+    ]
+  }
 };
