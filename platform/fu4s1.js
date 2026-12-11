@@ -141,6 +141,10 @@ const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, 
 
 window.PRACTICE = {
   pass: 0.7, draw: 15,
+  gIntro: { en: 'Grammar questions', ar: '\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0642\u0648\u0627\u0639\u062f' },
+  gBody: { en: 'Every item here asks about this lesson only: I\'ve got, He\'s got, She\'s got, and Where\'s ...? with Yes, he is. / No, he isn\'t. The answer and the reason come after you submit.', ar: '\u0643\u0644 \u0633\u0624\u0627\u0644 \u0647\u0646\u0627 \u0639\u0646 \u0642\u0648\u0627\u0639\u062f \u0647\u0630\u0627 \u0627\u0644\u062f\u0631\u0633 \u0641\u0642\u0637: I\'ve got \u0648 He\'s got \u0648 She\'s got \u0648 Where\'s ...? \u0645\u0639 Yes, he is. / No, he isn\'t.' },
+  vIntro: { en: 'Word questions', ar: '\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0643\u0644\u0645\u0627\u062a' },
+  vBody: { en: 'Every item here asks about the family words and the bedroom words in this lesson: mum, dad, brother, sister, cousin, bed, table, chair, bag. The answer and the reason come after you submit.', ar: '\u0643\u0644 \u0633\u0624\u0627\u0644 \u0647\u0646\u0627 \u0639\u0646 \u0643\u0644\u0645\u0627\u062a \u0627\u0644\u0639\u0627\u0626\u0644\u0629 \u0648\u0643\u0644\u0645\u0627\u062a \u0627\u0644\u063a\u0631\u0641\u0629 \u0641\u064a \u0647\u0630\u0627 \u0627\u0644\u062f\u0631\u0633.' },
   grammarIds: ['g1', 'g2', 'g3', 'g4', 'g5', 'g6', 'g7', 'g8'],
   vocabIds: ['v1', 'v2', 'v3', 'v4', 'v5', 'v6', 'v7', 'v8'],
   bank: [
