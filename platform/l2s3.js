@@ -1,0 +1,350 @@
+/* Level 2, Session 3. The content file for one session, fetched when a student opens it.
+   Loaded by the shell before the stage engine, so the engine always has exactly one session in front of it. */
+window.SESSION_KEY = 'l2s3';
+window.SESSION_LEVEL = 2;
+window.SESSION_N = 3;
+/* English Land, Level 2, Session 3. Content module.
+   src: "deck" = from Level2 - Session3.pptx, "deck-t" = transcribed from a picture in the deck,
+        "auth" = written for this session, not in the deck. */
+window.COURSE = {
+  student: { name: 'Omar' },
+  cefr: ['A1', 'A2', 'B1', 'B2'],
+  bands: [
+    { band: 'A1', levels: [1, 2, 3, 4], now: 2 },
+    { band: 'A2', levels: [5, 6, 7, 8] },
+    { band: 'B1', levels: [9, 10, 11, 12], sixMonth: true },
+    { band: 'B2', levels: [13, 14, 15, 16], goal: true }
+  ],
+  levelNow: 2,
+  session: {
+    n: 3,
+    title: { en: 'After class: what people usually do', ar: 'بعد الحصة: ماذا يفعل الناس عادة' },
+    unit: { en: 'Lesson 3: Do you go straight home?', ar: 'الدرس 3: هل تعود مباشرة إلى البيت؟' }
+  },
+  sessions: [
+    { n: 1, title: { en: 'Free time: going out', ar: 'وقت الفراغ: الخروج' }, src: 'deck' },
+    { n: 2, title: { en: 'TV shows and frequency adverbs', ar: 'برامج التلفاز وظروف التكرار' }, src: 'deck' },
+    { n: 3, title: { en: 'After class: what people usually do', ar: 'بعد الحصة: ماذا يفعل الناس عادة' }, src: 'deck' },
+    { n: 4, title: { en: 'Session 4', ar: 'الجلسة 4' } },
+    { n: 5, title: { en: 'Session 5', ar: 'الجلسة 5' } },
+    { n: 6, title: { en: 'Session 6', ar: 'الجلسة 6' } },
+    { n: 7, title: { en: 'Session 7', ar: 'الجلسة 7' } }
+  ]
+};
+
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
+window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
+
+/* ---------- 1. STUDY (the lecture) ---------- */
+window.STUDY = [
+  { id: 'warm', type: 'class', src: 'deck',
+    title: { en: 'Warm-up: your day', ar: 'التحضير: يومك' },
+    lead: { en: 'Hello. Let us warm up. In pairs, tell your partner about your day: how was it, and what did you do? Then tell the class what your partner told you.', ar: 'مرحباً. لنبدأ بالتحضير. في أزواج، احكِ لزميلك عن يومك: كيف كان، وماذا فعلت؟ ثم احكِ للفصل ما قاله زميلك.' },
+    ask: ['How was your day?', 'What did you do today?', 'Was it a good day or a long day?'],
+    tell: ['Tell the class about your partner\'s day.', 'What was the best part of your partner\'s day?'] },
+
+  { id: 'pics1', type: 'pics', src: 'deck',
+    title: { en: 'Presentation time: TV shows', ar: 'وقت العرض: برامج التلفاز' },
+    lead: { en: 'Two students present their favourite TV show to the class. Look at the picture: what show are they talking about?', ar: 'طالبان يعرضان برنامجهما المفضل على الفصل. انظر إلى الصورة: عن أي برنامج يتحدثان؟' },
+    figs: [
+      { img: 'img-s3-image3.jpg',
+        cap: { en: 'Two friends in a living room, from a famous American sitcom. In class you present a show you chose yourself.', ar: 'صديقان في غرفة معيشة من مسلسل كوميدي أمريكي شهير. في الحصة تعرض برنامجاً اخترته بنفسك.' } }
+    ],
+    note: { en: 'Picture from the deck, page 3.', ar: 'الصورة من العرض، صفحة 3.' } },
+
+  { id: 'leadin', type: 'phrases', src: 'deck-t',
+    title: { en: 'Six things people do after class', ar: 'ستة أشياء يفعلها الناس بعد الحصة' },
+    lead: { en: 'In pairs, think of six things that people can do after class or after work. Here are six from the deck. The example sentences are written for this session.', ar: 'في أزواج، فكّروا في ستة أشياء يمكن أن يفعلها الناس بعد الحصة أو بعد العمل. هذه ستة من العرض، والأمثلة مكتوبة لهذه الجلسة.' },
+    items: [
+      { en: 'go straight home', ar: 'يعود مباشرة إلى البيت', ex: 'After class I usually go straight home.' },
+      { en: 'meet a friend for dinner', ar: 'يقابل صديقاً على العشاء', ex: 'Sometimes I meet a friend for dinner near the school.' },
+      { en: 'hang out with friends', ar: 'يتسكع مع الأصدقاء', ex: 'On Thursday I hang out with friends from work.' },
+      { en: 'go to the gym', ar: 'يذهب إلى الجيم', ex: 'He goes to the gym in the morning before class.' },
+      { en: 'go shopping', ar: 'يذهب للتسوق', ex: 'We sometimes go shopping at the weekend.' },
+      { en: 'take a short break', ar: 'يأخذ راحة قصيرة', ex: 'I take a short break after work, then I study.' }
+    ] },
+
+  { id: 'grammar', type: 'grammar', src: 'deck-t',
+    title: { en: 'Grammar: asking questions in two ways', ar: 'القواعد: السؤال بطريقتين' },
+    lead: { en: 'Stan asks a clear question, then a second question that is softer: "Do you go straight home?" and then "I mean, do you go somewhere nice?" The second question gives the other person room to answer.', ar: 'يطرح ستان سؤالاً واضحاً، ثم سؤالاً ثانياً ألطف: Do you go straight home? ثم I mean, do you go somewhere nice? السؤال الثاني يترك للشخص مساحة للإجابة.' },
+    rows: [
+      { q: 'So what do you do after class?', a: 'A general question about your routine.' },
+      { q: 'Do you go straight home?', a: 'A yes or no question with one clear idea.' },
+      { q: 'I mean, do you go somewhere nice?', a: 'The softer second question, with I mean before it.' },
+      { q: 'Where do you go?', a: 'A question word question: Where, When, Who, What, How often.' },
+      { q: 'What do you do for a living?', a: 'A polite way to ask about someone\'s job.' },
+      { q: 'Do you have a favorite restaurant?', a: 'A yes or no question about a place.' },
+      { q: 'How often do you go shopping?', a: 'A question about frequency.' }
+    ],
+    rules: [
+      { en: 'Question word first, then do or does, then the person, then the verb: "Where do you go?", "Where does she work?"', ar: 'كلمة السؤال أولاً، ثم do أو does، ثم الشخص، ثم الفعل: Where do you go? وWhere does she work?' },
+      { en: 'The second question can begin with "I mean,": "I mean, do you go somewhere nice?" It sounds friendly, not direct.', ar: 'يمكن أن يبدأ السؤال الثاني بـ I mean: I mean, do you go somewhere nice? فيبدو ودوداً وغير مباشر.' },
+      { en: 'Ask about a job with "What do you do for a living?" It is more polite than "What is your job?"', ar: 'اسأل عن العمل بـ What do you do for a living? فهي ألطف من What is your job?' }
+    ],
+    noteSrc: { en: 'Question frames from the deck, pages 3 and 47. The explanations are written for this session.', ar: 'أطر الأسئلة من العرض صفحتي 3 و47، والشرح مكتوب لهذه الجلسة.' } },
+
+  { id: 'pics2', type: 'pics', src: 'deck',
+    title: { en: 'Match the two questions', ar: 'وصّل السؤالين' },
+    lead: { en: 'Exercise D. Match the first question (1 to 8) to a good second question (a to h). Listen and check, then practise the pairs with a partner.', ar: 'التمرين D. وصّل السؤال الأول (1 إلى 8) بسؤال ثانٍ مناسب (a إلى h). اسمع وتحقق، ثم تدرّب على الأزواج مع زميل.' },
+    figs: [
+      { img: 'img-s3-image6.jpg',
+        cap: { en: 'Exercise D and the pair work that follows it, from the deck, page 47.', ar: 'التمرين D والعمل الثنائي بعده، من العرض صفحة 47.' } }
+    ] },
+
+  { id: 'class', type: 'class', src: 'deck',
+    title: { en: 'In class: discuss with a partner', ar: 'في الحصة: ناقش مع زميلك' },
+    lead: { en: 'You will do this in pairs in the live session. Read the questions now so you are ready.', ar: 'ستفعل هذا في أزواج في الحصة. اقرأ الأسئلة الآن لتكون مستعداً.' },
+    ask: [
+      'What do you do for lunch? Do you take a short break?',
+      'What do you do after class? I mean, do you have a job in the evening?',
+      'How often do you go shopping? I mean, do you go every weekend?',
+      'Do you go to the gym in the mornings? I mean, do you exercise before class?',
+      'Who do you hang out with from work? I mean, do you have friends from work?',
+      'How often do you usually get home after work? Do you take the subway or bus?',
+      'What is your favorite restaurant? Do you have a favorite?',
+      'Do you ever feel tired after class? I mean, do you need coffee?'
+    ],
+    tell: ['Tell the class about your partner: what does your partner do after class?', 'Which answer from your partner surprised you?'] },
+
+  { id: 'home', type: 'home', src: 'deck',
+    title: { en: 'Tasks at home', ar: 'مهام المنزل' },
+    days: [
+      { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
+        { en: 'Workbook pages 44, 45 and 46.', ar: 'كتاب التمارين صفحات 44 و45 و46.' },
+        { en: 'Watch this grammar lesson about asking questions.', ar: 'شاهد درس القواعد هذا عن طرح الأسئلة.', link: 'https://www.youtube.com/watch?v=R0j9KiW_uBo', linkLabel: { en: 'Open the video', ar: 'افتح الفيديو' } }
+      ] },
+      { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
+        { en: 'Workbook pages 47, 48 and 49.', ar: 'كتاب التمارين صفحات 47 و48 و49.' },
+        { en: 'Shadowing: listen again and speak with the recording.', ar: 'التظليل الصوتي: اسمع مرة أخرى وتحدث مع التسجيل.' },
+        { en: 'Write five questions you can ask a friend after class.', ar: 'اكتب خمسة أسئلة يمكن أن تسألها لصديق بعد الحصة.' }
+      ] }
+    ] }
+];
+
+/* ---------- 2. PRACTICE BANK ---------- */
+const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, ar });
+const fl = (id, ctx, q, acc, why, ar) => ({ id, kind: 'fill', ctx, q, acc, why, ar });
+window.PRACTICE = {
+  pass: 0.7, draw: 15,
+  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
+  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
+  bank: [
+    mc('g1', 'After class', '___ do you do after class? "I usually go home."', ['What', 'Where', 'When', 'Who'], 0,
+      'The answer describes an activity, so the question word is What.', 'الإجابة تصف نشاطاً، فكلمة السؤال هي What.'),
+    mc('g2', 'Two ways', 'Which is the softer second question?', ['I mean, do you go somewhere nice?', 'Where you go?', 'You go somewhere nice?', 'Do you go somewhere nice you?'], 0,
+      'The second question starts with "I mean," and keeps the question word order.', 'السؤال الثاني يبدأ بـ I mean ويحافظ على ترتيب السؤال.'),
+    mc('g3', 'Question form', 'Where ___ she work?', ['does', 'do', 'is', 'are'], 0,
+      'She is one person, so we use does, and the verb stays work.', 'she شخص واحد، لذلك نستخدم does، والفعل يبقى work.'),
+    mc('g4', 'Question form', 'How often ___ you go shopping?', ['do', 'does', 'are', 'is'], 0,
+      'You takes do.', 'مع you نستخدم do.'),
+    mc('g5', 'Question words', '___ do you hang out with? "With my friends from work."', ['Who', 'Where', 'When', 'How often'], 0,
+      'The answer is a person, so the question word is Who. With stays at the end.', 'الإجابة شخص، فكلمة السؤال Who، وwith تبقى في الآخر.'),
+    mc('g6', 'Question words', '___ does it take you to get home? "About thirty minutes."', ['How long', 'How many', 'How often', 'How much'], 0,
+      'The answer is a length of time, so How long.', 'الإجابة مدة زمنية، فالسؤال How long.'),
+    mc('g7', 'Jobs', 'What do you do ___ a living?', ['for', 'to', 'at', 'with'], 0,
+      'The fixed phrase is "for a living".', 'التعبير الثابت هو for a living.'),
+    mc('g8', 'Short answers', 'Do you have a favorite restaurant?', ['Yes, I do.', 'Yes, I have.', 'Yes, I am.', 'Yes, I does.'], 0,
+      'The question uses do, so the short answer uses do.', 'السؤال يستخدم do، فالإجابة القصيرة تستخدم do.'),
+    mc('g9', 'Follow-up', 'Do you go to the gym? I mean, do you ___ before class?', ['exercise', 'exercises', 'exercising', 'exercised'], 0,
+      'After do the verb has no ending: do you exercise.', 'بعد do لا يأخذ الفعل نهاية: do you exercise.'),
+    mc('g10', 'Polite questions', 'Which question is clear but not too direct?', ['Do you have a job in the evening?', 'Why are you so tired?', 'How much money do you make?', 'Are you poor?'], 0,
+      'A yes or no question about the evening is clear and gives the other person room. Questions about money are too direct.', 'سؤال نعم أو لا عن المساء واضح ويترك مساحة، أما الأسئلة عن المال فمباشرة جداً.'),
+    mc('g11', 'Question form', 'How often ___ he get home after work?', ['does', 'do', 'is', 'are'], 0,
+      'He is one person, so we use does, and get stays without -s.', 'he شخص واحد، فنستخدم does، وget تبقى بدون s.'),
+    mc('g12', 'Meaning', '"I go straight home" means…', ['I go home and stop nowhere.', 'I go home very late.', 'I go to a friend\'s house.', 'I walk home slowly.'], 0,
+      'Straight home means with no stops on the way.', 'straight home تعني بدون توقف في الطريق.'),
+    mc('v1', 'Vocabulary', 'The food is good and it is ___. Only twenty pounds.', ['cheap', 'expensive', 'terrible', 'free'], 0,
+      'A low price is cheap.', 'السعر المنخفض يعني cheap.'),
+    mc('v2', 'Vocabulary', 'The food is good but the ___ is terrible. The waiter is very slow.', ['service', 'menu', 'price', 'kitchen'], 0,
+      'Service is how the waiters work with you.', 'service هي طريقة تعامل الجرسونات معك.'),
+    mc('v3', 'Vocabulary', 'He works in a restaurant. He is a ___.', ['server', 'teacher', 'driver', 'doctor'], 0,
+      'A server takes the food to the tables.', 'server هو من يحمل الطعام إلى الطاولات.'),
+    mc('v4', 'Vocabulary', 'I ___ out with my friends from work on Thursday.', ['hang', 'go', 'meet', 'take'], 0,
+      'The fixed phrase is "hang out with".', 'التعبير الثابت هو hang out with.'),
+    mc('v5', 'Vocabulary', 'I go to the ___ in the mornings to exercise.', ['gym', 'shop', 'bank', 'office'], 0,
+      'The gym is the place for exercise.', 'gym هو مكان التمرين.'),
+    mc('v6', 'Vocabulary', 'I take the ___ home. It is faster than the bus.', ['subway', 'taxi', 'plane', 'bike'], 0,
+      'The subway is the underground train.', 'subway هو المترو.'),
+    mc('v7', 'Vocabulary', 'Do you know Fabio\'s? It is a ___.', ['restaurant', 'school', 'gym', 'station'], 0,
+      'Fabio\'s serves food: the food is good and the service is terrible, so it is a restaurant.', 'في فابيوز طعام وجودة خدمة، فهو مطعم.'),
+    mc('v8', 'Vocabulary', 'I take a short ___ after class, then I study.', ['break', 'trip', 'walk', 'call'], 0,
+      'A short break is a short rest.', 'break هي راحة قصيرة.'),
+    fl('v9', 'Vocabulary', 'After class I go s___ home. I stop nowhere.', ['straight'], 'Straight home: with no stops.', 'straight home: بدون توقف.'),
+    fl('v10', 'Vocabulary', 'The food is cheap but the s___ is terrible.', ['service'], 'Service: how the waiters work with you.', 'service: تعامل الجرسونات.'),
+    fl('v11', 'Vocabulary', 'He is a s___ in a restaurant.', ['server'], 'A server works with the tables.', 'server يعمل مع الطاولات.'),
+    fl('v12', 'Vocabulary', 'What do you do for a l___?', ['living'], 'For a living asks about your job.', 'for a living تسأل عن العمل.'),
+    mc('v13', 'Vocabulary', 'Do you have a ___ restaurant? "Yes, Fabio\'s."', ['favorite', 'famous', 'funny', 'free'], 0,
+      'Your favourite is the one you like best.', 'favorite هو الذي تحبه أكثر.'),
+    mc('g13', 'Question words', '___ do you usually get home after work? "At about seven."', ['When', 'Where', 'Who', 'What'], 0,
+      'The answer is a time, so the question word is When.', 'الإجابة وقت، فكلمة السؤال When.'),
+    mc('g14', 'Two ways', 'Do you go to the gym in the mornings? I mean, do you ___ before class?', ['exercise', 'exercises', 'exercising', 'to exercise'], 0,
+      'After do the verb has no ending.', 'بعد do لا نهاية للفعل.')
+  ]
+};
+
+/* ---------- 3. LISTENING ---------- */
+window.LISTEN = {
+  title: { en: 'Listening: Gabby and Stan', ar: 'الاستماع: جابي وستان' },
+  lead: { en: 'Gabby and Stan talk after class. Listen once for the five questions below, then listen again and read the conversation in your book.', ar: 'تتحدث جابي وستان بعد الحصة. اسمع مرة واحدة للأسئلة الخمسة أدناه، ثم اسمع مرة أخرى واقرأ المحادثة في كتابك.' },
+  src: { en: 'The recording and the questions are from the deck, pages 47 and 48.', ar: 'التسجيل والأسئلة من العرض صفحتي 47 و48.' },
+  people: { Gabby: { en: 'Gabby', ar: 'جابي' }, Stan: { en: 'Stan', ar: 'ستان' } },
+  points: [
+    { id: 'p1',
+      head: { en: 'Listen for the situation first', ar: 'اسمع الموقف أولاً' },
+      body: { en: 'You do not need every word. First answer: who is talking, and what are they talking about? Then read the conversation in your book and check.', ar: 'لا تحتاج كل كلمة. أجب أولاً: من يتحدث، وعن ماذا؟ ثم اقرأ المحادثة في كتابك وتحقق.' },
+      phrase: 'two people, after class, about the evening',
+      careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s3-media1.mp3' },
+      natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s3-media1.mp3' },
+      where: { en: 'Listen to the whole conversation here, then read it in your book on page 48.', ar: 'اسمع المحادثة كلها هنا، ثم اقرأها في كتابك صفحة 48.' } },
+    { id: 'p2',
+      head: { en: 'Listen for the two ways of asking', ar: 'اسمع طريقتَي السؤال' },
+      body: { en: 'The second time, listen for Stan\'s second question: "I mean, do you go somewhere nice?" Notice how he asks the same idea twice, in two ways.', ar: 'في المرة الثانية اسمع سؤال ستان الثاني: I mean, do you go somewhere nice? لاحظ كيف يسأل الفكرة نفسها مرتين بطريقتين.' },
+      phrase: 'I mean, do you go somewhere nice?',
+      careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s3-media1.mp3' },
+      natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s3-media1.mp3' },
+      where: { en: 'The pairs of questions are in exercise D in your book, page 47.', ar: 'أزواج الأسئلة في التمرين D في كتابك صفحة 47.' } }
+  ],
+  dlg: {
+    audio: 'au-s3-media1.mp3',
+    note: { en: 'Two speakers, Stan and Gabby, after class. The conversation is printed in your book, page 48.', ar: 'متحدثان، ستان وجابي، بعد الحصة. المحادثة مطبوعة في كتابك صفحة 48.' },
+    lines: []
+  },
+  qs: [
+    { id: 'q1', item: 'people',
+      q: { en: 'How many people speak?', ar: 'كم شخصاً يتحدث؟' },
+      o: ['Two people', 'Three people', 'One person'], a: 0,
+      why: { en: 'Two people speak: Stan and Gabby.', ar: 'شخصان يتحدثان: ستان وجابي.' } },
+    { id: 'q2', item: 'usually',
+      q: { en: 'What does Gabby usually do after class?', ar: 'ماذا تفعل جابي عادة بعد الحصة؟' },
+      o: ['She goes straight home', 'She goes to the gym', 'She goes shopping'], a: 0,
+      why: { en: 'She says "Well, usually", answering "Do you go straight home?".', ar: 'تقول Well, usually رداً على Do you go straight home?' } },
+    { id: 'q3', item: 'sometimes',
+      q: { en: 'What does she sometimes do?', ar: 'وماذا تفعل أحياناً؟' },
+      o: ['She meets a friend for dinner', 'She meets her teacher', 'She goes to the cinema'], a: 0,
+      why: { en: '"Sometimes I meet a friend for dinner."', ar: 'تقول Sometimes I meet a friend for dinner.' } },
+    { id: 'q4', item: 'place',
+      q: { en: 'What is Fabio\'s?', ar: 'ما هو فابيوز؟' },
+      o: ['A restaurant', 'A gym', 'A cinema'], a: 0,
+      why: { en: 'Gabby says the food is good and it is cheap, but the service is terrible, so Fabio\'s is a restaurant.', ar: 'تقول جابي إن الطعام جيد ورخيص لكن الخدمة سيئة، ففابيوز مطعم.' } },
+    { id: 'q5', item: 'job',
+      q: { en: 'Where does Stan work, and what does he do?', ar: 'أين يعمل ستان، وماذا يعمل؟' },
+      o: ['At Fabio\'s, as a server', 'At a school, as a teacher', 'At a gym, as a trainer'], a: 0,
+      why: { en: '"Well, actually, I work there. I\'m a server."', ar: 'يقول Well, actually, I work there. I\'m a server.' } }
+  ]
+};
+
+/* ---------- 4. READING (written for this session) ---------- */
+window.READING = {
+  pass: 0.6,
+  title: { en: 'Three evenings after work', ar: 'ثلاث أمسيات بعد العمل' },
+  text: [
+    'Nadia works in a bank. She finishes at four, and she usually goes straight home because she studies in the evening. Sometimes she meets a friend for dinner first, but only on Thursday, when the class is late. "I need a short break before I study," she says.',
+    'Karim is a server in a small restaurant near the station. He starts at five, so he goes to the gym in the morning, before work. He hardly ever goes shopping, and he never goes to the cinema during the week. On Sunday he hangs out with friends from the restaurant.',
+    'Samir works from home. He does not take the subway every day, only twice a week, when he goes to the office. He usually gets home at seven, and then he takes a short break and calls his sister. "I sometimes go shopping at night," he says. "The shops are quiet then."',
+    'The three friends meet once a month. Nadia asks the questions, because she is not too direct: "Do you have a job in the evening? I mean, do you work late?" Karim laughs. "I work every evening," he says. "I am a server."'
+  ],
+  qs: [
+    { id: 'r1', q: 'Why does Nadia usually go straight home?', o: ['She studies in the evening.', 'She has no friends near work.', 'She works at night.', 'She does not like restaurants.'], a: 0,
+      why: { en: 'The text says she goes straight home because she studies in the evening.', ar: 'النص يقول إنها تعود مباشرة لأنها تدرس في المساء.' } },
+    { id: 'r2', q: 'When does Nadia meet a friend for dinner?', o: ['On Thursday', 'Every evening', 'On Sunday', 'On Saturday'], a: 0,
+      why: { en: 'She meets a friend only on Thursday, when the class is late.', ar: 'تقابل صديقاً يوم الخميس فقط، حين تتأخر الحصة.' } },
+    { id: 'r3', q: 'What does Karim do before work?', o: ['He goes to the gym.', 'He goes shopping.', 'He studies.', 'He calls his sister.'], a: 0,
+      why: { en: 'He starts at five, so he goes to the gym in the morning before work.', ar: 'يبدأ الخامسة، فيذهب إلى الجيم صباحاً قبل العمل.' } },
+    { id: 'r4', q: 'How often does Samir take the subway?', o: ['Twice a week', 'Every day', 'Never', 'Once a month'], a: 0,
+      why: { en: 'He takes the subway only twice a week, when he goes to the office.', ar: 'يأخذ المترو مرتين في الأسبوع فقط، حين يذهب إلى المكتب.' } },
+    { id: 'r5', q: 'Why does Nadia ask the questions?', o: ['Because she is not too direct.', 'Because she is a teacher.', 'Because Karim asks her to.', 'Because Samir is quiet.'], a: 0,
+      why: { en: 'The text says she asks the questions because she is not too direct.', ar: 'النص يقول إنها تسأل لأنها ليست مباشرة جداً.' } },
+    { id: 'r6', q: 'What do the three friends do once a month?', o: ['They meet.', 'They go shopping.', 'They study together.', 'They go to the gym.'], a: 0,
+      why: { en: 'The last paragraph says the three friends meet once a month.', ar: 'الفقرة الأخيرة تقول إن الأصدقاء الثلاثة يلتقون مرة كل شهر.' } }
+  ],
+  personal: {
+    q: { en: 'Think about your evening after class or after work. What do you usually do, and what do you sometimes do? Write 3 or 4 sentences.', ar: 'فكّر في مسائك بعد الحصة أو بعد العمل. ماذا تفعل عادة، وماذا تفعل أحياناً؟ اكتب 3 أو 4 جمل.' },
+    minWords: 25,
+    model: 'After class I usually go straight home. I take a short break, and then I study for one hour. Sometimes I meet a friend for dinner near the school. I hardly ever go shopping during the week.'
+  }
+};
+
+/* ---------- 5. WRITING ---------- */
+window.WRITING = {
+  sentences: 8, minWords: 60, needPhrases: 3,
+  prompt: { en: 'Write a paragraph of eight sentences about what you do after class or after work.', ar: 'اكتب فقرة من ثماني جمل عن ما تفعله بعد الحصة أو بعد العمل.' },
+  help: [
+    { en: 'Say what you usually do first, then what you sometimes do.', ar: 'قل ما تفعله عادة أولاً، ثم ما تفعله أحياناً.' },
+    { en: 'Use at least three of these: go straight home, meet a friend, hang out with, take a short break, go to the gym, go shopping.', ar: 'استخدم ثلاثة على الأقل من: go straight home وmeet a friend وhang out with وtake a short break وgo to the gym وgo shopping.' },
+    { en: 'Finish with one question you can ask a friend about their evening.', ar: 'اختم بسؤال يمكن أن تسأله لصديق عن مسائه.' }
+  ],
+  starters: ['After class I usually …', 'Sometimes I …', 'I hardly ever …', 'I take a short break and then …', 'On Thursday I …'],
+  phrases: ['go straight home', 'meet a friend', 'for dinner', 'hang out with', 'take a short break', 'go to the gym', 'go shopping', 'get home', 'take the subway', 'usually', 'sometimes', 'hardly ever', 'never', 'after class', 'after work'],
+  model: [
+    'After class I usually go straight home.',
+    'I get home at about five o\'clock.',
+    'I take a short break and I drink something.',
+    'Then I study English for one hour.',
+    'Sometimes I meet a friend for dinner near the school.',
+    'On Thursday I hang out with friends from work.',
+    'I hardly ever go shopping during the week, because the shops are full.',
+    'Do you have a job in the evening? I mean, what do you do after class?'
+  ]
+};
+
+/* ---------- 6. SPEAKING ---------- */
+window.SPEAKING = {
+  minSeconds: 20, fastSeconds: 5,
+  qs: [
+    { id: 's1', q: 'What do you do after class? Do you go straight home?',
+      use: ['After class I usually …', 'I go straight home because …'] },
+    { id: 's2', q: 'What do you do for lunch? Do you take a short break?',
+      use: ['For lunch I usually …', 'I take a short break and …'] },
+    { id: 's3', q: 'How often do you go shopping? I mean, do you go every weekend?',
+      use: ['I go shopping …', 'I hardly ever go because …'] },
+    { id: 's4', q: 'Who do you hang out with? I mean, do you have friends from work or from class?',
+      use: ['I hang out with …', 'I have friends from …'] },
+    { id: 's5', q: 'How often do you get home after work? Do you take the subway or bus?',
+      use: ['I get home at …', 'I take the …'] },
+    { id: 's6', q: 'Do you ever feel tired after class? I mean, do you need coffee?',
+      use: ['I sometimes feel tired because …', 'I need …'] }
+  ]
+};
+
+/* ---------- 7. SHADOWING ---------- */
+window.SHADOW = {
+  minTakes: 1,
+  lines: [
+    { id: 'l01', who: 'Stan and Gabby', text: 'The whole conversation, from the beginning to the end.', audio: 'au-s3-media1.mp3',
+      tip: { en: 'Play the recording and speak with it at the same time, like a shadow. Copy the music of the questions, not only the words. One full take is enough.', ar: 'شغّل التسجيل وتحدث معه في نفس الوقت كالظل. قلّد نغمة الأسئلة لا الكلمات فقط. تسجيل واحد كامل يكفي.' } }
+  ],
+  src: { en: 'The recording is the same conversation you heard in Listening, from the deck.', ar: 'التسجيل هو نفس المحادثة التي سمعتها في الاستماع، من العرض.' }
+};
+
+/* ---------- 8. PREPARATION FOR SESSION 4 ---------- */
+window.PREP = {
+  next: 4,
+  vocab: [
+    { en: 'I mean, …', ar: 'أعني، …', pct: 100, ex: 'Do you go to the gym? I mean, do you exercise before class?', src: 'deck-t' },
+    { en: 'for a living', ar: 'لكسب العيش', pct: 90, ex: 'What do you do for a living?', src: 'deck-t' },
+    { en: 'hang out with', ar: 'يتسكع مع', pct: 80, ex: 'I hang out with friends from work.', src: 'deck-t' },
+    { en: 'straight home', ar: 'مباشرة إلى البيت', pct: 70, ex: 'I go straight home after class.', src: 'deck-t' },
+    { en: 'take a break', ar: 'يأخذ راحة', pct: 60, ex: 'I take a short break, then I study.', src: 'deck-t' }
+  ],
+  errorNote: { en: 'After do or does the verb has no ending: "Do you exercise?", not "Do you exercises?". And keep the question word order: "Where do you go?", not "Where you go?".', ar: 'بعد do أو does لا نهاية للفعل: Do you exercise? وليس Do you exercises?. واحفظ ترتيب السؤال: Where do you go? وليس Where you go?.' },
+  quiz: [
+    { id: 'q1', q: 'Which is the softer second question?', o: ['I mean, do you go somewhere nice?', 'Where you go?', 'You go somewhere nice?', 'Do you go nice?'], a: 0,
+      why: { en: 'The softer question starts with "I mean," and keeps the question word order.', ar: 'السؤال الألطف يبدأ بـ I mean ويحافظ على ترتيب السؤال.' } },
+    { id: 'q2', q: 'Where ___ she work?', o: ['does', 'do', 'is', 'are'], a: 0,
+      why: { en: 'She is one person, so we use does.', ar: 'she شخص واحد، فنستخدم does.' } },
+    { id: 'q3', q: 'What do you do ___ a living?', o: ['for', 'to', 'at', 'with'], a: 0,
+      why: { en: 'The fixed phrase is "for a living".', ar: 'التعبير الثابت هو for a living.' } },
+    { id: 'q4', q: 'Which question is clear but not too direct?', o: ['Do you have a job in the evening?', 'How much money do you make?', 'Why are you so tired?', 'Are you poor?'], a: 0,
+      why: { en: 'A yes or no question about the evening is clear and leaves room for the other person.', ar: 'سؤال نعم أو لا عن المساء واضح ويترك مساحة للشخص.' } }
+  ],
+  pass: 0.75,
+  readingTitle: { en: 'Listen again: Gabby and Stan', ar: 'اسمع مرة أخرى: جابي وستان' },
+  dialogue: [
+    { who: 'Stan and Gabby', text: 'Listen again to the conversation from this session before the next class. Listen for the two ways of asking: the clear question, then the softer one with "I mean,".', audio: 'au-s3-media1.mp3' }
+  ],
+  marks: ['I mean, …', 'for a living', 'hang out with', 'straight home', 'take a break'],
+  readQ: { q: 'In the conversation, which words introduce Stan\'s second question?', o: ['I mean,', 'By the way,', 'For example,', 'In fact,'], a: 0,
+    why: { en: 'He says "I mean, do you go somewhere nice?".', ar: 'يقول I mean, do you go somewhere nice?.' } },
+  videoQs: [],
+  video: {}
+};
