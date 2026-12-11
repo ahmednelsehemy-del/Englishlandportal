@@ -36,7 +36,7 @@
       wlH1: 'English, in the order your class actually runs.', wlLead: 'Sixteen levels, A1 to B2. A lecture opens after the live class, so nobody works ahead.',
       wlSignin: 'Sign in', wlFoot: 'Your teacher gives you your login.',
       lgH1: 'Sign in', lgSub: 'Use the ID and password your teacher gave you.', lgId: 'Your ID', lgPass: 'Password', lgGo: 'Sign in', lgErr: 'That ID and password did not match. Check them and try again.', lgNeed: 'Write your ID and password.',
-      hbHi: 'Welcome back', hbNext: 'Next', hbGo: 'Continue', hbClass: 'Your class', hbCourse: 'Course', hbGroup: 'Group', hbSchedule: 'Class time', hbTeacher: 'Teacher', hbProgress: '{n} of 9 parts done', hbSync: 'Saved here, sending…', hbOffline: 'Saved here. It will send when you are back online.', hbAll: 'You finished this session.', hbPath: 'Your path', hbTeacher2: 'Teacher screen', hbNone: 'Nothing to open yet', hbNoneBody: 'Your level does not have a lecture on the platform yet. The lecture built so far is Level 2, Session 1.', hbPreview: 'Open Level 2, Session 1', hbPreviewOn: 'Preview: Level {l}, Session {n}. Your own level is not built yet.',
+      hbHi: 'Welcome back', hbNext: 'Next', hbGo: 'Continue', hbClass: 'Your class', hbCourse: 'Course', hbGroup: 'Group', hbSchedule: 'Class time', hbTeacher: 'Teacher', hbProgress: '{n} of 9 parts done', hbPay: 'Payment', hbSync: 'Saved here, sending…', hbOffline: 'Saved here. It will send when you are back online.', hbAll: 'You finished this session.', hbPath: 'Your path', hbTeacher2: 'Teacher screen', hbNone: 'Nothing to open yet', hbNoneBody: 'Your level does not have a lecture on the platform yet. The lecture built so far is Level 2, Session 1.', hbPreview: 'Open Level 2, Session 1', hbPreviewOn: 'Preview: Level {l}, Session {n}. Your own level is not built yet.',
       pthTitle: 'Your path to B2', pthSub: 'Sixteen levels. Four in each band.', pthNow: 'You are here', lvl: 'Level', sess: 'Session',
       stOpen: 'Open', stLocked: 'Locked', stDone: 'Done', stDeck: 'Not built yet', stNone: 'No material yet', stWhy: 'Opens after the session before it',
       sesTitle: 'Session', sesBack: 'Path', sesNotOpen: 'Your teacher has not opened this lecture yet.', sesLocked: 'This session has no material on the platform yet.', sesStageLocked: 'Finish "{s}" first.', sesParts: '{n} of 9 parts done',
@@ -55,7 +55,7 @@
       wlH1: 'إنجليزي بترتيب حصتك.', wlLead: 'ستة عشر مستوى من A1 إلى B2. تُفتح المحاضرة بعد الحصة المباشرة حتى لا يتقدم أحد.',
       wlSignin: 'تسجيل الدخول', wlFoot: 'معلمك هو من يعطيك بيانات الدخول.',
       lgH1: 'تسجيل الدخول', lgSub: 'استخدم الـ ID وكلمة المرور من معلمك.', lgId: 'الـ ID', lgPass: 'كلمة المرور', lgGo: 'دخول', lgErr: 'الـ ID أو كلمة المرور غير صحيحة. راجعها وحاول مرة أخرى.', lgNeed: 'اكتب الـ ID وكلمة المرور.',
-      hbHi: 'أهلاً بعودتك', hbNext: 'التالي', hbGo: 'متابعة', hbClass: 'فصلك', hbCourse: 'الكورس', hbGroup: 'المجموعة', hbSchedule: 'موعد الحصة', hbTeacher: 'المعلم', hbProgress: 'أُنجز {n} من 9 أجزاء', hbSync: 'محفوظ هنا، جارٍ الإرسال…', hbOffline: 'محفوظ هنا. سيُرسل عند عودة الاتصال.', hbAll: 'أنهيت هذه الجلسة.', hbPath: 'المسار', hbTeacher2: 'شاشة المعلم', hbNone: 'لا يوجد ما يُفتح بعد', hbNoneBody: 'مستواك ليس له محاضرة على المنصة بعد. المحاضرة المبنية حتى الآن هي المستوى 2، الجلسة 1.', hbPreview: 'افتح المستوى 2، الجلسة 1', hbPreviewOn: 'معاينة: المستوى {l}، الجلسة {n}. مستواك لم يُبنَ بعد.',
+      hbHi: 'أهلاً بعودتك', hbNext: 'التالي', hbGo: 'متابعة', hbClass: 'فصلك', hbCourse: 'الكورس', hbGroup: 'المجموعة', hbSchedule: 'موعد الحصة', hbTeacher: 'المعلم', hbProgress: 'أُنجز {n} من 9 أجزاء', hbPay: 'الدفع', hbSync: 'محفوظ هنا، جارٍ الإرسال…', hbOffline: 'محفوظ هنا. سيُرسل عند عودة الاتصال.', hbAll: 'أنهيت هذه الجلسة.', hbPath: 'المسار', hbTeacher2: 'شاشة المعلم', hbNone: 'لا يوجد ما يُفتح بعد', hbNoneBody: 'مستواك ليس له محاضرة على المنصة بعد. المحاضرة المبنية حتى الآن هي المستوى 2، الجلسة 1.', hbPreview: 'افتح المستوى 2، الجلسة 1', hbPreviewOn: 'معاينة: المستوى {l}، الجلسة {n}. مستواك لم يُبنَ بعد.',
       pthTitle: 'طريقك إلى B2', pthSub: 'ستة عشر مستوى، أربعة في كل نطاق.', pthNow: 'أنت هنا', lvl: 'المستوى', sess: 'الجلسة',
       stOpen: 'مفتوحة', stLocked: 'مغلقة', stDone: 'تم', stDeck: 'لم تُبنَ بعد', stNone: 'لا يوجد محتوى بعد', stWhy: 'تفتح بعد الجلسة التي قبلها',
       sesTitle: 'الجلسة', sesBack: 'المسار', sesNotOpen: 'معلمك لم يفتح هذه المحاضرة بعد.', sesLocked: 'هذه الجلسة ليس لها محتوى على المنصة بعد.', sesStageLocked: 'أنهِ "{s}" أولاً.', sesParts: 'أُنجز {n} من 9 أجزاء',
@@ -315,6 +315,8 @@
       (s.group ? '<li><b>' + t('hbGroup') + '</b><span>' + esc(s.group) + '</span></li>' : '') +
       (s.schedule ? '<li><b>' + t('hbSchedule') + '</b><span>' + esc(s.schedule) + '</span></li>' : '') +
       (s.teacher ? '<li><b>' + t('hbTeacher') + '</b><span>' + esc(s.teacher) + '</span></li>' : '') +
+      /* his own payment status, exactly as the sheet has it. Only on the student's own screen, never in a list. */
+      (s.payment ? '<li><b>' + t('hbPay') + '</b><span>' + esc(s.payment) + '</span></li>' : '') +
       '</ul></section>' +
       '<div class="el-actions"><a class="btn ghost" href="#/path">' + icon('chart') + '<span>' + t('hbPath') + '</span></a></div>' +
       '</main>';
