@@ -190,8 +190,8 @@ window.PRACTICE = {
 /* ---------- 3. LISTENING ---------- */
 window.LISTEN = {
   title: { en: 'Listening: Mandy and Eric', ar: 'الاستماع: ماندى وإريك' },
-  lead: { en: 'Mandy and Eric are at home. Listen once for the four questions below, then listen again in class and choose the frequency words on the deck page.', ar: 'ماندى وإريك في البيت. اسمع مرة واحدة للأسئلة الأربعة، ثم اسمع مرة أخرى في الحصة واختر ظروف التكرار في صفحة العرض.' },
-  src: { en: 'The recording and the four questions are from the deck, pages 14 and 15.', ar: 'التسجيل والأسئلة الأربعة من العرض، صفحتا 14 و15.' },
+  lead: { en: 'Mandy and Eric are at home. Listen once for the five questions below, then listen again in class and choose the frequency words on the deck page.', ar: 'ماندى وإريك في البيت. اسمع مرة واحدة للأسئلة الخمسة، ثم اسمع مرة أخرى في الحصة واختر ظروف التكرار في صفحة العرض.' },
+  src: { en: 'The recording and the five questions are from the deck, pages 14 and 15.', ar: 'التسجيل والأسئلة الخمسة من العرض، صفحتا 14 و15.' },
   people: { Mandy: { en: 'Mandy', ar: 'ماندى' }, Eric: { en: 'Eric', ar: 'إريك' } },
   points: [
     { id: 'p1',
