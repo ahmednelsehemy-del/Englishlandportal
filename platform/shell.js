@@ -46,6 +46,7 @@
       tRelSending: 'Sending to the sheet…', tRelSaved: 'Saved to the sheet:', tRelFailed: 'The sheet did not accept it. Try again.',
       tRelNoPass: 'Sign in again so your password is at hand for the sheet.', tRelGroup: 'Group', tRelLecture: 'Lecture',
       tTrk: 'Progress for this group', tTrkLoad: 'Show progress', tTrkParts: '{n} of 9 parts', tTrkBest: 'best {n}',
+      tGroupEmpty: 'No students in this group yet.', tGroupIn: 'In this group ({n})',
       tTrkNone: 'Nobody in this group has started this lecture yet.', tTrkWaiting: 'Loading from the sheet…', tTrkBad: 'The sheet did not answer.',
       signOut: 'Sign out', back: 'Back', soon: 'Coming', retry: 'Try again', none: 'Nothing yet', netErr: 'No connection to the school server right now.'
     },
@@ -64,6 +65,7 @@
       tRelSending: 'جارٍ الإرسال للشيت…', tRelSaved: 'تم الحفظ في الشيت:', tRelFailed: 'الشيت لم يقبل الطلب. جرّب تاني.',
       tRelNoPass: 'سجّل الدخول تاني عشان كلمة السر تكون متاحة للشيت.', tRelGroup: 'المجموعة', tRelLecture: 'المحاضرة',
       tTrk: 'تقدم المجموعة', tTrkLoad: 'اعرض التقدم', tTrkParts: '{n} من 9 أجزاء', tTrkBest: 'أفضل {n}',
+      tGroupEmpty: 'مفيش طلاب في المجموعة دي لسه.', tGroupIn: 'في المجموعة ({n})',
       tTrkNone: 'محدش في المجموعة بدأ المحاضرة دي لسه.', tTrkWaiting: 'جارٍ القراءة من الشيت…', tTrkBad: 'الشيت لم يجب.',
       signOut: 'خروج', back: 'رجوع', soon: 'قريباً', retry: 'حاول مرة أخرى', none: 'لا شيء بعد', netErr: 'لا اتصال بخادم المدرسة الآن.'
     }
@@ -366,7 +368,8 @@
         '<p class="muted">' + (meta.state === 'deck' ? t('stDeck') : t('sesLocked')) + '</p>' +
         '<a class="btn ghost" href="#/path">' + t('sesBack') + '</a></section></main>';
     }
-    if (!SH.preview() && !API.isReleased(LEVELS.course(lvl), SH.lectureKey(n))) { /* a preview walk opens any built session; a real student waits for the teacher */
+    const relKey = (auth() && auth().student && String(auth().student.group || '').trim()) || LEVELS.course(lvl);
+    if (!SH.preview() && !API.isReleased(relKey, SH.lectureKey(n))) { /* a preview walk opens any built session; a real student waits for the teacher */
       return head + '<main class="page"><section class="card pad"><h1 class="h3">' + esc(t('sesTitle')) + ' ' + n + '</h1>' +
         '<p class="muted">' + t('sesNotOpen') + '</p><a class="btn ghost" href="#/path">' + t('sesBack') + '</a></section></main>';
     }
@@ -399,13 +402,34 @@
     if (own) return own;
     try { return sessionStorage.getItem('el-plat-tid') || ''; } catch (e) { return ''; }
   };
-  SH.relCourses = () => {
-    const a = auth(); const out = {};
-    ((a && a.payload && a.payload.students) || []).forEach((s) => {
-      const c = String(s.course || s.Course || '').trim();
-      if (c) out[c] = (out[c] || 0) + 1;
+  /* The group list is his own: the same names the old admin screen filters by (payload.groups), with
+     each student's group spelling kept exactly as it is in the sheet. The level note beside a group is
+     the course its students are on. */
+  SH.relGroups = () => {
+    const a = auth(); const p = (a && a.payload) || {};
+    const by = {};
+    (p.students || []).forEach((s) => {
+      const g = String(s.group || '').trim(); if (!g) return;
+      const rec = by[g] || (by[g] = { n: 0, courses: {} });
+      rec.n++; const c = String(s.course || '').trim(); if (c) rec.courses[c] = 1;
     });
-    return Object.keys(out).sort().map((c) => ({ course: c, n: out[c] }));
+    const names = (Array.isArray(p.groups) && p.groups.length) ? p.groups.slice() : Object.keys(by);
+    return names.map((g) => {
+      const k = String(g || '').trim();
+      const rec = by[k] || { n: 0, courses: {} };
+      return { group: k, n: rec.n, courses: Object.keys(rec.courses) };
+    }).filter((x) => x.group);
+  };
+  SH.groupPeople = (group) => {
+    const a = auth();
+    return (((a && a.payload && a.payload.students) || []))
+      .filter((s) => String(s.group || '').trim() === String(group || '').trim());
+  };
+  SH.groupNamesHtml = (group) => {
+    if (!group) return '';
+    const people = SH.groupPeople(group);
+    if (!people.length) return '<p class="muted sm">' + t('tGroupEmpty') + '</p>';
+    return '<p class="muted xs">' + esc(t('tGroupIn', { n: people.length })) + ': ' + people.map((s) => esc(s.name || '')).join(' · ') + '</p>';
   };
   SH.relIsOpen = (course, lecture) => {
     const r = API.releases() || {}; const k = course + '|' + lecture;
@@ -413,13 +437,13 @@
     return String(lecture) === 'L1'; /* same fallback the student's gate uses */
   };
   SH.relHtml = () => {
-    const courses = SH.relCourses();
-    if (!SH.rel.course && courses.length) SH.rel.course = courses[0].course;
+    const groups = SH.relGroups();
+    if (!SH.rel.course && groups.length) SH.rel.course = groups[0].group;
     const course = SH.rel.course, lecture = SH.rel.lecture;
     const open = SH.relIsOpen(course, lecture);
     const hasPass = !!API.passFor(SH.teacherId());
-    const cOpts = courses.length
-      ? courses.map((c) => '<option value="' + esc(c.course) + '"' + (c.course === course ? ' selected' : '') + '>' + esc(c.course) + ' · ' + c.n + '</option>').join('')
+    const cOpts = groups.length
+      ? groups.map((g) => '<option value="' + esc(g.group) + '"' + (g.group === course ? ' selected' : '') + '>' + esc(g.group) + (g.courses.length ? ' · ' + esc(g.courses.join(', ')) : '') + '</option>').join('')
       : '<option value="">' + esc(t('none')) + '</option>';
     const lOpts = [1, 2, 3, 4, 5, 6, 7].map((n) => '<option value="L' + n + '"' + ('L' + n === lecture ? ' selected' : '') + '>' + esc(t('sesTitle')) + ' ' + n + '</option>').join('');
     return '<section class="card pad"><p class="eyebrow">' + t('tRelease') + '</p>' +
@@ -427,6 +451,7 @@
       '<div class="row"><label class="muted xs">' + t('tRelGroup') + '<select data-rel="course">' + cOpts + '</select></label>' +
       '<label class="muted xs">' + t('tRelLecture') + '<select data-rel="lecture">' + lOpts + '</select></label></div>' +
       '<p class="muted sm"><b>' + esc(course || '—') + ' · ' + esc(lecture) + '</b> · ' + (open ? t('tRelIsOpen') : t('tRelIsClosed')) + '</p>' +
+      SH.groupNamesHtml(course) +
       (hasPass ? '' : '<p class="muted sm">' + t('tRelNoPass') + '</p>') +
       '<div class="row"><button class="btn primary" type="button" data-act="release" data-yes="yes"' + (open || !hasPass || SH.rel.busy ? ' disabled' : '') + '>' + t('tRelOpen') + '</button>' +
       '<button class="btn ghost" type="button" data-act="release" data-yes="no"' + (!open || !hasPass || SH.rel.busy ? ' disabled' : '') + '>' + t('tRelClose') + '</button></div>' +
@@ -437,9 +462,11 @@
   SH.loadTracker = async () => {
     const a = auth(); if (!a || a.role === 'student') return;
     const course = SH.rel.course, lecture = SH.rel.lecture;
+    const g = (SH.relGroups().find((x) => x.group === course) || { courses: [] });
+    const apiCourse = g.courses[0] || course; /* task rows carry the course, not the group */
     SH.trk.busy = true; SH.trk.note = t('tTrkWaiting'); SH.render();
     let out = null;
-    try { out = await API.classProgress(course, lecture); } catch (e) { out = { error: 'network' }; }
+    try { out = await API.classProgress(apiCourse, lecture); } catch (e) { out = { error: 'network' }; }
     SH.trk.busy = false;
     if (!out || out.error) { SH.trk.rows = null; SH.trk.note = t('tTrkBad') + ' ' + ((out && out.error) || ''); SH.render(); return; }
     const by = {};
@@ -457,7 +484,7 @@
   SH.trkHtml = () => {
     const a = auth();
     const course = SH.rel.course, lecture = SH.rel.lecture;
-    const people = (((a && a.payload && a.payload.students) || [])).filter((x) => String(x.course || x.Course || '').trim() === course);
+    const people = SH.groupPeople(course);
     const loaded = SH.trk.rows && SH.trk.key === course + '|' + lecture;
     let list = '';
     if (!loaded) list = '<button class="btn ghost block" type="button" data-act="track"' + (SH.trk.busy ? ' disabled' : '') + '>' + t('tTrkLoad') + '</button>';
