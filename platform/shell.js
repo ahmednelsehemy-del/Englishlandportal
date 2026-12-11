@@ -45,6 +45,8 @@
       tRelOpen: 'Open for students', tRelClose: 'Close it', tRelIsOpen: 'open now', tRelIsClosed: 'closed now',
       tRelSending: 'Sending to the sheet…', tRelSaved: 'Saved to the sheet:', tRelFailed: 'The sheet did not accept it. Try again.',
       tRelNoPass: 'Sign in again so your password is at hand for the sheet.', tRelGroup: 'Group', tRelLecture: 'Lecture',
+      tTrk: 'Progress for this group', tTrkLoad: 'Show progress', tTrkParts: '{n} of 9 parts', tTrkBest: 'best {n}',
+      tTrkNone: 'Nobody in this group has started this lecture yet.', tTrkWaiting: 'Loading from the sheet…', tTrkBad: 'The sheet did not answer.',
       signOut: 'Sign out', back: 'Back', soon: 'Coming', retry: 'Try again', none: 'Nothing yet', netErr: 'No connection to the school server right now.'
     },
     ar: {
@@ -61,6 +63,8 @@
       tRelOpen: 'افتح للطلاب', tRelClose: 'أغلقها', tRelIsOpen: 'مفتوحة الآن', tRelIsClosed: 'مغلقة الآن',
       tRelSending: 'جارٍ الإرسال للشيت…', tRelSaved: 'تم الحفظ في الشيت:', tRelFailed: 'الشيت لم يقبل الطلب. جرّب تاني.',
       tRelNoPass: 'سجّل الدخول تاني عشان كلمة السر تكون متاحة للشيت.', tRelGroup: 'المجموعة', tRelLecture: 'المحاضرة',
+      tTrk: 'تقدم المجموعة', tTrkLoad: 'اعرض التقدم', tTrkParts: '{n} من 9 أجزاء', tTrkBest: 'أفضل {n}',
+      tTrkNone: 'محدش في المجموعة بدأ المحاضرة دي لسه.', tTrkWaiting: 'جارٍ القراءة من الشيت…', tTrkBad: 'الشيت لم يجب.',
       signOut: 'خروج', back: 'رجوع', soon: 'قريباً', retry: 'حاول مرة أخرى', none: 'لا شيء بعد', netErr: 'لا اتصال بخادم المدرسة الآن.'
     }
   };
@@ -428,6 +432,49 @@
       '<button class="btn ghost" type="button" data-act="release" data-yes="no"' + (!open || !hasPass || SH.rel.busy ? ' disabled' : '') + '>' + t('tRelClose') + '</button></div>' +
       (SH.rel.note ? '<p class="muted sm">' + esc(SH.rel.note) + '</p>' : '') + '</section>';
   };
+  /* the tracker: the sheet's own task rows for this group and lecture, never a made-up roster */
+  SH.trk = { rows: null, key: '', note: '', busy: false };
+  SH.loadTracker = async () => {
+    const a = auth(); if (!a || a.role === 'student') return;
+    const course = SH.rel.course, lecture = SH.rel.lecture;
+    SH.trk.busy = true; SH.trk.note = t('tTrkWaiting'); SH.render();
+    let out = null;
+    try { out = await API.classProgress(course, lecture); } catch (e) { out = { error: 'network' }; }
+    SH.trk.busy = false;
+    if (!out || out.error) { SH.trk.rows = null; SH.trk.note = t('tTrkBad') + ' ' + ((out && out.error) || ''); SH.render(); return; }
+    const by = {};
+    (out.rows || []).forEach((r) => {
+      const id = String(r.ID || r.id || '').trim(); if (!id) return;
+      const st = String(r.Stage || r.stage || '').trim().toLowerCase();
+      const done = String(r.Status || r.status || '').trim().toLowerCase() === 'done';
+      const rec = by[id] || (by[id] = { stages: {}, best: null });
+      if (done && st) rec.stages[st] = true;
+      const sc = Number(r.Score);
+      if (!isNaN(sc) && sc > 0) rec.best = Math.max(rec.best || 0, sc);
+    });
+    SH.trk.rows = by; SH.trk.key = course + '|' + lecture; SH.trk.note = ''; SH.render();
+  };
+  SH.trkHtml = () => {
+    const a = auth();
+    const course = SH.rel.course, lecture = SH.rel.lecture;
+    const people = (((a && a.payload && a.payload.students) || [])).filter((x) => String(x.course || x.Course || '').trim() === course);
+    const loaded = SH.trk.rows && SH.trk.key === course + '|' + lecture;
+    let list = '';
+    if (!loaded) list = '<button class="btn ghost block" type="button" data-act="track"' + (SH.trk.busy ? ' disabled' : '') + '>' + t('tTrkLoad') + '</button>';
+    else {
+      const started = people.filter((x) => SH.trk.rows[String(x.id || x['Student ID'] || '').trim()]);
+      list = started.length
+        ? '<ul class="sh-people">' + started.map((x) => {
+            const rec = SH.trk.rows[String(x.id || x['Student ID'] || '').trim()];
+            const n = Object.keys(rec.stages).length;
+            return '<li><b>' + esc(x.name || x.Name || '') + '</b><span class="muted xs">' + en(x.id || x['Student ID'] || '') + ' · ' + esc(t('tTrkParts', { n: n })) + (rec.best ? ' · ' + esc(t('tTrkBest', { n: rec.best })) : '') + '</span></li>';
+          }).join('') + '</ul>'
+        : '<p class="muted sm">' + t('tTrkNone') + '</p>';
+    }
+    return '<section class="card pad"><p class="eyebrow">' + t('tTrk') + ' · ' + esc(course || '—') + ' · ' + esc(lecture) + '</p>' + list +
+      (SH.trk.note ? '<p class="muted sm">' + esc(SH.trk.note) + '</p>' : '') + '</section>';
+  };
+
   /* one write, then read the sheet back so the screen shows the row that is really there */
   SH.setRelease = async (yes) => {
     const a = auth();
@@ -460,7 +507,7 @@
       (students.length ? '<ul class="sh-people">' + students.map((s) => '<li><b>' + esc(s.name || s.Name || '') + '</b>' +
         '<span class="muted xs">' + en(s.id || s['Student ID'] || '') + ' · ' + esc(s.course || s.Course || '') + '</span></li>').join('') + '</ul>'
         : '<p class="muted">' + t('none') + '</p>') +
-      '</section>' + SH.relHtml() + '</main>';
+      '</section>' + SH.relHtml() + SH.trkHtml() + '</main>';
   };
 
   /* a stage finished: write it down here and queue it for the sheet. The score is the best attempt,
@@ -515,7 +562,7 @@
   document.addEventListener('change', (e) => {
     const s = e.target.closest('[data-rel]');
     if (!s) return;
-    SH.rel[s.getAttribute('data-rel')] = s.value; SH.rel.note = ''; SH.render();
+    SH.rel[s.getAttribute('data-rel')] = s.value; SH.rel.note = ''; SH.trk.rows = null; SH.trk.note = ''; SH.render();
   });
 
   document.addEventListener('click', (e) => {
@@ -530,6 +577,7 @@
     else if (act === 'preview') { SH.setPreview(+b.getAttribute('data-level') || 2); SH.go('#/home'); }
     else if (act === 'ownlevel') { SH.clearPreview(); SH.go('#/home'); }
     else if (act === 'release') { SH.setRelease(b.getAttribute('data-yes') === 'yes'); }
+    else if (act === 'track') { SH.loadTracker(); }
     else if (act === 'exam-start') { SH.examStart(+b.getAttribute('data-level')); }
     else if (act === 'exam-submit') { SH.examSubmit(+b.getAttribute('data-level')); }
   });
