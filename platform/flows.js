@@ -132,7 +132,7 @@
     }
     const it = G.rounds[run.idx], ans = run.ans[it.id], rev = !!run.rev[it.id], right = rev && ans === it.a, order = run.order[it.id];
     const body = `<p class="eyebrow">${t('hoRound', { a: run.idx + 1, b: n })} · ${t('hoScore')} <b>${run.score}</b></p>
-      <h1 class="q" dir="ltr" lang="en">${esc(it.cue.en)}</h1>
+      <h1 class="q" dir="ltr" lang="en">${esc(it.cue)}</h1>
       ${it.bar != null ? hoBar(it.bar) + `<p class="muted xs" dir="ltr" lang="en">${it.bar}%</p>` : ''}
       <div class="opts" role="radiogroup">${order.map((oi) => { const picked = ans === oi; const cls = rev ? (oi === it.a ? 'right' : picked ? 'wrong' : 'dim') : (picked ? 'sel' : ''); return `<button type="button" class="opt ${cls}" data-hoans="${oi}" ${rev ? 'disabled' : ''}><span dir="ltr" lang="en">${esc(it.o[oi])}</span>${rev && oi === it.a ? icon('check') : rev && picked ? icon('x') : ''}</button>`; }).join('')}</div>
       ${rev ? `<div class="qfb ${right ? 'ok' : 'no'}" role="status"><p class="qfb-h">${right ? t('correct') : t('wrong')}</p>${right ? '' : `<p class="qfb-a">${t('correctAnswer')}: <b dir="ltr" lang="en">${esc(it.o[it.a])}</b></p>`}<p class="qfb-w"><b>${t('why')}.</b> ${esc(L(it.why))}</p></div>` : ''}`;
