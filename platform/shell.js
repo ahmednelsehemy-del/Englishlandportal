@@ -536,7 +536,8 @@
     if (!a || a.role !== 'student' || !blob) return;
     const id = String(a.student.id || '').trim();
     const group = String(a.student.group || a.student.course || '').trim();
-    const lecture = SH.lectureKey(SH.sessionNow());
+    const m = /#\/session\/(\d+)/.exec(location.hash || '');
+    const lecture = SH.lectureKey(m ? +m[1] : SH.sessionNow()); /* the session on screen, not the student's default */
     const safe = (x) => String(x || '').replace(/[^A-Za-z0-9._-]/g, '-').slice(0, 40);
     const path = 'recordings/' + safe(group) + '/' + safe(id) + '/' + safe(lecture) + '-' + safe(key) + '.webm';
     const buf = new Uint8Array(await blob.arrayBuffer());
