@@ -41,6 +41,10 @@
       stOpen: 'Open', stLocked: 'Locked', stDone: 'Done', stDeck: 'Not built yet', stNone: 'No material yet', stWhy: 'Opens after the session before it',
       sesTitle: 'Session', sesBack: 'Path', sesNotOpen: 'Your teacher has not opened this lecture yet.', sesLocked: 'This session has no material on the platform yet.', sesStageLocked: 'Finish "{s}" first.', sesParts: '{n} of 9 parts done',
       tTitle: 'Teacher', tStudents: 'Your students', tNote: 'Attendance and grades come from the sheet. Part-by-part progress arrives with the new script.',
+      tRelease: 'Open a lecture', tReleaseNote: 'Pick a group and a lecture, then open it. Students in that group can work on it right away.',
+      tRelOpen: 'Open for students', tRelClose: 'Close it', tRelIsOpen: 'open now', tRelIsClosed: 'closed now',
+      tRelSending: 'Sending to the sheet…', tRelSaved: 'Saved to the sheet:', tRelFailed: 'The sheet did not accept it. Try again.',
+      tRelNoPass: 'Sign in again so your password is at hand for the sheet.', tRelGroup: 'Group', tRelLecture: 'Lecture',
       signOut: 'Sign out', back: 'Back', soon: 'Coming', retry: 'Try again', none: 'Nothing yet', netErr: 'No connection to the school server right now.'
     },
     ar: {
@@ -53,6 +57,10 @@
       stOpen: 'مفتوحة', stLocked: 'مغلقة', stDone: 'تم', stDeck: 'لم تُبنَ بعد', stNone: 'لا يوجد محتوى بعد', stWhy: 'تفتح بعد الجلسة التي قبلها',
       sesTitle: 'الجلسة', sesBack: 'المسار', sesNotOpen: 'معلمك لم يفتح هذه المحاضرة بعد.', sesLocked: 'هذه الجلسة ليس لها محتوى على المنصة بعد.', sesStageLocked: 'أنهِ "{s}" أولاً.', sesParts: 'أُنجز {n} من 9 أجزاء',
       tTitle: 'المعلم', tStudents: 'طلابك', tNote: 'الحضور والدرجات من الشيت. تقدم المراحل يصل مع السكربت الجديد.',
+      tRelease: 'افتح محاضرة', tReleaseNote: 'اختر المجموعة والمحاضرة ثم افتحها. طلاب المجموعة يقدروا يشتغلوا عليها بعد كده.',
+      tRelOpen: 'افتح للطلاب', tRelClose: 'أغلقها', tRelIsOpen: 'مفتوحة الآن', tRelIsClosed: 'مغلقة الآن',
+      tRelSending: 'جارٍ الإرسال للشيت…', tRelSaved: 'تم الحفظ في الشيت:', tRelFailed: 'الشيت لم يقبل الطلب. جرّب تاني.',
+      tRelNoPass: 'سجّل الدخول تاني عشان كلمة السر تكون متاحة للشيت.', tRelGroup: 'المجموعة', tRelLecture: 'المحاضرة',
       signOut: 'خروج', back: 'رجوع', soon: 'قريباً', retry: 'حاول مرة أخرى', none: 'لا شيء بعد', netErr: 'لا اتصال بخادم المدرسة الآن.'
     }
   };
@@ -374,6 +382,62 @@
       }).join('') + '</ul></main>';
   };
 
+  /* ---------- the release panel (the teacher opens a lecture for a group) ---------- */
+  /* What the sheet holds is one row per Course + Lecture: yes or no. The panel reads the same cache the
+     student's gate reads, so what the teacher sees is what the student's browser will honour. */
+  SH.rel = { course: '', lecture: 'L1', note: '', busy: false };
+  SH.relCourses = () => {
+    const a = auth(); const out = {};
+    ((a && a.payload && a.payload.students) || []).forEach((s) => {
+      const c = String(s.course || s.Course || '').trim();
+      if (c) out[c] = (out[c] || 0) + 1;
+    });
+    return Object.keys(out).sort().map((c) => ({ course: c, n: out[c] }));
+  };
+  SH.relIsOpen = (course, lecture) => {
+    const r = API.releases() || {}; const k = course + '|' + lecture;
+    if (Object.prototype.hasOwnProperty.call(r, k)) return /^(yes|true|1)$/i.test(String(r[k]));
+    return String(lecture) === 'L1'; /* same fallback the student's gate uses */
+  };
+  SH.relHtml = () => {
+    const courses = SH.relCourses();
+    if (!SH.rel.course && courses.length) SH.rel.course = courses[0].course;
+    const course = SH.rel.course, lecture = SH.rel.lecture;
+    const open = SH.relIsOpen(course, lecture);
+    const hasPass = !!API.passFor(String((auth() && auth().payload && auth().payload.id) || ''));
+    const cOpts = courses.length
+      ? courses.map((c) => '<option value="' + esc(c.course) + '"' + (c.course === course ? ' selected' : '') + '>' + esc(c.course) + ' · ' + c.n + '</option>').join('')
+      : '<option value="">' + esc(t('none')) + '</option>';
+    const lOpts = [1, 2, 3, 4, 5, 6, 7].map((n) => '<option value="L' + n + '"' + ('L' + n === lecture ? ' selected' : '') + '>' + esc(t('sesTitle')) + ' ' + n + '</option>').join('');
+    return '<section class="card pad"><p class="eyebrow">' + t('tRelease') + '</p>' +
+      '<p class="muted sm">' + t('tReleaseNote') + '</p>' +
+      '<div class="row"><label class="muted xs">' + t('tRelGroup') + '<select data-rel="course">' + cOpts + '</select></label>' +
+      '<label class="muted xs">' + t('tRelLecture') + '<select data-rel="lecture">' + lOpts + '</select></label></div>' +
+      '<p class="muted sm"><b>' + esc(course || '—') + ' · ' + esc(lecture) + '</b> · ' + (open ? t('tRelIsOpen') : t('tRelIsClosed')) + '</p>' +
+      (hasPass ? '' : '<p class="muted sm">' + t('tRelNoPass') + '</p>') +
+      '<div class="row"><button class="btn primary" type="button" data-act="release" data-yes="yes"' + (open || !hasPass || SH.rel.busy ? ' disabled' : '') + '>' + t('tRelOpen') + '</button>' +
+      '<button class="btn ghost" type="button" data-act="release" data-yes="no"' + (!open || !hasPass || SH.rel.busy ? ' disabled' : '') + '>' + t('tRelClose') + '</button></div>' +
+      (SH.rel.note ? '<p class="muted sm">' + esc(SH.rel.note) + '</p>' : '') + '</section>';
+  };
+  /* one write, then read the sheet back so the screen shows the row that is really there */
+  SH.setRelease = async (yes) => {
+    const a = auth();
+    if (!a || a.role === 'student') return;
+    const id = String((a.payload && (a.payload.id || a.payload.teacherId || a.payload.ID)) || '');
+    const course = SH.rel.course, lecture = SH.rel.lecture;
+    if (!course || !lecture) return;
+    SH.rel.busy = true; SH.rel.note = t('tRelSending'); SH.render();
+    let out = null;
+    try {
+      out = await API.post({ action: 'setRelease', teacherId: id, teacherPass: API.passFor(id), course: course, lecture: lecture, released: yes ? 'yes' : 'no' });
+    } catch (e) { out = { error: 'network' }; }
+    SH.rel.busy = false;
+    if (!out || out.error) { SH.rel.note = (out && out.error) || t('tRelFailed'); SH.render(); return; }
+    try { await API.pullReleases(course); } catch (e) {}
+    SH.rel.note = t('tRelSaved') + ' ' + course + ' · ' + lecture + ' · ' + (yes ? t('tRelIsOpen') : t('tRelIsClosed'));
+    SH.render();
+  };
+
   /* ---------- the teacher ---------- */
   SH.teacher = () => {
     const a = auth();
@@ -387,7 +451,7 @@
       (students.length ? '<ul class="sh-people">' + students.map((s) => '<li><b>' + esc(s.name || s.Name || '') + '</b>' +
         '<span class="muted xs">' + en(s.id || s['Student ID'] || '') + ' · ' + esc(s.course || s.Course || '') + '</span></li>').join('') + '</ul>'
         : '<p class="muted">' + t('none') + '</p>') +
-      '</section></main>';
+      '</section>' + SH.relHtml() + '</main>';
   };
 
   /* a stage finished: write it down here and queue it for the sheet. The score is the best attempt,
@@ -437,6 +501,12 @@
     API.pullTasks();
   };
 
+  document.addEventListener('change', (e) => {
+    const s = e.target.closest('[data-rel]');
+    if (!s) return;
+    SH.rel[s.getAttribute('data-rel')] = s.value; SH.rel.note = ''; SH.render();
+  });
+
   document.addEventListener('click', (e) => {
     const ex = e.target.closest('[data-ex]');
     if (ex) { SH.examAnswer(ex.getAttribute('data-ex')); return; }
@@ -448,6 +518,7 @@
     else if (act === 'signout') { API.signOut(); SH.clearPreview(); SH.go('#/welcome'); }
     else if (act === 'preview') { SH.setPreview(+b.getAttribute('data-level') || 2); SH.go('#/home'); }
     else if (act === 'ownlevel') { SH.clearPreview(); SH.go('#/home'); }
+    else if (act === 'release') { SH.setRelease(b.getAttribute('data-yes') === 'yes'); }
     else if (act === 'exam-start') { SH.examStart(+b.getAttribute('data-level')); }
     else if (act === 'exam-submit') { SH.examSubmit(+b.getAttribute('data-level')); }
   });
