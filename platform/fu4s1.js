@@ -345,7 +345,7 @@ window.PREP = {
       why: { en: 'Straight hair and curly hair are opposites.', ar: 'straight وcurly متضادتان.' } },
     { id: 'q3', q: 'Which word describes a colour?', o: ['brown', 'curly', 'long', 'short'], a: 0,
       why: { en: 'Brown is a colour. The others describe shape or length.', ar: 'brown لون، والباقي شكل أو طول.' } },
-    { id: 'q4', q: 'Grandma has got ___ hair.', o: ['white', 'green', 'curly long short', 'eyes'], a: 0,
+    { id: 'q4', q: 'Grandma has got ___ hair.', o: ['white', 'green', 'long', 'eyes'], a: 0,
       why: { en: 'The book says Grandma has got white hair.', ar: 'الكتاب يقول إن الجدة عندها شعر أبيض.' } }
   ],
   pass: 0.75,
