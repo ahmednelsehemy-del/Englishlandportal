@@ -377,3 +377,39 @@ window.PREP = {
     ]
   }
 };
+
+/* ---------- 10. GAME: How often? ----------
+   A solo game inside the grammar part. No timer, no coins, no streak: eight rounds,
+   a running score, and the student's own best. The adverbs and the TV words are this
+   session's own, so the game teaches nothing new. */
+window.GAME_HO = {
+  title: { en: 'How often?', ar: 'كم مرة؟' },
+  tagline: { en: 'Solo game: read the sentence, read the bar, pick the adverb. No timer.', ar: 'لعبة فردية: اقرأ الجملة والشريط ثم اختر الظرف. بدون مؤقت.' },
+  lead: { en: 'Eight rounds on the frequency adverbs from this session. The bar shows how often something happens: tap the adverb that matches it. Your score runs as you play, and your best stays on this page.', ar: 'ثماني جولات على ظروف التكرار في هذه الجلسة. الشريط يبيّن كم مرة يحدث الشيء: اضغط الظرف المطابق. النقاط تزيد أثناء اللعب، وأفضل نتيجة تبقى في هذه الصفحة.' },
+  rounds: [
+    { id: 'ho1', cue: 'Nadia watches the news every evening, seven days a week.', bar: 100,
+      o: ['always', 'usually', 'often', 'sometimes'], a: 0,
+      why: { en: 'Seven days a week is every day, so always.', ar: 'سبعة أيام في الأسبوع أي كل يوم: always.' } },
+    { id: 'ho2', cue: 'Omar watches cartoons six days out of seven.', bar: 90,
+      o: ['usually', 'sometimes', 'hardly ever', 'never'], a: 0,
+      why: { en: 'Almost every day, but not every day: usually.', ar: 'تقريباً كل يوم، لكن ليس كل يوم: usually.' } },
+    { id: 'ho3', cue: 'Dina watches a documentary four or five times a week.', bar: 70,
+      o: ['often', 'never', 'hardly ever', 'always'], a: 0,
+      why: { en: 'More than half of the days: often.', ar: 'أكثر من نصف الأيام: often.' } },
+    { id: 'ho4', cue: 'Karim watches a film once or twice a week.', bar: 40,
+      o: ['sometimes', 'always', 'usually', 'never'], a: 0,
+      why: { en: 'Once or twice a week is sometimes.', ar: 'مرة أو مرتين في الأسبوع: sometimes.' } },
+    { id: 'ho5', cue: 'My father watches soap operas maybe once a year.', bar: 10,
+      o: ['hardly ever', 'often', 'always', 'sometimes'], a: 0,
+      why: { en: 'Almost never, so hardly ever.', ar: 'تقريباً لا يحدث: hardly ever.' } },
+    { id: 'ho6', cue: 'Sara does not watch TV at all. She has no television.', bar: 0,
+      o: ['never', 'hardly ever', 'sometimes', 'usually'], a: 0,
+      why: { en: 'Not at any time: never.', ar: 'لا يحدث إطلاقاً: never.' } },
+    { id: 'ho7', cue: 'Which sentence puts the adverb in the right place?', bar: null,
+      o: ['She usually watches the news at nine.', 'She watches usually the news at nine.', 'She usually watch the news at nine.', 'She is usually watches the news at nine.'], a: 0,
+      why: { en: 'The frequency adverb goes after the subject and before the main verb: she usually watches.', ar: 'ظرف التكرار بعد الفاعل وقبل الفعل الرئيسي: she usually watches.' } },
+    { id: 'ho8', cue: '___ do you watch TV? — Every evening.', bar: null,
+      o: ['How often', 'How many', 'How long', 'How much'], a: 0,
+      why: { en: 'How often asks about frequency, and every evening answers it.', ar: 'How often تسأل عن التكرار، وevery evening هي الجواب.' } }
+  ]
+};
