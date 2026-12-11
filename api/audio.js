@@ -74,7 +74,7 @@ module.exports = async function handler(req, res) {
         'x-content-type': type,
         'x-add-random-suffix': '0',
         'x-allow-overwrite': '1',
-        'x-access': 'private'
+        'x-vercel-blob-access': 'private'
       },
       body: buf
     });
