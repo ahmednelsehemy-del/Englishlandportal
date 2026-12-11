@@ -47,8 +47,11 @@ module.exports = async function handler(req, res) {
       const u = new URL(req.url, 'https://x');
       const p = String((req.query && req.query.path) || u.searchParams.get('path') || '');
       if (!PATH.test(p)) { res.status(400).json({ error: 'bad_path' }); return; }
-      const r = await fetch(BASE + '/' + p, { headers: { authorization: 'Bearer ' + TOKEN } });
-      if (!r.ok) { res.status(r.status === 404 ? 404 : 502).json({ error: 'not_found' }); return; }
+      /* a private store wants the access header on reads as well as writes */
+      const url = BASE + '/' + p;
+      let r = await fetch(url, { headers: { authorization: 'Bearer ' + TOKEN, 'x-vercel-blob-access': 'private' } });
+      if (!r.ok) r = await fetch(url, { headers: { authorization: 'Bearer ' + TOKEN } });
+      if (!r.ok) { res.status(r.status === 404 ? 404 : 502).json({ error: 'not_found', status: r.status }); return; }
       const buf = Buffer.from(await r.arrayBuffer());
       res.setHeader('Content-Type', r.headers.get('content-type') || 'audio/webm');
       res.setHeader('Content-Length', String(buf.length));
