@@ -282,7 +282,7 @@
     const st = (S().stages.lecture.vf) || {};
     return `<div class="vf"><p class="vf-q">${esc(L(c.lead))}</p><ul class="vf-list">${c.items.map((v, i) => `<li class="vf-i"><p class="vf-n">${esc(v.en)}</p><div class="vf-b">${(c.ask || []).map((k, oi) => `<button class="vf-btn${st[i] === oi ? ' on' : ''}" type="button" data-vf="${i}:${oi}" aria-pressed="${st[i] === oi}">${esc(k)}</button>`).join('')}</div></li>`).join('')}</ul><p class="vf-note">${esc('There is no right answer. Your answers are saved so your teacher can see them.')}</p></div>`;
   };
-  const STUTOR = { how: ['greeting', 'study'], vocab: ['pointing', 'cVocab'], grammar: ['thinking', 'cGrammar'], audio: ['pointing', 'cListen'], home: ['thinking', 'cHome'] };
+  const STUTOR = { how: ['greeting', 'study'], vocab: ['pointing', 'cVocab'], grammar: ['thinking', 'cGrammar'], audio: ['pointing', 'cListen'], clip: ['pointing', 'cListen'], home: ['thinking', 'cHome'] };
   function studyCard(c) { const x = studyCard0(c); const tt = STUTOR[c.type]; return x.replace(/<\/h1>/, '</h1>' + (tt ? EL.tutor(tt[0], tt[1], null, { size: 66, cls: 'mini' }) : '')); }
   function studyCard0(c) {
     if (c.type === 'how') return `<h1>${esc(L(c.title))}</h1><dl class="facts">${c.facts.map((f) => `<div><dt>${esc(L(f.k))}</dt><dd>${esc(L(f.v))}</dd></div>`).join('')}</dl>
@@ -305,6 +305,11 @@
     if (c.type === 'grammar') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
       <div class="qa" dir="ltr" lang="en">${c.rows.map((r) => `<div class="qa-r"><div class="q">${esc(r.q)}</div><div class="a">${esc(r.a)}</div></div>`).join('')}</div>
       <ul class="notes">${c.rules.map((r) => `<li>${esc(L(r))}</li>`).join('')}</ul>`;
+    /* a single recording on a study card: the book's own song, played where the song belongs */
+    if (c.type === 'clip') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
+      <div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Song' })}</div>
+      ${(c.lines || []).map((l) => `<p class="tr-line" dir="ltr" lang="en">${esc(l)}</p>`).join('')}
+      <p class="muted xs">${esc(L(c.note))}</p>`;
     if (c.type === 'audio') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
       <div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Listening', dur: 167 })}</div>
       <p class="muted xs">${esc(L(c.audioNote))}</p>
@@ -417,11 +422,13 @@
         ${st.quiz ? `<div class="result ${st.quiz.pass ? 'pass' : 'fail'}"><b>${st.quiz.correct} / ${P.quiz.length}</b> ${st.quiz.pass ? t('passed') : t('notYet')}${st.quiz.pass ? '' : `<button class="btn small" type="button" data-act="prep-retry">${icon('retry')} ${t('retry')}</button>`}</div>` : ''}`;
     }
     if (s === 'read') {
+      /* the page's own listen-and-number recording, when the session has one */
+      const extra = P.extraAudio ? `<div class="stick-audio">${EL.player(P.extraAudio.file, { speed: true, label: 'Listen and number' })}</div><p class="muted sm">${esc(LP(P.extraAudio.note))}</p>` : '';
       const mark = (txt) => { let o = esc(txt); P.marks.forEach((m) => { o = o.replace(new RegExp('\\b' + m + '\\b', 'gi'), (x) => `<mark>${x}</mark>`); }); return o; };
       const q = P.readQ;
       inner = `<p class="eyebrow">${t('stageOf', { n: 7 })} · ${k + 1}/${steps.length}</p><h1>${esc(LP(P.readingTitle))}</h1>
         <p class="muted sm">${t('prTapLine')}</p>
-        <div class="dlg" dir="ltr" lang="en">${P.dialogue.map((l, i) => `<div class="dl-line"><b>${esc(l.who)}</b><span>${mark(l.text)}</span><span class="l-aud">${EL.player(l.audio, { compact: true, label: l.who + ' line ' + (i + 1) })}</span></div>`).join('')}</div>
+        ${extra}<div class="dlg" dir="ltr" lang="en">${P.dialogue.map((l, i) => `<div class="dl-line"><b>${esc(l.who)}</b><span>${mark(l.text)}</span><span class="l-aud">${EL.player(l.audio, { compact: true, label: l.who + ' line ' + (i + 1) })}</span></div>`).join('')}</div>
         <div class="lq"><p class="qn">${en(esc(q.q))}</p><div class="opts">${q.o.map((o, i) => { const sel = st.readAns; const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-pr="1" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`; }).join('')}</div>${st.readAns != null ? `<p class="why ${st.readAns === q.a ? 'ok' : 'no'}"><b>${st.readAns === q.a ? t('correct') : t('wrong')}.</b> ${esc(LP(q.why))}</p>` : ''}</div>`;
     }
     if (s === 'video') {
