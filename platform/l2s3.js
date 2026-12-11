@@ -361,7 +361,7 @@ window.PREP = {
   ],
   video: {
     title: { en: 'Watch before Session 4: there is, there are, and the places in a neighborhood', ar: 'شاهد قبل الجلسة 4: there is وthere are وأماكن الحي' },
-    file: 'prep-s4.mp4',
+    file: 'final-prep-s4.mp4',
     minutes: 3.5,
     covers: [
       { en: 'The places in a neighborhood, from the mall to the swimming pool', ar: 'أماكن الحي، من المول إلى المسبح' },
