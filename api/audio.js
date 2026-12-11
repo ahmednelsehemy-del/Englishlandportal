@@ -101,12 +101,18 @@ module.exports = async function handler(req, res) {
     const b = await body(req);
     const p = String(b.path || '');
     const data = String(b.data || '');
-    if (!PATH.test(p)) { res.status(400).json({ error: 'bad_path' }); return; }
     if (!data) { res.status(400).json({ error: 'no_data' }); return; }
+    /* a probe carries no path: it only asks how long the file is, and stores nothing */
+    if (b.probe) {
+      if (!(await isStudent(String(b.id || ''), String(b.pass || '')))) { res.status(401).json({ error: 'not_signed_in' }); return; }
+      const probeBuf = Buffer.from(data, 'base64');
+      res.status(200).json({ ok: true, probe: true, seconds: audioSeconds(probeBuf), size: probeBuf.length });
+      return;
+    }
+    if (!PATH.test(p)) { res.status(400).json({ error: 'bad_path' }); return; }
     if (!(await isStudent(String(b.id || ''), String(b.pass || '')))) { res.status(401).json({ error: 'not_signed_in' }); return; }
     const buf = Buffer.from(data, 'base64');
-    /* a probe reads the length and stores nothing, so the browser never has to decode the file */
-    if (b.probe) { res.status(200).json({ ok: true, probe: true, seconds: audioSeconds(buf), size: buf.length }); return; }
+
     if (!buf.length) { res.status(400).json({ error: 'empty' }); return; }
     if (buf.length > MAX) { res.status(413).json({ error: 'too_big', size: buf.length }); return; }
     const type = String(b.type || 'audio/webm').slice(0, 60);
