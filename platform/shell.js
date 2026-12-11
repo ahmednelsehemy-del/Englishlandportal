@@ -289,7 +289,7 @@
     const next = nextKey ? stageBy(nextKey) : null;
     const done = SH.doneCount();
     /* a student's gate reads the releases the sheet gave us; pull them once per page load */
-    if (!SH._relPulled) { SH._relPulled = true; API.pullReleases((s && s.course) || '').then(() => { if (Object.keys(API.releases() || {}).length) SH.render(); }).catch(() => {}); }
+    if (!SH._relPulled) { SH._relPulled = true; API.pullReleases(String((s && (s.group || s.course)) || '').trim()).then(() => { if (Object.keys(API.releases() || {}).length) SH.render(); }).catch(() => {}); }
     const pend = API.pending();
     const sessionTitle = (LEVELS.session(SH.level(), n).title || {});
     return bar({ title: '<span>' + esc(t('hbHi')) + '</span>', end: '<button class="icon-btn" type="button" data-act="signout" aria-label="' + esc(t('signOut')) + '">' + icon('user') + '</button>' }) +
@@ -584,7 +584,8 @@
     const a = out.auth;
     SH.go(a.role === 'student' ? '#/home' : '#/teacher');
     API.pullTasks();
-    if (a.role === 'student') API.pullReleases((a.student && a.student.course) || ''); /* what the teacher opened */
+    /* the sheet holds one release row per group, so the pull asks by the student's group */
+    if (a.role === 'student') API.pullReleases(String((a.student && (a.student.group || a.student.course)) || '').trim());
   };
 
   document.addEventListener('change', (e) => {
