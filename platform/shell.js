@@ -287,11 +287,11 @@
         ? '<section class="card pad el-next"><p class="eyebrow">' + t('hbNext') + '</p><h2 class="h3">' + icon(next.icon) + ' ' + esc(SH.stageName(next.key)) + '</h2>' +
           '<a class="btn primary" href="#/session/' + n + '/' + next.key + '"><span>' + t('hbGo') + '</span>' + icon('right', 'flip') + '</a></section>'
         : '<section class="card pad el-next"><p class="eyebrow">' + t('hbNext') + '</p><h2 class="h3">' + t('hbAll') + '</h2></section>') +
-      (!SH.preview() && !LEVELS.firstBuilt(SH.ownLevel())
+      (API.dev() && !SH.preview() && !LEVELS.firstBuilt(SH.ownLevel())
         ? '<section class="card pad"><p class="eyebrow">' + t('hbNone') + '</p><p class="muted sm">' + t('hbNoneBody') + '</p>' +
           '<button class="btn ghost" type="button" data-act="preview" data-level="2">' + t('hbPreview') + '</button></section>'
         : '') +
-      (SH.preview() ? '<p class="sh-sync">' + icon('chart') + '<span>' + t('hbPreviewOn', { l: SH.level(), n: SH.sessionNewest() }) + '</span></p>' : '') +
+      (SH.preview() && API.dev() ? '<p class="sh-sync">' + icon('chart') + '<span>' + t('hbPreviewOn', { l: SH.level(), n: SH.sessionNewest() }) + '</span></p>' : '') +
       '<section class="card pad"><p class="eyebrow">' + t('hbClass') + '</p><ul class="el-facts">' +
       '<li><b>' + t('hbCourse') + '</b><span>' + esc(s.course || '') + '</span></li>' +
       (s.group ? '<li><b>' + t('hbGroup') + '</b><span>' + esc(s.group) + '</span></li>' : '') +
@@ -356,7 +356,7 @@
     }
     if (!window.EL) { SH.openSession(n); return head + '<main class="page"><p class="muted">…</p></main>'; }
     const done = STAGES.filter((s) => EL.stageDone(s.key)).length;
-    return head + '<main class="page">' + (SH.preview() ? '<p class="sh-sync">' + icon('chart') + '<span>' + t('hbPreviewOn', { l: lvl, n: n }) + '</span></p>' : '') + '<p class="sh-parts">' + esc(t('sesParts', { n: done })) + '</p>' +
+    return head + '<main class="page">' + (SH.preview() && API.dev() ? '<p class="sh-sync">' + icon('chart') + '<span>' + t('hbPreviewOn', { l: lvl, n: n }) + '</span></p>' : '') + '<p class="sh-parts">' + esc(t('sesParts', { n: done })) + '</p>' +
       '<div class="el-meter"><i style="width:' + Math.round(done / 9 * 100) + '%"></i></div><ul class="sh-stages">' +
       STAGES.map((s, i) => {
         const st = EL.stageStatus(s.key);
