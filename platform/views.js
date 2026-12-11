@@ -402,31 +402,31 @@
     /* prep is the one place Arabic is allowed, so prep content follows the language toggle
        even though lesson content stays English in Arabic chrome */
     const LP = (x) => (x == null ? '' : typeof x === 'string' ? x : (EL.S.lang === 'ar' && x.ar ? x.ar : x.en || ''));
-    const steps = ['words', 'quiz', 'read', 'video'];
+    const steps = (P.videoQs && P.videoQs.length) ? ['words', 'quiz', 'read', 'video'] : ['words', 'quiz', 'read'];
     const s = steps.includes(step) ? step : 'words';
     const k = steps.indexOf(s);
     const stepDone = { words: st.flipped.length >= P.vocab.length, quiz: st.quiz && st.quiz.pass, read: st.readAns != null, video: st.videoDone && P.videoQs.every((x) => st.vq[x.id] != null) };
     let inner = '';
-    if (s === 'words') inner = `<p class="eyebrow">${t('stageOf', { n: 7 })} · ${k + 1}/4</p><h1>${t('prVocab')}</h1>${EL.tutor('greeting', 'prep', null, { size: 66, cls: 'mini' })}<p class="lead">${t('prVocabHint')}</p>
+    if (s === 'words') inner = `<p class="eyebrow">${t('stageOf', { n: 7 })} · ${k + 1}/${steps.length}</p><h1>${t('prVocab')}</h1>${EL.tutor('greeting', 'prep', null, { size: 66, cls: 'mini' })}<p class="lead">${t('prVocabHint')}</p>
       <ul class="flips">${P.vocab.map((v, i) => { const on = st.flipped.includes(i);
         return `<li><button type="button" class="flip-c ${on ? 'open' : ''}" data-flip="${i}" aria-expanded="${on}"><span class="fw">${en(esc(v.en))}<span class="scale"><i style="width:${v.pct}%"></i></span></span>${on ? `<span class="fb"><span class="ar-gloss" lang="ar" dir="rtl">${esc(v.ar)}</span>${en('<small>' + esc(v.ex) + '</small>', 'ex')}</span>` : `<span class="muted sm">${t('tapEnlarge')}</span>`}</button></li>`; }).join('')}</ul>
       <p class="callout"><b>${t('prError')}.</b> ${esc(EL.S.lang === 'ar' && P.errorNote.ar ? P.errorNote.ar : P.errorNote.en)}</p>`;
     if (s === 'quiz') {
       const q = st.quizAns || {};
-      inner = `<p class="eyebrow">${t('stageOf', { n: 7 })} · 2/4</p><h1>${t('prQuiz')}</h1>${P.quiz.map((x, qi) => `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + x.q))}</p><div class="opts">${x.o.map((o, i) => { const sel = q[x.id]; const cls = sel == null ? '' : i === x.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-pq="${x.id}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === x.a ? icon('check') : ''}</button>`; }).join('')}</div>${q[x.id] != null ? `<p class="why ${q[x.id] === x.a ? 'ok' : 'no'}"><b>${q[x.id] === x.a ? t('correct') : t('wrong')}.</b> ${esc(LP(x.why))}</p>${EL.tutor(q[x.id] === x.a ? 'celebrating' : 'correcting', q[x.id] === x.a ? 'rightL' : 'wrongL', null, { size: 52, cls: 'mini', seed: x.id })}` : ''}</div>`).join('')}
+      inner = `<p class="eyebrow">${t('stageOf', { n: 7 })} · ${k + 1}/${steps.length}</p><h1>${t('prQuiz')}</h1>${P.quiz.map((x, qi) => `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + x.q))}</p><div class="opts">${x.o.map((o, i) => { const sel = q[x.id]; const cls = sel == null ? '' : i === x.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-pq="${x.id}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === x.a ? icon('check') : ''}</button>`; }).join('')}</div>${q[x.id] != null ? `<p class="why ${q[x.id] === x.a ? 'ok' : 'no'}"><b>${q[x.id] === x.a ? t('correct') : t('wrong')}.</b> ${esc(LP(x.why))}</p>${EL.tutor(q[x.id] === x.a ? 'celebrating' : 'correcting', q[x.id] === x.a ? 'rightL' : 'wrongL', null, { size: 52, cls: 'mini', seed: x.id })}` : ''}</div>`).join('')}
         ${st.quiz ? `<div class="result ${st.quiz.pass ? 'pass' : 'fail'}"><b>${st.quiz.correct} / ${P.quiz.length}</b> ${st.quiz.pass ? t('passed') : t('notYet')}${st.quiz.pass ? '' : `<button class="btn small" type="button" data-act="prep-retry">${icon('retry')} ${t('retry')}</button>`}</div>` : ''}`;
     }
     if (s === 'read') {
       const mark = (txt) => { let o = esc(txt); P.marks.forEach((m) => { o = o.replace(new RegExp('\\b' + m + '\\b', 'gi'), (x) => `<mark>${x}</mark>`); }); return o; };
       const q = P.readQ;
-      inner = `<p class="eyebrow">${t('stageOf', { n: 7 })} · 3/4</p><h1>${esc(LP(P.readingTitle))}</h1>
+      inner = `<p class="eyebrow">${t('stageOf', { n: 7 })} · ${k + 1}/${steps.length}</p><h1>${esc(LP(P.readingTitle))}</h1>
         <p class="muted sm">${t('prTapLine')}</p>
         <div class="dlg" dir="ltr" lang="en">${P.dialogue.map((l, i) => `<div class="dl-line"><b>${esc(l.who)}</b><span>${mark(l.text)}</span><span class="l-aud">${EL.player(l.audio, { compact: true, label: l.who + ' line ' + (i + 1) })}</span></div>`).join('')}</div>
         <div class="lq"><p class="qn">${en(esc(q.q))}</p><div class="opts">${q.o.map((o, i) => { const sel = st.readAns; const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-pr="1" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`; }).join('')}</div>${st.readAns != null ? `<p class="why ${st.readAns === q.a ? 'ok' : 'no'}"><b>${st.readAns === q.a ? t('correct') : t('wrong')}.</b> ${esc(LP(q.why))}</p>` : ''}</div>`;
     }
     if (s === 'video') {
       const vd = P.video, answered = P.videoQs.filter((x) => st.vq[x.id] != null).length;
-      inner = `<p class="eyebrow">${t('stageOf', { n: 9 })} · 4/4</p><h1>${esc(LP(vd.title))}</h1>
+      inner = `<p class="eyebrow">${t('stageOf', { n: 9 })} · ${k + 1}/${steps.length}</p><h1>${esc(LP(vd.title))}</h1>
         <div class="vid"><video class="vid-el" controls playsinline preload="metadata" poster="vid-poster.jpg" onended="EL.prepVidEnded()" ontimeupdate="EL.prepVidTick(this)"><source src="prep-video.mp4" type="video/mp4"></video></div>
         <h2 class="h3">${t('prCovers')}</h2><ul class="notes">${vd.covers.map((c) => `<li>${esc(LP(c))}</li>`).join('')}</ul>
         <p class="muted sm">${t('prVideoHint')}</p>
@@ -450,7 +450,7 @@
     const foot = `${k > 0 ? `<a class="btn ghost" href="#/session/${EL.SKEY}/prep/${steps[k - 1]}">${icon('left', 'flip')}</a>` : '<span></span>'}
       ${nextStep ? `<a class="btn primary ${stepDone[s] || s === 'read' ? '' : 'off'}" ${stepDone[s] || s === 'read' ? `href="#/session/${EL.SKEY}/prep/${nextStep}"` : `data-act="locked" data-msg="${esc(s === 'words' ? t('prAllFlipped') : t('mustAnswer'))}"`}><span>${t('next')}</span>${icon('right', 'flip')}</a>`
         : `${allDone ? '' : `<p class="muted sm">${t('prToFinish')} ${missing.map((x) => stepName[x]).join(' · ')}</p>`}<button class="btn primary" type="button" data-act="prep-finish" ${allDone ? '' : 'disabled'}>${t('finish')}</button>`}`;
-    return EL.shell('prep', dots + inner, foot, (k + 1) / 4);
+    return EL.shell('prep', dots + inner, foot, (k + 1) / steps.length);
   };
 
   /* ---------- TOOLS SHEET ---------- */
