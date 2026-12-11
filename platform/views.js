@@ -196,7 +196,7 @@
       ${EL.tutor(sess === 'unreleased' ? 'waiting' : EL.sessionDone() ? 'celebrating' : EL.doneCount() ? 'pointing' : 'greeting', sess === 'unreleased' ? 'unreleased' : EL.sessionDone() ? 'mapDone' : EL.doneCount() ? 'mapMid' : 'mapNew', { n: C.student.name, s: cur ? EL.stageNameAr(cur) : '' }, { size: 76, cls: 'after-hero' })}
       ${tabs(tab)}
       <div class="stack">${body}</div>
-      <footer class="foot"><button class="linkbtn" type="button" data-act="tools">${icon('gear')} ${t('toolsBtn')}</button></footer>
+      ${API.dev() ? `<footer class="foot"><button class="linkbtn" type="button" data-act="tools">${icon('gear')} ${t('toolsBtn')}</button></footer>` : ''}
     </main>`;
   };
 
@@ -238,7 +238,7 @@
         <div class="ring-row"><div class="meter big"><i class="now" style="width:${EL.pct(n, STAGES.length)}%"></i></div><small>${t('stagesDone', { n })}</small></div></section>
       ${flash}
       <ol class="stages">${rows}</ol>
-      <p class="muted xs">${t('devOnly')}</p>
+      ${API.dev() ? `<p class="muted xs">${t('devOnly')}</p>` : ''}
       <div class="next-lock ${EL.sessionDone() ? 'open' : ''}"><span class="sn ${EL.sessionDone() ? 'ready' : 'locked'}">${EL.sessionDone() ? icon('check') : icon('lock')}</span><span><b>${t('session')} 2 · ${esc(L(C.sessions[1].title))}</b><small>${esc(nextTxt)}</small></span></div>
       ${EL.sessionDone() ? `<a class="btn primary" href="#/session/${EL.SKEY}/complete">${t('doneTitle')}</a>` : ''}
     </main>`;
@@ -455,6 +455,7 @@
 
   /* ---------- TOOLS SHEET ---------- */
   EL.openTools = () => {
+    if (!API.dev()) return; /* the tools sheet is part of the review layer */
     let d = document.getElementById('tools');
     if (d) d.remove();
     d = document.createElement('dialog'); d.id = 'tools'; d.className = 'sheet';
