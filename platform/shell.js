@@ -588,6 +588,8 @@
     } catch (e) { out = null; }
     if (!out || !out.ok || !out.url) return; /* the take stays on the device; nothing is lost */
     SH.setTake(key, { url: out.url, seconds: Math.round((dur || 0) * 10) / 10, at: new Date().toISOString() });
+    /* the part was marked done the instant it finished, before the bytes landed: write the row again now, with the address */
+    try { const stk = key.indexOf('sp-') === 0 ? 'speaking' : (key.indexOf('sh-') === 0 ? 'shadowing' : ''); if (stk) SH.onStageDone(stk); } catch (e) {}
     if (SH.render) SH.render();
   };
 
