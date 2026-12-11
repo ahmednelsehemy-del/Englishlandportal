@@ -226,10 +226,8 @@ window.READING = {
     { id: 'r6', q: 'Why does one teddy bear move?', o: ['Because Billy is inside it', 'Because it is a toy', 'Because Tim pushes it', 'Because it is cold'], a: 0,
       why: { en: '"It\'s me! Billy!" He was the teddy bear all the time.', ar: '"It\'s me! Billy!" كان هو الدب طوال الوقت.' } }
   ],
-  personal: {
-    q: { en: 'Now you. Write two sentences: one about your hair, one about your eyes.', ar: 'الآن أنت. اكتب جملتين: واحدة عن شعرك وواحدة عن عينيك.' },
-    minWords: 8
-  }
+  personal: { q: { en: 'Now you. Write two sentences: one about your hair, one about your eyes.', ar: '\u0627\u0644\u0622\u0646 \u0623\u0646\u062a. \u0627\u0643\u062a\u0628 \u062c\u0645\u0644\u062a\u064a\u0646: \u0648\u0627\u062d\u062f\u0629 \u0639\u0646 \u0634\u0639\u0631\u0643 \u0648\u0648\u0627\u062d\u062f\u0629 \u0639\u0646 \u0639\u064a\u0646\u064a\u0643.' }, minWords: 8,
+    model: { en: 'My name is Ali. I have got black hair and brown eyes. My brother has got curly hair.' } }
 };
 
 /* ---------- 5. WRITING ---------- */
