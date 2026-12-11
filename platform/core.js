@@ -286,7 +286,9 @@
       } catch (e) { res(); }
     });
   };
-  EL.putBlob = (key, blob, dur) => { EL.blobs.set(key, { url: URL.createObjectURL(blob), dur, blob }); idbPut(key, { blob, dur }); };
+  EL.putBlob = (key, blob, dur) => { EL.blobs.set(key, { url: URL.createObjectURL(blob), dur, blob }); idbPut(key, { blob, dur });
+    /* the same take goes to the site's own storage, so the teacher can hear it without a link */
+    try { if (window.SHELL && window.SHELL.uploadTake) window.SHELL.uploadTake(key, blob, dur); } catch (e) {} };
 
   /* recorder */
   const REC = { mr: null, stream: null, chunks: [], t0: 0, timer: null };
