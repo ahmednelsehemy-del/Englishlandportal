@@ -97,7 +97,77 @@
     const order = {}; items.forEach((it) => { if (it.kind === 'mc') order[it.id] = EL.shuffle(it.o.map((_, i) => i)); });
     st.run = { stage: id, ids: items.map((x) => x.id), order, ans: {}, idx: 0 }; EL.save();
   }
+  /* ================= GAME: HOW OFTEN? (solo, inside the grammar part, no timer) ================= */
+  Object.assign(EL.T.en, { hoTag: 'Game · How often?', hoRounds: 'rounds', hoNoTimer: 'No timer. Your best score stays with you.', hoYourBest: 'your best', hoPlays: 'plays', hoAgain: 'Play again', hoRound: 'Round {a} of {b}', hoScore: 'score', hoDone: 'Finished', hoNewBest: 'A new best!', hoBack: 'Back to grammar', hoCard: 'Play the game' });
+  Object.assign(EL.T.ar, { hoTag: 'لعبة · كم مرة؟', hoRounds: 'جولات', hoNoTimer: 'بدون مؤقت. أفضل نتيجة تبقى معك.', hoYourBest: 'أفضل نتيجة لك', hoPlays: 'مرات اللعب', hoAgain: 'العب مرة أخرى', hoRound: 'الجولة {a} من {b}', hoScore: 'النقاط', hoDone: 'انتهيت', hoNewBest: 'أفضل نتيجة جديدة!', hoBack: 'رجوع إلى القواعد', hoCard: 'العب اللعبة' });
+  const hoState = () => { const g = EL.S.games || (EL.S.games = {}); return g.howOften || (g.howOften = { best: null, plays: 0 }); };
+  const hoRun = () => EL.S.hoRun || null;
+  const hoStart = () => {
+    const G = window.GAME_HO, order = {};
+    G.rounds.forEach((r) => { order[r.id] = EL.shuffle(r.o.map((_, i) => i)); });
+    EL.S.hoRun = { idx: 0, score: 0, ans: {}, rev: {}, order, at: Date.now() };
+    EL.save(); EL.render();
+  };
+  const hoBar = (pct) => `<div style="height:12px;border-radius:99px;background:var(--line);overflow:hidden;margin:16px 0 6px"><i style="display:block;height:100%;width:${pct}%;background:var(--gold-d)"></i></div>`;
+  const hoCard = () => {
+    const G = window.GAME_HO, h = hoState();
+    return `<a class="card pad" style="display:block;text-decoration:none;margin-top:14px" href="#/session/${EL.SKEY}/grammar/game">
+      <b style="display:block;font:600 17px var(--fd);color:var(--navy)">${esc(L(G.title))}</b>
+      <span class="muted sm" style="display:block;margin-top:4px">${esc(L(G.tagline))}</span>
+      ${h.best != null ? `<span class="muted xs" style="display:block;margin-top:6px">${t('hoYourBest')}: <b>${h.best} / ${G.rounds.length}</b></span>` : ''}</a>`;
+  };
+  const hoScreen = () => {
+    const G = window.GAME_HO, h = hoState(), run = hoRun(), n = G.rounds.length;
+    const back = `<a class="btn ghost" href="#/session/${EL.SKEY}/grammar">${icon('left', 'flip')}<span>${t('back')}</span></a>`;
+    if (!run) {
+      return EL.shell('grammar', `<p class="eyebrow">${t('hoTag')}</p><h1>${esc(L(G.title))}</h1>${EL.tutor('greeting', 'game', null, { size: 72, cls: 'mini' })}<p class="lead">${esc(L(G.lead))}</p>
+        <ul class="facts-l"><li><b>${n}</b> ${t('hoRounds')}</li><li>${t('hoNoTimer')}</li>${h.best != null ? `<li><b>${h.best} / ${n}</b> ${t('hoYourBest')}</li>` : ''}</ul>`,
+        `${back}<button class="btn primary" type="button" data-ho="start"><span>${h.plays ? t('hoAgain') : t('start')}</span>${icon('right', 'flip')}</button>`, 0);
+    }
+    if (run.idx >= n) {
+      const best = h.best == null ? run.score : h.best;
+      return EL.shell('grammar', `<p class="eyebrow">${t('hoTag')} · ${t('hoDone')}</p><h1>${run.score} / ${n}</h1>${EL.tutor(run.score >= n - 1 ? 'celebrating' : 'correcting', 'gameDone', null, { size: 72, cls: 'mini' })}${run.newBest ? `<p class="callout"><b>${t('hoNewBest')}</b></p>` : ''}
+        <ul class="facts-l"><li><b>${best} / ${n}</b> ${t('hoYourBest')}</li><li><b>${h.plays}</b> ${t('hoPlays')}</li></ul>`,
+        `<a class="btn ghost" href="#/session/${EL.SKEY}/grammar">${icon('left', 'flip')}<span>${t('hoBack')}</span></a><button class="btn primary" type="button" data-ho="start"><span>${t('hoAgain')}</span>${icon('right', 'flip')}</button>`, 1);
+    }
+    const it = G.rounds[run.idx], ans = run.ans[it.id], rev = !!run.rev[it.id], right = rev && ans === it.a, order = run.order[it.id];
+    const body = `<p class="eyebrow">${t('hoRound', { a: run.idx + 1, b: n })} · ${t('hoScore')} <b>${run.score}</b></p>
+      <h1 class="q" dir="ltr" lang="en">${esc(it.cue.en)}</h1>
+      ${it.bar != null ? hoBar(it.bar) + `<p class="muted xs" dir="ltr" lang="en">${it.bar}%</p>` : ''}
+      <div class="opts" role="radiogroup">${order.map((oi) => { const picked = ans === oi; const cls = rev ? (oi === it.a ? 'right' : picked ? 'wrong' : 'dim') : (picked ? 'sel' : ''); return `<button type="button" class="opt ${cls}" data-hoans="${oi}" ${rev ? 'disabled' : ''}><span dir="ltr" lang="en">${esc(it.o[oi])}</span>${rev && oi === it.a ? icon('check') : rev && picked ? icon('x') : ''}</button>`; }).join('')}</div>
+      ${rev ? `<div class="qfb ${right ? 'ok' : 'no'}" role="status"><p class="qfb-h">${right ? t('correct') : t('wrong')}</p>${right ? '' : `<p class="qfb-a">${t('correctAnswer')}: <b dir="ltr" lang="en">${esc(it.o[it.a])}</b></p>`}<p class="qfb-w"><b>${t('why')}.</b> ${esc(L(it.why))}</p></div>` : ''}`;
+    const foot = rev
+      ? `${back}<button class="btn primary" type="button" data-honext="1"><span>${run.idx === n - 1 ? t('hoDone') : t('nextQ')}</span>${icon('right', 'flip')}</button>`
+      : `${back}<span></span>`;
+    return EL.shell('grammar', body, foot, (run.idx + (rev ? 1 : 0)) / n);
+  };
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-ho], [data-hoans], [data-honext]');
+    if (!b) return;
+    if (b.dataset.ho === 'start') { hoStart(); return; }
+    const run = hoRun(); if (!run) return;
+    if (b.dataset.hoans != null) {
+      const it = window.GAME_HO.rounds[run.idx];
+      if (run.rev[it.id]) return;
+      const pick = +b.dataset.hoans;
+      run.ans[it.id] = pick; run.rev[it.id] = true;
+      if (pick === it.a) { run.score += 1; EL.sfx('correct'); } else EL.sfx('wrong');
+      EL.save(); keep(() => EL.render());
+      return;
+    }
+    if (b.dataset.honext != null) {
+      run.idx += 1;
+      if (run.idx >= window.GAME_HO.rounds.length) {
+        const h = hoState(), prev = h.best;
+        if (prev == null || run.score > prev) { h.best = run.score; run.newBest = prev != null; }
+        h.plays = (h.plays || 0) + 1;
+      }
+      EL.save(); keep(() => EL.render());
+    }
+  });
+
   EL.bankStage = (id, sub) => {
+    if (id === 'grammar' && sub === 'game' && window.GAME_HO) return hoScreen();
     const P = window.PRACTICE, st = STG()[id], byId = (x) => P.bank.find((b) => b.id === x);
     if (st.run) return qView(id, st.run, st.run.ids.map(byId));
     if (sub === 'results' && st.last) {
@@ -109,8 +179,9 @@
     const n = STAGES.indexOf(id) + 1;
     const intro = id === 'grammar' ? t('gIntro') : t('vIntro');
     const body = id === 'grammar' ? t('gBody') : t('vBody');
+    const gameCard = (id === 'grammar' && window.GAME_HO) ? hoCard() : '';
     return EL.shell(id, `<p class="eyebrow">${t('stageOf', { n })}</p><h1>${intro}</h1>${EL.tutor('greeting', id, null, { size: 72, cls: 'mini' })}<p class="lead">${body}</p>
-      <ul class="facts-l"><li><b>${P.draw}</b> ${t('question')}</li><li><b>${Math.round(P.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')} · ${st.attempts.length} ${t('attempts')}</li>` : ''}</ul>${st.last ? `<a class="btn ghost" href="#/session/${EL.SKEY}/${id}/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
+      <ul class="facts-l"><li><b>${P.draw}</b> ${t('question')}</li><li><b>${Math.round(P.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')} · ${st.attempts.length} ${t('attempts')}</li>` : ''}</ul>${gameCard}${st.last ? `<a class="btn ghost" href="#/session/${EL.SKEY}/${id}/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
       `<span></span><button class="btn primary" type="button" data-bstart="${id}"><span>${st.attempts.length ? t('retry') : t('start')}</span>${icon('right', 'flip')}</button>`);
   };
 
