@@ -559,6 +559,11 @@
     if (!a) { SH.go('#/welcome'); return ''; }
     if (a.role === 'student') { SH.go('#/home'); return ''; }
     const students = (a.payload && a.payload.students) || [];
+    /* the panel shows the sheet's real state: pull the rows for the group on screen, once per group */
+    if (SH.rel.course && SH._relPulledFor !== SH.rel.course) {
+      SH._relPulledFor = SH.rel.course;
+      API.pullReleases(SH.rel.course).then((r) => { if (r && Object.keys(r).length) SH.render(); }).catch(() => {});
+    }
     return bar({ back: '#/home', title: '<span>' + t('tTitle') + '</span>', end: '<button class="icon-btn" type="button" data-act="signout" aria-label="' + esc(t('signOut')) + '">' + icon('user') + '</button>' }) +
       '<main class="page"><h1 class="el-hi">' + esc(a.teacher || a.payload.name || '') + '</h1>' +
       '<p class="muted sm">' + t('tNote') + '</p>' +
