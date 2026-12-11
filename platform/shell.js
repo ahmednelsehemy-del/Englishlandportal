@@ -628,10 +628,18 @@
       const tries = (rec && rec.attempts) || [];
       if (tries.length) { score = Math.max.apply(null, tries.map((x) => x.pct)); max = 100; }
     } catch (e) {}
+    /* the recordings are keyed per question and per line, not per part: take the newest one that belongs to this part */
+    let audio = null;
+    const pre = st.sheet === 'speaking' ? 'sp-' : (st.sheet === 'shadowing' ? 'sh-' : '');
+    if (pre) {
+      const all = SH.takes(); let best = null;
+      Object.keys(all).forEach((k) => { const t = all[k]; if (k.indexOf(pre) === 0 && t && t.url && (!best || String(t.at) > String(best.at))) best = t; });
+      if (best) audio = { url: best.url, seconds: best.seconds };
+    }
     API.saveTask({
       course: a.student.course || '', lecture: SH.lectureKey(SH.sessionNow()),
       stage: st.sheet, status: 'done', score: score, max: max,
-      detail: JSON.stringify(Object.assign({ level: SH.level(), session: SH.sessionNow(), at: new Date().toISOString() }, (SH.takes()[key] ? { audio: SH.takes()[key].url, seconds: SH.takes()[key].seconds } : {})))
+      detail: JSON.stringify(Object.assign({ level: SH.level(), session: SH.sessionNow(), at: new Date().toISOString() }, (audio ? { audio: audio.url, seconds: audio.seconds } : {})))
     });
   };
 
