@@ -23,7 +23,8 @@
     { key: 'writing', sheet: 'writing', icon: 'pen' },
     { key: 'speaking', sheet: 'speaking', icon: 'mic' },
     { key: 'shadowing', sheet: 'shadowing', icon: 'wave' },
-    { key: 'prep', sheet: 'prep', icon: 'video' }
+    { key: 'prep', sheet: 'prep', icon: 'video' },
+    { key: 'story', sheet: 'story', icon: 'flag' }
   ];
   SH.STAGES = STAGES;
   const stageBy = (k) => STAGES.find((s) => s.key === k) || null;
@@ -37,7 +38,7 @@
     en: {
       appName: 'English Land', wlEyebrow: 'English Land Academy',
       wlH1: 'English, in the order your class actually runs.', wlLead: 'Sixteen levels, A1 to B2. A lecture opens after the live class, so nobody works ahead.',
-      wlSignin: 'Sign in', wlFoot: 'Your teacher gives you your login.',
+      wlSignin: 'Sign in', susTitle: 'Your account is on hold', susBody: 'The office has paused your lessons until the payment is recorded. Nothing you finished is lost.', susWhat: 'Talk to the office at the academy, or ask your parent to call them. When it is settled, sign in again and your work is here.', wlFoot: 'Your teacher gives you your login.',
       lgH1: 'Sign in', lgSub: 'Use the ID and password your teacher gave you.', lgId: 'Your ID', lgPass: 'Password', lgGo: 'Sign in', lgErr: 'That ID and password did not match. Check them and try again.', lgNeed: 'Write your ID and password.',
       hbHi: 'Welcome back', hbNext: 'Next', hbGo: 'Continue', hbClass: 'Your class', hbCourse: 'Course', hbGroup: 'Group', hbSchedule: 'Class time', hbTeacher: 'Teacher', hbProgress: '{n} of {t} parts done', hbPay: 'Payment', hbSync: 'Saved here, sending…', hbOffline: 'Saved here. It will send when you are back online.', hbAll: 'You finished this session.', hbPath: 'Your path', hbTeacher2: 'Teacher screen', hbNone: 'Nothing to open yet', hbNoneBody: 'Your level does not have a lecture on the platform yet. The lecture built so far is Level 2, Session 1.', hbPreview: 'Open Level 2, Session 1', hbPreviewOn: 'Preview: Level {l}, Session {n}. Your own level is not built yet.',
       pthTitle: 'Your path to B2', pthSub: 'Sixteen levels. Four in each band.', pthNow: 'You are here', lvl: 'Level', sess: 'Session',
@@ -56,7 +57,7 @@
     ar: {
       appName: 'إنجلش لاند', wlEyebrow: 'أكاديمية إنجلش لاند',
       wlH1: 'إنجليزي بترتيب حصتك.', wlLead: 'ستة عشر مستوى من A1 إلى B2. تُفتح المحاضرة بعد الحصة المباشرة حتى لا يتقدم أحد.',
-      wlSignin: 'تسجيل الدخول', wlFoot: 'معلمك هو من يعطيك بيانات الدخول.',
+      wlSignin: 'تسجيل الدخول', susTitle: 'حسابك موقوف مؤقتاً', susBody: 'المكتب وقّف الدروس لحد ما الدفع يتسجل. أي حاجة خلصتها محفوظة.', susWhat: 'كلّم المكتب في الأكاديمية، أو خلّي والدك أو والدتك يتصلوا بيهم. أول ما الموضوع يتحل، سجّل الدخول تاني وشغلك موجود.', wlFoot: 'معلمك هو من يعطيك بيانات الدخول.',
       lgH1: 'تسجيل الدخول', lgSub: 'استخدم الـ ID وكلمة المرور من معلمك.', lgId: 'الـ ID', lgPass: 'كلمة المرور', lgGo: 'دخول', lgErr: 'الـ ID أو كلمة المرور غير صحيحة. راجعها وحاول مرة أخرى.', lgNeed: 'اكتب الـ ID وكلمة المرور.',
       hbHi: 'أهلاً بعودتك', hbNext: 'التالي', hbGo: 'متابعة', hbClass: 'فصلك', hbCourse: 'الكورس', hbGroup: 'المجموعة', hbSchedule: 'موعد الحصة', hbTeacher: 'المعلم', hbProgress: 'أُنجز {n} من {t} أجزاء', hbPay: 'الدفع', hbSync: 'محفوظ هنا، جارٍ الإرسال…', hbOffline: 'محفوظ هنا. سيُرسل عند عودة الاتصال.', hbAll: 'أنهيت هذه الجلسة.', hbPath: 'المسار', hbTeacher2: 'شاشة المعلم', hbNone: 'لا يوجد ما يُفتح بعد', hbNoneBody: 'مستواك ليس له محاضرة على المنصة بعد. المحاضرة المبنية حتى الآن هي المستوى 2، الجلسة 1.', hbPreview: 'افتح المستوى 2، الجلسة 1', hbPreviewOn: 'معاينة: المستوى {l}، الجلسة {n}. مستواك لم يُبنَ بعد.',
       pthTitle: 'طريقك إلى B2', pthSub: 'ستة عشر مستوى، أربعة في كل نطاق.', pthNow: 'أنت هنا', lvl: 'المستوى', sess: 'الجلسة',
@@ -139,6 +140,24 @@
   const isStudent = () => { const a = auth(); return !!(a && a.role === 'student'); };
   const isTeacher = () => { const a = auth(); return !!(a && a.role && a.role !== 'student'); };
   SH.auth = auth;
+
+  /* ---------- an account on hold ---------- */
+  /* The office puts a student on hold by leaving the payment cell at "has not paid". The sign-in answer
+     is the only place that cell reaches the platform, so that is what this reads. One switch, below,
+     turns the whole screen off again without touching anything else. */
+  const SUSPEND_ON_UNPAID = true;
+  SH.suspended = () => {
+    if (!SUSPEND_ON_UNPAID) return null;
+    const a = auth(); if (!a || a.role !== 'student') return null;
+    const pay = String((a.student && (a.student.payment || a.student.Payment)) || '');
+    return /لم\s*يدع|لم\s*يدفع/.test(pay) ? pay : null;
+  };
+  SH.suspendedHtml = () => bar({ title: '<span>' + t('susTitle') + '</span>', end: '<button class="icon-btn" type="button" data-act="signout" aria-label="' + esc(t('signOut')) + '">' + icon('user') + '</button>' }) +
+    '<main class="page narrow center"><div class="big-mc">' + ((window.EL && EL.mascot) ? EL.mascot('waiting', 150) : '') + '</div>' +
+    '<h1>' + esc(t('susTitle')) + '</h1>' +
+    '<p class="lead">' + esc(t('susBody')) + '</p>' +
+    '<p class="muted sm">' + esc(t('susWhat')) + '</p>' +
+    '<button class="btn ghost" type="button" data-act="signout">' + esc(t('signOut')) + '</button></main>';
 
   /* ---------- which session a student is in ---------- */
   /* A student's own level. While the platform has one built lecture, the review opens it as a preview:
@@ -257,6 +276,13 @@
     document.documentElement.lang = L();
     document.documentElement.dir = L() === 'ar' ? 'rtl' : 'ltr';
     const p = SH.route();
+    /* an account on hold sees one screen and nothing else */
+    if (SH.suspended() && ['welcome', 'login'].indexOf(p[0]) < 0) {
+      root.innerHTML = SH.suspendedHtml();
+      root.classList.remove('enter'); void root.offsetWidth; root.classList.add('enter');
+      window.scrollTo(0, 0);
+      return;
+    }
     if (p[0] === 'exam') {
       const lv = +p[1] || SH.level();
       if (!window.EXAM || window.EXAM.level !== lv) { SH.loadExam(lv); return; }
