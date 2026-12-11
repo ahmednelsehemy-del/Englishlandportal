@@ -1,0 +1,421 @@
+/* Level 2, Session 7. The content file for one session, fetched when a student opens it.
+   Loaded by the shell before the stage engine, so the engine always has exactly one session in front of it. */
+window.SESSION_KEY = 'l2s7';
+window.SESSION_LEVEL = 2;
+window.SESSION_N = 7;
+/* English Land, Level 2, Session 7. Content module.
+   src: "deck" = from Session7.pptx, "deck-t" = transcribed from a picture in the deck,
+        "auth" = written for this session, not in the deck. */
+window.COURSE = {
+  student: { name: 'Omar' },
+  cefr: ['A1', 'A2', 'B1', 'B2'],
+  bands: [
+    { band: 'A1', levels: [1, 2, 3, 4], now: 2 },
+    { band: 'A2', levels: [5, 6, 7, 8] },
+    { band: 'B1', levels: [9, 10, 11, 12], sixMonth: true },
+    { band: 'B2', levels: [13, 14, 15, 16], goal: true }
+  ],
+  levelNow: 2,
+  session: {
+    n: 7,
+    title: { en: 'Shopping: what do you have to wear?', ar: 'التسوق: ماذا يجب أن تلبس؟' },
+    unit: { en: 'Unit 8, Lessons A and B: Clothes / Things to buy', ar: 'الوحدة 8، الدرسان A وB: الملابس / أشياء للشراء' }
+  },
+  sessions: [
+    { n: 1, title: { en: 'Free time: going out', ar: 'وقت الفراغ: الخروج' }, src: 'deck' },
+    { n: 2, title: { en: 'TV shows and frequency adverbs', ar: 'برامج التلفاز وظروف التكرار' }, src: 'deck' },
+    { n: 3, title: { en: 'After class: what people usually do', ar: 'بعد الحصة: ماذا يفعل الناس عادة' }, src: 'deck' },
+    { n: 4, title: { en: 'Neighborhoods: nice places', ar: 'الأحياء: أماكن جميلة' }, src: 'deck' },
+    { n: 5, title: { en: 'Time and events: me too, me neither', ar: 'الوقت والمناسبات: أنا أيضاً' }, src: 'deck' },
+    { n: 6, title: { en: 'Away for the weekend: what are you doing?', ar: 'بعيداً في نهاية الأسبوع: ماذا تفعل الآن؟' }, src: 'deck' },
+    { n: 7, title: { en: 'Shopping: what do you have to wear?', ar: 'التسوق: ماذا يجب أن تلبس؟' }, src: 'deck' }
+  ]
+};
+
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
+window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
+
+/* ---------- 1. STUDY (the lecture) ---------- */
+window.STUDY = [
+  { id: 'warm', type: 'class', src: 'deck',
+    title: { en: 'Warm-up: revise the two presents', ar: 'التحضير: مراجعة المضارعين' },
+    lead: { en: 'We start with a quick revision of the simple present and the present continuous, then a game. Say what you usually do, and what you are doing today.', ar: 'نبدأ بمراجعة سريعة للمضارع البسيط والمستمر، ثم لعبة. قل ما تفعله عادة وما تفعله اليوم.' },
+    ask: [
+      'What do you usually wear to work or to school?',
+      'What are you wearing right now?',
+      'Do you usually go shopping at the weekend? Are you going shopping this week?'
+    ],
+    tell: ['Tell the class one thing your partner usually does, and one thing they are doing today.'],
+    link: 'https://kahoot.it/challenge/009753269',
+    linkLabel: { en: 'Open the quiz', ar: 'افتح الاختبار' } },
+
+  { id: 'hwweather', type: 'pics', src: 'deck',
+    title: { en: 'Homework check: what is the weather like?', ar: 'مراجعة الواجب: كيف الطقس؟' },
+    lead: { en: 'Page 60. Write two sentences about each picture. The book gives you number 1: It is hot. It is sunny. For the other five, say what you see and what the temperature feels like, and we compare them in class. Useful words: raining, rainy, windy, cold, snowing, freezing, foggy.', ar: 'صفحة 60. اكتب جملتين عن كل صورة. الكتاب يعطيك رقم 1: الجو حار ومشمس. أما الخمس الأخرى فقل ما تراه وكيف تشعر بالحرارة، ونقارنها في الحصة. كلمات مفيدة: ممطر، عاصف، بارد، ثلج، متجمد، ضباب.' },
+    figs: [
+      { img: 'img-s7-image3.jpg',
+        cap: { en: 'Six pictures and a thermometer with each one.', ar: 'ست صور وميزان حرارة مع كل واحدة.' } }
+    ],
+    noteSrc: { en: 'Picture from the deck, page 60.', ar: 'الصورة من العرض صفحة 60.' } },
+
+  { id: 'hwgrammar', type: 'pics', src: 'deck-t',
+    title: { en: 'Homework check: the phone call', ar: 'مراجعة الواجب: المكالمة' },
+    lead: { en: 'Page 61. Complete the conversation with the present continuous. The answers, in order: I am spending, are having, are relaxing, are not doing, I am reading, is swimming, I am not working, I am eating, I am eating, I am waiting.', ar: 'صفحة 61. أكمل المحادثة بالمضارع المستمر. الإجابات بالترتيب: I am spending وare having وare relaxing وare not doing وI am reading وis swimming وI am not working وI am eating وI am eating وI am waiting.' },
+    figs: [
+      { img: 'img-s7-image5.jpg',
+        cap: { en: 'The conversation between Erin and Ken, with the verbs in brackets.', ar: 'المحادثة بين إيرين وكين، والأفعال بين قوسين.' } }
+    ],
+    noteSrc: { en: 'Picture from the deck, page 61. The answers are the verbs in brackets put into the present continuous.', ar: 'الصورة من العرض صفحة 61. الإجابات هي الأفعال بين القوسين في المضارع المستمر.' } },
+
+  { id: 'clothes', type: 'pics', src: 'deck',
+    title: { en: 'What are they wearing?', ar: 'ماذا يلبسون؟' },
+    lead: { en: 'Look at the four pictures. What are the people wearing? Use the words: pants and a top, a dress and high heels, jeans, a cardigan, a sweatshirt, a suit and tie, sweatpants, a T-shirt.', ar: 'انظر إلى الصور الأربع. ماذا يلبس الناس؟ استخدم الكلمات: بنطال وقميص، وفستان وكعب عالٍ، وجينز، وكارديجان، وسويت شيرت، وبدلة وربطة عنق، وبنطال رياضي، وتي شيرت.' },
+    figs: [
+      { img: 'img-s7-image8.jpg',
+        cap: { en: 'Four people and the word box, from the deck.', ar: 'أربعة أشخاص وصندوق الكلمات، من العرض.' } }
+    ],
+    noteSrc: { en: 'Picture from the deck, slide 8.', ar: 'الصورة من العرض، الشريحة 8.' } },
+
+  { id: 'people', type: 'pics', src: 'deck',
+    title: { en: 'What do you have to wear?', ar: 'ماذا يجب أن تلبس؟' },
+    lead: { en: 'Three people, three answers. Kyoko does not have to wear a uniform, so she wears pants, a T-shirt and sneakers. Emre has to wear a suit and tie to work, and after work he puts on jeans and an old sweater. Bethany needs to look good because her boss wears designer clothes, so she wears a skirt or dressy pants with a silk blouse and high heels.', ar: 'ثلاثة أشخاص وثلاث إجابات. كيوكو لا يجب أن تلبس زياً مدرسياً، فتلعب بنطال وتي شيرت وحذاء رياضياً. إمره يجب أن يلبس بدلة وربطة عنق في العمل، وبعده يلبس جينز وسترة قديمة. بيثاني تحتاج أن تبدو حسنة لأن مديرها يلبس ماركات، فتلعب جيبة أو بنطالاً أنيقاً مع بلوزة حريرية وكعب عالٍ.' },
+    figs: [
+      { img: 'img-s7-image10.jpg',
+        cap: { en: 'Kyoko, Emre and Bethany, with what each one says.', ar: 'كيوكو وإمره وبيثاني، وما يقوله كل منهم.' } }
+    ],
+    noteSrc: { en: 'Picture from the deck, page 76. Everything in the lead is transcribed from the recording.', ar: 'الصورة من العرض صفحة 76. كل ما في المقدمة منقول من التسجيل.' } },
+
+  { id: 'wanna', type: 'pics', src: 'deck-t',
+    title: { en: 'Wanna and hafta', ar: 'wanna وhafta' },
+    lead: { en: 'In fast speech want to becomes wanna, and have to becomes hafta. I wanna buy some new clothes. What do you wanna buy? I hafta buy some new clothes. What do you hafta buy?', ar: 'في الكلام السريع تصبح want to هي wanna، وhave to هي hafta. أريد شراء ملابس جديدة. ماذا تريد أن تشتري؟ يجب أن أشتري ملابس جديدة. ماذا يجب أن تشتري؟' },
+    figs: [
+      { img: 'img-s7-image14.jpg',
+        cap: { en: 'The two reductions with their examples, from the deck.', ar: 'الاختصاران مع أمثلتهما، من العرض.' } }
+    ],
+    noteSrc: { en: 'Picture from the deck, page 77.', ar: 'الصورة من العرض صفحة 77.' } },
+
+  { id: 'access', type: 'pics', src: 'deck-t',
+    title: { en: 'Things to buy', ar: 'أشياء للشراء' },
+    lead: { en: 'Listen and say the words: a baseball cap, a belt, a backpack, a briefcase, a purse, shoes and socks, a bracelet and a ring, a necklace and earrings, a coat and boots, a hat, a scarf and gloves. Which of these do you have, and which do you want to buy?', ar: 'اسمع وقل الكلمات: قبعة بيسبول، وحزام، وحقيبة ظهر، وحقيبة أعمال، وحقيبة يد، وحذاء وجوارب، وسوار وخاتم، وعقد وأقراط، ومعطف وجزم، وقبعة ووشاح وقفازات. أيها تملك، وأيها تريد شراءه؟' },
+    figs: [
+      { img: 'img-s7-image18.jpg',
+        cap: { en: 'Ten items with their labels, from the deck.', ar: 'عشرة أشياء مع أسمائها، من العرض.' } }
+    ],
+    noteSrc: { en: 'Picture from the deck, page 78. The words are transcribed from the recording.', ar: 'الصورة من العرض صفحة 78. الكلمات منقولة من التسجيل.' } },
+
+  { id: 'howmuch', type: 'grammar', src: 'deck-t',
+    title: { en: 'Grammar: how much is it?', ar: 'القواعد: بكم هذا؟' },
+    lead: { en: 'One thing: How much is it? These: How much are they? Point with this and these for near, that and those for far. Prices are said in words, not only numbers.', ar: 'شيء واحد: How much is it؟ والجمع: How much are they؟ أشر بـ this وthese للقريب، وبـ that وthose للبعيد. الأسعار تُقال بالكلمات لا بالأرقام فقط.' },
+    rows: [
+      { q: 'How much is this scarf?', a: 'One scarf, near you: this, and is.' },
+      { q: 'How much is that watch?', a: 'One watch, far from you: that, and is.' },
+      { q: 'How much are these gloves?', a: 'Two gloves, near you: these, and are.' },
+      { q: 'How much are those sunglasses?', a: 'A pair, far from you: those, and are.' },
+      { q: 'It is $49.99.', a: 'Say it: forty-nine dollars and ninety-nine cents, or forty-nine ninety-nine.' },
+      { q: 'They are $125.', a: 'Say it: a hundred and twenty-five dollars.' }
+    ],
+    rules: [
+      { en: 'Singular takes is: how much is it, how much is this bag. Plural takes are: how much are they, how much are these shoes.', ar: 'المفرد يأخذ is: how much is it، how much is this bag. والجمع يأخذ are: how much are they، how much are these shoes.' },
+      { en: 'This and these are near you. That and those are away from you.', ar: 'this وthese للقريب، وthat وthose للبعيد.' },
+      { en: 'A price is a statement, not a question: It is $45. They are $12.', ar: 'السعر جملة خبرية لا سؤال: It is $45، They are $12.' }
+    ],
+    noteSrc: { en: 'Grammar page from the deck, page 79. The explanations are written for this session.', ar: 'صفحة القواعد من العرض صفحة 79. الشرح مكتوب لهذه الجلسة.' } },
+
+  { id: 'gpage', type: 'pics', src: 'deck',
+    title: { en: 'The grammar page in your book', ar: 'صفحة القواعد في كتابك' },
+    lead: { en: 'The same table in your book: how much is it and how much are they, with this, these, that and those, and the prices written in words underneath.', ar: 'الجدول نفسه في كتابك: how much is it وhow much are they، مع this وthese وthat وthose، والأسعار مكتوبة بالكلمات تحته.' },
+    figs: [
+      { img: 'img-s7-image22.jpg',
+        cap: { en: 'The table and the prices, from the deck.', ar: 'الجدول والأسعار، من العرض.' } }
+    ],
+    noteSrc: { en: 'Page from the deck, page 79.', ar: 'صفحة من العرض صفحة 79.' } },
+
+  { id: 'mall', type: 'pics', src: 'deck',
+    title: { en: 'The Dubai Mall', ar: 'دبي مول' },
+    lead: { en: 'Read the page about the Dubai Mall. Over a thousand stores, a gold souk, an aquarium, an ice rink and a cinema, all in one building. Then ask yourself: what is in it for someone who does not want to buy anything?', ar: 'اقرأ الصفحة عن دبي مول. أكثر من ألف متجر، وسوق ذهب، وحوض أسماك، وحلبة تزلج، وسينما، كل ذلك في مبنى واحد. ثم اسأل نفسك: ماذا فيه لمن لا يريد شراء شيء؟' },
+    figs: [
+      { img: 'img-s7-image26.jpg',
+        cap: { en: 'The Dubai Mall page: shopping, entertainment, lifestyle.', ar: 'صفحة دبي مول: تسوق وترفيه وأسلوب حياة.' } }
+    ],
+    noteSrc: { en: 'Page from the deck, page 80.', ar: 'صفحة من العرض صفحة 80.' } },
+
+  { id: 'shopper', type: 'class', src: 'auth',
+    title: { en: 'In class: what kind of shopper are you?', ar: 'في الحصة: أي نوع من المتسوقين أنت؟' },
+    lead: { en: 'You will do this in groups in the live session. The questions are transcribed from the deck; the model answer is the book\'s.', ar: 'ستفعل هذا في مجموعات في الحصة. الأسئلة منقولة من العرض، والإجابة النموذجية من الكتاب.' },
+    ask: [
+      'Do you like to go shopping? How often do you go?',
+      'What else do you do on your shopping trips? Do you go to a cafe or see a movie?',
+      'Do you enjoy window-shopping? Where do you like to go?',
+      'Which stores have the best bargains?',
+      'Do you buy things online? Which sites do you use?',
+      'Do you ever buy things you do not need?',
+      'Do you ever spend too much money?'
+    ],
+    tell: ['Tell the class how your shopping habits and your partner\'s are the same, and how they are different.', 'Use the book\'s model: "Josh and I both like to go shopping. We go shopping every weekend."'] },
+
+  { id: 'home', type: 'home', src: 'deck',
+    title: { en: 'Tasks at home', ar: 'مهام المنزل' },
+    days: [
+      { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
+        { en: 'Workbook, Unit 8.', ar: 'كتاب التمارين، الوحدة 8.' },
+        { en: 'Write down five prices you see this week, and say each one aloud in words.', ar: 'اكتب خمسة أسعار تراها هذا الأسبوع، وقل كل واحد بصوت عالٍ بالكلمات.' }
+      ] },
+      { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
+        { en: 'Shadowing: listen again and speak with the recording.', ar: 'التظليل الصوتي: اسمع مرة أخرى وتحدث مع التسجيل.' },
+        { en: 'Study well for the test.', ar: 'استعد جيداً للاختبار.' }
+      ] }
+    ] }
+];
+
+/* ---------- 2. PRACTICE BANK ---------- */
+const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, ar });
+const fl = (id, ctx, q, acc, why, ar) => ({ id, kind: 'fill', ctx, q, acc, why, ar });
+window.PRACTICE = {
+  pass: 0.7, draw: 15,
+  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
+  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
+  bank: [
+    mc('g1', 'Have to', 'I ___ wear a suit to work. It is the rule.', ['have to', 'has to', 'having to', 'am have to'], 0,
+      'I takes have to: I have to wear a suit.', 'I تأخذ have to: I have to wear a suit.'),
+    mc('g2', 'Have to', 'She ___ wear a uniform at her school.', ['has to', 'have to', 'haves to', 'is have to'], 0,
+      'She takes has to.', 'she تأخذ has to.'),
+    mc('g3', 'Have to', 'We ___ wear a uniform. We are lucky.', ['do not have to', 'does not have to', 'are not have to', 'not have to'], 0,
+      'The negative of have to is do not have to, or do not hafta in fast speech.', 'نفي have to هو do not have to، أو do not hafta في الكلام السريع.'),
+    mc('g4', 'Wanna and hafta', 'What do you ___ buy?', ['wanna', 'want', 'wants', 'wanting'], 0,
+      'Wanna is want to in fast speech: what do you wanna buy?', 'wanna هي want to في الكلام السريع: what do you wanna buy?'),
+    mc('g5', 'Wanna and hafta', 'I ___ go shopping this week. There is no food in the house.', ['hafta', 'hasta', 'have', 'having'], 0,
+      'Hafta is have to in fast speech.', 'hafta هي have to في الكلام السريع.'),
+    mc('g6', 'How much', 'How much ___ this scarf?', ['is', 'are', 'do', 'does'], 0,
+      'One scarf takes is: how much is this scarf?', 'وشاح واحد يأخذ is: how much is this scarf?'),
+    mc('g7', 'How much', 'How much ___ these gloves?', ['are', 'is', 'do', 'am'], 0,
+      'Gloves is plural, so how much are these gloves?', 'gloves جمع، فالسؤال how much are these gloves?'),
+    mc('g8', 'This, these, those', '___ shoes over there are very expensive.', ['Those', 'These', 'This', 'That'], 0,
+      'Far and plural: those shoes.', 'بعيد وجمع: those shoes.'),
+    mc('g9', 'This, these, those', '___ bag here is only $20.', ['This', 'These', 'Those', 'That'], 0,
+      'Near and singular: this bag.', 'قريب ومفرد: this bag.'),
+    mc('g10', 'Prices', 'How do you say $125?', ['A hundred and twenty-five dollars', 'One hundred twenty five dollar', 'A hundred and twenty-five dollar', 'Hundred twenty-five dollars'], 0,
+      'A hundred and twenty-five dollars: the noun is plural.', 'A hundred and twenty-five dollars: الاسم جمع.'),
+    mc('g11', 'Simple or continuous', 'He usually ___ jeans, but today he ___ a suit.', ['wears / is wearing', 'is wearing / wears', 'wear / wearing', 'wears / wears'], 0,
+      'Usually is the simple present, today is the continuous: wears / is wearing.', 'usually مع البسيط، وtoday مع المستمر: wears / is wearing.'),
+    mc('g12', 'Have to', '___ you have to work on Saturday?', ['Do', 'Does', 'Are', 'Is'], 0,
+      'The question uses do: do you have to work?', 'السؤال يستخدم do: do you have to work?'),
+    mc('g13', 'Have to', 'He ___ wear a tie. His office is very casual.', ['does not have to', 'do not have to', 'is not have to', 'not has to'], 0,
+      'He takes does not have to.', 'he تأخذ does not have to.'),
+    mc('g14', 'How much', 'Which question is correct?', ['How much are those earrings?', 'How much is those earrings?', 'How much those earrings are?', 'How many are those earrings?'], 0,
+      'Earrings is plural and the verb comes before the subject: how much are those earrings?', 'earrings جمع والفعل قبل الفاعل: how much are those earrings?'),
+    mc('v1', 'Clothes', 'You wear it on your head.', ['a baseball cap', 'a belt', 'a purse', 'a ring'], 0,
+      'A baseball cap goes on your head.', 'baseball cap تُلبس على الرأس.'),
+    mc('v2', 'Clothes', 'It holds your pants up.', ['a belt', 'a scarf', 'a briefcase', 'a necklace'], 0,
+      'A belt holds your pants up.', 'belt يمسك البنطال.'),
+    mc('v3', 'Clothes', 'You carry books and clothes in it on your back.', ['a backpack', 'a briefcase', 'a purse', 'a bracelet'], 0,
+      'A backpack goes on your back.', 'backpack يُحمل على الظهر.'),
+    mc('v4', 'Clothes', 'You carry work papers in it. It is flat and hard.', ['a briefcase', 'a backpack', 'a purse', 'a cap'], 0,
+      'A briefcase is for work papers.', 'briefcase لحمل أوراق العمل.'),
+    mc('v5', 'Clothes', 'A small bag for money and keys, usually for a woman.', ['a purse', 'a briefcase', 'a backpack', 'a belt'], 0,
+      'A purse is a small bag.', 'purse حقيبة صغيرة.'),
+    mc('v6', 'Clothes', 'You wear them on your feet, under your shoes.', ['socks', 'gloves', 'earrings', 'boots'], 0,
+      'Socks go on your feet, under your shoes.', 'socks على القدمين تحت الحذاء.'),
+    mc('v7', 'Clothes', 'You wear it around your neck when it is cold.', ['a scarf', 'a belt', 'a ring', 'a purse'], 0,
+      'A scarf goes around your neck.', 'scarf حول الرقبة.'),
+    mc('v8', 'Clothes', 'You wear them on your hands when it is cold.', ['gloves', 'socks', 'boots', 'earrings'], 0,
+      'Gloves go on your hands.', 'gloves على اليدين.'),
+    mc('v9', 'Clothes', 'Jewellery for your ears.', ['earrings', 'a bracelet', 'a necklace', 'a ring'], 0,
+      'Earrings are for your ears.', 'earrings للأذنين.'),
+    mc('v10', 'Clothes', 'Jewellery for your neck.', ['a necklace', 'a bracelet', 'earrings', 'a ring'], 0,
+      'A necklace goes around your neck.', 'necklace حول الرقبة.'),
+    mc('v11', 'Shopping', 'You try clothes on in a ___ before you buy them.', ['changing room', 'briefcase', 'bargain', 'window'], 0,
+      'A changing room is where you try clothes on.', 'changing room مكان تجربة الملابس.'),
+    mc('v12', 'Shopping', 'A very good price is a ___.', ['bargain', 'briefcase', 'changing room', 'receipt'], 0,
+      'A bargain is something cheap for what it is.', 'bargain شيء رخيص مقابل قيمته.'),
+    mc('v13', 'Shopping', 'You pay at the ___.', ['cash desk', 'changing room', 'window', 'belt'], 0,
+      'You pay at the cash desk, or the checkout.', 'تدفع في cash desk أو checkout.'),
+    fl('v14', 'Clothes', 'You wear them on your feet: s___.', ['shoes'], 'Shoes.', 'shoes.'),
+    fl('v15', 'Clothes', 'A jacket and pants together, for work: a s___.', ['suit'], 'A suit.', 'suit.')
+  ]
+};
+
+/* ---------- 3. LISTENING ---------- */
+window.LISTEN = {
+  title: { en: 'Listening: three people, three wardrobes', ar: 'الاستماع: ثلاثة أشخاص وثلاث خزائن' },
+  lead: { en: 'Three people answer the same question: what do you wear to school or to work, and what do you like to wear? Listen once for the five questions, then listen again and read the page in your book.', ar: 'ثلاثة أشخاص يجيبون عن السؤال نفسه: ماذا تلبس في المدرسة أو العمل، وماذا تحب أن تلبس؟ اسمع مرة للأسئلة الخمسة، ثم اسمع مرة أخرى واقرأ الصفحة في كتابك.' },
+  src: { en: 'The recording and the questions are from the deck, page 76. The other three recordings of this session are the three listen-for points below: the reductions, the questions, and the things to buy.', ar: 'التسجيل والأسئلة من العرض صفحة 76. والتسجيلات الثلاثة الأخرى هي نقاط الاستماع أدناه: الاختصارات، والأسئلة، وأشياء للشراء.' },
+  people: { Kyoko: { en: 'Kyoko Takano, 16, high school student', ar: 'كيوكو تاكانو، 16، طالبة ثانوية' }, Emre: { en: 'Emre Yilmaz, 27, accountant', ar: 'إمره يلماز، 27، محاسب' }, Bethany: { en: 'Bethany Phillips, 32, advertising executive', ar: 'بيثاني فيليبس، 32، مديرة إعلانات' } },
+  points: [
+    { id: 'p1',
+      head: { en: 'Listen for have to', ar: 'اسمع have to' },
+      body: { en: 'Who must wear something, and who does not? Kyoko does not have to wear a uniform. Emre has to wear a suit and tie. Bethany needs to look good because of her boss.', ar: 'من يجب عليه أن يلبس شيئاً، ومن لا؟ كيوكو لا يجب عليها لبس زي مدرسي. إمره يجب عليه بدلة وربطة عنق. بيثاني تحتاج أن تبدو حسنة بسبب مديرها.' },
+      phrase: 'I have to wear a suit and tie to work.',
+      careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s7-media1.mp3' },
+      natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s7-media1.mp3' },
+      where: { en: 'Listen to the whole recording here, then read the page in your book, page 76.', ar: 'اسمع التسجيل كله هنا، ثم اقرأ الصفحة في كتابك صفحة 76.' } },
+    { id: 'p2',
+      head: { en: 'Listen for wanna and hafta', ar: 'اسمع wanna وhafta' },
+      body: { en: 'In fast speech want to becomes wanna and have to becomes hafta. Listen for the reduction, then say the sentence again with the full words.', ar: 'في الكلام السريع تصبح want to هي wanna وhave to هي hafta. اسمع الاختصار، ثم قل الجملة مرة أخرى بالكلمات الكاملة.' },
+      phrase: 'I wanna buy some new clothes.',
+      careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s7-media2.mp3' },
+      natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s7-media2.mp3' },
+      where: { en: 'The sentences are printed in your book, page 77.', ar: 'الجمل مطبوعة في كتابك صفحة 77.' } },
+    { id: 'p3',
+      head: { en: 'Listen for the questions', ar: 'اسمع الأسئلة' },
+      body: { en: 'Six questions with have to and want to, then a short answer after each one. Listen for where the voice rises, and copy it.', ar: 'ستة أسئلة بـ have to وwant to، ثم جواب قصير بعد كل سؤال. اسمع أين يرتفع الصوت وقلّده.' },
+      phrase: 'Do you have to go shopping this week?',
+      careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s7-media3.mp3' },
+      natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s7-media3.mp3' },
+      where: { en: 'The questions are printed in your book, page 77.', ar: 'الأسئلة مطبوعة في كتابك صفحة 77.' } },
+    { id: 'p4',
+      head: { en: 'Listen and say the words', ar: 'اسمع وقل الكلمات' },
+      body: { en: 'Ten things to buy, one after another. Say each one with the recording, then say which you have and which you want to buy.', ar: 'عشرة أشياء للشراء، واحداً بعد الآخر. قل كل واحدة مع التسجيل، ثم قل أيها تملك وأيها تريد شراءه.' },
+      phrase: 'A bracelet and a ring.',
+      careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s7-media4.mp3' },
+      natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s7-media4.mp3' },
+      where: { en: 'The pictures are in your book, page 78.', ar: 'الصور في كتابك صفحة 78.' } }
+  ],
+  dlg: {
+    audio: 'au-s7-media1.mp3',
+    note: { en: 'Three speakers: Kyoko, Emre and Bethany. The recording is printed in your book, page 76.', ar: 'ثلاثة متحدثين: كيوكو وإمره وبيثاني. التسجيل مطبوع في كتابك صفحة 76.' },
+    lines: [
+      { who: 'Kyoko', text: 'Well, we do not have to wear uniforms at our school, so I like to wear pants, a T-shirt, and sneakers. So yeah, I am lucky. My friend has to wear a uniform, and she hates it.' },
+      { who: 'Emre', text: 'I have to wear a suit and tie to work. After work, I just want to go home and put on jeans and an old sweater. You know, something comfortable.' },
+      { who: 'Bethany', text: 'Well, my boss likes to wear designer clothes, so I need to look good, too. I usually wear a nice skirt or dressy pants with a silk blouse and a jacket. Oh, and high heels.' }
+    ]
+  },
+  qs: [
+    { id: 'q1', item: 'who',
+      q: { en: 'How many people speak?', ar: 'كم شخصاً يتحدث؟' },
+      o: ['Three', 'Two', 'Four'], a: 0,
+      why: { en: 'Three: Kyoko, Emre and Bethany.', ar: 'ثلاثة: كيوكو وإمره وبيثاني.' } },
+    { id: 'q2', item: 'kyoko',
+      q: { en: 'What does Kyoko like to wear to school?', ar: 'ماذا تحب كيوكو أن تلبس في المدرسة؟' },
+      o: ['Pants, a T-shirt and sneakers', 'A uniform', 'A suit and tie'], a: 0,
+      why: { en: 'Her school has no uniform, so she wears pants, a T-shirt and sneakers.', ar: 'مدرستها بلا زي، فتلعب بنطالاً وتي شيرت وحذاء رياضياً.' } },
+    { id: 'q3', item: 'emre',
+      q: { en: 'What does Emre have to wear to work?', ar: 'ماذا يجب أن يلبس إمره في العمل؟' },
+      o: ['A suit and tie', 'Jeans and a sweater', 'A uniform'], a: 0,
+      why: { en: 'He has to wear a suit and tie, and after work he puts on jeans and an old sweater.', ar: 'يجب عليه بدلة وربطة عنق، وبعد العمل يلبس جينز وسترة قديمة.' } },
+    { id: 'q4', item: 'bethany',
+      q: { en: 'Why does Bethany need to look good?', ar: 'لماذا تحتاج بيثاني أن تبدو حسنة؟' },
+      o: ['Her boss wears designer clothes', 'She works in a shop', 'Her office has a uniform'], a: 0,
+      why: { en: 'Her boss likes designer clothes, so she needs to look good too.', ar: 'مديرها يحب ماركات الملابس، فتحتاج أن تبدو حسنة أيضاً.' } },
+    { id: 'q5', item: 'clothes',
+      q: { en: 'What does Bethany usually wear?', ar: 'ماذا تلبس بيثاني عادة؟' },
+      o: ['A skirt or dressy pants with a silk blouse and a jacket', 'Jeans and a T-shirt', 'A uniform and sneakers'], a: 0,
+      why: { en: 'She wears a nice skirt or dressy pants, a silk blouse, a jacket and high heels.', ar: 'تلعب جيبة أو بنطالاً أنيقاً، وبلوزة حريرية، وجاكيت، وكعباً عالياً.' } }
+  ]
+};
+
+/* ---------- 4. READING (written for this session) ---------- */
+window.READING = {
+  pass: 0.6,
+  title: { en: 'The market on Saturday', ar: 'السوق يوم السبت' },
+  text: [
+    'Every Saturday morning Amina goes to the market with her mother. She does not have to go, but she likes it. The market is in a long street near the mosque, and on Saturday there are more than a hundred tables. Some sell fruit, some sell shoes, and some sell clothes.',
+    'Amina wants to buy a scarf. She finds a table with a hundred scarves, all of them different. "How much is this one?" she asks. The man says, "That one is forty pounds." She tries another. "And how much are these?" "Those are sixty pounds, but two for a hundred." She takes two.',
+    'Her mother needs a coat for the winter. She tries on three coats and looks in the little mirror on the table. "This one is too long," she says. "That one is too expensive." The third one is warm and only costs two hundred pounds. She pays at the cash desk and keeps the receipt.',
+    'Before they go home they stop at a cafe at the end of the street. Amina drinks tea and looks at the people. A man is selling socks and gloves from a bicycle. Two girls are trying on boots. "I do not need anything else," says Amina, "but I like looking." Her mother laughs. "That is what shopping is," she says, "half of it is looking."'
+  ],
+  qs: [
+    { id: 'r1', q: 'Does Amina have to go to the market?', o: ['No, she does not have to, but she likes it', 'Yes, it is her job', 'Yes, her mother makes her go'], a: 0,
+      why: { en: 'The first paragraph says she does not have to go, but she likes it.', ar: 'الفقرة الأولى تقول إنها ليست مضطرة للذهاب، لكنها تحب ذلك.' } },
+    { id: 'r2', q: 'How much is the first scarf she asks about?', o: ['Forty pounds', 'Sixty pounds', 'A hundred pounds'], a: 0,
+      why: { en: 'The man says that one is forty pounds.', ar: 'يقول الرجل إن تلك بأربعين جنيهاً.' } },
+    { id: 'r3', q: 'How many scarves does Amina buy?', o: ['Two', 'One', 'Three'], a: 0,
+      why: { en: 'She takes two, because they are two for a hundred.', ar: 'تأخذ اثنين، لأن الاثنين بمئة.' } },
+    { id: 'r4', q: 'Why does her mother not take the first two coats?', o: ['One is too long and one is too expensive', 'They are the wrong colour', 'They are too small'], a: 0,
+      why: { en: 'She says this one is too long and that one is too expensive.', ar: 'تقول إن هذه طويلة جداً وتلك غالية جداً.' } },
+    { id: 'r5', q: 'How much does the coat she buys cost?', o: ['Two hundred pounds', 'A hundred pounds', 'Sixty pounds'], a: 0,
+      why: { en: 'The third coat is warm and costs two hundred pounds.', ar: 'المعطف الثالث دافئ ويكلف مئتي جنيه.' } },
+    { id: 'r6', q: 'What does her mother say shopping is?', o: ['Half of it is looking', 'Only buying things', 'A waste of money'], a: 0,
+      why: { en: 'She says half of shopping is looking.', ar: 'تقول إن نصف التسوق هو النظر.' } }
+  ],
+  personal: {
+    q: { en: 'Think about a market or a mall you know. Write 3 or 4 sentences: what can you buy there, what do things cost, and what do you like to look at without buying?', ar: 'فكّر في سوق أو مول تعرفه. اكتب 3 أو 4 جمل: ماذا يمكن أن تشتري هناك، وكم تكلف الأشياء، وماذا تحب أن تنظر إليه دون أن تشتري؟' },
+    minWords: 25,
+    model: 'In my city there is a big market near the station. You can buy shoes, clothes and fruit there, and a scarf costs about fifty pounds. I like to look at the shoes but I do not buy them. My mother buys everything at the market.'
+  }
+};
+
+/* ---------- 5. WRITING ---------- */
+window.WRITING = {
+  sentences: 8, minWords: 60, needPhrases: 3,
+  prompt: { en: 'Write a paragraph of eight sentences about the clothes you have to wear and the clothes you like to wear.', ar: 'اكتب فقرة من ثماني جمل عن الملابس التي يجب أن تلبسها والملابس التي تحب لبسها.' },
+  help: [
+    { en: 'Say what you have to wear at work, at school or at home, and who decides.', ar: 'قل ما يجب أن تلبسه في العمل أو المدرسة أو البيت، ومن يقرر.' },
+    { en: 'Use at least three of: I have to, I do not have to, I wanna buy, how much is, how much are, these, those.', ar: 'استخدم ثلاثة على الأقل من: I have to وI do not have to وI wanna buy وhow much is وhow much are وthese وthose.' },
+    { en: 'Finish with one thing you want to buy, and its price.', ar: 'اختم بشيء تريد شراءه وسعره.' }
+  ],
+  starters: ['At work I have to wear …', 'I do not have to …', 'I wanna buy …', 'How much is …?', 'Those … are …'],
+  phrases: ['have to', 'do not have to', 'wanna', 'how much is', 'how much are', 'these', 'those', 'costs', 'i like to wear'],
+  model: [
+    'I work in an office, so I have to wear a shirt and dark pants.',
+    'I do not have to wear a tie, because my office is casual.',
+    'At the weekend I like to wear jeans and an old sweater.',
+    'I wanna buy a new jacket for the winter.',
+    'How much is a good jacket? I think it costs about a thousand pounds.',
+    'I saw two jackets in the mall last week, and those were too expensive.',
+    'These shoes are old, so I want to buy new ones too.',
+    'I have to save money first, so I am only looking this month.'
+  ]
+};
+
+/* ---------- 6. SPEAKING ---------- */
+window.SPEAKING = {
+  minSeconds: 20, fastSeconds: 5,
+  qs: [
+    { id: 's1', q: 'What do you have to wear at work or at school? Who decides?',
+      use: ['I have to wear …', 'I do not have to …', 'My boss …'] },
+    { id: 's2', q: 'What do you like to wear when nobody tells you what to wear?',
+      use: ['I like to wear …', 'I feel good in …'] },
+    { id: 's3', q: 'Describe what you are wearing right now, and what you usually wear at this time.',
+      use: ['Right now I am wearing …', 'I usually wear …'] },
+    { id: 's4', q: 'What do you want to buy next, and how much is it?',
+      use: ['I wanna buy …', 'It costs …', 'How much is …?'] },
+    { id: 's5', q: 'Which stores in your city have the best bargains?',
+      use: ['The best store is …', 'Things are cheap there …', 'I go there because …'] },
+    { id: 's6', q: 'Do you buy things online? What do you buy, and what do you never buy online?',
+      use: ['I buy … online', 'I never buy …', 'It is cheaper …'] }
+  ]
+};
+
+/* ---------- 7. SHADOWING ---------- */
+window.SHADOW = {
+  minTakes: 1,
+  lines: [
+    { id: 'l01', who: 'Wanna and hafta', text: 'The four sentences with the reductions, from the recording.', audio: 'au-s7-media2.mp3',
+      tip: { en: 'Play the recording and speak with it at the same time, like a shadow. The point here is the reduction: wanna and hafta, not want to and have to, in fast speech. One full take is enough.', ar: 'شغّل التسجيل وتحدث معه في نفس الوقت كالظل. الهدف هنا الاختصار: wanna وhafta لا want to وhave to في الكلام السريع. تسجيل واحد كامل يكفي.' } }
+  ],
+  src: { en: 'The recording is the wanna and hafta practice from the deck, page 77.', ar: 'التسجيل هو تدريب wanna وhafta من العرض صفحة 77.' }
+};
+
+/* ---------- 8. PREPARATION FOR SESSION 8 ---------- */
+window.PREP = {
+  next: 8,
+  vocab: [
+    { en: 'How much is it?', ar: 'بكم هذا؟', pct: 100, ex: 'How much is this watch?', src: 'deck-t' },
+    { en: 'How much are they?', ar: 'بكم هؤلاء؟', pct: 85, ex: 'How much are those shoes?', src: 'deck-t' },
+    { en: 'I have to wear a shirt.', ar: 'يجب أن ألبس قميصاً.', pct: 70, ex: 'I have to wear a shirt at work.', src: 'deck' },
+    { en: 'I would like to try this on.', ar: 'أود أن أجرب هذا.', pct: 55, ex: 'I would like to try this on, please.', src: 'auth' },
+    { en: 'a bargain', ar: 'سعر جيد جداً', pct: 40, ex: 'Twenty pounds for this coat is a bargain.', src: 'deck' }
+  ],
+  errorNote: { en: 'One thing takes is and plural takes are: how much is this bag, how much are these shoes. And have to changes with the person: I have to, she has to.', ar: 'المفرد يأخذ is والجمع يأخذ are: how much is this bag، how much are these shoes. وhave to تتغير مع الشخص: I have to، she has to.' },
+  quiz: [
+    { id: 'q1', q: 'How much ___ that watch?', o: ['is', 'are', 'do', 'does'], a: 0,
+      why: { en: 'One watch takes is.', ar: 'ساعة واحدة تأخذ is.' } },
+    { id: 'q2', q: 'How much ___ those shoes?', o: ['are', 'is', 'am', 'do'], a: 0,
+      why: { en: 'Shoes is plural, so are.', ar: 'shoes جمع، فنستخدم are.' } },
+    { id: 'q3', q: 'She ___ wear a uniform at her school.', o: ['has to', 'have to', 'haves to', 'is have to'], a: 0,
+      why: { en: 'She takes has to.', ar: 'she تأخذ has to.' } },
+    { id: 'q4', q: 'I ___ have to work on Friday. It is a holiday.', o: ['do not', 'does not', 'am not', 'not'], a: 0,
+      why: { en: 'The negative of have to with I is do not have to.', ar: 'نفي have to مع I هو do not have to.' } }
+  ],
+  pass: 0.75,
+  readingTitle: { en: 'Listen again: three people, three wardrobes', ar: 'اسمع مرة أخرى: ثلاثة أشخاص وثلاث خزائن' },
+  dialogue: [
+    { who: 'Kyoko, Emre and Bethany', text: 'Listen again to the three people, and hear have to in each one: does not have to, has to, needs to.', audio: 'au-s7-media1.mp3' },
+    { who: 'Things to buy', text: 'Listen and repeat the ten items again. Then say which ones you have.', audio: 'au-s7-media4.mp3' }
+  ],
+  marks: ['how much', 'have to', 'wanna', 'these', 'those'],
+  readQ: { q: 'What does Emre put on after work?', o: ['Jeans and an old sweater', 'A suit and tie', 'A uniform'], a: 0,
+    why: { en: 'He has to wear a suit and tie at work, and after work he puts on jeans and an old sweater.', ar: 'يجب عليه بدلة وربطة عنق في العمل، وبعده يلبس جينز وسترة قديمة.' } },
+  videoQs: [],
+  video: {}
+};
