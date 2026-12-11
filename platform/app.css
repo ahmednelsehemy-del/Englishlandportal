@@ -549,3 +549,9 @@ details.tr .tr-b .tr-line+ .tr-line{margin-top:6px}
 .vf-btn{flex:1 1 0;min-height:44px;padding:8px 10px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);font:inherit;font-size:14.5px;color:var(--ink2);cursor:pointer}
 .vf-btn.on{border-color:var(--navy);background:rgba(16,23,58,.07);color:var(--ink);font-weight:600}
 .vf-note{margin:14px 0 0;font-size:14px;color:var(--muted)}
+
+/* a picture page from the deck: one large figure and its caption */
+.pics { margin: 14px 0 4px; }
+.pic { margin: 0 0 14px; }
+.pic img { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--line, #e6e2d8); background: #fff; }
+.pic figcaption { margin-top: 8px; font-size: 13px; line-height: 1.5; color: var(--ink-2, #5a5750); }
