@@ -45,9 +45,7 @@ window.COURSE = {
   ]
 };
 
-/* the two audio parts (listening, shadowing) are held back until the eleven recorded lines exist,
-   so the session never shows a player that cannot play. */
-window.STAGES = ['lecture', 'grammar', 'vocab', 'reading', 'writing', 'speaking', 'prep'];
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
 
 /* ---------- 1. STUDY: the cards a child reads before anything else ---------- */
@@ -57,7 +55,7 @@ window.STUDY = [
     facts: [
       { k: { en: 'Your level', ar: 'مستواك' }, v: { en: 'A1 for children, level 4 (FU4)', ar: 'A1 للأطفال، المستوى 4 (FU4)' } },
       { k: { en: 'Sessions', ar: 'الجلسات' }, v: { en: 'Seven sessions, one story at the end', ar: 'سبع جلسات، وقصة في النهاية' } },
-      { k: { en: 'Each session', ar: 'كل جلسة' }, v: { en: 'Seven small parts. Finish one to open the next', ar: 'سبعة أجزاء صغيرة. أنهِ جزءاً ليُفتح التالي' } },
+      { k: { en: 'Each session', ar: 'كل جلسة' }, v: { en: 'Nine small parts. Finish one to open the next', ar: 'تسعة أجزاء صغيرة. أنهِ جزءاً ليُفتح التالي' } },
       { k: { en: 'To finish a session', ar: 'لإنهاء الجلسة' }, v: { en: 'Do every part, and say your answers out loud', ar: 'أنجز كل جزء، وقُل إجاباتك بصوت عالٍ' } }
     ],
     rulesTitle: { en: 'In our class', ar: 'في حصتنا' },
@@ -105,34 +103,36 @@ window.STUDY = [
       { en: 'chair', ar: 'كرسي' }, { en: 'bag', ar: 'شنطة' }
     ]
   },
-  { id: 'comic', type: 'class', src: 'book',
-    title: { en: 'The video tour: six pictures', ar: 'جولة الفيديو: ست صور' },
-    lead: { en: 'Rosy films her family. Read the six pictures from page 4 in order, then answer the questions out loud.', ar: 'روزي تصوّر عائلتها. اقرأ الصور الست من صفحة 4 بالترتيب، ثم أجب بصوت عالٍ.' },
-    tell: [
-      '1. Rosy: Hello. My name\'s Rosy. I\'ve got brown hair.',
-      '2. Rosy: This is my cousin, Tim. He\'s got green eyes.',
-      '3. Rosy: I\'ve got a little brother. His name\'s Billy. He\'s two. He\'s got curly hair.',
-      '4. Rosy: This is Billy\'s bedroom. He\'s got lots of teddy bears.',
-      '5. Rosy: Where\'s Billy? Is he under the bed? - No, he isn\'t.',
-      '6. Billy: Look! This isn\'t a teddy bear. It\'s me! Billy!'
-    ],
-    ask: [
-      'Who is in picture 1?',
-      'Who is Tim? What has he got?',
-      'How old is Billy?',
-      'Where is Billy in picture 5?',
-      'What is under the bed in picture 6?'
+  { id: 'comic', type: 'pics', src: 'book',
+    title: { en: 'The video tour: six pictures', ar: '\u062c\u0648\u0644\u0629 \u0627\u0644\u0641\u064a\u062f\u064a\u0648: \u0633\u062a \u0635\u0648\u0631' },
+    lead: { en: 'Rosy films her family. Look at each picture and read its line aloud, in order.', ar: '\u0631\u0648\u0632\u064a \u062a\u0635\u0648\u0651\u0631 \u0639\u0627\u0626\u0644\u062a\u0647\u0627. \u0627\u0646\u0638\u0631 \u0644\u0643\u0644 \u0635\u0648\u0631\u0629 \u0648\u0627\u0642\u0631\u0623 \u0633\u0637\u0631\u0647\u0627 \u0628\u0635\u0648\u062a \u0639\u0627\u0644\u064d\u060c \u0628\u0627\u0644\u062a\u0631\u062a\u064a\u0628.' },
+    figs: [
+      { img: 'fu4s1-comic-1.jpg', cap: { en: '1. Hello. My name\'s Rosy. I\'ve got brown hair.', ar: '1. \u0645\u0631\u062d\u0628\u0627\u064b. \u0627\u0633\u0645\u064a \u0631\u0648\u0632\u064a. \u0639\u0646\u062f\u064a \u0634\u0639\u0631 \u0628\u0646\u064a.' } },
+      { img: 'fu4s1-comic-2.jpg', cap: { en: '2. This is my cousin, Tim. He\'s got green eyes.', ar: '2. \u0647\u0630\u0627 \u0627\u0628\u0646 \u0639\u0645\u064a \u062a\u064a\u0645. \u0639\u0646\u062f\u0647 \u0639\u064a\u0648\u0646 \u062e\u0636\u0631\u0627\u0621.' } },
+      { img: 'fu4s1-comic-3.jpg', cap: { en: '3. I\'ve got a little brother. His name\'s Billy. He\'s two. He\'s got curly hair.', ar: '3. \u0639\u0646\u062f\u064a \u0623\u062e \u0635\u063a\u064a\u0631. \u0627\u0633\u0645\u0647 \u0628\u064a\u0644\u064a. \u0639\u0645\u0631\u0647 \u0633\u0646\u062a\u0627\u0646. \u0639\u0646\u062f\u0647 \u0634\u0639\u0631 \u0645\u062c\u0639\u062f.' } },
+      { img: 'fu4s1-comic-4.jpg', cap: { en: '4. This is Billy\'s bedroom. He\'s got lots of teddy bears.', ar: '4. \u0647\u0630\u0647 \u063a\u0631\u0641\u0629 \u0628\u064a\u0644\u064a. \u0639\u0646\u062f\u0647 \u062f\u0628\u0628\u0629 \u0643\u062b\u064a\u0631\u0629.' } },
+      { img: 'fu4s1-comic-5.jpg', cap: { en: '5. Where\'s Billy? Is he under the bed? No, he isn\'t.', ar: '5. \u0623\u064a\u0646 \u0628\u064a\u0644\u064a\u061f \u0647\u0644 \u0647\u0648 \u062a\u062d\u062a \u0627\u0644\u0633\u0631\u064a\u0631\u061f \u0644\u0627.' } },
+      { img: 'fu4s1-comic-6.jpg', cap: { en: '6. Look! This isn\'t a teddy bear. It\'s me! Billy!', ar: '6. \u0627\u0646\u0638\u0631! \u0647\u0630\u0627 \u0644\u064a\u0633 \u062f\u0628\u0627\u064b. \u0625\u0646\u0647 \u0623\u0646\u0627! \u0628\u064a\u0644\u064a!' } }
     ]
   },
-  { id: 'song', type: 'phrases', src: 'book',
-    title: { en: 'The welcome song', ar: 'أغنية الترحيب' },
-    lead: { en: 'The class sings this together. Say it with the rhythm: strong, weak, strong, weak.', ar: 'الصف يغني هذه معاً. قلها بإيقاع: قوي، ضعيف، قوي، ضعيف.' },
-    items: [
-      { en: 'Welcome back, to all our friends.', ar: '' },
-      { en: 'Fun and learning never end!', ar: '' },
-      { en: 'Welcome back, it\'s a happy day.', ar: '' },
-      { en: 'A day for learning, a day for play!', ar: '' }
+  { id: 'familypic', type: 'pics', src: 'book',
+    title: { en: 'Rosy\'s family', ar: '\u0639\u0627\u0626\u0644\u0629 \u0631\u0648\u0632\u064a' },
+    lead: { en: 'The family picture from page 5. Point at each person and say who it is.', ar: '\u0635\u0648\u0631\u0629 \u0627\u0644\u0639\u0627\u0626\u0644\u0629 \u0645\u0646 \u0635\u0641\u062d\u0629 5. \u0623\u0634\u0631 \u0625\u0644\u0649 \u0643\u0644 \u0634\u062e\u0635 \u0648\u0642\u0644 \u0645\u0646 \u0647\u0648.' },
+    figs: [
+      { img: 'fu4s1-family.jpg', cap: { en: 'Rosy, Tim, Billy, mum, dad, grandma, grandpa, aunt, uncle and cousin.', ar: '\u0631\u0648\u0632\u064a \u0648\u062a\u064a\u0645 \u0648\u0628\u064a\u0644\u064a \u0648\u0645\u0627\u0645\u0627 \u0648\u0628\u0627\u0628\u0627 \u0648\u0627\u0644\u062c\u062f\u0629 \u0648\u0627\u0644\u062c\u062f \u0648\u0627\u0644\u062e\u0627\u0644\u0629 \u0648\u0627\u0644\u062e\u0627\u0644 \u0648\u0627\u0628\u0646 \u0627\u0644\u0639\u0645.' } }
     ]
+  },
+  { id: 'song', type: 'clip', src: 'book',
+    title: { en: 'The welcome song', ar: '\u0623\u063a\u0646\u064a\u0629 \u0627\u0644\u062a\u0631\u062d\u064a\u0628' },
+    lead: { en: 'This is the song the class sings. Play it and sing along.', ar: '\u0647\u0630\u0647 \u0627\u0644\u0623\u063a\u0646\u064a\u0629 \u0627\u0644\u062a\u064a \u064a\u063a\u0646\u064a\u0647\u0627 \u0627\u0644\u0635\u0641. \u0634\u063a\u0651\u0644\u0647\u0627 \u0648\u063a\u0646\u0650 \u0645\u0639\u0647\u0627.' },
+    audio: 'fu4s1-song.mp3',
+    lines: [
+      'Welcome back, to all our friends.',
+      'Fun and learning never end!',
+      'Welcome back, it\'s a happy day.',
+      'A day for learning, a day for play!'
+    ],
+    note: { en: 'Family and Friends 2, Class Book page 4, track 01, the book\'s own recording.', ar: '\u0641\u0627\u0645\u064a\u0644\u064a \u0623\u0646\u062f \u0641\u0631\u064a\u0646\u062f\u0632 2\u060c \u0635\u0641\u062d\u0629 4\u060c \u0627\u0644\u062a\u0633\u062c\u064a\u0644 01.' }
   }
 ];
 
@@ -274,28 +274,45 @@ window.SPEAKING = {
 
 /* ---------- 5b. LISTENING: no audio yet (see the status note at the top) ---------- */
 window.LISTEN = {
-  title: { en: 'Listening: the video tour', ar: 'الاستماع: جولة الفيديو' },
-  sub: { en: 'The six lines from the comic, one at a time.', ar: 'السطور الستة من القصة، واحداً بعد الآخر.' },
+  title: { en: 'Listening: the video tour', ar: '\u0627\u0644\u0627\u0633\u062a\u0645\u0627\u0639: \u062c\u0648\u0644\u0629 \u0627\u0644\u0641\u064a\u062f\u064a\u0648' },
+  sub: { en: 'The book\'s own recording of the six lines, then four questions.', ar: '\u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u0643\u062a\u0627\u0628 \u0646\u0641\u0633\u0647 \u0644\u0644\u0633\u062a\u0629 \u0633\u0637\u0648\u0631\u060c \u062b\u0645 \u0623\u0631\u0628\u0639\u0629 \u0623\u0633\u0626\u0644\u0629.' },
+  lead: { en: 'You will hear Rosy and her family. Listen once without reading, then listen again and follow the pictures.', ar: '\u0633\u062a\u0633\u0645\u0639 \u0631\u0648\u0632\u064a \u0648\u0639\u0627\u0626\u0644\u062a\u0647\u0627. \u0627\u0633\u062a\u0645\u0639 \u0645\u0631\u0629 \u062f\u0648\u0646 \u0623\u0646 \u062a\u0642\u0631\u0623\u060c \u062b\u0645 \u0627\u0633\u062a\u0645\u0639 \u0645\u0631\u0629 \u0623\u062e\u0631\u0649 \u0648\u0627\u062a\u0628\u0639 \u0627\u0644\u0635\u0648\u0631.' },
+  src: { en: 'Family and Friends 2, Class Book page 4, track 02, the book\'s own recording.', ar: '\u0641\u0627\u0645\u064a\u0644\u064a \u0623\u0646\u062f \u0641\u0631\u064a\u0646\u062f\u0632 2\u060c \u0643\u062a\u0627\u0628 \u0627\u0644\u0637\u0627\u0644\u0628 \u0635\u0641\u062d\u0629 4\u060c \u0627\u0644\u062a\u0633\u062c\u064a\u0644 02.' },
   pass: 0.6,
+  people: {
+    Rosy: { en: 'Rosy', ar: '\u0631\u0648\u0632\u064a' },
+    Billy: { en: 'Billy', ar: '\u0628\u064a\u0644\u064a' },
+    Teacher: { en: 'Teacher', ar: '\u0627\u0644\u0645\u0639\u0644\u0645' }
+  },
+  points: [
+    { head: { en: 'Before you listen', ar: '\u0642\u0628\u0644 \u0623\u0646 \u062a\u0633\u062a\u0645\u0639' },
+      body: { en: 'First hear one line slowly on its own, then hear the whole story at the speed of the book.', ar: '\u0627\u0633\u0645\u0639 \u0633\u0637\u0631\u0627\u064b \u0648\u0627\u062d\u062f\u0627\u064b \u0628\u0628\u0637\u0621 \u0648\u062d\u062f\u0647\u060c \u062b\u0645 \u0627\u0633\u0645\u0639 \u0627\u0644\u0642\u0635\u0629 \u0643\u0644\u0647\u0627 \u0628\u0633\u0631\u0639\u0629 \u0627\u0644\u0643\u062a\u0627\u0628.' },
+      phrase: 'Hello. My name\'s Rosy. I\'ve got brown hair.',
+      careful: { label: { en: 'One line, slowly', ar: '\u0633\u0637\u0631 \u0648\u0627\u062d\u062f\u060c \u0628\u0628\u0637\u0621' }, audio: 'fu4s1-line1.mp3' },
+      natural: { label: { en: 'The whole story', ar: '\u0627\u0644\u0642\u0635\u0629 \u0643\u0644\u0647\u0627' }, audio: 'fu4s1-story.mp3' },
+      where: { en: 'Say the line out loud after each one. Nobody is listening but you.', ar: '\u0642\u0644 \u0627\u0644\u0633\u0637\u0631 \u0628\u0635\u0648\u062a \u0639\u0627\u0644\u064d \u0628\u0639\u062f \u0643\u0644 \u0648\u0627\u062d\u062f. \u0644\u0627 \u0623\u062d\u062f \u064a\u0633\u0645\u0639\u0643 \u063a\u064a\u0631\u0643.' } }
+  ],
   dlg: {
+    audio: 'fu4s1-story.mp3',
+    note: { en: 'Rosy films her family. Listen to the whole story twice before the questions.', ar: '\u0631\u0648\u0632\u064a \u062a\u0635\u0648\u0651\u0631 \u0639\u0627\u0626\u0644\u062a\u0647\u0627. \u0627\u0633\u062a\u0645\u0639 \u0644\u0644\u0642\u0635\u0629 \u0643\u0644\u0647\u0627 \u0645\u0631\u062a\u064a\u0646 \u0642\u0628\u0644 \u0627\u0644\u0623\u0633\u0626\u0644\u0629.' },
     lines: [
-      { who: 'Rosy', text: 'Hello. My name\'s Rosy. I\'ve got brown hair.', audio: 'fu4s1-l01.mp3' },
-      { who: 'Rosy', text: 'This is my cousin, Tim. He\'s got green eyes.', audio: 'fu4s1-l02.mp3' },
-      { who: 'Rosy', text: 'I\'ve got a little brother. His name\'s Billy. He\'s two.', audio: 'fu4s1-l03.mp3' },
-      { who: 'Billy', text: 'This is Billy\'s bedroom. He\'s got lots of teddy bears.', audio: 'fu4s1-l04.mp3' },
-      { who: 'Rosy', text: 'Where\'s Billy? Is he under the bed?', audio: 'fu4s1-l05.mp3' },
-      { who: 'Billy', text: 'Look! This isn\'t a teddy bear. It\'s me! Billy!', audio: 'fu4s1-l06.mp3' }
+      { id: 'l1', who: 'Rosy', text: 'Hello. My name\'s Rosy. I\'ve got brown hair.', audio: 'fu4s1-line1.mp3' },
+      { id: 'l2', who: 'Rosy', text: 'This is my cousin, Tim. He\'s got green eyes.', audio: 'fu4s1-line2.mp3' },
+      { id: 'l3', who: 'Rosy', text: 'I\'ve got a little brother. His name\'s Billy. He\'s two. He\'s got curly hair.', audio: 'fu4s1-line3.mp3' },
+      { id: 'l4', who: 'Rosy', text: 'This is Billy\'s bedroom. He\'s got lots of teddy bears.', audio: 'fu4s1-line4.mp3' },
+      { id: 'l5', who: 'Rosy', text: 'Where\'s Billy? Is he under the bed? No, he isn\'t.', audio: 'fu4s1-line5.mp3' },
+      { id: 'l6', who: 'Billy', text: 'Look! This isn\'t a teddy bear. It\'s me! Billy!', audio: 'fu4s1-line6.mp3' }
     ]
   },
   qs: [
-    { id: 'l1', q: 'What colour is Rosy\'s hair?', o: ['Brown', 'Black', 'Green', 'White'], a: 0,
-      why: { en: 'She says "I\'ve got brown hair."', ar: 'تقول "I\'ve got brown hair."' } },
-    { id: 'l2', q: 'What colour are Tim\'s eyes?', o: ['Green', 'Brown', 'Blue', 'Black'], a: 0,
-      why: { en: 'She says "He\'s got green eyes."', ar: 'تقول "He\'s got green eyes."' } },
-    { id: 'l3', q: 'How old is Billy?', o: ['Two', 'Three', 'Four', 'Five'], a: 0,
+    { id: 'l1q', q: 'What colour is Rosy\'s hair?', o: ['Brown', 'Black', 'Green', 'White'], a: 0,
+      why: { en: 'She says "I\'ve got brown hair."', ar: '\u062a\u0642\u0648\u0644 "I\'ve got brown hair."' } },
+    { id: 'l2q', q: 'What colour are Tim\'s eyes?', o: ['Green', 'Brown', 'Blue', 'Black'], a: 0,
+      why: { en: 'She says "He\'s got green eyes."', ar: '\u062a\u0642\u0648\u0644 "He\'s got green eyes."' } },
+    { id: 'l3q', q: 'How old is Billy?', o: ['Two', 'Three', 'Four', 'Five'], a: 0,
       why: { en: '"He\'s two."', ar: '"He\'s two."' } },
-    { id: 'l4', q: 'Is Billy under the bed?', o: ['No, he isn\'t.', 'Yes, he is.', 'He is in the bag.', 'He is at school.'], a: 0,
-      why: { en: 'The answer in the comic is "No, he isn\'t."', ar: 'الإجابة في القصة "No, he isn\'t."' } }
+    { id: 'l4q', q: 'Is Billy under the bed?', o: ['No, he isn\'t.', 'Yes, he is.', 'He is in the bag.', 'He is at school.'], a: 0,
+      why: { en: 'The answer in the story is "No, he isn\'t."', ar: '\u0627\u0644\u0625\u062c\u0627\u0628\u0629 \u0641\u064a \u0627\u0644\u0642\u0635\u0629 "No, he isn\'t."' } }
   ]
 };
 
@@ -310,13 +327,13 @@ window.SHADOW = {
 window.PREP = {
   next: 2,
   vocab: [
-    { en: 'long', ar: 'طويل', ex: 'She\'s got long hair.', src: 'book' },
-    { en: 'short', ar: 'قصير', ex: 'He\'s got short hair.', src: 'book' },
-    { en: 'curly', ar: 'مجعد', ex: 'Billy\'s got curly hair.', src: 'book' },
-    { en: 'straight', ar: 'مستقيم (مفرود)', ex: 'Her hair is straight.', src: 'book' },
-    { en: 'brown', ar: 'بني', ex: 'Rosy\'s got brown hair.', src: 'book' },
-    { en: 'black', ar: 'أسود', ex: 'My hair is black.', src: 'book' },
-    { en: 'white', ar: 'أبيض', ex: 'Grandma\'s got white hair.', src: 'book' }
+    { en: 'long', ar: 'طويل', pct: 80, ex: 'She\'s got long hair.', src: 'book' },
+    { en: 'short', ar: 'قصير', pct: 85, ex: 'He\'s got short hair.', src: 'book' },
+    { en: 'curly', ar: 'مجعد', pct: 60, ex: 'Billy\'s got curly hair.', src: 'book' },
+    { en: 'straight', ar: 'مستقيم (مفرود)', pct: 55, ex: 'Her hair is straight.', src: 'book' },
+    { en: 'brown', ar: 'بني', pct: 90, ex: 'Rosy\'s got brown hair.', src: 'book' },
+    { en: 'black', ar: 'أسود', pct: 85, ex: 'My hair is black.', src: 'book' },
+    { en: 'white', ar: 'أبيض', pct: 75, ex: 'Grandma\'s got white hair.', src: 'book' }
   ],
   errorNote: { en: 'Do not say "He have got". Say "He\'s got".', ar: 'لا تقل "He have got". قل "He\'s got".' },
   quiz: [
@@ -330,12 +347,16 @@ window.PREP = {
       why: { en: 'The book says Grandma has got white hair.', ar: 'الكتاب يقول إن الجدة عندها شعر أبيض.' } }
   ],
   pass: 0.75,
-  readingTitle: { en: 'Read: At the door', ar: 'اقرأ: على الباب' },
+  readingTitle: { en: 'Listen and say: Rosy\'s family', ar: '\u0627\u0633\u062a\u0645\u0639 \u0648\u0642\u0644: \u0639\u0627\u0626\u0644\u0629 \u0631\u0648\u0632\u064a' },
+  marks: ['long', 'short', 'curly', 'straight', 'brown', 'black', 'white'],
+  extraAudio: { file: 'fu4s1-track03.mp3', note: { en: 'The page\'s listen and number: one to nine, the people in Rosy\'s family. Listen and point at the picture.', ar: '\u0627\u0633\u062a\u0645\u0639 \u0648\u0631\u0642\u0651\u0645: \u0645\u0646 \u0648\u0627\u062d\u062f \u0625\u0644\u0649 \u062a\u0633\u0639\u0629\u060c \u0623\u0641\u0631\u0627\u062f \u0639\u0627\u0626\u0644\u0629 \u0631\u0648\u0632\u064a. \u0627\u0633\u062a\u0645\u0639 \u0648\u0623\u0634\u0631 \u0625\u0644\u0649 \u0627\u0644\u0635\u0648\u0631\u0629.' } },
+  readQ: { q: 'What does Rosy\'s mum look like?', o: ['She\'s got curly hair.', 'She\'s got straight hair.', 'She\'s got short hair.', 'She\'s got black hair.'], a: 0,
+    why: { en: 'The recording says "This is Rosy\'s mum. She\'s got curly hair."', ar: '\u0627\u0644\u062a\u0633\u062c\u064a\u0644 \u064a\u0642\u0648\u0644 "This is Rosy\'s mum. She\'s got curly hair."' } },
   dialogue: [
-    { who: 'Ali', text: 'This is my house. Come in!', audio: 'fu4s1-p01.mp3' },
-    { who: 'Sara', text: 'Thank you. Where\'s your room?', audio: 'fu4s1-p02.mp3' },
-    { who: 'Ali', text: 'It\'s here. I\'ve got a big bed and a small table.', audio: 'fu4s1-p03.mp3' },
-    { who: 'Sara', text: 'And who\'s this in the photo?', audio: 'fu4s1-p04.mp3' },
-    { who: 'Ali', text: 'This is my cousin. He\'s got curly hair.', audio: 'fu4s1-p05.mp3' }
+    { who: 'Teacher', text: 'Long hair. Short hair.', audio: 'fu4s1-p01.mp3' },
+    { who: 'Teacher', text: 'Curly hair. Straight hair.', audio: 'fu4s1-p02.mp3' },
+    { who: 'Teacher', text: 'Brown hair. Black hair. White hair.', audio: 'fu4s1-p03.mp3' },
+    { who: 'Rosy', text: 'This is Rosy\'s mum. She\'s got curly hair.', audio: 'fu4s1-p04.mp3' },
+    { who: 'Rosy', text: 'This is Rosy\'s dad. He\'s got short hair.', audio: 'fu4s1-p05.mp3' }
   ]
 };
