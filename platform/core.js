@@ -174,6 +174,11 @@
   EL.icon = icon;
   EL.stageIcon = { lecture: 'book', grammar: 'list', vocab: 'spark', listen: 'ear', reading: 'read', writing: 'pen', speaking: 'mic', shadowing: 'wave', prep: 'video' };
 
+  /* which session this engine instance is showing: the content file sets it, so links and the
+     back button follow the session the student opened instead of always pointing at Session 1 */
+  EL.SKEY = window.SESSION_N || 1;
+  EL.SP = '#/session/' + EL.SKEY;
+
   /* ---------- gating ---------- */
   const STAGES = window.STAGES;
   const stageDone = (id) => !!EL.S.stages[id].done || approvalStatus(id) === 'approved';
@@ -445,14 +450,14 @@
       if (n !== 1) html = EL.views.session2(n);
       else if (!EL.released(1)) html = EL.views.unreleased(1);
       else if (!p[2]) html = EL.views.session();
-      else if (p[2] === 'complete') html = EL.sessionDone() ? EL.views.complete() : (EL.go('#/session/1'), '');
+      else if (p[2] === 'complete') html = EL.sessionDone() ? EL.views.complete() : (EL.go(EL.SP + ''), '');
       else {
         const st = p[2];
         if (STAGES.indexOf(st) < 0) html = EL.views.session();
         else if (EL.stageStatus(st) === 'locked') {
           const before = STAGES[STAGES.findIndex((s) => !stageDone(s))];
           EL.toast(t('lockedToast', { s: EL.stageName(before) }));
-          history.replaceState(null, '', '#/session/1'); html = EL.views.session();
+          history.replaceState(null, '', EL.SP + ''); html = EL.views.session();
         } else html = EL.views[st](p[3]);
       }
     } else html = EL.views.map();
