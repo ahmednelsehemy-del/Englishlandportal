@@ -25,7 +25,8 @@
       writing: { text: '', tries: 0, done: false, result: null },
       speaking: { answers: {}, submitted: false, done: false },
       shadowing: { takes: {}, done: false },
-      prep: { flipped: [], quiz: null, readAns: null, videoDone: false, vq: {}, done: false }
+      prep: { flipped: [], quiz: null, readAns: null, videoDone: false, vq: {}, done: false },
+      story: { watched: [], done: false }
     },
     approvals: [],
     release: { 1: true, 2: false },
@@ -52,7 +53,7 @@
       yourPath: 'Your path to B2', youAreHere: 'You are here', sixMonthGoal: 'Six-month goal', courseGoal: 'Course goal', levelDone: 'Done',
       levelNow: 'Level 2 · A2', levelNowSub: 'Level 2 builds on A1. Session 1 is in progress.',
       sevenSessions: 'Level 2 sessions', exam: 'Level exam', examSub: 'Opens after five sessions', locked: 'Locked', open: 'Open', done: 'Completed', inProgress: 'In progress', available: 'Not yet started',
-      opensAfter: 'Opens after Session {n}', startCont: 'Continue', stageOf: 'Part {n} of 9',
+      opensAfter: 'Opens after Session {n}', startCont: 'Continue', stageOf: 'Part {n} of {t}',
       points: 'Points', streak: 'Day streak', seals: 'Seals', bandNow: 'You are here', band6: 'In six months', bandGoal: 'Course goal',
       scoreTrend: 'Score trend', scoreTrendSub: 'Your latest scores out of 100', passMark: 'Pass mark', sample: 'Earlier points are sample data for this prototype.',
       skills: 'Four skills', skillSub: 'From your work so far', speaking: 'Speaking', writing: 'Writing', reading: 'Reading', listening: 'Listening', sinceStart: 'since the start of the level',
@@ -83,7 +84,7 @@
       shIntro: 'Shadowing', shIntroBody: 'Listen to the line. Say it the same way. Record, then compare.', shLine: 'Line {a} of {b}', shModel: 'Model', shYou: 'You', shRecord: 'Record a take', shTake: 'Take', shNoTake: 'No take yet', shBoth: 'Play model, then you', shTakes: '{a} of {b} takes', shTipTitle: 'Listen for',
       ask: 'Ask my teacher to approve', askNote: 'Can\'t record? Your teacher can approve this stage.', askSent: 'Request sent. Your teacher will decide.', approvedByT: 'Your teacher approved this stage.',
       // prep
-      prIntro: 'Preparation for the next session', prVocab: 'Words to memorise', prVocabHint: 'Tap a word to see the meaning and an example. Open all {n}.', prQuiz: 'Quick check', prRead: 'Read: Karim and Dina', prTapLine: 'Tap play on any line to hear it.', prVideo: 'Preparation video', prVideoStatus: 'Video in production', prVideoHint: 'Watch it here, on a phone or a computer. When it ends, the questions below open.', prWatched: 'I watched it', prCovers: 'This video will cover', prMin: 'About {n} minutes', prScale: 'Always to never', prError: 'Common mistake', prAllFlipped: 'Open all {n} words first.', prToFinish: 'Finish these first:',
+      prIntro: 'Preparation for the next session', prVocab: 'Words to memorise', prVocabHint: 'Tap a word to see the meaning and an example. Open all {n}.', prQuiz: 'Quick check', prRead: 'Read: Karim and Dina', prTapLine: 'Tap play on any line to hear it.', prVideo: 'Preparation video', prVideoStatus: 'Video in production', prVideoHint: 'Watch it here, on a phone or a computer. When it ends, the questions below open.', prWatched: 'I watched it', prCovers: 'This video will cover', prMin: 'About {n} minutes', prScale: 'Always to never', prError: 'Common mistake', prAllFlipped: 'Open all {n} words first.', prToFinish: 'Finish these first:', st_story: 'The story', sd_story: 'Watch the story, one part at a time.', storySoon: 'The story is on its way. Your teacher opens it here.', storyWatchFirst: 'Watch this part to the end first.', storyPart: 'Part {n} of {t}',
       // complete
       doneTitle: 'Session 1 is complete', doneBody: 'Seven stages done. You earned the Session 1 seal.', doneNext: 'Session 2 is now open.', toMap: 'Back to your map', toS2: 'Open Session 2',
       s2Title: 'Session 2', s2Body: 'This is where the Session 2 lecture would start. The prototype ends here.', s2Locked: 'Session 2 is locked. Finish all nine parts of Session 1 first.',
@@ -96,7 +97,7 @@
       yourPath: 'طريقك إلى B2', youAreHere: 'أنت هنا', sixMonthGoal: 'هدف ستة أشهر', courseGoal: 'هدف الدورة', levelDone: 'تم',
       levelNow: 'المستوى 2 · A2', levelNowSub: 'المستوى 2 يبني على A1. الجلسة 1 قيد التنفيذ.',
       sevenSessions: 'جلسات المستوى 2', exam: 'امتحان المستوى', examSub: 'يفتح بعد خمس جلسات', locked: 'مغلقة', open: 'مفتوحة', done: 'مكتملة', inProgress: 'قيد التنفيذ', available: 'لم تبدأ بعد',
-      opensAfter: 'تفتح بعد الجلسة {n}', startCont: 'متابعة', stageOf: 'الجزء {n} من 9',
+      opensAfter: 'تفتح بعد الجلسة {n}', startCont: 'متابعة', stageOf: 'الجزء {n} من {t}',
       points: 'النقاط', streak: 'أيام متتالية', seals: 'الأختام', bandNow: 'أنت هنا', band6: 'بعد ستة أشهر', bandGoal: 'هدف الدورة',
       scoreTrend: 'اتجاه الدرجات', scoreTrendSub: 'أحدث درجاتك من 100', passMark: 'درجة النجاح', sample: 'النقاط السابقة بيانات تجريبية في هذا النموذج.',
       skills: 'المهارات الأربع', skillSub: 'من عملك حتى الآن', speaking: 'التحدث', writing: 'الكتابة', reading: 'القراءة', listening: 'الاستماع', sinceStart: 'منذ بداية المستوى',
@@ -121,7 +122,7 @@
       spIntro: 'التحدث', spIntroBody: 'ستة أسئلة. تحدّث 20 ثانية على الأقل عن كل سؤال. يمكنك أن تواصل، ويمكنك التسجيل مرة أخرى.', spMin: 'تحدّث {s} ثانية على الأقل. يمكنك أن تواصل.', spAtLeast: 'على الأقل', spMinOk: 'المدة كافية. واصل أو أوقف متى شئت.', spTips: 'كيف تواصل الكلام', spRec: 'سجّل', spStop: 'إيقاف', spKeep: 'احتفظ بهذه الإجابة', spAgain: 'سجّل مرة أخرى', spShort: 'قصيرة جداً. تحتاج إلى {s} ثانية. سجّل مرة أخرى.', spLong: 'المدة كافية.', spSeconds: 'ثانية', spAnswered: 'تمت الإجابة', spSubmit: 'أرسل إلى المعلم', spSay: 'حاول أن تقول', spModel: 'إجابة نموذجية', spYourRec: 'تسجيلك', spNeed: 'أجب عن الأسئلة الستة لإرسالها.', spSentTeacher: 'إجاباتك عند معلمك.', spMic: 'تعذّر استخدام الميكروفون. اسمح به لهذه الصفحة.', spRecording: 'جارٍ التسجيل',
       shIntro: 'التقليد الصوتي', shIntroBody: 'استمع إلى الجملة. قلها بنفس الطريقة. سجّل ثم قارن.', shLine: 'الجملة {a} من {b}', shModel: 'النموذج', shYou: 'أنت', shRecord: 'سجّل محاولة', shTake: 'المحاولة', shNoTake: 'لا توجد محاولة بعد', shBoth: 'شغّل النموذج ثم صوتك', shTakes: '{a} من {b} محاولات', shTipTitle: 'انتبه إلى',
       ask: 'اطلب موافقة معلمي', askNote: 'لا تستطيع التسجيل؟ يمكن لمعلمك الموافقة على هذه المرحلة.', askSent: 'تم إرسال الطلب. سيقرر معلمك.', approvedByT: 'وافق معلمك على هذه المرحلة.',
-      prIntro: 'التحضير للجلسة القادمة', prVocab: 'كلمات للحفظ', prVocabHint: 'اضغط على الكلمة لترى المعنى ومثالاً. افتح الكلمات كلها ({n}).', prQuiz: 'اختبار سريع', prRead: 'اقرأ: كريم ودينا', prTapLine: 'اضغط على علامة التشغيل في أي سطر لتسمعه.', prVideo: 'فيديو التحضير', prVideoStatus: 'الفيديو قيد الإنتاج', prVideoHint: 'شاهده هنا، على الموبايل أو الكمبيوتر. لما يخلص، الأسئلة اللي تحت بتتفتح.', prWatched: 'شاهدته', prCovers: 'سيشرح هذا الفيديو', prMin: 'حوالي {n} دقائق', prScale: 'من always إلى never', prError: 'خطأ شائع', prAllFlipped: 'افتح كل الكلمات ({n}) أولاً.', prToFinish: 'أكمل هذه أولاً:',
+      prIntro: 'التحضير للجلسة القادمة', prVocab: 'كلمات للحفظ', prVocabHint: 'اضغط على الكلمة لترى المعنى ومثالاً. افتح الكلمات كلها ({n}).', prQuiz: 'اختبار سريع', prRead: 'اقرأ: كريم ودينا', prTapLine: 'اضغط على علامة التشغيل في أي سطر لتسمعه.', prVideo: 'فيديو التحضير', prVideoStatus: 'الفيديو قيد الإنتاج', prVideoHint: 'شاهده هنا، على الموبايل أو الكمبيوتر. لما يخلص، الأسئلة اللي تحت بتتفتح.', prWatched: 'شاهدته', prCovers: 'سيشرح هذا الفيديو', prMin: 'حوالي {n} دقائق', prScale: 'من always إلى never', prError: 'خطأ شائع', prAllFlipped: 'افتح كل الكلمات ({n}) أولاً.', prToFinish: 'أكمل هذه أولاً:', st_story: 'القصة', sd_story: 'شاهد القصة، جزء جزء.', storySoon: 'القصة جاية. معلمك هيفتحها هنا.', storyWatchFirst: 'شاهد الجزء ده للآخر الأول.', storyPart: 'الجزء {n} من {t}',
       doneTitle: 'اكتملت الجلسة 1', doneBody: 'انتهت الأجزاء التسعة. حصلت على ختم الجلسة 1.', doneNext: 'الجلسة 2 مفتوحة الآن.', toMap: 'العودة إلى خريطتك', toS2: 'افتح الجلسة 2',
       s2Title: 'الجلسة 2', s2Body: 'هنا تبدأ محاضرة الجلسة 2. ينتهي النموذج عند هذه النقطة.', s2Locked: 'الجلسة 2 مغلقة. أنهِ الأجزاء التسعة من الجلسة 1 أولاً.',
       mic: 'الميكروفون', play: 'تشغيل', pause: 'إيقاف مؤقت', speed: 'السرعة', transcript: 'النص المكتوب', showTranscript: 'اعرض النص المكتوب', hideTranscript: 'أخفِ النص المكتوب', correct: 'صحيح', wrong: 'ليس تماماً', source: 'المصدر', ask1: 'اسأل زميلاً', tell1: 'أخبر الصف', toHear: 'استمع أولاً ثم أجب.', checkNow: 'تحقق', listenChecks: 'أسئلة الاستماع', finishStudy: 'إنهاء الدراسة', example: 'مثال', tapEnlarge: 'اضغط للقلب'
@@ -172,7 +173,7 @@
   };
   const icon = (n, cls) => `<svg class="ic ${cls || ''}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${P[n] || ''}</svg>`;
   EL.icon = icon;
-  EL.stageIcon = { lecture: 'book', grammar: 'list', vocab: 'spark', listen: 'ear', reading: 'read', writing: 'pen', speaking: 'mic', shadowing: 'wave', prep: 'video' };
+  EL.stageIcon = { lecture: 'book', grammar: 'list', vocab: 'spark', listen: 'ear', reading: 'read', writing: 'pen', speaking: 'mic', shadowing: 'wave', prep: 'video', story: 'flag' };
 
   /* which session this engine instance is showing: the content file sets it, so links and the
      back button follow the session the student opened instead of always pointing at Session 1 */
