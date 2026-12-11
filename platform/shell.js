@@ -27,6 +27,9 @@
   ];
   SH.STAGES = STAGES;
   const stageBy = (k) => STAGES.find((s) => s.key === k) || null;
+  /* the parts a session actually has: the session's own content file says which ones exist, so a part
+     that is held back (listening and shadowing until the audio exists) is not shown at all */
+  const PARTS = () => (window.STAGES && window.STAGES.length ? STAGES.filter((s) => window.STAGES.indexOf(s.key) >= 0) : STAGES);
   SH.sheetStage = (k) => (stageBy(k) || {}).sheet || k;
 
   /* ---------- words ---------- */
@@ -174,8 +177,8 @@
     });
     return out;
   };
-  SH.doneCount = () => { const d = SH.doneStages(); return STAGES.filter((s) => d[s.sheet]).length; };
-  SH.nextStage = () => { const d = SH.doneStages(); return (STAGES.find((s) => !d[s.sheet]) || {}).key || null; };
+  SH.doneCount = () => { const d = SH.doneStages(); return PARTS().filter((s) => d[s.sheet]).length; };
+  SH.nextStage = () => { const d = SH.doneStages(); return (PARTS().find((s) => !d[s.sheet]) || {}).key || null; };
 
   /* ---------- content and engine, loaded on demand ---------- */
   const loaded = { content: {}, engine: null };
@@ -307,7 +310,7 @@
       ((next || SH.preview() || LEVELS.firstBuilt(SH.ownLevel(), SH.ownTrack())) ? '<section class="card pad el-level"><div class="el-level-top"><span class="el-badge">' + LEVELS.bandOf(SH.level(), SH.track()) + '</span>' +
       '<div><b>' + esc(t('sesTitle')) + ' ' + n + (sessionTitle[L()] ? ' · ' + esc(sessionTitle[L()]) : '') + '</b>' +
       '<small class="muted">' + esc(t('hbProgress', { n: done })) + '</small></div></div>' +
-      '<div class="el-meter"><i style="width:' + Math.round(done / 9 * 100) + '%"></i></div></section>' : '') +
+      '<div class="el-meter"><i style="width:' + Math.round(done / PARTS().length * 100) + '%"></i></div></section>' : '') +
       (next
         ? '<section class="card pad el-next"><p class="eyebrow">' + t('hbNext') + '</p><h2 class="h3">' + icon(next.icon) + ' ' + esc(SH.stageName(next.key)) + '</h2>' +
           '<a class="btn primary" href="#/session/' + n + '/' + next.key + '"><span>' + t('hbGo') + '</span>' + icon('right', 'flip') + '</a></section>'
@@ -390,12 +393,13 @@
         '<p class="muted">' + t('sesNotOpen') + '</p><a class="btn ghost" href="#/path">' + t('sesBack') + '</a></section></main>';
     }
     if (!window.EL) { SH.openSession(n); return head + '<main class="page"><p class="muted">…</p></main>'; }
-    const done = STAGES.filter((s) => EL.stageDone(s.key)).length;
+    const parts = PARTS();
+    const done = parts.filter((s) => EL.stageDone(s.key)).length;
     return head + '<main class="page">' + (SH.preview() && API.dev() ? '<p class="sh-sync">' + icon('chart') + '<span>' + t('hbPreviewOn', { l: lvl, n: n }) + '</span></p>' : '') + '<p class="sh-parts">' + esc(t('sesParts', { n: done })) + '</p>' +
-      '<div class="el-meter"><i style="width:' + Math.round(done / 9 * 100) + '%"></i></div><ul class="sh-stages">' +
-      STAGES.map((s, i) => {
+      '<div class="el-meter"><i style="width:' + Math.round(done / parts.length * 100) + '%"></i></div><ul class="sh-stages">' +
+      parts.map((s, i) => {
         const st = EL.stageStatus(s.key);
-        const before = STAGES.find((x) => !EL.stageDone(x.key));
+        const before = parts.find((x) => !EL.stageDone(x.key));
         const gate = (before || {}).key === s.key; /* the first locked part is the one that explains the lock */
         const note = st === 'done' ? t('stDone') : st === 'locked' ? (gate ? t('sesStageLocked', { s: SH.stageName((before || {}).key || '') }) : '') : t('stOpen');
         const inner = '<span class="sh-n">' + (i + 1) + '</span>' + icon(s.icon) + '<b>' + esc(SH.stageName(s.key)) + '</b>' +
