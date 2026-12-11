@@ -162,6 +162,24 @@
   SH.sessionNewest = () => { const L2 = SH.level(); let last = SH.sessionNow(); for (let i = 1; i <= LEVELS.perLevel; i++) { if (LEVELS.session(L2, i, SH.track()).state === 'built') last = i; } return last; };
   SH.lectureKey = (n) => 'L' + n;
 
+  /* how long is this file: ask the server, where the bytes land, instead of decoding it here.
+     The browser cannot always read a recording's length (some do not decode mp3 at all), and a child
+     must never be told his file is "? seconds". Returns 0 when the server cannot read it either. */
+  SH.probeSeconds = async (file) => {
+    try {
+      const a = auth(); if (!a || !a.student) return 0;
+      const bin = await new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(',')[1] || ''); r.onerror = rej; r.readAsDataURL(file); });
+      const r = await fetch('/api/audio', { method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ id: a.student.id, pass: API.passFor(a.student.id), probe: true, type: file.type || 'audio/mpeg', data: bin }) });
+      const out = await r.json().catch(() => ({}));
+      return +out.seconds || 0;
+    } catch (e) { return 0; }
+  };
+  /* a part the sheet says is finished stays finished, whichever browser the child opens next */
+  SH.sheetDone = (key) => {
+    try { const st = stageBy(key); const d = SH.doneStages(); return !!d[(st && st.sheet) || key]; } catch (e) { return false; }
+  };
+
   /* the stages the sheet says are finished for this session */
   SH.doneStages = () => {
     const a = auth(); if (!a || a.role !== 'student') return {};
