@@ -38,16 +38,16 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 /* ---------- 1. STUDY (the lecture) ---------- */
 window.STUDY = [
   { id: 'warm', type: 'class', src: 'deck',
-    title: { en: 'Warm-up: after the holiday', ar: 'التحضير: بعد العطلة' },
-    lead: { en: 'We start with these questions in class, in pairs, then we play a game. Answer in the past: it happened, so it is simple past.', ar: 'نبدأ بهذه الأسئلة في الحصة في أزواج، ثم نلعب لعبة. أجب في الماضي: الأمر حدث فعلاً، فاستخدم الماضي البسيط.' },
+    title: { en: 'Warm-up: what are you doing?', ar: 'التحضير: ماذا تفعل الآن؟' },
+    lead: { en: 'We start with these questions in class, in pairs, then we play a game. Answer about now and about these days, so use the present continuous: be + verb-ing. Use the simple present only for always and usually.', ar: 'نبدأ بهذه الأسئلة في الحصة في أزواج، ثم نلعب لعبة. أجب عن الآن وعن هذه الأيام، فاستخدم المضارع المستمر: be + الفعل مع ing. واستخدم المضارع البسيط فقط مع always وusually.' },
     ask: [
-      'How was your Eid?',
-      'How did you spend Eid?',
-      'Where did you spend it?',
-      'What is your favourite kind of meat?',
-      'What do you think of the opinion "sacrifice is cruel"?'
+      'What are you doing right now, this minute?',
+      'What are you doing this weekend?',
+      'What is the weather like today, and is it usually like this in this season?',
+      'What do you usually do on a weekend, and what are you doing differently this one?',
+      'You are at the beach and it is hot and humid. What are you doing, and what are the people around you doing?'
     ],
-    tell: ['Tell the class one thing your partner did in the holiday.'],
+    tell: ['Tell the class one thing your partner is doing this weekend.'],
     link: 'https://www.baamboozle.com/game/102062',
     linkLabel: { en: 'Open the game', ar: 'افتح اللعبة' } },
 
