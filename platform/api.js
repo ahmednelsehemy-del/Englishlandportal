@@ -207,10 +207,19 @@
   };
 
   /* ---------- teacher ---------- */
+  /* the id the teacher signed in with: the sheet checks that id and its password. The login answer does
+     not carry the id, so it is kept from the sign-in form instead. */
+  API.teacherId = () => {
+    const a = API.auth(); const p = (a && a.payload) || {};
+    const own = String(p.id || p.teacherId || p.ID || '').trim();
+    if (own) return own;
+    try { return sessionStorage.getItem('el-plat-tid') || ''; } catch (e) { return ''; }
+  };
+
   API.classProgress = async (course, lecture) => {
     const a = API.auth();
     if (!a || a.role === 'student') return { error: 'not_teacher' };
-    const out = await API.get({ action: 'getClassProgress', teacherId: a.payload && a.payload.id || a.teacherId || '', teacherPass: API.passFor(a.payload && a.payload.id || ''), course: course || '', lecture: lecture || '' });
+    const out = await API.get({ action: 'getClassProgress', teacherId: API.teacherId(), teacherPass: API.passFor(API.teacherId()), course: course || '', lecture: lecture || '' });
     return out || { error: 'empty' };
   };
 })();
