@@ -46,9 +46,16 @@ module.exports = async function handler(req, res) {
     if (req.method === 'GET') {
       const u = new URL(req.url, 'https://x');
       const p = String((req.query && req.query.path) || u.searchParams.get('path') || '');
-      if (!PATH.test(p)) { res.status(400).json({ error: 'bad_path' }); return; }
-      /* a private store wants the access header on reads as well as writes */
-      const url = BASE + '/' + p;
+      const full = String((req.query && req.query.url) || u.searchParams.get('url') || '');
+      let url;
+      if (full) {
+        /* the store answers on its own host, which the upload told us; only that host is accepted */
+        if (!/^https:\/\/[a-z0-9-]+\.blob\.vercel-storage\.com\//i.test(full)) { res.status(400).json({ error: 'bad_url' }); return; }
+        url = full;
+      } else {
+        if (!PATH.test(p)) { res.status(400).json({ error: 'bad_path' }); return; }
+        url = BASE + '/' + p;
+      }
       let r = await fetch(url, { headers: { authorization: 'Bearer ' + TOKEN, 'x-vercel-blob-access': 'private' } });
       if (!r.ok) r = await fetch(url, { headers: { authorization: 'Bearer ' + TOKEN } });
       if (!r.ok) { res.status(r.status === 404 ? 404 : 502).json({ error: 'not_found', status: r.status }); return; }
@@ -83,7 +90,7 @@ module.exports = async function handler(req, res) {
     });
     const out = await put.json().catch(() => ({}));
     if (!put.ok) { res.status(put.status).json({ error: 'put_failed', detail: out }); return; }
-    res.status(200).json({ ok: true, path: out.pathname || p, size: buf.length, type: type });
+    res.status(200).json({ ok: true, path: out.pathname || p, url: out.url || '', size: buf.length, type: type, raw: out });
   } catch (e) {
     res.status(500).json({ error: 'failed', detail: String((e && e.message) || e) });
   }
