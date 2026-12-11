@@ -58,3 +58,32 @@ html[dir=rtl] .sh-note{text-align:right}
 /* the parts line above the meter, with room for the preview note */
 .sh-parts{margin:12px 0 8px;font:600 13px/1.3 var(--fb);color:var(--ink2)}
 html[dir=rtl] .sh-parts{text-align:right}
+
+/* the level exam: one page, a clock that runs, and the key afterwards */
+.sh-exam{display:flex;align-items:center;gap:8px;margin-top:10px;padding:10px 12px;border-radius:12px;border:1.5px dashed var(--line);background:#fff;color:var(--ink2);text-decoration:none;font:600 13px/1.3 var(--fb)}
+.sh-exam .ic{width:16px;height:16px;color:var(--ok)}
+.sh-exam.done{border-style:solid;border-color:var(--ok);background:var(--okbg);color:var(--ok)}
+.sh-exam.no{border-style:solid;border-color:var(--gold);background:var(--gold-l);color:var(--gold-d)}
+.sh-h1{font:600 22px/1.25 var(--fb);margin:6px 0 10px}
+.sh-h2{font:600 17px/1.3 var(--fb);margin:22px 0 10px}
+.ex-bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;margin:0 0 14px;background:var(--navy);color:#fff;border-radius:12px}
+.ex-clock{font:600 15px/1 var(--fb);letter-spacing:.02em}
+.ex-pre{background:var(--gold-l);border:1px solid var(--gold);border-radius:14px;padding:12px 14px;margin:0 0 16px}
+.ex-pre b{display:block;font:600 12px/1 var(--fb);letter-spacing:.1em;text-transform:uppercase;color:var(--gold-d);margin-bottom:8px}
+.ex-pre p{margin:0;font-size:16px;line-height:1.55}
+.ex-q{margin:0 0 18px}
+.ex-q .qn{font:600 16px/1.45 var(--fb);margin:0 0 10px}
+.ex-q .opts{display:grid;gap:8px}
+.ex-q .opt{min-height:48px;font-size:16px}
+.ex-q .opt.on{border-color:var(--navy);background:#eef0f8;box-shadow:inset 0 0 0 1px var(--navy)}
+.ex-score{display:flex;align-items:baseline;gap:10px;padding:14px 16px;border-radius:14px;background:var(--card);border:1px solid var(--line);margin:0 0 12px}
+.ex-score b{font:700 34px/1 var(--fb)}
+.ex-score.ok{border-color:var(--ok);background:var(--okbg)}
+.ex-score.no{border-color:var(--gold);background:var(--gold-l)}
+.ex-rv{padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;margin:0 0 10px}
+.ex-rv.ok{border-color:var(--ok)}
+.ex-rv.no{border-color:var(--bad)}
+.ex-rv .qn{font:600 15px/1.4 var(--fb);margin:0 0 6px}
+.ex-rv .why{margin:8px 0 0}
+.ok-t{color:var(--ok);font-weight:600}
+.no-t{color:var(--bad);font-weight:600}
