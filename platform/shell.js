@@ -57,6 +57,25 @@
     }
   };
   const L = () => SH.S.lang;
+  /* ---------- the level exam: strings ---------- */
+  Object.assign(T.en, {
+    exTitle: 'Level', exName: 'exam', exBack: 'Path', exMin: 'minutes', exQs: 'questions', exPass: 'You need {n}% to pass',
+    exStart: 'Start the exam', exResume: 'Continue the exam', exAgain: 'Take it again', exTime: 'Time left', exAnswered: '{a} of {b} answered',
+    exSubmit: 'Submit', exNeedAll: 'Answer every question first', exRead: 'Read this first',
+    exScore: 'Your score', exPassed: 'You passed Level {n}. The level is sealed.', exFailed: 'Not yet. You need {n}%. Read the reasons below and take it again.',
+    exReview: 'The key and the reasons', exYour: 'Your answer', exRight: 'Correct answer', exNoAns: 'No answer',
+    exOut: 'Time is up. The exam was submitted with the answers you had.',
+    exLoading: 'Opening the exam', exSealed: 'Sealed', exNotTaken: 'Exam', exFailedChip: 'Exam: {n}%'
+  });
+  Object.assign(T.ar, {
+    exTitle: 'المستوى', exName: 'اختبار', exBack: 'المسار', exMin: 'دقيقة', exQs: 'سؤالاً', exPass: 'تحتاج {n}% للنجاح',
+    exStart: 'ابدأ الاختبار', exResume: 'أكمل الاختبار', exAgain: 'أعد الاختبار', exTime: 'الوقت المتبقي', exAnswered: 'أجبت {a} من {b}',
+    exSubmit: 'تسليم', exNeedAll: 'أجب عن كل الأسئلة أولاً', exRead: 'اقرأ هذا أولاً',
+    exScore: 'نتيجتك', exPassed: 'نجحت في المستوى {n}. تم ختم المستوى.', exFailed: 'ليس بعد. تحتاج {n}%. اقرأ الأسباب أدناه ثم أعد الاختبار.',
+    exReview: 'المفتاح والأسباب', exYour: 'إجابتك', exRight: 'الإجابة الصحيحة', exNoAns: 'بلا إجابة',
+    exOut: 'انتهى الوقت. سُلّم الاختبار بالإجابات الموجودة.',
+    exLoading: 'جارٍ فتح الاختبار', exSealed: 'مختوم', exNotTaken: 'اختبار', exFailedChip: 'الاختبار: {n}%'
+  });
   const t = (k, v) => {
     let s = (T[L()] && T[L()][k]) || (T.en[k] || k);
     if (v) Object.keys(v).forEach((x) => { s = s.replace('{' + x + '}', v[x]); });
@@ -152,7 +171,12 @@
     if (loaded.engine === key) return;
     if (loaded.engine && loaded.engine !== key) { location.reload(); return; }
     for (const f of ['core', 'views', 'flows', 'mascot', 'guide']) await inject(f + '.js');
-    if (window.EL && EL.S) { EL.S.lang = SH.S.lang; EL.save(); } /* one language for the shell and the stages */
+    if (window.EL && EL.S) {
+      EL.S.lang = SH.S.lang;
+      /* a passed level exam is the only thing that seals a level, so it survives the engine loading later */
+      if (SH.examPassed(SH.level()) && !EL.S.levelDone) { EL.S.levelDone = true; if (EL.sealsCheck) EL.sealsCheck(); }
+      EL.save();
+    }
     loaded.engine = key;
   };
   SH.openSession = async (n) => {
@@ -177,6 +201,7 @@
     if (p[0] === 'path') return SH.path();
     if (p[0] === 'teacher') return SH.teacher();
     if (p[0] === 'session') return SH.session(p[1]);
+    if (p[0] === 'exam') return SH.exam(p[1]);
     return SH.welcome();
   };
 
@@ -188,6 +213,10 @@
     document.documentElement.lang = L();
     document.documentElement.dir = L() === 'ar' ? 'rtl' : 'ltr';
     const p = SH.route();
+    if (p[0] === 'exam') {
+      const lv = +p[1] || SH.level();
+      if (!window.EXAM || window.EXAM.level !== lv) { SH.loadExam(lv); return; }
+    }
     if (stageRoute(p) && window.EL && window.EL.paint) {
       /* the engine paints: it has to keep recordings and audio alive across its own re-renders */
       if (!EL.S.stages || !EL.S.stages[stageBy(p[2]) ? p[2] : '']) { SH.go('#/session/' + p[1]); return; }
@@ -292,12 +321,20 @@
       const href = s.state === 'open' ? ' href="#/session/' + s.n + '"' : '';
       return '<a class="sh-chip ' + cls + '"' + href + ' aria-label="' + esc(t('sess') + ' ' + s.n + ' · ' + title) + '" title="' + esc(title) + '">' + label + '</a>';
     };
+    const examChip = (lvl) => {
+      const e = SH.examOf(lvl);
+      const done = !!(e && e.done);
+      const cls = done ? (e.pass ? ' done' : ' no') : '';
+      const label = done ? (e.pass ? t('exSealed') : t('exFailedChip', { n: e.pct })) : t('exNotTaken');
+      return '<a class="sh-exam' + cls + '" href="#/exam/' + lvl + '">' + (done && e.pass ? icon('check') : '') +
+        '<span>' + esc(t('exTitle') + ' ' + lvl + ' ' + t('exName')) + ' · ' + esc(label) + '</span></a>';
+    };
     return bar({ back: '#/home', title: '<span>' + t('pthTitle') + '</span>' }) +
       '<main class="page"><p class="muted sm">' + t('pthSub') + '</p>' +
       LEVELS.bands.map((b) => '<section class="sh-band"><h2 class="sh-band-h">' + b.band + '</h2>' +
         rows.filter((r) => r.band === b.band).map((r) => '<div class="sh-lvl ' + (r.now ? 'now' : '') + '">' +
           '<div class="sh-lvl-h"><b>' + esc(t('lvl')) + ' ' + r.level + '</b>' + (r.now ? '<span class="sh-now">' + t('pthNow') + '</span>' : '') + '</div>' +
-          '<div class="sh-chips">' + r.sessions.map((s) => chip(r.level, s)).join('') + '</div></div>').join('') +
+          '<div class="sh-chips">' + r.sessions.map((s) => chip(r.level, s)).join('') + '</div>' + ((function (lv) { for (var i = 1; i <= LEVELS.perLevel; i++) { if (LEVELS.session(lv, i).state === 'built') return examChip(lv); } return ''; })(r.level)) + '</div>').join('') +
         '</section>').join('') + '</main>';
   };
 
@@ -399,6 +436,8 @@
   };
 
   document.addEventListener('click', (e) => {
+    const ex = e.target.closest('[data-ex]');
+    if (ex) { SH.examAnswer(ex.getAttribute('data-ex')); return; }
     const b = e.target.closest('[data-act]');
     if (!b) return;
     const act = b.getAttribute('data-act');
@@ -407,10 +446,119 @@
     else if (act === 'signout') { API.signOut(); SH.clearPreview(); SH.go('#/welcome'); }
     else if (act === 'preview') { SH.setPreview(+b.getAttribute('data-level') || 2); SH.go('#/home'); }
     else if (act === 'ownlevel') { SH.clearPreview(); SH.go('#/home'); }
+    else if (act === 'exam-start') { SH.examStart(+b.getAttribute('data-level')); }
+    else if (act === 'exam-submit') { SH.examSubmit(+b.getAttribute('data-level')); }
   });
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Enter' && document.getElementById('lg-pass') && document.activeElement && document.activeElement.id === 'lg-pass') signIn();
   });
+
+  /* ---------- the level exam ---------- */
+  /* One exam per level, its own small record. It lives in localStorage beside the student, so the path
+     screen can show it without loading the whole stage engine. */
+  const EXKEY = 'el-exam-v1';
+  const exAll = () => { try { return JSON.parse(localStorage.getItem(EXKEY) || '{}') || {}; } catch (e) { return {}; } };
+  const exPut = (o) => { try { localStorage.setItem(EXKEY, JSON.stringify(o)); } catch (e) {} };
+  SH.examOf = (lvl) => exAll()[lvl] || null;
+  SH.examPassed = (lvl) => { const e = SH.examOf(lvl); return !!(e && e.pass); };
+  SH.loadExam = async (lvl) => {
+    try { await inject('exam-l' + lvl + '.js'); SH.render(); }
+    catch (e) { SH.toast(t('netErr')); }
+  };
+  SH.examLeft = (E, st) => {
+    if (!st || !st.startedAt) return E.minutes * 60;
+    return Math.max(0, E.minutes * 60 - Math.floor((Date.now() - st.startedAt) / 1000));
+  };
+  SH.examStart = (lvl) => {
+    const all = exAll(), st = all[lvl] || {};
+    all[lvl] = { startedAt: Date.now(), ans: {}, done: false, attempt: (st.attempt || 0) + 1 };
+    exPut(all); SH.go('#/exam/' + lvl); SH.render();
+  };
+  SH.examAnswer = (key) => {
+    const E = window.EXAM; if (!E) return;
+    const p = key.split(':'); const qid = p[0], oi = +p[1];
+    const all = exAll(), st = all[E.level];
+    if (!st || st.done) return;
+    st.ans = st.ans || {}; st.ans[qid] = oi; exPut(all);
+    const y = window.scrollY; SH.render(); window.scrollTo(0, y);
+  };
+  SH.examSubmit = (lvl) => {
+    const E = window.EXAM; if (!E) return;
+    const all = exAll(), st = all[lvl] || {};
+    const answered = E.qs.filter((q) => st.ans && st.ans[q.id] != null).length;
+    if (answered < E.qs.length) { SH.toast(t('exNeedAll')); return; }
+    SH.examGrade(lvl, false);
+  };
+  SH.examGrade = (lvl, timedOut) => {
+    const E = window.EXAM; const all = exAll(), st = all[lvl] || {};
+    const right = E.qs.filter((q) => st.ans && st.ans[q.id] === q.a).length;
+    const pct = Math.round((right / E.qs.length) * 100);
+    const pass = pct >= Math.round(E.pass * 100);
+    all[lvl] = Object.assign({}, st, { done: true, score: right, pct: pct, pass: pass, at: Date.now(), timedOut: !!timedOut });
+    exPut(all);
+    if (pass && window.EL && EL.S) { EL.S.levelDone = true; if (EL.sealsCheck) EL.sealsCheck(); if (EL.save) EL.save(); }
+    const y = window.scrollY; SH.render(); window.scrollTo(0, y);
+  };
+  SH.exam = (lvlArg) => {
+    const lvl = +lvlArg || SH.level();
+    const E = window.EXAM;
+    const back = bar({ back: '#/path', title: '<span>' + esc(t('exTitle')) + ' ' + lvl + ' · ' + esc(t('exName')) + '</span>' });
+    if (!E || E.level !== lvl) return back + '<main class="page"><p class="muted">' + esc(t('exLoading')) + '…</p></main>';
+    const st = SH.examOf(lvl) || {};
+    const head = '<main class="page"><h1 class="sh-h1">' + esc((E.title && (E.title[L()] || E.title.en)) || (t('exTitle') + ' ' + lvl)) + '</h1>';
+
+    /* not started, or finished and looking at the result */
+    if (!st.startedAt || st.done) {
+      if (st.done) {
+        const good = st.pass;
+        return back + head +
+          '<div class="ex-score ' + (good ? 'ok' : 'no') + '"><b>' + st.pct + '%</b><small>' + esc(t('exScore')) + ' · ' + st.score + '/' + E.qs.length + '</small></div>' +
+          '<p class="' + (good ? 'ok-t' : 'no-t') + '">' + esc(good ? t('exPassed', { n: lvl }) : t('exFailed', { n: Math.round(E.pass * 100) })) + '</p>' +
+          (st.timedOut ? '<p class="muted sm">' + esc(t('exOut')) + '</p>' : '') +
+          '<h2 class="sh-h2">' + esc(t('exReview')) + '</h2>' +
+          E.qs.map((q, i) => {
+            const mine = st.ans ? st.ans[q.id] : null;
+            const right = mine === q.a;
+            return '<div class="ex-rv ' + (right ? 'ok' : 'no') + '"><p class="qn">' + (i + 1) + '. ' + esc(q.q) + '</p>' +
+              '<p class="muted sm">' + esc(t('exYour')) + ': ' + esc(mine == null ? t('exNoAns') : q.o[mine]) + '</p>' +
+              (right ? '' : '<p class="muted sm">' + esc(t('exRight')) + ': ' + esc(q.o[q.a]) + '</p>') +
+              '<p class="why ' + (right ? 'ok' : 'no') + '">' + esc((q.why && (q.why[L()] || q.why.en)) || '') + '</p></div>';
+          }).join('') +
+          '<a class="btn ghost block" href="#/exam/' + lvl + '" data-act="exam-start" data-level="' + lvl + '">' + esc(t('exAgain')) + '</a></main>';
+      }
+      return back + head +
+        '<p class="lead">' + esc((E.lead && (E.lead[L()] || E.lead.en)) || '') + '</p>' +
+        '<ul class="notes"><li>' + E.minutes + ' ' + esc(t('exMin')) + '</li><li>' + E.qs.length + ' ' + esc(t('exQs')) + '</li><li>' + esc(t('exPass', { n: Math.round(E.pass * 100) })) + '</li></ul>' +
+        '<a class="btn primary block" href="#/exam/' + lvl + '" data-act="exam-start" data-level="' + lvl + '">' + esc(t('exStart')) + '</a></main>';
+    }
+
+    /* running */
+    const left = SH.examLeft(E, st);
+    if (left <= 0) { setTimeout(() => SH.examGrade(lvl, true), 0); }
+    const answered = E.qs.filter((q) => st.ans && st.ans[q.id] != null).length;
+    const mm = Math.floor(left / 60), ss = left % 60;
+    return back + head +
+      '<div class="ex-bar"><span class="ex-clock" id="ex-clock">' + esc(t('exTime')) + ' ' + mm + ':' + (ss < 10 ? '0' + ss : ss) + '</span>' +
+      '<span class="muted sm">' + esc(t('exAnswered', { a: answered, b: E.qs.length })) + '</span></div>' +
+      (E.preamble ? '<div class="ex-pre"><b>' + esc(t('exRead')) + '</b><p>' + esc(E.preamble) + '</p></div>' : '') +
+      E.qs.map((q, i) => {
+        const mine = st.ans ? st.ans[q.id] : null;
+        return '<div class="ex-q"><p class="qn">' + (i + 1) + '. ' + esc(q.q) + '</p>' +
+          '<div class="opts">' + q.o.map((o, oi) => '<button type="button" class="opt ' + (mine === oi ? 'on' : '') + '" data-ex="' + q.id + ':' + oi + '">' + esc(o) + '</button>').join('') + '</div></div>';
+      }).join('') +
+      '<button class="btn primary block" type="button" data-act="exam-submit" data-level="' + lvl + '">' + esc(t('exSubmit')) + ' (' + answered + '/' + E.qs.length + ')</button></main>';
+  };
+  /* the clock ticks on its own: the page is not re-rendered every second */
+  SH.examTick = () => {
+    const el = document.getElementById('ex-clock'); if (!el) return;
+    const E = window.EXAM; if (!E) return;
+    const st = SH.examOf(E.level); if (!st || st.done) return;
+    const left = SH.examLeft(E, st);
+    const mm = Math.floor(left / 60), ss = left % 60;
+    el.textContent = t('exTime') + ' ' + mm + ':' + (ss < 10 ? '0' + ss : ss);
+    if (left <= 0) SH.examGrade(E.level, true);
+  };
+  setInterval(SH.examTick, 1000);
 
   SH.boot = () => {
     document.documentElement.lang = L();
