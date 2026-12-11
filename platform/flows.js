@@ -77,7 +77,7 @@
     const ok = att.pct >= pass * 100;
     const isBank = kind === 'bank';
     const key = ok ? (att.items.some((x) => !x.ok) && isBank ? wrongTip(items, att) : isBank ? 'passPractice' : 'passReading') : (isBank ? wrongTip(items, att) : 'failReading');
-    const main = EL.tutor(ok ? (att.items.every((x) => x.ok) ? 'celebrating' : 'pleased') : 'correcting', key, {}, { size: 78, seed: att.at });
+    const main = EL.tutor(ok ? (att.items.every((x) => x.ok) ? 'celebrating' : 'pleased') : 'correcting', key, { p: att.pct, p2: Math.round(pass * 100) }, { size: 78, seed: att.at });
     const head = ok ? '' : EL.tutor('correcting', isBank ? 'failPractice' : 'failReading', { p: att.pct, p2: Math.round(pass * 100) }, { size: 0, cls: 'hide' });
     return main;
   };
