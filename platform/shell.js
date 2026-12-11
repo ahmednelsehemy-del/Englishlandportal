@@ -474,7 +474,9 @@
       const id = String(r.ID || r.id || '').trim(); if (!id) return;
       const st = String(r.Stage || r.stage || '').trim().toLowerCase();
       const done = String(r.Status || r.status || '').trim().toLowerCase() === 'done';
-      const rec = by[id] || (by[id] = { stages: {}, best: null });
+      const rec = by[id] || (by[id] = { stages: {}, best: null, audio: null });
+      let det = null; try { det = JSON.parse(String(r.Detail || r.detail || '{}')); } catch (e) {}
+      if (det && det.audio) rec.audio = { url: String(det.audio), seconds: Number(det.seconds) || 0 };
       if (done && st) rec.stages[st] = true;
       const sc = Number(r.Score);
       if (!isNaN(sc) && sc > 0) rec.best = Math.max(rec.best || 0, sc);
@@ -494,7 +496,9 @@
         ? '<ul class="sh-people">' + started.map((x) => {
             const rec = SH.trk.rows[String(x.id || x['Student ID'] || '').trim()];
             const n = Object.keys(rec.stages).length;
-            return '<li><b>' + esc(x.name || x.Name || '') + '</b><span class="muted xs">' + en(x.id || x['Student ID'] || '') + ' · ' + esc(t('tTrkParts', { n: n })) + (rec.best ? ' · ' + esc(t('tTrkBest', { n: rec.best })) : '') + '</span></li>';
+            const pl = rec.audio ? '<audio controls preload="none" src="/api/audio?url=' + encodeURIComponent(rec.audio.url) + '"></audio>' : '';
+            const ln = rec.audio && rec.audio.seconds ? ' · ' + esc(rec.audio.seconds + 's') : '';
+            return '<li><b>' + esc(x.name || x.Name || '') + '</b><span class="muted xs">' + en(x.id || x['Student ID'] || '') + ' · ' + esc(t('tTrkParts', { n: n })) + (rec.best ? ' · ' + esc(t('tTrkBest', { n: rec.best })) : '') + ln + '</span>' + pl + '</li>';
           }).join('') + '</ul>'
         : '<p class="muted sm">' + t('tTrkNone') + '</p>';
     }
@@ -519,6 +523,33 @@
     try { await API.pullReleases(course); } catch (e) {}
     SH.rel.note = t('tRelSaved') + ' ' + course + ' · ' + lecture + ' · ' + (yes ? t('tRelIsOpen') : t('tRelIsClosed'));
     SH.render();
+  };
+
+  /* ---------- a student's take goes up to the site ---------- */
+  /* One address per student per part, so a re-record replaces the old take instead of piling up.
+     The address and its length ride along in the task row, which is what the teacher's list reads. */
+  const TK2 = 'el-plat-takes-v1';
+  SH.takes = () => { try { return JSON.parse(localStorage.getItem(TK2) || '{}') || {}; } catch (e) { return {}; } };
+  SH.setTake = (key, rec) => { const all = SH.takes(); all[key] = rec; try { localStorage.setItem(TK2, JSON.stringify(all)); } catch (e) {} };
+  SH.uploadTake = async (key, blob, dur) => {
+    const a = auth();
+    if (!a || a.role !== 'student' || !blob) return;
+    const id = String(a.student.id || '').trim();
+    const group = String(a.student.group || a.student.course || '').trim();
+    const lecture = SH.lectureKey(SH.sessionNow());
+    const safe = (x) => String(x || '').replace(/[^A-Za-z0-9._-]/g, '-').slice(0, 40);
+    const path = 'recordings/' + safe(group) + '/' + safe(id) + '/' + safe(lecture) + '-' + safe(key) + '.webm';
+    const buf = new Uint8Array(await blob.arrayBuffer());
+    let bin = ''; for (let i = 0; i < buf.length; i++) bin += String.fromCharCode(buf[i]);
+    let out = null;
+    try {
+      const r = await fetch('/api/audio', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ id: id, pass: API.passFor(id), path: path, type: blob.type || 'audio/webm', data: btoa(bin) }) });
+      out = await r.json();
+    } catch (e) { out = null; }
+    if (!out || !out.ok || !out.url) return; /* the take stays on the device; nothing is lost */
+    SH.setTake(key, { url: out.url, seconds: Math.round((dur || 0) * 10) / 10, at: new Date().toISOString() });
+    if (SH.render) SH.render();
   };
 
   /* ---------- the teacher ---------- */
@@ -554,7 +585,7 @@
     API.saveTask({
       course: a.student.course || '', lecture: SH.lectureKey(SH.sessionNow()),
       stage: st.sheet, status: 'done', score: score, max: max,
-      detail: JSON.stringify({ level: SH.level(), session: SH.sessionNow(), at: new Date().toISOString() })
+      detail: JSON.stringify(Object.assign({ level: SH.level(), session: SH.sessionNow(), at: new Date().toISOString() }, (SH.takes()[key] ? { audio: SH.takes()[key].url, seconds: SH.takes()[key].seconds } : {})))
     });
   };
 
