@@ -2,6 +2,9 @@
 (function () {
   const EL = window.EL, { t, L, esc, en, icon } = EL;
   const C = window.COURSE, STAGES = window.STAGES;
+  /* the part number comes from where the part sits in this session, never from a typed number */
+  const stageOf = (key) => t('stageOf', { n: (STAGES.indexOf(key) + 1) || 1, t: STAGES.length });
+  EL.stageOf = stageOf;
   Object.assign(EL.T.en, {
     unrel: 'Not released yet', unrelBody: 'Your teacher opens each lecture after the live class, so nobody works ahead. You will see it here as soon as it is released.', unrelPeek: 'What is in this session', released: 'Released', ready: 'Not yet started', waiting: 'Waiting for your teacher',
     s2Prepared: 'You are prepared. Your teacher releases Session 2 before the class.', lockedPrev: 'Opens after the session before it',
@@ -190,7 +193,7 @@
     }
     return `${EL.bar({ title: '', end: '' })}
     <main class="page">
-      <section class="hero"><p class="eyebrow">${t('level2')} · A1 · ${t('stageOf', { n: Math.min(EL.doneCount() + 1, STAGES.length) })}</p><h1>${t('yourPath')}</h1>
+      <section class="hero"><p class="eyebrow">${t('level2')} · A1 · ${t('stageOf', { n: Math.min(EL.doneCount() + 1, STAGES.length), t: STAGES.length })}</p><h1>${t('yourPath')}</h1>
 
         ${cta}</section>
       ${EL.tutor(sess === 'unreleased' ? 'waiting' : EL.sessionDone() ? 'celebrating' : EL.doneCount() ? 'pointing' : 'greeting', sess === 'unreleased' ? 'unreleased' : EL.sessionDone() ? 'mapDone' : EL.doneCount() ? 'mapMid' : 'mapNew', { n: C.student.name, s: cur ? EL.stageNameAr(cur) : '' }, { size: 76, cls: 'after-hero' })}
@@ -225,7 +228,7 @@
       const prevName = EL.stageName(STAGES[i - 1] || '');
       const stateTxt = st === 'done' ? t('done') : st === 'open' ? (id === 'lecture' && !S().stages.lecture.seen.length ? t('ready') : t('inProgress')) : t('lockedHint', { s: prevName });
       const tick = st === 'done' ? icon('check') : st === 'locked' ? icon('lock') : icon(EL.stageIcon[id]);
-      const inner = `<span class="st-ic ${st}">${tick}</span><span class="st-main"><small class="muted">${t('stageOf', { n: i + 1 })}</small><b>${EL.stageName(id)}</b><small class="${st === 'locked' ? 'muted' : ''}">${st === 'locked' ? esc(stateTxt) : esc(t('sd_' + id))}</small></span><span class="st-end ${st}">${st === 'locked' ? '' : st === 'done' ? esc(t('done')) : icon('right', 'flip')}</span>`;
+      const inner = `<span class="st-ic ${st}">${tick}</span><span class="st-main"><small class="muted">${t('stageOf', { n: i + 1, t: STAGES.length })}</small><b>${EL.stageName(id)}</b><small class="${st === 'locked' ? 'muted' : ''}">${st === 'locked' ? esc(stateTxt) : esc(t('sd_' + id))}</small></span><span class="st-end ${st}">${st === 'locked' ? '' : st === 'done' ? esc(t('done')) : icon('right', 'flip')}</span>`;
       if (st === 'locked') return `<li><button type="button" class="strow locked" data-act="locked" data-msg="${esc(t('lockedToast', { s: prevName }))}">${inner}</button></li>`;
       return `<li><a class="strow ${st}" href="#/session/${EL.SKEY}/${id}">${inner}</a></li>`;
     }).join('');
@@ -388,7 +391,7 @@
     }
 
     const next = steps.find((s) => !s.done) || steps[0];
-    return EL.shell('listen', `<p class="eyebrow">${t('stageOf', { n: 4 })}</p><h1>${esc(L(D.title))}</h1>
+    return EL.shell('listen', `<p class="eyebrow">${stageOf('listen')}</p><h1>${esc(L(D.title))}</h1>
       ${EL.tutor('greeting', 'listening', null, { size: 70, cls: 'mini' })}
       <p class="lead">${esc(L(D.lead))}</p>
       <ol class="qrows">${steps.map((s, i) => `<li><a class="qrow ${s.done ? 'done' : ''}" href="${s.href}"><span class="sn ${s.done ? 'done' : 'ready'}">${s.done ? icon('check') : i + 1}</span><span class="sr-main"><b>${esc(s.title)}</b><small>${esc(s.sub)}</small></span>${icon('right', 'flip')}</a></li>`).join('')}</ol>
@@ -411,13 +414,13 @@
     const k = steps.indexOf(s);
     const stepDone = { words: st.flipped.length >= P.vocab.length, quiz: st.quiz && st.quiz.pass, read: st.readAns != null, video: st.videoDone && P.videoQs.every((x) => st.vq[x.id] != null) };
     let inner = '';
-    if (s === 'words') inner = `<p class="eyebrow">${t('stageOf', { n: 7 })} · ${k + 1}/${steps.length}</p><h1>${t('prVocab')}</h1>${EL.tutor('greeting', 'prep', null, { size: 66, cls: 'mini' })}<p class="lead">${t('prVocabHint', { n: P.vocab.length })}</p>
+    if (s === 'words') inner = `<p class="eyebrow">${stageOf('prep')} · ${k + 1}/${steps.length}</p><h1>${t('prVocab')}</h1>${EL.tutor('greeting', 'prep', null, { size: 66, cls: 'mini' })}<p class="lead">${t('prVocabHint', { n: P.vocab.length })}</p>
       <ul class="flips">${P.vocab.map((v, i) => { const on = st.flipped.includes(i);
         return `<li><button type="button" class="flip-c ${on ? 'open' : ''}" data-flip="${i}" aria-expanded="${on}"><span class="fw">${en(esc(v.en))}<span class="scale"><i style="width:${v.pct}%"></i></span></span>${on ? `<span class="fb"><span class="ar-gloss" lang="ar" dir="rtl">${esc(v.ar)}</span>${en('<small>' + esc(v.ex) + '</small>', 'ex')}</span>` : `<span class="muted sm">${t('tapEnlarge')}</span>`}</button></li>`; }).join('')}</ul>
       <p class="callout"><b>${t('prError')}.</b> ${esc(EL.S.lang === 'ar' && P.errorNote.ar ? P.errorNote.ar : P.errorNote.en)}</p>`;
     if (s === 'quiz') {
       const q = st.quizAns || {};
-      inner = `<p class="eyebrow">${t('stageOf', { n: 7 })} · ${k + 1}/${steps.length}</p><h1>${t('prQuiz')}</h1>${P.quiz.map((x, qi) => `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + x.q))}</p><div class="opts">${x.o.map((o, i) => { const sel = q[x.id]; const cls = sel == null ? '' : i === x.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-pq="${x.id}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === x.a ? icon('check') : ''}</button>`; }).join('')}</div>${q[x.id] != null ? `<p class="why ${q[x.id] === x.a ? 'ok' : 'no'}"><b>${q[x.id] === x.a ? t('correct') : t('wrong')}.</b> ${esc(LP(x.why))}</p>${EL.tutor(q[x.id] === x.a ? 'celebrating' : 'correcting', q[x.id] === x.a ? 'rightL' : 'wrongL', null, { size: 52, cls: 'mini', seed: x.id })}` : ''}</div>`).join('')}
+      inner = `<p class="eyebrow">${stageOf('prep')} · ${k + 1}/${steps.length}</p><h1>${t('prQuiz')}</h1>${P.quiz.map((x, qi) => `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + x.q))}</p><div class="opts">${x.o.map((o, i) => { const sel = q[x.id]; const cls = sel == null ? '' : i === x.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-pq="${x.id}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === x.a ? icon('check') : ''}</button>`; }).join('')}</div>${q[x.id] != null ? `<p class="why ${q[x.id] === x.a ? 'ok' : 'no'}"><b>${q[x.id] === x.a ? t('correct') : t('wrong')}.</b> ${esc(LP(x.why))}</p>${EL.tutor(q[x.id] === x.a ? 'celebrating' : 'correcting', q[x.id] === x.a ? 'rightL' : 'wrongL', null, { size: 52, cls: 'mini', seed: x.id })}` : ''}</div>`).join('')}
         ${st.quiz ? `<div class="result ${st.quiz.pass ? 'pass' : 'fail'}"><b>${st.quiz.correct} / ${P.quiz.length}</b> ${st.quiz.pass ? t('passed') : t('notYet')}${st.quiz.pass ? '' : `<button class="btn small" type="button" data-act="prep-retry">${icon('retry')} ${t('retry')}</button>`}</div>` : ''}`;
     }
     if (s === 'read') {
@@ -425,14 +428,14 @@
       const extra = P.extraAudio ? `<div class="stick-audio">${EL.player(P.extraAudio.file, { speed: true, label: 'Listen and number' })}</div><p class="muted sm">${esc(LP(P.extraAudio.note))}</p>` : '';
       const mark = (txt) => { let o = esc(txt); P.marks.forEach((m) => { o = o.replace(new RegExp('\\b' + m + '\\b', 'gi'), (x) => `<mark>${x}</mark>`); }); return o; };
       const q = P.readQ;
-      inner = `<p class="eyebrow">${t('stageOf', { n: 7 })} · ${k + 1}/${steps.length}</p><h1>${esc(LP(P.readingTitle))}</h1>
+      inner = `<p class="eyebrow">${stageOf('prep')} · ${k + 1}/${steps.length}</p><h1>${esc(LP(P.readingTitle))}</h1>
         <p class="muted sm">${t('prTapLine')}</p>
         ${extra}<div class="dlg" dir="ltr" lang="en">${P.dialogue.map((l, i) => `<div class="dl-line"><b>${esc(l.who)}</b><span>${mark(l.text)}</span><span class="l-aud">${EL.player(l.audio, { compact: true, label: l.who + ' line ' + (i + 1) })}</span></div>`).join('')}</div>
         <div class="lq"><p class="qn">${en(esc(q.q))}</p><div class="opts">${q.o.map((o, i) => { const sel = st.readAns; const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-pr="1" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`; }).join('')}</div>${st.readAns != null ? `<p class="why ${st.readAns === q.a ? 'ok' : 'no'}"><b>${st.readAns === q.a ? t('correct') : t('wrong')}.</b> ${esc(LP(q.why))}</p>` : ''}</div>`;
     }
     if (s === 'video') {
       const vd = P.video, answered = P.videoQs.filter((x) => st.vq[x.id] != null).length;
-      inner = `<p class="eyebrow">${t('stageOf', { n: 9 })} · ${k + 1}/${steps.length}</p><h1>${esc(LP(vd.title))}</h1>
+      inner = `<p class="eyebrow">${stageOf('prep')} · ${k + 1}/${steps.length}</p><h1>${esc(LP(vd.title))}</h1>
         <div class="vid"><video class="vid-el" controls playsinline preload="metadata" poster="vid-poster.jpg" onended="EL.prepVidEnded()" ontimeupdate="EL.prepVidTick(this)"><source src="${vd.file || 'prep-video.mp4'}" type="video/mp4"></video></div>
         <h2 class="h3">${t('prCovers')}</h2><ul class="notes">${vd.covers.map((c) => `<li>${esc(LP(c))}</li>`).join('')}</ul>
         <p class="muted sm">${t('prVideoHint')}</p>
@@ -457,6 +460,42 @@
       ${nextStep ? `<a class="btn primary ${stepDone[s] || s === 'read' ? '' : 'off'}" ${stepDone[s] || s === 'read' ? `href="#/session/${EL.SKEY}/prep/${nextStep}"` : `data-act="locked" data-msg="${esc(s === 'words' ? t('prAllFlipped', { n: P.vocab.length }) : t('mustAnswer'))}"`}><span>${t('next')}</span>${icon('right', 'flip')}</a>`
         : `${allDone ? '' : `<p class="muted sm">${t('prToFinish')} ${missing.map((x) => stepName[x]).join(' · ')}</p>`}<button class="btn primary" type="button" data-act="prep-finish" ${allDone ? '' : 'disabled'}>${t('finish')}</button>`}`;
     return EL.shell('prep', dots + inner, foot, (k + 1) / steps.length);
+  };
+
+  /* ---------- STORY ---------- */
+  /* the story is its own part: one painted video at a time, in order, in the same shell as the rest */
+  V.story = (sub) => {
+    const S2 = window.STORY, st = S().stages.story;
+    if (!S2 || !S2.parts || !S2.parts.length) {
+      return EL.shell('story', `<p class="eyebrow">${stageOf('story')}</p><h1>${t('st_story')}</h1><p class="lead">${t('storySoon')}</p>`, '');
+    }
+    const parts = S2.parts;
+    st.watched = st.watched || [];
+    const found = parts.findIndex((x) => x.id === sub);
+    const k = found < 0 ? 0 : found;
+    const part = parts[k];
+    const watched = st.watched.indexOf(part.id) >= 0;
+    const pips = parts.map((x, n) => (n === k
+      ? `<span class="on" aria-current="true">${n + 1}</span>`
+      : st.watched.indexOf(x.id) >= 0
+        ? `<a class="ok" href="#/session/${EL.SKEY}/story/${x.id}" aria-label="${esc(t('storyPart', { n: n + 1, t: parts.length }))}">${n + 1}</a>`
+        : `<span aria-label="${esc(t('storyPart', { n: n + 1, t: parts.length }))}">${n + 1}</span>`)).join('');
+    const inner = `<p class="eyebrow">${stageOf('story')} · ${esc(t('storyPart', { n: k + 1, t: parts.length }))}</p><h1>${esc(L(S2.title))}</h1>
+      <div class="substeps">${pips}</div>
+      <div class="vid"><video class="vid-el" controls playsinline preload="metadata" poster="${esc(part.poster || '')}" onended="EL.storyEnded('${part.id}')" ontimeupdate="EL.storyTick(this,'${part.id}')"><source src="${esc(part.file)}" type="video/mp4"></video></div>
+      ${part.line ? `<p class="lead">${esc(L(part.line))}</p>` : ''}
+      <button class="btn ${watched ? 'ghost' : 'primary'} block" type="button" data-act="story-watched" data-p="${part.id}" ${watched ? 'disabled' : ''}>${watched ? icon('check') : ''}${t('prWatched')}</button>`;
+    const last = k === parts.length - 1;
+    const back = k > 0 ? `<a class="btn ghost" href="#/session/${EL.SKEY}/story/${parts[k - 1].id}">${icon('left', 'flip')}</a>` : '<span></span>';
+    const fwd = watched
+      ? (last ? `<button class="btn primary" type="button" data-act="story-finish">${t('finish')}</button>` : `<a class="btn primary" href="#/session/${EL.SKEY}/story/${parts[k + 1].id}"><span>${t('next')}</span>${icon('right', 'flip')}</a>`)
+      : `<button class="btn primary off" type="button" data-act="locked" data-msg="${esc(t('storyWatchFirst'))}"><span>${t('next')}</span>${icon('right', 'flip')}</button>`;
+    return EL.shell('story', inner, back + fwd, (k + 1) / parts.length);
+  };
+  EL.storyTick = (v, id) => { if (v && v.duration && v.currentTime >= v.duration - 0.6) EL.storyEnded(id); };
+  EL.storyEnded = (id) => {
+    const st = EL.S.stages.story; st.watched = st.watched || [];
+    if (st.watched.indexOf(id) < 0) { st.watched.push(id); EL.save(); EL.render(); }
   };
 
   /* ---------- TOOLS SHEET ---------- */
