@@ -103,14 +103,14 @@
     if (sub === 'results' && st.last) {
       const att = st.last, items = att.items.map((x) => byId(x.id)), pass = att.pct >= P.pass * 100;
       return EL.shell(id, `<p class="eyebrow">${t('attemptN', { n: st.attempts.length })}</p><h1>${t('rKey')}</h1>${resultHead(att, P.pass, '')}${resultTutor(att, P.pass, 'bank', items)}${review(items, att, id)}`,
-        pass ? `<a class="btn ghost" href="#/session/1/${id}">${t('retry')}</a><a class="btn primary" href="#/session/1">${t('continue')}</a>` : `<a class="btn ghost" href="#/session/1">${t('backToSession')}</a><button class="btn primary" type="button" data-bstart="${id}">${icon('retry')}<span>${t('retry')}</span></button>`);
+        pass ? `<a class="btn ghost" href="#/session/${EL.SKEY}/${id}">${t('retry')}</a><a class="btn primary" href="#/session/${EL.SKEY}">${t('continue')}</a>` : `<a class="btn ghost" href="#/session/${EL.SKEY}">${t('backToSession')}</a><button class="btn primary" type="button" data-bstart="${id}">${icon('retry')}<span>${t('retry')}</span></button>`);
     }
     const best = st.attempts.length ? Math.max(...st.attempts.map((a) => a.pct)) : null;
     const n = STAGES.indexOf(id) + 1;
     const intro = id === 'grammar' ? t('gIntro') : t('vIntro');
     const body = id === 'grammar' ? t('gBody') : t('vBody');
     return EL.shell(id, `<p class="eyebrow">${t('stageOf', { n })}</p><h1>${intro}</h1>${EL.tutor('greeting', id, null, { size: 72, cls: 'mini' })}<p class="lead">${body}</p>
-      <ul class="facts-l"><li><b>${P.draw}</b> ${t('question')}</li><li><b>${Math.round(P.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')} · ${st.attempts.length} ${t('attempts')}</li>` : ''}</ul>${st.last ? `<a class="btn ghost" href="#/session/1/${id}/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
+      <ul class="facts-l"><li><b>${P.draw}</b> ${t('question')}</li><li><b>${Math.round(P.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')} · ${st.attempts.length} ${t('attempts')}</li>` : ''}</ul>${st.last ? `<a class="btn ghost" href="#/session/${EL.SKEY}/${id}/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
       `<span></span><button class="btn primary" type="button" data-bstart="${id}"><span>${st.attempts.length ? t('retry') : t('start')}</span>${icon('right', 'flip')}</button>`);
   };
 
@@ -141,10 +141,10 @@
       const pass = att.pct >= R.pass * 100, words = wc(st.personal);
       return EL.shell('reading', `<p class="eyebrow">${t('attemptN', { n: st.attempts.length })}</p><h1>${t('rKey')}</h1>${resultHead(att, R.pass, '')}${resultTutor(att, R.pass, 'reading', items)}${review(items, att, 'reading')}
         <section class="card pad"><h2 class="h3">${t('rPersonal')}</h2><p class="muted sm">${esc(L(R.personal.q))}</p><p class="yours" dir="auto">${esc(st.personal)}</p><p class="muted xs">${t('toTeacherNote')}</p><details class="alt"><summary>${t('wModel')}</summary><p dir="ltr" lang="en">${esc(R.personal.model.en)}</p></details></section>`,
-        pass ? `<a class="btn ghost" href="#/session/1/reading">${t('retry')}</a><a class="btn primary" href="#/session/1">${t('continue')}</a>` : `<a class="btn ghost" href="#/session/1">${t('backToSession')}</a><button class="btn primary" type="button" data-rstart="1">${icon('retry')}<span>${t('retry')}</span></button>`);
+        pass ? `<a class="btn ghost" href="#/session/${EL.SKEY}/reading">${t('retry')}</a><a class="btn primary" href="#/session/${EL.SKEY}">${t('continue')}</a>` : `<a class="btn ghost" href="#/session/${EL.SKEY}">${t('backToSession')}</a><button class="btn primary" type="button" data-rstart="1">${icon('retry')}<span>${t('retry')}</span></button>`);
     }
     const best = st.attempts.length ? Math.max(...st.attempts.map((a) => a.pct)) : null;
-    return EL.shell('reading', `<p class="eyebrow">${t('stageOf', { n: 3 })}</p><h1>${t('rIntro')}</h1>${EL.tutor('greeting', 'reading', null, { size: 72, cls: 'mini' })}<p class="lead">${t('rIntroBody')}</p>${textHtml}<ul class="facts-l"><li><b>${R.qs.length}</b> ${t('question')} + 1 ${t('rPersonal')}</li><li><b>${Math.round(R.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')}</li>` : ''}</ul>${st.last ? `<a class="btn ghost" href="#/session/1/reading/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
+    return EL.shell('reading', `<p class="eyebrow">${t('stageOf', { n: 3 })}</p><h1>${t('rIntro')}</h1>${EL.tutor('greeting', 'reading', null, { size: 72, cls: 'mini' })}<p class="lead">${t('rIntroBody')}</p>${textHtml}<ul class="facts-l"><li><b>${R.qs.length}</b> ${t('question')} + 1 ${t('rPersonal')}</li><li><b>${Math.round(R.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')}</li>` : ''}</ul>${st.last ? `<a class="btn ghost" href="#/session/${EL.SKEY}/reading/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
       `<span></span><button class="btn primary" type="button" data-rstart="1"><span>${st.attempts.length ? t('retry') : t('toQuestions')}</span>${icon('right', 'flip')}</button>`);
   };
 
@@ -171,7 +171,7 @@
         <h2 class="h3 sec">${t('wYours')}</h2><ol class="sent" dir="ltr" lang="en">${a.sents.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
         <h2 class="h3 sec">${t('wModel')}</h2><ol class="sent model" dir="ltr" lang="en">${W.model.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
         <h2 class="h3">${t('wModelWhy')}</h2><ul class="notes"><li>${t('wWhy1')}</li><li>${t('wWhy2')}</li><li>${t('wWhy3')}</li><li>${t('wWhy4')}</li></ul>`,
-        `<a class="btn ghost" href="#/session/1/writing">${t('wYours')}</a><a class="btn primary" href="#/session/1">${t('continue')}</a>`);
+        `<a class="btn ghost" href="#/session/${EL.SKEY}/writing">${t('wYours')}</a><a class="btn primary" href="#/session/${EL.SKEY}">${t('continue')}</a>`);
     }
     const a = analyse(st.text);
     return EL.shell('writing', `<p class="eyebrow">${t('stageOf', { n: 4 })}</p><h1 class="q">${esc(L(W.prompt))}</h1>
@@ -194,7 +194,7 @@
         <ol class="review sp">${qs.map((q, i) => `<li class="rv ok"><p class="rv-q" dir="ltr" lang="en">${i + 1}. ${esc(q.q)}</p>
           <p class="muted sm">${t('spYourRec')} · ${Math.round(st.answers[q.id].dur)} ${t('spSeconds')}</p>${EL.player('rec:sp-' + q.id, { compact: true, dur: st.answers[q.id].dur })}
           <details class="alt" open><summary>${t('spModel')}</summary><p dir="ltr" lang="en">${esc(q.model)}</p></details></li>`).join('')}</ol>`,
-        `<span></span><a class="btn primary" href="#/session/1">${t('continue')}</a>`);
+        `<span></span><a class="btn primary" href="#/session/${EL.SKEY}">${t('continue')}</a>`);
     }
     if (sub && /^s\d$/.test(sub)) {
       const q = qs.find((x) => x.id === sub), i = qs.indexOf(q), a = st.answers[q.id], n = need();
@@ -209,11 +209,11 @@
       return EL.shell('speaking', `<p class="eyebrow">${t('question')} ${i + 1} ${t('ofN')} ${qs.length}</p><h1 class="q" dir="ltr" lang="en">${esc(q.q)}</h1>
         <div class="say"><b>${t('spSay')}</b><ul dir="ltr" lang="en">${q.use.map((u) => `<li>${esc(u)}</li>`).join('')}</ul></div>${rec}
         <p class="muted sm">${t('spTips')}: ${esc(L(Sp.tips[i % 3]))}</p>`,
-        `<a class="btn ghost" href="#/session/1/speaking">${icon('left', 'flip')}<span>${t('back')}</span></a>${i < qs.length - 1 && a ? `<a class="btn primary" href="#/session/1/speaking/s${i + 2}"><span>${t('nextQ')}</span>${icon('right', 'flip')}</a>` : a ? `<a class="btn primary" href="#/session/1/speaking">${t('continue')}</a>` : '<span></span>'}`);
+        `<a class="btn ghost" href="#/session/${EL.SKEY}/speaking">${icon('left', 'flip')}<span>${t('back')}</span></a>${i < qs.length - 1 && a ? `<a class="btn primary" href="#/session/${EL.SKEY}/speaking/s${i + 2}"><span>${t('nextQ')}</span>${icon('right', 'flip')}</a>` : a ? `<a class="btn primary" href="#/session/${EL.SKEY}/speaking">${t('continue')}</a>` : '<span></span>'}`);
     }
     return EL.shell('speaking', `<p class="eyebrow">${t('stageOf', { n: 5 })}</p><h1>${t('spIntro')}</h1>${EL.tutor('greeting', 'speaking', null, { size: 72, cls: 'mini' })}<p class="lead">${t('spIntroBody')}</p>
       <ul class="tips">${Sp.tips.map((x) => `<li>${esc(L(x))}</li>`).join('')}</ul>
-      <ol class="qrows">${qs.map((q, i) => `<li><a class="qrow ${st.answers[q.id] ? 'done' : ''}" href="#/session/1/speaking/${q.id}"><span class="sn ${st.answers[q.id] ? 'done' : 'ready'}">${st.answers[q.id] ? icon('check') : i + 1}</span><span class="sr-main"><b dir="ltr" lang="en">${esc(q.q)}</b><small>${st.answers[q.id] ? Math.round(st.answers[q.id].dur) + ' ' + t('spSeconds') : t('noRecYet')}</small></span>${icon('right', 'flip')}</a></li>`).join('')}</ol>
+      <ol class="qrows">${qs.map((q, i) => `<li><a class="qrow ${st.answers[q.id] ? 'done' : ''}" href="#/session/${EL.SKEY}/speaking/${q.id}"><span class="sn ${st.answers[q.id] ? 'done' : 'ready'}">${st.answers[q.id] ? icon('check') : i + 1}</span><span class="sr-main"><b dir="ltr" lang="en">${esc(q.q)}</b><small>${st.answers[q.id] ? Math.round(st.answers[q.id].dur) + ' ' + t('spSeconds') : t('noRecYet')}</small></span>${icon('right', 'flip')}</a></li>`).join('')}</ol>
       ${S().demoShort ? `<p class="muted xs">5 ${t('spSeconds')} (prototype)</p>` : ''}`,
       `<span class="muted sm">${answered}/${qs.length}</span><button class="btn primary" type="button" data-spsubmit="1" ${answered < qs.length ? `data-act="locked" data-msg="${esc(t('spNeed'))}"` : ''}>${t('spSubmit')}</button>`, answered / qs.length);
   };
@@ -237,10 +237,10 @@
         ${n > 1 ? `<div class="takes" role="group" aria-label="${esc(t('pickTake'))}">${Array.from({ length: n }, (_, k) => `<button type="button" class="chip ${pick === k + 1 ? 'on' : ''}" data-takepick="${k + 1}">${k + 1}</button>`).join('')}</div>` : ''}
         ${mine ? `<button class="btn ghost block" type="button" data-both="1">${icon('play')}<span>${t('playBoth')}</span></button>` : ''}
         <div class="recbox">${rec}${upBox('shUp', 'sh:' + l.id, 2)}<p class="muted sm">${t('shTakes', { a: n, b: min })}</p></div>`,
-        `<a class="btn ghost" href="#/session/1/shadowing">${icon('left', 'flip')}<span>${t('back')}</span></a>${n >= min ? (i < total - 1 ? `<a class="btn primary" href="#/session/1/shadowing/${lines[i + 1].id}"><span>${t('next')}</span>${icon('right', 'flip')}</a>` : `<a class="btn primary" href="#/session/1/shadowing">${t('continue')}</a>`) : '<span></span>'}`);
+        `<a class="btn ghost" href="#/session/${EL.SKEY}/shadowing">${icon('left', 'flip')}<span>${t('back')}</span></a>${n >= min ? (i < total - 1 ? `<a class="btn primary" href="#/session/${EL.SKEY}/shadowing/${lines[i + 1].id}"><span>${t('next')}</span>${icon('right', 'flip')}</a>` : `<a class="btn primary" href="#/session/${EL.SKEY}/shadowing">${t('continue')}</a>`) : '<span></span>'}`);
     }
     return EL.shell('shadowing', `<p class="eyebrow">${t('stageOf', { n: 6 })}</p><h1>${t('shIntro')}</h1>${EL.tutor('greeting', 'shadowing', null, { size: 72, cls: 'mini' })}<p class="lead">${t('shIntroBody', { n: min })}</p>
-      <ol class="qrows">${lines.map((l, i) => { const n = st.takes[l.id] || 0; const ok = n >= min; return `<li><a class="qrow ${ok ? 'done' : ''}" href="#/session/1/shadowing/${l.id}"><span class="sn ${ok ? 'done' : 'ready'}">${ok ? icon('check') : i + 1}</span><span class="sr-main"><b dir="ltr" lang="en">${esc(l.text)}</b><small>${t('shTakes', { a: Math.min(n, min), b: min })}</small></span>${icon('right', 'flip')}</a></li>`; }).join('')}</ol>
+      <ol class="qrows">${lines.map((l, i) => { const n = st.takes[l.id] || 0; const ok = n >= min; return `<li><a class="qrow ${ok ? 'done' : ''}" href="#/session/${EL.SKEY}/shadowing/${l.id}"><span class="sn ${ok ? 'done' : 'ready'}">${ok ? icon('check') : i + 1}</span><span class="sr-main"><b dir="ltr" lang="en">${esc(l.text)}</b><small>${t('shTakes', { a: Math.min(n, min), b: min })}</small></span>${icon('right', 'flip')}</a></li>`; }).join('')}</ol>
       <p class="muted xs">${esc(L(Sh.src))}</p>`,
       `<span class="muted sm">${doneLines}/${total}</span><button class="btn primary" type="button" data-shfinish="1" ${doneLines < total ? `data-act="locked" data-msg="${esc(t('needTakes', { n: min }))}"` : ''}>${t('allLines')}</button>`, doneLines / total);
   };
@@ -253,10 +253,10 @@
     if (b.dataset.act === 'locked' && !d.qsubmit) return;
     if (d.la) { const LQ = window.LISTEN.qs.find((q) => q.id === d.la); STG().listen.ans[d.la] = +d.i; EL.sfx(LQ && +d.i === LQ.a ? 'correct' : 'wrong'); EL.save(); keep(EL.render); return; }
     if (d.login) { location.hash = '#/home'; EL.render(); return; }
-    if (d.predone) { STG().listen.pre = true; EL.save(); location.hash = '#/session/1/listen/audio'; EL.render(); return; }
-    if (d.heard) { STG().listen.heard = true; EL.save(); location.hash = '#/session/1/listen/q'; EL.render(); return; }
-    if (d.act === 'listen-finish') { EL.complete('listen'); location.hash = '#/session/1'; EL.render(); return; }
-    if (d.act === 'lecture-finish') { EL.complete('lecture'); EL.toast(t('saved')); location.hash = '#/session/1'; EL.render(); return; }
+    if (d.predone) { STG().listen.pre = true; EL.save(); location.hash = EL.SP + '/listen/audio'; EL.render(); return; }
+    if (d.heard) { STG().listen.heard = true; EL.save(); location.hash = EL.SP + '/listen/q'; EL.render(); return; }
+    if (d.act === 'listen-finish') { EL.complete('listen'); location.hash = EL.SP + ''; EL.render(); return; }
+    if (d.act === 'lecture-finish') { EL.complete('lecture'); EL.toast(t('saved')); location.hash = EL.SP + ''; EL.render(); return; }
     /* lecture listening checks: answered on the card that plays the recording */
     if (d.vf) { const lec = STG().lecture; lec.vf = lec.vf || {}; const p = d.vf.split(':'); lec.vf[+p[0]] = +p[1]; EL.save(); keep(EL.render); return; }
     if (d.sv) { const lec = STG().lecture; lec.survey = lec.survey || {}; const p = d.sv.split(':'); const card = p[0], qi = +p[1], oi = +p[2]; lec.survey[card] = lec.survey[card] || {}; const cur = Array.isArray(lec.survey[card][qi]) ? lec.survey[card][qi] : []; lec.survey[card][qi] = cur.includes(oi) ? cur.filter((x) => x !== oi) : cur.concat([oi]); EL.save(); keep(EL.render); return; }
@@ -288,7 +288,7 @@
       const correct = res.filter((r) => r.ok).length, pct = EL.pct(correct, res.length);
       const att = { pct, correct, total: res.length, at: Date.now(), items: res };
       st[sid].attempts.push(att); st[sid].last = att; st[sid].run = null;
-      EL.pushScore('S1 ' + sid, pct); if (pct >= P.pass * 100) EL.complete(sid); EL.save(); showOnly = 'all'; location.hash = '#/session/1/' + sid + '/results'; EL.render();
+      EL.pushScore('S1 ' + sid, pct); if (pct >= P.pass * 100) EL.complete(sid); EL.save(); showOnly = 'all'; location.hash = EL.SP + '/' + sid + '/results'; EL.render();
     }
     else if (d.filter) { showOnly = d.filter; keep(EL.render); }
     /* reading */
@@ -302,13 +302,13 @@
       const correct = res.filter((r) => r.ok).length, pct = EL.pct(correct, res.length);
       const att = { pct, correct, total: res.length, at: Date.now(), items: res };
       st.reading.attempts.push(att); st.reading.last = att; st.reading.run = null;
-      EL.pushScore('S1 Reading', pct); if (pct >= R.pass * 100 && wc(st.reading.personal) >= R.personal.minWords) EL.complete('reading'); EL.save(); showOnly = 'all'; location.hash = '#/session/1/reading/results'; EL.render();
+      EL.pushScore('S1 Reading', pct); if (pct >= R.pass * 100 && wc(st.reading.personal) >= R.personal.minWords) EL.complete('reading'); EL.save(); showOnly = 'all'; location.hash = EL.SP + '/reading/results'; EL.render();
     }
     /* writing */
     else if (d.wsubmit) {
       const w = st.writing, ta = document.getElementById('writeIn'); w.text = ta.value; w.tries++;
       const a = analyse(w.text); w.lastIssues = a.issues;
-      if (a.ok) { w.result = { score: Math.min(100, 70 + a.used.length * 5), sent: a.sents.length, words: a.words, phrases: a.used.length }; EL.complete('writing'); EL.pushScore('S1 Writing', w.result.score); EL.save(); location.hash = '#/session/1/writing/feedback'; EL.render(); }
+      if (a.ok) { w.result = { score: Math.min(100, 70 + a.used.length * 5), sent: a.sents.length, words: a.words, phrases: a.used.length }; EL.complete('writing'); EL.pushScore('S1 Writing', w.result.score); EL.save(); location.hash = EL.SP + '/writing/feedback'; EL.render(); }
       else { EL.save(); document.getElementById('wIssues').innerHTML = `<div class="callout bad"><b>${t('wIssues')}</b><ul>${a.issues.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>`; document.getElementById('wIssues').scrollIntoView({ block: 'center', behavior: 'smooth' }); }
     }
     /* speaking */
@@ -328,7 +328,7 @@
         const nxt = window.SPEAKING.qs.findIndex((x) => x.id === q); EL.toast(t('saved')); EL.render();
       }
     }
-    else if (d.spsubmit) { if (window.SPEAKING.qs.every((q) => st.speaking.answers[q.id])) { st.speaking.submitted = true; EL.complete('speaking'); location.hash = '#/session/1/speaking/feedback'; EL.render(); } }
+    else if (d.spsubmit) { if (window.SPEAKING.qs.every((q) => st.speaking.answers[q.id])) { st.speaking.submitted = true; EL.complete('speaking'); location.hash = EL.SP + '/speaking/feedback'; EL.render(); } }
     /* shadowing */
     else if (d.sh) {
       const line = EL.route()[3];
@@ -345,7 +345,7 @@
     else if (d.both) {
       const ps = document.querySelectorAll('.cmp .player'); if (ps.length === 2) { const [m, y] = ps; m._audio.currentTime = 0; y._audio.currentTime = 0; m.addEventListener('plended', () => y._audio.play(), { once: true }); m._audio.play(); }
     }
-    else if (d.shfinish) { if (window.SHADOW.lines.every((l) => (st.shadowing.takes[l.id] || 0) >= window.SHADOW.minTakes)) { EL.complete('shadowing'); location.hash = '#/session/1'; EL.render(); } }
+    else if (d.shfinish) { if (window.SHADOW.lines.every((l) => (st.shadowing.takes[l.id] || 0) >= window.SHADOW.minTakes)) { EL.complete('shadowing'); location.hash = EL.SP + ''; EL.render(); } }
   });
   const tickBar = () => {};
   function saveFill() { const el = document.getElementById('fillIn'); const run = STG().grammar.run || STG().vocab.run; if (el && run) { run.ans[run.ids[run.idx]] = el.value; EL.save(); } }
