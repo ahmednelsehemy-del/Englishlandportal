@@ -167,8 +167,19 @@
   setTimeout(() => API.flush(), 1200);
 
   /* ---------- release (the teacher opens a lecture by hand) ---------- */
-  API.releases = () => read(RK, {});
-  API.setReleases = (r) => { write(RK, r); changed(); };
+  /* the sheet answers with a list of rows: Course, Lecture, Released. The gate wants one map keyed
+     Course|Lecture, so both shapes are accepted here and stored in the map shape. */
+  const relMap = (r) => {
+    if (!Array.isArray(r)) return r || {};
+    const out = {};
+    r.forEach((x) => {
+      if (!x || x.course == null || x.lecture == null) return;
+      out[String(x.course) + '|' + String(x.lecture)] = (x.released === true || /^(yes|true|1)$/i.test(String(x.released))) ? 'yes' : 'no';
+    });
+    return out;
+  };
+  API.releases = () => relMap(read(RK, {}));
+  API.setReleases = (r) => { write(RK, relMap(r)); changed(); };
   API.pullReleases = async (course) => {
     try {
       const out = await API.get({ action: 'getRelease', course: course || '' });
