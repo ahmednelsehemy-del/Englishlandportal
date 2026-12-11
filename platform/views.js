@@ -308,8 +308,7 @@
     /* a single recording on a study card: the book's own song, played where the song belongs */
     if (c.type === 'clip') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
       <div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Song' })}</div>
-      ${(c.lines || []).map((l) => `<p class="tr-line" dir="ltr" lang="en">${esc(l)}</p>`).join('')}
-      <p class="muted xs">${esc(L(c.note))}</p>`;
+      ${(c.lines || []).map((l) => `<p class="tr-line" dir="ltr" lang="en">${esc(l)}</p>`).join('')}`;
     if (c.type === 'audio') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
       <div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Listening', dur: 167 })}</div>
       <p class="muted xs">${esc(L(c.audioNote))}</p>
