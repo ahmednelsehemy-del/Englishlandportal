@@ -187,7 +187,7 @@ window.LISTEN = {
   title: { en: 'Listening: Gabby and Stan', ar: 'الاستماع: جابي وستان' },
   lead: { en: 'Gabby and Stan talk after class. Listen once for the five questions below, then listen again and read the conversation in your book.', ar: 'تتحدث جابي وستان بعد الحصة. اسمع مرة واحدة للأسئلة الخمسة أدناه، ثم اسمع مرة أخرى واقرأ المحادثة في كتابك.' },
   src: { en: 'The recording and the questions are from the deck, pages 47 and 48.', ar: 'التسجيل والأسئلة من العرض صفحتي 47 و48.' },
-  people: { Gabby: { en: 'Gabby', ar: 'جابي' }, Stan: { en: 'Stan', ar: 'ستان' } },
+  people: { Gabby: { en: 'Gabby', ar: 'جابي' }, Stan: { en: 'Stan', ar: 'ستان' }, Interviewer: { en: 'Interviewer', ar: 'المحاور' } },
   points: [
     { id: 'p1',
       head: { en: 'Listen for the situation first', ar: 'اسمع الموقف أولاً' },
@@ -207,7 +207,13 @@ window.LISTEN = {
   dlg: {
     audio: 'au-s3-media1.mp3',
     note: { en: 'Two speakers, Stan and Gabby, after class. The conversation is printed in your book, page 48.', ar: 'متحدثان، ستان وجابي، بعد الحصة. المحادثة مطبوعة في كتابك صفحة 48.' },
-    lines: []
+    lines: [
+      { who: 'Interviewer', text: 'So, what do you do after class? Do you go straight home?' },
+      { who: 'Gabby', text: 'Well, usually. Sometimes I meet a friend for dinner.' },
+      { who: 'Interviewer', text: 'Oh, where do you go? I mean, do you go somewhere nice? Do you know Fabio\'s?' },
+      { who: 'Gabby', text: 'It is okay. I mean, the food is good and it is cheap, but the service is terrible. Do you know it?' },
+      { who: 'Interviewer', text: 'Well, actually, I work there. I am a server.' }
+    ]
   },
   qs: [
     { id: 'q1', item: 'people',
