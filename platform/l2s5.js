@@ -427,6 +427,22 @@ window.PREP = {
   marks: ['What time', 'starts', 'finish', 'meet', 'early'],
   readQ: { q: 'What time do Kyle and Erin agree to meet?', o: ['6:45', '7:00', '7:30', '5:30'], a: 0,
     why: { en: 'They first say 7:00, then change it to 6:45 because there are not usually many seats.', ar: 'يقولان 7:00 أولاً، ثم يغيرانه إلى 6:45 لأن المقاعد لا تكون كثيرة عادة.' } },
-  videoQs: [],
-  video: {}
+  videoQs: [
+    { id: 'v1', q: 'Which spelling is correct?', o: ['swimming', 'swiming', 'swim', 'swims'], a: 0,
+      why: { en: 'Swim ends in one vowel and one consonant, so the consonant doubles: swimming.', ar: 'swim تنتهي بحرف متحرك وحرف ساكن، فيتضاعف الساكن: swimming.' } },
+    { id: 'v2', q: 'A: Are you working today? B: ___', o: ['No, I am not.', 'No, I am.', 'No, I do not.', 'No, I not.'], a: 0,
+      why: { en: 'The short answer to a question with are is No, I am not, or No, I am not working.', ar: 'الجواب القصير لسؤال بـ are هو No, I am not.' } },
+    { id: 'v3', q: 'Which sentence is about right now?', o: ['It is raining now.', 'It rains every winter.', 'It snows in winter.', 'It is cold in winter.'], a: 0,
+      why: { en: 'Now means the present continuous: it is raining.', ar: 'now تعني المضارع المستمر: it is raining.' } }
+  ],
+  video: {
+    title: { en: 'Watch before Session 6: what are you doing, and what is the weather like?', ar: 'شاهد قبل الجلسة 6: ماذا تفعل، وكيف الطقس؟' },
+    file: 'final-prep-s6.mp4',
+    minutes: 3.3,
+    covers: [
+      { en: 'The present continuous: am, is, are plus the verb with -ing, and the three spelling rules', ar: 'المضارع المستمر: am وis وare مع الفعل وing، وقواعد الإضافة الثلاث' },
+      { en: 'The negative and the short answers, and the two mistakes to avoid', ar: 'النفي والأجوبة القصيرة، والخطأان الشائعان' },
+      { en: 'The seasons and the weather, and the five sentences to repeat aloud', ar: 'الفصول والطقس، والجمل الخمس التي تكررها بصوت عالٍ' }
+    ]
+  }
 };
