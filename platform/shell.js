@@ -147,9 +147,16 @@
   SH.setPreview = (lvl) => { try { localStorage.setItem(PKEY, String(lvl)); } catch (e) {} };
   SH.clearPreview = () => { try { localStorage.removeItem(PKEY); } catch (e) {} };
   SH.ownLevel = () => { const a = auth(); return (a && a.student && LEVELS.levelOf(a.student.course)) || 1; };
+  /* the track comes from the course code in the sheet: FU/Phonics = kids, EB/SC = prep, Level = adult.
+     A student only ever sees the path of their own track. A preview walk is always an adult level. */
+  SH.ownTrack = () => { const a = auth(); return LEVELS.trackOf(a && a.student && a.student.course); };
+  SH.track = () => (SH.preview() ? 'adult' : SH.ownTrack());
+  SH.ownCourse = () => { const a = auth(); return (a && a.student && String(a.student.course || '').trim()) || ''; };
+  SH.levelName = (lvl) => LEVELS.nameOf(SH.track(), lvl === undefined ? SH.level() : lvl, SH.ownCourse());
+  SH.trackName = () => { const n = LEVELS.trackName[SH.track()] || {}; return n[L()] || n.en || ''; };
   SH.level = () => SH.preview() || SH.ownLevel();
-  SH.sessionNow = () => LEVELS.firstBuilt(SH.level()) || 1;
-  SH.sessionNewest = () => { const L2 = SH.level(); let last = SH.sessionNow(); for (let i = 1; i <= 16; i++) { if (LEVELS.session(L2, i).state === 'built') last = i; } return last; };
+  SH.sessionNow = () => LEVELS.firstBuilt(SH.level(), SH.track()) || 1;
+  SH.sessionNewest = () => { const L2 = SH.level(); let last = SH.sessionNow(); for (let i = 1; i <= LEVELS.perLevel; i++) { if (LEVELS.session(L2, i, SH.track()).state === 'built') last = i; } return last; };
   SH.lectureKey = (n) => 'L' + n;
 
   /* the stages the sheet says are finished for this session */
@@ -196,8 +203,8 @@
     loaded.engine = key;
   };
   SH.openSession = async (n) => {
-    const key = LEVELS.key(SH.level(), n);
-    if (LEVELS.session(SH.level(), n).state !== 'built') return;
+    const key = LEVELS.key(SH.level(), n, SH.track());
+    if (LEVELS.session(SH.level(), n, SH.track()).state !== 'built') return;
     try { await ensureContent(key); await ensureEngine(key); SH.render(); }
     catch (e) { SH.toast(t('netErr')); }
   };
@@ -291,13 +298,13 @@
     /* a student's gate reads the releases the sheet gave us; pull them once per page load */
     if (!SH._relPulled) { SH._relPulled = true; API.pullReleases(String((s && (s.group || s.course)) || '').trim()).then(() => { if (Object.keys(API.releases() || {}).length) SH.render(); }).catch(() => {}); }
     const pend = API.pending();
-    const sessionTitle = (LEVELS.session(SH.level(), n).title || {});
+    const sessionTitle = (LEVELS.session(SH.level(), n, SH.track()).title || {});
     return bar({ title: '<span>' + esc(t('hbHi')) + '</span>', end: '<button class="icon-btn" type="button" data-act="signout" aria-label="' + esc(t('signOut')) + '">' + icon('user') + '</button>' }) +
       '<main class="page">' +
       '<h1 class="el-hi">' + esc(s.name || '') + '</h1>' +
-      '<p class="muted sm">' + esc(t('lvl')) + ' ' + SH.level() + ' · ' + LEVELS.bandOf(SH.level()) + '</p>' +
+      '<p class="muted sm">' + esc(SH.levelName()) + ' · ' + esc(LEVELS.bandOf(SH.level(), SH.track())) + ' · ' + esc(SH.trackName()) + '</p>' +
       (pend ? '<p class="sh-sync">' + icon('cloud') + '<span>' + (navigator.onLine ? t('hbSync') : t('hbOffline')) + '</span></p>' : '') +
-      ((next || SH.preview() || LEVELS.firstBuilt(SH.ownLevel())) ? '<section class="card pad el-level"><div class="el-level-top"><span class="el-badge">' + LEVELS.bandOf(SH.level()) + '</span>' +
+      ((next || SH.preview() || LEVELS.firstBuilt(SH.ownLevel(), SH.ownTrack())) ? '<section class="card pad el-level"><div class="el-level-top"><span class="el-badge">' + LEVELS.bandOf(SH.level(), SH.track()) + '</span>' +
       '<div><b>' + esc(t('sesTitle')) + ' ' + n + (sessionTitle[L()] ? ' · ' + esc(sessionTitle[L()]) : '') + '</b>' +
       '<small class="muted">' + esc(t('hbProgress', { n: done })) + '</small></div></div>' +
       '<div class="el-meter"><i style="width:' + Math.round(done / 9 * 100) + '%"></i></div></section>' : '') +
@@ -305,7 +312,7 @@
         ? '<section class="card pad el-next"><p class="eyebrow">' + t('hbNext') + '</p><h2 class="h3">' + icon(next.icon) + ' ' + esc(SH.stageName(next.key)) + '</h2>' +
           '<a class="btn primary" href="#/session/' + n + '/' + next.key + '"><span>' + t('hbGo') + '</span>' + icon('right', 'flip') + '</a></section>'
         : '<section class="card pad el-next"><p class="eyebrow">' + t('hbNext') + '</p><h2 class="h3">' + t('hbAll') + '</h2></section>') +
-      (API.dev() && !SH.preview() && !LEVELS.firstBuilt(SH.ownLevel())
+      (API.dev() && !SH.preview() && !LEVELS.firstBuilt(SH.ownLevel(), SH.ownTrack())
         ? '<section class="card pad"><p class="eyebrow">' + t('hbNone') + '</p><p class="muted sm">' + t('hbNoneBody') + '</p>' +
           '<button class="btn ghost" type="button" data-act="preview" data-level="2">' + t('hbPreview') + '</button></section>'
         : '') +
@@ -332,8 +339,15 @@
   /* ---------- the sixteen-level path ---------- */
   SH.path = () => {
     const lvl = SH.level();
+    const trk = SH.track();
     const done = SH.doneStages();
-    const rows = LEVELS.path(lvl, done);
+    const rows = LEVELS.path(lvl, done, trk, SH.ownCourse());
+    const bands = LEVELS.bandsFor(trk);
+    const sub = trk === 'kids'
+      ? (L() === 'ar' ? 'مسار الأطفال: ثمانية مستويات A1، من FU1 إلى FU8. كل مستوى سبع جلسات.' : "The children's track: eight A1 levels, FU1 to FU8. Seven sessions in each.")
+      : trk === 'prep'
+        ? (L() === 'ar' ? 'مسار إعدادي وثانوي. مستواك ظاهر هنا، وباقي المسار لسه مش على المنصة.' : 'Preparatory and secondary track. Your own level is here; the rest of this track is not on the platform yet.')
+        : t('pthSub');
     const chip = (lv, s) => {
       const cls = s.state === 'open' ? 'on' : s.state === 'done' ? 'done' : 'off';
       const label = s.state === 'done' ? icon('check') : s.state === 'open' ? String(s.n) : icon('lock');
@@ -350,11 +364,11 @@
         '<span>' + esc(t('exTitle') + ' ' + lvl + ' ' + t('exName')) + ' · ' + esc(label) + '</span></a>';
     };
     return bar({ back: '#/home', title: '<span>' + t('pthTitle') + '</span>' }) +
-      '<main class="page"><p class="muted sm">' + t('pthSub') + '</p>' +
-      LEVELS.bands.map((b) => '<section class="sh-band"><h2 class="sh-band-h">' + b.band + '</h2>' +
+      '<main class="page"><p class="muted sm">' + esc(sub) + '</p>' +
+      bands.map((b) => '<section class="sh-band"><h2 class="sh-band-h">' + esc(b.band) + '</h2>' +
         rows.filter((r) => r.band === b.band).map((r) => '<div class="sh-lvl ' + (r.now ? 'now' : '') + '">' +
-          '<div class="sh-lvl-h"><b>' + esc(t('lvl')) + ' ' + r.level + '</b>' + (r.now ? '<span class="sh-now">' + t('pthNow') + '</span>' : '') + '</div>' +
-          '<div class="sh-chips">' + r.sessions.map((s) => chip(r.level, s)).join('') + '</div>' + ((function (lv) { for (var i = 1; i <= LEVELS.perLevel; i++) { if (LEVELS.session(lv, i).state === 'built') return examChip(lv); } return ''; })(r.level)) + '</div>').join('') +
+          '<div class="sh-lvl-h"><b>' + esc(r.name) + '</b>' + (r.now ? '<span class="sh-now">' + t('pthNow') + '</span>' : '') + '</div>' +
+          '<div class="sh-chips">' + r.sessions.map((s) => chip(r.level, s)).join('') + '</div>' + ((function (lv) { if (trk !== 'adult') return ''; for (var i = 1; i <= LEVELS.perLevel; i++) { if (LEVELS.session(lv, i, trk).state === 'built') return examChip(lv); } return ''; })(r.level)) + '</div>').join('') +
         '</section>').join('') + '</main>';
   };
 
@@ -362,7 +376,7 @@
   SH.session = (nArg) => {
     const n = +nArg || SH.sessionNow();
     const lvl = SH.level();
-    const meta = LEVELS.session(lvl, n);
+    const meta = LEVELS.session(lvl, n, SH.track());
     const title = (meta.title || {});
     const head = bar({ back: '#/path', title: '<span>' + esc(t('sesTitle')) + ' ' + n + (title[L()] ? ' · ' + esc(title[L()]) : '') + '</span>' });
     if (meta.state !== 'built') {
@@ -370,7 +384,7 @@
         '<p class="muted">' + (meta.state === 'deck' ? t('stDeck') : t('sesLocked')) + '</p>' +
         '<a class="btn ghost" href="#/path">' + t('sesBack') + '</a></section></main>';
     }
-    const relKey = (auth() && auth().student && String(auth().student.group || '').trim()) || LEVELS.course(lvl);
+    const relKey = (auth() && auth().student && String(auth().student.group || '').trim()) || SH.ownCourse() || LEVELS.course(lvl);
     if (!SH.preview() && !API.isReleased(relKey, SH.lectureKey(n))) { /* a preview walk opens any built session; a real student waits for the teacher */
       return head + '<main class="page"><section class="card pad"><h1 class="h3">' + esc(t('sesTitle')) + ' ' + n + '</h1>' +
         '<p class="muted">' + t('sesNotOpen') + '</p><a class="btn ghost" href="#/path">' + t('sesBack') + '</a></section></main>';
