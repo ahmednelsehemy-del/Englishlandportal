@@ -296,7 +296,7 @@
   V.shadowing = (sub) => {
     const Sh = window.SHADOW, st = STG().shadowing, lines = Sh.lines, min = Sh.minTakes;
     const total = lines.length, doneLines = lines.filter((l) => (st.takes[l.id] || 0) >= min).length;
-    if (sub && /^l\d\d$/.test(sub)) {
+    if (sub && /^l\d+$/.test(sub)) {
       const l = lines.find((x) => x.id === sub), i = lines.indexOf(l), n = st.takes[l.id] || 0;
       const pick = SH.pick && SH.pick.line === l.id ? SH.pick.k : n;
       const mine = n ? EL.blobs.get(`sh-${l.id}-${pick}`) : null;
