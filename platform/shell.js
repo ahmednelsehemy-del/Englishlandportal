@@ -127,7 +127,9 @@
   /* A student's own level. While the platform has one built lecture, the review opens it as a preview:
      the level switches, and the screens say so, instead of pretending a Level 8 student is in Level 2. */
   const PKEY = 'el-plat-preview';
-  SH.preview = () => { try { return +localStorage.getItem(PKEY) || 0; } catch (e) { return 0; } };
+  /* a preview level only counts while the review layer is on: a student whose browser still holds an old
+     preview key goes back to their own level instead of sitting inside a review of Level 2. */
+  SH.preview = () => { try { return API.dev() ? (+localStorage.getItem(PKEY) || 0) : 0; } catch (e) { return 0; } };
   SH.setPreview = (lvl) => { try { localStorage.setItem(PKEY, String(lvl)); } catch (e) {} };
   SH.clearPreview = () => { try { localStorage.removeItem(PKEY); } catch (e) {} };
   SH.ownLevel = () => { const a = auth(); return (a && a.student && LEVELS.levelOf(a.student.course)) || 1; };
