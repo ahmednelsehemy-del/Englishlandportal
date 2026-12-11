@@ -50,7 +50,7 @@ module.exports = async function handler(req, res) {
       let url;
       if (full) {
         /* the store answers on its own host, which the upload told us; only that host is accepted */
-        if (!/^https:\/\/[a-z0-9-]+\.blob\.vercel-storage\.com\//i.test(full)) { res.status(400).json({ error: 'bad_url' }); return; }
+        if (!/^https:\/\/[a-z0-9-]+(\.[a-z0-9-]+)*\.blob\.vercel-storage\.com\//i.test(full)) { res.status(400).json({ error: 'bad_url' }); return; }
         url = full;
       } else {
         if (!PATH.test(p)) { res.status(400).json({ error: 'bad_path' }); return; }
