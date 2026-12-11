@@ -312,7 +312,7 @@
         '<p class="muted">' + (meta.state === 'deck' ? t('stDeck') : t('sesLocked')) + '</p>' +
         '<a class="btn ghost" href="#/path">' + t('sesBack') + '</a></section></main>';
     }
-    if (!API.isReleased(LEVELS.course(lvl), SH.lectureKey(n))) {
+    if (!SH.preview() && !API.isReleased(LEVELS.course(lvl), SH.lectureKey(n))) { /* a preview walk opens any built session; a real student waits for the teacher */
       return head + '<main class="page"><section class="card pad"><h1 class="h3">' + esc(t('sesTitle')) + ' ' + n + '</h1>' +
         '<p class="muted">' + t('sesNotOpen') + '</p><a class="btn ghost" href="#/path">' + t('sesBack') + '</a></section></main>';
     }
