@@ -288,7 +288,7 @@
     if (c.type === 'how') return `<h1>${esc(L(c.title))}</h1><dl class="facts">${c.facts.map((f) => `<div><dt>${esc(L(f.k))}</dt><dd>${esc(L(f.v))}</dd></div>`).join('')}</dl>
       <h2 class="h3 sec">${esc(L(c.rulesTitle))}</h2><ol class="rules">${c.rules.map((r) => `<li>${esc(L(r))}</li>`).join('')}</ol>`;
     if (c.type === 'vocab') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><div class="vgrid">${c.items.map((v) => `<figure class="vcard"><img src="${v.img}" alt="" loading="lazy"><figcaption>${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}${en('<small>' + esc(v.ex) + '</small>', 'ex')}</figcaption></figure>`).join('')}</div>${vfBlock(c)}`;
-    if (c.type === 'pics') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><div class="pics">${(c.figs || []).map((f) => `<figure class="pic"><img src="${f.img}" alt="" loading="lazy"><figcaption>${esc(L(f.cap))}</figcaption></figure>`).join('')}</div>${c.note ? `<p class="muted sm">${esc(L(c.note))}</p>` : ''}`;
+    if (c.type === 'pics') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><div class="pics">${(c.figs || []).map((f) => `<figure class="pic"><img src="${f.img}" alt="" loading="lazy"><figcaption>${esc(L(f.cap))}</figcaption></figure>`).join('')}</div>`;
     if (c.type === 'phrases') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><ul class="phr">${c.items.map((v) => `<li>${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}</li>`).join('')}</ul>`;
     if (c.type === 'survey') {
       /* the survey is the book's listen-and-tick form: real ticks, graded per question on Check */
