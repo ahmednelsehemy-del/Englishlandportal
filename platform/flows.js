@@ -243,8 +243,9 @@
         <ul class="checks"><li class="ok">${icon('check')}${t('wCount')}: <b>${a.sents.length}</b> / ${W.sentences}</li><li class="ok">${icon('check')}${t('wWords')}: <b>${a.words}</b></li><li class="ok">${icon('check')}${t('wPhrases')}: <b>${a.used.length}</b><small dir="ltr" lang="en"> ${a.used.slice(0, 6).map(esc).join(' · ')}</small></li></ul>
         <h2 class="h3 sec">${t('wYours')}</h2><ol class="sent" dir="ltr" lang="en">${a.sents.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
         <h2 class="h3 sec">${t('wModel')}</h2><ol class="sent model" dir="ltr" lang="en">${W.model.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
-        <h2 class="h3">${t('wModelWhy')}</h2><ul class="notes"><li>${t('wWhy1')}</li><li>${t('wWhy2')}</li><li>${t('wWhy3')}</li><li>${t('wWhy4')}</li></ul>`,
-        `<a class="btn ghost" href="#/session/${EL.SKEY}/writing">${t('wYours')}</a><a class="btn primary" href="#/session/${EL.SKEY}">${t('continue')}</a>`);
+        <h2 class="h3">${t('wModelWhy')}</h2><ul class="notes"><li>${t('wWhy1')}</li><li>${t('wWhy2')}</li><li>${t('wWhy3')}</li><li>${t('wWhy4')}</li></ul>
+        <p class="callout tip" id="wEnd">${t('wPressContinue')}</p>`,
+        `<a class="btn ghost" href="#/session/${EL.SKEY}/writing">${t('wYours')}</a><a class="btn primary pulse" data-wdone="1" href="#/session/${EL.SKEY}">${t('continue')}</a>`);
     }
     const a = analyse(st.text);
     return EL.shell('writing', `<p class="eyebrow">${t('stageOf', { n: 4 })}</p><h1 class="q">${esc(L(W.prompt))}</h1>
