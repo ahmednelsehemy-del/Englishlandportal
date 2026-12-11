@@ -113,7 +113,7 @@
         <p class="eyebrow">${t('hbNext')}</p>
         <h2 class="h3">${EL.stageName(next)}</h2>
         <p class="muted sm">${esc(t('sd_' + next))}</p>
-        <a class="btn primary" href="#/session/1${EL.doneCount() ? '/' + next : ''}"><span>${t('hbGo')}</span>${icon('right', 'flip')}</a>
+        <a class="btn primary" href="#/session/${EL.SKEY}${EL.doneCount() ? '/' + next : ''}"><span>${t('hbGo')}</span>${icon('right', 'flip')}</a>
       </section>
       <ul class="el-facts">
         <li><b>${t('hbClass')}</b><span>${t('hbClassV')}</span></li>
@@ -164,9 +164,9 @@
     const cur = EL.currentStage();
     const sess = EL.sessionState(1);
     let cta = '';
-    if (sess === 'unreleased') cta = `<a class="btn primary lg" href="#/session/1">${icon('lock')}<span>${t('unrel')}</span></a>`;
-    else if (EL.sessionDone()) cta = `<a class="btn primary lg" href="#/session/1/complete"><span>${t('doneTitle')}</span>${icon('right', 'flip')}</a>`;
-    else cta = `<a class="btn primary lg" href="#/session/1${cur && EL.doneCount() ? '/' + cur : ''}"><span>${EL.doneCount() ? t('stageNow', { s: EL.stageName(cur) }) : t('start') + ' · ' + t('session') + ' 1'}</span>${icon('right', 'flip')}</a>`;
+    if (sess === 'unreleased') cta = `<a class="btn primary lg" href="#/session/${EL.SKEY}">${icon('lock')}<span>${t('unrel')}</span></a>`;
+    else if (EL.sessionDone()) cta = `<a class="btn primary lg" href="#/session/${EL.SKEY}/complete"><span>${t('doneTitle')}</span>${icon('right', 'flip')}</a>`;
+    else cta = `<a class="btn primary lg" href="#/session/${EL.SKEY}${cur && EL.doneCount() ? '/' + cur : ''}"><span>${EL.doneCount() ? t('stageNow', { s: EL.stageName(cur) }) : t('start') + ' · ' + t('session') + ' 1'}</span>${icon('right', 'flip')}</a>`;
     let body = '';
     if (tab === 'path') {
       body = `<section class="card pad"><h2 class="h3">${t('yourPath')}</h2>${cefr()}<p class="muted sm">${t('levelNowSub')}</p></section>
@@ -227,7 +227,7 @@
       const tick = st === 'done' ? icon('check') : st === 'locked' ? icon('lock') : icon(EL.stageIcon[id]);
       const inner = `<span class="st-ic ${st}">${tick}</span><span class="st-main"><small class="muted">${t('stageOf', { n: i + 1 })}</small><b>${EL.stageName(id)}</b><small class="${st === 'locked' ? 'muted' : ''}">${st === 'locked' ? esc(stateTxt) : esc(t('sd_' + id))}</small></span><span class="st-end ${st}">${st === 'locked' ? '' : st === 'done' ? esc(t('done')) : icon('right', 'flip')}</span>`;
       if (st === 'locked') return `<li><button type="button" class="strow locked" data-act="locked" data-msg="${esc(t('lockedToast', { s: prevName }))}">${inner}</button></li>`;
-      return `<li><a class="strow ${st}" href="#/session/1/${id}">${inner}</a></li>`;
+      return `<li><a class="strow ${st}" href="#/session/${EL.SKEY}/${id}">${inner}</a></li>`;
     }).join('');
     let flash = '';
     if (S().flash && EL.stageDone(S().flash)) { flash = EL.tutor('celebrating', 'stageDone', { s: EL.stageNameAr(S().flash) }, { size: 78, cls: 'flash' }); S().flash = null; EL.save(); }
@@ -240,7 +240,7 @@
       <ol class="stages">${rows}</ol>
       <p class="muted xs">${t('devOnly')}</p>
       <div class="next-lock ${EL.sessionDone() ? 'open' : ''}"><span class="sn ${EL.sessionDone() ? 'ready' : 'locked'}">${EL.sessionDone() ? icon('check') : icon('lock')}</span><span><b>${t('session')} 2 · ${esc(L(C.sessions[1].title))}</b><small>${esc(nextTxt)}</small></span></div>
-      ${EL.sessionDone() ? `<a class="btn primary" href="#/session/1/complete">${t('doneTitle')}</a>` : ''}
+      ${EL.sessionDone() ? `<a class="btn primary" href="#/session/${EL.SKEY}/complete">${t('doneTitle')}</a>` : ''}
     </main>`;
   };
   V.complete = () => `${EL.bar({ back: '#/map', title: '' })}
@@ -253,7 +253,7 @@
     </main>`;
 
   /* ---------- STAGE SHELL ---------- */
-  EL.shell = (stage, inner, foot, progress) => `${EL.bar({ back: '#/session/1', title: `<span class="tb-stage">${icon(EL.stageIcon[stage])}<span>${EL.stageName(stage)}</span></span>`, progress })}
+  EL.shell = (stage, inner, foot, progress) => `${EL.bar({ back: EL.SP + '', title: `<span class="tb-stage">${icon(EL.stageIcon[stage])}<span>${EL.stageName(stage)}</span></span>`, progress })}
     <main class="page flow">${inner}</main>${foot ? `<div class="dock"><div class="dock-in">${foot}</div></div>` : ''}`;
 
   /* ---------- STUDY ---------- */
@@ -288,6 +288,7 @@
     if (c.type === 'how') return `<h1>${esc(L(c.title))}</h1><dl class="facts">${c.facts.map((f) => `<div><dt>${esc(L(f.k))}</dt><dd>${esc(L(f.v))}</dd></div>`).join('')}</dl>
       <h2 class="h3 sec">${esc(L(c.rulesTitle))}</h2><ol class="rules">${c.rules.map((r) => `<li>${esc(L(r))}</li>`).join('')}</ol>`;
     if (c.type === 'vocab') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><div class="vgrid">${c.items.map((v) => `<figure class="vcard"><img src="${v.img}" alt="" loading="lazy"><figcaption>${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}${en('<small>' + esc(v.ex) + '</small>', 'ex')}</figcaption></figure>`).join('')}</div>${vfBlock(c)}`;
+    if (c.type === 'pics') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><div class="pics">${(c.figs || []).map((f) => `<figure class="pic"><img src="${f.img}" alt="" loading="lazy"><figcaption>${esc(L(f.cap))}</figcaption></figure>`).join('')}</div>${c.note ? `<p class="muted sm">${esc(L(c.note))}</p>` : ''}`;
     if (c.type === 'phrases') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><ul class="phr">${c.items.map((v) => `<li>${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}</li>`).join('')}</ul>`;
     if (c.type === 'survey') {
       /* the survey is the book's listen-and-tick form: real ticks, graded per question on Check */
@@ -324,9 +325,9 @@
     const allSeen = cards.every((x) => st.seen.includes(x.id));
     const aCard = cards.find((x) => x.type === 'audio');
     const gradedAll = !aCard || !!((S().stages.lecture.svGraded || {})[aCard.id]);
-    const foot = `${i > 0 ? `<a class="btn ghost" href="#/session/1/lecture/${i - 1}">${icon('left', 'flip')}<span>${t('prev')}</span></a>` : '<span></span>'}
+    const foot = `${i > 0 ? `<a class="btn ghost" href="#/session/${EL.SKEY}/lecture/${i - 1}">${icon('left', 'flip')}<span>${t('prev')}</span></a>` : '<span></span>'}
       ${last ? `<button class="btn primary" type="button" data-act="lecture-finish" ${(!allSeen || !gradedAll) ? 'disabled' : ''}>${t('finishStudy')}</button>`
-             : needs ? `<button class="btn primary" type="button" disabled>${t('mustAnswer')}</button>` : `<a class="btn primary" href="#/session/1/lecture/${i + 1}"><span>${t('next')}</span>${icon('right', 'flip')}</a>`}`;
+             : needs ? `<button class="btn primary" type="button" disabled>${t('mustAnswer')}</button>` : `<a class="btn primary" href="#/session/${EL.SKEY}/lecture/${i + 1}"><span>${t('next')}</span>${icon('right', 'flip')}</a>`}`;
     /* the card itself is English content: it stays left to right even when the interface is Arabic */
     return EL.shell('lecture', `<p class="eyebrow">${t('cardOf', { a: i + 1, b: cards.length })}</p><div class="lec-body" dir="ltr" lang="en">${studyCard(c)}${c.noteSrc ? `<p class="muted xs">${esc(L(c.noteSrc))}</p>` : ''}${c.note ? `<p class="muted xs">${esc(L(c.note))}</p>` : ''}</div>`, foot, (i + 1) / cards.length);
   };
@@ -336,9 +337,9 @@
     const D = window.LISTEN, st = S().stages.listen, r = EL.route(), step = sub || 'home';
     const answered = D.qs.filter((q) => st.ans[q.id] != null).length, all = answered === D.qs.length;
     const steps = [
-      { k: 'pre', href: '#/session/1/listen/pre/1', title: t('lsPreTitle'), sub: t('lsPreSub'), done: !!st.pre },
-      { k: 'audio', href: '#/session/1/listen/audio', title: t('lsAudioTitle'), sub: t('lsAudioSub'), done: !!st.heard },
-      { k: 'q', href: '#/session/1/listen/q', title: t('lsQTitle', { n: D.qs.length }), sub: t('lsQSub', { a: answered, b: D.qs.length }), done: all }
+      { k: 'pre', href: EL.SP + '/listen/pre/1', title: t('lsPreTitle'), sub: t('lsPreSub'), done: !!st.pre },
+      { k: 'audio', href: EL.SP + '/listen/audio', title: t('lsAudioTitle'), sub: t('lsAudioSub'), done: !!st.heard },
+      { k: 'q', href: EL.SP + '/listen/q', title: t('lsQTitle', { n: D.qs.length }), sub: t('lsQSub', { a: answered, b: D.qs.length }), done: all }
     ];
     const doneN = steps.filter((s) => s.done).length;
 
@@ -346,7 +347,7 @@
       const n = Math.min(Math.max(+r[4] || 1, 1), D.points.length), p = D.points[n - 1], last = n === D.points.length;
       const right = last
         ? `<button class="btn primary" type="button" data-predone="1"><span>${t('lsPreDone')}</span>${icon('right', 'flip')}</button>`
-        : `<a class="btn primary" href="#/session/1/listen/pre/${n + 1}"><span>${t('lsNextPoint')}</span>${icon('right', 'flip')}</a>`;
+        : `<a class="btn primary" href="#/session/${EL.SKEY}/listen/pre/${n + 1}"><span>${t('lsNextPoint')}</span>${icon('right', 'flip')}</a>`;
       return EL.shell('listen', `<p class="eyebrow">${t('lsStep', { a: 1, b: 3 })} · ${t('lsPoint', { a: n, b: D.points.length })}</p>
         <h1>${esc(L(p.head))}</h1>${EL.tutor('pointing', 'cListen', null, { size: 66, cls: 'mini' })}
         <p class="lead">${esc(L(p.body))}</p>
@@ -354,7 +355,7 @@
         <div class="cmp"><div class="cmp-r"><span class="cmp-l">${esc(L(p.careful.label))}</span>${EL.player(p.careful.audio, { compact: true, label: 'careful' })}</div>
           <div class="cmp-r"><span class="cmp-l">${esc(L(p.natural.label))}</span>${EL.player(p.natural.audio, { compact: true, label: 'natural' })}</div></div>
         <p class="tip">${esc(L(p.where))}</p>`,
-        `<a class="btn ghost" href="#/session/1/listen">${icon('left', 'flip')}<span>${t('back')}</span></a>${right}`, st.pre ? 1 / 3 : 0);
+        `<a class="btn ghost" href="#/session/${EL.SKEY}/listen">${icon('left', 'flip')}<span>${t('back')}</span></a>${right}`, st.pre ? 1 / 3 : 0);
     }
 
     if (step === 'audio') {
@@ -366,7 +367,7 @@
         <p class="tip">${t('lsDlgNote')} ${t('lsTwice')}</p>
         <details class="tr"><summary>${t('showTranscript')}</summary><div class="tr-b">${lines.map((l) => `<p class="tr-line" dir="ltr" lang="en"><b>${esc(L(D.people[l.who]))}:</b> ${esc(l.text)}</p>`).join('')}</div></details>
         <p class="muted xs">${esc(L(D.src))}</p>`,
-        `<a class="btn ghost" href="#/session/1/listen">${icon('left', 'flip')}<span>${t('back')}</span></a><button class="btn primary" type="button" data-heard="1"><span>${t('lsQuestions')}</span>${icon('right', 'flip')}</button>`, st.pre ? 1 / 3 : 0);
+        `<a class="btn ghost" href="#/session/${EL.SKEY}/listen">${icon('left', 'flip')}<span>${t('back')}</span></a><button class="btn primary" type="button" data-heard="1"><span>${t('lsQuestions')}</span>${icon('right', 'flip')}</button>`, st.pre ? 1 / 3 : 0);
     }
 
     if (step === 'q') {
@@ -379,7 +380,7 @@
           return `<button type="button" class="opt ${cls}" data-la="${q.id}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`;
         }).join('')}</div>${st.ans[q.id] != null ? `<p class="why ${st.ans[q.id] === q.a ? 'ok' : 'no'}"><b>${st.ans[q.id] === q.a ? t('correct') : t('wrong')}.</b> ${esc(L(q.why))}</p>${EL.tutor(st.ans[q.id] === q.a ? 'celebrating' : 'correcting', st.ans[q.id] === q.a ? 'rightL' : 'wrongL', null, { size: 56, cls: 'mini', seed: q.id })}` : ''}</div>`).join('')}
         <details class="tr"><summary>${t('showTranscript')}</summary><div class="tr-b">${D.dlg.lines.map((l) => `<p class="tr-line" dir="ltr" lang="en"><b>${esc(L(D.people[l.who]))}:</b> ${esc(l.text)}</p>`).join('')}</div></details>`,
-        `<a class="btn ghost" href="#/session/1/listen/audio">${icon('left', 'flip')}<span>${t('back')}</span></a><span class="muted sm">${answered}/${D.qs.length}</span><button class="btn primary" type="button" data-act="listen-finish" ${all ? '' : 'disabled'}>${t('finish')}</button>`, 2 / 3);
+        `<a class="btn ghost" href="#/session/${EL.SKEY}/listen/audio">${icon('left', 'flip')}<span>${t('back')}</span></a><span class="muted sm">${answered}/${D.qs.length}</span><button class="btn primary" type="button" data-act="listen-finish" ${all ? '' : 'disabled'}>${t('finish')}</button>`, 2 / 3);
     }
 
     const next = steps.find((s) => !s.done) || steps[0];
@@ -440,14 +441,14 @@
     const firstOpen = steps.findIndex((x) => !stepDone[x]);
     const reachable = (i) => firstOpen < 0 || i <= firstOpen;
     const dots = `<div class="substeps">${steps.map((x, i) => (reachable(i)
-      ? `<a class="${x === s ? 'on' : ''} ${stepDone[x] ? 'ok' : ''}" href="#/session/1/prep/${x}" aria-label="${i + 1}">${i + 1}</a>`
+      ? `<a class="${x === s ? 'on' : ''} ${stepDone[x] ? 'ok' : ''}" href="#/session/${EL.SKEY}/prep/${x}" aria-label="${i + 1}">${i + 1}</a>`
       : `<span class="off" aria-disabled="true" aria-label="${i + 1}">${i + 1}</span>`)).join('')}</div>`;
     const nextStep = steps[k + 1];
     const allDone = steps.every((x) => stepDone[x]);
     const missing = steps.filter((x) => !stepDone[x]);
     const stepName = { words: t('prVocab'), quiz: t('prQuiz'), read: t('prRead'), video: t('prVideo') };
-    const foot = `${k > 0 ? `<a class="btn ghost" href="#/session/1/prep/${steps[k - 1]}">${icon('left', 'flip')}</a>` : '<span></span>'}
-      ${nextStep ? `<a class="btn primary ${stepDone[s] || s === 'read' ? '' : 'off'}" ${stepDone[s] || s === 'read' ? `href="#/session/1/prep/${nextStep}"` : `data-act="locked" data-msg="${esc(s === 'words' ? t('prAllFlipped') : t('mustAnswer'))}"`}><span>${t('next')}</span>${icon('right', 'flip')}</a>`
+    const foot = `${k > 0 ? `<a class="btn ghost" href="#/session/${EL.SKEY}/prep/${steps[k - 1]}">${icon('left', 'flip')}</a>` : '<span></span>'}
+      ${nextStep ? `<a class="btn primary ${stepDone[s] || s === 'read' ? '' : 'off'}" ${stepDone[s] || s === 'read' ? `href="#/session/${EL.SKEY}/prep/${nextStep}"` : `data-act="locked" data-msg="${esc(s === 'words' ? t('prAllFlipped') : t('mustAnswer'))}"`}><span>${t('next')}</span>${icon('right', 'flip')}</a>`
         : `${allDone ? '' : `<p class="muted sm">${t('prToFinish')} ${missing.map((x) => stepName[x]).join(' · ')}</p>`}<button class="btn primary" type="button" data-act="prep-finish" ${allDone ? '' : 'disabled'}>${t('finish')}</button>`}`;
     return EL.shell('prep', dots + inner, foot, (k + 1) / 4);
   };
@@ -477,7 +478,7 @@
         const target = document.getElementById('ffSel').value, ti = STAGES.indexOf(target);
         const x = EL.S.stages;
         STAGES.slice(0, ti).forEach((s) => { EL.ffDone(s); });
-        EL.save(); d.close(); location.hash = '#/session/1/' + target; EL.render();
+        EL.save(); d.close(); location.hash = EL.SP + '/' + target; EL.render();
       }
     });
   };
@@ -582,8 +583,8 @@
     else if (b.dataset.pr) { st.prep.readAns = +b.dataset.i; { const RQ = window.PREP.readQ; EL.sfx(+b.dataset.i === RQ.a ? 'correct' : 'wrong'); } EL.save(); const y = window.scrollY; EL.render(); window.scrollTo(0, y); }
     else if (b.dataset.act === 'prep-retry') { st.prep.quizAns = {}; st.prep.quiz = null; EL.save(); EL.render(); }
     else if (b.dataset.act === 'prep-video') { st.prep.videoDone = true; EL.save(); EL.render(); }
-    else if (b.dataset.act === 'study-finish') { EL.complete('study'); EL.toast(t('saved')); location.hash = '#/session/1'; }
-    else if (b.dataset.act === 'prep-finish') { EL.complete('prep'); location.hash = '#/session/1/complete'; EL.render(); }
+    else if (b.dataset.act === 'study-finish') { EL.complete('study'); EL.toast(t('saved')); location.hash = EL.SP + ''; }
+    else if (b.dataset.act === 'prep-finish') { EL.complete('prep'); location.hash = EL.SP + '/complete'; EL.render(); }
     else if (b.dataset.rel) { const n = b.dataset.rel; S().release[n] = !S().release[n]; EL.save(); const y = window.scrollY; EL.render(); window.scrollTo(0, y); }
     else if (b.dataset.ap) { const a = S().approvals.filter((x) => x.stage === b.dataset.st && x.status === 'pending').pop(); if (a) { a.status = b.dataset.ap; if (a.status === 'approved') EL.award(b.dataset.st, 30); EL.save(); EL.render(); } }
   });
