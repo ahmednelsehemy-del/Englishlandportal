@@ -311,7 +311,7 @@
       return EL.shell('shadowing', `<p class="eyebrow">${t('shLine', { a: i + 1, b: total })}</p><h1 class="q" dir="ltr" lang="en">${esc(l.text)}</h1>
         ${SH.err ? EL.tutor('correcting', 'micErr', null, { size: 58, cls: 'mini' }) : n >= min ? EL.tutor('pleased', 'shGood', null, { size: 58, cls: 'mini', seed: l.id }) : n === 1 ? EL.tutor('pointing', 'shMore', null, { size: 58, cls: 'mini' }) : ''}
         <p class="tip"><b>${t('shTipTitle')}.</b> ${esc(L(l.tip))}</p>
-        <div class="cmp"><div class="cmp-r"><span class="cmp-l">${t('shModel')}</span>${EL.player(l.audio, { compact: true, speed: true, label: 'model' })}</div>
+        <div class="cmp"><div class="cmp-r"><span class="cmp-l">${t('shModel')}</span>${(window.LISTEN && window.LISTEN.dlg && window.LISTEN.dlg.audio && l.start != null && !EL.dlgBroken) ? `<button class="btn ghost small" type="button" data-act="dlg-line" data-p="${esc(l.id)}">${icon('play')}<span>${t('shModel')}</span></button>` : `<button class="btn ghost small" type="button" data-say="${esc(l.text)}" aria-label="${esc(t('sayIt'))}">${icon('ear')}<span>${t('shModel')}</span></button>`}</div>
           <div class="cmp-r"><span class="cmp-l">${t('shYou')}${n > 1 ? ` · ${t('shTake')} ${pick}` : ''}</span>${mine ? EL.player('rec:' + `sh-${l.id}-${pick}`, { compact: true, label: 'you' }) : `<p class="muted sm">${t('shNoTake')}</p>`}</div></div>
         ${n > 1 ? `<div class="takes" role="group" aria-label="${esc(t('pickTake'))}">${Array.from({ length: n }, (_, k) => `<button type="button" class="chip ${pick === k + 1 ? 'on' : ''}" data-takepick="${k + 1}">${k + 1}</button>`).join('')}</div>` : ''}
         ${mine ? `<button class="btn ghost block" type="button" data-both="1">${icon('play')}<span>${t('playBoth')}</span></button>` : ''}
@@ -422,8 +422,22 @@
       }
     }
     else if (d.takepick) { SH.pick = { line: EL.route()[3], k: +d.takepick }; EL.render(); }
+    /* the model first, then the child's own take: the model is one line of the recording when the
+       recording is there, and the device voice when it is not */
     else if (d.both) {
-      const ps = document.querySelectorAll('.cmp .player'); if (ps.length === 2) { const [m, y] = ps; m._audio.currentTime = 0; y._audio.currentTime = 0; m.addEventListener('plended', () => y._audio.play(), { once: true }); m._audio.play(); }
+      const lineId = (EL.route() || [])[3];
+      const D = window.LISTEN, dg = D && D.dlg, l = dg && (dg.lines || []).find((x) => x.id === lineId);
+      const ps = document.querySelectorAll('.cmp .player');
+      const yp = ps.length ? ps[ps.length - 1] : null;
+      const playMine = () => { if (yp && yp._audio) { try { yp._audio.currentTime = 0; const pr = yp._audio.play(); if (pr && pr.catch) pr.catch(() => {}); } catch (e) {} } };
+      if (dg && dg.audio && l && l.start != null && !EL.dlgBroken) {
+        EL.dlgPlay(l.start, dg, l.end, () => EL.say(l.text, null, playMine));
+        const a = EL._dlgA, t0 = Date.now();
+        const watch = setInterval(() => { if (!a || a.paused || Date.now() - t0 > 15000) { clearInterval(watch); playMine(); } }, 250);
+        return;
+      }
+      if (l) { EL.say(l.text, null, playMine); return; }
+      playMine();
     }
     else if (d.shfinish) { if (window.SHADOW.lines.every((l) => (st.shadowing.takes[l.id] || 0) >= window.SHADOW.minTakes)) { EL.complete('shadowing'); location.hash = EL.SP + ''; EL.render(); } }
     /* the child taps Try again on a part that has not reached the sheet */
