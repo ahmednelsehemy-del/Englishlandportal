@@ -300,7 +300,7 @@
       ${c.audio ? `<div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Listening' })}</div>` : ''}
       <div class="pics">${(c.figs || []).map((f) => `<figure class="pic"><img src="${f.img}" alt="" loading="lazy"><figcaption><button class="say-line bare" type="button" data-say="${esc(L(f.cap))}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(L(f.cap))}</span>${icon('ear')}</button></figcaption></figure>`).join('')}</div>`;
     /* a word the child can hear: the whole row is the tap target, with the ear as the sign of it */
-    if (c.type === 'phrases') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><ul class="phr phr-say">${c.items.map((v) => `<li><button class="say-line" type="button" data-say="${esc(v.en)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}</span>${icon('ear')}</button></li>`).join('')}</ul>`;
+    if (c.type === 'phrases') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><ul class="phr phr-say">${c.items.map((v) => `<li><button class="say-line" type="button" data-say="${esc(v.en)}" aria-label="${esc(t('sayIt'))}">${v.img ? `<img class="thumb" src="${esc(v.img)}" alt="" loading="lazy" onerror="this.style.display='none'">` : ''}<span class="say-t">${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}</span>${icon('ear')}</button></li>`).join('')}</ul>`;
     if (c.type === 'survey') {
       /* the survey is the book's listen-and-tick form: real ticks, graded per question on Check */
       const sv = (S().stages.lecture.survey || {})[c.id] || {}, gr = !!(S().stages.lecture.svGraded || {})[c.id];
