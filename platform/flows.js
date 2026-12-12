@@ -430,6 +430,12 @@
     else if (d.act === 'queue-retry') { API.retryAll(); EL.toast(t('savingNow')); EL.render(); return; }
     /* story */
     else if (d.act === 'story-watched') { const s2 = st.story; s2.watched = s2.watched || []; if (s2.watched.indexOf(d.p) < 0) { s2.watched.push(d.p); EL.save(); EL.render(); } }
+    else if (d.act === 'dlg-play') {
+      const D = window.LISTEN, lines = (D && D.dlg && D.dlg.lines) || [];
+      let n = 0;
+      const nextLine = () => { if (n >= lines.length) return; const l = lines[n++]; EL.say(l.text, null, nextLine, { pitch: l.who === lines[0].who ? 1.1 : 0.9 }); };
+      nextLine();
+    }
     else if (d.act === 'story-answer') {
       const s2 = st.story; s2.ans = s2.ans || {}; const key = d.sp + ':' + d.sq;
       if (s2.ans[key] == null) {
