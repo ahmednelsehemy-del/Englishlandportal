@@ -2,7 +2,6 @@
 (function () {
   const EL = (window.EL = { views: {}, binders: [] });
 
-  window.DEMO_NO_STORY_WRITE = true; /* DEMO: finishing the story shows on screen but writes no tracker row. Set to false to record it again. */
   const KEY = 'el-' + (window.SESSION_KEY || 'l2s1') + '-v1';
 
   /* ---------- state ---------- */
@@ -189,7 +188,6 @@
   EL.stageDone = stageDone; EL.approvalStatus = approvalStatus;
   EL.stageStatus = (id) => {
     if (stageDone(id)) return 'done';
-    if (id === 'story') return 'open'; /* DEMO: the story opens without the other nine parts. Delete this line to put the order back. */
     const i = STAGES.indexOf(id);
     for (let j = 0; j < i; j++) if (!stageDone(STAGES[j])) return 'locked';
     return 'open';
@@ -237,7 +235,7 @@
     EL.S.stages[id].done = true;
     EL.award(id, id === 'lecture' ? 20 : 10); EL.touchDay(); EL.sealsCheck();
     EL.save();
-    if (window.SHELL && window.SHELL.onStageDone && !(id === 'story' && window.DEMO_NO_STORY_WRITE)) { try { window.SHELL.onStageDone(id); } catch (e) {} }
+    if (window.SHELL && window.SHELL.onStageDone) { try { window.SHELL.onStageDone(id); } catch (e) {} }
     if (!was) EL.victory(); /* once, at the moment a card is finished: never on load, never again on reopening */
   };
   EL.pushScore = (label, pct) => { EL.S.hist.push({ label, score: Math.round(pct) }); };
