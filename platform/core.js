@@ -423,10 +423,16 @@
      the first failure marks it broken and every later tap reads the line out instead. */
   EL.dlgBroken = false;
   EL.dlgAudioEl = (src) => {
-    if (EL._dlgA && EL._dlgA.src.indexOf(src) > -1) return EL._dlgA;
-    const a = new Audio(src); a.preload = 'metadata'; a._stopAt = null;
+    /* one recording, one element: the player on the card and the line taps share it, so the
+       progress bar follows a line and a line tap never plays over the whole file */
+    const store = EL.audioStore || (EL.audioStore = new Map());
+    let a = store.get(src);
+    if (a) { EL._dlgA = a; return a; }
+    a = new Audio(src); a.preload = 'metadata'; a._stopAt = null;
     a.addEventListener('error', () => { EL.dlgBroken = true; try { EL.render(); } catch (e) {} });
     a.addEventListener('timeupdate', () => { if (a._stopAt != null && a.currentTime >= a._stopAt) { a.pause(); a._stopAt = null; } });
+    a.addEventListener('play', () => { try { store.forEach((o) => { if (o !== a) o.pause(); }); } catch (e) {} });
+    store.set(src, a);
     EL._dlgA = a;
     return a;
   };
