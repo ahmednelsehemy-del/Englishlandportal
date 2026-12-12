@@ -250,34 +250,37 @@ window.PRACTICE.cues = {
 /* ---------- 4. READING: the comic, read as a story ---------- */
 window.READING = {
   pass: 0.6,
-  title: { en: 'Rosy\'s video tour', ar: 'جولة روزي بالفيديو' },
+  title: { en: 'Nour\'s new bag', ar: '\u0634\u0646\u0637\u0629 \u0646\u0648\u0631 \u0627\u0644\u062c\u062f\u064a\u062f\u0629' },
   text: [
-    'Rosy has got a camera. She wants to make a video about her family. "Hello. My name\'s Rosy. I\'ve got brown hair," she says.',
-    '"This is my cousin, Tim. He\'s got green eyes." Tim waves at the camera. "Hello, everyone!"',
-    '"I\'ve got a little brother. His name\'s Billy. He\'s two. He\'s got curly hair." Billy is not in the living room. Where is he?',
-    '"This is Billy\'s bedroom. He\'s got lots of teddy bears." The bears are on the bed, on the chair and in a bag.',
-    '"Where\'s Billy? Is he under the bed?" asks Rosy. "No, he isn\'t," says Tim.',
-    'Then one teddy bear moves. "Look! This isn\'t a teddy bear. It\'s me! Billy!"'
+    'Nour has got a new school bag. It is green. "I\'ve got my books and my lunch in my bag," she says.',
+    'Her brother Adam has got a big blue bag. "My bag is under the table," he says.',
+    'But Nour\'s bag is not under the table. It is not on the chair. It is not on the bed.',
+    '"Where\'s my bag?" asks Nour.',
+    'Grandma comes in. She\'s got white hair and small glasses. "Is it in the kitchen?" she asks.',
+    '"No, it isn\'t," says Nour.',
+    'Grandma looks at Adam. "Where\'s Adam?" she asks. "Is he in the garden?"',
+    '"No, he isn\'t," says Nour. "He\'s under the table!"',
+    'Adam laughs. "Look! Your bag is on the chair. My football is in it!"',
+    'Nour is happy. "Now I can go to school."'
   ],
   qs: [
-    { id: 'r1', q: 'Who has got brown hair?', o: ['Rosy', 'Tim', 'Billy', 'the teddy bear'], a: 0,
-      why: { en: 'Rosy says it herself: "I\'ve got brown hair."', ar: 'روزي تقولها بنفسها: "I\'ve got brown hair."' } },
-    { id: 'r2', q: 'Who is Tim?', o: ['Rosy\'s cousin', 'Rosy\'s brother', 'Rosy\'s dad', 'Rosy\'s teacher'], a: 0,
-      why: { en: '"This is my cousin, Tim."', ar: '"This is my cousin, Tim."' } },
-    { id: 'r3', q: 'How old is Billy?', o: ['Two', 'Four', 'Six', 'Ten'], a: 0,
-      why: { en: '"He\'s two."', ar: '"He\'s two."' } },
-    { id: 'r4', q: 'Where are the teddy bears?', o: ['On the bed, on the chair and in a bag', 'Under the table', 'In the kitchen', 'At school'], a: 0,
-      why: { en: 'The story says the bears are on the bed, on the chair and in a bag.', ar: 'القصة تقول إن الدببة على السرير وعلى الكرسي وفي الشنطة.' } },
-    { id: 'r5', q: 'Is Billy under the bed?', o: ['No, he isn\'t.', 'Yes, he is.', 'Yes, he\'s a bear.', 'The story does not say.'], a: 0,
-      why: { en: '"No, he isn\'t," says Tim. Billy is hiding as a teddy bear.', ar: '"No, he isn\'t" يقول تيم. بيلي مختبئ في شكل دب.' } },
-    { id: 'r6', q: 'Why does one teddy bear move?', o: ['Because Billy is inside it', 'Because it is a toy', 'Because Tim pushes it', 'Because it is cold'], a: 0,
-      why: { en: '"It\'s me! Billy!" He was the teddy bear all the time.', ar: '"It\'s me! Billy!" كان هو الدب طوال الوقت.' } }
+    { id: 'r1', q: 'What colour is Nour\'s bag?', o: ['Green', 'Blue', 'Red', 'White'], a: 0,
+      why: { en: 'The story says "It is green."', ar: '\u0627\u0644\u0642\u0635\u0629 \u062a\u0642\u0648\u0644 "It is green."' } },
+    { id: 'r2', q: 'Where is Adam\'s bag?', o: ['Under the table', 'On the chair', 'On the bed', 'In the kitchen'], a: 0,
+      why: { en: 'He says "My bag is under the table."', ar: '\u064a\u0642\u0648\u0644 "My bag is under the table."' } },
+    { id: 'r3', q: 'Where is Nour\'s bag at the end?', o: ['On the chair', 'Under the table', 'On the bed', 'In the kitchen'], a: 0,
+      why: { en: 'Adam says "Your bag is on the chair."', ar: '\u0622\u062f\u0645 \u064a\u0642\u0648\u0644 "Your bag is on the chair."' } },
+    { id: 'r4', q: 'Who has got white hair and small glasses?', o: ['Grandma', 'Nour', 'Adam', 'Nour\'s mother'], a: 0,
+      why: { en: '"She\'s got white hair and small glasses," says the story about Grandma.', ar: '\u0627\u0644\u0642\u0635\u0629 \u062a\u0642\u0648\u0644 \u0639\u0646 \u0627\u0644\u062c\u062f\u0629: "She\'s got white hair and small glasses."' } },
+    { id: 'r5', q: 'Is Adam in the garden?', o: ['No, he isn\'t.', 'Yes, he is.', 'Yes, he\'s in the kitchen.', 'The story does not say.'], a: 0,
+      why: { en: 'Nour says "No, he isn\'t." He is under the table.', ar: '\u0646\u0648\u0631 \u062a\u0642\u0648\u0644 "No, he isn\'t." \u0647\u0648 \u062a\u062d\u062a \u0627\u0644\u0637\u0631\u0628\u064a\u0632\u0629.' } },
+    { id: 'r6', q: 'What is in Nour\'s bag at the end?', o: ['Adam\'s football', 'Nour\'s books', 'Grandma\'s glasses', 'Nothing'], a: 0,
+      why: { en: 'Adam says "My football is in it!"', ar: '\u0622\u062f\u0645 \u064a\u0642\u0648\u0644 "My football is in it!"' } }
   ],
-  personal: { q: { en: 'Now you. Write two sentences: one about your hair, one about your eyes.', ar: '\u0627\u0644\u0622\u0646 \u0623\u0646\u062a. \u0627\u0643\u062a\u0628 \u062c\u0645\u0644\u062a\u064a\u0646: \u0648\u0627\u062d\u062f\u0629 \u0639\u0646 \u0634\u0639\u0631\u0643 \u0648\u0648\u0627\u062d\u062f\u0629 \u0639\u0646 \u0639\u064a\u0646\u064a\u0643.' }, minWords: 8,
-    model: { en: 'My name is Ali. I have got black hair and brown eyes. My brother has got curly hair.' } }
+  personal: { q: { en: 'Now you. Write two sentences about your bag: what colour it is, and what is in it.', ar: '\u0627\u0644\u0622\u0646 \u0623\u0646\u062a. \u0627\u0643\u062a\u0628 \u062c\u0645\u0644\u062a\u064a\u0646 \u0639\u0646 \u0634\u0646\u0637\u062a\u0643: \u0644\u0648\u0646\u0647\u0627\u060c \u0648\u0645\u0627\u0630\u0627 \u0641\u064a\u0647\u0627.' }, minWords: 8 },
+  note: { en: 'Six questions about the story. Read it twice before you answer.', ar: '\u0633\u062a\u0629 \u0623\u0633\u0626\u0644\u0629 \u0639\u0646 \u0627\u0644\u0642\u0635\u0629. \u0627\u0642\u0631\u0623\u0647\u0627 \u0645\u0631\u062a\u064a\u0646 \u0642\u0628\u0644 \u0623\u0646 \u062a\u062c\u064a\u0628.' }
 };
 
-/* ---------- 5. WRITING ---------- */
 window.WRITING = {
   sentences: 5, minWords: 25, needPhrases: 2,
   prompt: { en: 'Write five sentences about your family. Use I\'ve got and He\'s got or She\'s got.', ar: 'اكتب خمس جمل عن عائلتك. استخدم I\'ve got وHe\'s got أو She\'s got.' },
@@ -323,49 +326,51 @@ window.SPEAKING = {
 
 /* ---------- 5b. LISTENING: no audio yet (see the status note at the top) ---------- */
 window.LISTEN = {
-  title: { en: 'Listening: the video tour', ar: '\u0627\u0644\u0627\u0633\u062a\u0645\u0627\u0639: \u062c\u0648\u0644\u0629 \u0627\u0644\u0641\u064a\u062f\u064a\u0648' },
-  sub: { en: 'The book\'s own recording of the six lines, then four questions.', ar: '\u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u0643\u062a\u0627\u0628 \u0646\u0641\u0633\u0647 \u0644\u0644\u0633\u062a\u0629 \u0633\u0637\u0648\u0631\u060c \u062b\u0645 \u0623\u0631\u0628\u0639\u0629 \u0623\u0633\u0626\u0644\u0629.' },
-  lead: { en: 'You will hear Rosy and her family. Listen once without reading, then listen again and follow the pictures.', ar: '\u0633\u062a\u0633\u0645\u0639 \u0631\u0648\u0632\u064a \u0648\u0639\u0627\u0626\u0644\u062a\u0647\u0627. \u0627\u0633\u062a\u0645\u0639 \u0645\u0631\u0629 \u062f\u0648\u0646 \u0623\u0646 \u062a\u0642\u0631\u0623\u060c \u062b\u0645 \u0627\u0633\u062a\u0645\u0639 \u0645\u0631\u0629 \u0623\u062e\u0631\u0649 \u0648\u0627\u062a\u0628\u0639 \u0627\u0644\u0635\u0648\u0631.' },
-  src: { en: 'Family and Friends 2, Class Book page 4, track 02, the book\'s own recording.', ar: '\u0641\u0627\u0645\u064a\u0644\u064a \u0623\u0646\u062f \u0641\u0631\u064a\u0646\u062f\u0632 2\u060c \u0643\u062a\u0627\u0628 \u0627\u0644\u0637\u0627\u0644\u0628 \u0635\u0641\u062d\u0629 4\u060c \u0627\u0644\u062a\u0633\u062c\u064a\u0644 02.' },
+  title: { en: 'Listening: at the school gate', ar: '\u0627\u0644\u0627\u0633\u062a\u0645\u0627\u0639: \u0639\u0646\u062f \u0628\u0627\u0628 \u0627\u0644\u0645\u062f\u0631\u0633\u0629' },
+  sub: { en: 'Two children talk at the school gate, then five questions.', ar: '\u0637\u0641\u0644\u0627\u0646 \u064a\u062a\u0643\u0644\u0645\u0627\u0646 \u0639\u0646\u062f \u0628\u0627\u0628 \u0627\u0644\u0645\u062f\u0631\u0633\u0629\u060c \u062b\u0645 \u062e\u0645\u0633\u0629 \u0623\u0633\u0626\u0644\u0629.' },
+  lead: { en: 'You will hear Hana and Omar at the school gate. Listen once without reading, then listen again.', ar: '\u0633\u062a\u0633\u0645\u0639 \u0647\u0646\u0627 \u0648\u0639\u0645\u0631 \u0639\u0646\u062f \u0628\u0627\u0628 \u0627\u0644\u0645\u062f\u0631\u0633\u0629. \u0627\u0633\u062a\u0645\u0639 \u0645\u0631\u0629 \u062f\u0648\u0646 \u0623\u0646 \u062a\u0642\u0631\u0623\u060c \u062b\u0645 \u0627\u0633\u062a\u0645\u0639 \u0645\u0631\u0629 \u0623\u062e\u0631\u0649.' },
+  src: { en: 'A conversation written for this lesson. It is played by the device voice for now, one line at a time, and a recorded version can replace it with the same lines.', ar: '\u0645\u062d\u0627\u062f\u062b\u0629 \u0643\u062a\u0628\u062a \u0644\u0647\u0630\u0627 \u0627\u0644\u062f\u0631\u0633. \u062a\u064f\u0634\u063a\u0651\u0644 \u0627\u0644\u0622\u0646 \u0628\u0635\u0648\u062a \u0627\u0644\u062c\u0647\u0627\u0632\u060c \u0633\u0637\u0631\u0627\u064b \u0633\u0637\u0631\u0627\u064b\u060c \u0648\u064a\u0645\u0643\u0646 \u0627\u0633\u062a\u0628\u062f\u0627\u0644\u0647 \u0628\u062a\u0633\u062c\u064a\u0644 \u0628\u0646\u0641\u0633 \u0627\u0644\u0633\u0637\u0648\u0631.' },
   pass: 0.6,
   people: {
-    Rosy: { en: 'Rosy', ar: '\u0631\u0648\u0632\u064a' },
-    Billy: { en: 'Billy', ar: '\u0628\u064a\u0644\u064a' },
-    Teacher: { en: 'Teacher', ar: '\u0627\u0644\u0645\u0639\u0644\u0645' }
+    Hana: { en: 'Hana', ar: '\u0647\u0646\u0627' },
+    Omar: { en: 'Omar', ar: '\u0639\u0645\u0631' }
   },
   points: [
     { head: { en: 'Before you listen', ar: '\u0642\u0628\u0644 \u0623\u0646 \u062a\u0633\u062a\u0645\u0639' },
-      body: { en: 'First hear one line slowly on its own, then hear the whole story at the speed of the book.', ar: '\u0627\u0633\u0645\u0639 \u0633\u0637\u0631\u0627\u064b \u0648\u0627\u062d\u062f\u0627\u064b \u0628\u0628\u0637\u0621 \u0648\u062d\u062f\u0647\u060c \u062b\u0645 \u0627\u0633\u0645\u0639 \u0627\u0644\u0642\u0635\u0629 \u0643\u0644\u0647\u0627 \u0628\u0633\u0631\u0639\u0629 \u0627\u0644\u0643\u062a\u0627\u0628.' },
-      phrase: 'Hello. My name\'s Rosy. I\'ve got brown hair.',
-      careful: { label: { en: 'One line, slowly', ar: '\u0633\u0637\u0631 \u0648\u0627\u062d\u062f\u060c \u0628\u0628\u0637\u0621' }, audio: 'fu4s1-line1.mp3' },
-      natural: { label: { en: 'The whole story', ar: '\u0627\u0644\u0642\u0635\u0629 \u0643\u0644\u0647\u0627' }, audio: 'fu4s1-story.mp3' },
-      where: { en: 'Say the line out loud after each one. Nobody is listening but you.', ar: '\u0642\u0644 \u0627\u0644\u0633\u0637\u0631 \u0628\u0635\u0648\u062a \u0639\u0627\u0644\u064d \u0628\u0639\u062f \u0643\u0644 \u0648\u0627\u062d\u062f. \u0644\u0627 \u0623\u062d\u062f \u064a\u0633\u0645\u0639\u0643 \u063a\u064a\u0631\u0643.' } }
+      body: { en: 'Two children meet at the school gate. Hana has got a new bag. Listen for the colour, and for where everybody is.', ar: '\u0637\u0641\u0644\u0627\u0646 \u064a\u0644\u062a\u0642\u064a\u0627\u0646 \u0639\u0646\u062f \u0628\u0627\u0628 \u0627\u0644\u0645\u062f\u0631\u0633\u0629. \u0647\u0646\u0627 \u0645\u0639\u0647\u0627 \u0634\u0646\u0637\u0629 \u062c\u062f\u064a\u062f\u0629. \u0627\u0633\u062a\u0645\u0639 \u0644\u0644\u0648\u0646\u060c \u0648\u0644\u0645\u0643\u0627\u0646 \u0643\u0644 \u0648\u0627\u062d\u062f.' },
+      phrase: 'I\'ve got a new bag. Where\'s your sister? She\'s under the tree.',
+      careful: { label: { en: 'One line, slowly', ar: '\u0633\u0637\u0631 \u0648\u0627\u062d\u062f\u060c \u0628\u0628\u0637\u0621' } },
+      natural: { label: { en: 'The whole conversation', ar: '\u0627\u0644\u0645\u062d\u0627\u062f\u062b\u0629 \u0643\u0644\u0647\u0627' } },
+      where: { en: 'Say each line out loud after you hear it. Nobody is listening but you.', ar: '\u0642\u0644 \u0643\u0644 \u0633\u0637\u0631 \u0628\u0635\u0648\u062a \u0639\u0627\u0644\u064d \u0628\u0639\u062f \u0623\u0646 \u062a\u0633\u0645\u0639\u0647. \u0644\u0627 \u0623\u062d\u062f \u064a\u0633\u0645\u0639\u0643 \u063a\u064a\u0631\u0643.' } }
   ],
   dlg: {
-    audio: 'fu4s1-story.mp3',
-    note: { en: 'Rosy films her family. Listen to the whole story twice before the questions.', ar: '\u0631\u0648\u0632\u064a \u062a\u0635\u0648\u0651\u0631 \u0639\u0627\u0626\u0644\u062a\u0647\u0627. \u0627\u0633\u062a\u0645\u0639 \u0644\u0644\u0642\u0635\u0629 \u0643\u0644\u0647\u0627 \u0645\u0631\u062a\u064a\u0646 \u0642\u0628\u0644 \u0627\u0644\u0623\u0633\u0626\u0644\u0629.' },
+    tts: true,
+    note: { en: 'Hana and Omar meet at the school gate. Play it twice before the questions.', ar: '\u0647\u0646\u0627 \u0648\u0639\u0645\u0631 \u064a\u0644\u062a\u0642\u064a\u0627\u0646 \u0639\u0646\u062f \u0628\u0627\u0628 \u0627\u0644\u0645\u062f\u0631\u0633\u0629. \u0634\u063a\u0651\u0644\u0647\u0627 \u0645\u0631\u062a\u064a\u0646 \u0642\u0628\u0644 \u0627\u0644\u0623\u0633\u0626\u0644\u0629.' },
     lines: [
-      { id: 'l1', who: 'Rosy', text: 'Hello. My name\'s Rosy. I\'ve got brown hair.', audio: 'fu4s1-line1.mp3' },
-      { id: 'l2', who: 'Rosy', text: 'This is my cousin, Tim. He\'s got green eyes.', audio: 'fu4s1-line2.mp3' },
-      { id: 'l3', who: 'Rosy', text: 'I\'ve got a little brother. His name\'s Billy. He\'s two. He\'s got curly hair.', audio: 'fu4s1-line3.mp3' },
-      { id: 'l4', who: 'Rosy', text: 'This is Billy\'s bedroom. He\'s got lots of teddy bears.', audio: 'fu4s1-line4.mp3' },
-      { id: 'l5', who: 'Rosy', text: 'Where\'s Billy? Is he under the bed? No, he isn\'t.', audio: 'fu4s1-line5.mp3' },
-      { id: 'l6', who: 'Billy', text: 'Look! This isn\'t a teddy bear. It\'s me! Billy!', audio: 'fu4s1-line6.mp3' }
+      { id: 'l1', who: 'Hana', text: 'Hello, Omar! I\'ve got a new bag.' },
+      { id: 'l2', who: 'Omar', text: 'A new bag? What colour is it?' },
+      { id: 'l3', who: 'Hana', text: 'It\'s blue. Look! My books are in it.' },
+      { id: 'l4', who: 'Omar', text: 'I\'ve got a big bag too. My football is in my bag.' },
+      { id: 'l5', who: 'Hana', text: 'Where\'s your sister? Is she at home?' },
+      { id: 'l6', who: 'Omar', text: 'No, she isn\'t. She\'s under the tree. She\'s got a small red bag.' },
+      { id: 'l7', who: 'Hana', text: 'Your sister is funny! Where\'s my bag now?' },
+      { id: 'l8', who: 'Omar', text: 'It\'s on the chair! Your bag is on the chair.' }
     ]
   },
   qs: [
-    { id: 'l1q', q: 'What colour is Rosy\'s hair?', o: ['Brown', 'Black', 'Green', 'White'], a: 0,
-      why: { en: 'She says "I\'ve got brown hair."', ar: '\u062a\u0642\u0648\u0644 "I\'ve got brown hair."' } },
-    { id: 'l2q', q: 'What colour are Tim\'s eyes?', o: ['Green', 'Brown', 'Blue', 'Black'], a: 0,
-      why: { en: 'She says "He\'s got green eyes."', ar: '\u062a\u0642\u0648\u0644 "He\'s got green eyes."' } },
-    { id: 'l3q', q: 'How old is Billy?', o: ['Two', 'Three', 'Four', 'Five'], a: 0,
-      why: { en: '"He\'s two."', ar: '"He\'s two."' } },
-    { id: 'l4q', q: 'Is Billy under the bed?', o: ['No, he isn\'t.', 'Yes, he is.', 'He is in the bag.', 'He is at school.'], a: 0,
-      why: { en: 'The answer in the story is "No, he isn\'t."', ar: '\u0627\u0644\u0625\u062c\u0627\u0628\u0629 \u0641\u064a \u0627\u0644\u0642\u0635\u0629 "No, he isn\'t."' } }
+    { id: 'l1q', q: 'What colour is Hana\'s new bag?', o: ['Blue', 'Red', 'Green', 'Black'], a: 0,
+      why: { en: 'She says "It\'s blue."', ar: '\u062a\u0642\u0648\u0644 "It\'s blue."' } },
+    { id: 'l2q', q: 'What is in Omar\'s bag?', o: ['A football', 'Books', 'A lunch', 'A pencil case'], a: 0,
+      why: { en: 'He says "My football is in my bag."', ar: '\u064a\u0642\u0648\u0644 "My football is in my bag."' } },
+    { id: 'l3q', q: 'Where is Omar\'s sister?', o: ['Under the tree', 'At home', 'On the chair', 'In the kitchen'], a: 0,
+      why: { en: 'He says "She\'s under the tree."', ar: '\u064a\u0642\u0648\u0644 "She\'s under the tree."' } },
+    { id: 'l4q', q: 'Is Omar\'s sister at home?', o: ['No, she isn\'t.', 'Yes, she is.', 'Yes, she\'s in the kitchen.', 'The conversation does not say.'], a: 0,
+      why: { en: '"No, she isn\'t," says Omar.', ar: '\u0639\u0645\u0631 \u064a\u0642\u0648\u0644 "No, she isn\'t."' } },
+    { id: 'l5q', q: 'Where is Hana\'s bag at the end?', o: ['On the chair', 'Under the tree', 'In her hand', 'On the table'], a: 0,
+      why: { en: 'Omar says "It\'s on the chair!"', ar: '\u0639\u0645\u0631 \u064a\u0642\u0648\u0644 "It\'s on the chair!"' } }
   ]
 };
 
-/* ---------- 7. SHADOWING: the same lines, said back ---------- */
 window.SHADOW = {
   minTakes: 1,
   lines: window.LISTEN.dlg.lines,
