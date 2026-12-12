@@ -439,6 +439,12 @@
   EL.dlgPlay = (from, dg, end, onFail) => {
     const a = EL.dlgAudioEl(dg.audio);
     EL.stopAudio();
+    /* the element may have been made by the player on the card, so the stop rule is attached here,
+       once, where it is always the same element the taps play */
+    if (!a._stopWired) {
+      a._stopWired = true;
+      a.addEventListener('timeupdate', () => { if (a._stopAt != null && a.currentTime >= a._stopAt) { a.pause(); a._stopAt = null; } });
+    }
     a._stopAt = (end == null ? null : end);
     let fell = false;
     const fail = () => { if (fell) return; fell = true; EL.dlgBroken = true; if (onFail) { try { onFail(); } catch (e) {} } };
