@@ -225,13 +225,17 @@
     const cur = EL.currentStage(), n = EL.doneCount();
     const rows = STAGES.map((id, i) => {
       const st = EL.stageStatus(id);
+      const save = st === 'done' ? (EL.saveState ? EL.saveState(id) : 'saved') : 'saved';
       const prevName = EL.stageName(STAGES[i - 1] || '');
-      const stateTxt = st === 'done' ? t('done') : st === 'open' ? (id === 'lecture' && !S().stages.lecture.seen.length ? t('ready') : t('inProgress')) : t('lockedHint', { s: prevName });
-      const tick = st === 'done' ? icon('check') : st === 'locked' ? icon('lock') : icon(EL.stageIcon[id]);
-      const inner = `<span class="st-ic ${st}">${tick}</span><span class="st-main"><small class="muted">${t('stageOf', { n: i + 1, t: STAGES.length })}</small><b>${EL.stageName(id)}</b><small class="${st === 'locked' ? 'muted' : ''}">${st === 'locked' ? esc(stateTxt) : esc(t('sd_' + id))}</small></span><span class="st-end ${st}">${st === 'locked' ? '' : st === 'done' ? esc(t('done')) : icon('right', 'flip')}</span>`;
+      const stateTxt = st === 'done' ? (save === 'pending' ? t('savingNow') : save === 'failed' ? t('notSaved') : t('done')) : st === 'open' ? (id === 'lecture' && !S().stages.lecture.seen.length ? t('ready') : t('inProgress')) : t('lockedHint', { s: prevName });
+      const tick = st === 'done' && save === 'saved' ? icon('check') : st === 'locked' ? icon('lock') : st === 'done' && save === 'failed' ? icon('retry') : icon(EL.stageIcon[id]);
+      const inner = `<span class="st-ic ${st}">${tick}</span><span class="st-main"><small class="muted">${t('stageOf', { n: i + 1, t: STAGES.length })}</small><b>${EL.stageName(id)}</b><small class="${st === 'locked' || save !== 'saved' ? 'muted' : ''}">${st === 'locked' || save !== 'saved' ? esc(stateTxt) : esc(t('sd_' + id))}</small></span><span class="st-end ${st}">${st === 'locked' ? '' : st === 'done' ? esc(stateTxt) : icon('right', 'flip')}</span>`;
       if (st === 'locked') return `<li><button type="button" class="strow locked" data-act="locked" data-msg="${esc(t('lockedToast', { s: prevName }))}">${inner}</button></li>`;
       return `<li><a class="strow ${st}" href="#/session/${EL.SKEY}/${id}">${inner}</a></li>`;
     }).join('');
+    /* anything the sheet has not taken yet is said out loud, never left to look finished */
+    const stuck = (window.API && API.failed) ? API.failed() : [];
+    const banner = stuck.length ? `<div class="callout bad"><b>${t('queueTitle')}</b> ${esc(t('queueNote', { n: stuck.length }))} <button class="btn small" type="button" data-act="queue-retry">${t('retrySave')}</button></div>` : '';
     let flash = '';
     if (S().flash && EL.stageDone(S().flash)) { flash = EL.tutor('celebrating', 'stageDone', { s: EL.stageNameAr(S().flash) }, { size: 78, cls: 'flash' }); S().flash = null; EL.save(); }
     const nextTxt = EL.sessionDone() ? (EL.released(2) ? t('nextOpen') : t('s2Pending')) : t('nextLocked');
@@ -240,6 +244,7 @@
       <section class="s-head"><p class="eyebrow">${t('session')} 1 · ${esc(L(C.session.unit))}</p><h1>${esc(L(C.session.title))}</h1>
         <div class="ring-row"><div class="meter big"><i class="now" style="width:${EL.pct(n, STAGES.length)}%"></i></div><small>${t('stagesDone', { n })}</small></div></section>
       ${flash}
+      ${banner}
       <ol class="stages">${rows}</ol>
       ${API.dev() ? `<p class="muted xs">${t('devOnly')}</p>` : ''}
       <div class="next-lock ${EL.sessionDone() ? 'open' : ''}"><span class="sn ${EL.sessionDone() ? 'ready' : 'locked'}">${EL.sessionDone() ? icon('check') : icon('lock')}</span><span><b>${t('session')} 2 · ${esc(L(C.sessions[1].title))}</b><small>${esc(nextTxt)}</small></span></div>
