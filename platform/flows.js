@@ -431,10 +431,21 @@
     /* story */
     else if (d.act === 'story-watched') { const s2 = st.story; s2.watched = s2.watched || []; if (s2.watched.indexOf(d.p) < 0) { s2.watched.push(d.p); EL.save(); EL.render(); } }
     else if (d.act === 'dlg-play') {
-      const D = window.LISTEN, lines = (D && D.dlg && D.dlg.lines) || [];
+      const D = window.LISTEN, dg = D && D.dlg, lines = (dg && dg.lines) || [];
+      /* the recorded file plays whole when it is there; the device voice is the fallback, not a second choice */
       let n = 0;
       const nextLine = () => { if (n >= lines.length) return; const l = lines[n++]; EL.say(l.text, null, nextLine, { pitch: l.who === lines[0].who ? 1.1 : 0.9 }); };
+      if (dg && dg.audio && !EL.dlgBroken) { EL.dlgPlay(0, dg, null, nextLine); return; }
       nextLine();
+    }
+    /* one line of the recording: seek to its own start, stop at its own end */
+    else if (d.act === 'dlg-line') {
+      const D = window.LISTEN, dg = D && D.dlg, lines = (dg && dg.lines) || [];
+      const l = lines.find((x) => x.id === d.p);
+      if (!l) return;
+      const speak = () => EL.say(l.text, null, null, { pitch: l.who === lines[0].who ? 1.1 : 0.9 });
+      if (dg.audio && l.start != null && !EL.dlgBroken) { EL.dlgPlay(l.start, dg, l.end, speak); return; }
+      speak();
     }
     else if (d.act === 'story-answer') {
       const s2 = st.story; s2.ans = s2.ans || {}; const key = d.sp + ':' + d.sq;
