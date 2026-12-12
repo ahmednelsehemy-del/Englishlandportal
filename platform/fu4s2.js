@@ -47,7 +47,7 @@ window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 
 /* ---------- 10. THE STORY: seven painted parts, watched in order ----------
    The seven videos are not in the repository yet. Until they are, the part shows one calm line
    instead of an empty player. When the files land, each entry takes:
-     { id: 'p1', file: 'story-p1.mp4', poster: 'story-p1.jpg', line: { en: '...', ar: '...' } }
+     { id: 'p1', session: 1, file: 'story-p1.mp4', poster: 'story-p1.jpg', line: { en: '...', ar: '...' } }
    and the part plays them in order, one at a time, in the same shell as every other part. */
 window.STORY = {
   title: { en: 'The story', ar: 'القصة' },
@@ -69,7 +69,7 @@ window.STORY = {
           why: { en: 'The story says "Marissa\'s father opens the door."', ar: 'القصة تقول إن أبا مريسة هو الذي فتح الباب.' } }
       ]
     },
-    { id: 'p2', file: 'story-p2.mp4', poster: 'story-p2.jpg',
+    { id: 'p2', session: 2, file: 'story-p2.mp4', poster: 'story-p2.jpg',
       line: { en: 'Part two: twenty coins and five hundred', ar: 'الجزء الثاني: عشرين قرش وخمسمية' },
       qs: [
         { id: 'p2q1', q: 'Does Marissa\'s father like Mansour?', o: ['Yes, he does.', 'No, he doesn\'t.', 'He is angry with him.', 'The story does not say.'], a: 0,
@@ -83,7 +83,7 @@ window.STORY = {
         { id: 'p2q5', q: 'Who does Mansour think can give him the money?', o: ['His rich uncle', 'His father', 'Marissa\'s father', 'A friend at the market'], a: 0,
           why: { en: 'He thinks "My rich uncle! Perhaps he can give me some money."', ar: 'يفكر "My rich uncle! Perhaps he can give me some money."' } }
       ] },
-    { id: 'p3', file: 'story-p3.mp4', poster: 'story-p3.jpg',
+    { id: 'p3', session: 3, file: 'story-p3.mp4', poster: 'story-p3.jpg',
       line: { en: 'Part three: the old house and the white donkey', ar: 'الجزء الثالث: البيت القديم والحمار الأبيض' },
       qs: [
         { id: 'p3q1', q: 'What does the uncle\'s house look like?', o: ['Old and broken', 'New and big', 'Small and new', 'White and clean'], a: 0,
@@ -97,10 +97,10 @@ window.STORY = {
         { id: 'p3q5', q: 'What does the donkey do after it eats?', o: ['It scratches the ground with one foot', 'It runs away', 'It goes to sleep', 'It eats more hay'], a: 0,
           why: { en: 'The story says "Then it scratches the ground with one foot."', ar: 'القصة تقول "Then it scratches the ground with one foot."' } }
       ] },
-    { id: 'p4', file: 'story-p4.mp4', poster: 'story-p4.jpg' },
-    { id: 'p5', file: 'story-p5.mp4', poster: 'story-p5.jpg' },
-    { id: 'p6', file: 'story-p6.mp4', poster: 'story-p6.jpg' },
-    { id: 'p7', file: 'story-p7.mp4', poster: 'story-p7.jpg' }
+    { id: 'p4', session: 4, file: 'story-p4.mp4', poster: 'story-p4.jpg' },
+    { id: 'p5', session: 5, file: 'story-p5.mp4', poster: 'story-p5.jpg' },
+    { id: 'p6', session: 6, file: 'story-p6.mp4', poster: 'story-p6.jpg' },
+    { id: 'p7', session: 7, file: 'story-p7.mp4', poster: 'story-p7.jpg' }
   ]
 };
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
