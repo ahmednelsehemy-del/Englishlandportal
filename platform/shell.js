@@ -228,12 +228,21 @@
 
   /* ---------- content and engine, loaded on demand ---------- */
   const loaded = { content: {}, engine: null };
-  const inject = (src) => new Promise((res, rej) => {
-    const s = document.createElement('script');
-    s.src = src; s.async = false;
-    s.onload = () => res(true); s.onerror = () => rej(new Error('load ' + src));
-    document.head.appendChild(s);
-  });
+  /* One file, one load. Two opens in the same moment used to add the same script twice, and the
+     second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
+     lost connection. The map keeps the first promise and hands it to everyone who asks. */
+  const injected = {};
+  const inject = (src) => {
+    if (injected[src]) return injected[src];
+    injected[src] = new Promise((res, rej) => {
+      const s = document.createElement('script');
+      s.src = src; s.async = false;
+      s.onload = () => res(true);
+      s.onerror = () => { delete injected[src]; rej(new Error('load ' + src)); };
+      document.head.appendChild(s);
+    });
+    return injected[src];
+  };
   const ensureContent = async (key) => {
     if (loaded.content[key]) return;
     await inject(key + '.js');
