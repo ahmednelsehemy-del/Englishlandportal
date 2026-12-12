@@ -448,15 +448,20 @@
     if (!window.EL) { SH.openSession(n); return head + '<main class="page"><p class="muted">…</p></main>'; }
     const parts = PARTS();
     const done = parts.filter((s) => EL.stageDone(s.key)).length;
-    return head + '<main class="page">' + (SH.preview() && API.dev() ? '<p class="sh-sync">' + icon('chart') + '<span>' + t('hbPreviewOn', { l: lvl, n: n }) + '</span></p>' : '') + '<p class="sh-parts">' + esc(t('sesParts', { n: done, t: parts.length })) + '</p>' +
+    /* a part the sheet has not taken yet is never shown as finished */
+    const stuck = (window.API && API.failed) ? API.failed() : [];
+    const banner = stuck.length ? '<div class="callout bad"><b>' + esc(t('queueTitle')) + '</b> ' + esc(t('queueNote', { n: stuck.length })) +
+      ' <button class="btn small" type="button" data-act="queue-retry">' + esc(t('retrySave')) + '</button></div>' : '';
+    return head + '<main class="page">' + (SH.preview() && API.dev() ? '<p class="sh-sync">' + icon('chart') + '<span>' + t('hbPreviewOn', { l: lvl, n: n }) + '</span></p>' : '') + banner + '<p class="sh-parts">' + esc(t('sesParts', { n: done, t: parts.length })) + '</p>' +
       '<div class="el-meter"><i style="width:' + Math.round(done / parts.length * 100) + '%"></i></div><ul class="sh-stages">' +
       parts.map((s, i) => {
         const st = EL.stageStatus(s.key);
         const before = parts.find((x) => !EL.stageDone(x.key));
         const gate = (before || {}).key === s.key; /* the first locked part is the one that explains the lock */
-        const note = st === 'done' ? t('stDone') : st === 'locked' ? (gate ? t('sesStageLocked', { s: SH.stageName((before || {}).key || '') }) : '') : t('stOpen');
+        const save = st === 'done' ? SH.saveState(s.key) : 'saved';
+        const note = st === 'done' ? (save === 'pending' ? t('savingNow') : save === 'failed' ? t('notSaved') : t('stDone')) : st === 'locked' ? (gate ? t('sesStageLocked', { s: SH.stageName((before || {}).key || '') }) : '') : t('stOpen');
         const inner = '<span class="sh-n">' + (i + 1) + '</span>' + icon(s.icon) + '<b>' + esc(SH.stageName(s.key)) + '</b>' +
-          '<span class="sh-state ' + st + '">' + (st === 'done' ? icon('check') : st === 'locked' ? icon('lock') : icon('right', 'flip')) + '</span>';
+          '<span class="sh-state ' + st + '">' + (st === 'done' && save === 'saved' ? icon('check') : st === 'done' && save === 'failed' ? icon('x') : st === 'locked' ? icon('lock') : st === 'done' ? icon('retry') : icon('right', 'flip')) + '</span>';
         return '<li>' + (st === 'locked'
           ? '<div class="sh-stage locked" aria-label="' + esc(note) + '">' + inner + '</div>'
           : '<a class="sh-stage ' + st + '" href="#/session/' + n + '/' + s.key + '" aria-label="' + esc(SH.stageName(s.key) + ' · ' + note) + '">' + inner + '</a>') +
@@ -723,6 +728,7 @@
     if (act === 'lang') { SH.setLang(L() === 'en' ? 'ar' : 'en'); }
     else if (act === 'signin') { signIn(); }
     else if (act === 'signout') { API.signOut(); SH.clearPreview(); SH.go('#/welcome'); }
+    else if (act === 'queue-retry') { API.retryAll(); SH.toast(t('savingNow')); SH.render(); }
     else if (act === 'preview') { SH.setPreview(+b.getAttribute('data-level') || 2); SH.go('#/home'); }
     else if (act === 'ownlevel') { SH.clearPreview(); SH.go('#/home'); }
     else if (act === 'release') { SH.setRelease(b.getAttribute('data-yes') === 'yes'); }
