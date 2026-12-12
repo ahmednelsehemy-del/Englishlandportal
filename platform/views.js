@@ -475,26 +475,41 @@
       return EL.shell('story', `<p class="eyebrow">${stageOf('story')}</p><h1>${t('st_story')}</h1><p class="lead">${t('storySoon')}</p>`, '');
     }
     const parts = S2.parts;
-    st.watched = st.watched || [];
+    st.watched = st.watched || []; st.ans = st.ans || {};
     const found = parts.findIndex((x) => x.id === sub);
     const k = found < 0 ? 0 : found;
     const part = parts[k];
     const watched = st.watched.indexOf(part.id) >= 0;
+    const qs = part.qs || [];
+    const keyOf = (q) => part.id + ':' + q.id;
+    const answered = qs.filter((q) => st.ans[keyOf(q)] != null).length;
+    const allAns = answered === qs.length;
     const pips = parts.map((x, n) => (n === k
       ? `<span class="on" aria-current="true">${n + 1}</span>`
       : st.watched.indexOf(x.id) >= 0
         ? `<a class="ok" href="#/session/${EL.SKEY}/story/${x.id}" aria-label="${esc(t('storyPart', { n: n + 1, t: parts.length }))}">${n + 1}</a>`
         : `<span aria-label="${esc(t('storyPart', { n: n + 1, t: parts.length }))}">${n + 1}</span>`)).join('');
+    /* the questions open once the part has been watched: they are about what the child just saw */
+    const quiz = (watched && qs.length) ? `<div class="story-quiz">
+      <h2 class="h3">${t('storyQTitle')}</h2>
+      <p class="muted sm">${t('storyQNote')} <b>${esc(t('storyQDone', { a: answered, b: qs.length }))}</b></p>
+      ${qs.map((q, qi) => { const sel = st.ans[keyOf(q)];
+        return `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + q.q))}</p><div class="opts">${q.o.map((o, i) => {
+          const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim';
+          return `<button type="button" class="opt ${cls}" data-act="story-answer" data-sp="${esc(part.id)}" data-sq="${esc(q.id)}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`; }).join('')}</div>${sel != null ? `<p class="why ${sel === q.a ? 'ok' : 'no'}"><b>${sel === q.a ? t('correct') : t('wrong')}.</b> ${esc(LP(q.why))}</p>` : ''}</div>`; }).join('')}
+    </div>` : '';
     const inner = `<p class="eyebrow">${stageOf('story')} · ${esc(t('storyPart', { n: k + 1, t: parts.length }))}</p><h1>${esc(L(S2.title))}</h1>
       <div class="substeps">${pips}</div>
       <div class="vid"><video class="vid-el" controls playsinline preload="metadata" poster="${esc(part.poster || '')}" onended="EL.storyEnded('${part.id}')" ontimeupdate="EL.storyTick(this,'${part.id}')"><source src="${esc(part.file)}" type="video/mp4"></video></div>
       ${part.line ? `<p class="lead">${esc(L(part.line))}</p>` : ''}
-      <button class="btn ${watched ? 'ghost' : 'primary'} block" type="button" data-act="story-watched" data-p="${part.id}" ${watched ? 'disabled' : ''}>${watched ? icon('check') : ''}${t('prWatched')}</button>`;
+      <button class="btn ${watched ? 'ghost' : 'primary'} block" type="button" data-act="story-watched" data-p="${part.id}" ${watched ? 'disabled' : ''}>${watched ? icon('check') : ''}${t('prWatched')}</button>
+      ${quiz}`;
     const last = k === parts.length - 1;
     const back = k > 0 ? `<a class="btn ghost" href="#/session/${EL.SKEY}/story/${parts[k - 1].id}">${icon('left', 'flip')}</a>` : '<span></span>';
-    const fwd = watched
+    const ready = watched && allAns;
+    const fwd = ready
       ? (last ? `<button class="btn primary" type="button" data-act="story-finish">${t('finish')}</button>` : `<a class="btn primary" href="#/session/${EL.SKEY}/story/${parts[k + 1].id}"><span>${t('next')}</span>${icon('right', 'flip')}</a>`)
-      : `<button class="btn primary off" type="button" data-act="locked" data-msg="${esc(t('storyWatchFirst'))}"><span>${t('next')}</span>${icon('right', 'flip')}</button>`;
+      : `<button class="btn primary off" type="button" data-act="locked" data-msg="${esc(watched ? t('mustAnswer') : t('storyWatchFirst'))}"><span>${t('next')}</span>${icon('right', 'flip')}</button>`;
     return EL.shell('story', inner, back + fwd, (k + 1) / parts.length);
   };
   EL.storyTick = (v, id) => { if (v && v.duration && v.currentTime >= v.duration - 0.6) EL.storyEnded(id); };
