@@ -55,7 +55,25 @@ window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 
    and the part plays them in order, one at a time, in the same shell as every other part. */
 window.STORY = {
   title: { en: 'The story', ar: 'القصة' },
-  parts: []
+  pass: 0.6,
+  parts: [
+    {
+      id: 'p1', file: 'story-p1.mp4', poster: 'story-p1.jpg',
+      line: { en: 'Part one: Mansour and the twenty coins', ar: 'الجزء الأول: منصور والعشرين قرش' },
+      qs: [
+        { id: 'p1q1', q: "What is Mansour's father asking him about?", o: ['Money', 'Food', 'Water', 'A horse'], a: 0,
+          why: { en: 'His father stands in the doorway of the house and asks him about money.', ar: 'أبوه واقف على باب البيت ويسأله عن الفلوس.' } },
+        { id: 'p1q2', q: 'What does Mansour offer his father?', o: ['His twenty coins', 'A bag of gold', 'His shoes', 'Nothing at all'], a: 0,
+          why: { en: 'Mansour offers his father the twenty coins he has.', ar: 'منصور يعرض على أبوه العشرين قرش اللي معاه.' } },
+        { id: 'p1q3', q: 'How much does his father tell him to come back with?', o: ['Five hundred', 'Twenty', 'Fifty', 'Five'], a: 0,
+          why: { en: 'He tells Mansour to come back with five hundred to marry Marissa.', ar: 'يقول له ارجع بخمسمية عشان تتجوز مريسة.' } },
+        { id: 'p1q4', q: 'Where does Mansour walk?', o: ['Into the desert', 'To the market', "To Marissa's house", 'To the sea'], a: 0,
+          why: { en: 'Mansour leaves the house and walks into the desert.', ar: 'منصور يسيب البيت ويمشي في الصحراء.' } },
+        { id: 'p1q5', q: 'Who does Mansour remember in the desert?', o: ['His rich uncle', 'His mother', 'His teacher', 'His brother'], a: 0,
+          why: { en: 'He remembers his rich uncle, and sets off for his uncle\'s house.', ar: 'يفتكر عمه الغني، ويقرر يروح بيت عمه.' } }
+      ]
+    }
+  ]
 };
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
 
