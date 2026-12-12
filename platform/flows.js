@@ -425,7 +425,20 @@
     else if (d.act === 'queue-retry') { API.retryAll(); EL.toast(t('savingNow')); EL.render(); return; }
     /* story */
     else if (d.act === 'story-watched') { const s2 = st.story; s2.watched = s2.watched || []; if (s2.watched.indexOf(d.p) < 0) { s2.watched.push(d.p); EL.save(); EL.render(); } }
-    else if (d.act === 'story-finish') { const S2 = window.STORY; if (S2 && S2.parts && S2.parts.every((x) => (st.story.watched || []).indexOf(x.id) >= 0)) { EL.complete('story'); location.hash = EL.SP + ''; EL.render(); } }
+    else if (d.act === 'story-answer') {
+      const s2 = st.story; s2.ans = s2.ans || {}; const key = d.sp + ':' + d.sq;
+      if (s2.ans[key] == null) {
+        s2.ans[key] = +d.i;
+        const S2 = window.STORY, P = S2 && (S2.parts || []).find((x) => x.id === d.sp), Q = P && (P.qs || []).find((q) => q.id === d.sq);
+        EL.sfx(Q && +d.i === Q.a ? 'correct' : 'wrong'); EL.save(); keep(EL.render);
+      }
+    }
+    else if (d.act === 'story-finish') {
+      const S2 = window.STORY, s2 = st.story;
+      const seenAll = S2 && S2.parts && S2.parts.every((x) => (s2.watched || []).indexOf(x.id) >= 0);
+      const ansAll = S2 && S2.parts && S2.parts.every((x) => (x.qs || []).every((q) => (s2.ans || {})[x.id + ':' + q.id] != null));
+      if (seenAll && ansAll) { EL.complete('story'); location.hash = EL.SP + ''; EL.render(); }
+    }
   });
   const tickBar = () => {};
   function saveFill() { const el = document.getElementById('fillIn'); const run = STG().grammar.run || STG().vocab.run; if (el && run) { run.ans[run.ids[run.idx]] = el.value; EL.save(); } }
