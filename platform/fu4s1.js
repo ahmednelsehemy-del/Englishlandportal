@@ -101,10 +101,62 @@ window.STORY = {
         { id: 'p3q5', q: 'What does the donkey do after it eats?', o: ['It scratches the ground with one foot', 'It runs away', 'It goes to sleep', 'It eats more hay'], a: 0,
           why: { en: 'The story says "Then it scratches the ground with one foot."', ar: 'القصة تقول "Then it scratches the ground with one foot."' } }
       ] },
-    { id: 'p4', session: 4, file: 'story-p4.mp4', poster: 'story-p4.jpg' },
-    { id: 'p5', session: 5, file: 'story-p5.mp4', poster: 'story-p5.jpg' },
-    { id: 'p6', session: 6, file: 'story-p6.mp4', poster: 'story-p6.jpg' },
-    { id: 'p7', session: 7, file: 'story-p7.mp4', poster: 'story-p7.jpg' }
+    { id: 'p4', session: 4, file: 'story-p4.mp4', poster: 'story-p4.jpg',
+      line: { en: 'Part four: the uncle who cannot remember', ar: 'الجزء الرابع: العم الذي لا يتذكر' },
+      qs: [
+        { id: 'p4q1', q: 'How does Mansour\'s uncle look?', o: ['Thin and sad', 'Big and strong', 'Young and happy', 'Tall and rich'], a: 0,
+          why: { en: 'The story says "He looks thin and sad."', ar: 'القصة تقول "He looks thin and sad."' } },
+        { id: 'p4q2', q: 'What can\'t the uncle remember?', o: ['Where his money is', 'Mansour\'s name', 'His donkey\'s name', 'The way to town'], a: 0,
+          why: { en: 'He says "I don\'t know where my money is. I can\'t remember."', ar: 'يقول "I don\'t know where my money is. I can\'t remember."' } },
+        { id: 'p4q3', q: 'What does Mansour ask his uncle for?', o: ['Some work', 'Five hundred coins', 'Some food', 'The donkey'], a: 0,
+          why: { en: 'Mansour says "Can you give me some work?"', ar: 'منصور يقول "Can you give me some work?"' } },
+        { id: 'p4q4', q: 'How long do they look for the money?', o: ['All day', 'One hour', 'Two days', 'A week'], a: 0,
+          why: { en: 'The story says "They look all day."', ar: 'القصة تقول "They look all day."' } },
+        { id: 'p4q5', q: 'What does the uncle say he must do tomorrow?', o: ['Sell his donkey', 'Sell his house', 'Find the money', 'Go to town'], a: 0,
+          why: { en: 'He says "Tomorrow I must sell my donkey."', ar: 'يقول "Tomorrow I must sell my donkey."' } }
+      ] },
+    { id: 'p5', session: 5, file: 'story-p5.mp4', poster: 'story-p5.jpg',
+      line: { en: 'Part five: nobody wants the donkey', ar: 'الجزء الخامس: لا أحد يريد الحمار' },
+      qs: [
+        { id: 'p5q1', q: 'Where do Mansour and his uncle go the next day?', o: ['Into town', 'To Marissa\'s house', 'To Mansour\'s home', 'To the school'], a: 0,
+          why: { en: 'The story says "So the next day they walk into town."', ar: 'القصة تقول "So the next day they walk into town."' } },
+        { id: 'p5q2', q: 'Who wants to buy the donkey in town?', o: ['No one', 'A farmer', 'Marissa\'s father', 'Two men'], a: 0,
+          why: { en: 'The story says "But no one wants the donkey."', ar: 'القصة تقول "But no one wants the donkey."' } },
+        { id: 'p5q3', q: 'Who buys the donkey in the end?', o: ['Mansour', 'A farmer', 'Two men', 'Marissa'], a: 0,
+          why: { en: 'Mansour says "Sell your donkey to me."', ar: 'منصور يقول "Sell your donkey to me."' } },
+        { id: 'p5q4', q: 'What does Mansour have after he buys the donkey?', o: ['The donkey and no money', 'Five hundred coins', 'The donkey and the coins', 'Nothing at all'], a: 0,
+          why: { en: 'The story says "But Mansour has no money now. He only has the donkey."', ar: 'القصة تقول "But Mansour has no money now. He only has the donkey."' } },
+        { id: 'p5q5', q: 'What do the two men tell Mansour?', o: ['His uncle is dead', 'His uncle is rich', 'His uncle is looking for him', 'The house is sold'], a: 0,
+          why: { en: 'They say "Your uncle is dead!"', ar: 'يقولان "Your uncle is dead!"' } }
+      ] },
+    { id: 'p6', session: 6, file: 'story-p6.mp4', poster: 'story-p6.jpg',
+      line: { en: 'Part six: the donkey scratches the ground', ar: 'الجزء السادس: الحمار يحكّ الأرض' },
+      qs: [
+        { id: 'p6q1', q: 'Who does Mansour think about on the way?', o: ['Marissa', 'His uncle', 'His mother', 'The farmer'], a: 0,
+          why: { en: 'The story says "Mansour thinks about Marissa."', ar: 'القصة تقول "Mansour thinks about Marissa."' } },
+        { id: 'p6q2', q: 'What does Mansour give the donkey to eat?', o: ['Some hay', 'Some water', 'Some bread', 'Some grass'], a: 0,
+          why: { en: 'The story says "He gives the donkey some hay."', ar: 'القصة تقول "He gives the donkey some hay."' } },
+        { id: 'p6q3', q: 'What does the donkey do instead of eating and drinking?', o: ['It scratches the ground', 'It runs away', 'It lies down', 'It eats hungrily'], a: 0,
+          why: { en: 'The story says "It just scratches the ground again."', ar: 'القصة تقول "It just scratches the ground again."' } },
+        { id: 'p6q4', q: 'What does Mansour ask the donkey?', o: ['"Are you telling me something?"', '"Are you hungry?"', '"Are you thirsty?"', '"Do you want to go home?"'], a: 0,
+          why: { en: 'He asks "Are you telling me something?"', ar: 'يسأل "Are you telling me something?"' } },
+        { id: 'p6q5', q: 'Where do they stop?', o: ['At the house', 'In town', 'At Marissa\'s house', 'By the river'], a: 0,
+          why: { en: 'The story says "At last they come to the house."', ar: 'القصة تقول "At last they come to the house."' } }
+      ] },
+    { id: 'p7', session: 7, file: 'story-p7.mp4', poster: 'story-p7.jpg',
+      line: { en: 'Part seven: the box in the ground', ar: 'الجزء السابع: الصندوق في الأرض' },
+      qs: [
+        { id: 'p7q1', q: 'What does Mansour dig with?', o: ['An old spade', 'His hands', 'A stick', 'A knife'], a: 0,
+          why: { en: 'The story says "There is an old spade by the house."', ar: 'القصة تقول "There is an old spade by the house."' } },
+        { id: 'p7q2', q: 'What does Mansour find in the ground?', o: ['A box full of money', 'An old spade', 'A key', 'The donkey\'s food'], a: 0,
+          why: { en: 'The story says "A box full of money."', ar: 'القصة تقول "A box full of money."' } },
+        { id: 'p7q3', q: 'Whose money is it?', o: ['His uncle\'s', 'Marissa\'s', 'The farmer\'s', 'The donkey\'s'], a: 0,
+          why: { en: 'The story says "His uncle\'s money."', ar: 'القصة تقول "His uncle\'s money."' } },
+        { id: 'p7q4', q: 'What does Mansour do at the end?', o: ['He marries Marissa', 'He sells the donkey', 'He leaves the house', 'He sells watermelons again'], a: 0,
+          why: { en: 'The story says "Mansour marries Marissa."', ar: 'القصة تقول "Mansour marries Marissa."' } },
+        { id: 'p7q5', q: 'Who lives in the big house with Mansour and Marissa?', o: ['The donkey and their children', 'Only the two of them', 'The uncle', 'Marissa\'s father'], a: 0,
+          why: { en: 'The story says "They have a daughter and a son." and "The children love the donkey."', ar: 'القصة تقول "They have a daughter and a son." و"The children love the donkey."' } }
+      ] }
   ]
 };
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
