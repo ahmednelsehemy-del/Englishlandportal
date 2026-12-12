@@ -150,8 +150,8 @@ window.STORY = {
           why: { en: 'The story says "His uncle\'s money."', ar: 'القصة تقول "His uncle\'s money."' } },
         { id: 'p7q4', q: 'What does Mansour do at the end?', o: ['He marries Marissa', 'He sells the donkey', 'He leaves the house', 'He sells watermelons again'], a: 0,
           why: { en: 'The story says "Mansour marries Marissa."', ar: 'القصة تقول "Mansour marries Marissa."' } },
-        { id: 'p7q5', q: 'Who lives in the big house with Mansour and Marissa?', o: ['The donkey and their children', 'Only the two of them', 'The uncle', 'Marissa\'s father'], a: 0,
-          why: { en: 'The story says "They have a daughter and a son." and "The children love the donkey."', ar: 'القصة تقول "They have a daughter and a son." و"The children love the donkey."' } }
+        { id: 'p7q5', q: 'What does the donkey wear at the wedding?', o: ['A suit', 'A hat', 'A red scarf', 'A new collar'], a: 0,
+          why: { en: 'The story says "The donkey has a suit too."', ar: 'القصة تقول "The donkey has a suit too."' } }
       ] }
   ]
 };
