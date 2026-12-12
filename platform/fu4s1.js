@@ -99,11 +99,11 @@ window.STUDY = [
     title: { en: 'My family', ar: 'عائلتي' },
     lead: { en: 'These are the people in Rosy\'s family, from the picture on page 5. Point at each one and say the word.', ar: 'هؤلاء أفراد عائلة روزي، من الصورة في صفحة 5. أشر إلى كل واحد وقل الكلمة.' },
     items: [
-      { en: 'mum', ar: 'ماما' }, { en: 'dad', ar: 'بابا' },
-      { en: 'brother', ar: 'أخ' }, { en: 'sister', ar: 'أخت' },
-      { en: 'grandma', ar: 'جدة' }, { en: 'grandpa', ar: 'جد' },
-      { en: 'aunt', ar: 'خالة / عمة' }, { en: 'uncle', ar: 'خال / عم' },
-      { en: 'cousin', ar: 'ابن/بنت الخال أو العم' }
+      { en: 'mum', img: 'vocab-mum.png', ar: 'ماما' }, { en: 'dad', img: 'vocab-dad.png', ar: 'بابا' },
+      { en: 'brother', img: 'vocab-brother.png', ar: 'أخ' }, { en: 'sister', img: 'vocab-sister.png', ar: 'أخت' },
+      { en: 'grandma', img: 'vocab-grandma.png', ar: 'جدة' }, { en: 'grandpa', img: 'vocab-grandpa.png', ar: 'جد' },
+      { en: 'aunt', img: 'vocab-aunt.png', ar: 'خالة / عمة' }, { en: 'uncle', img: 'vocab-uncle.png', ar: 'خال / عم' },
+      { en: 'cousin', img: 'vocab-cousin.png', ar: 'ابن/بنت الخال أو العم' }
     ]
   },
   { id: 'got', type: 'grammar', src: 'book',
@@ -128,8 +128,8 @@ window.STUDY = [
       { en: 'Is he under the bed?', ar: 'هل هو تحت السرير؟' },
       { en: 'Yes, he is.', ar: 'نعم.' },
       { en: 'No, he isn\'t.', ar: 'لا.' },
-      { en: 'bed', ar: 'سرير' }, { en: 'table', ar: 'ترابيزة' },
-      { en: 'chair', ar: 'كرسي' }, { en: 'bag', ar: 'شنطة' }
+      { en: 'bed', img: 'vocab-bed.png', ar: 'سرير' }, { en: 'table', img: 'vocab-table.png', ar: 'ترابيزة' },
+      { en: 'chair', img: 'vocab-chair.png', ar: 'كرسي' }, { en: 'bag', img: 'vocab-bag.png', ar: 'شنطة' }
     ]
   },
   { id: 'comic', type: 'pics', src: 'book',
@@ -231,6 +231,15 @@ window.PRACTICE = {
       'الكتاب يقول "He\'s got green eyes." لون وليس شكلاً.')
   ]
 };
+
+/* One picture per question, keyed by the question's own id, so a shuffled run can never show the
+   wrong scene. The two describing-word pictures open after the answer, because the picture is the
+   answer. */
+window.PRACTICE.pics = {
+  g1: 'grammar-1.png', g2: 'grammar-2.png', g3: 'grammar-3.png', g4: 'grammar-4.png',
+  g5: 'grammar-5.png', g6: 'grammar-6.png', g7: 'grammar-7.png', g8: 'grammar-8.png'
+};
+window.PRACTICE.picsAfter = { v7: 'vocab-curly.png', v8: 'vocab-green.png' };
 
 /* ---------- 4. READING: the comic, read as a story ---------- */
 window.READING = {
