@@ -72,7 +72,13 @@ window.STORY = {
         { id: 'p1q5', q: 'Who does Mansour remember in the desert?', o: ['His teacher', 'His rich uncle', 'His brother', 'His mother'], a: 1,
           why: { en: 'He remembers his rich uncle, and sets off for his uncle\'s house.', ar: 'يفتكر عمه الغني، ويقرر يروح بيت عمه.' } }
       ]
-    }
+    },
+    { id: 'p2', file: 'story-p2.mp4', poster: 'story-p2.jpg' },
+    { id: 'p3', file: 'story-p3.mp4', poster: 'story-p3.jpg' },
+    { id: 'p4', file: 'story-p4.mp4', poster: 'story-p4.jpg' },
+    { id: 'p5', file: 'story-p5.mp4', poster: 'story-p5.jpg' },
+    { id: 'p6', file: 'story-p6.mp4', poster: 'story-p6.jpg' },
+    { id: 'p7', file: 'story-p7.mp4', poster: 'story-p7.jpg' }
   ]
 };
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
