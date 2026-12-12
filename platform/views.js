@@ -475,6 +475,7 @@
       return EL.shell('story', `<p class="eyebrow">${stageOf('story')}</p><h1>${t('st_story')}</h1><p class="lead">${t('storySoon')}</p>`, '');
     }
     const parts = S2.parts;
+    const LP = (x) => (x == null ? '' : typeof x === 'string' ? x : (EL.S.lang === 'ar' && x.ar ? x.ar : x.en || ''));
     st.watched = st.watched || []; st.ans = st.ans || {};
     const found = parts.findIndex((x) => x.id === sub);
     const k = found < 0 ? 0 : found;
