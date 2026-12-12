@@ -38,12 +38,15 @@
       ${right ? '' : `<p class="qfb-a">${t('correctAnswer')}: <b dir="ltr" lang="en">${esc(correctText(it))}</b></p>`}
       ${whyTxt ? `<p class="qfb-w"><b>${t('why')}.</b> ${esc(whyTxt)}</p>` : ''}</div>` : '';
     const last = run.idx === total - 1;
+    const PP = window.PRACTICE || {};
+    const picSrc = (PP.pics && PP.pics[it.id]) || (revealed && PP.picsAfter && PP.picsAfter[it.id]) || '';
     const answeredN = Object.values(run.ans).filter((x) => x != null && String(x).trim() !== '').length;
     const navBtn = run.idx > 0 ? `<button class="btn ghost" type="button" data-qnav="-1">${icon('left', 'flip')}<span>${t('prev')}</span></button>` : '<span></span>';
     const checkBtn = `<button class="btn primary" type="button" data-qcheck="1">${t('checkNow')}</button>`;
     const nextBtn = last ? `<button class="btn primary" type="button" data-qsubmit="${stage}" ${answeredN < total ? `data-act="locked" data-msg="${esc(t('answerAll'))}"` : ''}>${t('submitAll')}</button>` : `<button class="btn primary" type="button" data-qnav="1"><span>${t('next')}</span>${icon('right', 'flip')}</button>`;
     const foot = `${navBtn}${revealed ? nextBtn : checkBtn}`;
     return EL.shell(stage, `<p class="eyebrow">${t('question')} ${run.idx + 1} ${t('ofN')} ${total}${it.ctx ? ` · <span class="ctx">${esc(it.ctx)}</span>` : ''}</p>
+      ${picSrc ? `<figure class="q-pic"><img src="${esc(picSrc)}" alt="" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>` : ''}
       <h1 class="q" dir="ltr" lang="en">${blank(it.q)}</h1>${body}${fb}
       <div class="dots" aria-hidden="true">${items.map((x, i) => `<i class="${run.ans[x.id] != null && String(run.ans[x.id]).trim() !== '' ? 'on' : ''} ${i === run.idx ? 'cur' : ''}"></i>`).join('')}</div>`, foot, (run.idx + 1) / total);
   }
