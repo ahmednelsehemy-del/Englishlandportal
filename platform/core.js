@@ -91,7 +91,7 @@
       doneTitle: 'Session 1 is complete', doneBody: 'Seven stages done. You earned the Session 1 seal.', doneNext: 'Session 2 is now open.', toMap: 'Back to your map', toS2: 'Open Session 2',
       s2Title: 'Session 2', s2Body: 'This is where the Session 2 lecture would start. The prototype ends here.', s2Locked: 'Session 2 is locked. Finish all nine parts of Session 1 first.',
       // misc
-      mic: 'Microphone', play: 'Play', pause: 'Pause', speed: 'Speed', transcript: 'Transcript', showTranscript: 'Show the transcript', hideTranscript: 'Hide the transcript', correct: 'Correct', wrong: 'Not quite', source: 'Source', ask1: 'Ask a partner', tell1: 'Tell the class', toHear: 'Listen first. Then answer.', checkNow: 'Check', listenChecks: 'Listening checks', finishStudy: 'Finish study', example: 'Example', tapEnlarge: 'Tap to flip', sayIt: 'Hear it'
+      mic: 'Microphone', play: 'Play', pause: 'Pause', speed: 'Speed', transcript: 'Transcript', showTranscript: 'Show the transcript', hideTranscript: 'Hide the transcript', correct: 'Correct', wrong: 'Not quite', source: 'Source', ask1: 'Ask a partner', tell1: 'Tell the class', toHear: 'Listen first. Then answer.', checkNow: 'Check', listenChecks: 'Listening checks', finishStudy: 'Finish study', example: 'Example', tapEnlarge: 'Tap to flip', sayIt: 'Hear it', playAll: 'Play the conversation'
     },
     ar: {
       appName: 'إنجلش لاند', level2: 'المستوى 2', session: 'الجلسة', sessionOf: 'الجلسة 1 من 7',
@@ -127,7 +127,7 @@
       prIntro: 'التحضير للجلسة القادمة', prVocab: 'كلمات للحفظ', prVocabHint: 'اضغط على الكلمة لترى المعنى ومثالاً. افتح الكلمات كلها ({n}).', prQuiz: 'اختبار سريع', prRead: 'اقرأ: كريم ودينا', prTapLine: 'اضغط على علامة التشغيل في أي سطر لتسمعه.', prVideo: 'فيديو التحضير', prVideoStatus: 'الفيديو قيد الإنتاج', prVideoHint: 'شاهده هنا، على الموبايل أو الكمبيوتر. لما يخلص، الأسئلة اللي تحت بتتفتح.', prWatched: 'شاهدته', prCovers: 'سيشرح هذا الفيديو', prMin: 'حوالي {n} دقائق', prScale: 'من always إلى never', prError: 'خطأ شائع', prAllFlipped: 'افتح كل الكلمات ({n}) أولاً.', prToFinish: 'أكمل هذه أولاً:', st_story: 'القصة', sd_story: 'شاهد القصة، جزء جزء.', storyQTitle: 'أسئلة على الجزء ده', storyQNote: 'جاوب على الأسئلة كلها لتكمل.', storyQDone: '{a} من {b}', storySoon: 'القصة جاية. معلمك هيفتحها هنا.', storyWatchFirst: 'شاهد الجزء ده للآخر الأول.', storyPart: 'الجزء {n} من {t}',
       doneTitle: 'اكتملت الجلسة 1', doneBody: 'انتهت الأجزاء التسعة. حصلت على ختم الجلسة 1.', doneNext: 'الجلسة 2 مفتوحة الآن.', toMap: 'العودة إلى خريطتك', toS2: 'افتح الجلسة 2',
       s2Title: 'الجلسة 2', s2Body: 'هنا تبدأ محاضرة الجلسة 2. ينتهي النموذج عند هذه النقطة.', s2Locked: 'الجلسة 2 مغلقة. أنهِ الأجزاء التسعة من الجلسة 1 أولاً.',
-      mic: 'الميكروفون', play: 'تشغيل', pause: 'إيقاف مؤقت', speed: 'السرعة', transcript: 'النص المكتوب', showTranscript: 'اعرض النص المكتوب', hideTranscript: 'أخفِ النص المكتوب', correct: 'صحيح', wrong: 'ليس تماماً', source: 'المصدر', ask1: 'اسأل زميلاً', tell1: 'أخبر الصف', toHear: 'استمع أولاً ثم أجب.', checkNow: 'تحقق', listenChecks: 'أسئلة الاستماع', finishStudy: 'إنهاء الدراسة', example: 'مثال', tapEnlarge: 'اضغط للقلب', sayIt: 'اسمعها'
+      mic: 'الميكروفون', play: 'تشغيل', pause: 'إيقاف مؤقت', speed: 'السرعة', transcript: 'النص المكتوب', showTranscript: 'اعرض النص المكتوب', hideTranscript: 'أخفِ النص المكتوب', correct: 'صحيح', wrong: 'ليس تماماً', source: 'المصدر', ask1: 'اسأل زميلاً', tell1: 'أخبر الصف', toHear: 'استمع أولاً ثم أجب.', checkNow: 'تحقق', listenChecks: 'أسئلة الاستماع', finishStudy: 'إنهاء الدراسة', example: 'مثال', tapEnlarge: 'اضغط للقلب', sayIt: 'اسمعها', playAll: 'شغّل المحادثة'
     }
   };
   EL.T = T;
@@ -276,7 +276,7 @@
       window.speechSynthesis.addEventListener('voiceschanged', () => { SPK.voice = pickVoice(); });
     } catch (e) {}
   }
-  EL.say = (text, btn) => {
+  EL.say = (text, btn, onEnd, opts) => {
     try {
       const syn = window.speechSynthesis, U = window.SpeechSynthesisUtterance;
       if (!syn || !U || !text) return;
@@ -285,16 +285,17 @@
       const v = SPK.voice || pickVoice();
       if (v) { SPK.voice = v; ut.voice = v; }
       ut.lang = v ? v.lang : 'en-GB'; /* the language alone is enough for iOS to pick an English voice */
-      ut.rate = 0.9; ut.pitch = 1;
+      ut.rate = 0.9; ut.pitch = (opts && opts.pitch) || 1;
       if (btn && btn.classList) {
         ut.onstart = () => btn.classList.add('speaking');
-        ut.onend = () => btn.classList.remove('speaking');
-        ut.onerror = () => btn.classList.remove('speaking');
+        ut.onend = () => { btn.classList.remove('speaking'); if (onEnd) onEnd(); };
+        ut.onerror = () => { btn.classList.remove('speaking'); if (onEnd) onEnd(); };
         btn.classList.add('speaking'); /* the pressed look starts with the tap, not with the sound */
         setTimeout(() => btn.classList.remove('speaking'), 4000);
       }
+      if (!btn && onEnd) { ut.onend = onEnd; ut.onerror = onEnd; }
       syn.speak(ut);
-    } catch (e) {}
+    } catch (e) { if (onEnd) onEnd(); }
   };
 
   EL.sfx = (kind) => {
