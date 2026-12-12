@@ -585,3 +585,6 @@ button,.btn,.opt,.chip,.srow{touch-action:manipulation}
 .q-pic img{width:auto;max-width:100%;max-height:32vh;border-radius:14px;border:1px solid var(--line);background:#fff}
 /* the word's own picture inside its row */
 .say-line .thumb{width:52px;height:52px;flex:0 0 auto;border-radius:10px;object-fit:cover;background:#f2ede2}
+
+/* a plain word to the child when the sentence is about himself: Arabic, his own register, above the picture */
+.q-cue{margin:0 0 10px;padding:10px 14px;border-radius:12px;background:#fff4d6;border:1px solid #e8c56a;color:#5b4300;font-size:16px;line-height:1.5;font-weight:600;text-align:right}
