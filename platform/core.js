@@ -1,6 +1,23 @@
 /* English Land prototype: core (state, i18n, router, shared widgets) */
 (function () {
   const EL = (window.EL = { views: {}, binders: [] });
+  /* The dock is fixed to the bottom of the page. On a phone the browser's own bars sit over that
+     edge, so the bar is lifted by the gap between the layout viewport and the part the eye can see. */
+  (function () {
+    const vv = window.visualViewport;
+    const setOff = () => {
+      let off = 0;
+      try {
+        const vis = vv ? vv.height + vv.offsetTop : (window.innerHeight || 0);
+        off = Math.max(0, Math.round((window.innerHeight || 0) - vis));
+      } catch (e) { off = 0; }
+      document.documentElement.style.setProperty('--dock-off', off + 'px');
+    };
+    setOff();
+    if (vv) { vv.addEventListener('resize', setOff); vv.addEventListener('scroll', setOff); }
+    window.addEventListener('resize', setOff);
+    window.addEventListener('orientationchange', setOff);
+  })();
   window.DEMO_NO_STORY_WRITE = true; /* DEMO: finishing the story shows on screen but writes no tracker row. Set to false to record it again. */
   const KEY = 'el-' + (window.SESSION_KEY || 'l2s1') + '-v1';
 
