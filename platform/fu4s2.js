@@ -69,7 +69,20 @@ window.STORY = {
           why: { en: 'The story says "Marissa\'s father opens the door."', ar: 'القصة تقول إن أبا مريسة هو الذي فتح الباب.' } }
       ]
     },
-    { id: 'p2', file: 'story-p2.mp4', poster: 'story-p2.jpg' },
+    { id: 'p2', file: 'story-p2.mp4', poster: 'story-p2.jpg',
+      line: { en: 'Part two: twenty coins and five hundred', ar: 'الجزء الثاني: عشرين قرش وخمسمية' },
+      qs: [
+        { id: 'p2q1', q: 'Does Marissa\'s father like Mansour?', o: ['Yes, he does.', 'No, he doesn\'t.', 'He is angry with him.', 'The story does not say.'], a: 0,
+          why: { en: 'The story says "Marissa\'s father likes Mansour."', ar: 'القصة تقول "Marissa\'s father likes Mansour."' } },
+        { id: 'p2q2', q: 'How much money does Mansour have?', o: ['Twenty coins', 'Five hundred coins', 'Fifty coins', 'No money at all'], a: 0,
+          why: { en: 'Mansour answers "Twenty coins."', ar: 'منصور يرد "Twenty coins."' } },
+        { id: 'p2q3', q: 'How much does Marissa\'s father want?', o: ['Five hundred coins', 'Twenty coins', 'Fifty coins', 'One hundred coins'], a: 0,
+          why: { en: 'He says "Come back when you have five hundred."', ar: 'يقول "Come back when you have five hundred."' } },
+        { id: 'p2q4', q: 'What can Mansour do when he has that money?', o: ['Marry Marissa', 'Buy the big house', 'Take her to the market', 'Come back tomorrow'], a: 0,
+          why: { en: 'He says "Then you can marry Marissa."', ar: 'يقول "Then you can marry Marissa."' } },
+        { id: 'p2q5', q: 'Who does Mansour think can give him the money?', o: ['His rich uncle', 'His father', 'Marissa\'s father', 'A friend at the market'], a: 0,
+          why: { en: 'He thinks "My rich uncle! Perhaps he can give me some money."', ar: 'يفكر "My rich uncle! Perhaps he can give me some money."' } }
+      ] },
     { id: 'p3', file: 'story-p3.mp4', poster: 'story-p3.jpg' },
     { id: 'p4', file: 'story-p4.mp4', poster: 'story-p4.jpg' },
     { id: 'p5', file: 'story-p5.mp4', poster: 'story-p5.jpg' },
