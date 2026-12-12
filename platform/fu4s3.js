@@ -379,7 +379,7 @@ window.STORY = {
   pass: 0.6,
   parts: [
     { id: 'p3', session: 3, file: 'story-p3.mp4', poster: 'story-p3.jpg',
-      line: { en: 'Part three: the old house and the white donkey', ar: 'الجزء الثالث: البيت القديم والحمار الأبيض' },
+      line: { en: 'Poor donkey', ar: 'مسكين يا حمار' },
       qs: [
         { id: 'p3q1', q: 'What does the uncle\'s house look like?', o: ['Old and broken', 'New and big', 'Small and new', 'White and clean'], a: 0,
           why: { en: 'The story says "Everything is old." and "Everything is broken."', ar: 'القصة تقول "Everything is old." و"Everything is broken."' } },
