@@ -241,6 +241,12 @@ window.PRACTICE.pics = {
 };
 window.PRACTICE.picsAfter = { v7: 'vocab-curly.png', v8: 'vocab-green.png' };
 
+/* A word to the child when the sentence is about himself, so no answer looks right by accident.
+   Keyed by question id like the pictures. */
+window.PRACTICE.cues = {
+  g3: '\u062e\u0644\u064a \u0628\u0627\u0644\u0643: \u0627\u0644\u062c\u0645\u0644\u0629 \u062f\u064a \u0639\u0646\u0643 \u0627\u0646\u062a\u060c \u0627\u0646\u062a \u0627\u0644\u0644\u064a \u0628\u062a\u062a\u0643\u0644\u0645 \u0639\u0646 \u0646\u0641\u0633\u0643.'
+};
+
 /* ---------- 4. READING: the comic, read as a story ---------- */
 window.READING = {
   pass: 0.6,
