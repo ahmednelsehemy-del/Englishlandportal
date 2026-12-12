@@ -379,12 +379,15 @@
 
     if (step === 'audio') {
       const lines = D.dlg.lines;
+      /* the recording, when the file is there; otherwise the device voice, exactly as before */
+      const rec = D.dlg.audio && !EL.dlgBroken;
       return EL.shell('listen', `<p class="eyebrow">${t('lsStep', { a: 2, b: 3 })} · ${t('lsHear')}</p>
         <h1>${esc(L(D.title))}</h1>
         <p class="lead">${esc(L(D.dlg.note))}</p>
-        ${D.dlg.tts ? `<button class="btn primary block" type="button" data-act="dlg-play">${icon('play')} ${esc(t('playAll'))}</button>` : EL.player(D.dlg.audio, { speed: true, label: 'Dialogue' })}
+        ${rec ? `<div class="stick-audio">${EL.player(D.dlg.audio, { speed: true, label: 'Dialogue' })}</div>` : ''}
+        <button class="btn primary block" type="button" data-act="dlg-play">${icon('play')} ${esc(t('playAll'))}</button>
         <p class="tip">${t('lsDlgNote')} ${t('lsTwice')}</p>
-        <details class="tr"><summary>${t('showTranscript')}</summary><div class="tr-b">${lines.map((l) => `<p class="tr-line" dir="ltr" lang="en"><b>${esc(L(D.people[l.who]))}:</b> ${D.dlg.tts ? `<button class="say-line bare" type="button" data-say="${esc(l.text)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(l.text)}</span>${icon('ear')}</button>` : esc(l.text)}</p>`).join('')}</div></details>
+        <details class="tr" open><summary>${t('showTranscript')}</summary><div class="tr-b">${lines.map((l) => `<p class="tr-line" dir="ltr" lang="en"><b>${esc(L(D.people[l.who]))}:</b> ${(rec || D.dlg.tts) ? `<button class="say-line bare" type="button" data-act="dlg-line" data-p="${esc(l.id)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(l.text)}</span>${icon('ear')}</button>` : esc(l.text)}</p>`).join('')}</div></details>
         <p class="muted xs">${esc(L(D.src))}</p>`,
         `<a class="btn ghost" href="#/session/${EL.SKEY}/listen">${icon('left', 'flip')}<span>${t('back')}</span></a><button class="btn primary" type="button" data-heard="1"><span>${t('lsQuestions')}</span>${icon('right', 'flip')}</button>`, st.pre ? 1 / 3 : 0);
     }
@@ -392,7 +395,7 @@
     if (step === 'q') {
       return EL.shell('listen', `<p class="eyebrow">${t('lsStep', { a: 3, b: 3 })} · ${t('lsQTitle', { n: D.qs.length })}</p>
         <h1>${esc(L(D.title))}</h1>${EL.tutor('greeting', 'listening', null, { size: 62, cls: 'mini' })}
-        <div class="stick-audio">${D.dlg.tts ? `<button class="btn ghost block" type="button" data-act="dlg-play">${icon('play')} ${esc(t('playAll'))}</button>` : EL.player(D.dlg.audio, { compact: true, speed: true, label: 'Dialogue' })}</div>
+        <div class="stick-audio">${(D.dlg.audio && !EL.dlgBroken) ? EL.player(D.dlg.audio, { compact: true, speed: true, label: 'Dialogue' }) : `<button class="btn ghost block" type="button" data-act="dlg-play">${icon('play')} ${esc(t('playAll'))}</button>`}</div>
         <p class="muted sm">${t('lsTryFirst')}</p>
         ${D.qs.map((q, qi) => `<div class="lq"><p class="qn">${qi + 1}. ${esc(L(q.q))}</p><div class="opts">${q.o.map((o, i) => {
           const sel = st.ans[q.id]; const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim';
