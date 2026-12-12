@@ -47,14 +47,14 @@ window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 
 /* ---------- 10. THE STORY: seven painted parts, watched in order ----------
    The seven videos are not in the repository yet. Until they are, the part shows one calm line
    instead of an empty player. When the files land, each entry takes:
-     { id: 'p1', session: 1, file: 'story-p1.mp4', poster: 'story-p1.jpg', line: { en: '...', ar: '...' } }
+     { id: 'p1', file: 'story-p1.mp4', poster: 'story-p1.jpg', line: { en: '...', ar: '...' } }
    and the part plays them in order, one at a time, in the same shell as every other part. */
 window.STORY = {
   title: { en: 'The story', ar: 'القصة' },
   pass: 0.6,
   parts: [
     {
-      id: 'p1', file: 'story-p1.mp4', poster: 'story-p1.jpg',
+      id: 'p1', session: 1, file: 'story-p1.mp4', poster: 'story-p1.jpg',
       line: { en: 'Part one: Mansour and the girl with brown eyes', ar: 'الجزء الأول: منصور والبنت ذات العيون البنية' },
       qs: [
         { id: 'p1q1', q: 'What does Mansour come to sell?', o: ['Watermelons', 'Flowers', 'Bread', 'Clothes'], a: 0,
