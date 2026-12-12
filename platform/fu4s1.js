@@ -59,7 +59,7 @@ window.STORY = {
   parts: [
     {
       id: 'p1', file: 'story-p1.mp4', poster: 'story-p1.jpg',
-      line: { en: 'Part one: Mansour and the twenty coins', ar: 'الجزء الأول: منصور والعشرين قرش' },
+      line: { en: 'Part one: Mansour and the girl with brown eyes', ar: 'الجزء الأول: منصور والبنت ذات العيون البنية' },
       qs: [
         { id: 'p1q1', q: 'What does Mansour come to sell?', o: ['Watermelons', 'Flowers', 'Clothes', 'Bread'], a: 0,
           why: { en: 'The story says "Mansour comes to sell watermelons."', ar: 'القصة تقول "Mansour comes to sell watermelons."' } },
