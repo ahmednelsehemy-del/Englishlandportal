@@ -354,7 +354,7 @@ window.LISTEN = {
     /* the recorded conversation, once it is in the repo: the same eight lines, in order, with
        each line's own start and end inside the file. If the file is missing, the device voice
        below keeps working and nothing breaks. */
-    audio: 'audio/fu4s1-gate.mp3',
+    audio: 'fu4s1-gate.mp3',
     note: { en: 'Hana and Omar meet at the school gate. Play it twice before the questions.', ar: '\u0647\u0646\u0627 \u0648\u0639\u0645\u0631 \u064a\u0644\u062a\u0642\u064a\u0627\u0646 \u0639\u0646\u062f \u0628\u0627\u0628 \u0627\u0644\u0645\u062f\u0631\u0633\u0629. \u0634\u063a\u0651\u0644\u0647\u0627 \u0645\u0631\u062a\u064a\u0646 \u0642\u0628\u0644 \u0627\u0644\u0623\u0633\u0626\u0644\u0629.' },
     lines: [
       { id: 'l1', who: 'Hana', text: 'Hello, Omar! I\'ve got a new bag.', start: 0.00, end: 3.21 },
