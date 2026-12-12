@@ -418,6 +418,34 @@
   });
   EL.playerEl = (root, sel) => root.querySelector(sel || '.player');
 
+  /* The recorded conversation. One file holds all the lines, so a line is played by seeking to its
+     own start and stopping at its own end. If the file is not there, the device voice takes over:
+     the first failure marks it broken and every later tap reads the line out instead. */
+  EL.dlgBroken = false;
+  EL.dlgAudioEl = (src) => {
+    if (EL._dlgA && EL._dlgA.src.indexOf(src) > -1) return EL._dlgA;
+    const a = new Audio(src); a.preload = 'metadata'; a._stopAt = null;
+    a.addEventListener('error', () => { EL.dlgBroken = true; try { EL.render(); } catch (e) {} });
+    a.addEventListener('timeupdate', () => { if (a._stopAt != null && a.currentTime >= a._stopAt) { a.pause(); a._stopAt = null; } });
+    EL._dlgA = a;
+    return a;
+  };
+  EL.dlgPlay = (from, dg, end, onFail) => {
+    const a = EL.dlgAudioEl(dg.audio);
+    EL.stopAudio();
+    a._stopAt = (end == null ? null : end);
+    let fell = false;
+    const fail = () => { if (fell) return; fell = true; EL.dlgBroken = true; if (onFail) { try { onFail(); } catch (e) {} } };
+    a.addEventListener('error', fail, { once: true });
+    try { a.currentTime = from || 0; } catch (e) {}
+    const go = () => {
+      let p = null;
+      try { p = a.play(); } catch (e) { fail(); return; }
+      if (p && p.catch) p.catch(() => fail());
+    };
+    if (a.readyState >= 1) go(); else a.addEventListener('loadedmetadata', function once() { a.removeEventListener('loadedmetadata', once); go(); });
+  };
+
   /* ---------- toast ---------- */
   EL.toast = (msg) => {
     let el = document.getElementById('toast');
