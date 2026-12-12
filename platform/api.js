@@ -146,6 +146,10 @@
         if (out && out.error && /pass|مرور|ID/.test(String(out.error))) {
           item.tries = 99; item.error = String(out.error); /* bad credentials: stop, the student must sign in again */
           failed = true;
+        } else if (out && out.error && /غير معروفة|unknown stage/i.test(String(out.error))) {
+          /* the sheet does not know this stage yet: keep the write, stop retrying it, and let the
+             teacher view show it instead of hammering the endpoint every minute */
+          item.tries = 99; item.error = String(out.error);
         } else if (out && out.error) {
           item.tries = (item.tries || 0) + 1; item.error = String(out.error); failed = true;
         } else {
