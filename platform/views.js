@@ -225,7 +225,7 @@
     const cur = EL.currentStage(), n = EL.doneCount();
     const rows = STAGES.map((id, i) => {
       const st = EL.stageStatus(id);
-      const save = st === 'done' ? (EL.saveState ? EL.saveState(id) : 'saved') : 'saved';
+      const save = st === 'done' && window.SHELL && SHELL.saveState ? SHELL.saveState(id) : 'saved';
       const prevName = EL.stageName(STAGES[i - 1] || '');
       const stateTxt = st === 'done' ? (save === 'pending' ? t('savingNow') : save === 'failed' ? t('notSaved') : t('done')) : st === 'open' ? (id === 'lecture' && !S().stages.lecture.seen.length ? t('ready') : t('inProgress')) : t('lockedHint', { s: prevName });
       const tick = st === 'done' && save === 'saved' ? icon('check') : st === 'locked' ? icon('lock') : st === 'done' && save === 'failed' ? icon('retry') : icon(EL.stageIcon[id]);
