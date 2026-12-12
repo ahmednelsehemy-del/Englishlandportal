@@ -187,8 +187,10 @@
     const intro = pick(id === 'grammar' ? P.gIntro : P.vIntro, id === 'grammar' ? t('gIntro') : t('vIntro'));
     const body = pick(id === 'grammar' ? P.gBody : P.vBody, id === 'grammar' ? t('gBody') : t('vBody'));
     const gameCard = (id === 'grammar' && window.GAME_HO) ? hoCard() : '';
+    /* the count shown must be the count the stage really serves: the bank draws min(draw, this stage's own pool) */
+    const bankN = Math.min(P.draw, (id === 'grammar' ? P.grammarIds : P.vocabIds).length);
     return EL.shell(id, `<p class="eyebrow">${t('stageOf', { n, t: STAGES.length })}</p><h1>${esc(intro)}</h1>${EL.tutor('greeting', id, null, { size: 72, cls: 'mini' })}<p class="lead">${esc(body)}</p>
-      <ul class="facts-l"><li><b>${P.draw}</b> ${t('question')}</li><li><b>${Math.round(P.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')} · ${st.attempts.length} ${t('attempts')}</li>` : ''}</ul>${gameCard}${st.last ? `<a class="btn ghost" href="#/session/${EL.SKEY}/${id}/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
+      <ul class="facts-l"><li><b>${bankN}</b> ${t('question')}</li><li><b>${Math.round(P.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')} · ${st.attempts.length} ${t('attempts')}</li>` : ''}</ul>${gameCard}${st.last ? `<a class="btn ghost" href="#/session/${EL.SKEY}/${id}/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
       `<span></span><button class="btn primary" type="button" data-bstart="${id}"><span>${st.attempts.length ? t('retry') : t('start')}</span>${icon('right', 'flip')}</button>`);
   };
 
