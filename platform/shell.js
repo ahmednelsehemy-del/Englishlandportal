@@ -145,7 +145,7 @@
   /* The office puts a student on hold by leaving the payment cell at "has not paid". The sign-in answer
      is the only place that cell reaches the platform, so that is what this reads. One switch, below,
      turns the whole screen off again without touching anything else. */
-  const SUSPEND_ON_UNPAID = true;
+  const SUSPEND_ON_UNPAID = false; /* the user asked for the screen to stay dormant: no real student is locked out */
   SH.suspended = () => {
     if (!SUSPEND_ON_UNPAID) return null;
     const a = auth(); if (!a || a.role !== 'student') return null;
