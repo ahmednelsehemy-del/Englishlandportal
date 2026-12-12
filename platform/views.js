@@ -340,11 +340,15 @@
     const allSeen = cards.every((x) => st.seen.includes(x.id));
     const aCard = cards.find((x) => x.type === 'audio');
     const gradedAll = !aCard || !!((S().stages.lecture.svGraded || {})[aCard.id]);
-    const foot = `${i > 0 ? `<a class="btn ghost" href="#/session/${EL.SKEY}/lecture/${i - 1}">${icon('left', 'flip')}<span>${t('prev')}</span></a>` : '<span></span>'}
-      ${last ? `<button class="btn primary" type="button" data-act="lecture-finish" ${(!allSeen || !gradedAll) ? 'disabled' : ''}>${t('finishStudy')}</button>`
-             : needs ? `<button class="btn primary" type="button" disabled>${t('mustAnswer')}</button>` : `<a class="btn primary" href="#/session/${EL.SKEY}/lecture/${i + 1}"><span>${t('next')}</span>${icon('right', 'flip')}</a>`}`;
+    const prevA = `<a class="btn ghost" href="#/session/${EL.SKEY}/lecture/${i - 1}">${icon('left', 'flip')}<span>${t('prev')}</span></a>`;
+    const finishB = `<button class="btn primary" type="button" data-act="lecture-finish" ${(!allSeen || !gradedAll) ? 'disabled' : ''}>${t('finishStudy')}</button>`;
+    /* The last card carries its own Finish inside the card, in the scrolling flow, with no fixed bar:
+       on a phone a fixed bar can sit under the browser's own toolbar and never take a tap. */
+    const inCard = last ? `<div class="card-finish">${finishB}${(!allSeen || !gradedAll) ? `<p class="muted sm">${t('mustAnswer')}</p>` : ''}${i > 0 ? `<div class="card-back">${prevA}</div>` : ''}</div>` : '';
+    const foot = last ? ''
+      : `${i > 0 ? prevA : '<span></span>'}${needs ? `<button class="btn primary" type="button" disabled>${t('mustAnswer')}</button>` : `<a class="btn primary" href="#/session/${EL.SKEY}/lecture/${i + 1}"><span>${t('next')}</span>${icon('right', 'flip')}</a>`}`;
     /* the card itself is English content: it stays left to right even when the interface is Arabic */
-    return EL.shell('lecture', `<p class="eyebrow">${t('cardOf', { a: i + 1, b: cards.length })}</p><div class="lec-body" dir="ltr" lang="en">${studyCard(c)}${c.noteSrc ? `<p class="muted xs">${esc(L(c.noteSrc))}</p>` : ''}${c.note ? `<p class="muted xs">${esc(L(c.note))}</p>` : ''}</div>`, foot, (i + 1) / cards.length);
+    return EL.shell('lecture', `<p class="eyebrow">${t('cardOf', { a: i + 1, b: cards.length })}</p><div class="lec-body" dir="ltr" lang="en">${studyCard(c)}${c.noteSrc ? `<p class="muted xs">${esc(L(c.noteSrc))}</p>` : ''}${c.note ? `<p class="muted xs">${esc(L(c.note))}</p>` : ''}${inCard}</div>`, foot, (i + 1) / cards.length);
   };
 
   /* ---------- LISTENING ---------- */
@@ -514,7 +518,9 @@
     const fwd = ready
       ? (last ? `<button class="btn primary" type="button" data-act="story-finish">${t('finish')}</button>` : `<a class="btn primary" href="#/session/${EL.SKEY}/story/${parts[k + 1].id}"><span>${t('next')}</span>${icon('right', 'flip')}</a>`)
       : `<button class="btn primary off" type="button" data-act="locked" data-msg="${esc(watched ? t('mustAnswer') : t('storyWatchFirst'))}"><span>${t('next')}</span>${icon('right', 'flip')}</button>`;
-    return EL.shell('story', inner, back + fwd, (k + 1) / parts.length);
+    /* the last part finishes from inside the page, not from a fixed bar, for the same phone reason as the lecture */
+    const innerLast = last ? inner + `<div class="card-finish">${fwd}${k > 0 ? `<div class="card-back">${back}</div>` : ''}</div>` : inner;
+    return EL.shell('story', innerLast, last ? '' : back + fwd, (k + 1) / parts.length);
   };
   EL.storyTick = (v, id) => { if (v && v.duration && v.currentTime >= v.duration - 0.6) EL.storyEnded(id); };
   EL.storyEnded = (id) => {
