@@ -31,32 +31,38 @@ window.STUDY = [
       { k: { en: 'The words', ar: 'الكلمات' }, v: { en: 'The classroom words, the sounds a d g l p s, and the words for talking about a school', ar: 'كلمات الفصل، وأصوات a d g l p s، وكلمات نتكلم بها عن المدرسة' } },
       { k: { en: 'To finish', ar: 'لتنهي' }, v: { en: 'Do every part in order, and say your answers out loud', ar: 'أنجز كل جزء بالترتيب، وقُل إجاباتك بصوت عالٍ' } },
       { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, then the story', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم الكتابة، ثم التحدث، ثم التظليل، ثم القصة' } }
+    ],
+    rulesTitle: { en: 'Three things to remember', ar: 'ثلاثة أشياء تذكّرها' },
+    rules: [
+      { en: 'A part does not open until the part before it is finished.', ar: 'لا يُفتح جزء قبل إنهاء الجزء الذي قبله.' },
+      { en: 'Every answer shows the reason after you choose.', ar: 'كل إجابة تُظهر السبب بعد اختيارك.' },
+      { en: 'Nothing here is timed. Take the time you need.', ar: 'لا شيء هنا محدد بوقت. خُذ وقتك.' }
     ] },
 
   { id: 'things1', type: 'phrases', src: 'book',
     title: { en: 'In the classroom (1)', ar: 'في الفصل (1)' },
-    lead: { en: 'Seven things in a classroom. Point at each one as you say it.', ar: 'سبعة أشياء في الفصل. أشِر إلى كل واحد وأنت تقوله.' },
-    rows: [
-      { q: 'classroom', a: 'فصل' },
-      { q: 'table', a: 'طاولة' },
-      { q: 'chair', a: 'كرسي' },
-      { q: 'computer', a: 'كمبيوتر' },
-      { q: 'board', a: 'سبورة' },
-      { q: 'peg', a: 'علاقة' },
-      { q: 'pencil case', a: 'مقلمة' }
+    lead: { en: 'Seven things in a classroom. Tap each one to hear it, and point at it as you say it.', ar: 'سبعة أشياء في الفصل. المس كل واحد لتسمعه، وأشِر إليه وأنت تقوله.' },
+    items: [
+      { en: 'classroom', ar: 'فصل' },
+      { en: 'table', ar: 'طاولة' },
+      { en: 'chair', ar: 'كرسي' },
+      { en: 'computer', ar: 'كمبيوتر' },
+      { en: 'board', ar: 'سبورة' },
+      { en: 'peg', ar: 'علاقة' },
+      { en: 'pencil case', ar: 'مقلمة' }
     ] },
 
   { id: 'things2', type: 'phrases', src: 'book',
     title: { en: 'In the classroom (2)', ar: 'في الفصل (2)' },
     lead: { en: 'Seven more. Say each word twice, then say one sentence with it.', ar: 'سبعة أخرى. قُل كل كلمة مرتين، ثم قُل جملة بها.' },
-    rows: [
-      { q: 'poster', a: 'ملصق' },
-      { q: 'picture', a: 'صورة' },
-      { q: 'drawer', a: 'درج' },
-      { q: 'cupboard', a: 'خزانة' },
-      { q: 'CD player', a: 'مشغل أقراص' },
-      { q: 'door', a: 'باب' },
-      { q: 'window', a: 'شباك' }
+    items: [
+      { en: 'poster', ar: 'ملصق' },
+      { en: 'picture', ar: 'صورة' },
+      { en: 'drawer', ar: 'درج' },
+      { en: 'cupboard', ar: 'خزانة' },
+      { en: 'CD player', ar: 'مشغل أقراص' },
+      { en: 'door', ar: 'باب' },
+      { en: 'window', ar: 'شباك' }
     ] },
 
   { id: 'this', type: 'grammar', src: 'book',
@@ -76,45 +82,38 @@ window.STUDY = [
 
   { id: 'song', type: 'phrases', src: 'book',
     title: { en: 'The song: What\'s in the classroom?', ar: 'الأغنية: ماذا في الفصل؟' },
-    lead: { en: 'The book\'s own recording of this song plays in the listening part.', ar: 'تسجيل الكتاب لهذه الأغنية يُشغَّل في جزء الاستماع.' },
-    rows: [
-      { q: 'What\'s in the classroom? Let\'s have a look!', a: 'ماذا في الفصل؟ لنلقِ نظرة!' },
-      { q: 'Posters and pictures, and work in a book.', a: 'ملصقات وصور، وعمل في كتاب.' },
-      { q: 'What\'s in the classroom? What can you see?', a: 'ماذا في الفصل؟ ماذا ترى؟' },
-      { q: 'Drawers and a cupboard for you and for me.', a: 'أدراج وخزانة لك ولي.' },
-      { q: 'What\'s in the classroom? What\'s over there?', a: 'ماذا في الفصل؟ ماذا هناك؟' },
-      { q: 'A door and a window, a table and chair.', a: 'باب وشباك، وطاولة وكرسي.' }
+    lead: { en: 'The book\'s own recording of this song plays in the listening part. Tap a line to hear it now.', ar: 'تسجيل الكتاب لهذه الأغنية يُشغَّل في جزء الاستماع. المس سطراً لتسمعه الآن.' },
+    items: [
+      { en: 'What\'s in the classroom? Let\'s have a look!', ar: 'ماذا في الفصل؟ لنلقِ نظرة!' },
+      { en: 'Posters and pictures, and work in a book.', ar: 'ملصقات وصور، وعمل في كتاب.' },
+      { en: 'What\'s in the classroom? What can you see?', ar: 'ماذا في الفصل؟ ماذا ترى؟' },
+      { en: 'Drawers and a cupboard for you and for me.', ar: 'أدراج وخزانة لك ولي.' },
+      { en: 'What\'s in the classroom? What\'s over there?', ar: 'ماذا في الفصل؟ ماذا هناك؟' },
+      { en: 'A door and a window, a table and chair.', ar: 'باب وشباك، وطاولة وكرسي.' }
     ] },
 
   { id: 'phonics', type: 'phrases', src: 'book',
     title: { en: 'The sounds: a, d, g, l, p, s', ar: 'الأصوات: a, d, g, l, p, s' },
     lead: { en: 'Say the sound, then the word. The sound is the first sound of the word.', ar: 'قُل الصوت، ثم الكلمة. الصوت هو أول صوت في الكلمة.' },
-    rows: [
-      { q: 'a — apple', a: 'a — تفاحة' },
-      { q: 'd — dog', a: 'd — كلب' },
-      { q: 'g — goat', a: 'g — عنزة' },
-      { q: 'l — lion', a: 'l — أسد' },
-      { q: 'p — pen', a: 'p — قلم' },
-      { q: 's — sofa', a: 's — كنبة' }
-    ],
-    rules: [
-      { en: 'Listen for the first sound, not the letter\'s name.', ar: 'استمع لأول صوت، لا لاسم الحرف.' },
-      { en: 'Say the chant: Come and play this game with me. Close your eyes and count to ten.', ar: 'قُل الأنشودة: Come and play this game with me. Close your eyes and count to ten.' }
+    items: [
+      { en: 'a — apple', ar: 'a — تفاحة' },
+      { en: 'd — dog', ar: 'd — كلب' },
+      { en: 'g — goat', ar: 'g — عنزة' },
+      { en: 'l — lion', ar: 'l — أسد' },
+      { en: 'p — pen', ar: 'p — قلم' },
+      { en: 's — sofa', ar: 's — كنبة' }
     ] },
 
   { id: 'school', type: 'phrases', src: 'book',
     title: { en: 'Talking about a school', ar: 'نتكلم عن مدرسة' },
     lead: { en: 'The words we use to describe a school and a classroom.', ar: 'الكلمات التي نستخدمها لوصف مدرسة وفصل.' },
-    rows: [
-      { q: 'Our classroom is upstairs.', a: 'فصلنا في الطابق العلوي.' },
-      { q: 'It is very big and bright.', a: 'إنه كبير ومضيء جداً.' },
-      { q: 'I am in class 3C.', a: 'أنا في فصل 3C.' },
-      { q: 'How many girls are there?', a: 'كم عدد البنات؟' },
-      { q: 'What colour is his hair?', a: 'ما لون شعره؟' },
-      { q: 'My name\'s Peter. I go to Orange Park School.', a: 'اسمي بيتر. أذهب إلى مدرسة أورانج بارك.' }
-    ],
-    rules: [
-      { en: 'A sentence starts with a capital letter, and so does a name.', ar: 'الجملة تبدأ بحرف كبير، وكذلك الاسم.' }
+    items: [
+      { en: 'Our classroom is upstairs.', ar: 'فصلنا في الطابق العلوي.' },
+      { en: 'It is very big and bright.', ar: 'إنه كبير ومضيء جداً.' },
+      { en: 'I am in class 3C.', ar: 'أنا في فصل 3C.' },
+      { en: 'How many girls are there?', ar: 'كم عدد البنات؟' },
+      { en: 'What colour is his hair?', ar: 'ما لون شعره؟' },
+      { en: 'My name\'s Peter. I go to Orange Park School.', ar: 'اسمي بيتر. أذهب إلى مدرسة أورانج بارك.' }
     ] },
 
   { id: 'today', type: 'how', src: 'auth',
@@ -125,6 +124,12 @@ window.STUDY = [
       { k: { en: '4 and 5', ar: '4 و5' }, v: { en: 'Reading and writing: a boy describes his classroom, then you describe yours', ar: 'القراءة والكتابة: ولد يصف فصله، ثم تصف أنت فصلك' } },
       { k: { en: '6 and 7', ar: '6 و7' }, v: { en: 'Speaking and shadowing: count the things, then say the song lines', ar: 'التحدث والتظليل: عُدّ الأشياء، ثم قُل سطور الأغنية' } },
       { k: { en: '8', ar: '8' }, v: { en: 'Preparation, then the story', ar: 'التحضير، ثم القصة' } }
+    ],
+    rulesTitle: { en: 'Before you start', ar: 'قبل أن تبدأ' },
+    rules: [
+      { en: 'Say every English sentence out loud, even the short ones.', ar: 'قُل كل جملة إنجليزية بصوت عالٍ، حتى القصيرة.' },
+      { en: 'If an answer is wrong, read the reason, then try the next one.', ar: 'إذا كانت الإجابة خطأ، اقرأ السبب، ثم تابع.' },
+      { en: 'The story is the last part. It waits for you.', ar: 'القصة هي الجزء الأخير. إنها تنتظرك.' }
     ] }
 ];
 
