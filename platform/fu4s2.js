@@ -55,7 +55,7 @@ window.STORY = {
   parts: [
     {
       id: 'p1', session: 1, file: 'story-p1.mp4', poster: 'story-p1.jpg',
-      line: { en: 'Part one: Mansour and the girl with brown eyes', ar: 'الجزء الأول: منصور والبنت ذات العيون البنية' },
+      line: { en: 'The girl with brown eyes', ar: 'البنت ذات العيون البنية' },
       qs: [
         { id: 'p1q1', q: 'What does Mansour come to sell?', o: ['Watermelons', 'Flowers', 'Bread', 'Clothes'], a: 0,
           why: { en: 'The story says "Mansour comes to sell watermelons."', ar: 'القصة تقول "Mansour comes to sell watermelons."' } },
@@ -70,7 +70,7 @@ window.STORY = {
       ]
     },
     { id: 'p2', session: 2, file: 'story-p2.mp4', poster: 'story-p2.jpg',
-      line: { en: 'Part two: twenty coins and five hundred', ar: 'الجزء الثاني: عشرين قرش وخمسمية' },
+      line: { en: 'Five hundred coins', ar: 'خمسمائة عملة' },
       qs: [
         { id: 'p2q1', q: 'Does Marissa\'s father like Mansour?', o: ['Yes, he does.', 'No, he doesn\'t.', 'He is angry with him.', 'The story does not say.'], a: 0,
           why: { en: 'The story says "Marissa\'s father likes Mansour."', ar: 'القصة تقول "Marissa\'s father likes Mansour."' } },
@@ -84,7 +84,7 @@ window.STORY = {
           why: { en: 'He thinks "My rich uncle! Perhaps he can give me some money."', ar: 'يفكر "My rich uncle! Perhaps he can give me some money."' } }
       ] },
     { id: 'p3', session: 3, file: 'story-p3.mp4', poster: 'story-p3.jpg',
-      line: { en: 'Part three: the old house and the white donkey', ar: 'الجزء الثالث: البيت القديم والحمار الأبيض' },
+      line: { en: 'Poor donkey', ar: 'مسكين يا حمار' },
       qs: [
         { id: 'p3q1', q: 'What does the uncle\'s house look like?', o: ['Old and broken', 'New and big', 'Small and new', 'White and clean'], a: 0,
           why: { en: 'The story says "Everything is old." and "Everything is broken."', ar: 'القصة تقول "Everything is old." و"Everything is broken."' } },
@@ -98,7 +98,7 @@ window.STORY = {
           why: { en: 'The story says "Then it scratches the ground with one foot."', ar: 'القصة تقول "Then it scratches the ground with one foot."' } }
       ] },
     { id: 'p4', session: 4, file: 'story-p4.mp4', poster: 'story-p4.jpg',
-      line: { en: 'Part four: the uncle who cannot remember', ar: 'الجزء الرابع: العم الذي لا يتذكر' },
+      line: { en: 'I can\'t remember', ar: 'لا أتذكر' },
       qs: [
         { id: 'p4q1', q: 'How does Mansour\'s uncle look?', o: ['Thin and sad', 'Big and strong', 'Young and happy', 'Tall and rich'], a: 0,
           why: { en: 'The story says "He looks thin and sad."', ar: 'القصة تقول "He looks thin and sad."' } },
@@ -112,7 +112,7 @@ window.STORY = {
           why: { en: 'He says "Tomorrow I must sell my donkey."', ar: 'يقول "Tomorrow I must sell my donkey."' } }
       ] },
     { id: 'p5', session: 5, file: 'story-p5.mp4', poster: 'story-p5.jpg',
-      line: { en: 'Part five: nobody wants the donkey', ar: 'الجزء الخامس: لا أحد يريد الحمار' },
+      line: { en: 'You are a good boy', ar: 'أنت ولد طيب' },
       qs: [
         { id: 'p5q1', q: 'Where do Mansour and his uncle go the next day?', o: ['Into town', 'To Marissa\'s house', 'To Mansour\'s home', 'To the school'], a: 0,
           why: { en: 'The story says "So the next day they walk into town."', ar: 'القصة تقول "So the next day they walk into town."' } },
@@ -126,7 +126,7 @@ window.STORY = {
           why: { en: 'They say "Your uncle is dead!"', ar: 'يقولان "Your uncle is dead!"' } }
       ] },
     { id: 'p6', session: 6, file: 'story-p6.mp4', poster: 'story-p6.jpg',
-      line: { en: 'Part six: the donkey scratches the ground', ar: 'الجزء السادس: الحمار يحكّ الأرض' },
+      line: { en: 'Are you telling me something?', ar: 'هل تخبرني بشيء؟' },
       qs: [
         { id: 'p6q1', q: 'Who does Mansour think about on the way?', o: ['Marissa', 'His uncle', 'His mother', 'The farmer'], a: 0,
           why: { en: 'The story says "Mansour thinks about Marissa."', ar: 'القصة تقول "Mansour thinks about Marissa."' } },
@@ -140,7 +140,7 @@ window.STORY = {
           why: { en: 'The story says "At last they come to the house."', ar: 'القصة تقول "At last they come to the house."' } }
       ] },
     { id: 'p7', session: 7, file: 'story-p7.mp4', poster: 'story-p7.jpg',
-      line: { en: 'Part seven: the box in the ground', ar: 'الجزء السابع: الصندوق في الأرض' },
+      line: { en: 'The box in the ground', ar: 'الصندوق في الأرض' },
       qs: [
         { id: 'p7q1', q: 'What does Mansour dig with?', o: ['An old spade', 'His hands', 'A stick', 'A knife'], a: 0,
           why: { en: 'The story says "There is an old spade by the house."', ar: 'القصة تقول "There is an old spade by the house."' } },
