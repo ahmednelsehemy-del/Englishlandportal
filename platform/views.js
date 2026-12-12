@@ -484,7 +484,9 @@
     if (!S2 || !S2.parts || !S2.parts.length) {
       return EL.shell('story', `<p class="eyebrow">${stageOf('story')}</p><h1>${t('st_story')}</h1><p class="lead">${t('storySoon')}</p>`, '');
     }
-    const parts = S2.parts;
+    /* a student sees only the part that belongs to the session they are in; the other parts are not in
+       the list at all, so nothing to scroll past and no part to peek at ahead of their class */
+    const parts = S2.parts.filter((x) => !x.session || x.session === EL.SKEY);
     const LP = (x) => (x == null ? '' : typeof x === 'string' ? x : (EL.S.lang === 'ar' && x.ar ? x.ar : x.en || ''));
     st.watched = st.watched || []; st.ans = st.ans || {};
     const found = parts.findIndex((x) => x.id === sub);
