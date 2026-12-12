@@ -351,16 +351,20 @@ window.LISTEN = {
   ],
   dlg: {
     tts: true,
+    /* the recorded conversation, once it is in the repo: the same eight lines, in order, with
+       each line's own start and end inside the file. If the file is missing, the device voice
+       below keeps working and nothing breaks. */
+    audio: 'audio/fu4s1-gate.mp3',
     note: { en: 'Hana and Omar meet at the school gate. Play it twice before the questions.', ar: '\u0647\u0646\u0627 \u0648\u0639\u0645\u0631 \u064a\u0644\u062a\u0642\u064a\u0627\u0646 \u0639\u0646\u062f \u0628\u0627\u0628 \u0627\u0644\u0645\u062f\u0631\u0633\u0629. \u0634\u063a\u0651\u0644\u0647\u0627 \u0645\u0631\u062a\u064a\u0646 \u0642\u0628\u0644 \u0627\u0644\u0623\u0633\u0626\u0644\u0629.' },
     lines: [
-      { id: 'l1', who: 'Hana', text: 'Hello, Omar! I\'ve got a new bag.' },
-      { id: 'l2', who: 'Omar', text: 'A new bag? What colour is it?' },
-      { id: 'l3', who: 'Hana', text: 'It\'s blue. Look! My books are in it.' },
-      { id: 'l4', who: 'Omar', text: 'I\'ve got a big bag too. My football is in my bag.' },
-      { id: 'l5', who: 'Hana', text: 'Where\'s your sister? Is she at home?' },
-      { id: 'l6', who: 'Omar', text: 'No, she isn\'t. She\'s under the tree. She\'s got a small red bag.' },
-      { id: 'l7', who: 'Hana', text: 'Your sister is funny! Where\'s my bag now?' },
-      { id: 'l8', who: 'Omar', text: 'It\'s on the chair! Your bag is on the chair.' }
+      { id: 'l1', who: 'Hana', text: 'Hello, Omar! I\'ve got a new bag.', start: 0.00, end: 3.21 },
+      { id: 'l2', who: 'Omar', text: 'A new bag? What colour is it?', start: 4.49, end: 6.72 },
+      { id: 'l3', who: 'Hana', text: 'It\'s blue. Look! My books are in it.', start: 7.98, end: 11.33 },
+      { id: 'l4', who: 'Omar', text: 'I\'ve got a big bag too. My football is in my bag.', start: 12.60, end: 16.22 },
+      { id: 'l5', who: 'Hana', text: 'Where\'s your sister? Is she at home?', start: 17.48, end: 19.95 },
+      { id: 'l6', who: 'Omar', text: 'No, she isn\'t. She\'s under the tree. She\'s got a small red bag.', start: 21.21, end: 26.24 },
+      { id: 'l7', who: 'Hana', text: 'Your sister is funny! Where\'s my bag now?', start: 27.51, end: 30.67 },
+      { id: 'l8', who: 'Omar', text: 'It\'s on the chair! Your bag is on the chair.', start: 31.98, end: 34.78 }
     ]
   },
   qs: [
