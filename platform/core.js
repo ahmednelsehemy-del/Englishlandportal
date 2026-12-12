@@ -443,9 +443,17 @@
        once, where it is always the same element the taps play */
     if (!a._stopWired) {
       a._stopWired = true;
-      a.addEventListener('timeupdate', () => { if (a._stopAt != null && a.currentTime >= a._stopAt) { a.pause(); a._stopAt = null; } });
+      a.addEventListener('timeupdate', () => {
+        /* the stop point is armed only once the seek has landed on the line, so a position left
+           over from the previous line can never pause the new one before it starts */
+        if (a._armEnd != null && Math.abs(a.currentTime - a._armFrom) < 0.5) { a._stopAt = a._armEnd; a._armEnd = null; }
+        if (a._stopAt != null && a.currentTime >= a._stopAt) { a.pause(); a._stopAt = null; }
+      });
     }
-    a._stopAt = (end == null ? null : end);
+    a._stopAt = null;
+    a._armFrom = from || 0;
+    a._armEnd = (end == null ? null : end);
+    if (end != null) a.addEventListener('seeked', function armed() { a.removeEventListener('seeked', armed); if (a._armEnd != null) { a._stopAt = a._armEnd; a._armEnd = null; } }, { once: true });
     let fell = false;
     const fail = () => { if (fell) return; fell = true; EL.dlgBroken = true; if (onFail) { try { onFail(); } catch (e) {} } };
     a.addEventListener('error', fail, { once: true });
