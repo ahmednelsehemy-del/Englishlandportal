@@ -57,16 +57,16 @@ window.STORY = {
       id: 'p1', file: 'story-p1.mp4', poster: 'story-p1.jpg',
       line: { en: 'Part one: Mansour and the twenty coins', ar: 'الجزء الأول: منصور والعشرين قرش' },
       qs: [
-        { id: 'p1q1', q: "What is Mansour's father asking him about?", o: ['A horse', 'Water', 'Money', 'Food'], a: 2,
-          why: { en: 'His father stands in the doorway of the house and asks him about money.', ar: 'أبوه واقف على باب البيت ويسأله عن الفلوس.' } },
-        { id: 'p1q2', q: 'What does Mansour offer his father?', o: ['A bag of gold', 'His twenty coins', 'Nothing at all', 'His shoes'], a: 1,
-          why: { en: 'Mansour offers his father the twenty coins he has.', ar: 'منصور يعرض على أبوه العشرين قرش اللي معاه.' } },
-        { id: 'p1q3', q: 'How much does his father tell him to come back with?', o: ['Twenty', 'Fifty', 'Five hundred', 'Five'], a: 2,
-          why: { en: 'He tells Mansour to come back with five hundred to marry Marissa.', ar: 'يقول له ارجع بخمسمية عشان تتجوز مريسة.' } },
-        { id: 'p1q4', q: 'Where does Mansour walk?', o: ['To the market', 'To the sea', "To Marissa's house", 'Into the desert'], a: 3,
-          why: { en: 'Mansour leaves the house and walks into the desert.', ar: 'منصور يسيب البيت ويمشي في الصحراء.' } },
-        { id: 'p1q5', q: 'Who does Mansour remember in the desert?', o: ['His teacher', 'His rich uncle', 'His brother', 'His mother'], a: 1,
-          why: { en: 'He remembers his rich uncle, and sets off for his uncle\'s house.', ar: 'يفتكر عمه الغني، ويقرر يروح بيت عمه.' } }
+        { id: 'p1q1', q: 'What does Mansour come to sell?', o: ['Watermelons', 'Flowers', 'Clothes', 'Bread'], a: 0,
+          why: { en: 'The story says "Mansour comes to sell watermelons."', ar: 'القصة تقول "Mansour comes to sell watermelons."' } },
+        { id: 'p1q2', q: 'What colour are the watermelons?', o: ['Green', 'Red', 'Yellow', 'Brown'], a: 0,
+          why: { en: 'The story says "Big green watermelons!"', ar: 'القصة تقول "Big green watermelons!"' } },
+        { id: 'p1q3', q: 'What is the girl\'s name?', o: ['Marissa', 'Nour', 'Hana', 'Salma'], a: 0,
+          why: { en: 'The story says "The girl\'s name is Marissa."', ar: 'القصة تقول إن اسم البنت مريسة.' } },
+        { id: 'p1q4', q: 'Where does Mansour go the next day?', o: ['To Marissa\'s house', 'To the market', 'To the sea', 'To his uncle\'s house'], a: 0,
+          why: { en: 'The story says "The next day, Mansour goes to Marissa\'s house."', ar: 'القصة تقول "The next day, Mansour goes to Marissa\'s house."' } },
+        { id: 'p1q5', q: 'Who opens the door?', o: ['Marissa\'s father', 'Marissa', 'Mansour\'s mother', 'Marissa\'s brother'], a: 0,
+          why: { en: 'The story says "Marissa\'s father opens the door."', ar: 'القصة تقول إن أبا مريسة هو الذي فتح الباب.' } }
       ]
     },
     { id: 'p2', file: 'story-p2.mp4', poster: 'story-p2.jpg' },
