@@ -588,3 +588,10 @@ button,.btn,.opt,.chip,.srow{touch-action:manipulation}
 
 /* a plain word to the child when the sentence is about himself: Arabic, his own register, above the picture */
 .q-cue{margin:0 0 10px;padding:10px 14px;border-radius:12px;background:#fff4d6;border:1px solid #e8c56a;color:#5b4300;font-size:16px;line-height:1.5;font-weight:600;text-align:right}
+
+/* a finish control that lives inside the card, in the scrolling flow:
+   a fixed bar can sit under a phone's own bottom toolbar and never take the tap */
+.card-finish{margin:26px 0 6px;display:flex;flex-direction:column;gap:10px}
+.card-finish .btn{width:100%;min-height:54px}
+.card-finish .card-back{margin-top:4px}
+.card-finish .card-back .btn{min-height:46px;font-weight:500}
