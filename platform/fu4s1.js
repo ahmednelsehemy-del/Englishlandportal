@@ -135,6 +135,7 @@ window.STUDY = [
   { id: 'comic', type: 'pics', src: 'book',
     title: { en: 'The video tour: six pictures', ar: '\u062c\u0648\u0644\u0629 \u0627\u0644\u0641\u064a\u062f\u064a\u0648: \u0633\u062a \u0635\u0648\u0631' },
     lead: { en: 'Rosy films her family. Look at each picture and read its line aloud, in order.', ar: '\u0631\u0648\u0632\u064a \u062a\u0635\u0648\u0651\u0631 \u0639\u0627\u0626\u0644\u062a\u0647\u0627. \u0627\u0646\u0638\u0631 \u0644\u0643\u0644 \u0635\u0648\u0631\u0629 \u0648\u0627\u0642\u0631\u0623 \u0633\u0637\u0631\u0647\u0627 \u0628\u0635\u0648\u062a \u0639\u0627\u0644\u064d\u060c \u0628\u0627\u0644\u062a\u0631\u062a\u064a\u0628.' },
+    audio: 'fu4s1-story.mp3', /* the book's own track 02: the six panels read aloud, in order */
     figs: [
       { img: 'fu4s1-comic-1.jpg', cap: { en: '1. Hello. My name\'s Rosy. I\'ve got brown hair.', ar: '1. \u0645\u0631\u062d\u0628\u0627\u064b. \u0627\u0633\u0645\u064a \u0631\u0648\u0632\u064a. \u0639\u0646\u062f\u064a \u0634\u0639\u0631 \u0628\u0646\u064a.' } },
       { img: 'fu4s1-comic-2.jpg', cap: { en: '2. This is my cousin, Tim. He\'s got green eyes.', ar: '2. \u0647\u0630\u0627 \u0627\u0628\u0646 \u0639\u0645\u064a \u062a\u064a\u0645. \u0639\u0646\u062f\u0647 \u0639\u064a\u0648\u0646 \u062e\u0636\u0631\u0627\u0621.' } },
