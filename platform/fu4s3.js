@@ -318,6 +318,7 @@ window.SPEAKING = {
 /* ---------- SHADOWING: the song, line by line ---------- */
 window.SHADOW = {
   minTakes: 1,
+  audio: 'fu4s3-song.mp3',
   src: { en: 'The lines of the book\'s song. The recording of the whole song plays in the listening part; here each line is spoken by the device voice so you can copy it slowly.', ar: 'سطور أغنية الكتاب. تسجيل الأغنية كاملة يُشغَّل في جزء الاستماع؛ وهنا يُقرأ كل سطر بصوت الجهاز لتقلّده ببطء.' },
   lines: [
     { id: 'l1', who: 'Song', text: 'What\'s in the classroom? What\'s in the classroom?' },
