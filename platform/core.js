@@ -187,6 +187,7 @@
   EL.stageDone = stageDone; EL.approvalStatus = approvalStatus;
   EL.stageStatus = (id) => {
     if (stageDone(id)) return 'done';
+    if (id === 'story') return 'open'; /* DEMO: the story opens without the other nine parts. Delete this line to put the order back. */
     const i = STAGES.indexOf(id);
     for (let j = 0; j < i; j++) if (!stageDone(STAGES[j])) return 'locked';
     return 'open';
