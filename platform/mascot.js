@@ -91,7 +91,7 @@
     preparedS2: [['إنت جاهز. الأستاذ هيفتح الجلسة قبل الحصة، وأنا هصحّيك.', 'You are ready. Your teacher opens it before class and I will wake up.']],
     study: [['دي أول خطوة. اقرا براحة، وكل كلمة تقولها بصوت عالي.', 'First step. Read slowly and say each word out loud.']],
     practice: [['٢٤ سؤال في مواقف مختلفة. الإجابات بتظهر بعد ما تبعت، ومعاها السبب بتاع كل غلطة.', '24 questions in different situations. You see the key and the reason after you submit.']],
-    reading: [['اقرا النص مرة واحدة براحة. الأسئلة عايزة تفكير، مش نسخ من النص.', 'Read once, slowly. The questions need thinking, not copying.']],
+    reading: [['اقرا النص مرة واحدة براحة. الأسئلة كلها من النص، وهتشوف الإجابة بعد ما تبعت.', 'Read once, slowly. Every answer is in the text, and you see it after you submit.']],
     writing: [['خمس جمل بس. ابدأ بأي جملة، والتظبيط بعدين.', 'Just five sentences. Start with any sentence, fix later.']],
     speaking: [['دقيقة لكل سؤال. لو وقفت، قول أي حاجة تانية. المهم تفضل تتكلم.', 'One minute each. If you stop, say anything else. Keep talking.']],
     shadowing: [['قول الجملة مع الصوت، زي ما بتغني مع أغنية. وبعدين اسمع نفسك.', 'Say the line with the voice, like singing along. Then listen to yourself.']],
