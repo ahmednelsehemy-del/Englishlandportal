@@ -421,6 +421,8 @@
       const ps = document.querySelectorAll('.cmp .player'); if (ps.length === 2) { const [m, y] = ps; m._audio.currentTime = 0; y._audio.currentTime = 0; m.addEventListener('plended', () => y._audio.play(), { once: true }); m._audio.play(); }
     }
     else if (d.shfinish) { if (window.SHADOW.lines.every((l) => (st.shadowing.takes[l.id] || 0) >= window.SHADOW.minTakes)) { EL.complete('shadowing'); location.hash = EL.SP + ''; EL.render(); } }
+    /* the child taps Try again on a part that has not reached the sheet */
+    else if (d.act === 'queue-retry') { API.retryAll(); EL.toast(t('savingNow')); EL.render(); return; }
     /* story */
     else if (d.act === 'story-watched') { const s2 = st.story; s2.watched = s2.watched || []; if (s2.watched.indexOf(d.p) < 0) { s2.watched.push(d.p); EL.save(); EL.render(); } }
     else if (d.act === 'story-finish') { const S2 = window.STORY; if (S2 && S2.parts && S2.parts.every((x) => (st.story.watched || []).indexOf(x.id) >= 0)) { EL.complete('story'); location.hash = EL.SP + ''; EL.render(); } }
