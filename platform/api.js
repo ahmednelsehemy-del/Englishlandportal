@@ -103,7 +103,20 @@
   /* ---------- the write queue ---------- */
   const queue = () => read(QK, []);
   const setQueue = (q) => { write(QK, q); changed(); };
-  API.pending = () => queue().length;
+  /* a write is only finished when the sheet said so: until then the part shows as pending, and if it
+     keeps failing the child is told in plain words instead of the part quietly reading as done */
+  const MAX_TRIES = 6;
+  const ACK = 'el-plat-acks-v1';
+  API.MAX_TRIES = MAX_TRIES;
+  API.pending = () => queue().filter((x) => !x.savedAt).length;
+  API.queue = () => queue();
+  API.stateOf = (lecture, stage) => {
+    const item = queue().find((x) => x.key === [lecture, stage].join('|'));
+    if (!item) return 'saved';
+    return (item.tries || 0) >= MAX_TRIES ? 'failed' : 'pending';
+  };
+  API.failed = () => queue().filter((x) => !x.savedAt && (x.tries || 0) >= MAX_TRIES);
+  API.retryAll = () => { const q = queue().map((x) => { if (!x.savedAt) { x.tries = 0; x.error = ''; } return x; }); setQueue(q); API.flush(); };
 
   const bodyFor = (t) => {
     const a = API.auth();
@@ -125,50 +138,67 @@
     const body = bodyFor(t);
     if (!body) return false;
     const q = queue().filter((x) => x.key !== keyOf(t));
-    q.push({ key: keyOf(t), body: body, tries: 0, at: Date.now() });
+    /* one entry per lecture+stage: a retry replaces the entry instead of piling up, and the sheet
+       keys its own row the same way, so one attempt can only ever produce one row */
+    q.push({ key: keyOf(t), body: body, tries: 0, at: Date.now(), savedAt: 0, error: '' });
     setQueue(q);
     API.flush();
     return true;
   };
 
-  let flushing = false, timer = null;
+  /* the lock is a timestamp, not a flag: a flush that dies half way can never leave the queue stuck */
+  let flushingSince = 0;
+  const saveAck = (key) => { try { const m = read(ACK, {}); m[key] = Date.now(); write(ACK, m); } catch (e) {} };
   API.flush = async () => {
-    if (flushing || !navigator.onLine) return;
-    const q = queue();
-    if (!q.length) return;
-    flushing = true;
-    let failed = false;
-    for (let i = 0; i < q.length; i++) {
-      const item = q[i];
-      if (item.tries >= 8) continue; /* a permanent failure: kept for the teacher view, not retried forever */
-      try {
-        const out = await API.post(item.body);
-        if (out && out.error && /pass|مرور|ID/.test(String(out.error))) {
-          item.tries = 99; item.error = String(out.error); /* bad credentials: stop, the student must sign in again */
-          failed = true;
-        } else if (out && out.error && /غير معروفة|unknown stage/i.test(String(out.error))) {
-          /* the sheet does not know this stage yet: keep the write, stop retrying it, and let the
-             teacher view show it instead of hammering the endpoint every minute */
-          item.tries = 99; item.error = String(out.error);
-        } else if (out && out.error) {
-          item.tries = (item.tries || 0) + 1; item.error = String(out.error); failed = true;
-        } else {
-          item.done = true;
+    if (flushingSince && Date.now() - flushingSince < 30000) return;
+    flushingSince = Date.now();
+    try {
+      if (!navigator.onLine) return;
+      const snapshot = queue();
+      for (let i = 0; i < snapshot.length; i++) {
+        const item = snapshot[i];
+        if (item.savedAt) continue;
+        if ((item.tries || 0) >= MAX_TRIES) continue; /* kept on screen for the child, never dropped silently */
+        /* a write that needed a retry says so in its row, so the teacher can see it arrived late */
+        if ((item.tries || 0) > 0) {
+          try {
+            const det = JSON.parse(item.body.detail || '{}');
+            det.delayedSeconds = Math.round((Date.now() - (item.at || Date.now())) / 1000);
+            item.body.detail = JSON.stringify(det);
+          } catch (e) {}
         }
-      } catch (e) {
-        item.tries = (item.tries || 0) + 1; failed = true;
+        let out = null, thrown = false;
+        try { out = await API.post(item.body); } catch (e) { thrown = true; }
+        const err = out && out.error ? String(out.error) : '';
+        if (!thrown && !err) {
+          item.savedAt = Date.now(); item.tries = 0; item.error = '';
+          saveAck(item.key);
+        } else if (/pass|مرور|ID/.test(err)) {
+          item.tries = MAX_TRIES; item.error = err; /* the student has to sign in again */
+        } else if (/غير معروفة|unknown stage/i.test(err)) {
+          item.tries = MAX_TRIES; item.error = err;
+        } else {
+          item.tries = (item.tries || 0) + 1;
+          item.error = thrown ? 'no answer from the sheet' : err;
+        }
+        /* write the result of each item straight back, so a reload mid-flush never loses it */
+        const all = queue();
+        const at = all.findIndex((x) => x.key === item.key);
+        if (at >= 0) { all[at] = item; setQueue(all); }
       }
+      setQueue(queue().filter((x) => !x.savedAt));
+    } finally {
+      flushingSince = 0;
     }
-    const keep = queue().filter((x) => { const m = q.find((y) => y.key === x.key); return m ? !m.done : true; });
-    setQueue(keep);
-    flushing = false;
-    clearTimeout(timer);
-    if (failed && keep.length) timer = setTimeout(API.flush, Math.min(60000, 4000 * Math.max(1, keep[0].tries || 1)));
   };
 
+  /* it retries by itself: on load, when the connection comes back, when the tab is looked at again,
+     and on a slow beat while anything is still waiting */
   window.addEventListener('online', () => API.flush());
-  setInterval(() => { if (API.pending() && navigator.onLine) API.flush(); }, 45000);
-  setTimeout(() => API.flush(), 1200);
+  window.addEventListener('focus', () => API.flush());
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') API.flush(); });
+  setInterval(() => { if (API.pending()) API.flush(); }, 20000);
+  setTimeout(() => API.flush(), 800);
 
   /* ---------- release (the teacher opens a lecture by hand) ---------- */
   /* the sheet answers with a list of rows: Course, Lecture, Released. The gate wants one map keyed
