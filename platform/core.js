@@ -183,8 +183,8 @@
 
   /* ---------- gating ---------- */
   const STAGES = window.STAGES;
-  const stageDone = (id) => !!EL.S.stages[id].done || approvalStatus(id) === 'approved' || !!(window.SHELL && SHELL.sheetDone && SHELL.sheetDone(id));
-  const approvalStatus = (id) => { const a = EL.S.approvals.filter((x) => x.stage === id).pop(); return a ? a.status : null; };
+  const stageDone = (id) => !!(EL.S.stages[id] && EL.S.stages[id].done) || approvalStatus(id) === 'approved' || !!(window.SHELL && SHELL.sheetDone && SHELL.sheetDone(id));
+  const approvalStatus = (id) => { const a = (EL.S.approvals || []).filter((x) => x.stage === id).pop(); return a ? a.status : null; };
   EL.stageDone = stageDone; EL.approvalStatus = approvalStatus;
   EL.stageStatus = (id) => {
     if (stageDone(id)) return 'done';
