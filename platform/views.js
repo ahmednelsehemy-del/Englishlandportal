@@ -297,7 +297,8 @@
       <h2 class="h3 sec">${esc(L(c.rulesTitle))}</h2><ol class="rules">${c.rules.map((r) => `<li>${esc(L(r))}</li>`).join('')}</ol>`;
     if (c.type === 'vocab') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><div class="vgrid">${c.items.map((v) => `<figure class="vcard"><img src="${v.img}" alt="" loading="lazy"><figcaption>${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}${en('<small>' + esc(v.ex) + '</small>', 'ex')}</figcaption></figure>`).join('')}</div>${vfBlock(c)}`;
     if (c.type === 'pics') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><div class="pics">${(c.figs || []).map((f) => `<figure class="pic"><img src="${f.img}" alt="" loading="lazy"><figcaption>${esc(L(f.cap))}</figcaption></figure>`).join('')}</div>`;
-    if (c.type === 'phrases') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><ul class="phr">${c.items.map((v) => `<li>${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}</li>`).join('')}</ul>`;
+    /* a word the child can hear: the whole row is the tap target, with the ear as the sign of it */
+    if (c.type === 'phrases') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><ul class="phr phr-say">${c.items.map((v) => `<li><button class="say-line" type="button" data-say="${esc(v.en)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}</span>${icon('ear')}</button></li>`).join('')}</ul>`;
     if (c.type === 'survey') {
       /* the survey is the book's listen-and-tick form: real ticks, graded per question on Check */
       const sv = (S().stages.lecture.survey || {})[c.id] || {}, gr = !!(S().stages.lecture.svGraded || {})[c.id];
@@ -311,7 +312,7 @@
       }).join('')}</div>`;
     }
     if (c.type === 'grammar') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
-      <div class="qa" dir="ltr" lang="en">${c.rows.map((r) => `<div class="qa-r"><div class="q">${esc(r.q)}</div><div class="a">${esc(r.a)}</div></div>`).join('')}</div>
+      <div class="qa" dir="ltr" lang="en">${c.rows.map((r) => `<div class="qa-r"><button class="say-line bare" type="button" data-say="${esc(r.q)}" aria-label="${esc(t('sayIt'))}"><span class="say-t q">${esc(r.q)}</span>${icon('ear')}</button><div class="a">${esc(r.a)}</div></div>`).join('')}</div>
       <ul class="notes">${c.rules.map((r) => `<li>${esc(L(r))}</li>`).join('')}</ul>`;
     /* a single recording on a study card: the book's own song, played where the song belongs */
     if (c.type === 'clip') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
@@ -636,7 +637,8 @@
     const b = e.target.closest('button, [data-lq], [data-flip]');
     if (!b) return;
     const st = S().stages;
-    if (b.dataset.lq) {
+    if (b.dataset.say != null) { EL.say(b.dataset.say, b); }
+    else if (b.dataset.lq) {
       st.study.listen[b.dataset.lq] = +b.dataset.i; EL.save();
       const y = window.scrollY; EL.render(); window.scrollTo(0, y);
     } else if (b.dataset.flip != null) {
