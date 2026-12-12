@@ -344,8 +344,8 @@
     '<a class="icon-btn el-back" href="#/welcome" aria-label="' + esc(t('back')) + '">' + icon('left', 'flip') + '</a>' +
     '<div class="el-login-card"><span class="brand">' + logo() + '</span>' +
     '<h1>' + t('lgH1') + '</h1><p class="muted sm">' + t('lgSub') + '</p>' +
-    '<label class="el-field"><span>' + t('lgId') + '</span><input id="lg-id" type="text" inputmode="text" autocomplete="username" autocapitalize="characters" placeholder="S100" dir="ltr"></label>' +
-    '<label class="el-field"><span>' + t('lgPass') + '</span><input id="lg-pass" type="password" autocomplete="current-password" placeholder="........" dir="ltr"></label>' +
+    '<label class="el-field"><span>' + t('lgId') + '</span><input id="lg-id" type="text" inputmode="text" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" data-lgnorm="1" placeholder="S100" dir="ltr"></label>' +
+    '<label class="el-field"><span>' + t('lgPass') + '</span><input id="lg-pass" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" data-lgnorm="1" placeholder="........" dir="ltr"></label>' +
     '<p class="sh-err" id="lg-err" hidden></p>' +
     '<button class="btn primary lg block" type="button" data-act="signin">' + t('lgGo') + '</button>' +
     '<p class="muted xs">' + t('wlFoot') + '</p></div>' + langBtn() + '</main>';
@@ -703,18 +703,40 @@
   /* ---------- events ---------- */
   const err = (msg) => { const e = document.getElementById('lg-err'); if (e) { e.textContent = msg; e.hidden = false; } };
 
+  /* The sheet holds every ID with a capital first letter. A child should never have to know that,
+     so the field itself is tidied as they type, and the tidied value is what they see and what is sent. */
+  const titleCase = (v) => { const s = String(v == null ? '' : v).trim(); return s ? s.charAt(0).toUpperCase() + s.slice(1).toLowerCase() : ''; };
+  /* an error that says the ID or the password did not match is the only kind a different spelling can fix */
+  const caseFixable = (m) => { const s = String(m || ''); return /ID|كلمة المرور|password/i.test(s) && !/مش مفتوح|لسه مش/.test(s); };
+  document.addEventListener('input', (e) => {
+    const el = e.target && e.target.closest ? e.target.closest('[data-lgnorm]') : null;
+    if (!el) return;
+    const v = el.value, n = titleCase(v);
+    const atEnd = el.selectionStart == null || el.selectionStart === v.length;
+    if (n !== v && atEnd) el.value = n;
+  });
+
   const signIn = async () => {
-    const id = (document.getElementById('lg-id') || {}).value || '';
-    const pass = (document.getElementById('lg-pass') || {}).value || '';
-    if (!id.trim() || !pass) { err(t('lgNeed')); return; }
+    const idEl = document.getElementById('lg-id'), passEl = document.getElementById('lg-pass');
+    const typedId = (idEl || {}).value || '', typedPass = (passEl || {}).value || '';
+    const id = titleCase(typedId), pass = titleCase(typedPass);
+    if (!id || !pass) { err(t('lgNeed')); return; }
+    if (idEl) idEl.value = id; /* the child sees exactly what will be sent */
+    if (passEl) passEl.value = pass;
+    let usedId = id, usedPass = pass;
     const btn = document.querySelector('[data-act="signin"]');
     if (btn) { btn.disabled = true; btn.textContent = '…'; }
     let out;
     try { out = await API.login(id, pass); } catch (e) { out = { error: 'offline' }; }
+    /* if the office ever keeps a capital inside an ID, the exact typed spelling still gets its turn */
+    if (out && out.error && caseFixable(out.error) && (typedId.trim() !== id || typedPass.trim() !== pass)) {
+      try { out = await API.login(typedId.trim(), typedPass.trim()); } catch (e) { out = { error: 'offline' }; }
+      if (out && !out.error) { usedId = typedId.trim(); usedPass = typedPass.trim(); if (idEl) idEl.value = usedId; }
+    }
     if (btn) { btn.disabled = false; btn.textContent = t('lgGo'); }
     if (!out || out.error) { err(out && out.error === 'offline' ? t('netErr') : t('lgErr')); return; }
-    API.rememberPass(String(id).trim(), String(pass).trim());
-    try { sessionStorage.setItem('el-plat-tid', String(id).trim()); } catch (e) {}
+    API.rememberPass(String(usedId).trim(), String(usedPass).trim());
+    try { sessionStorage.setItem('el-plat-tid', String(usedId).trim()); } catch (e) {}
     const a = out.auth;
     SH.go(a.role === 'student' ? '#/home' : '#/teacher');
     API.pullTasks();
