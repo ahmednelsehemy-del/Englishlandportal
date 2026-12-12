@@ -246,7 +246,16 @@ window.LISTEN = {
 window.READING = {
   title: { en: 'Our classroom upstairs', ar: 'فصلنا في الطابق العلوي' },
   pass: 0.6,
-  text: 'My name\'s Omar. I go to Star School.,Our classroom is upstairs. It is very big and bright.,I am in class 3B. There are eleven girls and thirteen boys in my class.,Our teacher is Miss Hana.,On the walls there are posters and pictures.,There is a new computer and a new whiteboard.,Those are my new pegs by the door.,I like my new classroom.',
+  text: [
+    'My name\'s Omar. I go to Star School.',
+    'Our classroom is upstairs. It is very big and bright.',
+    'I am in class 3B. There are eleven girls and thirteen boys in my class.',
+    'Our teacher is Miss Hana.',
+    'On the walls there are posters and pictures.',
+    'There is a new computer and a new whiteboard.',
+    'Those are my new pegs by the door.',
+    'I like my new classroom.'
+  ],
   note: { en: 'Six questions about the text. Every answer is in the text.', ar: 'ستة أسئلة عن النص. كل إجابة موجودة في النص.' },
   qs: [
     { id: 'r1', q: 'Where is Omar\'s classroom?', o: ['Upstairs', 'Downstairs', 'By the door', 'In the playground'], a: 0,
