@@ -708,6 +708,15 @@
   const titleCase = (v) => { const s = String(v == null ? '' : v).trim(); return s ? s.charAt(0).toUpperCase() + s.slice(1).toLowerCase() : ''; };
   /* an error that says the ID or the password did not match is the only kind a different spelling can fix */
   const caseFixable = (m) => { const s = String(m || ''); return /ID|كلمة المرور|password/i.test(s) && !/مش مفتوح|لسه مش/.test(s); };
+  /* the script sometimes answers with a sentence written for the child, such as an account the office
+     has not opened yet. That sentence is shown as it was written; the short credential answers keep
+     the one honest line the app already has. */
+  const serverSays = (m) => {
+    const s = String(m || '').trim();
+    if (!s || s.length < 20) return '';
+    if (/غير موجود|كلمة المرور غير صحيحة|غير معروف/.test(s)) return '';
+    return s;
+  };
   document.addEventListener('input', (e) => {
     const el = e.target && e.target.closest ? e.target.closest('[data-lgnorm]') : null;
     if (!el) return;
@@ -735,7 +744,7 @@
       if (out && !out.error) { usedId = typedId.trim(); usedPass = typedPass.trim(); if (idEl) idEl.value = usedId; }
     }
     if (btn) { btn.disabled = false; btn.textContent = t('lgGo'); }
-    if (!out || out.error) { err(out && out.error === 'offline' ? t('netErr') : t('lgErr')); return; }
+    if (!out || out.error) { err(out && out.error === 'offline' ? t('netErr') : (serverSays(out.error) || t('lgErr'))); return; }
     API.rememberPass(String(usedId).trim(), String(usedPass).trim());
     try { sessionStorage.setItem('el-plat-tid', String(usedId).trim()); } catch (e) {}
     const a = out.auth;
