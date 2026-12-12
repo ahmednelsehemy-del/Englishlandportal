@@ -714,6 +714,7 @@
     const v = el.value, n = titleCase(v);
     const atEnd = el.selectionStart == null || el.selectionStart === v.length;
     if (n !== v && atEnd) el.value = n;
+    const e2 = document.getElementById('lg-err'); if (e2 && !e2.hidden) { e2.hidden = true; e2.textContent = ''; }
   });
 
   const signIn = async () => {
