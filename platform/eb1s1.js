@@ -95,12 +95,28 @@ window.STUDY = [
       { en: 'Can I ask a question?', ar: 'هل يمكنني أن أسأل؟' }
     ] },
 
+  { id: 'intro10', type: 'phrases', src: 'deck',
+    title: { en: 'Introduce yourself in ten sentences', ar: 'عرّف بنفسك في عشر جمل' },
+    lead: { en: 'This is the task from the session file. Fill the blanks with your own information, say all ten sentences out loud, then write them in the writing part.', ar: 'هذا هو التدريب الموجود في ملف الجلسة. املأ الفراغات بمعلوماتك، قُل الجمل العشر بصوت عالٍ، ثم اكتبها في جزء الكتابة.' },
+    items: [
+      { en: 'My name is …', ar: 'اسمي … (اكتب اسمك)' },
+      { en: 'I am … years old.', ar: 'عمري … سنة. (اكتب عمرك بالأرقام الإنجليزية)' },
+      { en: 'I am a student in primary / preparatory / secondary school.', ar: 'أنا طالب في المدرسة الابتدائية / الإعدادية / الثانوية. (اختر مرحلتك)' },
+      { en: 'I am from Egypt.', ar: 'أنا من مصر.' },
+      { en: 'I live in …', ar: 'أسكن في … (اكتب مدينتك أو قريتك)' },
+      { en: 'I have one brother and one sister.', ar: 'عندي أخ واحد وأخت واحدة. (غيّر الأعداد حسب عائلتك)' },
+      { en: 'My favourite food is …', ar: 'طعامي المفضل هو …' },
+      { en: 'I also like …', ar: 'أحب أيضاً … (طعام آخر أو نشاط)' },
+      { en: 'My favourite colour is …', ar: 'لوني المفضل هو …' },
+      { en: 'In my free time, I …', ar: 'في وقت فراغي، أنا … (اقرأ، ألعب كرة القدم، أشاهد التلفاز، أرسم)' }
+    ] },
+
   { id: 'today', type: 'how', src: 'auth',
     title: { en: 'What you will do today', ar: 'ما ستفعله اليوم' },
     facts: [
       { k: { en: '1 and 2', ar: '1 و2' }, v: { en: 'Grammar and words: am, is, are, and the greetings', ar: 'القواعد والكلمات: am وis وare، والتحيات' } },
       { k: { en: '3', ar: '3' }, v: { en: 'Listening: two short conversations from the book\'s own recording', ar: 'الاستماع: محادثتان قصيرتان من تسجيل الكتاب نفسه' } },
-      { k: { en: '4 and 5', ar: '4 و5' }, v: { en: 'Reading and writing: a girl introduces herself, then you write about yourself', ar: 'القراءة والكتابة: بنت تعرّف بنفسها، ثم تكتب عن نفسك' } },
+      { k: { en: '4 and 5', ar: '4 و5' }, v: { en: 'Reading and writing: a girl introduces herself, then you write your ten sentences about yourself', ar: 'القراءة والكتابة: بنت تعرّف بنفسها، ثم تكتب جملك العشر عن نفسك' } },
       { k: { en: '6 and 7', ar: '6 و7' }, v: { en: 'Speaking and shadowing: say your own sentences, then copy the recording', ar: 'التحدث والتقليد: قل جملك، ثم قلّد التسجيل' } },
       { k: { en: '8', ar: '8' }, v: { en: 'Preparation, then the story', ar: 'التحضير، ثم القصة' } }
     ],
@@ -248,21 +264,26 @@ window.READING = {
 
 /* ---------- 5. WRITING ---------- */
 window.WRITING = {
-  sentences: 5, minWords: 25, needPhrases: 2,
-  prompt: { en: 'Write five sentences about yourself.', ar: 'اكتب خمس جمل عن نفسك.' },
+  sentences: 10, minWords: 40, needPhrases: 3,
+  prompt: { en: 'Write the ten sentences that introduce you, from the lecture card.', ar: 'اكتب الجمل العشر التي تعرّف بنفسك، من كارت الشرح.' },
   help: [
-    { en: 'Say your name and your age.', ar: 'قل اسمك وعمرك.' },
-    { en: 'Say where you are from and where you live.', ar: 'قل من أين أنت وأين تسكن.' },
-    { en: 'Say one thing you like.', ar: 'قل شيئاً واحداً تحبه.' }
+    { en: 'Use the ten lines from the lecture card, in the same order.', ar: 'استخدم الأسطر العشرة من كارت الشرح بنفس الترتيب.' },
+    { en: 'Fill every blank with your own information, not with the model.', ar: 'املأ كل فراغ بمعلوماتك أنت، لا بمعلومات النموذج.' },
+    { en: 'Say each sentence out loud before you write it.', ar: 'قُل كل جملة بصوت عالٍ قبل أن تكتبها.' }
   ],
-  starters: ['Hello. My name is …', 'I am … years old.', 'I am from …', 'I live in …', 'My favourite … is …'],
-  phrases: ['my name is', 'I am', 'years old', 'I am from', 'I live in', 'my favourite', 'I like', 'I have', 'my brother', 'my sister'],
+  starters: ['My name is …', 'I am … years old.', 'I am a student in … school.', 'I am from Egypt.', 'I live in …', 'I have …', 'My favourite food is …', 'I also like …', 'My favourite colour is …', 'In my free time, I …'],
+  phrases: ['my name is', 'I am', 'years old', 'I am from', 'I live in', 'I have', 'my favourite', 'I also like', 'in my free time', 'student'],
   model: [
-    'Hello. My name is Omar.',
+    'My name is Omar.',
     'I am twelve years old.',
+    'I am a student in primary school.',
     'I am from Egypt.',
-    'I live in Cairo with my family.',
-    'My favourite food is koshari.'
+    'I live in Kafr Elzayat.',
+    'I have one brother and one sister.',
+    'My favourite food is koshari.',
+    'I also like pizza.',
+    'My favourite colour is blue.',
+    'In my free time, I play football with my brother.'
   ]
 };
 
