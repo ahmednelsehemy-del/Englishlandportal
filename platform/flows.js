@@ -452,7 +452,7 @@
       /* the recorded file plays whole when it is there; the device voice is the fallback, not a second choice */
       let n = 0;
       const nextLine = () => { if (n >= lines.length) return; const l = lines[n++]; EL.say(l.text, null, nextLine, { pitch: l.who === lines[0].who ? 1.1 : 0.9 }); };
-      if (dg && dg.audio && !EL.dlgBroken) { EL.dlgPlay(0, dg, null, nextLine); return; }
+      if (dg && dg.audio) { EL.dlgPlay(0, dg, null, nextLine); return; }
       nextLine();
     }
     /* one line of the recording: seek to its own start, stop at its own end */
@@ -461,7 +461,7 @@
       const l = lines.find((x) => x.id === d.p);
       if (!l) return;
       const speak = () => EL.say(l.text, null, null, { pitch: l.who === lines[0].who ? 1.1 : 0.9 });
-      if (dg.audio && l.start != null && !EL.dlgBroken) { EL.dlgPlay(l.start, dg, l.end, speak); return; }
+      if (dg.audio && l.start != null) { EL.dlgPlay(l.start, dg, l.end, speak); return; }
       speak();
     }
     else if (d.act === 'story-answer') {
