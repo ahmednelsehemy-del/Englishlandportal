@@ -213,14 +213,22 @@ window.LISTEN = {
     audio: 'au-s2-media4.mp3',
     note: { en: 'Two speakers, Mandy and Eric, at home in the evening. The conversation is printed in your book, page 46.', ar: 'متحدثان، ماندى وإريك، في البيت مساءً. المحادثة مطبوعة في كتابك صفحة 46.' },
     lines: [
-      { who: 'Eric', text: 'This soup is delicious. What is in it? Mandy? Mandy?' },
-      { who: 'Mandy', text: 'I am sorry. What?' },
-      { who: 'Eric', text: 'You know, sometimes I think you watch too much TV.' },
-      { who: 'Mandy', text: 'Oh, I hardly ever watch TV.' },
-      { who: 'Eric', text: 'Are you serious?' },
-      { who: 'Mandy', text: 'Well, sometimes I watch the morning shows, and I usually watch the late movie.' },
-      { who: 'Eric', text: 'And you always have dinner in front of the TV. I mean, you never talk to me.' },
-      { who: 'Mandy', text: 'Yes, I do. I talk to you during the commercials.' }
+      { id: 'l01', who: 'Eric', text: 'This soup is delicious. What is in it? Mandy? Mandy?',
+        tip: { en: 'Stress delicious, then call her name twice, a little louder the second time.', ar: 'شدّد على delicious، ثم نادِ اسمها مرتين، أعلى قليلاً في المرة الثانية.' } },
+      { id: 'l02', who: 'Mandy', text: 'I am sorry. What?',
+        tip: { en: 'She was not listening. Say it flat and a little surprised.', ar: 'لم تكن تسمع. قل الجملة بنبرة مسطحة وبعض الدهشة.' } },
+      { id: 'l03', who: 'Eric', text: 'You know, sometimes I think you watch too much TV.',
+        tip: { en: 'Stress too much. That is the complaint.', ar: 'شدّد على too much، فهي الشكوى.' } },
+      { id: 'l04', who: 'Mandy', text: 'Oh, I hardly ever watch TV.',
+        tip: { en: 'hardly ever is one block, with the stress on hardly.', ar: 'hardly ever كتلة واحدة، والنبرة على hardly.' } },
+      { id: 'l05', who: 'Eric', text: 'Are you serious?',
+        tip: { en: 'A question. Your voice goes up at the end.', ar: 'سؤال. ارفع صوتك في النهاية.' } },
+      { id: 'l06', who: 'Mandy', text: 'Well, sometimes I watch the morning shows, and I usually watch the late movie.',
+        tip: { en: 'sometimes and usually carry the rhythm; keep them clear.', ar: 'sometimes وusually تحملان الإيقاع، اجعلهما واضحتين.' } },
+      { id: 'l07', who: 'Eric', text: 'And you always have dinner in front of the TV. I mean, you never talk to me.',
+        tip: { en: 'always and never are the two strong words here.', ar: 'always وnever هما الكلمتان القويتان هنا.' } },
+      { id: 'l08', who: 'Mandy', text: 'Yes, I do. I talk to you during the commercials.',
+        tip: { en: 'A short answer, then the joke. Keep it light.', ar: 'إجابة قصيرة ثم الطرفة. اجعلها خفيفة.' } }
     ]
   },
   qs: [
@@ -324,10 +332,24 @@ window.SPEAKING = {
 window.SHADOW = {
   minTakes: 1,
   lines: [
-    { id: 'l01', who: 'Mandy and Eric', text: 'The whole conversation, from the beginning to the end.', audio: 'au-s2-media4.mp3',
-      tip: { en: 'Play the recording and speak with it at the same time, like a shadow. One full take is enough. You do not need to be perfect; you need to keep moving with the voices.', ar: 'شغّل التسجيل وتحدث معه في نفس الوقت كالظل. تسجيل واحد كامل يكفي. لا تحتاج أن تكون مثالياً، بل أن تتحرك مع الأصوات.' } }
+    { id: 'l01', who: 'Eric', text: 'This soup is delicious.',
+      tip: { en: 'Stress delicious and stop cleanly.', ar: 'شدّد على delicious وتوقف بوضوح.' } },
+    { id: 'l02', who: 'Eric', text: 'You watch too much TV.',
+      tip: { en: 'Stress too much.', ar: 'شدّد على too much.' } },
+    { id: 'l03', who: 'Mandy', text: 'I hardly ever watch TV.',
+      tip: { en: 'hardly ever as one block.', ar: 'hardly ever كتلة واحدة.' } },
+    { id: 'l04', who: 'Eric', text: 'Are you serious?',
+      tip: { en: 'A question, voice up at the end.', ar: 'سؤال، ارفع صوتك في النهاية.' } },
+    { id: 'l05', who: 'Mandy', text: 'Sometimes I watch the morning shows.',
+      tip: { en: 'sometimes first, then the shows.', ar: 'sometimes أولاً ثم البرامج.' } },
+    { id: 'l06', who: 'Mandy', text: 'I usually watch the late movie.',
+      tip: { en: 'usually clear, then late movie.', ar: 'usually واضحة ثم late movie.' } },
+    { id: 'l07', who: 'Eric', text: 'You never talk to me.',
+      tip: { en: 'Stress never.', ar: 'شدّد على never.' } },
+    { id: 'l08', who: 'Mandy', text: 'I talk to you during the commercials.',
+      tip: { en: 'Light and quick, like the joke it is.', ar: 'خفيفة وسريعة، فهي طرفة.' } }
   ],
-  src: { en: 'The recording is the same conversation you heard in Listening, from the deck.', ar: 'التسجيل هو نفس المحادثة التي سمعتها في الاستماع، من العرض.' }
+  src: { en: 'Lines from the same recording you heard in Listening, page 46. A single line is spoken by the device voice because the recording has no pauses between the two speakers.', ar: 'سطور من نفس التسجيل الذي سمعته في الاستماع، صفحة 46. السطر الواحد يُقرأ بصوت الجهاز لأن التسجيل لا يتخلله وقفات بين المتحدثين.' }
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 3 ---------- */
