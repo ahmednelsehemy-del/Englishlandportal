@@ -348,13 +348,21 @@
     /* A tap on a part, or a link straight into one, can arrive before the session's own files are in
        the page. Bring the session in first and paint the part afterwards; falling through to the
        session list is what made the tap look dead. */
-    if (stageRoute(p) && !(window.EL && EL.paint && loaded.engine)) {
-      let built = false;
-      try { const s0 = LEVELS.session(SH.level(), p[1], SH.track()); built = !!(s0 && s0.state === 'built'); } catch (e) { built = false; }
-      if (built && !SH.opening) {
-        SH.opening = true;
-        Promise.resolve(SH.openSession(p[1])).catch(() => {}).then(() => { SH.opening = false; });
-        return;
+    if (stageRoute(p)) {
+      /* The part paints only once this session's own content file is in the page: without it the
+         question bank is empty and the stage throws, leaving the list on screen with the part's
+         address in the bar, which is what made the tap look dead. */
+      let key = null;
+      try { key = LEVELS.key(SH.level(), p[1], SH.track()); } catch (e) { key = null; }
+      const ready = !!(window.EL && EL.paint && loaded.engine) && (!key || SH.loadedKey() === key);
+      if (!ready && key && !SH.opening) {
+        let built = false;
+        try { const s0 = LEVELS.session(SH.level(), p[1], SH.track()); built = !!(s0 && s0.state === 'built'); } catch (e) { built = false; }
+        if (built) {
+          SH.opening = true;
+          Promise.resolve(SH.openSession(p[1])).catch(() => {}).then(() => { SH.opening = false; });
+          return;
+        }
       }
     }
     if (stageRoute(p) && window.EL && window.EL.paint) {
