@@ -282,12 +282,18 @@ window.LISTEN = {
     audio: 'au-s5-media1.mp3',
     note: { en: 'One speaker: Ross Williams on KYMZ 98.6. The recording is printed in your book, page 56.', ar: 'متحدث واحد: روس ويليامز على كي واي إم زد 98.6. التسجيل مطبوع في كتابك صفحة 56.' },
     lines: [
-      { who: 'Ross', text: 'Hi everybody. You are listening to KYMZ on 98.6. My name is Ross Williams. So, what is on this weekend?' },
-      { who: 'Ross', text: 'Okay, now on Saturday night there is a children concert at the park. There is music, dancing, and games. Sounds like a lot of fun. The concert starts at 5:30 p.m. So, that is 5:30 p.m. tomorrow at the park.' },
-      { who: 'Ross', text: 'On Sunday, there is an art exhibit at the museum all afternoon. The exhibit is called Computer Crazy. There is work from local artists, so go down to the museum on Sunday. Um, it starts at 12:00 noon. That is 12:00 on Sunday.' },
-      { who: 'Ross', text: 'Okay, soccer fans, listen up. The 3:00 match on Saturday at the stadium is now at 3:30. That is 3:30 there at the stadium.' },
-      { who: 'Ross', text: 'Finally, if you like theater, go and see the play Are You Okay? It is on Saturday night at the city theater. They say it is very funny. It starts at 7:45.' },
-      { who: 'Ross', text: 'So, have a great weekend, folks. There is a lot to do in town here this weekend.' }
+      { id: 'l01', who: 'Ross', text: 'Hi everybody. You are listening to KYMZ on 98.6. My name is Ross Williams. So, what is on this weekend?',
+        tip: { en: 'Greet bright and high, then let the question fall: what is ON this WEEKEND? The letters come one at a time, K-Y-M-Z, and 98.6 is ninety-eight point six.', ar: 'ابدأ التحية بصوت مرتفع ومشرق، ثم أنزل السؤال: what is ON this WEEKEND؟ الحروف تأتي واحداً واحداً K-Y-M-Z، و98.6 تُقال ninety-eight point six.' } },
+      { id: 'l02', who: 'Ross', text: 'Okay, now on Saturday night there is a children concert at the park. There is music, dancing, and games. Sounds like a lot of fun. The concert starts at 5:30 p.m. So, that is 5:30 p.m. tomorrow at the park.',
+        tip: { en: 'The words that carry this line are Saturday NIGHT and the time. He says the time twice, slowly, so say it the same way: FIVE THIRTY, stress on FIVE.', ar: 'الكلمتان المهمتان هنا Saturday NIGHT والوقت. يقول الوقت مرتين ببطء، فقله بنفس الطريقة: FIVE THIRTY والنبر على FIVE.' } },
+      { id: 'l03', who: 'Ross', text: 'On Sunday, there is an art exhibit at the museum all afternoon. The exhibit is called Computer Crazy. There is work from local artists, so go down to the museum on Sunday. Um, it starts at 12:00 noon. That is 12:00 on Sunday.',
+        tip: { en: 'Keep all afternoon flat and quick. Computer Crazy is one phrase with the stress on CRAZY, and twelve noon is two even words.', ar: 'قل all afternoon بسرعة وبلا نبر. Computer Crazy عبارة واحدة والنبر على CRAZY، و twelve noon كلمتان متساويتان.' } },
+      { id: 'l04', who: 'Ross', text: 'Okay, soccer fans, listen up. The 3:00 match on Saturday at the stadium is now at 3:30. That is 3:30 there at the stadium.',
+        tip: { en: 'Listen up is sharp, like a call to the crowd. The point of the line is the change, so lean on NOW and on the second 3:30.', ar: 'listen up حادة مثل نداء للجمهور. جوهر الجملة هو التغيير، فشدّد على NOW وعلى 3:30 الثانية.' } },
+      { id: 'l05', who: 'Ross', text: 'Finally, if you like theater, go and see the play Are You Okay? It is on Saturday night at the city theater. They say it is very funny. It starts at 7:45.',
+        tip: { en: 'The title rises like a question because it is one: Are You OKAY? Then 7:45 is seven forty-five, stress on FORTY.', ar: 'العنوان يرتفع كأنه سؤال لأنه كذلك: Are You OKAY؟ ثم 7:45 تُقال seven forty-five والنبر على FORTY.' } },
+      { id: 'l06', who: 'Ross', text: 'So, have a great weekend, folks. There is a lot to do in town here this weekend.',
+        tip: { en: 'Warm and quick to close. Stress GREAT, and keep folks light, the way a radio host talks to people he cannot see.', ar: 'أغلق بحرارة وسرعة. شدّد على GREAT وقل folks بخفة، كما يتحدث مذيع الراديو إلى ناس لا يراهم.' } }
     ]
   },
   qs: [
@@ -391,8 +397,22 @@ window.SPEAKING = {
 window.SHADOW = {
   minTakes: 1,
   lines: [
-    { id: 'l01', who: 'Ross Williams', text: 'The whole radio show, from the beginning to the end.', audio: 'au-s5-media1.mp3',
-      tip: { en: 'Play the recording and speak with it at the same time, like a shadow. Copy the music of the times: the stress falls on the number, as in five THIRTY. One full take is enough.', ar: 'شغّل التسجيل وتحدث معه في نفس الوقت كالظل. قلّد نغمة الأوقات: النبر على الرقم، مثل five THIRTY. تسجيل واحد كامل يكفي.' } }
+    { id: 'l01', who: 'Ross Williams', text: 'Hi everybody. You are listening to KYMZ on 98.6.',
+      tip: { en: 'Open high and friendly; the letters come one at a time and the number runs on, ninety-eight point six.', ar: 'ابدأ عالياً وودوداً، والحروف تأتي واحداً واحداً، والرقم يتصل: ninety-eight point six.' } },
+    { id: 'l02', who: 'Ross Williams', text: 'My name is Ross Williams. So, what is on this weekend?',
+      tip: { en: 'The name is flat and quick, then the question rises at the end.', ar: 'الاسم بلا نبر وبسرعة، ثم يرتفع السؤال في النهاية.' } },
+    { id: 'l03', who: 'Ross Williams', text: 'On Saturday night there is a children concert at the park.',
+      tip: { en: 'Stress Saturday NIGHT and PARK; children concert stays light in the middle.', ar: 'شدّد على Saturday NIGHT و PARK، و children concert تبقى خفيفة في الوسط.' } },
+    { id: 'l04', who: 'Ross Williams', text: 'There is music, dancing, and games.',
+      tip: { en: 'Three things in a row, one beat each, and the voice lifts a little on the last one.', ar: 'ثلاثة أشياء متتابعة، نبضة لكل واحدة، وارفع صوتك قليلاً في الأخيرة.' } },
+    { id: 'l05', who: 'Ross Williams', text: 'The concert starts at 5:30 p.m.',
+      tip: { en: 'The time is the point: FIVE THIRTY, both words stressed, and p.m. soft.', ar: 'الوقت هو المهم: FIVE THIRTY، والنبر على الكلمتين، و p.m. بهدوء.' } },
+    { id: 'l06', who: 'Ross Williams', text: 'On Sunday, there is an art exhibit at the museum all afternoon.',
+      tip: { en: 'Sunday first, then the long phrase runs to the end without stopping.', ar: 'Sunday أولاً، ثم العبارة الطويلة تمشي إلى النهاية بلا توقف.' } },
+    { id: 'l07', who: 'Ross Williams', text: 'The 3:00 match on Saturday at the stadium is now at 3:30.',
+      tip: { en: 'Two times, and NOW tells you which one is true, so lean on the second 3:30.', ar: 'وقتان، و NOW تحدد الصحيح، فشدّد على 3:30 الثانية.' } },
+    { id: 'l08', who: 'Ross Williams', text: 'If you like theater, go and see the play Are You Okay? It starts at 7:45.',
+      tip: { en: 'The title goes up like a question, then 7:45 comes down flat and clear.', ar: 'العنوان يرتفع كسؤال، ثم 7:45 تنزل مسطحة وواضحة.' } }
   ],
   src: { en: 'The recording is the same one you heard in Listening, from the deck.', ar: 'التسجيل هو نفسه الذي سمعته في الاستماع، من العرض.' }
 };
