@@ -521,6 +521,26 @@ window.PREP = {
     { en: 'Have a good evening.', ar: 'أتمنى لك مساءً سعيداً.', pct: 100, ex: 'Goodbye. Have a good evening.', src: 'deck' },
     { en: 'Nice to meet you.', ar: 'تشرّفت بمعرفتك.', pct: 100, ex: 'Nice to meet you, Sandra.', src: 'deck' }
   ],
+  video: {
+    file: 'eb1s1-presession.mp4',
+    title: { en: 'Before Session 1: say who you are', ar: 'قبل الجلسة 1: قُل من أنت' },
+    minutes: 3.5,
+    covers: [
+      { en: 'The greetings, and which one belongs to which time of day', ar: 'التحيات، وكل تحية لأي وقت في اليوم' },
+      { en: 'am, is and are, and why "I from Egypt" is not English', ar: 'am وis وare، وليه I from Egypt مش إنجليزي صح' },
+      { en: 'Five sentences that introduce you, said slowly and then together', ar: 'خمس جمل تعرّفك، تتقال بهدوء وبعدين مع بعض' }
+    ]
+  },
+  videoQs: [
+    { id: 'vq1', q: 'The video says: بالعربي بنقول أنا من مصر من غير فعل. How do you say it in English?', o: ['I am from Egypt.', 'I from Egypt.', 'Me from Egypt.', 'Am from Egypt.'], a: 0,
+      why: { en: 'English needs the verb: I am from Egypt.', ar: 'الإنجليزي محتاج الفعل: I am from Egypt.' } },
+    { id: 'vq2', q: 'Which one is correct for your age?', o: ['I am eleven.', 'I am eleven years.', 'I have eleven.', 'I eleven.'], a: 0,
+      why: { en: 'The age comes without years: I am eleven.', ar: 'السن من غير years: I am eleven.' } },
+    { id: 'vq3', q: 'When do you say Good morning?', o: ['In the morning.', 'After noon.', 'At night.', 'At any time.'], a: 0,
+      why: { en: 'Good morning is for the morning only. After noon it is Good afternoon.', ar: 'Good morning للصبح بس، وبعد الضهر Good afternoon.' } },
+    { id: 'vq4', q: 'How many sentences does the video ask you to say about yourself?', o: ['Five.', 'Three.', 'Seven.', 'Ten.'], a: 0,
+      why: { en: 'Five sentences: hello, your name, your age, where you are from, and nice to meet you.', ar: 'خمس جمل: التحية، اسمك، سنك، منين، وNice to meet you.' } }
+  ],
   task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة.' }
 };
 
