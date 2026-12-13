@@ -276,10 +276,14 @@ window.LISTEN = {
     audio: 'au-s6-media1.mp3',
     note: { en: 'A narrator, then three voicemails: Yoko, Bill and Nathan. The recording is printed in your book, page 66.', ar: 'راوٍ، ثم ثلاث رسائل: يوكو وبيل وناثان. التسجيل مطبوع في كتابك صفحة 66.' },
     lines: [
-      { who: 'Narrator', text: 'It is 2:30 p.m. on Saturday, and Anita is at work in San Francisco. She usually relaxes on Saturdays, but she is working this weekend. Right now, she is taking a break and listening to her voicemail. All her friends are having fun.' },
-      { who: 'Yoko', text: 'Saturday, 8:45 a.m. Hi Anita, this is Yoko. I am calling from a ski resort in Lake Tahoe. Lisa and I are skiing today. It is so beautiful here, and there is lots of snow. It is snowing right now. I am sorry you are working. What is the weather like in San Francisco? Give me a call. Bye.' },
-      { who: 'Bill', text: 'Saturday, 10:20 a.m. Hi, it is Bill. Listen, Marcos and I are at the beach in Santa Cruz. Come and join us. Do not worry, we are not swimming. It is too cold and cloudy. See you.' },
-      { who: 'Nathan', text: 'Saturday, 11:15 a.m. Hey Anita, this is Nathan. I am in San Jose with Katie and Rob. They are playing tennis, and I am watching. It is nice and sunny. I hope it is not raining there. Call me. Bye.' }
+      { who: 'Narrator', text: 'It is 2:30 p.m. on Saturday, and Anita is at work in San Francisco. She usually relaxes on Saturdays, but she is working this weekend. Right now, she is taking a break and listening to her voicemail. All her friends are having fun.',
+        tip: { en: 'Read it as a narrator: even and calm. The day and the time open the scene, and the surprise is that she is WORKING this weekend, so lean on that.', ar: 'اقرأها كراوٍ: هادئ ومسطح. اليوم والوقت يفتحان المشهد، والمفاجأة أنها WORKING هذا الأسبوع، فشدّد عليها.' } },
+      { who: 'Yoko', text: 'Saturday, 8:45 a.m. Hi Anita, this is Yoko. I am calling from a ski resort in Lake Tahoe. Lisa and I are skiing today. It is so beautiful here, and there is lots of snow. It is snowing right now. I am sorry you are working. What is the weather like in San Francisco? Give me a call. Bye.',
+        tip: { en: 'Yoko is happy and quick. Stress SKIING and LOTS of snow, keep sorry you are working soft, and let the question about San Francisco rise at the end.', ar: 'يوكو سعيدة وسريعة. شدّد على SKIING و LOTS of snow، وقل sorry you are working بهدوء، ودع سؤال سان فرانسيسكو يرتفع في النهاية.' } },
+      { who: 'Bill', text: 'Saturday, 10:20 a.m. Hi, it is Bill. Listen, Marcos and I are at the beach in Santa Cruz. Come and join us. Do not worry, we are not swimming. It is too cold and cloudy. See you.',
+        tip: { en: 'Bill is relaxed, and the whole message is an invitation. Do not worry is quick and light, and COLD is the strong word that explains why they are not swimming.', ar: 'بيل هادئ والرسالة كلها دعوة. Do not worry سريعة وخفيفة، و COLD هي الكلمة القوية التي تفسر لماذا لا يسبحون.' } },
+      { who: 'Nathan', text: 'Saturday, 11:15 a.m. Hey Anita, this is Nathan. I am in San Jose with Katie and Rob. They are playing tennis, and I am watching. It is nice and sunny. I hope it is not raining there. Call me. Bye.',
+        tip: { en: 'Nathan is bright and chatty. Stress SUNNY, and let the hope that it is not raining there fall a little, the way a real wish does.', ar: 'ناثان مشرق وودود. شدّد على SUNNY، ودع الأمل ألا تمطر هناك ينزل قليلاً كما يفعل التمني الحقيقي.' } }
     ]
   },
   qs: [
@@ -382,9 +386,24 @@ window.SPEAKING = {
 /* ---------- 7. SHADOWING ---------- */
 window.SHADOW = {
   minTakes: 1,
+  audio: 'au-s6-media1.mp3',
   lines: [
-    { id: 'l01', who: 'Carl and his father', text: 'The whole telephone call, from the beginning to the end.', audio: 'au-s6-media2.mp3',
-      tip: { en: 'Play the recording and speak with it at the same time, like a shadow. Copy the rise in "What are you doing right now?", which is the sound of a real question. One full take is enough.', ar: 'شغّل التسجيل وتحدث معه في نفس الوقت كالظل. قلّد الصعود في نغمة What are you doing right now? فهو صوت السؤال الحقيقي. تسجيل واحد كامل يكفي.' } }
+    { id: 'l01', who: 'Narrator', text: 'It is 2:30 p.m. on Saturday, and Anita is at work in San Francisco.',
+      tip: { en: 'Even and calm, the way a narrator sets a scene. The time runs on without a pause.', ar: 'هادئ ومتساوٍ كما يمهد الراوي لمشهد، والوقت يمشي بلا توقف.' } },
+    { id: 'l02', who: 'Narrator', text: 'She usually relaxes on Saturdays, but she is working this weekend.',
+      tip: { en: 'The line turns on BUT, so make the contrast clear: usually rest, today work.', ar: 'الجملة تدور على BUT، فاجعل التناقض واضحاً: عادة راحة واليوم عمل.' } },
+    { id: 'l03', who: 'Yoko', text: 'Hi Anita, this is Yoko. I am calling from a ski resort in Lake Tahoe.',
+      tip: { en: 'Open bright; the place name runs as one block, Lake Tahoe.', ar: 'ابدأ مشرقاً، واسم المكان يمشي ككتلة واحدة Lake Tahoe.' } },
+    { id: 'l04', who: 'Yoko', text: 'Lisa and I are skiing today. It is so beautiful here, and there is lots of snow.',
+      tip: { en: 'Stress SKIING and LOTS; beautiful is long and soft in the middle.', ar: 'شدّد على SKIING و LOTS، و beautiful طويلة وهادئة في الوسط.' } },
+    { id: 'l05', who: 'Bill', text: 'Hi, it is Bill. Marcos and I are at the beach in Santa Cruz. Come and join us.',
+      tip: { en: 'Relaxed and friendly; the invitation lifts at the end.', ar: 'هادئ وودود، والدعوة ترتفع في النهاية.' } },
+    { id: 'l06', who: 'Bill', text: 'Do not worry, we are not swimming. It is too cold and cloudy.',
+      tip: { en: 'Do not worry is quick, then COLD gets the weight.', ar: 'Do not worry سريعة، ثم تأخذ COLD الثقل.' } },
+    { id: 'l07', who: 'Nathan', text: 'Hey Anita, this is Nathan. I am in San Jose with Katie and Rob.',
+      tip: { en: 'Hey opens high and easy; the names come quickly, one after another.', ar: 'Hey تبدأ عالية وسهلة، والأسماء تأتي سريعة واحداً بعد الآخر.' } },
+    { id: 'l08', who: 'Nathan', text: 'They are playing tennis, and I am watching. It is nice and sunny.',
+      tip: { en: 'Two halves that mirror each other; SUNNY gets the last stress.', ar: 'نصفان متقابلان، و SUNNY تأخذ النبر الأخير.' } }
   ],
   src: { en: 'The recording is the call with Carl and his father, from the deck, page 68.', ar: 'التسجيل هو مكالمة كارل ووالده، من العرض صفحة 68.' }
 };
