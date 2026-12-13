@@ -521,26 +521,6 @@ window.PREP = {
     { en: 'Have a good evening.', ar: 'أتمنى لك مساءً سعيداً.', pct: 100, ex: 'Goodbye. Have a good evening.', src: 'deck' },
     { en: 'Nice to meet you.', ar: 'تشرّفت بمعرفتك.', pct: 100, ex: 'Nice to meet you, Sandra.', src: 'deck' }
   ],
-  video: {
-    file: 'eb1s1-presession.mp4',
-    title: { en: 'Before Session 1: introduce yourself', ar: 'قبل الجلسة 1: عرّف بنفسك' },
-    minutes: 4,
-    covers: [
-      { en: 'The six sentences you say about yourself, one at a time', ar: 'الجمل الست التي تقولها عن نفسك، واحدة واحدة' },
-      { en: 'The hard words: favorite, subject, student, primary school, from, best friend', ar: 'الكلمات الصعبة: favorite وsubject وstudent وprimary school وfrom وbest friend' },
-      { en: 'Three easy questions with the answers, so you hear them before class', ar: 'ثلاثة أسئلة سهلة مع الإجابات، لتسمعها قبل الحصة' }
-    ]
-  },
-  videoQs: [
-    { id: 'vq1', q: 'The video starts with Sentence 1. What does it say?', o: ['Hello! I am Omar.', 'I am eleven.', 'My best friend is Ali.', 'Good evening, teacher.'], a: 0,
-      why: { en: 'Sentence 1 in the video is "Hello! I am Omar."', ar: 'الجملة الأولى في الفيديو هي Hello! I am Omar.' } },
-    { id: 'vq2', q: 'The video asks: My favorite ___ is English. Which word fills the gap?', o: ['subject', 'food', 'color', 'school'], a: 0,
-      why: { en: 'The video answers with subject: my favorite subject is English.', ar: 'الفيديو يجيب بـ subject: مادتي المفضلة هي الإنجليزية.' } },
-    { id: 'vq3', q: 'The video asks: I am ___ student. Which word fills the gap?', o: ['a', 'an', 'the', 'some'], a: 0,
-      why: { en: 'The answer in the video is a: I am a student.', ar: 'الإجابة في الفيديو هي a: أنا طالب.' } },
-    { id: 'vq4', q: 'Sentence 2 in the video tells your age. What is it?', o: ['I am eleven.', 'I am seven.', 'I am sixteen.', 'I am twenty.'], a: 0,
-      why: { en: 'Sentence 2 is "I am eleven."', ar: 'الجملة الثانية هي I am eleven.' } }
-  ],
   task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة.' }
 };
 
