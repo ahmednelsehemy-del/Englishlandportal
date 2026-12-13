@@ -485,7 +485,15 @@
     const rows = LEVELS.path(lvl, done, trk, SH.ownCourse());
     /* the test account walks any level: a built session is never shown as locked to it */
     if (SH.freePass()) rows.forEach((r) => r.sessions.forEach((s2) => { if (s2.material === 'built' && s2.state !== 'done') s2.state = 'open'; }));
-    const bands = LEVELS.bandsFor(trk);
+    /* a track whose band list is not settled (the preparatory track) still has its own row: draw the
+       row's band instead of looping over an empty list, which left the path screen blank. */
+    const bands = (function () {
+      const b = LEVELS.bandsFor(trk);
+      if (b.length) return b;
+      const seen = [];
+      rows.forEach((r) => { if (seen.indexOf(r.band) < 0) seen.push(r.band); });
+      return seen.map((x) => ({ band: x }));
+    })();
     const sub = trk === 'kids'
       ? (L() === 'ar' ? 'مسار الأطفال: ثمانية مستويات A1، من FU1 إلى FU8. كل مستوى سبع جلسات.' : "The children's track: eight A1 levels, FU1 to FU8. Seven sessions in each.")
       : trk === 'prep'
