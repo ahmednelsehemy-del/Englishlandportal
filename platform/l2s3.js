@@ -208,11 +208,20 @@ window.LISTEN = {
     audio: 'au-s3-media1.mp3',
     note: { en: 'Two speakers, Stan and Gabby, after class. The conversation is printed in your book, page 48.', ar: 'متحدثان، ستان وجابي، بعد الحصة. المحادثة مطبوعة في كتابك صفحة 48.' },
     lines: [
-      { who: 'Interviewer', text: 'So, what do you do after class? Do you go straight home?' },
-      { who: 'Gabby', text: 'Well, usually. Sometimes I meet a friend for dinner.' },
-      { who: 'Interviewer', text: 'Oh, where do you go? I mean, do you go somewhere nice? Do you know Fabio\'s?' },
-      { who: 'Gabby', text: 'It is okay. I mean, the food is good and it is cheap, but the service is terrible. Do you know it?' },
-      { who: 'Interviewer', text: 'Well, actually, I work there. I am a server.' }
+      { id: 'l01', who: 'Interviewer', text: 'So, what do you do after class?',
+        tip: { en: 'Two questions in one breath; the voice rises on each.', ar: 'سؤالان في نفس واحد، وارفع صوتك في نهاية كل سؤال.' } },
+      { id: 'l02', who: 'Interviewer', text: 'Do you go straight home?',
+        tip: { en: 'Stress straight. That is the word the answer turns on.', ar: 'شدّد على straight، فهي الكلمة التي تدور حولها الإجابة.' } },
+      { id: 'l03', who: 'Gabby', text: 'Well, usually. Sometimes I meet a friend for dinner.',
+        tip: { en: 'usually first, then sometimes. Both are frequency words and both stay clear.', ar: 'usually أولاً ثم sometimes. كلتاهما ظرف تكرار وكلتاهما واضحة.' } },
+      { id: 'l04', who: 'Interviewer', text: 'Oh, where do you go? I mean, do you go somewhere nice?',
+        tip: { en: 'I mean is a rephrase. Say it lower and faster than the question.', ar: 'I mean إعادة صياغة. قلّها أخفض وأسرع من السؤال.' } },
+      { id: 'l05', who: 'Interviewer', text: 'Do you know Fabio\'s?',
+        tip: { en: 'A name question. Stress Fabio\'s.', ar: 'سؤال عن اسم. شدّد على Fabio\'s.' } },
+      { id: 'l06', who: 'Gabby', text: 'It is okay. The food is good and it is cheap, but the service is terrible. Do you know it?',
+        tip: { en: 'The voice lifts on good and cheap, then drops hard on terrible.', ar: 'ارفع صوتك على good وcheap، ثم أنزله بقوة على terrible.' } },
+      { id: 'l07', who: 'Interviewer', text: 'Well, actually, I work there. I am a server.',
+        tip: { en: 'actually is the surprise. Slow down on it.', ar: 'actually هي المفاجأة. تمهّل عندها.' } }
     ]
   },
   qs: [
@@ -316,10 +325,24 @@ window.SPEAKING = {
 window.SHADOW = {
   minTakes: 1,
   lines: [
-    { id: 'l01', who: 'Stan and Gabby', text: 'The whole conversation, from the beginning to the end.', audio: 'au-s3-media1.mp3',
-      tip: { en: 'Play the recording and speak with it at the same time, like a shadow. Copy the music of the questions, not only the words. One full take is enough.', ar: 'شغّل التسجيل وتحدث معه في نفس الوقت كالظل. قلّد نغمة الأسئلة لا الكلمات فقط. تسجيل واحد كامل يكفي.' } }
+    { id: 'l01', who: 'Interviewer', text: 'So, what do you do after class?',
+      tip: { en: 'Two questions, voice up at each end.', ar: 'سؤالان، ارفع صوتك في نهاية كل واحد.' } },
+    { id: 'l02', who: 'Interviewer', text: 'Do you go straight home?',
+      tip: { en: 'Stress straight.', ar: 'شدّد على straight.' } },
+    { id: 'l03', who: 'Gabby', text: 'Well, usually.',
+      tip: { en: 'Well low, usually clear.', ar: 'Well منخفضة، وusually واضحة.' } },
+    { id: 'l04', who: 'Gabby', text: 'Sometimes I meet a friend for dinner.',
+      tip: { en: 'sometimes first, then the rest in one breath.', ar: 'sometimes أولاً ثم الباقي في نفس واحد.' } },
+    { id: 'l05', who: 'Interviewer', text: 'Oh, where do you go?',
+      tip: { en: 'Voice up on go.', ar: 'ارفع صوتك على go.' } },
+    { id: 'l06', who: 'Interviewer', text: 'I mean, do you go somewhere nice?',
+      tip: { en: 'Lower and faster than the question before.', ar: 'أخفض وأسرع من السؤال السابق.' } },
+    { id: 'l07', who: 'Gabby', text: 'The food is good and it is cheap, but the service is terrible.',
+      tip: { en: 'Lift on good and cheap, drop on terrible.', ar: 'ارفع على good وcheap، وأنزل على terrible.' } },
+    { id: 'l08', who: 'Interviewer', text: 'Well, actually, I work there. I am a server.',
+      tip: { en: 'Slow on actually, then flat on the last sentence.', ar: 'تمهّل عند actually، ثم بنبرة مسطحة في الجملة الأخيرة.' } }
   ],
-  src: { en: 'The recording is the same conversation you heard in Listening, from the deck.', ar: 'التسجيل هو نفس المحادثة التي سمعتها في الاستماع، من العرض.' }
+  src: { en: 'Lines from the same recording you heard in Listening, page 48. A single line is spoken by the device voice because the recording has no pauses between the two speakers.', ar: 'سطور من نفس التسجيل الذي سمعته في الاستماع، صفحة 48. السطر الواحد يُقرأ بصوت الجهاز لأن التسجيل لا يتخلله وقفات بين المتحدثين.' }
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 4 ---------- */
