@@ -15,6 +15,22 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 
 /* ---------- 1. STUDY ---------- */
 window.STUDY = [
+  { id: 'game', type: 'pics', src: 'deck',
+    title: { en: 'Picture game: what is this?', ar: 'لعبة الصور: ما هذا؟' },
+    lead: { en: 'Ten pictures from the deck. Say the English word before you read it. Then check under the picture.', ar: 'عشر صور من العرض. قُل الكلمة بالإنجليزية قبل أن تقرأها، ثم تحقق تحت الصورة.' },
+    figs: [
+      { img: 'eb1s1-game-car.jpg', cap: { en: 'a car', ar: 'سيارة' } },
+      { img: 'eb1s1-game-dog.jpg', cap: { en: 'a dog', ar: 'كلب' } },
+      { img: 'eb1s1-game-snake.jpg', cap: { en: 'a snake', ar: 'ثعبان' } },
+      { img: 'eb1s1-game-oldman.jpg', cap: { en: 'an old man', ar: 'رجل عجوز' } },
+      { img: 'eb1s1-game-hospital.jpg', cap: { en: 'a hospital', ar: 'مستشفى' } },
+      { img: 'eb1s1-game-food.jpg', cap: { en: 'pasta', ar: 'مكرونة' } },
+      { img: 'eb1s1-game-sheep.jpg', cap: { en: 'sheep', ar: 'خراف' } },
+      { img: 'eb1s1-game-children.jpg', cap: { en: 'children', ar: 'أطفال' } },
+      { img: 'eb1s1-game-player.jpg', cap: { en: 'a football player', ar: 'لاعب كرة قدم' } },
+      { img: 'eb1s1-game-man.jpg', cap: { en: 'a man', ar: 'رجل' } }
+    ] },
+
   { id: 'how', type: 'how', src: 'auth',
     title: { en: 'How this session works', ar: 'كيف تعمل هذه الجلسة' },
     facts: [
@@ -108,6 +124,14 @@ window.STUDY = [
       { en: 'Nice to meet you.', ar: 'تشرّفت بمعرفتك.' }
     ] },
 
+  { id: 'p2pics', type: 'pics', src: 'deck',
+    title: { en: 'The pictures of the page 2 conversation', ar: 'صور محادثة صفحة 2' },
+    lead: { en: 'Look at the two pairs while you listen. Point at the person who is talking.', ar: 'انظر إلى الزوجين وأنت تستمع. أشِر إلى الشخص الذي يتكلم.' },
+    figs: [
+      { img: 'eb1s1-pic-p2a.png', cap: { en: 'Matt and Sarah say good morning.', ar: 'مات وسارة يقولان صباح الخير.' } },
+      { img: 'eb1s1-pic-p2b.png', cap: { en: 'Rob and Sandra meet for the first time.', ar: 'روب وساندرا يتقابلان لأول مرة.' } }
+    ] },
+
   { id: 'p3a', type: 'clip', src: 'deck',
     title: { en: 'Listen: hello or goodbye?', ar: 'استمع: تحية أم وداع؟' },
     lead: { en: 'From the book, page 3. Listen and decide: is each person saying hello, or saying goodbye?', ar: 'من الكتاب، صفحة 3. استمع وقرّر: هل يقول الشخص تحية أم وداعاً؟' },
@@ -132,6 +156,15 @@ window.STUDY = [
       { en: 'Hello, I am Emma. — Nice to meet you.', ar: 'مرحباً، أنا إيما. — تشرّفت بمعرفتك.' },
       { en: 'Good morning. — Hi. How are you?', ar: 'صباح الخير. — أهلاً. كيف حالك؟' },
       { en: 'Good night. Have a good weekend. — Bye. See you next week.', ar: 'تصبح على خير. أتمنى لك عطلة سعيدة. — سلام. أراك الأسبوع القادم.' }
+    ] },
+
+  { id: 'p3pics', type: 'pics', src: 'deck',
+    title: { en: 'The pictures of the page 3 conversations', ar: 'صور محادثات صفحة 3' },
+    lead: { en: 'Three pictures from the book. Find the conversation each one shows.', ar: 'ثلاث صور من الكتاب. اعرف المحادثة التي تُظهرها كل صورة.' },
+    figs: [
+      { img: 'eb1s1-pic-p3a.png', cap: { en: 'Two people say goodbye in an office.', ar: 'شخصان يتبادلان الوداع في مكتب.' } },
+      { img: 'eb1s1-pic-p3b.png', cap: { en: 'Two people meet and say hello.', ar: 'شخصان يتقابلان ويتبادلان التحية.' } },
+      { img: 'eb1s1-pic-p3c.png', cap: { en: 'A short conversation at the door.', ar: 'محادثة قصيرة عند الباب.' } }
     ] },
 
   { id: 'intro10', type: 'phrases', src: 'deck',
