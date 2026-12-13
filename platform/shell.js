@@ -173,7 +173,11 @@
      A student only ever sees the path of their own track. A preview walk is always an adult level. */
   SH.ownTrack = () => { const fv = SH.freeView(); if (fv) return fv.track; const a = auth(); return LEVELS.trackOf(a && a.student && a.student.course); };
   SH.track = () => (SH.preview() ? 'adult' : SH.ownTrack());
-  SH.ownCourse = () => { const a = auth(); return (a && a.student && String(a.student.course || '').trim()) || ''; };
+  SH.ownCourse = () => {
+    const fv = SH.freeView();
+    if (fv && fv.track === 'prep') return fv.token; /* the picked EB level names itself, not the student's real course */
+    const a = auth(); return (a && a.student && String(a.student.course || '').trim()) || '';
+  };
   SH.levelName = (lvl) => LEVELS.nameOf(SH.track(), lvl === undefined ? SH.level() : lvl, SH.ownCourse());
   SH.trackName = () => { const n = LEVELS.trackName[SH.track()] || {}; return n[L()] || n.en || ''; };
   SH.level = () => { const fv = SH.freeView(); return SH.preview() || (fv ? fv.level : 0) || SH.ownLevel(); };
@@ -195,11 +199,15 @@
   SH.freeView = () => {
     if (!SH.freePass()) return null;
     try {
-      const m = /^(kids|prep|adult):(\d+)$/.exec(String(localStorage.getItem(FKEY) || ''));
-      return m ? { track: m[1], level: +m[2] } : null;
+      /* the token is a level number for the adult and kids tracks, and the course name itself for the
+         preparatory track, where the levels are called EB2, EB3, SC1 and so on */
+      const m = /^(kids|prep|adult):([A-Za-z0-9]+)$/.exec(String(localStorage.getItem(FKEY) || ''));
+      if (!m) return null;
+      const token = m[2];
+      return { track: m[1], token: token, level: /^\d+$/.test(token) ? +token : LEVELS.levelOf(token) };
     } catch (e) { return null; }
   };
-  SH.setFreeView = (track, level) => { try { localStorage.setItem(FKEY, String(track) + ':' + String(+level || 1)); } catch (e) {} };
+  SH.setFreeView = (track, token) => { try { localStorage.setItem(FKEY, String(track) + ':' + String(token || '1')); } catch (e) {} };
   SH.clearFreeView = () => { try { localStorage.removeItem(FKEY); } catch (e) {} };
 
   /* how long is this file: ask the server, where the bytes land, instead of decoding it here.
@@ -248,7 +256,7 @@
   SH.nextStage = () => { const d = SH.doneStages(); return (PARTS().find((s) => !d[s.sheet]) || {}).key || null; };
 
   /* ---------- content and engine, loaded on demand ---------- */
-  const loaded = { content: {}, engine: null };
+  const loaded = { content: {}, engine: null, current: null };
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
@@ -284,9 +292,15 @@
   SH.openSession = async (n) => {
     const key = LEVELS.key(SH.level(), n, SH.track());
     if (LEVELS.session(SH.level(), n, SH.track()).state !== 'built') return;
-    try { await ensureContent(key); await ensureEngine(key); SH.render(); }
+    /* another session is already open: reload before touching anything, so the new content file never
+       lands beside the old one's globals. The page comes back on the same address and loads this key. */
+    if (loaded.engine && loaded.engine !== key) { location.reload(); return; }
+    try { await ensureContent(key); await ensureEngine(key); loaded.current = key; SH.render(); }
     catch (e) { SH.toast(t('netErr')); }
   };
+  /* which session's file is actually in the page. The session screen checks it before it draws the
+     parts: without that, moving to another session left the engine holding the previous one's content. */
+  SH.loadedKey = () => loaded.current || null;
 
   /* ---------- routing ---------- */
   SH.route = () => location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
@@ -427,15 +441,17 @@
   const freePicker = () => {
     if (!SH.freePass()) return '';
     const cur = SH.freeView() || { track: SH.ownTrack(), level: SH.ownLevel() };
-    const row = (trk, label, nums) => '<div class="free-row"><b>' + esc(label) + '</b>' +
-      nums.map((n) => '<button class="chip-btn' + (cur.track === trk && cur.level === n ? ' on' : '') + '" type="button" data-free="' + trk + ':' + n + '">' + esc(trk === 'kids' ? 'FU' + n : String(n)) + '</button>').join('') + '</div>';
+    const btn = (trk, token, label, on) => '<button class="chip-btn' + (on ? ' on' : '') + '" type="button" data-free="' + trk + ':' + esc(token) + '">' + esc(label) + '</button>';
+    const row = (trk, label, items) => '<div class="free-row"><b>' + esc(label) + '</b>' +
+      items.map((it) => btn(trk, it.token, it.label, cur.track === trk && String(cur.token) === String(it.token))).join('') + '</div>';
     const kids = [], adult = [];
-    for (let n = 1; n <= 8; n++) kids.push(n);
-    for (let n = 1; n <= 16; n++) adult.push(n);
+    for (let n = 1; n <= 8; n++) kids.push({ token: String(n), label: 'FU' + n });
+    for (let n = 1; n <= 16; n++) adult.push({ token: String(n), label: String(n) });
+    /* the preparatory track's levels carry the course names the sheet uses */
+    const prep = ['EB1', 'EB2', 'EB3', 'SC1'].map((x) => ({ token: x, label: x }));
     return '<section class="card pad free-pick"><p class="eyebrow">Test account · ' + esc(FREE_ID) + '</p>' +
       '<p class="muted sm">Every level, every session. Nothing here is saved to the sheet.</p>' +
-      row('kids', 'Kids', kids) + row('adult', 'Older students', adult) +
-      (cur.track !== 'prep' && SH.ownTrack() === 'prep' ? row('prep', 'Preparatory', [SH.ownLevel()]) : '') + '</section>';
+      row('kids', 'Kids', kids) + row('prep', 'Preparatory and secondary', prep) + row('adult', 'Older students', adult) + '</section>';
   };
   SH.path = () => {
     const lvl = SH.level();
@@ -493,7 +509,8 @@
       return head + '<main class="page"><section class="card pad"><h1 class="h3">' + esc(t('sesTitle')) + ' ' + n + '</h1>' +
         '<p class="muted">' + t('sesNotOpen') + '</p><a class="btn ghost" href="#/path">' + t('sesBack') + '</a></section></main>';
     }
-    if (!window.EL) { SH.openSession(n); return head + '<main class="page"><p class="muted">…</p></main>'; }
+    const wantKey = LEVELS.key(lvl, n, SH.track());
+    if (!window.EL || SH.loadedKey() !== wantKey) { SH.openSession(n); return head + '<main class="page"><p class="muted">…</p></main>'; }
     const parts = PARTS();
     const done = parts.filter((s) => EL.stageDone(s.key)).length;
     /* a part the sheet has not taken yet is never shown as finished */
@@ -803,7 +820,7 @@
     const ex = e.target.closest('[data-ex]');
     if (ex) { SH.examAnswer(ex.getAttribute('data-ex')); return; }
     const fb = e.target.closest('[data-free]');
-    if (fb) { const v = String(fb.getAttribute('data-free') || '').split(':'); SH.setFreeView(v[0], +v[1]); SH.go('#/path'); return; }
+    if (fb) { const v = String(fb.getAttribute('data-free') || '').split(':'); SH.setFreeView(v[0], v[1]); SH.go('#/path'); return; }
     const b = e.target.closest('[data-act]');
     if (!b) return;
     const act = b.getAttribute('data-act');
@@ -813,7 +830,7 @@
     else if (act === 'queue-retry') { API.retryAll(); SH.toast(t('savingNow')); SH.render(); }
     else if (act === 'preview') { SH.setPreview(+b.getAttribute('data-level') || 2); SH.go('#/home'); }
     else if (act === 'ownlevel') { SH.clearPreview(); SH.clearFreeView(); SH.go('#/home'); }
-    else if (act === 'free') { const v = String(b.getAttribute('data-free') || '').split(':'); SH.setFreeView(v[0], +v[1]); SH.go('#/path'); }
+    else if (act === 'free') { const v = String(b.getAttribute('data-free') || '').split(':'); SH.setFreeView(v[0], v[1]); SH.go('#/path'); }
     else if (act === 'release') { SH.setRelease(b.getAttribute('data-yes') === 'yes'); }
     else if (act === 'track') { SH.loadTracker(); }
     else if (act === 'exam-start') { SH.examStart(+b.getAttribute('data-level')); }
