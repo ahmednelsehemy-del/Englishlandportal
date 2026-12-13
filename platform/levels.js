@@ -61,6 +61,9 @@
 
   /* the sessions that exist on the platform, keyed "track:level-session" */
   const S = {
+    /* EB1 and the older-student Level 1 are one material, as he asked: both keys point at the same file */
+    'prep:1-1': { state: 'built', key: 'eb1s1', title: { en: 'Hello and goodbye', ar: 'التحية والوداع' } },
+    'adult:1-1': { state: 'built', key: 'eb1s1', title: { en: 'Hello and goodbye', ar: 'التحية والوداع' } },
     'adult:2-1': { state: 'built', key: 'l2s1', title: { en: 'Free time: going out', ar: 'وقت الفراغ: الخروج' } },
     'adult:2-2': { state: 'built', key: 'l2s2', title: { en: 'TV shows and frequency adverbs', ar: 'برامج التلفاز وظروف التكرار' } },
     'adult:2-3': { state: 'built', key: 'l2s3', title: { en: 'After class: what people usually do', ar: 'بعد الحصة: ماذا يفعل الناس عادة' } },
