@@ -81,6 +81,7 @@ window.STUDY = [
     ] },
 
   { id: 'song', type: 'phrases', src: 'book',
+    pic: 'fu4s3-song-classroom.png',
     title: { en: 'The song: What\'s in the classroom?', ar: 'الأغنية: ماذا في الفصل؟' },
     lead: { en: 'The book\'s own recording of this song plays in the listening part. Tap a line to hear it now.', ar: 'تسجيل الكتاب لهذه الأغنية يُشغَّل في جزء الاستماع. المس سطراً لتسمعه الآن.' },
     items: [
@@ -96,12 +97,12 @@ window.STUDY = [
     title: { en: 'The sounds: a, d, g, l, p, s', ar: 'الأصوات: a, d, g, l, p, s' },
     lead: { en: 'Say the sound, then the word. The sound is the first sound of the word.', ar: 'قُل الصوت، ثم الكلمة. الصوت هو أول صوت في الكلمة.' },
     items: [
-      { en: 'a — apple', ar: 'a — تفاحة' },
-      { en: 'd — dog', ar: 'd — كلب' },
-      { en: 'g — goat', ar: 'g — عنزة' },
-      { en: 'l — lion', ar: 'l — أسد' },
-      { en: 'p — pen', ar: 'p — قلم' },
-      { en: 's — sofa', ar: 's — كنبة' }
+      { en: 'a — apple', img: 'fu4s3-phonics-apple.png', ar: 'a — تفاحة' },
+      { en: 'd — dog', img: 'fu4s3-phonics-dog.png', ar: 'd — كلب' },
+      { en: 'g — goat', img: 'fu4s3-phonics-goat.png', ar: 'g — عنزة' },
+      { en: 'l — lion', img: 'fu4s3-phonics-lion.png', ar: 'l — أسد' },
+      { en: 'p — pen', img: 'fu4s3-phonics-pen.png', ar: 'p — قلم' },
+      { en: 's — sofa', img: 'fu4s3-phonics-sofa.png', ar: 's — كنبة' }
     ] },
 
   { id: 'school', type: 'phrases', src: 'book',
@@ -195,6 +196,7 @@ window.PRACTICE = {
    conversation plays from the real recording and a single line is spoken by the device voice.
    If fu4s3-dialogue.mp3 is not in the repository yet, everything falls back to the device voice. */
 window.LISTEN = {
+  pic: 'fu4s3-listen-classroom.png',
   title: { en: 'Listening: our new classroom', ar: 'الاستماع: فصلنا الجديد' },
   sub: { en: 'The book\'s own recording, then five questions.', ar: 'تسجيل الكتاب نفسه، ثم خمسة أسئلة.' },
   lead: { en: 'A teacher shows a new pupil round the classroom. Listen once without reading, then listen again.', ar: 'معلمة تُري تلميذاً جديداً الفصل. استمع مرة دون قراءة، ثم استمع مرة أخرى.' },
@@ -244,6 +246,7 @@ window.LISTEN = {
 
 /* ---------- READING: a passage in the book's shape, not a copy of the book page ---------- */
 window.READING = {
+  pic: 'fu4s3-reading-school.png',
   title: { en: 'Our classroom upstairs', ar: 'فصلنا في الطابق العلوي' },
   pass: 0.6,
   text: [
@@ -276,6 +279,7 @@ window.READING = {
 
 /* ---------- WRITING: five sentences ---------- */
 window.WRITING = {
+  pic: 'fu4s3-writing-classroom.png',
   sentences: 5,
   minWords: 25,
   needPhrases: 2,
@@ -299,6 +303,7 @@ window.WRITING = {
 
 /* ---------- SPEAKING: count and point, from page 13 ---------- */
 window.SPEAKING = {
+  pic: 'fu4s3-speak-classroom.png',
   minSeconds: 12,
   fastSeconds: 5,
   qs: [
