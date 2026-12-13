@@ -274,9 +274,12 @@ window.LISTEN = {
     audio: 'au-s7-media1.mp3',
     note: { en: 'Three speakers: Kyoko, Emre and Bethany. The recording is printed in your book, page 76.', ar: 'ثلاثة متحدثين: كيوكو وإمره وبيثاني. التسجيل مطبوع في كتابك صفحة 76.' },
     lines: [
-      { who: 'Kyoko', text: 'Well, we do not have to wear uniforms at our school, so I like to wear pants, a T-shirt, and sneakers. So yeah, I am lucky. My friend has to wear a uniform, and she hates it.' },
-      { who: 'Emre', text: 'I have to wear a suit and tie to work. After work, I just want to go home and put on jeans and an old sweater. You know, something comfortable.' },
-      { who: 'Bethany', text: 'Well, my boss likes to wear designer clothes, so I need to look good, too. I usually wear a nice skirt or dressy pants with a silk blouse and a jacket. Oh, and high heels.' }
+      { who: 'Kyoko', text: 'Well, we do not have to wear uniforms at our school, so I like to wear pants, a T-shirt, and sneakers. So yeah, I am lucky. My friend has to wear a uniform, and she hates it.',
+        tip: { en: 'Kyoko is young and quick, a little pleased with herself. Stress UNIFORMS and LUCKY, then let the last sentence drop, because her friend hates it.', ar: 'كيوكو شابة وسريعة، ومعجبة بنفسها قليلاً. شدّد على UNIFORMS و LUCKY، ثم أنزل الجملة الأخيرة لأن صديقتها تكرهها.' } },
+      { who: 'Emre', text: 'I have to wear a suit and tie to work. After work, I just want to go home and put on jeans and an old sweater. You know, something comfortable.',
+        tip: { en: 'Emre sounds tired of it. The first half is duty, the second half is relief, so slow down on comfortable and let it land.', ar: 'إمره يبدو متعباً من ذلك. النصف الأول واجب والنصف الثاني راحة، فتمهّل على comfortable ودعها تستقر.' } },
+      { who: 'Bethany', text: 'Well, my boss likes to wear designer clothes, so I need to look good, too. I usually wear a nice skirt or dressy pants with a silk blouse and a jacket. Oh, and high heels.',
+        tip: { en: 'Bethany is brisk and polished. Stress DESIGNER and SILK, and the last two words come as an afterthought, the way she remembers them.', ar: 'بيثاني سريعة وأنيقة. شدّد على DESIGNER و SILK، والكلمتان الأخيرتان تأتيان كفكرة عارضة كما تتذكرها.' } }
     ]
   },
   qs: [
@@ -379,9 +382,24 @@ window.SPEAKING = {
 /* ---------- 7. SHADOWING ---------- */
 window.SHADOW = {
   minTakes: 1,
+  audio: 'au-s7-media1.mp3',
   lines: [
-    { id: 'l01', who: 'Wanna and hafta', text: 'The four sentences with the reductions, from the recording.', audio: 'au-s7-media2.mp3',
-      tip: { en: 'Play the recording and speak with it at the same time, like a shadow. The point here is the reduction: wanna and hafta, not want to and have to, in fast speech. One full take is enough.', ar: 'شغّل التسجيل وتحدث معه في نفس الوقت كالظل. الهدف هنا الاختصار: wanna وhafta لا want to وhave to في الكلام السريع. تسجيل واحد كامل يكفي.' } }
+    { id: 'l01', who: 'Kyoko', text: 'We do not have to wear uniforms at our school.',
+      tip: { en: 'The reduction is the point: hafta, not have to, and UNIFORMS takes the stress.', ar: 'الاختصار هو الهدف: hafta لا have to، والنبر على UNIFORMS.' } },
+    { id: 'l02', who: 'Kyoko', text: 'So I like to wear pants, a T-shirt, and sneakers.',
+      tip: { en: 'Three items, one beat each, voice a little higher on the last.', ar: 'ثلاثة أشياء، نبضة لكل واحدة، والصوت أعلى قليلاً في الأخيرة.' } },
+    { id: 'l03', who: 'Kyoko', text: 'My friend has to wear a uniform, and she hates it.',
+      tip: { en: 'hafta again, and HATES is the word that carries the feeling.', ar: 'hafta مرة أخرى، و HATES هي الكلمة التي تحمل الشعور.' } },
+    { id: 'l04', who: 'Emre', text: 'I have to wear a suit and tie to work.',
+      tip: { en: 'Flat and tired; hafta runs into the rest without emphasis.', ar: 'مسطحة ومتعبة، و hafta تمشي مع بقية الجملة بلا تشديد.' } },
+    { id: 'l05', who: 'Emre', text: 'After work, I just want to go home and put on jeans and an old sweater.',
+      tip: { en: 'The relief is in the speed: the second half comes out faster and lighter.', ar: 'الراحة في السرعة: النصف الثاني يخرج أسرع وأخف.' } },
+    { id: 'l06', who: 'Emre', text: 'You know, something comfortable.',
+      tip: { en: 'You know is a filler, said low and quick; COMFORTABLE is long and warm.', ar: 'You know حشو يُقال منخفضاً وسريعاً، و COMFORTABLE طويلة ودافئة.' } },
+    { id: 'l07', who: 'Bethany', text: 'My boss likes to wear designer clothes, so I need to look good, too.',
+      tip: { en: 'Brisk and sure; DESIGNER gets the stress and too lifts the end.', ar: 'سريعة وواثقة، والنبر على DESIGNER و too ترفع النهاية.' } },
+    { id: 'l08', who: 'Bethany', text: 'I usually wear a nice skirt or dressy pants with a silk blouse and a jacket.',
+      tip: { en: 'A long list said in one breath; silk and jacket are the two clear beats.', ar: 'قائمة طويلة في نفس واحد، و silk و jacket نبضتان واضحتان.' } }
   ],
   src: { en: 'The recording is the wanna and hafta practice from the deck, page 77.', ar: 'التسجيل هو تدريب wanna وhafta من العرض صفحة 77.' }
 };
