@@ -197,16 +197,22 @@ window.LISTEN = {
     note: { en: 'Play it twice before the questions.', ar: 'شغّله مرتين قبل الأسئلة.' },
     lines: [
       { id: 'l1', who: 'Matt', text: 'Good morning, Sarah. How are you?',
+        ar: 'صباح الخير يا سارة. كيف حالك؟',
         tip: { en: 'Rise on the question: how ARE you? Keep good morning flat and warm.', ar: 'ارفع صوتك في السؤال: how ARE you؟ وقل good morning بهدوء ودفء.' } },
       { id: 'l2', who: 'Sarah', text: 'Good. How are you, Matt?',
+        ar: 'بخير. وكيف حالك أنت يا مات؟',
         tip: { en: 'Short answer, then the same question back. The voice rises at the end.', ar: 'إجابة قصيرة ثم نفس السؤال بالمقابل، والصوت يرتفع في النهاية.' } },
       { id: 'l3', who: 'Matt', text: 'I\'m fine, thanks.',
+        ar: 'أنا بخير، شكراً.',
         tip: { en: 'Say I\'m as one word, like "ime". Thanks ends with a soft s.', ar: 'قل I\'m كلمة واحدة مثل "ايم". وthanks تنتهي بساكن خفيف.' } },
       { id: 'l4', who: 'Rob', text: 'Hello. I\'m Rob Jones.',
+        ar: 'مرحباً. أنا روب جونز.',
         tip: { en: 'Stress the name: Rob JONES. The first name is lighter.', ar: 'شدّد على الاسم: Rob JONES، والاسم الأول أخف.' } },
       { id: 'l5', who: 'Sandra', text: 'Hi, I\'m Sandra Davis.',
+        ar: 'أهلاً، أنا ساندرا ديفيس.',
         tip: { en: 'Hi is quick and friendly. Stress DAVIS.', ar: 'Hi سريعة وودودة، والنبر على DAVIS.' } },
       { id: 'l6', who: 'Rob', text: 'Nice to meet you.',
+        ar: 'تشرّفت بمعرفتك.',
         tip: { en: 'Say it as one block, no pauses: nicetomeetyou. Stress MEET.', ar: 'قلها ككتلة واحدة بلا وقفات: nicetomeetyou، والنبر على MEET.' } },
       { id: 'l7', who: 'Sandra', text: 'Nice to meet you.',
         tip: { en: 'The same sentence back, a little higher and warmer.', ar: 'نفس الجملة بالمقابل، أعلى قليلاً وأدفأ.' } }
@@ -242,6 +248,13 @@ window.READING = {
     'After school I do my homework, and then I help my mother at home. I like football, and I play with my brother in the street.',
     'On Friday we visit my grandmother. She makes lunch for all the family. I love Friday.'
   ],
+  textAr: [
+    'اسمي خالدة. عمري أحد عشر عاماً. أنا من مصر، وأسكن في القاهرة مع أسرتي.',
+    'أنا طالبة. أذهب إلى مدرسة كبيرة. مادتي المفضلة هي الإنجليزية، ولوني المفضل هو الأزرق.',
+    'عندي أخ واحد. اسمه علي. عمره تسع سنوات. نذهب إلى المدرسة معاً كل صباح.',
+    'بعد المدرسة أعمل واجباتي، ثم أساعد أمي في البيت. أحب كرة القدم، وألعب مع أخي في الشارع.',
+    'يوم الجمعة نزور جدتي. تطبخ الغداء لكل الأسرة. أحب يوم الجمعة.'
+  ],
   note: { en: 'Five questions about the text. Every answer is in the text.', ar: 'خمسة أسئلة عن النص. كل إجابة موجودة في النص.' },
   qs: [
     { id: 'r1', q: 'How old is Khalida?', o: ['Eleven', 'Nine', 'Twelve', 'Ten'], a: 0,
@@ -273,6 +286,18 @@ window.WRITING = {
   ],
   starters: ['My name is …', 'I am … years old.', 'I am a student in … school.', 'I am from Egypt.', 'I live in …', 'I have …', 'My favourite food is …', 'I also like …', 'My favourite colour is …', 'In my free time, I …'],
   phrases: ['my name is', 'I am', 'years old', 'I am from', 'I live in', 'I have', 'my favourite', 'I also like', 'in my free time', 'student'],
+  modelAr: [
+    'اسمي عمر.',
+    'عمري اثنا عشر عاماً.',
+    'أنا طالب في المدرسة الابتدائية.',
+    'أنا من مصر.',
+    'أسكن في كفر الزيات.',
+    'عندي أخ واحد وأخت واحدة.',
+    'طعامي المفضل هو الكشري.',
+    'أحب البيتزا أيضاً.',
+    'لوني المفضل هو الأزرق.',
+    'في وقت فراغي، ألعب كرة القدم مع أخي.'
+  ],
   model: [
     'My name is Omar.',
     'I am twelve years old.',
@@ -291,14 +316,14 @@ window.WRITING = {
 window.SPEAKING = {
   minSeconds: 15, fastSeconds: 5,
   qs: [
-    { id: 's1', q: 'What is your name?', use: ['My name is …', 'I am …'], model: 'My name is Omar. I am twelve years old. I am a student.' },
-    { id: 's2', q: 'Where are you from, and where do you live?', use: ['I am from …', 'I live in …'], model: 'I am from Egypt. I live in Cairo with my family. My school is near my house.' },
-    { id: 's3', q: 'How old are you?', use: ['I am … years old.'], model: 'I am twelve years old. My brother is nine. We go to school together.' },
-    { id: 's4', q: 'What is your favourite food or colour?', use: ['My favourite … is …'], model: 'My favourite food is koshari. My favourite colour is blue. I like football too.' },
-    { id: 's5', q: 'Someone new joins your class. What do you say to them?', use: ['Hello.', 'My name is …', 'Nice to meet you.', 'How are you?'], model: 'Hello. My name is Omar. Nice to meet you. How are you? This is my friend Ali. He is in our class.' }
+    { id: 's1', q: 'What is your name?', qAr: 'ما اسمك؟', use: ['My name is …', 'I am …'], model: 'My name is Omar. I am twelve years old. I am a student.', modelAr: 'اسمي عمر. عمري اثنا عشر عاماً. أنا طالب.' },
+    { id: 's2', q: 'Where are you from, and where do you live?', qAr: 'من أين أنت، وأين تسكن؟', use: ['I am from …', 'I live in …'], model: 'I am from Egypt. I live in Cairo with my family. My school is near my house.', modelAr: 'أنا من مصر. أسكن في القاهرة مع أسرتي. مدرستي قريبة من بيتي.' },
+    { id: 's3', q: 'How old are you?', qAr: 'كم عمرك؟', use: ['I am … years old.'], model: 'I am twelve years old. My brother is nine. We go to school together.', modelAr: 'عمري اثنا عشر عاماً. أخي عمره تسع سنوات. نذهب إلى المدرسة معاً.' },
+    { id: 's4', q: 'What is your favourite food or colour?', qAr: 'ما طعامك المفضل أو لونك المفضل؟', use: ['My favourite … is …'], model: 'My favourite food is koshari. My favourite colour is blue. I like football too.', modelAr: 'طعامي المفضل هو الكشري. لوني المفضل هو الأزرق. أحب كرة القدم أيضاً.' },
+    { id: 's5', q: 'Someone new joins your class. What do you say to them?', qAr: 'طالب جديد ينضم إلى فصلك. ماذا تقول له؟', use: ['Hello.', 'My name is …', 'Nice to meet you.', 'How are you?'], model: 'Hello. My name is Omar. Nice to meet you. How are you? This is my friend Ali. He is in our class.' }
   ],
   tips: [
-    { en: 'Say the sentence in English first, slowly. Arabic is only for thinking.', ar: 'قل الجملة بالإنجليزية أولاً وببطء. العربية للتفكير فقط.' },
+    { en: 'Say the sentence in English first, slowly. Arabic is only for thinking.', ar: 'قل الجملة بالإنجليزية أولاً وببطء. العربية للتفكير فقط.', modelAr: 'مرحباً. اسمي عمر. تشرّفت بمعرفتك. كيف حالك؟ هذا صديقي علي. هو في فصلنا.' },
     { en: 'You may read your writing from the last part out loud here.', ar: 'يمكنك أن تقرأ ما كتبته في الجزء السابق بصوت عالٍ هنا.' },
     { en: 'If you stop, start again from your name. Keep going.', ar: 'إذا توقفت، ابدأ من اسمك مرة أخرى. واصل.' }
   ]
@@ -310,18 +335,25 @@ window.SHADOW = {
   audio: 'eb1s1-listen.mp3',
   lines: [
     { id: 'l01', who: 'Matt', text: 'Good morning, Sarah.',
+      ar: 'صباح الخير يا سارة.',
       tip: { en: 'Flat and warm. The stress is on MORN.', ar: 'بلا نبر وبدفء، والنبر على MORN.' } },
     { id: 'l02', who: 'Matt', text: 'How are you?',
+      ar: 'كيف حالك؟',
       tip: { en: 'The voice rises at the end, like a question in Arabic.', ar: 'الصوت يرتفع في النهاية، مثل السؤال في العربية.' } },
     { id: 'l03', who: 'Sarah', text: 'Good. How are you, Matt?',
+      ar: 'بخير. وكيف حالك يا مات؟',
       tip: { en: 'One word answer, then the same question back.', ar: 'إجابة بكلمة واحدة، ثم نفس السؤال بالمقابل.' } },
     { id: 'l04', who: 'Matt', text: 'I\'m fine, thanks.',
+      ar: 'أنا بخير، شكراً.',
       tip: { en: 'I\'m is one sound. Thanks is soft at the end.', ar: 'I\'m صوت واحد، وthanks هادئة في النهاية.' } },
     { id: 'l05', who: 'Rob', text: 'Hello. I\'m Rob Jones.',
+      ar: 'مرحباً. أنا روب جونز.',
       tip: { en: 'Stress the family name: JONES.', ar: 'شدّد على اسم العائلة: JONES.' } },
     { id: 'l06', who: 'Sandra', text: 'Hi, I\'m Sandra Davis.',
+      ar: 'أهلاً، أنا ساندرا ديفيس.',
       tip: { en: 'Hi is short. Stress DAVIS.', ar: 'Hi قصيرة، والنبر على DAVIS.' } },
     { id: 'l07', who: 'Rob', text: 'Nice to meet you.',
+      ar: 'تشرّفت بمعرفتك.',
       tip: { en: 'One block, no pause: nicetomeetyou.', ar: 'كتلة واحدة بلا وقفة: nicetomeetyou.' } },
     { id: 'l08', who: 'Sandra', text: 'Nice to meet you.',
       tip: { en: 'Say it back a little higher and warmer.', ar: 'قلها بالمقابل أعلى قليلاً وأدفأ.' } }
