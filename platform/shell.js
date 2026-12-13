@@ -361,7 +361,7 @@
     const next = nextKey ? stageBy(nextKey) : null;
     const done = SH.doneCount();
     /* a student's gate reads the releases the sheet gave us; pull them once per page load */
-    if (!SH._relPulled) { SH._relPulled = true; API.pullReleases(String((s && (s.group || s.course)) || '').trim()).then(() => { if (Object.keys(API.releases() || {}).length) SH.render(); }).catch(() => {}); }
+    if (!SH._relPulled) { SH._relPulled = true; API.pullReleasesFor(API.releaseKeys(s)).then(() => { if (Object.keys(API.releases() || {}).length) SH.render(); }).catch(() => {}); }
     const pend = API.pending();
     const sessionTitle = (LEVELS.session(SH.level(), n, SH.track()).title || {});
     return bar({ title: '<span>' + esc(t('hbHi')) + '</span>', end: '<button class="icon-btn" type="button" data-act="signout" aria-label="' + esc(t('signOut')) + '">' + icon('user') + '</button>' }) +
@@ -449,8 +449,10 @@
         '<p class="muted">' + (meta.state === 'deck' ? t('stDeck') : t('sesLocked')) + '</p>' +
         '<a class="btn ghost" href="#/path">' + t('sesBack') + '</a></section></main>';
     }
-    const relKey = (auth() && auth().student && String(auth().student.group || '').trim()) || SH.ownCourse() || LEVELS.course(lvl);
-    if (!SH.preview() && !API.isReleased(relKey, SH.lectureKey(n))) { /* a preview walk opens any built session; a real student waits for the teacher */
+    /* a session is open if any of the student's keys opens it: their group, their course, or the course this level belongs to */
+    const relKeys = API.releaseKeys(auth() && auth().student).concat([SH.ownCourse(), LEVELS.course(lvl)]).filter((k, i, all) => k && all.indexOf(k) === i);
+    const relOpen = relKeys.length ? relKeys.some((k) => API.isReleased(k, SH.lectureKey(n))) : API.isReleased(SH.ownCourse() || LEVELS.course(lvl), SH.lectureKey(n));
+    if (!SH.preview() && !relOpen) { /* a preview walk opens any built session; a real student waits for the teacher */
       return head + '<main class="page"><section class="card pad"><h1 class="h3">' + esc(t('sesTitle')) + ' ' + n + '</h1>' +
         '<p class="muted">' + t('sesNotOpen') + '</p><a class="btn ghost" href="#/path">' + t('sesBack') + '</a></section></main>';
     }
@@ -751,7 +753,7 @@
     SH.go(a.role === 'student' ? '#/home' : '#/teacher');
     API.pullTasks();
     /* the sheet holds one release row per group, so the pull asks by the student's group */
-    if (a.role === 'student') API.pullReleases(String((a.student && (a.student.group || a.student.course)) || '').trim());
+    if (a.role === 'student') API.pullReleasesFor(API.releaseKeys(a.student));
   };
 
   document.addEventListener('change', (e) => {
