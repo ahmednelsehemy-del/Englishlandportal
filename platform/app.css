@@ -599,3 +599,9 @@ button,.btn,.opt,.chip,.srow{touch-action:manipulation}
 /* a stage's own picture: one illustration at the top of the stage */
 .stage-pic { margin: 0 0 16px; }
 .stage-pic img { width: 100%; height: auto; display: block; border-radius: 16px; border: 1px solid var(--line, #e6e2d8); background: #fff; }
+
+/* the test account's level picker: every track and level, one tap away */
+.free-pick .free-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 8px 0 2px; }
+.free-pick .free-row b { width: 100%; font-size: 12px; letter-spacing: .02em; color: var(--ink-2, #5a5750); }
+.free-pick .chip-btn { background: #fff; border: 1px solid var(--line, #e6e2d8); color: #12234a; min-height: 34px; padding: 0 10px; font-size: 13px; }
+.free-pick .chip-btn.on { background: #12234a; border-color: #12234a; color: #fff; }
