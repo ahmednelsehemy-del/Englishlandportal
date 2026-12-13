@@ -171,15 +171,36 @@
   SH.ownLevel = () => { const a = auth(); return (a && a.student && LEVELS.levelOf(a.student.course)) || 1; };
   /* the track comes from the course code in the sheet: FU/Phonics = kids, EB/SC = prep, Level = adult.
      A student only ever sees the path of their own track. A preview walk is always an adult level. */
-  SH.ownTrack = () => { const a = auth(); return LEVELS.trackOf(a && a.student && a.student.course); };
+  SH.ownTrack = () => { const fv = SH.freeView(); if (fv) return fv.track; const a = auth(); return LEVELS.trackOf(a && a.student && a.student.course); };
   SH.track = () => (SH.preview() ? 'adult' : SH.ownTrack());
   SH.ownCourse = () => { const a = auth(); return (a && a.student && String(a.student.course || '').trim()) || ''; };
   SH.levelName = (lvl) => LEVELS.nameOf(SH.track(), lvl === undefined ? SH.level() : lvl, SH.ownCourse());
   SH.trackName = () => { const n = LEVELS.trackName[SH.track()] || {}; return n[L()] || n.en || ''; };
-  SH.level = () => SH.preview() || SH.ownLevel();
+  SH.level = () => { const fv = SH.freeView(); return SH.preview() || (fv ? fv.level : 0) || SH.ownLevel(); };
   SH.sessionNow = () => LEVELS.firstBuilt(SH.level(), SH.track()) || 1;
   SH.sessionNewest = () => { const L2 = SH.level(); let last = SH.sessionNow(); for (let i = 1; i <= LEVELS.perLevel; i++) { if (LEVELS.session(L2, i, SH.track()).state === 'built') last = i; } return last; };
   SH.lectureKey = (n) => 'L' + n;
+
+  /* ---------- the one test account ----------
+     S100 is the office's test student. It is the exact id and nothing else: no wildcard, no prefix,
+     no rule that would catch any other id. It opens every session of every level so the whole
+     platform can be walked without touching a release row, and it can pick any level or track.
+     Every other account goes through the same gate it always did. */
+  const FREE_ID = 'S100';
+  const FKEY = 'el-plat-free';
+  SH.freePass = () => {
+    const a = auth();
+    return !!(a && a.role === 'student' && String((a.student && a.student.id) || '').trim() === FREE_ID);
+  };
+  SH.freeView = () => {
+    if (!SH.freePass()) return null;
+    try {
+      const m = /^(kids|prep|adult):(\d+)$/.exec(String(localStorage.getItem(FKEY) || ''));
+      return m ? { track: m[1], level: +m[2] } : null;
+    } catch (e) { return null; }
+  };
+  SH.setFreeView = (track, level) => { try { localStorage.setItem(FKEY, String(track) + ':' + String(+level || 1)); } catch (e) {} };
+  SH.clearFreeView = () => { try { localStorage.removeItem(FKEY); } catch (e) {} };
 
   /* how long is this file: ask the server, where the bytes land, instead of decoding it here.
      The browser cannot always read a recording's length (some do not decode mp3 at all), and a child
@@ -402,11 +423,27 @@
   };
 
   /* ---------- the sixteen-level path ---------- */
+  /* the test account's own picker: every track and every level, one tap away */
+  const freePicker = () => {
+    if (!SH.freePass()) return '';
+    const cur = SH.freeView() || { track: SH.ownTrack(), level: SH.ownLevel() };
+    const row = (trk, label, nums) => '<div class="free-row"><b>' + esc(label) + '</b>' +
+      nums.map((n) => '<button class="chip-btn' + (cur.track === trk && cur.level === n ? ' on' : '') + '" type="button" data-free="' + trk + ':' + n + '">' + esc(trk === 'kids' ? 'FU' + n : String(n)) + '</button>').join('') + '</div>';
+    const kids = [], adult = [];
+    for (let n = 1; n <= 8; n++) kids.push(n);
+    for (let n = 1; n <= 16; n++) adult.push(n);
+    return '<section class="card pad free-pick"><p class="eyebrow">Test account · ' + esc(FREE_ID) + '</p>' +
+      '<p class="muted sm">Every level, every session. Nothing here is saved to the sheet.</p>' +
+      row('kids', 'Kids', kids) + row('adult', 'Older students', adult) +
+      (cur.track !== 'prep' && SH.ownTrack() === 'prep' ? row('prep', 'Preparatory', [SH.ownLevel()]) : '') + '</section>';
+  };
   SH.path = () => {
     const lvl = SH.level();
     const trk = SH.track();
     const done = SH.doneStages();
     const rows = LEVELS.path(lvl, done, trk, SH.ownCourse());
+    /* the test account walks any level: a built session is never shown as locked to it */
+    if (SH.freePass()) rows.forEach((r) => r.sessions.forEach((s2) => { if (s2.material === 'built' && s2.state !== 'done') s2.state = 'open'; }));
     const bands = LEVELS.bandsFor(trk);
     const sub = trk === 'kids'
       ? (L() === 'ar' ? 'مسار الأطفال: ثمانية مستويات A1، من FU1 إلى FU8. كل مستوى سبع جلسات.' : "The children's track: eight A1 levels, FU1 to FU8. Seven sessions in each.")
@@ -429,7 +466,7 @@
         '<span>' + esc(t('exTitle') + ' ' + lvl + ' ' + t('exName')) + ' · ' + esc(label) + '</span></a>';
     };
     return bar({ back: '#/home', title: '<span>' + t('pthTitle') + '</span>' }) +
-      '<main class="page"><p class="muted sm">' + esc(sub) + '</p>' +
+      '<main class="page">' + freePicker() + '<p class="muted sm">' + esc(sub) + '</p>' +
       bands.map((b) => '<section class="sh-band"><h2 class="sh-band-h">' + esc(b.band) + '</h2>' +
         rows.filter((r) => r.band === b.band).map((r) => '<div class="sh-lvl ' + (r.now ? 'now' : '') + '">' +
           '<div class="sh-lvl-h"><b>' + esc(r.name) + '</b>' + (r.now ? '<span class="sh-now">' + t('pthNow') + '</span>' : '') + '</div>' +
@@ -452,7 +489,7 @@
     /* a session is open if any of the student's keys opens it: their group, their course, or the course this level belongs to */
     const relKeys = API.releaseKeys(auth() && auth().student).concat([SH.ownCourse(), LEVELS.course(lvl)]).filter((k, i, all) => k && all.indexOf(k) === i);
     const relOpen = relKeys.length ? relKeys.some((k) => API.isReleased(k, SH.lectureKey(n))) : API.isReleased(SH.ownCourse() || LEVELS.course(lvl), SH.lectureKey(n));
-    if (!SH.preview() && !relOpen) { /* a preview walk opens any built session; a real student waits for the teacher */
+    if (!SH.preview() && !SH.freePass() && !relOpen) { /* a preview walk opens any built session; a real student waits for the teacher */
       return head + '<main class="page"><section class="card pad"><h1 class="h3">' + esc(t('sesTitle')) + ' ' + n + '</h1>' +
         '<p class="muted">' + t('sesNotOpen') + '</p><a class="btn ghost" href="#/path">' + t('sesBack') + '</a></section></main>';
     }
@@ -765,6 +802,8 @@
   document.addEventListener('click', (e) => {
     const ex = e.target.closest('[data-ex]');
     if (ex) { SH.examAnswer(ex.getAttribute('data-ex')); return; }
+    const fb = e.target.closest('[data-free]');
+    if (fb) { const v = String(fb.getAttribute('data-free') || '').split(':'); SH.setFreeView(v[0], +v[1]); SH.go('#/path'); return; }
     const b = e.target.closest('[data-act]');
     if (!b) return;
     const act = b.getAttribute('data-act');
@@ -773,7 +812,8 @@
     else if (act === 'signout') { API.signOut(); SH.clearPreview(); SH.go('#/welcome'); }
     else if (act === 'queue-retry') { API.retryAll(); SH.toast(t('savingNow')); SH.render(); }
     else if (act === 'preview') { SH.setPreview(+b.getAttribute('data-level') || 2); SH.go('#/home'); }
-    else if (act === 'ownlevel') { SH.clearPreview(); SH.go('#/home'); }
+    else if (act === 'ownlevel') { SH.clearPreview(); SH.clearFreeView(); SH.go('#/home'); }
+    else if (act === 'free') { const v = String(b.getAttribute('data-free') || '').split(':'); SH.setFreeView(v[0], +v[1]); SH.go('#/path'); }
     else if (act === 'release') { SH.setRelease(b.getAttribute('data-yes') === 'yes'); }
     else if (act === 'track') { SH.loadTracker(); }
     else if (act === 'exam-start') { SH.examStart(+b.getAttribute('data-level')); }
