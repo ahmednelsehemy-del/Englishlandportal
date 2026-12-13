@@ -388,7 +388,7 @@
         ${rec ? `<div class="stick-audio">${EL.player(D.dlg.audio, { speed: true, label: 'Dialogue' })}</div>` : ''}
         <button class="btn primary block" type="button" data-act="dlg-play">${icon('play')} ${esc(t('playAll'))}</button>
         <p class="tip">${t('lsDlgNote')} ${t('lsTwice')}</p>
-        <details class="tr" open><summary>${t('showTranscript')}</summary><div class="tr-b">${lines.map((l) => `<p class="tr-line" dir="ltr" lang="en"><b>${esc(L(D.people[l.who]))}:</b> ${(rec || D.dlg.tts) ? `<button class="say-line bare" type="button" data-act="dlg-line" data-p="${esc(l.id)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(l.text)}</span>${icon('ear')}</button>` : esc(l.text)}</p>`).join('')}</div></details>
+        <details class="tr" open><summary>${t('showTranscript')}</summary><div class="tr-b">${lines.map((l) => `<p class="tr-line" dir="ltr" lang="en"><b>${esc(L(D.people[l.who]))}:</b> ${(rec || D.dlg.tts) ? `<button class="say-line bare" type="button" data-act="dlg-line" data-p="${esc(l.id)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(l.text)}</span>${icon('ear')}</button>` : esc(l.text)}${EL.mean(l.ar)}</p>`).join('')}</div></details>
         <p class="muted xs">${esc(L(D.src))}</p>`,
         `<a class="btn ghost" href="#/session/${EL.SKEY}/listen">${icon('left', 'flip')}<span>${t('back')}</span></a><button class="btn primary" type="button" data-heard="1"><span>${t('lsQuestions')}</span>${icon('right', 'flip')}</button>`, st.pre ? 1 / 3 : 0);
     }
@@ -402,7 +402,7 @@
           const sel = st.ans[q.id]; const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim';
           return `<button type="button" class="opt ${cls}" data-la="${q.id}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`;
         }).join('')}</div>${st.ans[q.id] != null ? `<p class="why ${st.ans[q.id] === q.a ? 'ok' : 'no'}"><b>${st.ans[q.id] === q.a ? t('correct') : t('wrong')}.</b> ${esc(L(q.why))}</p>${EL.tutor(st.ans[q.id] === q.a ? 'celebrating' : 'correcting', st.ans[q.id] === q.a ? 'rightL' : 'wrongL', null, { size: 56, cls: 'mini', seed: q.id })}` : ''}</div>`).join('')}
-        <details class="tr"><summary>${t('showTranscript')}</summary><div class="tr-b">${D.dlg.lines.map((l) => `<p class="tr-line" dir="ltr" lang="en"><b>${esc(L(D.people[l.who]))}:</b> ${esc(l.text)}</p>`).join('')}</div></details>`,
+        <details class="tr"><summary>${t('showTranscript')}</summary><div class="tr-b">${D.dlg.lines.map((l) => `<p class="tr-line" dir="ltr" lang="en"><b>${esc(L(D.people[l.who]))}:</b> ${esc(l.text)}${EL.mean(l.ar)}</p>`).join('')}</div></details>`,
         `<a class="btn ghost" href="#/session/${EL.SKEY}/listen/audio">${icon('left', 'flip')}<span>${t('back')}</span></a><span class="muted sm">${answered}/${D.qs.length}</span><button class="btn primary" type="button" data-act="listen-finish" ${all ? '' : 'disabled'}>${t('finish')}</button>`, 2 / 3);
     }
 
