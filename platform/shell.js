@@ -345,6 +345,18 @@
       const lv = +p[1] || SH.level();
       if (!window.EXAM || window.EXAM.level !== lv) { SH.loadExam(lv); return; }
     }
+    /* A tap on a part, or a link straight into one, can arrive before the session's own files are in
+       the page. Bring the session in first and paint the part afterwards; falling through to the
+       session list is what made the tap look dead. */
+    if (stageRoute(p) && !(window.EL && EL.paint && loaded.engine)) {
+      let built = false;
+      try { const s0 = LEVELS.session(SH.level(), p[1], SH.track()); built = !!(s0 && s0.state === 'built'); } catch (e) { built = false; }
+      if (built && !SH.opening) {
+        SH.opening = true;
+        Promise.resolve(SH.openSession(p[1])).catch(() => {}).then(() => { SH.opening = false; });
+        return;
+      }
+    }
     if (stageRoute(p) && window.EL && window.EL.paint) {
       /* the engine paints: it has to keep recordings and audio alive across its own re-renders */
       if (!EL.S.stages || !EL.S.stages[stageBy(p[2]) ? p[2] : '']) { SH.go('#/session/' + p[1]); return; }
