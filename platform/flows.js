@@ -224,7 +224,7 @@
         pass ? `<a class="btn ghost" href="#/session/${EL.SKEY}/reading">${t('retry')}</a><a class="btn primary" href="#/session/${EL.SKEY}">${t('continue')}</a>` : `<a class="btn ghost" href="#/session/${EL.SKEY}">${t('backToSession')}</a><button class="btn primary" type="button" data-rstart="1">${icon('retry')}<span>${t('retry')}</span></button>`);
     }
     const best = st.attempts.length ? Math.max(...st.attempts.map((a) => a.pct)) : null;
-    return EL.shell('reading', `<p class="eyebrow">${EL.stageOf('reading')}</p><h1>${t('rIntro')}</h1>${EL.tutor('greeting', 'reading', null, { size: 72, cls: 'mini' })}<p class="lead">${t('rIntroBody')}</p>${textHtml}<ul class="facts-l"><li><b>${R.qs.length}</b> ${t('question')} + 1 ${t('rPersonal')}</li><li><b>${Math.round(R.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')}</li>` : ''}</ul>${st.last ? `<a class="btn ghost" href="#/session/${EL.SKEY}/reading/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
+    return EL.shell('reading', `<p class="eyebrow">${EL.stageOf('reading')}</p><h1>${t('rIntro')}</h1>${EL.pic(R.pic)}${EL.tutor('greeting', 'reading', null, { size: 72, cls: 'mini' })}<p class="lead">${t('rIntroBody')}</p>${textHtml}<ul class="facts-l"><li><b>${R.qs.length}</b> ${t('question')} + 1 ${t('rPersonal')}</li><li><b>${Math.round(R.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')}</li>` : ''}</ul>${st.last ? `<a class="btn ghost" href="#/session/${EL.SKEY}/reading/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
       `<span></span><button class="btn primary" type="button" data-rstart="1"><span>${st.attempts.length ? t('retry') : t('toQuestions')}</span>${icon('right', 'flip')}</button>`);
   };
 
@@ -255,7 +255,7 @@
         `<a class="btn ghost" href="#/session/${EL.SKEY}/writing">${t('wYours')}</a><a class="btn primary pulse" data-wdone="1" href="#/session/${EL.SKEY}">${t('continue')}</a>`);
     }
     const a = analyse(st.text);
-    return EL.shell('writing', `<p class="eyebrow">${EL.stageOf('writing')}</p><h1 class="q">${esc(L(W.prompt))}</h1>
+    return EL.shell('writing', `<p class="eyebrow">${EL.stageOf('writing')}</p><h1 class="q">${esc(L(W.prompt))}</h1>${EL.pic(W.pic)}
       ${st.text ? '' : EL.tutor('greeting', 'writing', null, { size: 66, cls: 'mini' })}<ul class="hints">${W.help.map((h) => `<li>${esc(L(h))}</li>`).join('')}</ul>
       <details class="tr"><summary>${t('wStarters')}</summary><ul class="starters" dir="ltr" lang="en">${W.starters.map((s) => `<li>${esc(s)}</li>`).join('')}</ul></details>
       <textarea id="writeIn" class="area tall" rows="12" dir="ltr" lang="en" spellcheck="true" placeholder="${esc(t('wPlaceholder'))}">${esc(st.text)}</textarea>
@@ -292,7 +292,7 @@
         <p class="muted sm">${t('spTips')}: ${esc(L(Sp.tips[i % 3]))}</p>`,
         `<a class="btn ghost" href="#/session/${EL.SKEY}/speaking">${icon('left', 'flip')}<span>${t('back')}</span></a>${i < qs.length - 1 && a ? `<a class="btn primary" href="#/session/${EL.SKEY}/speaking/s${i + 2}"><span>${t('nextQ')}</span>${icon('right', 'flip')}</a>` : a ? `<a class="btn primary" href="#/session/${EL.SKEY}/speaking">${t('continue')}</a>` : '<span></span>'}`);
     }
-    return EL.shell('speaking', `<p class="eyebrow">${EL.stageOf('speaking')}</p><h1>${t('spIntro')}</h1>${EL.tutor('greeting', 'speaking', null, { size: 72, cls: 'mini' })}<p class="lead">${t('spIntroBody')}</p>
+    return EL.shell('speaking', `<p class="eyebrow">${EL.stageOf('speaking')}</p><h1>${t('spIntro')}</h1>${EL.pic(Sp.pic)}${EL.tutor('greeting', 'speaking', null, { size: 72, cls: 'mini' })}<p class="lead">${t('spIntroBody')}</p>
       <ul class="tips">${Sp.tips.map((x) => `<li>${esc(L(x))}</li>`).join('')}</ul>
       <ol class="qrows">${qs.map((q, i) => `<li><a class="qrow ${st.answers[q.id] ? 'done' : ''}" href="#/session/${EL.SKEY}/speaking/${q.id}"><span class="sn ${st.answers[q.id] ? 'done' : 'ready'}">${st.answers[q.id] ? icon('check') : i + 1}</span><span class="sr-main"><b dir="ltr" lang="en">${esc(q.q)}</b><small>${st.answers[q.id] ? Math.round(st.answers[q.id].dur) + ' ' + t('spSeconds') : t('noRecYet')}</small></span>${icon('right', 'flip')}</a></li>`).join('')}</ol>
       ${S().demoShort ? `<p class="muted xs">5 ${t('spSeconds')} (prototype)</p>` : ''}`,
