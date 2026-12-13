@@ -420,6 +420,13 @@
 
   /* a stage's own picture: one illustration at the top of the stage, drawn from the book.
      A session that has no picture simply does not set the key, so nothing renders. */
+  /* the meaning of an English sentence, in Arabic, opened by the student when they need it.
+     The English stays the line being learned; this sits under it as a reference. */
+  EL.mean = (ar) => {
+    if (!ar) return '';
+    const s = String(ar).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+    return `<details class="mean"><summary>المعنى</summary><p dir="rtl" lang="ar">${s}</p></details>`;
+  };
   EL.pic = (src, cls) => {
     if (!src) return '';
     const s = String(src).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
