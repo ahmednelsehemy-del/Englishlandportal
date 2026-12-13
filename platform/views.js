@@ -335,16 +335,17 @@
     const st = S().stages.lecture;
     if (!st.seen.includes(c.id)) { st.seen.push(c.id); EL.save(); }
     /* the card that plays the recording does not open the next card until its questions are checked */
-    const needs = c.type === 'audio' && !((S().stages.lecture.svGraded || {})[c.id]);
+    const freeNow = !!(window.SHELL && SHELL.freePass && SHELL.freePass());
+    const needs = !freeNow && c.type === 'audio' && !((S().stages.lecture.svGraded || {})[c.id]);
     const last = i === cards.length - 1;
     const allSeen = cards.every((x) => st.seen.includes(x.id));
     const aCard = cards.find((x) => x.type === 'audio');
     const gradedAll = !aCard || !!((S().stages.lecture.svGraded || {})[aCard.id]);
     const prevA = `<a class="btn ghost" href="#/session/${EL.SKEY}/lecture/${i - 1}">${icon('left', 'flip')}<span>${t('prev')}</span></a>`;
-    const finishB = `<button class="btn primary" type="button" data-act="lecture-finish" ${(!allSeen || !gradedAll) ? 'disabled' : ''}>${t('finishStudy')}</button>`;
+    const finishB = `<button class="btn primary" type="button" data-act="lecture-finish" ${(!freeNow && (!allSeen || !gradedAll)) ? 'disabled' : ''}>${t('finishStudy')}</button>`;
     /* The last card carries its own Finish inside the card, in the scrolling flow, with no fixed bar:
        on a phone a fixed bar can sit under the browser's own toolbar and never take a tap. */
-    const inCard = last ? `<div class="card-finish">${finishB}${(!allSeen || !gradedAll) ? `<p class="muted sm">${t('mustAnswer')}</p>` : ''}${i > 0 ? `<div class="card-back">${prevA}</div>` : ''}</div>` : '';
+    const inCard = last ? `<div class="card-finish">${finishB}${(!freeNow && (!allSeen || !gradedAll)) ? `<p class="muted sm">${t('mustAnswer')}</p>` : ''}${i > 0 ? `<div class="card-back">${prevA}</div>` : ''}</div>` : '';
     const foot = last ? ''
       : `${i > 0 ? prevA : '<span></span>'}${needs ? `<button class="btn primary" type="button" disabled>${t('mustAnswer')}</button>` : `<a class="btn primary" href="#/session/${EL.SKEY}/lecture/${i + 1}"><span>${t('next')}</span>${icon('right', 'flip')}</a>`}`;
     /* the card itself is English content: it stays left to right even when the interface is Arabic */
