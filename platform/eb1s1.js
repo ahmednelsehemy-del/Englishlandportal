@@ -19,16 +19,96 @@ window.STUDY = [
     title: { en: 'Picture game: what is this?', ar: 'لعبة الصور: ما هذا؟' },
     lead: { en: 'Ten pictures from the deck. Say the English word before you read it. Then check under the picture.', ar: 'عشر صور من العرض. قُل الكلمة بالإنجليزية قبل أن تقرأها، ثم تحقق تحت الصورة.' },
     figs: [
-      { img: 'eb1s1-game-car.jpg', cap: { en: 'a car', ar: 'سيارة' } },
-      { img: 'eb1s1-game-dog.jpg', cap: { en: 'a dog', ar: 'كلب' } },
-      { img: 'eb1s1-game-snake.jpg', cap: { en: 'a snake', ar: 'ثعبان' } },
-      { img: 'eb1s1-game-oldman.jpg', cap: { en: 'an old man', ar: 'رجل عجوز' } },
-      { img: 'eb1s1-game-hospital.jpg', cap: { en: 'a hospital', ar: 'مستشفى' } },
-      { img: 'eb1s1-game-food.jpg', cap: { en: 'pasta', ar: 'مكرونة' } },
-      { img: 'eb1s1-game-sheep.jpg', cap: { en: 'sheep', ar: 'خراف' } },
-      { img: 'eb1s1-game-children.jpg', cap: { en: 'children', ar: 'أطفال' } },
-      { img: 'eb1s1-game-player.jpg', cap: { en: 'a football player', ar: 'لاعب كرة قدم' } },
-      { img: 'eb1s1-game-man.jpg', cap: { en: 'a man', ar: 'رجل' } }
+      { img: 'eb1s1-game-car.jpg', cap: { en: 'a car', ar: 'سيارة' },
+    words: [
+      { en: 'a car', pron: 'كار', ar: 'سيارة', ok: true },
+      { en: 'a bus', pron: 'باص', ar: 'أتوبيس' },
+      { en: 'a bike', pron: 'بايك', ar: 'دراجة' },
+      { en: 'a train', pron: 'ترين', ar: 'قطار' },
+      { en: 'a plane', pron: 'بلين', ar: 'طائرة' }
+    ]
+    },
+      { img: 'eb1s1-game-dog.jpg', cap: { en: 'a dog', ar: 'كلب' },
+    words: [
+      { en: 'a dog', pron: 'دوج', ar: 'كلب', ok: true },
+      { en: 'a cat', pron: 'كات', ar: 'قطة' },
+      { en: 'a bird', pron: 'بيرد', ar: 'عصفور' },
+      { en: 'a cow', pron: 'كاو', ar: 'بقرة' },
+      { en: 'a horse', pron: 'هورس', ar: 'حصان' }
+    ]
+    },
+      { img: 'eb1s1-game-snake.jpg', cap: { en: 'a snake', ar: 'ثعبان' },
+    words: [
+      { en: 'a snake', pron: 'سنيك', ar: 'ثعبان', ok: true },
+      { en: 'a fish', pron: 'فيش', ar: 'سمكة' },
+      { en: 'a frog', pron: 'فروج', ar: 'ضفدع' },
+      { en: 'a mouse', pron: 'ماوس', ar: 'فأر' },
+      { en: 'a bird', pron: 'بيرد', ar: 'عصفور' }
+    ]
+    },
+      { img: 'eb1s1-game-oldman.jpg', cap: { en: 'an old man', ar: 'رجل عجوز' },
+    words: [
+      { en: 'an old man', pron: 'أولد مان', ar: 'رجل عجوز', ok: true },
+      { en: 'a boy', pron: 'بوي', ar: 'ولد' },
+      { en: 'a girl', pron: 'جيرل', ar: 'بنت' },
+      { en: 'a baby', pron: 'بيبي', ar: 'رضيع' },
+      { en: 'a young man', pron: 'يونج مان', ar: 'شاب' }
+    ]
+    },
+      { img: 'eb1s1-game-hospital.jpg', cap: { en: 'a hospital', ar: 'مستشفى' },
+    words: [
+      { en: 'a hospital', pron: 'هوسبيتل', ar: 'مستشفى', ok: true },
+      { en: 'a school', pron: 'سكول', ar: 'مدرسة' },
+      { en: 'a shop', pron: 'شوب', ar: 'دكان' },
+      { en: 'a house', pron: 'هاوس', ar: 'بيت' },
+      { en: 'a hotel', pron: 'هوتيل', ar: 'فندق' }
+    ]
+    },
+      { img: 'eb1s1-game-food.jpg', cap: { en: 'pasta', ar: 'مكرونة' },
+    words: [
+      { en: 'pasta', pron: 'باستا', ar: 'مكرونة', ok: true },
+      { en: 'bread', pron: 'بريد', ar: 'خبز' },
+      { en: 'rice', pron: 'رايس', ar: 'أرز' },
+      { en: 'milk', pron: 'ميلك', ar: 'لبن' },
+      { en: 'an egg', pron: 'إج', ar: 'بيضة' }
+    ]
+    },
+      { img: 'eb1s1-game-sheep.jpg', cap: { en: 'sheep', ar: 'خراف' },
+    words: [
+      { en: 'sheep', pron: 'شيب', ar: 'خراف', ok: true },
+      { en: 'a goat', pron: 'جوت', ar: 'معزة' },
+      { en: 'a horse', pron: 'هورس', ar: 'حصان' },
+      { en: 'a duck', pron: 'داك', ar: 'بطة' },
+      { en: 'a cow', pron: 'كاو', ar: 'بقرة' }
+    ]
+    },
+      { img: 'eb1s1-game-children.jpg', cap: { en: 'children', ar: 'أطفال' },
+    words: [
+      { en: 'children', pron: 'تشيلدرن', ar: 'أطفال', ok: true },
+      { en: 'a man', pron: 'مان', ar: 'رجل' },
+      { en: 'women', pron: 'ويمن', ar: 'نساء' },
+      { en: 'babies', pron: 'بيبيز', ar: 'رُضّع' },
+      { en: 'teachers', pron: 'تيتشرز', ar: 'مدرسون' }
+    ]
+    },
+      { img: 'eb1s1-game-player.jpg', cap: { en: 'a football player', ar: 'لاعب كرة قدم' },
+    words: [
+      { en: 'a football player', pron: 'فوتبول بلاير', ar: 'لاعب كرة قدم', ok: true },
+      { en: 'a teacher', pron: 'تيتشر', ar: 'مدرس' },
+      { en: 'a doctor', pron: 'دكتور', ar: 'طبيب' },
+      { en: 'a driver', pron: 'درايفر', ar: 'سائق' },
+      { en: 'a farmer', pron: 'فارمر', ar: 'فلاح' }
+    ]
+    },
+      { img: 'eb1s1-game-man.jpg', cap: { en: 'a man', ar: 'رجل' },
+    words: [
+      { en: 'a man', pron: 'مان', ar: 'رجل', ok: true },
+      { en: 'a woman', pron: 'وومان', ar: 'امرأة' },
+      { en: 'a boy', pron: 'بوي', ar: 'ولد' },
+      { en: 'a girl', pron: 'جيرل', ar: 'بنت' },
+      { en: 'a baby', pron: 'بيبي', ar: 'رضيع' }
+    ]
+    },
     ] },
 
   { id: 'how', type: 'how', src: 'auth',
@@ -206,6 +286,8 @@ window.PRACTICE = {
   draw: 15,
   gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
   vIntro: { en: 'Word questions', ar: 'أسئلة الكلمات' },
+  gBody: { en: 'Every question here tests grammar only: am, is and are, and the order of the words in a question. One short line each. The key and the reason come after you submit.', ar: 'كل سؤال هنا يقيس القواعد فقط: am وis وare وترتيب الكلمات في السؤال. كل سؤال سطر واحد قصير، وتظهر الإجابات والأسباب بعد الإرسال.' },
+  vBody: { en: 'Every question here tests words only: the greetings, the numbers one to ten, and the words we used in the lecture. The key and the reason come after you submit.', ar: 'كل سؤال هنا يقيس الكلمات فقط: التحيات والأرقام من واحد إلى عشرة والكلمات التي استخدمناها في المحاضرة. تظهر الإجابات والأسباب بعد الإرسال.' },
   items: [
     { id: 'g1', kind: 'mc', ctx: { en: 'Your name', ar: 'اسمك' }, q: '___ am Omar.', o: ['I', 'You', 'He', 'She'], a: 0,
       why: { en: 'The verb am goes with I only.', ar: 'الفعل am يأتي مع I فقط.' } },
