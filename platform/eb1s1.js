@@ -95,6 +95,32 @@ window.STUDY = [
       { en: 'Can I ask a question?', ar: 'هل يمكنني أن أسأل؟' }
     ] },
 
+  { id: 'p3a', type: 'clip', src: 'deck',
+    title: { en: 'Listen: hello or goodbye?', ar: 'استمع: تحية أم وداع؟' },
+    lead: { en: 'From the book, page 3. Listen and decide: is each person saying hello, or saying goodbye?', ar: 'من الكتاب، صفحة 3. استمع وقرّر: هل يقول الشخص تحية أم وداعاً؟' },
+    audio: 'eb1s1-listen2.mp3',
+    lines: [
+      { en: 'Good night.', ar: 'تصبح على خير. (وداع قبل النوم)' },
+      { en: 'Good night.', ar: 'تصبح على خير. (الرد)' },
+      { en: 'Have a good evening.', ar: 'أتمنى لك مساءً سعيداً. (وداع)' },
+      { en: 'Thank you. You too.', ar: 'شكراً. وأنت أيضاً. (رد)' },
+      { en: 'Bye. See you tomorrow.', ar: 'سلام. أراك غداً. (وداع)' },
+      { en: 'Bye. See you.', ar: 'سلام. أراك. (وداع)' }
+    ] },
+
+  { id: 'p3b', type: 'clip', src: 'deck',
+    title: { en: 'Listen: six short conversations', ar: 'استمع: ست محادثات قصيرة' },
+    lead: { en: 'From the book, page 3. Each conversation has a first line and the right answer. Listen and check.', ar: 'من الكتاب، صفحة 3. كل محادثة فيها سطر أول وردّ صحيح. استمع وتحقق.' },
+    audio: 'eb1s1-listen3.mp3',
+    lines: [
+      { en: 'Goodbye. — Have a nice evening. — Thank you. You too.', ar: 'إلى اللقاء. — أتمنى لك مساءً جميلاً. — شكراً. وأنت أيضاً.' },
+      { en: 'Hey Oscar, how are you? — Good, thanks.', ar: 'أهلاً أوسكار، كيف حالك؟ — بخير، شكراً.' },
+      { en: 'See you later. — Okay. Have a good day.', ar: 'أراك لاحقاً. — حسناً. أتمنى لك يوماً سعيداً.' },
+      { en: 'Hello, I am Emma. — Nice to meet you.', ar: 'مرحباً، أنا إيما. — تشرّفت بمعرفتك.' },
+      { en: 'Good morning. — Hi. How are you?', ar: 'صباح الخير. — أهلاً. كيف حالك؟' },
+      { en: 'Good night. Have a good weekend. — Bye. See you next week.', ar: 'تصبح على خير. أتمنى لك عطلة سعيدة. — سلام. أراك الأسبوع القادم.' }
+    ] },
+
   { id: 'intro10', type: 'phrases', src: 'deck',
     title: { en: 'Introduce yourself in ten sentences', ar: 'عرّف بنفسك في عشر جمل' },
     lead: { en: 'This is the task from the session file. Fill the blanks with your own information, say all ten sentences out loud, then write them in the writing part.', ar: 'هذا هو التدريب الموجود في ملف الجلسة. املأ الفراغات بمعلوماتك، قُل الجمل العشر بصوت عالٍ، ثم اكتبها في جزء الكتابة.' },
