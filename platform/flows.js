@@ -198,7 +198,7 @@
   function startReading() { const R = window.READING; const order = {}; R.qs.forEach((q) => (order[q.id] = EL.shuffle(q.o.map((_, i) => i)))); STG().reading.run = { ids: R.qs.map((q) => q.id), order, ans: {}, idx: 0, personal: false }; EL.save(); }
   V.reading = (sub) => {
     const R = window.READING, st = STG().reading;
-    const textHtml = `<h1>${esc(L(R.title))}</h1><div class="passage" dir="ltr" lang="en">${R.text.map((p) => `<p>${esc(p)}</p>`).join('')}</div>`;
+    const textHtml = `<h1>${esc(L(R.title))}</h1><div class="passage" dir="ltr" lang="en">${R.text.map((p, pi) => `<p>${esc(p)}${EL.mean((R.textAr || [])[pi])}</p>`).join('')}</div>`;
     if (st.run && st.run.personal) {
       const n = wc(st.personal);
       return EL.shell('reading', `<p class="eyebrow">${t('rPersonal')}</p><h1 class="q">${esc(L(R.personal.q))}</h1><p class="muted sm">${t('rPersonalHint', { n: R.personal.minWords })}</p>
@@ -249,7 +249,7 @@
       return EL.shell('writing', `<p class="eyebrow">${EL.stageOf('writing')}</p><h1>${t('wSent')}</h1>${EL.tutor('pleased', 'writingDone', null, { size: 72, cls: 'mini' })}<p class="muted sm">${t('wAuto')}</p>
         <ul class="checks"><li class="ok">${icon('check')}${t('wCount')}: <b>${a.sents.length}</b> / ${W.sentences}</li><li class="ok">${icon('check')}${t('wWords')}: <b>${a.words}</b></li><li class="ok">${icon('check')}${t('wPhrases')}: <b>${a.used.length}</b><small dir="ltr" lang="en"> ${a.used.slice(0, 6).map(esc).join(' · ')}</small></li></ul>
         <h2 class="h3 sec">${t('wYours')}</h2><ol class="sent" dir="ltr" lang="en">${a.sents.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
-        <h2 class="h3 sec">${t('wModel')}</h2><ol class="sent model" dir="ltr" lang="en">${W.model.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
+        <h2 class="h3 sec">${t('wModel')}</h2><ol class="sent model" dir="ltr" lang="en">${W.model.map((s, si) => `<li>${esc(s)}${EL.mean((W.modelAr || [])[si])}</li>`).join('')}</ol>
         <h2 class="h3">${t('wModelWhy')}</h2><ul class="notes"><li>${t('wWhy1')}</li><li>${t('wWhy2')}</li><li>${t('wWhy3')}</li><li>${t('wWhy4')}</li></ul>
         <p class="callout tip" id="wEnd">${t('wPressContinue')}</p>`,
         `<a class="btn ghost" href="#/session/${EL.SKEY}/writing">${t('wYours')}</a><a class="btn primary pulse" data-wdone="1" href="#/session/${EL.SKEY}">${t('continue')}</a>`);
@@ -274,7 +274,7 @@
       return EL.shell('speaking', `<p class="eyebrow">${EL.stageOf('speaking')}</p><h1>${t('spSentTeacher')}</h1>${EL.tutor('pleased', 'speakingDone', null, { size: 72, cls: 'mini' })}<p class="muted sm">${t('toTeacherNote')}</p>
         <ol class="review sp">${qs.map((q, i) => `<li class="rv ok"><p class="rv-q" dir="ltr" lang="en">${i + 1}. ${esc(q.q)}</p>
           <p class="muted sm">${t('spYourRec')} · ${Math.round(st.answers[q.id].dur)} ${t('spSeconds')}</p>${EL.player('rec:sp-' + q.id, { compact: true, dur: st.answers[q.id].dur })}
-          <details class="alt" open><summary>${t('spModel')}</summary><p dir="ltr" lang="en">${esc(q.model)}</p></details></li>`).join('')}</ol>`,
+          <details class="alt" open><summary>${t('spModel')}</summary><p dir="ltr" lang="en">${esc(q.model)}</p>${EL.mean(q.modelAr)}</details></li>`).join('')}</ol>`,
         `<span></span><a class="btn primary" href="#/session/${EL.SKEY}">${t('continue')}</a>`);
     }
     if (sub && /^s\d$/.test(sub)) {
@@ -287,7 +287,7 @@
         rec = `<div class="recbox"><p class="${okLen ? 'ok' : 'no'}"><b>${Math.round(RS.dur)} ${t('spSeconds')}</b> · ${okLen ? t('spLong') : t('spShort', { s: n })}</p>${EL.player('rec:sp-draft', { compact: true, dur: RS.dur })}<div class="row"><button class="btn ghost" type="button" data-rec="start">${icon('mic')}<span>${t('spAgain')}</span></button><button class="btn primary" type="button" data-rec="keep" ${okLen ? '' : 'disabled'}>${t('spKeep')}</button></div></div>`;
       } else if (a) rec = `<div class="recbox"><p class="ok"><b>${icon('check')} ${Math.round(a.dur)} ${t('spSeconds')}</b> · ${t('spAnswered')}</p>${EL.player('rec:sp-' + q.id, { compact: true, dur: a.dur })}<button class="btn ghost" type="button" data-rec="start">${icon('mic')}<span>${t('spAgain')}</span></button></div>`;
       else rec = `<div class="recbox">${RS.err ? `<p class="callout bad">${t('spMic')}</p>` : ''}<button class="btn rec lg" type="button" data-rec="start">${icon('mic')}<span>${RS.err ? t('tryMic') : t('spRec')}</span></button><p class="muted sm">${t('spMin', { s: n })}</p>${upBox('spUp', 'sp:' + q.id, n)}</div>`;
-      return EL.shell('speaking', `<p class="eyebrow">${t('question')} ${i + 1} ${t('ofN')} ${qs.length}</p><h1 class="q" dir="ltr" lang="en">${esc(q.q)}</h1>
+      return EL.shell('speaking', `<p class="eyebrow">${t('question')} ${i + 1} ${t('ofN')} ${qs.length}</p><h1 class="q" dir="ltr" lang="en">${esc(q.q)}</h1>${EL.mean(q.qAr)}
         <div class="say"><b>${t('spSay')}</b><ul dir="ltr" lang="en">${q.use.map((u) => `<li>${esc(u)}</li>`).join('')}</ul></div>${rec}
         <p class="muted sm">${t('spTips')}: ${esc(L(Sp.tips[i % 3]))}</p>`,
         `<a class="btn ghost" href="#/session/${EL.SKEY}/speaking">${icon('left', 'flip')}<span>${t('back')}</span></a>${i < qs.length - 1 && a ? `<a class="btn primary" href="#/session/${EL.SKEY}/speaking/s${i + 2}"><span>${t('nextQ')}</span>${icon('right', 'flip')}</a>` : a ? `<a class="btn primary" href="#/session/${EL.SKEY}/speaking">${t('continue')}</a>` : '<span></span>'}`);
@@ -310,7 +310,7 @@
       const mine = n ? EL.blobs.get(`sh-${l.id}-${pick}`) : null;
       const rec = SH.mode === 'rec' ? `<button class="btn rec stop lg" type="button" data-sh="stop">${icon('pause')}<span>${t('spStop')}</span> <b id="rtime">0:00</b></button>`
         : `<button class="btn rec lg" type="button" data-sh="start">${icon('mic')}<span>${n ? t('spAgain') : t('shRecord')}</span></button>${SH.err ? `<p class="callout bad">${t('spMic')}</p>` : ''}`;
-      return EL.shell('shadowing', `<p class="eyebrow">${t('shLine', { a: i + 1, b: total })}</p><h1 class="q" dir="ltr" lang="en">${esc(l.text)}</h1>
+      return EL.shell('shadowing', `<p class="eyebrow">${t('shLine', { a: i + 1, b: total })}</p><h1 class="q" dir="ltr" lang="en">${esc(l.text)}</h1>${EL.mean(l.ar)}
         ${SH.err ? EL.tutor('correcting', 'micErr', null, { size: 58, cls: 'mini' }) : n >= min ? EL.tutor('pleased', 'shGood', null, { size: 58, cls: 'mini', seed: l.id }) : n === 1 ? EL.tutor('pointing', 'shMore', null, { size: 58, cls: 'mini' }) : ''}
         <p class="tip"><b>${t('shTipTitle')}.</b> ${esc(L(l.tip) || (EL.S.lang === 'ar' ? 'نفس إيقاع التسجيل، وقف عند آخر كلمة.' : 'the same rhythm as the recording, and stop at the last word.'))}</p>
         <div class="cmp"><div class="cmp-r"><span class="cmp-l">${t('shModel')}</span>${(window.LISTEN && window.LISTEN.dlg && window.LISTEN.dlg.audio && l.start != null && !EL.dlgBroken) ? `<button class="btn ghost small" type="button" data-act="dlg-line" data-p="${esc(l.id)}">${icon('play')}<span>${t('shModel')}</span></button>` : `<button class="btn ghost small" type="button" data-say="${esc(l.text)}" aria-label="${esc(t('sayIt'))}">${icon('ear')}<span>${t('shModel')}</span></button>`}</div>
