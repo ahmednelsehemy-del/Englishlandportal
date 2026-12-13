@@ -221,10 +221,41 @@
     } catch (e) {}
     return API.releases();
   };
+  /* the two keys a student's releases can live under: the group they sit in and their course.
+     A group cell that is blank or typed differently must not cost a child the lectures that are
+     open to them, so both keys are asked for and the answers are merged. */
+  const relKeyNorm = (s) => String(s == null ? '' : s).toLowerCase().replace(/[\s_\-]+/g, '');
+  API.releaseKeys = (s) => {
+    const out = [];
+    const push = (v) => { const k = String(v == null ? '' : v).trim(); if (k && out.indexOf(k) < 0) out.push(k); };
+    push(s && (s.group || s.Group));
+    push(s && (s.course || s.Course));
+    return out;
+  };
+  API.pullReleasesFor = async (keys) => {
+    const list = (keys || []).map((k) => String(k == null ? '' : k).trim()).filter((k, i, all) => k && all.indexOf(k) === i);
+    if (!list.length) return API.releases();
+    const rows = [];
+    for (const k of list) {
+      try {
+        const out = await API.get({ action: 'getRelease', course: k });
+        if (out && out.success && Array.isArray(out.releases)) out.releases.forEach((r) => rows.push(r));
+      } catch (e) {}
+    }
+    /* one write at the end: a second key that answers nothing must never wipe the first key's rows */
+    if (rows.length) { API.setReleases(rows); return rows; }
+    return API.releases();
+  };
   API.isReleased = (course, lecture) => {
     const r = API.releases() || {};
-    const k = (course || '') + '|' + (lecture || '');
-    if (Object.prototype.hasOwnProperty.call(r, k)) return /^(yes|true|1)$/i.test(String(r[k]));
+    const wantC = relKeyNorm(course), wantL = String(lecture || '').toUpperCase();
+    let seen = false, val = null;
+    Object.keys(r).forEach((k) => {
+      const cut = k.indexOf('|');
+      if (cut < 0) return;
+      if (relKeyNorm(k.slice(0, cut)) === wantC && k.slice(cut + 1).toUpperCase() === wantL) { seen = true; val = r[k]; }
+    });
+    if (seen) return /^(yes|true|1)$/i.test(String(val));
     /* nothing from the sheet yet: a student's own first lecture is open, the rest wait for the teacher */
     return String(lecture || '') === 'L1';
   };
