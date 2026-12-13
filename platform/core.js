@@ -418,6 +418,14 @@
   });
   EL.playerEl = (root, sel) => root.querySelector(sel || '.player');
 
+  /* a stage's own picture: one illustration at the top of the stage, drawn from the book.
+     A session that has no picture simply does not set the key, so nothing renders. */
+  EL.pic = (src, cls) => {
+    if (!src) return '';
+    const s = String(src).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+    return `<figure class="stage-pic${cls ? ' ' + cls : ''}"><img src="${s}" alt="" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>`;
+  };
+
   /* The recorded conversation. One file holds all the lines, so a line is played by seeking to its
      own start and stopping at its own end. If the file is not there, the device voice takes over:
      the first failure marks it broken and every later tap reads the line out instead. */
