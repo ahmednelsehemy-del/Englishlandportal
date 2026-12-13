@@ -1,0 +1,348 @@
+/* EB1, Session 1. The content file for one session, fetched when a student opens it.
+   One set of material serves both level names he asked for: the preparatory EB1 and the older-student
+   Level 1. Both point at this file, so there is one place to correct and no second copy to drift.
+   Arabic does more of the work than in Level 2: every instruction, every meaning and every
+   pronunciation help is in Arabic first, because these students cannot read an English instruction yet.
+   src: "deck" = taken from the EB1 session deck (the Unit 1 Lesson A slides and their own recordings)
+        "auth" = written for this session, in the same shape */
+window.SESSION_KEY = 'eb1s1';
+window.SESSION_LEVEL = 1;
+window.SESSION_N = 1;
+window.COURSE = 'EB1';
+
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep', 'story'];
+window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
+
+/* ---------- 1. STUDY ---------- */
+window.STUDY = [
+  { id: 'how', type: 'how', src: 'auth',
+    title: { en: 'How this session works', ar: 'كيف تعمل هذه الجلسة' },
+    facts: [
+      { k: { en: 'Your level', ar: 'مستواك' }, v: { en: 'A1, the first step', ar: 'A1، أول خطوة' } },
+      { k: { en: 'This session', ar: 'هذه الجلسة' }, v: { en: 'Hello and goodbye: your name, where you are from, and how to meet someone', ar: 'التحية والوداع: اسمك، ومن أين أنت، وكيف تقابل شخصاً جديداً' } },
+      { k: { en: 'The words', ar: 'الكلمات' }, v: { en: 'Greetings, the numbers one to ten, and the verb to be', ar: 'التحيات، والأرقام من واحد إلى عشرة، وفعل to be' } },
+      { k: { en: 'To finish', ar: 'لتنهي' }, v: { en: 'Do every part in order. Say every English sentence out loud.', ar: 'أنجز كل جزء بالترتيب. قُل كل جملة إنجليزية بصوت عالٍ.' } },
+      { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, preparation, then the story', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم الكتابة، ثم التحدث، ثم التقليد، ثم التحضير، ثم القصة' } }
+    ],
+    rulesTitle: { en: 'Three things to remember', ar: 'ثلاثة أشياء تذكّرها' },
+    rules: [
+      { en: 'You do not need to understand every word. Understand the sentence.', ar: 'لست مضطراً لفهم كل كلمة. افهم الجملة.' },
+      { en: 'Every answer shows the reason after you choose, in Arabic.', ar: 'كل إجابة تُظهر السبب بعد اختيارك، بالعربية.' },
+      { en: 'Nothing here is timed. Take the time you need.', ar: 'لا شيء هنا محدد بوقت. خُذ وقتك.' }
+    ] },
+
+  { id: 'hello', type: 'phrases', src: 'deck',
+    title: { en: 'Hello and goodbye', ar: 'التحية والوداع' },
+    lead: { en: 'Say hello at the right time of day, and say goodbye the same way. Tap each line to hear it.', ar: 'قُل التحية في وقتها المناسب، وقُل الوداع بنفس الطريقة. المس كل سطر لتسمعه.' },
+    items: [
+      { en: 'Hello.', ar: 'مرحباً. (في أي وقت)' },
+      { en: 'Hi.', ar: 'أهلاً. (بين الأصدقاء)' },
+      { en: 'Good morning.', ar: 'صباح الخير. (قبل الظهر)' },
+      { en: 'Good afternoon.', ar: 'مساء الخير. (بعد الظهر)' },
+      { en: 'Good evening.', ar: 'مساء الخير. (بعد المغرب)' },
+      { en: 'Goodbye.', ar: 'إلى اللقاء.' },
+      { en: 'Bye. See you tomorrow.', ar: 'سلام. أراك غداً.' },
+      { en: 'Good night.', ar: 'تصبح على خير. (قبل النوم)' }
+    ] },
+
+  { id: 'meet', type: 'phrases', src: 'deck',
+    title: { en: 'Meeting someone new', ar: 'مقابلة شخص جديد' },
+    lead: { en: 'Four short sentences. Say your name, then ask for the other person\'s name.', ar: 'أربع جمل قصيرة. قل اسمك، ثم اسأل عن اسم الشخص الآخر.' },
+    items: [
+      { en: 'I am Omar.', ar: 'أنا عمر.' },
+      { en: 'My name is Sara.', ar: 'اسمي سارة.' },
+      { en: 'What is your name?', ar: 'ما اسمك؟' },
+      { en: 'Nice to meet you.', ar: 'تشرّفت بمعرفتك.' },
+      { en: 'How are you?', ar: 'كيف حالك؟' },
+      { en: 'I am fine, thank you.', ar: 'أنا بخير، شكراً.' }
+    ] },
+
+  { id: 'be', type: 'grammar', src: 'deck',
+    title: { en: 'The verb to be: am, is, are', ar: 'فعل الكينونة: am وis وare' },
+    lead: { en: 'In Arabic we say أنا عمر without a verb. In English the verb is always there: I AM Omar.', ar: 'في العربية نقول "أنا عمر" بدون فعل. في الإنجليزية الفعل موجود دائماً: I AM Omar.' },
+    rows: [
+      { q: 'I am Omar.', a: 'أنا عمر. (مع I نستخدم am دائماً)' },
+      { q: 'You are my friend.', a: 'أنت صديقي. (مع you نستخدم are)' },
+      { q: 'He is Ali.', a: 'هو علي. (مع he نستخدم is)' },
+      { q: 'She is Sara.', a: 'هي سارة. (مع she نستخدم is)' },
+      { q: 'We are students.', a: 'نحن طلاب. (مع we نستخدم are)' }
+    ],
+    rules: [
+      { en: 'I am · you are · he is · she is · we are · they are.', ar: 'I am · you are · he is · she is · we are · they are.' },
+      { en: 'In speech we join them: I\'m, you\'re, he\'s, she\'s.', ar: 'في الكلام ندمجها: I\'m وyou\'re وhe\'s وshe\'s.' },
+      { en: 'The question turns the verb to the front: Are you Omar? Is she Sara?', ar: 'السؤال يقدّم الفعل: Are you Omar? وIs she Sara?' }
+    ] },
+
+  { id: 'numbers', type: 'phrases', src: 'deck',
+    title: { en: 'Numbers one to ten', ar: 'الأرقام من واحد إلى عشرة' },
+    lead: { en: 'Say the number, then your age with it: I am eleven.', ar: 'قُل الرقم، ثم عمرك معه: I am eleven.' },
+    items: [
+      { en: 'one, two, three', ar: 'واحد، اثنان، ثلاثة' },
+      { en: 'four, five, six', ar: 'أربعة، خمسة، ستة' },
+      { en: 'seven, eight, nine, ten', ar: 'سبعة، ثمانية، تسعة، عشرة' },
+      { en: 'I am eleven years old.', ar: 'عمري أحد عشر عاماً.' },
+      { en: 'How old are you?', ar: 'كم عمرك؟' }
+    ] },
+
+  { id: 'class', type: 'phrases', src: 'auth',
+    title: { en: 'In class, in English', ar: 'في الحصة، بالإنجليزية' },
+    lead: { en: 'Five sentences that save you when you do not understand. Learn them by heart.', ar: 'خمس جمل تنقذك عندما لا تفهم. احفظها.' },
+    items: [
+      { en: 'I do not understand.', ar: 'أنا لا أفهم.' },
+      { en: 'Can you repeat that, please?', ar: 'هل يمكنك إعادتها، من فضلك؟' },
+      { en: 'How do you say this in English?', ar: 'كيف نقول هذا بالإنجليزية؟' },
+      { en: 'Sorry, I am late.', ar: 'آسف، أنا متأخر.' },
+      { en: 'Can I ask a question?', ar: 'هل يمكنني أن أسأل؟' }
+    ] },
+
+  { id: 'today', type: 'how', src: 'auth',
+    title: { en: 'What you will do today', ar: 'ما ستفعله اليوم' },
+    facts: [
+      { k: { en: '1 and 2', ar: '1 و2' }, v: { en: 'Grammar and words: am, is, are, and the greetings', ar: 'القواعد والكلمات: am وis وare، والتحيات' } },
+      { k: { en: '3', ar: '3' }, v: { en: 'Listening: two short conversations from the book\'s own recording', ar: 'الاستماع: محادثتان قصيرتان من تسجيل الكتاب نفسه' } },
+      { k: { en: '4 and 5', ar: '4 و5' }, v: { en: 'Reading and writing: a girl introduces herself, then you write about yourself', ar: 'القراءة والكتابة: بنت تعرّف بنفسها، ثم تكتب عن نفسك' } },
+      { k: { en: '6 and 7', ar: '6 و7' }, v: { en: 'Speaking and shadowing: say your own sentences, then copy the recording', ar: 'التحدث والتقليد: قل جملك، ثم قلّد التسجيل' } },
+      { k: { en: '8', ar: '8' }, v: { en: 'Preparation, then the story', ar: 'التحضير، ثم القصة' } }
+    ],
+    rulesTitle: { en: 'Before you start', ar: 'قبل أن تبدأ' },
+    rules: [
+      { en: 'Read the Arabic first, then the English.', ar: 'اقرأ العربية أولاً، ثم الإنجليزية.' },
+      { en: 'If an answer is wrong, read the reason, then try the next one.', ar: 'إذا كانت الإجابة خطأ، اقرأ السبب، ثم تابع.' },
+      { en: 'The story is the last part. It waits for you.', ar: 'القصة هي الجزء الأخير. إنها تنتظرك.' }
+    ] }
+];
+
+/* ---------- 2. PRACTICE: eight grammar questions and eight word questions ---------- */
+window.PRACTICE = {
+  pass: 0.7,
+  draw: 15,
+  gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
+  vIntro: { en: 'Word questions', ar: 'أسئلة الكلمات' },
+  items: [
+    { id: 'g1', kind: 'mc', ctx: { en: 'Your name', ar: 'اسمك' }, q: '___ am Omar.', o: ['I', 'You', 'He', 'She'], a: 0,
+      why: { en: 'The verb am goes with I only.', ar: 'الفعل am يأتي مع I فقط.' } },
+    { id: 'g2', kind: 'mc', ctx: { en: 'Your friend', ar: 'صديقك' }, q: 'You ___ my friend.', o: ['are', 'am', 'is', 'be'], a: 0,
+      why: { en: 'The verb are goes with you.', ar: 'الفعل are يأتي مع you.' } },
+    { id: 'g3', kind: 'mc', ctx: { en: 'A boy', ar: 'ولد' }, q: 'He ___ Ali.', o: ['is', 'am', 'are', 'be'], a: 0,
+      why: { en: 'The verb is goes with he and she.', ar: 'الفعل is يأتي مع he وshe.' } },
+    { id: 'g4', kind: 'mc', ctx: { en: 'A girl', ar: 'بنت' }, q: 'She ___ Sara.', o: ['is', 'am', 'are', 'be'], a: 0,
+      why: { en: 'The verb is goes with she.', ar: 'الفعل is يأتي مع she.' } },
+    { id: 'g5', kind: 'mc', ctx: { en: 'A question', ar: 'سؤال' }, q: '___ you Omar?', o: ['Are', 'Is', 'Am', 'Do'], a: 0,
+      why: { en: 'In a question the verb comes first: Are you Omar?', ar: 'في السؤال يتقدم الفعل: Are you Omar?' } },
+    { id: 'g6', kind: 'mc', ctx: { en: 'Short form', ar: 'الصيغة المختصرة' }, q: 'I ___ fine, thank you.', o: ['am', 'is', 'are', 'be'], a: 0,
+      why: { en: 'I am, or the short form I\'m.', ar: 'I am، أو المختصرة I\'m.' } },
+    { id: 'g7', kind: 'mc', ctx: { en: 'More than one', ar: 'أكثر من واحد' }, q: 'We ___ students.', o: ['are', 'am', 'is', 'be'], a: 0,
+      why: { en: 'The verb are goes with we and they.', ar: 'الفعل are يأتي مع we وthey.' } },
+    { id: 'g8', kind: 'mc', ctx: { en: 'A greeting', ar: 'تحية' }, q: '___ morning, teacher.', o: ['Good', 'Well', 'Fine', 'Nice'], a: 0,
+      why: { en: 'The fixed greeting is Good morning.', ar: 'التحية الثابتة هي Good morning.' } },
+
+    { id: 'v1', kind: 'mc', ctx: { en: 'In the morning', ar: 'في الصباح' }, q: 'Which greeting do you say at nine in the morning?', o: ['Good morning', 'Good night', 'Good evening', 'Goodbye'], a: 0,
+      why: { en: 'Morning is before twelve. Good morning.', ar: 'الصباح قبل الثانية عشرة، فنقول Good morning.' } },
+    { id: 'v2', kind: 'mc', ctx: { en: 'Before you sleep', ar: 'قبل النوم' }, q: 'Which one do you say when you go to bed?', o: ['Good night', 'Good morning', 'Hello', 'Nice to meet you'], a: 0,
+      why: { en: 'Good night is for the end of the day, before sleeping.', ar: 'Good night تُقال في نهاية اليوم قبل النوم.' } },
+    { id: 'v3', kind: 'mc', ctx: { en: 'First time you meet', ar: 'أول مرة تقابل فيها' }, q: 'Which sentence do you say when you meet someone new?', o: ['Nice to meet you', 'See you tomorrow', 'I am late', 'Good night'], a: 0,
+      why: { en: 'Nice to meet you is only for the first time.', ar: 'Nice to meet you تُقال في أول لقاء فقط.' } },
+    { id: 'v4', kind: 'mc', ctx: { en: 'Your age', ar: 'عمرك' }, q: 'How do you answer "How old are you?"', o: ['I am eleven.', 'I am fine.', 'My name is Ali.', 'I am from Cairo.'], a: 0,
+      why: { en: 'The question asks your age, so the answer is a number.', ar: 'السؤال عن العمر، فالإجابة رقم.' } },
+    { id: 'v5', kind: 'mc', ctx: { en: 'You did not hear', ar: 'لم تسمع' }, q: 'You did not understand. What do you say?', o: ['Can you repeat that, please?', 'Nice to meet you.', 'Good morning.', 'I am fine.'], a: 0,
+      why: { en: 'Can you repeat that, please asks for the words again.', ar: 'Can you repeat that, please تطلب إعادة الكلام.' } },
+    { id: 'v6', kind: 'mc', ctx: { en: 'Your name', ar: 'اسمك' }, q: 'Which sentence tells someone your name?', o: ['My name is Sara.', 'How are you?', 'I am fine.', 'See you tomorrow.'], a: 0,
+      why: { en: 'My name is... gives the name.', ar: 'My name is... تعطي الاسم.' } },
+    { id: 'v7', kind: 'mc', ctx: { en: 'The number', ar: 'الرقم' }, q: 'Which number is seven?', o: ['7', '9', '6', '4'], a: 0,
+      why: { en: 'Seven is 7.', ar: 'seven تعني 7.' } },
+    { id: 'v8', kind: 'mc', ctx: { en: 'Asking back', ar: 'السؤال بالمقابل' }, q: 'Someone says "How are you?" What do you answer?', o: ['I am fine, thank you.', 'My name is Ali.', 'Good night.', 'I am from Cairo.'], a: 0,
+      why: { en: 'How are you asks about your state, so you answer I am fine.', ar: 'How are you تسأل عن الحال، فنجيب I am fine.' } }
+  ],
+  cues: {
+    g2: 'خلي بالك: you تأخذ are دائماً، ولو كانت لشخص واحد.',
+    g5: 'في السؤال، الفعل يسبق الفاعل: Are you...?'
+  }
+};
+
+/* ---------- 3. LISTENING: the book's own recording, Unit 1 Lesson A ---------- */
+window.LISTEN = {
+  title: { en: 'Listening: hello and goodbye', ar: 'الاستماع: التحية والوداع' },
+  sub: { en: 'The book\'s own recording, then five questions.', ar: 'تسجيل الكتاب نفسه، ثم خمسة أسئلة.' },
+  lead: { en: 'Two short conversations from the book. Listen once with your eyes closed, then again with the words in front of you.', ar: 'محادثتان قصيرتان من الكتاب. استمع مرة وعيناك مغمضتان، ثم مرة أخرى والكلمات أمامك.' },
+  src: { en: 'The book\'s recording for Unit 1, Lesson A, page 2.', ar: 'تسجيل الكتاب للوحدة الأولى، الدرس A، صفحة 2.' },
+  pass: 0.6,
+  people: { Matt: { en: 'Matt', ar: 'مات' }, Sarah: { en: 'Sarah', ar: 'سارة' }, Rob: { en: 'Rob', ar: 'روب' }, Sandra: { en: 'Sandra', ar: 'ساندرا' } },
+  points: [
+    { head: { en: 'Before you listen', ar: 'قبل أن تستمع' },
+      body: { en: 'Two pairs of people meet. Listen for the greeting, the name, and the last sentence: Nice to meet you.', ar: 'شخصان يقابلان شخصين. استمع للتحية، وللاسم، وللجملة الأخيرة: Nice to meet you.' },
+      phrase: 'Hello. I\'m Rob Jones. Nice to meet you.',
+      careful: { label: { en: 'One line, slowly', ar: 'سطر واحد، ببطء' } },
+      natural: { label: { en: 'The whole recording', ar: 'التسجيل كله' } },
+      where: { en: 'Say each line out loud after you hear it. Nobody is listening but you.', ar: 'قُل كل سطر بصوت عالٍ بعد أن تسمعه. لا أحد يسمعك غيرك.' } }
+  ],
+  dlg: {
+    tts: true,
+    audio: 'eb1s1-listen.mp3',
+    note: { en: 'Play it twice before the questions.', ar: 'شغّله مرتين قبل الأسئلة.' },
+    lines: [
+      { id: 'l1', who: 'Matt', text: 'Good morning, Sarah. How are you?',
+        tip: { en: 'Rise on the question: how ARE you? Keep good morning flat and warm.', ar: 'ارفع صوتك في السؤال: how ARE you؟ وقل good morning بهدوء ودفء.' } },
+      { id: 'l2', who: 'Sarah', text: 'Good. How are you, Matt?',
+        tip: { en: 'Short answer, then the same question back. The voice rises at the end.', ar: 'إجابة قصيرة ثم نفس السؤال بالمقابل، والصوت يرتفع في النهاية.' } },
+      { id: 'l3', who: 'Matt', text: 'I\'m fine, thanks.',
+        tip: { en: 'Say I\'m as one word, like "ime". Thanks ends with a soft s.', ar: 'قل I\'m كلمة واحدة مثل "ايم". وthanks تنتهي بساكن خفيف.' } },
+      { id: 'l4', who: 'Rob', text: 'Hello. I\'m Rob Jones.',
+        tip: { en: 'Stress the name: Rob JONES. The first name is lighter.', ar: 'شدّد على الاسم: Rob JONES، والاسم الأول أخف.' } },
+      { id: 'l5', who: 'Sandra', text: 'Hi, I\'m Sandra Davis.',
+        tip: { en: 'Hi is quick and friendly. Stress DAVIS.', ar: 'Hi سريعة وودودة، والنبر على DAVIS.' } },
+      { id: 'l6', who: 'Rob', text: 'Nice to meet you.',
+        tip: { en: 'Say it as one block, no pauses: nicetomeetyou. Stress MEET.', ar: 'قلها ككتلة واحدة بلا وقفات: nicetomeetyou، والنبر على MEET.' } },
+      { id: 'l7', who: 'Sandra', text: 'Nice to meet you.',
+        tip: { en: 'The same sentence back, a little higher and warmer.', ar: 'نفس الجملة بالمقابل، أعلى قليلاً وأدفأ.' } }
+    ]
+  },
+  qs: [
+    { id: 'q1', item: 'greet', q: { en: 'What time of day is it in the first conversation?', ar: 'أي وقت من اليوم في المحادثة الأولى؟' },
+      o: ['Morning', 'Afternoon', 'Evening', 'Night'], a: 0,
+      why: { en: 'Matt says "Good morning, Sarah."', ar: 'مات يقول "Good morning, Sarah."' } },
+    { id: 'q2', item: 'how', q: { en: 'How is Matt?', ar: 'كيف حال مات؟' },
+      o: ['Fine', 'Tired', 'Late', 'Not good'], a: 0,
+      why: { en: 'He answers "I\'m fine, thanks."', ar: 'يجيب "I\'m fine, thanks."' } },
+    { id: 'q3', item: 'names', q: { en: 'What is the man\'s full name in the second conversation?', ar: 'ما اسم الرجل الكامل في المحادثة الثانية؟' },
+      o: ['Rob Jones', 'Matt Jones', 'Rob Davis', 'Sandra Jones'], a: 0,
+      why: { en: 'He says "I\'m Rob Jones."', ar: 'يقول "I\'m Rob Jones."' } },
+    { id: 'q4', item: 'meet', q: { en: 'What do Rob and Sandra say to each other at the end?', ar: 'ماذا يقول روب وساندرا لبعضهما في النهاية؟' },
+      o: ['Nice to meet you', 'Goodbye', 'See you tomorrow', 'Good night'], a: 0,
+      why: { en: 'They both say "Nice to meet you."', ar: 'كلاهما يقول "Nice to meet you."' } },
+    { id: 'q5', item: 'who', q: { en: 'How many people speak in the whole recording?', ar: 'كم شخصاً يتحدث في التسجيل كله؟' },
+      o: ['Four', 'Two', 'Three', 'Five'], a: 0,
+      why: { en: 'Two pairs: Matt and Sarah, then Rob and Sandra. Four people.', ar: 'زوجان: مات وسارة، ثم روب وساندرا. أربعة أشخاص.' } }
+  ]
+};
+
+/* ---------- 4. READING: a short text in the book's shape ---------- */
+window.READING = {
+  pass: 0.6,
+  title: { en: 'All about Khalida', ar: 'كل شيء عن خالدة' },
+  text: [
+    'My name is Khalida. I am eleven years old. I am from Egypt, and I live in Cairo with my family.',
+    'I am a student. I go to a big school. My favourite subject is English, and my favourite colour is blue.',
+    'I have one brother. His name is Ali. He is nine. We go to school together every morning.',
+    'After school I do my homework, and then I help my mother at home. I like football, and I play with my brother in the street.',
+    'On Friday we visit my grandmother. She makes lunch for all the family. I love Friday.'
+  ],
+  note: { en: 'Five questions about the text. Every answer is in the text.', ar: 'خمسة أسئلة عن النص. كل إجابة موجودة في النص.' },
+  qs: [
+    { id: 'r1', q: 'How old is Khalida?', o: ['Eleven', 'Nine', 'Twelve', 'Ten'], a: 0,
+      why: { en: 'The text says "I am eleven years old."', ar: 'النص يقول "I am eleven years old."' } },
+    { id: 'r2', q: 'Where does she live?', o: ['In Cairo', 'In Alexandria', 'In Giza', 'In London'], a: 0,
+      why: { en: 'She says "I live in Cairo with my family."', ar: 'تقول "I live in Cairo with my family."' } },
+    { id: 'r3', q: 'What is her favourite subject?', o: ['English', 'Maths', 'Arabic', 'Science'], a: 0,
+      why: { en: 'She says "My favourite subject is English."', ar: 'تقول "My favourite subject is English."' } },
+    { id: 'r4', q: 'Who is Ali?', o: ['Her brother', 'Her father', 'Her teacher', 'Her friend'], a: 0,
+      why: { en: 'She says "I have one brother. His name is Ali."', ar: 'تقول "I have one brother. His name is Ali."' } },
+    { id: 'r5', q: 'What happens on Friday?', o: ['They visit their grandmother.', 'They go to school.', 'They play football.', 'They do homework.'], a: 0,
+      why: { en: 'The last line says "On Friday we visit my grandmother."', ar: 'السطر الأخير يقول "On Friday we visit my grandmother."' } }
+  ],
+  personal: {
+    q: { en: 'Now write about yourself, in three or four sentences: your name, your age, where you are from, and one thing you like.', ar: 'اكتب الآن عن نفسك في ثلاث أو أربع جمل: اسمك، وعمرك، ومن أين أنت، وشيء واحد تحبه.' },
+    minWords: 15,
+    hint: { en: 'Use the text as a model. Change the words to your own.', ar: 'استخدم النص كقالب، وغيّر الكلمات إلى معلوماتك.' }
+  }
+};
+
+/* ---------- 5. WRITING ---------- */
+window.WRITING = {
+  sentences: 5, minWords: 25, needPhrases: 2,
+  prompt: { en: 'Write five sentences about yourself.', ar: 'اكتب خمس جمل عن نفسك.' },
+  help: [
+    { en: 'Say your name and your age.', ar: 'قل اسمك وعمرك.' },
+    { en: 'Say where you are from and where you live.', ar: 'قل من أين أنت وأين تسكن.' },
+    { en: 'Say one thing you like.', ar: 'قل شيئاً واحداً تحبه.' }
+  ],
+  starters: ['Hello. My name is …', 'I am … years old.', 'I am from …', 'I live in …', 'My favourite … is …'],
+  phrases: ['my name is', 'I am', 'years old', 'I am from', 'I live in', 'my favourite', 'I like', 'I have', 'my brother', 'my sister'],
+  model: [
+    'Hello. My name is Omar.',
+    'I am twelve years old.',
+    'I am from Egypt.',
+    'I live in Cairo with my family.',
+    'My favourite food is koshari.'
+  ]
+};
+
+/* ---------- 6. SPEAKING ---------- */
+window.SPEAKING = {
+  minSeconds: 15, fastSeconds: 5,
+  qs: [
+    { id: 's1', q: 'What is your name?', use: ['My name is …', 'I am …'], model: 'My name is Omar. I am twelve years old. I am a student.' },
+    { id: 's2', q: 'Where are you from, and where do you live?', use: ['I am from …', 'I live in …'], model: 'I am from Egypt. I live in Cairo with my family. My school is near my house.' },
+    { id: 's3', q: 'How old are you?', use: ['I am … years old.'], model: 'I am twelve years old. My brother is nine. We go to school together.' },
+    { id: 's4', q: 'What is your favourite food or colour?', use: ['My favourite … is …'], model: 'My favourite food is koshari. My favourite colour is blue. I like football too.' },
+    { id: 's5', q: 'Someone new joins your class. What do you say to them?', use: ['Hello.', 'My name is …', 'Nice to meet you.', 'How are you?'], model: 'Hello. My name is Omar. Nice to meet you. How are you? This is my friend Ali. He is in our class.' }
+  ],
+  tips: [
+    { en: 'Say the sentence in English first, slowly. Arabic is only for thinking.', ar: 'قل الجملة بالإنجليزية أولاً وببطء. العربية للتفكير فقط.' },
+    { en: 'You may read your writing from the last part out loud here.', ar: 'يمكنك أن تقرأ ما كتبته في الجزء السابق بصوت عالٍ هنا.' },
+    { en: 'If you stop, start again from your name. Keep going.', ar: 'إذا توقفت، ابدأ من اسمك مرة أخرى. واصل.' }
+  ]
+};
+
+/* ---------- 7. SHADOWING ---------- */
+window.SHADOW = {
+  minTakes: 1,
+  audio: 'eb1s1-listen.mp3',
+  lines: [
+    { id: 'l01', who: 'Matt', text: 'Good morning, Sarah.',
+      tip: { en: 'Flat and warm. The stress is on MORN.', ar: 'بلا نبر وبدفء، والنبر على MORN.' } },
+    { id: 'l02', who: 'Matt', text: 'How are you?',
+      tip: { en: 'The voice rises at the end, like a question in Arabic.', ar: 'الصوت يرتفع في النهاية، مثل السؤال في العربية.' } },
+    { id: 'l03', who: 'Sarah', text: 'Good. How are you, Matt?',
+      tip: { en: 'One word answer, then the same question back.', ar: 'إجابة بكلمة واحدة، ثم نفس السؤال بالمقابل.' } },
+    { id: 'l04', who: 'Matt', text: 'I\'m fine, thanks.',
+      tip: { en: 'I\'m is one sound. Thanks is soft at the end.', ar: 'I\'m صوت واحد، وthanks هادئة في النهاية.' } },
+    { id: 'l05', who: 'Rob', text: 'Hello. I\'m Rob Jones.',
+      tip: { en: 'Stress the family name: JONES.', ar: 'شدّد على اسم العائلة: JONES.' } },
+    { id: 'l06', who: 'Sandra', text: 'Hi, I\'m Sandra Davis.',
+      tip: { en: 'Hi is short. Stress DAVIS.', ar: 'Hi قصيرة، والنبر على DAVIS.' } },
+    { id: 'l07', who: 'Rob', text: 'Nice to meet you.',
+      tip: { en: 'One block, no pause: nicetomeetyou.', ar: 'كتلة واحدة بلا وقفة: nicetomeetyou.' } },
+    { id: 'l08', who: 'Sandra', text: 'Nice to meet you.',
+      tip: { en: 'Say it back a little higher and warmer.', ar: 'قلها بالمقابل أعلى قليلاً وأدفأ.' } }
+  ],
+  src: { en: 'The same recording you heard in Listening, from the book, page 2.', ar: 'نفس التسجيل الذي سمعته في الاستماع، من الكتاب صفحة 2.' }
+};
+
+/* ---------- 8. PREPARATION FOR SESSION 2 ---------- */
+window.PREP = {
+  next: 2,
+  title: { en: 'Words to memorise before Session 2', ar: 'كلمات تحفظها قبل الجلسة 2' },
+  lead: { en: 'Five words and one sentence. Say each one out loud three times.', ar: 'خمس كلمات وجملة واحدة. قُل كل واحدة بصوت عالٍ ثلاث مرات.' },
+  vocab: [
+    { en: 'Good afternoon.', ar: 'مساء الخير. (بعد الظهر)', pct: 100, ex: 'Good afternoon, Mrs Hana.', src: 'deck' },
+    { en: 'Good evening.', ar: 'مساء الخير. (بعد المغرب)', pct: 100, ex: 'Good evening, sir.', src: 'deck' },
+    { en: 'See you tomorrow.', ar: 'أراك غداً.', pct: 100, ex: 'Bye! See you tomorrow.', src: 'deck' },
+    { en: 'Have a good evening.', ar: 'أتمنى لك مساءً سعيداً.', pct: 100, ex: 'Goodbye. Have a good evening.', src: 'deck' },
+    { en: 'Nice to meet you.', ar: 'تشرّفت بمعرفتك.', pct: 100, ex: 'Nice to meet you, Sandra.', src: 'deck' }
+  ],
+  task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة.' }
+};
+
+/* ---------- 9. STORY: part one of the seven, one part for this session ---------- */
+window.STORY = {
+  title: { en: 'The story', ar: 'القصة' },
+  pass: 0.6,
+  parts: [
+    {
+      id: 'p1', session: 1, file: 'story-p1.mp4', poster: 'story-p1.jpg',
+      line: { en: 'The girl with brown eyes', ar: 'البنت ذات العيون البنية' },
+      qs: [
+        { id: 'p1q1', q: 'What does Mansour come to sell?', o: ['Watermelons', 'Flowers', 'Bread', 'Clothes'], a: 0,
+          why: { en: 'The story says "Mansour comes to sell watermelons."', ar: 'القصة تقول "Mansour comes to sell watermelons."' } },
+        { id: 'p1q2', q: 'What colour are the watermelons?', o: ['Green', 'Red', 'Yellow', 'Brown'], a: 0,
+          why: { en: 'The story says "Big green watermelons!"', ar: 'القصة تقول "Big green watermelons!"' } },
+        { id: 'p1q3', q: 'What is the girl\'s name?', o: ['Marissa', 'Yasmin', 'Amina', 'Salma'], a: 0,
+          why: { en: 'The story says "The girl\'s name is Marissa."', ar: 'القصة تقول إن اسم البنت مريسة.' } },
+        { id: 'p1q4', q: 'Where does Mansour go the next day?', o: ['To Marissa\'s house', 'To the market', 'To the big house', 'To sell more watermelons'], a: 0,
+          why: { en: 'The story says "The next day, Mansour goes to Marissa\'s house."', ar: 'القصة تقول "The next day, Mansour goes to Marissa\'s house."' } },
+        { id: 'p1q5', q: 'Who opens the door?', o: ['Marissa\'s father', 'Marissa', 'Marissa\'s mother', 'Mansour'], a: 0,
+          why: { en: 'The story says "Marissa\'s father opens the door."', ar: 'القصة تقول إن أبا مريسة هو الذي فتح الباب.' } }
+      ]
+    }
+  ]
+};
