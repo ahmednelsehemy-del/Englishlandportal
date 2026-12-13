@@ -188,6 +188,8 @@
   EL.stageDone = stageDone; EL.approvalStatus = approvalStatus;
   EL.stageStatus = (id) => {
     if (stageDone(id)) return 'done';
+    /* the test account previews in any order: it is never held back by the part before */
+    if (window.SHELL && SHELL.freePass && SHELL.freePass()) return 'open';
     const i = STAGES.indexOf(id);
     for (let j = 0; j < i; j++) if (!stageDone(STAGES[j])) return 'locked';
     return 'open';
