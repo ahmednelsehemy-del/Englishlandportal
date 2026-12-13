@@ -176,7 +176,12 @@
   SH.ownCourse = () => {
     const fv = SH.freeView();
     if (fv && fv.track === 'prep') return fv.token; /* the picked EB level names itself, not the student's real course */
-    const a = auth(); return (a && a.student && String(a.student.course || '').trim()) || '';
+    const a = auth();
+    const c = String((a && a.student && a.student.course) || '').trim();
+    /* SC1 is the old spelling of EB1: the sheet still carries it in the Course column for a few
+       students, but their groups read EB1-G1 and every recording and deck sits in the EB1 folder.
+       One level, one name, so a release key or a level label never asks for SC1. */
+    return /^sc\s*1$/i.test(c) ? 'EB1' : c;
   };
   SH.levelName = (lvl) => LEVELS.nameOf(SH.track(), lvl === undefined ? SH.level() : lvl, SH.ownCourse());
   SH.trackName = () => { const n = LEVELS.trackName[SH.track()] || {}; return n[L()] || n.en || ''; };
@@ -200,7 +205,7 @@
     if (!SH.freePass()) return null;
     try {
       /* the token is a level number for the adult and kids tracks, and the course name itself for the
-         preparatory track, where the levels are called EB2, EB3, SC1 and so on */
+         preparatory track, where the levels are called EB1, EB2, EB3 and so on */
       const m = /^(kids|prep|adult):([A-Za-z0-9]+)$/.exec(String(localStorage.getItem(FKEY) || ''));
       if (!m) return null;
       const token = m[2];
@@ -448,7 +453,7 @@
     for (let n = 1; n <= 8; n++) kids.push({ token: String(n), label: 'FU' + n });
     for (let n = 1; n <= 16; n++) adult.push({ token: String(n), label: String(n) });
     /* the preparatory track's levels carry the course names the sheet uses */
-    const prep = ['EB1', 'EB2', 'EB3', 'SC1'].map((x) => ({ token: x, label: x }));
+    const prep = ['EB1', 'EB2', 'EB3'].map((x) => ({ token: x, label: x }));
     return '<section class="card pad free-pick"><p class="eyebrow">Test account · ' + esc(FREE_ID) + '</p>' +
       '<p class="muted sm">Every level, every session. Nothing here is saved to the sheet.</p>' +
       row('kids', 'Kids', kids) + row('prep', 'Preparatory and secondary', prep) + row('adult', 'Older students', adult) + '</section>';
