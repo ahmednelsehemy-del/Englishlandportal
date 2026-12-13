@@ -438,6 +438,11 @@
   };
   EL.dlgPlay = (from, dg, end, onFail) => {
     const a = EL.dlgAudioEl(dg.audio);
+    /* every tap is a fresh attempt: one network hiccup costs one tap, not the recording, and a tap
+       that does get the file playing brings the player back on screen */
+    const wasBroken = !!EL.dlgBroken;
+    EL.dlgBroken = false;
+    if (wasBroken) a.addEventListener('play', function back() { a.removeEventListener('play', back); try { EL.render(); } catch (e) {} });
     EL.stopAudio();
     /* the element may have been made by the player on the card, so the stop rule is attached here,
        once, where it is always the same element the taps play */
@@ -562,7 +567,9 @@
     EL.restoreAudio(audioSnap);
     EL.binders.forEach((b) => b(root, p));
   };
-  window.addEventListener('hashchange', () => EL.render());
+  /* a new stage is a new chance for the recording: the broken mark lasts only as long as the view
+     that hit it, so a student who moves on and comes back gets the player again */
+  window.addEventListener('hashchange', () => { EL.dlgBroken = false; EL.render(); });
 
   /* global actions */
   document.addEventListener('click', (e) => {
