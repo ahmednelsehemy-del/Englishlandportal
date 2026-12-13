@@ -232,8 +232,24 @@
     push(s && (s.course || s.Course));
     return out;
   };
+  /* the sheet matches the course column exactly, so a group typed with a stray space or in lower case
+     would come back empty. Each key is asked for as typed, without spaces, and with its parts
+     capitalised, which covers the way these names are actually written. */
+  API.releaseCandidates = (keys) => {
+    const out = [];
+    const push = (v) => { const k = String(v == null ? '' : v).trim(); if (k && out.indexOf(k) < 0) out.push(k); };
+    (keys || []).forEach((raw) => {
+      const k = String(raw == null ? '' : raw).trim();
+      if (!k) return;
+      push(k);
+      const tight = k.replace(/\s+/g, '');
+      push(tight);
+      push(tight.split('-').map((p) => p.replace(/^([a-z])/, (m) => m.toUpperCase())).join('-'));
+    });
+    return out;
+  };
   API.pullReleasesFor = async (keys) => {
-    const list = (keys || []).map((k) => String(k == null ? '' : k).trim()).filter((k, i, all) => k && all.indexOf(k) === i);
+    const list = API.releaseCandidates(keys);
     if (!list.length) return API.releases();
     const rows = [];
     let answered = false;
