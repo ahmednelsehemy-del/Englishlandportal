@@ -6,6 +6,15 @@
   Object.assign(EL.T.ar, { micOn: 'الميكروفون يعمل', tryMic: 'جرّب الميكروفون مرة أخرى', notScored: 'بدون درجة', mistakesN: '{n} للمراجعة', rKey: 'الإجابات والأسباب', writeNow: 'اكتب', keepGoing: 'واصل', ofN: 'من', yourText: 'نصك', noRecYet: 'لا يوجد تسجيل بعد', nowRec: 'جارٍ التسجيل…', recAfter: 'سجّل إجابتك. اضغط إيقاف عند الانتهاء.', stopFirst: 'أوقف التسجيل أولاً.', goOn: 'تابع', allLines: 'إنهاء التقليد الصوتي', needTakes: 'سجّل {n} محاولتين لكل جملة للإنهاء.', pickTake: 'قارن المحاولة', playBoth: 'شغّل النموذج ثم صوتك', youLabel: 'أنت', nextQ: 'السؤال التالي', gIntro: 'أسئلة القواعد', gBody: 'كل سؤال هنا يقيس القواعد فقط: do و does وترتيب الكلمات وحروف الجر والإجابات القصيرة، في مقهى ونادٍ ومكالمة وعشاء عائلي. تظهر الإجابات والأسباب بعد الإرسال.', vIntro: 'أسئلة المفردات', vBody: 'كل سؤال هنا يقيس الكلمات والعبارات فقط: go out و eat out و on weeknights و once a month و special occasions. تظهر الإجابات والأسباب بعد الإرسال.', orUpload: 'أو ارفع تسجيلاً من هاتفك', upHint: 'سجّل بتطبيق المسجّل في هاتفك ثم اختر الملف هنا. يُحتسب بنفس الطريقة.', upTooShort: 'الملف مدته {s} ثانية. تحتاج {n}.', upOk: 'تم الرفع · {s} ثانية', upUnreadable: 'مش قادرين نقرأ الملف ده. اختار ملف تاني لو سمحت.', chooseFile: 'اختر الملف', reviewTxt: 'اعرض الإجابات', toTeacherNote: 'يستطيع معلمك الاستماع إلى كل تسجيل تحتفظ به.' });
 
   const upBox = (id, key, minSec) => `<details class="up"><summary>${icon('link')} ${t('orUpload')}</summary><p class="muted sm">${t('upHint')}</p><label class="btn ghost block" for="${id}">${t('chooseFile')}</label><input id="${id}" data-up="${key}" data-min="${minSec}" type="file" accept="audio/*" class="upfile"><p class="upmsg" id="${id}Msg"></p></details>`;
+  /* A session file may hand its questions over as PRACTICE.items with plain ids (the EB1 files do),
+     while the older Level 2 and FU files use PRACTICE.bank plus two id lists. Both shapes work here. */
+  const bankOf = (P) => (Array.isArray(P.bank) ? P.bank : (P.items || []));
+  const idsOf = (P, id) => {
+    const k = id === 'grammar' ? 'grammarIds' : 'vocabIds';
+    if (Array.isArray(P[k])) return P[k];
+    const re = id === 'grammar' ? /^g/i : /^v/i;
+    return bankOf(P).filter((x) => re.test(String(x.id || ''))).map((x) => x.id);
+  };
   const blank = (q) => esc(q).replace(/___/g, '<span class="blank">&nbsp;</span>');
   const wc = (s) => (String(s).trim().match(/\S+/g) || []).length;
   const keep = (fn) => { const y = window.scrollY; fn(); window.scrollTo(0, y); };
@@ -94,9 +103,9 @@
   /* ================= BANK STAGES (grammar, vocabulary) ================= */
   function startBank(id) {
     const P = window.PRACTICE, st = STG()[id];
-    const ids = id === 'grammar' ? P.grammarIds : P.vocabIds;
+    const ids = idsOf(P, id);
     const prev = new Set(st.attempts.flatMap((a) => a.items.map((x) => x.id)));
-    const all = ids.map((x) => P.bank.find((b) => b.id === x)).filter(Boolean);
+    const all = ids.map((x) => bankOf(P).find((b) => b.id === x)).filter(Boolean);
     const fresh = EL.shuffle(all.filter((x) => !prev.has(x.id))), old = EL.shuffle(all.filter((x) => prev.has(x.id)));
     const items = EL.shuffle(fresh.concat(old).slice(0, Math.min(P.draw, all.length)));
     const order = {}; items.forEach((it) => { if (it.kind === 'mc') order[it.id] = EL.shuffle(it.o.map((_, i) => i)); });
@@ -173,7 +182,7 @@
 
   EL.bankStage = (id, sub) => {
     if (id === 'grammar' && sub === 'game' && window.GAME_HO) return hoScreen();
-    const P = window.PRACTICE, st = STG()[id], byId = (x) => P.bank.find((b) => b.id === x);
+    const P = window.PRACTICE, st = STG()[id], byId = (x) => bankOf(P).find((b) => b.id === x);
     if (st.run) return qView(id, st.run, st.run.ids.map(byId));
     if (sub === 'results' && st.last) {
       const att = st.last, items = att.items.map((x) => byId(x.id)), pass = att.pct >= P.pass * 100;
@@ -188,7 +197,7 @@
     const body = pick(id === 'grammar' ? P.gBody : P.vBody, id === 'grammar' ? t('gBody') : t('vBody'));
     const gameCard = (id === 'grammar' && window.GAME_HO) ? hoCard() : '';
     /* the count shown must be the count the stage really serves: the bank draws min(draw, this stage's own pool) */
-    const bankN = Math.min(P.draw, (id === 'grammar' ? P.grammarIds : P.vocabIds).length);
+    const bankN = Math.min(P.draw, idsOf(P, id).length);
     return EL.shell(id, `<p class="eyebrow">${t('stageOf', { n, t: STAGES.length })}</p><h1>${esc(intro)}</h1>${EL.tutor('greeting', id, null, { size: 72, cls: 'mini' })}<p class="lead">${esc(body)}</p>
       <ul class="facts-l"><li><b>${bankN}</b> ${t('question')}</li><li><b>${Math.round(P.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')} · ${st.attempts.length} ${t('attempts')}</li>` : ''}</ul>${gameCard}${st.last ? `<a class="btn ghost" href="#/session/${EL.SKEY}/${id}/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
       `<span></span><button class="btn primary" type="button" data-bstart="${id}"><span>${st.attempts.length ? t('retry') : t('start')}</span>${icon('right', 'flip')}</button>`);
@@ -358,14 +367,14 @@
     }
     if (d.lagain) { const lec = STG().lecture; lec.checks = {}; lec.graded = false; EL.save(); keep(EL.render); return; }
     if (d.bstart) { startBank(d.bstart); EL.render(); }
-    else if (d.qans != null) { const run = st.grammar.run || st.vocab.run; if (!run) return; const it = window.PRACTICE.bank.find((x) => x.id === run.ids[run.idx]); run.ans[it.id] = it.o[+d.qans]; run.rev = run.rev || {}; run.rev[it.id] = true; EL.sfx(isRight(it, run.ans[it.id]) ? 'correct' : 'wrong'); EL.save(); keep(EL.render); }
-    else if (d.qcheck) { const run = st.grammar.run || st.vocab.run; if (!run) return; saveFill(); const it = window.PRACTICE.bank.find((x) => x.id === run.ids[run.idx]); const a = run.ans[it.id]; if (a == null || String(a).trim() === '') { EL.toast(t('answerAll')); return; } run.rev = run.rev || {}; run.rev[it.id] = true; EL.sfx(isRight(it, a) ? 'correct' : 'wrong'); EL.save(); keep(EL.render); }
+    else if (d.qans != null) { const run = st.grammar.run || st.vocab.run; if (!run) return; const it = bankOf(window.PRACTICE).find((x) => x.id === run.ids[run.idx]); run.ans[it.id] = it.o[+d.qans]; run.rev = run.rev || {}; run.rev[it.id] = true; EL.sfx(isRight(it, run.ans[it.id]) ? 'correct' : 'wrong'); EL.save(); keep(EL.render); }
+    else if (d.qcheck) { const run = st.grammar.run || st.vocab.run; if (!run) return; saveFill(); const it = bankOf(window.PRACTICE).find((x) => x.id === run.ids[run.idx]); const a = run.ans[it.id]; if (a == null || String(a).trim() === '') { EL.toast(t('answerAll')); return; } run.rev = run.rev || {}; run.rev[it.id] = true; EL.sfx(isRight(it, a) ? 'correct' : 'wrong'); EL.save(); keep(EL.render); }
     else if (d.qnav) { const run = st.grammar.run || st.vocab.run; saveFill(); run.idx = Math.max(0, Math.min(run.ids.length - 1, run.idx + +d.qnav)); EL.save(); EL.render(); }
     else if (d.qsubmit) {
       saveFill(); const run = st.grammar.run || st.vocab.run, P = window.PRACTICE, sid = run.stage;
       const missing = run.ids.filter((id) => { const v = run.ans[id]; return v == null || String(v).trim() === ''; });
       if (missing.length) { EL.toast(t('answerAll')); return; }
-      const items = run.ids.map((id) => P.bank.find((x) => x.id === id));
+      const items = run.ids.map((id) => bankOf(P).find((x) => x.id === id));
       const res = items.map((it) => ({ id: it.id, ans: run.ans[it.id] || '', ok: isRight(it, run.ans[it.id] || '') }));
       const correct = res.filter((r) => r.ok).length, pct = EL.pct(correct, res.length);
       const att = { pct, correct, total: res.length, at: Date.now(), items: res };
