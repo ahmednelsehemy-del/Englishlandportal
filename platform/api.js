@@ -236,14 +236,17 @@
     const list = (keys || []).map((k) => String(k == null ? '' : k).trim()).filter((k, i, all) => k && all.indexOf(k) === i);
     if (!list.length) return API.releases();
     const rows = [];
+    let answered = false;
     for (const k of list) {
       try {
         const out = await API.get({ action: 'getRelease', course: k });
-        if (out && out.success && Array.isArray(out.releases)) out.releases.forEach((r) => rows.push(r));
+        if (out && out.success) { answered = true; if (Array.isArray(out.releases)) out.releases.forEach((r) => rows.push(r)); }
       } catch (e) {}
     }
     /* one write at the end: a second key that answers nothing must never wipe the first key's rows */
     if (rows.length) { API.setReleases(rows); return rows; }
+    /* the sheet answered and has nothing for this child: an older student's rows must not outlive it */
+    if (answered) API.setReleases([]);
     return API.releases();
   };
   API.isReleased = (course, lecture) => {
