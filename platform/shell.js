@@ -529,11 +529,14 @@
         const before = parts.find((x) => !EL.stageDone(x.key));
         const gate = (before || {}).key === s.key; /* the first locked part is the one that explains the lock */
         const save = st === 'done' ? SH.saveState(s.key) : 'saved';
-        const note = st === 'done' ? (save === 'pending' ? t('savingNow') : save === 'failed' ? t('notSaved') : t('stDone')) : st === 'locked' ? (gate ? t('sesStageLocked', { s: SH.stageName((before || {}).key || '') }) : '') : t('stOpen');
+        /* every locked part says which part is holding it, not only the first one */
+        const lockMsg = t('sesStageLocked', { s: SH.stageName((before || {}).key || '') });
+        const note = st === 'done' ? (save === 'pending' ? t('savingNow') : save === 'failed' ? t('notSaved') : t('stDone')) : st === 'locked' ? lockMsg : t('stOpen');
         const inner = '<span class="sh-n">' + (i + 1) + '</span>' + icon(s.icon) + '<b>' + esc(SH.stageName(s.key)) + '</b>' +
           '<span class="sh-state ' + st + '">' + (st === 'done' && save === 'saved' ? icon('check') : st === 'done' && save === 'failed' ? icon('x') : st === 'locked' ? icon('lock') : st === 'done' ? icon('retry') : icon('right', 'flip')) + '</span>';
         return '<li>' + (st === 'locked'
-          ? '<div class="sh-stage locked" aria-label="' + esc(note) + '">' + inner + '</div>'
+          /* a tap on a locked part answers with the reason, in words, instead of doing nothing */
+          ? '<button class="sh-stage locked" type="button" data-act="locked" data-msg="' + esc(lockMsg) + '" aria-label="' + esc(note) + '">' + inner + '</button>'
           : '<a class="sh-stage ' + st + '" href="#/session/' + n + '/' + s.key + '" aria-label="' + esc(SH.stageName(s.key) + ' · ' + note) + '">' + inner + '</a>') +
           (note ? '<p class="sh-note">' + esc(note) + '</p>' : '') + '</li>';
       }).join('') + '</ul></main>';
@@ -833,6 +836,7 @@
     else if (act === 'signin') { signIn(); }
     else if (act === 'signout') { API.signOut(); SH.clearPreview(); SH.go('#/welcome'); }
     else if (act === 'queue-retry') { API.retryAll(); SH.toast(t('savingNow')); SH.render(); }
+    else if (act === 'locked') { SH.toast(b.getAttribute('data-msg') || ''); }
     else if (act === 'preview') { SH.setPreview(+b.getAttribute('data-level') || 2); SH.go('#/home'); }
     else if (act === 'ownlevel') { SH.clearPreview(); SH.clearFreeView(); SH.go('#/home'); }
     else if (act === 'free') { const v = String(b.getAttribute('data-free') || '').split(':'); SH.setFreeView(v[0], v[1]); SH.go('#/path'); }
