@@ -66,6 +66,8 @@
     'adult:1-1': { state: 'built', key: 'eb1s1', title: { en: 'The course and you', ar: 'الكورس وأنت' } },
     'prep:1-2': { state: 'built', key: 'eb1s2', title: { en: 'Greetings and classroom language', ar: 'التحيات ولغة الفصل' } },
     'adult:1-2': { state: 'built', key: 'eb1s2', title: { en: 'Greetings and classroom language', ar: 'التحيات ولغة الفصل' } },
+    'prep:1-3': { state: 'built', key: 'eb1s3', title: { en: 'Names: first, middle and last', ar: 'الأسماء: الأول والأوسط والعائلة' } },
+    'adult:1-3': { state: 'built', key: 'eb1s3', title: { en: 'Names: first, middle and last', ar: 'الأسماء: الأول والأوسط والعائلة' } },
     'adult:2-1': { state: 'built', key: 'l2s1', title: { en: 'Free time: going out', ar: 'وقت الفراغ: الخروج' } },
     'adult:2-2': { state: 'built', key: 'l2s2', title: { en: 'TV shows and frequency adverbs', ar: 'برامج التلفاز وظروف التكرار' } },
     'adult:2-3': { state: 'built', key: 'l2s3', title: { en: 'After class: what people usually do', ar: 'بعد الحصة: ماذا يفعل الناس عادة' } },
