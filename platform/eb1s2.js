@@ -31,6 +31,145 @@ window.STUDY = [
       { en: 'Nothing here is timed. Take the time you need.', ar: 'لا شيء هنا محدد بوقت. خُذ وقتك.' }
     ] },
 
+  { id: 'game', type: 'pics', src: 'deck',
+    title: { en: 'Picture game: what is this?', ar: 'لعبة الصور: ما هذا؟' },
+    lead: { en: 'Ten pictures from the deck. Say the English word before you read it. Then check under the picture.', ar: 'عشر صور من العرض. قُل الكلمة بالإنجليزية قبل أن تقرأها، ثم تحقق تحت الصورة.' },
+    figs: [
+      { img: 'eb1s1-game-car.jpg', cap: { en: 'a car', ar: 'سيارة' },
+    words: [
+      { en: 'a car', pron: 'كار', ar: 'سيارة', ok: true },
+      { en: 'a bus', pron: 'باص', ar: 'أتوبيس' },
+      { en: 'a bike', pron: 'بايك', ar: 'دراجة' },
+      { en: 'a train', pron: 'ترين', ar: 'قطار' },
+      { en: 'a plane', pron: 'بلين', ar: 'طائرة' }
+    ]
+    },
+      { img: 'eb1s1-game-dog.jpg', cap: { en: 'a dog', ar: 'كلب' },
+    words: [
+      { en: 'a dog', pron: 'دوج', ar: 'كلب', ok: true },
+      { en: 'a cat', pron: 'كات', ar: 'قطة' },
+      { en: 'a bird', pron: 'بيرد', ar: 'عصفور' },
+      { en: 'a cow', pron: 'كاو', ar: 'بقرة' },
+      { en: 'a horse', pron: 'هورس', ar: 'حصان' }
+    ]
+    },
+      { img: 'eb1s1-game-snake.jpg', cap: { en: 'a snake', ar: 'ثعبان' },
+    words: [
+      { en: 'a snake', pron: 'سنيك', ar: 'ثعبان', ok: true },
+      { en: 'a fish', pron: 'فيش', ar: 'سمكة' },
+      { en: 'a frog', pron: 'فروج', ar: 'ضفدع' },
+      { en: 'a mouse', pron: 'ماوس', ar: 'فأر' },
+      { en: 'a bird', pron: 'بيرد', ar: 'عصفور' }
+    ]
+    },
+      { img: 'eb1s1-game-oldman.jpg', cap: { en: 'an old man', ar: 'رجل عجوز' },
+    words: [
+      { en: 'an old man', pron: 'أولد مان', ar: 'رجل عجوز', ok: true },
+      { en: 'a boy', pron: 'بوي', ar: 'ولد' },
+      { en: 'a girl', pron: 'جيرل', ar: 'بنت' },
+      { en: 'a baby', pron: 'بيبي', ar: 'رضيع' },
+      { en: 'a young man', pron: 'يونج مان', ar: 'شاب' }
+    ]
+    },
+      { img: 'eb1s1-game-hospital.jpg', cap: { en: 'a hospital', ar: 'مستشفى' },
+    words: [
+      { en: 'a hospital', pron: 'هوسبيتل', ar: 'مستشفى', ok: true },
+      { en: 'a school', pron: 'سكول', ar: 'مدرسة' },
+      { en: 'a shop', pron: 'شوب', ar: 'دكان' },
+      { en: 'a house', pron: 'هاوس', ar: 'بيت' },
+      { en: 'a hotel', pron: 'هوتيل', ar: 'فندق' }
+    ]
+    },
+      { img: 'eb1s1-game-food.jpg', cap: { en: 'pasta', ar: 'مكرونة' },
+    words: [
+      { en: 'pasta', pron: 'باستا', ar: 'مكرونة', ok: true },
+      { en: 'bread', pron: 'بريد', ar: 'خبز' },
+      { en: 'rice', pron: 'رايس', ar: 'أرز' },
+      { en: 'milk', pron: 'ميلك', ar: 'لبن' },
+      { en: 'an egg', pron: 'إج', ar: 'بيضة' }
+    ]
+    },
+      { img: 'eb1s1-game-sheep.jpg', cap: { en: 'sheep', ar: 'خراف' },
+    words: [
+      { en: 'sheep', pron: 'شيب', ar: 'خراف', ok: true },
+      { en: 'a goat', pron: 'جوت', ar: 'معزة' },
+      { en: 'a horse', pron: 'هورس', ar: 'حصان' },
+      { en: 'a duck', pron: 'داك', ar: 'بطة' },
+      { en: 'a cow', pron: 'كاو', ar: 'بقرة' }
+    ]
+    },
+      { img: 'eb1s1-game-children.jpg', cap: { en: 'children', ar: 'أطفال' },
+    words: [
+      { en: 'children', pron: 'تشيلدرن', ar: 'أطفال', ok: true },
+      { en: 'a man', pron: 'مان', ar: 'رجل' },
+      { en: 'women', pron: 'ويمن', ar: 'نساء' },
+      { en: 'babies', pron: 'بيبيز', ar: 'رُضّع' },
+      { en: 'teachers', pron: 'تيتشرز', ar: 'مدرسون' }
+    ]
+    },
+      { img: 'eb1s1-game-player.jpg', cap: { en: 'a football player', ar: 'لاعب كرة قدم' },
+    words: [
+      { en: 'a football player', pron: 'فوتبول بلاير', ar: 'لاعب كرة قدم', ok: true },
+      { en: 'a teacher', pron: 'تيتشر', ar: 'مدرس' },
+      { en: 'a doctor', pron: 'دكتور', ar: 'طبيب' },
+      { en: 'a driver', pron: 'درايفر', ar: 'سائق' },
+      { en: 'a farmer', pron: 'فارمر', ar: 'فلاح' }
+    ]
+    },
+      { img: 'eb1s1-game-man.jpg', cap: { en: 'a man', ar: 'رجل' },
+    words: [
+      { en: 'a man', pron: 'مان', ar: 'رجل', ok: true },
+      { en: 'a woman', pron: 'وومان', ar: 'امرأة' },
+      { en: 'a boy', pron: 'بوي', ar: 'ولد' },
+      { en: 'a girl', pron: 'جيرل', ar: 'بنت' },
+      { en: 'a baby', pron: 'بيبي', ar: 'رضيع' }
+    ]
+    },
+    ] },
+,
+
+  { id: 'p2a', type: 'clip', src: 'deck',
+    title: { en: 'Listen: the page 2 conversation', ar: 'استمع: محادثة صفحة 2' },
+    lead: { en: 'The book\'s own recording of the page 2 conversation. Two pairs meet: Matt and Sarah, then Rob and Sandra.', ar: 'تسجيل الكتاب لمحادثة صفحة 2. زوجان يتقابلان: مات وسارة، ثم روب وساندرا.' },
+    audio: 'eb1s1-listen.mp3',
+    lines: [
+      { en: 'Good morning, Sarah. How are you?', ar: 'صباح الخير يا سارة. كيف حالك؟' },
+      { en: 'Good. How are you, Matt?', ar: 'بخير. وكيف حالك يا مات؟' },
+      { en: 'I am fine, thanks.', ar: 'أنا بخير، شكراً.' },
+      { en: 'Hello. I am Rob Jones.', ar: 'مرحباً. أنا روب جونز.' },
+      { en: 'Hi, I am Sandra Davis.', ar: 'أهلاً، أنا ساندرا ديفيس.' },
+      { en: 'Nice to meet you.', ar: 'تشرّفت بمعرفتك.' }
+    ] },
+,
+
+  { id: 'p3a', type: 'clip', src: 'deck',
+    title: { en: 'Listen: hello or goodbye?', ar: 'استمع: تحية أم وداع؟' },
+    lead: { en: 'From the book, page 3. Listen and decide: is each person saying hello, or saying goodbye?', ar: 'من الكتاب، صفحة 3. استمع وقرّر: هل يقول الشخص تحية أم وداعاً؟' },
+    audio: 'eb1s1-listen2.mp3',
+    lines: [
+      { en: 'Good night.', ar: 'تصبح على خير. (وداع قبل النوم)' },
+      { en: 'Good night.', ar: 'تصبح على خير. (الرد)' },
+      { en: 'Have a good evening.', ar: 'أتمنى لك مساءً سعيداً. (وداع)' },
+      { en: 'Thank you. You too.', ar: 'شكراً. وأنت أيضاً. (رد)' },
+      { en: 'Bye. See you tomorrow.', ar: 'سلام. أراك غداً. (وداع)' },
+      { en: 'Bye. See you.', ar: 'سلام. أراك. (وداع)' }
+    ] },
+,
+
+  { id: 'p3b', type: 'clip', src: 'deck',
+    title: { en: 'Listen: six short conversations', ar: 'استمع: ست محادثات قصيرة' },
+    lead: { en: 'From the book, page 3. Each conversation has a first line and the right answer. Listen and check.', ar: 'من الكتاب، صفحة 3. كل محادثة فيها سطر أول وردّ صحيح. استمع وتحقق.' },
+    audio: 'eb1s1-listen3.mp3',
+    lines: [
+      { en: 'Goodbye. — Have a nice evening. — Thank you. You too.', ar: 'إلى اللقاء. — أتمنى لك مساءً جميلاً. — شكراً. وأنت أيضاً.' },
+      { en: 'Hey Oscar, how are you? — Good, thanks.', ar: 'أهلاً أوسكار، كيف حالك؟ — بخير، شكراً.' },
+      { en: 'See you later. — Okay. Have a good day.', ar: 'أراك لاحقاً. — حسناً. أتمنى لك يوماً سعيداً.' },
+      { en: 'Hello, I am Emma. — Nice to meet you.', ar: 'مرحباً، أنا إيما. — تشرّفت بمعرفتك.' },
+      { en: 'Good morning. — Hi. How are you?', ar: 'صباح الخير. — أهلاً. كيف حالك؟' },
+      { en: 'Good night. Have a good weekend. — Bye. See you next week.', ar: 'تصبح على خير. أتمنى لك عطلة سعيدة. — سلام. أراك الأسبوع القادم.' }
+    ] },
+,
+
   { id: 'classlang', type: 'phrases', src: 'deck',
     title: { en: 'The language you need in class', ar: 'اللغة التي تحتاجها في الفصل' },
     lead: { en: 'Six lines that save you when you do not understand. Tap each one to hear it.', ar: 'ست جمل تنقذك عندما لا تفهم. المس كل واحدة لتسمعها.' },
@@ -344,6 +483,26 @@ window.PREP = {
     { en: 'Nice to meet you.', ar: 'تشرّفت بمعرفتك.', pct: 100, ex: 'Nice to meet you, Hoda.', src: 'deck' },
     { en: 'See you tomorrow.', ar: 'أراك غداً.', pct: 100, ex: 'Bye! See you tomorrow.', src: 'deck' },
     { en: 'How are you?', ar: 'كيف حالك؟', pct: 100, ex: 'Good morning! How are you?', src: 'deck' }
+  ],
+  video: {
+    file: 'eb1s2-presession.mp4',
+    title: { en: 'Before Session 2: greetings and the language you need in class', ar: 'قبل الجلسة 2: التحيات ولغة الفصل' },
+    minutes: 3.1,
+    covers: [
+      { en: 'The greetings, and which one belongs to which time of day', ar: 'التحيات، وكل تحية لأي وقت في اليوم' },
+      { en: 'How are you, and the answer with And you?', ar: 'How are you، والرد مع And you' },
+      { en: 'The classroom language, and the six sentences you will say', ar: 'لغة الفصل، والجمل الست التي ستقولها' }
+    ]
+  },
+  videoQs: [
+    { id: 'vq1', q: 'In the video, what do you say at nine in the morning?', o: ['Good morning.', 'Good night.', 'See you tomorrow.', 'Sorry, I am late.'], a: 0,
+      why: { en: 'Before twelve it is Good morning.', ar: 'قبل الثانية عشرة نقول Good morning.' } },
+    { id: 'vq2', q: 'Someone says Nice to meet you. What do you answer?', o: ['Nice to meet you too.', 'Me too.', 'Thank you.', 'Yes, I am.'], a: 0,
+      why: { en: 'The video names this as the mistake to avoid: the answer is Nice to meet you too.', ar: 'الفيديو يذكر هذه الغلطة: الرد Nice to meet you too.' } },
+    { id: 'vq3', q: 'Your teacher speaks too fast. What do you say?', o: ['Can you repeat that, please?', 'I am fine, thanks.', 'Nice to meet you.', 'Goodbye.'], a: 0,
+      why: { en: 'Can you repeat that, please? asks for the same words again.', ar: 'Can you repeat that, please؟ تطلب إعادة الكلام.' } },
+    { id: 'vq4', q: 'How many sentences does the video ask you to learn?', o: ['Six', 'Four', 'Eight', 'Ten'], a: 0,
+      why: { en: 'The video says six sentences, and names them one by one.', ar: 'الفيديو يقول ست جمل، ويذكرها واحدة واحدة.' } }
   ],
   errorNote: { en: 'The mistake we hear most: answering "Me too" to Nice to meet you. The answer is Nice to meet you too.', ar: 'الغلطة الأشهر: الرد بـ Me too على Nice to meet you. الرد الصح Nice to meet you too.' },
   quiz: [
