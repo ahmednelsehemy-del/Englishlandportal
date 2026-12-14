@@ -335,6 +335,26 @@ window.PREP = {
     { en: 'Have a good evening.', ar: 'أتمنى لك مساءً سعيداً.', pct: 100, ex: 'Goodbye. Have a good evening.', src: 'deck' },
     { en: 'Nice to meet you.', ar: 'تشرّفت بمعرفتك.', pct: 100, ex: 'Nice to meet you, Sandra.', src: 'deck' }
   ],
+  video: {
+    file: 'eb1s1-presession-v2.mp4',
+    title: { en: 'Before Session 1: the course, and how to introduce yourself', ar: 'قبل الجلسة 1: الكورس، وإزاي تعرّف نفسك' },
+    minutes: 2.7,
+    covers: [
+      { en: 'The course, and the four units of the first month', ar: 'الكورس، ووحدات أول شهر الأربع' },
+      { en: 'The verb to be, and the five sentences that introduce you', ar: 'فعل to be، والجمل الخمس التي تعرّفك' },
+      { en: 'How the platform works, and what to do before the first class', ar: 'كيف تعمل المنصة، وما تفعله قبل أول حصة' }
+    ]
+  },
+  videoQs: [
+    { id: 'vq1', q: 'How many units are there in the first month?', o: ['Four', 'Two', 'Six', 'Eight'], a: 0,
+      why: { en: 'The video names four: All about you, In class, Favorite people, Everyday life.', ar: 'الفيديو يذكر أربع وحدات: All about you و In class و Favorite people و Everyday life.' } },
+    { id: 'vq2', q: 'Which one is correct?', o: ['I am from Egypt.', 'I from Egypt.', 'Me from Egypt.', 'Am from Egypt.'], a: 0,
+      why: { en: 'The video says English needs the verb: I am from Egypt.', ar: 'الفيديو يقول إن الإنجليزي محتاج الفعل: I am from Egypt.' } },
+    { id: 'vq3', q: 'The video says one thing is a mistake. Which one?', o: ['I am twelve years.', 'I am twelve.', 'I am from Tanta.', 'My name is Omar.'], a: 0,
+      why: { en: 'The age comes without years: I am twelve.', ar: 'السن من غير years: I am twelve.' } },
+    { id: 'vq4', q: 'How many sentences does the video ask you to write before the first class?', o: ['Five', 'Three', 'Ten', 'One'], a: 0,
+      why: { en: 'Five sentences about yourself, said out loud.', ar: 'خمس جمل عن نفسك، تُقال بصوت عالٍ.' } }
+  ],
   errorNote: { en: 'The mistake we hear most: "I from Egypt", with no am. English needs the verb: I am from Egypt.', ar: 'الغلطة الأشهر: I from Egypt من غير am. الإنجليزي محتاج الفعل: I am from Egypt.' },
   quiz: [
     { id: 'pq1', q: 'Which one is correct?', o: ['I am from Egypt.', 'I from Egypt.', 'Me from Egypt.', 'Am from Egypt.'], a: 0,
