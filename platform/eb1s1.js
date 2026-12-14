@@ -541,6 +541,22 @@ window.PREP = {
     { id: 'vq4', q: 'How many sentences does the video ask you to say about yourself?', o: ['Five.', 'Three.', 'Seven.', 'Ten.'], a: 0,
       why: { en: 'Five sentences: hello, your name, your age, where you are from, and nice to meet you.', ar: 'خمس جمل: التحية، اسمك، سنك، منين، وNice to meet you.' } }
   ],
+  errorNote: { en: 'The mistake we hear most: "I from Egypt", with no am. English needs the verb: I am from Egypt.', ar: 'الغلطة الأشهر: I from Egypt من غير am. الإنجليزي محتاج الفعل: I am from Egypt.' },
+  quiz: [
+    { id: 'pq1', q: 'Which one is correct?', o: ['I am from Egypt.', 'I from Egypt.', 'Me from Egypt.', 'Am from Egypt.'], a: 0,
+      why: { en: 'English needs the verb: I am from Egypt.', ar: 'الإنجليزي محتاج الفعل: I am from Egypt.' } },
+    { id: 'pq2', q: 'How old are you? — which answer is right?', o: ['I am eleven.', 'I am eleven years.', 'I have eleven.', 'I eleven.'], a: 0,
+      why: { en: 'The age comes without years.', ar: 'السن من غير years.' } },
+    { id: 'pq3', q: 'Someone says Nice to meet you. What do you answer?', o: ['Nice to meet you too.', 'Me too.', 'Thank you.', 'Yes, I am.'], a: 0,
+      why: { en: 'The full answer is Nice to meet you too.', ar: 'الرد الكامل Nice to meet you too.' } }
+  ],
+  readingTitle: { en: 'Listen, then answer: at the school gate', ar: 'استمع ثم أجب: عند باب المدرسة' },
+  marks: [],
+  dialogue: [
+    { who: 'Nadia and Peter', text: 'Good afternoon. Are you Peter? Yes, I am. And you are? I am Nadia. Nice to meet you. Nice to meet you, Nadia. How are you? I am fine, thank you. Are you a new student? Yes, I am. I am twelve years old. Welcome to our school. See you tomorrow.', audio: 'eb1s1-newtalk.mp3' }
+  ],
+  readQ: { q: 'How old is Peter?', o: ['Twelve', 'Eleven', 'Ten', 'Thirteen'], a: 0,
+    why: { en: 'He says "I am twelve years old."', ar: 'يقول "I am twelve years old."' } },
   task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة.' }
 };
 
