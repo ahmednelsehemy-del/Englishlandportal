@@ -345,6 +345,22 @@ window.PREP = {
     { en: 'See you tomorrow.', ar: 'أراك غداً.', pct: 100, ex: 'Bye! See you tomorrow.', src: 'deck' },
     { en: 'How are you?', ar: 'كيف حالك؟', pct: 100, ex: 'Good morning! How are you?', src: 'deck' }
   ],
+  errorNote: { en: 'The mistake we hear most: answering "Me too" to Nice to meet you. The answer is Nice to meet you too.', ar: 'الغلطة الأشهر: الرد بـ Me too على Nice to meet you. الرد الصح Nice to meet you too.' },
+  quiz: [
+    { id: 'pq1', q: 'You meet someone at nine in the morning. What do you say?', o: ['Good morning.', 'Good night.', 'See you tomorrow.', 'Sorry, I am late.'], a: 0,
+      why: { en: 'Before twelve it is Good morning.', ar: 'قبل الثانية عشرة نقول Good morning.' } },
+    { id: 'pq2', q: 'You did not understand. What do you say?', o: ['Can you repeat that, please?', 'Nice to meet you.', 'Goodbye.', 'How are you?'], a: 0,
+      why: { en: 'Can you repeat that, please? asks for the words again.', ar: 'Can you repeat that, please؟ تطلب إعادة الكلام.' } },
+    { id: 'pq3', q: 'What is the answer to Nice to meet you?', o: ['Nice to meet you too.', 'Me too.', 'Thank you.', 'Yes, I am.'], a: 0,
+      why: { en: 'The full answer is Nice to meet you too.', ar: 'الرد الكامل Nice to meet you too.' } }
+  ],
+  readingTitle: { en: 'Listen, then answer: at the classroom door', ar: 'استمع ثم أجب: عند باب الفصل' },
+  marks: [],
+  dialogue: [
+    { who: 'Hoda and Youssef', text: 'Good morning! Are you new here? Yes, I am. My name is Youssef. Nice to meet you, Youssef. I am Hoda. Nice to meet you too. Sorry, how do you say this word in English? Notebook. Can you repeat that? Notebook. Thank you. You are welcome. See you tomorrow! See you tomorrow!', audio: 'eb1s2-newtalk.mp3' }
+  ],
+  readQ: { q: 'What word does Hoda give Youssef?', o: ['Notebook', 'Pencil', 'Window', 'Chair'], a: 0,
+    why: { en: 'Hoda says "Notebook."', ar: 'هدى تقول "Notebook."' } },
   task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة.' }
 };
 
