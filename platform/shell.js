@@ -499,7 +499,7 @@
     const sub = trk === 'kids'
       ? (L() === 'ar' ? 'مسار الأطفال: ثمانية مستويات A1، من FU1 إلى FU8. كل مستوى سبع جلسات.' : "The children's track: eight A1 levels, FU1 to FU8. Seven sessions in each.")
       : trk === 'prep'
-        ? (L() === 'ar' ? 'مسار إعدادي وثانوي: EB1 و EB2 و EB3. المستوى بيظهر هنا أول ما يبقى له مادة على المنصة.' : 'Preparatory and secondary track: EB1, EB2 and EB3. A level appears here as soon as it has material on the platform.')
+        ? (L() === 'ar' ? 'مسار إعدادي وثانوي. المستوى بيظهر هنا أول ما يبقى له مادة على المنصة.' : 'Preparatory and secondary track. A level appears here as soon as it has material on the platform.')
         : t('pthSub');
     const chip = (lv, s) => {
       const cls = s.state === 'open' ? 'on' : s.state === 'done' ? 'done' : 'off';

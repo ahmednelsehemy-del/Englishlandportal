@@ -98,16 +98,6 @@
     'adult:2-6': { state: 'built', key: 'l2s6', title: { en: 'Away for the weekend: what are you doing?', ar: 'بعيداً في نهاية الأسبوع: ماذا تفعل الآن؟' } },
     'adult:2-7': { state: 'built', key: 'l2s7', title: { en: 'Shopping: what do you have to wear?', ar: 'التسوق: ماذا يجب أن تلبس؟' } },
     'adult:3-3': { state: 'built', key: 'l3s3', title: { en: 'What language is it from?', ar: 'الكلمة دي جاية من أنهي لغة؟' } },
-    /* the preparatory and secondary track: EB1 is Level 1, EB2 is Level 2, EB3 is Level 3, and each
-       one points at the same session files as its older-student level. One material, two names. */
-    'prep:2-1': { state: 'built', key: 'l2s1', title: { en: 'Free time: going out', ar: 'وقت الفراغ: الخروج' } },
-    'prep:2-2': { state: 'built', key: 'l2s2', title: { en: 'TV shows and frequency adverbs', ar: 'برامج التلفاز وظروف التكرار' } },
-    'prep:2-3': { state: 'built', key: 'l2s3', title: { en: 'After class: what people usually do', ar: 'بعد الحصة: ماذا يفعل الناس عادة' } },
-    'prep:2-4': { state: 'built', key: 'l2s4', title: { en: 'Neighborhoods: nice places', ar: 'الأحياء: أماكن جميلة' } },
-    'prep:2-5': { state: 'built', key: 'l2s5', title: { en: 'Time and events: me too, me neither', ar: 'الوقت والمناسبات: أنا أيضاً' } },
-    'prep:2-6': { state: 'built', key: 'l2s6', title: { en: 'Away for the weekend: what are you doing?', ar: 'بعيداً في نهاية الأسبوع: ماذا تفعل الآن؟' } },
-    'prep:2-7': { state: 'built', key: 'l2s7', title: { en: 'Shopping: what do you have to wear?', ar: 'التسوق: ماذا يجب أن تلبس؟' } },
-    'prep:3-3': { state: 'built', key: 'l3s3', title: { en: 'What language is it from?', ar: 'الكلمة دي جاية من أنهي لغة؟' } },
     'adult:6-1': { state: 'deck', title: { en: 'Level 6, Session 1', ar: 'المستوى 6، الجلسة 1' } },
     'adult:6-3': { state: 'deck', title: { en: 'Level 6, Session 3', ar: 'المستوى 6، الجلسة 3' } },
     /* the kids track: FU4 is the fourth children's level, and its first session is built */
@@ -129,7 +119,14 @@
   L.path = (studentLevel, doneBySession, track, ownName) => {
     const t = track || 'adult';
     const rows = [];
-    const bands = L.bandsFor(t);
+    let bands = L.bandsFor(t);
+    /* a prep student's own level is drawn even when it has no material yet, so nobody is left
+       without their own row, and every other prep level joins it as soon as it has material. */
+    if (t === 'prep') {
+      const lv = L.prepLevels().slice();
+      if (studentLevel && lv.indexOf(+studentLevel) < 0) lv.push(+studentLevel);
+      bands = [{ band: 'A1', levels: lv.sort((a, b) => a - b) }];
+    }
     const add = (n, band) => {
       const sessions = [];
       for (let i = 1; i <= L.perLevel; i++) {
