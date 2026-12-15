@@ -512,14 +512,14 @@
       const cls = done ? (e.pass ? ' done' : ' no') : '';
       const label = done ? (e.pass ? t('exSealed') : t('exFailedChip', { n: e.pct })) : t('exNotTaken');
       return '<a class="sh-exam' + cls + '" href="#/exam/' + lvl + '">' + (done && e.pass ? icon('check') : '') +
-        '<span>' + esc(t('exTitle') + ' ' + lvl + ' ' + t('exName')) + ' · ' + esc(label) + '</span></a>';
+        '<span>' + esc(SH.levelName(lvl) + ' ' + t('exName')) + ' · ' + esc(label) + '</span></a>';
     };
     return bar({ back: '#/home', title: '<span>' + t('pthTitle') + '</span>' }) +
       '<main class="page">' + freePicker() + '<p class="muted sm">' + esc(sub) + '</p>' +
       bands.map((b) => '<section class="sh-band"><h2 class="sh-band-h">' + esc(b.band) + '</h2>' +
         rows.filter((r) => r.band === b.band).map((r) => '<div class="sh-lvl ' + (r.now ? 'now' : '') + '">' +
           '<div class="sh-lvl-h"><b>' + esc(r.name) + '</b>' + (r.now ? '<span class="sh-now">' + t('pthNow') + '</span>' : '') + '</div>' +
-          '<div class="sh-chips">' + r.sessions.map((s) => chip(r.level, s)).join('') + '</div>' + ((function (lv) { if (trk !== 'adult') return ''; for (var i = 1; i <= LEVELS.perLevel; i++) { if (LEVELS.session(lv, i, trk).state === 'built') return examChip(lv); } return ''; })(r.level)) + '</div>').join('') +
+          '<div class="sh-chips">' + r.sessions.map((s) => chip(r.level, s)).join('') + '</div>' + ((function (lv) { if (trk === 'kids') return ''; for (var i = 1; i <= LEVELS.perLevel; i++) { if (LEVELS.session(lv, i, trk).state === 'built') return examChip(lv); } return ''; })(r.level)) + '</div>').join('') +
         '</section>').join('') + '</main>';
   };
 
@@ -926,7 +926,7 @@
   SH.exam = (lvlArg) => {
     const lvl = +lvlArg || SH.level();
     const E = window.EXAM;
-    const back = bar({ back: '#/path', title: '<span>' + esc(t('exTitle')) + ' ' + lvl + ' · ' + esc(t('exName')) + '</span>' });
+    const back = bar({ back: '#/path', title: '<span>' + esc(SH.levelName(lvl)) + ' · ' + esc(t('exName')) + '</span>' });
     if (!E || E.level !== lvl) return back + '<main class="page"><p class="muted">' + esc(t('exLoading')) + '…</p></main>';
     const st = SH.examOf(lvl) || {};
     const head = '<main class="page"><h1 class="sh-h1">' + esc((E.title && (E.title[L()] || E.title.en)) || (t('exTitle') + ' ' + lvl)) + '</h1>';
@@ -937,7 +937,7 @@
         const good = st.pass;
         return back + head +
           '<div class="ex-score ' + (good ? 'ok' : 'no') + '"><b>' + st.pct + '%</b><small>' + esc(t('exScore')) + ' · ' + st.score + '/' + E.qs.length + '</small></div>' +
-          '<p class="' + (good ? 'ok-t' : 'no-t') + '">' + esc(good ? t('exPassed', { n: lvl }) : t('exFailed', { n: Math.round(E.pass * 100) })) + '</p>' +
+          '<p class="' + (good ? 'ok-t' : 'no-t') + '">' + esc(good ? t('exPassed', { n: SH.levelName(lvl) }) : t('exFailed', { n: Math.round(E.pass * 100) })) + '</p>' +
           (st.timedOut ? '<p class="muted sm">' + esc(t('exOut')) + '</p>' : '') +
           '<h2 class="sh-h2">' + esc(t('exReview')) + '</h2>' +
           E.qs.map((q, i) => {
