@@ -344,9 +344,9 @@ window.SHADOW = {
       tip: { en: 'Fall on awesome.', ar: 'أنزل على awesome.' } },
     { id: 'l06', start: 12.00, end: 15.16, who: 'Yasmin', text: 'Who is the tall man with the children?', ar: 'مين الراجل الطويل اللي مع الأطفال؟',
       tip: { en: 'Rise on children.', ar: 'ارفع صوتك على children.' } },
-    { id: 'l07', start: 15.70, end: 21.59, who: 'Omar', text: 'He is my cousin Hany, and his matches are exciting.', ar: 'ده ابن عمي هاني، وماتشاته حماسية.',
+    { id: 'l07', start: 15.70, end: 21.59, who: 'Omar', text: 'He is my cousin Hany. He is a football player, and his matches are exciting.', ar: 'ده ابن عمي هاني. هو لاعب كرة قدم، وماتشاته حماسية.',
       tip: { en: 'Stress MATCHES.', ar: 'شدّد على MATCHES.' } },
-    { id: 'l08', start: 25.35, end: 28.33, who: 'Omar', text: 'They are shy, but they are happy today.', ar: 'هما خجولين، بس مبسوطين النهاردة.',
+    { id: 'l08', start: 25.35, end: 28.33, who: 'Omar', text: 'Yes, they are shy. But they are happy today.', ar: 'أيوه، هما خجولين. بس مبسوطين النهاردة.',
       tip: { en: 'But lifts the sentence; happy falls.', ar: 'But ترفع الجملة، و happy تنزل.' } }
   ],
   src: { en: 'The same new conversation you heard in Listening: Yasmin and Omar at the family party.', ar: 'نفس المحادثة الجديدة التي سمعتها في الاستماع: ياسمين وعمر في الحفلة العائلية.' }
