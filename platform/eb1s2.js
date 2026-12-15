@@ -310,6 +310,7 @@ window.LISTEN = {
     { head: { en: 'Before you listen', ar: 'قبل أن تستمع' },
       body: { en: 'Listen for three things: the greeting, the two names, and what Youssef does not understand.', ar: 'استمع لثلاثة أشياء: التحية، والاسمين، والشيء الذي لم يفهمه يوسف.' },
       phrase: 'Good morning! Are you new here?',
+      line: 'l1',
       careful: { label: { en: 'One line, slowly', ar: 'سطر واحد، ببطء' } },
       natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
       where: { en: 'Say each line out loud after you hear it.', ar: 'قُل كل سطر بصوت عالٍ بعد أن تسمعه.' } }
@@ -319,28 +320,28 @@ window.LISTEN = {
     audio: 'eb1s2-newtalk.mp3',
     note: { en: 'Play it twice before the questions.', ar: 'شغّلها مرتين قبل الأسئلة.' },
     lines: [
-      { id: 'l1', who: 'Hoda', text: 'Good morning! Are you new here?',
+      { id: 'l1', start: 0.00, end: 2.65, who: 'Hoda', text: 'Good morning! Are you new here?',
         ar: 'صباح الخير! هل أنت جديد هنا؟',
         tip: { en: 'Good morning flat, then the question rises on here.', ar: 'Good morning بلا نبر، ثم يرتفع السؤال على here.' } },
-      { id: 'l2', who: 'Youssef', text: 'Yes, I am. My name is Youssef.',
+      { id: 'l2', start: 3.65, end: 7.53, who: 'Youssef', text: 'Yes, I am. My name is Youssef.',
         ar: 'نعم. اسمي يوسف.',
         tip: { en: 'Short yes, then the name as one block.', ar: 'نعم قصيرة، ثم الاسم ككتلة واحدة.' } },
-      { id: 'l3', who: 'Hoda', text: 'Nice to meet you, Youssef. I am Hoda.',
+      { id: 'l3', start: 8.56, end: 11.92, who: 'Hoda', text: 'Nice to meet you, Youssef. I am Hoda.',
         ar: 'تشرّفت بمعرفتك يا يوسف. أنا هدى.',
         tip: { en: 'Stress HOda, and keep nice to meet you smooth.', ar: 'شدّد على HOda، وقل nice to meet you بسلاسة.' } },
-      { id: 'l4', who: 'Youssef', text: 'Nice to meet you too. Sorry, how do you say this word in English?',
+      { id: 'l4', start: 12.58, end: 19.18, who: 'Youssef', text: 'Nice to meet you too. Sorry, how do you say this word in English?',
         ar: 'وأنا أيضاً تشرّفت. آسف، كيف تقول هذه الكلمة بالإنجليزية؟',
         tip: { en: 'Two sentences: the first falls, the second rises.', ar: 'جملتان: الأولى تنزل والثانية ترتفع.' } },
-      { id: 'l5', who: 'Hoda', text: 'Notebook. Can you repeat that?',
+      { id: 'l5', start: 20.13, end: 22.72, who: 'Hoda', text: 'Notebook. Can you repeat that?',
         ar: 'دفتر. هل يمكنك إعادة ذلك؟',
         tip: { en: 'Say the word clearly, then the question rises.', ar: 'قل الكلمة بوضوح، ثم يرتفع السؤال.' } },
-      { id: 'l6', who: 'Youssef', text: 'Notebook. Thank you.',
+      { id: 'l6', start: 23.69, end: 25.32, who: 'Youssef', text: 'Notebook. Thank you.',
         ar: 'دفتر. شكراً.',
         tip: { en: 'Repeat it the same way you heard it.', ar: 'أعدها بنفس الطريقة التي سمعتها.' } },
-      { id: 'l7', who: 'Hoda', text: 'You are welcome. See you tomorrow!',
+      { id: 'l7', start: 26.35, end: 28.80, who: 'Hoda', text: 'You are welcome. See you tomorrow!',
         ar: 'على الرحب والسعة. أراك غداً!',
         tip: { en: 'Warm and quick; the last two words fall like a goodbye.', ar: 'دافئة وسريعة، والكلمتان الأخيرتان تنزلان كالوداع.' } },
-      { id: 'l8', who: 'Youssef', text: 'See you tomorrow!',
+      { id: 'l8', start: 29.47, end: 31.03, who: 'Youssef', text: 'See you tomorrow!',
         ar: 'أراك غداً!',
         tip: { en: 'The same fall as Hoda, a little lower.', ar: 'نفس النزول الذي عند هدى، وأخفض قليلاً.' } }
     ]
@@ -395,7 +396,7 @@ window.READING = {
     { id: 'r5', q: 'What does Sara say at the end of the day?', qAr: 'ماذا تقول سارة في نهاية اليوم؟', o: ['See you tomorrow', 'Good night', 'Nice to meet you', 'Sorry, I am late'], a: 0,
       why: { en: 'The text says "See you tomorrow, Mona."', ar: 'النص يقول "See you tomorrow, Mona."' } }
   ],
-  personal: { en: 'Write two sentences about your own first day at a school. Use one greeting and one classroom line.', ar: 'اكتب جملتين عن أول يوم لك في مدرسة. استخدم تحية واحدة وجملة واحدة من لغة الفصل.' },
+  personal: { minWords: 10, en: 'Write two sentences about your own first day at a school. Use one greeting and one classroom line.', ar: 'اكتب جملتين عن أول يوم لك في مدرسة. استخدم تحية واحدة وجملة واحدة من لغة الفصل.' },
   personalHint: { en: 'Your teacher will read this.', ar: 'معلمك سيقرأ هذا.' }
 };
 
@@ -451,21 +452,21 @@ window.SHADOW = {
   minTakes: 1,
   audio: 'eb1s2-newtalk.mp3',
   lines: [
-    { id: 'l01', who: 'Hoda', text: 'Good morning!', ar: 'صباح الخير!',
+    { id: 'l01', start: 0.00, end: 1.15, who: 'Hoda', text: 'Good morning!', ar: 'صباح الخير!',
       tip: { en: 'Flat and warm; the stress is on MORN.', ar: 'بلا نبر وبدفء، والنبر على MORN.' } },
-    { id: 'l02', who: 'Hoda', text: 'Are you new here?', ar: 'هل أنت جديد هنا؟',
+    { id: 'l02', start: 1.59, end: 2.65, who: 'Hoda', text: 'Are you new here?', ar: 'هل أنت جديد هنا؟',
       tip: { en: 'The voice rises at the end.', ar: 'الصوت يرتفع في النهاية.' } },
-    { id: 'l03', who: 'Youssef', text: 'Yes, I am.', ar: 'نعم.',
+    { id: 'l03', start: 3.65, end: 5.24, who: 'Youssef', text: 'Yes, I am.', ar: 'نعم.',
       tip: { en: 'Two short words, then stop.', ar: 'كلمتان قصيرتان ثم توقف.' } },
-    { id: 'l04', who: 'Hoda', text: 'Nice to meet you.', ar: 'تشرّفت بمعرفتك.',
+    { id: 'l04', start: 8.56, end: 10.50, who: 'Hoda', text: 'Nice to meet you.', ar: 'تشرّفت بمعرفتك.',
       tip: { en: 'One block, no pause in the middle.', ar: 'كتلة واحدة، بلا توقف في الوسط.' } },
-    { id: 'l05', who: 'Youssef', text: 'Nice to meet you too.', ar: 'وأنا أيضاً تشرّفت.',
+    { id: 'l05', start: 12.58, end: 14.24, who: 'Youssef', text: 'Nice to meet you too.', ar: 'وأنا أيضاً تشرّفت.',
       tip: { en: 'Add too at the end, and stress it lightly.', ar: 'أضف too في النهاية، وشدّد عليها قليلاً.' } },
-    { id: 'l06', who: 'Youssef', text: 'How do you say this word in English?', ar: 'كيف تقول هذه الكلمة بالإنجليزية؟',
+    { id: 'l06', start: 16.10, end: 19.18, who: 'Youssef', text: 'How do you say this word in English?', ar: 'كيف تقول هذه الكلمة بالإنجليزية؟',
       tip: { en: 'Rise on English; the rest stays flat.', ar: 'ارفع صوتك على English، والباقي بلا نبر.' } },
-    { id: 'l07', who: 'Hoda', text: 'Can you repeat that?', ar: 'هل يمكنك إعادة ذلك؟',
+    { id: 'l07', start: 21.55, end: 22.72, who: 'Hoda', text: 'Can you repeat that?', ar: 'هل يمكنك إعادة ذلك؟',
       tip: { en: 'Rise on that.', ar: 'ارفع صوتك على that.' } },
-    { id: 'l08', who: 'Hoda', text: 'See you tomorrow!', ar: 'أراك غداً!',
+    { id: 'l08', start: 27.79, end: 28.79, who: 'Hoda', text: 'See you tomorrow!', ar: 'أراك غداً!',
       tip: { en: 'One block, falling at the end.', ar: 'كتلة واحدة تنزل في النهاية.' } }
   ],
   src: { en: 'The same new conversation you heard in Listening: Hoda and Youssef at the classroom door.', ar: 'نفس المحادثة الجديدة التي سمعتها في الاستماع: هدى ويوسف عند باب الفصل.' }
@@ -505,6 +506,8 @@ window.PREP = {
       why: { en: 'The video says six sentences, and names them one by one.', ar: 'الفيديو يقول ست جمل، ويذكرها واحدة واحدة.' } }
   ],
   errorNote: { en: 'The mistake we hear most: answering "Me too" to Nice to meet you. The answer is Nice to meet you too.', ar: 'الغلطة الأشهر: الرد بـ Me too على Nice to meet you. الرد الصح Nice to meet you too.' },
+  /* the score line compares against this; a stage still completes on all answered, not on this */
+  pass: 0.7,
   quiz: [
     { id: 'pq1', q: 'You meet someone at nine in the morning. What do you say?', o: ['Good morning.', 'Good night.', 'See you tomorrow.', 'Sorry, I am late.'], a: 0,
       why: { en: 'Before twelve it is Good morning.', ar: 'قبل الثانية عشرة نقول Good morning.' } },
