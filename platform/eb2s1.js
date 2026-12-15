@@ -1,0 +1,467 @@
+/* EB2, Session 1. The content file for one session, fetched when a student opens it.
+   Loaded by the shell before the stage engine, so the engine always has exactly one session in front of it. */
+window.SESSION_KEY = 'eb2s1';
+window.SESSION_LEVEL = 2;
+window.SESSION_N = 1;
+/* English Land, EB2, Session 1. Content module.
+   src: "deck" = from the EB2 Session1 deck, "audio" = from the deck's own recordings,
+        "auth" = written for this session. */
+window.COURSE = {
+  student: { name: 'Omar' },
+  cefr: ['A1', 'A2', 'B1', 'B2'],
+  bands: [
+    { band: 'A1', levels: [1, 2, 3, 4], now: 2 },
+    { band: 'A2', levels: [5, 6, 7, 8] },
+    { band: 'B1', levels: [9, 10, 11, 12], sixMonth: true },
+    { band: 'B2', levels: [13, 14, 15, 16], goal: true }
+  ],
+  levelNow: 2,
+  session: {
+    n: 1,
+    title: { en: 'Welcome: you, your class and your numbers', ar: 'أهلاً بيك: أنت وفصلك والأرقام' },
+    unit: { en: 'Unit 1: Welcome', ar: 'الوحدة 1: أهلاً' }
+  },
+  sessions: [
+    { n: 1, title: { en: 'Welcome: you, your class and your numbers', ar: 'أهلاً بيك: أنت وفصلك والأرقام' }, src: 'deck' },
+    { n: 2, title: { en: 'Pronouns, days of the week and the time', ar: 'الضمائر وأيام الأسبوع والوقت' }, src: 'deck' }
+  ]
+};
+
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
+window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
+
+/* ---------- 1. THE LECTURE ---------- */
+window.STUDY = [
+  { id: 'warm', type: 'class', src: 'deck',
+    title: { en: 'Warm-up: three truths and a lie', ar: 'التحضير: تلات حاجات صح وكدبة' },
+    lead: { en: 'Hello, and welcome to EB2. We start with a game. Write three things about yourself that are true and one that is not. Read them to the class, and the class asks questions to find the lie.', ar: 'أهلاً بيك في EB2. بنبدأ بلعبة. اكتب تلات حاجات عنك صح وواحدة كدبة. اقرأهم على الفصل، والفصل يسأل أسئلة عشان يلاقي الكدبة.' },
+    ask: ['Where are you from?', 'How old are you?', 'What do you do?', 'What is your favourite food?'],
+    tell: ['Read your four sentences to the class.', 'Which sentence did the class think was the lie?'] },
+
+  { id: 'intro', type: 'phrases', src: 'deck',
+    title: { en: 'Introduce yourself', ar: 'عرّف نفسك' },
+    lead: { en: 'These are the sentences from the deck, with your own information in the gaps. Say all of them out loud once before you go on.', ar: 'دي جمل العرض، وبتحط معلوماتك في الفراغات. قولهم كلهم بصوت عالي مرة قبل ما تكمل.' },
+    items: [
+      { en: 'Hello. My name is …', ar: 'أهلاً. اسمي …', ex: 'Hello. My name is Ahmed.' },
+      { en: 'I am … years old.', ar: 'عمري … سنة.', ex: 'I am 29 years old.' },
+      { en: 'I am from Egypt.', ar: 'أنا من مصر.', ex: 'I am from Egypt.' },
+      { en: 'I live in the city of …', ar: 'أنا ساكن في مدينة …', ex: 'I live in the city of Kafr Elzayat.' },
+      { en: 'I am a student. / I am an English teacher.', ar: 'أنا طالب. / أنا مدرس إنجليزي.', ex: 'I am an English teacher.' },
+      { en: 'My favourite food is …', ar: 'أكلتي المفضلة هي …', ex: 'My favourite food is pizza.' },
+      { en: 'My favourite colour is …', ar: 'لوني المفضل هو …', ex: 'My favourite colour is blue.' }
+    ] },
+
+  { id: 'family', type: 'class', src: 'deck',
+    title: { en: 'Talk about your family', ar: 'اتكلم عن عيلتك' },
+    lead: { en: 'The deck gives a model: "I have a small family. My family consists of three members: my parents and my brother. My father is Nazih. He is 58 years old." Now say the same about your own family, with the real names and ages.', ar: 'العرض بيدي نموذج: عيلتي صغيرة، وبتتكون من تلات أفراد: أبوي وأمي وأخويا. أبوي اسمه نزيه وعمره 58 سنة. دلوقتي قول نفس الحاجة عن عيلتك بأسماء وأعمار حقيقية.' },
+    ask: ['How many people are in your family?', 'What is your father\'s name? How old is he?', 'Do you have brothers or sisters?', 'What does your mother do?'],
+    tell: ['Tell the class about your family in four sentences.', 'Whose family is the biggest in the class?'] },
+
+  { id: 'pics1', type: 'pics', src: 'deck',
+    title: { en: 'Classroom language', ar: 'لغة الفصل' },
+    lead: { en: 'Two short conversations from the book. One student asks what a thing is, the other asks how to spell a word. Listen to them in the Listening stage; here is the page they come from.', ar: 'محادثتين قصيرتين من الكتاب. طالب بيسأل الحاجة دي إيه بالإنجليزي، والتاني بيسأل الكلمة بتتكتب إزاي. هتسمعهم في مرحلة الاستماع، ودي الصفحة بتاعتهم.' },
+    figs: [
+      { img: 'img-eb2s1-classroom.png',
+        cap: { en: 'Exercise 5, page 6 of the book, from the deck: "What\'s this in English?" "An orange pencil." and "How do you spell book?" "B-O-O-K."', ar: 'التمرين 5 صفحة 6 من الكتاب، من العرض: What\'s this in English? و An orange pencil، و How do you spell book? و B-O-O-K.' } }
+    ],
+    note: { en: 'Picture from the deck, page 6.', ar: 'الصورة من العرض صفحة 6.' } },
+
+  { id: 'grammar', type: 'grammar', src: 'deck-t',
+    title: { en: 'Grammar: there is, there are, and a date', ar: 'القواعد: there is و there are والتاريخ' },
+    lead: { en: 'One thing takes there is. Two or more things take there are. And a birthday is a date: on, then the month, then an ordinal number.', ar: 'حاجة واحدة بتاخد there is، واتنين أو أكتر بياخدوا there are. وعيد الميلاد تاريخ: on وبعده الشهر وبعده رقم ترتيبي.' },
+    rows: [
+      { q: 'In my class, there is a teacher, a clock and a computer.',
+        a: { en: 'There is, then the first thing. The other things follow in the same sentence.', ar: 'there is وبعدها أول حاجة، والباقي بيكمل في نفس الجملة.' } },
+      { q: 'There are five desks and five students.',
+        a: { en: 'More than one thing takes there are.', ar: 'أكتر من حاجة بياخد there are.' } },
+      { q: 'What\'s this in English?',
+        a: { en: 'The question for a thing you do not know the word for.', ar: 'السؤال عن حاجة مش عارف كلمتها.' } },
+      { q: 'How do you spell book? B-O-O-K.',
+        a: { en: 'Spell asks for the letters, one by one.', ar: 'spell بتسأل عن الحروف واحدة واحدة.' } },
+      { q: 'My birthday is on November 4th.',
+        a: { en: 'on + month + ordinal number.', ar: 'on + الشهر + رقم ترتيبي.' } },
+      { q: 'It is an orange pencil.',
+        a: { en: 'a before a consonant sound, an before a vowel sound.', ar: 'a قبل صوت ساكن، و an قبل صوت متحرك.' } }
+    ],
+    rules: [
+      { en: 'One thing: there is a desk. Two or more: there are five desks.', ar: 'حاجة واحدة: there is a desk. اتنين أو أكتر: there are five desks.' },
+      { en: 'a pencil, a book, a desk — but an eraser, an orange pencil, an English teacher.', ar: 'a مع pencil و book و desk، لكن an مع eraser و orange pencil و English teacher.' },
+      { en: 'For a date use on: on November 4th, on the third of May. Never in November 4th.', ar: 'مع التاريخ بنستخدم on: on November 4th. مش in November 4th.' },
+      { en: 'Numbers: thirteen is 13, thirty is 30. The -teen numbers carry the stress at the end, the -ty numbers at the front.', ar: 'الأرقام: thirteen هي 13 و thirty هي 30. أرقام teen النبر في الآخر، وأرقام ty النبر في الأول.' }
+    ],
+    noteSrc: { en: 'The sentences are from the deck, pages 6 and 8. The explanations are written for this session.', ar: 'الجمل من العرض صفحتي 6 و8، والشرح مكتوب للجلسة دي.' } },
+
+  { id: 'numbers', type: 'phrases', src: 'audio',
+    title: { en: 'Numbers and ordinals', ar: 'الأرقام والترتيب' },
+    lead: { en: 'The deck has two recordings for these: one for the numbers from zero to thirty-one, and one for the ordinal numbers. You hear both in the Listening stage.', ar: 'العرض فيه تسجيلين لهم: واحد للأرقام من صفر لـ 31، وواحد للأرقام الترتيبية. هتسمع الاتنين في الاستماع.' },
+    items: [
+      { en: 'ten, twenty, thirty', ar: 'عشرة، عشرين، تلاتين', ex: 'Thirty-one is the last number in the recording.' },
+      { en: 'thirteen / thirty', ar: 'تلاتاشر / تلاتين', ex: 'Thirteen carries the stress at the end.' },
+      { en: 'first, second, third', ar: 'الأول، التاني، التالت', ex: 'Third is the ordinal of three.' },
+      { en: 'twentieth, twenty-first', ar: 'العشرين، الحادي والعشرين', ex: 'Twenty-first is the ordinal of twenty-one.' },
+      { en: 'the tenth month', ar: 'الشهر العاشر', ex: 'October is the tenth month.' }
+    ] },
+
+  { id: 'months', type: 'phrases', src: 'audio',
+    title: { en: 'The twelve months', ar: 'الاتناشر شهر' },
+    lead: { en: 'The deck\'s own recording says all twelve in order. Say them with it in the Listening stage, then use one for your birthday.', ar: 'تسجيل العرض بيقول الاتناشر بالترتيب. قولهم معاه في الاستماع، وبعدين استخدم واحد في عيد ميلادك.' },
+    items: [
+      { en: 'January, February, March', ar: 'يناير، فبراير، مارس', ex: 'January is the first month.' },
+      { en: 'April, May, June', ar: 'أبريل، مايو، يونيو', ex: 'My birthday is in June.' },
+      { en: 'July, August, September', ar: 'يوليو، أغسطس، سبتمبر', ex: 'September is the ninth month.' },
+      { en: 'October, November, December', ar: 'أكتوبر، نوفمبر، ديسمبر', ex: 'My birthday is on November 4th.' }
+    ] },
+
+  { id: 'home', type: 'home', src: 'deck',
+    title: { en: 'Tasks at home', ar: 'مهام المنزل' },
+    days: [
+      { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
+        { en: 'Introduce yourself in writing, with the sentences from this lecture.', ar: 'عرّف نفسك كتابةً بجمل المحاضرة دي.' },
+        { en: 'Talk about your family: four sentences, with names and ages.', ar: 'اتكلم عن عيلتك: أربع جمل فيها أسماء وأعمار.' }
+      ] },
+      { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
+        { en: 'Write the numbers 1 to 31 in words, then the ordinals first to thirty-first.', ar: 'اكتب الأرقام من 1 لـ 31 بالحروف، وبعدين الترتيبية من first لـ thirty-first.' },
+        { en: 'Shadowing: listen again and speak with the recording, on this page.', ar: 'التقليد الصوتي: اسمع تاني واتكلم مع التسجيل على الصفحة دي.' },
+        { en: 'Watch this video about ordinal numbers.', ar: 'شاهد الفيديو ده عن الأرقام الترتيبية.', link: 'https://www.youtube.com/watch?v=gMXFsO6PU-g&t=4s', linkLabel: { en: 'Open the video', ar: 'افتح الفيديو' } }
+      ] }
+    ] }
+];
+
+/* ---------- 2. PRACTICE BANK ---------- */
+const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, ar });
+window.PRACTICE = {
+  pass: 0.7, draw: 15,
+  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
+  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
+  bank: [
+    mc('g1', 'In my class', '___ a teacher, a clock and a computer in my class.', ['There is', 'There are', 'There have', 'It is'], 0,
+      'One teacher, one clock, one computer: the sentence starts with one thing, so there is.', 'المدرسة والساعة والكمبيوتر: الجملة بتبدأ بحاجة واحدة، فبنقول there is.'),
+    mc('g2', 'In my class', '___ five desks and five students in my class.', ['There are', 'There is', 'There have', 'It is'], 0,
+      'Five desks and five students is more than one, so there are.', 'خمس ديسكات وخمس طلاب أكتر من واحد، فبنقول there are.'),
+    mc('g3', 'a / an', 'It is ___ orange pencil.', ['an', 'a', 'the', 'some'], 0,
+      'Orange starts with a vowel sound, so an.', 'orange بتبدأ بصوت متحرك، فبنقول an.'),
+    mc('g4', 'a / an', 'It is ___ eraser.', ['an', 'a', 'the', 'two'], 0,
+      'Eraser starts with a vowel sound, so an eraser.', 'eraser بتبدأ بصوت متحرك، فبنقول an eraser.'),
+    mc('g5', 'a / an', 'It is ___ book.', ['a', 'an', 'the', 'some'], 0,
+      'Book starts with a consonant sound, so a book.', 'book بتبدأ بصوت ساكن، فبنقول a book.'),
+    mc('g6', 'Classroom question', '___ this in English? "An orange pencil."', ['What\'s', 'Who\'s', 'Where\'s', 'How\'s'], 0,
+      'We ask What is this in English? for the name of a thing.', 'بنسأل What is this in English? عن اسم الحاجة.'),
+    mc('g7', 'Classroom question', 'How do you ___ book? B-O-O-K.', ['spell', 'say', 'write', 'read'], 0,
+      'Spell asks for the letters, one by one.', 'spell بتسأل عن الحروف واحدة واحدة.'),
+    mc('g8', 'Dates', 'My birthday is ___ November 4th.', ['on', 'in', 'at', 'of'], 0,
+      'A date takes on: on November 4th.', 'التاريخ بياخد on: on November 4th.'),
+    mc('g9', 'Dates', 'My birthday is ___ November.', ['in', 'on', 'at', 'to'], 0,
+      'A month alone takes in: in November.', 'الشهر لوحده بياخد in: in November.'),
+    mc('g10', 'Ordinals', 'November is the ___ month of the year.', ['eleventh', 'eleven', 'eleventh of', 'eleven th'], 0,
+      'The position of a month uses an ordinal: the eleventh month.', 'ترتيب الشهر بياخد رقم ترتيبي: the eleventh month.'),
+    mc('g11', 'Ordinals', 'What is the ordinal of twenty-one?', ['twenty-first', 'twenty-one th', 'twenty-oneth', 'twenty-one'], 0,
+      'Twenty-one becomes twenty-first.', 'twenty-one بتبقى twenty-first.'),
+    mc('g12', 'Numbers', 'Which number is thirty-one?', ['31', '13', '30', '21'], 0,
+      'Thirty-one is 31; thirteen is 13.', 'thirty-one هي 31، و thirteen هي 13.'),
+
+    mc('v1', 'Classroom words', 'You write in it. It has pages.', ['a notebook', 'a chair', 'an eraser', 'a clock'], 0,
+      'A notebook has pages you write on.', 'notebook فيه صفحات بتكتب عليها.'),
+    mc('v2', 'Classroom words', 'You sit on it.', ['a chair', 'a desk', 'a pen', 'a book'], 0,
+      'You sit on a chair; you work at a desk.', 'بتقعد على chair، وبتشتغل على desk.'),
+    mc('v3', 'Classroom words', 'You keep your pens and pencils in it.', ['a pencil case', 'a backpack', 'a notebook', 'a desk'], 0,
+      'A pencil case holds pens and pencils.', 'pencil case بيتحط فيه الأقلام والرصاص.'),
+    mc('v4', 'Classroom words', 'You carry your books to school in it.', ['a backpack', 'a pencil case', 'an eraser', 'a chair'], 0,
+      'A backpack is the bag on your back.', 'backpack هي الشنطة على ضهرك.'),
+    mc('v5', 'Classroom words', 'You rub out a mistake with it.', ['an eraser', 'a pen', 'a ruler', 'a book'], 0,
+      'An eraser rubs out pencil.', 'eraser بيمسح الرصاص.'),
+    mc('v6', 'Classroom words', 'You write with it, in ink.', ['a pen', 'a pencil', 'an eraser', 'a desk'], 0,
+      'A pen writes in ink; a pencil writes in graphite.', 'pen بيكتب بحبر، و pencil بالرصاص.'),
+    mc('v7', 'Months', 'Which month comes after March?', ['April', 'May', 'February', 'June'], 0,
+      'The order is March, April, May.', 'الترتيب: March ثم April ثم May.'),
+    mc('v8', 'Months', 'Which is the last month of the year?', ['December', 'November', 'January', 'October'], 0,
+      'December is the twelfth month.', 'December هو الشهر الاتناشر.'),
+    mc('v9', 'Numbers', 'Which number is thirteen?', ['13', '30', '31', '3'], 0,
+      'Thirteen is 13; thirty is 30.', 'thirteen هي 13، و thirty هي 30.'),
+    mc('v10', 'Numbers', 'What comes after twenty-nine?', ['thirty', 'twenty-ten', 'thirty-one', 'twenty'], 0,
+      'Twenty-nine, then thirty, then thirty-one.', 'twenty-nine ثم thirty ثم thirty-one.'),
+    mc('v11', 'Family', 'My father\'s father is my ___.', ['grandfather', 'uncle', 'brother', 'son'], 0,
+      'Your father\'s father is your grandfather.', 'أبوك أبوه جدك.'),
+    mc('v12', 'Introducing yourself', 'Which sentence introduces you correctly?', ['I am from Egypt.', 'I from Egypt am.', 'I am Egypt from.', 'Egypt I am from.'], 0,
+      'Subject, then am, then from and the country.', 'الفاعل ثم am ثم from والبلد.')
+  ]
+};
+
+/* ---------- 3. LISTENING ---------- */
+/* Four recordings from the deck, in the book's order: track 5 classroom language, track 6 the numbers
+   from zero to thirty-one, track 7 the ordinals, track 8 the months. Each one opens with the book's own
+   instruction, read aloud, and that instruction is shown as the first line of the transcript. */
+window.LISTEN = {
+  title: { en: 'Listening: classroom language, numbers and months', ar: 'الاستماع: لغة الفصل والأرقام والشهور' },
+  lead: { en: 'Four recordings from your book. Each one starts with the book\'s own instruction, read aloud, and then the words. Listen to the instruction as part of the recording: it tells you which exercise it is.', ar: 'أربع تسجيلات من كتابك. كل واحد بيبدأ بتعليمات الكتاب بصوت عالي، وبعدها الكلام. اسمع التعليمات كجزء من التسجيل: هي اللي بتقولك التمرين إيه.' },
+  src: { en: 'The four recordings are the deck\'s own audio, tracks 5 to 8. Nothing here is a new conversation.', ar: 'التسجيلات الأربعة هي صوت العرض نفسه، من التراك 5 للتراك 8. مفيش هنا محادثة جديدة.' },
+  people: {
+    A: { en: 'Student A', ar: 'الطالب A' },
+    B: { en: 'Student B', ar: 'الطالب B' },
+    Book: { en: 'The book', ar: 'الكتاب' }
+  },
+  points: [
+    { id: 'p1',
+      head: { en: 'First: classroom language (track 5)', ar: 'الأول: لغة الفصل (تراك 5)' },
+      body: { en: 'Two short conversations. In the first, one student asks what a thing is. In the second, one student asks how to spell a word. Listen and answer: what is the object, and how is the word spelled?', ar: 'محادثتين قصيرتين. في الأولى طالب بيسأل الحاجة دي إيه، وفي التانية طالب بيسأل الكلمة بتتكتب إزاي. اسمع وجاوب: الحاجة إيه، والكلمة بتتكتب إزاي؟' },
+      phrase: 'How do you spell book?',
+      careful: { label: { en: 'The classroom recording', ar: 'تسجيل الفصل' }, audio: 'eb2s1-a1.mp3' },
+      natural: { label: { en: 'The same recording again', ar: 'نفس التسجيل تاني' }, audio: 'eb2s1-a1.mp3' },
+      where: { en: 'The page is exercise 5 on page 6 of your book.', ar: 'الصفحة هي التمرين 5 في كتابك صفحة 6.' } },
+    { id: 'p2',
+      head: { en: 'Second: the numbers (track 6)', ar: 'التاني: الأرقام (تراك 6)' },
+      body: { en: 'Every number from zero to thirty-one, one after another. Listen for the pairs that sound alike: thirteen and thirty, fourteen and forty.', ar: 'كل رقم من صفر لـ 31 ورا بعض. اسمع الأزواج اللي بتتشابه: thirteen و thirty، و fourteen و forty.' },
+      phrase: 'thirty-one',
+      careful: { label: { en: 'The numbers', ar: 'الأرقام' }, audio: 'eb2s1-a2.mp3' },
+      natural: { label: { en: 'The same recording again', ar: 'نفس التسجيل تاني' }, audio: 'eb2s1-a2.mp3' },
+      where: { en: 'Exercise 1 on page 6 of your book.', ar: 'التمرين 1 في كتابك صفحة 6.' } },
+    { id: 'p3',
+      head: { en: 'Third: the ordinals (track 7)', ar: 'التالت: الأرقام الترتيبية (تراك 7)' },
+      body: { en: 'First to twelfth, then twentieth, twenty-first and thirtieth. Listen for the ending: first, second, third are different, and from fourth on it is -th.', ar: 'من first لـ twelfth، وبعدها twentieth و twenty-first و thirtieth. اسمع النهاية: first و second و third مختلفين، ومن fourth النهاية th.' },
+      phrase: 'twenty-first',
+      careful: { label: { en: 'The ordinals', ar: 'الترتيبية' }, audio: 'eb2s1-a3.mp3' },
+      natural: { label: { en: 'The same recording again', ar: 'نفس التسجيل تاني' }, audio: 'eb2s1-a3.mp3' },
+      where: { en: 'Exercise 3 on page 8 of your book.', ar: 'التمرين 3 في كتابك صفحة 8.' } },
+    { id: 'p4',
+      head: { en: 'Fourth: the months (track 8)', ar: 'الرابع: الشهور (تراك 8)' },
+      body: { en: 'All twelve months in order. Say them with the recording, then answer: which month is tenth, and which is last?', ar: 'الاتناشر شهر بالترتيب. قولهم مع التسجيل، وبعدين جاوب: الشهر العاشر مين، والأخير مين؟' },
+      phrase: 'November',
+      careful: { label: { en: 'The months', ar: 'الشهور' }, audio: 'eb2s1-a4.mp3' },
+      natural: { label: { en: 'The same recording again', ar: 'نفس التسجيل تاني' }, audio: 'eb2s1-a4.mp3' },
+      where: { en: 'Exercise 5 on page 8 of your book.', ar: 'التمرين 5 في كتابك صفحة 8.' } }
+  ],
+  dlg: {
+    audio: 'eb2s1-a1.mp3',
+    note: { en: 'The recording starts with the book\'s instruction: "Track five. Welcome one. Exercise five." Then two short conversations, then the spelling of one word.', ar: 'التسجيل بيبدأ بتعليمات الكتاب: Track five. Welcome one. Exercise five. وبعدها محادثتين قصيرتين، وبعدها تهجئة كلمة واحدة.' },
+    lines: [
+      { id: 'l01', who: 'Book', text: 'Track five. Welcome one. Exercise five.',
+        tip: { en: 'The book\'s instruction, read aloud. It tells you the exercise before the conversation starts.', ar: 'تعليمات الكتاب بصوت عالي. بتقولك التمرين قبل ما الكلام يبدأ.' } },
+      { id: 'l02', who: 'A', text: 'What\'s this in English?',
+        tip: { en: 'One question, voice up at the end.', ar: 'سؤال واحد، والصوت يرتفع في الآخر.' } },
+      { id: 'l03', who: 'B', text: 'An orange pencil.',
+        tip: { en: 'an orange runs together; pencil falls.', ar: 'an orange متصلة، و pencil تنزل.' } },
+      { id: 'l04', who: 'A', text: 'How do you spell book?',
+        tip: { en: 'spell carries the stress.', ar: 'spell عليها النبر.' } },
+      { id: 'l05', who: 'B', text: 'B, O, O, K.',
+        tip: { en: 'Four letters, one at a time, with a small pause between them.', ar: 'أربع حروف، واحد واحد، ووقفة صغيرة بينهم.' } }
+    ]
+  },
+  qs: [
+    { id: 'q1', item: 'classroom',
+      q: { en: 'What is the object in the first conversation?', ar: 'الحاجة في المحادثة الأولى إيه؟' },
+      o: ['An orange pencil', 'A red pen', 'A blue book'], a: 0,
+      why: { en: 'The answer is: An orange pencil.', ar: 'الإجابة: An orange pencil.' } },
+    { id: 'q2', item: 'classroom',
+      q: { en: 'How do you spell book?', ar: 'كلمة book بتتكتب إزاي؟' },
+      o: ['B-O-O-K', 'B-O-K', 'B-O-O-C-K'], a: 0,
+      why: { en: 'The recording spells it B, O, O, K.', ar: 'التسجيل بيقول B, O, O, K.' } },
+    { id: 'q3', item: 'classroom',
+      q: { en: 'Which two questions do you hear?', ar: 'أنهي سؤالين بتسمعهم؟' },
+      o: ['What\'s this in English? and How do you spell book?', 'What\'s your name? and How old are you?', 'Where are you from? and What do you do?'], a: 0,
+      why: { en: 'The two questions are about a thing and about spelling.', ar: 'السؤالين عن حاجة وعن التهجئة.' } },
+    { id: 'q4', item: 'numbers',
+      q: { en: 'What is the last number in the numbers recording?', ar: 'آخر رقم في تسجيل الأرقام إيه؟' },
+      o: ['Thirty-one', 'Thirty', 'Twenty-one'], a: 0,
+      why: { en: 'The recording counts to thirty-one.', ar: 'التسجيل بيعد لـ 31.' } },
+    { id: 'q5', item: 'numbers',
+      q: { en: 'Which number do you hear: 13 or 30?', ar: 'أنهي رقم بتسمعه: 13 ولا 30؟' },
+      o: ['Both are in the recording', 'Only 13', 'Only 30'], a: 0,
+      why: { en: 'The recording counts every number from zero, so both thirteen and thirty are in it.', ar: 'التسجيل بيعد كل رقم من صفر، فالاتنين موجودين.' } },
+    { id: 'q6', item: 'ordinals',
+      q: { en: 'What is the ordinal of three?', ar: 'الرقم الترتيبي لـ 3 إيه؟' },
+      o: ['Third', 'Threeth', 'Thirth'], a: 0,
+      why: { en: 'The recording says first, second, third.', ar: 'التسجيل بيقول first و second و third.' } },
+    { id: 'q7', item: 'ordinals',
+      q: { en: 'What is the ordinal of twenty-one?', ar: 'الرقم الترتيبي لـ 21 إيه؟' },
+      o: ['Twenty-first', 'Twenty-oneth', 'Twenty-one'], a: 0,
+      why: { en: 'Twenty-one becomes twenty-first.', ar: 'twenty-one بتبقى twenty-first.' } },
+    { id: 'q8', item: 'ordinals',
+      q: { en: 'Which ordinal comes last in that recording?', ar: 'آخر رقم ترتيبي في التسجيل إيه؟' },
+      o: ['Thirtieth', 'Twelfth', 'Twentieth'], a: 0,
+      why: { en: 'The recording ends with thirtieth.', ar: 'التسجيل بينتهي بـ thirtieth.' } },
+    { id: 'q9', item: 'months',
+      q: { en: 'What is the first month in the recording?', ar: 'أول شهر في التسجيل إيه؟' },
+      o: ['January', 'February', 'March'], a: 0,
+      why: { en: 'The months are said in order, and January is first.', ar: 'الشهور بتتقال بالترتيب، و January الأول.' } },
+    { id: 'q10', item: 'months',
+      q: { en: 'What is the tenth month?', ar: 'الشهر العاشر إيه؟' },
+      o: ['October', 'November', 'September'], a: 0,
+      why: { en: 'January is one, so October is ten.', ar: 'يناير واحد، فأكتوبر عشرة.' } },
+    { id: 'q11', item: 'months',
+      q: { en: 'What is the last month in the recording?', ar: 'آخر شهر في التسجيل إيه؟' },
+      o: ['December', 'November', 'January'], a: 0,
+      why: { en: 'The recording ends with December.', ar: 'التسجيل بينتهي بـ December.' } },
+    { id: 'q12', item: 'months',
+      q: { en: 'How many months do you hear?', ar: 'كام شهر بتسمع؟' },
+      o: ['Twelve', 'Ten', 'Eleven'], a: 0,
+      why: { en: 'All twelve months are in the recording.', ar: 'الاتناشر شهر كلهم في التسجيل.' } }
+  ]
+};
+
+/* ---------- 4. READING (written for this session, from the deck's own sentences) ---------- */
+window.READING = {
+  pass: 0.6,
+  title: { en: 'My first day in class', ar: 'أول يوم ليا في الفصل' },
+  text: [
+    'Hello. My name is Ahmed. I am twenty-nine years old. I am from Egypt, and I live in the city of Kafr Elzayat. I am a student, and this is my first English class. My teacher is Miss Mona. She is thirty-five years old.',
+    'In my class there is a teacher, a clock, a computer and a board. There are five desks and five students. My desk is near the window. In my backpack there is a notebook, a book, a pencil case, a pen and an eraser. My pencil case is blue.',
+    'There are twenty students in the school this year, and thirty-one in the other class. The numbers in English are not difficult, but thirteen and thirty sound almost the same. Today we count from zero to thirty-one, and then we learn the ordinals: first, second, third. My birthday is on November 4th, so November is my favourite month. There are twelve months in the year, and December is the last one.'
+  ],
+  qs: [
+    { id: 'r1', q: 'How old is Ahmed?',
+      o: ['Twenty-nine', 'Thirty-five', 'Nineteen', 'Thirty-one'], a: 0,
+      why: { en: 'The text says he is twenty-nine years old.', ar: 'النص بيقول عمره تسعة وعشرين.' } },
+    { id: 'r2', q: 'Where does he live?',
+      o: ['In the city of Kafr Elzayat', 'In Cairo', 'In Alexandria', 'In Giza'], a: 0,
+      why: { en: 'The text says he lives in the city of Kafr Elzayat.', ar: 'النص بيقول ساكن في مدينة كفر الزيات.' } },
+    { id: 'r3', q: 'What is in his backpack?',
+      o: ['A notebook, a book, a pencil case, a pen and an eraser', 'A clock and a computer', 'Five desks and five students'], a: 0,
+      why: { en: 'The second paragraph lists the things in his backpack.', ar: 'الفقرة التانية بتعد حاجات الشنطة.' } },
+    { id: 'r4', q: 'Which two numbers sound almost the same?',
+      o: ['Thirteen and thirty', 'Three and third', 'Twelve and twenty', 'First and fourth'], a: 0,
+      why: { en: 'The text says thirteen and thirty sound almost the same.', ar: 'النص بيقول thirteen و thirty بيتشابهوا.' } },
+    { id: 'r5', q: 'When is his birthday?',
+      o: ['On November 4th', 'On the fourth of December', 'In January', 'On November 14th'], a: 0,
+      why: { en: 'The text says his birthday is on November 4th.', ar: 'النص بيقول عيد ميلاده 4 نوفمبر.' } },
+    { id: 'r6', q: 'Which month is the last one in the year?',
+      o: ['December', 'November', 'October', 'January'], a: 0,
+      why: { en: 'The text says December is the last month.', ar: 'النص بيقول December آخر شهر.' } }
+  ],
+  personal: {
+    q: { en: 'Write four sentences about your own class: what is in it, how many students, and what is in your bag.', ar: 'اكتب أربع جمل عن فصلك: فيه إيه، وكام طالب، وفيه إيه في شنطتك.' },
+    help: [
+      { en: 'Start with: In my class there is … / there are …', ar: 'ابدأ بـ: In my class there is … أو there are …' },
+      { en: 'Then: In my bag there is …', ar: 'وبعدها: In my bag there is …' },
+      { en: 'Say a number: There are twenty students.', ar: 'قول رقم: There are twenty students.' }
+    ]
+  }
+};
+
+/* ---------- 5. WRITING ---------- */
+window.WRITING = {
+  sentences: 8, minWords: 50, needPhrases: 2,
+  prompt: { en: 'Write a paragraph of eight sentences introducing yourself to a new class: your name, your age, your city, your family, your class, and your birthday.', ar: 'اكتب فقرة من تماني جمل تعرّف نفسك فيها لفصل جديد: اسمك، وسنك، ومدينتك، وعيلتك، وفصلك، وعيد ميلادك.' },
+  help: [
+    { en: 'Start with the deck\'s own sentence: Hello. My name is …', ar: 'ابدأ بجملة العرض نفسها: Hello. My name is …' },
+    { en: 'Use there is and there are for your class.', ar: 'استخدم there is و there are لفصلك.' },
+    { en: 'Finish with a date: My birthday is on …', ar: 'اختم بتاريخ: My birthday is on …' }
+  ],
+  starters: ['Hello. My name is …', 'I am … years old.', 'I am from …', 'I live in …', 'In my class there is …', 'There are … students.', 'In my bag there is …', 'My birthday is on …'],
+  phrases: ['there is', 'there are', 'My name is', 'I am from', 'My birthday is on'],
+  model: 'Hello. My name is Ahmed. I am twenty-nine years old. I am from Egypt and I live in the city of Kafr Elzayat. My family is small: my parents and my brother. In my class there is a teacher, a clock and a computer. There are five desks and five students. In my bag there is a notebook, a pen and an eraser. My birthday is on November 4th.'
+};
+
+/* ---------- 6. SPEAKING ---------- */
+window.SPEAKING = {
+  minSeconds: 20, fastSeconds: 5,
+  tips: [
+    { en: 'Answer in full sentences, not one word.', ar: 'أجب بجمل كاملة وليس بكلمة واحدة.' },
+    { en: 'Use there is and there are when you talk about your class.', ar: 'استخدم there is و there are لما تتكلم عن فصلك.' },
+    { en: 'Say the numbers and the date out loud: twenty-nine, November 4th.', ar: 'قول الأرقام والتاريخ بصوت عالي: twenty-nine و November 4th.' }
+  ],
+  qs: [
+    { id: 's1', q: 'Introduce yourself: your name, your age and your city.',
+      qAr: 'عرّف نفسك: اسمك وسنك ومدينتك.',
+      use: ['My name is …', 'I am … years old.', 'I am from …'],
+      model: 'Hello. My name is Omar. I am nineteen years old. I am from Egypt and I live in Cairo.',
+      modelAr: 'أهلاً. اسمي عمر. عمري تسعتاشر سنة. أنا من مصر وساكن في القاهرة.' },
+    { id: 's2', q: 'Tell me about your family: how many people, and who they are.',
+      qAr: 'احكيلي عن عيلتك: كام فرد، ومين هما.',
+      use: ['My family is …', 'There are … people in my family.', 'My father is …'],
+      model: 'My family is small. There are four people in my family: my father, my mother, my sister and me. My father is fifty years old.',
+      modelAr: 'عيلتي صغيرة. فيها أربعة: أبوي وأمي وأختي وأنا. أبوي عمره خمسين سنة.' },
+    { id: 's3', q: 'What is in your classroom? Use there is and there are.',
+      qAr: 'فيه إيه في فصلك؟ استخدم there is و there are.',
+      use: ['In my class there is …', 'There are … desks.'],
+      model: 'In my class there is a teacher, a board and a clock. There are twenty desks and twenty students.',
+      modelAr: 'في فصلي فيه مدرس وسبورة وساعة. وفيه عشرين ديسك وعشرين طالب.' },
+    { id: 's4', q: 'What is in your bag right now?',
+      qAr: 'فيه إيه في شنطتك دلوقتي؟',
+      use: ['In my bag there is …', 'There are …'],
+      model: 'In my bag there is a notebook, a pen and an eraser. There are two books and a pencil case.',
+      modelAr: 'في شنطتي نوت بوك وقلم وأستيكة. وفيه كتابين ومقلمة.' },
+    { id: 's5', q: 'When is your birthday? Say the month and the ordinal.',
+      qAr: 'عيد ميلادك امتى؟ قول الشهر والرقم الترتيبي.',
+      use: ['My birthday is on …', 'It is in …'],
+      model: 'My birthday is on March 21st. It is in March, and it is the twenty-first day.',
+      modelAr: 'عيد ميلادي 21 مارس. في شهر مارس، واليوم الحادي والعشرين.' },
+    { id: 's6', q: 'Count from twenty-five to thirty-one, then say the ordinals from first to fifth.',
+      qAr: 'اعد من خمسة وعشرين لواحد وتلاتين، وبعدين قول الترتيبية من first لـ fifth.',
+      use: ['Twenty-five, twenty-six …', 'First, second, third …'],
+      model: 'Twenty-five, twenty-six, twenty-seven, twenty-eight, twenty-nine, thirty, thirty-one. First, second, third, fourth, fifth.',
+      modelAr: 'خمسة وعشرين، ستة وعشرين... وبعدين الأول والتاني والتالت والرابع والخامس.' }
+  ]
+};
+
+/* ---------- 7. SHADOWING ---------- */
+/* The first four lines are the deck's own recording for page 6, in the order they are spoken. The last
+   four are the deck's own introduction sentences from page 5, read by the device voice because the deck
+   has no recording of them. */
+window.SHADOW = {
+  minTakes: 1,
+  audio: 'eb2s1-a1.mp3',
+  lines: [
+    { id: 's01', who: 'A', text: 'What\'s this in English?',
+      ar: 'دي إيه بالإنجليزي؟',
+      tip: { en: 'One question, voice up at the end.', ar: 'سؤال واحد، والصوت يرتفع في الآخر.' } },
+    { id: 's02', who: 'B', text: 'An orange pencil.',
+      ar: 'قلم رصاص برتقالي.',
+      tip: { en: 'an orange runs together, then pencil falls.', ar: 'an orange متصلة، وبعدها pencil تنزل.' } },
+    { id: 's03', who: 'A', text: 'How do you spell book?',
+      ar: 'كلمة book بتتكتب إزاي؟',
+      tip: { en: 'spell carries the stress; the voice rises on book.', ar: 'spell عليها النبر، والصوت يرتفع على book.' } },
+    { id: 's04', who: 'B', text: 'B, O, O, K.',
+      ar: 'B، O، O، K.',
+      tip: { en: 'Four letters, one at a time, with a small pause between them.', ar: 'أربع حروف واحد واحد، ووقفة صغيرة بينهم.' } },
+    { id: 's05', who: 'Ahmed', text: 'Hello. My name is Ahmed.',
+      ar: 'أهلاً. اسمي أحمد.',
+      tip: { en: 'Hello is warm and low; the name rises a little.', ar: 'Hello دافية ومنخفضة، والاسم يرتفع شوية.' } },
+    { id: 's06', who: 'Ahmed', text: 'I am twenty-nine years old.',
+      ar: 'عمري تسعة وعشرين سنة.',
+      tip: { en: 'twenty-nine in one piece, then years old falls.', ar: 'twenty-nine كلمة واحدة، وبعدها years old تنزل.' } },
+    { id: 's07', who: 'Ahmed', text: 'I live in the city of Kafr Elzayat.',
+      ar: 'أنا ساكن في مدينة كفر الزيات.',
+      tip: { en: 'the city of runs quickly; the name is clear.', ar: 'the city of سريعة، والاسم واضح.' } },
+    { id: 's08', who: 'Ahmed', text: 'My birthday is on November 4th.',
+      ar: 'عيد ميلادي 4 نوفمبر.',
+      tip: { en: 'November 4th: the month, then the ordinal, then a fall.', ar: 'November 4th: الشهر ثم الترتيبي ثم نزول.' } }
+  ],
+  src: { en: 'Lines 1 to 4 are the recording you heard in Listening, page 6, in order. Lines 5 to 8 are the deck\'s own introduction sentences from page 5, spoken by the device voice because the deck has no recording of them.', ar: 'السطور 1 لـ 4 هي التسجيل اللي سمعته في الاستماع، صفحة 6، بالترتيب. والسطور 5 لـ 8 هي جمل التعريف من العرض صفحة 5، بصوت الجهاز لأن العرض مفيهوش تسجيل لها.' }
+};
+
+/* ---------- 8. PREPARATION FOR SESSION 2 ---------- */
+/* Session 2 of EB2 is pronouns with am, is and are, the days of the week, and the time.
+   The words and the grammar here are from the EB2 Session2 deck. No video exists for it yet. */
+window.PREP = {
+  next: 2,
+  vocab: [
+    { en: 'Monday', ar: 'الاتنين', pct: 100, ex: 'Monday is the first day of the week.', src: 'deck' },
+    { en: 'Tuesday', ar: 'التلات', pct: 88, ex: 'We have English on Tuesday.', src: 'deck' },
+    { en: 'Wednesday', ar: 'الأربع', pct: 76, ex: 'Wednesday is the middle of the week.', src: 'deck' },
+    { en: 'Thursday', ar: 'الخميس', pct: 64, ex: 'I study on Thursday evening.', src: 'deck' },
+    { en: 'Friday', ar: 'الجمعة', pct: 52, ex: 'Friday is the weekend here.', src: 'deck' },
+    { en: 'Saturday', ar: 'السبت', pct: 40, ex: 'On Saturday I visit my family.', src: 'deck' },
+    { en: 'Sunday', ar: 'الحد', pct: 28, ex: 'Sunday is the last day of the week in the book.', src: 'deck' },
+    { en: 'What time is it?', ar: 'الساعة كام؟', pct: 16, ex: 'What time is it? It is nine o\'clock.', src: 'deck' }
+  ],
+  errorNote: { en: 'The verb to be changes with the person: I am, you are, he is, she is, it is, we are, they are. Do not say "He are" or "They is".', ar: 'فعل be بيتغير مع الشخص: I am و you are و he is و she is و it is و we are و they are. ومتقولش He are ولا They is.' },
+  quiz: [
+    { id: 'q1', q: 'He ___ thirteen.', o: ['is', 'are', 'am', 'be'], a: 0,
+      why: { en: 'He takes is.', ar: 'he بتاخد is.' } },
+    { id: 'q2', q: 'They ___ my friends.', o: ['are', 'is', 'am', 'be'], a: 0,
+      why: { en: 'They takes are.', ar: 'they بتاخد are.' } },
+    { id: 'q3', q: 'Which is a day of the week?', o: ['Thursday', 'November', 'thirty', 'third'], a: 0,
+      why: { en: 'Thursday is a day; November is a month.', ar: 'Thursday يوم، و November شهر.' } },
+    { id: 'q4', q: '"Nine o\'clock" means ___.', o: ['9:00', '9:30', '8:50', '19:00'], a: 0,
+      why: { en: 'o\'clock means exactly the hour: nine o\'clock is 9:00.', ar: 'o\'clock يعني الساعة بالظبط: nine o\'clock هي 9:00.' } }
+  ],
+  pass: 0.75,
+  readingTitle: { en: 'Listen again: the days and the time', ar: 'اسمع تاني: الأيام والوقت' },
+  dialogue: [
+    { who: 'The book', text: 'In Session 2 you hear the days of the week in order, and then the times: seven twenty, eight ten, eight thirty, nine o\'clock, twelve fifteen, three forty, nine fifty. Before the class, listen once and write every day and every time you hear.' }
+  ],
+  readQ: { q: 'Which time is "nine o\'clock"?',
+    o: ['9:00', '9:15', '9:50', '8:30'], a: 0,
+    why: { en: 'o\'clock means exactly nine, so 9:00.', ar: 'o\'clock يعني تسعة بالظبط، يعني 9:00.' } },
+  marks: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday', 'What time is it?'],
+  videoQs: []
+};

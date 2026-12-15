@@ -98,6 +98,8 @@
     'adult:2-6': { state: 'built', key: 'l2s6', title: { en: 'Away for the weekend: what are you doing?', ar: 'بعيداً في نهاية الأسبوع: ماذا تفعل الآن؟' } },
     'adult:2-7': { state: 'built', key: 'l2s7', title: { en: 'Shopping: what do you have to wear?', ar: 'التسوق: ماذا يجب أن تلبس؟' } },
     'adult:3-3': { state: 'built', key: 'l3s3', title: { en: 'What language is it from?', ar: 'الكلمة دي جاية من أنهي لغة؟' } },
+    /* EB2 has its own material, not Level 2's: its first session is built from the EB2 Session1 deck. */
+    'prep:2-1': { state: 'built', key: 'eb2s1', title: { en: 'Welcome: you, your class and your numbers', ar: 'أهلاً بيك: أنت وفصلك والأرقام' } },
     'adult:6-1': { state: 'deck', title: { en: 'Level 6, Session 1', ar: 'المستوى 6، الجلسة 1' } },
     'adult:6-3': { state: 'deck', title: { en: 'Level 6, Session 3', ar: 'المستوى 6، الجلسة 3' } },
     /* the kids track: FU4 is the fourth children's level, and its first session is built */
