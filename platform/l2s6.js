@@ -390,7 +390,7 @@ window.SHADOW = {
   minTakes: 1,
   audio: 'au-s6-media1.mp3',
   lines: [
-    { id: 's01', who: 'Narrator', text: 'It is 2:30 p.m. on Saturday, and Anita is at work in San Francisco.',
+    { id: 's01', start: 0, end: 6.21, who: 'Narrator', text: 'It is 2:30 p.m. on Saturday, and Anita is at work in San Francisco.',
       tip: { en: 'Even and calm, the way a narrator sets a scene. The time runs on without a pause.', ar: 'هادئ ومتساوٍ كما يمهد الراوي لمشهد، والوقت يمشي بلا توقف.' } },
     { id: 's02', who: 'Narrator', text: 'She usually relaxes on Saturdays, but she is working this weekend.',
       tip: { en: 'The line turns on BUT, so make the contrast clear: usually rest, today work.', ar: 'الجملة تدور على BUT، فاجعل التناقض واضحاً: عادة راحة واليوم عمل.' } },
