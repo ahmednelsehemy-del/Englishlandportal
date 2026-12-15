@@ -384,5 +384,13 @@ window.PREP = {
   readQ: { q: 'Which word tells you that Parkview has everything near it?', o: ['convenient', 'boring', 'expensive', 'quiet'], a: 0,
     why: { en: 'Amy says Parkview is convenient: the supermarket and the stores are near.', ar: 'تقول إيمي إن باركفيو convenient: السوق والمتاجر قريبة.' } },
   videoQs: [],
-  video: {}
+  video: {
+    title: { en: 'Watch before Session 5: the time, and me too / me neither', ar: 'شاهد قبل الجلسة 5: الساعة، و me too و me neither' },
+    file: 'final-prep-s4.mp4',
+    minutes: 2.3,
+    covers: [
+      { en: 'The time two ways: four-fifteen and a quarter after four', ar: 'الساعة بطريقتين: four-fifteen و a quarter after four' },
+      { en: 'What time does it start? and the answer with at', ar: 'What time does it start؟ والجواب بـ at' },
+      { en: 'Me too after a positive sentence, me neither after a negative', ar: 'Me too بعد الجملة المثبتة، و me neither بعد المنفية' }
+    ] }
 };

@@ -392,7 +392,8 @@ window.PREP = {
   ],
   video: {
     title: { en: 'Watch again: frequency adverbs', ar: 'شاهد مرة أخرى: ظروف التكرار' },
-    minutes: 3,
+    file: 'final-prep-s2.mp4',
+    minutes: 2.7,
     covers: [
       { en: 'The five words from always to never on one scale', ar: 'الكلمات الخمس من always إلى never على مقياس واحد' },
       { en: 'Where the word goes in the sentence, and how to ask with How often', ar: 'مكان الكلمة في الجملة، وكيف تسأل بـ How often' },

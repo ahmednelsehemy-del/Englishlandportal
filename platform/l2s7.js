@@ -436,5 +436,13 @@ window.PREP = {
   readQ: { q: 'What does Emre put on after work?', o: ['Jeans and an old sweater', 'A suit and tie', 'A uniform'], a: 0,
     why: { en: 'He has to wear a suit and tie at work, and after work he puts on jeans and an old sweater.', ar: 'يجب عليه بدلة وربطة عنق في العمل، وبعده يلبس جينز وسترة قديمة.' } },
   videoQs: [],
-  video: {}
+  video: {
+    title: { en: 'Watch before the Level 2 exam: shopping, and what the exam covers', ar: 'شاهد قبل اختبار المستوى 2: التسوق، وإيه اللي في الاختبار' },
+    file: 'final-prep-s7.mp4',
+    minutes: 2.7,
+    covers: [
+      { en: 'have to and has to, and the negative does not have to', ar: 'have to و has to، والنفي does not have to' },
+      { en: 'How much is it? and How much are they? with the ten things to buy', ar: 'How much is it؟ و How much are they؟ مع العشرة حاجات' },
+      { en: 'The exam: 24 questions, 25 minutes, 60 percent to pass', ar: 'الاختبار: 24 سؤال، 25 دقيقة، و60 في المية للنجاح' }
+    ] }
 };
