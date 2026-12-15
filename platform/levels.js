@@ -72,6 +72,8 @@
     'adult:1-4': { state: 'built', key: 'eb1s4', title: { en: 'Personal information', ar: 'بياناتك الشخصية' } },
     'prep:1-5': { state: 'built', key: 'eb1s5', title: { en: 'Where you are, and what is in your bag', ar: 'أنت فين، وإيه اللي في شنطتك' } },
     'adult:1-5': { state: 'built', key: 'eb1s5', title: { en: 'Where you are, and what is in your bag', ar: 'أنت فين، وإيه اللي في شنطتك' } },
+    'prep:1-6': { state: 'built', key: 'eb1s6', title: { en: 'Your favorite celebrity and your family', ar: 'مشهورك المفضل وعيلتك' } },
+    'adult:1-6': { state: 'built', key: 'eb1s6', title: { en: 'Your favorite celebrity and your family', ar: 'مشهورك المفضل وعيلتك' } },
     'adult:2-1': { state: 'built', key: 'l2s1', title: { en: 'Free time: going out', ar: 'وقت الفراغ: الخروج' } },
     'adult:2-2': { state: 'built', key: 'l2s2', title: { en: 'TV shows and frequency adverbs', ar: 'برامج التلفاز وظروف التكرار' } },
     'adult:2-3': { state: 'built', key: 'l2s3', title: { en: 'After class: what people usually do', ar: 'بعد الحصة: ماذا يفعل الناس عادة' } },
