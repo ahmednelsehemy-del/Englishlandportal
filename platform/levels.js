@@ -60,7 +60,12 @@
   L.bands = L.bandsFor('adult'); /* the welcome screen still shows the adult ladder */
   L.nameOf = (track, n, own) => {
     if (track === 'kids') return 'FU' + n;
-    if (track === 'prep') return String(own || 'EB' + n);
+    if (track === 'prep') {
+      /* the student's own course name wins only when it really names this level (EB2, SC2): a test
+         account whose sheet course is Level2 still has to see EB2 on the EB2 row. */
+      const m = /^(eb|sc)\s*(\d+)$/i.exec(String(own || ''));
+      return m && +m[2] === +n ? String(own) : 'EB' + n;
+    }
     return 'Level ' + n;
   };
   L.course = (n) => 'Level' + n;
