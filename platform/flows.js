@@ -55,7 +55,7 @@
     const checkBtn = `<button class="btn primary" type="button" data-qcheck="1">${t('checkNow')}</button>`;
     const nextBtn = last ? `<button class="btn primary" type="button" data-qsubmit="${stage}" ${answeredN < total ? `data-act="locked" data-msg="${esc(t('answerAll'))}"` : ''}>${t('submitAll')}</button>` : `<button class="btn primary" type="button" data-qnav="1"><span>${t('next')}</span>${icon('right', 'flip')}</button>`;
     const foot = `${navBtn}${revealed ? nextBtn : checkBtn}`;
-    return EL.shell(stage, `<p class="eyebrow">${t('question')} ${run.idx + 1} ${t('ofN')} ${total}${it.ctx ? ` · <span class="ctx">${esc(it.ctx)}</span>` : ''}</p>
+    return EL.shell(stage, `<p class="eyebrow">${t('question')} ${run.idx + 1} ${t('ofN')} ${total}${it.ctx ? ` · <span class="ctx">${esc(L(it.ctx))}</span>` : ''}</p>
       ${cueTxt ? `<p class="q-cue" dir="rtl" lang="ar">${esc(cueTxt)}</p>` : ''}
       ${picSrc ? `<figure class="q-pic"><img src="${esc(picSrc)}" alt="" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>` : ''}
       <h1 class="q" dir="ltr" lang="en">${blank(it.q)}</h1>${body}${fb}
@@ -73,7 +73,7 @@
     <ol class="review">${shown.map(({ it, r }) => {
       const why = typeof it.why === 'string' ? { en: it.why, ar: it.ar } : it.why;
       const primary = L(why), other = EL.S.lang === 'ar' ? why.en : why.ar, otherLabel = EL.S.lang === 'ar' ? t('inEnglish') : t('inArabic');
-      return `<li class="rv ${r.ok ? 'ok' : 'no'}"><div class="rv-h"><span class="rv-i">${r.ok ? icon('check') : icon('x')}</span><span class="muted sm">${it.ctx ? esc(it.ctx) + ' · ' : ''}${r.ok ? t('correct') : t('wrong')}</span></div>
+      return `<li class="rv ${r.ok ? 'ok' : 'no'}"><div class="rv-h"><span class="rv-i">${r.ok ? icon('check') : icon('x')}</span><span class="muted sm">${it.ctx ? esc(L(it.ctx)) + ' · ' : ''}${r.ok ? t('correct') : t('wrong')}</span></div>
         <p class="rv-q" dir="ltr" lang="en">${blank(it.q)}</p>
         <dl class="rv-a"><div><dt>${t('yourAnswer')}</dt><dd class="${r.ok ? 'ok' : 'no'}" dir="ltr" lang="en">${r.ans ? esc(r.ans) : '<i class="muted">' + t('unanswered') + '</i>'}</dd></div>${r.ok ? '' : `<div><dt>${t('correctAnswer')}</dt><dd class="ok" dir="ltr" lang="en">${esc(correctText(it))}</dd></div>`}</dl>
         <p class="rv-why"><b>${t('why')}.</b> <span ${EL.S.lang === 'en' ? 'dir="ltr" lang="en"' : ''}>${esc(primary)}</span></p>
@@ -207,12 +207,16 @@
   function startReading() { const R = window.READING; const order = {}; R.qs.forEach((q) => (order[q.id] = EL.shuffle(q.o.map((_, i) => i)))); STG().reading.run = { ids: R.qs.map((q) => q.id), order, ans: {}, idx: 0, personal: false }; EL.save(); }
   V.reading = (sub) => {
     const R = window.READING, st = STG().reading;
-    const textHtml = `<h1>${esc(L(R.title))}</h1><div class="passage" dir="ltr" lang="en">${R.text.map((p, pi) => `<p>${esc(p)}${EL.mean((R.textAr || [])[pi])}</p>`).join('')}</div>`;
+    /* each paragraph is a div, not a p: the meaning disclosure is a block, and a block inside a p
+       makes the browser close the paragraph and drop the disclosure out of it */
+    const textHtml = `<h1>${esc(L(R.title))}</h1><div class="passage" dir="ltr" lang="en">${R.text.map((p, pi) => `<div class="pgh">${esc(p)}${EL.mean((R.textAr || [])[pi])}</div>`).join('')}</div>`;
     if (st.run && st.run.personal) {
-      const n = wc(st.personal);
-      return EL.shell('reading', `<p class="eyebrow">${t('rPersonal')}</p><h1 class="q">${esc(L(R.personal.q))}</h1><p class="muted sm">${t('rPersonalHint', { n: R.personal.minWords })}</p>
+      const n = wc(st.personal), minW = R.personal.minWords || 10;
+      /* the personal question is either its own object or the text itself, and the word minimum is
+         always a number: a session that leaves it out must not leave the stage impossible to finish */
+      return EL.shell('reading', `<p class="eyebrow">${t('rPersonal')}</p><h1 class="q">${esc(L(R.personal.q || R.personal))}</h1><p class="muted sm">${t('rPersonalHint', { n: minW })}</p>
         <textarea id="personalIn" class="area" rows="8" dir="auto" placeholder="${esc(t('wPlaceholder'))}">${esc(st.personal)}</textarea><p class="counter"><span id="pw">${n}</span> ${t('words')}</p>`,
-        `<button class="btn ghost" type="button" data-rback="1">${icon('left', 'flip')}<span>${t('prev')}</span></button><button class="btn primary" id="rsubmit" type="button" data-rsubmit="1" ${n < R.personal.minWords ? 'disabled' : ''}>${t('submitAll')}</button>`, 1);
+        `<button class="btn ghost" type="button" data-rback="1">${icon('left', 'flip')}<span>${t('prev')}</span></button><button class="btn primary" id="rsubmit" type="button" data-rsubmit="1" ${n < minW ? 'disabled' : ''}>${t('submitAll')}</button>`, 1);
     }
     if (st.run) {
       const run = st.run, items = R.qs;
@@ -229,7 +233,7 @@
       const att = st.last, items = R.qs.map((q) => ({ id: q.id, kind: 'mc', q: q.q, o: q.o, a: q.a, why: q.why }));
       const pass = att.pct >= R.pass * 100, words = wc(st.personal);
       return EL.shell('reading', `<p class="eyebrow">${t('attemptN', { n: st.attempts.length })}</p><h1>${t('rKey')}</h1>${resultHead(att, R.pass, '')}${resultTutor(att, R.pass, 'reading', items)}${review(items, att, 'reading')}
-        <section class="card pad"><h2 class="h3">${t('rPersonal')}</h2><p class="muted sm">${esc(L(R.personal.q))}</p><p class="yours" dir="auto">${esc(st.personal)}</p><p class="muted xs">${t('toTeacherNote')}</p><details class="alt"><summary>${t('wModel')}</summary><p dir="ltr" lang="en">${esc((R.personal.model || {}).en || '')}</p></details></section>`,
+        <section class="card pad"><h2 class="h3">${t('rPersonal')}</h2><p class="muted sm">${esc(L(R.personal.q || R.personal))}</p><p class="yours" dir="auto">${esc(st.personal)}</p><p class="muted xs">${t('toTeacherNote')}</p><details class="alt"><summary>${t('wModel')}</summary><p dir="ltr" lang="en">${esc((R.personal.model || {}).en || '')}</p></details></section>`,
         pass ? `<a class="btn ghost" href="#/session/${EL.SKEY}/reading">${t('retry')}</a><a class="btn primary" href="#/session/${EL.SKEY}">${t('continue')}</a>` : `<a class="btn ghost" href="#/session/${EL.SKEY}">${t('backToSession')}</a><button class="btn primary" type="button" data-rstart="1">${icon('retry')}<span>${t('retry')}</span></button>`);
     }
     const best = st.attempts.length ? Math.max(...st.attempts.map((a) => a.pct)) : null;
@@ -394,7 +398,7 @@
       const correct = res.filter((r) => r.ok).length, pct = EL.pct(correct, res.length);
       const att = { pct, correct, total: res.length, at: Date.now(), items: res };
       st.reading.attempts.push(att); st.reading.last = att; st.reading.run = null;
-      EL.pushScore('S1 Reading', pct); if (pct >= R.pass * 100 && wc(st.reading.personal) >= R.personal.minWords) EL.complete('reading'); EL.save(); showOnly = 'all'; location.hash = EL.SP + '/reading/results'; EL.render();
+      EL.pushScore('S1 Reading', pct); if (pct >= R.pass * 100 && wc(st.reading.personal) >= (R.personal.minWords || 10)) EL.complete('reading'); EL.save(); showOnly = 'all'; location.hash = EL.SP + '/reading/results'; EL.render();
     }
     /* writing */
     else if (d.wsubmit) {
@@ -438,7 +442,7 @@
        recording is there, and the device voice when it is not */
     else if (d.both) {
       const lineId = (EL.route() || [])[3];
-      const D = window.LISTEN, dg = D && D.dlg, l = dg && (dg.lines || []).find((x) => x.id === lineId);
+      const hit = EL.dlgLine(lineId), dg = hit && hit.dg, l = hit && hit.line;
       const ps = document.querySelectorAll('.cmp .player');
       const yp = ps.length ? ps[ps.length - 1] : null;
       const playMine = () => { if (yp && yp._audio) { try { yp._audio.currentTime = 0; const pr = yp._audio.play(); if (pr && pr.catch) pr.catch(() => {}); } catch (e) {} } };
@@ -466,10 +470,10 @@
     }
     /* one line of the recording: seek to its own start, stop at its own end */
     else if (d.act === 'dlg-line') {
-      const D = window.LISTEN, dg = D && D.dlg, lines = (dg && dg.lines) || [];
-      const l = lines.find((x) => x.id === d.p);
-      if (!l) return;
-      const speak = () => EL.say(l.text, null, null, { pitch: l.who === lines[0].who ? 1.1 : 0.9 });
+      const hit = EL.dlgLine(d.p);
+      if (!hit) return;
+      const l = hit.line, dg = hit.dg, first = (dg.lines || [])[0] || {};
+      const speak = () => EL.say(l.text, null, null, { pitch: l.who === first.who ? 1.1 : 0.9 });
       if (dg.audio && l.start != null) { EL.dlgPlay(l.start, dg, l.end, speak); return; }
       speak();
     }
@@ -494,7 +498,7 @@
     if (e.target.id === 'fillIn') { saveFill(); const run = STG().grammar.run || STG().vocab.run;
       if (run) { const left = run.ids.filter((id) => { const v = run.ans[id]; return v == null || String(v).trim() === ''; });
         const sb = document.querySelector('[data-qsubmit]'); if (sb && !left.length) { sb.removeAttribute('data-act'); sb.removeAttribute('data-msg'); } } }
-    if (e.target.id === 'personalIn') { STG().reading.personal = e.target.value; EL.save(); const n = wc(e.target.value); document.getElementById('pw').textContent = n; document.getElementById('rsubmit').disabled = n < window.READING.personal.minWords; }
+    if (e.target.id === 'personalIn') { STG().reading.personal = e.target.value; EL.save(); const n = wc(e.target.value); document.getElementById('pw').textContent = n; document.getElementById('rsubmit').disabled = n < (window.READING.personal.minWords || 10); }
     if (e.target.id === 'writeIn') { const W = window.WRITING; STG().writing.text = e.target.value; const a = analyse(e.target.value); document.getElementById('wc1').textContent = a.sents.length; document.getElementById('wc2').textContent = a.words; document.getElementById('wc3').textContent = a.used.length; EL.save(); }
   });
   document.addEventListener('change', async (e) => {
