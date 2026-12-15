@@ -274,7 +274,7 @@ window.READING = {
     { id: 'r5', q: 'When do they visit the village?', qAr: 'متى يزورون القرية؟', o: ['Every Friday', 'Every Monday', 'Every summer', 'Every day'], a: 0,
       why: { en: 'The text says "we visit them every Friday."', ar: 'النص يقول إنهم بيزوروهم كل جمعة.' } }
   ],
-  personal: { en: 'Write two sentences about your favorite person. Use his or her.', ar: 'اكتب جملتين عن أحب شخص عندك. استخدم his أو her.' },
+  personal: { minWords: 10, en: 'Write two sentences about your favorite person. Use his or her.', ar: 'اكتب جملتين عن أحب شخص عندك. استخدم his أو her.' },
   personalHint: { en: 'Your teacher will read this.', ar: 'معلمك سيقرأ هذا.' }
 };
 
@@ -363,7 +363,7 @@ window.PREP = {
   video: {
     file: 'eb1s6-presession.mp4',
     title: { en: 'Before Session 6: your favorite celebrity and your family', ar: 'قبل الجلسة 6: مشهورك المفضل وعيلتك' },
-    minutes: 3.1,
+    minutes: 1.8,
     covers: [
       { en: 'Who is your favorite celebrity, and what does he or she do', ar: 'مين مشهورك المفضل، وبيعمل إيه' },
       { en: 'his, her and their, and when each one is used', ar: 'his و her و their، وكل واحدة بتتقال امتى' },
@@ -381,6 +381,8 @@ window.PREP = {
       why: { en: 'The video says seven sentences, and says each one twice.', ar: 'الفيديو يقول سبع جمل، ويقول كل واحدة مرتين.' } }
   ],
   errorNote: { en: 'The mistake we hear most: "Her is a singer" for a man, or "his" for a woman. Look at the person first, then choose his or her.', ar: 'الغلطة الأشهر: تقول her لراجل أو his لست. بص على الشخص الأول، وبعدين اختار his أو her.' },
+  /* the score line compares against this; a stage still completes on all answered, not on this */
+  pass: 0.7,
   quiz: [
     { id: 'pq1', q: 'My favorite ______ is Mohamed Salah.', o: ['celebrity', 'teacher', 'singer', 'room'], a: 0,
       why: { en: 'A famous person is a celebrity.', ar: 'الشخص المشهور هو celebrity.' } },
