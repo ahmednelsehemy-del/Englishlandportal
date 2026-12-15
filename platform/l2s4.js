@@ -220,16 +220,16 @@ window.LISTEN = {
     audio: 'au-s4-media1.mp3',
     note: { en: 'Three speakers: Amy Johnson, Paul Johnson and Stacy King. The recording is printed in your book, page 54.', ar: 'ثلاثة متحدثين: إيمي جونسون وبول جونسون وستايسي كينج. التسجيل مطبوع في كتابك صفحة 54.' },
     lines: [
-      { id: 'l01', who: 'Amy', text: 'Well, Parkview is convenient.', tip: { en: 'Say "Well" softly, then start the sentence. It means Parkview is convenient.', ar: 'قل "Well" بهدوء ثم ابدأ الجملة. المعنى: باركفيو مريح.' } },
-      { id: 'l02', who: 'Amy', text: 'There\'s a big supermarket and some nice stores.', tip: { en: 'There\'s is short for There is. Do not say two separate words.', ar: 'There\'s اختصار There is. لا تنطقها كلمتين منفصلتين.' } },
-      { id: 'l03', who: 'Amy', text: 'But there\'s no mall.', tip: { en: 'Let your voice fall on no; it denies that a mall exists.', ar: 'انزل بنبرتك على no، فهي تنفي وجود المول.' } },
-      { id: 'l04', who: 'Paul', text: 'Um, it\'s nice.', tip: { en: 'Say "Um" short. It is a natural hesitation in speech.', ar: 'قل "Um" قصيرة، فهي تردد طبيعي في الكلام.' } },
-      { id: 'l05', who: 'Paul', text: 'There are two nice outdoor cafés and a couple of movie theaters.', tip: { en: 'There are with plurals, then keep outdoor cafés together.', ar: 'There are مع الجمع، ثم الصق outdoor cafés كوحدة واحدة.' } },
-      { id: 'l06', who: 'Paul', text: 'There\'s a new swimming pool in the park.', tip: { en: 'Make swimming pool one word, with the stress on new.', ar: 'اجعل swimming pool كلمة واحدة، والنبرة على new.' } },
-      { id: 'l07', who: 'Paul', text: 'We have a beautiful little park. Yeah, it\'s good.', tip: { en: 'Say beautiful little park at a natural speed, then Yeah with a smile.', ar: 'قل beautiful little park بسرعة طبيعية، ثم Yeah بابتسامة.' } },
-      { id: 'l08', who: 'Stacy', text: 'Parkview is boring.', tip: { en: 'Let your voice fall on boring. It is the complaint.', ar: 'انزل بنبرتك على boring، فهي الشكوى.' } },
-      { id: 'l09', who: 'Stacy', text: 'There\'s no place to go.', tip: { en: 'Keep no place to go as one block, with the stress on no.', ar: 'no place to go كتلة واحدة، والنبرة على no.' } },
-      { id: 'l10', who: 'Stacy', text: 'There\'s no mall, no fast food places, just a lot of expensive restaurants.', tip: { en: 'Count the three things in one rhythm, and lift your voice a little on expensive.', ar: 'عدّ الأشياء الثلاثة بإيقاع واحد، وارفع صوتك قليلاً على expensive.' } }
+      { id: 'l01', start: 0, end: 2.8, who: 'Amy', text: 'Well, Parkview is convenient.', tip: { en: 'Say "Well" softly, then start the sentence. It means Parkview is convenient.', ar: 'قل "Well" بهدوء ثم ابدأ الجملة. المعنى: باركفيو مريح.' } },
+      { id: 'l02', start: 3.05, end: 6.89, who: 'Amy', text: 'There\'s a big supermarket and some nice stores.', tip: { en: 'There\'s is short for There is. Do not say two separate words.', ar: 'There\'s اختصار There is. لا تنطقها كلمتين منفصلتين.' } },
+      { id: 'l03', start: 7.14, end: 9.54, who: 'Amy', text: 'But there\'s no mall.', tip: { en: 'Let your voice fall on no; it denies that a mall exists.', ar: 'انزل بنبرتك على no، فهي تنفي وجود المول.' } },
+      { id: 'l04', start: 9.79, end: 11.43, who: 'Paul', text: 'Um, it\'s nice.', tip: { en: 'Say "Um" short. It is a natural hesitation in speech.', ar: 'قل "Um" قصيرة، فهي تردد طبيعي في الكلام.' } },
+      { id: 'l05', start: 11.68, end: 17.28, who: 'Paul', text: 'There are two nice outdoor cafés and a couple of movie theaters.', tip: { en: 'There are with plurals, then keep outdoor cafés together.', ar: 'There are مع الجمع، ثم الصق outdoor cafés كوحدة واحدة.' } },
+      { id: 'l06', start: 17.53, end: 20.65, who: 'Paul', text: 'There\'s a new swimming pool in the park.', tip: { en: 'Make swimming pool one word, with the stress on new.', ar: 'اجعل swimming pool كلمة واحدة، والنبرة على new.' } },
+      { id: 'l07', start: 20.9, end: 24.42, who: 'Paul', text: 'We have a beautiful little park. Yeah, it\'s good.', tip: { en: 'Say beautiful little park at a natural speed, then Yeah with a smile.', ar: 'قل beautiful little park بسرعة طبيعية، ثم Yeah بابتسامة.' } },
+      { id: 'l08', start: 24.67, end: 27.67, who: 'Stacy', text: 'Parkview is boring.', tip: { en: 'Let your voice fall on boring. It is the complaint.', ar: 'انزل بنبرتك على boring، فهي الشكوى.' } },
+      { id: 'l09', start: 27.92, end: 30.56, who: 'Stacy', text: 'There\'s no place to go.', tip: { en: 'Keep no place to go as one block, with the stress on no.', ar: 'no place to go كتلة واحدة، والنبرة على no.' } },
+      { id: 'l10', start: 30.81, end: 37.77, who: 'Stacy', text: 'There\'s no mall, no fast food places, just a lot of expensive restaurants.', tip: { en: 'Count the three things in one rhythm, and lift your voice a little on expensive.', ar: 'عدّ الأشياء الثلاثة بإيقاع واحد، وارفع صوتك قليلاً على expensive.' } }
     ]
   },
   qs: [
@@ -332,22 +332,23 @@ window.SPEAKING = {
 /* ---------- 7. SHADOWING ---------- */
 window.SHADOW = {
   minTakes: 1,
+  audio: 'au-s4-media1.mp3',
   lines: [
-    { id: 'l01', who: 'Amy', text: 'Well, Parkview is convenient.',
+    { id: 's01', start: 0, end: 2.8, who: 'Amy', text: 'Well, Parkview is convenient.',
       tip: { en: 'Say the whole sentence calmly. The voice falls at the end.', ar: 'قل الجملة كاملة بهدوء. النبرة تنزل في آخرها.' } },
-    { id: 'l02', who: 'Amy', text: 'There\'s a big supermarket and some nice stores.',
+    { id: 's02', start: 3.05, end: 6.89, who: 'Amy', text: 'There\'s a big supermarket and some nice stores.',
       tip: { en: 'There\'s is one word. Do not split it.', ar: 'There\'s كلمة واحدة. لا تفصلها.' } },
-    { id: 'l03', who: 'Amy', text: 'But there\'s no mall.',
+    { id: 's03', start: 7.14, end: 9.54, who: 'Amy', text: 'But there\'s no mall.',
       tip: { en: 'Make no short and clear.', ar: 'no قصيرة وواضحة.' } },
-    { id: 'l04', who: 'Paul', text: 'There are two nice outdoor cafés.',
+    { id: 's04', who: 'Paul', text: 'There are two nice outdoor cafés.',
       tip: { en: 'There are with plurals, then outdoor cafés together.', ar: 'There are مع الجمع، ثم outdoor cafés معاً.' } },
-    { id: 'l05', who: 'Paul', text: 'There\'s a new swimming pool in the park.',
+    { id: 's05', start: 17.53, end: 20.65, who: 'Paul', text: 'There\'s a new swimming pool in the park.',
       tip: { en: 'swimming pool is one word, with the stress on new.', ar: 'swimming pool كلمة واحدة، والنبرة على new.' } },
-    { id: 'l06', who: 'Paul', text: 'We have a beautiful little park.',
+    { id: 's06', who: 'Paul', text: 'We have a beautiful little park.',
       tip: { en: 'Say the three adjectives in one rhythm, without stopping.', ar: 'قل الصفات الثلاث بإيقاع واحد دون توقف.' } },
-    { id: 'l07', who: 'Stacy', text: 'Parkview is boring. There\'s no place to go.',
+    { id: 's07', start: 24.67, end: 30.56, who: 'Stacy', text: 'Parkview is boring. There\'s no place to go.', ar: 'باركفيو مملة. مفيش مكان تروحه.',
       tip: { en: 'Two sentences. A short pause between them, and fall on boring.', ar: 'جملتان. توقف قصير بينهما وانزل على boring.' } },
-    { id: 'l08', who: 'Stacy', text: 'There\'s no mall, no fast food places, just a lot of expensive restaurants.',
+    { id: 's08', start: 30.81, end: 37.77, who: 'Stacy', text: 'There\'s no mall, no fast food places, just a lot of expensive restaurants.',
       tip: { en: 'Keep the same rhythm, and lift a little on expensive.', ar: 'نفس الإيقاع، وارفع قليلاً على expensive.' } }
   ],
   src: { en: 'The recording is the same one you heard in Listening, from the book, page 54. A single line is spoken by the device voice because the recording has no pauses between speakers.', ar: 'التسجيل هو نفسه الذي سمعته في الاستماع، من الكتاب صفحة 54. السطر الواحد يُقرأ بصوت الجهاز لأن التسجيل لا يتخلله وقفات بين المتحدثين.' }
