@@ -277,7 +277,7 @@ window.READING = {
     { id: 'r5', q: 'What does Hana say at the end?', qAr: 'ماذا تقول هنا في النهاية؟', o: ['See you tomorrow', 'Good night', 'Nice to meet you', 'I am late'], a: 0,
       why: { en: 'The text says "See you tomorrow."', ar: 'النص يقول "See you tomorrow."' } }
   ],
-  personal: { en: 'Write two sentences with your phone number and your email address.', ar: 'اكتب جملتين برقم تليفونك وإيميلك.' },
+  personal: { minWords: 10, en: 'Write two sentences with your phone number and your email address.', ar: 'اكتب جملتين برقم تليفونك وإيميلك.' },
   personalHint: { en: 'Your teacher will read this.', ar: 'معلمك سيقرأ هذا.' }
 };
 
@@ -366,7 +366,7 @@ window.PREP = {
   video: {
     file: 'eb1s4-presession.mp4',
     title: { en: 'Before Session 4: your number, your email and your food', ar: 'قبل الجلسة 4: رقمك وإيميلك وأكلك' },
-    minutes: 3.1,
+    minutes: 1.9,
     covers: [
       { en: 'Your phone number and your email address, and how to say them out loud', ar: 'رقم تليفونك وإيميلك، وإزاي تقولهم بصوت عالٍ' },
       { en: 'Breakfast and lunch: bread and cheese, rice and chicken', ar: 'الفطار والغدا: عيش وجبنة، ورز وفراخ' },
@@ -384,6 +384,8 @@ window.PREP = {
       why: { en: 'The video says seven sentences, and says each one twice.', ar: 'الفيديو يقول سبع جمل، ويقول كل واحدة مرتين.' } }
   ],
   errorNote: { en: 'The mistake we hear most: saying the email with "and" instead of "at". In English the address is said "name at mail dot com".', ar: 'الغلطة الأشهر: تقول الإيميل بـ and بدل at. في الإنجليزي الإيميل بيتقال "name at mail dot com".' },
+  /* the score line compares against this; a stage still completes on all answered, not on this */
+  pass: 0.7,
   quiz: [
     { id: 'pq1', q: 'What is your ______ number?', o: ['phone', 'email', 'school', 'name'], a: 0,
       why: { en: 'The fixed question is What is your phone number?', ar: 'السؤال الثابت هو What is your phone number؟' } },
