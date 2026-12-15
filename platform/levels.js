@@ -34,11 +34,22 @@
   };
 
   /* the levels each track shows. The adult bands are the sixteen we already built. The kids track is
-     the eight A1 children's levels, FU1 to FU8. The prep track's count is not settled, so a prep
-     student sees their own level row and nothing invented around it. */
+     the eight A1 children's levels, FU1 to FU8. The prep track shows the levels that actually have
+     material on the platform (EB1, EB2, EB3 so far), so a prep student sees the whole track they are
+     on and not one row on its own. */
+  /* the prep levels, in order, that have at least one built session. The material itself is shared
+     with the older-student levels: EB2 is the same seven sessions as Level 2. */
+  L.prepLevels = () => {
+    const out = [];
+    Object.keys(S).forEach((k) => {
+      const m = /^prep:(\d+)-(\d+)$/.exec(k);
+      if (m && S[k] && S[k].state === 'built' && out.indexOf(+m[1]) < 0) out.push(+m[1]);
+    });
+    return out.sort((a, b) => a - b);
+  };
   L.bandsFor = (track) => {
     if (track === 'kids') return [{ band: 'A1', levels: [1, 2, 3, 4, 5, 6, 7, 8], prefix: 'FU' }];
-    if (track === 'prep') return [];
+    if (track === 'prep') return [{ band: 'A1', levels: L.prepLevels() }];
     return [
       { band: 'A1', levels: [1, 2, 3, 4] },
       { band: 'A2', levels: [5, 6, 7, 8] },
@@ -49,7 +60,7 @@
   L.bands = L.bandsFor('adult'); /* the welcome screen still shows the adult ladder */
   L.nameOf = (track, n, own) => {
     if (track === 'kids') return 'FU' + n;
-    if (track === 'prep') return String(own || 'Level ' + n);
+    if (track === 'prep') return String(own || 'EB' + n);
     return 'Level ' + n;
   };
   L.course = (n) => 'Level' + n;
@@ -82,6 +93,16 @@
     'adult:2-6': { state: 'built', key: 'l2s6', title: { en: 'Away for the weekend: what are you doing?', ar: 'بعيداً في نهاية الأسبوع: ماذا تفعل الآن؟' } },
     'adult:2-7': { state: 'built', key: 'l2s7', title: { en: 'Shopping: what do you have to wear?', ar: 'التسوق: ماذا يجب أن تلبس؟' } },
     'adult:3-3': { state: 'built', key: 'l3s3', title: { en: 'What language is it from?', ar: 'الكلمة دي جاية من أنهي لغة؟' } },
+    /* the preparatory and secondary track: EB1 is Level 1, EB2 is Level 2, EB3 is Level 3, and each
+       one points at the same session files as its older-student level. One material, two names. */
+    'prep:2-1': { state: 'built', key: 'l2s1', title: { en: 'Free time: going out', ar: 'وقت الفراغ: الخروج' } },
+    'prep:2-2': { state: 'built', key: 'l2s2', title: { en: 'TV shows and frequency adverbs', ar: 'برامج التلفاز وظروف التكرار' } },
+    'prep:2-3': { state: 'built', key: 'l2s3', title: { en: 'After class: what people usually do', ar: 'بعد الحصة: ماذا يفعل الناس عادة' } },
+    'prep:2-4': { state: 'built', key: 'l2s4', title: { en: 'Neighborhoods: nice places', ar: 'الأحياء: أماكن جميلة' } },
+    'prep:2-5': { state: 'built', key: 'l2s5', title: { en: 'Time and events: me too, me neither', ar: 'الوقت والمناسبات: أنا أيضاً' } },
+    'prep:2-6': { state: 'built', key: 'l2s6', title: { en: 'Away for the weekend: what are you doing?', ar: 'بعيداً في نهاية الأسبوع: ماذا تفعل الآن؟' } },
+    'prep:2-7': { state: 'built', key: 'l2s7', title: { en: 'Shopping: what do you have to wear?', ar: 'التسوق: ماذا يجب أن تلبس؟' } },
+    'prep:3-3': { state: 'built', key: 'l3s3', title: { en: 'What language is it from?', ar: 'الكلمة دي جاية من أنهي لغة؟' } },
     'adult:6-1': { state: 'deck', title: { en: 'Level 6, Session 1', ar: 'المستوى 6، الجلسة 1' } },
     'adult:6-3': { state: 'deck', title: { en: 'Level 6, Session 3', ar: 'المستوى 6، الجلسة 3' } },
     /* the kids track: FU4 is the fourth children's level, and its first session is built */
@@ -113,7 +134,7 @@
         else if (s.state === 'deck') state = 'nomaterial';
         sessions.push({ n: i, state: state, title: s.title || null, material: s.state });
       }
-      rows.push({ level: n, name: L.nameOf(t, n, ownName), band: band, now: n === studentLevel, sessions: sessions });
+      rows.push({ level: n, name: L.nameOf(t, n, n === studentLevel ? ownName : null), band: band, now: n === studentLevel, sessions: sessions });
     };
     if (bands.length) bands.forEach((b) => b.levels.forEach((n) => add(n, b.band)));
     /* a track whose level list is not settled still shows the student their own level */

@@ -183,7 +183,9 @@
        One level, one name, so a release key or a level label never asks for SC1. */
     return /^sc\s*1$/i.test(c) ? 'EB1' : c;
   };
-  SH.levelName = (lvl) => LEVELS.nameOf(SH.track(), lvl === undefined ? SH.level() : lvl, SH.ownCourse());
+  /* the student's own course name belongs on their own level only: on a prep path EB1 and EB3 are
+     shown beside their own EB2, and each one has to keep its own name. */
+  SH.levelName = (lvl) => { const n = lvl === undefined ? SH.level() : +lvl; return LEVELS.nameOf(SH.track(), n, n === SH.level() ? SH.ownCourse() : null); };
   SH.trackName = () => { const n = LEVELS.trackName[SH.track()] || {}; return n[L()] || n.en || ''; };
   SH.level = () => { const fv = SH.freeView(); return SH.preview() || (fv ? fv.level : 0) || SH.ownLevel(); };
   SH.sessionNow = () => LEVELS.firstBuilt(SH.level(), SH.track()) || 1;
@@ -497,7 +499,7 @@
     const sub = trk === 'kids'
       ? (L() === 'ar' ? 'مسار الأطفال: ثمانية مستويات A1، من FU1 إلى FU8. كل مستوى سبع جلسات.' : "The children's track: eight A1 levels, FU1 to FU8. Seven sessions in each.")
       : trk === 'prep'
-        ? (L() === 'ar' ? 'مسار إعدادي وثانوي. مستواك ظاهر هنا، وباقي المسار لسه مش على المنصة.' : 'Preparatory and secondary track. Your own level is here; the rest of this track is not on the platform yet.')
+        ? (L() === 'ar' ? 'مسار إعدادي وثانوي: EB1 و EB2 و EB3. المستوى بيظهر هنا أول ما يبقى له مادة على المنصة.' : 'Preparatory and secondary track: EB1, EB2 and EB3. A level appears here as soon as it has material on the platform.')
         : t('pthSub');
     const chip = (lv, s) => {
       const cls = s.state === 'open' ? 'on' : s.state === 'done' ? 'done' : 'off';
