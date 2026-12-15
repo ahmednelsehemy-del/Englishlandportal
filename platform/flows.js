@@ -306,7 +306,7 @@
         `<a class="btn ghost" href="#/session/${EL.SKEY}/speaking">${icon('left', 'flip')}<span>${t('back')}</span></a>${i < qs.length - 1 && a ? `<a class="btn primary" href="#/session/${EL.SKEY}/speaking/s${i + 2}"><span>${t('nextQ')}</span>${icon('right', 'flip')}</a>` : a ? `<a class="btn primary" href="#/session/${EL.SKEY}/speaking">${t('continue')}</a>` : '<span></span>'}`);
     }
     return EL.shell('speaking', `<p class="eyebrow">${EL.stageOf('speaking')}</p><h1>${t('spIntro')}</h1>${EL.pic(Sp.pic)}${EL.tutor('greeting', 'speaking', null, { size: 72, cls: 'mini' })}<p class="lead">${t('spIntroBody')}</p>
-      <ul class="tips">${Sp.tips.map((x) => `<li>${esc(L(x))}</li>`).join('')}</ul>
+      <ul class="tips">${(Sp.tips || []).map((x) => `<li>${esc(L(x))}</li>`).join('')}</ul>
       <ol class="qrows">${qs.map((q, i) => `<li><a class="qrow ${st.answers[q.id] ? 'done' : ''}" href="#/session/${EL.SKEY}/speaking/${q.id}"><span class="sn ${st.answers[q.id] ? 'done' : 'ready'}">${st.answers[q.id] ? icon('check') : i + 1}</span><span class="sr-main"><b dir="ltr" lang="en">${esc(q.q)}</b><small>${st.answers[q.id] ? Math.round(st.answers[q.id].dur) + ' ' + t('spSeconds') : t('noRecYet')}</small></span>${icon('right', 'flip')}</a></li>`).join('')}</ol>
       ${S().demoShort ? `<p class="muted xs">5 ${t('spSeconds')} (prototype)</p>` : ''}`,
       `<span class="muted sm">${answered}/${qs.length}</span><button class="btn primary" type="button" data-spsubmit="1" ${answered < qs.length ? `data-act="locked" data-msg="${esc(t('spNeed'))}"` : ''}>${t('spSubmit')}</button>`, answered / qs.length);

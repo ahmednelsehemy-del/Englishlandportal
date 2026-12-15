@@ -443,25 +443,42 @@ window.WRITING = {
 /* ---------- 6. SPEAKING ---------- */
 window.SPEAKING = {
   minSeconds: 20, fastSeconds: 5,
+  tips: [
+    { en: 'Explain the word, do not translate it: say what kind of thing it is, then what it is like.', ar: 'اشرح الكلمة ومتترجمهاش: قول هي نوع إيه، وبعدين شبه إيه.' },
+    { en: 'Use a kind of and kind of like in every answer.', ar: 'استخدم a kind of و kind of like في كل إجابة.' },
+    { en: 'Speak for the whole twenty seconds. If you stop, give one more example.', ar: 'اتكلم العشرين ثانية كلها. لو وقفت، هات مثال تاني.' }
+  ],
   qs: [
     { id: 's1', q: 'What is kushari? Explain it to a tourist who has never seen it.',
+      qAr: 'الكشري إيه؟ اشرحه لسائح عمره ما شافه.',
       use: ['It is a kind of ...', 'It is kind of like ...'],
-      model: 'Kushari is a kind of main dish, and it is kind of like a bowl of rice with pasta. It has lentils, chickpeas and fried onions on top. You can get it in every street in Cairo.' },
+      model: 'Kushari is a kind of main dish, and it is kind of like a bowl of rice with pasta. It has lentils, chickpeas and fried onions on top. You can get it in every street in Cairo.',
+      modelAr: 'الكشري نوع من الطبق الرئيسي، وشبه طبق رز بالمكرونة. فيه عدس وحمص وبصل مقلي فوقه، وتلاقيه في كل شارع في القاهرة.' },
     { id: 's2', q: 'What is a word we use in Arabic that comes from another language? Explain it with a kind of and kind of like.',
+      qAr: 'إيه كلمة بنستخدمها في العربي وجاية من لغة تانية؟ اشرحها بـ a kind of و kind of like.',
       use: ['It is a kind of ...', 'It is kind of like ...', 'The word is from ...'],
-      model: 'The word sandwich is a kind of food, and it is kind of like bread with something inside. The word comes from an English family name.' },
+      model: 'The word sandwich is a kind of food, and it is kind of like bread with something inside. The word comes from an English family name.',
+      modelAr: 'كلمة ساندوتش نوع من الأكل، وشبه العيش وفيه حاجة جواه. والكلمة جاية من اسم عيلة إنجليزي.' },
     { id: 's3', q: 'Which of the four words from the recording did you already know: hamburger, tortilla, baklava, balalaika? Which was new?',
+      qAr: 'أنهي كلمة من الأربع في التسجيل كنت تعرفها: hamburger و tortilla و baklava و balalaika؟ وأنهي كانت جديدة؟',
       use: ['I already knew ...', 'The new word for me was ...'],
-      model: 'I already knew hamburger and baklava, because we eat baklava here. Tortilla was not new either. Balalaika was the new word for me, and now I know it is kind of like a guitar.' },
+      model: 'I already knew hamburger and baklava, because we eat baklava here. Tortilla was not new either. Balalaika was the new word for me, and now I know it is kind of like a guitar.',
+      modelAr: 'كنت أعرف hamburger و baklava لأننا بناكل بقلاوة هنا. والتورتيا كانت معروفة كمان. البلالايكا كانت الكلمة الجديدة، ودلوقتي عارف إنها شبه الجيتار.' },
     { id: 's4', q: 'Someone asks you "What is halabissa?" Answer with a kind of and kind of like.',
+      qAr: 'حد سألك: الحلبيصة إيه؟ جاوب بـ a kind of و kind of like.',
       use: ['It is a kind of ...', 'It is kind of like ...'],
-      model: 'Halabissa is a kind of dessert, and it is kind of like porridge with cinnamon and sugar on top. People drink it in winter.' },
+      model: 'Halabissa is a kind of dessert, and it is kind of like porridge with cinnamon and sugar on top. People drink it in winter.',
+      modelAr: 'الحلبيصة نوع من الحلو، وشبه عصيدة بالقرفة والسكر فوقها. والناس بتشربها في الشتا.' },
     { id: 's5', q: 'Which country would you like to try food from, and what would you order first?',
+      qAr: 'أنهي بلد تحب تجرب أكلها، وهتطلب إيه أول حاجة؟',
       use: ['I would like to try food from ...', 'First I would order ...'],
-      model: 'I would like to try food from Turkey, because baklava is popular there. First I would order baklava and a Turkish coffee.' },
+      model: 'I would like to try food from Turkey, because baklava is popular there. First I would order baklava and a Turkish coffee.',
+      modelAr: 'أحب أجرب أكل تركيا لأن البقلاوة مشهورة هناك. وأول حاجة هطلبها بقلاوة وقهوة تركي.' },
     { id: 's6', q: 'Ask me two questions about a dish you do not know.',
+      qAr: 'اسألني سؤالين عن طبق ما تعرفهوش.',
       use: ['What is ...?', 'Is it a kind of ...?', 'What is it kind of like?'],
-      model: 'What is that dish? Is it a kind of dessert or a kind of snack? What is it kind of like?' }
+      model: 'What is that dish? Is it a kind of dessert or a kind of snack? What is it kind of like?',
+      modelAr: 'الطبق ده إيه؟ هو نوع من الحلو ولا نوع من السناكس؟ وشبه إيه؟' }
   ]
 };
 
