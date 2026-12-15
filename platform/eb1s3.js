@@ -299,7 +299,7 @@ window.READING = {
     { id: 'r5', q: 'What does Nour say at the end?', qAr: 'ماذا تقول نور في النهاية؟', o: ['See you on Monday', 'See you tomorrow', 'Good night', 'I am late'], a: 0,
       why: { en: 'The text says "See you on Monday."', ar: 'النص يقول "See you on Monday."' } }
   ],
-  personal: { en: 'Write two sentences about your own name. Use first name and last name.', ar: 'اكتب جملتين عن اسمك. استخدم first name و last name.' },
+  personal: { minWords: 10, en: 'Write two sentences about your own name. Use first name and last name.', ar: 'اكتب جملتين عن اسمك. استخدم first name و last name.' },
   personalHint: { en: 'Your teacher will read this.', ar: 'معلمك سيقرأ هذا.' }
 };
 
@@ -392,7 +392,7 @@ window.PREP = {
   video: {
     file: 'eb1s3-presession.mp4',
     title: { en: 'Before Session 3: your name, and how to say it', ar: 'قبل الجلسة 3: اسمك، وإزاي تقوله' },
-    minutes: 3.1,
+    minutes: 2.1,
     covers: [
       { en: 'The three parts of a name: first, middle, last', ar: 'أجزاء الاسم التلاتة: الأول والأوسط والعائلة' },
       { en: 'The three questions: What is your first name? What is your last name? How do you spell it?', ar: 'الأسئلة التلاتة: What is your first name؟ و What is your last name؟ و How do you spell it؟' },
@@ -410,6 +410,8 @@ window.PREP = {
       why: { en: 'The video says seven sentences, and says each one twice.', ar: 'الفيديو يقول سبع جمل، ويقول كل واحدة مرتين.' } }
   ],
   errorNote: { en: 'The mistake we hear most: saying "My name is Omar Ali" when the form asks for the last name only. On a form, first, middle and last go in three separate boxes.', ar: 'الغلطة الأشهر: تقول "My name is Omar Ali" والاستمارة بتسأل عن اسم العائلة بس. في الاستمارة، الأول والأوسط والعائلة في تلات خانات منفصلة.' },
+  /* the score line compares against this; a stage still completes on all answered, not on this */
+  pass: 0.7,
   quiz: [
     { id: 'pq1', q: 'What is your ______ name?', o: ['first', 'room', 'class', 'here'], a: 0,
       why: { en: 'The first name is the name your family gave you.', ar: 'الاسم الأول هو اللي أهلك سمّوك بيه.' } },
