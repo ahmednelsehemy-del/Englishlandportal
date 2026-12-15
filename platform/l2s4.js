@@ -383,7 +383,16 @@ window.PREP = {
   marks: ['convenient', 'boring', 'mall', 'park', 'supermarket'],
   readQ: { q: 'Which word tells you that Parkview has everything near it?', o: ['convenient', 'boring', 'expensive', 'quiet'], a: 0,
     why: { en: 'Amy says Parkview is convenient: the supermarket and the stores are near.', ar: 'تقول إيمي إن باركفيو convenient: السوق والمتاجر قريبة.' } },
-  videoQs: [],
+  videoQs: [
+    { id: 'v1', q: 'What time does the concert start?', o: ['At 7:45', 'At 5:30', 'At 10:00', 'At 4:15'], a: 0,
+      why: { en: 'The video says: It starts at 7:45.', ar: 'الفيديو بيقول: It starts at 7:45.' } },
+    { id: 'v2', q: 'How do you say 4:15 the other way?', o: ['a quarter after four', 'a quarter to four', 'four to fifteen', 'half past four'], a: 0,
+      why: { en: 'Four-fifteen is also a quarter after four.', ar: 'four-fifteen هي نفسها a quarter after four.' } },
+    { id: 'v3', q: 'Which one comes after a negative sentence?', o: ['Me neither', 'Me too', 'Me also', 'So do I'], a: 0,
+      why: { en: 'After a negative sentence we say me neither.', ar: 'بعد الجملة المنفية بنقول me neither.' } },
+    { id: 'v4', q: 'What is missing in "What time the concert starts?"', o: ['does', 'is', 'a subject', 'nothing'], a: 0,
+      why: { en: 'The question needs does: What time does the concert start?', ar: 'السؤال محتاج does: What time does the concert start؟' } }
+  ],
   video: {
     title: { en: 'Watch before Session 5: the time, and me too / me neither', ar: 'شاهد قبل الجلسة 5: الساعة، و me too و me neither' },
     file: 'final-prep-s4.mp4',

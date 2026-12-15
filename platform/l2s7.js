@@ -435,7 +435,16 @@ window.PREP = {
   marks: ['how much', 'have to', 'wanna', 'these', 'those'],
   readQ: { q: 'What does Emre put on after work?', o: ['Jeans and an old sweater', 'A suit and tie', 'A uniform'], a: 0,
     why: { en: 'He has to wear a suit and tie at work, and after work he puts on jeans and an old sweater.', ar: 'يجب عليه بدلة وربطة عنق في العمل، وبعده يلبس جينز وسترة قديمة.' } },
-  videoQs: [],
+  videoQs: [
+    { id: 'v1', q: 'Which sentence is correct?', o: ['She has to wear a uniform.', 'She have to wear a uniform.', 'She haves to wear a uniform.', 'She is have to wear a uniform.'], a: 0,
+      why: { en: 'She takes has to.', ar: 'مع she بنقول has to.' } },
+    { id: 'v2', q: 'How much ___ those shoes?', o: ['are', 'is', 'do', 'am'], a: 0,
+      why: { en: 'Shoes is plural, so are.', ar: 'shoes جمع، فبنقول are.' } },
+    { id: 'v3', q: 'How many questions are in the Level 2 exam?', o: ['24', '20', '25', '60'], a: 0,
+      why: { en: '24 questions in 25 minutes.', ar: '24 سؤال في 25 دقيقة.' } },
+    { id: 'v4', q: 'What does a bargain mean?', o: ['a very good price', 'a big shop', 'a cheap colour', 'a long queue'], a: 0,
+      why: { en: 'A bargain is something at a very good price.', ar: 'a bargain حاجة بسعر كويس جداً.' } }
+  ],
   video: {
     title: { en: 'Watch before the Level 2 exam: shopping, and what the exam covers', ar: 'شاهد قبل اختبار المستوى 2: التسوق، وإيه اللي في الاختبار' },
     file: 'final-prep-s7.mp4',
