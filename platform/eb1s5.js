@@ -284,7 +284,7 @@ window.READING = {
     { id: 'r5', q: 'How does Samir feel at the end?', qAr: 'كيف يشعر سمير في النهاية؟', o: ['Happy', 'Sad', 'Angry', 'Tired'], a: 0,
       why: { en: 'He says "I am happy now."', ar: 'يقول "I am happy now."' } }
   ],
-  personal: { en: 'Write two sentences: where you are now, and what is in your bag.', ar: 'اكتب جملتين: أنت فين دلوقتي، وإيه اللي في شنطتك.' },
+  personal: { minWords: 10, en: 'Write two sentences: where you are now, and what is in your bag.', ar: 'اكتب جملتين: أنت فين دلوقتي، وإيه اللي في شنطتك.' },
   personalHint: { en: 'Your teacher will read this.', ar: 'معلمك سيقرأ هذا.' }
 };
 
@@ -373,7 +373,7 @@ window.PREP = {
   video: {
     file: 'eb1s5-presession.mp4',
     title: { en: 'Before Session 5: where you are, and what is in your bag', ar: 'قبل الجلسة 5: أنت فين، وإيه اللي في شنطتك' },
-    minutes: 3.1,
+    minutes: 1.7,
     covers: [
       { en: 'Where are you now? I am in class now.', ar: 'Where are you now؟ و I am in class now.' },
       { en: 'Where is your brother? He is at home now.', ar: 'Where is your brother؟ و He is at home now.' },
@@ -391,6 +391,8 @@ window.PREP = {
       why: { en: 'The video says seven sentences, and says each one twice.', ar: 'الفيديو يقول سبع جمل، ويقول كل واحدة مرتين.' } }
   ],
   errorNote: { en: 'The mistake we hear most: "Where you are now?" The verb comes after where: Where are you now?', ar: 'الغلطة الأشهر: "Where you are now؟" الفعل يأتي بعد where: Where are you now؟' },
+  /* the score line compares against this; a stage still completes on all answered, not on this */
+  pass: 0.7,
   quiz: [
     { id: 'pq1', q: 'Where ______ you now?', o: ['are', 'is', 'am', 'be'], a: 0,
       why: { en: 'you takes are.', ar: 'you تأخذ are.' } },
