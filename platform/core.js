@@ -439,6 +439,17 @@
      own start and stopping at its own end. If the file is not there, the device voice takes over:
      the first failure marks it broken and every later tap reads the line out instead. */
   EL.dlgBroken = false;
+  /* One line of the recording, whichever stage defines it: the listening transcript's lines first,
+     then the shadowing lines, which are shorter and carry their own start and end in the same file.
+     Returns the line and the dialogue it belongs to, or null when the line is not in a recording. */
+  EL.dlgLine = (id) => {
+    const D = window.LISTEN, dg = D && D.dlg;
+    const l = dg && (dg.lines || []).find((x) => x.id === id);
+    if (l) return { line: l, dg: dg };
+    const Sh = window.SHADOW, s = Sh && (Sh.lines || []).find((x) => x.id === id);
+    if (s) return { line: s, dg: { audio: Sh.audio, lines: Sh.lines } };
+    return null;
+  };
   EL.dlgAudioEl = (src) => {
     /* one recording, one element: the player on the card and the line taps share it, so the
        progress bar follows a line and a line tap never plays over the whole file */
