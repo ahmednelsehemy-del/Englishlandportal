@@ -1,0 +1,448 @@
+/* EB3, Session 3. The content file for one session, fetched when a student opens it. */
+window.SESSION_KEY = 'eb3s3';
+window.SESSION_LEVEL = 3;
+window.SESSION_N = 3;
+/* English Land, EB3, Session 3. Unit 2: family and possessives.
+   src: "deck" = from the EB3 Session3 deck, "audio" = from the deck's own recordings,
+        "auth" = written for this session. */
+window.COURSE = {
+  student: { name: 'Omar' },
+  cefr: ['A1', 'A2', 'B1', 'B2'],
+  bands: [
+    { band: 'A1', levels: [1, 2, 3, 4], now: 3 },
+    { band: 'A2', levels: [5, 6, 7, 8] },
+    { band: 'B1', levels: [9, 10, 11, 12], sixMonth: true },
+    { band: 'B2', levels: [13, 14, 15, 16], goal: true }
+  ],
+  levelNow: 3,
+  session: {
+    n: 3,
+    title: { en: 'Family and possessives: who is who?', ar: 'العيلة والملكية: مين ده؟' },
+    unit: { en: 'Unit 2: Family and possessives', ar: 'الوحدة 2: العيلة والملكية' }
+  },
+  sessions: [
+    { n: 1, title: { en: 'EB3 Session 1', ar: 'جلسة 1' }, src: 'deck' },
+    { n: 2, title: { en: 'EB3 Session 2', ar: 'جلسة 2' }, src: 'deck' },
+    { n: 3, title: { en: 'Family and possessives: who is who?', ar: 'العيلة والملكية: مين ده؟' }, src: 'deck' },
+    { n: 4, title: { en: 'Review A and writing a family description', ar: 'مراجعة A وكتابة وصف عيلة' }, src: 'deck' }
+  ]
+};
+
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
+window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
+
+/* ---------- 1. THE LECTURE ---------- */
+window.STUDY = [
+  { id: 'warm', type: 'class', src: 'deck',
+    title: { en: 'Warm-up: a family photo', ar: 'التحضير: صورة عيلة' },
+    lead: { en: 'Bring a family photo, or use one on your phone. Show it to your partner. Your partner asks Who\'s he? Who\'s she? Who are they? and you answer with his name and his relation to you.', ar: 'هات صورة عيلة، أو استخدم واحدة على موبايلك. وريها لزميلك. زميلك يسأل Who\'s he? و Who\'s she? و Who are they? وأنت تجاوب بالاسم وصلة القرابة.' },
+    ask: ['Who\'s he?', 'Who\'s she?', 'Who are they?', 'How old is she?'],
+    tell: ['Tell the class about one person in your photo.', 'Which family word was new for you?'] },
+
+  { id: 'words', type: 'phrases', src: 'audio',
+    title: { en: 'The family words', ar: 'كلمات العيلة' },
+    lead: { en: 'These are the nine words from the deck\'s track 33, in the order the recording says them. The short forms come from track 36.', ar: 'دي التسع كلمات من تراك 33 في العرض، بالترتيب اللي التسجيل بيقولهم بيه. والاختصارات من تراك 36.' },
+    items: [
+      { en: 'grandmother / grandma', ar: 'الجدة / تيتة', ex: 'She\'s my grandma. She\'s 76.' },
+      { en: 'grandfather / grandpa', ar: 'الجد / جدو', ex: 'My grandpa is great.' },
+      { en: 'mother / mom', ar: 'الأم / ماما', ex: 'She\'s my mom.' },
+      { en: 'father / dad', ar: 'الأب / بابا', ex: 'He\'s my dad.' },
+      { en: 'aunt', ar: 'خالة أو عمة', ex: 'Her sister, my aunt Liz, is here.' },
+      { en: 'uncle', ar: 'خال أو عم', ex: 'My uncle is a teacher.' },
+      { en: 'brother', ar: 'أخ', ex: 'My brother is Lucas.' },
+      { en: 'sister', ar: 'أخت', ex: 'My sister is Mary.' },
+      { en: 'cousin', ar: 'ابن أو بنت العم/الخال', ex: 'My cousin is fifteen.' }
+    ] },
+
+  { id: 'grammar', type: 'grammar', src: 'deck-t',
+    title: { en: 'Grammar: his, her, their, and the \'s', ar: 'القواعد: his و her و their وعلامة الملكية' },
+    lead: { en: 'Two ways to say what belongs to somebody. The possessive adjective goes before the thing: his phone, her phone. The \'s goes after the person: Nick\'s phone, Alicia\'s phone. Both say the same thing.', ar: 'طريقتين تقول بيهم إن حاجة لحد. صفة الملكية بتيجي قبل الحاجة: his phone و her phone. وعلامة الملكية بتيجي بعد الشخص: Nick\'s phone و Alicia\'s phone. الاتنين بيعنوا نفس الحاجة.' },
+    rows: [
+      { q: 'Nick\'s phone isn\'t purple. His phone is black.',
+        a: { en: 'The \'s names the owner; his replaces the name in the next sentence.', ar: 'علامة الملكية بتسمي صاحب الحاجة، و his بتحل محل الاسم في الجملة اللي بعدها.' } },
+      { q: 'It\'s Alicia\'s. Her phone is purple.',
+        a: { en: 'For a woman or a girl, her.', ar: 'للبنت أو الست بنقول her.' } },
+      { q: 'They\'re my sisters, Sophia and Emma.',
+        a: { en: 'More than one person: they, and their.', ar: 'أكتر من شخص: they و their.' } },
+      { q: 'Is she your dad\'s mom? Yes, she is.',
+        a: { en: 'Two owners in one phrase: your dad\'s mom.', ar: 'مالكين في عبارة واحدة: your dad\'s mom.' } },
+      { q: 'My family and I are big fans of her band.',
+        a: { en: 'Her band: the band belongs to Liz.', ar: 'her band: الفرقة بتاعة ليز.' } }
+    ],
+    rules: [
+      { en: 'Possessive adjectives: my, your, his, her, our, their. They never change with the thing: his phone, his phones.', ar: 'صفات الملكية: my و your و his و her و our و their. ومبتتغيرش مع الحاجة: his phone و his phones.' },
+      { en: 'The \'s goes after the owner: Nick\'s phone. Never the phone of Nick in speech.', ar: 'علامة الملكية بعد صاحب الحاجة: Nick\'s phone.' },
+      { en: 'A plural owner ending in s takes the apostrophe alone: my parents\' house.', ar: 'لو المالك جمع منتهي بـ s، بنحط الفاصلة بس: my parents\' house.' },
+      { en: 'Who\'s = who is. Whose = belongs to who. Who\'s he? He\'s my dad. Whose phone is this? It\'s Nick\'s.', ar: 'Who\'s معناها who is، و whose بتسأل عن المالك.' }
+    ],
+    noteSrc: { en: 'Every example is a sentence from the deck\'s own recordings, tracks 34 and 35. The explanations are written for this session.', ar: 'كل مثال جملة من تسجيلات العرض، تراك 34 و35. والشرح مكتوب للجلسة دي.' } },
+
+  { id: 'class', type: 'class', src: 'deck',
+    title: { en: 'In class: talk about a family photo', ar: 'في الحصة: اتكلم عن صورة عيلة' },
+    lead: { en: 'Work in pairs. One of you shows a photo, the other asks the questions from the deck, then swap. Then answer the conversation questions about your family.', ar: 'اشتغلوا في أزواج. واحد يوري صورة والتاني يسأل أسئلة العرض، وبعدين اتبدلوا. وبعدها جاوبوا أسئلة الكلام عن العيلة.' },
+    ask: ['What is your mother\'s name?', 'Who is your father?', 'How old is your mother?', 'How old is your brother?', 'Who is your favourite person in your family?'],
+    tell: ['Tell the class one thing about your partner\'s family.', 'Whose family is the biggest in the class?'] },
+
+  { id: 'home', type: 'home', src: 'deck',
+    title: { en: 'Tasks at home', ar: 'مهام المنزل' },
+    days: [
+      { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
+        { en: 'Write four or five sentences about your family, starting "Hello! This is my family."', ar: 'اكتب أربع أو خمس جمل عن عيلتك، وابدأ بـ Hello! This is my family.' },
+        { en: 'Draw your family tree with the nine words from the lecture.', ar: 'ارسم شجرة عيلتك بالكلمات التسعة من المحاضرة.' }
+      ] },
+      { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
+        { en: 'Shadowing: listen again and speak with the recording, on this page.', ar: 'التقليد الصوتي: اسمع تاني واتكلم مع التسجيل على الصفحة دي.' },
+        { en: 'Write five sentences with his, her and their about the people in your photo.', ar: 'اكتب خمس جمل بـ his و her و their عن الناس اللي في صورتك.' }
+      ] }
+    ] }
+];
+
+/* ---------- 2. PRACTICE BANK ---------- */
+const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, ar });
+window.PRACTICE = {
+  pass: 0.7, draw: 15,
+  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
+  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
+  bank: [
+    mc('g1', 'Possessive adjectives', 'Nick\'s phone isn\'t purple. ___ phone is black.', ['His', 'Her', 'Their', 'Your'], 0,
+      'Nick is a man, so his phone.', 'نيك راجل، فبنقول his phone.'),
+    mc('g2', 'Possessive adjectives', 'It\'s Alicia\'s. ___ phone is purple.', ['Her', 'His', 'Their', 'Our'], 0,
+      'Alicia is a woman, so her phone.', 'أليشيا ست، فبنقول her phone.'),
+    mc('g3', 'Possessive adjectives', 'They\'re my sisters. ___ names are Sophia and Emma.', ['Their', 'His', 'Her', 'Our'], 0,
+      'Two sisters, so their names.', 'أختين، فبنقول their names.'),
+    mc('g4', 'Possessive adjectives', 'My family and I are big fans of ___ band.', ['her', 'his', 'their', 'our'], 0,
+      'The band belongs to Liz, so her band.', 'الفرقة بتاعة ليز، فبنقول her band.'),
+    mc('g5', 'The \'s', 'This is ___ phone. (Nick)', ['Nick\'s', 'Nick', 'Nicks', 'of Nick'], 0,
+      'The owner takes \'s: Nick\'s phone.', 'صاحب الحاجة بياخد علامة الملكية: Nick\'s phone.'),
+    mc('g6', 'The \'s', 'Is she your ___ mom? (dad)', ['dad\'s', 'dads', 'dad', 'of dad'], 0,
+      'Your dad\'s mom: the \'s goes on dad.', 'your dad\'s mom: العلامة على dad.'),
+    mc('g7', 'The \'s', 'These are my ___ cars. (parents)', ['parents\'', 'parents\'s', 'parent\'s', 'parents'], 0,
+      'A plural ending in s takes the apostrophe alone: parents\'.', 'الجمع المنتهي بـ s بياخد الفاصلة بس: parents\'.'),
+    mc('g8', 'Questions', '___ he? "He\'s my dad."', ['Who\'s', 'Whose', 'What\'s', 'Where\'s'], 0,
+      'Who\'s he? asks about a person.', 'Who\'s he? بتسأل عن شخص.'),
+    mc('g9', 'Questions', '___ phone is this? "It\'s Nick\'s."', ['Whose', 'Who\'s', 'Who', 'Which'], 0,
+      'Whose asks who owns it.', 'Whose بتسأل عن المالك.'),
+    mc('g10', 'Short answers', 'Is she your grandma? "Yes, ___."', ['she is', 'she\'s', 'she', 'is she'], 0,
+      'A short answer repeats the subject and the verb: Yes, she is.', 'الإجابة القصيرة بتعيد الفاعل والفعل: Yes, she is.'),
+    mc('g11', 'Short answers', 'Are they your grandparents? "Yes, ___."', ['they are', 'they\'re', 'they', 'are they'], 0,
+      'They are, in the short answer: Yes, they are.', 'في الإجابة القصيرة: Yes, they are.'),
+    mc('g12', 'be', 'My mother ___ in the picture.', ['isn\'t', 'aren\'t', 'don\'t', 'not is'], 0,
+      'One person takes is, and the negative is isn\'t.', 'شخص واحد بياخد is، والنفي isn\'t.'),
+
+    mc('v1', 'Family', 'Your father\'s mother is your ___.', ['grandmother', 'aunt', 'cousin', 'sister'], 0,
+      'Your father\'s mother is your grandmother, or grandma.', 'أم أبوك هي جدتك، أو grandma.'),
+    mc('v2', 'Family', 'Your mother\'s sister is your ___.', ['aunt', 'uncle', 'cousin', 'grandmother'], 0,
+      'Your mother\'s sister is your aunt.', 'أخت أمك هي خالتك.'),
+    mc('v3', 'Family', 'Your father\'s brother is your ___.', ['uncle', 'aunt', 'brother', 'cousin'], 0,
+      'Your father\'s brother is your uncle.', 'أخ أبوك هو عمك.'),
+    mc('v4', 'Family', 'Your uncle\'s son is your ___.', ['cousin', 'brother', 'nephew', 'uncle'], 0,
+      'The child of your aunt or uncle is your cousin.', 'ابن عمك أو خالك هو cousin.'),
+    mc('v5', 'Family', 'My ___ is Lucas. He is my brother.', ['brother', 'sister', 'father', 'cousin'], 0,
+      'Lucas is a man, and the recording says brother.', 'لوكاس راجل، والتسجيل بيقول brother.'),
+    mc('v6', 'Family', 'My ___ is Mary. She is my sister.', ['sister', 'brother', 'mother', 'aunt'], 0,
+      'Mary is a woman, and the recording says sister.', 'ماري ست، والتسجيل بيقول sister.'),
+    mc('v7', 'Family', 'My ___ is a singer in a band.', ['aunt', 'uncle', 'grandpa', 'brother'], 0,
+      'The recording says: her sister, my aunt Liz, is a singer in a band.', 'التسجيل بيقول: her sister, my aunt Liz, is a singer.'),
+    mc('v8', 'Family', 'My ___ is 76 and she is great.', ['grandma', 'grandpa', 'mom', 'aunt'], 0,
+      'The recording says: She\'s my grandma. She\'s 76.', 'التسجيل بيقول: She\'s my grandma. She\'s 76.'),
+    mc('v9', 'Words', 'A photo of your family is a family ___.', ['photo', 'tree', 'name', 'band'], 0,
+      'A family photo, or a family tree for the names and relations.', 'family photo، أو family tree للأسماء والقرابة.'),
+    mc('v10', 'Words', 'A ___ shows every person in a family and how they are related.', ['family tree', 'family photo', 'band', 'picture frame'], 0,
+      'The tree shows the relations.', 'الشجرة بتوري صلات القرابة.'),
+    mc('v11', 'Words', 'She plays music with three friends. They are a ___.', ['band', 'tree', 'photo', 'cousin'], 0,
+      'A group that plays music is a band.', 'المجموعة اللي بتعزف موسيقى هي band.'),
+    mc('v12', 'Words', 'Which word means the same as mom?', ['mother', 'aunt', 'sister', 'grandma'], 0,
+      'Mom is the short form of mother.', 'mom اختصار mother.')
+  ]
+};
+
+/* ---------- 3. LISTENING ---------- */
+/* The deck's own recordings. Track 34 is the main listening, "Who's who?"; track 33 is the nine family
+   words; track 35 is the cell phone; tracks 37 and 38 are the photo questions. Each recording opens with
+   the book's own instruction, and that instruction is the first line of its transcript. */
+window.LISTEN = {
+  title: { en: 'Listening: who is who?', ar: 'الاستماع: مين ده؟' },
+  lead: { en: 'Four recordings from your book. In the main one, Brooklyn shows a friend a family photo and answers questions about the people in it. Listen to the instruction at the start of each one: it is part of the recording and it tells you the exercise.', ar: 'أربع تسجيلات من كتابك. في الأساسي، بروكلين بتوري صاحبتها صورة عيلة وبتجاوب عن الناس اللي فيها. اسمع التعليمات في أول كل تسجيل: هي جزء من التسجيل وبتقولك التمرين إيه.' },
+  src: { en: 'The recordings are the deck\'s own audio, tracks 33 to 38. Nothing here is a new conversation.', ar: 'التسجيلات هي صوت العرض نفسه، من تراك 33 لـ 38. مفيش هنا محادثة جديدة.' },
+  people: {
+    Book: { en: 'The book', ar: 'الكتاب' },
+    Friend: { en: 'Friend', ar: 'الصاحب' },
+    Brooklyn: { en: 'Brooklyn', ar: 'بروكلين' },
+    Karen: { en: 'Karen', ar: 'كارين' }
+  },
+  points: [
+    { id: 'p1',
+      head: { en: 'First: the nine family words (track 33)', ar: 'الأول: كلمات العيلة التسعة (تراك 33)' },
+      body: { en: 'Nine words, one after another, in the order the book uses them: grandmother, grandfather, mother, father, aunt, uncle, brother, sister, cousin. Say each one after you hear it.', ar: 'تسع كلمات ورا بعض بالترتيب اللي الكتاب بيستخدمه. قول كل واحدة بعد ما تسمعها.' },
+      phrase: 'grandmother, grandfather, mother, father',
+      careful: { label: { en: 'The nine words', ar: 'الكلمات التسعة' }, audio: 'eb3s3-a2.mp3' },
+      natural: { label: { en: 'The same recording again', ar: 'نفس التسجيل تاني' }, audio: 'eb3s3-a2.mp3' },
+      where: { en: 'Exercise 1 on page 28 of your book.', ar: 'التمرين 1 في كتابك صفحة 28.' } },
+    { id: 'p2',
+      head: { en: 'The main listening: who is who? (track 34)', ar: 'الاستماع الأساسي: مين ده؟ (تراك 34)' },
+      body: { en: 'Brooklyn shows a family photo. Listen once and answer: who is in the photo, and who is not? Then listen again for each person\'s name and relation, and for what her aunt does.', ar: 'بروكلين بتوري صورة عيلة. اسمع مرة وجاوب: مين في الصورة ومين مش فيها؟ وبعدين اسمع تاني لأسماء كل واحد وصلته، وبتاعة خالتها شغلها إيه.' },
+      phrase: 'Is that your family in that picture?',
+      careful: { label: { en: 'The conversation', ar: 'المحادثة' }, audio: 'eb3s3-a1.mp3' },
+      natural: { label: { en: 'The same recording again', ar: 'نفس التسجيل تاني' }, audio: 'eb3s3-a1.mp3' },
+      where: { en: 'Exercises 1 and 2 on page 28 of your book.', ar: 'التمرين 1 و2 في كتابك صفحة 28.' } },
+    { id: 'p3',
+      head: { en: 'Then: the cell phone (track 35)', ar: 'وبعدين: الموبايل (تراك 35)' },
+      body: { en: 'Four short sentences about two phones. Listen for the two ways of saying who owns each one: his, her, and the \'s.', ar: 'أربع جمل قصيرة عن موبايلين. اسمع الطريقتين لقول مين صاحب كل واحد: his و her وعلامة الملكية.' },
+      phrase: 'His phone is black.',
+      careful: { label: { en: 'The cell phone', ar: 'الموبايل' }, audio: 'eb3s3-a3.mp3' },
+      natural: { label: { en: 'The same recording again', ar: 'نفس التسجيل تاني' }, audio: 'eb3s3-a3.mp3' },
+      where: { en: 'Page 29 of your book.', ar: 'صفحة 29 من كتابك.' } },
+    { id: 'p4',
+      head: { en: 'Last: the photo questions (tracks 37 and 38)', ar: 'الأخير: أسئلة الصورة (تراك 37 و38)' },
+      body: { en: 'Someone asks Who\'s he? Who\'s she? Who are they? about a photo, and gets short answers with ages. Listen for the ages: six, ten, seventy-six.', ar: 'حد بيسأل Who\'s he? و Who\'s she? و Who are they? عن صورة، وبياخد إجابات قصيرة فيها أعمار. اسمع الأعمار: ستة وعشرة وستة وسبعين.' },
+      phrase: 'Who\'s he? He\'s my dad.',
+      careful: { label: { en: 'The photo questions', ar: 'أسئلة الصورة' }, audio: 'eb3s3-a4.mp3' },
+      natural: { label: { en: 'The same recording again', ar: 'نفس التسجيل تاني' }, audio: 'eb3s3-a4.mp3' },
+      where: { en: 'Page 30 of your book.', ar: 'صفحة 30 من كتابك.' } }
+  ],
+  dlg: {
+    audio: 'eb3s3-a1.mp3',
+    note: { en: 'The recording starts with the book\'s instruction, then Brooklyn and a friend talk about a photo. The friend is not named in the recording, so she is Friend here.', ar: 'التسجيل بيبدأ بتعليمات الكتاب، وبعدها بروكلين وصاحبتها بيتكلموا عن صورة. الصاحبة مش متسمية في التسجيل، فبنقول هنا Friend.' },
+    lines: [
+      { id: 'l01', who: 'Book', text: 'Track 34. Unit 2. Listening. Exercises 1 and 2.',
+        tip: { en: 'The book\'s instruction, read aloud, before the conversation starts.', ar: 'تعليمات الكتاب بصوت عالي قبل ما المحادثة تبدأ.' } },
+      { id: 'l02', who: 'Friend', text: 'Hey, Brooklyn.',
+        tip: { en: 'Friendly and quick.', ar: 'ودودة وسريعة.' } },
+      { id: 'l03', who: 'Brooklyn', text: 'Oh, hi.',
+        tip: { en: 'Short, warm.', ar: 'قصيرة ودافية.' } },
+      { id: 'l04', who: 'Friend', text: 'Is that your family in that picture?',
+        tip: { en: 'A yes or no question: voice up at the end.', ar: 'سؤال نعم أو لا: ارفع صوتك في الآخر.' } },
+      { id: 'l05', who: 'Brooklyn', text: 'Yes, look. They\'re my brother and sister. My brother is Lucas, and my sister is Mary.',
+        tip: { en: 'Two names, both clear. they\'re runs together.', ar: 'اسمين، والاتنين واضحين. they\'re متصلة.' } },
+      { id: 'l06', who: 'Brooklyn', text: 'He\'s my father, Sam.',
+        tip: { en: 'The name falls at the end.', ar: 'الاسم ينزل في الآخر.' } },
+      { id: 'l07', who: 'Friend', text: 'Uh-huh. Where\'s your mother in the picture?',
+        tip: { en: 'where carries the question: voice up.', ar: 'where هي السؤال: ارفع صوتك.' } },
+      { id: 'l08', who: 'Brooklyn', text: 'My mother isn\'t in the picture. But her sister, my aunt Liz, is here.',
+        tip: { en: 'isn\'t is the negative of is; her sister, my aunt Liz is an aside.', ar: 'isn\'t نفي is، و her sister, my aunt Liz جملة اعتراضية.' } },
+      { id: 'l09', who: 'Brooklyn', text: 'Liz is very cool. She\'s a singer in a band.',
+        tip: { en: 'very cool with the stress on cool.', ar: 'very cool والنبر على cool.' } },
+      { id: 'l10', who: 'Brooklyn', text: 'My family and I are big fans of her band.',
+        tip: { en: 'My family and I are: are, not is, because there are two subjects.', ar: 'My family and I are: بنقول are لأن الفاعل اتنين.' } }
+    ]
+  },
+  qs: [
+    { id: 'q1', item: 'family',
+      q: { en: 'What does the friend ask about at the start?', ar: 'الصاحبة بتسأل عن إيه في الأول؟' },
+      o: ['The family in the picture', 'Brooklyn\'s school', 'The weather'], a: 0,
+      why: { en: 'She asks: Is that your family in that picture?', ar: 'بتسأل: Is that your family in that picture?' } },
+    { id: 'q2', item: 'family',
+      q: { en: 'Who are the brother and sister?', ar: 'مين الأخ والأخت؟' },
+      o: ['Lucas and Mary', 'Sam and Liz', 'Nick and Alicia'], a: 0,
+      why: { en: 'Brooklyn says: My brother is Lucas, and my sister is Mary.', ar: 'بروكلين بتقول: My brother is Lucas, and my sister is Mary.' } },
+    { id: 'q3', item: 'family',
+      q: { en: 'Who is Sam?', ar: 'مين سام؟' },
+      o: ['Her father', 'Her brother', 'Her uncle'], a: 0,
+      why: { en: 'She says: He\'s my father, Sam.', ar: 'بتقول: He\'s my father, Sam.' } },
+    { id: 'q4', item: 'family',
+      q: { en: 'Where is her mother?', ar: 'فين أمها؟' },
+      o: ['She is not in the picture', 'She is next to her father', 'She is in the car'], a: 0,
+      why: { en: 'She says: My mother isn\'t in the picture.', ar: 'بتقول: My mother isn\'t in the picture.' } },
+    { id: 'q5', item: 'family',
+      q: { en: 'Who is Liz?', ar: 'مين ليز؟' },
+      o: ['Her aunt, her mother\'s sister', 'Her sister', 'Her cousin'], a: 0,
+      why: { en: 'She says: her sister, my aunt Liz.', ar: 'بتقول: her sister, my aunt Liz.' } },
+    { id: 'q6', item: 'family',
+      q: { en: 'What does Liz do?', ar: 'ليز بتشتغل إيه؟' },
+      o: ['She is a singer in a band', 'She is a teacher', 'She is a doctor'], a: 0,
+      why: { en: 'She says: She\'s a singer in a band.', ar: 'بتقول: She\'s a singer in a band.' } },
+    { id: 'q7', item: 'cell phone',
+      q: { en: 'Whose phone is black?', ar: 'موبايل مين الأسود؟' },
+      o: ['Nick\'s', 'Alicia\'s', 'Karen\'s'], a: 0,
+      why: { en: 'The recording says: No, Nick\'s phone isn\'t purple. His phone is black.', ar: 'التسجيل بيقول: Nick\'s phone isn\'t purple. His phone is black.' } },
+    { id: 'q8', item: 'cell phone',
+      q: { en: 'Whose phone is purple?', ar: 'موبايل مين البنفسجي؟' },
+      o: ['Alicia\'s', 'Nick\'s', 'Her brother\'s'], a: 0,
+      why: { en: 'It\'s Alicia\'s. Her phone is purple.', ar: 'It\'s Alicia\'s. Her phone is purple.' } },
+    { id: 'q9', item: 'photo',
+      q: { en: 'How old is Sophia?', ar: 'صوفيا عندها كام سنة؟' },
+      o: ['Six', 'Ten', 'Sixteen'], a: 0,
+      why: { en: 'Sophia\'s six and Emma\'s ten.', ar: 'Sophia عندها ستة و Emma عشرة.' } },
+    { id: 'q10', item: 'photo',
+      q: { en: 'How old is Emma?', ar: 'إيما عندها كام سنة؟' },
+      o: ['Ten', 'Six', 'Seventy-six'], a: 0,
+      why: { en: 'Emma\'s ten.', ar: 'Emma عندها عشرة.' } },
+    { id: 'q11', item: 'photo',
+      q: { en: 'How old is the grandma?', ar: 'الجدة عندها كام سنة؟' },
+      o: ['76', '67', '66'], a: 0,
+      why: { en: 'She says: She\'s 76. She\'s great.', ar: 'بتقول: She\'s 76.' } },
+    { id: 'q12', item: 'photo',
+      q: { en: 'Are the grandma and grandpa in the photo?', ar: 'الجد والجدة في الصورة؟' },
+      o: ['Yes, they are', 'No, they are not', 'Only the grandma'], a: 0,
+      why: { en: 'The answer is: Yes, they are. My grandma and grandpa are great.', ar: 'الإجابة: Yes, they are.' } }
+  ]
+};
+
+/* ---------- 4. READING (written for this session, from the deck's own language) ---------- */
+window.READING = {
+  pass: 0.6,
+  title: { en: 'Brooklyn\'s photo', ar: 'صورة بروكلين' },
+  text: [
+    'Brooklyn has a big photo on her phone. Her friend asks: Is that your family in that picture? Yes, she says. Look. They are my brother and sister. My brother is Lucas and my sister is Mary. He is my father, Sam.',
+    'Where is your mother? her friend asks. My mother is not in the picture, Brooklyn says. But her sister, my aunt Liz, is here. Liz is very cool. She is a singer in a band, and my family and I are big fans of her band.',
+    'In another photo there are four people: my grandma, my grandpa, my sister Sophia and my sister Emma. Sophia is six and Emma is ten. My grandma is seventy-six and she is great. My grandpa is a teacher. Their house is near the school, and we go there every Friday.'
+  ],
+  qs: [
+    { id: 'r1', q: 'Who is in the first photo?',
+      o: ['Her brother, her sister and her father', 'Her mother and her aunt', 'Her grandparents'], a: 0,
+      why: { en: 'The text names Lucas, Mary and Sam.', ar: 'النص بيسمي لوكاس وماري وسام.' } },
+    { id: 'r2', q: 'Why is her mother not in the photo?',
+      o: ['Because she is not in the picture, as Brooklyn says', 'Because she is a singer', 'Because she is at school'], a: 0,
+      why: { en: 'Brooklyn only says her mother is not in the picture.', ar: 'بروكلين بتقول بس إن أمها مش في الصورة.' } },
+    { id: 'r3', q: 'What is Liz\'s job?',
+      o: ['A singer', 'A teacher', 'A student'], a: 0,
+      why: { en: 'She is a singer in a band.', ar: 'هي مغنية في فرقة.' } },
+    { id: 'r4', q: 'How old is Emma?',
+      o: ['Ten', 'Six', 'Seventy-six'], a: 0,
+      why: { en: 'Sophia is six and Emma is ten.', ar: 'صوفيا ستة وإيما عشرة.' } },
+    { id: 'r5', q: 'Who is a teacher?',
+      o: ['Her grandpa', 'Her father', 'Her aunt'], a: 0,
+      why: { en: 'The text says: My grandpa is a teacher.', ar: 'النص بيقول: My grandpa is a teacher.' } },
+    { id: 'r6', q: 'When do they go to their grandparents\' house?',
+      o: ['Every Friday', 'Every Sunday', 'Every day'], a: 0,
+      why: { en: 'The text says they go there every Friday.', ar: 'النص بيقول بيروحوا كل جمعة.' } }
+  ],
+  personal: {
+    q: { en: 'Describe your own family photo in four sentences: who is in it, and what they are like.', ar: 'اوصف صورة عيلتك في أربع جمل: مين فيها، وشبه إيه.' },
+    help: [
+      { en: 'Start with: This is my family photo.', ar: 'ابدأ بـ: This is my family photo.' },
+      { en: 'Use his, her and their: Her name is … His name is …', ar: 'استخدم his و her و their: Her name is … His name is …' },
+      { en: 'Say the ages: She is … years old.', ar: 'قول الأعمار: She is … years old.' }
+    ]
+  }
+};
+
+/* ---------- 5. WRITING ---------- */
+window.WRITING = {
+  sentences: 5, minWords: 40, needPhrases: 2,
+  prompt: { en: 'Write four or five sentences about your family, for your teacher. Start with "Hello! This is my family."', ar: 'اكتب أربع أو خمس جمل عن عيلتك لمدرسك. ابدأ بـ Hello! This is my family.' },
+  help: [
+    { en: 'Say who is in the family: There are … people in my family.', ar: 'قول مين في العيلة: There are … people in my family.' },
+    { en: 'Use his and her with names and ages: My mother\'s name is Mona. She is 36.', ar: 'استخدم his و her مع الأسماء والأعمار.' },
+    { en: 'Finish with one thing you do together.', ar: 'اختم بحاجة بتعملوها مع بعض.' }
+  ],
+  starters: ['Hello! This is my family.', 'There are … people in my family.', 'My mother\'s name is …', 'She is … years old.', 'My brother\'s name is …', 'We … together.'],
+  phrases: ['my mother\'s name', 'his name', 'her name', 'years old', 'There are'],
+  model: 'Hello! This is my family. There are four people in my family: my father, my mother, my sister and me. My mother\'s name is Mona. She is 36 years old. My sister\'s name is Nour and she is ten. We have dinner together every night.'
+};
+
+/* ---------- 6. SPEAKING ---------- */
+window.SPEAKING = {
+  minSeconds: 20, fastSeconds: 5,
+  tips: [
+    { en: 'Answer in full sentences: He\'s my father. Not just father.', ar: 'أجب بجمل كاملة: He\'s my father. مش father بس.' },
+    { en: 'Use his, her and their, and the \'s, in every answer.', ar: 'استخدم his و her و their وعلامة الملكية في كل إجابة.' },
+    { en: 'If you stop, say one more person from the photo.', ar: 'لو وقفت، قول شخص تاني من الصورة.' }
+  ],
+  qs: [
+    { id: 's1', q: 'Who is in your family photo? Say who each person is.',
+      qAr: 'مين في صورة عيلتك؟ قول كل واحد مين.',
+      use: ['This is …', 'He\'s my …', 'She\'s my …'],
+      model: 'This is my family photo. This is my father, Sam. He is fifty. This is my mother. She is forty-five. And this is my brother, Ali.',
+      modelAr: 'دي صورة عيلتي. ده أبوي سام، عمره خمسين. ودي أمي، عمرها خمسة وأربعين. وده أخويا علي.' },
+    { id: 's2', q: 'Who is your favourite person in your family, and why?',
+      qAr: 'مين أقرب واحد ليك في عيلتك، وليه؟',
+      use: ['My favourite person is …', 'Because she …'],
+      model: 'My favourite person is my aunt Liz. She is a singer in a band, and she is very cool. We listen to music together.',
+      modelAr: 'أقرب واحدة ليا خالتي ليز. هي مغنية في فرقة، وهي لطيفة جداً. بنسمع موسيقى مع بعض.' },
+    { id: 's3', q: 'Ask me three questions about my family photo.',
+      qAr: 'اسألني تلات أسئلة عن صورة عيلتي.',
+      use: ['Who\'s he?', 'Who\'s she?', 'How old is he?'],
+      model: 'Who\'s he? Who\'s she? How old is your brother?',
+      modelAr: 'مين ده؟ ومين دي؟ وأخوك عنده كام سنة؟' },
+    { id: 's4', q: 'Describe your grandparents: their names, their ages and their house.',
+      qAr: 'اوصف جدودك: أسماؤهم وأعمارهم وبيتهم.',
+      use: ['My grandma is …', 'Their house is …'],
+      model: 'My grandma is seventy-six. My grandpa is eighty. Their house is near the school, and we go there every Friday.',
+      modelAr: 'جدتي عندها ستة وسبعين، وجدي تمانين. بيتهم قريب من المدرسة، وبنروح كل جمعة.' },
+    { id: 's5', q: 'Whose phone is in your hand? Describe it with his, her or their.',
+      qAr: 'موبايل مين اللي في إيدك؟ اوصفه بـ his أو her أو their.',
+      use: ['It\'s my …\'s phone.', 'His phone is …', 'Her phone is …'],
+      model: 'It\'s my sister\'s phone. Her phone is purple, and it is very small.',
+      modelAr: 'ده موبايل أختي. موبايلها بنفسجي وصغير جداً.' },
+    { id: 's6', q: 'Tell me about a family you know with a brother and a sister. How old are they?',
+      qAr: 'احكيلي عن عيلة تعرفها فيها أخ وأخت. عندهم كام سنة؟',
+      use: ['He is … years old.', 'She is … years old.'],
+      model: 'My cousins are Sophia and Emma. Sophia is six and Emma is ten. Their brother Lucas is fifteen.',
+      modelAr: 'ولاد خالتي صوفيا وإيما. صوفيا ست سنين وإيما عشر سنين. وأخوهم لوكاس عنده خمستاشر.' }
+  ]
+};
+
+/* ---------- 7. SHADOWING ---------- */
+/* Every line is a sentence from the deck's own recordings: track 34 (the photo conversation), track 35
+   (the cell phone), track 37 and track 38 (the photo questions). */
+window.SHADOW = {
+  minTakes: 1,
+  audio: 'eb3s3-a1.mp3',
+  lines: [
+    { id: 's01', who: 'Friend', text: 'Is that your family in that picture?',
+      ar: 'دي عيلتك في الصورة دي؟',
+      tip: { en: 'A yes or no question: voice up at the end.', ar: 'سؤال نعم أو لا: ارفع صوتك في الآخر.' } },
+    { id: 's02', who: 'Brooklyn', text: 'They\'re my brother and sister.',
+      ar: 'دول أخويا وأختي.',
+      tip: { en: 'They\'re runs together as one word.', ar: 'they\'re تتكلم كلمة واحدة.' } },
+    { id: 's03', who: 'Brooklyn', text: 'My mother isn\'t in the picture.',
+      ar: 'أمي مش في الصورة.',
+      tip: { en: 'isn\'t carries the stress; picture falls.', ar: 'isn\'t عليها النبر، و picture تنزل.' } },
+    { id: 's04', who: 'Brooklyn', text: 'She\'s a singer in a band.',
+      ar: 'هي مغنية في فرقة.',
+      tip: { en: 'singer, then a band: the new information is at the end.', ar: 'singer وبعدها a band: المعلومة الجديدة في الآخر.' } },
+    { id: 's05', who: 'Karen', text: 'His phone is black.',
+      ar: 'موبايله أسود.',
+      tip: { en: 'Flat, with black as the strong word.', ar: 'مسطحة، و black هي الكلمة القوية.' } },
+    { id: 's06', who: 'Karen', text: 'Her phone is purple.',
+      ar: 'موبايلها بنفسجي.',
+      tip: { en: 'The same shape as the line before: her, phone, purple.', ar: 'نفس شكل السطر اللي قبله.' } },
+    { id: 's07', who: 'Friend', text: 'Who\'s he?',
+      ar: 'مين ده؟',
+      tip: { en: 'Two words, voice up. Who\'s is one sound.', ar: 'كلمتين، والصوت يرتفع. who\'s صوت واحد.' } },
+    { id: 's08', who: 'Brooklyn', text: 'He\'s my dad.',
+      ar: 'ده بابا.',
+      tip: { en: 'Short and warm; dad falls.', ar: 'قصيرة ودافية، و dad تنزل.' } }
+  ],
+  src: { en: 'Lines from the recordings you heard in Listening: track 34, track 35, track 37 and track 38, in the order they are spoken. The deck has no pause between some turns, so the model for each line is the device voice until the line has its own time in the file; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيلات اللي سمعتها في الاستماع: تراك 34 و35 و37 و38، بالترتيب. التسجيل مفيهوش وقفة بين بعض الأدوار، فالموديل بصوت الجهاز لحد ما يكون للسطر وقته في الملف؛ والتسجيل كله بيتشغل فوق.' }
+};
+
+/* ---------- 8. PREPARATION FOR SESSION 4 ---------- */
+/* EB3 Session 4 is Review A plus writing a description of a family: school subjects, adjectives,
+   nationalities, be in the affirmative and negative, questions and short answers, question words,
+   possessive adjectives, and the writing task on page 102. */
+window.PREP = {
+  next: 4,
+  vocab: [
+    { en: 'maths', ar: 'رياضيات', pct: 100, ex: 'My favourite subject is maths.', src: 'deck' },
+    { en: 'science', ar: 'علوم', pct: 90, ex: 'We have science on Monday.', src: 'deck' },
+    { en: 'history', ar: 'تاريخ', pct: 80, ex: 'History is interesting.', src: 'deck' },
+    { en: 'art', ar: 'فنون', pct: 70, ex: 'I like art, but I cannot draw.', src: 'deck' },
+    { en: 'friendly', ar: 'ودود', pct: 60, ex: 'My cousin is very friendly.', src: 'deck' },
+    { en: 'funny', ar: 'مضحك', pct: 50, ex: 'My brother is funny.', src: 'deck' },
+    { en: 'quiet', ar: 'هادي', pct: 40, ex: 'She is quiet in class.', src: 'deck' },
+    { en: 'Egyptian', ar: 'مصري', pct: 30, ex: 'My father is Egyptian.', src: 'deck' }
+  ],
+  errorNote: { en: 'A question with be puts the verb first: Is she your sister? Are they your parents? Not "She is your sister?" And the short answer repeats the subject and be: Yes, she is. / No, they are not.', ar: 'السؤال بـ be بيبدأ بالفعل: Is she your sister? و Are they your parents? ومتقولش She is your sister? والإجابة القصيرة بتعيد الفاعل و be: Yes, she is. / No, they are not.' },
+  quiz: [
+    { id: 'q1', q: 'Which is the correct question?', o: ['Is she your sister?', 'She is your sister?', 'Is your sister she?', 'Your sister is?'], a: 0,
+      why: { en: 'A be question puts is first.', ar: 'سؤال be بيبدأ بـ is.' } },
+    { id: 'q2', q: '"Are they your parents?" "No, ___."', o: ['they are not', 'they not', 'they isn\'t', 'not they'], a: 0,
+      why: { en: 'The short answer repeats they and are.', ar: 'الإجابة القصيرة بتعيد they و are.' } },
+    { id: 'q3', q: '___ is your favourite subject?', o: ['What', 'Who', 'Where', 'Whose'], a: 0,
+      why: { en: 'A subject is a thing, so What.', ar: 'المادة حاجة، فبنقول What.' } },
+    { id: 'q4', q: 'Which word describes a person?', o: ['friendly', 'maths', 'history', 'science'], a: 0,
+      why: { en: 'Friendly describes a person; the others are school subjects.', ar: 'friendly بتوصف شخص، والباقي مواد.' } }
+  ],
+  pass: 0.75,
+  readingTitle: { en: 'Read again: the family description', ar: 'اقرأ تاني: وصف العيلة' },
+  dialogue: [
+    { who: 'Camila', text: 'In Session 4 you read a description of a family and write your own. Before the class, read the model on page 102 of your book and underline every his, her, their and every \'s you find.' }
+  ],
+  readQ: { q: 'In a description of a family, which sentence is correct?',
+    o: ['My mother\'s name is Mona.', 'My mother name is Mona.', 'The name of my mother is Mona\'s.', 'My mothers name is Mona.'], a: 0,
+    why: { en: 'The owner takes \'s: my mother\'s name.', ar: 'صاحب الحاجة بياخد علامة الملكية: my mother\'s name.' } },
+  marks: ['maths', 'science', 'history', 'art', 'friendly', 'funny', 'quiet', 'Egyptian'],
+  videoQs: []
+};
