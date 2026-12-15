@@ -368,6 +368,7 @@ window.LISTEN = {
       head: { en: 'Two words can sound like one', ar: 'كلمتان قد تبدوان كلمة واحدة' },
       body: { en: 'In real speech the words do not stop. When a word ends with a consonant and the next word starts with a vowel, they join. Say pick, it, up on their own, then listen to the same three words at real speed.', ar: 'في الكلام الطبيعي لا تتوقف الكلمات. إذا انتهت كلمة بحرف ساكن وبدأت التالية بحرف متحرك فإنهما تتصلان. قل pick وit وup منفصلة، ثم استمع إلى الكلمات الثلاث نفسها بسرعة طبيعية.' },
       phrase: 'pick it up',
+      line: 'l06',
       careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'dlg-d1a.mp3' },
       natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'dlg-d1b.mp3' },
       where: { en: 'Omar says it when he asks Salma for help with the box. In the dialogue it sounds like "pi-ki-tup".', ar: 'يقولها عمر عندما يطلب من سلمى المساعدة في الصندوق. في المحادثة تُسمع مثل pi-ki-tup.' } },
@@ -375,6 +376,7 @@ window.LISTEN = {
       head: { en: '"going to" becomes "gonna"', ar: '"going to" تصبح "gonna"' },
       body: { en: 'When people speak fast, "going to" loses two sounds. Listen to the same sentence twice: once slowly, once at real speed.', ar: 'عندما يتكلم الناس بسرعة تفقد going to بعض الأصوات. استمع إلى الجملة نفسها مرتين: مرة ببطء ومرة بسرعة طبيعية.' },
       phrase: 'Are you going to help me?',
+      line: 'l14',
       careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'dlg-d2a.mp3' },
       natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'dlg-d2b.mp3' },
       where: { en: 'Omar asks this about tomorrow, and Salma answers "Tomorrow I am going to sleep". Both are "gonna" in real speech.', ar: 'يسأل عمر عن الغد، وتجيب سلمى: Tomorrow I am going to sleep. الاثنتان تُنطقان gonna في الكلام الطبيعي.' } }

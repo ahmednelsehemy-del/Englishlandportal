@@ -245,6 +245,7 @@ window.LISTEN = {
       head: { en: 'Listen for have to', ar: 'اسمع have to' },
       body: { en: 'Who must wear something, and who does not? Kyoko does not have to wear a uniform. Emre has to wear a suit and tie. Bethany needs to look good because of her boss.', ar: 'من يجب عليه أن يلبس شيئاً، ومن لا؟ كيوكو لا يجب عليها لبس زي مدرسي. إمره يجب عليه بدلة وربطة عنق. بيثاني تحتاج أن تبدو حسنة بسبب مديرها.' },
       phrase: 'I have to wear a suit and tie to work.',
+      line: 'l02',
       careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s7-media1.mp3' },
       natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s7-media1.mp3' },
       where: { en: 'Listen to the whole recording here, then read the page in your book, page 76.', ar: 'اسمع التسجيل كله هنا، ثم اقرأ الصفحة في كتابك صفحة 76.' } },

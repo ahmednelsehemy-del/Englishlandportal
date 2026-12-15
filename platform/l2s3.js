@@ -200,6 +200,7 @@ window.LISTEN = {
       head: { en: 'Listen for the two ways of asking', ar: 'اسمع طريقتَي السؤال' },
       body: { en: 'The second time, listen for Stan\'s second question: "I mean, do you go somewhere nice?" Notice how he asks the same idea twice, in two ways.', ar: 'في المرة الثانية اسمع سؤال ستان الثاني: I mean, do you go somewhere nice? لاحظ كيف يسأل الفكرة نفسها مرتين بطريقتين.' },
       phrase: 'I mean, do you go somewhere nice?',
+      line: 'l04',
       careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s3-media1.mp3' },
       natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s3-media1.mp3' },
       where: { en: 'The pairs of questions are in exercise D in your book, page 47.', ar: 'أزواج الأسئلة في التمرين D في كتابك صفحة 47.' } }
