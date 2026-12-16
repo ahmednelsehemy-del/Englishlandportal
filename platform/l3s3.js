@@ -148,6 +148,10 @@ const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, 
 const fl = (id, ctx, q, acc, why, ar) => ({ id, kind: 'fill', ctx, q, acc, why, ar });
 window.PRACTICE = {
   pass: 0.7, draw: 15,
+  gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
+  gBody: { en: 'Grammar only: a kind of and kind of like, and where the word goes in the sentence.', ar: 'قواعد بس: a kind of و kind of like، ومكان الكلمة في الجملة.' },
+  vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
+  vBody: { en: 'Words only: the dishes, the drinks and the foreign words from the recordings, with the language each one comes from.', ar: 'كلمات بس: الأطباق والمشروبات والكلمات الأجنبية من التسجيلات، ومع كل واحدة اللغة اللي جاية منها.' },
   grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12','g13','g14','g15'],
   vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12','v13','v14','v15','v16'],
   bank: [

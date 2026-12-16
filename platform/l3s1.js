@@ -124,6 +124,10 @@ window.STUDY = [
 const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, ar });
 window.PRACTICE = {
   pass: 0.7, draw: 15,
+  gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
+  gBody: { en: 'Grammar only: can and can\'t, questions with can, Let\'s for suggestions, and what can means.', ar: 'قواعد بس: can و can\'t، والأسئلة بـ can، و Let\'s للاقتراح، ومعنى can.' },
+  vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
+  vBody: { en: 'Words only: the sightseeing words from the recording, a ferry, a statue, a show, an umbrella, the weather.', ar: 'كلمات بس: كلمات السياحة من التسجيل، المعدية والتمثال والعرض والشمسية والجو.' },
   grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
   vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
   bank: [

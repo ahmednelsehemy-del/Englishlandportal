@@ -136,6 +136,10 @@ window.STUDY = [
 const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, ar });
 window.PRACTICE = {
   pass: 0.7, draw: 15,
+  gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
+  gBody: { en: 'Grammar only: can and can\'t, what you can do in a country, and the difference between the country and the language.', ar: 'قواعد بس: can و can\'t، واللي تقدر تعمله في بلد، والفرق بين البلد واللغة.' },
+  vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
+  vBody: { en: 'Words only: the countries, the languages they speak, and the international dishes from the recording.', ar: 'كلمات بس: البلاد واللغات اللي بيتكلموها والأكل العالمي من التسجيل.' },
   grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
   vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
   bank: [
