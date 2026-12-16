@@ -201,7 +201,12 @@
   const FKEY = 'el-plat-free';
   SH.freePass = () => {
     const a = auth();
-    return !!(a && a.role === 'student' && String((a.student && a.student.id) || '').trim() === FREE_ID);
+    if (!(a && a.role === 'student' && String((a.student && a.student.id) || '').trim() === FREE_ID)) return false;
+    /* the gate test: with ?gate=1 this one account is an ordinary student in whatever group and course
+       its row names, so the release gate and the order of the parts can be walked for real. The switch
+       is read from the address bar and only ever for FREE_ID, so no real student can reach it. */
+    try { if (/[?&]gate=1(&|$)/.test(location.search)) return false; } catch (e) {}
+    return true;
   };
   SH.freeView = () => {
     if (!SH.freePass()) return null;
