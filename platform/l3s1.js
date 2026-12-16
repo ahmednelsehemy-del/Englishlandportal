@@ -212,7 +212,7 @@ window.LISTEN = {
   ],
   dlg: {
     tts: true,
-    note: { en: 'Salma lives in Cairo; Tom is visiting for two days and has one free day. Nine lines.', ar: 'سلمى ساكنة في القاهرة، وتوم زائر ليومين وعنده يوم فاضي واحد. تسع سطور.' },
+    note: { en: 'Salma lives in Cairo; Tom is visiting for two days and has one free day. Ten lines.', ar: 'سلمى ساكنة في القاهرة، وتوم زائر ليومين وعنده يوم فاضي واحد. عشر سطور.' },
     lines: [
       { id: 'l01', who: 'Tom', text: 'So I have one free day. What can we do?',
         ar: 'يعني عندي يوم فاضي واحد. نعمل إيه؟',

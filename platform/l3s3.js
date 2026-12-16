@@ -253,7 +253,7 @@ window.LISTEN = {
   ],
   dlg: {
     tts: true,
-    note: { en: 'Hana and Youssef at a Friday market. Hana knows the food; Youssef does not. Ten lines.', ar: 'هنا ويوسف في سوق الجمعة. هنا تعرف الأكل ويوسف لأ. تسع سطور.' },
+    note: { en: 'Hana and Youssef at a Friday market. Hana knows the food; Youssef does not. Ten lines.', ar: 'هنا ويوسف في سوق الجمعة. هنا تعرف الأكل ويوسف لأ. عشر سطور.' },
     lines: [
       { id: 'l01', who: 'Youssef', text: 'What is that? It looks like a kind of bread.',
         ar: 'ده إيه؟ شكله نوع من العيش.',
