@@ -92,7 +92,7 @@ window.STUDY = [
 
   { id: 'words', type: 'phrases', src: 'deck',
     title: { en: 'Memories of trips: the get phrases', ar: 'ذكريات الرحلات: عبارات get' },
-    lead: { en: 'The deck matches these phrases with pictures of trips. Read each one aloud, then say a sentence with it about a trip you know.', ar: 'العرض بيوصل العبارات دي بصور رحلات. اقرا كل واحدة بصوت عالي، وبعدين قول جملة بيها عن رحلة تعرفها.' },
+    lead: { en: 'These are the trip phrases from the deck, in words. Read each one aloud, then say a sentence with it about a trip you know.', ar: 'دي عبارات الرحلات من العرض، بالكلام. اقرا كل واحدة بصوت عالي، وبعدين قول جملة بيها عن رحلة تعرفها.' },
     items: [
       { en: 'got home', ar: 'وصلت البيت', ex: 'We got home at midnight.' },
       { en: 'got sick', ar: 'مرضت', ex: 'I got sick on the second day.' },

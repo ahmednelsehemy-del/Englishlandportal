@@ -307,7 +307,7 @@ window.SPEAKING = {
   minSeconds: 12,
   fastSeconds: 5,
   qs: [
-    { id: 's1', q: 'Look at the classroom picture. How many girls are there?', use: ['There are …', 'girls'], model: 'There are four girls.' },
+    { id: 's1', q: 'In your classroom now, how many girls are there? Answer with there are.', use: ['There are …', 'girls'], model: 'There are four girls in my class.' },
     { id: 's2', q: 'How many boys are there?', use: ['There are …', 'boys'], model: 'There are three boys.' },
     { id: 's3', q: 'How many windows and how many doors are there?', use: ['There are … windows', 'There is … door'], model: 'There are two windows and there is one door.' },
     { id: 's4', q: 'What colour is his hair?', use: ['His hair is …'], model: 'His hair is brown.' },

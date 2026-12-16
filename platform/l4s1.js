@@ -31,11 +31,16 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 
 /* ---------- 1. THE LECTURE ---------- */
 window.STUDY = [
-  { id: 'warm', type: 'class', src: 'deck',
+  { id: 'warm', type: 'pics', src: 'deck-t',
     title: { en: 'Warm-up: where do people make friends?', ar: 'التحضير: الناس بتتعرف على بعض فين؟' },
-    lead: { en: 'The deck opens with four pictures and one question: what can you see in the pictures? Then it asks where people make friends, and which questions you can ask a new friend about each of these: school or work, home and family, free time, favourite things. In pairs, ask and answer, then tell the class what you found out about your partner.', ar: 'العرض بيبدأ بأربع صور وسؤال: شايف إيه في الصور؟ وبعدين بيسأل الناس بتتعرف على بعض فين، وإيه الأسئلة اللي تقدر تسألها لصاحب جديد عن كل حاجة من دول: المدرسة أو الشغل، والبيت والعيلة، ووقت الفراغ، والحاجات المفضلة. في أزواج، اسأل وجاوب، وبعدين قول للفصل عرفت إيه عن زميلك.' },
-    ask: ['What can you see in the four pictures?', 'Where do people make friends? At school or work? At home? In their free time?', 'What questions can you ask a new friend about school or work?', 'What questions can you ask about home and family?', 'What questions can you ask about free time and favourite things?'],
-    tell: ['Tell the class one new thing you learned about your partner.', 'Which question was the easiest to answer, and which was the hardest?'] },
+    lead: { en: 'The deck opens with four pictures and one question: what can you see in the pictures? Look at all four first and say what is happening in each one. Then the deck asks where people make friends, and which questions you can ask a new friend about each of these: school or work, home and family, free time, favourite things. In pairs, ask and answer, then tell the class what you found out about your partner.', ar: 'العرض بيبدأ بأربع صور وسؤال: شايف إيه في الصور؟ بص على الأربعة الأول وقول بيحصل إيه في كل واحدة. وبعدين العرض بيسأل الناس بتتعرف على بعض فين، وإيه الأسئلة اللي تقدر تسألها لصاحب جديد عن كل حاجة من دول: المدرسة أو الشغل، والبيت والعيلة، ووقت الفراغ، والحاجات المفضلة. في أزواج، اسأل وجاوب، وبعدين قول للفصل عرفت إيه عن زميلك.' },
+    figs: [
+      { img: 'img-l4s1-p1.png', cap: { en: 'Picture 1, from the deck: a woman standing beside a table where two men are talking. This is school or work.', ar: 'الصورة 1 من العرض: ست واقفة جنب ترابيزة وراجلين بيتكلموا. دي المدرسة أو الشغل.' } },
+      { img: 'img-l4s1-p2.png', cap: { en: 'Picture 2, from the deck: a family sitting together outside, a ball in front of them. This is home and family.', ar: 'الصورة 2 من العرض: عيلة قاعدين مع بعض برة، وكورة قدامهم. دي البيت والعيلة.' } },
+      { img: 'img-l4s1-p3.png', cap: { en: 'Picture 3, from the deck: two women with cups of tea in a kitchen, talking. This is free time.', ar: 'الصورة 3 من العرض: ستين بكوبايات شاي في مطبخ وبيتكلموا. ده وقت الفراغ.' } },
+      { img: 'img-l4s1-p4.png', cap: { en: 'Picture 4, from the deck: two men in a workshop, one holding a guitar. This is favourite things.', ar: 'الصورة 4 من العرض: راجلين في ورشة، واحد ماسك جيتار. دي الحاجات المفضلة.' } }
+    ],
+    note: { en: 'The four pictures from the deck, page 1.', ar: 'الصور الأربعة من العرض، صفحة 1.' } },
 
   { id: 'pics1', type: 'pics', src: 'deck',
     title: { en: 'Unit 1: Making friends', ar: 'الوحدة 1: تكوين صداقات' },

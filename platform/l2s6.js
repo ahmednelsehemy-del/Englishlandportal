@@ -52,8 +52,8 @@ window.STUDY = [
     linkLabel: { en: 'Open the game', ar: 'افتح اللعبة' } },
 
   { id: 'places', type: 'phrases', src: 'deck-t',
-    title: { en: 'Homework check: places in the picture', ar: 'مراجعة الواجب: الأماكن في الصورة' },
-    lead: { en: 'Page 54 of the workbook. Label the places in the picture, using a, an or some. These are the twelve words from the box, transcribed from the deck.', ar: 'صفحة 54 من كتاب التمارين. سمِّ الأماكن في الصورة باستخدام a أو an أو some. هذه هي الكلمات الاثنتا عشرة من الصندوق، منقولة من العرض.' },
+    title: { en: 'Homework check: places around you', ar: 'مراجعة الواجب: أماكن حوالي' },
+    lead: { en: 'Page 54 of the workbook. These are the twelve words from the box, transcribed from the deck. Say each one with a, an or some, and say what you can see in your own street.', ar: 'صفحة 54 من كتاب التمارين. دي الكلمات الاثنتا عشرة من الصندوق، منقولة من العرض. قول كل واحدة بـ a أو an أو some، وقول شايف إيه في شارعك.' },
     items: [
       { en: 'apartment buildings', ar: 'عمارات سكنية', ex: 'some apartment buildings' },
       { en: 'fast-food places', ar: 'مطاعم وجبات سريعة', ex: 'some fast-food places' },

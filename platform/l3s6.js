@@ -35,9 +35,14 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 
 /* ---------- 1. THE LECTURE ---------- */
 window.STUDY = [
-  { id: 'warm', type: 'class', src: 'deck',
+  { id: 'warm', type: 'pics', src: 'deck',
     title: { en: 'Warm-up: the firsts you remember', ar: 'التحضير: أول مرة فاكرها' },
-    lead: { en: 'The deck opens with three pictures: my first friend, my first home, my first pet. In pairs, say what you remember about each one, and then about other firsts: your first teacher, your first job, your first trip. Use the past of be: it was, they were, it was not.', ar: 'العرض بيبدأ بتلات صور: أول صاحب، وأول بيت، وأول حيوان. في أزواج، قول فاكر إيه عن كل واحدة، وبعدين عن أول مرة تانية: أول مدرس، وأول شغل، وأول سفر. واستخدم ماضي be: it was و they were و it was not.' },
+    lead: { en: 'The deck opens with three pictures, below: my first friend, my first home, my first pet. In pairs, say what you remember about each one, and then about other firsts: your first teacher, your first job, your first trip. Use the past of be: it was, they were, it was not.', ar: 'العرض بيبدأ بتلات صور: أول صاحب، وأول بيت، وأول حيوان. في أزواج، قول فاكر إيه عن كل واحدة، وبعدين عن أول مرة تانية: أول مدرس، وأول شغل، وأول سفر. واستخدم ماضي be: it was و they were و it was not.' },
+    figs: [
+      { img: 'img-l3s6-firsts.png',
+        cap: { en: 'From the deck: my first friend, my first home, my first pet, and the question under them: what do you remember about these things?', ar: 'من العرض: أول صاحب، وأول بيت، وأول حيوان، والسؤال تحتهم: فاكر إيه عن الحاجات دي؟' } }
+    ],
+    note: { en: 'Picture from the deck.', ar: 'الصورة من العرض.' },
     ask: ['What do you remember about your first friend?', 'What do you remember about your first home?', 'Did you have a pet? What was its name?', 'Who was your first English teacher?', 'What was your first job, or your first day at work?'],
     tell: ['Tell the class one thing your partner remembers.', 'Which first was the happiest, and which was the hardest?'] },
 

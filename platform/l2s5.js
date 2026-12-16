@@ -139,7 +139,7 @@ window.STUDY = [
 
   { id: 'discuss', type: 'class', src: 'auth',
     title: { en: 'In class: discuss with a partner', ar: 'في الحصة: ناقش مع زميلك' },
-    lead: { en: 'You will do this in pairs in the live session. Read the questions now so you are ready. The deck gives a picture of the questions for this slide, but the picture is the one from Session 4, about neighborhoods, so the questions here are written for this session.', ar: 'ستفعل هذا في أزواج في الحصة. اقرأ الأسئلة الآن لتكون مستعداً. العرض يضع صورة لأسئلة هذه الشريحة، لكن الصورة هي صورة الجلسة 4 عن الأحياء، لذلك الأسئلة هنا مكتوبة لهذه الجلسة.' },
+    lead: { en: 'You will do this in pairs in the live session. Read the questions now so you are ready. These questions are written for this session, on the language it has just practised.', ar: 'ستفعل هذا في أزواج في الحصة. اقرأ الأسئلة الآن لتكون مستعداً. الأسئلة دي مكتوبة للجلسة دي، على اللغة اللي اتدربت عليها للتو.' },
     ask: [
       'What time do you usually wake up?',
       'Are you a morning person or a night owl?',
