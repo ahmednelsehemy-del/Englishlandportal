@@ -109,6 +109,7 @@
     'adult:4-3': { state: 'built', key: 'l4s3', title: { en: 'Compliments, and saying no nicely', ar: 'المجاملة، والرفض بلطف' } },
     'adult:4-5': { state: 'built', key: 'l4s5', title: { en: 'Healthy living, and unhealthy habits', ar: 'حياة صحية، وعادات مش صحية' } },
     'adult:4-6': { state: 'built', key: 'l4s6', title: { en: 'Really? How come? Keeping a conversation going', ar: 'بجد؟ إزاي كده؟ إزاي تخلي الكلام ماشي' } },
+    'adult:4-7': { state: 'built', key: 'l4s7', title: { en: 'Birthdays: what are you going to do?', ar: 'أعياد الميلاد: هتعمل إيه؟' } },
     'adult:8-1': { state: 'built', key: 'l8s1', title: { en: 'Life in 2050: what will the future look like?', ar: 'الحياة في 2050: المستقبل هيبقى شكله إيه؟' } },
     /* EB2 has its own material, not Level 2's: its first session is built from the EB2 Session1 deck. */
     'prep:2-1': { state: 'built', key: 'eb2s1', title: { en: 'Welcome: you, your class and your numbers', ar: 'أهلاً بيك: أنت وفصلك والأرقام' } },
