@@ -151,11 +151,11 @@ window.STUDY = [
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Workbook pages 10 and 11, the pages for this lesson.', ar: 'كتاب التمارين صفحتين 10 و11، صفحات الدرس ده.' },
+        { en: 'Words: every word in the words part, each one in a sentence about your free time.', ar: 'كلمات: كل كلمة في جزء الكلمات، وكل واحدة في جملة عن وقت فراغك.' },
         { en: 'Write the eight tips in your own words, one line each.', ar: 'اكتب التمانين نصيحة بكلامك، سطر لكل واحدة.' }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
-        { en: 'Workbook pages 14 and 15.', ar: 'كتاب التمارين صفحتين 14 و15.' },
+        { en: 'Reading: the passage in the reading part again, and its questions.', ar: 'قراءة: القطعة في جزء القراءة تاني، وأسئلتها.' },
         { en: 'Write a paragraph about your interests, and be ready to give a presentation about them.', ar: 'اكتب فقرة عن اهتماماتك، وكن مستعد تعمل عرض عنها.' },
         { en: 'Shadowing: the daily schedule page on esl-lab.', ar: 'التقليد الصوتي: صفحة الجدول اليومي على esl-lab.' }
       ] }

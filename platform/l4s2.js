@@ -137,7 +137,7 @@ window.STUDY = [
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Workbook pages 4 and 5, the pages for Unit 1 Lesson C.', ar: 'كتاب التمارين صفحتين 4 و5، صفحات الوحدة 1 الدرس C.' },
+        { en: 'Listening: the recording in the listening part again, and answer its questions without the transcript.', ar: 'استماع: التسجيل في جزء الاستماع تاني، وجاوب أسئلته من غير النص.' },
         { en: 'Listen to the page 6 recording again and write the six topics Eve and Chris talked about.', ar: 'اسمع تسجيل صفحة 6 تاني واكتب الست مواضيع اللي إيف وكريس اتكلموا فيها.' }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [

@@ -160,11 +160,11 @@ window.STUDY = [
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Workbook pages 68, 69 and 70.', ar: 'كتاب التمارين صفحات 68 و69 و70.' },
+        { en: 'Listening: the recording in the listening part again, and answer its questions without the transcript.', ar: 'استماع: التسجيل في جزء الاستماع تاني، وجاوب أسئلته من غير النص.' },
         { en: 'Listen to the recording on page 99 again and repeat the six sentences out loud.', ar: 'اسمع تسجيل صفحة 99 تاني وكرر الست جمل بصوت عالي.' }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
-        { en: 'Workbook pages 71, 72 and 73.', ar: 'كتاب التمارين صفحات 71 و72 و73.' },
+        { en: 'Reading: the passage in the reading part again, and its questions.', ar: 'قراءة: القطعة في جزء القراءة تاني، وأسئلتها.' },
         { en: 'Shadowing task: the camping gear conversation on esl-lab.', ar: 'مهمة التقليد الصوتي: محادثة أدوات التخييم على esl-lab.', link: 'https://www.esl-lab.com/easy/camping-gear/', linkLabel: { en: 'Open the conversation', ar: 'افتح المحادثة' } }
       ] }
     ] }

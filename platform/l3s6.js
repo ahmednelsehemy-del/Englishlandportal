@@ -57,10 +57,10 @@ window.STUDY = [
 
   { id: 'pics2', type: 'pics', src: 'deck-t',
     title: { en: 'Jenna\'s week, in the past', ar: 'أسبوع جينا في الماضي' },
-    lead: { en: 'The workbook page from the deck. Eight pairs of sentences about Jenna\'s week, and in each pair one sentence is positive and one is negative. This is the past with did not: she saw a movie, she didn\'t see a play.', ar: 'صفحة كتاب التمارين من العرض. تمانية أزواج من الجمل عن أسبوع جينا، وفي كل زوج جملة مثبتة وجملة منفية. ده الماضي بـ did not: she saw a movie و she didn\'t see a play.' },
+    lead: { en: 'The page from the deck. Eight pairs of sentences about Jenna\'s week, and in each pair one sentence is positive and one is negative. This is the past with did not: she saw a movie, she didn\'t see a play.', ar: 'الصفحة من العرض. تمانية أزواج من الجمل عن أسبوع جينا، وفي كل زوج جملة مثبتة وجملة منفية. ده الماضي بـ did not: she saw a movie و she didn\'t see a play.' },
     figs: [
       { img: 'img-l3s6-planner.png',
-        cap: { en: 'Workbook page 68 from the deck: complete the sentences about Jenna with the simple past of buy, do, go, have, make, read, see and write.', ar: 'صفحة 68 من كتاب التمارين في العرض: كمل الجمل عن جينا بالماضي البسيط لـ buy و do و go و have و make و read و see و write.' } }
+        cap: { en: 'Page 68 from the deck: complete the sentences about Jenna with the simple past of buy, do, go, have, make, read, see and write.', ar: 'صفحة 68 من العرض: كمل الجمل عن جينا بالماضي البسيط لـ buy و do و go و have و make و read و see و write.' } }
     ],
     note: { en: 'Picture from the deck.', ar: 'الصورة من العرض.' } },
 
@@ -152,7 +152,7 @@ window.STUDY = [
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Workbook page 68 again, then the workbook pages for Unit 11 Lesson A.', ar: 'صفحة 68 من كتاب التمارين تاني، وبعدها صفحات الوحدة 11 الدرس A.' },
+        { en: 'Speaking: the speaking questions again, this time about your first job or your first trip.', ar: 'تحدث: أسئلة التحدث تاني، والمرة دي عن أول شغل أو أول سفر ليك.' },
         { en: 'Listen to the page 108 recording again and answer the two questions the book asks: why was Ryan scared, and why was Melissa nervous?', ar: 'اسمع تسجيل صفحة 108 تاني وجاوب السؤالين اللي الكتاب بيسألهم: ليه ريان كان خايف، وليه ميليسا كانت متوترة؟' }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
@@ -454,7 +454,7 @@ window.SHADOW = {
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 7 ---------- */
-/* Session 7 of Level 3 is the workbook pages 75 to 77 on vacations: the questions about a trip, and the
+/* Session 7 of Level 3 is the deck's pages 75 to 77 on vacations: the questions about a trip, and the
    memories of trips with get. Read from the Level 3 Session 7 deck. */
 window.PREP = {
   next: 7,
@@ -482,7 +482,7 @@ window.PREP = {
   pass: 0.75,
   readingTitle: { en: 'Listen again: the questions about a trip', ar: 'اسمع تاني: أسئلة الرحلة' },
   dialogue: [
-    { who: 'The book', text: 'In Session 7 you work on the workbook pages 75 to 77 about vacations. You ask and answer four questions about a trip: Where did you go exactly? What was the weather like? What did you do there? How long were you there? Then you match the memories of trips with get: got home, got sick, went to bed, got a gift, went hiking, went biking, got scared, went skiing, went camping, got married, went swimming, got an autograph. Before the class, say these two out loud: Where did you go exactly? and What was the weather like?' }
+    { who: 'The book', text: 'In Session 7 you talk about vacations, from the deck pages 75 to 77. You ask and answer four questions about a trip: Where did you go exactly? What was the weather like? What did you do there? How long were you there? Then you match the memories of trips with get: got home, got sick, went to bed, got a gift, went hiking, went biking, got scared, went skiing, went camping, got married, went swimming, got an autograph. Before the class, say these two out loud: Where did you go exactly? and What was the weather like?' }
   ],
   readQ: { q: '"Where did you go?" Which answer fits?',
     o: ['We went to Hawaii.', 'It was hot.', 'For two weeks.', 'We went swimming.'], a: 0,

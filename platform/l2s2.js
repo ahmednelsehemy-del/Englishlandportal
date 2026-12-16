@@ -113,11 +113,11 @@ window.STUDY = [
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Workbook pages 44 and 45.', ar: 'كتاب التمارين صفحة 44 و45.' },
+        { en: 'Grammar: every question in the grammar part again, and say why each answer is right.', ar: 'قواعد: كل سؤال في جزء القواعد تاني، وقول ليه كل إجابة صح.' },
         { en: 'Watch this video about frequency adverbs.', ar: 'شاهد هذا الفيديو عن ظروف التكرار.', link: 'https://www.youtube.com/watch?v=SqfhrDUUqWU&t=137s', linkLabel: { en: 'Open the video', ar: 'افتح الفيديو' } }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
-        { en: 'Workbook pages 46 and 47.', ar: 'كتاب التمارين صفحة 46 و47.' },
+        { en: 'Words: every word in the words part, each one in a sentence about what you watch on TV.', ar: 'كلمات: كل كلمة في جزء الكلمات، وكل واحدة في جملة عن اللي بتتفرج عليه في التلفزيون.' },
         { en: 'Prepare a presentation about your favorite TV shows.', ar: 'حضّر عرضاً عن برامجك المفضلة.' },
         { en: 'Shadowing: listen again and speak with the recording.', ar: 'التظليل الصوتي: اسمع مرة أخرى وتحدث مع التسجيل.' }
       ] }

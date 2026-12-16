@@ -53,7 +53,7 @@ window.STUDY = [
 
   { id: 'places', type: 'phrases', src: 'deck-t',
     title: { en: 'Homework check: places around you', ar: 'مراجعة الواجب: أماكن حوالي' },
-    lead: { en: 'Page 54 of the workbook. These are the twelve words from the box, transcribed from the deck. Say each one with a, an or some, and say what you can see in your own street.', ar: 'صفحة 54 من كتاب التمارين. دي الكلمات الاثنتا عشرة من الصندوق، منقولة من العرض. قول كل واحدة بـ a أو an أو some، وقول شايف إيه في شارعك.' },
+    lead: { en: 'Page 54 of the book, from the deck. These are the twelve words from the box, transcribed from the deck. Say each one with a, an or some, and say what you can see in your own street.', ar: 'صفحة 54 من الكتاب، من العرض. دي الكلمات الاثنتا عشرة من الصندوق، منقولة من العرض. قول كل واحدة بـ a أو an أو some، وقول شايف إيه في شارعك.' },
     items: [
       { en: 'apartment buildings', ar: 'عمارات سكنية', ex: 'some apartment buildings' },
       { en: 'fast-food places', ar: 'مطاعم وجبات سريعة', ex: 'some fast-food places' },
@@ -166,7 +166,7 @@ window.STUDY = [
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Workbook pages 60, 61, 62 and 63.', ar: 'كتاب التمارين الصفحات 60 و61 و62 و63.' },
+        { en: 'Words: every word in the words part, say each one with a, an or some.', ar: 'كلمات: كل كلمة في جزء الكلمات، قول كل واحدة بـ a أو an أو some.' },
         { en: 'Watch this video about the present continuous.', ar: 'شاهد هذا الفيديو عن المضارع المستمر.', link: 'https://www.youtube.com/watch?v=rFdhrR6Dpco', linkLabel: { en: 'Open the video', ar: 'افتح الفيديو' } }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [

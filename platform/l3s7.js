@@ -2,8 +2,8 @@
 window.SESSION_KEY = 'l3s7';
 window.SESSION_LEVEL = 3;
 window.SESSION_N = 7;
-/* English Land, Level 3, Session 7. Unit 11: Looking back, Lesson B: Vacations, from the workbook pages
-   75 to 77 in the deck. The deck carries no recording of its own for this session, so the lecture has no
+/* English Land, Level 3, Session 7. Unit 11: Looking back, Lesson B: Vacations, from the deck's pages
+   75 to 77. The deck carries no recording of its own for this session, so the lecture has no
    clip card and the shadowing stage uses the device voice.
    src: "deck" = from Session7-lvl3.pptx, "deck-t" = transcribed from a picture in the deck,
         "auth" = written for this session. */
@@ -88,7 +88,7 @@ window.STUDY = [
       { en: 'get in the past is got: got home, got sick, got lost, got married, got a gift.', ar: 'get في الماضي got: got home و got sick و got lost و got married و got a gift.' },
       { en: 'was for I, he, she and it; were for you, we and they.', ar: 'was مع I و he و she و it، و were مع you و we و they.' }
     ],
-    noteSrc: { en: 'The questions are the deck\'s own, workbook pages 76 and 77. The explanations are written for this session.', ar: 'الأسئلة من العرض نفسه، صفحتا 76 و77 من كتاب التمارين. والشرح مكتوب للجلسة دي.' } },
+    noteSrc: { en: 'The questions are the deck\'s own, pages 76 and 77. The explanations are written for this session.', ar: 'الأسئلة من العرض نفسه، صفحتا 76 و77. والشرح مكتوب للجلسة دي.' } },
 
   { id: 'words', type: 'phrases', src: 'deck',
     title: { en: 'Memories of trips: the get phrases', ar: 'ذكريات الرحلات: عبارات get' },
@@ -118,7 +118,7 @@ window.STUDY = [
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Workbook pages 75, 76 and 77: the vocabulary sentences, the was and were conversation, and the four questions.', ar: 'كتاب التمارين صفحات 75 و76 و77: جمل المفردات، ومحادثة was و were، والأربع أسئلة.' },
+        { en: 'Words: every word in the words part, each one in a sentence about a trip.', ar: 'كلمات: كل كلمة في جزء الكلمات، وكل واحدة في جملة عن رحلة.' },
         { en: 'Say the four questions out loud ten times: where did you go, who did you go with, what did you do, what was the weather like.', ar: 'قول الأربع أسئلة بصوت عالي عشر مرات.' }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [

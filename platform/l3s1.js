@@ -94,11 +94,11 @@ window.STUDY = [
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Workbook pages 58, 59, 60 and 61.', ar: 'كتاب التمارين صفحات 58 و59 و60 و61.' },
+        { en: 'Grammar: every question in the grammar part again, and say the rule behind each answer.', ar: 'قواعد: كل سؤال في جزء القواعد تاني، وقول القاعدة اللي ورا كل إجابة.' },
         { en: 'Shadowing task: listen again and speak with the recording, on this page.', ar: 'مهمة التقليد الصوتي: اسمع تاني واتكلم مع التسجيل على الصفحة دي.' }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
-        { en: 'Workbook pages 62, 63, 64 and 65.', ar: 'كتاب التمارين صفحات 62 و63 و64 و65.' },
+        { en: 'Writing: your paragraph about a rainy day again, and add one thing you can do in the evening.', ar: 'كتابة: فقرتك عن اليوم المطير تاني، وزوّد حاجة واحدة تقدر تعملها بالليل.' },
         { en: 'Watch this video about New York city and write the script.', ar: 'شاهد الفيديو ده عن مدينة نيويورك واكتب النص.', link: 'https://www.youtube.com/watch?v=ljEP_ywBm7I', linkLabel: { en: 'Open the video', ar: 'افتح الفيديو' } }
       ] }
     ] },

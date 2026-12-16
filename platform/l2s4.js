@@ -118,7 +118,7 @@ window.STUDY = [
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Workbook pages 52 and 53.', ar: 'كتاب التمارين صفحتا 52 و53.' },
+        { en: 'Grammar: every question in the grammar part again: there is and there are.', ar: 'قواعد: كل سؤال في جزء القواعد تاني: there is و there are.' },
         { en: 'Watch this video about there\'s and there are.', ar: 'شاهد هذا الفيديو عن there\'s وthere are.', link: 'https://www.youtube.com/watch?v=eho1gm_rekU', linkLabel: { en: 'Open the video', ar: 'افتح الفيديو' } }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [

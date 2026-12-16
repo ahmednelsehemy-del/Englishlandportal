@@ -154,7 +154,7 @@ window.STUDY = [
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Workbook pages 54, 55, 56 and 57.', ar: 'كتاب التمارين الصفحات 54 و55 و56 و57.' },
+        { en: 'Listening: the recording in the listening part again, and answer its questions without the transcript.', ar: 'استماع: التسجيل في جزء الاستماع تاني، وجاوب أسئلته من غير النص.' },
         { en: 'Say the time out loud every time you look at a clock today. Use the two ways: the number, and past or to.', ar: 'قل الوقت بصوت عالٍ كل مرة تنظر فيها إلى ساعة اليوم. استخدم الطريقتين: الرقم، وpast أو to.' }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [

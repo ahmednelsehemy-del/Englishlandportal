@@ -147,11 +147,11 @@ window.STUDY = [
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Workbook pages 18 and 19.', ar: 'كتاب التمارين صفحتين 18 و19.' },
+        { en: 'Grammar: every question in the grammar part again: simple present against present continuous.', ar: 'قواعد: كل سؤال في جزء القواعد تاني: المضارع البسيط مقابل المستمر.' },
         { en: 'Write the six health problems from page 24 in sentences about your own family.', ar: 'اكتب المشاكل الصحية الستة من صفحة 24 في جمل عن عيلتك.' }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
-        { en: 'Workbook pages 20 and 21.', ar: 'كتاب التمارين صفحتين 20 و21.' },
+        { en: 'Reading: the passage in the reading part again, and answer its questions without looking.', ar: 'قراءة: القطعة في جزء القراءة تاني، وجاوب أسئلتها من غير ما تبص.' },
         { en: 'Write a paragraph about how to keep a healthy lifestyle.', ar: 'اكتب فقرة عن إزاي تحافظ على حياة صحية.' },
         { en: 'Shadowing: the donating cars page on esl-lab.', ar: 'التقليد الصوتي: صفحة التبرع بالعربيات على esl-lab.' }
       ] }

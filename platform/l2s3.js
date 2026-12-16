@@ -110,11 +110,11 @@ window.STUDY = [
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Workbook pages 44, 45 and 46.', ar: 'كتاب التمارين صفحات 44 و45 و46.' },
+        { en: 'Words: every word in the words part, each one in a question you can ask a friend after class.', ar: 'كلمات: كل كلمة في جزء الكلمات، وكل واحدة في سؤال تقدر تسأله لصاحبك بعد الحصة.' },
         { en: 'Watch this grammar lesson about asking questions.', ar: 'شاهد درس القواعد هذا عن طرح الأسئلة.', link: 'https://www.youtube.com/watch?v=R0j9KiW_uBo', linkLabel: { en: 'Open the video', ar: 'افتح الفيديو' } }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
-        { en: 'Workbook pages 47, 48 and 49.', ar: 'كتاب التمارين صفحات 47 و48 و49.' },
+        { en: 'Grammar: every question in the grammar part again, and say why each answer is right.', ar: 'قواعد: كل سؤال في جزء القواعد تاني، وقول ليه كل إجابة صح.' },
         { en: 'Shadowing: listen again and speak with the recording.', ar: 'التظليل الصوتي: اسمع مرة أخرى وتحدث مع التسجيل.' },
         { en: 'Write five questions you can ask a friend after class.', ar: 'اكتب خمسة أسئلة يمكن أن تسألها لصديق بعد الحصة.' }
       ] }

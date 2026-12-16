@@ -131,7 +131,7 @@ window.STUDY = [
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Workbook pages 66 and 67.', ar: 'كتاب التمارين صفحتين 66 و67.' },
+        { en: 'Grammar: every question in the grammar part again, all in the simple past.', ar: 'قواعد: كل سؤال في جزء القواعد تاني، وكله في الماضي البسيط.' },
         { en: 'Shadowing: listen and speak with the recording on this page.', ar: 'التقليد الصوتي: اسمع واتكلم مع التسجيل على الصفحة دي.' }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [

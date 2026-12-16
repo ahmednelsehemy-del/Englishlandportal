@@ -113,11 +113,11 @@ window.STUDY = [
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Workbook pages 58, 59 and 60.', ar: 'كتاب التمارين صفحات 58 و59 و60.' },
+        { en: 'Words: every word in the words part, each one in a sentence about food.', ar: 'كلمات: كل كلمة في جزء الكلمات، وكل واحدة في جملة عن الأكل.' },
         { en: 'Write the four words from the chart with what they are and where they come from.', ar: 'اكتب الكلمات الأربع من الجدول مع هي إيه وجاية منين.' }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
-        { en: 'Workbook pages 61, 62 and 63.', ar: 'كتاب التمارين صفحات 61 و62 و63.' },
+        { en: 'Reading: the passage in the reading part again, and answer its questions without the text.', ar: 'قراءة: القطعة في جزء القراءة تاني، وجاوب أسئلتها من غير النص.' },
         { en: 'Shadowing: listen again and speak with the recording, on this page.', ar: 'التقليد الصوتي: اسمع تاني واتكلم مع التسجيل، على الصفحة دي.' },
         { en: 'esl-lab: family recreation.', ar: 'esl-lab: family recreation.', link: 'https://www.esl-lab.com/easy/family-recreation', linkLabel: { en: 'Open the listening', ar: 'افتح الاستماع' } }
       ] },

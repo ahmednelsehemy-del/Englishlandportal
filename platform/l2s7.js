@@ -157,7 +157,7 @@ window.STUDY = [
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Workbook, Unit 8.', ar: 'كتاب التمارين، الوحدة 8.' },
+        { en: 'Reading: the passage in the reading part again, and its questions, without looking at the answers.', ar: 'قراءة: القطعة في جزء القراءة تاني، وأسئلتها، من غير ما تبص على الإجابات.' },
         { en: 'Write down five prices you see this week, and say each one aloud in words.', ar: 'اكتب خمسة أسعار تراها هذا الأسبوع، وقل كل واحد بصوت عالٍ بالكلمات.' }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
