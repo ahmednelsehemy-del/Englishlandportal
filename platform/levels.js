@@ -97,6 +97,7 @@
     'adult:2-5': { state: 'built', key: 'l2s5', title: { en: 'Time and events: me too, me neither', ar: 'الوقت والمناسبات: أنا أيضاً' } },
     'adult:2-6': { state: 'built', key: 'l2s6', title: { en: 'Away for the weekend: what are you doing?', ar: 'بعيداً في نهاية الأسبوع: ماذا تفعل الآن؟' } },
     'adult:2-7': { state: 'built', key: 'l2s7', title: { en: 'Shopping: what do you have to wear?', ar: 'التسوق: ماذا يجب أن تلبس؟' } },
+    'adult:3-1': { state: 'built', key: 'l3s1', title: { en: 'A wide world: sightseeing in the rain', ar: 'عالم واسع: نتفرج في المطر' } },
     'adult:3-3': { state: 'built', key: 'l3s3', title: { en: 'What language is it from?', ar: 'الكلمة دي جاية من أنهي لغة؟' } },
     /* EB2 has its own material, not Level 2's: its first session is built from the EB2 Session1 deck. */
     'prep:2-1': { state: 'built', key: 'eb2s1', title: { en: 'Welcome: you, your class and your numbers', ar: 'أهلاً بيك: أنت وفصلك والأرقام' } },
