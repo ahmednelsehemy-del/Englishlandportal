@@ -125,6 +125,10 @@ window.STUDY = [
 const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, ar });
 const fl = (id, ctx, q, acc, why, ar) => ({ id, kind: 'fill', ctx, q, acc, why, ar });
 window.PRACTICE = {
+  gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
+  gBody: { en: "Grammar only: questions about a routine with do and does, the question words, the third person, and the softer follow-up question.", ar: "قواعد بس: أسئلة عن الروتين بـ do و does، وأدوات السؤال، والشخص التالت، والسؤال التاني الألطف." },
+  vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
+  vBody: { en: "Words only: the restaurant and work words, cheap, expensive, service, the waiter, and the jobs the recording names.", ar: "كلمات بس: كلمات المطعم والشغل، cheap و expensive و service و waiter، والوظايف اللي التسجيل بيسميها." },
   pass: 0.7, draw: 15,
   grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
   vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],

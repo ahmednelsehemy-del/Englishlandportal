@@ -132,6 +132,10 @@ window.STUDY = [
 const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, ar });
 const fl = (id, ctx, q, acc, why, ar) => ({ id, kind: 'fill', ctx, q, acc, why, ar });
 window.PRACTICE = {
+  gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
+  gBody: { en: "Grammar only: there is and there are, the quantifiers some, any, a lot of and a few, the articles, adjective order, and questions about a neighbourhood.", ar: "قواعد بس: there is و there are، وكلمات الكمية some و any و a lot of و a few، وأدوات التعريف، وترتيب الصفات، وأسئلة عن الحي." },
+  vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
+  vBody: { en: "Words only: the places in a neighbourhood, the mall, the stadium, the gallery, the park and the outdoor cafe.", ar: "كلمات بس: أماكن الحي، المول والاستاد والجاليري والحديقة والكافيه اللي برة." },
   pass: 0.7, draw: 15,
   grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
   vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],

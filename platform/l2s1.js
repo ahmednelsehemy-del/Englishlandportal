@@ -181,6 +181,10 @@ window.STUDY = [
 const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, ar });
 const fl = (id, ctx, q, acc, why, ar) => ({ id, kind: 'fill', ctx, q, acc, why, ar });
 window.PRACTICE = {
+  gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
+  gBody: { en: "Grammar only: how often, where, when and who questions, where the frequency adverbs sit, and short answers with do and does.", ar: "قواعد بس: أسئلة how often و where و when و who، ومكان ظروف التكرار، والإجابات القصيرة بـ do و does." },
+  vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
+  vBody: { en: "Words only: going out, eating out, going to the movies, and the frequency phrases once a week and twice a month.", ar: "كلمات بس: الخروج والأكل برة والسينما، وعبارات التكرار once a week و twice a month." },
   pass: 0.7, draw: 15,
   grammarIds: ['p1','p2','p3','p4','p5','p6','p7','p8','p9','p12','p13','p16','p18','p19','p21','p22','p23','p24','p27','p28','p29','p30','p31','p32','p35','p36'],
   vocabIds: ['p10','p11','p14','p15','p17','p20','p25','p26','p33','p34','v1','v2','v3','v4','v5','v6'],
