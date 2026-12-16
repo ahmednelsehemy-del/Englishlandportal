@@ -333,7 +333,7 @@
   const openingSlow = () => setTimeout(() => {
     const slow = document.getElementById('sh-opening-slow');
     if (slow) slow.hidden = false;
-  }, 6000);
+  }, 8000);
 
   /* which session's file is actually in the page. The session screen checks it before it draws the
      parts: without that, moving to another session left the engine holding the previous one's content. */
