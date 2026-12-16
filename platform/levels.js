@@ -108,6 +108,7 @@
     'adult:4-2': { state: 'built', key: 'l4s2', title: { en: 'Starting a conversation', ar: 'إزاي تبدأ كلام' } },
     'adult:4-3': { state: 'built', key: 'l4s3', title: { en: 'Compliments, and saying no nicely', ar: 'المجاملة، والرفض بلطف' } },
     'adult:4-5': { state: 'built', key: 'l4s5', title: { en: 'Healthy living, and unhealthy habits', ar: 'حياة صحية، وعادات مش صحية' } },
+    'adult:4-6': { state: 'built', key: 'l4s6', title: { en: 'Really? How come? Keeping a conversation going', ar: 'بجد؟ إزاي كده؟ إزاي تخلي الكلام ماشي' } },
     /* EB2 has its own material, not Level 2's: its first session is built from the EB2 Session1 deck. */
     'prep:2-1': { state: 'built', key: 'eb2s1', title: { en: 'Welcome: you, your class and your numbers', ar: 'أهلاً بيك: أنت وفصلك والأرقام' } },
     'prep:3-3': { state: 'built', key: 'eb3s3', title: { en: 'Family and possessives: who is who?', ar: 'العيلة والملكية: مين ده؟' } },
