@@ -314,7 +314,7 @@
       }).join('')}</div>`;
     }
     if (c.type === 'grammar') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
-      <div class="qa" dir="ltr" lang="en">${c.rows.map((r) => `<div class="qa-r"><button class="say-line bare" type="button" data-say="${esc(r.q)}" aria-label="${esc(t('sayIt'))}"><span class="say-t q">${esc(r.q)}</span>${icon('ear')}</button><div class="a">${esc(r.a)}</div></div>`).join('')}</div>
+      <div class="qa" dir="ltr" lang="en">${c.rows.map((r) => `<div class="qa-r"><button class="say-line bare" type="button" data-say="${esc(r.q)}" aria-label="${esc(t('sayIt'))}"><span class="say-t q">${esc(r.q)}</span>${icon('ear')}</button><div class="a">${esc(L(r.a))}</div></div>`).join('')}</div>
       <ul class="notes">${c.rules.map((r) => `<li>${esc(L(r))}</li>`).join('')}</ul>`;
     /* a single recording on a study card: the book's own song, played where the song belongs */
     if (c.type === 'clip') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>

@@ -98,7 +98,7 @@
     prep: [['آخر خطوة! كلمات الجلسة الجاية، وبعدها الباب بيتفتح.', 'Last step. Next session\'s words, then the door opens.']],
     cVocab: [['بص على الصور. قول كل جملة بصوت عالي، حتى لو لوحدك.', 'Look at the pictures. Say each phrase aloud, even alone.']],
     cFreq: [['دول اللي هتحتاجهم لما حد يسألك بـ How often.', 'You will need these when someone asks How often.']],
-    cGrammar: [['السر: كلمة السؤال، بعدين do أو does. مش أكتر.', 'The secret: question word, then do or does. That is all.']],
+    cGrammar: [['السر: الصيغة اللي بتتكرر. شوف الفعل، وبعده الجملة بتتظبط.', 'The secret: the pattern that repeats. Look at the verb, and the rest follows.']],
     cListen: [['اسمع مرتين. المرة التانية بتفهم اللي فاتك في الأولى.', 'Listen twice. The second time you catch what you missed.']],
     cSurvey: [['دي صفحة من الكتاب. اقراها كأنك بتملا الاستبيان بنفسك.', 'A page from the book. Read it like you are filling it in.']],
     cClass: [['اقرا الأسئلة دي قبل الحصة عشان ما تتلخبطش قدام زمايلك.', 'Read these before class so you do not freeze in front of the others.']],
