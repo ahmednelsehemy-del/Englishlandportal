@@ -33,10 +33,10 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 
 /* ---------- 1. THE LECTURE ---------- */
 window.STUDY = [
-  { id: 'warm', type: 'class', src: 'deck',
+  { id: 'warm', type: 'class', src: 'auth',
     title: { en: 'Warm-up: six questions for a partner', ar: 'التحضير: ست أسئلة لزميل' },
-    lead: { en: 'The deck opens with a warm-up in pairs. You ask the questions, you listen to the answers, and then you tell the class one interesting thing you found out about your partner.', ar: 'العرض بيبدأ بتحضير في أزواج. بتسأل الأسئلة، وتسمع الإجابات، وبعدين تقول للفصل حاجة مثيرة عرفتها عن زميلك.' },
-    ask: ['What is the worst advice you have given?', 'Have you ever been on a blind date?', 'What is one thing you should never say at a wedding?', 'What is the worst pickup line you have ever heard?', 'Have you ever looked someone up on social media for a long time?', 'What would you do with one free day and no phone?'],
+    lead: { en: 'A warm-up in pairs, on the language of this session: the simple past and questions with did. You ask the questions, you listen to the answers, and then you tell the class one interesting thing you found out about your partner.', ar: 'تحضير في أزواج، على لغة الجلسة دي: الماضي البسيط وأسئلة did. بتسأل الأسئلة، وتسمع الإجابات، وبعدين تقول للفصل حاجة مثيرة عرفتها عن زميلك.' },
+    ask: ['What did you do last night?', 'Did you watch anything last night?', 'Who did you talk to yesterday?', 'Did you cook dinner last night, or did you eat out?', 'What time did you go to bed last night?', 'Did you sleep well, or did you stay up late?'],
     tell: ['Tell the class one interesting thing you found out about your partner.', 'Was any answer surprising? Why?'] },
 
   { id: 'pics1', type: 'pics', src: 'deck',
