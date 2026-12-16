@@ -261,31 +261,59 @@
      One voice for the whole platform, the device's own. Every tap cancels what is playing first, so a
      child drumming on a word hears one word, not a queue. It is started inside the tap itself, because
      iOS only allows speech that begins in a gesture, and it never throws: no voice simply means quiet. */
-  const SPK = { voice: null };
-  const pickVoice = () => {
+  const SPK = { voice: null, pool: [] };
+  /* the English voices this device has, in a stable order, with one entry per distinct voice:
+     a conversation needs two of them, so the pool is the thing that matters, not one favourite */
+  const pickPool = () => {
     try {
-      const vs = window.speechSynthesis.getVoices() || [];
-      return vs.filter((v) => /^en/i.test(v.lang))
-        .sort((a, b) => (/en-GB/i.test(a.lang) ? -1 : 0) - (/en-GB/i.test(b.lang) ? -1 : 0))[0] || null;
-    } catch (e) { return null; }
+      const vs = (window.speechSynthesis.getVoices() || []).filter((v) => /^en/i.test(v.lang));
+      const seen = {}, out = [];
+      vs.sort((a, b) => (/en-GB/i.test(a.lang) ? -1 : 0) - (/en-GB/i.test(b.lang) ? -1 : 0) || (a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
+      vs.forEach((v) => { const k = v.name + '|' + v.lang; if (!seen[k]) { seen[k] = 1; out.push(v); } });
+      return out;
+    } catch (e) { return []; }
   };
+  const pickVoice = () => pickPool()[0] || null;
   if (window.speechSynthesis) {
     try {
-      SPK.voice = pickVoice();
-      /* iOS fills the voice list a moment after load: keep the best English one for later taps */
-      window.speechSynthesis.addEventListener('voiceschanged', () => { SPK.voice = pickVoice(); });
+      SPK.pool = pickPool(); SPK.voice = SPK.pool[0] || null;
+      /* iOS fills the voice list a moment after load: keep the whole pool for later taps */
+      window.speechSynthesis.addEventListener('voiceschanged', () => { SPK.pool = pickPool(); SPK.voice = SPK.pool[0] || null; });
     } catch (e) {}
   }
+  /* Two people in a conversation must not sound like one person. Each speaker takes a different
+     voice from the device's own list; when a device has only one English voice, the second speaker
+     is pitched away from the first, which is the best that device can do. */
+  EL.speakerVoice = (idx) => {
+    const pool = SPK.pool.length ? SPK.pool : pickPool();
+    if (!pool.length) return null;
+    if (pool.length === 1) return pool[0];
+    const i = Math.max(0, Math.min(pool.length - 1, idx || 0));
+    return pool[i % pool.length];
+  };
+  /* which speaker a line belongs to, in the order the speakers first appear in the conversation */
+  EL.whoIndex = (who, lines) => {
+    const seen = [];
+    (lines || []).forEach((l) => { if (seen.indexOf(l.who) < 0) seen.push(l.who); });
+    const i = seen.indexOf(who);
+    return i < 0 ? 0 : i;
+  };
+  EL.speakerPitch = (idx) => {
+    const pool = SPK.pool.length ? SPK.pool : pickPool();
+    if (pool.length > 1) return 1;
+    return (idx || 0) === 0 ? 1.12 : 0.82;
+  };
   EL.say = (text, btn, onEnd, opts) => {
     try {
       const syn = window.speechSynthesis, U = window.SpeechSynthesisUtterance;
       if (!syn || !U || !text) return;
       syn.cancel();
       const ut = new U(String(text));
-      const v = SPK.voice || pickVoice();
-      if (v) { SPK.voice = v; ut.voice = v; }
+      const who = (opts && opts.who) || 0;
+      const v = EL.speakerVoice(who) || pickVoice();
+      if (v) { ut.voice = v; }
       ut.lang = v ? v.lang : 'en-GB'; /* the language alone is enough for iOS to pick an English voice */
-      ut.rate = 0.9; ut.pitch = (opts && opts.pitch) || 1;
+      ut.rate = 0.9; ut.pitch = (opts && opts.pitch) || EL.speakerPitch(who);
       if (btn && btn.classList) {
         ut.onstart = () => btn.classList.add('speaking');
         ut.onend = () => { btn.classList.remove('speaking'); if (onEnd) onEnd(); };

@@ -447,12 +447,12 @@
       const yp = ps.length ? ps[ps.length - 1] : null;
       const playMine = () => { if (yp && yp._audio) { try { yp._audio.currentTime = 0; const pr = yp._audio.play(); if (pr && pr.catch) pr.catch(() => {}); } catch (e) {} } };
       if (dg && dg.audio && l && l.start != null && !EL.dlgBroken) {
-        EL.dlgPlay(l.start, dg, l.end, () => EL.say(l.text, null, playMine));
+        EL.dlgPlay(l.start, dg, l.end, () => EL.say(l.text, null, playMine, { who: EL.whoIndex(l.who, (dg.lines || [])) }));
         const a = EL._dlgA, t0 = Date.now();
         const watch = setInterval(() => { if (!a || a.paused || Date.now() - t0 > 15000) { clearInterval(watch); playMine(); } }, 250);
         return;
       }
-      if (l) { EL.say(l.text, null, playMine); return; }
+      if (l) { EL.say(l.text, null, playMine, { who: EL.whoIndex(l.who, (dg && dg.lines) || []) }); return; }
       playMine();
     }
     else if (d.shfinish) { if (window.SHADOW.lines.every((l) => (st.shadowing.takes[l.id] || 0) >= window.SHADOW.minTakes)) { EL.complete('shadowing'); location.hash = EL.SP + ''; EL.render(); } }
@@ -464,7 +464,7 @@
       const D = window.LISTEN, dg = D && D.dlg, lines = (dg && dg.lines) || [];
       /* the recorded file plays whole when it is there; the device voice is the fallback, not a second choice */
       let n = 0;
-      const nextLine = () => { if (n >= lines.length) return; const l = lines[n++]; EL.say(l.text, null, nextLine, { pitch: l.who === lines[0].who ? 1.1 : 0.9 }); };
+      const nextLine = () => { if (n >= lines.length) return; const l = lines[n++]; EL.say(l.text, null, nextLine, { who: EL.whoIndex(l.who, lines) }); };
       if (dg && dg.audio) { EL.dlgPlay(0, dg, null, nextLine); return; }
       nextLine();
     }
@@ -473,7 +473,7 @@
       const hit = EL.dlgLine(d.p);
       if (!hit) return;
       const l = hit.line, dg = hit.dg, first = (dg.lines || [])[0] || {};
-      const speak = () => EL.say(l.text, null, null, { pitch: l.who === first.who ? 1.1 : 0.9 });
+      const speak = () => EL.say(l.text, null, null, { who: EL.whoIndex(l.who, (dg && dg.lines) || []) });
       if (dg.audio && l.start != null) { EL.dlgPlay(l.start, dg, l.end, speak); return; }
       speak();
     }
