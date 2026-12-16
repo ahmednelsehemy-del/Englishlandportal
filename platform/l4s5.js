@@ -1,0 +1,475 @@
+/* Level 4, Session 5. The content file for one session, fetched when a student opens it. */
+window.SESSION_KEY = 'l4s5';
+window.SESSION_LEVEL = 4;
+window.SESSION_N = 5;
+/* English Land, Level 4, Session 5. Unit 3: Health. Lesson A: healthy living, and Lesson B: unhealthy
+   habits and aches and pains.
+   src: "deck" = from Session5-lvl4.pptx, "deck-t" = transcribed from a picture in the deck,
+        "audio" = from the deck's own recordings, "auth" = written for this session. */
+window.COURSE = {
+  student: { name: 'Omar' },
+  cefr: ['A1', 'A2', 'B1', 'B2'],
+  bands: [
+    { band: 'A1', levels: [1, 2, 3, 4], now: 4 },
+    { band: 'A2', levels: [5, 6, 7, 8] },
+    { band: 'B1', levels: [9, 10, 11, 12], sixMonth: true },
+    { band: 'B2', levels: [13, 14, 15, 16], goal: true }
+  ],
+  levelNow: 4,
+  session: {
+    n: 5,
+    title: { en: 'Healthy living, and unhealthy habits', ar: 'حياة صحية، وعادات مش صحية' },
+    unit: { en: 'Unit 3: Health — Lesson A: healthy living, Lesson B: unhealthy habits', ar: 'الوحدة 3: الصحة — الدرس A: حياة صحية، والدرس B: عادات مش صحية' }
+  },
+  sessions: [
+    { n: 1, title: { en: 'Making friends: getting to know you', ar: 'نتعرف على بعض' }, src: 'deck' },
+    { n: 2, title: { en: 'Starting a conversation', ar: 'إزاي تبدأ كلام' }, src: 'deck' },
+    { n: 3, title: { en: 'Compliments, and saying no nicely', ar: 'المجاملة، والرفض بلطف' }, src: 'deck' },
+    { n: 5, title: { en: 'Healthy living, and unhealthy habits', ar: 'حياة صحية، وعادات مش صحية' }, src: 'deck' }
+  ]
+};
+
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
+window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
+
+/* ---------- 1. THE LECTURE ---------- */
+window.STUDY = [
+  { id: 'warm', type: 'class', src: 'deck',
+    title: { en: 'Warm-up: homework, then things in common', ar: 'التحضير: الواجب، وبعدها حاجات مشتركة' },
+    lead: { en: 'The deck checks the homework from Session 3 first, with the words on its own page: music, running, photography, fashion, technology, water sports, pets. Then it plays a game about things in common. Ask each other about these, and find the one thing you share.', ar: 'العرض بيصحح واجب الجلسة 3 الأول، وبكلمات صفحته: music و running و photography و fashion و technology و water sports و pets. وبعدها بيلعبوا لعبة عن الحاجات المشتركة. اسألوا بعض عن دول، ولاقوا الحاجة الواحدة اللي بينكم.' },
+    ask: ['Are you into music? What kind?', 'Do you run, or do any water sports?', 'Do you take photos, or do you follow fashion?', 'Do you have any pets?', 'What technology do you use every day?'],
+    tell: ['Find one thing the whole group has in common, and say it in one sentence.', 'Then tell the class which of these is the most popular in the room.'] },
+
+  { id: 'pics1', type: 'pics', src: 'deck-t',
+    title: { en: 'Before you begin: how do you stay healthy?', ar: 'قبل ما تبدأ: إنت بتحافظ على صحتك إزاي؟' },
+    lead: { en: 'The deck\'s opening page for Unit 3. Six pictures and six things people do to stay healthy. Match each picture to the thing it shows, then answer for yourself: which of these do you do, and what else can you do?', ar: 'صفحة البداية للوحدة 3 في العرض. ست صور وست حاجات بيعملها الناس عشان يفضلوا أصحاء. وصّل كل صورة بالحاجة اللي بتوريها، وبعدها جاوب عن نفسك: أنهي واحدة منهم بتعملها، وإيه تاني تقدر تعمله؟' },
+    figs: [
+      { img: 'img-l4s5-stayhealthy.png',
+        cap: { en: 'From the deck, page 21: the pictures are eating a salad, lifting weights, playing basketball, stretching, sleeping, and getting a checkup. The six things are Eat plenty of fruits and vegetables. / Go to the gym and work out. / Play sports. / Take regular breaks to cope with stress. / Sleep at least seven hours a night. / Get a checkup once a year.', ar: 'من العرض صفحة 21: الصور هي أكل سلطة، ورفع أثقال، ولعب باسكت، وتمدد، ونوم، وكشف عند الدكتور. والست حاجات هي Eat plenty of fruits and vegetables. و Go to the gym and work out. و Play sports. و Take regular breaks to cope with stress. و Sleep at least seven hours a night. و Get a checkup once a year.' } }
+    ],
+    note: { en: 'Picture from the deck.', ar: 'الصورة من العرض.' } },
+
+  { id: 'clip1', type: 'clip', src: 'audio',
+    title: { en: 'The recording: six people on the street', ar: 'التسجيل: ست أشخاص في الشارع' },
+    lead: { en: 'The book\'s own recording, page 22. Six people answer one question: are you doing anything to stay healthy? Listen for who is healthy and who is not, and for the grammar they use to say it: I don\'t eat red meat at all, I\'m doing karate, I\'m not getting any exercise.', ar: 'تسجيل الكتاب نفسه صفحة 22. ست أشخاص بيجاوبوا على سؤال واحد: بتعمل حاجة عشان تفضل صحي؟ اسمع مين صحي ومين لأ، واسمع القواعد اللي بيستخدموها: I don\'t eat red meat at all و I\'m doing karate و I\'m not getting any exercise.' },
+    audio: 'l4s5-a1.mp3',
+    lines: [
+      { en: 'Well, I generally don\'t eat a lot of junk food, and I don\'t eat red meat at all.', ar: 'أنا عموماً ما باكلش أكل سريع كتير، وما باكلش لحمة حمراء خالص.' },
+      { en: 'And right now I\'m doing karate. It\'s getting me in shape quick.', ar: 'ودلوقتي بتدرب كاراتيه. بيدخلني في الفورمة بسرعة.' },
+      { en: 'Not really. I kind of eat everything I want. I don\'t do anything to stay in shape. I\'m just lucky, I guess.', ar: 'مش أوي. باكل كل اللي أنا عايزاه. ما بعملش حاجة عشان أفضل في الفورمة. أنا محظوظة بس.' },
+      { en: 'Um, to be honest, I\'m not doing anything right now. I\'m studying for exams this month, so I\'m eating a lot of snacks, and I\'m not getting any exercise at all.', ar: 'بصراحة أنا ما بعملش حاجة دلوقتي. بذاكر للامتحانات الشهر ده، فباكل سناكس كتير، وما بعملش أي رياضة خالص.' },
+      { en: 'Um, right now I\'m trying to lose weight before my school reunion, so I\'m drinking these diet drinks for dinner.', ar: 'دلوقتي بحاول أخس قبل حفلة زمايل المدرسة، فبشرب مشروبات دايت على العشاء.' },
+      { en: 'Well, I walk everywhere I go because I don\'t have a car, so I think I get enough exercise.', ar: 'أنا بمشي في كل حتة بروحها لأن معنديش عربية، فأظن باخد رياضة كفاية.' },
+      { en: 'Yeah, we exercise six days a week. We go swimming every other day, and in between we go to the gym.', ar: 'أيوه، بنتمرن ست أيام في الأسبوع. بنروح نسبح يوم بعد يوم، وبينهم بنروح الجيم.' },
+      { en: 'And once in a while we go hiking.', ar: 'ومن وقت للتاني بنروح نمشي في الجبال.' }
+    ] },
+
+  { id: 'clip2', type: 'clip', src: 'audio',
+    title: { en: 'The recording: four unhealthy habits', ar: 'التسجيل: أربع عادات مش صحية' },
+    lead: { en: 'The book\'s own recording, page 23. Four people name one unhealthy habit each: fast food at the desk, eight cups of coffee, video games all night, and too much television. Listen for what each one says they want to do about it: cut down, give up, or drink more water.', ar: 'تسجيل الكتاب نفسه صفحة 23. أربعة أشخاص كل واحد بيسمي عادة مش صحية: أكل سريع على المكتب، وتمانية كوبايات قهوة، وألعاب فيديو ليل كامل، وتلفزيون كتير. اسمع كل واحد بيقول عايز يعمل إيه: يقلل، أو يبطل، أو يشرب مياه أكتر.' },
+    audio: 'l4s5-a2.mp3',
+    lines: [
+      { en: 'Well, sometimes I don\'t have time to eat a healthy lunch. Like today, I\'m eating at my desk and I\'m having fast food.', ar: 'ساعات معنديش وقت أكل غدا صحي. زي النهاردة، باكل على مكتبي وباكل أكل سريع.' },
+      { en: 'I know it\'s bad, but I don\'t have time for anything else. I really want to cut down on fast food.', ar: 'عارف إنه وحش، بس معنديش وقت لحاجة تانية. عايز أقلل الأكل السريع بجد.' },
+      { en: 'I\'m drinking too much coffee these days. I think it\'s because we\'re so stressed at work.', ar: 'بشرب قهوة كتير الأيام دي. أظن لأننا مضغوطين قوي في الشغل.' },
+      { en: 'So yeah, I\'m drinking like eight cups a day. That\'s a lot, I know. So yeah, I need to give up coffee.', ar: 'فأيوه، بشرب تقريباً تمانية كوبايات في اليوم. ده كتير، أنا عارفة. فعايزة أبطل قهوة.' },
+      { en: 'Well, I don\'t think I have any unhealthy habits, but my mom thinks I spend too much time playing video games.', ar: 'أنا مش فاكر عندي عادات وحشة، بس أمي شايفة إني بقضي وقت كتير في ألعاب الفيديو.' },
+      { en: 'Like on the weekends, I often play them all night. Right now, I\'m playing this new game with my brother.', ar: 'زي في الويك إند، كتير بلعب طول الليل. دلوقتي بلعب اللعبة الجديدة دي مع أخويا.' },
+      { en: 'Well, my husband says I\'m not exercising enough these days, but when I get home from work, I\'m always tired.', ar: 'جوزي بيقول إني ما بتمرنش كفاية الأيام دي، بس لما برجع من الشغل ببقى تعبانة دايماً.' },
+      { en: 'I mean, I\'m doing some exercise, like I go jogging once a week, but yeah, it\'s not good to watch TV every night.', ar: 'يعني بعمل شوية رياضة، بجري مرة في الأسبوع، بس أيوه مش حلو تتفرج على تلفزيون كل ليلة.' }
+    ] },
+
+  { id: 'grammar', type: 'grammar', src: 'deck-t',
+    title: { en: 'Grammar: simple present and present continuous', ar: 'القواعد: المضارع البسيط والمضارع المستمر' },
+    lead: { en: 'This unit\'s grammar, straight from the interviews. The simple present is what you do in general: I don\'t eat red meat, I walk everywhere. The present continuous is what you are doing now, or these days: I\'m doing karate, I\'m studying for exams this month, I\'m drinking eight cups a day. The frequency words sit with the simple present: every other day, once in a while, hardly ever, always.', ar: 'قواعد الوحدة دي، من المقابلات نفسها. المضارع البسيط هو اللي بتعمله عموماً: I don\'t eat red meat و I walk everywhere. والمضارع المستمر هو اللي بتعمله دلوقتي أو الأيام دي: I\'m doing karate و I\'m studying for exams this month و I\'m drinking eight cups a day. وكلمات التكرار بتيجي مع المضارع البسيط: every other day و once in a while و hardly ever و always.' },
+    rows: [
+      { q: 'I generally don\'t eat a lot of junk food.',
+        a: { en: 'A habit, so the simple present. generally says how often.', ar: 'عادة، فبنستخدم المضارع البسيط. و generally بتقول قد إيه.' } },
+      { q: 'Right now I\'m doing karate.',
+        a: { en: 'Happening around now, so the present continuous.', ar: 'بيحصل دلوقتي، فبنستخدم المضارع المستمر.' } },
+      { q: 'I\'m studying for exams this month.',
+        a: { en: 'A temporary period: this month, these days.', ar: 'فترة مؤقتة: الشهر ده، الأيام دي.' } },
+      { q: 'I\'m not getting any exercise at all.',
+        a: { en: 'The negative of the continuous: am not + -ing.', ar: 'نفي المستمر: am not + الفعل بـ ing.' } },
+      { q: 'We go swimming every other day.',
+        a: { en: 'every other day = one day yes, one day no.', ar: 'every other day يعني يوم ويوم.' } },
+      { q: 'Once in a while we go hiking.',
+        a: { en: 'once in a while = sometimes, not often.', ar: 'once in a while يعني من وقت للتاني، مش كتير.' } },
+      { q: 'I hardly ever get headaches, but I have one now.',
+        a: { en: 'hardly ever = almost never. And now sends you to the continuous or the present.', ar: 'hardly ever يعني تقريباً أبداً. و now بتحولك للمضارع الحالي.' } }
+    ],
+    rules: [
+      { en: 'A habit or a general fact: simple present. I don\'t eat red meat.', ar: 'عادة أو حقيقة عامة: مضارع بسيط. I don\'t eat red meat.' },
+      { en: 'Now, or these days: present continuous. I\'m doing karate.', ar: 'دلوقتي أو الأيام دي: مضارع مستمر. I\'m doing karate.' },
+      { en: 'Frequency words: always, often, sometimes, hardly ever, never, every other day, once in a while.', ar: 'كلمات التكرار: always و often و sometimes و hardly ever و never و every other day و once in a while.' },
+      { en: 'cut down on something = do less of it. give up something = stop it completely.', ar: 'cut down on يعني أقلل منه. و give up يعني أبطل خالص.' },
+      { en: 'Health problems with if and when: if I get a bad cold, I drink hot vinegar with honey.', ar: 'المشاكل الصحية بـ if و when: if I get a bad cold, I drink hot vinegar with honey.' }
+    ],
+    noteSrc: { en: 'The sentences are the deck\'s and the recordings\' own, pages 21 to 25. The explanations are written for this session.', ar: 'الجمل من العرض والتسجيلات، صفحات 21 لـ 25. والشرح مكتوب للجلسة دي.' } },
+
+  { id: 'clip3', type: 'clip', src: 'audio',
+    title: { en: 'The recording: aches and pains, listen and repeat', ar: 'التسجيل: الأوجاع والآلام، اسمع وكرر' },
+    lead: { en: 'The book\'s own recording, page 24. Eight health problems, each one in a sentence. Listen and repeat: this is the vocabulary of the doctor\'s waiting room, and the pronunciation matters more than the spelling.', ar: 'تسجيل الكتاب نفسه صفحة 24. تمان مشاكل صحية، كل واحدة في جملة. اسمع وكرر: دي كلمات غرفة انتظار الدكتور، والنطق أهم من الكتابة.' },
+    audio: 'l4s5-a3.mp3',
+    lines: [
+      { en: 'I have a fever. I think I\'m getting the flu.', ar: 'عندي سخونية. أظن جالي أنفلونزا.' },
+      { en: 'I have a bad cough. I\'m coughing a lot.', ar: 'عندي كحة وحشة. بكح كتير.' },
+      { en: 'I have a stomachache. I often get stomachaches.', ar: 'بطني بتوجعني. كتير بتوجعني بطني.' },
+      { en: 'I have a toothache.', ar: 'سناني بتوجعني.' },
+      { en: 'I hardly ever get headaches, but I have one now.', ar: 'تقريباً ما بصدعش، بس عندي صداع دلوقتي.' },
+      { en: 'I have a cold and a sore throat.', ar: 'عندي برد وزور وجعني.' },
+      { en: 'I get a lot of colds.', ar: 'بيجالي برد كتير.' },
+      { en: 'I feel sick. I often get sick when I eat shellfish.', ar: 'حاسس إني تعبان. كتير بتعب لما آكل جمبري.' },
+      { en: 'I have allergies. I\'m sneezing all the time and my eyes itch.', ar: 'عندي حساسية. بعطس طول الوقت وعيني بتحكني.' }
+    ] },
+
+  { id: 'clip4', type: 'clip', src: 'audio',
+    title: { en: 'The recording: Nora calls Ken', ar: 'التسجيل: نورا بتكلم كين' },
+    lead: { en: 'The book\'s own recording, page 25. Nora calls Ken, who has a bad cold, and offers to make him something. Listen for what she offers, and for how he says no without being rude.', ar: 'تسجيل الكتاب نفسه صفحة 25. نورا بتكلم كين اللي عنده برد وحش، وبتقول تعمله حاجة. اسمع بتقول تعمله إيه، واسمعه بيرفض إزاي من غير ما يبقى قليل الأدب.' },
+    audio: 'l4s5-a4.mp3',
+    lines: [
+      { en: 'Hello?', ar: 'ألو؟' },
+      { en: 'Hi, Ken. How are you feeling?', ar: 'أهلاً كين. حاسس إيه؟' },
+      { en: 'Awful. I still have this terrible cold.', ar: 'وحش. لسه عندي البرد الوحش ده.' },
+      { en: 'That\'s too bad. Are you taking anything for it?', ar: 'وحش قوي. بتاخد حاجة ليه؟' },
+      { en: 'Just some cold medicine.', ar: 'أدوية برد بس.' },
+      { en: 'Hmm. I never take that stuff when I have a cold, but if I get a really bad cold, I drink hot vinegar with honey. I can make you some.', ar: 'أنا عمرى ما باخد الحاجات دي لما بيجالي برد، بس لو البرد بقى وحش قوي بشرب خل سخن بالعسل. أقدر أعملك شوية.' },
+      { en: 'Oh, no thanks. I don\'t feel that bad.', ar: 'لأ شكراً. أنا مش تعبان للدرجة دي.' }
+    ] },
+
+  { id: 'talk', type: 'class', src: 'deck',
+    title: { en: 'Discuss: who is healthy, and which habits are unhealthy?', ar: 'ناقش: مين صحي، وأنهي عادات مش صحية؟' },
+    lead: { en: 'The deck asks two questions of its own: which of the six people on the street has a healthy lifestyle, and which of the habits in the interviews are unhealthy. Answer both, then turn them on yourselves.', ar: 'العرض بيسأل سؤالين: مين من الست أشخاص اللي في الشارع عنده حياة صحية، وأنهي عادات في المقابلات مش صحية. جاوبوا الاتنين، وبعدها اسألوا نفسكم.' },
+    ask: ['Who do you think has a healthy lifestyle, and why?', 'Which habits in the interviews are unhealthy?', 'Are you doing anything to stay healthy?', 'What is one habit you want to cut down on?'],
+    tell: ['Say one thing you do that is healthy and one you want to change.', 'Then ask your partner: are you doing anything to stay healthy?'] },
+
+  { id: 'home', type: 'home', src: 'deck',
+    title: { en: 'Tasks at home', ar: 'مهام المنزل' },
+    days: [
+      { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
+        { en: 'Workbook pages 18 and 19.', ar: 'كتاب التمارين صفحتين 18 و19.' },
+        { en: 'Write the six health problems from page 24 in sentences about your own family.', ar: 'اكتب المشاكل الصحية الستة من صفحة 24 في جمل عن عيلتك.' }
+      ] },
+      { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
+        { en: 'Workbook pages 20 and 21.', ar: 'كتاب التمارين صفحتين 20 و21.' },
+        { en: 'Write a paragraph about how to keep a healthy lifestyle.', ar: 'اكتب فقرة عن إزاي تحافظ على حياة صحية.' },
+        { en: 'Shadowing: the donating cars page on esl-lab.', ar: 'التقليد الصوتي: صفحة التبرع بالعربيات على esl-lab.' }
+      ] }
+    ] }
+];
+
+/* ---------- 2. PRACTICE BANK ---------- */
+const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, ar });
+window.PRACTICE = {
+  pass: 0.7, draw: 15,
+  gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
+  gBody: { en: 'Grammar only: simple present against present continuous, the frequency words, and cut down on and give up.', ar: 'قواعد بس: المضارع البسيط مقابل المستمر، وكلمات التكرار، و cut down on و give up.' },
+  vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
+  vBody: { en: 'Words only: health and habits from the recordings, and the aches and pains from page 24.', ar: 'كلمات بس: الصحة والعادات من التسجيلات، والأوجاع من صفحة 24.' },
+  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
+  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
+  bank: [
+    mc('g1', 'simple or continuous', 'I generally ___ a lot of junk food.', ["don't eat", "am not eating", "not eat"], 0,
+      'generally makes it a habit, so the simple present.', 'generally بتخليها عادة، فمضارع بسيط.'),
+    mc('g2', 'simple or continuous', 'Right now I ___ karate.', ['am doing', 'do', 'doing'], 0,
+      'right now means around this time, so the continuous.', 'right now يعني دلوقتي، فمستمر.'),
+    mc('g3', 'simple or continuous', 'I ___ for exams this month, so I am eating a lot of snacks.', ['am studying', 'study', 'studies'], 0,
+      'this month is temporary, so the continuous.', 'this month فترة مؤقتة، فمستمر.'),
+    mc('g4', 'simple or continuous', 'She ___ everywhere because she does not have a car.', ['walks', 'is walking', 'walk'], 0,
+      'A general fact about her, so the simple present with -s.', 'حقيقة عامة عنها، فمضارع بسيط بـ s.'),
+    mc('g5', 'simple or continuous', 'We ___ swimming every other day.', ['go', 'are going', 'goes'], 0,
+      'every other day is a habit, so the simple present.', 'every other day عادة، فمضارع بسيط.'),
+    mc('g6', 'simple or continuous', 'I ___ any exercise at all right now.', ["'m not getting", "don't get", "not getting"], 0,
+      'right now, and the negative of the continuous.', 'دلوقتي، ونفي المستمر.'),
+    mc('g7', 'frequency', 'We go swimming ___ : Monday, Wednesday, Friday.', ['every other day', 'once in a while', 'hardly ever'], 0,
+      'every other day is one day yes, one day no.', 'every other day يعني يوم ويوم.'),
+    mc('g8', 'frequency', '___ we go hiking, maybe twice a year.', ['Once in a while', 'Always', 'Every day'], 0,
+      'once in a while means sometimes, not often.', 'once in a while يعني من وقت للتاني.'),
+    mc('g9', 'frequency', 'I ___ get headaches. Almost never.', ['hardly ever', 'always', 'often'], 0,
+      'hardly ever means almost never.', 'hardly ever يعني تقريباً أبداً.'),
+    mc('g10', 'habits', 'You eat less fast food than before, but you still eat some. You ___ it.', ['cut down on', 'give up', 'take up'], 0,
+      'cut down on = do less of it.', 'cut down on يعني أقلل منه.'),
+    mc('g11', 'habits', 'You stop coffee completely. You ___ it.', ['give up', 'cut down on', 'get over'], 0,
+      'give up = stop completely.', 'give up يعني أبطل خالص.'),
+    mc('g12', 'if / when', '___ I get a bad cold, I drink hot vinegar with honey.', ['If', 'Because of', 'During'], 0,
+      'if introduces the situation.', 'if بتقدم الحالة.'),
+
+    mc('v1', 'Health', 'Food like burgers and chips, quick and not healthy, is ___.', ['junk food', 'a checkup', 'a snack'], 0,
+      'I generally don\'t eat a lot of junk food.', 'عموماً ما باكلش أكل سريع كتير.'),
+    mc('v2', 'Health', 'You exercise and your body looks good. You are ___.', ['in shape', 'in stress', 'in a fever'], 0,
+      'It\'s getting me in shape quick.', 'بيدخلني في الفورمة بسرعة.'),
+    mc('v3', 'Health', 'You want to be thinner, so you try to ___ weight.', ['lose', 'cut', 'give'], 0,
+      'I\'m trying to lose weight.', 'بحاول أخس.'),
+    mc('v4', 'Health', 'A doctor looks at you once a year. You get a ___.', ['checkup', 'cough', 'snack'], 0,
+      'Get a checkup once a year.', 'كشف مرة في السنة.'),
+    mc('v5', 'Health', 'You have a lot of work and worry. You are under ___.', ['stress', 'shape', 'weight'], 0,
+      'Take regular breaks to cope with stress.', 'خد فترات راحة عشان تتعامل مع الضغط.'),
+    mc('v6', 'Aches', 'Your head hurts. You have a ___.', ['headache', 'stomachache', 'toothache'], 0,
+      'I hardly ever get headaches.', 'تقريباً ما بصدعش.'),
+    mc('v7', 'Aches', 'Your throat hurts and you cannot speak well. You have a sore ___.', ['throat', 'cough', 'fever'], 0,
+      'I have a cold and a sore throat.', 'عندي برد وزور وجعني.'),
+    mc('v8', 'Aches', 'Your body is hot and you think you are getting the flu. You have a ___.', ['fever', 'cough', 'cold'], 0,
+      'I have a fever. I think I\'m getting the flu.', 'عندي سخونية. أظن جالي أنفلونزا.'),
+    mc('v9', 'Aches', 'Air comes out of your chest with a loud sound. You have a ___.', ['cough', 'fever', 'checkup'], 0,
+      'I have a bad cough.', 'عندي كحة وحشة.'),
+    mc('v10', 'Aches', 'Flowers make you sneeze and your eyes itch. You have ___.', ['allergies', 'a cold', 'a fever'], 0,
+      'I have allergies.', 'عندي حساسية.'),
+    mc('v11', 'Aches', 'You eat shellfish and you feel sick. Shellfish does not ___ you.', ['agree with', 'cut down on', 'work out'], 0,
+      'Food that makes you ill does not agree with you.', 'الأكل اللي بيتعبك مش موافق لك.'),
+    mc('v12', 'Habits', 'You play video games all night. That is an ___ habit.', ['unhealthy', 'unlucky', 'unhappy'], 0,
+      'The deck asks about unhealthy habits.', 'العرض بيسأل عن العادات المش صحية.')
+  ]
+};
+
+/* ---------- 3. LISTENING: a new conversation, same target language ---------- */
+window.LISTEN = {
+  title: { en: 'Listening: two colleagues at lunch', ar: 'الاستماع: زميلين على الغدا' },
+  lead: { en: 'A new conversation, written for this session: two colleagues eat lunch together and find out how healthy each of them really is. It is not the book\'s recording; those are in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: زميلين بياكلوا الغدا مع بعض وعرفوا كل واحد فيهم صحي قد إيه بجد. وهي مش تسجيل الكتاب؛ التسجيلات في المحاضرة.' },
+  src: { en: 'Written for this session, using the simple present for habits, the present continuous for these days, and the frequency words from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم المضارع البسيط للعادات، والمستمر للأيام دي، وكلمات التكرار من المحاضرة.' },
+  people: { Dina: { en: 'Dina', ar: 'دينا' }, Sherif: { en: 'Sherif', ar: 'شريف' } },
+  points: [
+    { id: 'p1',
+      head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
+      body: { en: 'Dina and Sherif share a table at lunch. Listen for three things: the habit Sherif is trying to change, the exercise Dina does, and who sleeps less than seven hours.', ar: 'دينا وشريف قاعدين على نفس الترابيزة في الغدا. اسمع تلات حاجات: العادة اللي شريف بيحاول يغيرها، والرياضة اللي دينا بتعملها، ومين بينام أقل من سبع ساعات.' },
+      phrase: 'these days',
+      careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
+      where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
+    { id: 'p2',
+      head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
+      body: { en: 'Three joins. First, the contraction carries the tense: "I\'m trying" and "I\'m not sleeping" are two beats, and the -ing is quiet. Second, frequency words are unstressed and fast: "every other day", "once in a while", "hardly ever". Third, "cut down on" runs together as one word, with the stress on DOWN.', ar: 'تلات وصلات. الأول: الاختصار بيشيل الزمن: I\'m trying و I\'m not sleeping نغمتين، والـ ing هادية. التاني: كلمات التكرار من غير نبر وسريعة: every other day و once in a while و hardly ever. التالت: cut down on بتتصل كلمة واحدة، والنبر على DOWN.' },
+      phrase: 'I\'m trying to ...',
+      careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
+      natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
+      where: { en: 'Say "I\'m trying to cut down on coffee" five times, keeping DOWN strong.', ar: 'قول I\'m trying to cut down on coffee خمس مرات، وخلي DOWN قوية.' } },
+    { id: 'p3',
+      head: { en: 'The answers', ar: 'الإجابات' },
+      body: { en: 'Listen for the moment one of them admits a bad habit without being asked twice: that is where the real language of this unit lives. Then answer the questions.', ar: 'اسمع اللحظة اللي واحد فيهم بيعترف بعادة وحشة من غير ما حد يسأله تاني: هنا لغة الوحدة دي الحقيقية. وبعدها جاوب الأسئلة.' },
+      phrase: 'Not really, but ...',
+      careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
+      where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
+  ],
+  dlg: {
+    tts: true,
+    note: { en: 'Dina and Sherif eat lunch at the same table. Ten lines.', ar: 'دينا وشريف بياكلوا على نفس الترابيزة. عشر سطور.' },
+    lines: [
+      { id: 'l01', who: 'Dina', text: 'Is that all you are eating? That is a very small lunch.',
+        ar: 'ده كل اللي بتاكله؟ ده غدا صغير قوي.',
+        tip: { en: 'are eating: the continuous for today.', ar: 'are eating: مستمر لليوم.' } },
+      { id: 'l02', who: 'Sherif', text: 'I am trying to lose weight before my sister\'s wedding, so I am eating salad every day.',
+        ar: 'بحاول أخس قبل فرح أختي، فباكل سلطة كل يوم.',
+        tip: { en: 'I am trying runs together as I\'m trying.', ar: 'I am trying بتتصل I\'m trying.' } },
+      { id: 'l03', who: 'Dina', text: 'Good for you. Do you exercise too, or only salad?',
+        ar: 'برافو عليك. بتتمرن كمان ولا سلطة بس؟',
+        tip: { en: 'Do you becomes /dʒə/.', ar: 'Do you بتبقى /dʒə/.' } },
+      { id: 'l04', who: 'Sherif', text: 'I go to the gym every other day, and I walk to work. What about you?',
+        ar: 'بروح الجيم يوم ويوم، وبمشي للشغل. وإنتي؟',
+        tip: { en: 'every other day: two quick beats.', ar: 'every other day: نغمتين سريعين.' } },
+      { id: 'l05', who: 'Dina', text: 'I hardly ever go to the gym. I play basketball once in a while, that is all.',
+        ar: 'أنا تقريباً ما بروحش الجيم. بلعب باسكت من وقت للتاني، وده كل حاجة.',
+        tip: { en: 'hardly ever is fast and flat.', ar: 'hardly ever سريعة ومستوية.' } },
+      { id: 'l06', who: 'Sherif', text: 'And coffee? I am drinking eight cups a day these days, and I want to cut down.',
+        ar: 'والقهوة؟ بشرب تمانية كوبايات في اليوم الأيام دي، وعايز أقلل.',
+        tip: { en: 'cut down: stress DOWN.', ar: 'cut down: النبر على DOWN.' } },
+      { id: 'l07', who: 'Dina', text: 'I gave up coffee last year. I drink water now, and I sleep seven hours every night.',
+        ar: 'أنا بطلت القهوة السنة اللي فاتت. بشرب مياه دلوقتي، وبنام سبع ساعات كل ليلة.',
+        tip: { en: 'gave up: the past of give up.', ar: 'gave up: ماضي give up.' } },
+      { id: 'l08', who: 'Sherif', text: 'Seven hours? I am not sleeping more than five this month. I have exams.',
+        ar: 'سبع ساعات؟ أنا ما بنامش أكتر من خمسة الشهر ده. عندي امتحانات.',
+        tip: { en: 'I am not sleeping runs together.', ar: 'I am not sleeping بتتصل.' } },
+      { id: 'l09', who: 'Dina', text: 'Then cut down on the coffee, not the sleep. Sleep is the healthy part.',
+        ar: 'طب قلل القهوة، مش النوم. النوم هو الجزء الصحي.',
+        tip: { en: 'The advice falls on SLEEP.', ar: 'النصيحة بتنزل على SLEEP.' } },
+      { id: 'l10', who: 'Sherif', text: 'You sound like my doctor. But you are right, actually.',
+        ar: 'إنتي بتتكلمي زي الدكتور بتاعي. بس إنتي صح في الحقيقة.',
+        tip: { en: 'actually at the end softens the agreement.', ar: 'actually في الآخر بتلطف الموافقة.' } }
+    ]
+  },
+  qs: [
+    { id: 'q1', q: 'What is Sherif eating?',
+      o: ['A salad', 'A sandwich', 'Fast food'], a: 0,
+      why: { en: 'He is eating salad every day.', ar: 'باكل سلطة كل يوم.' } },
+    { id: 'q2', q: 'Why is he trying to lose weight?',
+      o: ['Before his sister\'s wedding', 'For a school reunion', 'For a checkup'], a: 0,
+      why: { en: 'Before my sister\'s wedding, he says.', ar: 'بيقول: قبل فرح أختي.' } },
+    { id: 'q3', q: 'How often does Sherif go to the gym?',
+      o: ['Every other day', 'Every day', 'Once in a while'], a: 0,
+      why: { en: 'I go to the gym every other day.', ar: 'بروح الجيم يوم ويوم.' } },
+    { id: 'q4', q: 'What exercise does Dina do?',
+      o: ['Basketball once in a while', 'The gym every day', 'Swimming'], a: 0,
+      why: { en: 'I play basketball once in a while.', ar: 'بلعب باسكت من وقت للتاني.' } },
+    { id: 'q5', q: 'How much coffee is Sherif drinking?',
+      o: ['Eight cups a day', 'Two cups a day', 'None'], a: 0,
+      why: { en: 'Eight cups a day these days.', ar: 'تمانبة كوبايات في اليوم الأيام دي.' } },
+    { id: 'q6', q: 'What does Dina tell him to cut down on?',
+      o: ['Coffee, not sleep', 'Sleep, not coffee', 'Salad'], a: 0,
+      why: { en: 'Cut down on the coffee, not the sleep.', ar: 'قلل القهوة، مش النوم.' } }
+  ]
+};
+
+/* ---------- 4. READING ---------- */
+window.READING = {
+  pass: 0.6,
+  title: { en: 'Six people, one question', ar: 'ست أشخاص وسؤال واحد' },
+  text: [
+    'Six people were asked the same question on the street: are you doing anything to stay healthy? Brian answered with two habits, not one: he generally does not eat junk food, and he does not eat red meat at all. Right now he is doing karate, and he says it is getting him in shape quick.',
+    'Lisa is honest about it. She eats everything she wants and does nothing to stay in shape; she says she is just lucky. Michael is the opposite kind of honest: this month he is studying for exams, so he is eating a lot of snacks and he is not getting any exercise at all. Carmen is trying to lose weight before her school reunion, and her dinner is a diet drink.',
+    'Mei Ling does not think about exercise at all, and that is exactly why she gets it: she walks everywhere because she does not have a car. The Parks are the healthiest of the six. They exercise six days a week, they go swimming every other day, they go to the gym in between, and once in a while they go hiking.'
+  ],
+  qs: [
+    { id: 'r1', q: 'What does Brian not eat at all?',
+      o: ['Red meat', 'Junk food', 'Vegetables'], a: 0,
+      why: { en: 'I don\'t eat red meat at all.', ar: 'ما باكلش لحمة حمراء خالص.' } },
+    { id: 'r2', q: 'What is Brian doing right now?',
+      o: ['Karate', 'Swimming', 'Jogging'], a: 0,
+      why: { en: 'Right now I\'m doing karate.', ar: 'دلوقتي بتدرب كاراتي.' } },
+    { id: 'r3', q: 'Why is Michael not exercising?',
+      o: ['He is studying for exams this month', 'He is ill', 'He does not like sport'], a: 0,
+      why: { en: 'I\'m studying for exams this month.', ar: 'بذاكر للامتحانات الشهر ده.' } },
+    { id: 'r4', q: 'What is Carmen doing before her school reunion?',
+      o: ['Trying to lose weight', 'Running every day', 'Sleeping more'], a: 0,
+      why: { en: 'I\'m trying to lose weight.', ar: 'بحاول أخس.' } },
+    { id: 'r5', q: 'Why does Mei Ling get enough exercise?',
+      o: ['She walks everywhere', 'She goes to the gym', 'She swims'], a: 0,
+      why: { en: 'She walks because she has no car.', ar: 'بتمشي لأن معندهاش عربية.' } },
+    { id: 'r6', q: 'How often do the Parks exercise?',
+      o: ['Six days a week', 'Every other day only', 'Once in a while'], a: 0,
+      why: { en: 'We exercise six days a week.', ar: 'بنتمرن ست أيام في الأسبوع.' } }
+  ],
+  personal: {
+    q: { en: 'Write four sentences about your own habits: one thing you do every day, one thing you are doing these days, one thing you hardly ever do, and one thing you want to cut down on.', ar: 'اكتب أربع جمل عن عاداتك: حاجة بتعملها كل يوم، وحاجة بتعملها الأيام دي، وحاجة تقريباً ما بتعملهاش، وحاجة عايز تقلل منها.' },
+    help: [
+      { en: 'Every day: I ... every day.', ar: 'كل يوم: I … every day.' },
+      { en: 'These days: I am ... these days.', ar: 'الأيام دي: I am … these days.' },
+      { en: 'Cutting down: I want to cut down on ...', ar: 'التقليل: I want to cut down on …' }
+    ]
+  }
+};
+
+/* ---------- 5. WRITING ---------- */
+window.WRITING = {
+  sentences: 8, minWords: 60, needPhrases: 3,
+  prompt: { en: 'Write a paragraph of eight sentences about your health: what you do every day, what you are doing these days, what you want to cut down on, and what you do to stay healthy.', ar: 'اكتب فقرة من تماني جمل عن صحتك: بتعمل إيه كل يوم، وبتعمل إيه الأيام دي، وعايز تقلل من إيه، وبتعمل إيه عشان تفضل صحي.' },
+  help: [
+    { en: 'First sentence: a habit. I usually ...', ar: 'أول جملة: عادة. I usually …' },
+    { en: 'Then a temporary thing: These days I am ...', ar: 'وبعدها حاجة مؤقتة: These days I am …' },
+    { en: 'Use at least three of: every day, every other day, once in a while, hardly ever, cut down on, give up.', ar: 'استخدم تلاتة على الأقل من: every day و every other day و once in a while و hardly ever و cut down on و give up.' }
+  ],
+  starters: ['I usually ...', 'Every other day I ...', 'These days I am ...', 'I hardly ever ...', 'I want to cut down on ...', 'I gave up ... last year.', 'I sleep about ... hours a night.', 'I think I am ...'],
+  phrases: ['every other day', 'once in a while', 'hardly ever', 'cut down on', 'give up', 'these days'],
+  model: 'I usually walk to work, because it is only twenty minutes and I do not like the metro. Every other day I go to the gym after work, and I do about forty minutes there. These days I am trying to eat more vegetables, so I am cooking at home more often. I hardly ever drink coffee after five in the afternoon, because I sleep badly when I do. I want to cut down on sugar, but I still eat chocolate at the weekend. I gave up fizzy drinks last year and I do not miss them. I sleep about seven hours a night, and I get a checkup once a year. I think I am healthier than I was two years ago.'
+};
+
+/* ---------- 6. SPEAKING ---------- */
+window.SPEAKING = {
+  minSeconds: 20, fastSeconds: 5,
+  tips: [
+    { en: 'Say what you do in general, then what you are doing these days.', ar: 'قول اللي بتعمله عموماً، وبعدها اللي بتعمله الأيام دي.' },
+    { en: 'Use one frequency word in every answer.', ar: 'استخدم كلمة تكرار في كل إجابة.' },
+    { en: 'If you stop, ask: what about you?', ar: 'لو وقفت، اسأل: what about you؟' }
+  ],
+  qs: [
+    { id: 's1', q: 'Are you doing anything to stay healthy?',
+      qAr: 'بتعمل حاجة عشان تفضل صحي؟',
+      use: ['I ... every day.', 'Right now I am ...'],
+      model: 'I walk everywhere and I play football once a week. Right now I am trying to sleep seven hours a night, because I am always tired.',
+      modelAr: 'بمشي في كل حتة وبلعب كورة مرة في الأسبوع. ودلوقتي بحاول أنام سبع ساعات، لأني تعبان دايماً.' },
+    { id: 's2', q: 'What is one unhealthy habit you have?',
+      qAr: 'إيه عادة وحشة عندك؟',
+      use: ['I ... too much.', 'I want to cut down on ...'],
+      model: 'I drink too much tea with sugar, maybe six cups a day. I want to cut down on sugar, not on tea.',
+      modelAr: 'بشرب شاي بسكر كتير، يمكن ست كوبايات في اليوم. عايز أقلل السكر مش الشاي.' },
+    { id: 's3', q: 'How often do you exercise?',
+      qAr: 'بتتمرن قد إيه؟',
+      use: ['Every other day.', 'Once in a while.'],
+      model: 'I go to the gym every other day, and once in a while I go swimming with my brother on Friday.',
+      modelAr: 'بروح الجيم يوم ويوم، ومن وقت للتاني بروح أسبح مع أخويا يوم الجمعة.' },
+    { id: 's4', q: 'What do you do when you have a bad cold?',
+      qAr: 'بتعمل إيه لما بيجالك برد وحش؟',
+      use: ['If I get a bad cold, I ...', 'I hardly ever ...'],
+      model: 'If I get a bad cold, I drink hot water with lemon and honey, and I sleep. I hardly ever take medicine.',
+      modelAr: 'لو جالي برد وحش بشرب مية سخنة بليمون وعسل، وبنام. تقريباً ما باخدش دوا.' },
+    { id: 's5', q: 'Which habit from the interviews is the worst, and why?',
+      qAr: 'أنهي عادة من المقابلات أسوأ، وليه؟',
+      use: ['I think ... is the worst', 'Because ...'],
+      model: 'I think sleeping five hours is the worst, because you cannot fix anything else when you are that tired.',
+      modelAr: 'أظن النوم خمس ساعات أسوأ حاجة، لأنك ما تقدرش تصلح أي حاجة تانية وإنت تعبان كده.' },
+    { id: 's6', q: 'Give the class one tip for staying healthy.',
+      qAr: 'ادي الفصل نصيحة واحدة عشان يفضلوا أصحاء.',
+      use: ['My tip is ...', 'You should ...'],
+      model: 'My tip is simple: walk for twenty minutes after dinner. You do not need a gym, and you sleep better.',
+      modelAr: 'نصيحتي بسيطة: امشي عشرين دقيقة بعد العشا. مش محتاج جيم، وبتنام أحسن.' }
+  ]
+};
+
+/* ---------- 7. SHADOWING ---------- */
+window.SHADOW = {
+  minTakes: 1,
+  audio: 'l4s5-a1.mp3',
+  lines: [
+    { id: 's01', who: 'Brian', text: 'Well, I generally don\'t eat a lot of junk food, and I don\'t eat red meat at all.',
+      ar: 'عموماً ما باكلش أكل سريع كتير، وما باكلش لحمة حمراء خالص.',
+      tip: { en: 'GENERALLY and AT ALL carry the stress.', ar: 'GENERALLY و AT ALL عليهم النبر.' } },
+    { id: 's02', who: 'Brian', text: 'And right now I\'m doing karate. It\'s getting me in shape quick.',
+      ar: 'ودلوقتي بتدرب كاراتيه. بيدخلني في الفورمة بسرعة.',
+      tip: { en: 'I\'m doing runs together.', ar: 'I\'m doing بتتصل.' } },
+    { id: 's03', who: 'Lisa', text: 'Not really. I kind of eat everything I want.',
+      ar: 'مش أوي. باكل كل اللي أنا عايزاه.',
+      tip: { en: 'kind of is quick and quiet.', ar: 'kind of سريعة وهادية.' } },
+    { id: 's04', who: 'Michael', text: 'To be honest, I\'m not doing anything right now.',
+      ar: 'بصراحة أنا ما بعملش حاجة دلوقتي.',
+      tip: { en: 'To be honest is one fast phrase.', ar: 'To be honest عبارة سريعة واحدة.' } },
+    { id: 's05', who: 'Michael', text: 'I\'m studying for exams this month, so I\'m eating a lot of snacks.',
+      ar: 'بذاكر للامتحانات الشهر ده، فباكل سناكس كتير.',
+      tip: { en: 'a lot of runs together.', ar: 'a lot of بتتصل.' } },
+    { id: 's06', who: 'Carmen', text: 'Right now I\'m trying to lose weight before my school reunion.',
+      ar: 'دلوقتي بحاول أخس قبل حفلة زمايل المدرسة.',
+      tip: { en: 'trying to lose: three quick beats.', ar: 'trying to lose: تلات نغمات سريعة.' } },
+    { id: 's07', who: 'Mei Ling', text: 'I walk everywhere I go because I don\'t have a car.',
+      ar: 'بمشي في كل حتة بروحها لأن معنديش عربية.',
+      tip: { en: 'everywhere I go runs together.', ar: 'everywhere I go بتتصل.' } },
+    { id: 's08', who: 'The Parks', text: 'We go swimming every other day, and in between we go to the gym.',
+      ar: 'بنروح نسبح يوم بعد يوم، وبينهم بنروح الجيم.',
+      tip: { en: 'every other day: two beats, DOWN on OTHER.', ar: 'every other day: نغمتين، والنبر على OTHER.' } }
+  ],
+  src: { en: 'Lines from the recording you heard in the lecture, page 22, in the order they are spoken. The recording has no pause after each line, so the model for each line is the device voice; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في المحاضرة، صفحة 22، بالترتيب. التسجيل مفيهوش وقفة بعد كل سطر، فالموديل بصوت الجهاز؛ والتسجيل كله بيتشغل فوق.' }
+};
+
+/* ---------- 8. PREPARATION FOR SESSION 6 ---------- */
+/* Session 6 continues Unit 3: the health problems with if and when, and the comment questions with
+   Really? and Oh!. The words here are the ones this unit has used so far; the check is its grammar. */
+window.PREP = {
+  next: 6,
+  vocab: [
+    { en: 'fever', ar: 'سخونية', pct: 100, ex: 'I have a fever.', src: 'audio' },
+    { en: 'sore throat', ar: 'زور ملتهب', pct: 90, ex: 'I have a cold and a sore throat.', src: 'audio' },
+    { en: 'cough', ar: 'كحة', pct: 80, ex: 'I have a bad cough.', src: 'audio' },
+    { en: 'allergies', ar: 'حساسية', pct: 70, ex: 'I have allergies.', src: 'audio' },
+    { en: 'cut down on', ar: 'يقلل من', pct: 60, ex: 'I want to cut down on fast food.', src: 'audio' },
+    { en: 'give up', ar: 'يبطل', pct: 50, ex: 'I need to give up coffee.', src: 'audio' },
+    { en: 'in shape', ar: 'في الفورمة', pct: 40, ex: 'It\'s getting me in shape quick.', src: 'audio' },
+    { en: 'checkup', ar: 'كشف', pct: 30, ex: 'Get a checkup once a year.', src: 'deck' }
+  ],
+  errorNote: { en: 'The mistake to watch is the tense. A habit takes the simple present: I don\'t eat red meat, I walk everywhere. Something happening now or these days takes the present continuous: I\'m doing karate, I\'m studying for exams this month. And cut down on is not give up: cut down on means less, give up means none.', ar: 'الغلطة اللي خد بالك منها هي الزمن. العادة بتاخد المضارع البسيط: I don\'t eat red meat و I walk everywhere. واللي بيحصل دلوقتي أو الأيام دي بياخد المضارع المستمر: I\'m doing karate و I\'m studying for exams this month. و cut down on مش give up: الأول يعني أقلل، والتاني يعني أبطل خالص.' },
+  quiz: [
+    { id: 'q1', q: '"___ you doing anything to stay healthy?"', o: ['Are', 'Do', 'Does', 'Is'], a: 0,
+      why: { en: 'doing is the -ing form, so the question takes be.', ar: 'doing فعل بـ ing، فالسؤال بياخد be.' } },
+    { id: 'q2', q: '"What ___ you do to stay in shape?"', o: ['do', 'are', 'does', 'is'], a: 0,
+      why: { en: 'do is the plain verb, so the question takes do.', ar: 'do فعل أساسي، فالسؤال بياخد do.' } },
+    { id: 'q3', q: 'We go swimming ___ : Monday, Wednesday, Friday.', o: ['every other day', 'once in a while', 'hardly ever'], a: 0,
+      why: { en: 'every other day is one day yes, one day no.', ar: 'every other day يعني يوم ويوم.' } },
+    { id: 'q4', q: 'You stop something completely. You ___ it.', o: ['give it up', 'cut down on it', 'take it up'], a: 0,
+      why: { en: 'give up = stop completely.', ar: 'give up يعني أبطل خالص.' } }
+  ],
+  pass: 0.75,
+  readingTitle: { en: 'Listen again: what habits do the four people admit?', ar: 'اسمع تاني: الأربعة اعترفوا بأنهي عادات؟' },
+  dialogue: [
+    { who: 'A', text: 'Are you doing anything to stay healthy?', ar: 'بتعمل حاجة عشان تفضل صحي؟' },
+    { who: 'B', text: 'I am trying to sleep seven hours, and I go to the gym every other day.', ar: 'بحاول أنام سبع ساعات، وبروح الجيم يوم ويوم.' },
+    { who: 'A', text: 'Really? That is better than me. I hardly ever exercise.', ar: 'بجد؟ ده أحسن مني. أنا تقريباً ما بتمرنش.' }
+  ],
+  readQ: { q: '"I ___ coffee last year." (stop completely)',
+    o: ['gave up', 'cut down on', 'give up', 'am giving up'], a: 0,
+    why: { en: 'last year is past, so gave up.', ar: 'last year ماضي، فبنستخدم gave up.' } },
+  marks: ['fever', 'sore throat', 'cough', 'allergies', 'cut down on', 'give up', 'in shape', 'checkup'],
+  videoQs: []
+};
