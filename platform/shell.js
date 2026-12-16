@@ -43,7 +43,7 @@
       hbHi: 'Welcome back', hbNext: 'Next', hbGo: 'Continue', hbClass: 'Your class', hbCourse: 'Course', hbGroup: 'Group', hbSchedule: 'Class time', hbTeacher: 'Teacher', hbProgress: '{n} of {t} parts done', hbPay: 'Payment', hbSync: 'Saved here, sending…', hbOffline: 'Saved here. It will send when you are back online.', hbAll: 'You finished this session.', hbPath: 'Your path', hbTeacher2: 'Teacher screen', hbNone: 'Nothing to open yet', hbNoneBody: 'Your level does not have a lecture on the platform yet. The lecture built so far is Level 2, Session 1.', hbPreview: 'Open Level 2, Session 1', hbPreviewOn: 'Preview: Level {l}, Session {n}. Your own level is not built yet.',
       pthTitle: 'Your path to B2', pthSub: 'Sixteen levels. Four in each band.', pthNow: 'You are here', lvl: 'Level', sess: 'Session',
       stOpen: 'Open', stLocked: 'Locked', stDone: 'Done', stDeck: 'Not built yet', stNone: 'No material yet', stWhy: 'Opens after the session before it',
-      sesTitle: 'Session', sesBack: 'Path', sesNotOpen: 'Your teacher has not opened this lecture yet.', sesLocked: 'This session has no material on the platform yet.', sesStageLocked: 'Finish "{s}" first.', sesParts: '{n} of {t} parts done',
+      sesTitle: 'Session', sesBack: 'Path', sesNotOpen: 'Your teacher has not opened this lecture yet.', sesLocked: 'This session has no material on the platform yet.', sesStageLocked: 'Finish "{s}" first.', sesParts: '{n} of {t} parts done', sesOpening: 'Opening the session', sesSlow: 'It is taking longer than usual. If nothing happens, try again.',
       tTitle: 'Teacher', tStudents: 'Your students', tNote: 'Attendance and grades come from the sheet. Part-by-part progress arrives with the new script.',
       tRelease: 'Open a lecture', tReleaseNote: 'Pick a group and a lecture, then open it. Students in that group can work on it right away.',
       tRelOpen: 'Open for students', tRelClose: 'Close it', tRelIsOpen: 'open now', tRelIsClosed: 'closed now',
@@ -62,7 +62,7 @@
       hbHi: 'أهلاً بعودتك', hbNext: 'التالي', hbGo: 'متابعة', hbClass: 'فصلك', hbCourse: 'الكورس', hbGroup: 'المجموعة', hbSchedule: 'موعد الحصة', hbTeacher: 'المعلم', hbProgress: 'أُنجز {n} من {t} أجزاء', hbPay: 'الدفع', hbSync: 'محفوظ هنا، جارٍ الإرسال…', hbOffline: 'محفوظ هنا. سيُرسل عند عودة الاتصال.', hbAll: 'أنهيت هذه الجلسة.', hbPath: 'المسار', hbTeacher2: 'شاشة المعلم', hbNone: 'لا يوجد ما يُفتح بعد', hbNoneBody: 'مستواك ليس له محاضرة على المنصة بعد. المحاضرة المبنية حتى الآن هي المستوى 2، الجلسة 1.', hbPreview: 'افتح المستوى 2، الجلسة 1', hbPreviewOn: 'معاينة: المستوى {l}، الجلسة {n}. مستواك لم يُبنَ بعد.',
       pthTitle: 'طريقك إلى B2', pthSub: 'ستة عشر مستوى، أربعة في كل نطاق.', pthNow: 'أنت هنا', lvl: 'المستوى', sess: 'الجلسة',
       stOpen: 'مفتوحة', stLocked: 'مغلقة', stDone: 'تم', stDeck: 'لم تُبنَ بعد', stNone: 'لا يوجد محتوى بعد', stWhy: 'تفتح بعد الجلسة التي قبلها',
-      sesTitle: 'الجلسة', sesBack: 'المسار', sesNotOpen: 'معلمك لم يفتح هذه المحاضرة بعد.', sesLocked: 'هذه الجلسة ليس لها محتوى على المنصة بعد.', sesStageLocked: 'أنهِ "{s}" أولاً.', sesParts: 'أُنجز {n} من {t} أجزاء',
+      sesTitle: 'الجلسة', sesBack: 'المسار', sesNotOpen: 'معلمك لم يفتح هذه المحاضرة بعد.', sesLocked: 'هذه الجلسة ليس لها محتوى على المنصة بعد.', sesStageLocked: 'أنهِ "{s}" أولاً.', sesParts: 'أُنجز {n} من {t} أجزاء', sesOpening: 'بنجهّز الجلسة', sesSlow: 'التحميل بياخد وقت أكتر من العادي. لو مفيش حاجة بتحصل، جرّب تاني.',
       tTitle: 'المعلم', tStudents: 'طلابك', tNote: 'الحضور والدرجات من الشيت. تقدم المراحل يصل مع السكربت الجديد.',
       tRelease: 'افتح محاضرة', tReleaseNote: 'اختر المجموعة والمحاضرة ثم افتحها. طلاب المجموعة يقدروا يشتغلوا عليها بعد كده.',
       tRelOpen: 'افتح للطلاب', tRelClose: 'أغلقها', tRelIsOpen: 'مفتوحة الآن', tRelIsClosed: 'مغلقة الآن',
@@ -278,8 +278,10 @@
     injected[src] = new Promise((res, rej) => {
       const s = document.createElement('script');
       s.src = src; s.async = false;
-      s.onload = () => res(true);
-      s.onerror = () => { delete injected[src]; rej(new Error('load ' + src)); };
+      /* a file that never answers is a screen that never paints, so a load gets a limit of its own */
+      const timer = setTimeout(() => { delete injected[src]; rej(new Error('slow ' + src)); }, 15000);
+      s.onload = () => { clearTimeout(timer); res(true); };
+      s.onerror = () => { clearTimeout(timer); delete injected[src]; rej(new Error('load ' + src)); };
       document.head.appendChild(s);
     });
     return injected[src];
@@ -308,8 +310,31 @@
        lands beside the old one's globals. The page comes back on the same address and loads this key. */
     if (loaded.engine && loaded.engine !== key) { location.reload(); return; }
     try { await ensureContent(key); await ensureEngine(key); loaded.current = key; SH.render(); }
-    catch (e) { SH.toast(t('netErr')); }
+    catch (e) {
+      SH.toast(t('netErr'));
+      const r = SH.route(), root = view();
+      if (root && r[0] === 'session' && +r[1] === +n) root.innerHTML = SH.openingHtml(n, t('netErr'));
+    }
   };
+  /* The session screen, and a stage link that arrives before this session's files are in the page, both
+     need something to look at while the content and the engine load. A bare "…" read as a broken page,
+     and a load that never finished left it there for good, so the placeholder says what is happening and
+     offers the way back if it stalls. */
+  SH.openingHtml = (n, msg) => {
+    const num = +n || SH.sessionNow();
+    const head = bar({ back: '#/path', title: '<span>' + esc(t('sesTitle')) + ' ' + num + '</span>' });
+    return head + '<main class="page"><section class="card pad" id="sh-opening"><h1 class="h3">' + esc(t('sesTitle')) + ' ' + num + '</h1>' +
+      '<p class="muted">' + esc(msg || t('sesOpening')) + '…</p>' +
+      '<div id="sh-opening-slow" hidden><p class="muted sm">' + esc(t('sesSlow')) + '</p>' +
+      '<button class="btn ghost" type="button" data-act="ses-retry" data-n="' + num + '">' + esc(t('retrySave')) + '</button></div>' +
+      '</section></main>';
+  };
+  /* the retry only appears if the wait is really long: a normal load is a second or two */
+  const openingSlow = () => setTimeout(() => {
+    const slow = document.getElementById('sh-opening-slow');
+    if (slow) slow.hidden = false;
+  }, 6000);
+
   /* which session's file is actually in the page. The session screen checks it before it draws the
      parts: without that, moving to another session left the engine holding the previous one's content. */
   SH.loadedKey = () => loaded.current || null;
@@ -374,6 +399,8 @@
         try { const s0 = LEVELS.session(SH.level(), p[1], SH.track()); built = !!(s0 && s0.state === 'built'); } catch (e) { built = false; }
         if (built) {
           SH.opening = true;
+          root.innerHTML = SH.openingHtml(p[1]);
+          openingSlow();
           Promise.resolve(SH.openSession(p[1])).catch(() => {}).then(() => { SH.opening = false; });
           return;
         }
@@ -555,7 +582,14 @@
         '<p class="muted">' + t('sesNotOpen') + '</p><a class="btn ghost" href="#/path">' + t('sesBack') + '</a></section></main>';
     }
     const wantKey = LEVELS.key(lvl, n, SH.track());
-    if (!window.EL || SH.loadedKey() !== wantKey) { SH.openSession(n); return head + '<main class="page"><p class="muted">…</p></main>'; }
+    if (!window.EL || SH.loadedKey() !== wantKey) {
+      if (!SH.opening) {
+        SH.opening = true;
+        Promise.resolve(SH.openSession(n)).catch(() => {}).then(() => { SH.opening = false; });
+        openingSlow();
+      }
+      return SH.openingHtml(n);
+    }
     const parts = PARTS();
     const done = parts.filter((s) => EL.stageDone(s.key)).length;
     /* a part the sheet has not taken yet is never shown as finished */
@@ -877,6 +911,7 @@
     else if (act === 'signout') { API.signOut(); SH.clearPreview(); SH.go('#/welcome'); }
     else if (act === 'queue-retry') { API.retryAll(); SH.toast(t('savingNow')); SH.render(); }
     else if (act === 'locked') { SH.toast(b.getAttribute('data-msg') || ''); }
+    else if (act === 'ses-retry') { const n = +b.getAttribute('data-n') || SH.sessionNow(); SH.opening = true; SH.openSession(n).then(() => { SH.opening = false; }); }
     else if (act === 'preview') { SH.setPreview(+b.getAttribute('data-level') || 2); SH.go('#/home'); }
     else if (act === 'ownlevel') { SH.clearPreview(); SH.clearFreeView(); SH.go('#/home'); }
     else if (act === 'free') { const v = String(b.getAttribute('data-free') || '').split(':'); SH.setFreeView(v[0], v[1]); SH.go('#/path'); }
