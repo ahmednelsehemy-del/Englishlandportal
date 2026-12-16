@@ -234,7 +234,6 @@ window.LISTEN = {
       body: { en: 'Three things to listen for: the three words Youssef does not know, the group each one belongs to, and the thing Hana compares it to. Do not try to catch every word; catch the pattern.', ar: 'تلات حاجات تسمعها: الكلمات التلاتة اللي يوسف ما يعرفهاش، والمجموعة اللي كل واحدة فيها، والحاجة اللي هنا بتقارنها بيها. متحاولش تمسك كل كلمة، امسك الشكل.' },
       phrase: 'What is that?',
       careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
-      natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
       where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
     { id: 'p2',
       head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
@@ -248,7 +247,6 @@ window.LISTEN = {
       body: { en: 'Each time, Hana does two things: she says what kind of thing it is, then what it is like. Listen for the two steps in the same answer.', ar: 'كل مرة هنا بتعمل حاجتين: بتقول الحاجة نوع إيه، وبعدين شبه إيه. اسمع الخطوتين في نفس الإجابة.' },
       phrase: 'It is a kind of ... It is kind of like ...',
       careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
-      natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
       where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة. والنص موجود لو احتجته.' } }
   ],
   dlg: {

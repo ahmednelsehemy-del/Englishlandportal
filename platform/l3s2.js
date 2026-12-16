@@ -205,7 +205,6 @@ window.LISTEN = {
       body: { en: 'Two friends, eight countries, one problem: Karim cannot eat spicy food. Listen for what he can eat and what he cannot, and for what they decide to take home.', ar: 'صاحبان، تمان بلاد، ومشكلة واحدة: كريم ما يقدرش ياكل حار. اسمع ياكل إيه وما ياكلش إيه، وقرروا ياخدوا إيه للبيت.' },
       phrase: 'I can\'t eat spicy food.',
       careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
-      natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
       where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
     { id: 'p2',
       head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
@@ -219,7 +218,6 @@ window.LISTEN = {
       body: { en: 'Every food in this conversation has a country, and the name of the food is often the name of the country with a different ending: Mexico, Mexican; Italy, Italian; Japan, Japanese; Thailand, Thai. Listen for the pair each time.', ar: 'كل أكل في المحادثة دي ليه بلد، واسم الأكل غالباً اسم البلد بنهاية مختلفة: Mexico و Mexican، Italy و Italian، Japan و Japanese، Thailand و Thai. اسمع الزوجين كل مرة.' },
       phrase: 'Mexican food, from Mexico',
       careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
-      natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
       where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
   ],
   dlg: {

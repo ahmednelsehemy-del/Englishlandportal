@@ -193,7 +193,6 @@ window.LISTEN = {
       body: { en: 'Tom has one day in Cairo. Listen for three things: what Salma suggests first, why they cannot do it, and what they agree on at the end.', ar: 'توم عنده يوم واحد في القاهرة. اسمع تلات حاجات: سلمى اقترحت إيه الأول، وليه ما يقدروش يعملوه، واتفقوا على إيه في الآخر.' },
       phrase: 'What can we do?',
       careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
-      natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
       where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
     { id: 'p2',
       head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
@@ -207,7 +206,6 @@ window.LISTEN = {
       body: { en: 'Salma suggests with can and with let\'s, and Tom answers with can\'t and with a reason. Listen for the shape: a suggestion, then a reason, then the next suggestion.', ar: 'سلمى بتقترح بـ can و let\'s، وتوم بيرد بـ can\'t وبسبب. اسمع الشكل: اقتراح، وبعده سبب، وبعده اقتراح تاني.' },
       phrase: 'Let\'s ... / We can ...',
       careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
-      natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
       where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
   ],
   dlg: {
