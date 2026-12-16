@@ -1,0 +1,465 @@
+/* Level 3, Session 4. The content file for one session, fetched when a student opens it. */
+window.SESSION_KEY = 'l3s4';
+window.SESSION_LEVEL = 3;
+window.SESSION_N = 4;
+/* English Land, Level 3, Session 4. Unit 10: Busy lives, Lesson A: A night at home.
+   src: "deck" = from Session4-lvl3.pptx, "deck-t" = transcribed from a picture in the deck,
+        "audio" = from the deck's own recordings, "auth" = written for this session. */
+window.COURSE = {
+  student: { name: 'Omar' },
+  cefr: ['A1', 'A2', 'B1', 'B2'],
+  bands: [
+    { band: 'A1', levels: [1, 2, 3, 4], now: 3 },
+    { band: 'A2', levels: [5, 6, 7, 8] },
+    { band: 'B1', levels: [9, 10, 11, 12], sixMonth: true },
+    { band: 'B2', levels: [13, 14, 15, 16], goal: true }
+  ],
+  levelNow: 3,
+  session: {
+    n: 4,
+    title: { en: 'Last night: the simple past', ar: 'امبارح بالليل: الماضي البسيط' },
+    unit: { en: 'Unit 10: Busy lives — Lesson A: A night at home', ar: 'الوحدة 10: حياة مشغولة — الدرس A: ليلة في البيت' }
+  },
+  sessions: [
+    { n: 1, title: { en: 'Introduction', ar: 'مقدمة' }, src: 'deck' },
+    { n: 2, title: { en: 'Session 2', ar: 'الجلسة 2' }, src: 'deck' },
+    { n: 3, title: { en: 'What language is it from?', ar: 'الكلمة دي جاية من أنهي لغة؟' }, src: 'deck' },
+    { n: 4, title: { en: 'Last night: the simple past', ar: 'امبارح بالليل: الماضي البسيط' }, src: 'deck' }
+  ]
+};
+
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
+window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
+
+/* ---------- 1. THE LECTURE ---------- */
+window.STUDY = [
+  { id: 'warm', type: 'class', src: 'deck',
+    title: { en: 'Warm-up: six questions for a partner', ar: 'التحضير: ست أسئلة لزميل' },
+    lead: { en: 'The deck opens with a warm-up in pairs. You ask the questions, you listen to the answers, and then you tell the class one interesting thing you found out about your partner.', ar: 'العرض بيبدأ بتحضير في أزواج. بتسأل الأسئلة، وتسمع الإجابات، وبعدين تقول للفصل حاجة مثيرة عرفتها عن زميلك.' },
+    ask: ['What is the worst advice you have given?', 'Have you ever been on a blind date?', 'What is one thing you should never say at a wedding?', 'What is the worst pickup line you have ever heard?', 'Have you ever looked someone up on social media for a long time?', 'What would you do with one free day and no phone?'],
+    tell: ['Tell the class one interesting thing you found out about your partner.', 'Was any answer surprising? Why?'] },
+
+  { id: 'pics1', type: 'pics', src: 'deck',
+    title: { en: 'Homework check: suggestions for tourists', ar: 'تصحيح الواجب: اقتراحات للسياح' },
+    lead: { en: 'The deck starts with the homework. Nine sentences about nine places, and one word is missing in each. Read the sentence and say the missing word before you look at the picture below it.', ar: 'العرض بيبدأ بالواجب. تسع جمل عن تسع أماكن، وفي كل جملة كلمة ناقصة. اقرا الجملة وقول الكلمة الناقصة قبل ما تبص على الصورة تحتها.' },
+    figs: [
+      { img: 'img-l3s4-vocab.png',
+        cap: { en: 'Vocabulary A from the deck: complete these suggestions for tourists. The nine answers are filled in red on the page.', ar: 'التمرين A من العرض: كمل الاقتراحات دي للسياح. التسع إجابات مكتوبة بالأحمر على الصفحة.' } }
+    ],
+    note: { en: 'Picture from the deck.', ar: 'الصورة من العرض.' } },
+
+  { id: 'words', type: 'phrases', src: 'deck',
+    title: { en: 'Nine words for tourists', ar: 'تسع كلمات للسياح' },
+    lead: { en: 'These are the nine answers from the homework page, with the deck\'s own sentences.', ar: 'دي التسع إجابات من صفحة الواجب، بجمل العرض نفسه.' },
+    items: [
+      { en: 'an island', ar: 'جزيرة', ex: 'In South Korea, visit an island.' },
+      { en: 'a ferry', ar: 'معدية', ex: 'In New York, take pictures from a ferry.' },
+      { en: 'a castle', ar: 'قلعة', ex: 'In Germany, visit an old castle.' },
+      { en: 'a statue', ar: 'تمثال', ex: 'See a statue of a famous writer in Paris.' },
+      { en: 'a beach', ar: 'شاطئ', ex: 'In Rio de Janeiro, spend a day at the beach.' },
+      { en: 'the pyramids', ar: 'الأهرامات', ex: 'In Egypt, walk around the pyramids.' },
+      { en: 'a bridge', ar: 'كوبري', ex: 'In London, see a famous bridge.' },
+      { en: 'a tower', ar: 'برج', ex: 'Go up a tower and get a good view of Tokyo.' },
+      { en: 'a tour', ar: 'جولة', ex: 'Take a tour of the city in Sydney.' }
+    ] },
+
+  { id: 'agree', type: 'class', src: 'deck',
+    title: { en: 'Review: agree on', ar: 'مراجعة: agree on' },
+    lead: { en: 'Group work from the deck. One person says an idea, the next person answers, and the group has to agree on one answer for each line. Agree on means you all say yes to the same thing.', ar: 'شغل جماعي من العرض. واحد بيقول فكرة، والتاني بيرد، والمجموعة لازم تتفق على إجابة واحدة لكل سطر. agree on يعني كلكم موافقين على نفس الحاجة.' },
+    ask: ['Can you agree on three countries you all want to go to?', 'Can you agree on three tourist attractions you want to see?', 'Can you agree on three types of food you all want to try?', 'Can you agree on two languages you need when you travel abroad?', 'Can you agree on three really good souvenirs to buy?', 'Can you agree on the three best places to visit in your country?'],
+    tell: ['Say the answer in a full sentence: We all want to go to Egypt.', 'Which line was the hardest to agree on?'] },
+
+  { id: 'clip1', type: 'clip', src: 'audio',
+    title: { en: 'The recording from the book: what did you do last night?', ar: 'تسجيل الكتاب: عملت إيه امبارح بالليل؟' },
+    lead: { en: 'The book\'s own recording for page 98. Six people answer one question: what did you do last night? Two of them had a good night and one of them did not. Every verb in their answers is in the simple past.', ar: 'تسجيل الكتاب نفسه لصفحة 98. ست أشخاص بيجاوبوا على سؤال واحد: عملت إيه امبارح بالليل؟ اتنين منهم كانت ليلتهم حلوة وواحد لأ. كل فعل في إجاباتهم في الماضي البسيط.' },
+    audio: 'l3s4-a1.mp3',
+    lines: [
+      { en: 'We asked people: what did you do last night?', ar: 'سألنا ناس: عملتوا إيه امبارح بالليل؟' },
+      { en: 'Peter: Well, my wife rented a movie, so we watched that. But I didn\'t like it much.', ar: 'بيتر: مراتي أجّرت فيلم، فاتفرجنا عليه. بس ما عجبنيش قوي.' },
+      { en: 'Josh: Let me think. I stayed home, played a video game with some friends, and listened to music. That\'s it.', ar: 'جوش: خليني أفتكر. قعدت في البيت، ولعبت لعبة فيديو مع أصحابي، وسمعت موسيقى. خلاص كده.' },
+      { en: 'Mari: I tried to study for a math exam while my roommate practiced her flute.', ar: 'ماري: حاولت أذاكر لامتحان رياضة وزميلي في الأوضة بيتدرب على الفلوت.' },
+      { en: 'Stephen: I chatted online with my friend Jay. He\'s living in Italy.', ar: 'ستيفن: اتكلمت أونلاين مع صاحبي جاي. هو عايش في إيطاليا.' },
+      { en: 'Rachel: I just worked late and then cleaned the house. You know, the usual.', ar: 'راشيل: بس اتأخرت في الشغل وبعدين نضفت البيت. عادي يعني.' },
+      { en: 'Melissa: I didn\'t want to go out, so I invited a couple of friends over and we cooked dinner.', ar: 'ميليسا: ما كنتش عايزة أخرج، فعزمت صاحبين عندي وطبخنا العشا.' }
+    ] },
+
+  { id: 'grammar', type: 'grammar', src: 'deck-t',
+    title: { en: 'Grammar: simple past statements with regular verbs', ar: 'القواعد: الماضي البسيط مع الأفعال المنتظمة' },
+    lead: { en: 'This is the grammar box from page 99 of the book. Two things to learn: the past of a regular verb is verb + -ed, and the negative is didn\'t + the verb with no ending. The box also shows how the spelling changes: play becomes played, study becomes studied, chat becomes chatted.', ar: 'ده صندوق القواعد صفحة 99 من الكتاب. حاجتين تتعلمهم: ماضي الفعل المنتظم هو الفعل + ed، والنفي هو didn\'t + الفعل من غير نهاية. والصندوق بيوضح كمان تغير الكتابة: play تبقى played، و study تبقى studied، و chat تبقى chatted.' },
+    rows: [
+      { q: 'I played a video game.',
+        a: { en: 'Regular verb + -ed: play → played.', ar: 'فعل منتظم + ed: play تبقى played.' } },
+      { q: 'She watched a movie.',
+        a: { en: 'watch → watched: just add -ed.', ar: 'watch تبقى watched: بنزود ed بس.' } },
+      { q: 'They chatted online.',
+        a: { en: 'chat → chatted: the final t doubles.', ar: 'chat تبقى chatted: التاء الأخيرة بتتضاعف.' } },
+      { q: 'You studied math.',
+        a: { en: 'study → studied: a consonant + y changes to -ied.', ar: 'study تبقى studied: ساكن + y بتتحول لـ ied.' } },
+      { q: 'She didn\'t want to go out.',
+        a: { en: 'The negative is didn\'t + the verb with no -ed.', ar: 'النفي didn\'t + الفعل من غير ed.' } },
+      { q: 'We didn\'t cook Chinese food.',
+        a: { en: 'didn\'t cook, never didn\'t cooked.', ar: 'didn\'t cook، مش didn\'t cooked أبداً.' } },
+      { q: 'I didn\'t want to go out, so I invited a couple of friends over.',
+        a: { en: 'One sentence can carry both: a negative and a past verb.', ar: 'جملة واحدة ممكن تشيل الاتنين: نفي وفعل في الماضي.' } }
+    ],
+    rules: [
+      { en: 'Regular past: verb + -ed. play → played, watch → watched, listen → listened.', ar: 'الماضي المنتظم: الفعل + ed. play ← played و watch ← watched و listen ← listened.' },
+      { en: 'Spelling: chat → chatted, study → studied, invite → invited, try → tried.', ar: 'الكتابة: chat ← chatted و study ← studied و invite ← invited و try ← tried.' },
+      { en: 'Negative: didn\'t + the verb. The verb stays the same: didn\'t watch, didn\'t play, didn\'t like.', ar: 'النفي: didn\'t + الفعل. والفعل يفضل زي ما هو: didn\'t watch و didn\'t play و didn\'t like.' },
+      { en: 'didn\'t = did not. The same form for I, you, he, she, we and they.', ar: 'didn\'t = did not. ونفس الشكل مع I و you و he و she و we و they.' },
+      { en: 'The -ed ending has three sounds: /t/ in watched, /d/ in played, /ɪd/ in chatted. The next card is that sound.', ar: 'نهاية ed ليها تلات أصوات: /t/ في watched و /d/ في played و /ɪd/ في chatted. والكارت اللي بعده عن الصوت ده.' }
+    ],
+    noteSrc: { en: 'The sentences and the spelling examples are the grammar box\'s own, page 99. The explanations are written for this session.', ar: 'الجمل وأمثلة الكتابة من صندوق القواعد نفسه صفحة 99. والشرح مكتوب للجلسة دي.' } },
+
+  { id: 'clip2', type: 'clip', src: 'audio',
+    title: { en: 'Speaking naturally: the -ed endings', ar: 'الكلام الطبيعي: نهايات ed' },
+    lead: { en: 'The book\'s own recording for page 99. Three sentences, three different sounds for -ed: /t/ in worked, /d/ in played, and /ɪd/ in chatted. Listen for the extra syllable in the third one.', ar: 'تسجيل الكتاب نفسه صفحة 99. تلات جمل وتلات أصوات مختلفة لـ ed: /t/ في worked و /d/ في played و /ɪd/ في chatted. اسمع المقطع الزيادة في التالتة.' },
+    audio: 'l3s4-a2.mp3',
+    lines: [
+      { en: 'I worked on Saturday.', ar: 'اشتغلت يوم السبت.' },
+      { en: 'We played a game.', ar: 'لعبنا لعبة.' },
+      { en: 'I chatted online.', ar: 'اتكلمت أونلاين.' }
+    ] },
+
+  { id: 'talk', type: 'class', src: 'deck',
+    title: { en: 'Talk about it: questions with did', ar: 'اتكلم: أسئلة بـ did' },
+    lead: { en: 'Eleven questions from the deck, all in the simple past. Answer each one with a full sentence, then ask your partner. The question uses did + the verb, and the answer uses the past form.', ar: 'إحداشر سؤال من العرض، كلهم في الماضي البسيط. جاوب كل واحد بجملة كاملة، وبعدين اسأل زميلك. السؤال بيستخدم did + الفعل، والإجابة بتستخدم صيغة الماضي.' },
+    ask: ['Who cooked last night\'s dinner for you?', 'Did you like the last movie you saw?', 'Did you walk here today?', 'What did you last thank someone for?', 'When was the last time you shopped? Where did you shop?', 'Did you exercise yesterday? For how long did you exercise?', 'What interesting topic did you talk about recently?', 'Which games or sports did you play this month?', 'When you travelled to another city, where did you stay?'],
+    tell: ['Answer with the past, not the present: I cooked, I liked, I walked.', 'Then ask your partner the same question.'] },
+
+  { id: 'home', type: 'home', src: 'deck',
+    title: { en: 'Tasks at home', ar: 'مهام المنزل' },
+    days: [
+      { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
+        { en: 'Workbook pages 66 and 67.', ar: 'كتاب التمارين صفحتين 66 و67.' },
+        { en: 'Shadowing: listen and speak with the recording on this page.', ar: 'التقليد الصوتي: اسمع واتكلم مع التسجيل على الصفحة دي.' }
+      ] },
+      { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
+        { en: 'Shadowing task: the acting school conversation on esl-lab.', ar: 'مهمة التقليد الصوتي: محادثة مدرسة التمثيل على esl-lab.', link: 'https://www.esl-lab.com/easy/acting-school/', linkLabel: { en: 'Open the conversation', ar: 'افتح المحادثة' } },
+        { en: 'Watch this video about the simple past and write five sentences from it in the past.', ar: 'شاهد الفيديو ده عن الماضي البسيط واكتب منه خمس جمل في الماضي.', link: 'https://www.youtube.com/watch?v=MI3S3kdkofo', linkLabel: { en: 'Open the video', ar: 'افتح الفيديو' } }
+      ] }
+    ] }
+];
+
+/* ---------- 2. PRACTICE BANK ---------- */
+const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, ar });
+window.PRACTICE = {
+  pass: 0.7, draw: 15,
+  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
+  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
+  bank: [
+    mc('g1', '-ed', 'I ___ a video game last night.', ['played', 'play', 'plays', 'playing'], 0,
+      'Regular past: play + -ed.', 'الماضي المنتظم: play + ed.'),
+    mc('g2', '-ed', 'She ___ a movie with her husband.', ['watched', 'watch', 'watchs', 'watching'], 0,
+      'watch + -ed is watched.', 'watch + ed تبقى watched.'),
+    mc('g3', '-ed', 'They ___ online for an hour.', ['chatted', 'chated', 'chat', 'chatting'], 0,
+      'chat doubles the t: chatted.', 'chat بتضاعف التاء: chatted.'),
+    mc('g4', '-ed', 'You ___ math all evening.', ['studied', 'studyed', 'studed', 'study'], 0,
+      'A consonant + y becomes -ied: studied.', 'ساكن + y بتتحول لـ ied: studied.'),
+    mc('g5', '-ed', 'He ___ to study, but his roommate practiced the flute.', ['tried', 'tryed', 'try', 'tries'], 0,
+      'try → tried, the same y rule.', 'try تبقى tried بنفس قاعدة الـ y.'),
+    mc('g6', "didn't", 'I ___ want to go out, so I stayed home.', ["didn't", "don't", "wasn't", "not"], 0,
+      "The past negative is didn't + the verb.", "نفي الماضي هو didn't + الفعل."),
+    mc('g7', "didn't", 'We ___ cook dinner. We ordered food.', ["didn't", "don't", "didn't cooked", "not cook"], 0,
+      "didn't cook, never didn't cooked.", "didn't cook، مش didn't cooked."),
+    mc('g8', "didn't", 'Which sentence is correct?', ["She didn't like the movie.", "She didn't liked the movie.", "She not liked the movie.", "She don't like the movie."], 0,
+      "After didn't the verb has no -ed.", "بعد didn't الفعل من غير ed."),
+    mc('g9', 'questions', '___ you walk here today?', ['Did', 'Do', 'Are', 'Was'], 0,
+      'A past question starts with Did + the verb.', 'سؤال الماضي بيبدأ بـ Did + الفعل.'),
+    mc('g10', 'questions', '"Did you like it?" "Yes, I ___."', ['did', 'liked', 'do', 'was'], 0,
+      'A short answer repeats did.', 'الإجابة القصيرة بتعيد did.'),
+    mc('g11', 'questions', 'What ___ you do last night?', ['did', 'do', 'was', 'are'], 0,
+      'did + you + the verb in the base form.', 'did + you + الفعل في صيغته الأساسية.'),
+    mc('g12', 'meaning', 'Which sentence is about last night, not now?', ['I worked late.', 'I work late.', 'I am working late.', 'I work late every night.'], 0,
+      'Only the past form tells you it was last night.', 'صيغة الماضي بس هي اللي بتقول إنها كانت امبارح بالليل.'),
+
+    mc('v1', 'Last night', 'You watch it at home on a screen.', ['a movie', 'a flute', 'an exam', 'a house'], 0,
+      'Peter rented a movie and they watched it.', 'بيتر أجّر فيلم واتفرجوا عليه.'),
+    mc('v2', 'Last night', 'You do it with a console or a phone.', ['play a video game', 'cook dinner', 'clean the house', 'chat online'], 0,
+      'Josh played a video game with some friends.', 'جوش لعب لعبة فيديو مع أصحابه.'),
+    mc('v3', 'Last night', 'You do it when the house is dirty.', ['clean the house', 'rent a movie', 'practice the flute', 'invite friends'], 0,
+      'Rachel cleaned the house after work.', 'راشيل نضفت البيت بعد الشغل.'),
+    mc('v4', 'Last night', 'You do it before an exam.', ['study', 'cook', 'chat', 'rent'], 0,
+      'Mari tried to study for a math exam.', 'ماري حاولت تذاكر لامتحان رياضة.'),
+    mc('v5', 'Last night', 'Mari\'s roommate did this while Mari studied.', ['practiced the flute', 'watched a movie', 'cleaned the house', 'cooked dinner'], 0,
+      'Her roommate practiced her flute.', 'زميلها في الأوضة تدرب على الفلوت.'),
+    mc('v6', 'Last night', 'You do it on a computer with a friend far away.', ['chat online', 'cook dinner', 'work late', 'stay home'], 0,
+      'Stephen chatted online with his friend in Italy.', 'ستيفن اتكلم أونلاين مع صاحبه في إيطاليا.'),
+    mc('v7', 'Last night', 'Melissa ___ a couple of friends.', ['invited', 'rented', 'practiced', 'watched'], 0,
+      'She invited a couple of friends over.', 'هي عزمت صاحبين عندها.'),
+    mc('v8', 'Last night', 'Rachel ___ late.', ['worked', 'played', 'chatted', 'studied'], 0,
+      'I just worked late, she says.', 'هي بتقول: I just worked late.'),
+    mc('v9', 'Last night', 'Melissa and her friends ___ dinner.', ['cooked', 'watched', 'rented', 'practiced'], 0,
+      'We cooked dinner, she says.', 'هي بتقول: we cooked dinner.'),
+    mc('v10', 'The -ed sound', 'Which verb ends with the /ɪd/ sound?', ['chatted', 'worked', 'played'], 0,
+      '/ɪd/ adds a syllable: chat-ted.', '/ɪd/ بتضيف مقطع: chat-ted.'),
+    mc('v11', 'The -ed sound', 'Which verb ends with the /t/ sound?', ['worked', 'played', 'chatted'], 0,
+      'After a voiceless sound the ending is /t/: worked.', 'بعد صوت مهموس النهاية /t/: worked.'),
+    mc('v12', 'The -ed sound', 'Which verb ends with the /d/ sound?', ['played', 'watched', 'wanted'], 0,
+      'After a voiced sound the ending is /d/: played.', 'بعد صوت مجهور النهاية /d/: played.')
+  ]
+};
+
+/* ---------- 3. LISTENING ---------- */
+/* A conversation written for the platform. The book's recording is the clip card in the lecture; this is
+   a different story on the same language, and the explanation of how the words join comes first. */
+window.LISTEN = {
+  title: { en: 'Listening: a very long night', ar: 'الاستماع: ليلة طويلة قوي' },
+  lead: { en: 'A new conversation, written for this session: two colleagues at work in the morning, one of them did too much last night and the other one did nothing. It is not the book\'s recording; that one is in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: زميلين في الشغل الصبح، واحد عمل حاجات كتير قوي امبارح بالليل والتاني ما عملش حاجة. وهي مش تسجيل الكتاب؛ التسجيل في المحاضرة.' },
+  src: { en: 'Written for this session, using the simple past, didn\'t and the -ed endings from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم الماضي البسيط و didn\'t ونهايات ed من المحاضرة.' },
+  people: { Dina: { en: 'Dina', ar: 'دينا' }, Bassem: { en: 'Bassem', ar: 'باسم' } },
+  points: [
+    { id: 'p1',
+      head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
+      body: { en: 'It is nine in the morning and Bassem looks tired. Dina asks him about last night. Listen for four things he did, one thing he did not do, and what Dina did instead.', ar: 'الساعة تسعة الصبح وباسم شكله تعبان. دينا بتسأله عن امبارح بالليل. اسمع أربع حاجات عملها، وحاجة واحدة ما عملهاش، ودينا عملت إيه هي.' },
+      phrase: 'What did you do last night?',
+      careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
+      where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
+    { id: 'p2',
+      head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
+      body: { en: 'Three joins carry this conversation. First, "what did you" runs together as /wɒdʒə/ and "did you" as /dɪdʒə/: "What did you do?" sounds like "wodja do", and "Did you sleep?" like "didja sleep". Second, didn\'t takes the verb with no ending: "I didn\'t sleep", never "I didn\'t slept". Third, the -ed ending has three sounds and only one of them adds a syllable: /t/ in worked and watched, /d/ in played and cleaned, /ɪd/ in wanted and invited. "Last night" is /lɑːs naɪt/, the t moving onto the next word.', ar: 'تلات وصلات في المحادثة دي. الأول: what did you بتتصل /wɒdʒə/ و did you بتتصل /dɪdʒə/، فـ What did you do؟ بتتقال wodja do، و Did you sleep؟ بتتقال didja sleep. التاني: didn\'t بياخد الفعل من غير نهاية: I didn\'t sleep، مش I didn\'t slept. التالت: نهاية ed ليها تلات أصوات وواحد بس فيهم بيزود مقطع: /t/ في worked و watched، و /d/ في played و cleaned، و /ɪd/ في wanted و invited. و last night بتتقال /lɑːs naɪt/ والتاء بتنتقل للكلمة اللي بعدها.' },
+      phrase: 'What did you / Did you',
+      careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
+      natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
+      where: { en: 'Say "What did you do?" and "Did you sleep?" five times each, quickly, until the two words become one.', ar: 'قول What did you do؟ و Did you sleep؟ خمس مرات كل واحدة بسرعة، لحد ما الكلمتين يبقوا كلمة واحدة.' } },
+    { id: 'p3',
+      head: { en: 'The answers', ar: 'الإجابات' },
+      body: { en: 'A past question with did takes a short answer with did too: "Yes, I did" and "No, I didn\'t". Listen for the two answers Dina gives, and for the one question Bassem asks her back at the end.', ar: 'سؤال الماضي بـ did بياخد إجابة قصيرة بـ did كمان: Yes, I did و No, I didn\'t. اسمع الإجابتين اللي دينا بتديهم، والسؤال اللي باسم بيسألهولها في الآخر.' },
+      phrase: 'Yes, I did. / No, I didn\'t.',
+      careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
+      where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
+  ],
+  dlg: {
+    tts: true,
+    note: { en: 'Dina and Bassem work in the same office. Bassem had a very long night. Ten lines.', ar: 'دينا وباسم في نفس المكتب. باسم كانت ليلته طويلة قوي. عشر سطور.' },
+    lines: [
+      { id: 'l01', who: 'Dina', text: 'Good morning. You look tired. What did you do last night?',
+        ar: 'صباح الخير. شكلك تعبان. عملت إيه امبارح بالليل؟',
+        tip: { en: 'What did you runs together: /wɒdʒə/.', ar: 'What did you بتتصل: /wɒdʒə/.' } },
+      { id: 'l02', who: 'Bassem', text: 'I didn\'t sleep much. I studied for the test and then cleaned the flat.',
+        ar: 'ما نمتش كتير. ذاكرت للامتحان وبعدين نضفت الشقة.',
+        tip: { en: 'didn\'t sleep, never didn\'t slept.', ar: 'didn\'t sleep، مش didn\'t slept.' } },
+      { id: 'l03', who: 'Dina', text: 'You cleaned the flat at midnight?',
+        ar: 'نضفت الشقة نص الليل؟',
+        tip: { en: 'The question repeats his words: a surprise, voice up.', ar: 'السؤال بيعيد كلامه: استغراب، والصوت يرتفع.' } },
+      { id: 'l04', who: 'Bassem', text: 'Yes, I did. And I listened to music while I cooked.',
+        ar: 'أيوه عملت. وسمعت موسيقى وأنا بطخ.',
+        tip: { en: 'listened and cooked are both /d/.', ar: 'listened و cooked الاتنين /d/.' } },
+      { id: 'l05', who: 'Dina', text: 'What did you cook?',
+        ar: 'طبخت إيه؟',
+        tip: { en: 'cook is /ʊ/, short and round.', ar: 'cook فيها /ʊ/ قصيرة ومستديرة.' } },
+      { id: 'l06', who: 'Bassem', text: 'I tried a new pasta recipe. I didn\'t like it, but my brother loved it.',
+        ar: 'جربت وصفة مكرونة جديدة. ما عجبتنيش، بس أخويا حبها.',
+        tip: { en: 'tried is /d/; didn\'t like, not didn\'t liked.', ar: 'tried فيها /d/، و didn\'t like مش didn\'t liked.' } },
+      { id: 'l07', who: 'Dina', text: 'Did you invite anyone?',
+        ar: 'عزمت حد؟',
+        tip: { en: 'Did you runs together: /dɪdʒə/.', ar: 'Did you بتتصل: /dɪdʒə/.' } },
+      { id: 'l08', who: 'Bassem', text: 'I invited two friends over, and they stayed until two in the morning.',
+        ar: 'عزمت صاحبين عندي، وقعدوا لحد اتنين الصبح.',
+        tip: { en: 'invited has the extra syllable /ɪd/.', ar: 'invited فيها المقطع الزيادة /ɪd/.' } },
+      { id: 'l09', who: 'Dina', text: 'So you worked, cooked, cleaned and talked until two. No wonder you are tired.',
+        ar: 'يعني اشتغلت وطبخت ونضفت واتكلمت لحد اتنين. مش غريبة إنك تعبان.',
+        tip: { en: 'Four past verbs in one line: keep the endings clear.', ar: 'أربع أفعال ماضي في سطر واحد: خلّي النهايات واضحة.' } },
+      { id: 'l10', who: 'Bassem', text: 'I didn\'t sleep at all. What did you do? Did you stay home?',
+        ar: 'ما نمتش خالص. أنت عملت إيه؟ قعدت في البيت؟',
+        tip: { en: 'Two questions, two rises. The second one joins: didja.', ar: 'سؤالين وارتفاعين. والتاني بيتصل: didja.' } }
+    ]
+  },
+  qs: [
+    { id: 'q1', q: 'What time of day is the conversation?',
+      o: ['In the morning, at work', 'At night, at home', 'In the afternoon, in a cafe'], a: 0,
+      why: { en: 'Dina says good morning and they are at work.', ar: 'دينا بتقول صباح الخير وهما في الشغل.' } },
+    { id: 'q2', q: 'How much did Bassem sleep?',
+      o: ['Not much', 'Eight hours', 'All night'], a: 0,
+      why: { en: 'He says: I didn\'t sleep much.', ar: 'هو بيقول: I didn\'t sleep much.' } },
+    { id: 'q3', q: 'What did Bassem do first?',
+      o: ['He studied for the test', 'He cleaned the flat', 'He cooked dinner'], a: 0,
+      why: { en: 'He studied, and then he cleaned the flat.', ar: 'ذاكر، وبعدين نضف الشقة.' } },
+    { id: 'q4', q: 'What did he listen to while he cooked?',
+      o: ['Music', 'The radio news', 'Nothing'], a: 0,
+      why: { en: 'He says: I listened to music while I cooked.', ar: 'هو بيقول: I listened to music while I cooked.' } },
+    { id: 'q5', q: 'Did Bassem like his pasta?',
+      o: ['No, he didn\'t', 'Yes, he did', 'He didn\'t cook pasta'], a: 0,
+      why: { en: 'He says: I didn\'t like it.', ar: 'هو بيقول: I didn\'t like it.' } },
+    { id: 'q6', q: 'Who liked the pasta?',
+      o: ['His brother', 'Dina', 'Nobody'], a: 0,
+      why: { en: 'But my brother loved it, he says.', ar: 'بيقول: my brother loved it.' } },
+    { id: 'q7', q: 'Who did Bassem invite?',
+      o: ['Two friends', 'His brother', 'His teacher'], a: 0,
+      why: { en: 'He invited two friends over.', ar: 'عزم صاحبين عنده.' } },
+    { id: 'q8', q: 'When did his friends leave?',
+      o: ['At two in the morning', 'At midnight', 'At nine'], a: 0,
+      why: { en: 'They stayed until two in the morning.', ar: 'قعدوا لحد اتنين الصبح.' } },
+    { id: 'q9', q: 'In "What did you do?", how do the two words "did you" sound?',
+      o: ['Like one word: /dɪdʒə/', 'Like two clear words', 'Like "did juice"'], a: 0,
+      why: { en: 'did you runs together as /dɪdʒə/ in fast speech.', ar: 'did you بتتصل /dɪdʒə/ في الكلام السريع.' } },
+    { id: 'q10', q: 'Which of these words has an extra syllable in the -ed ending?',
+      o: ['invited', 'worked', 'cleaned'], a: 0,
+      why: { en: 'invited is /ɪd/: in-vi-ted. worked is /t/ and cleaned is /d/.', ar: 'invited فيها /ɪd/، و worked فيها /t/ و cleaned فيها /d/.' } }
+  ]
+};
+
+/* ---------- 4. READING ---------- */
+/* The text retells the six answers from the book's own recording for page 98. No new events. */
+window.READING = {
+  pass: 0.6,
+  title: { en: 'Six people, one question', ar: 'ست أشخاص وسؤال واحد' },
+  text: [
+    'We asked people one question: what did you do last night? Peter rented a movie with his wife, and they watched it together. But he didn\'t like it much. Josh stayed home. He played a video game with some friends and listened to music. That was his whole night, and he was happy with it.',
+    'Mari tried to study for a math exam, but her roommate practiced her flute in the same room, so it was not easy. Stephen chatted online with his friend Jay, who lives in Italy. Rachel worked late and then cleaned the house. That is her usual evening, she says.',
+    'Melissa didn\'t want to go out, so she invited a couple of friends over and they cooked dinner together. So of the six people, four stayed home, one worked, and one studied.'
+  ],
+  qs: [
+    { id: 'r1', q: 'What question did they ask everybody?',
+      o: ['What did you do last night?', 'Where did you go last night?', 'Who did you meet last night?'], a: 0,
+      why: { en: 'That is the question the recording asks.', ar: 'ده السؤال اللي التسجيل بيسأله.' } },
+    { id: 'r2', q: 'Why didn\'t Peter enjoy the movie?',
+      o: ['He didn\'t like it much', 'He didn\'t watch it', 'His wife didn\'t rent it'], a: 0,
+      why: { en: 'He says: but I didn\'t like it much.', ar: 'بيقول: but I didn\'t like it much.' } },
+    { id: 'r3', q: 'What two things did Josh do at home?',
+      o: ['He played a video game and listened to music', 'He cooked and cleaned', 'He studied and chatted'], a: 0,
+      why: { en: 'He stayed home, played a video game and listened to music.', ar: 'قعد في البيت ولعب لعبة فيديو وسمع موسيقى.' } },
+    { id: 'r4', q: 'Why was studying difficult for Mari?',
+      o: ['Her roommate practiced the flute in the same room', 'The exam was very hard', 'She was tired'], a: 0,
+      why: { en: 'Her roommate practiced her flute while she studied.', ar: 'زميلها في الأوضة كان بيتدرب على الفلوت وهي بتذاكر.' } },
+    { id: 'r5', q: 'Where does Stephen\'s friend Jay live?',
+      o: ['In Italy', 'In Egypt', 'In India'], a: 0,
+      why: { en: 'He is living in Italy, Stephen says.', ar: 'ستيفن بيقول إنه عايش في إيطاليا.' } },
+    { id: 'r6', q: 'What did Melissa do instead of going out?',
+      o: ['She invited friends over and they cooked dinner', 'She watched a movie alone', 'She worked late'], a: 0,
+      why: { en: 'She didn\'t want to go out, so she invited a couple of friends over.', ar: 'ما كنتش عايزة تخرج فعزمت صاحبين عندها.' } }
+  ],
+  personal: {
+    q: { en: 'Write four sentences about your last night: two things you did and two things you didn\'t do.', ar: 'اكتب أربع جمل عن ليلتك اللي فاتت: حاجتين عملتهم وحاجتين ما عملتهمش.' },
+    help: [
+      { en: 'Start with: Last night I …', ar: 'ابدأ بـ: Last night I …' },
+      { en: 'Then the negative: I didn\'t …', ar: 'وبعدها النفي: I didn\'t …' },
+      { en: 'Say what time: at nine, at midnight, until two.', ar: 'وقول الساعة: at nine و at midnight و until two.' }
+    ]
+  }
+};
+
+/* ---------- 5. WRITING ---------- */
+window.WRITING = {
+  sentences: 8, minWords: 60, needPhrases: 3,
+  prompt: { en: 'Write a paragraph of eight sentences about last night or last weekend: three things you did, two things you didn\'t do, and what another person did.', ar: 'اكتب فقرة من تماني جمل عن امبارح بالليل أو الويك إند اللي فات: تلات حاجات عملتها، وحاجتين ما عملتهمش، وحاجة حد تاني عملها.' },
+  help: [
+    { en: 'Put every verb in the past: watched, played, cooked, cleaned.', ar: 'خلي كل فعل في الماضي: watched و played و cooked و cleaned.' },
+    { en: 'Use didn\'t + the verb for what you did not do.', ar: 'استخدم didn\'t + الفعل للحاجة اللي ما عملهاش.' },
+    { en: 'Say when: at nine, in the evening, until midnight, after dinner.', ar: 'قول إمتى: at nine و in the evening و until midnight و after dinner.' }
+  ],
+  starters: ['Last night I …', 'I didn\'t …', 'My friend …', 'We … until …', 'After that, I …', 'It was a long night.'],
+  phrases: ['last night', 'didn\'t', 'until', 'after that', 'in the end'],
+  model: 'Last night I stayed home, because I was tired. I cooked pasta and I listened to music in the kitchen. I didn\'t go out, and I didn\'t watch a movie. My brother called me at nine and we chatted for half an hour. After that I studied English for the test on Monday. I didn\'t finish everything, but I tried. I went to bed at midnight. It was a quiet night, and I liked it.'
+};
+
+/* ---------- 6. SPEAKING ---------- */
+window.SPEAKING = {
+  minSeconds: 20, fastSeconds: 5,
+  tips: [
+    { en: 'Answer in the past: I cooked, I didn\'t cook.', ar: 'أجب في الماضي: I cooked و I didn\'t cook.' },
+    { en: 'Use didn\'t + the verb for the negative.', ar: 'استخدم didn\'t + الفعل في النفي.' },
+    { en: 'If you stop, add when: at nine, until two.', ar: 'لو وقفت، زود إمتى: at nine و until two.' }
+  ],
+  qs: [
+    { id: 's1', q: 'What did you do last night?',
+      qAr: 'عملت إيه امبارح بالليل؟',
+      use: ['I …', 'I didn\'t …'],
+      model: 'Last night I cooked dinner and I watched a film with my family. I didn\'t study, because I was very tired.',
+      modelAr: 'امبارح بالليل طبخت العشا واتفرجت على فيلم مع عيلتي. وما ذاكرتش لأني كنت تعبان قوي.' },
+    { id: 's2', q: 'Who cooked last night\'s dinner for you?',
+      qAr: 'مين طبخلك العشا امبارح؟',
+      use: ['My mother cooked …', 'I cooked …'],
+      model: 'My mother cooked dinner last night. She made rice and chicken, and we ate together at eight.',
+      modelAr: 'أمي طبخت العشا امبارح. عملت رز وفراخ، وأكلنا مع بعض الساعة تمانية.' },
+    { id: 's3', q: 'Did you like the last movie you saw?',
+      qAr: 'عجبك آخر فيلم شفته؟',
+      use: ['Yes, I did. / No, I didn\'t.', 'It was …'],
+      model: 'Yes, I did. I watched a comedy last week and I liked it a lot. My friend didn\'t like it, but I did.',
+      modelAr: 'أيوه عجبني. اتفرجت على كوميدي الأسبوع اللي فات وعجبني قوي. صاحبي ما عجبوش، بس أنا عجبني.' },
+    { id: 's4', q: 'When did you last shop, and where did you shop?',
+      qAr: 'آخر مرة شريت إمتى، وشريت منين؟',
+      use: ['I shopped …', 'I went to …'],
+      model: 'I shopped on Friday. I went to the supermarket near my house and I bought food for the week.',
+      modelAr: 'شريت يوم الجمعة. رحت السوبر ماركت اللي جنب البيت واشتريت أكل للأسبوع.' },
+    { id: 's5', q: 'Did you exercise yesterday? For how long did you exercise?',
+      qAr: 'اتمرنت امبارح؟ اتمرنت قد إيه؟',
+      use: ['Yes, I did. I exercised for …', 'No, I didn\'t.'],
+      model: 'Yes, I did. I walked for thirty minutes in the evening, and then I practiced English for twenty minutes.',
+      modelAr: 'أيوه. مشيت تلاتين دقيقة بالليل، وبعدين اتدربت إنجليزي عشرين دقيقة.' },
+    { id: 's6', q: 'What interesting topic did you talk about recently?',
+      qAr: 'اتكلمت في موضوع مثير إيه قريب؟',
+      use: ['I talked about …', 'We chatted about …'],
+      model: 'I talked about travelling with a friend yesterday. He visited Turkey last year and he told me about Istanbul.',
+      modelAr: 'اتكلمت عن السفر مع صاحب امبارح. هو زار تركيا السنة اللي فاتت وحكالي عن إسطنبول.' }
+  ]
+};
+
+/* ---------- 7. SHADOWING ---------- */
+/* Every line is a sentence from the deck's own recording for page 98, in the order it is spoken. */
+window.SHADOW = {
+  minTakes: 1,
+  audio: 'l3s4-a1.mp3',
+  lines: [
+    { id: 's01', who: 'The book', text: 'We asked people: what did you do last night?',
+      ar: 'سألنا ناس: عملتوا إيه امبارح بالليل؟',
+      tip: { en: 'did you runs together: /dɪdʒə/.', ar: 'did you بتتصل: /dɪdʒə/.' } },
+    { id: 's02', who: 'Peter', text: 'Well, my wife rented a movie, so we watched that. But I didn\'t like it much.',
+      ar: 'مراتي أجّرت فيلم، فاتفرجنا عليه. بس ما عجبنيش قوي.',
+      tip: { en: 'rented and watched are /ɪd/ and /t/; didn\'t like, not didn\'t liked.', ar: 'rented فيها /ɪd/ و watched فيها /t/، و didn\'t like مش didn\'t liked.' } },
+    { id: 's03', who: 'Josh', text: 'Let me think. I stayed home, played a video game with some friends, and listened to music. That\'s it.',
+      ar: 'خليني أفتكر. قعدت في البيت، ولعبت لعبة فيديو مع أصحابي، وسمعت موسيقى. خلاص كده.',
+      tip: { en: 'stayed, played and listened all end in /d/.', ar: 'stayed و played و listened كلهم بينتهوا بـ /d/.' } },
+    { id: 's04', who: 'Mari', text: 'I tried to study for a math exam while my roommate practiced her flute.',
+      ar: 'حاولت أذاكر لامتحان رياضة وزميلي في الأوضة بيتدرب على الفلوت.',
+      tip: { en: 'tried is /d/; practiced is /t/. Keep them different.', ar: 'tried فيها /d/ و practiced فيها /t/. خليهم مختلفين.' } },
+    { id: 's05', who: 'Stephen', text: 'I chatted online with my friend Jay. He\'s living in Italy.',
+      ar: 'اتكلمت أونلاين مع صاحبي جاي. هو عايش في إيطاليا.',
+      tip: { en: 'chatted has the extra syllable /ɪd/.', ar: 'chatted فيها المقطع الزيادة /ɪd/.' } },
+    { id: 's06', who: 'Rachel', text: 'I just worked late and then cleaned the house. You know, the usual.',
+      ar: 'بس اتأخرت في الشغل وبعدين نضفت البيت. عادي يعني.',
+      tip: { en: 'worked is /t/, cleaned is /d/.', ar: 'worked فيها /t/ و cleaned فيها /d/.' } },
+    { id: 's07', who: 'Melissa', text: 'I didn\'t want to go out, so I invited a couple of friends over and we cooked dinner.',
+      ar: 'ما كنتش عايزة أخرج، فعزمت صاحبين عندي وطبخنا العشا.',
+      tip: { en: 'invited is /ɪd/, cooked is /t/.', ar: 'invited فيها /ɪd/ و cooked فيها /t/.' } }
+  ],
+  src: { en: 'Lines from the recording you heard in the lecture, page 98, in the order they are spoken. The recording has no pause between the speakers, so the model for each line is the device voice; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في المحاضرة، صفحة 98، بالترتيب. التسجيل مفيهوش وقفة بين المتحدثين، فالموديل بصوت الجهاز؛ والتسجيل كله بيتشغل فوق.' }
+};
+
+/* ---------- 8. PREPARATION FOR SESSION 5 ---------- */
+/* Session 5 of Level 3 stays in Unit 10 and goes further: the -ed endings again, with the three sounds,
+   and then the news conversations, good news and bad news. Read from the Level 3 Session 5 deck. */
+window.PREP = {
+  next: 5,
+  vocab: [
+    { en: 'fixed', ar: 'صلّح', pct: 100, ex: 'He fixed the car on Saturday.', src: 'deck' },
+    { en: 'prepared', ar: 'حضّر', pct: 90, ex: 'She prepared dinner for six people.', src: 'deck' },
+    { en: 'uploaded', ar: 'رفع على النت', pct: 80, ex: 'I uploaded the photos last night.', src: 'deck' },
+    { en: 'wanted', ar: 'أراد', pct: 70, ex: 'They wanted to go out, but it rained.', src: 'deck' },
+    { en: 'washed', ar: 'غسل', pct: 60, ex: 'I washed the dishes after dinner.', src: 'deck' },
+    { en: 'laughed', ar: 'ضحك', pct: 50, ex: 'We laughed at his story.', src: 'deck' },
+    { en: 'phoned', ar: 'اتصل', pct: 40, ex: 'She phoned her mother in the evening.', src: 'deck' },
+    { en: 'demanded', ar: 'طالب بإصرار', pct: 30, ex: 'He demanded an answer.', src: 'deck' }
+  ],
+  errorNote: { en: 'The -ed ending has three sounds and only one of them adds a syllable. wanted and demanded end in /ɪd/ and take an extra beat: wan-ted, de-man-ded. watched and washed end in /t/. played and cleaned end in /d/. If you say every -ed as /ɪd/, the sentence sounds wrong.', ar: 'نهاية ed ليها تلات أصوات وواحد بس فيهم بيزود مقطع. wanted و demanded بينتهوا بـ /ɪd/ وبياخدوا نبضة زيادة: wan-ted و de-man-ded. و watched و washed بينتهوا بـ /t/. و played و cleaned بينتهوا بـ /d/. لو قلت كل ed بـ /ɪd/ الجملة تبقى غلط.' },
+  quiz: [
+    { id: 'q1', q: 'Which word has an extra syllable?', o: ['wanted', 'watched', 'washed', 'phoned'], a: 0,
+      why: { en: 'wanted ends in /ɪd/: wan-ted.', ar: 'wanted بتنتهي بـ /ɪd/: wan-ted.' } },
+    { id: 'q2', q: 'Which sentence is correct?', o: ['I didn\'t watch TV.', 'I didn\'t watched TV.', 'I not watched TV.', 'I don\'t watched TV.'], a: 0,
+      why: { en: 'After didn\'t the verb has no -ed.', ar: 'بعد didn\'t الفعل من غير ed.' } },
+    { id: 'q3', q: '"___ you phone your mother?" "Yes, I did."', o: ['Did', 'Do', 'Are', 'Was'], a: 0,
+      why: { en: 'A past question starts with Did.', ar: 'سؤال الماضي بيبدأ بـ Did.' } },
+    { id: 'q4', q: 'Which word ends in the /t/ sound?', o: ['watched', 'played', 'cleaned', 'invited'], a: 0,
+      why: { en: 'After a voiceless sound the ending is /t/: watched.', ar: 'بعد الصوت المهموس النهاية /t/: watched.' } }
+  ],
+  pass: 0.75,
+  readingTitle: { en: 'Listen again: good news and bad news', ar: 'اسمع تاني: أخبار حلوة وأخبار وحشة' },
+  dialogue: [
+    { who: 'The book', text: 'In Session 5 the class revises the simple past and works on the three sounds of -ed: demanded, fixed, prepared, watched, uploaded, wanted, washed, tried, laughed, phoned. Then you listen to people giving news, good news and bad news, and you answer with Good for you or That is too bad. Before the class, say these three sentences out loud: I worked on Saturday. We played a game. I chatted online.' }
+  ],
+  readQ: { q: 'Which sentence has the extra syllable in the -ed ending?',
+    o: ['I chatted online.', 'I worked on Saturday.', 'We played a game.', 'They phoned me.'], a: 0,
+    why: { en: 'chatted is chat-ted: the /ɪd/ adds a syllable.', ar: 'chatted بتتقال chat-ted: الـ /ɪd/ بتزود مقطع.' } },
+  marks: ['fixed', 'prepared', 'uploaded', 'wanted', 'washed', 'laughed', 'phoned', 'demanded'],
+  videoQs: []
+};

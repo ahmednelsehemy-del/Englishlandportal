@@ -100,6 +100,7 @@
     'adult:3-1': { state: 'built', key: 'l3s1', title: { en: 'A wide world: sightseeing in the rain', ar: 'عالم واسع: نتفرج في المطر' } },
     'adult:3-2': { state: 'built', key: 'l3s2', title: { en: 'A wide world: countries and international dishes', ar: 'عالم واسع: البلاد والأكل العالمي' } },
     'adult:3-3': { state: 'built', key: 'l3s3', title: { en: 'What language is it from?', ar: 'الكلمة دي جاية من أنهي لغة؟' } },
+    'adult:3-4': { state: 'built', key: 'l3s4', title: { en: 'Last night: the simple past', ar: 'امبارح بالليل: الماضي البسيط' } },
     /* EB2 has its own material, not Level 2's: its first session is built from the EB2 Session1 deck. */
     'prep:2-1': { state: 'built', key: 'eb2s1', title: { en: 'Welcome: you, your class and your numbers', ar: 'أهلاً بيك: أنت وفصلك والأرقام' } },
     'prep:3-3': { state: 'built', key: 'eb3s3', title: { en: 'Family and possessives: who is who?', ar: 'العيلة والملكية: مين ده؟' } },
