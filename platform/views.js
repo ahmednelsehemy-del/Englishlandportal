@@ -329,8 +329,7 @@
        under it with their Arabic, the same way a clip card carries a song's lines */
     if (c.type === 'video') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
       <div class="vid"><video class="vid-el" controls playsinline preload="metadata" poster="${esc(c.poster || '')}"><source src="${esc(c.file)}" type="video/mp4"></video></div>
-      ${(c.lines || []).map((l) => `<div class="tr-line" dir="ltr" lang="en">${esc(l.en)}${EL.mean(l.ar)}</div>`).join('')}
-      ${c.note ? `<p class="muted xs">${esc(L(c.note))}</p>` : ''}`;
+      ${(c.lines || []).map((l) => `<div class="tr-line" dir="ltr" lang="en">${esc(l.en)}${EL.mean(l.ar)}</div>`).join('')}`;
     if (c.type === 'class') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><h2 class="h3">${t('ask1')}</h2><ol class="qlist" dir="ltr" lang="en">${c.ask.map((q) => `<li>${esc(q)}</li>`).join('')}</ol><h2 class="h3 sec">${t('tell1')}</h2><ol class="qlist" dir="ltr" lang="en">${c.tell.map((q) => `<li>${esc(q)}</li>`).join('')}</ol>`;
     if (c.type === 'home') return `<h1>${esc(L(c.title))}</h1>${c.days.map((d) => `<h2 class="h3 sec">${esc(L(d.d))}</h2><ul class="tasks">${d.t.map((x) => `<li><span>${esc(L(x))}</span>${x.link ? `<a class="btn small ghost" href="${x.link}" target="_blank" rel="noopener">${icon('link')} ${esc(L(x.linkLabel))}</a>` : ''}</li>`).join('')}</ul>`).join('')}`;
     return '';

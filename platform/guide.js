@@ -48,7 +48,10 @@
     ]
   };
   const key = () => { const p = EL.route(); if (p[0] === 'session' && p[2] && G[p[2]]) return p[2]; if (p[0] === 'session') return 'session'; return 'map'; };
-  const steps = (k) => `<ol class="g-steps">${G[k].map((s, i) => `<li><span class="g-n">${i + 1}</span><span class="g-i">${icon(s.ic, 'flip')}</span><span class="g-t"><b dir="rtl" lang="ar">${esc(s.ar)}</b>${EL.S.lang === 'en' ? `<small dir="ltr" lang="en">${esc(s.en)}</small>` : ''}</span></li>`).join('')}</ol>`;
+  /* the preparation guide lists the steps that session actually has: a session with no video in
+     its preparation has no video step, and the guide must not promise one */
+  const guideSteps = (k) => (k === 'prep' && !(window.PREP && window.PREP.videoQs && window.PREP.videoQs.length)) ? G.prep.slice(0, 2) : G[k];
+  const steps = (k) => `<ol class="g-steps">${guideSteps(k).map((s, i) => `<li><span class="g-n">${i + 1}</span><span class="g-i">${icon(s.ic, 'flip')}</span><span class="g-t"><b dir="rtl" lang="ar">${esc(s.ar)}</b>${EL.S.lang === 'en' ? `<small dir="ltr" lang="en">${esc(s.en)}</small>` : ''}</span></li>`).join('')}</ol>`;
   EL.binders.push((root, p) => {
     const k = key();
     EL.S.coached = EL.S.coached || {};
