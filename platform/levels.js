@@ -104,6 +104,7 @@
     'adult:3-5': { state: 'built', key: 'l3s5', title: { en: 'A busy week: news, good and bad', ar: 'أسبوع مشغول: أخبار حلوة ووحشة' } },
     'adult:3-6': { state: 'built', key: 'l3s6', title: { en: 'My first: looking back', ar: 'أول مرة: ننظر لورا' } },
     'adult:3-7': { state: 'built', key: 'l3s7', title: { en: 'Vacations: where did you go?', ar: 'الأجازات: رحت فين؟' } },
+    'adult:4-1': { state: 'built', key: 'l4s1', title: { en: 'Making friends: getting to know you', ar: 'نتعرف على بعض' } },
     /* EB2 has its own material, not Level 2's: its first session is built from the EB2 Session1 deck. */
     'prep:2-1': { state: 'built', key: 'eb2s1', title: { en: 'Welcome: you, your class and your numbers', ar: 'أهلاً بيك: أنت وفصلك والأرقام' } },
     'prep:3-3': { state: 'built', key: 'eb3s3', title: { en: 'Family and possessives: who is who?', ar: 'العيلة والملكية: مين ده؟' } },
