@@ -68,14 +68,18 @@ window.STUDY = [
 
   { id: 'clip1', type: 'clip', src: 'audio',
     title: { en: 'The recording: Brad answers five questions', ar: 'التسجيل: براد بيجاوب خمس أسئلة' },
-    lead: { en: 'The book\'s own recording, page 13. A student reporter asks Brad five questions and you hear Brad answer them in a different order from the page. The five questions are below; number them 1 to 5 in the order Brad answers them. It starts with What are your hobbies?', ar: 'تسجيل الكتاب نفسه صفحة 13. مراسل طالب بيسأل براد خمس أسئلة وإنت بتسمع براد بيجاوب بترتيب مختلف عن الصفحة. الخمس أسئلة تحت؛ رقّمهم من 1 لـ 5 بترتيب إجابة براد. بيبدأ بـ What are your hobbies؟' },
+    lead: { en: 'The book\'s own recording, page 13. A student reporter asks Brad five questions and you hear Brad answer them. The order he answers in is: 1 What are your hobbies? 2 What else do you enjoy doing in your free time? 3 Can you play a musical instrument? 4 Are you good at sports? 5 Are you interested in learning new things? Listen once without reading, then again with the lines.', ar: 'تسجيل الكتاب نفسه صفحة 13. مراسل طالب بيسأل براد خمس أسئلة وإنت بتسمع براد بيجاوب. ترتيب إجاباته: 1 What are your hobbies؟ 2 What else do you enjoy doing in your free time؟ 3 Can you play a musical instrument؟ 4 Are you good at sports؟ 5 Are you interested in learning new things؟ اسمع مرة من غير ما تقرا، ومرة تانية مع السطور.' },
     audio: 'l4s3-a1.mp3',
     lines: [
-      { en: 'What are your hobbies? (1)', ar: 'إيه هواياتك؟ (1)' },
-      { en: 'What else do you enjoy doing in your free time?', ar: 'بتحب تعمل إيه تاني في وقت فراغك؟' },
-      { en: 'Are you good at sports?', ar: 'إنت شاطر في الرياضة؟' },
-      { en: 'Can you play a musical instrument?', ar: 'بتعرف تعزف على آلة موسيقية؟' },
-      { en: 'Are you interested in learning new things?', ar: 'إنت مهتم تتعلم حاجات جديدة؟' }
+      { en: 'Well, I enjoy writing. I like to do a bit of creative writing every day, in the evenings mostly.', ar: 'بحب الكتابة. بكتب كتابة إبداعية شوية كل يوم، بالليل غالباً.' },
+      { en: 'Someday I want to write a novel, but for now it\'s just a hobby.', ar: 'يوماً ما عايز أكتب رواية، بس دلوقتي دي مجرد هواية.' },
+      { en: 'Well, I design cards. I\'m good at drawing, and I\'m really into computer graphics, so I sit and learn new programs and I play around with them.', ar: 'أنا بصمم كروت. شاطر في الرسم، وبحب الجرافيك بالكمبيوتر قوي، فبقعد أتعلم برامج جديدة وأجرب فيها.' },
+      { en: 'Yeah, I play the saxophone, and I can play the piano a little, but not very well.', ar: 'أيوه بعزف ساكسفون، وبعرف أعزف بيانو شوية، بس مش أوي.' },
+      { en: 'I\'d like to play in a jazz band or something. And I like to sing, but I really can\'t sing at all.', ar: 'نفسي أعزف في باند جاز أو حاجة. وبحب أغني، بس ما بعرفش أغني خالص.' },
+      { en: 'Not really. I prefer to watch sports on TV. I like to play pool.', ar: 'مش أوي. أفضل أتفرج على الرياضة في التلفزيون. وبحب ألعب بلياردو.' },
+      { en: 'I guess I jog occasionally, but I hate going to the gym and working out.', ar: 'بجري أحياناً، بس بكره الجيم والتمرين.' },
+      { en: 'Yeah, I love to do new stuff all the time, learn new skills, you know?', ar: 'أيوه، بحب أعمل حاجات جديدة طول الوقت، وأتعلم مهارات جديدة.' },
+      { en: 'I\'m really excited about writing for The College News.', ar: 'أنا متحمس جداً إني أكتب في جريدة الكلية.' }
     ] },
 
   { id: 'clip2', type: 'clip', src: 'audio',
@@ -95,14 +99,18 @@ window.STUDY = [
     ] },
 
   { id: 'clip3', type: 'clip', src: 'audio',
-    title: { en: 'The recording: four hobbies, numbered', ar: 'التسجيل: أربع هوايات مرقّمة' },
-    lead: { en: 'The book\'s own recording for the last listening page. Four pictures, four people, four hobbies. Listen and number the pictures in the order you hear them.', ar: 'تسجيل الكتاب نفسه لصفحة الاستماع الأخيرة. أربع صور، وأربع أشخاص، وأربع هوايات. اسمع ورقّم الصور بترتيب اللي بتسمعه.' },
+    title: { en: 'The recording: four people, four hobbies', ar: 'التسجيل: أربعة أشخاص وأربع هوايات' },
+    lead: { en: 'The book\'s own recording, page 17. Bill, Sue, Jeff and Laurie talk about their hobbies, and the pictures on the page are in a different order. The order they speak in is: 1 Bill, fixing up motorcycles. 2 Sue, hiking. 3 Jeff, collecting baseball memorabilia. 4 Laurie, editing videos. Every one of them says no before they say what they do like: that is the same soft no from the last session.', ar: 'تسجيل الكتاب نفسه صفحة 17. بيل وسو وجيف ولوري بيتكلموا عن هواياتهم، والصور في الصفحة بترتيب مختلف. ترتيب كلامهم: 1 بيل، تصليح الموتوسيكلات. 2 سو، المشي في الجبال. 3 جيف، تجميع تذكارات البيسبول. 4 لوري، مونتاج الفيديوهات. وكلهم بيقولوا لأ قبل ما يقولوا اللي بيحبوه: وده نفس الرفض اللطيف بتاع الجلسة اللي فاتت.' },
     audio: 'l4s3-a3.mp3',
     lines: [
-      { en: 'collecting baseball memorabilia', ar: 'تجميع تذكارات البيسبول' },
-      { en: 'editing videos', ar: 'مونتاج الفيديوهات' },
-      { en: 'fixing up motorcycles', ar: 'تصليح الموتوسيكلات' },
-      { en: 'hiking', ar: 'المشي في الجبال' }
+      { en: 'Well, not really. I mean, I know a bit about them, but I actually prefer motorcycles.', ar: 'مش أوي. يعني أعرف عنهم شوية، بس أنا في الحقيقة بحب الموتوسيكلات أكتر.' },
+      { en: 'I like to fix up old motorcycles. I spend a lot of time on it, like every weekend.', ar: 'بحب أصلح موتوسيكلات قديمة. بصرف وقت كتير عليها، تقريباً كل ويك إند.' },
+      { en: 'Well, I\'m really busy with work and the family, but I really like hiking.', ar: 'أنا مشغولة قوي بالشغل والعيلة، بس بحب المشي في الجبال قوي.' },
+      { en: 'I\'d like to go every weekend, but I only go a few times a year.', ar: 'نفسي أروح كل ويك إند، بس بروح كام مرة في السنة بس.' },
+      { en: 'Well, I like watching baseball and going to games, but I really love collecting baseball memorabilia.', ar: 'بحب أتفرج على البيسبول وأروح الماتشات، بس بحب تجميع تذكارات البيسبول قوي.' },
+      { en: 'Stuff like baseball cards, pictures of players, signed balls, lots of hats.', ar: 'حاجات زي كروت البيسبول، وصور اللاعبين، وكور موقعة، وطواقي كتير.' },
+      { en: 'Well, I like editing videos on the computer. That\'s kind of a hobby, I guess.', ar: 'بحب أعمل مونتاج فيديو على الكمبيوتر. ده نوع من الهواية أظن.' },
+      { en: 'I use the computer to edit the videos, add music, special effects. I try to make them into fun movies.', ar: 'بستخدم الكمبيوتر أعدل الفيديوهات، وأحط موسيقى ومؤثرات. بحاول أخليها أفلام ممتعة.' }
     ] },
 
   { id: 'grammar', type: 'grammar', src: 'deck-t',
