@@ -338,6 +338,13 @@
     /* a deep link without a session goes to the sign-in, never to a half-loaded page */
     const r0 = SH.route();
     if (!auth() && r0.length && ['welcome', 'login'].indexOf(r0[0]) < 0) { location.replace('#/login'); return; }
+    /* a student's gate reads the releases the sheet gave us. This belongs here, not on the home screen:
+       a student who opens a session from a link, or refreshes while working, used to arrive with no
+       release rows at all and was told the teacher had not opened a lecture that was open. */
+    if (auth() && auth().role === 'student' && !SH._relPulled) {
+      SH._relPulled = true;
+      API.pullReleasesFor(API.releaseKeys(auth().student)).then(() => { SH.render(); }).catch(() => {});
+    }
     document.documentElement.lang = L();
     document.documentElement.dir = L() === 'ar' ? 'rtl' : 'ltr';
     const p = SH.route();
@@ -427,8 +434,6 @@
     const nextKey = SH.nextStage();
     const next = nextKey ? stageBy(nextKey) : null;
     const done = SH.doneCount();
-    /* a student's gate reads the releases the sheet gave us; pull them once per page load */
-    if (!SH._relPulled) { SH._relPulled = true; API.pullReleasesFor(API.releaseKeys(s)).then(() => { if (Object.keys(API.releases() || {}).length) SH.render(); }).catch(() => {}); }
     const pend = API.pending();
     const sessionTitle = (LEVELS.session(SH.level(), n, SH.track()).title || {});
     return bar({ title: '<span>' + esc(t('hbHi')) + '</span>', end: '<button class="icon-btn" type="button" data-act="signout" aria-label="' + esc(t('signOut')) + '">' + icon('user') + '</button>' }) +

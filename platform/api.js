@@ -44,7 +44,9 @@
 
   /* ---------- who is signed in ---------- */
   API.auth = () => read(AK, null);
-  API.signOut = () => { try { localStorage.removeItem(AK); } catch (e) {} changed(); };
+  /* the release rows belong to the student who was signed in, so they go with the sign-out: on a shared
+     family phone the next child must not inherit the first child's open lectures. */
+  API.signOut = () => { try { localStorage.removeItem(AK); localStorage.removeItem(RK); } catch (e) {} changed(); };
   /* Sign-in goes by POST once the new script is live (the closed version adds it). The version running
      today answers login on GET only, so a POST that comes back "unknown action" is retried as a GET
      instead of showing the student an error. Nothing else changes at deploy time. */
