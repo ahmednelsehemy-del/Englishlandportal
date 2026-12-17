@@ -4,7 +4,7 @@ window.SESSION_KEY = 'eb2s1';
 window.SESSION_LEVEL = 2;
 window.SESSION_N = 1;
 /* English Land, EB2, Session 1. Content module.
- src: "session" = from the EB2 Session1 session, "audio" = from this session's own recordings,
+ src: "session" = from the EB2 Session1 session, "audio" = from the recordings,
  "auth" = written for this session. */
 window.COURSE = {
  student: { name: 'Omar' },
@@ -19,7 +19,7 @@ window.COURSE = {
  session: {
  n: 1,
  title: { en: 'Welcome: you, your class and your numbers', ar: 'أهلاً بيك: أنت وفصلك والأرقام' },
- unit: { en: ': Welcome', ar: 'الوحدة 1: أهلاً' }
+ unit: { en: 'Welcome', ar: 'الوحدة 1: أهلاً' }
  },
  sessions: [
  { n: 1, title: { en: 'Welcome: you, your class and your numbers', ar: 'أهلاً بيك: أنت وفصلك والأرقام' }, src: 'session' },
@@ -40,7 +40,7 @@ window.STUDY = [
 
  { id: 'intro', type: 'phrases', src: 'session',
  title: { en: 'Introduce yourself', ar: 'عرّف نفسك' },
- lead: { en: 'These are the sentences from this session, with your own information in the gaps. Say all of them out loud once before you go on.', ar: 'دي جمل الجلسة، وبتحط معلوماتك في الفراغات. قولهم كلهم بصوت عالي مرة قبل ما تكمل.' },
+ lead: { en: 'These are the sentences, with your own information in the gaps. Say all of them out loud once before you go on.', ar: 'دي جمل الجلسة، وبتحط معلوماتك في الفراغات. قولهم كلهم بصوت عالي مرة قبل ما تكمل.' },
  items: [
  { en: 'Hello. My name is …', ar: 'أهلاً. اسمي …', ex: 'Hello. My name is Ahmed.' },
  { en: 'I am … years old.', ar: 'عمري … سنة.', ex: 'I am 29 years old.' },
@@ -59,12 +59,12 @@ window.STUDY = [
 
  { id: 'pics1', type: 'pics', src: 'session',
  title: { en: 'Classroom language', ar: 'لغة الفصل' },
- lead: { en: 'Two short conversations from this session. One student asks what a thing is, the other asks how to spell a word. Listen to them in the Listening stage; here is the page they come from.', ar: 'محادثتين قصيرتين من النص. طالب بيسأل الحاجة دي إيه بالإنجليزي، والتاني بيسأل الكلمة بتتكتب إزاي. هتسمعهم في مرحلة الاستماع، ودي النص بتاعتهم.' },
+ lead: { en: 'Two short conversations. One student asks what a thing is, the other asks how to spell a word. Listen to them in the Listening stage.', ar: 'محادثتين قصيرتين من النص. طالب بيسأل الحاجة دي إيه بالإنجليزي، والتاني بيسأل الكلمة بتتكتب إزاي. هتسمعهم في مرحلة الاستماع، ودي النص بتاعتهم.' },
  figs: [
  { img: 'img-eb2s1-classroom.png',
- cap: { en: 'Exercise 5 of this session, from this session: "What\'s this in English?" "An orange pencil." and "How do you spell book?" "B-O-O-K."', ar: 'التمرين 5 من النص، من الجلسة: What\'s this in English? و An orange pencil، و How do you spell book? و B-O-O-K.' } }
+ cap: { en: 'Exercise 5: "What\'s this in English?" "An orange pencil." and "How do you spell book?" "B-O-O-K."', ar: 'التمرين 5 من النص، What\'s this in English? و An orange pencil، و How do you spell book? و B-O-O-K.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'grammar', type: 'grammar', src: 'session-t',
  title: { en: 'Grammar: there is, there are, and a date', ar: 'القواعد: there is و there are والتاريخ' },
@@ -88,8 +88,7 @@ window.STUDY = [
  { en: 'a pencil, a book, a desk — but an eraser, an orange pencil, an English teacher.', ar: 'a مع pencil و book و desk، لكن an مع eraser و orange pencil و English teacher.' },
  { en: 'For a date use on: on November 4th, on the third of May. Never in November 4th.', ar: 'مع التاريخ بنستخدم on: on November 4th. مش in November 4th.' },
  { en: 'Numbers: thirteen is 13, thirty is 30. The -teen numbers carry the stress at the end, the -ty numbers at the front.', ar: 'الأرقام: thirteen هي 13 و thirty هي 30. أرقام teen النبر في الآخر، وأرقام ty النبر في الأول.' }
- ],
- noteSrc: { en: 'The sentences are from this session, pages 6 and 8. The explanations are written for this session.', ar: 'الجمل من الجلسة صفحتي 6 و8، والشرح مكتوب للجلسة دي.' } },
+ ], },
 
  { id: 'numbers', type: 'phrases', src: 'audio',
  title: { en: 'Numbers and ordinals', ar: 'الأرقام والترتيب' },
@@ -104,7 +103,7 @@ window.STUDY = [
 
  { id: 'months', type: 'phrases', src: 'audio',
  title: { en: 'The twelve months', ar: 'الاتناشر شهر' },
- lead: { en: 'This session\'s own recording says all twelve in order. Say them with it in the Listening stage, then use one for your birthday.', ar: 'تسجيل الجلسة بيقول الاتناشر بالترتيب. قولهم معاه في الاستماع، وبعدين استخدم واحد في عيد ميلادك.' },
+ lead: { en: 'The recording says all twelve in order. Say them with it in the Listening stage, then use one for your birthday.', ar: 'تسجيل الجلسة بيقول الاتناشر بالترتيب. قولهم معاه في الاستماع، وبعدين استخدم واحد في عيد ميلادك.' },
  items: [
  { en: 'January, February, March', ar: 'يناير، فبراير، مارس', ex: 'January is the first month.' },
  { en: 'April, May, June', ar: 'أبريل، مايو، يونيو', ex: 'My birthday is in June.' },
@@ -112,7 +111,7 @@ window.STUDY = [
  { en: 'October, November, December', ar: 'أكتوبر، نوفمبر، ديسمبر', ex: 'My birthday is on November 4th.' }
  ] },
 
- {"id": "rp1", "type": "roleplay", "title": {"en": "Game: three truths and a lie", "ar": "لعبة: تلات حقيقة وكدبة"}, "lead": {"en": "This session's opening game, played here. Four sentences about yourself, three true and one false. Your partner guesses the false one. Then swap.", "ar": "لعبة بداية الجلسة، بتتلعب هنا. أربع جمل عن نفسك، تلاتة صح وواحدة كدب. زميلك يخمّن الكدبة، وبعدين اتبادلوا."}, "rules": {"en": "English only. Write the four sentences first, then say them. Do not show your list. Tick each step when you have done it.", "ar": "إنجليزي بس. اكتب الأربع جمل الأول، وبعدين قولهم. متوريش الورقة. علّم على كل خطوة بعد ما تعملها."}, "done": {"en": "Both roles done", "ar": "الدورين خلصوا"}, "hint": {"en": "Tick each step as you do it", "ar": "علّم على كل خطوة بعد ما تعملها"}, "roles": [{"role": "A: you tell, B guesses", "brief": "Four sentences about you, three true and one false.", "tasks": ["Write four sentences about yourself: name, age, city, family, or your class.", "Read all four to your partner without saying which is false.", "Say which one was false after your partner guesses.", "Ask your partner one question about their sentences."], "phrases": ["My name is.", "I am. years old.", "I live in.", "That one is false."]}, {"role": "B: you listen and guess", "brief": "Listen to all four, then guess the false one.", "tasks": ["Listen to all four sentences.", "Guess which sentence is false.", "Say why you think so.", "Then swap and play the other way round."], "phrases": ["I think number. is false.", "Is it.?", "You're right.", "No, that one is true."]}]},
+ {"id": "rp1", "type": "roleplay", "title": {"en": "Game: three truths and a lie", "ar": "لعبة: تلات حقيقة وكدبة"}, "lead": {"en": "The opening game. Four sentences about yourself, three true and one false. Your partner guesses the false one. Then swap.", "ar": "لعبة بداية الجلسة، بتتلعب هنا. أربع جمل عن نفسك، تلاتة صح وواحدة كدب. زميلك يخمّن الكدبة، وبعدين اتبادلوا."}, "rules": {"en": "English only. Write the four sentences first, then say them. Do not show your list. Tick each step when you have done it.", "ar": "إنجليزي بس. اكتب الأربع جمل الأول، وبعدين قولهم. متوريش الورقة. علّم على كل خطوة بعد ما تعملها."}, "done": {"en": "Both roles done", "ar": "الدورين خلصوا"}, "hint": {"en": "Tick each step as you do it", "ar": "علّم على كل خطوة بعد ما تعملها"}, "roles": [{"role": "A: you tell, B guesses", "brief": "Four sentences about you, three true and one false.", "tasks": ["Write four sentences about yourself: name, age, city, family, or your class.", "Read all four to your partner without saying which is false.", "Say which one was false after your partner guesses.", "Ask your partner one question about their sentences."], "phrases": ["My name is.", "I am. years old.", "I live in.", "That one is false."]}, {"role": "B: you listen and guess", "brief": "Listen to all four, then guess the false one.", "tasks": ["Listen to all four sentences.", "Guess which sentence is false.", "Say why you think so.", "Then swap and play the other way round."], "phrases": ["I think number. is false.", "Is it.?", "You're right.", "No, that one is true."]}]},
  { id: 'home', type: 'home', src: 'session',
  title: { en: 'Tasks at home', ar: 'مهام المنزل' },
  days: [
@@ -123,7 +122,7 @@ window.STUDY = [
  { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
  { en: 'Write the numbers 1 to 31 in words, then the ordinals first to thirty-first.', ar: 'اكتب الأرقام من 1 لـ 31 بالحروف، وبعدين الترتيبية من first لـ thirty-first.' },
  { en: 'Shadowing: listen again and speak with the recording, on this page.', ar: 'التقليد الصوتي: اسمع تاني واتكلم مع التسجيل مع التسجيل ده.' },
- { en: "Numbers: count from 0 to 100 out loud, then say the ordinal numbers for 1st to 31st, which are in this session's grammar part.", ar: "الأرقام: اعد من 0 لـ 100 بصوت عالي، وبعدين قول الأرقام الترتيبية من 1 لـ 31، وهي موجودة في جزء القواعد بتاع الجلسة دي." }
+ { en: "Numbers: count from 0 to 100 out loud, then say the ordinal numbers for 1st to 31st, which are in the grammar part.", ar: "الأرقام: اعد من 0 لـ 100 بصوت عالي، وبعدين قول الأرقام الترتيبية من 1 لـ 31، وهي موجودة في جزء القواعد بتاع الجلسة دي." }
  ] }
  ] }
 ];
@@ -188,12 +187,12 @@ window.PRACTICE = {
 };
 
 /* ---------- 3. LISTENING ---------- */
-/* Four recordings from this session, in this session's order: classroom language the numbers
- from zero to thirty-one the ordinals the months. Each one opens with this session's own
+/* Four recordings, in the order: classroom language the numbers
+ from zero to thirty-one the ordinals the months. Each one opens with the
  instruction, read aloud, and that instruction is shown as the first line of the transcript. */
 window.LISTEN = {
  title: { en: 'Listening: classroom language, numbers and months', ar: 'الاستماع: لغة الفصل والأرقام والشهور' },
- lead: { en: 'Four recordings from the reading. Each one starts with this session\'s own instruction, read aloud, and then the words. Listen to the instruction as part of the recording: it tells you which exercise it is.', ar: 'أربع تسجيلات من النص. كل واحد بيبدأ بتعليمات النص بصوت عالي، وبعدها الكلام. اسمع التعليمات كجزء من التسجيل: هي اللي بتقولك التمرين إيه.' },
+ lead: { en: 'Four recordings. Each one starts with the instruction, read aloud, and then the words. Listen to the instruction as part of the recording: it tells you which exercise it is.', ar: 'أربع تسجيلات من النص. كل واحد بيبدأ بتعليمات النص بصوت عالي، وبعدها الكلام. اسمع التعليمات كجزء من التسجيل: هي اللي بتقولك التمرين إيه.' },
  src: { en: 'The four recordings are this session\'s own audio, tracks 5 to 8. Nothing here is a new conversation.', ar: 'التسجيلات الأربعة هي صوت الجلسة نفسها، من التراك 5 للتراك 8. مفيش هنا محادثة جديدة.' },
  people: {
  A: { en: 'Student A', ar: 'الطالب A' },
@@ -232,7 +231,6 @@ window.LISTEN = {
  ],
  dlg: {
  audio: 'eb2s1-a1.mp3',
- note: { en: 'The recording starts with this session\'s instruction: "Track five. Welcome one. Exercise five." Then two short conversations, then the spelling of one word.', ar: 'التسجيل بيبدأ بتعليمات النص: Track five. Welcome one. Exercise five. وبعدها محادثتين قصيرتين، وبعدها تهجئة كلمة واحدة.' },
  lines: [
  { id: 'l01', who: 'Book', text: 'Track five. Welcome one. Exercise five.',
  tip: { en: 'the instruction, read aloud. It tells you the exercise before the conversation starts.', ar: 'تعليمات النص بصوت عالي. بتقولك التمرين قبل ما الكلام يبدأ.' } },
@@ -298,7 +296,7 @@ window.LISTEN = {
  ]
 };
 
-/* ---------- 4. READING (written for this session, from this session's own sentences) ---------- */
+/* ---------- 4. READING (written for this session, from the sentences) ---------- */
 window.READING = {
  pass: 0.6,
  title: { en: 'My first day in class', ar: 'أول يوم ليا في الفصل' },
@@ -342,7 +340,7 @@ window.WRITING = {
  sentences: 8, minWords: 50, needPhrases: 2,
  prompt: { en: 'Write a paragraph of eight sentences introducing yourself to a new class: your name, your age, your city, your family, your class, and your birthday.', ar: 'اكتب فقرة من تماني جمل تعرّف نفسك فيها لفصل جديد: اسمك، وسنك، ومدينتك، وعيلتك، وفصلك، وعيد ميلادك.' },
  help: [
- { en: 'Start with this session\'s own sentence: Hello. My name is …', ar: 'ابدأ بجملة الجلسة نفسهاا: Hello. My name is …' },
+ { en: 'Start with this sentence: Hello. My name is …', ar: 'ابدأ بجملة الجلسة نفسها: Hello. My name is …' },
  { en: 'Use there is and there are for your class.', ar: 'استخدم there is و there are لفصلك.' },
  { en: 'Finish with a date: My birthday is on …', ar: 'اختم بتاريخ: My birthday is on …' }
  ],
@@ -394,8 +392,8 @@ window.SPEAKING = {
 };
 
 /* ---------- 7. SHADOWING ---------- */
-/* The first four lines are this session's recording, in the order they are spoken. The last
- four are this session's own introduction sentences from, read by the device voice because this session
+/* The first four lines are the recording, in the order they are spoken. The last
+ four are the introduction sentences from, read by the device voice because this session
  has no recording of them. */
 window.SHADOW = {
  minTakes: 1,
@@ -426,7 +424,7 @@ window.SHADOW = {
  ar: 'عيد ميلادي 4 نوفمبر.',
  tip: { en: 'November 4th: the month, then the ordinal, then a fall.', ar: 'November 4th: الشهر ثم الترتيبي ثم نزول.' } }
  ],
- src: { en: 'Lines 1 to 4 are the recording you heard in Listening, in order. Lines 5 to 8 are this session\'s own introduction sentences from, spoken by the device voice because this session has no recording of them.', ar: 'السطور 1 لـ 4 هي التسجيل اللي سمعته في الاستماع، بالترتيب. والسطور 5 لـ 8 هي جمل التعريف من الجلسة، بصوت الجهاز لأن الجلسة مفيهوش تسجيل لها.' }
+ src: { en: 'Lines 1 to 4 are the recording you heard in Listening, in order. Lines 5 to 8 are this session\'s own introduction sentences from, spoken by the device voice because this session has no recording of them.', ar: 'السطور 1 لـ 4 هي التسجيل اللي سمعته في الاستماع، بالترتيب. والسطور 5 لـ 8 هي جمل التعريف بصوت الجهاز لأن الجلسة مفيهوش تسجيل لها.' }
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 2 ---------- */
@@ -441,7 +439,7 @@ window.PREP = {
  { en: 'Thursday', ar: 'الخميس', pct: 64, ex: 'I study on Thursday evening.', src: 'session' },
  { en: 'Friday', ar: 'الجمعة', pct: 52, ex: 'Friday is the weekend here.', src: 'session' },
  { en: 'Saturday', ar: 'السبت', pct: 40, ex: 'On Saturday I visit my family.', src: 'session' },
- { en: 'Sunday', ar: 'الحد', pct: 28, ex: 'Sunday is the last day of the week in this session.', src: 'session' },
+ { en: 'Sunday', ar: 'الحد', pct: 28, ex: 'Sunday is the last day of the week.', src: 'session' },
  { en: 'What time is it?', ar: 'الساعة كام؟', pct: 16, ex: 'What time is it? It is nine o\'clock.', src: 'session' }
  ],
  errorNote: { en: 'The verb to be changes with the person: I am, you are, he is, she is, it is, we are, they are. Do not say "He are" or "They is".', ar: 'فعل be بيتغير مع الشخص: I am و you are و he is و she is و it is و we are و they are. ومتقولش He are ولا They is.' },

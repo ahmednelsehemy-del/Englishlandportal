@@ -19,7 +19,7 @@ window.STUDY = [
  { k: { en: 'This session', ar: 'هذه الجلسة' }, v: { en: 'He, she and they, and the words that show who owns what', ar: 'he وshe وthey، والكلمات اللي بتوضح ملكية مين' } },
  { k: { en: 'The words', ar: 'الكلمات' }, v: { en: 'Celebrity, football player, matches, exciting, singer, voice', ar: 'مشهور، لاعب كورة، مباريات، حماسي، مغنّي، صوت' } },
  { k: { en: 'To finish', ar: 'لتنهي' }, v: { en: 'Do every part in order. Say every English sentence out loud.', ar: 'أنجز كل جزء بالترتيب. قُل كل جملة إنجليزية بصوت عالٍ.' } },
- { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, preparation, then the story', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم النصة، ثم التحدث، ثم التقليد، ثم التحضير، ثم القصة' } }
+ { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, preparation, then the story', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم الكتابة، ثم التحدث، ثم التقليد، ثم التحضير، ثم القصة' } }
  ],
  rulesTitle: { en: 'Three things to remember', ar: 'ثلاثة أشياء تذكّرها' },
  rules: [
@@ -30,7 +30,7 @@ window.STUDY = [
 
  { id: 'celebrity', type: 'phrases', src: 'session',
  title: { en: 'Talking about a famous person', ar: 'الكلام عن شخص مشهور' },
- lead: { en: 'From this session. Four lines for each person: the name, the job, the nationality, and why you like them.', ar: 'من الجلسة. أربع جمل لكل شخص: الاسم، والوظيفة، والجنسية، وليه بتحبه.' },
+ lead: { en: 'Four lines for each person: the name, the job, the nationality, and why you like them.', ar: 'أربع جمل لكل شخص: الاسم، والوظيفة، والجنسية، وليه بتحبه.' },
  items: [
  { en: 'He is Johnny Depp.', ar: 'هو جوني ديب.' },
  { en: 'He is an actor.', ar: 'هو ممثل.' },
@@ -46,7 +46,7 @@ window.STUDY = [
 
  { id: 'poss', type: 'grammar', src: 'session',
  title: { en: 'Possessive adjectives', ar: 'ضمائر الملكية' },
- lead: { en: 'From this session\'s exercise. The word before a thing tells you whose it is. Read each pair out loud twice.', ar: 'من تمرين الجلسة. الكلمة اللي قبل الشيء بتقولك بتاع مين. اقرأ كل زوج بصوت عالٍ مرتين.' },
+ lead: { en: 'The word before a thing tells you whose it is. Read each pair out loud twice.', ar: 'من تمرين الجلسة. الكلمة اللي قبل الشيء بتقولك بتاع مين. اقرأ كل زوج بصوت عالٍ مرتين.' },
  rows: [
  { q: 'This is my uncle\'s dog.', a: 'It is his dog.' },
  { q: 'These are my sisters\' dolls.', a: 'These are their dolls.' },
@@ -94,7 +94,7 @@ window.STUDY = [
 
  { id: 'detail', type: 'phrases', src: 'session',
  title: { en: 'Give more details', ar: 'زود تفاصيل' },
- lead: { en: 'name, job, age, nationality, and why you like the person. Use one line for each.', ar: 'من الجلسة: الاسم، والوظيفة، والسن، والجنسية، وليه بتحبه. استخدم سطر لكل واحدة.' },
+ lead: { en: 'name, job, age, nationality, and why you like the person. Use one line for each.', ar: 'الاسم، والوظيفة، والسن، والجنسية، وليه بتحبه. استخدم سطر لكل واحدة.' },
  items: [
  { en: 'His name is Mohamed Salah.', ar: 'اسمه محمد صلاح.' },
  { en: 'He is a football player.', ar: 'هو لاعب كورة.' },
@@ -107,7 +107,7 @@ window.STUDY = [
 
  { id: 'family', type: 'phrases', src: 'session',
  title: { en: 'Tell me about your family', ar: 'احكي لي عن عيلتك' },
- lead: { en: 'The questions from this session\'s family card. Answer each one about your own family.', ar: 'أسئلة كارت العيلة من الجلسة. جاوب كل واحد عن عيلتك.' },
+ lead: { en: 'The questions from the family card. Answer each one about your own family.', ar: 'أسئلة كارت العيلة جاوب كل واحد عن عيلتك.' },
  items: [
  { en: 'Tell me about your family.', ar: 'احكي لي عن عيلتك.' },
  { en: 'Who is your favorite person in your family? Why?', ar: 'مين أحب حد في عيلتك؟ وليه؟' },
@@ -128,8 +128,8 @@ window.STUDY = [
  "ar": "لعبة: his و her و their و our و its"
  },
  "lead": {
- "en": "This session's possessive adjectives, practiced here on this session's own sentences about its celebrities and families. Type the missing word.",
- "ar": "صفات الملكية من الجلسة، بتتدرب هنا على جمل الجلسة نفسهاا عن المشاهير والعائلات. اكتب الكلمة الناقصة."
+ "en": "The possessive adjectives, practiced here on the sentences about its celebrities and families. Type the missing word.",
+ "ar": "صفات الملكية بتتدرب هنا على جمل الجلسة نفسها عن المشاهير والعائلات. اكتب الكلمة الناقصة."
  },
  "rules": {
  "en": "Type one word in each gap, then check. One point for each right answer, and you can play again.",
@@ -203,8 +203,8 @@ window.STUDY = [
  "ar": "تمثيل: مشاهيرك المفضلين وعائلتك"
  },
  "lead": {
- "en": "This session's discussion, done here. One of you asks about the other's favourite celebrity and family, the other answers with his, her, their and our, then swap. The questions are this session's own.",
- "ar": "المناقشة من الجلسة، بتتعمل هنا. واحد يسأل عن المشهور المفضل وعن العائلة، والتاني يجاوب بـ his و her و their و our، وبعدين اتبادلوا. الأسئلة أسئلة الجلسة نفسها."
+ "en": "The discussion. One of you asks about the other's favourite celebrity and family, the other answers with his, her, their and our, then swap. The questions are the.",
+ "ar": "المناقشة بتتعمل هنا. واحد يسأل عن المشهور المفضل وعن العائلة، والتاني يجاوب بـ his و her و their و our، وبعدين اتبادلوا. الأسئلة أسئلة الجلسة نفسها."
  },
  "rules": {
  "en": "English only. Use his, her, their or our in every answer. Tick each question when you have done it.",
@@ -543,7 +543,7 @@ window.PREP = {
  ],
  readQ: { q: 'What is Layla\'s job?', o: ['A singer', 'A teacher', 'A football player', 'A nurse'], a: 0,
  why: { en: 'Omar says "She is a singer."', ar: 'عمر يقول "She is a singer."' } },
- task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء النصة.' }
+ task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة.' }
 };
 
 /* ---------- 9. THE STORY, PART SIX ---------- */

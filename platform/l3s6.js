@@ -3,8 +3,8 @@ window.SESSION_KEY = 'l3s6';
 window.SESSION_LEVEL = 3;
 window.SESSION_N = 6;
 /* English Land, Level 3, Session 6. and D, then Looking back.
- src: "session" = from Session6-lvl3.file, "session-t" = transcribed from a picture in this session,
- "audio" = from this session's own recordings, "auth" = written for this session. */
+ src: "session" = from Session6-lvl3.file, "session-t" = transcribed from a picture,
+ "audio" = from the recordings, "auth" = written for this session. */
 window.COURSE = {
  student: { name: 'Omar' },
  cefr: ['A1', 'A2', 'B1', 'B2'],
@@ -18,7 +18,7 @@ window.COURSE = {
  session: {
  n: 6,
  title: { en: 'My first: looking back', ar: 'أول مرة: ننظر لورا' },
- unit: { en: ': Looking back — : My first', ar: 'الوحدة 11: ننظر لورا — الدرس A: أول مرة' }
+ unit: { en: 'Looking back — My first', ar: 'الوحدة 11: ننظر لورا — الدرس A: أول مرة' }
  },
  sessions: [
  { n: 1, title: { en: 'Introduction', ar: 'مقدمة' }, src: 'session' },
@@ -40,29 +40,28 @@ window.STUDY = [
  lead: { en: 'This session opens with three pictures, below: my first friend, my first home, my first pet. In pairs, say what you remember about each one, and then about other firsts: your first teacher, your first job, your first trip. Use the past of be: it was, they were, it was not.', ar: 'الجلسة بيبدأ بتلات صور: أول صاحب، وأول بيت، وأول حيوان. في أزواج، قول فاكر إيه عن كل واحدة، وبعدين عن أول مرة تانية: أول مدرس، وأول شغل، وأول سفر. واستخدم ماضي be: it was و they were و it was not.' },
  figs: [
  { img: 'img-l3s6-firsts.png',
- cap: { en: 'My first friend, my first home, my first pet, and the question under them: what do you remember about these things?', ar: 'من الجلسة: أول صاحب، وأول بيت، وأول حيوان، والسؤال تحتهم: فاكر إيه عن الحاجات دي؟' } }
+ cap: { en: 'My first friend, my first home, my first pet, and the question under them: what do you remember about these things?', ar: 'أول صاحب، وأول بيت، وأول حيوان، والسؤال تحتهم: فاكر إيه عن الحاجات دي؟' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' },
  ask: ['What do you remember about your first friend?', 'What do you remember about your first home?', 'Did you have a pet? What was its name?', 'Who was your first English teacher?', 'What was your first job, or your first day at work?'],
  tell: ['Tell the class one thing your partner remembers.', 'Which first was the happiest, and which was the hardest?'] },
 
  { id: 'pics1', type: 'pics', src: 'session',
  title: { en: 'Three firsts, three pictures', ar: 'تلات أول مرة، تلات صور' },
- lead: { en: 'The page from this session: my first friend, my first home, my first pet, and the question under it: what do you remember about these things?', ar: 'المن الجلسة: أول صاحب، وأول بيت، وأول حيوان، والسؤال تحتها: فاكر إيه عن الحاجات دي؟' },
+ lead: { en: 'The page: my first friend, my first home, my first pet, and the question under it: what do you remember about these things?', ar: 'الأول صاحب، وأول بيت، وأول حيوان، والسؤال تحتها: فاكر إيه عن الحاجات دي؟' },
  figs: [
  { img: 'img-l3s6-firsts.png',
- cap: { en: 'My first friend, my first home, my first pet. Before you begin: what do you remember about these things? What other firsts do you remember?', ar: 'من الجلسة: أول صاحب وأول بيت وأول حيوان. قبل ما تبدأ: فاكر إيه عن الحاجات دي؟ وفاكر أول مرة إيه تانية؟' } }
+ cap: { en: 'My first friend, my first home, my first pet. Before you begin: what do you remember about these things? What other firsts do you remember?', ar: 'أول صاحب وأول بيت وأول حيوان. قبل ما تبدأ: فاكر إيه عن الحاجات دي؟ وفاكر أول مرة إيه تانية؟' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'pics2', type: 'pics', src: 'session-t',
  title: { en: 'Jenna\'s week, in the past', ar: 'أسبوع جينا في الماضي' },
- lead: { en: 'The page from this session. Eight pairs of sentences about Jenna\'s week, and in each pair one sentence is positive and one is negative. This is the past with did not: she saw a movie, she didn\'t see a play.', ar: 'المن الجلسة. تمانية أزواج من الجمل عن أسبوع جينا، وفي كل زوج جملة مثبتة وجملة منفية. ده الماضي بـ did not: she saw a movie و she didn\'t see a play.' },
+ lead: { en: 'The page. Eight pairs of sentences about Jenna\'s week, and in each pair one sentence is positive and one is negative. This is the past with did not: she saw a movie, she didn\'t see a play.', ar: ' تمانية أزواج من الجمل عن أسبوع جينا، وفي كل زوج جملة مثبتة وجملة منفية. ده الماضي بـ did not: she saw a movie و she didn\'t see a play.' },
  figs: [
  { img: 'img-l3s6-planner.png',
- cap: { en: 'Complete the sentences about Jenna with the simple past of buy, do, go, have, make, read, see and write.', ar: 'من الجلسة: كمل الجمل عن جينا بالماضي البسيط لـ buy و do و go و have و make و read و see و write.' } }
+ cap: { en: 'Complete the sentences about Jenna with the simple past of buy, do, go, have, make, read, see and write.', ar: 'كمل الجمل عن جينا بالماضي البسيط لـ buy و do و go و have و make و read و see و write.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'clip1', type: 'clip', src: 'audio',
  title: { en: 'The recording: do you remember your first teacher?', ar: 'التسجيل: فاكر أول مدرس ليك؟' },
@@ -104,8 +103,7 @@ window.STUDY = [
  { en: 'Short answers with be: Yes, she was. No, they weren\'t.', ar: 'الإجابات القصيرة بـ be: Yes, she was و No, they weren\'t.' },
  { en: 'Past questions about a trip: Where did you go? What did you do? How long were you there?', ar: 'أسئلة الماضي عن رحلة: Where did you go؟ What did you do؟ How long were you there؟' },
  { en: 'How was your vacation? and What was the weather like? are the two questions the next recording answers.', ar: 'How was your vacation? و What was the weather like? هما السؤالين اللي التسجيل الجاي بيجاوبهم.' }
- ],
- noteSrc: { en: 'The sentences are the recordings\' and this session\'s own, pages 108 to 111. The explanations are written for this session.', ar: 'الجمل من التسجيلات والجلسة، صفحات 108 إلى 111. والشرح مكتوب للجلسة دي.' } },
+ ], },
 
  { id: 'clip2', type: 'clip', src: 'audio',
  title: { en: 'The recording: Jason\'s vacation', ar: 'التسجيل: أجازة جيسون' },
@@ -135,12 +133,12 @@ window.STUDY = [
 
  { id: 'pics3', type: 'pics', src: 'session-t',
  title: { en: 'Read and sum up: Friday, May 28', ar: 'اقرا ولخص: الجمعة 28 مايو' },
- lead: { en: 'This session ends with a blog post from this session. Peter Miller writes about a crazy day: he woke up early, fell asleep again, missed the start of his exam, and the teacher never came. Read it and sum it up in three sentences, in the past.', ar: 'الجلسة بينتهي ببوست بلوج من النص. بيتر ميلر بيكتب عن يوم مجنون: صحي بدري، ونام تاني، وفوّت بداية الامتحان، والمدرس ما جاش. اقراه ولخصه في تلات جمل في الماضي.' },
+ lead: { en: 'This session ends with a blog post. Peter Miller writes about a crazy day: he woke up early, fell asleep again, missed the start of his exam, and the teacher never came. Read it and sum it up in three sentences, in the past.', ar: 'الجلسة بينتهي ببوست بلوج من النص. بيتر ميلر بيكتب عن يوم مجنون: صحي بدري، ونام تاني، وفوّت بداية الامتحان، والمدرس ما جاش. اقراه ولخصه في تلات جمل في الماضي.' },
  figs: [
  { img: 'img-l3s6-blog.png',
- cap: { en: 'The blog post for Friday, May 28, by Peter Miller, about his first exam day and his birthday.', ar: 'من الجلسة: بوست الجمعة 28 مايو لبيتر ميلر، عن يوم امتحانه وعيد ميلاده.' } }
+ cap: { en: 'The blog post for Friday, May 28, by Peter Miller, about his first exam day and his birthday.', ar: 'بوست الجمعة 28 مايو لبيتر ميلر، عن يوم امتحانه وعيد ميلاده.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'talk', type: 'class', src: 'session',
  title: { en: 'Discussion: your firsts', ar: 'مناقشة: أول مرة عندك' },
@@ -157,7 +155,7 @@ window.STUDY = [
  "ar": "لعبة: was و were و wasn't و weren't"
  },
  "lead": {
- "en": "The grammar card of this session is the past of be. These sentences are made from what the session's recordings say about firsts, and you choose the missing word.",
+ "en": "The past of be. Choose the missing word in each sentence about firsts.",
  "ar": "كارت القواعد في الجلسة هو ماضي فعل be. الجمل دي مبنية على كلام التسجيلات عن أول مرة، وانت تختار الكلمة الناقصة."
  },
  "rules": {
@@ -256,7 +254,7 @@ window.STUDY = [
  "ar": "تمثيل: احكي للفصل عن أول مرة"
  },
  "lead": {
- "en": "This session closes this session with a discussion about firsts. Done here in pairs, with this session's own questions: your first teacher, your first job, and a first you remember. Then swap and tell the class one thing about your partner.",
+ "en": "A discussion about firsts, in pairs: your first teacher, your first job, and a first you remember. Then swap and tell the class one thing about your partner.",
  "ar": "الجلسة بيقفل الجلسة بمناقشة عن أول مرة. بتتعمل هنا في أزواج بأسئلة الجلسة نفسها: أول مدرس، وأول شغل، وأول مرة تفتكرها. وبعدين اتبادلوا وقولوا للفصل حاجة عن زميلكم."
  },
  "rules": {
@@ -387,7 +385,7 @@ window.PRACTICE = {
 /* A conversation written for the platform. The recording. */
 window.LISTEN = {
  title: { en: 'Listening: my first day', ar: 'الاستماع: أول يوم ليا' },
- lead: { en: 'A new conversation, written for this session: two friends talk about their first day at a new job, one of them ten years ago and one of them last week. It is not this session\'s recording; those are in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: صاحبين بيتكلموا عن أول يوم في شغل جديد، واحد منهم من عشر سنين وواحد الأسبوع اللي فات. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
+ lead: { en: 'A new conversation: two friends talk about their first day at a new job, one of them ten years ago and one of them last week.', ar: 'محادثة جديدة مكتوبة للجلسة دي: صاحبين بيتكلموا عن أول يوم في شغل جديد، واحد منهم من عشر سنين وواحد الأسبوع اللي فات. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
  src: { en: 'Written for this session, using was and were, past questions with did, and the first-job words from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم was و were وأسئلة الماضي بـ did وكلمات أول شغل من المحاضرة.' },
  people: { Nada: { en: 'Nada', ar: 'ندى' }, Amir: { en: 'Amir', ar: 'أمير' } },
  points: [
@@ -558,7 +556,7 @@ window.SPEAKING = {
 };
 
 /* ---------- 7. SHADOWING ---------- */
-/* Every line is a sentence from this session's recording, in the order it is spoken. */
+/* Every line is a sentence from the recording, in the order it is spoken. */
 window.SHADOW = {
  minTakes: 1,
  audio: 'l3s6-listen.mp3',
@@ -578,7 +576,7 @@ window.SHADOW = {
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 7 ---------- */
-/* Session 7 of Level 3 is this session's pages 75 to 77 on vacations: the questions about a trip, and the
+/* Session 7 of Level 3 is the pages 75 to 77 on vacations: the questions about a trip, and the
  memories of trips with get. Read from the Level 3 Session 7 session. */
 window.PREP = {
  next: 7,
@@ -606,7 +604,7 @@ window.PREP = {
  pass: 0.75,
  readingTitle: { en: 'Listen again: the questions about a trip', ar: 'اسمع تاني: أسئلة الرحلة' },
  dialogue: [
- { who: 'this session', text: 'In Session 7 you talk about vacations, from this session pages 75 to 77. You ask and answer four questions about a trip: Where did you go exactly? What was the weather like? What did you do there? How long were you there? Then you match the memories of trips with get: got home, got sick, went to bed, got a gift, went hiking, went biking, got scared, went skiing, went camping, got married, went swimming, got an autograph. Before the class, say these two out loud: Where did you go exactly? and What was the weather like?' }
+ { who: 'this session', text: 'In Session 7 you talk about vacations, pages 75 to 77. You ask and answer four questions about a trip: Where did you go exactly? What was the weather like? What did you do there? How long were you there? Then you match the memories of trips with get: got home, got sick, went to bed, got a gift, went hiking, went biking, got scared, went skiing, went camping, got married, went swimming, got an autograph. Before the class, say these two out loud: Where did you go exactly? and What was the weather like?' }
  ],
  readQ: { q: '"Where did you go?" Which answer fits?',
  o: ['We went to Hawaii.', 'It was hot.', 'For two weeks.', 'We went swimming.'], a: 0,

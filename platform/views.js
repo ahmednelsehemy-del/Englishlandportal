@@ -296,22 +296,77 @@
     const n = (x) => String(x || '').toLowerCase().replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
     return n(val) === n(want);
   }
+
+  /* a long lead is broken into its sentences, one short line each: a card must not read as a page */
+  function leadLines(c) {
+    const txt = String(L(c.lead) || '').trim();
+    if (!txt) return '';
+    const parts = txt.split(/(?<=[.!?])\s+/).map((x) => x.trim()).filter(Boolean);
+    if (parts.length < 2) return `<p class="lead">${esc(txt)}</p>`;
+    return `<ul class="lead-lines">${parts.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
+  }
+  function elHash(str) { let h = 2166136261; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+  function elShuffle(arr, seed) { const a = arr.slice(); let x = elHash(String(seed)) || 1; for (let i = a.length - 1; i > 0; i--) { x = (Math.imul(x, 1664525) + 1013904223) >>> 0; const j = x % (i + 1); const t2 = a[i]; a[i] = a[j]; a[j] = t2; } return a; }
+  /* something the student does on a card: a line said aloud, then a tick */
+  function tickList(c, items, hint, grp) {
+    const key = grp || '0';
+    const lec = S().stages.lecture, st = (lec.rp || {})[c.id] || {}, tick = st.tick || {};
+    const list = (items || []).filter(Boolean);
+    if (!list.length) return '';
+    const total = list.length, done = list.filter((x, i) => tick[key + ':' + i]).length;
+    return `<div class="rp-bar"><span class="muted sm">${done}/${total}</span><span class="muted sm">${esc(hint || '')}</span></div>
+      <ul class="rp-t rp-solo" dir="ltr" lang="en">${list.map((x, i) => { const on = !!tick[key + ':' + i]; return `<li><button type="button" class="rp-tick ${on ? 'on' : ''}" data-rp="${c.id}:${key}:${i}" aria-pressed="${on}"><span class="box">${on ? icon('check') : ''}</span>${esc(String(typeof x === 'string' ? x : L(x)))}</button></li>`; }).join('')}</ul>`;
+  }
+  /* the scored exercise: the same block a game card uses, so a grammar card is worked, not read */
+  function qsBlock(c) {
+    const lec = S().stages.lecture, g = (lec.game || {})[c.id] || {}, gr = !!(lec.gameGraded || {})[c.id];
+    const rightN = gr ? c.qs.filter((q, i) => (typeof q.a === 'string' ? gmRight(g[i], q.a) : g[i] === q.a)).length : 0;
+    return `<div class="sv-bar">${gr ? `<button class="btn ghost small" type="button" data-gmagain="${c.id}">Try again</button><span class="muted sm">${rightN}/${c.qs.length} right</span>` : `<button class="btn primary" type="button" data-gmcheck="${c.id}">Check answers</button><span class="muted sm">${c.qs.length} questions</span>`}</div>
+      <ol class="qrows gm">${c.qs.map((q, i) => { const typed = typeof q.a === 'string'; const val = g[i] == null ? '' : String(g[i]); const isRight = typed ? gmRight(val, q.a) : g[i] === q.a; return `<li class="gm-q ${gr ? (isRight ? 'ok' : 'no') : ''}"><b>${i + 1}. ${esc(q.q)}</b>${q.img ? `<img class="gm-img" src="${esc(q.img)}" alt="" loading="lazy">` : ''}${typed ? `<input class="gm-in" type="text" dir="ltr" lang="en" autocomplete="off" spellcheck="false" data-gmin="${c.id}:${i}" value="${esc(val)}" ${gr ? 'disabled' : ''} placeholder="type the missing word">` : `<div class="gm-o">${q.o.map((o, oi) => `<button type="button" class="gm-b ${g[i] === oi ? 'on' : ''} ${gr && oi === q.a ? 'ok' : ''} ${gr && g[i] === oi && !isRight ? 'no' : ''}" data-gm="${c.id}:${i}:${oi}" ${gr ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>`}${gr ? `<p class="why ${isRight ? 'ok' : 'no'}">${esc(L(q.why))}</p>` : ''}</li>`; }).join('')}</ol>`;
+  }
+  /* a grammar card is worked, not read: the student types the word each sentence needs */
+  const GRAM_W = ["i'm","you're","he's","she's","it's","we're","they're","don't","doesn't","didn't","isn't","aren't","wasn't","weren't","can't","couldn't","won't","wouldn't","haven't","hasn't","am","is","are","was","were","be","been","do","does","did","have","has","had","can","could","will","would","should","may","might","must","too","either","neither"];
+  function gramQs(c) {
+    if (c.qs && c.qs.length) return c.qs;
+    const rows = (c.rows || []).filter((r) => r && r.q && r.a);
+    const out = [];
+    rows.forEach((r) => {
+      const txt = String(r.q);
+      let best = null;
+      GRAM_W.forEach((w) => {
+        const re = new RegExp("(^|[^A-Za-z'])" + w.replace(/'/g, "\\\\'") + "(?![A-Za-z'])", "i");
+        const m = re.exec(txt);
+        if (m && (!best || m.index > best.i)) best = { i: m.index, len: m[0].length, w: m[0].slice(m[0].length - w.length) };
+      });
+      if (!best) return;
+      const at = best.i + (best.len - best.w.length);
+      out.push({ q: txt.slice(0, at) + '___' + txt.slice(at + best.w.length), a: best.w, why: { en: txt + ' — ' + String(L(r.a)) } });
+    });
+    if (out.length >= 2) return out;
+    if (rows.length < 3) return [];
+    return rows.map((r, i) => {
+      const others = rows.map((x, j) => j).filter((j) => j !== i);
+      const pick = [i].concat(elShuffle(others, c.id + i).slice(0, 2));
+      const order = elShuffle(pick, c.id + ':o:' + i);
+      return { q: 'What is this sentence doing? "' + r.q + '"', o: order.map((j) => String(L(rows[j].a))), a: order.indexOf(i), why: { en: '"' + r.q + '" — ' + String(L(r.a)) } };
+    });
+  }
   function studyCard(c) { const x = studyCard0(c); const tt = STUTOR[c.type]; return x.replace(/<\/h1>/, '</h1>' + (tt ? EL.tutor(tt[0], tt[1], null, { size: 66, cls: 'mini' }) : '')); }
   function studyCard0(c) {
     if (c.type === 'how') return `<h1>${esc(L(c.title))}</h1><dl class="facts">${c.facts.map((f) => `<div><dt>${esc(L(f.k))}</dt><dd>${esc(L(f.v))}</dd></div>`).join('')}</dl>
-      <h2 class="h3 sec">${esc(L(c.rulesTitle))}</h2><ol class="rules">${c.rules.map((r) => `<li>${esc(L(r))}</li>`).join('')}</ol>`;
-    if (c.type === 'vocab') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><div class="vgrid">${c.items.map((v) => `<figure class="vcard"><img src="${v.img}" alt="" loading="lazy"><figcaption>${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}${en('<small>' + esc(v.ex) + '</small>', 'ex')}</figcaption></figure>`).join('')}</div>${vfBlock(c)}`;
-    if (c.type === 'pics') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
+      <h2 class="h3 sec">${esc(L(c.rulesTitle))}</h2>${tickList(c, c.rules, 'Tick each one as you do it')}${c.qs ? qsBlock(c) : ''}`;
+    if (c.type === 'vocab') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}<div class="vgrid">${c.items.map((v) => `<figure class="vcard"><img src="${v.img}" alt="" loading="lazy"><figcaption>${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}${en('<small>' + esc(v.ex) + '</small>', 'ex')}</figcaption></figure>`).join('')}</div>${vfBlock(c)}`;
+    if (c.type === 'pics') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}
       ${c.audio ? `<div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Listening' })}</div>` : ''}
-      <div class="pics">${(c.figs || []).map((f) => `<figure class="pic"><img src="${f.img}" alt="" loading="lazy" onerror="this.parentNode.style.display='none'"><figcaption><button class="say-line bare" type="button" data-say="${esc(L(f.cap))}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(L(f.cap))}</span>${icon('ear')}</button></figcaption>${(f.words && f.words.length) ? `<ul class="pic-words">${f.words.map((w) => `<li class="${w.ok ? 'ok' : ''}"><button class="say-line bare" type="button" data-say="${esc(w.en)}" aria-label="${esc(t('sayIt'))}"><span class="say-t"><b dir="ltr" lang="en">${esc(w.en)}</b><span class="pron" dir="rtl" lang="ar">${esc(w.pron)}</span><span class="war" dir="rtl" lang="ar">${esc(w.ar)}</span></span>${icon('ear')}</button></li>`).join('')}</ul>` : ''}</figure>`).join('')}</div>`;
+      <div class="pics">${(c.figs || []).map((f) => `<figure class="pic"><img src="${f.img}" alt="" loading="lazy" onerror="this.parentNode.style.display='none'"><figcaption>${String(L(f.cap) || '').split(/(?<=[.!?])\s+/).map((x) => x.trim()).filter(Boolean).map((x) => `<button class="say-line bare cap-line" type="button" data-say="${esc(x)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(x)}</span>${icon('ear')}</button>`).join('')}</figcaption>${(f.words && f.words.length) ? `<ul class="pic-words">${f.words.map((w) => `<li class="${w.ok ? 'ok' : ''}"><button class="say-line bare" type="button" data-say="${esc(w.en)}" aria-label="${esc(t('sayIt'))}"><span class="say-t"><b dir="ltr" lang="en">${esc(w.en)}</b><span class="pron" dir="rtl" lang="ar">${esc(w.pron)}</span><span class="war" dir="rtl" lang="ar">${esc(w.ar)}</span></span>${icon('ear')}</button></li>`).join('')}</ul>` : ''}</figure>`).join('')}</div>`;
     /* a word the child can hear: the whole row is the tap target, with the ear as the sign of it */
-    if (c.type === 'phrases') return `<h1>${esc(L(c.title))}</h1>${c.pic ? EL.pic(c.pic) : ''}<p class="lead">${esc(L(c.lead))}</p><ul class="phr phr-say">${c.items.map((v) => `<li><button class="say-line" type="button" data-say="${esc(v.en)}" aria-label="${esc(t('sayIt'))}">${v.img ? `<img class="thumb" src="${esc(v.img)}" alt="" loading="lazy" onerror="this.style.display='none'">` : ''}<span class="say-t">${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}</span>${icon('ear')}</button></li>`).join('')}</ul>`;
+    if (c.type === 'phrases') return `<h1>${esc(L(c.title))}</h1>${c.pic ? EL.pic(c.pic) : ''}${leadLines(c)}<ul class="phr phr-say">${c.items.map((v) => `<li><button class="say-line" type="button" data-say="${esc(v.en)}" aria-label="${esc(t('sayIt'))}">${v.img ? `<img class="thumb" src="${esc(v.img)}" alt="" loading="lazy" onerror="this.style.display='none'">` : ''}<span class="say-t">${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}</span>${icon('ear')}</button></li>`).join('')}</ul>`;
     if (c.type === 'survey') {
       /* the survey is the book's listen-and-tick form: real ticks, graded per question on Check */
       const sv = (S().stages.lecture.survey || {})[c.id] || {}, gr = !!(S().stages.lecture.svGraded || {})[c.id];
       const picked = (i) => (Array.isArray(sv[i]) ? sv[i] : []);
       const rightN = gr ? c.qs.filter((q, i) => { const p = picked(i); return p.length === q.a.length && q.a.every((x) => p.includes(x)); }).length : 0;
-      return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
+      return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}
       <div class="sv-bar">${gr ? `<button class="btn ghost small" type="button" data-svagain="${c.id}">Try again</button><span class="muted sm">${rightN}/${c.qs.length} right</span>` : `<button class="btn primary" type="button" data-svcheck="${c.id}">Check answers</button><span class="muted sm">Tick the answers, then check</span>`}</div>
       <div class="survey" dir="ltr" lang="en"><div class="sv-h"><b>Free Time Survey</b><span>Name: ${c.form.name}</span><span>Occupation: ${c.form.job}</span></div>${c.qs.map((q, i) => {
         const p = picked(i), isRight = p.length === q.a.length && q.a.every((x) => p.includes(x));
@@ -322,7 +377,7 @@
     if (c.type === 'game') {
       const lec = S().stages.lecture, g = (lec.game || {})[c.id] || {}, gr = !!(lec.gameGraded || {})[c.id];
       const rightN = gr ? c.qs.filter((q, i) => (typeof q.a === 'string' ? gmRight(g[i], q.a) : g[i] === q.a)).length : 0;
-      return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><p class="rules">${esc(L(c.rules))}</p>
+      return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}<p class="rules">${esc(L(c.rules))}</p>
       <div class="sv-bar">${gr ? `<button class="btn ghost small" type="button" data-gmagain="${c.id}">Try again</button><span class="muted sm">${rightN}/${c.qs.length} right</span>` : `<button class="btn primary" type="button" data-gmcheck="${c.id}">Check answers</button><span class="muted sm">${c.qs.length} questions</span>`}</div>
       <ol class="qrows gm">${c.qs.map((q, i) => { const typed = typeof q.a === 'string'; const val = g[i] == null ? '' : String(g[i]); const isRight = typed ? gmRight(val, q.a) : g[i] === q.a; return `<li class="gm-q ${gr ? (isRight ? 'ok' : 'no') : ''}"><b>${i + 1}. ${esc(q.q)}</b>${q.img ? `<img class="gm-img" src="${esc(q.img)}" alt="" loading="lazy">` : ''}${typed ? `<input class="gm-in" type="text" dir="ltr" lang="en" autocomplete="off" spellcheck="false" data-gmin="${c.id}:${i}" value="${esc(val)}" ${gr ? 'disabled' : ''} placeholder="type the missing words">` : `<div class="gm-o">${q.o.map((o, oi) => `<button type="button" class="gm-b ${g[i] === oi ? 'on' : ''} ${gr && oi === q.a ? 'ok' : ''} ${gr && g[i] === oi && !isRight ? 'no' : ''}" data-gm="${c.id}:${i}:${oi}" ${gr ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>`}${gr ? `<p class="why ${isRight ? 'ok' : 'no'}">${esc(q.why.en)}</p>` : ''}</li>`; }).join('')}</ol>`;
     }
@@ -332,29 +387,37 @@
       const total = c.roles.reduce((n, r) => n + r.tasks.length, 0);
       const done = Object.keys(tick).filter((k) => tick[k]).length;
       const all = done >= total;
-      return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><p class="rules">${esc(L(c.rules))}</p>
+      return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}<p class="rules">${esc(L(c.rules))}</p>
       <div class="rp-bar"><span class="muted sm">${done}/${total}</span>${all ? `<span class="chip on">${esc(L(c.done))}</span>` : `<span class="muted sm">${esc(L(c.hint))}</span>`}</div>
       <div class="rp-grid" dir="ltr" lang="en">${c.roles.map((r, ri) => `<div class="rp-card"><h3>${esc(r.role)}</h3><p class="muted sm">${esc(r.brief)}</p><ul class="rp-t">${r.tasks.map((t2, ti) => { const key = ri + ':' + ti, on = !!tick[key]; return `<li><button type="button" class="rp-tick ${on ? 'on' : ''}" data-rp="${c.id}:${key}" aria-pressed="${on}"><span class="box">${on ? icon('check') : ''}</span>${esc(t2)}</button></li>`; }).join('')}</ul>${r.phrases && r.phrases.length ? `<p class="rp-ph">${r.phrases.map((x) => `<span class="rp-p">${esc(x)}</span>`).join(' ')}</p>` : ''}</div>`).join('')}</div>`;
     }
-    if (c.type === 'grammar') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
+    if (c.type === 'grammar') {
+      const gq = gramQs(c);
+      if (gq.length) c.qs = gq;
+      return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}
+      <h2 class="h3 sec">Examples</h2>
       <div class="qa" dir="ltr" lang="en">${c.rows.map((r) => `<div class="qa-r"><button class="say-line bare" type="button" data-say="${esc(r.q)}" aria-label="${esc(t('sayIt'))}"><span class="say-t q">${esc(r.q)}</span>${icon('ear')}</button><div class="a">${esc(L(r.a))}</div></div>`).join('')}</div>
-      <ul class="notes">${c.rules.map((r) => `<li>${esc(L(r))}</li>`).join('')}</ul>`;
+      <h2 class="h3 sec">Rules</h2><ul class="notes">${c.rules.map((r) => `<li>${esc(L(r))}</li>`).join('')}</ul>
+      ${gq.length ? `<h2 class="h3 sec">Try it</h2>${qsBlock(c)}` : tickList(c, c.rules, 'Tick each rule when you can use it')}`;
+    }
     /* a single recording on a study card: the book's own song, played where the song belongs */
-    if (c.type === 'clip') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
+    if (c.type === 'clip') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}
       <div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Song' })}</div>
-      ${(c.lines || []).map((l) => `<div class="tr-line" dir="ltr" lang="en">${typeof l === 'string' ? esc(l) : esc(l.en)}${typeof l === 'string' ? '' : EL.mean(l.ar)}</div>`).join('')}`;
-    if (c.type === 'audio') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
+      ${(c.lines || []).map((l) => `<div class="tr-line" dir="ltr" lang="en">${typeof l === 'string' ? esc(l) : `<button class="say-line bare" type="button" data-say="${esc(l.en)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(l.en)}</span>${icon('ear')}</button>`}${typeof l === 'string' ? '' : EL.mean(l.ar)}</div>`).join('')}
+      ${tickList(c, (c.lines || []).map((l) => (typeof l === 'string' ? l : l.en)), 'Say each line with the recording, then tick it')}`;
+    if (c.type === 'audio') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}
       <div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Listening', dur: 167 })}</div>
       <p class="muted xs">${esc(L(c.audioNote))}</p>
       ${surveyForm(c)}
       <details class="tr"><summary>${t('showTranscript')}</summary><div class="tr-b" dir="ltr" lang="en">${c.transcript.map(([w, x]) => `<p><b>${w}:</b> ${esc(x)}</p>`).join('')}<p class="muted xs">${esc(L(c.transcriptNote))}</p></div></details>`;
     /* a deck whose recording is a video: the video plays on the card itself, and its own lines sit
        under it with their Arabic, the same way a clip card carries a song's lines */
-    if (c.type === 'video') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
+    if (c.type === 'video') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}
       <div class="vid"><video class="vid-el" controls playsinline preload="metadata" poster="${esc(c.poster || '')}"><source src="${esc(c.file)}" type="video/mp4"></video></div>
-      ${(c.lines || []).map((l) => `<div class="tr-line" dir="ltr" lang="en">${esc(l.en)}${EL.mean(l.ar)}</div>`).join('')}`;
-    if (c.type === 'class') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><h2 class="h3">${t('ask1')}</h2><ol class="qlist" dir="ltr" lang="en">${c.ask.map((q) => `<li>${esc(q)}</li>`).join('')}</ol><h2 class="h3 sec">${t('tell1')}</h2><ol class="qlist" dir="ltr" lang="en">${c.tell.map((q) => `<li>${esc(q)}</li>`).join('')}</ol>`;
-    if (c.type === 'home') return `<h1>${esc(L(c.title))}</h1>${c.days.map((d) => `<h2 class="h3 sec">${esc(L(d.d))}</h2><ul class="tasks">${d.t.map((x) => `<li><span>${esc(L(x))}</span>${x.link ? `<a class="btn small ghost" href="${x.link}" target="_blank" rel="noopener">${icon('link')} ${esc(L(x.linkLabel))}</a>` : ''}</li>`).join('')}</ul>`).join('')}`;
+      ${(c.lines || []).map((l) => `<div class="tr-line" dir="ltr" lang="en">${esc(l.en)}${EL.mean(l.ar)}</div>`).join('')}
+      ${tickList(c, (c.lines || []).map((l) => l.en), 'Say each line with the video, then tick it')}`;
+    if (c.type === 'class') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}<h2 class="h3">${t('ask1')}</h2>${tickList(c, c.ask, 'Ask each one out loud, then tick it', 'ask')}<h2 class="h3 sec">${t('tell1')}</h2>${tickList(c, c.tell, 'Answer each one out loud, then tick it', 'tell')}`;
+    if (c.type === 'home') return `<h1>${esc(L(c.title))}</h1>${c.days.map((d, di) => `<h2 class="h3 sec">${esc(L(d.d))}</h2>${tickList(c, d.t, 'Tick each task when it is done', 'd' + di)}${d.t.filter((x) => x && x.link).map((x) => `<p><a class="btn small ghost" href="${x.link}" target="_blank" rel="noopener">${icon('link')} ${esc(L(x.linkLabel))}</a></p>`).join('')}`).join('')}`;
     return '';
   }
   V.lecture = (idx) => { const __prev = EL.enOnly; EL.enOnly = true; try { return V.lecture0(idx); } finally { EL.enOnly = __prev; } };

@@ -2,8 +2,8 @@
 window.SESSION_KEY = 'l3s2';
 window.SESSION_LEVEL = 3;
 window.SESSION_N = 2;
-/* English Land, Level 3, Session 2. : A wide world, : Countries and international dishes.
- src: "session" = from the Level 3 Session 2 session, "audio" = from this session's own recordings,
+/* English Land, Level 3, Session 2.: A wide world,: Countries and international dishes.
+ src: "session" = from the Level 3 Session 2 session, "audio" = from the recordings,
  "auth" = written for this session. */
 window.COURSE = {
  student: { name: 'Omar' },
@@ -18,7 +18,7 @@ window.COURSE = {
  session: {
  n: 2,
  title: { en: 'A wide world: countries and international dishes', ar: 'عالم واسع: البلاد والأكل العالمي' },
- unit: { en: ': A wide world — : Countries', ar: 'الوحدة 9: عالم واسع — الدرس B: البلاد' }
+ unit: { en: 'A wide world — Countries', ar: 'الوحدة 9: عالم واسع — الدرس B: البلاد' }
  },
  sessions: [
  { n: 1, title: { en: 'A wide world: sightseeing in the rain', ar: 'عالم واسع: نتفرج في المطر' }, src: 'session' },
@@ -41,7 +41,7 @@ window.STUDY = [
 
  { id: 'sentences', type: 'phrases', src: 'audio',
  title: { en: 'Eight sentences with can and can\'t', ar: 'تمانية جمل بـ can و can\'t' },
- lead: { en: 'These are the eight sentences from this session\'s, in the order the recording says them. The first two are the questions; the rest are the answers.', ar: 'دي التمانية جمل من في الجلسة، بالترتيب اللي التسجيل بيقولهم بيه. أول جملتين الأسئلة، والباقي الإجابات.' },
+ lead: { en: 'These are the eight sentences from the, in the order the recording says them. The first two are the questions; the rest are the answers.', ar: 'دي التمانية جمل من في الجلسة، بالترتيب اللي التسجيل بيقولهم بيه. أول جملتين الأسئلة، والباقي الإجابات.' },
  items: [
  { en: 'You can sit at outdoor cafes at night.', ar: 'تقدر تقعد في كافيهات برة بالليل.', ex: 'You can sit at outdoor cafes at night.' },
  { en: 'You can\'t go to a show every night.', ar: 'ما تقدرش تروح عرض كل ليلة.', ex: 'You can\'t go to a show every night.' },
@@ -53,7 +53,7 @@ window.STUDY = [
 
  { id: 'countries', type: 'phrases', src: 'audio',
  title: { en: 'The world in English', ar: 'العالم بالإنجليزي' },
- lead: { en: 'This session\'s recording walks through the continents and names the countries in each one. Here are the ones most useful to you, in the order the recording says them.', ar: 'تسجيل في الجلسة بيمشي على القارات ويسمي بلاد كل قارة. دي أهمها ليك، بالترتيب اللي التسجيل بيقولهم بيه.' },
+ lead: { en: 'The recording walks through the continents and names the countries in each one. Here are the ones most useful to you, in the order the recording says them.', ar: 'تسجيل في الجلسة بيمشي على القارات ويسمي بلاد كل قارة. دي أهمها ليك، بالترتيب اللي التسجيل بيقولهم بيه.' },
  items: [
  { en: 'North America, South America', ar: 'أمريكا الشمالية، أمريكا الجنوبية', ex: 'Canada, the United States and Mexico are in North America.' },
  { en: 'Europe', ar: 'أوروبا', ex: 'Germany, France, Spain, Italy and Russia are in Europe.' },
@@ -85,8 +85,7 @@ window.STUDY = [
  { en: 'In a sentence, can is weak and short: /kən/. can\'t is long and strong: /kɑːnt/. That is how a listener hears the difference.', ar: 'في الجملة can ضعيفة وقصيرة، و can\'t طويلة وقوية. ودي طريقة السامع يفرق بينهم.' },
  { en: 'The question puts can first: Can we go? Where can we go?', ar: 'السؤال بيبدأ بـ can: Can we go? و Where can we go?' },
  { en: 'For a plan or an idea, can works like let\'s: We can go there. Let\'s go there.', ar: 'للتخطيط، can زي let\'s: We can go there. Let\'s go there.' }
- ],
- noteSrc: { en: 'Every sentence is from this session\'s own recordings, pages 87 and 89. The explanations are written for this session.', ar: 'كل جملة من تسجيلات الجلسة صفحتي 87 و89. والشرح مكتوب للجلسة دي.' } },
+ ], },
 
  {
  "id": "cancant",
@@ -97,8 +96,8 @@ window.STUDY = [
  "ar": "لعبة: can أم can't، في مدينتك"
  },
  "lead": {
- "en": "This session has its own session, but the file is too large to pull from Drive, so this game is a rebuild from the session itself: the six sentences of its recording and the can and can't rules its grammar card teaches.",
- "ar": "الجلسة دي ليها عرض خاص بيها، بس الملف كبير أوي على السحب من درايف، فاللعبة دي مبنية من الجلسة نفسها: الست جمل من تسجيل وقواعد can و can't اللي في كارت القواعد."
+ "en": "The opening game, played here: the six sentences of the recording, and the can and can't rules the grammar card teaches.",
+ "ar": "اللعبة الافتتاحية، بتتلعب هنا: الست جمل من تسجيل وقواعد can و can't اللي في كارت القواعد."
  },
  "rules": {
  "en": "Choose can or can't so that the sentence is true for the recording, then check. One point for each right answer.",
@@ -242,7 +241,7 @@ window.STUDY = [
  "ar": "تمثيل: تعمل إيه في مدينتك؟"
  },
  "lead": {
- "en": "Rebuilt from this session: this session's own warm-up asks what fun things you can do in your city and what you can't, and the session's sentences answer it. Done here in pairs, then reported to the class.",
+ "en": "Pair work: the warm-up asks what fun things you can do in your city and what you can't, and the questions answer it. Do it here in pairs, then report to the class.",
  "ar": "مبنية من الجلسة دي، لأن عرضها ما اتسحبش: الإحماء في الجلسة بيسأل تعمل إيه الحاجات الممتعة في مدينتك وإيه اللي ما تقدرش تعمله، وجمل الجلسة بترد. بتتعمل هنا في أزواج، وبعدين تتقال للفصل."
  },
  "rules": {
@@ -307,7 +306,7 @@ window.STUDY = [
  ] }
  ] },
  { id: 'clip', type: 'clip', src: 'audio',
- title: { en: 'The recording from this session: restaurant plans', ar: 'التسجيل من النص: خطة المطعم' },
+ title: { en: 'The recording: restaurant plans', ar: 'التسجيل من النص: خطة المطعم' },
  lead: { en: 'The recording. Play it here in the lecture; the listening stage then gives you a new conversation on the same language.', ar: 'التسجيل نفسه ل، اللي الدرس مبني عليه: ريتشارد وصاحبه بيحاولوا يختاروا مطعم. شغّله هنا في المحاضرة، وبعدها مرحلة الاستماع بتديك محادثة جديدة على نفس اللغة.' },
  audio: 'l3s2-a4.mp3',
  lines: [
@@ -323,8 +322,8 @@ window.STUDY = [
  { en: 'Let\'s go to that new place near the movie theater. You can eat hamburgers, right?', ar: 'يلا نروح المكان الجديد جنب السينما. تقدر تاكل برجر، صح؟' }
  ] },
  { id: 'clip2', type: 'clip', src: 'audio',
- title: { en: 'The recording from this session: can and can\'t', ar: 'التسجيل من النص: can و can\'t' },
- lead: { en: 'This session\'s recording: the eight sentences with can and can\'t, four of each. Listen for which ones are long and strong.', ar: 'تسجيل: التمانية جمل بـ can و can\'t، أربعة من كل نوع. اسمع أنهي واحدة طويلة وقوية.' },
+ title: { en: 'The recording: can and can\'t', ar: 'التسجيل من النص: can و can\'t' },
+ lead: { en: 'The recording: the eight sentences with can and can\'t, four of each. Listen for which ones are long and strong.', ar: 'تسجيل: التمانية جمل بـ can و can\'t، أربعة من كل نوع. اسمع أنهي واحدة طويلة وقوية.' },
  audio: 'l3s2-a2.mp3',
  lines: [
  { en: 'What fun things can you do in your city?', ar: 'تعمل إيه في مدينتك من حاجات ممتعة؟' },
@@ -406,7 +405,7 @@ window.PRACTICE = {
  cannot eat. The recording. */
 window.LISTEN = {
  title: { en: 'Listening: at the food festival', ar: 'الاستماع: في مهرجان الأكل' },
- lead: { en: 'A new conversation, written for this session: two friends at an international food festival, saying what they can and cannot eat. It is not this session\'s recording; those are in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: صاحبان في مهرجان أكل عالمي، بيقولوا ياكلوا إيه وما ياكلوش إيه. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
+ lead: { en: 'A new conversation: two friends at an international food festival, saying what they can and cannot eat.', ar: 'محادثة جديدة مكتوبة للجلسة دي: صاحبان في مهرجان أكل عالمي، بيقولوا ياكلوا إيه وما ياكلوش إيه. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
  src: { en: 'Written for this session, using can, can\'t, the countries and the food words from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم can و can\'t والبلاد وكلمات الأكل من المحاضرة.' },
  people: { Nour: { en: 'Nour', ar: 'نور' }, Karim: { en: 'Karim', ar: 'كريم' } },
  points: [
@@ -585,7 +584,7 @@ window.SPEAKING = {
 };
 
 /* ---------- 7. SHADOWING ---------- */
-/* Every line is a sentence from this session's own recording, in the order it is spoken. */
+/* Every line is a sentence from the recording, in the order it is spoken. */
 window.SHADOW = {
  minTakes: 1,
  audio: 'l3s2-listen.mp3',
@@ -599,7 +598,7 @@ window.SHADOW = {
  {"id":"s07","slow":"l3s2-s07-slow.wav","who":"Nour","text":"I can, but I don't want to. It is very spicy for me too.","ar":"أقدر، بس مش عايزة. هو حار جداً عليّا أنا كمان.","tip":{"en":"I can with a strong can: it is the whole answer.","ar":"I can بـ can قوية: هي الإجابة كلها."},"start":27.25,"end":32.37},
  {"id":"s08","slow":"l3s2-s08-slow.wav","who":"Karim","text":"So let's take the Mexican food and the Italian bread, and we can eat at home.","ar":"يبقى ناخد المكسيكي والعيش الإيطالي، ونقدر ناكل في البيت.","tip":{"en":"let's take as one word; we can weak again.","ar":"let's take كلمة واحدة، و we can ضعيفة تاني."},"start":32.72,"end":38.24}
  ],
- src: { en: 'Lines from the recording you heard in Listening, in the order they are spoken. This session has no pause between some turns, so the model for each line is the device voice until the line has its own time in the file; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في الاستماع، بالترتيب. التسجيل مفيهوش وقفة بين بعض الأدوار، فالموديل بصوت الجهاز لحد ما يكون للسطر وقته في الملف؛ والتسجيل كله بيتشغل فوق.' }
+ src: { en: 'Lines from the recording you heard in Listening, in the order they are spoken. This session has no pause between some turns, so the model for each line is the device voice until the line has its own time in the file; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في الاستماع، بالترتيب. التسجيل مفيهوش وقفة بين بعض الأدوار، فالموديل بصوت الجهاز لحد ما يكون للسطر وقته في التسجيل؛ والتسجيل كله بيتشغل فوق.' }
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 3 ---------- */

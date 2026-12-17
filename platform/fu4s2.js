@@ -3,7 +3,7 @@
  Source of every line below:
  session = Session2.file (Starter, Lessons Two, Three and Four)
  book = pages 5, 6 and 7
- auth = composed on this session's own words and structures, because this session's exercise
+ auth = composed on the words and structures, because the exercise
  items are printed pages the platform cannot reproduce; nothing here invents a
  word or a structure the lesson does not teach.
 
@@ -162,7 +162,7 @@ window.STUDY = [
  { id: 'how', type: 'how', src: 'auth',
  title: { en: 'How this session works', ar: 'كيف تعمل هذه الجلسة' },
  facts: [
- { k: { en: 'Your level', ar: 'مستواك' }, v: { en: 'A1 for children, level 4 (FU4)', ar: 'A1 للأطفال، المستوى 4 (FU4)' } },
+ { k: { en: 'Your level', ar: 'مستواك' }, v: { en: 'A1 for children, level 4', ar: 'A1 للأطفال، المستوى 4 (FU4)' } },
  { k: { en: 'This session', ar: 'هذه الجلسة' }, v: { en: 'Saying hello, saying how old you are, and naming your toys', ar: 'تقول أهلاً، وتقول عمرك، وتسمّي ألعابك' } },
  { k: { en: 'The words', ar: 'الكلمات' }, v: { en: 'The family words, the days of the week, the toys and the colours', ar: 'كلمات العائلة، وأيام الأسبوع، والألعاب، والألوان' } },
  { k: { en: 'To finish', ar: 'لتنهي' }, v: { en: 'Do every part, and say your answers out loud', ar: 'أنجز كل جزء، وقُل إجاباتك بصوت عالٍ' } }
@@ -268,7 +268,7 @@ window.STUDY = [
  "ar": "لعبة: ألعابي وألواني وأيامي"
  },
  "lead": {
- "en": "This session's own words for toys, colours and the days of the week, played here.",
+ "en": "The words for toys, colours and the days of the week.",
  "ar": "كلمات الجلسة عن الألعاب والألوان وأيام الأسبوع، بتتلعب هنا."
  },
  "rules": {
@@ -413,7 +413,7 @@ window.STUDY = [
  gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
  gBody: { en: 'Every item here asks about this session only: What\'s your name?, How old are you?, His and Her, How many. are there?, and There are. The answer and the reason come after you submit.', ar: 'كل سؤال هنا عن هذه الجلسة فقط: What\'s your name? وHow old are you? وHis وHer وHow many. are there? وThere are. الإجابة والسبب يظهران بعد الإرسال.' },
  vIntro: { en: 'Word questions', ar: 'أسئلة الكلمات' },
- vBody: { en: 'Every item here asks about the toys, the colours and the days of the week in this session. The answer and the reason come after you submit.', ar: 'كل سؤال هنا عن الألعاب والألوان وأيام الأسبوع في هذه الجلسة. الإجابة والسبب يظهران بعد الإرسال.' },
+ vBody: { en: 'Every item here asks about the toys, the colours and the days of the week. The answer and the reason come after you submit.', ar: 'كل سؤال هنا عن الألعاب والألوان وأيام الأسبوع في هذه الجلسة. الإجابة والسبب يظهران بعد الإرسال.' },
  grammarIds: ['g1', 'g2', 'g3', 'g4', 'g5', 'g6', 'g7', 'g8'],
  vocabIds: ['v1', 'v2', 'v3', 'v4', 'v5', 'v6', 'v7', 'v8'],
  bank: [
@@ -482,7 +482,7 @@ window.STUDY = [
  };
 })();
 
-/* ---------- 3. READING: a new situation, new names, this session's words ---------- */
+/* ---------- 3. READING: a new situation, new names, the words ---------- */
 window.READING = {
  pass: 0.6,
  title: { en: 'Salma\'s birthday box', ar: 'علبة عيد ميلاد سلمى' },

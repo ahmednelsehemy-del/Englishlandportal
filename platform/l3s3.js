@@ -4,8 +4,8 @@ window.SESSION_KEY = 'l3s3';
 window.SESSION_LEVEL = 3;
 window.SESSION_N = 3;
 /* English Land, Level 3, Session 3. Content module.
- src: "session" = from Session3-lvl3.file, "session-t" = transcribed from a picture in this session,
- "audio" = from this session's own recordings, "auth" = written for this session. */
+ src: "session" = from Session3-lvl3.file, "session-t" = transcribed from a picture,
+ "audio" = from the recordings, "auth" = written for this session. */
 window.COURSE = {
  student: { name: 'Omar' },
  cefr: ['A1', 'A2', 'B1', 'B2'],
@@ -19,7 +19,7 @@ window.COURSE = {
  session: {
  n: 3,
  title: { en: 'What language is it from?', ar: 'الكلمة دي جاية من أنهي لغة؟' },
- unit: { en: ': Explaining words', ar: 'الدرس C: شرح الكلمات' }
+ unit: { en: 'Explaining words', ar: 'الدرس C: شرح الكلمات' }
  },
  sessions: [
  { n: 1, title: { en: 'Introduction', ar: 'مقدمة' }, src: 'session' },
@@ -45,13 +45,13 @@ window.STUDY = [
  lead: { en: 'Look at the page. Four dishes: kimbap, a crêpe, gazpacho and lassi. Each sentence says what kind of food it is and what it is like. This is how you explain a word someone does not know.', ar: 'بص في المهمة. أربعة أطباق: كيم باب، كريب، غازباتشو، ولاسي. كل جملة بتقول نوع الأكل وشبه إيه. دي طريقة شرح كلمة الشخص ما يعرفهاش.' },
  figs: [
  { img: 'img-l3s3-dishes.png',
- cap: { en: 'Exercise D of this session, from this session. Kimbap, a crêpe, gazpacho and lassi, with the word box: bread, drink, dessert, snack, soup.', ar: 'التمرين D من النص، من الجلسة. كيم باب وكريب وغازباتشو ولاسي، مع صندوق الكلمات: bread وdrink وdessert وsnack وsoup.' } }
+ cap: { en: 'Exercise D. Kimbap, a crêpe, gazpacho and lassi, with the word box: bread, drink, dessert, snack, soup.', ar: 'التمرين D من النص، كيم باب وكريب وغازباتشو ولاسي، مع صندوق الكلمات: bread وdrink وdessert وsnack وsoup.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'leadin', type: 'phrases', src: 'audio',
  title: { en: 'Twelve words from the recordings', ar: 'اتناشر كلمة من التسجيلات' },
- lead: { en: 'These are the words the recordings use. Every example sentence is a sentence you will hear in this session.', ar: 'دي الكلمات اللي التسجيلات بتستخدمها. كل جملة مثال هي جملة هتسمعها في الجلسة دي.' },
+ lead: { en: 'These are the words the recordings use. Every example sentence is a sentence you will hear.', ar: 'دي الكلمات اللي التسجيلات بتستخدمها. كل جملة مثال هي جملة هتسمعها في الجلسة دي.' },
  items: [
  { en: 'a snack', ar: 'سناك، أكلة خفيفة', ex: 'Kimbap is a kind of snack.' },
  { en: 'a dessert', ar: 'حلو', ex: 'A crêpe is a kind of dessert.' },
@@ -72,9 +72,9 @@ window.STUDY = [
  lead: { en: 'Four foreign words we use in English. For each one you need three things: what it is, what language it comes from, and where it is popular. You fill this chart while you listen.', ar: '. أربع كلمات أجنبية بنستخدمها في الإنجليزي. لكل واحدة محتاج تلات حاجات: هي إيه، وجاية من أنهي لغة، ومشهورة فين. بتكمل الجدول ده وأنت بتسمع.' },
  figs: [
  { img: 'img-l3s3-chart.png',
- cap: { en: 'Exercise A of this session, from this session: hamburger, tortilla, baklava and balalaika, with the photos below the chart.', ar: 'التمرين A من النص، من الجلسة: hamburger و tortilla و baklava و balalaika، والصور تحت الجدول.' } }
+ cap: { en: 'Exercise A: hamburger, tortilla, baklava and balalaika, with the photos below the chart.', ar: 'التمرين A من النص، hamburger و tortilla و baklava و balalaika، والصور تحت الجدول.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'grammar', type: 'grammar', src: 'session-t',
  title: { en: 'Grammar: a kind of, and kind of like', ar: 'القواعد: a kind of و kind of like' },
@@ -100,8 +100,7 @@ window.STUDY = [
  { en: 'After kind of like, the thing you compare to takes a or an: kind of like a pancake, kind of like a guitar.', ar: 'بعد kind of like الحاجة اللي بنقارن بيها بتاخد a أو an: kind of like a pancake و kind of like a guitar.' },
  { en: 'Use is for one thing and are for two or more: It is a kind of bread. They are a kind of candy.', ar: 'بنستخدم is لحاجة واحدة و are لأكتر من واحدة: It is a kind of bread و They are a kind of candy.' },
  { en: 'To say where a word comes from, use the language, not the country: The word hamburger is German. The word tortilla is Spanish.', ar: 'عشان تقول الكلمة جاية منين، استخدم اللغة مش البلد: The word hamburger is German و The word tortilla is Spanish.' }
- ],
- noteSrc: { en: 'The language and every example are from this session and its recordings, pages 90 and 91. The explanations are written for this session.', ar: 'اللغة وكل مثال من الجلسة وتسجيلاته، صفحتي 90 و91. الشرح مكتوب للجلسة دي.' } },
+ ], },
 
  { id: 'class', type: 'class', src: 'session',
  title: { en: 'About you: a tourist is asking', ar: 'عنك أنت: سائح بيسأل' },
@@ -118,7 +117,7 @@ window.STUDY = [
  "ar": "لعبة: اشرح الكلمة"
  },
  "lead": {
- "en": "This session opens this session with a game, played from an outside site. That game is rebuilt here from the session's own words: the twelve words the recordings use, and the two phrases the grammar card teaches.",
+ "en": "The opening game: the twelve words the recordings use, and the two phrases the grammar card teaches.",
  "ar": "الجلسة بيفتح الجلسة بلعبة. اللعبة اتبنت هنا من كلمات الجلسة نفسها: الاتناشر كلمة اللي في التسجيلات، والعبارتين اللي بيعلمهم كارت القواعد."
  },
  "rules": {
@@ -279,7 +278,7 @@ window.STUDY = [
  { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
  { en: 'Reading: the passage in the reading part again, and answer its questions without the text.', ar: 'قراءة: القطعة في جزء القراءة تاني، وجاوب أسئلتها من غير النص.' },
  { en: 'Shadowing: listen again and speak with the recording, on this page.', ar: 'التقليد الصوتي: اسمع تاني واتكلم مع التسجيل، مع التسجيل ده.' },
- { en: "Shadowing: every line in this session's Shadowing stage, slow first and then natural, until all of them are done.", ar: "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم." }
+ { en: "Shadowing: every line in the Shadowing stage, slow first and then natural, until all of them are done.", ar: "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم." }
  ] },
  { d: { en: 'Day 3', ar: 'اليوم الثالث' }, t: [
  { en: 'Prepare a short presentation about your favourite country and its landmarks.', ar: 'حضّر عرض قصير عن بلدك المفضل ومعالمه.' },
@@ -287,8 +286,8 @@ window.STUDY = [
  ] }
  ] },
  { id: 'clip', type: 'clip', src: 'audio',
- title: { en: 'The recording from this session', ar: 'التسجيل من النص' },
- lead: { en: 'This is this session\'s own recording for, the one the lesson is built on. It starts with this session\'s instruction, read aloud. Play it here in the lecture; the listening stage then gives you a new conversation on the same language.', ar: 'ده التسجيل نفسه ل، اللي الدرس مبني عليه. بيبدأ بتعليمات النص بصوت عالي. شغّله هنا في المحاضرة، وبعدها مرحلة الاستماع بتديك محادثة جديدة على نفس اللغة.' },
+ title: { en: 'The recording ', ar: 'التسجيل من النص' },
+ lead: { en: 'The recording. It starts with the instruction, read aloud. The listening stage then gives you a new conversation on the same language.', ar: 'ده التسجيل نفسه ل، اللي الدرس مبني عليه. بيبدأ بتعليمات النص بصوت عالي. شغّله هنا في المحاضرة، وبعدها مرحلة الاستماع بتديك محادثة جديدة على نفس اللغة.' },
  audio: 'l3s3-a3.mp3',
  lines: [
  { en: 'Three. Listening and strategies. What language is it from? A. Listen and complete the chart.', ar: 'تعليمات النص:، اسمع وكمّل الجدول.' },
@@ -381,12 +380,12 @@ window.PRACTICE = {
 };
 
 /* ---------- 3. LISTENING ---------- */
-/* A conversation written for the platform, not this session's recording: this session's recording is the clip
+/* A conversation written for the platform, not the recording: the recording is the clip
  card in the lecture. Same language as the lecture, a different story, and the explanation of how the
  words join comes before the conversation so the student knows what to listen for. */
 window.LISTEN = {
  title: { en: 'Listening: at the Friday market', ar: 'الاستماع: في سوق الجمعة' },
- lead: { en: 'A new conversation, written for this session: two friends at a food market, and one of them explains three words the other does not know. It uses the same language as the lecture, a kind of and kind of like, and it is not this session\'s recording: that one is in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: صاحبان في سوق أكل، وواحد فيهم بيشرح تلات كلمات التاني ما يعرفهمش. بتستخدم نفس لغة المحاضرة: a kind of و kind of like، وهي مش التسجيل: التسجيل في المحاضرة.' },
+ lead: { en: 'A new conversation: two friends at a food market, and one of them explains three words the other does not know. It uses the same language as the lecture, a kind of and kind of like, and it is not this session\'s recording: that one is in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: صاحبان في سوق أكل، وواحد فيهم بيشرح تلات كلمات التاني ما يعرفهمش. بتستخدم نفس لغة المحاضرة: a kind of و kind of like، وهي مش التسجيل: التسجيل في المحاضرة.' },
  src: { en: 'Written for this session, using a kind of, kind of like and the food words from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم a kind of و kind of like وكلمات الأكل من المحاضرة.' },
  people: {
  Hana: { en: 'Hana', ar: 'هنا' },
@@ -579,7 +578,7 @@ window.SPEAKING = {
 };
 
 /* ---------- 7. SHADOWING ---------- */
-/* The lines are the words of this session's recording, in the order they are spoken.
+/* The lines are the words of the recording, in the order they are spoken.
  The recording has no pauses between some turns, so until a line has its own start and end in the
  file, the model is the device voice and the whole recording plays above. */
 window.SHADOW = {

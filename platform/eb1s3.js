@@ -22,7 +22,7 @@ window.STUDY = [
  { k: { en: 'This session', ar: 'هذه الجلسة' }, v: { en: 'Your name: first, middle, last, and how to spell it', ar: 'اسمك: الأول والأوسط والعائلة، وإزاي تتهجّاه' } },
  { k: { en: 'The words', ar: 'الكلمات' }, v: { en: 'First name, last name, spell, class, room, here', ar: 'الاسم الأول، اسم العائلة، يتهجّى، فصل، قاعة، هنا' } },
  { k: { en: 'To finish', ar: 'لتنهي' }, v: { en: 'Do every part in order. Say every English sentence out loud.', ar: 'أنجز كل جزء بالترتيب. قُل كل جملة إنجليزية بصوت عالٍ.' } },
- { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, preparation, then the story', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم النصة، ثم التحدث، ثم التقليد، ثم التحضير، ثم القصة' } }
+ { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, preparation, then the story', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم الكتابة، ثم التحدث، ثم التقليد، ثم التحضير، ثم القصة' } }
  ],
  rulesTitle: { en: 'Three things to remember', ar: 'ثلاثة أشياء تذكّرها' },
  rules: [
@@ -90,7 +90,7 @@ window.STUDY = [
 
  { id: 'phrases', type: 'phrases', src: 'session',
  title: { en: 'The three lines you need in class', ar: 'التلات جمل اللي تحتاجها في الفصل' },
- lead: { en: 'From this session. Say each one three times, then use it with the person next to you.', ar: 'من الجلسة. قُل كل واحدة تلات مرات، ثم استخدمها مع اللي جانبك.' },
+ lead: { en: 'Say each one three times, then use it with the person next to you.', ar: 'قُل كل واحدة تلات مرات، ثم استخدمها مع اللي جانبك.' },
  items: [
  { en: 'I am here for an English class.', ar: 'أنا هنا عشان حصة إنجليزي.' },
  { en: 'Are you Ahmed?', ar: 'أنت أحمد؟' },
@@ -119,7 +119,7 @@ window.STUDY = [
 
  { id: 'ask', type: 'grammar', src: 'session',
  title: { en: 'The questions you ask a partner', ar: 'الأسئلة اللي تسألها لزميلك' },
- lead: { en: 'Eight questions from this session. Ask one, answer it, then swap.', ar: 'تمانية أسئلة من الجلسة. اسأل واحداً، أجب عليه، ثم بدّلوا.' },
+ lead: { en: 'Eight questions. Ask one, answer it, then swap.', ar: 'تمانية أسئلة اسأل واحداً، أجب عليه، ثم بدّلوا.' },
  rows: [
  { q: 'What\'s your first name?', a: 'My first name is Sara.' },
  { q: 'How do you spell your first name?', a: 'S-A-R-A.' },
@@ -145,8 +145,8 @@ window.STUDY = [
  "ar": "لعبة: am أم is أم are"
  },
  "lead": {
- "en": "This session's own grammar exercise, played here. Five sentences from this session, and you choose the verb that fits.",
- "ar": "تمرين القواعد من الجلسة نفسها، بيتلعب هنا. خمس جمل من الجلسة، وانت تختار الفعل المناسب."
+ "en": "The grammar exercise. Five sentences, and you choose the verb that fits.",
+ "ar": "تمرين القواعد من الجلسة نفسها، بيتلعب هنا. خمس جمل وانت تختار الفعل المناسب."
  },
  "rules": {
  "en": "Choose am, is or are for each sentence, then check. One point for each right answer.",
@@ -206,7 +206,7 @@ window.STUDY = [
  }
  },
  {
- "q": "this sessions ___ red and white.",
+ "q": "this one ___ red and white.",
  "o": [
  "am",
  "are",
@@ -229,8 +229,8 @@ window.STUDY = [
  "ar": "تمثيل: الأسماء وإزاي تتكتب حرف حرف"
  },
  "lead": {
- "en": "This session's names conversation, done here. One of you asks the questions on the card, the other answers and spells, then swap. The questions are this session's own.",
- "ar": "محادثة الأسماء من الجلسة، بتتعمل هنا. واحد يسأل الأسئلة اللي على الكارت، والتاني يجاوب ويقول الحروف، وبعدين اتبادلوا. الأسئلة أسئلة الجلسة نفسها."
+ "en": "The names conversation. One of you asks the questions on the card, the other answers and spells, then swap. The questions are the.",
+ "ar": "محادثة الأسماء بتتعمل هنا. واحد يسأل الأسئلة اللي على الكارت، والتاني يجاوب ويقول الحروف، وبعدين اتبادلوا. الأسئلة أسئلة الجلسة نفسها."
  },
  "rules": {
  "en": "English only. Spell every name out loud, letter by letter. Tick each step when you have done it.",
@@ -575,7 +575,7 @@ window.PREP = {
  ],
  readQ: { q: 'Which room is Amr in?', o: ['Room A', 'Room C', 'Room B', 'Room G'], a: 0,
  why: { en: 'Rania says "You are in Room A."', ar: 'رانيا تقول "You are in Room A."' } },
- task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء النصة.' }
+ task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة.' }
 };
 
 

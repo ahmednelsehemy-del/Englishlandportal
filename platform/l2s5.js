@@ -4,8 +4,8 @@ window.SESSION_KEY = 'l2s5';
 window.SESSION_LEVEL = 2;
 window.SESSION_N = 5;
 /* English Land, Level 2, Session 5. Content module.
- src: "session" = from Session5.file, "session-t" = transcribed from a picture in this session,
- "auth" = written for this session, not in this session. */
+ src: "session" = from Session5.file, "session-t" = transcribed from a picture,
+ "auth" = written for this session, not. */
 window.COURSE = {
  student: { name: 'Omar' },
  cefr: ['A1', 'A2', 'B1', 'B2'],
@@ -52,12 +52,11 @@ window.STUDY = [
  cap: { en: 'Four clocks: two digital, an alarm clock and a tablet.', ar: 'أربع ساعات: ساعتان رقميتان، وساعة منبه، وجهاز لوحي.' } },
  { img: 'img-s5-image4.jpg',
  cap: { en: 'Four more: a pocket watch, a phone, a bedside clock and a wall clock.', ar: 'أربع أخرى: ساعة جيب، وهاتف، وساعة بجوار السرير، وساعة حائط.' } }
- ],
- noteSrc: { en: 'Pictures from this session, and 5.', ar: 'الصور من الجلسة، الشريحتان 3 و5.' } },
+ ], },
 
  { id: 'times', type: 'phrases', src: 'session-t',
  title: { en: 'Saying the time', ar: 'قول الوقت' },
- lead: { en: 'Most times have two ways: the number, or past and to. The words here are transcribed from this session. In class you say each one, then use it in a sentence about your own week.', ar: 'لمعظم الأوقات طريقتان: الرقم، أو past و to. الكلمات هنا منقولة من الجلسة. في الحصة تقول كل واحدة، ثم تستخدمها في جملة عن أسبوعك.' },
+ lead: { en: 'Most times have two ways: the number, or past and to. Say each one out loud, then use it in a sentence about your own week.', ar: 'لمعظم الأوقات طريقتان: الرقم، أو past و to. الكلمات هنا منقولة في الحصة تقول كل واحدة، ثم تستخدمها في جملة عن أسبوعك.' },
  items: [
  { en: 'It is eleven (o clock).', ar: 'إنها الحادية عشرة تماماً.', ex: 'The play starts at eleven o clock.' },
  { en: 'It is two-oh-five. / It is five after two.', ar: 'إنها الثانية وخمس دقائق.', ex: 'It is two-oh-five. We are late.' },
@@ -74,9 +73,8 @@ window.STUDY = [
  lead: { en: 'Exercise B, pair work. The eight clocks show 5:15, 8:30, 7:00, 12:00 p.m., 1:05, 12:00 a.m., 9:45 and 3:40. In class you take turns: What time is it? It is a quarter after five.', ar: 'التمرين B، عمل في أزواج. الساعات الثماني تُظهر 5:15 و8:30 و7:00 و12:00 ظهراً و1:05 و12:00 ليلاً و9:45 و3:40. في الحصة تتبادلان السؤال: كم الساعة؟ إنها الخامسة والربع.' },
  figs: [
  { img: 'img-s5-image14.jpg',
- cap: { en: 'The eight clocks of exercise B, from this session.', ar: 'الساعات الثماني للتمرين B، من الجلسة.' } }
- ],
- noteSrc: { en: 'The times are transcribed from the picture. In class you say each one twice: the number, then with past or to.', ar: 'الأوقات منقولة من الصورة. في الحصة تقول كل وقت مرتين: بالرقم، ثم بـ past أو to.' } },
+ cap: { en: 'The eight clocks of exercise B.', ar: 'الساعات الثماني للتمرين B، من الجلسة.' } }
+ ], },
 
  { id: 'weekend', type: 'pics', src: 'session',
  title: { en: 'What is on this weekend?', ar: 'ما الفعاليات هذا الأسبوع؟' },
@@ -84,8 +82,7 @@ window.STUDY = [
  figs: [
  { img: 'img-s5-image15.jpg',
  cap: { en: 'The chart: event, where it is, what time it starts.', ar: 'الجدول: الفعالية، مكانها، ووقت بدايتها.' } }
- ],
- noteSrc: { en: 'Chart from this session. The answers are transcribed from the recording.', ar: 'الجدول من الجلسة. الإجابات منقولة من التسجيل.' } },
+ ], },
 
  { id: 'concert', type: 'pics', src: 'session',
  title: { en: 'What time is the concert?', ar: 'في أي ساعة الحفل؟' },
@@ -93,8 +90,7 @@ window.STUDY = [
  figs: [
  { img: 'img-s5-image17.jpg',
  cap: { en: 'The conversation from, with the times underlined in the reading.', ar: 'المحادثة من، والأوقات مسطّرة في النص.' } }
- ],
- noteSrc: { en: 'The times are transcribed from the recording.', ar: 'الصورة من الجلسة. الأوقات منقولة من التسجيل.' } },
+ ], },
 
  { id: 'metoo', type: 'phrases', src: 'session-t',
  title: { en: 'Me too and me neither', ar: 'أنا أيضاً' },
@@ -113,13 +109,12 @@ window.STUDY = [
  lead: { en: 'Exercise D. The answers, in order: me too, me neither, me neither, me too, me neither, me too. Read each first sentence and ask: is it positive or negative?', ar: 'التمرين D. الإجابات بالترتيب: me too، me neither، me neither، me too، me neither، me too. اقرأ الجملة الأولى واسأل: هل هي مثبتة أم منفية؟' },
  figs: [
  { img: 'img-s5-image19.jpg',
- cap: { en: 'Exercise D, six short conversations, from this session.', ar: 'التمرين D، ست محادثات قصيرة، من الجلسة.' } }
- ],
- noteSrc: { en: 'The answers are transcribed from the exercise picture.', ar: 'الإجابات منقولة من صورة التمرين.' } },
+ cap: { en: 'Exercise D, six short conversations.', ar: 'التمرين D، ست محادثات قصيرة، من الجلسة.' } }
+ ], },
 
  { id: 'plan', type: 'class', src: 'session-t',
  title: { en: 'Plan with a partner', ar: 'خطّط مع زميلك' },
- lead: { en: 'Pair work C in the reading. Choose one of the three situations, make suggestions and choose a place to go together. In class you do the same with a partner, out loud, using the times you have just practised. The three situations are transcribed from this session picture.', ar: 'العمل في أزواج C في النص. اختر واحدة من المواقف الثلاثة، واقترح، واختارا معاً مكاناً للذهاب. في الحصة تفعل الشيء نفسه مع زميلك بصوت عالٍ، مستخدماً الأوقات التي تدربت عليها. المواقف الثلاثة منقولة من صورة الجلسة.' },
+ lead: { en: 'Pair work C in the reading. Choose one of the three situations, make suggestions and choose a place to go together. In class you do the same with a partner, out loud, using the times you have just practised.', ar: 'العمل في أزواج C في النص. اختر واحدة من المواقف الثلاثة، واقترح، واختارا معاً مكاناً للذهاب. في الحصة تفعل الشيء نفسه مع زميلك بصوت عالٍ، مستخدماً الأوقات التي تدربت عليها. المواقف الثلاثة منقولة من صورة الجلسة.' },
  ask: [
  'It is a beautiful day. Choose a place to sit in the sun.',
  'It is friday night. Choose a place to have some fun.',
@@ -133,12 +128,11 @@ window.STUDY = [
  figs: [
  { img: 'img-s5-image20.jpg',
  cap: { en: 'Exercise A: circle a or b for each pair.', ar: 'التمرين A: ضع دائرة حول a أو b لكل زوج.' } }
- ],
- noteSrc: { en: 'Exercise from this session. The answers are transcribed from the recording.', ar: 'التمرين من الجلسة. الإجابات منقولة من التسجيل.' } },
+ ], },
 
  { id: 'discuss', type: 'class', src: 'auth',
  title: { en: 'In class: discuss with a partner', ar: 'في الحصة: ناقش مع زميلك' },
- lead: { en: 'You will do this in pairs in the live session. Read the questions now so you are ready. These questions are written for this session, on the language it has just practised.', ar: 'ستفعل هذا في أزواج في الحصة. اقرأ الأسئلة الآن لتكون مستعداً. الأسئلة دي مكتوبة للجلسة دي، على اللغة اللي اتدربت عليها للتو.' },
+ lead: { en: 'You will do this in pairs in the live session. Read the questions now so you are ready. They use the language you have just practised.', ar: 'ستفعل هذا في أزواج في الحصة. اقرأ الأسئلة الآن لتكون مستعداً. الأسئلة دي مكتوبة للجلسة دي، على اللغة اللي اتدربت عليها للتو.' },
  ask: [
  'What time do you usually wake up?',
  'Are you a morning person or a night owl?',
@@ -149,7 +143,7 @@ window.STUDY = [
  ],
  tell: ['Tell the class about your partner\'s plan for the weekend.', 'Which answer from your partner was different from yours?'] },
 
- {"id": "g1", "type": "game", "title": {"en": "Game: present simple, choose the verb", "ar": "لعبة: المضارع البسيط، اختار الفعل"}, "lead": {"en": "This session's game, played here. This session links to a Present Simple quiz game; these are that game's own sentences, typed and checked on this card.", "ar": "لعبة الجلسة، بتتلعب هنا. الجلسة بيحط لينك لعبة Present Simple؛ دي جمل اللعبة نفسها، بتتكتب وبتتصحح على الكارت ده."}, "rules": {"en": "Type the missing words, then check. One point for each right answer, and you can play again.", "ar": "اكتب الكلمات الناقصة، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."}, "qs": [{"q": "My mother ______ my favourite person.", "a": "is", "why": {"en": "My mother is she, so is.", "ar": "My mother يعني she، فـ is."}}, {"q": "Can you ______ a picture of me?", "a": "draw", "why": {"en": "After can the verb is bare: draw.", "ar": "بعد can الفعل من غير إضافات: draw."}}, {"q": "Elsa ______ Ice and Snow powers.", "a": "has", "why": {"en": "Elsa is she, so has.", "ar": "Elsa يعني she، فـ has."}}, {"q": "He ______ eating burgers.", "a": "loves", "why": {"en": "He takes the -s: loves.", "ar": "He بتاخد s: loves."}}, {"q": "He ______ like seafood.", "a": "doesn't", "why": {"en": "A negative with he: doesn't.", "ar": "النفي مع he: doesn't."}}, {"q": "Luffy ______ very hungry!", "a": "is", "why": {"en": "Luffy is he, so is.", "ar": "Luffy يعني he، فـ is."}}, {"q": "My cat ______ want to take a bath.", "a": "doesn't", "why": {"en": "A negative with my cat: doesn't.", "ar": "النفي مع my cat: doesn't."}}, {"q": "Moana ______ want to stay on the island.", "a": "doesn't", "why": {"en": "A negative with Moana: doesn't.", "ar": "النفي مع Moana: doesn't."}}]},
+ {"id": "g1", "type": "game", "title": {"en": "Game: present simple, choose the verb", "ar": "لعبة: المضارع البسيط، اختار الفعل"}, "lead": {"en": "The game. This session links to a Present Simple quiz game; these are that game's own sentences, typed and checked on this card.", "ar": "لعبة الجلسة، بتتلعب هنا. الجلسة بيحط لينك لعبة Present Simple؛ دي جمل اللعبة نفسها، بتتكتب وبتتصحح على الكارت ده."}, "rules": {"en": "Type the missing words, then check. One point for each right answer, and you can play again.", "ar": "اكتب الكلمات الناقصة، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."}, "qs": [{"q": "My mother ______ my favourite person.", "a": "is", "why": {"en": "My mother is she, so is.", "ar": "My mother يعني she، فـ is."}}, {"q": "Can you ______ a picture of me?", "a": "draw", "why": {"en": "After can the verb is bare: draw.", "ar": "بعد can الفعل من غير إضافات: draw."}}, {"q": "Elsa ______ Ice and Snow powers.", "a": "has", "why": {"en": "Elsa is she, so has.", "ar": "Elsa يعني she، فـ has."}}, {"q": "He ______ eating burgers.", "a": "loves", "why": {"en": "He takes the -s: loves.", "ar": "He بتاخد s: loves."}}, {"q": "He ______ like seafood.", "a": "doesn't", "why": {"en": "A negative with he: doesn't.", "ar": "النفي مع he: doesn't."}}, {"q": "Luffy ______ very hungry!", "a": "is", "why": {"en": "Luffy is he, so is.", "ar": "Luffy يعني he، فـ is."}}, {"q": "My cat ______ want to take a bath.", "a": "doesn't", "why": {"en": "A negative with my cat: doesn't.", "ar": "النفي مع my cat: doesn't."}}, {"q": "Moana ______ want to stay on the island.", "a": "doesn't", "why": {"en": "A negative with Moana: doesn't.", "ar": "النفي مع Moana: doesn't."}}]},
  { id: 'home', type: 'home', src: 'session',
  title: { en: 'Tasks at home', ar: 'مهام المنزل' },
  days: [
@@ -187,7 +181,7 @@ window.PRACTICE = {
  mc('g5', 'Telling the time', 'It is 6:45. It is a quarter ___ seven.', ['to', 'after', 'past', 'at'], 0,
  'Before the hour we say to: a quarter to seven is 6:45.', 'قبل الساعة نقول to: a quarter to seven هي 6:45.'),
  mc('g6', 'Telling the time', 'It is 4:15. It is a quarter ___ four.', ['after', 'to', 'before', 'at'], 0,
- 'After the hour we say after, as in this session: a quarter after four. Past is also correct.', 'بعد الساعة نقول after كما في الجلسة: a quarter after four، وpast صحيحة أيضاً.'),
+ 'After the hour we say after: a quarter after four. Past is also correct.', 'بعد الساعة نقول after كما في الجلسة: a quarter after four، وpast صحيحة أيضاً.'),
  mc('g7', 'Me too / me neither', 'A: I am really hungry. B: ___', ['Me too.', 'Me neither.', 'Me not.', 'Not me.'], 0,
  'The sentence is positive, so we answer Me too.', 'الجملة مثبتة، لذلك نجيب Me too.'),
  mc('g8', 'Me too / me neither', 'A: I do not have a lot of money with me. B: ___', ['Me neither.', 'Me too.', 'So do I.', 'Me no.'], 0,
@@ -243,7 +237,7 @@ window.PRACTICE = {
 window.LISTEN = {
  title: { en: 'Listening: what is on this weekend', ar: 'الاستماع: ما الفعاليات هذا الأسبوع' },
  lead: { en: 'Ross Williams reads the weekend events on the radio. Listen once for the five questions below, then listen again and read the conversation in the reading.', ar: 'روس ويليامز يقرأ فعاليات نهاية الأسبوع في الإذاعة. اسمع مرة واحدة للأسئلة الخمسة أدناه، ثم اسمع مرة أخرى واقرأ المحادثة في النص.' },
- src: { en: 'The recording and the questions are from this session. The four recordings of this session are all here: the radio show, the concert plan, the cafe and the three pairs choosing a place.', ar: 'التسجيل والأسئلة من الجلسة. تسجيلات الجلسة الأربعة كلها هنا: البرنامج الإذاعي، وخطة الحفل، والمقهى، والأزواج الثلاثة الذين يختارون مكاناً.' },
+ src: { en: 'The recording and the questions are. The four recordings are all here: the radio show, the concert plan, the cafe and the three pairs choosing a place.', ar: 'التسجيل والأسئلة تسجيلات الجلسة الأربعة كلها هنا: البرنامج الإذاعي، وخطة الحفل، والمقهى، والأزواج الثلاثة الذين يختارون مكاناً.' },
  people: { Ross: { en: 'Ross Williams, KYMZ 98.6', ar: 'روس ويليامز، كي واي إم زد 98.6' } },
  points: [
  { id: 'p1',
@@ -268,25 +262,24 @@ window.LISTEN = {
  phrase: 'Let us get there early, say, around 6:45?',
  careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s5-media2.mp3' },
  natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s5-media2.mp3' },
- where: { en: 'The conversation is printed in the reading.', ar: 'المحادثة مطبوعة في النص.' } },
+ where: { en: 'The conversation is in the reading.', ar: 'المحادثة مطبوعة في النص.' } },
  { id: 'p4',
  head: { en: 'Listen for me too and me neither', ar: 'اسمع me too وme neither' },
  body: { en: 'Two people, one cafe, and two short answers that show they agree. Listen for what comes before each one: a positive sentence takes me too, a negative sentence takes me neither.', ar: 'شخصان، ومقهى واحد، وجوابان قصيران يظهران الاتفاق. اسمع ما يأتي قبل كل جواب: الجملة المثبتة تأخذ me too، والمنفية تأخذ me neither.' },
  phrase: 'I am starving. / Me too.',
  careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s5-media3.mp3' },
  natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s5-media3.mp3' },
- where: { en: 'The conversation is printed in the reading.', ar: 'المحادثة مطبوعة في النص.' } },
+ where: { en: 'The conversation is in the reading.', ar: 'المحادثة مطبوعة في النص.' } },
  { id: 'p5',
  head: { en: 'Listen for the reason', ar: 'اسمع السبب' },
  body: { en: 'Three pairs choose where to go, and each choice has a reason: big department stores are always busy, Jen is not a fan of jazz, and Michael never eats fast food. Listen for the reason, not only the place.', ar: 'ثلاثة أزواج يختارون مكاناً، ولكل اختيار سبب: المتاجر الكبيرة مزدحمة دائماً، وجين لا تحب الجاز، ومايكل لا يأكل الطعام السريع أبداً. اسمع السبب، لا المكان فقط.' },
  phrase: 'I am not a big fan of jazz.',
  careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s5-media4.mp3' },
  natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s5-media4.mp3' },
- where: { en: 'The exercise is printed in the reading.', ar: 'التمرين مطبوع في النص.' } }
+ where: { en: 'The exercise is in the reading.', ar: 'التمرين مطبوع في النص.' } }
  ],
  dlg: {
  audio: 'au-s5-media1.mp3',
- note: { en: 'One speaker: Ross Williams on KYMZ 98.6. The recording is printed in the reading.', ar: 'متحدث واحد: روس ويليامز على كي واي إم زد 98.6. التسجيل مطبوع في النص.' },
  lines: [
  { id: 'l01', start: 0, end: 8.92, who: 'Ross', text: 'Hi everybody. You are listening to KYMZ on 98.6. My name is Ross Williams. So, what is on this weekend?',
  tip: { en: 'Greet bright and high, then let the question fall: what is ON this WEEKEND? The letters come one at a time, K-Y-M-Z, and 98.6 is ninety-eight point six.', ar: 'ابدأ التحية بصوت مرتفع ومشرق، ثم أنزل السؤال: what is ON this WEEKEND؟ الحروف تأتي واحداً واحداً K-Y-M-Z، و98.6 تُقال ninety-eight point six.' } },
@@ -421,7 +414,7 @@ window.SHADOW = {
  { id: 's08', slow: 'l2s5-s08-slow.wav', start: 49.32, end: 60.76, who: 'Ross Williams', text: 'Finally, if you like theater, go and see the play Are You Okay? It is on Saturday night at the city theater. They say it is very funny. It starts at 7:45.', ar: 'أخيراً، لو بتحب المسرح، روح شوف المسرحية Are You Okay؟ بتتعرض السبت بالليل في مسرح المدينة. بيقولوا إنها مضحكة جداً. بتبدأ الساعة سبعة وخمسة وأربعين.',
  tip: { en: 'The title goes up like a question, then 7:45 comes down flat and clear.', ar: 'العنوان يرتفع كسؤال، ثم 7:45 تنزل مسطحة وواضحة.' } }
  ],
- src: { en: 'The recording is the same one you heard in Listening, from this session.', ar: 'التسجيل هو نفسه الذي سمعته في الاستماع، من الجلسة.' }
+ src: { en: 'The recording is the same one you heard in Listening.', ar: 'التسجيل هو نفسه الذي سمعته في الاستماع، من الجلسة.' }
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 6 ---------- */

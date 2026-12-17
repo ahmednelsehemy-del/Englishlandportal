@@ -5,8 +5,8 @@ window.SESSION_LEVEL = 2;
 window.SESSION_N = 1;
 /* English Land, Level 2, Session 1. Content module.
  src: "session" = taken from Level2 - Session1.file (or Level2 - Session2.file for the preparation stage)
- "session-t" = transcribed from a picture in this session
- "auth" = written for this prototype, not in this session */
+ "session-t" = transcribed from a picture 
+ "auth" = written for this lesson, not */
 window.COURSE = {
  student: { name: 'Omar' },
  cefr: ['A1', 'A2', 'B1', 'B2'],
@@ -20,7 +20,7 @@ window.COURSE = {
  session: {
  n: 1,
  title: { en: 'Free time: going out', ar: 'وقت الفراغ: الخروج' },
- unit: { en: '', ar: 'الوحدة 5، الدرس A' }
+ unit: { en: 'Free time', ar: 'الوحدة 5، الدرس A' }
  },
  sessions: [
  { n: 1, title: { en: 'Free time: going out', ar: 'وقت الفراغ: الخروج' }, src: 'session' },
@@ -68,7 +68,7 @@ window.STUDY = [
  { img: 'img-go-club.jpg', en: 'go to a club', ar: 'الذهاب إلى نادٍ ليلي', ex: 'She goes to a club on weekends.' },
  { img: 'img-go-internet.jpg', en: 'go on the Internet', ar: 'تصفّح الإنترنت', ex: 'I go on the Internet every night.' }
  ],
- note: { en: 'Photos: the four pictures that open this session. Example sentences were written for this prototype.', ar: '' } },
+ },
 
  { id: 'freq', type: 'phrases', src: 'session-t',
  title: { en: 'How often? When?', ar: 'كم مرة؟ متى؟' },
@@ -98,8 +98,7 @@ window.STUDY = [
  { en: 'Use do with I, you, we and they.', ar: 'استخدم do مع I وyou وwe وthey.' },
  { en: 'Use does with he, she, it and one person or thing, like "your family". The verb has no -s: "does your family eat", not "does your family eats".', ar: 'استخدم does مع he وshe وit وأي شخص واحد أو شيء واحد مثل "your family". لا تضف -s إلى الفعل: does your family eat.' },
  { en: 'The answer starts with the time or the place: "On weekends." "To the movies."', ar: 'تبدأ الإجابة بالوقت أو المكان: "On weekends." "To the movies."' }
- ],
- noteSrc: { en: 'This session has no grammar page for this session. This card was written from the survey questions and the word-order exercise on.', ar: '' } },
+ ], },
 
  { id: 'listen', type: 'audio', src: 'session',
  title: { en: 'Hear it: Robert does the survey', ar: 'اسمعها: روبرت يجيب عن الاستبيان' },
@@ -120,7 +119,6 @@ window.STUDY = [
  why: { en: 'His answer is "I do surveys in magazines", so none of the three fits and other is right.' } }
  ],
  audio: 'au-lesson.mp3',
- audioNote: { en: 'this session recording for this lesson, from the course audio folder.', ar: 'التسجيل لهذا الدرس من مجلد الصوتيات.' },
  checks: [
  { id: 'l1', src: 'session', q: { en: 'How many people are there?', ar: 'كم شخصاً هناك؟' }, o: ['One', 'Two', 'Three', 'Four'], a: 1,
  why: { en: 'Two people talk: Robert and his friend Rebecca.', ar: 'يتحدث شخصان: روبرت وصديقته ريبيكا.' } },
@@ -153,8 +151,7 @@ window.STUDY = [
  ['Robert', 'No way. Only once a month.'],
  ['Rebecca', 'Last question. Six. What do you do in your free time at home? Do you go on the Internet? Relax in front of the TV? Rent movies?'],
  ['Robert', 'Yeah. I do surveys in magazines.']
- ],
- transcriptNote: { en: 'Transcript written from the recording for this prototype. This session has the audio only.', ar: '' } },
+ ], },
 
  { id: 'class', type: 'class', src: 'session',
  title: { en: 'In class: ask a partner, then tell the class', ar: 'في الحصة: اسأل زميلك ثم أخبر الصف' },
@@ -171,7 +168,7 @@ window.STUDY = [
  "ar": "لعبة: السؤال الصح، والإجابة الصح"
  },
  "lead": {
- "en": "this game is a rebuild from the session itself: the six question-and-answer pairs its grammar card teaches, and the how-often words from its phrase card.",
+ "en": "six question-and-answer pairs and the how-often words.",
  "ar": "عرض الجلسة ما اتسحبش، فاللعبة دي مبنية من الجلسة نفسها: الست أزواج سؤال وجواب اللي في كارت القواعد، وكلمات how often اللي في كارت العبارات."
  },
  "rules": {
@@ -330,7 +327,7 @@ window.STUDY = [
  "ar": "تمثيل: اسأل زميلك، وبعدين احكي للفصل"
  },
  "lead": {
- "en": "Rebuilt from this session: this session's pair work asks these questions, then each student tells the class about the partner. The questions are the session's own.",
+ "en": "Pair work: ask these questions, then tell the class about your partner.",
  "ar": "مبنية من الجلسة دي، لأن عرضها ما اتسحبش: شغل الأزواج في الجلسة بيسأل الأسئلة دي، وبعدين كل طالب يحكي للفصل عن زميله. الأسئلة من الجلسة نفسها."
  },
  "rules": {
@@ -388,12 +385,12 @@ window.STUDY = [
  days: [
  { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
  { en: 'Prepare a presentation introducing yourself to give in class.', ar: 'حضّر عرضاً تقديمياً تعرّف فيه بنفسك لتقدمه في الحصة.' },
- { en: "Study the lecture video again, then write five sentences about your free time with the phrases from this session.", ar: "ذاكر فيديو المحاضرة تاني، وبعدين اكتب خمس جمل عن وقت فراغك بالعبارات اللي في الجلسة دي." },
+ { en: "Study the lecture video again, then write five sentences about your free time with the phrases.", ar: "ذاكر فيديو المحاضرة تاني، وبعدين اكتب خمس جمل عن وقت فراغك بالعبارات اللي في الجلسة دي." },
  { en: 'Prepare a presentation about your free time activities.', ar: 'حضّر عرضاً عن أنشطة وقت فراغك.' }
  ] },
  { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
  { en: 'Revise the presentation.', ar: 'راجع الجلسة التقديمي.' },
- { en: "Read the Reading text in this session again, then answer its questions without looking back at it.", ar: "اقرا نص القراءة في الجلسة دي تاني، وبعدين جاوب أسئلته من غير ما تبص فيه." }
+ { en: "Read the Reading text again, then answer its questions without looking back at it.", ar: "اقرا نص القراءة في الجلسة دي تاني، وبعدين جاوب أسئلته من غير ما تبص فيه." }
  ] }
  ] }
 ];
@@ -582,7 +579,7 @@ window.SPEAKING = {
  ]
 };
 
-/* ---------- 5b. LISTENING (written for this prototype) ---------- */
+/* ---------- 5b. LISTENING (written for this lesson) ---------- */
 window.LISTEN = {
  title: { en: 'Listening: Moving day', ar: 'الاستماع: يوم الانتقال' },
  lead: { en: 'Salma meets Omar outside his building on moving day. First learn how two words join together. Then hear the whole conversation. Then answer seven questions.', ar: 'سلمى تقابل عمر أمام العمارة يوم انتقاله. أولاً تعلّم كيف تتصل كلمتان. ثم اسمع المحادثة كلها. ثم أجب عن سبعة أسئلة.' },

@@ -2,9 +2,9 @@
 window.SESSION_KEY = 'l3s5';
 window.SESSION_LEVEL = 3;
 window.SESSION_N = 5;
-/* English Land, Level 3, Session 5. : Busy lives, and C.
- src: "session" = from Session5-lvl3.file, "session-t" = transcribed from a picture in this session,
- "audio" = from this session's own recordings, "auth" = written for this session. */
+/* English Land, Level 3, Session 5.: Busy lives, and C.
+ src: "session" = from Session5-lvl3.file, "session-t" = transcribed from a picture,
+ "audio" = from the recordings, "auth" = written for this session. */
 window.COURSE = {
  student: { name: 'Omar' },
  cefr: ['A1', 'A2', 'B1', 'B2'],
@@ -18,7 +18,7 @@ window.COURSE = {
  session: {
  n: 5,
  title: { en: 'A busy week: news, good and bad', ar: 'أسبوع مشغول: أخبار حلوة ووحشة' },
- unit: { en: ': Busy lives — Lessons B and C', ar: 'الوحدة 10: حياة مشغولة — الدروس B و C' }
+ unit: { en: 'Busy lives — Lessons B and C', ar: 'الوحدة 10: حياة مشغولة — الدروس B و C' }
  },
  sessions: [
  { n: 1, title: { en: 'Introduction', ar: 'مقدمة' }, src: 'session' },
@@ -42,21 +42,21 @@ window.STUDY = [
 
  { id: 'lastweek', type: 'pics', src: 'session-t',
  title: { en: 'Last week: tick what you did', ar: 'الأسبوع اللي فات: علّم على اللي عملته' },
- lead: { en: 'This is the page from this session. Nine things people did last week, all in the past, and most of them are irregular: bought, had, made, saw, read, went, took, got, met, did, wrote. Tick the ones you did, then say a full sentence for each tick.', ar: 'دي المن الجلسة. تسع حاجات عملها ناس الأسبوع اللي فات، كلها في الماضي، وأغلبها شاذة: bought و had و made و saw و read و went و took و got و met و did و wrote. علّم على اللي عملته، وبعدين قول جملة كاملة لكل واحدة علّمت عليها.' },
+ lead: { en: 'This is the page. Nine things people did last week, all in the past, and most of them are irregular: bought, had, made, saw, read, went, took, got, met, did, wrote. Tick the ones you did, then say a full sentence for each tick.', ar: 'دي تسع حاجات عملها ناس الأسبوع اللي فات، كلها في الماضي، وأغلبها شاذة: bought و had و made و saw و read و went و took و got و met و did و wrote. علّم على اللي عملته، وبعدين قول جملة كاملة لكل واحدة علّمت عليها.' },
  figs: [
  { img: 'img-l3s5-lastweek.png',
- cap: { en: 'Last week. I bought a sweater, I had a piano lesson, I made a lot of phone calls, I saw three movies, I read a couple of books, I went to a party, I took an exam and got an A, I met someone interesting, I did a lot of work and I wrote three reports.', ar: 'من الجلسة: الأسبوع اللي فات. اشتريت بلوفر، وخدت درس بيانو، وعملت مكالمات كتير، وشفت تلات أفلام، وقريت كتابين، ورحت حفلة، وخدت امتحان وجبت A، وقابلت حد مثير، وعملت شغل كتير وكتبت تلات تقارير.' } }
+ cap: { en: 'Last week. I bought a sweater, I had a piano lesson, I made a lot of phone calls, I saw three movies, I read a couple of books, I went to a party, I took an exam and got an A, I met someone interesting, I did a lot of work and I wrote three reports.', ar: 'الأسبوع اللي فات. اشتريت بلوفر، وخدت درس بيانو، وعملت مكالمات كتير، وشفت تلات أفلام، وقريت كتابين، ورحت حفلة، وخدت امتحان وجبت A، وقابلت حد مثير، وعملت شغل كتير وكتبت تلات تقارير.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'ed', type: 'pics', src: 'session-t',
  title: { en: 'Pronunciation: the three sounds of -ed', ar: 'النطق: تلات أصوات لـ ed' },
  lead: { en: 'This session spends a whole page on this. The ending -ed has three sounds, and the sound depends on the last sound of the verb. After t or d it is /ɪd/ and it adds a syllable: wanted, needed. After the voiceless sounds it is /t/: helped, looked, washed, watched, laughed, kissed, fixed. After the voiced sounds it is /d/: called, cleaned, offered, loved, used, followed, enjoyed. The next card is the recording that practises it.', ar: 'الجلسة بيصرف جزء كامل على ده. نهاية ed ليها تلات أصوات، والصوت بيعتمد على آخر صوت في الفعل. بعد t أو d بتبقى /ɪd/ وبتزود مقطع: wanted و needed. وبعد الأصوات المهموسة بتبقى /t/: helped و looked و washed و watched و laughed و kissed و fixed. وبعد الأصوات المجهورة بتبقى /d/: called و cleaned و offered و loved و used و followed و enjoyed. والكارت اللي بعده هو التسجيل اللي بيتدرب عليه.' },
  figs: [
  { img: 'img-l3s5-ed.png',
- cap: { en: 'The pronunciation chart from this session: /ɪd/ after t and d, /t/ after the voiceless sounds, /d/ after the voiced sounds.', ar: 'جدول النطق من الجلسة: /ɪd/ بعد t و d، و /t/ بعد الأصوات المهموسة، و /d/ بعد الأصوات المجهورة.' } }
+ cap: { en: 'The pronunciation chart: /ɪd/ after t and d, /t/ after the voiceless sounds, /d/ after the voiced sounds.', ar: 'جدول النطق /ɪd/ بعد t و d، و /t/ بعد الأصوات المهموسة، و /d/ بعد الأصوات المجهورة.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'clip1', type: 'clip', src: 'audio',
  title: { en: 'The recording: listen and repeat the -ed verbs', ar: 'التسجيل: اسمع وكرر أفعال ed' },
@@ -73,7 +73,7 @@ window.STUDY = [
 
  { id: 'grammar', type: 'grammar', src: 'session-t',
  title: { en: 'Grammar: past questions, short answers, and had to', ar: 'القواعد: أسئلة الماضي والإجابات القصيرة و had to' },
- lead: { en: 'Two things from the recordings of this session. A past question with did takes a short answer with did, and the answer can be long or short: Yes, I did. No, I didn\'t. And when something was necessary, English says had to: I had to work late every night. The verb after had to stays in its plain form.', ar: 'حاجتين من تسجيلات الجلسة دي. سؤال الماضي بـ did بياخد إجابة قصيرة بـ did، والإجابة ممكن تبقى طويلة أو قصيرة: Yes, I did و No, I didn\'t. ولما تكون حاجة ضرورية، الإنجليزي بيقول had to: I had to work late every night. والفعل بعد had to يفضل في صيغته الأساسية.' },
+ lead: { en: 'Two things from the recordings. A past question with did takes a short answer with did, and the answer can be long or short: Yes, I did. No, I didn\'t. And when something was necessary, English says had to: I had to work late every night. The verb after had to stays in its plain form.', ar: 'حاجتين من تسجيلات الجلسة دي. سؤال الماضي بـ did بياخد إجابة قصيرة بـ did، والإجابة ممكن تبقى طويلة أو قصيرة: Yes, I did و No, I didn\'t. ولما تكون حاجة ضرورية، الإنجليزي بيقول had to: I had to work late every night. والفعل بعد had to يفضل في صيغته الأساسية.' },
  rows: [
  { q: 'Did you have a busy week?',
  a: { en: 'A past question: Did + person + the plain verb.', ar: 'سؤال ماضي: Did + الشخص + الفعل الأساسي.' } },
@@ -97,8 +97,7 @@ window.STUDY = [
  { en: 'Good news: That\'s great. Congratulations. Good for you. Thank goodness.', ar: 'الخبر الحلو: That\'s great و Congratulations و Good for you و Thank goodness.' },
  { en: 'Bad news: I\'m sorry to hear that. That\'s too bad.', ar: 'الخبر الوحش: I\'m sorry to hear that و That\'s too bad.' },
  { en: 'The -ed ending has three sounds: /ɪd/ in wanted, /t/ in watched, /d/ in played.', ar: 'نهاية ed ليها تلات أصوات: /ɪd/ في wanted و /t/ في watched و /d/ في played.' }
- ],
- noteSrc: { en: 'The sentences are the recordings\' own, pages 99 to 103. The explanations are written for this session.', ar: 'الجمل من التسجيلات نفسها، صفحات 99 إلى 103. والشرح مكتوب للجلسة دي.' } },
+ ], },
 
  { id: 'clip2', type: 'clip', src: 'audio',
  title: { en: 'The recording: May Lay takes a survey', ar: 'التسجيل: ماي لاي بتاخد استبيان' },
@@ -165,7 +164,7 @@ window.STUDY = [
  "ar": "لعبة: الماضي البسيط للأفعال دي"
  },
  "lead": {
- "en": "This session revises the simple past with a game from an outside site. That game is rebuilt here from this session's own verbs, the ones on its last-week page and its pronunciation page.",
+ "en": "This session revises the simple past with a game from an outside site. That game is rebuilt here from the verbs, the ones on its last-week page and its pronunciation page.",
  "ar": "الجلسة بيراجع الماضي البسيط بلعبة. اللعبة اتبنت هنا من أفعال الجلسة نفسها، اللي في لأسبوع اللي فات والنطق."
  },
  "rules": {
@@ -265,7 +264,7 @@ window.STUDY = [
  ] },
  { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
  { en: 'Reading: the passage in the reading part again, and its questions.', ar: 'قراءة: القطعة في جزء القراءة تاني، وأسئلتها.' },
- { en: "Shadowing: every line in this session's Shadowing stage, slow first and then natural, until all of them are done.", ar: "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم." }
+ { en: "Shadowing: every line in the Shadowing stage, slow first and then natural, until all of them are done.", ar: "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم." }
  ] }
  ] }
 ];
@@ -337,7 +336,7 @@ window.PRACTICE = {
 /* A conversation written for the platform. The recording. */
 window.LISTEN = {
  title: { en: 'Listening: two pieces of news', ar: 'الاستماع: خبرين' },
- lead: { en: 'A new conversation, written for this session: two friends meet after a week, one of them had a bad week and the other one has good news. It is not this session\'s recording; those are in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: صاحبين بيتقابلوا بعد أسبوع، واحد منهم أسبوعه كان وحش والتاني عنده خبر حلو. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
+ lead: { en: 'A new conversation: two friends meet after a week, one of them had a bad week and the other one has good news.', ar: 'محادثة جديدة مكتوبة للجلسة دي: صاحبين بيتقابلوا بعد أسبوع، واحد منهم أسبوعه كان وحش والتاني عنده خبر حلو. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
  src: { en: 'Written for this session, using past questions with did, short answers, had to and the answers to news from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم أسئلة الماضي بـ did والإجابات القصيرة و had to والردود على الأخبار من المحاضرة.' },
  people: { Hala: { en: 'Hala', ar: 'هالة' }, Sherif: { en: 'Sherif', ar: 'شريف' } },
  points: [
@@ -509,7 +508,7 @@ window.SPEAKING = {
 };
 
 /* ---------- 7. SHADOWING ---------- */
-/* Every line is a sentence from this session's recording, in the order it is spoken. */
+/* Every line is a sentence from the recording, in the order it is spoken. */
 window.SHADOW = {
  minTakes: 1,
  audio: 'l3s5-listen.mp3',
@@ -529,7 +528,7 @@ window.SHADOW = {
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 6 ---------- */
-/* Session 6 of Level 3 finishes : a weekly planner in the past, responding to news, and a blog
+/* Session 6 of Level 3 finishes: a weekly planner in the past, responding to news, and a blog
  about a crazy day. Read from the Level 3 Session 6 session. */
 window.PREP = {
  next: 6,

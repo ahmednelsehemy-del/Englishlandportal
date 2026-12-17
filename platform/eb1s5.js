@@ -19,7 +19,7 @@ window.STUDY = [
  { k: { en: 'This session', ar: 'هذه الجلسة' }, v: { en: 'Where you are, where other people are, and the things in your bag', ar: 'أنت فين، والناس فين، وحاجات شنطتك' } },
  { k: { en: 'The words', ar: 'الكلمات' }, v: { en: 'Where, now, brother, at home, pen, umbrella', ar: 'فين، دلوقتي، أخ، في البيت، قلم، شمسية' } },
  { k: { en: 'To finish', ar: 'لتنهي' }, v: { en: 'Do every part in order. Say every English sentence out loud.', ar: 'أنجز كل جزء بالترتيب. قُل كل جملة إنجليزية بصوت عالٍ.' } },
- { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, preparation, then the story', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم النصة، ثم التحدث، ثم التقليد، ثم التحضير، ثم القصة' } }
+ { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, preparation, then the story', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم الكتابة، ثم التحدث، ثم التقليد، ثم التحضير، ثم القصة' } }
  ],
  rulesTitle: { en: 'Three things to remember', ar: 'ثلاثة أشياء تذكّرها' },
  rules: [
@@ -30,7 +30,7 @@ window.STUDY = [
 
  { id: 'idcard', type: 'grammar', src: 'session',
  title: { en: 'The application form and the ID card', ar: 'استمارة العضوية وكارت الهوية' },
- lead: { en: 'From this session. Mark joins a club and the man at the desk asks him question after question. Read each pair out loud twice.', ar: 'من الجلسة. مارك ينضم لنادي والموظف يسأله سؤال ورا سؤال. اقرأ كل زوج بصوت عالٍ مرتين.' },
+ lead: { en: 'Mark joins a club and the man at the desk asks him question after question. Read each pair out loud twice.', ar: 'مارك ينضم لنادي والموظف يسأله سؤال ورا سؤال. اقرأ كل زوج بصوت عالٍ مرتين.' },
  rows: [
  { q: 'Are you a member of the club?', a: 'No, I\'m not.' },
  { q: 'What\'s your last name?', a: 'It\'s Brokaw. / My last name\'s Brokaw.' },
@@ -49,7 +49,7 @@ window.STUDY = [
 
  { id: 'questions', type: 'phrases', src: 'session',
  title: { en: 'Three more questions about you', ar: 'تلات أسئلة كمان عنك' },
- lead: { en: 'From of this session. Tap each one to hear it, then answer it about yourself.', ar: 'من في الجلسة. المس كل واحد لتسمعه، ثم جاوب عليه عن نفسك.' },
+ lead: { en: 'Tap each one to hear it, then answer it about yourself.', ar: 'من في الجلسة. المس كل واحد لتسمعه، ثم جاوب عليه عن نفسك.' },
  items: [
  { en: 'What\'s your phone number?', ar: 'رقم تليفونك إيه؟' },
  { en: 'What\'s your email address?', ar: 'إيميلك إيه؟' },
@@ -111,7 +111,7 @@ window.STUDY = [
 
  { id: 'greet', type: 'phrases', src: 'session',
  title: { en: 'How are you doing?', ar: 'How are you doing؟' },
- lead: { en: 'From pages 50 and 51 of this session. The answers people really use.', ar: 'من صفحتي 50 و51 في النص. الإجابات اللي الناس بتستخدمها فعلاً.' },
+ lead: { en: 'The answers people really use.', ar: 'من صفحتي 50 و51 في النص. الإجابات اللي الناس بتستخدمها فعلاً.' },
  items: [
  { en: 'How are you doing?', ar: 'إيه أخبارك؟' },
  { en: 'Pretty good, thanks.', ar: 'كويس جداً، شكراً.' },
@@ -128,12 +128,12 @@ window.STUDY = [
  "type": "game",
  "src": "session",
  "title": {
- "en": "Game: a or an, with this session's pictures",
+ "en": "Game: a or an, with the pictures",
  "ar": "لعبة: a أم an، بصور الجلسة"
  },
  "lead": {
- "en": "This session's classroom-things exercise, played here. Each card shows one of this session's own pictures and you choose a or an.",
- "ar": "تمرين أدوات الفصل من الجلسة، بيتلعب هنا. كل كارت بيوري صورة من الجلسة نفسها وانت تختار a أو an."
+ "en": "The classroom-things exercise. Each card shows one of the pictures and you choose a or an.",
+ "ar": "تمرين أدوات الفصل بيتلعب هنا. كل كارت بيوري صورة من الجلسة نفسها وانت تختار a أو an."
  },
  "rules": {
  "en": "Fifteen pictures. Choose a or an for each one, then check. One point for each right answer.",
@@ -346,11 +346,11 @@ window.STUDY = [
  "ar": "تمثيل: على مكتب الاستقبال"
  },
  "lead": {
- "en": "This session's ID card conversation, done here. One of you is the receptionist and asks, the other is Mark and answers with the card's own answers, then swap.",
- "ar": "محادثة كارت الهوية من الجلسة، بتتعمل هنا. واحد موظف الاستقبال ويسأل، والتاني مارك ويجاوب بإجابات الكارت نفسه، وبعدين اتبادلوا."
+ "en": "The ID card conversation. One of you is the receptionist and asks, the other is Mark and answers with the card's own answers, then swap.",
+ "ar": "محادثة كارت الهوية بتتعمل هنا. واحد موظف الاستقبال ويسأل، والتاني مارك ويجاوب بإجابات الكارت نفسه، وبعدين اتبادلوا."
  },
  "rules": {
- "en": "English only. The answers on the card are this session's own: It's Mark, 740-555-2968, mab@cup.org, Mrs Roberts. Tick each step when you have done it.",
+ "en": "English only. The answers on the card are the: It's Mark, 740-555-2968, mab@cup.org, Mrs Roberts. Tick each step when you have done it.",
  "ar": "إنجليزي بس. الإجابات اللي على الكارت من الجلسة نفسها: It's Mark و 740-555-2968 و mab@cup.org و Mrs Roberts. علّم على كل خطوة بعد ما تعملها."
  },
  "done": {
@@ -686,7 +686,7 @@ window.PREP = {
  ],
  readQ: { q: 'Where is Hany\'s bag?', o: ['Under the desk', 'On the desk', 'In the car', 'At home'], a: 0,
  why: { en: 'Dina says "It is under the desk."', ar: 'دينا تقول "It is under the desk."' } },
- task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء النصة.' }
+ task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة.' }
 };
 
 /* ---------- 9. THE STORY, PART FIVE ---------- */

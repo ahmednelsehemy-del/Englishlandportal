@@ -2,10 +2,10 @@
 window.SESSION_KEY = 'l4s1';
 window.SESSION_LEVEL = 4;
 window.SESSION_N = 1;
-/* English Land, Level 4, Session 1. : Making friends, : asking questions with the simple
- present, and : favourite things and the responses with too and either.
- src: "session" = from Session1-lvl4.file, "session-t" = transcribed from a picture in this session,
- "audio" = from this session's own recordings, "auth" = written for this session. */
+/* English Land, Level 4, Session 1.: Making friends,: asking questions with the simple
+ present, and: favourite things and the responses with too and either.
+ src: "session" = from Session1-lvl4.file, "session-t" = transcribed from a picture,
+ "audio" = from the recordings, "auth" = written for this session. */
 window.COURSE = {
  student: { name: 'Omar' },
  cefr: ['A1', 'A2', 'B1', 'B2'],
@@ -19,7 +19,7 @@ window.COURSE = {
  session: {
  n: 1,
  title: { en: 'Making friends: getting to know you', ar: 'نتعرف على بعض' },
- unit: { en: ': Making friends — : questions with the simple present', ar: 'الوحدة 1: تكوين صداقات — الدرس A: أسئلة المضارع البسيط' }
+ unit: { en: 'Making friends — questions with the simple present', ar: 'الوحدة 1: تكوين صداقات — الدرس A: أسئلة المضارع البسيط' }
  },
  sessions: [
  { n: 1, title: { en: 'Making friends: getting to know you', ar: 'نتعرف على بعض' }, src: 'session' }
@@ -35,30 +35,30 @@ window.STUDY = [
  title: { en: 'Warm-up: where do people make friends?', ar: 'التحضير: الناس بتتعرف على بعض فين؟' },
  lead: { en: 'This session opens with four pictures and one question: what can you see in the pictures? Look at all four first and say what is happening in each one. Then this session asks where people make friends, and which questions you can ask a new friend about each of these: school or work, home and family, free time, favourite things. In pairs, ask and answer, then tell the class what you found out about your partner.', ar: 'الجلسة بيبدأ بأربع صور وسؤال: شايف إيه في الصور؟ بص على الأربعة الأول وقول بيحصل إيه في كل واحدة. وبعدين الجلسة بيسأل الناس بتتعرف على بعض فين، وإيه الأسئلة اللي تقدر تسألها لصاحب جديد عن كل حاجة من دول: المدرسة أو الشغل، والبيت والعيلة، ووقت الفراغ، والحاجات المفضلة. في أزواج، اسأل وجاوب، وبعدين قول للفصل عرفت إيه عن زميلك.' },
  figs: [
- { img: 'img-l4s1-p1.png', cap: { en: 'A woman standing beside a table where two men are talking. This is school or work.', ar: 'من الجلسة: ست واقفة جنب ترابيزة وراجلين بيتكلموا. دي المدرسة أو الشغل.' } },
- { img: 'img-l4s1-p2.png', cap: { en: 'A family sitting together outside, a ball in front of them. This is home and family.', ar: 'من الجلسة: عيلة قاعدين مع بعض برة، وكورة قدامهم. دي البيت والعيلة.' } },
- { img: 'img-l4s1-p3.png', cap: { en: 'Two women with cups of tea in a kitchen, talking. This is free time.', ar: 'من الجلسة: ستين بكوبايات شاي في مطبخ وبيتكلموا. ده وقت الفراغ.' } },
- { img: 'img-l4s1-p4.png', cap: { en: 'Two men in a workshop, one holding a guitar. This is favourite things.', ar: 'من الجلسة: راجلين في ورشة، واحد ماسك جيتار. دي الحاجات المفضلة.' } }
+ { img: 'img-l4s1-p1.png', cap: { en: 'A woman standing beside a table where two men are talking. This is school or work.', ar: 'ست واقفة جنب ترابيزة وراجلين بيتكلموا. دي المدرسة أو الشغل.' } },
+ { img: 'img-l4s1-p2.png', cap: { en: 'A family sitting together outside, a ball in front of them. This is home and family.', ar: 'عيلة قاعدين مع بعض برة، وكورة قدامهم. دي البيت والعيلة.' } },
+ { img: 'img-l4s1-p3.png', cap: { en: 'Two women with cups of tea in a kitchen, talking. This is free time.', ar: 'ستين بكوبايات شاي في مطبخ وبيتكلموا. ده وقت الفراغ.' } },
+ { img: 'img-l4s1-p4.png', cap: { en: 'Two men in a workshop, one holding a guitar. This is favourite things.', ar: 'راجلين في ورشة، واحد ماسك جيتار. دي الحاجات المفضلة.' } }
  ],
  note: { en: '', ar: 'الصور الأربعة من الجلسة.' } },
 
  { id: 'pics1', type: 'pics', src: 'session',
  title: { en: ': Making friends', ar: 'الوحدة 1: تكوين صداقات' },
- lead: { en: 'The unit opener from this session. Four lessons: ask questions to get to know your classmates with the simple present, talk about your favourite things and answer with too and either, start conversations with people you do not know, and read and write about small talk. This session is the first two.', ar: 'بداية الجلسة من الجلسة. أربع دروس: اسأل أسئلة تعرف بها زمايلك باستخدام المضارع البسيط، واتكلم عن حاجاتك المفضلة ورد بـ too و either، وابدأ كلام مع ناس ما تعرفهاش، واقرا واكتب عن الكلام العابر. والجلسة دي أول درسین.' },
+ lead: { en: 'The unit opener. Four lessons: ask questions to get to know your classmates with the simple present, talk about your favourite things and answer with too and either, start conversations with people you do not know, and read and write about small talk. This session is the first two.', ar: 'بداية الجلسة أربع دروس: اسأل أسئلة تعرف بها زمايلك باستخدام المضارع البسيط، واتكلم عن حاجاتك المفضلة ورد بـ too و either، وابدأ كلام مع ناس ما تعرفهاش، واقرا واكتب عن الكلام العابر. والجلسة دي أول درسین.' },
  figs: [
  { img: 'img-l4s1-unit.png',
- cap: { en: 'Making friends. : ask questions to get to know your classmates using the simple present. : talk about your favourite things, and use responses with too and either to show what you have in common.', ar: 'من الجلسة: الوحدة 1 تكوين صداقات. الدرس A: اسأل أسئلة تعرف بها زمايلك بالمضارع البسيط. الدرس B: اتكلم عن حاجاتك المفضلة، واستخدم too و either عشان توضح اللي بينكم من شبه.' } }
+ cap: { en: 'Making friends.: ask questions to get to know your classmates using the simple present.: talk about your favourite things, and use responses with too and either to show what you have in common.', ar: 'الوحدة 1 تكوين صداقات. الدرس A: اسأل أسئلة تعرف بها زمايلك بالمضارع البسيط. الدرس B: اتكلم عن حاجاتك المفضلة، واستخدم too و either عشان توضح اللي بينكم من شبه.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'pics2', type: 'pics', src: 'session-t',
  title: { en: 'How well do you know your new classmates?', ar: 'تعرف زمايلك الجدد قد إيه؟' },
- lead: { en: 'The survey page from this session, and it is the heart of this session. Four boxes, and each box asks about a different part of a person: your name, home and family, lifestyle, and friends. Write the questions for your partner, ask them, and keep the answers for the speaking stage.', ar: 'استبيان الجلسة من الجلسة، وهي قلب الجلسة دي. أربع خانات، وكل خانة بتسأل عن جزء مختلف من الشخص: اسمك، والبيت والعيلة، وأسلوب حياتك، وأصحابك. اكتب الأسئلة لزميلك، واسأله، واحتفظ بالإجابات لمرحلة الكلام.' },
+ lead: { en: 'The survey page, and it is the heart. Four boxes, and each box asks about a different part of a person: your name, home and family, lifestyle, and friends. Write the questions for your partner, ask them, and keep the answers for the speaking stage.', ar: 'استبيان الجلسة وهي قلب الجلسة دي. أربع خانات، وكل خانة بتسأل عن جزء مختلف من الشخص: اسمك، والبيت والعيلة، وأسلوب حياتك، وأصحابك. اكتب الأسئلة لزميلك، واسأله، واحتفظ بالإجابات لمرحلة الكلام.' },
  figs: [
  { img: 'img-l4s1-survey.png',
- cap: { en: 'How well do you know your new classmates? Your name: what is your name, what does your name mean, are you named after someone, do you like your name, do you have a middle name. Home and family: where do you live, do you like your neighbourhood, do you live alone or with your family, where are your parents from. Lifestyle: are you a full-time student, what is your major, what do you do for a living, how do you get to work or class, how long does it take. Friends: do you often make friends online, what is your best friend like, what does your best friend do, what do you and your friends do when you get together.', ar: 'من الجلسة: تعرف زمايلك الجدد قد إيه؟ اسمك: اسمك إيه، واسمك معناه إيه، ومتسمى على حد، وبتحب اسمك، وعندك اسم أوسط. البيت والعيلة: ساكن فين، وبتحب حيك، وساكن لوحدك ولا مع عيلتك، وأهلك منين. أسلوب حياتك: طالب متفرغ، وتخصصك إيه، وبتشتغل إيه، وبتروح الشغل أو الكلية إزاي، والطريق بياخد قد إيه. أصحابك: بتكوّن أصحاب أونلاين كتير، وأعز صاحب ليك شكله إيه، وبيعمل إيه، وبتعملوا إيه لما تتقابلوا.' } }
+ cap: { en: 'How well do you know your new classmates? Your name: what is your name, what does your name mean, are you named after someone, do you like your name, do you have a middle name. Home and family: where do you live, do you like your neighbourhood, do you live alone or with your family, where are your parents from. Lifestyle: are you a full-time student, what is your major, what do you do for a living, how do you get to work or class, how long does it take. Friends: do you often make friends online, what is your best friend like, what does your best friend do, what do you and your friends do when you get together.', ar: 'تعرف زمايلك الجدد قد إيه؟ اسمك: اسمك إيه، واسمك معناه إيه، ومتسمى على حد، وبتحب اسمك، وعندك اسم أوسط. البيت والعيلة: ساكن فين، وبتحب حيك، وساكن لوحدك ولا مع عيلتك، وأهلك منين. أسلوب حياتك: طالب متفرغ، وتخصصك إيه، وبتشتغل إيه، وبتروح الشغل أو الكلية إزاي، والطريق بياخد قد إيه. أصحابك: بتكوّن أصحاب أونلاين كتير، وأعز صاحب ليك شكله إيه، وبيعمل إيه، وبتعملوا إيه لما تتقابلوا.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'clip1', type: 'clip', src: 'audio',
  title: { en: 'The recording: be or do, the short answers', ar: 'التسجيل: be ولا do، والإجابات القصيرة' },
@@ -76,32 +76,38 @@ window.STUDY = [
  ] },
 
  { id: 'grammar', type: 'grammar', src: 'session-t',
- title: { en: 'Grammar: be or do, and the answers with too and either', ar: 'القواعد: be ولا do، والردود بـ too و either' },
- lead: { en: 'Two things from this session. First, a question about who someone is or how they are uses be: Are you a student? Yes, I am. A question about what someone does uses do or does: Do you have a brother? Yes, I do. Second, when you have something in common with someone, the answer is short: I am too, I do too, I can too, and for a negative I\'m not either, I don\'t either, I can\'t either. So am I and neither am I say the same thing in a more formal way.', ar: 'حاجتين في الجلسة دي. الأول: السؤال عن الشخص نفسه أو حاله بيستخدم be: Are you a student؟ Yes, I am. والسؤال عن اللي بيعمله بيستخدم do أو does: Do you have a brother؟ Yes, I do. التاني: لما يكون بينك وبين حد حاجة مشتركة، الرد بيبقى قصير: I am too و I do too و I can too، وفي النفي I\'m not either و I don\'t either و I can\'t either. و so am I و neither am I نفس المعنى بشكل أكتر رسمية.' },
+ title: { en: 'Grammar: be or do', ar: 'القواعد: be ولا do' },
+ lead: { en: 'Two question types. Who someone is, or how they are, uses be. What someone does uses do or does. The short answer repeats the verb of the question.', ar: 'نوعين سؤال. مين الشخص أو حاله: be. واللي بيعمله: do أو does. والإجابة القصيرة بتعيد فعل السؤال.' },
  rows: [
  { q: 'Are you from a big family? Yes, I am.',
  a: { en: 'be + person: the short answer repeats am, is or are.', ar: 'be + الشخص: الإجابة القصيرة بتعيد am أو is أو are.' } },
  { q: 'Do you have any brothers and sisters? Yes, I do.',
  a: { en: 'do + person + the plain verb: the short answer repeats do.', ar: 'do + الشخص + الفعل الأساسي: والإجابة بتعيد do.' } },
  { q: 'Does he go to college? Yes, he does.',
- a: { en: 'With he, she and it the question uses does and the verb loses its -s.', ar: 'مع he و she و it السؤال بـ does والفعل بيفقد الـ s.' } },
- { q: 'I love shopping. I do too.',
- a: { en: 'The same positive: too, after am, do or can.', ar: 'نفس المثبت: too بعد am أو do أو can.' } },
- { q: 'I don\'t watch much television. I don\'t either.',
- a: { en: 'The same negative: either, after the negative verb.', ar: 'نفس المنفي: either بعد الفعل المنفي.' } },
- { q: 'I can\'t afford anything new. I can\'t either.',
- a: { en: 'can\'t either, not can\'t too.', ar: 'can\'t either، مش can\'t too.' } },
- { q: 'I\'m not an animal lover. Neither am I.',
- a: { en: 'Neither am I and I\'m not either mean the same thing.', ar: 'Neither am I و I\'m not either نفس المعنى.' } }
+ a: { en: 'With he, she and it the question uses does and the verb loses its -s.', ar: 'مع he و she و it السؤال بـ does والفعل بيفقد الـ s.' } }
  ],
  rules: [
  { en: 'Who someone is, or how they are: be. What someone does: do or does.', ar: 'مين الشخص أو حاله: be. واللي بيعمله: do أو does.' },
- { en: 'Short answers: Yes, I am. No, I\'m not. Yes, I do. No, I don\'t. Yes, he does. No, he doesn\'t.', ar: 'الإجابات القصيرة: Yes, I am و No, I\'m not و Yes, I do و No, I don\'t و Yes, he does و No, he doesn\'t.' },
- { en: 'The same positive: I am too, I do too, I can too. So am I, so do I.', ar: 'نفس المثبت: I am too و I do too و I can too. و So am I و so do I.' },
- { en: 'The same negative: I\'m not either, I don\'t either, I can\'t either. Neither am I, neither do I.', ar: 'نفس المنفي: I\'m not either و I don\'t either و I can\'t either. و Neither am I و neither do I.' },
- { en: 'Two of the questions on this session\'s question list are written wrongly and the class is meant to fix them: "Where does you mom work" should be "Where does your mom work", and "Does your sister live nearby" is right but "Are your parents from here" takes are, not do.', ar: 'سؤالين في قائمة أسئلة الجلسة مكتوبين غلط والفصل المفروض يصلحهم: Where does you mom work صحتها Where does your mom work، و Are your parents from here بتاخد are مش do.' }
+ { en: "Short answers: Yes, I am. No, I'm not. Yes, I do. No, I don't. Yes, he does. No, he doesn't.", ar: "الإجابات القصيرة: Yes, I am و No, I'm not و Yes, I do و No, I don't و Yes, he does و No, he doesn't." }
+ ] },
+
+ { id: 'grammar2', type: 'grammar', src: 'session-t',
+ title: { en: 'Grammar: the short answer with too and either', ar: 'القواعد: الرد القصير بـ too و either' },
+ lead: { en: 'When you have something in common with someone, the answer is short. Too comes after a positive verb, either after a negative one. So am I and neither am I say the same thing in a more formal way.', ar: 'لما يبقى بينك وبين حد حاجة مشتركة، الرد بيبقى قصير. too بعد الفعل المثبت، و either بعد الفعل المنفي. و So am I و neither am I نفس المعنى بشكل أرقى.' },
+ rows: [
+ { q: 'I love shopping. I do too.',
+ a: { en: 'The same positive: too, after am, do or can.', ar: 'نفس المثبت: too بعد am أو do أو can.' } },
+ { q: "I don't watch much television. I don't either.",
+ a: { en: 'The same negative: either, after the negative verb.', ar: 'نفس المنفي: either بعد الفعل المنفي.' } },
+ { q: "I can't afford anything new. I can't either.",
+ a: { en: "can't either, not can't too.", ar: "can't either، مش can't too." } },
+ { q: "I'm not an animal lover. Neither am I.",
+ a: { en: "Neither am I and I'm not either mean the same thing.", ar: "Neither am I و I'm not either نفس المعنى." } }
  ],
- noteSrc: { en: 'The sentences are the recording\'s and this session\'s own. The explanations are written for this session.', ar: 'الجمل من التسجيل والجلسة. والشرح مكتوب للجلسة دي.' } },
+ rules: [
+ { en: 'The same positive: I am too, I do too, I can too. So am I, so do I.', ar: 'نفس المثبت: I am too و I do too و I can too. و So am I و so do I.' },
+ { en: "The same negative: I'm not either, I don't either, I can't either. Neither am I, neither do I.", ar: "نفس المنفي: I'm not either و I don't either و I can't either. و Neither am I و neither do I." }
+ ] },
 
  { id: 'clip2', type: 'clip', src: 'audio',
  title: { en: 'The recording: Miranda answers six questions', ar: 'التسجيل: ميراندا بتجاوب ست أسئلة' },
@@ -132,12 +138,12 @@ window.STUDY = [
 
  { id: 'talk', type: 'class', src: 'session',
  title: { en: 'Discuss the questions with your partner', ar: 'ناقش الأسئلة مع زميلك' },
- lead: { en: 'Six questions from this session. These are the questions Miranda answered, so you have already heard one person\'s answers. Answer them yourself, then find one thing you and your partner have in common and say it with too or either.', ar: 'ست أسئلة من الجلسة. دي نفس الأسئلة اللي ميراندا جاوبتها، فسمعت إجابات شخص واحد. جاوبها بنفسك، وبعدين لاقي حاجة مشتركة بينك وبين زميلك وقولها بـ too أو either.' },
+ lead: { en: 'Six questions. These are the questions Miranda answered, so you have already heard one person\'s answers. Answer them yourself, then find one thing you and your partner have in common and say it with too or either.', ar: 'ست أسئلة دي نفس الأسئلة اللي ميراندا جاوبتها، فسمعت إجابات شخص واحد. جاوبها بنفسك، وبعدين لاقي حاجة مشتركة بينك وبين زميلك وقولها بـ too أو either.' },
  ask: ['Do you have any pets?', 'Do you ever go out on weeknights?', 'What\'s your favourite band?', 'What\'s your favourite season?', 'How much time do you spend with your family?', 'What do you usually do on the weekends?'],
  tell: ['Find one thing you and your partner have in common and say it: I do too, or I don\'t either.', 'Tell the class one difference between you and your partner.'] },
 
- {"id": "g1", "type": "game", "title": {"en": "Game: so am I, me too", "ar": "لعبة: so am I و me too"}, "lead": {"en": "This session's game, played here. Each sentence on the left is said to you. Choose the answer this session teaches. One point for each right answer, and you can try again.", "ar": "لعبة الجلسة، بتتلعب هنا. كل جملة بتتقالك، واختار الإجابة اللي النص بيعلمها. نقطة لكل إجابة صح، وتقدر تعيد."}, "rules": {"en": "Four sentences. One right answer each. Your score is kept on this card.", "ar": "أربع جمل. إجابة صح واحدة لكل جملة. درجتك محفوظة على الكارت ده."}, "qs": [{"q": "I am happy.", "o": ["So do I.", "So am I.", "Neither am I."], "a": 1, "why": {"en": "am goes with am: So am I, or Me too.", "ar": "am بترد عليها am: So am I أو Me too."}}, {"q": "I love Egypt.", "o": ["I do too.", "I am too.", "So am I."], "a": 0, "why": {"en": "A verb in the simple present takes do: I do too, or So do I.", "ar": "الفعل في المضارع البسيط بياخد do: I do too أو So do I."}}, {"q": "I can speak English.", "o": ["So do I.", "Me neither.", "So can I."], "a": 2, "why": {"en": "can goes with can: So can I, or I can too.", "ar": "can بترد عليها can: So can I أو I can too."}}, {"q": "I am not happy.", "o": ["So am I.", "Neither am I.", "Me too."], "a": 1, "why": {"en": "A negative takes neither: Neither am I, or I am not either.", "ar": "النفي بياخد neither: Neither am I أو I am not either."}}]},
- {"id": "rp1", "type": "roleplay", "title": {"en": "Role-play: your first day in the class", "ar": "تمثيل: أول يوم في الكلاس"}, "lead": {"en": "This session's pair work, done here. Two roles, five tasks each. Do them out loud with a partner, tick each one as you do it, then swap roles.", "ar": "شغل الزوجين في الجلسة، بيتعمل هنا. دورين وخمس مهام لكل دور. اعملوها بصوت عالي مع زميل، وعلّم على كل مهمة بعد ما تعملها، وبعدين اتبادلوا الأدوار."}, "rules": {"en": "Speak only in English. Use the phrases under each role. Tick a task only after you have said it.", "ar": "اتكلم إنجليزي بس. استخدم العبارات اللي تحت كل دور. علّم على المهمة بعد ما تقولها."}, "done": {"en": "Both roles done", "ar": "الدورين خلصوا"}, "hint": {"en": "Tick each task as you do it", "ar": "علّم على كل مهمة بعد ما تعملها"}, "roles": [{"role": "A: you are new in the class", "brief": "You do not know anyone here. You start the conversation.", "tasks": ["Say hello and ask if the seat is free.", "Ask if B is in this class too.", "Ask B whether they work or study.", "Answer B with Me too or I do too.", "Say goodbye using one of the phrases."], "phrases": ["Are you.?", "Do you.?", "Me too.", "I do too."]}, {"role": "B: you started last month", "brief": "Answer A, then ask one question back.", "tasks": ["Answer A's first question.", "Say whether you work or study.", "Ask A if they like music.", "Answer with I do too or I don't either.", "Say goodbye and give your name."], "phrases": ["I do too.", "I don't either.", "So do I.", "Neither do I."]}]},
+ {"id": "g1", "type": "game", "title": {"en": "Game: so am I, me too", "ar": "لعبة: so am I و me too"}, "lead": {"en": "The game. Each sentence on the left is said to you. Choose the answer this session teaches. One point for each right answer, and you can try again.", "ar": "لعبة الجلسة، بتتلعب هنا. كل جملة بتتقالك، واختار الإجابة اللي النص بيعلمها. نقطة لكل إجابة صح، وتقدر تعيد."}, "rules": {"en": "Four sentences. One right answer each. Your score is kept on this card.", "ar": "أربع جمل. إجابة صح واحدة لكل جملة. درجتك محفوظة على الكارت ده."}, "qs": [{"q": "I am happy.", "o": ["So do I.", "So am I.", "Neither am I."], "a": 1, "why": {"en": "am goes with am: So am I, or Me too.", "ar": "am بترد عليها am: So am I أو Me too."}}, {"q": "I love Egypt.", "o": ["I do too.", "I am too.", "So am I."], "a": 0, "why": {"en": "A verb in the simple present takes do: I do too, or So do I.", "ar": "الفعل في المضارع البسيط بياخد do: I do too أو So do I."}}, {"q": "I can speak English.", "o": ["So do I.", "Me neither.", "So can I."], "a": 2, "why": {"en": "can goes with can: So can I, or I can too.", "ar": "can بترد عليها can: So can I أو I can too."}}, {"q": "I am not happy.", "o": ["So am I.", "Neither am I.", "Me too."], "a": 1, "why": {"en": "A negative takes neither: Neither am I, or I am not either.", "ar": "النفي بياخد neither: Neither am I أو I am not either."}}]},
+ {"id": "rp1", "type": "roleplay", "title": {"en": "Role-play: your first day in the class", "ar": "تمثيل: أول يوم في الكلاس"}, "lead": {"en": "The pair work. Two roles, five tasks each. Do them out loud with a partner, tick each one as you do it, then swap roles.", "ar": "شغل الزوجين في الجلسة، بيتعمل هنا. دورين وخمس مهام لكل دور. اعملوها بصوت عالي مع زميل، وعلّم على كل مهمة بعد ما تعملها، وبعدين اتبادلوا الأدوار."}, "rules": {"en": "Speak only in English. Use the phrases under each role. Tick a task only after you have said it.", "ar": "اتكلم إنجليزي بس. استخدم العبارات اللي تحت كل دور. علّم على المهمة بعد ما تقولها."}, "done": {"en": "Both roles done", "ar": "الدورين خلصوا"}, "hint": {"en": "Tick each task as you do it", "ar": "علّم على كل مهمة بعد ما تعملها"}, "roles": [{"role": "A: you are new in the class", "brief": "You do not know anyone here. You start the conversation.", "tasks": ["Say hello and ask if the seat is free.", "Ask if B is in this class too.", "Ask B whether they work or study.", "Answer B with Me too or I do too.", "Say goodbye using one of the phrases."], "phrases": ["Are you.?", "Do you.?", "Me too.", "I do too."]}, {"role": "B: you started last month", "brief": "Answer A, then ask one question back.", "tasks": ["Answer A's first question.", "Say whether you work or study.", "Ask A if they like music.", "Answer with I do too or I don't either.", "Say goodbye and give your name."], "phrases": ["I do too.", "I don't either.", "So do I.", "Neither do I."]}]},
  { id: 'home', type: 'home', src: 'session',
  title: { en: 'Tasks at home', ar: 'مهام المنزل' },
  days: [
@@ -146,7 +152,7 @@ window.STUDY = [
  { en: 'Prepare a short presentation: What is a friend?', ar: 'حضّر عرض قصير: إيه هو الصاحب؟' }
  ] },
  { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
- { en: "Shadowing: every line in this session's Shadowing stage, slow first and then natural, until all of them are done.", ar: "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم." },
+ { en: "Shadowing: every line in the Shadowing stage, slow first and then natural, until all of them are done.", ar: "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم." },
  { en: 'Write five questions you can ask a new classmate, using be for two of them and do or does for three.', ar: 'اكتب خمس أسئلة تسألها لزميل جديد، اتنين بـ be وتلاتة بـ do أو does.' }
  ] }
  ] }
@@ -219,7 +225,7 @@ window.PRACTICE = {
 /* A conversation written for the platform. The recording. */
 window.LISTEN = {
  title: { en: 'Listening: two new classmates', ar: 'الاستماع: زميلين جداد' },
- lead: { en: 'A new conversation, written for this session: two people meet on the first day of a class and find out what they have in common. It is not this session\'s recording; those are in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: شخصين بيتقابلوا أول يوم في كلاس ويعرفوا إيه اللي بينهم من شبه. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
+ lead: { en: 'A new conversation: two people meet on the first day of a class and find out what they have in common.', ar: 'محادثة جديدة مكتوبة للجلسة دي: شخصين بيتقابلوا أول يوم في كلاس ويعرفوا إيه اللي بينهم من شبه. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
  src: { en: 'Written for this session, using be and do questions, the short answers, and the responses with too and either from the lecture. It is recorded: Salma and Ziad are two different voices, a woman and a man, so you can tell who is speaking with your eyes shut.', ar: 'مكتوبة للجلسة دي، وبتستخدم أسئلة be و do، والإجابات القصيرة، والردود بـ too و either من المحاضرة. وهي متسجلة: سلمى وزياد بصوتين مختلفين، ست وراجل، فتقدر تعرف مين اللي بيتكلم وعينك مقفولة.' },
  people: { Salma: { en: 'Salma', ar: 'سلمى' }, Ziad: { en: 'Ziad', ar: 'زياد' } },
  points: [
@@ -411,7 +417,7 @@ window.SPEAKING = {
 };
 
 /* ---------- 7. SHADOWING ---------- */
-/* Every line is a sentence from this session's recording, in the order it is spoken. */
+/* Every line is a sentence from the recording, in the order it is spoken. */
 window.SHADOW = {
  minTakes: 1,
  audio: 'l4s1-listen.mp3',
@@ -429,7 +435,7 @@ window.SHADOW = {
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 2 ---------- */
-/* Session 2 of Level 4 stays in : the contractions of be, do and does questions, and the responses
+/* Session 2 of Level 4 stays in: the contractions of be, do and does questions, and the responses
  with too and either, then the listening about Eve and Chris. Read from the Level 4 Session 2 session. */
 window.PREP = {
  next: 2,

@@ -2,9 +2,9 @@
 window.SESSION_KEY = 'l4s7';
 window.SESSION_LEVEL = 4;
 window.SESSION_N = 7;
-/* English Land, Level 4, Session 7. : Celebrations. : Birthdays. Pages 34 and 35.
- src: "session" = from Session7-lvl4.file, "session-t" = transcribed from a picture in this session,
- "audio" = from this session's own recording, "auth" = written for this session. */
+/* English Land, Level 4, Session 7.: Celebrations.: Birthdays. Pages 34 and 35.
+ src: "session" = from Session7-lvl4.file, "session-t" = transcribed from a picture,
+ "audio" = from the recording, "auth" = written for this session. */
 window.COURSE = {
  student: { name: 'Omar' },
  cefr: ['A1', 'A2', 'B1', 'B2'],
@@ -18,7 +18,7 @@ window.COURSE = {
  session: {
  n: 7,
  title: { en: 'Birthdays: what are you going to do?', ar: 'أعياد الميلاد: هتعمل إيه؟' },
- unit: { en: ': Celebrations — : Birthdays', ar: 'الوحدة 4: المناسبات — الدرس A: أعياد الميلاد' }
+ unit: { en: 'Celebrations — Birthdays', ar: 'الوحدة 4: المناسبات — الدرس A: أعياد الميلاد' }
  },
  sessions: [
  { n: 1, title: { en: 'Making friends: getting to know you', ar: 'نتعرف على بعض' }, src: 'session' },
@@ -37,13 +37,13 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 window.STUDY = [
  { id: 'warm', type: 'class', src: 'session',
  title: { en: 'Getting started: when is your birthday?', ar: 'البداية: عيد ميلادك إمتى؟' },
- lead: { en: 'This session opens with its own question: when is your birthday? It asks you to circle the month and the day on the page, and then to tell the class. Do that here in words: say the month and the day, and then ask the person next to you. The next card has this session\'s own recording of the months and the days of the month, so if you are not sure how to say one, listen to it first.', ar: 'الجلسة بيفتح الدرس A بسؤاله هو: عيد ميلادك إمتى؟ وبيطلب منك تحوّط على الشهر واليوم في النص، وبعدها تقول للفصل. اعمل ده هنا بالكلام: قول الشهر واليوم، وبعدها اسأل اللي جنبك. والكارت اللي بعده فيه تسجيل الجلسة نفسها للشهور وأيام الشهر، فلو مش متأكد من نطق حاجة، اسمعه الأول.' },
+ lead: { en: 'This session opens with one question: when is your birthday? Circle the month and the day, then tell the class. Do that here in words: say the month and the day, and then ask the person next to you. The next card has the recording of the months and the days, so if you are not sure how to say one, listen to it first.', ar: 'الجلسة بيفتح الدرس A بسؤاله هو: عيد ميلادك إمتى؟ وبيطلب منك تحوّط على الشهر واليوم في النص، وبعدها تقول للفصل. اعمل ده هنا بالكلام: قول الشهر واليوم، وبعدها اسأل اللي جنبك. والكارت اللي بعده فيه تسجيل الجلسة نفسها للشهور وأيام الشهر، فلو مش متأكد من نطق حاجة، اسمعه الأول.' },
  ask: ['When is your birthday? Say the month and the day: My birthday is on the. of.', 'Whose birthday is next in your family?', 'What do people in your family usually do on a birthday?', 'Do you have a birthday in the same month as anyone in this class?'],
  tell: ['Say your birthday, then say one thing you are going to do on your next birthday. Use going to.', 'Then tell the class whose birthday comes next in the room, and when.'] },
 
  { id: 'months', type: 'clip', src: 'audio',
  title: { en: 'The months, and the days of the month', ar: 'الشهور، وأيام الشهر' },
- lead: { en: 'This session\'s own recording for, three minutes and sixteen seconds: first the twelve months, then the thirty-one days of the month. Listen once and follow the lines. Then listen again and say each one out loud with the recording. Two things to notice: the month always starts with a capital letter in writing, and the day of the month is an ordinal, first to thirty-first, not one to thirty-one.', ar: 'تسجيل الجلسة نفسها ل، تلات دقايق وستاشر ثانية: الأول الاتناشر شهر، وبعدها واحد وتلاتين يوم في الشهر. اسمع مرة وتابع السطور. وبعدها اسمع تاني وقول كل واحد بصوت عالي مع التسجيل. خد بالك من حاجتين: الشهر في النصة بيبدأ بحرف كبير، ويوم الشهر بيتقال بالترتيب (first لحد thirty-first)، مش one لحد thirty-one.' },
+ lead: { en: 'The recording, three minutes and sixteen seconds: first the twelve months, then the thirty-one days of the month. Listen once and follow the lines. Then listen again and say each one out loud with the recording. Two things to notice: the month always starts with a capital letter in writing, and the day of the month is an ordinal, first to thirty-first, not one to thirty-one.', ar: 'تسجيل الجلسة نفسها ل، تلات دقايق وستاشر ثانية: الأول الاتناشر شهر، وبعدها واحد وتلاتين يوم في الشهر. اسمع مرة وتابع السطور. وبعدها اسمع تاني وقول كل واحد بصوت عالي مع التسجيل. خد بالك من حاجتين: الشهر في الكتابة بيبدأ بحرف كبير، ويوم الشهر بيتقال بالترتيب (first لحد thirty-first)، مش one لحد thirty-one.' },
  audio: 'l4s7-m1-months.mp3',
  lines: [
  { en: 'January', ar: 'يناير' }, { en: 'February', ar: 'فبراير' }, { en: 'March', ar: 'مارس' },
@@ -55,27 +55,27 @@ window.STUDY = [
  { en: 'eleventh to nineteenth: add -th to the number', ar: 'من الحداشر للتاسع عشر: زوّد th على الرقم' },
  { en: 'twentieth, twenty-first, twenty-second. thirtieth, thirty-first', ar: 'العشرين، الحادي والعشرين، التاني والعشرين. التلاتين، الواحد وتلاتين' }
  ],
- note: { en: 'The recording is this session\'s own file for, and the lines are its own order.', ar: 'التسجيل ملف الجلسة نفسها ل، والسطور بنفس ترتيبه.' } },
+ },
 
  { id: 'calendar', type: 'pics', src: 'session-t',
  title: { en: 'Alicia and Dave, and their calendar', ar: 'أليسيا وديف، وكالندر العيلة' },
  lead: { en: 'This session\'s: listen to Alicia and her brother Dave, and find the three events on their calendar. Look at the picture first: Alicia is holding a pen, Dave is standing by a wall calendar, and both of them are looking at it. Say what you can see, then guess the three dates before you hear the conversation. The recording is in the listening stage, right after the grammar, and you will check your three guesses there.', ar: ' في الجلسة: اسمع أليسيا وأخوها ديف، ولاقي التلات مناسبات اللي على كالندرهم. بص على الصورة الأول: أليسيا ماسكة قلم، وديف واقف جنب كالندر على الحيطة، والاتنين بيبصوا عليه. قول شايف إيه، وبعدها خمّن التلات تواريخ قبل ما تسمع المحادثة. التسجيل موجود في مرحلة الاستماع، بعد القواعد على طول، وهتتأكد من تخميناتك هناك.' },
  figs: [
  { img: 'img-l4s7-calendar.png',
- cap: { en: 'A young woman with a pen in her hand and a young man standing beside a wall calendar for May. The dates 1, 10 and 23 are marked on it. What is the woman about to write, and why is the man smiling?', ar: 'من الجلسة: شابة ماسكة قلم، وشاب واقف جنب كالندر على الحيطة لشهر مايو. التواريخ 1 و 10 و 23 متعلّم عليهم. الست هتكتب إيه، والراجل بيبتسم ليه؟' } }
+ cap: { en: 'A young woman with a pen in her hand and a young man standing beside a wall calendar for May. The dates 1, 10 and 23 are marked on it. What is the woman about to write, and why is the man smiling?', ar: 'شابة ماسكة قلم، وشاب واقف جنب كالندر على الحيطة لشهر مايو. التواريخ 1 و 10 و 23 متعلّم عليهم. الست هتكتب إيه، والراجل بيبتسم ليه؟' } }
  ],
- note: { en: 'The picture is this session\'s own, from.', ar: 'الصورة من الجلسة نفسها، من.' } },
+ },
 
  { id: 'grammar', type: 'pics', src: 'session-t',
  title: { en: 'The grammar page: going to, and who gets it', ar: 'قاعدة القواعد: going to، ومين اللي بياخد الحاجة' },
- lead: { en: 'This session\'s, its grammar panel, in full. Two things on one page. First the future with be going to: I am going to buy, she is going to be 50, they are going to have a party, and the question form, what are you going to do? Second the indirect object: buy, give and send take two objects, and the person comes first: buy my mother something. Then the same person as a pronoun: buy her something. Read the panel top to bottom, left to right, and then listen to this session\'s recording of it on the next card.', ar: ' في الجلسة، لوحة القواعد كاملة. حاجتين في واحدة. الأول المستقبل بـ be going to: I am going to buy و she is going to be 50 و they are going to have a party، وصيغة السؤال what are you going to do؟ والتاني المفعول غير المباشر: buy و give و send بياخدوا مفعولين، والشخص بييجي الأول: buy my mother something. وبعدها نفس الشخص كضمير: buy her something. اقرأ اللوحة من فوق لتحت، ومن الشمال لليمين، وبعدها اسمع تسجيل الجلسة ليها في الكارت اللي بعده.' },
+ lead: { en: 'This session\'s, its grammar panel, in full. Two things on one page. First the future with be going to: I am going to buy, she is going to be 50, they are going to have a party, and the question form, what are you going to do? Second the indirect object: buy, give and send take two objects, and the person comes first: buy my mother something. Then the same person as a pronoun: buy her something. Read the panel top to bottom, left to right, and then listen to the recording of it on the next card.', ar: ' في الجلسة، لوحة القواعد كاملة. حاجتين في واحدة. الأول المستقبل بـ be going to: I am going to buy و she is going to be 50 و they are going to have a party، وصيغة السؤال what are you going to do؟ والتاني المفعول غير المباشر: buy و give و send بياخدوا مفعولين، والشخص بييجي الأول: buy my mother something. وبعدها نفس الشخص كضمير: buy her something. اقرأ اللوحة من فوق لتحت، ومن الشمال لليمين، وبعدها اسمع تسجيل الجلسة ليها في الكارت اللي بعده.' },
  figs: [
  { img: 'img-l4s7-grammar.png',
- cap: { en: 'From this session, the grammar panel: be going to on the left with its positive, question and short-answer forms, and indirect objects on the right with the pronoun list me, you, him, her, us, them. The recording for this panel is 2.03.', ar: 'من الجلسة، لوحة القواعد: be going to على الشمال بالإثبات والسؤال والجواب القصير، والمفعول غير المباشر على اليمين مع الضماير me, you, him, her, us, them. وتسجيل اللوحة دي رقمه 2.03.' } }
+ cap: { en: 'The grammar panel: be going to on the left with its positive, question and short-answer forms, and indirect objects on the right with the pronoun list me, you, him, her, us, them. The recording for this panel is 2.03.', ar: 'لوحة القواعد: be going to على الشمال بالإثبات والسؤال والجواب القصير، والمفعول غير المباشر على اليمين مع الضماير me, you, him, her, us, them. وتسجيل اللوحة دي رقمه 2.03.' } }
  ],
- note: { en: 'The panel is this session\'s own, from.', ar: 'اللوحة من الجلسة نفسها، من.' } },{ id: 'grec', type: 'clip', src: 'audio',
+ },{ id: 'grec', type: 'clip', src: 'audio',
  title: { en: 'The grammar recording: going to, and the pronouns', ar: 'تسجيل القواعد: going to، والضمائر' },
- lead: { en: 'This session\'s own recording for, one minute and thirty-one seconds: the grammar panel read aloud, exactly in the order it is printed. Listen once while you read the panel above, then listen again and repeat after it. The last part is the pronouns: me, you, him, her, us, them, after buy, give and send.', ar: 'تسجيل الجلسة نفسها ل، دقيقة وواحد وتلاتين ثانية: لوحة القواعد مقروءة بصوت عالي، بنفس ترتيب الطباعة. اسمع مرة وإنت بتقرأ اللوحة اللي فوق، وبعدها اسمع تاني وردد وراه. الجزء الأخير هو الضماير: me, you, him, her, us, them بعد buy و give و send.' },
+ lead: { en: 'The recording, one minute and thirty-one seconds: the grammar panel read aloud, exactly in the order it is printed. Listen once while you read the panel above, then listen again and repeat after it. The last part is the pronouns: me, you, him, her, us, them, after buy, give and send.', ar: 'تسجيل الجلسة نفسها ل، دقيقة وواحد وتلاتين ثانية: لوحة القواعد مقروءة بصوت عالي، بنفس ترتيب الطباعة. اسمع مرة وإنت بتقرأ اللوحة اللي فوق، وبعدها اسمع تاني وردد وراه. الجزء الأخير هو الضماير: me, you, him, her, us, them بعد buy و give و send.' },
  audio: 'l4s7-g1.mp3',
  lines: [
  { en: 'I\'m going to buy something special.', ar: 'هشتري حاجة مميزة.' },
@@ -92,31 +92,31 @@ window.STUDY = [
  { en: 'I\'m going to buy her something special.', ar: 'هشتري لها حاجة مميزة.' },
  { en: 'Let\'s send them some flowers.', ar: 'تعالى نبعت لهم شوية ورد.' }
  ],
- note: { en: 'The recording is this session\'s own file for, and the lines are the panel\'s own examples in its own order.', ar: 'التسجيل ملف الجلسة نفسها ل، والسطور أمثلة اللوحة نفسها بترتيبها.' } },
+ },
 
  { id: 'naturally', type: 'pics', src: 'session-t',
  title: { en: 'Speaking naturally: going to', ar: 'الكلام الطبيعي: going to' },
- lead: { en: 'This session\'s, Speaking naturally. Three sentences, and the point is how going to is said when people talk fast: it comes out as gonna, or as "goin\' ta", and the going is never as clear as it is in writing. Look at the three sentences, then listen to this session\'s recording on the next card. Do not write gonna in your own work: it is speech, not spelling.', ar: ' في الجلسة، Speaking naturally. تلات جمل، والهدف هو إزاي going to بتتقال لما الناس بتتكلم بسرعة: بتطلع gonna، أو goin ta، و going مش واضحة زي النصة. بص على التلات جمل، وبعدها اسمع تسجيل الجلسة في الكارت اللي بعده. وما تكتبش gonna في شغلك: دي طريقة كلام، مش كتابة.' },
+ lead: { en: 'This session\'s, Speaking naturally. Three sentences, and the point is how going to is said when people talk fast: it comes out as gonna, or as "goin\' ta", and the going is never as clear as it is in writing. Look at the three sentences, then listen to the recording on the next card. Do not write gonna in your own work: it is speech, not spelling.', ar: ' في الجلسة، Speaking naturally. تلات جمل، والهدف هو إزاي going to بتتقال لما الناس بتتكلم بسرعة: بتطلع gonna، أو goin ta، و going مش واضحة زي الكتابة. بص على التلات جمل، وبعدها اسمع تسجيل الجلسة في الكارت اللي بعده. وما تكتبش gonna في شغلك: دي طريقة كلام، مش كتابة.' },
  figs: [
  { img: 'img-l4s7-speaking.png',
- cap: { en: 'Speaking naturally, going to. Three sentences at the top in red going to, then exercise A, listen and repeat, and exercise B, five questions with words missing. The recordings are 2.04 and 2.05.', ar: 'من الجلسة: Speaking naturally, going to. تلات جمل فوق وفيها going to بالأحمر، وبعدها تمرين A اسمع وردد، وتمرين B خمس أسئلة ناقصة كلمات. والتسجيلين 2.04 و 2.05.' } }
+ cap: { en: 'Speaking naturally, going to. Three sentences at the top in red going to, then exercise A, listen and repeat, and exercise B, five questions with words missing. The recordings are 2.04 and 2.05.', ar: 'Speaking naturally, going to. تلات جمل فوق وفيها going to بالأحمر، وبعدها تمرين A اسمع وردد، وتمرين B خمس أسئلة ناقصة كلمات. والتسجيلين 2.04 و 2.05.' } }
  ],
- note: { en: 'The page is this session\'s own, from.', ar: 'المن الجلسة نفسها، من.' } },
+ },
 
  { id: 'nat1', type: 'clip', src: 'audio',
  title: { en: 'Hear the three sentences, then repeat', ar: 'اسمع التلات جمل، وبعدها ردد' },
- lead: { en: 'This session\'s own recording, 2.04, thirty-two seconds: the three sentences from the page, said the way people really say them. Listen, then repeat each one twice. The recording says going to quickly every time, so the words around it are what you hear clearly: what are you, tonight, the movies, stay home.', ar: 'تسجيل الجلسة نفسها، 2.04، اتنين وتلاتين ثانية: التلات جمل من التسجيل، بالطريقة اللي الناس بتقولها فعلاً. اسمع، وبعدها ردد كل جملة مرتين. التسجيل بيقول going to بسرعة كل مرة، فالكلمات اللي حواليها هي اللي بتتسمع بوضوح: what are you و tonight و the movies و stay home.' },
+ lead: { en: 'The recording, thirty-two seconds: the three sentences from the page, said the way people really say them. Listen, then repeat each one twice. The recording says going to quickly every time, so the words around it are what you hear clearly: what are you, tonight, the movies, stay home.', ar: 'تسجيل الجلسة نفسها، 2.04، اتنين وتلاتين ثانية: التلات جمل من التسجيل، بالطريقة اللي الناس بتقولها فعلاً. اسمع، وبعدها ردد كل جملة مرتين. التسجيل بيقول going to بسرعة كل مرة، فالكلمات اللي حواليها هي اللي بتتسمع بوضوح: what are you و tonight و the movies و stay home.' },
  audio: 'l4s7-s1.mp3',
  lines: [
  { en: 'What are you going to do tonight?', ar: 'هتعمل إيه الليلة؟' },
  { en: 'Are you going to go to the movies?', ar: 'هتروح السينما؟' },
  { en: 'I\'m going to stay home.', ar: 'هقعد في البيت.' }
  ],
- note: { en: 'The recording is this session\'s own file, 2.04, from.', ar: 'التسجيل ملف الجلسة نفسها، 2.04، من.' } },
+ },
 
  { id: 'nat2', type: 'clip', src: 'audio',
  title: { en: 'The five questions, with the missing words', ar: 'الخمس أسئلة، والكلمات الناقصة' },
- lead: { en: 'This session\'s own recording, 2.05, fifty-eight seconds: exercise B, the five questions with words missing. Listen and fill the gaps in your head before you read the lines below, then check. Every gap is the same three words: going to plus a verb. Then answer the five questions about yourself, out loud.', ar: 'تسجيل الجلسة نفسها، 2.05، تمانية وخمسين ثانية: تمرين B، الخمس أسئلة والكلمات الناقصة. اسمع واملا الفراغات في دماغك قبل ما تقرأ السطور اللي تحت، وبعدها صحح. كل فراغ هو نفس التلات كلمات: going to مع فعل. وبعدها جاوب الأسئلة الخمسة عن نفسك، بصوت عالي.' },
+ lead: { en: 'The recording, fifty-eight seconds: exercise B, the five questions with words missing. Listen and fill the gaps in your head before you read the lines below, then check. Every gap is the same three words: going to plus a verb. Then answer the five questions about yourself, out loud.', ar: 'تسجيل الجلسة نفسها، 2.05، تمانية وخمسين ثانية: تمرين B، الخمس أسئلة والكلمات الناقصة. اسمع واملا الفراغات في دماغك قبل ما تقرأ السطور اللي تحت، وبعدها صحح. كل فراغ هو نفس التلات كلمات: going to مع فعل. وبعدها جاوب الأسئلة الخمسة عن نفسك، بصوت عالي.' },
  audio: 'l4s7-s2.mp3',
  lines: [
  { en: 'Are you going to send anyone flowers this year?', ar: 'هتبعت لحد ورد السنة دي؟' },
@@ -125,22 +125,22 @@ window.STUDY = [
  { en: 'Are you going to celebrate anyone\'s birthday this month?', ar: 'هتحتفل بعيد ميلاد حد الشهر ده؟' },
  { en: 'Who are you going to spend your next birthday with?', ar: 'هتقضي عيد ميلادك الجاي مع مين؟' }
  ],
- note: { en: 'The recording is this session\'s own file, 2.05, from.', ar: 'التسجيل ملف الجلسة نفسها، 2.05، من.' } },
+ },
 
  { id: 'ask', type: 'class', src: 'session',
- title: { en: 'Ask and answer: this session\'s six questions', ar: 'اسأل وجاوب: أسئلة الجلسة الستة' },
+ title: { en: 'Ask and answer: the six questions', ar: 'اسأل وجاوب: أسئلة الجلسة الستة' },
  lead: { en: 'This session\'s last page, its own six questions for pairs. Every one of them is about a birthday or an anniversary, so every answer is going to be a going to sentence: I\'m going to get my mother a scarf. Keep the person right after the verb: get my mother a scarf, get her a scarf.', ar: 'آخر في الجلسة، أسئلته الستة للعمل في مجموعات اتنين. كل سؤال منهم عن عيد ميلاد أو مناسبة، فكل إجابة هتكون جملة بـ going to: I\'m going to get my mother a scarf. وخلي الشخص بعد الفعل على طول: get my mother a scarf، و get her a scarf.' },
  ask: ['Are you going to do anything special for your next birthday?', 'Are your parents going to buy you something nice on your next birthday?', 'What are you going to get your friends on their birthdays?', 'Are you and your friends going to send you a birthday card?', 'When are your parents\' birthdays? What gifts are you going to buy them?', 'What are your parents going to do for their anniversary?'],
  tell: ['Answer all six, and use a pronoun in at least two of them: buy them, send her, give him.', 'Then tell the class the one present you are going to buy this year, and who it is for.'] },
 
- {"id": "rp1", "type": "roleplay", "title": {"en": "Pair work: birthdays and plans", "ar": "شغل زوجين: أعياد الميلاد والخطط"}, "lead": {"en": "This session's pair work, played here. Seven questions about birthdays and plans, all with going to. Ask them, answer them, then swap.", "ar": "شغل الزوجين في الجلسة، بيتعمل هنا. سبع أسئلة عن أعياد الميلاد والخطط، كلها بـ going to. اسألها، وجاوبها، وبعدين اتبادلوا."}, "rules": {"en": "English only. Answer with going to every time. Tick each question when it has been asked and answered.", "ar": "إنجليزي بس. جاوب بـ going to كل مرة. علّم على كل سؤال بعد ما يتسأل ويتجاوب."}, "done": {"en": "Both roles done", "ar": "الدورين خلصوا"}, "hint": {"en": "Tick each question as you do it", "ar": "علّم على كل سؤال بعد ما تعمله"}, "roles": [{"role": "A: you ask first", "brief": "Ask all seven questions.", "tasks": ["Are you going to do anything special for your next birthday?", "Are your parents going to buy you something nice on your next birthday?", "What are you going to get your friends on their birthdays?", "Are you and your friends going to send a birthday card?", "When are your parents' birthdays?", "What gifts are you going to buy them?", "What are your parents going to do for their anniversary?"], "phrases": ["Are you going to.?", "What are you going to.?", "When are.?"]}, {"role": "B: you answer first", "brief": "Answer every question with going to, then ask it back.", "tasks": ["Answer: anything special for your next birthday?", "Answer: are your parents going to buy you something?", "Answer: what are you going to get your friends?", "Answer: are you going to send a birthday card?", "Answer: when are your parents' birthdays?", "Answer: what gifts are you going to buy them?", "Answer: what are your parents going to do for their anniversary?"], "phrases": ["I'm going to.", "They're going to.", "We're going to.", "What about you?"]}]},
+ {"id": "rp1", "type": "roleplay", "title": {"en": "Pair work: birthdays and plans", "ar": "شغل زوجين: أعياد الميلاد والخطط"}, "lead": {"en": "The pair work. Seven questions about birthdays and plans, all with going to. Ask them, answer them, then swap.", "ar": "شغل الزوجين في الجلسة، بيتعمل هنا. سبع أسئلة عن أعياد الميلاد والخطط، كلها بـ going to. اسألها، وجاوبها، وبعدين اتبادلوا."}, "rules": {"en": "English only. Answer with going to every time. Tick each question when it has been asked and answered.", "ar": "إنجليزي بس. جاوب بـ going to كل مرة. علّم على كل سؤال بعد ما يتسأل ويتجاوب."}, "done": {"en": "Both roles done", "ar": "الدورين خلصوا"}, "hint": {"en": "Tick each question as you do it", "ar": "علّم على كل سؤال بعد ما تعمله"}, "roles": [{"role": "A: you ask first", "brief": "Ask all seven questions.", "tasks": ["Are you going to do anything special for your next birthday?", "Are your parents going to buy you something nice on your next birthday?", "What are you going to get your friends on their birthdays?", "Are you and your friends going to send a birthday card?", "When are your parents' birthdays?", "What gifts are you going to buy them?", "What are your parents going to do for their anniversary?"], "phrases": ["Are you going to.?", "What are you going to.?", "When are.?"]}, {"role": "B: you answer first", "brief": "Answer every question with going to, then ask it back.", "tasks": ["Answer: anything special for your next birthday?", "Answer: are your parents going to buy you something?", "Answer: what are you going to get your friends?", "Answer: are you going to send a birthday card?", "Answer: when are your parents' birthdays?", "Answer: what gifts are you going to buy them?", "Answer: what are your parents going to do for their anniversary?"], "phrases": ["I'm going to.", "They're going to.", "We're going to.", "What about you?"]}]},
  { id: 'home', type: 'home', src: 'session',
  title: { en: 'Tasks, day one', ar: 'المهام، اليوم الأول' },
  days: [
  { d: { en: 'Day 1', ar: 'اليوم الأول' },
  t: [
  { en: 'Write your family\'s next three celebrations in a list, with the date of each one in ordinal form: the 3rd, the 21st, the 30th. Then write one going to sentence for each.', ar: 'اكتب تلات مناسبات جاية في عيلتك في ليستة، ومع كل واحدة تاريخها بالترتيب: the 3rd و the 21st و the 30th. وبعدها اكتب جملة going to لكل واحدة.' },
- { en: 'Say the twelve months and the days of the month out loud with this session\'s recording on the first card of the lecture, twice.', ar: 'قول الاتناشر شهر وأيام الشهر بصوت عالي مع تسجيل الجلسة اللي في أول كارت في المحاضرة، مرتين.' },
+ { en: 'Say the twelve months and the days of the month out loud with the recording on the first card of the lecture, twice.', ar: 'قول الاتناشر شهر وأيام الشهر بصوت عالي مع تسجيل الجلسة اللي في أول كارت في المحاضرة، مرتين.' },
  { en: 'Bring one real present you are going to buy this year to the next class, and say who it is for and why.', ar: 'هات للحصة الجاية هدية حقيقية هتشتريها السنة دي، وقول لمين وليه.' }
  ] }
  ] }
@@ -153,7 +153,7 @@ window.PRACTICE = {
  gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
  gBody: { en: 'Grammar only: be going to in statements, questions and short answers, and the indirect object with buy, give and send.', ar: 'قواعد بس: be going to في الإثبات والسؤال والجواب القصير، والمفعول غير المباشر مع buy و give و send.' },
  vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
- vBody: { en: 'Words only: celebrations, presents and dates, from pages 34 and 35 of this session.', ar: 'كلمات بس: المناسبات والهدايا والتواريخ، من صفحتين 34 و 35 في الجلسة.' },
+ vBody: { en: 'Words only: celebrations, presents and dates, from pages 34 and 35.', ar: 'كلمات بس: المناسبات والهدايا والتواريخ، من صفحتين 34 و 35 في الجلسة.' },
  grammarIds: ['g1', 'g2', 'g3', 'g4', 'g5', 'g6', 'g7', 'g8', 'g9', 'g10', 'g11', 'g12'],
  vocabIds: ['v1', 'v2', 'v3', 'v4', 'v5', 'v6', 'v7', 'v8', 'v9', 'v10', 'v11', 'v12'],
  bank: [
@@ -259,8 +259,8 @@ window.PRACTICE = {
 /* ---------- 3. LISTENING ---------- */
 window.LISTEN = {
  title: { en: 'Listening: Alicia and Dave, and their mother\'s birthday', ar: 'الاستماع: أليسيا وديف، وعيد ميلاد مامتهم' },
- lead: { en: 'This session\'s own conversation, exercise C: Alicia and her brother Dave, in front of the calendar on the wall. Three events are on that calendar and the two of them work through all three. Listen once for the three events, and once for who is going to do what.', ar: 'محادثة الجلسة نفسهاا، تمرين C: أليسيا وأخوها ديف، قدام الكالندر اللي على الحيطة. تلات مناسبات على الكالندر، والاتنين بيمشوا عليهم واحدة واحدة. اسمع مرة للتلات مناسبات، ومرة لمين هيعمل إيه.' },
- src: { en: 'This session\'s own recording for, 2.02, with this session\'s two speakers: a woman for Alicia and a man for Dave. The file opens with this session\'s page announcement, which runs to 8.6 seconds, and the conversation starts at 9 seconds. Each line below carries the exact point in the file where it starts.', ar: 'تسجيل الجلسة نفسها ل، 2.02، بصوتين من النص: ست لأليسيا وراجل لديف. الملف بيبدأ بإعلان النص من النص، وبيكمل لحد 8.6 ثانية، والمحادثة بتبدأ عند 9 ثانية. وكل سطر تحت معاه بالظبط مكان بدايته في الملف.' },
+ lead: { en: 'The conversation, exercise C: Alicia and her brother Dave, in front of the calendar on the wall. Three events are on that calendar and the two of them work through all three. Listen once for the three events, and once for who is going to do what.', ar: 'محادثة الجلسة نفسها، تمرين C: أليسيا وأخوها ديف، قدام الكالندر اللي على الحيطة. تلات مناسبات على الكالندر، والاتنين بيمشوا عليهم واحدة واحدة. اسمع مرة للتلات مناسبات، ومرة لمين هيعمل إيه.' },
+ src: { en: 'The recording for, 2.02, with the two speakers: a woman for Alicia and a man for Dave. The file opens with the page announcement, which runs to 8.6 seconds, and the conversation starts at 9 seconds. Each line below carries the exact point in the file where it starts.', ar: 'تسجيل الجلسة نفسها ل، 2.02، بصوتين من النص: ست لأليسيا وراجل لديف. التسجيل بيبدأ بإعلان النص من النص، وبيكمل لحد 8.6 ثانية، والمحادثة بتبدأ عند 9 ثانية. وكل سطر تحت معاه بالظبط مكان بدايته في الملف.' },
  people: { Alicia: { en: 'Alicia', ar: 'أليسيا' }, Dave: { en: 'Dave', ar: 'ديف' } },
  points: [
  { id: 'p1',
@@ -295,7 +295,6 @@ window.LISTEN = {
  dlg: {
  tts: true,
  audio: 'l4s7-a1.mp3',
- note: { en: 'Alicia and Dave are brother and sister. Seven lines, from this session\'s recording for.', ar: 'أليسيا وديف أخوات. سبع سطور، من تسجيل الجلسة ل.' },
  lines: [
  { id: 'l01', start: 0.15, end: 4.17, who: 'Alicia', text: 'It\'s mom\'s birthday on the first, remember? She\'s going to be 50.', ar: 'عيد ميلاد ماما في الأول، فاكرة؟ هتبقى خمسين.',
  tip: { en: 'going to be 50: a plan that is certain.', ar: 'going to be 50: حاجة متأكد منها.' } },
@@ -461,7 +460,7 @@ window.SHADOW = {
  { id: 's08', slow: 'l4s7-s08-slow.wav', start: 28.75, end: 32.16, who: 'Alicia', text: 'I\'m going to get you the same thing you got me. Nothing.', ar: 'هجيبلك نفس الحاجة اللي جبتها لي. ولا حاجة.',
  tip: { en: 'A pause before Nothing, then one flat word.', ar: 'وقفة قبل Nothing، وبعدها كلمة واحدة هادية.' } }
  ],
- src: { en: 'Eight lines from this session\'s own recording for, in the order they are spoken, with the exact point in the file where each one starts. The file opens with this session\'s page announcement, so the first line here begins at 19 seconds. The two speakers are this session\'s own actors, a woman and a man.', ar: 'تمانية سطور من تسجيل الجلسة نفسها ل، بالترتيب اللي بيتقالوا بيه، ومع كل واحد بالظبط مكان بدايته في الملف. الملف بيبدأ بإعلان النص، فأول سطر هنا بيبدأ عند 19 ثانية. والمتكلمين هما ممثلين النص، ست وراجل.' }
+ src: { en: 'Eight lines from the recording for, in the order they are spoken, with the exact point in the file where each one starts. The file opens with the page announcement, so the first line here begins at 19 seconds. The two speakers are the actors, a woman and a man.', ar: 'تمانية سطور من تسجيل الجلسة نفسها ل، بالترتيب اللي بيتقالوا بيه، ومع كل واحد بالظبط مكان بدايته في الملف. التسجيل بيبدأ بإعلان النص، فأول سطر هنا بيبدأ عند 19 ثانية. والمتكلمين هما ممثلين النص، ست وراجل.' }
 };
 
 /* ---------- 8. THE END OF THE LEVEL ---------- */

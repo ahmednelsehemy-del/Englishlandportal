@@ -4,8 +4,8 @@ window.SESSION_KEY = 'l2s3';
 window.SESSION_LEVEL = 2;
 window.SESSION_N = 3;
 /* English Land, Level 2, Session 3. Content module.
- src: "session" = from Level2 - Session3.file, "session-t" = transcribed from a picture in this session,
- "auth" = written for this session, not in this session. */
+ src: "session" = from Level2 - Session3.file, "session-t" = transcribed from a picture,
+ "auth" = written for this session, not. */
 window.COURSE = {
  student: { name: 'Omar' },
  cefr: ['A1', 'A2', 'B1', 'B2'],
@@ -50,11 +50,11 @@ window.STUDY = [
  { img: 'img-s3-image3.jpg',
  cap: { en: 'Two friends in a living room, from a famous American sitcom. In class you present a show you chose yourself.', ar: 'صديقان في غرفة معيشة من مسلسل كوميدي أمريكي شهير. في الحصة تعرض برنامجاً اخترته بنفسك.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'leadin', type: 'phrases', src: 'session-t',
  title: { en: 'Six things people do after class', ar: 'ستة أشياء يفعلها الناس بعد الحصة' },
- lead: { en: 'In pairs, think of six things that people can do after class or after work. Here are six from this session. The example sentences are written for this session.', ar: 'في أزواج، فكّروا في ستة أشياء يمكن أن يفعلها الناس بعد الحصة أو بعد العمل. هذه ستة من الجلسة، والأمثلة مكتوبة لهذه الجلسة.' },
+ lead: { en: 'In pairs, think of six things that people can do after class or after work. Here are six. ', ar: 'في أزواج، فكّروا في ستة أشياء يمكن أن يفعلها الناس بعد الحصة أو بعد العمل. هذه ستة والأمثلة مكتوبة لهذه الجلسة.' },
  items: [
  { en: 'go straight home', ar: 'يعود مباشرة إلى البيت', ex: 'After class I usually go straight home.' },
  { en: 'meet a friend for dinner', ar: 'يقابل صديقاً على العشاء', ex: 'Sometimes I meet a friend for dinner near the school.' },
@@ -80,15 +80,14 @@ window.STUDY = [
  { en: 'Question word first, then do or does, then the person, then the verb: "Where do you go?", "Where does she work?"', ar: 'كلمة السؤال أولاً، ثم do أو does، ثم الشخص، ثم الفعل: Where do you go? وWhere does she work?' },
  { en: 'The second question can begin with "I mean,": "I mean, do you go somewhere nice?" It sounds friendly, not direct.', ar: 'يمكن أن يبدأ السؤال الثاني بـ I mean: I mean, do you go somewhere nice? فيبدو ودوداً وغير مباشر.' },
  { en: 'Ask about a job with "What do you do for a living?" It is more polite than "What is your job?"', ar: 'اسأل عن العمل بـ What do you do for a living? فهي ألطف من What is your job?' }
- ],
- noteSrc: { en: 'Question frames from this session, pages 3 and 47. The explanations are written for this session.', ar: 'أطر الأسئلة من الجلسة صفحتي 3 و47، والشرح مكتوب لهذه الجلسة.' } },
+ ], },
 
  { id: 'pics2', type: 'pics', src: 'session',
  title: { en: 'Match the two questions', ar: 'وصّل السؤالين' },
  lead: { en: 'Exercise D. Match the first question (1 to 8) to a good second question (a to h). Listen and check, then practise the pairs with a partner.', ar: 'التمرين D. وصّل السؤال الأول (1 إلى 8) بسؤال ثانٍ مناسب (a إلى h). اسمع وتحقق، ثم تدرّب على الأزواج مع زميل.' },
  figs: [
  { img: 'img-s3-image6.jpg',
- cap: { en: 'Exercise D and the pair work that follows it, from this session.', ar: 'التمرين D والعمل الثنائي بعده، من الجلسة.' } }
+ cap: { en: 'Exercise D and the pair work that follows it.', ar: 'التمرين D والعمل الثنائي بعده، من الجلسة.' } }
  ] },
 
  { id: 'class', type: 'class', src: 'session',
@@ -115,7 +114,7 @@ window.STUDY = [
  "ar": "لعبة: السؤال التاني"
  },
  "lead": {
- "en": "this game is a rebuild from the session itself: this session's exercise on asking a clear question and then a softer second one, with its own pairs.",
+ "en": "the exercise on asking a clear question and then a softer second one.",
  "ar": "عرض الجلسة ما اتسحبش، فاللعبة دي مبنية من الجلسة نفسها: تمرين الجلسة عن السؤال الواضح وبعده سؤال تاني ألطف، بأزواجه نفسها."
  },
  "rules": {
@@ -274,7 +273,7 @@ window.STUDY = [
  "ar": "تمثيل: اسأل بطريقتين"
  },
  "lead": {
- "en": "Rebuilt from this session: this session's pair work asks each question twice, once clearly and once softly with I mean. The questions are the session's own.",
+ "en": "Pair work: ask each question twice, once clearly and once softly with I mean.",
  "ar": "مبنية من الجلسة دي، لأن عرضها ما اتسحبش: شغل الأزواج في الجلسة بيسأل كل سؤال مرتين، مرة واضح ومرة ألطف بـ I mean. الأسئلة من الجلسة نفسها."
  },
  "rules": {
@@ -410,7 +409,7 @@ window.PRACTICE = {
 window.LISTEN = {
  title: { en: 'Listening: Gabby and Stan', ar: 'الاستماع: جابي وستان' },
  lead: { en: 'Gabby and Stan talk after class. Listen once for the five questions below, then listen again and read the conversation in the reading.', ar: 'تتحدث جابي وستان بعد الحصة. اسمع مرة واحدة للأسئلة الخمسة أدناه، ثم اسمع مرة أخرى واقرأ المحادثة في النص.' },
- src: { en: 'The recording and the questions are from this session, pages 47 and 48.', ar: 'التسجيل والأسئلة من الجلسة صفحتي 47 و48.' },
+ src: { en: 'The recording and the questions are, pages 47 and 48.', ar: 'التسجيل والأسئلة من الجلسة صفحتي 47 و48.' },
  people: { Gabby: { en: 'Gabby', ar: 'جابي' }, Stan: { en: 'Stan', ar: 'ستان' }, Interviewer: { en: 'Interviewer', ar: 'المحاور' } },
  points: [
  { id: 'p1',
@@ -431,7 +430,6 @@ window.LISTEN = {
  ],
  dlg: {
  audio: 'au-s3-media1.mp3',
- note: { en: 'Two speakers, Stan and Gabby, after class. The conversation is printed in the reading.', ar: 'متحدثان، ستان وجابي، بعد الحصة. المحادثة مطبوعة في النص.' },
  lines: [
  { id: 'l01', start: 0, end: 2.16, who: 'Interviewer', text: 'So, what do you do after class?',
  tip: { en: 'Two questions in one breath; the voice rises on each.', ar: 'سؤالان في نفس واحد، وارفع صوتك في نهاية كل سؤال.' } },
@@ -595,7 +593,7 @@ window.PREP = {
  pass: 0.75,
  readingTitle: { en: 'Listen again: Gabby and Stan', ar: 'اسمع مرة أخرى: جابي وستان' },
  dialogue: [
- { who: 'Stan and Gabby', text: 'Listen again to the conversation from this session before the next class. Listen for the two ways of asking: the clear question, then the softer one with "I mean,".', audio: 'au-s3-media1.mp3' }
+ { who: 'Stan and Gabby', text: 'Listen again to the conversation before the next class. Listen for the two ways of asking: the clear question, then the softer one with "I mean,".', audio: 'au-s3-media1.mp3' }
  ],
  marks: ['I mean, …', 'for a living', 'hang out with', 'straight home', 'take a break'],
  readQ: { q: 'In the conversation, which words introduce Stan\'s second question?', o: ['I mean,', 'By the way,', 'For example,', 'In fact,'], a: 0,

@@ -4,8 +4,8 @@ window.SESSION_KEY = 'l2s7';
 window.SESSION_LEVEL = 2;
 window.SESSION_N = 7;
 /* English Land, Level 2, Session 7. Content module.
- src: "session" = from Session7.file, "session-t" = transcribed from a picture in this session,
- "auth" = written for this session, not in this session. */
+ src: "session" = from Session7.file, "session-t" = transcribed from a picture,
+ "auth" = written for this session, not. */
 window.COURSE = {
  student: { name: 'Omar' },
  cefr: ['A1', 'A2', 'B1', 'B2'],
@@ -54,8 +54,7 @@ window.STUDY = [
  figs: [
  { img: 'img-s7-image3.jpg',
  cap: { en: 'Six pictures and a thermometer with each one.', ar: 'ست صور وميزان حرارة مع كل واحدة.' } }
- ],
- noteSrc: { en: '', ar: 'الصورة من الجلسة.' } },
+ ], },
 
  { id: 'hwgrammar', type: 'pics', src: 'session-t',
  title: { en: 'Homework check: the phone call', ar: 'مراجعة الواجب: المكالمة' },
@@ -63,17 +62,15 @@ window.STUDY = [
  figs: [
  { img: 'img-s7-image5.jpg',
  cap: { en: 'The conversation between Erin and Ken, with the verbs in brackets.', ar: 'المحادثة بين إيرين وكين، والأفعال بين قوسين.' } }
- ],
- noteSrc: { en: 'The answers are the verbs in brackets put into the present continuous.', ar: 'الصورة من الجلسة. الإجابات هي الأفعال بين القوسين في المضارع المستمر.' } },
+ ], },
 
  { id: 'clothes', type: 'pics', src: 'session',
  title: { en: 'What are they wearing?', ar: 'ماذا يلبسون؟' },
  lead: { en: 'Look at the four pictures. What are the people wearing? Use the words: pants and a top, a dress and high heels, jeans, a cardigan, a sweatshirt, a suit and tie, sweatpants, a T-shirt.', ar: 'انظر إلى الصور الأربع. ماذا يلبس الناس؟ استخدم الكلمات: بنطال وقميص، وفستان وكعب عالٍ، وجينز، وكارديجان، وسويت شيرت، وبدلة وربطة عنق، وبنطال رياضي، وتي شيرت.' },
  figs: [
  { img: 'img-s7-image8.jpg',
- cap: { en: 'Four people and the word box, from this session.', ar: 'أربعة أشخاص وصندوق الكلمات، من الجلسة.' } }
- ],
- noteSrc: { en: '', ar: 'الصورة من الجلسة.' } },
+ cap: { en: 'Four people and the word box.', ar: 'أربعة أشخاص وصندوق الكلمات، من الجلسة.' } }
+ ], },
 
  { id: 'people', type: 'pics', src: 'session',
  title: { en: 'What do you have to wear?', ar: 'ماذا يجب أن تلبس؟' },
@@ -81,26 +78,23 @@ window.STUDY = [
  figs: [
  { img: 'img-s7-image10.jpg',
  cap: { en: 'Kyoko, Emre and Bethany, with what each one says.', ar: 'كيوكو وإمره وبيثاني، وما يقوله كل منهم.' } }
- ],
- noteSrc: { en: 'Everything in the lead is transcribed from the recording.', ar: 'الصورة من الجلسة. كل ما في المقدمة منقول من التسجيل.' } },
+ ], },
 
  { id: 'wanna', type: 'pics', src: 'session-t',
  title: { en: 'Wanna and hafta', ar: 'wanna وhafta' },
  lead: { en: 'In fast speech want to becomes wanna, and have to becomes hafta. I wanna buy some new clothes. What do you wanna buy? I hafta buy some new clothes. What do you hafta buy?', ar: 'في الكلام السريع تصبح want to هي wanna، وhave to هي hafta. أريد شراء ملابس جديدة. ماذا تريد أن تشتري؟ يجب أن أشتري ملابس جديدة. ماذا يجب أن تشتري؟' },
  figs: [
  { img: 'img-s7-image14.jpg',
- cap: { en: 'The two reductions with their examples, from this session.', ar: 'الاختصاران مع أمثلتهما، من الجلسة.' } }
- ],
- noteSrc: { en: '', ar: 'الصورة من الجلسة.' } },
+ cap: { en: 'The two reductions with their examples.', ar: 'الاختصاران مع أمثلتهما، من الجلسة.' } }
+ ], },
 
  { id: 'access', type: 'pics', src: 'session-t',
  title: { en: 'Things to buy', ar: 'أشياء للشراء' },
  lead: { en: 'Listen and say the words: a baseball cap, a belt, a backpack, a briefcase, a purse, shoes and socks, a bracelet and a ring, a necklace and earrings, a coat and boots, a hat, a scarf and gloves. Which of these do you have, and which do you want to buy?', ar: 'اسمع وقل الكلمات: قبعة بيسبول، وحزام، وحقيبة ظهر، وحقيبة أعمال، وحقيبة يد، وحذاء وجوارب، وسوار وخاتم، وعقد وأقراط، ومعطف وجزم، وقبعة ووشاح وقفازات. أيها تملك، وأيها تريد شراءه؟' },
  figs: [
  { img: 'img-s7-image18.jpg',
- cap: { en: 'Ten items with their labels, from this session.', ar: 'عشرة أشياء مع أسمائها، من الجلسة.' } }
- ],
- noteSrc: { en: 'The words are transcribed from the recording.', ar: 'الصورة من الجلسة. الكلمات منقولة من التسجيل.' } },
+ cap: { en: 'Ten items with their labels.', ar: 'عشرة أشياء مع أسمائها، من الجلسة.' } }
+ ], },
 
  { id: 'howmuch', type: 'grammar', src: 'session-t',
  title: { en: 'Grammar: how much is it?', ar: 'القواعد: بكم هذا؟' },
@@ -117,17 +111,15 @@ window.STUDY = [
  { en: 'Singular takes is: how much is it, how much is this bag. Plural takes are: how much are they, how much are these shoes.', ar: 'المفرد يأخذ is: how much is it، how much is this bag. والجمع يأخذ are: how much are they، how much are these shoes.' },
  { en: 'This and these are near you. That and those are away from you.', ar: 'this وthese للقريب، وthat وthose للبعيد.' },
  { en: 'A price is a statement, not a question: It is $45. They are $12.', ar: 'السعر جملة خبرية لا سؤال: It is $45، They are $12.' }
- ],
- noteSrc: { en: 'Grammar page from this session. The explanations are written for this session.', ar: 'قاعدة القواعد من الجلسة. الشرح مكتوب لهذه الجلسة.' } },
+ ], },
 
  { id: 'gpage', type: 'pics', src: 'session',
  title: { en: 'The grammar page in the reading', ar: 'قاعدة القواعد في النص' },
  lead: { en: 'The same table in the reading: how much is it and how much are they, with this, these, that and those, and the prices written in words underneath.', ar: 'الجدول نفسه في النص: how much is it وhow much are they، مع this وthese وthat وthose، والأسعار مكتوبة بالكلمات تحته.' },
  figs: [
  { img: 'img-s7-image22.jpg',
- cap: { en: 'The table and the prices, from this session.', ar: 'الجدول والأسعار، من الجلسة.' } }
- ],
- noteSrc: { en: 'Page from this session.', ar: 'من الجلسة.' } },
+ cap: { en: 'The table and the prices.', ar: 'الجدول والأسعار، من الجلسة.' } }
+ ], },
 
  { id: 'mall', type: 'pics', src: 'session',
  title: { en: 'The Dubai Mall', ar: 'دبي مول' },
@@ -135,12 +127,11 @@ window.STUDY = [
  figs: [
  { img: 'img-s7-image26.jpg',
  cap: { en: 'The Dubai Mall page: shopping, entertainment, lifestyle.', ar: 'نص دبي مول: تسوق وترفيه وأسلوب حياة.' } }
- ],
- noteSrc: { en: 'Page from this session.', ar: 'من الجلسة.' } },
+ ], },
 
  { id: 'shopper', type: 'class', src: 'auth',
  title: { en: 'In class: what kind of shopper are you?', ar: 'في الحصة: أي نوع من المتسوقين أنت؟' },
- lead: { en: 'You will do this in groups in the live session. The questions are transcribed from this session; the model answer is this session\'s.', ar: 'ستفعل هذا في مجموعات في الحصة. الأسئلة منقولة من الجلسة، والإجابة النموذجية من النص.' },
+ lead: { en: 'You will do this in groups in the live session. Read the questions now so you are ready.', ar: 'ستفعل هذا في مجموعات في الحصة. الأسئلة منقولة والإجابة النموذجية من النص.' },
  ask: [
  'Do you like to go shopping? How often do you go?',
  'What else do you do on your shopping trips? Do you go to a cafe or see a movie?',
@@ -150,9 +141,9 @@ window.STUDY = [
  'Do you ever buy things you do not need?',
  'Do you ever spend too much money?'
  ],
- tell: ['Tell the class how your shopping habits and your partner\'s are the same, and how they are different.', 'Use this session\'s model: "Josh and I both like to go shopping. We go shopping every weekend."'] },
+ tell: ['Tell the class how your shopping habits and your partner\'s are the same, and how they are different.', 'Use the model: "Josh and I both like to go shopping. We go shopping every weekend."'] },
 
- {"id": "g1", "type": "game", "title": {"en": "Warm-up game: have to, wanna, hafta and how much", "ar": "لعبة تحضير: have to و wanna و hafta و how much"}, "lead": {"en": "This session's warm-up is a quiz game that lives on another site. This card was built for this session from the grammar this session actually teaches, so nothing sends you outside. Six sentences, one right answer each.", "ar": "تحضير الجلسة لعبة كويز على موقع تاني. الكارت ده اتعمل للجلسة دي من القواعد اللي الجلسة بتعلمها فعلاً، فمفيش حاجة توديك برة. ست جمل، إجابة صح واحدة لكل جملة."}, "rules": {"en": "Six sentences. One right answer each. Your score is kept on this card, and you can play again.", "ar": "ست جمل. إجابة صح واحدة لكل جملة. درجتك محفوظة على الكارت ده، وتقدر تلعب تاني."}, "qs": [{"q": "I ___ wear a suit to work. It is the rule.", "o": ["has to", "have to", "having to", "am have to"], "a": 1, "why": {"en": "I takes have to: I have to wear a suit.", "ar": "I بتاخد have to: I have to wear a suit."}}, {"q": "She ___ wear a uniform at her school.", "o": ["have to", "haves to", "has to", "is have to"], "a": 2, "why": {"en": "She takes has to.", "ar": "She بتاخد has to."}}, {"q": "We ___ wear a uniform. We are lucky.", "o": ["do not have to", "does not have to", "are not have to", "not have to"], "a": 0, "why": {"en": "The negative of have to is do not have to.", "ar": "النفي بتاع have to هو do not have to."}}, {"q": "What do you ___ buy?", "o": ["want", "wants", "wanting", "wanna"], "a": 3, "why": {"en": "Wanna is want to in fast speech.", "ar": "wanna هي want to في الكلام السريع."}}, {"q": "I ___ go shopping this week. There is no food in the house.", "o": ["hasta", "have", "hafta", "having"], "a": 2, "why": {"en": "Hafta is have to in fast speech.", "ar": "hafta هي have to في الكلام السريع."}}, {"q": "How much ___ this scarf?", "o": ["are", "is", "do", "does"], "a": 1, "why": {"en": "One scarf takes is: how much is this scarf?", "ar": "سكارف واحد بياخد is: how much is this scarf?"}}]},
+ {"id": "g1", "type": "game", "title": {"en": "Warm-up game: have to, wanna, hafta and how much", "ar": "لعبة تحضير: have to و wanna و hafta و how much"}, "lead": {"en": "The warm-up is a quiz game that lives on another site. This card was built for this session from the grammar this session actually teaches, so nothing sends you outside. Six sentences, one right answer each.", "ar": "تحضير الجلسة لعبة كويز على موقع تاني. الكارت ده اتعمل للجلسة دي من القواعد اللي الجلسة بتعلمها فعلاً، فمفيش حاجة توديك برة. ست جمل، إجابة صح واحدة لكل جملة."}, "rules": {"en": "Six sentences. One right answer each. Your score is kept on this card, and you can play again.", "ar": "ست جمل. إجابة صح واحدة لكل جملة. درجتك محفوظة على الكارت ده، وتقدر تلعب تاني."}, "qs": [{"q": "I ___ wear a suit to work. It is the rule.", "o": ["has to", "have to", "having to", "am have to"], "a": 1, "why": {"en": "I takes have to: I have to wear a suit.", "ar": "I بتاخد have to: I have to wear a suit."}}, {"q": "She ___ wear a uniform at her school.", "o": ["have to", "haves to", "has to", "is have to"], "a": 2, "why": {"en": "She takes has to.", "ar": "She بتاخد has to."}}, {"q": "We ___ wear a uniform. We are lucky.", "o": ["do not have to", "does not have to", "are not have to", "not have to"], "a": 0, "why": {"en": "The negative of have to is do not have to.", "ar": "النفي بتاع have to هو do not have to."}}, {"q": "What do you ___ buy?", "o": ["want", "wants", "wanting", "wanna"], "a": 3, "why": {"en": "Wanna is want to in fast speech.", "ar": "wanna هي want to في الكلام السريع."}}, {"q": "I ___ go shopping this week. There is no food in the house.", "o": ["hasta", "have", "hafta", "having"], "a": 2, "why": {"en": "Hafta is have to in fast speech.", "ar": "hafta هي have to في الكلام السريع."}}, {"q": "How much ___ this scarf?", "o": ["are", "is", "do", "does"], "a": 1, "why": {"en": "One scarf takes is: how much is this scarf?", "ar": "سكارف واحد بياخد is: how much is this scarf?"}}]},
  { id: 'home', type: 'home', src: 'session',
  title: { en: 'Tasks at home', ar: 'مهام المنزل' },
  days: [
@@ -242,7 +233,7 @@ window.PRACTICE = {
 window.LISTEN = {
  title: { en: 'Listening: three people, three wardrobes', ar: 'الاستماع: ثلاثة أشخاص وثلاث خزائن' },
  lead: { en: 'Three people answer the same question: what do you wear to school or to work, and what do you like to wear? Listen once for the five questions, then listen again and read the page in the reading.', ar: 'ثلاثة أشخاص يجيبون عن السؤال نفسه: ماذا تلبس في المدرسة أو العمل، وماذا تحب أن تلبس؟ اسمع مرة للأسئلة الخمسة، ثم اسمع مرة أخرى واقرأ النص.' },
- src: { en: 'The recording and the questions are from this session. The other three recordings of this session are the three listen-for points below: the reductions, the questions, and the things to buy.', ar: 'التسجيل والأسئلة من الجلسة. والتسجيلات الثلاثة الأخرى هي نقاط الاستماع أدناه: الاختصارات، والأسئلة، وأشياء للشراء.' },
+ src: { en: 'The recording and the questions are. The other three recordings are the three listen-for points below: the reductions, the questions, and the things to buy.', ar: 'التسجيل والأسئلة والتسجيلات الثلاثة الأخرى هي نقاط الاستماع أدناه: الاختصارات، والأسئلة، وأشياء للشراء.' },
  people: { Kyoko: { en: 'Kyoko Takano, 16, high school student', ar: 'كيوكو تاكانو، 16، طالبة ثانوية' }, Emre: { en: 'Emre Yilmaz, 27, accountant', ar: 'إمره يلماز، 27، محاسب' }, Bethany: { en: 'Bethany Phillips, 32, advertising executive', ar: 'بيثاني فيليبس، 32، مديرة إعلانات' } },
  points: [
  { id: 'p1',
@@ -259,14 +250,14 @@ window.LISTEN = {
  phrase: 'I wanna buy some new clothes.',
  careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s7-media2.mp3' },
  natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s7-media2.mp3' },
- where: { en: 'The sentences are printed in the reading.', ar: 'الجمل مطبوعة في النص.' } },
+ where: { en: 'The sentences are in the reading.', ar: 'الجمل مطبوعة في النص.' } },
  { id: 'p3',
  head: { en: 'Listen for the questions', ar: 'اسمع الأسئلة' },
  body: { en: 'Six questions with have to and want to, then a short answer after each one. Listen for where the voice rises, and copy it.', ar: 'ستة أسئلة بـ have to وwant to، ثم جواب قصير بعد كل سؤال. اسمع أين يرتفع الصوت وقلّده.' },
  phrase: 'Do you have to go shopping this week?',
  careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s7-media3.mp3' },
  natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s7-media3.mp3' },
- where: { en: 'The questions are printed in the reading.', ar: 'الأسئلة مطبوعة في النص.' } },
+ where: { en: 'The questions are in the reading.', ar: 'الأسئلة مطبوعة في النص.' } },
  { id: 'p4',
  head: { en: 'Listen and say the words', ar: 'اسمع وقل الكلمات' },
  body: { en: 'Ten things to buy, one after another. Say each one with the recording, then say which you have and which you want to buy.', ar: 'عشرة أشياء للشراء، واحداً بعد الآخر. قل كل واحدة مع التسجيل، ثم قل أيها تملك وأيها تريد شراءه.' },
@@ -277,7 +268,6 @@ window.LISTEN = {
  ],
  dlg: {
  audio: 'au-s7-media1.mp3',
- note: { en: 'Three speakers: Kyoko, Emre and Bethany. The recording is printed in the reading.', ar: 'ثلاثة متحدثين: كيوكو وإمره وبيثاني. التسجيل مطبوع في النص.' },
  lines: [
  { id: 'l01', start: 0, end: 13.92, who: 'Kyoko', text: 'Well, we do not have to wear uniforms at our school, so I like to wear pants, a T-shirt, and sneakers. So yeah, I am lucky. My friend has to wear a uniform, and she hates it.',
  tip: { en: 'Kyoko is young and quick, a little pleased with herself. Stress UNIFORMS and LUCKY, then let the last sentence drop, because her friend hates it.', ar: 'كيوكو شابة وسريعة، ومعجبة بنفسها قليلاً. شدّد على UNIFORMS و LUCKY، ثم أنزل الجملة الأخيرة لأن صديقتها تكرهها.' } },
@@ -406,7 +396,7 @@ window.SHADOW = {
  { id: 's08', slow: 'l2s7-s08-slow.wav', who: 'Bethany', text: 'I usually wear a nice skirt or dressy pants with a silk blouse and a jacket.',
  tip: { en: 'A long list said in one breath; silk and jacket are the two clear beats.', ar: 'قائمة طويلة في نفس واحد، و silk و jacket نبضتان واضحتان.' } }
  ],
- src: { en: 'The recording is the wanna and hafta practice from this session.', ar: 'التسجيل هو تدريب wanna وhafta من الجلسة.' }
+ src: { en: 'The recording is the wanna and hafta practice.', ar: 'التسجيل هو تدريب wanna وhafta من الجلسة.' }
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 8 ---------- */

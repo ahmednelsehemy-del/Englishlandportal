@@ -2,9 +2,9 @@
 window.SESSION_KEY = 'l3s4';
 window.SESSION_LEVEL = 3;
 window.SESSION_N = 4;
-/* English Land, Level 3, Session 4. : Busy lives, : A night at home.
- src: "session" = from Session4-lvl3.file, "session-t" = transcribed from a picture in this session,
- "audio" = from this session's own recordings, "auth" = written for this session. */
+/* English Land, Level 3, Session 4.: Busy lives,: A night at home.
+ src: "session" = from Session4-lvl3.file, "session-t" = transcribed from a picture,
+ "audio" = from the recordings, "auth" = written for this session. */
 window.COURSE = {
  student: { name: 'Omar' },
  cefr: ['A1', 'A2', 'B1', 'B2'],
@@ -18,7 +18,7 @@ window.COURSE = {
  session: {
  n: 4,
  title: { en: 'Last night: the simple past', ar: 'امبارح بالليل: الماضي البسيط' },
- unit: { en: ': Busy lives — : A night at home', ar: 'الوحدة 10: حياة مشغولة — الدرس A: ليلة في البيت' }
+ unit: { en: 'Busy lives — A night at home', ar: 'الوحدة 10: حياة مشغولة — الدرس A: ليلة في البيت' }
  },
  sessions: [
  { n: 1, title: { en: 'Introduction', ar: 'مقدمة' }, src: 'session' },
@@ -35,7 +35,7 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 window.STUDY = [
  { id: 'warm', type: 'class', src: 'auth',
  title: { en: 'Warm-up: six questions for a partner', ar: 'التحضير: ست أسئلة لزميل' },
- lead: { en: 'A warm-up in pairs, on the language of this session: the simple past and questions with did. You ask the questions, you listen to the answers, and then you tell the class one interesting thing you found out about your partner.', ar: 'تحضير في أزواج، على لغة الجلسة دي: الماضي البسيط وأسئلة did. بتسأل الأسئلة، وتسمع الإجابات، وبعدين تقول للفصل حاجة مثيرة عرفتها عن زميلك.' },
+ lead: { en: 'A warm-up in pairs, on the simple past and questions with did. You ask the questions, you listen to the answers, and then you tell the class one interesting thing you found out about your partner.', ar: 'تحضير في أزواج، على لغة الجلسة دي: الماضي البسيط وأسئلة did. بتسأل الأسئلة، وتسمع الإجابات، وبعدين تقول للفصل حاجة مثيرة عرفتها عن زميلك.' },
  ask: ['What did you do last night?', 'Did you watch anything last night?', 'Who did you talk to yesterday?', 'Did you cook dinner last night, or did you eat out?', 'What time did you go to bed last night?', 'Did you sleep well, or did you stay up late?'],
  tell: ['Tell the class one interesting thing you found out about your partner.', 'Was any answer surprising? Why?'] },
 
@@ -44,13 +44,13 @@ window.STUDY = [
  lead: { en: 'This session starts with the homework. Nine sentences about nine places, and one word is missing in each. Read the sentence and say the missing word before you look at the picture below it.', ar: 'الجلسة بيبدأ بالواجب. تسع جمل عن تسع أماكن، وفي كل جملة كلمة ناقصة. اقرا الجملة وقول الكلمة الناقصة قبل ما تبص على الصورة تحتها.' },
  figs: [
  { img: 'img-l3s4-vocab.png',
- cap: { en: 'Vocabulary A from this session: complete these suggestions for tourists. The nine answers are filled in red on the page.', ar: 'التمرين A من الجلسة: كمل الاقتراحات دي للسياح. التسع إجابات مكتوبة بالأحمر في المهمة.' } }
+ cap: { en: 'Vocabulary A: complete these suggestions for tourists. The nine answers are filled in red on the page.', ar: 'التمرين A كمل الاقتراحات دي للسياح. التسع إجابات مكتوبة بالأحمر في المهمة.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'words', type: 'phrases', src: 'session',
  title: { en: 'Nine words for tourists', ar: 'تسع كلمات للسياح' },
- lead: { en: 'These are the nine answers from the homework page, with this session\'s own sentences.', ar: 'دي التسع إجابات من جزء الواجب، بجمل الجلسة نفسها.' },
+ lead: { en: 'These are the nine answers from the homework page, with their sentences.', ar: 'دي التسع إجابات من جزء الواجب، بجمل الجلسة نفسها.' },
  items: [
  { en: 'an island', ar: 'جزيرة', ex: 'In South Korea, visit an island.' },
  { en: 'a ferry', ar: 'معدية', ex: 'In New York, take pictures from a ferry.' },
@@ -65,12 +65,12 @@ window.STUDY = [
 
  { id: 'agree', type: 'class', src: 'session',
  title: { en: 'Review: agree on', ar: 'مراجعة: agree on' },
- lead: { en: 'Group work from this session. One person says an idea, the next person answers, and the group has to agree on one answer for each line. Agree on means you all say yes to the same thing.', ar: 'شغل جماعي من الجلسة. واحد بيقول فكرة، والتاني بيرد، والمجموعة لازم تتفق على إجابة واحدة لكل سطر. agree on يعني كلكم موافقين على نفس الحاجة.' },
+ lead: { en: 'Group work. One person says an idea, the next person answers, and the group has to agree on one answer for each line. Agree on means you all say yes to the same thing.', ar: 'شغل جماعي واحد بيقول فكرة، والتاني بيرد، والمجموعة لازم تتفق على إجابة واحدة لكل سطر. agree on يعني كلكم موافقين على نفس الحاجة.' },
  ask: ['Can you agree on three countries you all want to go to?', 'Can you agree on three tourist attractions you want to see?', 'Can you agree on three types of food you all want to try?', 'Can you agree on two languages you need when you travel abroad?', 'Can you agree on three really good souvenirs to buy?', 'Can you agree on the three best places to visit in your country?'],
  tell: ['Say the answer in a full sentence: We all want to go to Egypt.', 'Which line was the hardest to agree on?'] },
 
  { id: 'clip1', type: 'clip', src: 'audio',
- title: { en: 'The recording from this session: what did you do last night?', ar: 'التسجيل: عملت إيه امبارح بالليل؟' },
+ title: { en: 'The recording: what did you do last night?', ar: 'التسجيل: عملت إيه امبارح بالليل؟' },
  lead: { en: 'The recording. Six people answer one question: what did you do last night? Two of them had a good night and one of them did not. Every verb in their answers is in the simple past.', ar: 'التسجيل نفسه ل. ست أشخاص بيجاوبوا على سؤال واحد: عملت إيه امبارح بالليل؟ اتنين منهم كانت ليلتهم حلوة وواحد لأ. كل فعل في إجاباتهم في الماضي البسيط.' },
  audio: 'l3s4-a1.mp3',
  lines: [
@@ -85,7 +85,7 @@ window.STUDY = [
 
  { id: 'grammar', type: 'grammar', src: 'session-t',
  title: { en: 'Grammar: simple past statements with regular verbs', ar: 'القواعد: الماضي البسيط مع الأفعال المنتظمة' },
- lead: { en: 'This is the grammar box from of this session. Two things to learn: the past of a regular verb is verb + -ed, and the negative is didn\'t + the verb with no ending. The box also shows how the spelling changes: play becomes played, study becomes studied, chat becomes chatted.', ar: 'ده صندوق القواعد من النص. حاجتين تتعلمهم: ماضي الفعل المنتظم هو الفعل + ed، والنفي هو didn\'t + الفعل من غير نهاية. والصندوق بيوضح كمان تغير النصة: play تبقى played، و study تبقى studied، و chat تبقى chatted.' },
+ lead: { en: 'This is the grammar box from. Two things to learn: the past of a regular verb is verb + -ed, and the negative is didn\'t + the verb with no ending. The box also shows how the spelling changes: play becomes played, study becomes studied, chat becomes chatted.', ar: 'ده صندوق القواعد من النص. حاجتين تتعلمهم: ماضي الفعل المنتظم هو الفعل + ed، والنفي هو didn\'t + الفعل من غير نهاية. والصندوق بيوضح كمان تغير الكتابة: play تبقى played، و study تبقى studied، و chat تبقى chatted.' },
  rows: [
  { q: 'I played a video game.',
  a: { en: 'Regular verb + -ed: play → played.', ar: 'فعل منتظم + ed: play تبقى played.' } },
@@ -104,12 +104,11 @@ window.STUDY = [
  ],
  rules: [
  { en: 'Regular past: verb + -ed. play → played, watch → watched, listen → listened.', ar: 'الماضي المنتظم: الفعل + ed. play ← played و watch ← watched و listen ← listened.' },
- { en: 'Spelling: chat → chatted, study → studied, invite → invited, try → tried.', ar: 'النصة: chat ← chatted و study ← studied و invite ← invited و try ← tried.' },
+ { en: 'Spelling: chat → chatted, study → studied, invite → invited, try → tried.', ar: 'الكتابة: chat ← chatted و study ← studied و invite ← invited و try ← tried.' },
  { en: 'Negative: didn\'t + the verb. The verb stays the same: didn\'t watch, didn\'t play, didn\'t like.', ar: 'النفي: didn\'t + الفعل. والفعل يفضل زي ما هو: didn\'t watch و didn\'t play و didn\'t like.' },
  { en: 'didn\'t = did not. The same form for I, you, he, she, we and they.', ar: 'didn\'t = did not. ونفس الشكل مع I و you و he و she و we و they.' },
  { en: 'The -ed ending has three sounds: /t/ in watched, /d/ in played, /ɪd/ in chatted. The next card is that sound.', ar: 'نهاية ed ليها تلات أصوات: /t/ في watched و /d/ في played و /ɪd/ في chatted. والكارت اللي بعده عن الصوت ده.' }
- ],
- noteSrc: { en: 'The sentences and the spelling examples are the grammar box\'s own. The explanations are written for this session.', ar: 'الجمل وأمثلة النصة من صندوق القواعد نفسه. والشرح مكتوب للجلسة دي.' } },
+ ], },
 
  { id: 'clip2', type: 'clip', src: 'audio',
  title: { en: 'Speaking naturally: the -ed endings', ar: 'الكلام الطبيعي: نهايات ed' },
@@ -123,7 +122,7 @@ window.STUDY = [
 
  { id: 'talk', type: 'class', src: 'session',
  title: { en: 'Talk about it: questions with did', ar: 'اتكلم: أسئلة بـ did' },
- lead: { en: 'Eleven questions from this session, all in the simple past. Answer each one with a full sentence, then ask your partner. The question uses did + the verb, and the answer uses the past form.', ar: 'إحداشر سؤال من الجلسة، كلهم في الماضي البسيط. جاوب كل واحد بجملة كاملة، وبعدين اسأل زميلك. السؤال بيستخدم did + الفعل، والإجابة بتستخدم صيغة الماضي.' },
+ lead: { en: 'Eleven questions, all in the simple past. Answer each one with a full sentence, then ask your partner. The question uses did + the verb, and the answer uses the past form.', ar: 'إحداشر سؤال كلهم في الماضي البسيط. جاوب كل واحد بجملة كاملة، وبعدين اسأل زميلك. السؤال بيستخدم did + الفعل، والإجابة بتستخدم صيغة الماضي.' },
  ask: ['Who cooked last night\'s dinner for you?', 'Did you like the last movie you saw?', 'Did you walk here today?', 'What did you last thank someone for?', 'When was the last time you shopped? Where did you shop?', 'Did you exercise yesterday? For how long did you exercise?', 'What interesting topic did you talk about recently?', 'Which games or sports did you play this month?', 'When you travelled to another city, where did you stay?'],
  tell: ['Answer with the past, not the present: I cooked, I liked, I walked.', 'Then ask your partner the same question.'] },
 
@@ -136,8 +135,8 @@ window.STUDY = [
  "ar": "لعبة: /t/ أم /d/ أم /ɪd/"
  },
  "lead": {
- "en": "This session spends a page on the three sounds of -ed, and the session has the recording for it. Here are this session's own verbs, and you choose the sound each ending makes.",
- "ar": "الجلسة بيدّي جزء كامل لثلاث أصوات النهاية ed، والجلسة فيها التسجيل بتاعها. دي أفعال الجلسة نفسهاا، وانت تختار صوت كل نهاية."
+ "en": "Three sounds of -ed. Here are the verbs, and you choose the sound each ending makes.",
+ "ar": "الجلسة بيدّي جزء كامل لثلاث أصوات النهاية ed، والجلسة فيها التسجيل بتاعها. دي أفعال الجلسة نفسها، وانت تختار صوت كل نهاية."
  },
  "rules": {
  "en": "Choose the sound for each past verb, then check. One point for each right answer.",
@@ -281,11 +280,11 @@ window.STUDY = [
  "type": "roleplay",
  "src": "session",
  "title": {
- "en": "Role-play: this session's six warm-up questions",
+ "en": "Role-play: the six warm-up questions",
  "ar": "تمثيل: أسئلة الإحماء الستة من الجلسة"
  },
  "lead": {
- "en": "This session starts this session with six questions to discuss in pairs. Done here, one of you asks and answers, then swap, and the card scores it.",
+ "en": "Six questions to discuss in pairs. Here, one of you asks and answers, then swap, and the card scores it.",
  "ar": "الجلسة بيبدأ الجلسة بستة أسئلة للنقاش في أزواج. بتتعمل هنا: واحد يسأل ويجاوب، وبعدين اتبادلوا، والكارت بيحسب."
  },
  "rules": {
@@ -347,8 +346,8 @@ window.STUDY = [
  { en: 'Shadowing: listen and speak with the recording on this page.', ar: 'التقليد الصوتي: اسمع واتكلم مع التسجيل مع التسجيل ده.' }
  ] },
  { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
- { en: "Shadowing: every line in this session's Shadowing stage, slow first and then natural, until all of them are done.", ar: "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم." },
- { en: "Grammar: write five sentences in the simple past about your last weekend, then check them in this session's grammar part.", ar: "قواعد: اكتب خمس جمل في الماضي البسيط عن آخر ويكند، وبعدين راجعهم في جزء القواعد بتاع الجلسة دي." }
+ { en: "Shadowing: every line in the Shadowing stage, slow first and then natural, until all of them are done.", ar: "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم." },
+ { en: "Grammar: write five sentences in the simple past about your last weekend, then check them in the grammar part.", ar: "قواعد: اكتب خمس جمل في الماضي البسيط عن آخر ويكند، وبعدين راجعهم في جزء القواعد بتاع الجلسة دي." }
  ] }
  ] }
 ];
@@ -420,7 +419,7 @@ window.PRACTICE = {
 /* A conversation written for the platform. The recording. */
 window.LISTEN = {
  title: { en: 'Listening: a very long night', ar: 'الاستماع: ليلة طويلة قوي' },
- lead: { en: 'A new conversation, written for this session: two colleagues at work in the morning, one of them did too much last night and the other one did nothing. It is not this session\'s recording; that one is in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: زميلين في الشغل الصبح، واحد عمل حاجات كتير قوي امبارح بالليل والتاني ما عملش حاجة. وهي مش التسجيل؛ التسجيل في المحاضرة.' },
+ lead: { en: 'A new conversation: two colleagues at work in the morning, one of them did too much last night and the other one did nothing.', ar: 'محادثة جديدة مكتوبة للجلسة دي: زميلين في الشغل الصبح، واحد عمل حاجات كتير قوي امبارح بالليل والتاني ما عملش حاجة. وهي مش التسجيل؛ التسجيل في المحاضرة.' },
  src: { en: 'Written for this session, using the simple past, didn\'t and the -ed endings from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم الماضي البسيط و didn\'t ونهايات ed من المحاضرة.' },
  people: { Dina: { en: 'Dina', ar: 'دينا' }, Bassem: { en: 'Bassem', ar: 'باسم' } },
  points: [
@@ -592,7 +591,7 @@ window.SPEAKING = {
 };
 
 /* ---------- 7. SHADOWING ---------- */
-/* Every line is a sentence from this session's recording, in the order it is spoken. */
+/* Every line is a sentence from the recording, in the order it is spoken. */
 window.SHADOW = {
  minTakes: 1,
  audio: 'l3s4-listen.mp3',

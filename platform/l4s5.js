@@ -2,10 +2,10 @@
 window.SESSION_KEY = 'l4s5';
 window.SESSION_LEVEL = 4;
 window.SESSION_N = 5;
-/* English Land, Level 4, Session 5. : Health. : healthy living, and : unhealthy
+/* English Land, Level 4, Session 5.: Health.: healthy living, and: unhealthy
  habits and aches and pains.
- src: "session" = from Session5-lvl4.file, "session-t" = transcribed from a picture in this session,
- "audio" = from this session's own recordings, "auth" = written for this session. */
+ src: "session" = from Session5-lvl4.file, "session-t" = transcribed from a picture,
+ "audio" = from the recordings, "auth" = written for this session. */
 window.COURSE = {
  student: { name: 'Omar' },
  cefr: ['A1', 'A2', 'B1', 'B2'],
@@ -19,7 +19,7 @@ window.COURSE = {
  session: {
  n: 5,
  title: { en: 'Healthy living, and unhealthy habits', ar: 'حياة صحية، وعادات مش صحية' },
- unit: { en: ': Health — : healthy living, : unhealthy habits', ar: 'الوحدة 3: الصحة — الدرس A: حياة صحية، والدرس B: عادات مش صحية' }
+ unit: { en: 'Health — healthy living and unhealthy habits', ar: 'الوحدة 3: الصحة — الدرس A: حياة صحية، والدرس B: عادات مش صحية' }
  },
  sessions: [
  { n: 1, title: { en: 'Making friends: getting to know you', ar: 'نتعرف على بعض' }, src: 'session' },
@@ -42,12 +42,12 @@ window.STUDY = [
 
  { id: 'pics1', type: 'pics', src: 'session-t',
  title: { en: 'Before you begin: how do you stay healthy?', ar: 'قبل ما تبدأ: إنت بتحافظ على صحتك إزاي؟' },
- lead: { en: 'This session\'s opening page for. Six pictures and six things people do to stay healthy. Match each picture to the thing it shows, then answer for yourself: which of these do you do, and what else can you do?', ar: 'بداية الجلسة في الجلسة. ست صور وست حاجات بيعملها الناس عشان يفضلوا أصحاء. وصّل كل صورة بالحاجة اللي بتوريها، وبعدها جاوب عن نفسك: أنهي واحدة منهم بتعملها، وإيه تاني تقدر تعمله؟' },
+ lead: { en: 'The opening page for. Six pictures and six things people do to stay healthy. Match each picture to the thing it shows, then answer for yourself: which of these do you do, and what else can you do?', ar: 'بداية الجلسة في الجلسة. ست صور وست حاجات بيعملها الناس عشان يفضلوا أصحاء. وصّل كل صورة بالحاجة اللي بتوريها، وبعدها جاوب عن نفسك: أنهي واحدة منهم بتعملها، وإيه تاني تقدر تعمله؟' },
  figs: [
  { img: 'img-l4s5-stayhealthy.png',
- cap: { en: 'The pictures are eating a salad, lifting weights, playing basketball, stretching, sleeping, and getting a checkup. The six things are Eat plenty of fruits and vegetables. / Go to the gym and work out. / Play sports. / Take regular breaks to cope with stress. / Sleep at least seven hours a night. / Get a checkup once a year.', ar: 'من الجلسة: الصور هي أكل سلطة، ورفع أثقال، ولعب باسكت، وتمدد، ونوم، وكشف عند الدكتور. والست حاجات هي Eat plenty of fruits and vegetables. و Go to the gym and work out. و Play sports. و Take regular breaks to cope with stress. و Sleep at least seven hours a night. و Get a checkup once a year.' } }
+ cap: { en: 'The pictures are eating a salad, lifting weights, playing basketball, stretching, sleeping, and getting a checkup. The six things are Eat plenty of fruits and vegetables. / Go to the gym and work out. / Play sports. / Take regular breaks to cope with stress. / Sleep at least seven hours a night. / Get a checkup once a year.', ar: 'الصور هي أكل سلطة، ورفع أثقال، ولعب باسكت، وتمدد، ونوم، وكشف عند الدكتور. والست حاجات هي Eat plenty of fruits and vegetables. و Go to the gym and work out. و Play sports. و Take regular breaks to cope with stress. و Sleep at least seven hours a night. و Get a checkup once a year.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'clip1', type: 'clip', src: 'audio',
  title: { en: 'The recording: six people on the street', ar: 'التسجيل: ست أشخاص في الشارع' },
@@ -104,12 +104,11 @@ window.STUDY = [
  { en: 'Frequency words: always, often, sometimes, hardly ever, never, every other day, once in a while.', ar: 'كلمات التكرار: always و often و sometimes و hardly ever و never و every other day و once in a while.' },
  { en: 'cut down on something = do less of it. give up something = stop it completely.', ar: 'cut down on يعني أقلل منه. و give up يعني أبطل خالص.' },
  { en: 'Health problems with if and when: if I get a bad cold, I drink hot vinegar with honey.', ar: 'المشاكل الصحية بـ if و when: if I get a bad cold, I drink hot vinegar with honey.' }
- ],
- noteSrc: { en: 'The sentences are this session\'s and the recordings\' own, pages 21 to 25. The explanations are written for this session.', ar: 'الجمل من الجلسة والتسجيلات، صفحات 21 لـ 25. والشرح مكتوب للجلسة دي.' } },
+ ], },
 
  { id: 'clip3', type: 'clip', src: 'audio',
  title: { en: 'The recording: aches and pains, listen and repeat', ar: 'التسجيل: الأوجاع والآلام، اسمع وكرر' },
- lead: { en: 'The recording. Eight health problems, each one in a sentence. Listen and repeat: this is the vocabulary of the doctor\'s waiting room, and the pronunciation matters more than the spelling.', ar: 'التسجيل نفسه. تمان مشاكل صحية، كل واحدة في جملة. اسمع وكرر: دي كلمات غرفة انتظار الدكتور، والنطق أهم من النصة.' },
+ lead: { en: 'The recording. Eight health problems, each one in a sentence. Listen and repeat: this is the vocabulary of the doctor\'s waiting room, and the pronunciation matters more than the spelling.', ar: 'التسجيل نفسه. تمان مشاكل صحية، كل واحدة في جملة. اسمع وكرر: دي كلمات غرفة انتظار الدكتور، والنطق أهم من الكتابة.' },
  audio: 'l4s5-a3.mp3',
  lines: [
  { en: 'I have a fever. I think I\'m getting the flu.', ar: 'عندي سخونية. أظن جالي أنفلونزا.' },
@@ -143,7 +142,7 @@ window.STUDY = [
  ask: ['Who do you think has a healthy lifestyle, and why?', 'Which habits in the interviews are unhealthy?', 'Are you doing anything to stay healthy?', 'What is one habit you want to cut down on?'],
  tell: ['Say one thing you do that is healthy and one you want to change.', 'Then ask your partner: are you doing anything to stay healthy?'] },
 
- {"id": "g1", "type": "game", "title": {"en": "Game: things in common", "ar": "لعبة: حاجات مشتركة"}, "lead": {"en": "This session opens with a quiz game called Things in common. It is played here now, with the same sentences. Each sentence is said to you, and you choose the answer that agrees.", "ar": "الجلسة بيبدأ بلعبة اسمها Things in common. بتتلعب هنا دلوقتي بنفس الجمل. كل جملة بتتقالك، واختار الإجابة اللي توافق عليها."}, "rules": {"en": "Seven sentences. One right answer each. One point for each right answer, and you can play again.", "ar": "سبع جمل. إجابة صح واحدة لكل جملة. نقطة لكل إجابة صح، وتقدر تلعب تاني."}, "qs": [{"q": "I like vegetables.", "o": ["I do too.", "I am too.", "I don't either."], "a": 0, "why": {"en": "A verb in the simple present takes do: I do too, or So do I.", "ar": "الفعل في المضارع البسيط بياخد do: I do too أو So do I."}}, {"q": "I am a student.", "o": ["I do too.", "I am too.", "I don't either."], "a": 1, "why": {"en": "am goes with am: I am too, or So am I.", "ar": "am بترد عليها am: I am too أو So am I."}}, {"q": "I can draw beautiful pictures.", "o": ["I am too.", "I do too.", "I can too."], "a": 2, "why": {"en": "can goes with can: I can too, or So can I.", "ar": "can بترد عليها can: I can too أو So can I."}}, {"q": "I don't eat meat.", "o": ["I can too.", "I don't either.", "I do too."], "a": 1, "why": {"en": "A negative takes either: I don't either, or Neither do I.", "ar": "النفي بياخد either: I don't either أو Neither do I."}}, {"q": "I can't sleep at night.", "o": ["I can too.", "I don't either.", "I can't either."], "a": 2, "why": {"en": "can't goes with can't: I can't either, or Neither can I.", "ar": "can't بترد عليها can't: I can't either أو Neither can I."}}, {"q": "I'm not athletic.", "o": ["I'm not either.", "I don't either.", "I can't either."], "a": 0, "why": {"en": "A negative with be takes be: I'm not either, or Neither am I.", "ar": "النفي بـ be بياخد be: I'm not either أو Neither am I."}}, {"q": "I work a lot.", "o": ["I'm not either.", "I do too.", "I can too."], "a": 1, "why": {"en": "work is a verb in the simple present, so: I do too.", "ar": "work فعل في المضارع البسيط، فالإجابة I do too."}}]},
+ {"id": "g1", "type": "game", "title": {"en": "Game: things in common", "ar": "لعبة: حاجات مشتركة"}, "lead": {"en": "This session opens with a quiz game called Things in common. It is now, with the same sentences. Each sentence is said to you, and you choose the answer that agrees.", "ar": "الجلسة بيبدأ بلعبة اسمها Things in common. بتتلعب هنا دلوقتي بنفس الجمل. كل جملة بتتقالك، واختار الإجابة اللي توافق عليها."}, "rules": {"en": "Seven sentences. One right answer each. One point for each right answer, and you can play again.", "ar": "سبع جمل. إجابة صح واحدة لكل جملة. نقطة لكل إجابة صح، وتقدر تلعب تاني."}, "qs": [{"q": "I like vegetables.", "o": ["I do too.", "I am too.", "I don't either."], "a": 0, "why": {"en": "A verb in the simple present takes do: I do too, or So do I.", "ar": "الفعل في المضارع البسيط بياخد do: I do too أو So do I."}}, {"q": "I am a student.", "o": ["I do too.", "I am too.", "I don't either."], "a": 1, "why": {"en": "am goes with am: I am too, or So am I.", "ar": "am بترد عليها am: I am too أو So am I."}}, {"q": "I can draw beautiful pictures.", "o": ["I am too.", "I do too.", "I can too."], "a": 2, "why": {"en": "can goes with can: I can too, or So can I.", "ar": "can بترد عليها can: I can too أو So can I."}}, {"q": "I don't eat meat.", "o": ["I can too.", "I don't either.", "I do too."], "a": 1, "why": {"en": "A negative takes either: I don't either, or Neither do I.", "ar": "النفي بياخد either: I don't either أو Neither do I."}}, {"q": "I can't sleep at night.", "o": ["I can too.", "I don't either.", "I can't either."], "a": 2, "why": {"en": "can't goes with can't: I can't either, or Neither can I.", "ar": "can't بترد عليها can't: I can't either أو Neither can I."}}, {"q": "I'm not athletic.", "o": ["I'm not either.", "I don't either.", "I can't either."], "a": 0, "why": {"en": "A negative with be takes be: I'm not either, or Neither am I.", "ar": "النفي بـ be بياخد be: I'm not either أو Neither am I."}}, {"q": "I work a lot.", "o": ["I'm not either.", "I do too.", "I can too."], "a": 1, "why": {"en": "work is a verb in the simple present, so: I do too.", "ar": "work فعل في المضارع البسيط، فالإجابة I do too."}}]},
  { id: 'home', type: 'home', src: 'session',
  title: { en: 'Tasks at home', ar: 'مهام المنزل' },
  days: [
@@ -182,7 +181,7 @@ window.PRACTICE = {
  'every other day is a habit, so the simple present.', 'every other day عادة، فمضارع بسيط.'),
  mc('g6', 'simple or continuous', 'I ___ any exercise at all right now.', ["'m not getting", "don't get", "not getting"], 0,
  'right now, and the negative of the continuous.', 'دلوقتي، ونفي المستمر.'),
- mc('g7', 'frequency', 'We go swimming ___ : Monday, Wednesday, Friday.', ['every other day', 'once in a while', 'hardly ever'], 0,
+ mc('g7', 'frequency', 'We go swimming ___: Monday, Wednesday, Friday.', ['every other day', 'once in a while', 'hardly ever'], 0,
  'every other day is one day yes, one day no.', 'every other day يعني يوم ويوم.'),
  mc('g8', 'frequency', '___ we go hiking, maybe twice a year.', ['Once in a while', 'Always', 'Every day'], 0,
  'once in a while means sometimes, not often.', 'once in a while يعني من وقت للتاني.'),
@@ -225,7 +224,7 @@ window.PRACTICE = {
 /* ---------- 3. LISTENING: a new conversation, same target language ---------- */
 window.LISTEN = {
  title: { en: 'Listening: two colleagues at lunch', ar: 'الاستماع: زميلين على الغدا' },
- lead: { en: 'A new conversation, written for this session: two colleagues eat lunch together and find out how healthy each of them really is. It is not this session\'s recording; those are in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: زميلين بياكلوا الغدا مع بعض وعرفوا كل واحد فيهم صحي قد إيه بجد. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
+ lead: { en: 'A new conversation: two colleagues eat lunch together and find out how healthy each of them really is.', ar: 'محادثة جديدة مكتوبة للجلسة دي: زميلين بياكلوا الغدا مع بعض وعرفوا كل واحد فيهم صحي قد إيه بجد. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
  src: { en: 'Written for this session, using the simple present for habits, the present continuous for these days, and the frequency words from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم المضارع البسيط للعادات، والمستمر للأيام دي، وكلمات التكرار من المحاضرة.' },
  people: { Dina: { en: 'Dina', ar: 'دينا' }, Sherif: { en: 'Sherif', ar: 'شريف' } },
  points: [
@@ -421,7 +420,7 @@ window.SHADOW = {
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 6 ---------- */
-/* Session 6 continues : the health problems with if and when, and the comment questions with
+/* Session 6 continues: the health problems with if and when, and the comment questions with
  Really? and Oh!. The words here are the ones this unit has used so far; the check is its grammar. */
 window.PREP = {
  next: 6,
@@ -441,7 +440,7 @@ window.PREP = {
  why: { en: 'doing is the -ing form, so the question takes be.', ar: 'doing فعل بـ ing، فالسؤال بياخد be.' } },
  { id: 'q2', q: '"What ___ you do to stay in shape?"', o: ['do', 'are', 'does', 'is'], a: 0,
  why: { en: 'do is the plain verb, so the question takes do.', ar: 'do فعل أساسي، فالسؤال بياخد do.' } },
- { id: 'q3', q: 'We go swimming ___ : Monday, Wednesday, Friday.', o: ['every other day', 'once in a while', 'hardly ever'], a: 0,
+ { id: 'q3', q: 'We go swimming ___: Monday, Wednesday, Friday.', o: ['every other day', 'once in a while', 'hardly ever'], a: 0,
  why: { en: 'every other day is one day yes, one day no.', ar: 'every other day يعني يوم ويوم.' } },
  { id: 'q4', q: 'You stop something completely. You ___ it.', o: ['give it up', 'cut down on it', 'take it up'], a: 0,
  why: { en: 'give up = stop completely.', ar: 'give up يعني أبطل خالص.' } }

@@ -22,7 +22,7 @@ window.STUDY = [
  { k: { en: 'This session', ar: 'هذه الجلسة' }, v: { en: 'The course, the first month, and how to introduce yourself', ar: 'الكورس، وأول شهر، وكيف تعرّف بنفسك' } },
  { k: { en: 'The words', ar: 'الكلمات' }, v: { en: 'The verb to be, the numbers one to ten, and the words you use to talk about yourself', ar: 'فعل to be، والأرقام من واحد إلى عشرة، والكلمات التي تستخدمها عن نفسك' } },
  { k: { en: 'To finish', ar: 'لتنهي' }, v: { en: 'Do every part in order. Say every English sentence out loud.', ar: 'أنجز كل جزء بالترتيب. قُل كل جملة إنجليزية بصوت عالٍ.' } },
- { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, preparation, then the story', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم النصة، ثم التحدث، ثم التقليد، ثم التحضير، ثم القصة' } }
+ { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, preparation, then the story', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم الكتابة، ثم التحدث، ثم التقليد، ثم التحضير، ثم القصة' } }
  ],
  rulesTitle: { en: 'Three things to remember', ar: 'ثلاثة أشياء تذكّرها' },
  rules: [
@@ -60,7 +60,7 @@ window.STUDY = [
 
  { id: 'intro10', type: 'phrases', src: 'session',
  title: { en: 'Introduce yourself in ten sentences', ar: 'عرّف بنفسك في عشر جمل' },
- lead: { en: 'This is the task from the session. Fill the blanks with your own information, say all ten sentences out loud, then write them in the writing part.', ar: 'هذا هو التدريب الموجود في ملف الجلسة. املأ الفراغات بمعلوماتك، قُل الجمل العشر بصوت عالٍ، ثم اكتبها في جزء النصة.' },
+ lead: { en: 'Fill the blanks with your own information, say all ten sentences out loud, then write them in the writing part.', ar: 'هذا هو التدريب الموجود في الجلسة. املأ الفراغات بمعلوماتك، قُل الجمل العشر بصوت عالٍ، ثم اكتبها في جزء الكتابة.' },
  items: [
  { en: 'My name is …', ar: 'اسمي … (اكتب اسمك)' },
  { en: 'I am … years old.', ar: 'عمري … سنة. (اكتب عمرك بالأرقام الإنجليزية)' },
@@ -83,7 +83,7 @@ window.STUDY = [
  "ar": "لعبة: الفيلم من الإيموجي"
  },
  "lead": {
- "en": "This session's opening game, played here. This session plays it from a video: you see emoji, and you say the film. Here the emoji are on the card and you choose the film.",
+ "en": "The opening game. This session plays it from a video: you see emoji, and you say the film. Here the emoji are on the card and you choose the film.",
  "ar": "لعبة بداية الجلسة، بتتلعب هنا. الجلسة بيلعبها من فيديو: تشوف إيموجي وتقول الفيلم. هنا الإيموجي على الكارت وانت تختار الفيلم."
  },
  "rules": {
@@ -186,8 +186,8 @@ window.STUDY = [
  "ar": "تمثيل: اسأل زميلك، وبعدين احكي للفصل"
  },
  "lead": {
- "en": "This session's pairs part, done here. Ask the questions on the card, answer your partner's, then tell the class one sentence about your partner. The questions are this session's own.",
- "ar": "جزء العمل في أزواج من الجلسة، بيتعمل هنا. اسأل الأسئلة اللي على الكارت، وجاوب أسئلة زميلك، وبعدين قول للفصل جملة واحدة عن زميلك. الأسئلة أسئلة الجلسة نفسها."
+ "en": "The pairs part. Ask the questions on the card, answer your partner's, then tell the class one sentence about your partner. The questions are the.",
+ "ar": "جزء العمل في أزواج بيتعمل هنا. اسأل الأسئلة اللي على الكارت، وجاوب أسئلة زميلك، وبعدين قول للفصل جملة واحدة عن زميلك. الأسئلة أسئلة الجلسة نفسها."
  },
  "rules": {
  "en": "English only. The teacher does it first with one student as a model. Ask every question in your list, then swap roles. Tick each step when you have done it.",
@@ -244,8 +244,8 @@ window.STUDY = [
  title: { en: 'What you will do today', ar: 'ما ستفعله اليوم' },
  facts: [
  { k: { en: '1 and 2', ar: '1 و2' }, v: { en: 'Grammar and words: am, is, are, and the greetings', ar: 'القواعد والكلمات: am وis وare، والتحيات' } },
- { k: { en: '3', ar: '3' }, v: { en: 'Listening: two short conversations from this session\'s own recording', ar: 'الاستماع: محادثتان قصيرتان من التسجيل نفسه' } },
- { k: { en: '4 and 5', ar: '4 و5' }, v: { en: 'Reading and writing: a girl introduces herself, then you write your ten sentences about yourself', ar: 'القراءة والنصة: بنت تعرّف بنفسها، ثم تكتب جملك العشر عن نفسك' } },
+ { k: { en: '3', ar: '3' }, v: { en: 'Listening: two short conversations from the recording', ar: 'الاستماع: محادثتان قصيرتان من التسجيل نفسه' } },
+ { k: { en: '4 and 5', ar: '4 و5' }, v: { en: 'Reading and writing: a girl introduces herself, then you write your ten sentences about yourself', ar: 'القراءة والكتابة: بنت تعرّف بنفسها، ثم تكتب جملك العشر عن نفسك' } },
  { k: { en: '6 and 7', ar: '6 و7' }, v: { en: 'Speaking and shadowing: say your own sentences, then copy the recording', ar: 'التحدث والتقليد: قل جملك، ثم قلّد التسجيل' } },
  { k: { en: '8', ar: '8' }, v: { en: 'Preparation, then the story', ar: 'التحضير، ثم القصة' } }
  ],
@@ -373,7 +373,7 @@ window.LISTEN = {
  ]
 };
 
-/* ---------- 4. READING: a short text in this session's shape ---------- */
+/* ---------- 4. READING: a short text in the shape ---------- */
 window.READING = {
  pass: 0.6,
  title: { en: 'All about Khalida', ar: 'كل شيء عن خالدة' },
@@ -540,7 +540,7 @@ window.PREP = {
  ],
  readQ: { q: 'Where is Karim from?', o: ['Tanta', 'Cairo', 'Alexandria', 'Giza'], a: 0,
  why: { en: 'He says "I am from Tanta."', ar: 'يقول "I am from Tanta."' } },
- task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء النصة.' }
+ task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة.' }
 };
 
 /* ---------- 9. STORY: part one of the seven, one part for this session ---------- */

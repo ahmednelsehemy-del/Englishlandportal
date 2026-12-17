@@ -4,8 +4,8 @@ window.SESSION_KEY = 'l2s4';
 window.SESSION_LEVEL = 2;
 window.SESSION_N = 4;
 /* English Land, Level 2, Session 4. Content module.
- src: "session" = from Level2 - Session4.file, "session-t" = transcribed from a picture in this session,
- "auth" = written for this session, not in this session. */
+ src: "session" = from Level2 - Session4.file, "session-t" = transcribed from a picture,
+ "auth" = written for this session, not. */
 window.COURSE = {
  student: { name: 'Omar' },
  cefr: ['A1', 'A2', 'B1', 'B2'],
@@ -19,7 +19,7 @@ window.COURSE = {
  session: {
  n: 4,
  title: { en: 'Neighborhoods: nice places', ar: 'الأحياء: أماكن جميلة' },
- unit: { en: ': Nice places', ar: 'الوحدة 6، الدرس A: أماكن جميلة' }
+ unit: { en: 'Nice places', ar: 'الوحدة 6، الدرس A: أماكن جميلة' }
  },
  sessions: [
  { n: 1, title: { en: 'Free time: going out', ar: 'وقت الفراغ: الخروج' }, src: 'session' },
@@ -49,9 +49,9 @@ window.STUDY = [
  lead: { en: 'What places can you see in the pictures? Do you have any of them in your city?', ar: 'ما الأماكن التي تراها في الصور؟ هل يوجد أي منها في مدينتك؟' },
  figs: [
  { img: 'img-s4-image6.jpg',
- cap: { en: 'Four places from this session: a mall, a stadium, a museum and a park.', ar: 'أربعة أماكن من الجلسة: مول، استاد، متحف، وحديقة.' } }
+ cap: { en: 'Four places: a mall, a stadium, a museum and a park.', ar: 'أربعة أماكن مول، استاد، متحف، وحديقة.' } }
  ],
- note: { en: 'Pictures from this session.', ar: 'الصور من الجلسة.' } },
+ note: { en: 'Pictures.', ar: 'الصور من الجلسة.' } },
 
  { id: 'parkview', type: 'pics', src: 'session',
  title: { en: 'Look at Parkview', ar: 'انظر إلى باركفيو' },
@@ -60,14 +60,14 @@ window.STUDY = [
  { img: 'img-s4-image7.jpg',
  cap: { en: 'Parkview, the neighborhood three people talk about in the listening.', ar: 'باركفيو، الحيّ الذي يتحدث عنه ثلاثة أشخاص في الاستماع.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'planner', type: 'pics', src: 'session',
  title: { en: 'A week in the planner', ar: 'أسبوع في المفكرة' },
  lead: { en: 'Read the weekly planner and the eight sentences. Are they true or false? This session gives the answers F, T, F, F, F, T, T. In class you correct the false ones.', ar: 'اقرأ مفكرة الأسبوع والجمل الثماني. هل هي صحيحة أم خاطئة؟ إجابات الجلسة F ثم T ثم F ثم F ثم F ثم T ثم T. في الحصة تصحح الجمل الخاطئة.' },
  figs: [
  { img: 'img-s4-image4.jpg',
- cap: { en: 'The weekly planner and the true or false sentences, from this session.', ar: 'مفكرة الأسبوع وجمل الصواب والخطأ، من الجلسة.' } }
+ cap: { en: 'The weekly planner and the true or false sentences.', ar: 'مفكرة الأسبوع وجمل الصواب والخطأ، من الجلسة.' } }
  ] },
 
  { id: 'grammar', type: 'grammar', src: 'session-t',
@@ -87,15 +87,14 @@ window.STUDY = [
  { en: 'Singular: there is, or the short form there\'s. Plural: there are.', ar: 'المفرد: there is أو there\'s. الجمع: there are.' },
  { en: 'Negative: there\'s no mall, there are no clubs. Do not say "there isn\'t a mall" in this exercise.', ar: 'النفي: there\'s no mall وthere are no clubs. لا تقل there isn\'t a mall في هذا التمرين.' },
  { en: 'The adjective comes before the noun: a small gym, an expensive restaurant, a big supermarket.', ar: 'الصفة قبل الاسم: a small gym، an expensive restaurant، a big supermarket.' }
- ],
- noteSrc: { en: 'Grammar recording from this session. The explanations are written for this session.', ar: 'تسجيل القواعد من الجلسة، والشرح مكتوب لهذه الجلسة.' } },
+ ], },
 
  { id: 'match', type: 'pics', src: 'session',
  title: { en: 'Match the two parts', ar: 'وصّل الجزأين' },
  lead: { en: 'Exercise A. Match the two parts of the sentences about Parkview. This session gives the answers: 1 d, 2 c, 3 e, 4 b, 5 a.', ar: 'التمرين A. وصّل جزأي الجمل عن باركفيو. إجابات الجلسة: 1 d، 2 c، 3 e، 4 b، 5 a.' },
  figs: [
  { img: 'img-s4-image13.jpg',
- cap: { en: 'Exercise A from this session: there\'s a, there\'s no, there are no, there are a couple of, there are a lot of.', ar: 'التمرين A من الجلسة: there\'s a، there\'s no، there are no، there are a couple of، there are a lot of.' } }
+ cap: { en: 'Exercise A: there\'s a, there\'s no, there are no, there are a couple of, there are a lot of.', ar: 'التمرين A there\'s a، there\'s no، there are no، there are a couple of، there are a lot of.' } }
  ] },
 
  { id: 'class', type: 'class', src: 'session',
@@ -113,7 +112,7 @@ window.STUDY = [
  ],
  tell: ['Tell the class about your partner\'s neighborhood.', 'Which answer from your partner surprised you?'] },
 
- {"id": "g1", "type": "game", "title": {"en": "Game: present simple", "ar": "لعبة: المضارع البسيط"}, "lead": {"en": "This session's game, played here. This session links to a Present Simple quiz game; this is that game's own questions, typed and checked on this card.", "ar": "لعبة الجلسة، بتتلعب هنا. الجلسة بيحط لينك لعبة Present Simple؛ دي أسئلة اللعبة نفسها، بتتكتب وبتتصحح على الكارت ده."}, "rules": {"en": "Type the missing words, then check. One point for each right answer, and you can play again.", "ar": "اكتب الكلمات الناقصة، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."}, "qs": [{"q": "He ______ (earn) a lot of money every month.", "a": "earns", "why": {"en": "he takes the -s: earns.", "ar": "he بتاخد s: earns."}}, {"q": "Janet always ______ (want) to be a singer.", "a": "wants", "why": {"en": "she takes the -s: wants.", "ar": "she بتاخد s: wants."}}, {"q": "She doesn't ______ (live) with her parents.", "a": "live", "why": {"en": "After doesn't the verb has no -s.", "ar": "بعد doesn't الفعل من غير s."}}, {"q": "Bees ______ (make) honey.", "a": "make", "why": {"en": "Bees is plural, so no -s.", "ar": "Bees جمع، فمفيش s."}}, {"q": "The Sun ______ (rise) in the East and ______ (set) in the West.", "a": "rises sets", "why": {"en": "The Sun is one thing, so rises and sets.", "ar": "الشمس واحدة، فـ rises و sets."}}, {"q": "My friend and I ______ (go) to the cinema very often.", "a": "go", "why": {"en": "Two people, so go with no -s.", "ar": "اتنين، فـ go من غير s."}}, {"q": "My mother ______ (not want) me to go out at night.", "a": "doesn't want", "why": {"en": "A negative with she takes doesn't and the verb has no -s.", "ar": "النفي مع she بـ doesn't والفعل من غير s."}}]},
+ {"id": "g1", "type": "game", "title": {"en": "Game: present simple", "ar": "لعبة: المضارع البسيط"}, "lead": {"en": "The game. This session links to a Present Simple quiz game; this is that game's own questions, typed and checked on this card.", "ar": "لعبة الجلسة، بتتلعب هنا. الجلسة بيحط لينك لعبة Present Simple؛ دي أسئلة اللعبة نفسها، بتتكتب وبتتصحح على الكارت ده."}, "rules": {"en": "Type the missing words, then check. One point for each right answer, and you can play again.", "ar": "اكتب الكلمات الناقصة، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."}, "qs": [{"q": "He ______ (earn) a lot of money every month.", "a": "earns", "why": {"en": "he takes the -s: earns.", "ar": "he بتاخد s: earns."}}, {"q": "Janet always ______ (want) to be a singer.", "a": "wants", "why": {"en": "she takes the -s: wants.", "ar": "she بتاخد s: wants."}}, {"q": "She doesn't ______ (live) with her parents.", "a": "live", "why": {"en": "After doesn't the verb has no -s.", "ar": "بعد doesn't الفعل من غير s."}}, {"q": "Bees ______ (make) honey.", "a": "make", "why": {"en": "Bees is plural, so no -s.", "ar": "Bees جمع، فمفيش s."}}, {"q": "The Sun ______ (rise) in the East and ______ (set) in the West.", "a": "rises sets", "why": {"en": "The Sun is one thing, so rises and sets.", "ar": "الشمس واحدة، فـ rises و sets."}}, {"q": "My friend and I ______ (go) to the cinema very often.", "a": "go", "why": {"en": "Two people, so go with no -s.", "ar": "اتنين، فـ go من غير s."}}, {"q": "My mother ______ (not want) me to go out at night.", "a": "doesn't want", "why": {"en": "A negative with she takes doesn't and the verb has no -s.", "ar": "النفي مع she بـ doesn't والفعل من غير s."}}]},
  { id: 'home', type: 'home', src: 'session',
  title: { en: 'Tasks at home', ar: 'مهام المنزل' },
  days: [
@@ -180,7 +179,7 @@ window.PRACTICE = {
  'A swimming pool is for swimming.', 'swimming pool مكان السباحة.'),
  mc('v8', 'Places', 'Green place with trees and grass, for walking.', ['a park', 'a mall', 'a stadium', 'a pool'], 0,
  'A park has trees, grass and paths.', 'park فيه أشجار وعشب وممرات.'),
- mc('v9', 'Vocabulary', 'Parkview is ___ : everything is near, and the metro is there.', ['convenient', 'boring', 'expensive', 'noisy'], 0,
+ mc('v9', 'Vocabulary', 'Parkview is ___: everything is near, and the metro is there.', ['convenient', 'boring', 'expensive', 'noisy'], 0,
  'Convenient means easy and near, with no trouble.', 'convenient تعني سهل وقريب بلا مشقة.'),
  mc('v10', 'Vocabulary', 'There is no place to go. It is ___.', ['boring', 'convenient', 'beautiful', 'cheap'], 0,
  'Boring means there is nothing interesting to do.', 'boring تعني لا يوجد ما هو ممتع.'),
@@ -190,7 +189,7 @@ window.PRACTICE = {
  'If there is a lot of cheap fast food, the restaurants are not expensive.', 'إذا كان هناك طعام سريع رخيص كثير، فالمطاعم ليست غالية.'),
  fl('v13', 'Vocabulary', 'A big building with many shops inside is a m___.', ['mall'], 'Mall: a shopping centre.', 'mall: مركز تسوق.'),
  fl('v14', 'Vocabulary', 'You swim here: a swimming p___.', ['pool'], 'Swimming pool.', 'swimming pool.'),
- fl('v15', 'Vocabulary', 'Parkview is c___ : the supermarket and the stores are near.', ['convenient'], 'Convenient: near and easy.', 'convenient: قريب وسهل.'),
+ fl('v15', 'Vocabulary', 'Parkview is c___: the supermarket and the stores are near.', ['convenient'], 'Convenient: near and easy.', 'convenient: قريب وسهل.'),
  mc('g13', 'There is / there are', 'Which sentence is correct?', ['There are some nice stores.', 'There is some nice stores.', 'There are a nice stores.', 'There have some nice stores.'], 0,
  'Stores is plural: there are some nice stores.', 'stores جمع: there are some nice stores.'),
  mc('g14', 'Meaning', 'There are a couple of movie theaters. How many?', ['Two or three', 'Ten or more', 'None', 'One'], 0,
@@ -202,7 +201,7 @@ window.PRACTICE = {
 window.LISTEN = {
  title: { en: 'Listening: Amy, Paul and Stacy', ar: 'الاستماع: إيمي وبول وستايسي' },
  lead: { en: 'Three people talk about the neighborhood called Parkview. Do they like it? Listen once for the five questions below, then listen again and read the conversation in the reading.', ar: 'ثلاثة أشخاص يتحدثون عن حيّ اسمه باركفيو. هل يحبونه؟ اسمع مرة واحدة للأسئلة الخمسة أدناه، ثم اسمع مرة أخرى واقرأ المحادثة في النص.' },
- src: { en: 'The recording and the questions are from this session, pages 54 and 55.', ar: 'التسجيل والأسئلة من الجلسة صفحتي 54 و55.' },
+ src: { en: 'The recording and the questions are, pages 54 and 55.', ar: 'التسجيل والأسئلة من الجلسة صفحتي 54 و55.' },
  people: { Amy: { en: 'Amy Johnson, 32, medical researcher', ar: 'إيمي جونسون، 32، باحثة طبية' }, Paul: { en: 'Paul Johnson, 33, stockbroker', ar: 'بول جونسون، 33، سمسار بورصة' }, Stacy: { en: 'Stacy King, 19, college student', ar: 'ستايسي كينج، 19، طالبة جامعية' } },
  points: [
  { id: 'p1',
@@ -222,7 +221,6 @@ window.LISTEN = {
  ],
  dlg: {
  audio: 'au-s4-media1.mp3',
- note: { en: 'Three speakers: Amy Johnson, Paul Johnson and Stacy King. The recording is printed in the reading.', ar: 'ثلاثة متحدثين: إيمي جونسون وبول جونسون وستايسي كينج. التسجيل مطبوع في النص.' },
  lines: [
  { id: 'l01', start: 0, end: 2.8, who: 'Amy', text: 'Well, Parkview is convenient.', tip: { en: 'Say "Well" softly, then start the sentence. It means Parkview is convenient.', ar: 'قل "Well" بهدوء ثم ابدأ الجملة. المعنى: باركفيو مريح.' } },
  { id: 'l02', start: 3.05, end: 6.89, who: 'Amy', text: 'There\'s a big supermarket and some nice stores.', tip: { en: 'There\'s is short for There is. Do not say two separate words.', ar: 'There\'s اختصار There is. لا تنطقها كلمتين منفصلتين.' } },
@@ -355,7 +353,7 @@ window.SHADOW = {
  { id: 's08', slow: 'l2s4-s08-slow.wav', start: 30.81, end: 37.77, who: 'Stacy', text: 'There\'s no mall, no fast food places, just a lot of expensive restaurants.',
  tip: { en: 'Keep the same rhythm, and lift a little on expensive.', ar: 'نفس الإيقاع، وارفع قليلاً على expensive.' } }
  ],
- src: { en: 'The recording is the same one you heard in Listening, from this session. A single line is spoken by the device voice because the recording has no pauses between speakers.', ar: 'التسجيل هو نفسه الذي سمعته في الاستماع، من النص. السطر الواحد يُقرأ بصوت الجهاز لأن التسجيل لا يتخلله وقفات بين المتحدثين.' }
+ src: { en: 'The recording is the same one you heard in Listening. A single line is spoken by the device voice because the recording has no pauses between speakers.', ar: 'التسجيل هو نفسه الذي سمعته في الاستماع، من النص. السطر الواحد يُقرأ بصوت الجهاز لأن التسجيل لا يتخلله وقفات بين المتحدثين.' }
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 5 ---------- */
@@ -382,7 +380,7 @@ window.PREP = {
  pass: 0.75,
  readingTitle: { en: 'Listen again: Amy, Paul and Stacy', ar: 'اسمع مرة أخرى: إيمي وبول وستايسي' },
  dialogue: [
- { who: 'Amy, Paul and Stacy', text: 'Listen again to the recording from this session before the next class. Listen for there is and there are, and for the words convenient, nice and boring.', audio: 'au-s4-media1.mp3' }
+ { who: 'Amy, Paul and Stacy', text: 'Listen again to the recording before the next class. Listen for there is and there are, and for the words convenient, nice and boring.', audio: 'au-s4-media1.mp3' }
  ],
  marks: ['convenient', 'boring', 'mall', 'park', 'supermarket'],
  readQ: { q: 'Which word tells you that Parkview has everything near it?', o: ['convenient', 'boring', 'expensive', 'quiet'], a: 0,

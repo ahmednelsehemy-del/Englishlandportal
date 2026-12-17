@@ -4,8 +4,8 @@
  session = FU4/Session3.file, 32 slides, "Our new things"
  book = pages 8, 9, 10, 11, 12 and 13
  audio = the recordings embedded in that session (media1 to media7)
- auth = the reading and the listening questions are composed on this session's own words and
- structures, because this session's exercise items are printed pages the platform cannot
+ auth = the reading and the listening questions are composed on the words and
+ structures, because the exercise items are printed pages the platform cannot
  reproduce; nothing here invents a word or a structure the lesson does not teach.
 
  STATUS: written, not yet seen on screen. Vercel is rate limited, so nothing below has been
@@ -26,11 +26,11 @@ window.STUDY = [
  { id: 'how', type: 'how', src: 'auth',
  title: { en: 'How this session works', ar: 'كيف تعمل هذه الجلسة' },
  facts: [
- { k: { en: 'Your level', ar: 'مستواك' }, v: { en: 'A1 for children, level 4 (FU4)', ar: 'A1 للأطفال، المستوى 4 (FU4)' } },
+ { k: { en: 'Your level', ar: 'مستواك' }, v: { en: 'A1 for children, level 4', ar: 'A1 للأطفال، المستوى 4 (FU4)' } },
  { k: { en: 'This session', ar: 'هذه الجلسة' }, v: { en: 'Our new things: naming things in the classroom, and saying this, that, these and those', ar: 'أشياءنا الجديدة: نسمّي أشياء الفصل، ونقول this وthat وthese وthose' } },
  { k: { en: 'The words', ar: 'الكلمات' }, v: { en: 'The classroom words, the sounds a d g l p s, and the words for talking about a school', ar: 'كلمات الفصل، وأصوات a d g l p s، وكلمات نتكلم بها عن المدرسة' } },
  { k: { en: 'To finish', ar: 'لتنهي' }, v: { en: 'Do every part in order, and say your answers out loud', ar: 'أنجز كل جزء بالترتيب، وقُل إجاباتك بصوت عالٍ' } },
- { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, then the story', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم النصة، ثم التحدث، ثم التظليل، ثم القصة' } }
+ { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, then the story', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم الكتابة، ثم التحدث، ثم التظليل، ثم القصة' } }
  ],
  rulesTitle: { en: 'Three things to remember', ar: 'ثلاثة أشياء تذكّرها' },
  rules: [
@@ -121,8 +121,8 @@ window.STUDY = [
  title: { en: 'What you will do today', ar: 'ما ستفعله اليوم' },
  facts: [
  { k: { en: '1 and 2', ar: '1 و2' }, v: { en: 'Grammar and words: this, that, these, those, and the classroom words', ar: 'القواعد والكلمات: this وthat وthese وthose، وكلمات الفصل' } },
- { k: { en: '3', ar: '3' }, v: { en: 'Listening: the classroom conversation, in this session\'s own voices', ar: 'الاستماع: محادثة الفصل، بأصوات النص نفسها' } },
- { k: { en: '4 and 5', ar: '4 و5' }, v: { en: 'Reading and writing: a boy describes his classroom, then you describe yours', ar: 'القراءة والنصة: ولد يصف فصله، ثم تصف أنت فصلك' } },
+ { k: { en: '3', ar: '3' }, v: { en: 'Listening: the classroom conversation, in the own voices', ar: 'الاستماع: محادثة الفصل، بأصوات النص نفسها' } },
+ { k: { en: '4 and 5', ar: '4 و5' }, v: { en: 'Reading and writing: a boy describes his classroom, then you describe yours', ar: 'القراءة والكتابة: ولد يصف فصله، ثم تصف أنت فصلك' } },
  { k: { en: '6 and 7', ar: '6 و7' }, v: { en: 'Speaking and shadowing: count the things, then say the song lines', ar: 'التحدث والتظليل: عُدّ الأشياء، ثم قُل سطور الأغنية' } },
  { k: { en: '8', ar: '8' }, v: { en: 'Preparation, then the story', ar: 'التحضير، ثم القصة' } }
  ],
@@ -141,7 +141,7 @@ window.STUDY = [
  "ar": "لعبة: إيه اللي في الفصل؟"
  },
  "lead": {
- "en": "This session's own classroom words and its this, that, these, those rule, played here.",
+ "en": "The classroom words and its this, that, these, those rule.",
  "ar": "كلمات الفصل من الجلسة وقاعدة this و that و these و those، بتتلعب هنا."
  },
  "rules": {
@@ -310,7 +310,7 @@ window.PRACTICE = {
  gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
  gBody: { en: 'Every item here asks about this session only: this, that, these and those, one thing and many things, near and far.', ar: 'كل سؤال هنا عن هذه الجلسة فقط: this وthat وthese وthose، شيء واحد وأشياء كثيرة، قريب وبعيد.' },
  vIntro: { en: 'Word questions', ar: 'أسئلة الكلمات' },
- vBody: { en: 'Every item here asks about the classroom words of this session. The answer and the reason come after you choose.', ar: 'كل سؤال هنا عن كلمات الفصل في هذه الجلسة. الإجابة والسبب يظهران بعد اختيارك.' },
+ vBody: { en: 'Every item here asks about the classroom words. The answer and the reason come after you choose.', ar: 'كل سؤال هنا عن كلمات الفصل في هذه الجلسة. الإجابة والسبب يظهران بعد اختيارك.' },
  grammarIds: ['g1', 'g2', 'g3', 'g4', 'g5', 'g6', 'g7', 'g8'],
  vocabIds: ['v1', 'v2', 'v3', 'v4', 'v5', 'v6', 'v7', 'v8'],
  bank: [
@@ -413,7 +413,7 @@ window.LISTEN = {
  ]
 };
 
-/* ---------- READING: a passage in this session's shape, not a copy of this session page ---------- */
+/* ---------- READING: a passage in the shape, not a copy page ---------- */
 window.READING = {
  pic: 'fu4s3-reading-school.png',
  title: { en: 'Our classroom upstairs', ar: 'فصلنا في الطابق العلوي' },
@@ -493,7 +493,7 @@ window.SPEAKING = {
 window.SHADOW = {
  minTakes: 1,
  audio: 'fu4s3-song.mp3',
- src: { en: 'The lines of this session\'s song. The recording of the whole song plays in the listening part; here each line is spoken by the device voice so you can copy it slowly.', ar: 'سطور أغنية النص. تسجيل الأغنية كاملة يُشغَّل في جزء الاستماع؛ وهنا يُقرأ كل سطر بصوت الجهاز لتقلّده ببطء.' },
+ src: { en: 'The lines \'s song. The recording of the whole song plays in the listening part; here each line is spoken by the device voice so you can copy it slowly.', ar: 'سطور أغنية النص. تسجيل الأغنية كاملة يُشغَّل في جزء الاستماع؛ وهنا يُقرأ كل سطر بصوت الجهاز لتقلّده ببطء.' },
  lines: [
  { id: 'l1', who: 'Song', text: 'What\'s in the classroom? What\'s in the classroom?' },
  { id: 'l2', who: 'Song', text: 'Let\'s have a look!' },
@@ -544,7 +544,7 @@ window.PREP = {
  ]
 };
 
-/* ---------- THE STORY: this session's own part ----------
+/* ---------- THE STORY: the part ----------
  Part 3 of the Mansour story belongs to session 3. Its five questions are written from the
  part's own burned-in captions, one complete caption line behind every key. The other parts
  are not in this file: a session carries only its own part. */

@@ -2,10 +2,10 @@
 window.SESSION_KEY = 'l4s3';
 window.SESSION_LEVEL = 4;
 window.SESSION_N = 3;
-/* English Land, Level 4, Session 3. : Making friends, (compliments and saying no) and
+/* English Land, Level 4, Session 3.: Making friends, (compliments and saying no) and
  (hobbies and free time).
- src: "session" = from Session3-lvl4.file, "session-t" = transcribed from a picture in this session,
- "audio" = from this session's own recordings, "auth" = written for this session. */
+ src: "session" = from Session3-lvl4.file, "session-t" = transcribed from a picture,
+ "audio" = from the recordings, "auth" = written for this session. */
 window.COURSE = {
  student: { name: 'Omar' },
  cefr: ['A1', 'A2', 'B1', 'B2'],
@@ -19,7 +19,7 @@ window.COURSE = {
  session: {
  n: 3,
  title: { en: 'Compliments, and saying no nicely', ar: 'المجاملة، والرفض بلطف' },
- unit: { en: ': Making friends — : it\'s cold tonight, : hobbies', ar: 'الوحدة 1: تكوين صداقات — الدرس C: الليلة برد، والدرس D: الهوايات' }
+ unit: { en: 'Making friends — it\'s cold tonight, and hobbies', ar: 'الوحدة 1: تكوين صداقات — الدرس C: الليلة برد، والدرس D: الهوايات' }
  },
  sessions: [
  { n: 1, title: { en: 'Making friends: getting to know you', ar: 'نتعرف على بعض' }, src: 'session' },
@@ -41,37 +41,37 @@ window.STUDY = [
 
  { id: 'pics1', type: 'pics', src: 'session-t',
  title: { en: 'Starting a conversation: six starters', ar: 'بداية الكلام: ست بدايات' },
- lead: { en: 'This session\'s page for. Six conversation starters in a box, two short conversations under it, and one answer is given so you can see the pattern. Choose the starter that fits each conversation.', ar: 'جزء الدرس من الجلسة. ست بدايات كلام في صندوق، وتحتهم محادثتين قصيرتين، وإجابة واحدة معمولة عشان تشوف الطريقة. اختار البداية اللي تناسب كل محادثة.' },
+ lead: { en: 'The page for. Six conversation starters in a box, two short conversations under it, and one answer is given so you can see the pattern. Choose the starter that fits each conversation.', ar: 'جزء الدرس ست بدايات كلام في صندوق، وتحتهم محادثتين قصيرتين، وإجابة واحدة معمولة عشان تشوف الطريقة. اختار البداية اللي تناسب كل محادثة.' },
  figs: [
  { img: 'img-l4s3-starters.png',
- cap: { en: 'the starters are Is this your first English class here? / Hi. Are you new here? Do you live around here? / Is it me, or is it kind of noisy in here? / You look really nice today. That\'s a beautiful jacket. / Boy, the food is great. And this cake is really wonderful. / Oh, it\'s cold. Can I close the window? Conversation 1: A Oh, it\'s cold. Can I close the window? B Sorry, I just opened it. I\'m a little warm, actually. Conversation 2: A You look really nice today. That\'s a beautiful jacket. B Thanks. Actually, it\'s from China.', ar: 'من الجلسة: البدايات هي Is this your first English class here؟ و Hi. Are you new here? Do you live around here؟ و Is it me, or is it kind of noisy in here؟ و You look really nice today. That\'s a beautiful jacket. و Boy, the food is great. And this cake is really wonderful. و Oh, it\'s cold. Can I close the window؟ المحادثة 1: A Oh, it\'s cold. Can I close the window؟ B Sorry, I just opened it. I\'m a little warm, actually. المحادثة 2: A You look really nice today. That\'s a beautiful jacket. B Thanks. Actually, it\'s from China.' } }
+ cap: { en: 'the starters are Is this your first English class here? / Hi. Are you new here? Do you live around here? / Is it me, or is it kind of noisy in here? / You look really nice today. That\'s a beautiful jacket. / Boy, the food is great. And this cake is really wonderful. / Oh, it\'s cold. Can I close the window? Conversation 1: A Oh, it\'s cold. Can I close the window? B Sorry, I just opened it. I\'m a little warm, actually. Conversation 2: A You look really nice today. That\'s a beautiful jacket. B Thanks. Actually, it\'s from China.', ar: 'البدايات هي Is this your first English class here؟ و Hi. Are you new here? Do you live around here؟ و Is it me, or is it kind of noisy in here؟ و You look really nice today. That\'s a beautiful jacket. و Boy, the food is great. And this cake is really wonderful. و Oh, it\'s cold. Can I close the window؟ المحادثة 1: A Oh, it\'s cold. Can I close the window؟ B Sorry, I just opened it. I\'m a little warm, actually. المحادثة 2: A You look really nice today. That\'s a beautiful jacket. B Thanks. Actually, it\'s from China.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'pics2', type: 'pics', src: 'session-t',
  title: { en: 'Um, actually: match the starter to the answer', ar: 'Um, actually: وصّل البداية بالإجابة' },
- lead: { en: 'This session\'s next page, and the heart of this lesson: every answer in the right-hand box uses actually, and actually is doing a different job in each one. It can soften a no, correct what the other person expects, or add a small surprising fact.', ar: 'النص اللي بعدها في الجلسة، وقلب الدرس ده: كل إجابة في الصندوق اليمين فيها actually، و actually شغالة شغلانة مختلفة في كل واحدة. مرة بتلطف رفض، ومرة بتصحح اللي التاني متوقعه، ومرة بتضيف حقيقة صغيرة مفاجئة.' },
+ lead: { en: 'The next page, and the heart of this lesson: every answer in the right-hand box uses actually, and actually is doing a different job in each one. It can soften a no, correct what the other person expects, or add a small surprising fact.', ar: 'النص اللي بعدها في الجلسة، وقلب الدرس ده: كل إجابة في الصندوق اليمين فيها actually، و actually شغالة شغلانة مختلفة في كل واحدة. مرة بتلطف رفض، ومرة بتصحح اللي التاني متوقعه، ومرة بتضيف حقيقة صغيرة مفاجئة.' },
  figs: [
  { img: 'img-l4s3-match.png',
- cap: { en: 'From this session, with this session\'s answers: 1 It\'s really hot in here. b It often gets hot in here. But I feel OK today, actually. 2 Do you know anyone in this class? c No, um actually. I\'m a little shy. 3 Do you live in this neighborhood? e Actually, no, but I work near here. 4 Do you walk to class? a Yes, most days. It\'s actually only five minutes from work. 5 I like your necklace. d Thanks. It\'s actually from Colombia. 6 Do you like coffee? f Yeah, I do. Actually, there\'s a great coffee shop across the street.', ar: 'من الجلسة، بإجابات النص: 1 It\'s really hot in here. مع b. 2 Do you know anyone in this class؟ مع c No, um actually. I\'m a little shy. 3 Do you live in this neighborhood؟ مع e Actually, no, but I work near here. 4 Do you walk to class؟ مع a Yes, most days. It\'s actually only five minutes from work. 5 I like your necklace. مع d Thanks. It\'s actually from Colombia. 6 Do you like coffee؟ مع f Yeah, I do. Actually, there\'s a great coffee shop across the street.' } }
+ cap: { en: 'Match each conversation with its answer: 1 It\'s really hot in here. b It often gets hot in here. But I feel OK today, actually. 2 Do you know anyone in this class? c No, um actually. I\'m a little shy. 3 Do you live in this neighborhood? e Actually, no, but I work near here. 4 Do you walk to class? a Yes, most days. It\'s actually only five minutes from work. 5 I like your necklace. d Thanks. It\'s actually from Colombia. 6 Do you like coffee? f Yeah, I do. Actually, there\'s a great coffee shop across the street.', ar: 'بإجابات النص: 1 It\'s really hot in here. مع b. 2 Do you know anyone in this class؟ مع c No, um actually. I\'m a little shy. 3 Do you live in this neighborhood؟ مع e Actually, no, but I work near here. 4 Do you walk to class؟ مع a Yes, most days. It\'s actually only five minutes from work. 5 I like your necklace. مع d Thanks. It\'s actually from Colombia. 6 Do you like coffee؟ مع f Yeah, I do. Actually, there\'s a great coffee shop across the street.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'pics3', type: 'pics', src: 'session-t',
  title: { en: 'Eight tips for great social conversations', ar: 'تمانين نصيحة لكلام اجتماعي حلو' },
- lead: { en: 'This session\'s reading page. Read the eight tips, then answer the question above them: which of the five statements are good suggestions? Two of them are, three are the opposite of what the tips say.', ar: 'نص القراءة من الجلسة. اقرأ التمانين نصيحة، وبعدين جاوب السؤال اللي فوقهم: أنهي خمس جمل نصايح حلوة؟ اتنين منهم صح وتلاتة عكس اللي النصايح بتقوله.' },
+ lead: { en: 'The reading page. Read the eight tips, then answer the question above them: which of the five statements are good suggestions? Two of them are, three are the opposite of what the tips say.', ar: 'نص القراءة اقرأ التمانين نصيحة، وبعدين جاوب السؤال اللي فوقهم: أنهي خمس جمل نصايح حلوة؟ اتنين منهم صح وتلاتة عكس اللي النصايح بتقوله.' },
  figs: [
  { img: 'img-l4s3-tips.png',
- cap: { en: '1 Have some topics ready to start a conversation. 2 Make the conversation interesting. 3 Be a good listener: eye contact, and say Yes, Hmm, Uh-huh, Right, I know. 4 Don\'t be boring: don\'t just say yes or no. 5 Don\'t talk all the time: ask How about you? 6 Ask information questions: What do you do in your free time? 7 Be positive: negative comments can sound rude, and if you don\'t want to answer, say Oh, I\'m not sure I can answer that, or I\'d rather not say. 8 Smile. The good suggestions are Ask questions that start with what, where, how, or when, and Have some good topics to discuss.', ar: 'من الجلسة: 1 جهّز مواضيع تبدأ بيها الكلام. 2 خلي الكلام ممتع. 3 اسمع كويس: تواصل بالعين وقول Yes و Hmm و Uh-huh و Right و I know. 4 ما تبقاش ممل: ما تجاوبش أيوه أو لأ بس. 5 ما تتكلمش طول الوقت: اسأل How about you؟ 6 اسأل أسئلة معلومات: What do you do in your free time؟ 7 خليك إيجابي: التعليقات السلبية بتبقى قليلة الأدب، ولو ما عايزش تجاوب قول Oh, I\'m not sure I can answer that أو I\'d rather not say. 8 ابتسم. والنصايح الصح هي Ask questions that start with what, where, how, or when و Have some good topics to discuss.' } }
+ cap: { en: '1 Have some topics ready to start a conversation. 2 Make the conversation interesting. 3 Be a good listener: eye contact, and say Yes, Hmm, Uh-huh, Right, I know. 4 Don\'t be boring: don\'t just say yes or no. 5 Don\'t talk all the time: ask How about you? 6 Ask information questions: What do you do in your free time? 7 Be positive: negative comments can sound rude, and if you don\'t want to answer, say Oh, I\'m not sure I can answer that, or I\'d rather not say. 8 Smile. The good suggestions are Ask questions that start with what, where, how, or when, and Have some good topics to discuss.', ar: '1 جهّز مواضيع تبدأ بيها الكلام. 2 خلي الكلام ممتع. 3 اسمع كويس: تواصل بالعين وقول Yes و Hmm و Uh-huh و Right و I know. 4 ما تبقاش ممل: ما تجاوبش أيوه أو لأ بس. 5 ما تتكلمش طول الوقت: اسأل How about you؟ 6 اسأل أسئلة معلومات: What do you do in your free time؟ 7 خليك إيجابي: التعليقات السلبية بتبقى قليلة الأدب، ولو ما عايزش تجاوب قول Oh, I\'m not sure I can answer that أو I\'d rather not say. 8 ابتسم. والنصايح الصح هي Ask questions that start with what, where, how, or when و Have some good topics to discuss.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'clip1', type: 'clip', src: 'audio',
  title: { en: 'The recording: Brad answers five questions', ar: 'التسجيل: براد بيجاوب خمس أسئلة' },
  lead: { en: 'The recording. A student reporter asks Brad five questions and you hear Brad answer them. The order he answers in is: 1 What are your hobbies? 2 What else do you enjoy doing in your free time? 3 Can you play a musical instrument? 4 Are you good at sports? 5 Are you interested in learning new things? Listen once without reading, then again with the lines.', ar: 'التسجيل نفسه. مراسل طالب بيسأل براد خمس أسئلة وإنت بتسمع براد بيجاوب. ترتيب إجاباته: 1 What are your hobbies؟ 2 What else do you enjoy doing in your free time؟ 3 Can you play a musical instrument؟ 4 Are you good at sports؟ 5 Are you interested in learning new things؟ اسمع مرة من غير ما تقرا، ومرة تانية مع السطور.' },
  audio: 'l4s3-a1.mp3',
  lines: [
- { en: 'Well, I enjoy writing. I like to do a bit of creative writing every day, in the evenings mostly.', ar: 'بحب النصة. بكتب كتابة إبداعية شوية كل يوم، بالليل غالباً.' },
+ { en: 'Well, I enjoy writing. I like to do a bit of creative writing every day, in the evenings mostly.', ar: 'بحب الكتابة. بكتب كتابة إبداعية شوية كل يوم، بالليل غالباً.' },
  { en: 'Someday I want to write a novel, but for now it\'s just a hobby.', ar: 'يوماً ما عايز أكتب رواية، بس دلوقتي دي مجرد هواية.' },
  { en: 'Well, I design cards. I\'m good at drawing, and I\'m really into computer graphics, so I sit and learn new programs and I play around with them.', ar: 'أنا بصمم كروت. شاطر في الرسم، وبحب الجرافيك بالكمبيوتر قوي، فبقعد أتعلم برامج جديدة وأجرب فيها.' },
  { en: 'Yeah, I play the saxophone, and I can play the piano a little, but not very well.', ar: 'أيوه بعزف ساكسفون، وبعرف أعزف بيانو شوية، بس مش أوي.' },
@@ -138,8 +138,7 @@ window.STUDY = [
  { en: 'actually corrects at the front, softens at the end.', ar: 'actually بتصحح في الأول وبتلطف في الآخر.' },
  { en: 'Hobby questions: Do you cook? Are you good at sports? Can you play the piano?', ar: 'أسئلة الهوايات: Do you cook؟ Are you good at sports؟ Can you play the piano؟' },
  { en: 'If you do not want to answer, say so politely: I\'d rather not say.', ar: 'لو ما عايزش تجاوب، قولها بأدب: I\'d rather not say.' }
- ],
- noteSrc: { en: 'The sentences are this session\'s and the recordings\' own, pages 3, 5, 7 and 21. The explanations are written for this session.', ar: 'الجمل من الجلسة والتسجيلات، صفحات 3 و5 و7 و21. والشرح مكتوب للجلسة دي.' } },
+ ], },
 
  { id: 'talk', type: 'class', src: 'session',
  title: { en: 'Discuss: answer with more than yes or no', ar: 'ناقش: جاوب أكتر من أيوه أو لأ' },
@@ -147,7 +146,7 @@ window.STUDY = [
  ask: ['Are you into photography?', 'Do you read a lot?', 'Are you good at fixing things?', 'Are you interested in sports?', 'Do you do any martial arts?', 'Do you like to play board games?', 'Can you swim? I mean, are you a good swimmer?'],
  tell: ['Answer two of them with a soft no and a reason.', 'Then ask the class one question of your own that starts with what, where, how or when.'] },
 
- {"id": "rp1", "type": "roleplay", "title": {"en": "Pair work: are you into it?", "ar": "شغل زوجين: مهتم بإيه؟"}, "lead": {"en": "This session's pair work, played here. Seven questions, and this session asks you to say more than yes or no. Ask all seven, answer all seven, then swap.", "ar": "شغل الزوجين في الجلسة، بيتعمل هنا. سبع أسئلة، والجلسة بيطلب منك تقول أكتر من أيوه أو لأ. اسأل السبعة، وجاوب السبعة، وبعدين اتبادلوا."}, "rules": {"en": "English only. Every answer is a full sentence, and add one more thing about yourself. Tick each question when it has been asked and answered.", "ar": "إنجليزي بس. كل إجابة جملة كاملة، وزوّد حاجة عن نفسك. علّم على كل سؤال بعد ما يتسأل ويتجاوب."}, "done": {"en": "Both roles done", "ar": "الدورين خلصوا"}, "hint": {"en": "Tick each question as you do it", "ar": "علّم على كل سؤال بعد ما تعمله"}, "roles": [{"role": "A: you ask first", "brief": "Ask all seven, and react to each answer.", "tasks": ["Are you into photography?", "Do you read a lot?", "Are you good at fixing things?", "Are you interested in sports?", "Do you do any martial arts?", "Do you like to play board games?", "Can you swim? I mean, are you a good swimmer?"], "phrases": ["Are you into.?", "Do you.?", "Can you.?", "Really? Me too."]}, {"role": "B: you answer first", "brief": "Answer with a full sentence, then ask the same question back.", "tasks": ["Answer: Are you into photography?", "Answer: Do you read a lot?", "Answer: Are you good at fixing things?", "Answer: Are you interested in sports?", "Answer: Do you do any martial arts?", "Answer: Do you like to play board games?", "Answer: Can you swim? Are you a good swimmer?"], "phrases": ["I'm into.", "I do, actually.", "Not really.", "What about you?"]}]},
+ {"id": "rp1", "type": "roleplay", "title": {"en": "Pair work: are you into it?", "ar": "شغل زوجين: مهتم بإيه؟"}, "lead": {"en": "This session's pair work. Seven questions, and this session asks you to say more than yes or no. Ask all seven, answer all seven, then swap.", "ar": "شغل الزوجين في الجلسة، بيتعمل هنا. سبع أسئلة، والجلسة بيطلب منك تقول أكتر من أيوه أو لأ. اسأل السبعة، وجاوب السبعة، وبعدين اتبادلوا."}, "rules": {"en": "English only. Every answer is a full sentence, and add one more thing about yourself. Tick each question when it has been asked and answered.", "ar": "إنجليزي بس. كل إجابة جملة كاملة، وزوّد حاجة عن نفسك. علّم على كل سؤال بعد ما يتسأل ويتجاوب."}, "done": {"en": "Both roles done", "ar": "الدورين خلصوا"}, "hint": {"en": "Tick each question as you do it", "ar": "علّم على كل سؤال بعد ما تعمله"}, "roles": [{"role": "A: you ask first", "brief": "Ask all seven, and react to each answer.", "tasks": ["Are you into photography?", "Do you read a lot?", "Are you good at fixing things?", "Are you interested in sports?", "Do you do any martial arts?", "Do you like to play board games?", "Can you swim? I mean, are you a good swimmer?"], "phrases": ["Are you into.?", "Do you.?", "Can you.?", "Really? Me too."]}, {"role": "B: you answer first", "brief": "Answer with a full sentence, then ask the same question back.", "tasks": ["Answer: Are you into photography?", "Answer: Do you read a lot?", "Answer: Are you good at fixing things?", "Answer: Are you interested in sports?", "Answer: Do you do any martial arts?", "Answer: Do you like to play board games?", "Answer: Can you swim? Are you a good swimmer?"], "phrases": ["I'm into.", "I do, actually.", "Not really.", "What about you?"]}]},
  { id: 'home', type: 'home', src: 'session',
  title: { en: 'Tasks at home', ar: 'مهام المنزل' },
  days: [
@@ -222,14 +221,14 @@ window.PRACTICE = {
  mc('v11', 'Soft no', 'I cook every day, but I\'m not really ___ it.', ['into', 'good', 'interested'], 0,
  'not really into it.', 'مش متحمس ليه.'),
  mc('v12', 'Conversation', 'A ___ is a nice thing you say about someone: You look really nice today.', ['compliment', 'question', 'reason'], 0,
- 'A compliment is one of the starters in this session.', 'المجاملة واحدة من البدايات في الجلسة.')
+ 'A compliment is one of the starters.', 'المجاملة واحدة من البدايات في الجلسة.')
  ]
 };
 
 /* ---------- 3. LISTENING: a new conversation, same target language ---------- */
 window.LISTEN = {
  title: { en: 'Listening: two neighbours in the gym', ar: 'الاستماع: جيران في الجيم' },
- lead: { en: 'A new conversation, written for this session: two neighbours meet in the small gym in their building and find out what each of them does in their free time. It is not this session\'s recording; those are in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: جيران اتقابلوا في الجيم الصغير في عمارتهم وعرفوا كل واحد بيعمل إيه في وقت فراغه. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
+ lead: { en: 'A new conversation: two neighbours meet in the small gym in their building and find out what each of them does in their free time.', ar: 'محادثة جديدة مكتوبة للجلسة دي: جيران اتقابلوا في الجيم الصغير في عمارتهم وعرفوا كل واحد بيعمل إيه في وقت فراغه. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
  src: { en: 'Written for this session, using the hobby questions with do, be and can, the soft no in three steps, and actually from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم أسئلة الهوايات بـ do و be و can، والرفض اللطيف بتلات خطوات، و actually من المحاضرة.' },
  people: { Hana: { en: 'Hana', ar: 'هنا' }, Tarek: { en: 'Tarek', ar: 'طارق' } },
  points: [

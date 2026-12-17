@@ -652,3 +652,12 @@ button,.btn,.opt,.chip,.srow{touch-action:manipulation}
 .gm-in{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:12px;font:inherit;font-size:15px;background:#fff}
 .gm-in:disabled{opacity:.85}
 .gm-img{display:block;max-width:100%;max-height:170px;margin:2px 0 10px;border-radius:12px;border:1px solid var(--line);background:#fff}
+
+/* a lead is short lines, one sentence each, never a paragraph */
+.lead-lines{display:grid;gap:6px;margin:0 0 18px;padding:0;list-style:none}
+.lead-lines li{font-size:17px;color:var(--ink2)}
+/* a card's own checklist: full width, one line each */
+.rp-solo{margin-top:4px}
+.rp-solo .rp-tick{font-size:15px;padding:8px 0}
+/* a picture's caption is read one sentence at a time */
+.cap-line{display:block;text-align:left;width:100%}

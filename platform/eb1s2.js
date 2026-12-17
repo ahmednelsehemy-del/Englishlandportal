@@ -22,7 +22,7 @@ window.STUDY = [
  { k: { en: 'This session', ar: 'هذه الجلسة' }, v: { en: 'Greetings, and the language you need in class', ar: 'التحيات، واللغة التي تحتاجها في الفصل' } },
  { k: { en: 'The words', ar: 'الكلمات' }, v: { en: 'Hello and goodbye at the right time, and six sentences you will say in class', ar: 'التحية والوداع في وقتهما، وست جمل ستقولها في الفصل' } },
  { k: { en: 'To finish', ar: 'لتنهي' }, v: { en: 'Do every part in order. Say every English sentence out loud.', ar: 'أنجز كل جزء بالترتيب. قُل كل جملة إنجليزية بصوت عالٍ.' } },
- { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, preparation, then the story', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم النصة، ثم التحدث، ثم التقليد، ثم التحضير، ثم القصة' } }
+ { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, preparation, then the story', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم الكتابة، ثم التحدث، ثم التقليد، ثم التحضير، ثم القصة' } }
  ],
  rulesTitle: { en: 'Three things to remember', ar: 'ثلاثة أشياء تذكّرها' },
  rules: [
@@ -33,7 +33,7 @@ window.STUDY = [
 
  { id: 'game', type: 'pics', src: 'session',
  title: { en: 'Picture game: what is this?', ar: 'لعبة الصور: ما هذا؟' },
- lead: { en: 'Ten pictures from this session. Say the English word before you read it. Then check under the picture.', ar: 'عشر صور من الجلسة. قُل الكلمة بالإنجليزية قبل أن تقرأها، ثم تحقق تحت الصورة.' },
+ lead: { en: 'Ten pictures. Say the English word before you read it. Then check under the picture.', ar: 'عشر صور قُل الكلمة بالإنجليزية قبل أن تقرأها، ثم تحقق تحت الصورة.' },
  figs: [
  { img: 'eb1s1-game-car.jpg', cap: { en: 'A car', ar: 'سيارة' },
  words: [
@@ -142,7 +142,7 @@ window.STUDY = [
 
  { id: 'p3a', type: 'clip', src: 'session',
  title: { en: 'Listen: hello or goodbye?', ar: 'استمع: تحية أم وداع؟' },
- lead: { en: 'From this session. Listen and decide: is each person saying hello, or saying goodbye?', ar: 'من النص. استمع وقرّر: هل يقول الشخص تحية أم وداعاً؟' },
+ lead: { en: 'Listen and decide: is each person saying hello, or saying goodbye?', ar: 'من النص. استمع وقرّر: هل يقول الشخص تحية أم وداعاً؟' },
  audio: 'eb1s1-listen2.mp3',
  lines: [
  { en: 'Good night.', ar: 'تصبح على خير. (وداع قبل النوم)' },
@@ -155,7 +155,7 @@ window.STUDY = [
 
  { id: 'p3b', type: 'clip', src: 'session',
  title: { en: 'Listen: six short conversations', ar: 'استمع: ست محادثات قصيرة' },
- lead: { en: 'From this session. Each conversation has a first line and the right answer. Listen and check.', ar: 'من النص. كل محادثة فيها سطر أول وردّ صحيح. استمع وتحقق.' },
+ lead: { en: 'Each conversation has a first line and the right answer. Listen and check.', ar: 'من النص. كل محادثة فيها سطر أول وردّ صحيح. استمع وتحقق.' },
  audio: 'eb1s1-listen3.mp3',
  lines: [
  { en: 'Goodbye. — Have a nice evening. — Thank you. You too.', ar: 'إلى اللقاء. — أتمنى لك مساءً جميلاً. — شكراً. وأنت أيضاً.' },
@@ -237,12 +237,12 @@ window.STUDY = [
  "type": "game",
  "src": "session",
  "title": {
- "en": "Game: what is this? (this session's ten pictures)",
+ "en": "Game: what is this? (the ten pictures)",
  "ar": "لعبة: ما هذا؟ (عشر صور من الجلسة)"
  },
  "lead": {
- "en": "This session's opening game, played here. This session shows a picture and the fastest student says the word. Here you see this session's own picture and choose the word, and the card keeps the score.",
- "ar": "لعبة بداية الجلسة، بتتلعب هنا. الجلسة بيوري صورة وأسرع طالب يقول الكلمة. هنا بتشوف صورة الجلسة نفسهاا وتختار الكلمة، والكارت بيحسب النتيجة."
+ "en": "The opening game. This session shows a picture and the fastest student says the word. Here you see the picture and choose the word, and the card keeps the score.",
+ "ar": "لعبة بداية الجلسة، بتتلعب هنا. الجلسة بيوري صورة وأسرع طالب يقول الكلمة. هنا بتشوف صورة الجلسة نفسها وتختار الكلمة، والكارت بيحسب النتيجة."
  },
  "rules": {
  "en": "Ten pictures. Choose the word for each picture, then check. One point for each right answer.",
@@ -420,8 +420,8 @@ window.STUDY = [
  "ar": "تمثيل: التحيات، مرحبا ووداعا"
  },
  "lead": {
- "en": "This session's greetings practice, done here as the conversation it is. One of you greets and asks, the other answers, then swap. The lines are this session's own greetings.",
- "ar": "تمرين التحيات من الجلسة، بيتعمل هنا كمحادثة. واحد يسلّم ويسأل، والتاني يجاوب، وبعدين اتبادلوا. الجمل هي تحيات الجلسة نفسهاا."
+ "en": "The greetings practice as the conversation it is. One of you greets and asks, the other answers, then swap. The lines are the greetings.",
+ "ar": "تمرين التحيات بيتعمل هنا كمحادثة. واحد يسلّم ويسأل، والتاني يجاوب، وبعدين اتبادلوا. الجمل هي تحيات الجلسة نفسها."
  },
  "rules": {
  "en": "English only. Say every line out loud. Tick each step when you have done it, then swap roles and do it again.",
@@ -758,7 +758,7 @@ window.PREP = {
  ],
  readQ: { q: 'What word does Hoda give Youssef?', o: ['Notebook', 'Pencil', 'Window', 'Chair'], a: 0,
  why: { en: 'Hoda says "Notebook."', ar: 'هدى تقول "Notebook."' } },
- task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء النصة.' }
+ task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة.' }
 };
 
 

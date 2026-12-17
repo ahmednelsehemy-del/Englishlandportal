@@ -2,10 +2,10 @@
 window.SESSION_KEY = 'l4s2';
 window.SESSION_LEVEL = 4;
 window.SESSION_N = 2;
-/* English Land, Level 4, Session 2. : Making friends, : starting a conversation, and the
+/* English Land, Level 4, Session 2.: Making friends,: starting a conversation, and the
  small talk of.
- src: "session" = from Session2-lvl4.file, "session-t" = transcribed from a picture in this session,
- "audio" = from this session's own recordings, "auth" = written for this session. */
+ src: "session" = from Session2-lvl4.file, "session-t" = transcribed from a picture,
+ "audio" = from the recordings, "auth" = written for this session. */
 window.COURSE = {
  student: { name: 'Omar' },
  cefr: ['A1', 'A2', 'B1', 'B2'],
@@ -19,7 +19,7 @@ window.COURSE = {
  session: {
  n: 2,
  title: { en: 'Starting a conversation', ar: 'إزاي تبدأ كلام' },
- unit: { en: ': Making friends — : starting a conversation', ar: 'الوحدة 1: تكوين صداقات — الدرس C: بداية الكلام' }
+ unit: { en: 'Making friends — starting a conversation', ar: 'الوحدة 1: تكوين صداقات — الدرس C: بداية الكلام' }
  },
  sessions: [
  { n: 1, title: { en: 'Making friends: getting to know you', ar: 'نتعرف على بعض' }, src: 'session' },
@@ -40,21 +40,21 @@ window.STUDY = [
 
  { id: 'pics1', type: 'pics', src: 'session-t',
  title: { en: 'You and me: be, with contractions', ar: 'إنت وأنا: be مع الاختصارات' },
- lead: { en: 'The page from this session. Koji and Isabel meet before class and the conversation is all be: I am, you are, they are, it is. In speech almost every one of them becomes a contraction: I\'m, you\'re, they\'re, it\'s, isn\'t, aren\'t.', ar: 'المن الجلسة. كوجي وإيزابيل بيتقابلوا قبل الكلاس والمحادثة كلها be: I am و you are و they are و it is. وفي الكلام تقريباً كلهم بيبقوا اختصارات: I\'m و you\'re و they\'re و it\'s و isn\'t و aren\'t.' },
+ lead: { en: 'The page. Koji and Isabel meet before class and the conversation is all be: I am, you are, they are, it is. In speech almost every one of them becomes a contraction: I\'m, you\'re, they\'re, it\'s, isn\'t, aren\'t.', ar: ' كوجي وإيزابيل بيتقابلوا قبل الكلاس والمحادثة كلها be: I am و you are و they are و it is. وفي الكلام تقريباً كلهم بيبقوا اختصارات: I\'m و you\'re و they\'re و it\'s و isn\'t و aren\'t.' },
  figs: [
  { img: 'img-l4s2-youandme.png',
- cap: { en: 'complete the conversation with the verb be, using contractions where possible. Koji and Isabel meet before class: I\'m Koji. I\'m Isabel. Where are you from, Koji? I\'m from Japan. My friends Manuel and Rosa are from Mexico too. Are they here now? No, they aren\'t. Is the teacher here? Yes, she is. What is her name? I think it\'s Ms. Barnes.', ar: 'من الجلسة: كمل المحادثة بفعل be، وبالاختصارات لو ينفع. كوجي وإيزابيل بيتقابلوا قبل الكلاس: I\'m Koji و I\'m Isabel و Where are you from, Koji؟ و I\'m from Japan. وصحابي مانويل وروزا من المكسيك كمان. Are they here now؟ No, they aren\'t. Is the teacher here؟ Yes, she is. What is her name؟ I think it\'s Ms. Barnes.' } }
+ cap: { en: 'complete the conversation with the verb be, using contractions where possible. Koji and Isabel meet before class: I\'m Koji. I\'m Isabel. Where are you from, Koji? I\'m from Japan. My friends Manuel and Rosa are from Mexico too. Are they here now? No, they aren\'t. Is the teacher here? Yes, she is. What is her name? I think it\'s Ms. Barnes.', ar: 'كمل المحادثة بفعل be، وبالاختصارات لو ينفع. كوجي وإيزابيل بيتقابلوا قبل الكلاس: I\'m Koji و I\'m Isabel و Where are you from, Koji؟ و I\'m from Japan. وصحابي مانويل وروزا من المكسيك كمان. Are they here now؟ No, they aren\'t. Is the teacher here؟ Yes, she is. What is her name؟ I think it\'s Ms. Barnes.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'pics2', type: 'pics', src: 'session-t',
  title: { en: 'About you: six questions to unscramble', ar: 'عنك: ست أسئلة رتبها' },
- lead: { en: 'The other page from this session. Six questions with their words in the wrong order, and one is done: name / What\'s / first / your becomes What\'s your first name? Put the other five in order, then answer every question about yourself.', ar: 'النص التانية من الجلسة. ست أسئلة كلماتها مبعوترة، وواحدة معمولة: name / What\'s / first / your تبقى What\'s your first name؟ رتّب الخمسة التانية، وبعدين جاوب كل سؤال عن نفسك.' },
+ lead: { en: 'The other page. Six questions with their words in the wrong order, and one is done: name / What\'s / first / your becomes What\'s your first name? Put the other five in order, then answer every question about yourself.', ar: 'النص التانية ست أسئلة كلماتها مبعوترة، وواحدة معمولة: name / What\'s / first / your تبقى What\'s your first name؟ رتّب الخمسة التانية، وبعدين جاوب كل سؤال عن نفسك.' },
  figs: [
  { img: 'img-l4s2-aboutyou.png',
- cap: { en: 'unscramble the questions, then answer them with your own information. 1 What\'s your first name? 2 Do you have a full-time job? 3 Does your best friend live nearby? 4 What do you do on weekends? 5 What does your neighbour do for a living? 6 Do you live alone?', ar: 'من الجلسة: رتّب الأسئلة، وبعدين جاوبها بمعلوماتك. 1 What\'s your first name؟ 2 Do you have a full-time job؟ 3 Does your best friend live nearby؟ 4 What do you do on weekends؟ 5 What does your neighbour do for a living؟ 6 Do you live alone؟' } }
+ cap: { en: 'unscramble the questions, then answer them with your own information. 1 What\'s your first name? 2 Do you have a full-time job? 3 Does your best friend live nearby? 4 What do you do on weekends? 5 What does your neighbour do for a living? 6 Do you live alone?', ar: 'رتّب الأسئلة، وبعدين جاوبها بمعلوماتك. 1 What\'s your first name؟ 2 Do you have a full-time job؟ 3 Does your best friend live nearby؟ 4 What do you do on weekends؟ 5 What does your neighbour do for a living؟ 6 Do you live alone؟' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'clip1', type: 'clip', src: 'audio',
  title: { en: 'The recording: Eve and Chris', ar: 'التسجيل: إيف وكريس' },
@@ -73,7 +73,7 @@ window.STUDY = [
 
  { id: 'grammar', type: 'grammar', src: 'session-t',
  title: { en: 'Grammar: how a conversation starts, and the questions in it', ar: 'القواعد: الكلام بيبدأ إزاي والأسئلة اللي جواه' },
- lead: { en: 'Three things from this session. First, a conversation starts with something both people can see: the weather, the crowd, the music, the food. Second, the first question is short and easy: Do you come here a lot? Are you a big hip-hop fan? Third, the small words carry the conversation: actually, by the way, really, cool. And the answer to a yes or no question is not just yes: it is yes, I do, or no, I\'m not, with a reason after it.', ar: 'تلات حاجات في الجلسة دي. الأول: الكلام بيبدأ بحاجة الاتنين شايفينها: الجو، أو الزحمة، أو الموسيقى، أو الأكل. التاني: أول سؤال قصير وسهل: Do you come here a lot؟ Are you a big hip-hop fan؟ التالت: الكلمات الصغيرة هي اللي ماشية بالكلام: actually و by the way و really و cool. والإجابة على سؤال أيوه/لأ مش أيوه بس: بتبقى yes, I do أو no, I\'m not، ومعاها سبب.' },
+ lead: { en: 'Three things. First, a conversation starts with something both people can see: the weather, the crowd, the music, the food. Second, the first question is short and easy: Do you come here a lot? Are you a big hip-hop fan? Third, the small words carry the conversation: actually, by the way, really, cool. And the answer to a yes or no question is not just yes: it is yes, I do, or no, I\'m not, with a reason after it.', ar: 'تلات حاجات في الجلسة دي. الأول: الكلام بيبدأ بحاجة الاتنين شايفينها: الجو، أو الزحمة، أو الموسيقى، أو الأكل. التاني: أول سؤال قصير وسهل: Do you come here a lot؟ Are you a big hip-hop fan؟ التالت: الكلمات الصغيرة هي اللي ماشية بالكلام: actually و by the way و really و cool. والإجابة على سؤال أيوه/لأ مش أيوه بس: بتبقى yes, I do أو no, I\'m not، ومعاها سبب.' },
  rows: [
  { q: 'Ooh, it\'s cold tonight.',
  a: { en: 'An opener about something both people feel. The other person agrees first: yeah, it is.', ar: 'بداية عن حاجة الاتنين حاسينها. والتاني بيوافق الأول: yeah, it is.' } },
@@ -95,9 +95,7 @@ window.STUDY = [
  { en: 'Then one short question: Do you come here a lot? Are you a big fan?', ar: 'وبعدها سؤال قصير: Do you come here a lot؟ Are you a big fan؟' },
  { en: 'Answer with the verb of the question: Yes, I do. No, I\'m not. Never just yes.', ar: 'جاوب بفعل السؤال: Yes, I do و No, I\'m not. ومش أيوه بس.' },
  { en: 'actually adds a fact, by the way adds a new topic, really shows surprise.', ar: 'actually بتزود حقيقة، و by the way بتفتح موضوع جديد، و really بتوضح الاستغراب.' },
- { en: 'Contractions everywhere in speech: I\'m, you\'re, it\'s, they\'re, isn\'t, aren\'t.', ar: 'الاختصارات في الكلام في كل حتة: I\'m و you\'re و it\'s و they\'re و isn\'t و aren\'t.' }
- ],
- noteSrc: { en: 'The sentences are the recordings\' and this session\'s own, pages 2, 3 and 6. The explanations are written for this session.', ar: 'الجمل من التسجيلات والجلسة، صفحات 2 و3 و6. والشرح مكتوب للجلسة دي.' } },
+ ], },
 
  { id: 'clip2', type: 'clip', src: 'audio',
  title: { en: 'The recording: six answers at a party', ar: 'التسجيل: ست إجابات في حفلة' },
@@ -142,7 +140,7 @@ window.STUDY = [
  "ar": "لعبة: وافق بـ too و either"
  },
  "lead": {
- "en": "This session gives a page of short agreements: I do too, I don't either, I can too, I can't either, I'm not either. Here is that page played as a game, with this session's own kinds of sentence.",
+ "en": "This session gives a page of short agreements: I do too, I don't either, I can too, I can't either, I'm not either. Here is that page played as a game, with the kinds of sentence.",
  "ar": "الجلسة بيدي جزء كامل من الموافقات القصيرة: I do too و I don't either و I can too و I can't either و I'm not either. دي النص بتتلعب هنا كلعبة، بنفس أنواع جمل الجلسة."
  },
  "rules": {
@@ -273,8 +271,8 @@ window.STUDY = [
  "ar": "تمثيل: ابدأ كلام مع حد ما تعرفهوش"
  },
  "lead": {
- "en": "This session's own task: start a conversation with someone in the class you do not know well, using only things you can both see, and keep it going with comments and short questions. The questions on the card are this session's own.",
- "ar": "مهمة الجلسة نفسهاا: ابدأ كلام مع حد في الفصل ما تعرفهوش كويس، باستخدام حاجات الاتنين شايفينها بس، وكمّل الكلام بالتعليقات والأسئلة القصيرة. الأسئلة اللي على الكارت من الجلسة نفسها."
+ "en": "The task: start a conversation with someone in the class you do not know well, using only things you can both see, and keep it going with comments and short questions. The questions on the card are the.",
+ "ar": "مهمة الجلسة نفسها: ابدأ كلام مع حد في الفصل ما تعرفهوش كويس، باستخدام حاجات الاتنين شايفينها بس، وكمّل الكلام بالتعليقات والأسئلة القصيرة. الأسئلة اللي على الكارت من الجلسة نفسها."
  },
  "rules": {
  "en": "English only. Open with something you can both see, then ask the questions. Answer with yes, I do or no, I'm not and a reason. Tick each step when you have done it.",
@@ -408,7 +406,7 @@ window.PRACTICE = {
 /* ---------- 3. LISTENING: a new conversation, same target language ---------- */
 window.LISTEN = {
  title: { en: 'Listening: a queue at this sessionshop', ar: 'الاستماع: طابور في المكتبة' },
- lead: { en: 'A new conversation, written for this session: two people wait in the same queue and start talking about the queue, this session and the weather. It is not this session\'s recording; those are in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: شخصين واقفين في نفس الطابور وبيبدأوا يتكلموا عن الطابور والنص والجو. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
+ lead: { en: 'A new conversation: two people wait in the same queue and start talking about the queue, this session and the weather.', ar: 'محادثة جديدة مكتوبة للجلسة دي: شخصين واقفين في نفس الطابور وبيبدأوا يتكلموا عن الطابور والنص والجو. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
  src: { en: 'Written for this session, using the openers, the do and are questions, the short answers, and actually, by the way and really from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم البدايات، وأسئلة do و are، والإجابات القصيرة، و actually و by the way و really من المحاضرة.' },
  people: { Nour: { en: 'Nour', ar: 'نور' }, Karim: { en: 'Karim', ar: 'كريم' } },
  points: [
@@ -477,7 +475,7 @@ window.LISTEN = {
  o: ['For an hour', 'For ten minutes', 'Since the morning'], a: 0,
  why: { en: 'I\'ve been here for an hour.', ar: 'أنا هنا من ساعة.' } },
  { id: 'q3', q: 'When does Karim read?',
- o: ['On the metro every morning', 'At night at home', 'In this sessionshop'], a: 0,
+ o: ['On the metro every morning', 'At night at home', 'In this shop'], a: 0,
  why: { en: 'I read on the metro every morning.', ar: 'بقرأ في المترو كل صباح.' } },
  { id: 'q4', q: 'What do they both dislike about the metro?',
  o: ['It gets crowded', 'It is cold', 'It is expensive'], a: 0,
@@ -604,7 +602,7 @@ window.SHADOW = {
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 3 ---------- */
-/* Session 3 of Level 4 is the next part of : compliments as an opener, saying no in a friendly way,
+/* Session 3 of Level 4 is the next part of: compliments as an opener, saying no in a friendly way,
  the hobbies on, and Sara and Greg talking about theirs. Read from the Level 4 Session 3 session. */
 window.PREP = {
  next: 3,

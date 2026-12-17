@@ -2,8 +2,8 @@
 window.SESSION_KEY = 'l3s1';
 window.SESSION_LEVEL = 3;
 window.SESSION_N = 1;
-/* English Land, Level 3, Session 1. : A wide world, : Sightseeing.
- src: "session" = from the Introduction session session, "audio" = from this session's own recording,
+/* English Land, Level 3, Session 1.: A wide world,: Sightseeing.
+ src: "session" = from the Introduction session session, "audio" = from the recording,
  "auth" = written for this session. */
 window.COURSE = {
  student: { name: 'Omar' },
@@ -18,7 +18,7 @@ window.COURSE = {
  session: {
  n: 1,
  title: { en: 'A wide world: sightseeing in the rain', ar: 'عالم واسع: نتفرج في المطر' },
- unit: { en: ': A wide world — : Sightseeing', ar: 'الوحدة 9: عالم واسع — الدرس A: السياحة' }
+ unit: { en: 'A wide world — Sightseeing', ar: 'الوحدة 9: عالم واسع — الدرس A: السياحة' }
  },
  sessions: [
  { n: 1, title: { en: 'A wide world: sightseeing in the rain', ar: 'عالم واسع: نتفرج في المطر' }, src: 'session' },
@@ -47,13 +47,13 @@ window.STUDY = [
 
  { id: 'travel', type: 'class', src: 'session',
  title: { en: 'Talk about travelling', ar: 'اتكلم عن السفر' },
- lead: { en: 'Four questions from this session, in pairs. Then three activities you would like to do in your favourite country.', ar: 'أربع أسئلة من الجلسة في أزواج. وبعدها تلات أنشطة تحب تعملها في بلدك المفضل.' },
+ lead: { en: 'Four questions, in pairs. Then three activities you would like to do in your favourite country.', ar: 'أربع أسئلة من الجلسة في أزواج. وبعدها تلات أنشطة تحب تعملها في بلدك المفضل.' },
  ask: ['Have you ever travelled abroad? Where did you go? What did you do?', 'What places have you visited inside your country?', 'What countries would you like to visit? Why?', 'What activities would you like to do in your favourite country?'],
  tell: ['Tell the class about your partner.', 'Count three things you would like to do there.'] },
 
  { id: 'words', type: 'phrases', src: 'audio',
  title: { en: 'Sightseeing words', ar: 'كلمات السياحة' },
- lead: { en: 'Every one of these comes from the recording you will hear in the Listening stage. The sentences are the recording\'s own sentences.', ar: 'كل واحدة من دي جاية من التسجيل اللي هتسمعه في الاستماع. والجمل هي جمل التسجيل نفسه.' },
+ lead: { en: 'Every one of these comes from the recording you will hear in the Listening stage. Say each sentence with the recording.', ar: 'كل واحدة من دي جاية من التسجيل اللي هتسمعه في الاستماع. والجمل هي جمل التسجيل نفسه.' },
  items: [
  { en: 'a ferry', ar: 'معدية', ex: 'We can take a ferry to the Statue of Liberty.' },
  { en: 'the Statue of Liberty', ar: 'تمثال الحرية', ex: 'We can take a ferry to the Statue of Liberty.' },
@@ -87,8 +87,7 @@ window.STUDY = [
  { en: 'The negative is cannot, or can\'t in speech.', ar: 'النفي cannot، أو can\'t في الكلام.' },
  { en: 'can is pronounced weak in a sentence: /kən/. can\'t is always strong. That is why can and can\'t sound different in a whole sentence.', ar: 'can بتتقال ضعيفة في الجملة، و can\'t دايمًا قوية. عشان كده بيفرقوا في الجملة.' },
  { en: 'To suggest, use can or Let\'s: We can go … / Let\'s go …', ar: 'للاقتراح استخدم can أو Let\'s.' }
- ],
- noteSrc: { en: 'The sentences are this session\'s and its recording\'s own. The explanations are written for this session.', ar: 'الجمل من الجلسة وتسجيله، والشرح مكتوب للجلسة دي.' } },
+ ], },
 
  {
  "id": "nycgame",
@@ -99,7 +98,7 @@ window.STUDY = [
  "ar": "لعبة: كلمات السياحة، و can"
  },
  "lead": {
- "en": "This session's session is the file named \"Introduction session\" in the Level 3 folder, which calls itself Session 1. It opens with a game on an outside site, and that game is rebuilt here from the session's own eight sightseeing words and the can rule its grammar card teaches.",
+ "en": "The opening game: the eight sightseeing words, and the can rule the grammar card teaches.",
  "ar": "عرض الجلسة دي هو الملف المسمى Introduction session في فولدر Level 3، وهو بيسجل نفسه Session 1. الجلسة بيفتح بلعبة على موقع خارجي، واللعبة دي اتبنت هنا من كلمات السياحة التمانية اللي في الجلسة وقاعدة can اللي في كارت القواعد."
  },
  "rules": {
@@ -256,7 +255,7 @@ window.STUDY = [
  "ar": "تمثيل: خمس حاجات عني، وأربع أرقام"
  },
  "lead": {
- "en": "This session's own opening activity, done here. Write five things about yourself, one of them not true; your partner asks questions to find it. Then four numbers, and your partner asks until each one is explained.",
+ "en": "The opening activity. Write five things about yourself, one of them not true; your partner asks questions to find it. Then four numbers, and your partner asks until each one is explained.",
  "ar": "نشاط بداية الجلسة، بيتعمل هنا. اكتب خمس حاجات عن نفسك، واحدة منهم مش صح، وزميلك يسأل عشان يلاقيها. وبعدها أربع أرقام، وزميلك يسأل لحد ما كل رقم يتفسر."
  },
  "rules": {
@@ -320,7 +319,7 @@ window.STUDY = [
  ] }
  ] },
  { id: 'clip', type: 'clip', src: 'audio',
- title: { en: 'The recording from this session', ar: 'التسجيل من النص' },
+ title: { en: 'The recording ', ar: 'التسجيل من النص' },
  lead: { en: 'The recording. Play it here in the lecture; the listening stage then gives you a new conversation on the same language.', ar: 'التسجيل نفسه ل، اللي الدرس مبني عليه: إيما وإيثان في نيويورك في يوم مطير. شغّله هنا في المحاضرة، وبعدها مرحلة الاستماع بتديك محادثة جديدة على نفس اللغة.' },
  audio: 'l3s1-a1.mp3',
  lines: [
@@ -404,7 +403,7 @@ window.PRACTICE = {
 /* A conversation written for the platform. The recording. */
 window.LISTEN = {
  title: { en: 'Listening: a day out in Cairo', ar: 'الاستماع: يوم خروج في القاهرة' },
- lead: { en: 'A new conversation, written for this session: a visitor has one free day in Cairo and a friend plans it with can, can\'t and let\'s. It is not this session\'s recording; that one is in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: زائر عنده يوم فاضي في القاهرة وصاحبه بيخططه بـ can و can\'t و let\'s. وهي مش التسجيل؛ التسجيل في المحاضرة.' },
+ lead: { en: 'A new conversation: a visitor has one free day in Cairo and a friend plans it with can, can\'t and let\'s.', ar: 'محادثة جديدة مكتوبة للجلسة دي: زائر عنده يوم فاضي في القاهرة وصاحبه بيخططه بـ can و can\'t و let\'s. وهي مش التسجيل؛ التسجيل في المحاضرة.' },
  src: { en: 'Written for this session, using can, can\'t and the sightseeing words from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم can و can\'t وكلمات السياحة من المحاضرة.' },
  people: { Salma: { en: 'Salma', ar: 'سلمى' }, Tom: { en: 'Tom', ar: 'توم' } },
  points: [
@@ -585,7 +584,7 @@ window.SPEAKING = {
 };
 
 /* ---------- 7. SHADOWING ---------- */
-/* Every line is a sentence from this session's recording, in the order it is spoken. */
+/* Every line is a sentence from the recording, in the order it is spoken. */
 window.SHADOW = {
  minTakes: 1,
  audio: 'l3s1-listen.mp3',
@@ -601,7 +600,7 @@ window.SHADOW = {
  {"id":"s09","slow":"l3s1-s09-slow.wav","who":"Tom","text":"Perfect. And can I buy the boat ticket online?","ar":"تمام. وأقدر أشتري تذكرة المركب أونلاين؟","tip":{"en":"can I: quick and polite.","ar":"can I سريعة ومؤدبة."},"start":36.91,"end":40.39},
  {"id":"s10","slow":"l3s1-s10-slow.wav","who":"Salma","text":"Yes, you can. But you can't buy it after six, so do it now.","ar":"أيوه تقدر. بس ما تقدرش تشتريها بعد ستة، فاعملها دلوقتي.","tip":{"en":"can then can't: listen for the length change.","ar":"can وبعدها can't: اسمع فرق الطول."},"start":40.74,"end":45.58}
  ],
- src: { en: 'Lines from the recording you heard in Listening, in the order they are spoken. This session has no pause between some turns, so the model for each line is the device voice until the line has its own time in the file; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في الاستماع، بالترتيب. التسجيل مفيهوش وقفة بين بعض الأدوار، فالموديل بصوت الجهاز لحد ما يكون للسطر وقته في الملف؛ والتسجيل كله بيتشغل فوق.' }
+ src: { en: 'Lines from the recording you heard in Listening, in the order they are spoken. This session has no pause between some turns, so the model for each line is the device voice until the line has its own time in the file; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في الاستماع، بالترتيب. التسجيل مفيهوش وقفة بين بعض الأدوار، فالموديل بصوت الجهاز لحد ما يكون للسطر وقته في التسجيل؛ والتسجيل كله بيتشغل فوق.' }
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 2 ---------- */
@@ -633,7 +632,7 @@ window.PREP = {
  pass: 0.75,
  readingTitle: { en: 'Listen again: can and can\'t', ar: 'اسمع تاني: can و can\'t' },
  dialogue: [
- { who: 'this session', text: 'In Session 2 you listen again to the recording from this session and notice how can is weak and can\'t is strong. Before the class, say these two sentences out loud five times: I can swim. I can\'t swim.' }
+ { who: 'this session', text: 'In Session 2 you listen again to the recording and notice how can is weak and can\'t is strong. Before the class, say these two sentences out loud five times: I can swim. I can\'t swim.' }
  ],
  readQ: { q: 'Which sentence says it is not possible?',
  o: ['I can\'t swim.', 'I can swim.', 'I swim.', 'I am swimming.'], a: 0,

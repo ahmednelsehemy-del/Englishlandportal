@@ -22,7 +22,7 @@ window.STUDY = [
  { k: { en: 'This session', ar: 'هذه الجلسة' }, v: { en: 'Your personal information: name, phone number, email address', ar: 'بياناتك: الاسم، ورقم التليفون، والإيميل' } },
  { k: { en: 'The words', ar: 'الكلمات' }, v: { en: 'Phone number, email address, breakfast, lunch, cheese, chicken', ar: 'رقم التليفون، الإيميل، الفطار، الغدا، جبنة، فراخ' } },
  { k: { en: 'To finish', ar: 'لتنهي' }, v: { en: 'Do every part in order. Say every English sentence out loud.', ar: 'أنجز كل جزء بالترتيب. قُل كل جملة إنجليزية بصوت عالٍ.' } },
- { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, preparation, then the story', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم النصة، ثم التحدث، ثم التقليد، ثم التحضير، ثم القصة' } }
+ { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, preparation, then the story', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم الكتابة، ثم التحدث، ثم التقليد، ثم التحضير، ثم القصة' } }
  ],
  rulesTitle: { en: 'Three things to remember', ar: 'ثلاثة أشياء تذكّرها' },
  rules: [
@@ -46,7 +46,7 @@ window.STUDY = [
 
  { id: 'personal', type: 'phrases', src: 'session',
  title: { en: 'The questions about you', ar: 'الأسئلة عنك' },
- lead: { en: 'Five questions from this session. Tap each one to hear it, then answer it about yourself.', ar: 'خمسة أسئلة من الجلسة. المس كل واحد لتسمعه، ثم جاوب عليه عن نفسك.' },
+ lead: { en: 'Five questions. Tap each one to hear it, then answer it about yourself.', ar: 'خمسة أسئلة المس كل واحد لتسمعه، ثم جاوب عليه عن نفسك.' },
  items: [
  { en: 'What\'s your name?', ar: 'اسمك إيه؟' },
  { en: 'What\'s your last name?', ar: 'اسم عائلتك إيه؟' },
@@ -92,7 +92,7 @@ window.STUDY = [
 
  { id: 'match', type: 'phrases', src: 'session',
  title: { en: 'How are you doing?', ar: 'How are you doing؟' },
- lead: { en: 'From lesson D in this session. Five answers to learn by heart.', ar: 'من درس D في الجلسة. خمس إجابات تتحفظ.' },
+ lead: { en: 'Five answers to learn by heart.', ar: 'من درس D في الجلسة. خمس إجابات تتحفظ.' },
  items: [
  { en: 'How are you doing?', ar: 'إيه أخبارك؟' },
  { en: 'Pretty good.', ar: 'كويس جداً.' },
@@ -104,7 +104,7 @@ window.STUDY = [
 
  { id: 'game', type: 'phrases', src: 'session',
  title: { en: 'The questions game', ar: 'لعبة الأسئلة' },
- lead: { en: 'Eight questions from this session\'s team game. Ask one, answer it, then pass the question on.', ar: 'تمانية أسئلة من لعبة الفرق في الجلسة. اسأل واحداً، أجب، ثم مرّر السؤال.' },
+ lead: { en: 'Eight questions team game. Ask one, answer it, then pass the question on.', ar: 'تمانية أسئلة من لعبة الفرق في الجلسة. اسأل واحداً، أجب، ثم مرّر السؤال.' },
  items: [
  { en: 'Tell me about your family.', ar: 'احكي لي عن عيلتك.' },
  { en: 'What\'s your favorite food?', ar: 'أكلتك المفضلة إيه؟' },
@@ -121,11 +121,11 @@ window.STUDY = [
  "type": "game",
  "src": "session",
  "title": {
- "en": "Game: this session's matching exercise",
+ "en": "Game: the matching exercise",
  "ar": "لعبة: تمرين التوصيل من الجلسة"
  },
  "lead": {
- "en": "This session's Match! exercise on, played here. Five of its own pairs, and you choose the meaning of each one.",
+ "en": "The Match! exercise on. Five of its own pairs, and you choose the meaning of each one.",
  "ar": "تمرين التوصيل Match! من في الجلسة، بيتلعب هنا. خمس أزواج من التمرين نفسه، وانت تختار معنى كل واحد."
  },
  "rules": {
@@ -134,7 +134,7 @@ window.STUDY = [
  },
  "qs": [
  {
- "q": "In this session's exercise, \"Concert\" means.",
+ "q": "In the exercise, \"Concert\" means.",
  "o": [
  "a party with music",
  "a holiday",
@@ -214,8 +214,8 @@ window.STUDY = [
  "ar": "تمثيل: لعبة الأسئلة"
  },
  "lead": {
- "en": "This session opens with a team game: answer the questions to get points. Done here, one of you asks and keeps the points, the other answers, then swap. The questions are this session's own list.",
- "ar": "الجلسة بيفتح بلعبة فرق: جاوب الأسئلة وخد نقاط. بتتعمل هنا: واحد يسأل ويحسب النقاط، والتاني يجاوب، وبعدين اتبادلوا. الأسئلة من قائمة الجلسة نفسهاا."
+ "en": "This session opens with a team game: answer the questions to get points. Done here, one of you asks and keeps the points, the other answers, then swap. The questions are all here.",
+ "ar": "الجلسة بيفتح بلعبة فرق: جاوب الأسئلة وخد نقاط. بتتعمل هنا: واحد يسأل ويحسب النقاط، والتاني يجاوب، وبعدين اتبادلوا. الأسئلة من قائمة الجلسة نفسها."
  },
  "rules": {
  "en": "English only. A full sentence is a point; one word is not. Tick each question you have asked or answered, then swap roles.",
@@ -232,7 +232,7 @@ window.STUDY = [
  "roles": [
  {
  "role": "A: you ask",
- "brief": "Ask this session's questions, one at a time.",
+ "brief": "Ask the questions, one at a time.",
  "tasks": [
  "Ask: What's your name?",
  "Ask: Where are you from?",
@@ -558,7 +558,7 @@ window.PREP = {
  ],
  readQ: { q: 'When is Tarek\'s appointment?', o: ['Tuesday at four', 'Tuesday at five', 'Thursday at four', 'Monday at four'], a: 0,
  why: { en: 'Salma says "Your appointment is on Tuesday at four."', ar: 'سلمى تقول "Your appointment is on Tuesday at four."' } },
- task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء النصة.' }
+ task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة.' }
 };
 
 /* ---------- 9. THE STORY, PART FOUR ---------- */

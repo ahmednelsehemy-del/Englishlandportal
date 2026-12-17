@@ -4,8 +4,8 @@ window.SESSION_KEY = 'l2s2';
 window.SESSION_LEVEL = 2;
 window.SESSION_N = 2;
 /* English Land, Level 2, Session 2. Content module.
- src: "session" = from Level2 - Session2.file, "session-t" = transcribed from a picture in this session,
- "auth" = written for this session, not in this session. */
+ src: "session" = from Level2 - Session2.file, "session-t" = transcribed from a picture,
+ "auth" = written for this session, not. */
 window.COURSE = {
  student: { name: 'Omar' },
  cefr: ['A1', 'A2', 'B1', 'B2'],
@@ -44,11 +44,11 @@ window.STUDY = [
  { img: 'img-s2-image15.jpg',
  cap: { en: 'The eight kinds of show: a cartoon, a soap opera, a talk show, a game show, a documentary, a reality show, a sitcom, and the news.', ar: 'الأنواع الثمانية: كرتون، مسلسل درامي، برنامج حواري، برنامج مسابقات، فيلم وثائقي، برنامج واقعي، مسلسل كوميدي، والنشرة.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'vocab', type: 'phrases', src: 'session-t',
  title: { en: 'The eight kinds of show', ar: 'الأنواع الثمانية للبرامج' },
- lead: { en: 'A show you watch every day is different from a show you hardly ever watch. The example sentences are written for this session.', ar: 'البرنامج الذي تشاهده كل يوم مختلف عن برنامج نادراً ما تشاهده. الأمثلة مكتوبة لهذه الجلسة.' },
+ lead: { en: 'A show you watch every day is different from a show you hardly ever watch. ', ar: 'البرنامج الذي تشاهده كل يوم مختلف عن برنامج نادراً ما تشاهده. الأمثلة مكتوبة لهذه الجلسة.' },
  items: [
  { en: 'a cartoon', ar: 'كرتون', ex: 'My little brother watches cartoons every morning.' },
  { en: 'a soap opera', ar: 'مسلسل درامي طويل', ex: 'My mother never misses her soap opera.' },
@@ -76,8 +76,7 @@ window.STUDY = [
  { en: 'Use do with I, you, we and they. Use does with he, she, it and one person.', ar: 'استخدم do مع I وyou وwe وthey، وdoes مع he وshe وit والشخص المفرد.' },
  { en: 'After does the verb has no -s: "does he text", not "does he texts".', ar: 'بعد does لا يأخذ الفعل حرف s: نقول does he text وليس does he texts.' },
  { en: 'The answer can be short: "Every night." "On Fridays."', ar: 'يمكن أن تكون الإجابة قصيرة: Every night. أو On Fridays.' }
- ],
- noteSrc: { en: 'Question frames from this session. Answers written for this session.', ar: 'أطر الأسئلة من الجلسة، والإجابات مكتوبة لهذه الجلسة.' } },
+ ], },
 
  { id: 'freq', type: 'grammar', src: 'session-t',
  title: { en: 'Grammar: how often?', ar: 'القواعد: كم مرة؟' },
@@ -93,14 +92,13 @@ window.STUDY = [
  { en: 'The word goes after the subject and before the main verb: "I always watch the news".', ar: 'تأتي الكلمة بعد الفاعل وقبل الفعل الرئيسي: I always watch the news.' },
  { en: 'Do not put always, hardly ever or never before the subject.', ar: 'لا تضع always أو hardly ever أو never قبل الفاعل.' },
  { en: '"Sometimes" can start the sentence: "Sometimes I watch the morning shows."', ar: 'يمكن أن تبدأ sometimes الجملة: Sometimes I watch the morning shows.' }
- ],
- noteSrc: { en: 'The five words are from this session. The percentages and examples were written for this session.', ar: 'الكلمات الخمس من الجلسة، والنسب والأمثلة مكتوبة لهذه الجلسة.' } },
+ ], },
 
  { id: 'pics2', type: 'pics', src: 'session',
  title: { en: 'Picture task: add the frequency word', ar: 'مهمة الصورة: أضف ظرف التكرار' },
  lead: { en: 'Eight sentences. In the live session you add always, usually, sometimes, hardly ever or never so that each sentence is true for you.', ar: 'ثماني جمل. في الحصة تضيف always أو usually أو sometimes أو hardly ever أو never حتى تكون كل جملة صحيحة بالنسبة لك.' },
  figs: [
- { img: 'img-s2-image14.png', cap: { en: 'It task from this session. The box of common errors is on the same page.', ar: 'مهمة الصورة من الجلسة، ومربع الأخطاء الشائعة في نفس المهمة.' } }
+ { img: 'img-s2-image14.png', cap: { en: 'It task. The box of common errors is on the same page.', ar: 'مهمة الصورة ومربع الأخطاء الشائعة في نفس المهمة.' } }
  ] },
 
  { id: 'class', type: 'class', src: 'session',
@@ -118,7 +116,7 @@ window.STUDY = [
  "ar": "لعبة: الأنواع التمانية للبرامج، وكم مرة"
  },
  "lead": {
- "en": "this game is a rebuild from the session itself: the eight kinds of show its vocabulary card lists, and the five words of its how-often ladder.",
+ "en": "the eight kinds of show and the five how-often words.",
  "ar": "عرض الجلسة ما اتسحبش، فاللعبة دي مبنية من الجلسة نفسها: الأنواع التمانية اللي في كارت الكلمات، والكلمات الخمسة في سلم how often."
  },
  "rules": {
@@ -291,7 +289,7 @@ window.STUDY = [
  "ar": "تمثيل: بتتفرج كم مرة؟"
  },
  "lead": {
- "en": "Rebuilt from this session: this session's pair work on the eight kinds of show and the how-often question, using the session's own questions.",
+ "en": "Pair work on the eight kinds of show and the how-often question. Ask them, answer them, then swap.",
  "ar": "مبنية من الجلسة دي، لأن عرضها ما اتسحبش: شغل الأزواج في الجلسة عن الأنواع التمانية وسؤال how often، بأسئلة الجلسة نفسها."
  },
  "rules": {
@@ -348,7 +346,7 @@ window.STUDY = [
  days: [
  { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
  { en: 'Grammar: every question in the grammar part again, and say why each answer is right.', ar: 'قواعد: كل سؤال في جزء القواعد تاني، وقول ليه كل إجابة صح.' },
- { en: "Grammar: say five true sentences about yourself with always, usually, sometimes and never, then check them in this session's grammar part.", ar: "قواعد: قول خمس جمل صح عن نفسك بـ always و usually و sometimes و never، وبعدين راجعهم في جزء القواعد بتاع الجلسة دي." }
+ { en: "Grammar: say five true sentences about yourself with always, usually, sometimes and never, then check them in the grammar part.", ar: "قواعد: قول خمس جمل صح عن نفسك بـ always و usually و sometimes و never، وبعدين راجعهم في جزء القواعد بتاع الجلسة دي." }
  ] },
  { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
  { en: 'Words: every word in the words part, each one in a sentence about what you watch on TV.', ar: 'كلمات: كل كلمة في جزء الكلمات، وكل واحدة في جملة عن اللي بتتفرج عليه في التلفزيون.' },
@@ -429,7 +427,7 @@ window.PRACTICE = {
 window.LISTEN = {
  title: { en: 'Listening: Mandy and Eric', ar: 'الاستماع: ماندى وإريك' },
  lead: { en: 'Mandy and Eric are at home. Listen once for the five questions below, then listen again in class and choose the frequency words on this session page.', ar: 'ماندى وإريك في البيت. اسمع مرة واحدة للأسئلة الخمسة، ثم اسمع مرة أخرى في الحصة واختر ظروف التكرار في أسئلة الجلسة.' },
- src: { en: 'The recording and the five questions are from this session, pages 14 and 15.', ar: 'التسجيل والأسئلة الخمسة من الجلسة، صفحتا 14 و15.' },
+ src: { en: 'The recording and the five questions are, pages 14 and 15.', ar: 'التسجيل والأسئلة الخمسة صفحتا 14 و15.' },
  people: { Clips: { en: 'Eight TV clips', ar: 'ثمانية مقاطع تلفازية' }, Mandy: { en: 'Mandy', ar: 'ماندى' }, Eric: { en: 'Eric', ar: 'إريك' } },
  points: [
  { id: 'p1',
@@ -449,7 +447,6 @@ window.LISTEN = {
  ],
  dlg: {
  audio: 'au-s2-media4.mp3',
- note: { en: 'Two speakers, Mandy and Eric, at home in the evening. The conversation is printed in the reading.', ar: 'متحدثان، ماندى وإريك، في البيت مساءً. المحادثة مطبوعة في النص.' },
  lines: [
  { id: 'l01', start: 0, end: 6.32, who: 'Eric', text: 'This soup is delicious. What is in it? Mandy? Mandy?',
  tip: { en: 'Stress delicious, then call her name twice, a little louder the second time.', ar: 'شدّد على delicious، ثم نادِ اسمها مرتين، أعلى قليلاً في المرة الثانية.' } },
@@ -615,7 +612,7 @@ window.PREP = {
  pass: 0.75,
  readingTitle: { en: 'Listen again: Mandy and Eric', ar: 'اسمع مرة أخرى: ماندى وإريك' },
  dialogue: [
- { who: 'Mandy and Eric', text: 'Listen again to the conversation from this session before the next class. You do not need to read every word. Listen for the frequency words: always, usually, sometimes, hardly ever and never.', audio: 'au-s2-media4.mp3' }
+ { who: 'Mandy and Eric', text: 'Listen again to the conversation before the next class. You do not need to read every word. Listen for the frequency words: always, usually, sometimes, hardly ever and never.', audio: 'au-s2-media4.mp3' }
  ],
  marks: ['always', 'usually', 'sometimes', 'hardly ever', 'never'],
  readQ: { q: 'In the conversation, which word tells you something does not happen at any time?', o: ['always', 'never', 'sometimes', 'usually'], a: 1,
@@ -647,7 +644,7 @@ window.PREP = {
 window.GAME_HO = {
  title: { en: 'How often?', ar: 'كم مرة؟' },
  tagline: { en: 'Solo game: read the sentence, read the bar, pick the adverb. No timer.', ar: 'لعبة فردية: اقرأ الجملة والشريط ثم اختر الظرف. بدون مؤقت.' },
- lead: { en: 'Eight rounds on the frequency adverbs from this session. The bar shows how often something happens: tap the adverb that matches it. Your score runs as you play, and your best stays on this page.', ar: 'ثماني جولات على ظروف التكرار في هذه الجلسة. الشريط يبيّن كم مرة يحدث الشيء: اضغط الظرف المطابق. النقاط تزيد أثناء اللعب، وأفضل نتيجة تبقى في هذه النص.' },
+ lead: { en: 'Eight rounds on the frequency adverbs. The bar shows how often something happens: tap the adverb that matches it. Your score runs as you play, and your best stays on this page.', ar: 'ثماني جولات على ظروف التكرار في هذه الجلسة. الشريط يبيّن كم مرة يحدث الشيء: اضغط الظرف المطابق. النقاط تزيد أثناء اللعب، وأفضل نتيجة تبقى في هذه النص.' },
  rounds: [
  { id: 'ho1', cue: 'Nadia watches the news every evening, seven days a week.', bar: 100,
  o: ['always', 'usually', 'often', 'sometimes'], a: 0,

@@ -2,10 +2,10 @@
 window.SESSION_KEY = 'l3s7';
 window.SESSION_LEVEL = 3;
 window.SESSION_N = 7;
-/* English Land, Level 3, Session 7. : Looking back, : Vacations, from this session's pages
+/* English Land, Level 3, Session 7.: Looking back,: Vacations, from the pages
  75 to 77. This session carries no recording of its own for this session, so the lecture has no
  clip card and the shadowing stage uses the device voice.
- src: "session" = from Session7-lvl3.file, "session-t" = transcribed from a picture in this session,
+ src: "session" = from Session7-lvl3.file, "session-t" = transcribed from a picture,
  "auth" = written for this session. */
 window.COURSE = {
  student: { name: 'Omar' },
@@ -20,7 +20,7 @@ window.COURSE = {
  session: {
  n: 7,
  title: { en: 'Vacations: where did you go?', ar: 'الأجازات: رحت فين؟' },
- unit: { en: ': Looking back — : Vacations', ar: 'الوحدة 11: ننظر لورا — الدرس B: الأجازات' }
+ unit: { en: 'Looking back — Vacations', ar: 'الوحدة 11: ننظر لورا — الدرس B: الأجازات' }
  },
  sessions: [
  { n: 1, title: { en: 'Introduction', ar: 'مقدمة' }, src: 'session' },
@@ -46,21 +46,21 @@ window.STUDY = [
 
  { id: 'pics1', type: 'pics', src: 'session-t',
  title: { en: 'Words for how it was: busy, happy, nervous, nice, quiet, scared', ar: 'كلمات الوصف: busy و happy و nervous و nice و quiet و scared' },
- lead: { en: 'The vocabulary page from this session. Six adjectives, six sentences, and one is already done: my friends had a party for me and I was very happy. Complete the other five, then say each sentence with was or were.', ar: 'كلمات الجلسة من الجلسة. ست صفات وست جمل، وواحدة معمولة: صحابي عملوا حفلة وأنا كنت مبسوط جداً. كمل الخمسة التانيين، وبعدين قول كل جملة بـ was أو were.' },
+ lead: { en: 'The vocabulary page. Six adjectives, six sentences, and one is already done: my friends had a party for me and I was very happy. Complete the other five, then say each sentence with was or were.', ar: 'كلمات الجلسة ست صفات وست جمل، وواحدة معمولة: صحابي عملوا حفلة وأنا كنت مبسوط جداً. كمل الخمسة التانيين، وبعدين قول كل جملة بـ was أو were.' },
  figs: [
  { img: 'img-l3s7-vocab.png',
- cap: { en: 'From this session, the vocabulary page: complete the sentences with busy, happy, nervous, nice, quiet and scared. 1 is done: I was very happy. The rest: my town is really quiet, I was really nervous of my new boss, I was pretty busy, they are very nice, I was really scared.', ar: 'من الجلسة، كلمات الجلسة: كمل الجمل بـ busy و happy و nervous و nice و quiet و scared. الأولى معمولة: I was very happy. والباقي: my town is really quiet و I was really nervous of my new boss و I was pretty busy و they are very nice و I was really scared.' } }
+ cap: { en: 'Complete the sentences with busy, happy, nervous, nice, quiet and scared. 1 is done: I was very happy. The rest: my town is really quiet, I was really nervous of my new boss, I was pretty busy, they are very nice, I was really scared.', ar: 'كلمات الجلسة: كمل الجمل بـ busy و happy و nervous و nice و quiet و scared. الأولى معمولة: I was very happy. والباقي: my town is really quiet و I was really nervous of my new boss و I was pretty busy و they are very nice و I was really scared.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'pics2', type: 'pics', src: 'session-t',
  title: { en: 'Was or were: Sun-Hee and Carla', ar: 'was ولا were: صن-هي وكارلا' },
- lead: { en: 'The conversation page from this session. Sun-Hee asks Carla about her first college English class, and every gap is was, were, wasn\'t or weren\'t. This is the past of be in a real conversation.', ar: 'محادثة الجلسة من الجلسة. صن-هي بتسأل كارلا عن أول فصل إنجليزي في الكلية، وكل فراغ فيه was أو were أو wasn\'t أو weren\'t. ده ماضي be في محادثة حقيقية.' },
+ lead: { en: 'The conversation page. Sun-Hee asks Carla about her first college English class, and every gap is was, were, wasn\'t or weren\'t. This is the past of be in a real conversation.', ar: 'محادثة الجلسة صن-هي بتسأل كارلا عن أول فصل إنجليزي في الكلية، وكل فراغ فيه was أو were أو wasn\'t أو weren\'t. ده ماضي be في محادثة حقيقية.' },
  figs: [
  { img: 'img-l3s7-firstclass.png',
- cap: { en: 'Sun-Hee and Carla, the first college English class. The gaps are the past of be: it was last year, I was not very good at English, my partner\'s English was not very good, was he smart, yes he was, no it was not, it was awful.', ar: 'من الجلسة: صن-هي وكارلا، أول فصل إنجليزي في الكلية. الفراغات ماضي be: it was last year و I was not very good at English و my partner\'s English was not very good و was he smart و yes he was و no it was not و it was awful.' } }
+ cap: { en: 'Sun-Hee and Carla, the first college English class. The gaps are the past of be: it was last year, I was not very good at English, my partner\'s English was not very good, was he smart, yes he was, no it was not, it was awful.', ar: 'صن-هي وكارلا، أول فصل إنجليزي في الكلية. الفراغات ماضي be: it was last year و I was not very good at English و my partner\'s English was not very good و was he smart و yes he was و no it was not و it was awful.' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },
+ },
 
  { id: 'grammar', type: 'grammar', src: 'session-t',
  title: { en: 'Grammar: the four questions about a trip', ar: 'القواعد: الأربع أسئلة عن الرحلة' },
@@ -87,12 +87,11 @@ window.STUDY = [
  { en: 'with and like stay at the end of the question, not at the front.', ar: 'with و like بيفضلوا في آخر السؤال مش في الأول.' },
  { en: 'get in the past is got: got home, got sick, got lost, got married, got a gift.', ar: 'get في الماضي got: got home و got sick و got lost و got married و got a gift.' },
  { en: 'was for I, he, she and it; were for you, we and they.', ar: 'was مع I و he و she و it، و were مع you و we و they.' }
- ],
- noteSrc: { en: 'The questions are this session\'s own, pages 76 and 77. The explanations are written for this session.', ar: 'الأسئلة من الجلسة نفسها، صفحتا 76 و77. والشرح مكتوب للجلسة دي.' } },
+ ], },
 
  { id: 'words', type: 'phrases', src: 'session',
  title: { en: 'Memories of trips: the get phrases', ar: 'ذكريات الرحلات: عبارات get' },
- lead: { en: 'These are the trip phrases from this session, in words. Read each one aloud, then say a sentence with it about a trip you know.', ar: 'دي عبارات الرحلات من الجلسة، بالكلام. اقرا كل واحدة بصوت عالي، وبعدين قول جملة بيها عن رحلة تعرفها.' },
+ lead: { en: 'These are the trip phrases, in words. Read each one aloud, then say a sentence with it about a trip you know.', ar: 'دي عبارات الرحلات بالكلام. اقرا كل واحدة بصوت عالي، وبعدين قول جملة بيها عن رحلة تعرفها.' },
  items: [
  { en: 'got home', ar: 'وصلت البيت', ex: 'We got home at midnight.' },
  { en: 'got sick', ar: 'مرضت', ex: 'I got sick on the second day.' },
@@ -123,7 +122,7 @@ window.STUDY = [
  "ar": "لعبة: الأسئلة الأربعة عن الرحلة"
  },
  "lead": {
- "en": "This session asks the same four questions twice, once about a trip you took and once about a trip someone else took, and it gives a page of trip phrases. Both are played here.",
+ "en": "This session asks the same four questions twice, once about a trip you took and once about a trip someone else took, and it gives a page of trip phrases. Both are.",
  "ar": "الجلسة بيسأل نفس الأسئلة الأربعة مرتين، مرة عن رحلتك ومرة عن رحلة حد تاني، وبيعطي عبارات الجلسة عن الرحلات. الاتنين بيتلعبوا هنا."
  },
  "rules": {
@@ -282,7 +281,7 @@ window.STUDY = [
  "ar": "تمثيل: اسأل عن رحلة"
  },
  "lead": {
- "en": "This session gives five questions about a trip and asks them twice, once about you and once about someone else. Done here as the pair conversation it describes.",
+ "en": "Five questions about a trip, asked twice: once about you and once about someone else. Do it here as the pair conversation.",
  "ar": "الجلسة بيدي خمس أسئلة عن رحلة وبيسألها مرتين، مرة عنك ومرة عن حد تاني. بتتعمل هنا كمحادثة ثنائية زي ما هو بيوصفها."
  },
  "rules": {
@@ -412,11 +411,11 @@ window.PRACTICE = {
 };
 
 /* ---------- 3. LISTENING ---------- */
-/* A conversation written for the platform. This session's session carries no recording of its own, so the
+/* A conversation written for the platform. The session carries no recording of its own, so the
  whole listening stage is written here: a different story on the language of the four questions. */
 window.LISTEN = {
  title: { en: 'Listening: the trip to Aswan', ar: 'الاستماع: رحلة أسوان' },
- lead: { en: 'A new conversation, written for this session: two friends meet after the holiday and one of them asks the four questions about the other\'s trip to Aswan. It uses the questions and the trip words of this session.', ar: 'محادثة جديدة مكتوبة للجلسة دي: صاحبين بيتقابلوا بعد الأجازة وواحد منهم بيسأل الأربع أسئلة عن رحلة التاني لأسوان. بتستخدم أسئلة الجلسة دي وكلمات الرحلات.' },
+ lead: { en: 'A new conversation: two friends meet after the holiday and one of them asks the four questions about the other\'s trip to Aswan. It uses the questions and the trip words.', ar: 'محادثة جديدة مكتوبة للجلسة دي: صاحبين بيتقابلوا بعد الأجازة وواحد منهم بيسأل الأربع أسئلة عن رحلة التاني لأسوان. بتستخدم أسئلة الجلسة دي وكلمات الرحلات.' },
  src: { en: 'Written for this session, using the four questions about a trip, was and were, and the get phrases from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم الأربع أسئلة عن الرحلة و was و were وعبارات get من المحاضرة.' },
  people: { Yara: { en: 'Yara', ar: 'يارا' }, Tarek: { en: 'Tarek', ar: 'طارق' } },
  points: [
@@ -492,7 +491,7 @@ window.LISTEN = {
 };
 
 /* ---------- 4. READING ---------- */
-/* Written for this session from this session's own word list and questions: this session carries no recording
+/* Written for this session from the word list and questions: this session carries no recording
  or passage of its own for the session. Every sentence uses only the words this session teaches. */
 window.READING = {
  pass: 0.6,
@@ -637,7 +636,7 @@ window.PREP = {
  pass: 0.75,
  readingTitle: { en: 'Looking back: the four sessions of this level', ar: 'ننظر لورا: أربع جلسات من المستوى ده' },
  dialogue: [
- { who: 'this session', text: 'This is the last session of Level 3. Sessions 4 to 7 were and : last night with the simple past and the -ed endings, a busy week with had to and the answers to news, my first with was and were, and vacations with the four questions about a trip. Before the next level, read the four Grammar cards again and say these out loud: What did you do last night? I had to work late. She was very strict. Where did you go exactly?' }
+ { who: 'this session', text: 'This is the last session of Level 3. Sessions 4 to 7 were and: last night with the simple past and the -ed endings, a busy week with had to and the answers to news, my first with was and were, and vacations with the four questions about a trip. Before the next level, read the four Grammar cards again and say these out loud: What did you do last night? I had to work late. She was very strict. Where did you go exactly?' }
  ],
  readQ: { q: 'Which sentence describes how something was?',
  o: ['It was awful.', 'I went to Aswan.', 'I got a sunburn.'], a: 0,

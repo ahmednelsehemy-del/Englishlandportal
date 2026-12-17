@@ -3,12 +3,12 @@
  Source of every line below:
  session = FU4/Session1.file (Starter, Lesson One)
  book = (Lesson One) and (Lesson Two)
- auth = composed on this session's own words and structures, because this session's exercise
+ auth = composed on the words and structures, because the exercise
  items are printed pages the platform cannot reproduce; nothing here invents a
  word or a structure the lesson does not teach.
 
  STATUS: staged, not published, and not yet walked.
- - listen and shadow have no audio yet: this session's tracks 01-03 are not in Drive, so their
+ - listen and shadow have no audio yet: the tracks 01-03 are not in Drive, so their
  lines point at file names that do not exist. Either we generate the lines with the
  approved voice and Ahmed drags the mp3s in, or the listen part is dropped from the kids
  shape. Do not publish this session until that is settled.
@@ -166,7 +166,7 @@ window.STUDY = [
  { id: 'how', type: 'how', src: 'auth',
  title: { en: 'How this level works', ar: 'كيف يعمل هذا المستوى' },
  facts: [
- { k: { en: 'Your level', ar: 'مستواك' }, v: { en: 'A1 for children, level 4 (FU4)', ar: 'A1 للأطفال، المستوى 4 (FU4)' } },
+ { k: { en: 'Your level', ar: 'مستواك' }, v: { en: 'A1 for children, level 4', ar: 'A1 للأطفال، المستوى 4 (FU4)' } },
  { k: { en: 'Sessions', ar: 'الجلسات' }, v: { en: 'Seven sessions, one story at the end', ar: 'سبع جلسات، وقصة في النهاية' } },
  { k: { en: 'Each session', ar: 'كل جلسة' }, v: { en: 'Nine small parts. Finish one to open the next', ar: 'تسعة أجزاء صغيرة. أنهِ جزءاً ليُفتح التالي' } },
  { k: { en: 'To finish a session', ar: 'لإنهاء الجلسة' }, v: { en: 'Do every part, and say your answers out loud', ar: 'أنجز كل جزء، وقُل إجاباتك بصوت عالٍ' } }
@@ -219,7 +219,7 @@ window.STUDY = [
  { id: 'comic', type: 'pics', src: 'book',
  title: { en: 'The video tour: six pictures', ar: '\u062c\u0648\u0644\u0629 \u0627\u0644\u0641\u064a\u062f\u064a\u0648: \u0633\u062a \u0635\u0648\u0631' },
  lead: { en: 'Rosy films her family. Look at each picture and read its line aloud, in order.', ar: '\u0631\u0648\u0632\u064a \u062a\u0635\u0648\u0651\u0631 \u0639\u0627\u0626\u0644\u062a\u0647\u0627. \u0627\u0646\u0638\u0631 \u0644\u0643\u0644 \u0635\u0648\u0631\u0629 \u0648\u0627\u0642\u0631\u0623 \u0633\u0637\u0631\u0647\u0627 \u0628\u0635\u0648\u062a \u0639\u0627\u0644\u064d\u060c \u0628\u0627\u0644\u062a\u0631\u062a\u064a\u0628.' },
- audio: 'fu4s1-story.mp3', /* this session's own: the six panels read aloud, in order */
+ audio: 'fu4s1-story.mp3', /* the: the six panels read aloud, in order */
  figs: [
  { img: 'fu4s1-comic-1.jpg', cap: { en: '1. Hello. My name\'s Rosy. I\'ve got brown hair.', ar: '1. \u0645\u0631\u062d\u0628\u0627\u064b. \u0627\u0633\u0645\u064a \u0631\u0648\u0632\u064a. \u0639\u0646\u062f\u064a \u0634\u0639\u0631 \u0628\u0646\u064a.' } },
  { img: 'fu4s1-comic-2.jpg', cap: { en: '2. This is my cousin, Tim. He\'s got green eyes.', ar: '2. \u0647\u0630\u0627 \u0627\u0628\u0646 \u0639\u0645\u064a \u062a\u064a\u0645. \u0639\u0646\u062f\u0647 \u0639\u064a\u0648\u0646 \u062e\u0636\u0631\u0627\u0621.' } },
@@ -248,7 +248,7 @@ window.STUDY = [
  'Welcome back, it\'s a happy day.',
  'A day for learning, a day for play!'
  ],
- note: { en: ', this session\'s own recording.', ar: '' }
+
  },
  {
  "id": "wheregame",
@@ -259,8 +259,8 @@ window.STUDY = [
  "ar": "لعبة: بيلي فين؟"
  },
  "lead": {
- "en": "This session's own question and answer game, played here: where is Billy, and the short answers Yes, he is and No, he isn't.",
- "ar": "لعبة السؤال والجواب من الجلسة، بتتلعب هنا: بيلي فين، والإجابات القصيرة Yes, he is و No, he isn't."
+ "en": "The question and answer game: where is Billy, and the short answers Yes, he is and No, he isn't.",
+ "ar": "لعبة السؤال والجواب بتتلعب هنا: بيلي فين، والإجابات القصيرة Yes, he is و No, he isn't."
  },
  "rules": {
  "en": "Choose the answer, then check. One point for each right answer.",
@@ -522,7 +522,7 @@ window.WRITING = {
  ]
 };
 
-/* ---------- 6. SPEAKING: the role-play from this session ---------- */
+/* ---------- 6. SPEAKING: the role-play ---------- */
 window.SPEAKING = {
  minSeconds: 12, fastSeconds: 5,
  qs: [
@@ -629,7 +629,7 @@ window.PREP = {
  pass: 0.75,
  readingTitle: { en: 'Listen and say: Rosy\'s family', ar: '\u0627\u0633\u062a\u0645\u0639 \u0648\u0642\u0644: \u0639\u0627\u0626\u0644\u0629 \u0631\u0648\u0632\u064a' },
  marks: ['long', 'short', 'curly', 'straight', 'brown', 'black', 'white'],
- extraAudio: { file: 'fu4s1-track03.mp3', note: { en: 'The page\'s listen and number: one to nine, the people in Rosy\'s family. Listen and point at the picture.', ar: '\u0627\u0633\u062a\u0645\u0639 \u0648\u0631\u0642\u0651\u0645: \u0645\u0646 \u0648\u0627\u062d\u062f \u0625\u0644\u0649 \u062a\u0633\u0639\u0629\u060c \u0623\u0641\u0631\u0627\u062f \u0639\u0627\u0626\u0644\u0629 \u0631\u0648\u0632\u064a. \u0627\u0633\u062a\u0645\u0639 \u0648\u0623\u0634\u0631 \u0625\u0644\u0649 \u0627\u0644\u0635\u0648\u0631\u0629.' } },
+ extraAudio: { file: 'fu4s1-track03.mp3' },
  readQ: { q: 'What does Rosy\'s mum look like?', o: ['She\'s got curly hair.', 'She\'s got straight hair.', 'She\'s got short hair.', 'She\'s got black hair.'], a: 0,
  why: { en: 'The recording says "This is Rosy\'s mum. She\'s got curly hair."', ar: '\u0627\u0644\u062a\u0633\u062c\u064a\u0644 \u064a\u0642\u0648\u0644 "This is Rosy\'s mum. She\'s got curly hair."' } },
  dialogue: [

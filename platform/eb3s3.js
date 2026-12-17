@@ -2,8 +2,8 @@
 window.SESSION_KEY = 'eb3s3';
 window.SESSION_LEVEL = 3;
 window.SESSION_N = 3;
-/* English Land, EB3, Session 3. : family and possessives.
- src: "session" = from the EB3 Session3 session, "audio" = from this session's own recordings,
+/* English Land, EB3, Session 3.: family and possessives.
+ src: "session" = from the EB3 Session3 session, "audio" = from the recordings,
  "auth" = written for this session. */
 window.COURSE = {
  student: { name: 'Omar' },
@@ -18,7 +18,7 @@ window.COURSE = {
  session: {
  n: 3,
  title: { en: 'Family and possessives: who is who?', ar: 'العيلة والملكية: مين ده؟' },
- unit: { en: ': Family and possessives', ar: 'الوحدة 2: العيلة والملكية' }
+ unit: { en: 'Family and possessives', ar: 'الوحدة 2: العيلة والملكية' }
  },
  sessions: [
  { n: 1, title: { en: 'EB3 Session 1', ar: 'جلسة 1' }, src: 'session' },
@@ -41,7 +41,7 @@ window.STUDY = [
 
  { id: 'words', type: 'phrases', src: 'audio',
  title: { en: 'The family words', ar: 'كلمات العيلة' },
- lead: { en: 'These are the nine words from this session\'s, in the order the recording says them. The short forms come from.', ar: 'دي التسع كلمات من تراك 33 في الجلسة، بالترتيب اللي التسجيل بيقولهم بيه. والاختصارات من تراك 36.' },
+ lead: { en: 'These are the nine words from the, in the order the recording says them. The short forms come from.', ar: 'دي التسع كلمات من تراك 33 في الجلسة، بالترتيب اللي التسجيل بيقولهم بيه. والاختصارات من تراك 36.' },
  items: [
  { en: 'grandmother / grandma', ar: 'الجدة / تيتة', ex: 'She\'s my grandma. She\'s 76.' },
  { en: 'grandfather / grandpa', ar: 'الجد / جدو', ex: 'My grandpa is great.' },
@@ -74,12 +74,11 @@ window.STUDY = [
  { en: 'The \'s goes after the owner: Nick\'s phone. Never the phone of Nick in speech.', ar: 'علامة الملكية بعد صاحب الحاجة: Nick\'s phone.' },
  { en: 'A plural owner ending in s takes the apostrophe alone: my parents\' house.', ar: 'لو المالك جمع منتهي بـ s، بنحط الفاصلة بس: my parents\' house.' },
  { en: 'Who\'s = who is. Whose = belongs to who. Who\'s he? He\'s my dad. Whose phone is this? It\'s Nick\'s.', ar: 'Who\'s معناها who is، و whose بتسأل عن المالك.' }
- ],
- noteSrc: { en: 'Every example is a sentence from this session\'s own recordings, tracks 34 and 35. The explanations are written for this session.', ar: 'كل مثال جملة من تسجيلات الجلسة، تراك 34 و35. والشرح مكتوب للجلسة دي.' } },
+ ], },
 
  { id: 'class', type: 'class', src: 'session',
  title: { en: 'In class: talk about a family photo', ar: 'في الحصة: اتكلم عن صورة عيلة' },
- lead: { en: 'Work in pairs. One of you shows a photo, the other asks the questions from this session, then swap. Then answer the conversation questions about your family.', ar: 'اشتغلوا في أزواج. واحد يوري صورة والتاني يسأل أسئلة الجلسة، وبعدين اتبدلوا. وبعدها جاوبوا أسئلة الكلام عن العيلة.' },
+ lead: { en: 'Work in pairs. One of you shows a photo, the other asks the questions, then swap. Then answer the conversation questions about your family.', ar: 'اشتغلوا في أزواج. واحد يوري صورة والتاني يسأل أسئلة الجلسة، وبعدين اتبدلوا. وبعدها جاوبوا أسئلة الكلام عن العيلة.' },
  ask: ['What is your mother\'s name?', 'Who is your father?', 'How old is your mother?', 'How old is your brother?', 'Who is your favourite person in your family?'],
  tell: ['Tell the class one thing about your partner\'s family.', 'Whose family is the biggest in the class?'] },
 
@@ -92,8 +91,8 @@ window.STUDY = [
  "ar": "لعبة: مين في العيلة؟"
  },
  "lead": {
- "en": "This session's family words, played here: nine people from the recording, and you choose the word that fits.",
- "ar": "كلمات العيلة من الجلسة، بتتلعب هنا: تسع أشخاص من التسجيل، وانت تختار الكلمة المناسبة."
+ "en": "The family words: nine people from the recording, and you choose the word that fits.",
+ "ar": "كلمات العيلة بتتلعب هنا: تسع أشخاص من التسجيل، وانت تختار الكلمة المناسبة."
  },
  "rules": {
  "en": "Choose the word, then check. One point for each right answer.",
@@ -303,13 +302,13 @@ window.PRACTICE = {
 };
 
 /* ---------- 3. LISTENING ---------- */
-/* This session's own recordings. Track 34 is the main listening, "Who's who?"; is the nine family
+/* The recordings. Track 34 is the main listening, "Who's who?"; is the nine family
  words; is the cell phone; tracks 37 and 38 are the photo questions. Each recording opens with
- this session's own instruction, and that instruction is the first line of its transcript. */
+ the instruction, and that instruction is the first line of its transcript. */
 window.LISTEN = {
  title: { en: 'Listening: who is who?', ar: 'الاستماع: مين ده؟' },
  lead: { en: 'Four recordings from the reading. In the main one, Brooklyn shows a friend a family photo and answers questions about the people in it. Listen to the instruction at the start of each one: it is part of the recording and it tells you the exercise.', ar: 'أربع تسجيلات من النص. في الأساسي، بروكلين بتوري صاحبتها صورة عيلة وبتجاوب عن الناس اللي فيها. اسمع التعليمات في أول كل تسجيل: هي جزء من التسجيل وبتقولك التمرين إيه.' },
- src: { en: 'The recordings are this session\'s own audio, tracks 33 to 38. Nothing here is a new conversation.', ar: 'التسجيلات هي صوت الجلسة نفسها، من تراك 33 لـ 38. مفيش هنا محادثة جديدة.' },
+ src: { en: 'The recordings are the own audio, tracks 33 to 38. Nothing here is a new conversation.', ar: 'التسجيلات هي صوت الجلسة نفسها، من تراك 33 لـ 38. مفيش هنا محادثة جديدة.' },
  people: {
  Book: { en: 'this session', ar: 'النص' },
  Friend: { en: 'Friend', ar: 'الصاحب' },
@@ -348,7 +347,6 @@ window.LISTEN = {
  ],
  dlg: {
  audio: 'eb3s3-a1.mp3',
- note: { en: 'The recording starts with this session\'s instruction, then Brooklyn and a friend talk about a photo. The friend is not named in the recording, so she is Friend here.', ar: 'التسجيل بيبدأ بتعليمات النص، وبعدها بروكلين وصاحبتها بيتكلموا عن صورة. الصاحبة مش متسمية في التسجيل، فبنقول هنا Friend.' },
  lines: [
  { id: 'l01', who: 'Book', text: 'Listening. Exercises 1 and 2.',
  tip: { en: 'the instruction, read aloud, before the conversation starts.', ar: 'تعليمات النص بصوت عالي قبل ما المحادثة تبدأ.' } },
@@ -424,7 +422,7 @@ window.LISTEN = {
  ]
 };
 
-/* ---------- 4. READING (written for this session, from this session's own language) ---------- */
+/* ---------- 4. READING (written for this session, from the language) ---------- */
 window.READING = {
  pass: 0.6,
  title: { en: 'Brooklyn\'s photo', ar: 'صورة بروكلين' },
@@ -520,7 +518,7 @@ window.SPEAKING = {
 };
 
 /* ---------- 7. SHADOWING ---------- */
-/* Every line is a sentence from this session's own recordings: (the photo conversation)
+/* Every line is a sentence from the recordings: (the photo conversation)
  (the cell phone) and (the photo questions). */
 window.SHADOW = {
  minTakes: 1,
@@ -551,7 +549,7 @@ window.SHADOW = {
  ar: 'ده بابا.',
  tip: { en: 'Short and warm; dad falls.', ar: 'قصيرة ودافية، و dad تنزل.' } }
  ],
- src: { en: 'Lines from the recordings you heard in Listening: and, in the order they are spoken. This session has no pause between some turns, so the model for each line is the device voice until the line has its own time in the file; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيلات اللي سمعتها في الاستماع: تراك 34 و35 و37 و38، بالترتيب. التسجيل مفيهوش وقفة بين بعض الأدوار، فالموديل بصوت الجهاز لحد ما يكون للسطر وقته في الملف؛ والتسجيل كله بيتشغل فوق.' }
+ src: { en: 'Lines from the recordings you heard in Listening: and, in the order they are spoken. This session has no pause between some turns, so the model for each line is the device voice until the line has its own time in the file; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيلات اللي سمعتها في الاستماع: تراك 34 و35 و37 و38، بالترتيب. التسجيل مفيهوش وقفة بين بعض الأدوار، فالموديل بصوت الجهاز لحد ما يكون للسطر وقته في التسجيل؛ والتسجيل كله بيتشغل فوق.' }
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 4 ---------- */

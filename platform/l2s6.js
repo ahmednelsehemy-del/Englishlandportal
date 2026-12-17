@@ -4,8 +4,8 @@ window.SESSION_KEY = 'l2s6';
 window.SESSION_LEVEL = 2;
 window.SESSION_N = 6;
 /* English Land, Level 2, Session 6. Content module.
- src: "session" = from Session6.file, "session-t" = transcribed from a picture in this session,
- "auth" = written for this session, not in this session. */
+ src: "session" = from Session6.file, "session-t" = transcribed from a picture,
+ "auth" = written for this session, not. */
 window.COURSE = {
  student: { name: 'Omar' },
  cefr: ['A1', 'A2', 'B1', 'B2'],
@@ -19,7 +19,7 @@ window.COURSE = {
  session: {
  n: 6,
  title: { en: 'Away for the weekend: what are you doing?', ar: 'بعيداً في نهاية الأسبوع: ماذا تفعل الآن؟' },
- unit: { en: ': Away for the weekend', ar: 'الوحدة 7، الدرس A: بعيداً في نهاية الأسبوع' }
+ unit: { en: 'Away for the weekend', ar: 'الوحدة 7، الدرس A: بعيداً في نهاية الأسبوع' }
  },
  sessions: [
  { n: 1, title: { en: 'Free time: going out', ar: 'وقت الفراغ: الخروج' }, src: 'session' },
@@ -52,7 +52,7 @@ window.STUDY = [
 
  { id: 'places', type: 'phrases', src: 'session-t',
  title: { en: 'Homework check: places around you', ar: 'مراجعة الواجب: أماكن حوالي' },
- lead: { en: 'These are the twelve words from the box. These are the twelve words from the box, transcribed from this session. Say each one with a, an or some, and say what you can see in your own street.', ar: ' من النص، من الجلسة. دي الكلمات الاثنتا عشرة من الصندوق، منقولة من الجلسة. قول كل واحدة بـ a أو an أو some، وقول شايف إيه في شارعك.' },
+ lead: { en: 'These are the twelve words from the box. Say each one with a, an or some, and say what you can see in your own street.', ar: ' من النص، دي الكلمات الاثنتا عشرة من الصندوق، منقولة قول كل واحدة بـ a أو an أو some، وقول شايف إيه في شارعك.' },
  items: [
  { en: 'apartment buildings', ar: 'عمارات سكنية', ex: 'some apartment buildings' },
  { en: 'fast-food places', ar: 'مطاعم وجبات سريعة', ex: 'some fast-food places' },
@@ -70,30 +70,27 @@ window.STUDY = [
 
  { id: 'kayo', type: 'pics', src: 'session-t',
  title: { en: 'Kayo\'s day: write the times', ar: 'يوم كايو: اكتب الأوقات' },
- lead: { en: 'Exercise B. Read about Kayo\'s day and write each time in numbers. The answers, from the words in this session: her bus comes at 7:55, she gets home at 9:15, she gets up at 6:25, she goes for lunch at 12:00, she starts work at 8:45, she meets her boyfriend at 5:35, she eats breakfast at 7:20, she leaves work at 5:10, and she goes to bed at 10:30.', ar: 'التمرين B. اقرأ عن يوم كايو واكتب كل وقت بالأرقام. الإجابات من الكلمات في النص: الباص 7:55، تعود للبيت 9:15، تستيقظ 6:25، الغداء 12:00، تبدأ العمل 8:45، تقابل صديقها 5:35، الفطور 7:20، تترك العمل 5:10، وتنام 10:30.' },
+ lead: { en: 'Exercise B. Read about Kayo\'s day and write each time in numbers. The answers: her bus comes at 7:55, she gets home at 9:15, she gets up at 6:25, she goes for lunch at 12:00, she starts work at 8:45, she meets her boyfriend at 5:35, she eats breakfast at 7:20, she leaves work at 5:10, and she goes to bed at 10:30.', ar: 'التمرين B. اقرأ عن يوم كايو واكتب كل وقت بالأرقام. الإجابات من الكلمات في النص: الباص 7:55، تعود للبيت 9:15، تستيقظ 6:25، الغداء 12:00، تبدأ العمل 8:45، تقابل صديقها 5:35، الفطور 7:20، تترك العمل 5:10، وتنام 10:30.' },
  figs: [
  { img: 'img-s6-image7.jpg',
  cap: { en: 'Exercise B: nine sentences with the time in words.', ar: 'التمرين B: تسع جمل والوقت مكتوب بالكلمات.' } }
- ],
- noteSrc: { en: 'The times are transcribed from the words in the exercise.', ar: 'الصورة من الجلسة. الأوقات منقولة من كلمات التمرين.' } },
+ ], },
 
  { id: 'weather', type: 'pics', src: 'session',
  title: { en: 'Seasons and weather', ar: 'الفصول والطقس' },
- lead: { en: 'Look at the six pictures and match them to the seasons: spring, summer, fall, winter, the rainy season and the dry season. Read from the pictures: 1 summer, 2 spring, 3 the rainy season, 4 fall, 5 winter, 6 the dry season. The weather words from this session: It is hot and humid. It is warm and sunny. It is cool. It is often cloudy. It rains. It snows.', ar: 'انظر إلى الصور الست وطابقها مع الفصول: الربيع والصيف والخريف والشتاء وموسم الأمطار وموسم الجفاف. من الصور: 1 الصيف، 2 الربيع، 3 موسم الأمطار، 4 الخريف، 5 الشتاء، 6 موسم الجفاف. كلمات الطقس من الجلسة: الجو حار ورطب، دافئ ومشمس، بارد قليلاً، غالباً غائم، تمطر، تثلج.' },
+ lead: { en: 'Look at the six pictures and match them to the seasons: spring, summer, fall, winter, the rainy season and the dry season. Read from the pictures: 1 summer, 2 spring, 3 the rainy season, 4 fall, 5 winter, 6 the dry season. The weather words: It is hot and humid. It is warm and sunny. It is cool. It is often cloudy. It rains. It snows.', ar: 'انظر إلى الصور الست وطابقها مع الفصول: الربيع والصيف والخريف والشتاء وموسم الأمطار وموسم الجفاف. من الصور: 1 الصيف، 2 الربيع، 3 موسم الأمطار، 4 الخريف، 5 الشتاء، 6 موسم الجفاف. كلمات الطقس الجو حار ورطب، دافئ ومشمس، بارد قليلاً، غالباً غائم، تمطر، تثلج.' },
  figs: [
  { img: 'img-s6-image13.jpg',
- cap: { en: 'Six pictures and the weather words, from this session.', ar: 'ست صور وكلمات الطقس، من الجلسة.' } }
- ],
- noteSrc: { en: 'The season for each picture is read from the picture itself.', ar: 'الصورة من الجلسة.الفصل لكل صورة مقروء من الصورة نفسها.' } },
+ cap: { en: 'Six pictures and the weather words.', ar: 'ست صور وكلمات الطقس، من الجلسة.' } }
+ ], },
 
  { id: 'voicemail', type: 'pics', src: 'session',
  title: { en: 'Anita\'s voicemail', ar: 'رسائل أنيتا الصوتية' },
  lead: { en: 'It is 2:30 p.m. on Saturday. Anita is at work in San Francisco. She usually relaxes on Saturdays, but she is working this weekend. Right now she is taking a break and listening to her voicemail, and all her friends are having fun: Yoko is skiing at a ski resort in Lake Tahoe and it is snowing there, Bill and Marcos are at the beach in Santa Cruz and they are not swimming because it is too cold and cloudy, and Nathan is in San Jose watching Katie and Rob play tennis in the sun.', ar: 'الساعة 2:30 بعد الظهر يوم السبت. أنيتا في العمل في سان فرانسيسكو. عادة تستريح السبت، لكنها تعمل هذا الأسبوع. الآن تأخذ استراحة وتسمع رسائلها، وكل أصدقائها يستمتعون: يوكو تتزلج في منتجع في بحيرة تاهو والثلج ينزل هناك، وبيل وماركوس على الشاطئ في سانتا كروز ولا يسبحان لأن الجو بارد وغائم، وناثان في سان خوسيه يشاهد كاتي وروب يلعبان التنس في الشمس.' },
  figs: [
  { img: 'img-s6-image15.jpg',
- cap: { en: 'The page with the four voicemails, from this session.', ar: 'الرسائل الأربع.' } }
- ],
- noteSrc: { en: 'Everything in the lead is transcribed from the recording.', ar: 'الصورة من الجلسة. كل ما في المقدمة منقول من التسجيل.' } },
+ cap: { en: 'The page with the four voicemails.', ar: 'الرسائل الأربع.' } }
+ ], },
 
  { id: 'anita', type: 'pics', src: 'session-t',
  title: { en: 'What are Anita and her friends doing?', ar: 'ماذا تفعل أنيتا وأصدقاؤها؟' },
@@ -101,8 +98,7 @@ window.STUDY = [
  figs: [
  { img: 'img-s6-image16.jpg',
  cap: { en: 'Exercise C, four sentences from the voicemails.', ar: 'التمرين C، أربع جمل من الرسائل.' } }
- ],
- noteSrc: { en: 'Exercise from this session. The answers are transcribed from the recording.', ar: 'التمرين من الجلسة. الإجابات منقولة من التسجيل.' } },
+ ], },
 
  { id: 'grammar', type: 'grammar', src: 'session-t',
  title: { en: 'Grammar: the present continuous', ar: 'القواعد: المضارع المستمر' },
@@ -121,8 +117,7 @@ window.STUDY = [
  { en: 'The present continuous is be + verb-ing: I am watching, she is working, they are playing.', ar: 'المضارع المستمر هو be + الفعل مع ing: I am watching، she is working، they are playing.' },
  { en: 'The negative is not after be: I am not working, she is not working, or the short forms I\'m not, isn\'t, aren\'t.', ar: 'النفي بـ not بعد be: I am not working، she is not working، أو الصيغ القصيرة I\'m not وisn\'t وaren\'t.' },
  { en: 'Use it for now and for these days. Use the simple present for always and usually.', ar: 'استخدمه للآن ولهذه الأيام، والمضارع البسيط لـ always وusually.' }
- ],
- noteSrc: { en: 'Grammar page from this session. The explanations are written for this session.', ar: 'قاعدة القواعد من الجلسة. الشرح مكتوب لهذه الجلسة.' } },
+ ], },
 
  { id: 'gpage', type: 'pics', src: 'session',
  title: { en: 'The grammar page in the reading', ar: 'قاعدة القواعد في النص' },
@@ -130,8 +125,7 @@ window.STUDY = [
  figs: [
  { img: 'img-s6-image17.jpg',
  cap: { en: 'Present continuous statements, the spelling box and the contractions note.', ar: 'جمل المضارع المستمر، وصندوق الإملاء، وملاحظة الاختصارات.' } }
- ],
- noteSrc: { en: 'Page from this session.', ar: 'من الجلسة.' } },
+ ], },
 
  { id: 'sports', type: 'pics', src: 'session-t',
  title: { en: 'What are they doing? Sports', ar: 'ماذا يفعلون؟ الرياضات' },
@@ -139,34 +133,31 @@ window.STUDY = [
  figs: [
  { img: 'img-s6-image20.jpg',
  cap: { en: 'Nine pictures: three with playing, three with doing, three with -ing only.', ar: 'تسع صور: ثلاث مع playing، وثلاث مع doing، وثلاث بـ ing فقط.' } }
- ],
- noteSrc: { en: 'The sentences are transcribed from it.', ar: 'الصورة من الجلسة.الجمل منقولة منها.' } },
+ ], },
 
  { id: 'perfect', type: 'pics', src: 'session',
  title: { en: 'Talk about it: your perfect day', ar: 'تحدث: يومك المثالي' },
  lead: { en: 'Imagine you are having a perfect day. Answer the four questions: Where are you? What is the weather like? Who are you with? What are you doing? this session\'s model: "On my perfect day, I am at the beach. It is very hot and I am sleeping."', ar: 'تخيل أنك تعيش يوماً مثالياً. أجب عن الأسئلة الأربعة: أين أنت؟ كيف الطقس؟ مع من أنت؟ ماذا تفعل؟ مثال النص: في يومي المثالي أكون على الشاطئ، الجو حار جداً وأنا نائم.' },
  figs: [
  { img: 'img-s6-image19.jpg',
- cap: { en: 'The four questions and the model answer, from this session.', ar: 'الأسئلة الأربعة والإجابة النموذجية، من الجلسة.' } }
- ],
- noteSrc: { en: 'Page from this session.', ar: 'من الجلسة.' } },
+ cap: { en: 'The four questions and the model answer.', ar: 'الأسئلة الأربعة والإجابة النموذجية، من الجلسة.' } }
+ ], },
 
  { id: 'carl', type: 'pics', src: 'session',
  title: { en: 'Is Carl studying?', ar: 'هل يدرس كارل؟' },
  lead: { en: 'Carl tells his father he is working very hard this semester, but right now he is watching a baseball game, the Yankees against the Red Sox. Listen to how the present continuous lets him say one thing and do another.', ar: 'كارل يقول لوالده إنه يعمل بجد هذا الفصل، لكنه الآن يشاهد مباراة بيسبول بين اليانكيز وريد سوكس. لاحظ كيف يسمح له المضارع المستمر أن يقول شيئاً ويفعل آخر.' },
  figs: [
  { img: 'img-s6-image21.jpg',
- cap: { en: 'The conversation from, printed in the reading.', ar: 'المحادثة من، مطبوعة في النص.' } }
- ],
- noteSrc: { en: '', ar: 'الصورة من الجلسة.' } },
+ cap: { en: 'The conversation is in the reading.', ar: 'المحادثة من، مطبوعة في النص.' } }
+ ], },
 
- {"id": "g1", "type": "game", "title": {"en": "Game: present simple or present continuous", "ar": "لعبة: المضارع البسيط ولا المستمر"}, "lead": {"en": "This session's game, played here. This session links to a present simple and present continuous game; these are that game's own sentences, typed and checked on this card.", "ar": "لعبة الجلسة، بتتلعب هنا. الجلسة بيحط لينك لعبة بين المضارع البسيط والمستمر؛ دي جمل اللعبة نفسها، بتتكتب وبتتصحح على الكارت ده."}, "rules": {"en": "Type the missing words, then check. One point for each right answer, and you can play again.", "ar": "اكتب الكلمات الناقصة، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."}, "qs": [{"q": "She ______ (not/cook) fish for dinner today.", "a": "isn't cooking", "why": {"en": "Today and right now take the continuous: isn't cooking.", "ar": "today ودلوقتي بياخدوا المستمر: isn't cooking."}}, {"q": "Tina ______ (usually/wear) a dress to school.", "a": "usually wears", "why": {"en": "Usually is a habit, so the simple present: usually wears.", "ar": "usually عادة، فالمضارع البسيط: usually wears."}}, {"q": "My mum ______ (often/clean) the house on Saturdays.", "a": "often cleans", "why": {"en": "Often is a habit, so the simple present: often cleans.", "ar": "often عادة، فالمضارع البسيط: often cleans."}}]},
+ {"id": "g1", "type": "game", "title": {"en": "Game: present simple or present continuous", "ar": "لعبة: المضارع البسيط ولا المستمر"}, "lead": {"en": "The game. This session links to a present simple and present continuous game; these are that game's own sentences, typed and checked on this card.", "ar": "لعبة الجلسة، بتتلعب هنا. الجلسة بيحط لينك لعبة بين المضارع البسيط والمستمر؛ دي جمل اللعبة نفسها، بتتكتب وبتتصحح على الكارت ده."}, "rules": {"en": "Type the missing words, then check. One point for each right answer, and you can play again.", "ar": "اكتب الكلمات الناقصة، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."}, "qs": [{"q": "She ______ (not/cook) fish for dinner today.", "a": "isn't cooking", "why": {"en": "Today and right now take the continuous: isn't cooking.", "ar": "today ودلوقتي بياخدوا المستمر: isn't cooking."}}, {"q": "Tina ______ (usually/wear) a dress to school.", "a": "usually wears", "why": {"en": "Usually is a habit, so the simple present: usually wears.", "ar": "usually عادة، فالمضارع البسيط: usually wears."}}, {"q": "My mum ______ (often/clean) the house on Saturdays.", "a": "often cleans", "why": {"en": "Often is a habit, so the simple present: often cleans.", "ar": "often عادة، فالمضارع البسيط: often cleans."}}]},
  { id: 'home', type: 'home', src: 'session',
  title: { en: 'Tasks at home', ar: 'مهام المنزل' },
  days: [
  { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
  { en: 'Words: every word in the words part, say each one with a, an or some.', ar: 'كلمات: كل كلمة في جزء الكلمات، قول كل واحدة بـ a أو an أو some.' },
- { en: "Grammar: write six sentences about what people around you are doing right now, then check them in this session's grammar part.", ar: "قواعد: اكتب ست جمل عن اللي الناس حواليك بيعملوه دلوقتي، وبعدين راجعهم في جزء القواعد بتاع الجلسة دي." }
+ { en: "Grammar: write six sentences about what people around you are doing right now, then check them in the grammar part.", ar: "قواعد: اكتب ست جمل عن اللي الناس حواليك بيعملوه دلوقتي، وبعدين راجعهم في جزء القواعد بتاع الجلسة دي." }
  ] },
  { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
  { en: 'Shadowing: listen again and speak with the recording.', ar: 'التظليل الصوتي: اسمع مرة أخرى وتحدث مع التسجيل.' },
@@ -233,13 +224,13 @@ window.PRACTICE = {
  'The beach is the sand next to the sea.', 'beach هو الرمل بجانب البحر.'),
  mc('v9', 'Phones', 'Anita is listening to her ___.', ['voicemail', 'mailbox', 'radio', 'alarm'], 0,
  'A voicemail is a message you leave on a phone.', 'voicemail رسالة تتركها على الهاتف.'),
- mc('v10', 'Sports', 'They are doing ___ : jumping and stretching to music.', ['aerobics', 'karate', 'bowling', 'biking'], 0,
+ mc('v10', 'Sports', 'They are doing ___: jumping and stretching to music.', ['aerobics', 'karate', 'bowling', 'biking'], 0,
  'Aerobics is exercise to music.', 'aerobics تمارين على الموسيقى.'),
- mc('v11', 'Sports', 'They are doing ___ : a Japanese fighting sport.', ['karate', 'aerobics', 'running', 'weight training'], 0,
+ mc('v11', 'Sports', 'They are doing ___: a Japanese fighting sport.', ['karate', 'aerobics', 'running', 'weight training'], 0,
  'Karate is a fighting sport from Japan.', 'karate رياضة قتالية من اليابان.'),
- mc('v12', 'Sports', 'They are doing ___ : lifting heavy weights.', ['weight training', 'bowling', 'volleyball', 'biking'], 0,
+ mc('v12', 'Sports', 'They are doing ___: lifting heavy weights.', ['weight training', 'bowling', 'volleyball', 'biking'], 0,
  'Weight training uses heavy weights.', 'weight training يستخدم الأثقال.'),
- mc('v13', 'Sports', 'They are ___ : rolling a heavy ball at pins.', ['bowling', 'running', 'swimming', 'skiing'], 0,
+ mc('v13', 'Sports', 'They are ___: rolling a heavy ball at pins.', ['bowling', 'running', 'swimming', 'skiing'], 0,
  'Bowling: a heavy ball and ten pins.', 'bowling: كرة ثقيلة وعشر قوارير.'),
  fl('v14', 'Weather', 'It is not hot and not cold. It is w___.', ['warm'], 'Warm.', 'warm.'),
  fl('v15', 'Present continuous', 'They are ___ (play) tennis in the sun.', ['playing'], 'Play becomes playing.', 'play تصبح playing.')
@@ -250,7 +241,7 @@ window.PRACTICE = {
 window.LISTEN = {
  title: { en: 'Listening: three voicemails', ar: 'الاستماع: ثلاث رسائل صوتية' },
  lead: { en: 'Anita is at work on Saturday while her friends are away for the weekend. Listen to the three voicemails, answer the five questions, then listen again and read the page in the reading.', ar: 'أنيتا في العمل يوم السبت بينما أصدقاؤها بعيدون في نهاية الأسبوع. اسمع الرسائل الثلاث، أجب عن الأسئلة الخمسة، ثم اسمع مرة أخرى واقرأ النص.' },
- src: { en: 'The recording and the questions are from this session. The second recording of this session, the call with Carl and his father, is the third listen-for point below.', ar: 'التسجيل والأسئلة من الجلسة. والتسجيل الثاني، مكالمة كارل ووالده، هو نقطة الاستماع الثالثة أدناه.' },
+ src: { en: 'The recording and the questions are. The second recording, the call with Carl and his father, is the third listen-for point below.', ar: 'التسجيل والأسئلة والتسجيل الثاني، مكالمة كارل ووالده، هو نقطة الاستماع الثالثة أدناه.' },
  people: { Narrator: { en: 'Narrator', ar: 'الراوي' }, Yoko: { en: 'Yoko, at a ski resort', ar: 'يوكو، في منتجع تزلج' }, Bill: { en: 'Bill, at the beach', ar: 'بيل، على الشاطئ' }, Nathan: { en: 'Nathan, at the tennis courts', ar: 'ناثان، في ملاعب التنس' } },
  points: [
  { id: 'p1',
@@ -275,11 +266,10 @@ window.LISTEN = {
  phrase: 'What are you doing right now?',
  careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s6-media2.mp3' },
  natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s6-media2.mp3' },
- where: { en: 'The conversation is printed in the reading.', ar: 'المحادثة مطبوعة في النص.' } }
+ where: { en: 'The conversation is in the reading.', ar: 'المحادثة مطبوعة في النص.' } }
  ],
  dlg: {
  audio: 'au-s6-media1.mp3',
- note: { en: 'A narrator, then three voicemails: Yoko, Bill and Nathan. The recording is printed in the reading.', ar: 'راوٍ، ثم ثلاث رسائل: يوكو وبيل وناثان. التسجيل مطبوع في النص.' },
  lines: [
  { id: 'l01', start: 0, end: 18.24, who: 'Narrator', text: 'It is 2:30 p.m. on Saturday, and Anita is at work in San Francisco. She usually relaxes on Saturdays, but she is working this weekend. Right now, she is taking a break and listening to her voicemail. All her friends are having fun.',
  tip: { en: 'Read it as a narrator: even and calm. The day and the time open the scene, and the surprise is that she is WORKING this weekend, so lean on that.', ar: 'اقرأها كراوٍ: هادئ ومسطح. اليوم والوقت يفتحان المشهد، والمفاجأة أنها WORKING هذا الأسبوع، فشدّد عليها.' } },
@@ -410,7 +400,7 @@ window.SHADOW = {
  { id: 's08', slow: 'l2s6-s08-slow.wav', who: 'Nathan', text: 'They are playing tennis, and I am watching. It is nice and sunny.',
  tip: { en: 'Two halves that mirror each other; SUNNY gets the last stress.', ar: 'نصفان متقابلان، و SUNNY تأخذ النبر الأخير.' } }
  ],
- src: { en: 'The recording is the call with Carl and his father, from this session.', ar: 'التسجيل هو مكالمة كارل ووالده، من الجلسة.' }
+ src: { en: 'The recording is the call with Carl and his father.', ar: 'التسجيل هو مكالمة كارل ووالده، من الجلسة.' }
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 7 ---------- */

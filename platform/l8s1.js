@@ -3,7 +3,7 @@ window.SESSION_KEY = 'l8s1';
 window.SESSION_LEVEL = 8;
 window.SESSION_N = 1;
 /* English Land, Level 8, Session 1. The future: talking about what will, might and is going to happen.
- Built from Session1.file in the Level 8 folder of this session library. This session is nine slides and it
+ Built from Session1.file in the Level 8 folder library. This session is nine slides and it
  carries no audio files at all: its one recording is the video on, and the lines in the
  lecture come from that video's own soundtrack, transcribed here.
  src: "session" = from Session1.file, "video" = from the video's own soundtrack, "auth" = written for
@@ -43,23 +43,23 @@ window.STUDY = [
  lead: { en: 'This session opens with three pictures and one question of its own: what can you see in these pictures? Look at each one and say what is happening, who is doing it, and what it has to do with the future. Then this session asks its second question: how do you envision the world and society evolving in the next few decades? Answer that one too, in three sentences, before you go on.', ar: 'الجلسة بيفتح بتلات صور وسؤال من عنده: شايف إيه في الصور دي؟ بص على كل صورة وقول بيحصل إيه، ومين اللي بيعمله، وإيه علاقته بالمستقبل. وبعدها الجلسة بيسأل سؤاله التاني: إزاي تتخيل العالم والمجتمع يتطوروا في الكام عقد الجايين؟ جاوب على ده كمان، في تلات جمل، قبل ما تكمل.' },
  figs: [
  { img: 'img-l8s1-vr.jpg',
- cap: { en: 'A woman wearing a virtual reality headset, with her hands out in front of her. What is she looking at, and where is she really?', ar: 'من الجلسة: ست لابسة نضارة واقع افتراضي، وإيديها ممدودة قدامها. هي بصّة على إيه، وهي أصلاً فين؟' } },
+ cap: { en: 'A woman wearing a virtual reality headset, with her hands out in front of her. What is she looking at, and where is she really?', ar: 'ست لابسة نضارة واقع افتراضي، وإيديها ممدودة قدامها. هي بصّة على إيه، وهي أصلاً فين؟' } },
  { img: 'img-l8s1-network.png',
- cap: { en: 'A group of people around a laptop, with lines drawn from one screen to another. What do the lines show, and why is that about the future?', ar: 'من الجلسة: مجموعة ناس حوالين لاب توب، وفي خطوط مرسومة من شاشة لشاشة. الخطوط بتوري إيه، وليه ده عن المستقبل؟' } },
+ cap: { en: 'A group of people around a laptop, with lines drawn from one screen to another. What do the lines show, and why is that about the future?', ar: 'مجموعة ناس حوالين لاب توب، وفي خطوط مرسومة من شاشة لشاشة. الخطوط بتوري إيه، وليه ده عن المستقبل؟' } },
  { img: 'img-l8s1-world.jpg',
- cap: { en: 'People working on laptops, with a map of the world behind them. Where are these people working, and where is their office?', ar: 'من الجلسة: ناس بتشتغل على لاب توب، وخريطة العالم وراهم. الناس دول بيشتغلوا فين، ومكتبهم فين؟' } }
+ cap: { en: 'People working on laptops, with a map of the world behind them. Where are these people working, and where is their office?', ar: 'ناس بتشتغل على لاب توب، وخريطة العالم وراهم. الناس دول بيشتغلوا فين، ومكتبهم فين؟' } }
  ],
- note: { en: 'The three pictures are this session\'s own, from and.', ar: 'التلات صور من الجلسة نفسها، من الجزء والجزء.' } },
+ note: { en: 'The three pictures are the, from and.', ar: 'التلات صور من الجلسة نفسها، من الجزء والجزء.' } },
 
  { id: 'leadin', type: 'class', src: 'session',
  title: { en: 'Two questions before the video', ar: 'سؤالين قبل الفيديو' },
- lead: { en: 'This session\'s own two lead-in questions, in its own words. Answer the first one about the pictures, then the second one about the world. Keep your answers short: one idea, one reason.', ar: 'سؤالين الجلسة في أول الجلسة، بكلامه هو. جاوب الأول عن الصور، وبعدها التاني عن العالم. وخلّي إجابتك قصيرة: فكرة واحدة، وسبب واحد.' },
+ lead: { en: 'Two lead-in questions. Answer the first one about the pictures, then the second one about the world. Keep your answers short: one idea, one reason.', ar: 'سؤالين الجلسة في أول الجلسة، بكلامه هو. جاوب الأول عن الصور، وبعدها التاني عن العالم. وخلّي إجابتك قصيرة: فكرة واحدة، وسبب واحد.' },
  ask: ['What can you see in these pictures?', 'How do you envision the world and society evolving in the next few decades?', 'Which of the three pictures is closest to your own life today?', 'Which one is furthest from it?'],
  tell: ['Say your three-sentence answer to the second question out loud, then listen to a classmate and find one thing you both said.', 'Then say the one change you are most sure about, and the one you are least sure about. Use I am sure that. and I am not sure that.'] },
 
  { id: 'video', type: 'video', src: 'video',
  title: { en: 'The video: life in 2050', ar: 'الفيديو: الحياة في 2050' },
- lead: { en: 'This session\'s own recording, nine minutes and fifty seconds, the only recording this session has. It goes through eight areas of life and says what each one may look like in 2050: nanotechnology, 3D printing, medicine, transport, space, artificial intelligence, education, the metaverse, money and the home. Watch it once without stopping. Then read the ten lines below, which are the video\'s own words, in the order they are spoken.', ar: 'تسجيل الجلسة نفسها، تسع دقايق وخمسين ثانية، وهو التسجيل الوحيد في الجلسة دي. بيمشي على تمانية مجالات في الحياة ويقول كل واحد شكله ممكن يبقى إيه في 2050: النانو تكنولوجي، الطباعة ثلاثية الأبعاد، الطب، المواصلات، الفضاء، الذكاء الاصطناعي، التعليم، الميتافيرس، الفلوس، والبيت. اتفرج عليه مرة من غير ما توقف. وبعدها اقرأ العشر سطور اللي تحت، وهي كلام الفيديو نفسه، بالترتيب اللي بيتقال بيه.' },
+ lead: { en: 'The recording, nine minutes and fifty seconds. It goes through eight areas of life and says what each one may look like in 2050: nanotechnology, 3D printing, medicine, transport, space, artificial intelligence, education, the metaverse, money and the home. Watch it once without stopping. Then read the ten lines below, which are the video\'s own words, in the order they are spoken.', ar: 'تسجيل الجلسة نفسها، تسع دقايق وخمسين ثانية، وهو التسجيل الوحيد في الجلسة دي. بيمشي على تمانية مجالات في الحياة ويقول كل واحد شكله ممكن يبقى إيه في 2050: النانو تكنولوجي، الطباعة ثلاثية الأبعاد، الطب، المواصلات، الفضاء، الذكاء الاصطناعي، التعليم، الميتافيرس، الفلوس، والبيت. اتفرج عليه مرة من غير ما توقف. وبعدها اقرأ العشر سطور اللي تحت، وهي كلام الفيديو نفسه، بالترتيب اللي بيتقال بيه.' },
  file: 'l8s1-video.mp4',
  poster: 'img-l8s1-poster.jpg',
  lines: [
@@ -74,15 +74,15 @@ window.STUDY = [
  { en: 'By 2050, completely digital schools will be commonplace, and more than 70% of the student population will be enrolled in online degrees.', ar: 'بحلول 2050، المدارس الرقمية بالكامل هتبقى عادية، وأكتر من 70% من الطلبة هيكونوا في شهادات أونلاين.' },
  { en: 'Cash will most likely no longer be used in 2050. All transactions will be done virtually.', ar: 'الفلوس الكاش على الأغلب مش هتستخدم في 2050. كل المعاملات هتتعمل إلكتروني.' }
  ],
- note: { en: 'The video is this session\'s own file from, and these ten lines are its own words, in order.', ar: 'الفيديو ملف الجلسة نفسها من الجزء، والعشر سطور دول كلامه هو، بالترتيب.' } },
+ },
 
  { id: 'sum', type: 'class', src: 'session',
  title: { en: 'Summary: what could you understand?', ar: 'الملخص: فهمت إيه؟' },
- lead: { en: 'This session\'s asks for one thing: sum up what you could understand from the video. Do it in five sentences, and name the three areas you found most surprising. This session\'s discussion question from is the same job in a different way, so do both here.', ar: 'الجزء في الجلسة بيطلب حاجة واحدة: لخّص اللي فهمته من الفيديو. اعملها في خمس جمل، وسمّي التلات مجالات اللي فاجأتك أكتر. وسؤال المناقشة في الجزء هو نفس الشغل بطريقة تانية، فاعمل الاتنين هنا.' },
+ lead: { en: 'The asks for one thing: sum up what you could understand from the video. Do it in five sentences, and name the three areas you found most surprising. The discussion question from is the same job in a different way, so do both here.', ar: 'الجزء في الجلسة بيطلب حاجة واحدة: لخّص اللي فهمته من الفيديو. اعملها في خمس جمل، وسمّي التلات مجالات اللي فاجأتك أكتر. وسؤال المناقشة في الجزء هو نفس الشغل بطريقة تانية، فاعمل الاتنين هنا.' },
  ask: ['Sum up what you could understand from the video, in five sentences.', 'Which three predictions surprised you most, and why?', 'Which prediction do you think will not happen?', 'Which one do you want to happen?', 'Which one do you not want to happen?'],
  tell: ['Say your five-sentence summary to the class, then say the one prediction you would put money on, and the one you would not.', 'Then find a classmate whose summary named a different area, and tell the class which of the two predictions is more likely, using will, might or probably.'] },{ id: 'lang', type: 'phrases', src: 'video',
  title: { en: 'Useful language: saying how sure you are', ar: 'لغة مفيدة: بتقول إنت متأكد قد إيه' },
- lead: { en: 'This part says "let\'s check some useful language together". These are the phrases the video and this session\'s own twenty questions use, and they are what you need for every stage after this one. Say each one out loud, then use three of them in the discussion that follows.', ar: 'الجزء في الجلسة بيقول let\'s check some useful language together. العبارات دي هي اللي الفيديو وأسئلة الجلسة العشرين بيستخدموها، وهي اللي محتاجها في كل مرحلة بعد كده. قول كل واحدة بصوت عالي، وبعدها استخدم تلاتة منهم في المناقشة اللي جاية.' },
+ lead: { en: 'This part says "let\'s check some useful language together". These are the phrases the video and the twenty questions use, and they are what you need for every stage after this one. Say each one out loud, then use three of them in the discussion that follows.', ar: 'الجزء في الجلسة بيقول let\'s check some useful language together. العبارات دي هي اللي الفيديو وأسئلة الجلسة العشرين بيستخدموها، وهي اللي محتاجها في كل مرحلة بعد كده. قول كل واحدة بصوت عالي، وبعدها استخدم تلاتة منهم في المناقشة اللي جاية.' },
  items: [
  { en: 'will + verb', ar: 'هيحصل (توقع واثق)', ex: 'The world will be very different by 2050.' },
  { en: 'is / are going to + verb', ar: 'هيحصل لأن الحاجة بدأت خلاص', ex: 'AI is going to change the job market.' },
@@ -97,17 +97,17 @@ window.STUDY = [
  { en: 'Experts believe that.', ar: 'الخبراء بيقولوا إن', ex: 'Experts believe that AI will surpass the human brain.' },
  { en: 'the more., the more.', ar: 'كل ما. كل ما.', ex: 'The more we get connected, the more we stay apart.' }
  ],
- note: { en: 'The examples are the video\'s own sentences and this session\'s own questions, from and 8.', ar: 'الأمثلة هي جمل الفيديو نفسه وأسئلة الجلسة نفسها، من الجزء و 8.' } },
+ },
 
  { id: 'q1', type: 'class', src: 'session',
  title: { en: 'Discussion, first ten: you and your future', ar: 'مناقشة، العشرة الأولى: إنت ومستقبلك' },
- lead: { en: 'This session\'s, all ten of its questions, in its own words. Work in pairs. Answer, then ask your partner one follow-up question about the answer, the way you learned to do in Level 4. Use will, might or probably in every answer, and say how sure you are.', ar: 'الجزء في الجلسة، كل أسئلته العشرة، بكلامه هو. اشتغلوا في مجموعات اتنين. جاوب، وبعدها اسأل صاحبك سؤال تابع عن إجابته، بالطريقة اللي اتعلمتها في المستوى 4. استخدم will أو might أو probably في كل إجابة، وقول إنت متأكد قد إيه.' },
+ lead: { en: 'The, all ten of its questions, in its own words. Work in pairs. Answer, then ask your partner one follow-up question about the answer, the way you learned to do in Level 4. Use will, might or probably in every answer, and say how sure you are.', ar: 'الجزء في الجلسة، كل أسئلته العشرة، بكلامه هو. اشتغلوا في مجموعات اتنين. جاوب، وبعدها اسأل صاحبك سؤال تابع عن إجابته، بالطريقة اللي اتعلمتها في المستوى 4. استخدم will أو might أو probably في كل إجابة، وقول إنت متأكد قد إيه.' },
  ask: ['How often do you think about the future?', 'What do you hope for your own future?', 'What comes to mind when you think about your future?', 'What fears do you have for the future?', 'Where do you see yourself in ten, twenty and fifty years from now?', 'What futuristic things from science fiction movies do you want to happen in real life?', 'Barack Obama said "The best is yet to come". Do you agree?', 'What will the world\'s biggest problem be in the future?', 'Do you believe politicians who promise a great future? Why (not)?', 'What does the past teach us about the future?'],
  tell: ['Answer five of the ten, and after each one say how sure you are: I am sure that., I think. will., it might., I doubt that.', 'Then tell the class the one answer your partner gave that you did not expect.'] },
 
  { id: 'q2', type: 'class', src: 'session',
  title: { en: 'Discussion, second ten: the world and other people', ar: 'مناقشة، العشرة التانية: العالم والناس' },
- lead: { en: 'This session\'s, its other ten questions, in its own words. These are harder, because they are about other people and about the past. Keep the same three moves: answer, ask a follow-up, say how sure you are.', ar: 'الجزء في الجلسة، العشرة أسئلة التانية، بكلامه هو. دول أصعب، لأنهم عن ناس تانية وعن الماضي. خلّي نفس التلات حركات: جاوب، واسأل سؤال تابع، وقول إنت متأكد قد إيه.' },
+ lead: { en: 'The, its other ten questions, in its own words. These are harder, because they are about other people and about the past. Keep the same three moves: answer, ask a follow-up, say how sure you are.', ar: 'الجزء في الجلسة، العشرة أسئلة التانية، بكلامه هو. دول أصعب، لأنهم عن ناس تانية وعن الماضي. خلّي نفس التلات حركات: جاوب، واسأل سؤال تابع، وقول إنت متأكد قد إيه.' },
  ask: ['How would you like to influence the future?', 'Does the expression "the good old days" mean that the future will probably be worse?', 'Are you optimistic or pessimistic about the future? Why?', 'What do you think about the future of where you live?', 'What are your plans for the immediate, near and far future?', 'What would you plan for your children\'s future?', 'When you were younger, what did you think about your future?', 'What technology will we be using in the future?', 'What are some major changes the world will see in the future?', 'Would you like to live 100 years in the future or the past? Why?'],
  tell: ['Answer four of the ten, and use a different future form in each answer: will, going to, might, may.', 'Then say which question was the hardest to answer, and why.'] },
 
@@ -117,9 +117,9 @@ window.STUDY = [
  days: [
  { d: { en: 'Day 1', ar: 'اليوم الأول' },
  t: [
- { en: 'Write the narrative story this session asks for: a time you were worried about something in the future. Eight sentences, past tenses for the story and will or might for the ending. The writing stage below has the plan, the starters and a model.', ar: 'اكتب القصة اللي الجلسة بيطلبها: مرة كنت قلقان من حاجة في المستقبل. تماني جمل، ماضي في الحكاية و will أو might في الآخر. مرحلة النصة تحت فيها الخطة والبدايات ومثال.' },
- { en: "Write three predictions of your own about 2050 that the session video did not make, using will or might.", ar: "اكتب تلات توقعات من عندك عن 2050 مش موجودة في فيديو الجلسة، بـ will أو might." },
- { en: "Shadowing: every line in this session's Shadowing stage, slow first and then natural, until all of them are done.", ar: "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم." },
+ { en: 'Write the narrative story this session asks for: a time you were worried about something in the future. Eight sentences, past tenses for the story and will or might for the ending. The writing stage below has the plan, the starters and a model.', ar: 'اكتب القصة اللي الجلسة بيطلبها: مرة كنت قلقان من حاجة في المستقبل. تماني جمل، ماضي في الحكاية و will أو might في الآخر. مرحلة الكتابة تحت فيها الخطة والبدايات ومثال.' },
+ { en: "Write three predictions of your own about 2050, using will or might.", ar: "اكتب تلات توقعات من عندك عن 2050 مش موجودة في فيديو الجلسة، بـ will أو might." },
+ { en: "Shadowing: every line in the Shadowing stage, slow first and then natural, until all of them are done.", ar: "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم." },
  { en: 'Bring your three predictions to the next class and say which one you think will really happen.', ar: 'هات توقعاتك التلاتة للحصة الجاية وقول أنهي واحدة فيهم هتحصل فعلاً.' }
  ] }
  ] }
@@ -237,8 +237,8 @@ window.PRACTICE = {
 /* ---------- 3. LISTENING ---------- */
 window.LISTEN = {
  title: { en: 'Listening: two classmates and a plan for 2050', ar: 'الاستماع: زميلين وخطة لـ 2050' },
- lead: { en: 'A new conversation, written for this session. The teacher asks the class to write one prediction about their city in 2050. Karim has bigger news than a prediction: he is going to leave in September. Salma does not believe he will come back. Count how many future forms the two of them use, and write down every join you hear.', ar: 'محادثة جديدة مكتوبة للجلسة دي. المدرس طلب من الفصل يكتبوا توقع واحد عن مدينتهم في 2050. كريم عنده خبر أكبر من توقع: هو هيسافر في سبتمبر. وسلمى مش مصدقة إنه هيرجع. عدّ كام صيغة مستقبل استخدموها، واكتب كل أداة ربط تسمعها.' },
- src: { en: 'Written for this session. It uses the future forms from the video and this session\'s own questions: will, going to, might, may, probably, by 2050, and the more., the more. The conversation itself is not from this session.', ar: 'مكتوبة للجلسة دي. بتستخدم صيغ المستقبل من الفيديو ومن أسئلة الجلسة نفسها: will و going to و might و may و probably و by 2050 و the more. the more. أما المحادثة نفسها فمش من الجلسة.' },
+ lead: { en: 'A new conversation. The teacher asks the class to write one prediction about their city in 2050. Karim has bigger news than a prediction: he is going to leave in September. Salma does not believe he will come back. Count how many future forms the two of them use, and write down every join you hear.', ar: 'محادثة جديدة مكتوبة للجلسة دي. المدرس طلب من الفصل يكتبوا توقع واحد عن مدينتهم في 2050. كريم عنده خبر أكبر من توقع: هو هيسافر في سبتمبر. وسلمى مش مصدقة إنه هيرجع. عدّ كام صيغة مستقبل استخدموها، واكتب كل أداة ربط تسمعها.' },
+ src: { en: 'Written for this session. It uses the future forms from the video and the questions: will, going to, might, may, probably, by 2050, and the more., the more. The conversation itself is not.', ar: 'مكتوبة للجلسة دي. بتستخدم صيغ المستقبل من الفيديو ومن أسئلة الجلسة نفسها: will و going to و might و may و probably و by 2050 و the more. the more. أما المحادثة نفسها فمش من الجلسة.' },
  people: { Salma: { en: 'Salma', ar: 'سلمى' }, Karim: { en: 'Karim', ar: 'كريم' } },
  points: [
  { id: 'p1',
@@ -357,7 +357,7 @@ window.WRITING = {
  sentences: 8,
  minWords: 70,
  needPhrases: 3,
- prompt: { en: 'This session\'s own task from its Tasks page: write a narrative story about a time you were worried about something in the future. Eight sentences. Tell it in the past, then end it with what you think now, using will or might. Use at least three of the phrases below, and keep the joins right: so before the result, because before the reason, no will after if.', ar: 'مهمة الجلسة نفسها من المهام: اكتب قصة عن مرة كنت قلقان من حاجة في المستقبل. تماني جمل. احكيها في الماضي، واختمها باللي بتفكر فيه دلوقتي، بـ will أو might. استخدم تلاتة على الأقل من العبارات اللي تحت، وخلي أدوات الربط صح: so قبل النتيجة، و because قبل السبب، ومفيش will بعد if.' },
+ prompt: { en: 'Write a narrative story about a time you were worried about something in the future. Eight sentences. Tell it in the past, then end it with what you think now, using will or might. Use at least three of the phrases below, and keep the joins right: so before the result, because before the reason, no will after if.', ar: 'مهمة الجلسة نفسها من المهام: اكتب قصة عن مرة كنت قلقان من حاجة في المستقبل. تماني جمل. احكيها في الماضي، واختمها باللي بتفكر فيه دلوقتي، بـ will أو might. استخدم تلاتة على الأقل من العبارات اللي تحت، وخلي أدوات الربط صح: so قبل النتيجة، و because قبل السبب، ومفيش will بعد if.' },
  help: [
  { en: 'Start with the situation and the date: Two years ago, in my last year of school.', ar: 'ابدأ بالموقف والتاريخ: من سنتين، في آخر سنة ليا في المدرسة.' },
  { en: 'Say what you were worried about, and why: I was worried that., because.', ar: 'قول كنت قلقان من إيه، وليه: كنت قلقان إن. ، لأن.' },

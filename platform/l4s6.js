@@ -2,10 +2,10 @@
 window.SESSION_KEY = 'l4s6';
 window.SESSION_LEVEL = 4;
 window.SESSION_N = 6;
-/* English Land, Level 4, Session 6. : Health. : Really? How come? Conversation
+/* English Land, Level 4, Session 6.: Health.: Really? How come? Conversation
  strategies: encouraging people to talk, and showing surprise. Pages 26 to 32.
- src: "session" = from Session6-lvl4.file, "session-t" = transcribed from a picture in this session,
- "audio" = from this session's own recording, "auth" = written for this session. */
+ src: "session" = from Session6-lvl4.file, "session-t" = transcribed from a picture,
+ "audio" = from the recording, "auth" = written for this session. */
 window.COURSE = {
  student: { name: 'Omar' },
  cefr: ['A1', 'A2', 'B1', 'B2'],
@@ -19,7 +19,7 @@ window.COURSE = {
  session: {
  n: 6,
  title: { en: 'Really? How come? Keeping a conversation going', ar: 'بجد؟ إزاي كده؟ إزاي تخلي الكلام ماشي' },
- unit: { en: ': Health — : conversation strategies', ar: 'الوحدة 3: الصحة — الدرس C: استراتيجيات المحادثة' }
+ unit: { en: 'Health — conversation strategies', ar: 'الوحدة 3: الصحة — الدرس C: استراتيجيات المحادثة' }
  },
  sessions: [
  { n: 1, title: { en: 'Making friends: getting to know you', ar: 'نتعرف على بعض' }, src: 'session' },
@@ -43,7 +43,7 @@ window.STUDY = [
 
  { id: 'clip1', type: 'clip', src: 'audio',
  title: { en: 'The recording: why is Stan tired?', ar: 'التسجيل: ستان تعبان ليه؟' },
- lead: { en: 'The recording. Yuki does two things to keep Stan talking: she comments on what he says, and she asks a follow-up question. Listen for the comments (Really? How come? You\'re kidding! Wow. Gosh.) and for the questions (So, what time do you go to bed?). And listen for the answer to this session\'s question: why is Stan tired?', ar: 'التسجيل نفسه. يوكي بتعمل حاجتين عشان تخلي ستان يكمل كلام: بتعلّق على اللي بيقوله، وبتسأل سؤال تابع. اسمع التعليقات (Really? How come? You\'re kidding! Wow. Gosh.) والأسئلة (So, what time do you go to bed?). واسمع إجابة سؤال الجلسة: ستان تعبان ليه؟' },
+ lead: { en: 'The recording. Yuki does two things to keep Stan talking: she comments on what he says, and she asks a follow-up question. Listen for the comments (Really? How come? You\'re kidding! Wow. Gosh.) and for the questions (So, what time do you go to bed?). And listen for the answer to the question: why is Stan tired?', ar: 'التسجيل نفسه. يوكي بتعمل حاجتين عشان تخلي ستان يكمل كلام: بتعلّق على اللي بيقوله، وبتسأل سؤال تابع. اسمع التعليقات (Really? How come? You\'re kidding! Wow. Gosh.) والأسئلة (So, what time do you go to bed?). واسمع إجابة سؤال الجلسة: ستان تعبان ليه؟' },
  audio: 'l4s6-a1.mp3',
  lines: [
  { en: 'I\'m so tired.', ar: 'أنا تعبان قوي.' },
@@ -58,14 +58,14 @@ window.STUDY = [
 
  { id: 'notice', type: 'pics', src: 'session-t',
  title: { en: 'Notice: how Yuki keeps Stan talking', ar: 'خد بالك: يوكي بتخلي ستان يكمل إزاي' },
- lead: { en: 'This session\'s own Notice strip. Two moves, and you can hear both in the recording. First, comment on what the other person says. Second, ask a follow-up question about it. Find the two comments and the two questions Yuki uses with Stan.', ar: 'شريط Notice بتاع الجلسة نفسها. حركتين، وتقدر تسمع الاتنين في التسجيل. الأول: علّق على اللي بيقوله التاني. التاني: اسأل سؤال تابع عنه. لاقي التعليقين والسؤالين اللي يوكي استخدمتهم مع ستان.' },
+ lead: { en: 'The Notice strip. Two moves, and you can hear both in the recording. First, comment on what the other person says. Second, ask a follow-up question about it. Find the two comments and the two questions Yuki uses with Stan.', ar: 'شريط Notice بتاع الجلسة نفسها. حركتين، وتقدر تسمع الاتنين في التسجيل. الأول: علّق على اللي بيقوله التاني. التاني: اسأل سؤال تابع عنه. لاقي التعليقين والسؤالين اللي يوكي استخدمتهم مع ستان.' },
  figs: [
  { img: 'img-l4s6-notice.png',
- cap: { en: 'Notice how Yuki encourages Stan to continue talking. She comments on what Stan says and asks follow-up questions. Find examples in the conversation. In the blue panel, this session\'s example pair: "I\'m so tired." / "Really? How come?"', ar: 'من الجلسة: خد بالك يوكي بتشجع ستان يكمل كلام إزاي. بتعلّق على اللي بيقوله وبتسأل أسئلة تابع. لاقي أمثلة في المحادثة. وفي المربع الأزرق المثال بتاع الجلسة: I\'m so tired. / Really? How come?' } }
+ cap: { en: 'Notice how Yuki encourages Stan to continue talking. She comments on what Stan says and asks follow-up questions. Find examples in the conversation. In the blue panel, the example pair: "I\'m so tired." / "Really? How come?"', ar: 'خد بالك يوكي بتشجع ستان يكمل كلام إزاي. بتعلّق على اللي بيقوله وبتسأل أسئلة تابع. لاقي أمثلة في المحادثة. وفي المربع الأزرق المثال بتاع الجلسة: I\'m so tired. / Really? How come?' } }
  ],
- note: { en: '', ar: 'الصورة من الجلسة.' } },{ id: 'match', type: 'grammar', src: 'session-t',
+ },{ id: 'match', type: 'grammar', src: 'session-t',
  title: { en: 'Match the sentence with the reply', ar: 'وصّل الجملة بالرد' },
- lead: { en: 'This session\'s own exercise: match each sentence about sleep with an appropriate reply, then practice with a partner. Every good reply does the same two things: it comments on what the speaker said, and it asks a follow-up question. Read the reply, find the comment and the question in it.', ar: 'تمرين الجلسة نفسها: وصّل كل جملة عن النوم بالرد المناسب، وبعدها اتدربوا مع بعض. كل رد كويس بيعمل نفس الحاجتين: بيعلّق على كلام المتكلم، وبيعمل سؤال تابع. اقرأ الرد ولاقي فيه التعليق والسؤال.' },
+ lead: { en: 'Match each sentence about sleep with an appropriate reply, then practice with a partner. Every good reply does the same two things: it comments on what the speaker said, and it asks a follow-up question. Read the reply, find the comment and the question in it.', ar: 'تمرين الجلسة نفسها: وصّل كل جملة عن النوم بالرد المناسب، وبعدها اتدربوا مع بعض. كل رد كويس بيعمل نفس الحاجتين: بيعلّق على كلام المتكلم، وبيعمل سؤال تابع. اقرأ الرد ولاقي فيه التعليق والسؤال.' },
  rows: [
  { q: 'I often stay up until 2:00 or 3:00 a.m.',
  a: { en: 'Really? What do you do all night? (comment: Really? — question: What do you do all night?)', ar: 'Really? What do you do all night? (تعليق: Really? — سؤال: What do you do all night?)' } },
@@ -83,13 +83,12 @@ window.STUDY = [
  rules: [
  { en: 'A comment can be one word: Really? Wow. Gosh. Me too. At work?', ar: 'التعليق ممكن يكون كلمة واحدة: Really? Wow. Gosh. Me too. At work?' },
  { en: 'The follow-up question asks about what the person just said, not about a new topic.', ar: 'السؤال التابع بيسأل عن اللي قاله الشخص حالاً، مش عن موضوع جديد.' },
- { en: 'This session\'s pair-work example: A I usually stay up until about 11:00, 11:30 during the week. B Really? That\'s not too late. Do you stay up late on weekends?', ar: 'مثال العمل الثنائي في الجلسة: A I usually stay up until about 11:00, 11:30 during the week. B Really? That\'s not too late. Do you stay up late on weekends?' }
- ],
- noteSrc: { en: 'The six sentences and the six replies are this session\'s own. The comments in brackets are written for this session.', ar: 'الست جمل والست ردود من الجلسة نفسها. والتعليقات بين الأقواس مكتوبة للجلسة دي.' } },
+ { en: 'The pair-work example: A I usually stay up until about 11:00, 11:30 during the week. B Really? That\'s not too late. Do you stay up late on weekends?', ar: 'مثال العمل الثنائي في الجلسة: A I usually stay up until about 11:00, 11:30 during the week. B Really? That\'s not too late. Do you stay up late on weekends?' }
+ ], },
 
  { id: 'surprise', type: 'phrases', src: 'session',
  title: { en: 'Showing surprise: the expressions', ar: 'إظهار المفاجأة: التعبيرات' },
- lead: { en: 'This session\'s, Strategy plus: showing surprise in informal conversations. These are the expressions on its page. This session has a recording for this exercise (1.29) and it is not in the session, so say each one out loud yourself, then use them in the six lines of the exercise that follows this card.', ar: ' في الجلسة، Strategy plus: إظهار المفاجأة في الكلام العادي. دي التعبيرات اللي على صفحته. الجلسة فيه تسجيل للتمرين ده (1.29) وهو مش في ملف الجلسة، فقول كل واحد بصوت عالي بنفسك، وبعدها استخدمهم في الست سطور بتوع التمرين اللي بعد الكارت ده.' },
+ lead: { en: 'Strategy plus: showing surprise in informal conversations. These are the expressions. Say each one out loud, then use them in the six lines of the exercise that follows this card.', ar: ' في الجلسة، Strategy plus: إظهار المفاجأة في الكلام العادي. دي التعبيرات اللي على صفحته. الجلسة فيه تسجيل للتمرين ده (1.29) وهو مش في الجلسة، فقول كل واحد بصوت عالي بنفسك، وبعدها استخدمهم في الست سطور بتوع التمرين اللي بعد الكارت ده.' },
  items: [
  { en: 'Oh!', ar: 'أوه!', ex: 'Oh! You are working two jobs?' },
  { en: 'Gosh!', ar: 'يا إلهي!', ex: 'Gosh! Four hours of sleep?' },
@@ -101,27 +100,26 @@ window.STUDY = [
  { en: 'Are you serious?', ar: 'إنت بتتكلم بجد؟', ex: 'Are you serious? Only four hours?' },
  { en: 'No way!', ar: 'مستحيل!', ex: 'No way! That is not healthy.' },
  { en: 'No!', ar: 'لأ!', ex: 'No! Every night?' }
- ],
- noteSrc: { en: 'The expressions are this session\'s own list. In formal conversations this session says to use only Oh or Really?. This session\'s In conversation box: Oh and Really are in the top 50 words, and Wow and Gosh are in the top 500. The example lines are written for this session.', ar: 'التعبيرات من ليستة الجلسة. وفي الكلام الرسمي الجلسة بيقول استخدم Oh أو Really? بس. ومربع In conversation في الجلسة: Oh و Really من أكتر 50 كلمة، و Wow و Gosh من أكتر 500. والأمثلة مكتوبة للجلسة دي.' } },
+ ], },
 
  { id: 'stress', type: 'pics', src: 'session-t',
  title: { en: 'Coping with stress: four pictures', ar: 'التعامل مع الضغط: أربع صور' },
- lead: { en: 'This session\'s, Listening: Coping with stress. Four people, four ways of dealing with stress. this session has two recordings for this page (1.31 and 1.32) and neither is in the session, so work from the pictures: say what each person is doing, guess one more thing they might do when they feel stressed, then answer for yourself.', ar: ' في الجلسة، Listening: Coping with stress. أربعة أشخاص وأربع طرق للتعامل مع الضغط. النص فيه تسجيلين للدي (1.31 و 1.32) ومفيش واحد منهم في ملف الجلسة، فاشتغل من الصور: قول كل واحد بيعمل إيه، وخمّن حاجة تانية ممكن يعملها لما يحس بضغط، وبعدها جاوب عن نفسك.' },
+ lead: { en: 'Listening: Coping with stress. Four people, four ways of dealing with stress. Work from the pictures: say what each person is doing, guess one more thing they might do when they feel stressed, then answer for yourself.', ar: ' في الجلسة، Listening: Coping with stress. أربعة أشخاص وأربع طرق للتعامل مع الضغط. النص فيه تسجيلين للدي (1.31 و 1.32) ومفيش واحد منهم في الجلسة، فاشتغل من الصور: قول كل واحد بيعمل إيه، وخمّن حاجة تانية ممكن يعملها لما يحس بضغط، وبعدها جاوب عن نفسك.' },
  figs: [
- { img: 'img-l4s6-stress1.png', cap: { en: 'A woman painting at an easel outdoors. What is she doing, and why does that help with stress?', ar: 'من الجلسة: ست بترسم على ستاند بره. بتعمل إيه، وليه ده بيساعد مع الضغط؟' } },
- { img: 'img-l4s6-stress2.png', cap: { en: 'A woman on an exercise bike. She is moving fast. What is the other thing she might do when she is stressed?', ar: 'من الجلسة: ست على دراجة تمرين. بتتحرك بسرعة. إيه الحاجة التانية اللي ممكن تعملها لما تكون مضغوطة؟' } },
- { img: 'img-l4s6-stress3.png', cap: { en: 'A woman sitting quietly on the grass by the water. She is not moving at all. What is she doing with her breathing?', ar: 'من الجلسة: ست قاعدة بهدوء على النجيلة جنب المية. مش بتتحرك خالص. بتعمل إيه في نفسها؟' } },
- { img: 'img-l4s6-stress4.png', cap: { en: 'A man on a mountain bike in the mountains. What kind of exercise is this, and where is it?', ar: 'من الجلسة: راجل على دراجة جبلية في الجبال. ده نوع رياضة إيه، وفين؟' } }
+ { img: 'img-l4s6-stress1.png', cap: { en: 'A woman painting at an easel outdoors. What is she doing, and why does that help with stress?', ar: 'ست بترسم على ستاند بره. بتعمل إيه، وليه ده بيساعد مع الضغط؟' } },
+ { img: 'img-l4s6-stress2.png', cap: { en: 'A woman on an exercise bike. She is moving fast. What is the other thing she might do when she is stressed?', ar: 'ست على دراجة تمرين. بتتحرك بسرعة. إيه الحاجة التانية اللي ممكن تعملها لما تكون مضغوطة؟' } },
+ { img: 'img-l4s6-stress3.png', cap: { en: 'A woman sitting quietly on the grass by the water. She is not moving at all. What is she doing with her breathing?', ar: 'ست قاعدة بهدوء على النجيلة جنب المية. مش بتتحرك خالص. بتعمل إيه في نفسها؟' } },
+ { img: 'img-l4s6-stress4.png', cap: { en: 'A man on a mountain bike in the mountains. What kind of exercise is this, and where is it?', ar: 'راجل على دراجة جبلية في الجبال. ده نوع رياضة إيه، وفين؟' } }
  ],
- note: { en: 'Pictures from this session.', ar: 'الصور من الجلسة.' } },{ id: 'sweet', type: 'class', src: 'session',
+ note: { en: 'Pictures.', ar: 'الصور من الجلسة.' } },{ id: 'sweet', type: 'class', src: 'session',
  title: { en: 'Sweet dreams: ask, and keep asking', ar: 'أحلام حلوة: اسأل، وكمّل تسأل' },
- lead: { en: 'This session\'s, Strategies: Sweet dreams. Group work on sleep habits. This session\'s instruction is the whole point of this lesson: find what you have in common, and encourage your classmates to talk by commenting and asking follow-up questions. Use the expressions from the card before this one.', ar: ' في الجلسة، Strategies: Sweet dreams. شغل جماعي عن عادات النوم. وتعليمات الجلسة هي جوهر الدرس ده: لاقوا الحاجات المشتركة بينكم، وشجعوا زمايلكم يتكلموا بالتعليق والأسئلة التابعة. استخدموا التعبيرات اللي في الكارت اللي قبله.' },
+ lead: { en: 'The, Strategies: Sweet dreams. Group work on sleep habits. The instruction is the whole point of this lesson: find what you have in common, and encourage your classmates to talk by commenting and asking follow-up questions. Use the expressions from the card before this one.', ar: ' في الجلسة، Strategies: Sweet dreams. شغل جماعي عن عادات النوم. وتعليمات الجلسة هي جوهر الدرس ده: لاقوا الحاجات المشتركة بينكم، وشجعوا زمايلكم يتكلموا بالتعليق والأسئلة التابعة. استخدموا التعبيرات اللي في الكارت اللي قبله.' },
  ask: ['What do you do if you can\'t sleep?', 'Do you ever wake up during the night?', 'Are you tired today? If so, why?', 'Do you ever take naps during the daytime?', 'Do you ever have vivid dreams or nightmares?', 'Do you remember your dreams?', 'Do you snore or talk in your sleep?', 'Do you ever fall asleep in front of the TV?'],
  tell: ['Answer three of the questions, and after each answer ask your partner one follow-up question of your own.', 'Then tell the class one thing you and your partner have in common, and one thing that is different.'] },
 
  { id: 'commas', type: 'how', src: 'session',
  title: { en: 'If and when: where the comma goes', ar: 'If و when: الفاصلة بتروح فين' },
- lead: { en: 'This session\'s Help note on, before the writing. It is one small rule with two positions, and it decides whether the comma is there or not.', ar: 'Help note بتاع الجلسة، قبل النصة. قاعدة صغيرة بحالتين، وهي اللي بتحدد الفاصلة تتحط ولا لأ.' },
+ lead: { en: 'The Help note on, before the writing. It is one small rule with two positions, and it decides whether the comma is there or not.', ar: 'Help note بتاع الجلسة، قبل الكتابة. قاعدة صغيرة بحالتين، وهي اللي بتحدد الفاصلة تتحط ولا لأ.' },
  facts: [
  { k: { en: 'Comma here', ar: 'فاصلة هنا' }, v: { en: 'If you\'re feeling stressed, try these ideas.', ar: 'If you\'re feeling stressed, try these ideas.' } },
  { k: { en: 'Comma here', ar: 'فاصلة هنا' }, v: { en: 'When you feel stressed, go to the gym.', ar: 'When you feel stressed, go to the gym.' } },
@@ -131,9 +129,8 @@ window.STUDY = [
  rules: [
  { en: 'If the if or when clause comes first, put a comma after it.', ar: 'لو جملة if أو when جت الأول، حط فاصلة بعدها.' },
  { en: 'If the if or when clause comes second, no comma.', ar: 'ولو جملة if أو when جت في الآخر، مفيش فاصلة.' },
- { en: 'This session\'s two posts on have the comma missing: "If you get a cold take vitamin C and drink a lot of water." and "When I get stressed I get a lot of colds." Put it back in both.', ar: 'البوستين بتوع الجلسة الفاصلة ناقصة فيهم: If you get a cold take vitamin C and drink a lot of water. و When I get stressed I get a lot of colds. رجّعها في الاتنين.' }
- ],
- noteSrc: { en: 'The sentences are this session\'s own. The rule is written for this session.', ar: 'الجمل من الجلسة نفسها. والقاعدة مكتوبة للجلسة دي.' } },
+ { en: 'The two posts on have the comma missing: "If you get a cold take vitamin C and drink a lot of water." and "When I get stressed I get a lot of colds." Put it back in both.', ar: 'البوستين بتوع الجلسة الفاصلة ناقصة فيهم: If you get a cold take vitamin C and drink a lot of water. و When I get stressed I get a lot of colds. رجّعها في الاتنين.' }
+ ], },
 
  {
  "id": "matchgame6",
@@ -144,8 +141,8 @@ window.STUDY = [
  "ar": "لعبة: وصّل الجملة بالرد"
  },
  "lead": {
- "en": "This session's own matching exercise on: six statements about sleep, and the reply that comments first and then asks a question. Played here with this session's own replies.",
- "ar": "تمرين التوصيل من الجلسة: ست جمل عن النوم، والرد اللي بيعلّق الأول وبعدين يسأل سؤال. بيتلعب هنا بردود الجلسة نفسهاا."
+ "en": "The matching exercise: six statements about sleep, and the reply that comments first and then asks a question.",
+ "ar": "تمرين التوصيل ست جمل عن النوم، والرد اللي بيعلّق الأول وبعدين يسأل سؤال. بيتلعب هنا بردود الجلسة نفسها."
  },
  "rules": {
  "en": "Choose the reply that fits, then check. One point for each right answer.",
@@ -247,7 +244,7 @@ window.STUDY = [
  "ar": "تمثيل: أحلام حلوة، اسأل وكمّل تسأل"
  },
  "lead": {
- "en": "This session's group work on. Done here in pairs: ask about sleep habits, comment, and ask a follow-up question every time. The questions are this session's own.",
+ "en": "Group work, in pairs: ask about sleep habits, comment, and ask a follow-up question every time.",
  "ar": "الشغل الجماعي في الجلسة. بيتعمل هنا في أزواج: اسأل عن عادات النوم، وعلّق، واسأل سؤال تابع كل مرة. الأسئلة من الجلسة نفسها."
  },
  "rules": {
@@ -323,7 +320,7 @@ window.PRACTICE = {
  gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
  gBody: { en: 'Grammar only: where the comma goes with if and when, and the question forms you need for a follow-up question.', ar: 'قواعد بس: الفاصلة مع if و when، وصيغة السؤال اللي محتاجها للسؤال التابع.' },
  vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
- vBody: { en: 'Words only: sleep, stress and surprise, from pages 26 to 32 of this session.', ar: 'كلمات بس: النوم والضغط والمفاجأة، من صفحات 26 لـ 32 في الجلسة.' },
+ vBody: { en: 'Words only: sleep, stress and surprise, from pages 26 to 32.', ar: 'كلمات بس: النوم والضغط والمفاجأة، من صفحات 26 لـ 32 في الجلسة.' },
  grammarIds: ['g1', 'g2', 'g3', 'g4', 'g5', 'g6', 'g7', 'g8', 'g9', 'g10', 'g11', 'g12'],
  vocabIds: ['v1', 'v2', 'v3', 'v4', 'v5', 'v6', 'v7', 'v8', 'v9', 'v10', 'v11', 'v12'],
  bank: [
@@ -413,7 +410,7 @@ window.PRACTICE = {
  { id: 'v10', kind: 'mc', ctx: 'Stress',
  q: 'To deal with a difficult situation and not break down is to ___ it.',
  o: ['cope with', 'give up', 'cut down on'],
- a: 0, why: 'This session\'s title: Coping with stress.', ar: 'عنوان في الجلسة: Coping with stress.' },
+ a: 0, why: 'The title: Coping with stress.', ar: 'عنوان في الجلسة: Coping with stress.' },
  { id: 'v11', kind: 'mc', ctx: 'Stress',
  q: 'When work is stressing you out, this session says to take a few deep ___.',
  o: ['breaths', 'breaks', 'walks'],
@@ -428,8 +425,8 @@ window.PRACTICE = {
 /* ---------- 3. LISTENING ---------- */
 window.LISTEN = {
  title: { en: 'Listening: two colleagues at the coffee machine', ar: 'الاستماع: زميلين عند ماكينة القهوة' },
- lead: { en: 'A new conversation, written for this session. Nour notices that Hany looks exhausted, and she does exactly what Yuki does in this session: she comments, and she asks a follow-up question, again and again, until he tells her the whole story. Count how many times she does it.', ar: 'محادثة جديدة مكتوبة للجلسة دي. نور لاحظت إن هاني شكله تعبان قوي، وعملت بالظبط زي يوكي في النص: بتعلّق، وبتسأل سؤال تابع، مرة ورا مرة، لحد ما قالها الحكاية كلها. عدّ عملتها كام مرة.' },
- src: { en: 'Written for this session. It uses this session\'s own surprise expressions (Really? How come? You\'re kidding! Gosh. No way!) and its follow-up question forms from pages 26 and 27, and the stress and sleep words from pages 28 and 31.', ar: 'مكتوبة للجلسة دي. بتستخدم تعبيرات المفاجأة من الجلسة نفسها (Really? How come? You\'re kidding! Gosh. No way!) وصيغ الأسئلة التابعة من صفحتين 26 و27، وكلمات النوم والضغط من صفحتين 28 و31.' },
+ lead: { en: 'A new conversation. Nour notices that Hany looks exhausted, and she does exactly what Yuki does: she comments, and she asks a follow-up question, again and again, until he tells her the whole story. Count how many times she does it.', ar: 'محادثة جديدة مكتوبة للجلسة دي. نور لاحظت إن هاني شكله تعبان قوي، وعملت بالظبط زي يوكي في النص: بتعلّق، وبتسأل سؤال تابع، مرة ورا مرة، لحد ما قالها الحكاية كلها. عدّ عملتها كام مرة.' },
+ src: { en: 'Written for this session. It uses the surprise expressions (Really? How come? You\'re kidding! Gosh. No way!) and its follow-up question forms from pages 26 and 27, and the stress and sleep words from pages 28 and 31.', ar: 'مكتوبة للجلسة دي. بتستخدم تعبيرات المفاجأة من الجلسة نفسها (Really? How come? You\'re kidding! Gosh. No way!) وصيغ الأسئلة التابعة من صفحتين 26 و27، وكلمات النوم والضغط من صفحتين 28 و31.' },
  people: { Nour: { en: 'Nour', ar: 'نور' }, Hany: { en: 'Hany', ar: 'هاني' } },
  points: [
  { id: 'p1',
@@ -501,7 +498,7 @@ window.LISTEN = {
  why: { en: 'Take a nap after work, even twenty minutes. And do not drink coffee after four.', ar: 'خد قيلولة بعد الشغل، وما تشربش قهوة بعد الأربعة.' } },
  { id: 'q6', q: 'Which of these does Nour say?',
  o: ['No way! That is not healthy.', 'You should work less.', 'I am sorry to hear that.'], a: 0,
- why: { en: 'No way! is this session\'s surprise expression, and then she asks what he is doing about it.', ar: 'No way! من تعبيرات الجلسة، وبعدها سألته بيعمل إيه في الموضوع.' } }
+ why: { en: 'No way! is the surprise expression, and then she asks what he is doing about it.', ar: 'No way! من تعبيرات الجلسة، وبعدها سألته بيعمل إيه في الموضوع.' } }
  ]
 };
 
@@ -553,7 +550,7 @@ window.WRITING = {
  sentences: 8,
  minWords: 60,
  needPhrases: 3,
- prompt: { en: 'This session\'s: Susana writes "I get colds all the time. Any suggestions?" Write your own answer to Susana, as a post: eight sentences of advice. Use two if or when clauses and get the commas right, and use at least three of the phrases below.', ar: ' في الجلسة: سوزانا كتبت I get colds all the time. Any suggestions? اكتب إجابتك إنت لسوزانا، كبوست: تماني جمل نصيحة. استخدم جملتين بـ if أو when وخلي الفاصلة صح، واستخدم تلاتة على الأقل من العبارات اللي تحت.' },
+ prompt: { en: 'The: Susana writes "I get colds all the time. Any suggestions?" Write your own answer to Susana, as a post: eight sentences of advice. Use two if or when clauses and get the commas right, and use at least three of the phrases below.', ar: ' في الجلسة: سوزانا كتبت I get colds all the time. Any suggestions? اكتب إجابتك إنت لسوزانا، كبوست: تماني جمل نصيحة. استخدم جملتين بـ if أو when وخلي الفاصلة صح، واستخدم تلاتة على الأقل من العبارات اللي تحت.' },
  help: [
  { en: 'Open with a comment on her problem: I get colds all the time too, so I know how you feel.', ar: 'ابدأ بتعليق على مشكلتها: I get colds all the time too, so I know how you feel.' },
  { en: 'Then two suggestions, each with if or when: If you feel stressed. / When you get a cold.', ar: 'وبعدها نصيحتين، كل واحدة بـ if أو when: If you feel stressed, … / When you get a cold, …' },
@@ -624,7 +621,7 @@ window.SHADOW = {
  {"id":"s07","slow":"l4s6-s07-slow.wav","who":"Nour","text":"Gosh. So you are getting four hours a night?","ar":"يا إلهي. يعني بتاخد أربع ساعات نوم في الليلة؟","tip":{"en":"So repeats his fact back to him before the question.","ar":"So بترجع تفصيلته قبل السؤال."},"start":31.7,"end":35.3},
  {"id":"s08","slow":"l4s6-s08-slow.wav","who":"Hany","text":"About that. And I cannot sleep late at the weekend either, because I have a class on Saturday morning.","ar":"حوالي كده. وما بقدرش أنام لوقت متأخر في الويك إند كمان، لأن عندي حصة صباح السبت.","tip":{"en":"cannot sleep late: the negative of sleep late.","ar":"cannot sleep late: نفي sleep late."},"start":35.75,"end":42.63}
  ],
- src: { en: 'Lines from the recording you heard in the lecture, in the order they are spoken. The recording starts with this session\'s own page announcement before the conversation, so the first spoken line of the dialogue comes a few seconds in. The recording has no pause between the speakers, so the model for each line is the device voice; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في المحاضرة، بالترتيب. التسجيل بيبدأ بإعلان النص من النص قبل المحادثة، فأول سطر في الحوار بييجي بعد كام ثانية. والتسجيل مفيهوش وقفة بين المتكلمين، فالموديل لكل سطر بصوت الجهاز؛ والتسجيل كله بيتشغل فوق.' }
+ src: { en: 'Lines from the recording you heard in the lecture, in the order they are spoken. The recording starts with the page announcement before the conversation, so the first spoken line of the dialogue comes a few seconds in. The recording has no pause between the speakers, so the model for each line is the device voice; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في المحاضرة، بالترتيب. التسجيل بيبدأ بإعلان النص من النص قبل المحادثة، فأول سطر في الحوار بييجي بعد كام ثانية. والتسجيل مفيهوش وقفة بين المتكلمين، فالموديل لكل سطر بصوت الجهاز؛ والتسجيل كله بيتشغل فوق.' }
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 7 ---------- */
