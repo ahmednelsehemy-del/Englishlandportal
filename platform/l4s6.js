@@ -455,7 +455,7 @@ window.SHADOW = {
   audio: 'l4s6-listen.mp3',
   lines: [
       {"id":"s01","slow":"l4s6-s01-slow.wav","who":"Nour","text":"You look exhausted. Are you sleeping at all?","ar":"شكلك تعبان قوي. إنت بتنام أصلاً؟","tip":{"en":"exhausted is stronger than tired.","ar":"exhausted أقوى من tired."},"start":0,"end":3.28},
-      {"id":"s02","who":"Hany","text":"Not much. I am working two jobs this month, so I am getting up at five.","ar":"مش كتير. شغال شغلانتين الشهر ده، فبصحى الساعة خمسة.","tip":{"en":"so joins the reason to the result.","ar":"so بتربط السبب بالنتيجة."},"start":3.73,"end":9.49},
+      {"id":"s02", "slow":"l4s6-s02-slow.wav","who":"Hany","text":"Not much. I am working two jobs this month, so I am getting up at five.","ar":"مش كتير. شغال شغلانتين الشهر ده، فبصحى الساعة خمسة.","tip":{"en":"so joins the reason to the result.","ar":"so بتربط السبب بالنتيجة."},"start":3.73,"end":9.49},
       {"id":"s03","slow":"l4s6-s03-slow.wav","who":"Nour","text":"Really? How come two jobs?","ar":"بجد؟ إزاي شغلانتين؟","tip":{"en":"How come is flat, and it asks for the reason.","ar":"How come بنغمة هادية، وبتسأل عن السبب."},"start":9.94,"end":12.82},
       {"id":"s04","slow":"l4s6-s04-slow.wav","who":"Hany","text":"My brother is getting married in June, and I am paying for half of it.","ar":"أخويا بيتجوز في يونيو، وأنا بدفع نص التكاليف.","tip":{"en":"am paying: it is happening these weeks.","ar":"am paying: بيحصل الأيام دي."},"start":13.27,"end":19.15},
       {"id":"s05","slow":"l4s6-s05-slow.wav","who":"Nour","text":"You are kidding! That is a lot of money.","ar":"بتهزر! ده مبلغ كبير.","tip":{"en":"You are kidding! is surprise, not a question.","ar":"You are kidding! مفاجأة، مش سؤال."},"start":19.6,"end":23.24},

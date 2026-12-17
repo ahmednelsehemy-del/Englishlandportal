@@ -454,7 +454,7 @@ window.SHADOW = {
       tip: { en: 'anniversary is the long word: an-ni-VER-sa-ry.', ar: 'anniversary أطول كلمة: an-ni-VER-sa-ry.' } },
     { id: 's05', slow: 'l4s7-s05-slow.wav', start: 16.07, end: 17.67, who: 'Dave', text: 'We usually give them something.', ar: 'إحنا عادةً بنديهم حاجة.',
       tip: { en: 'usually is quick and unstressed.', ar: 'usually سريعة ومن غير نبر.' } },
-    { id: 's06', start: 20.81, end: 22.93, who: 'Alicia', text: 'Let\'s send them some flowers.', ar: 'تعالى نبعتلهم شوية ورد.',
+    { id: 's06', slow: 'l4s7-s06-slow.wav', start: 20.81, end: 22.93, who: 'Alicia', text: 'Let\'s send them some flowers.', ar: 'تعالى نبعتلهم شوية ورد.',
       tip: { en: 'send them joins into one sound: send-em.', ar: 'send them بيتقالوا كصوت واحد: send-em.' } },
     { id: 's07', slow: 'l4s7-s07-slow.wav', start: 24.66, end: 26.59, who: 'Dave', text: 'And it\'s my birthday on the twenty-third.', ar: 'وعيد ميلادي أنا في التالت والعشرين.',
       tip: { en: 'twenty-third falls at the end.', ar: 'twenty-third بتنزل في الآخر.' } },
