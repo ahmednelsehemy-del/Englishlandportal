@@ -675,7 +675,7 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 6 ---------- */
 window.PREP = {
- "next": null,
+ "next": 6,
  "vocab": [
   {
    "en": "apartment buildings",

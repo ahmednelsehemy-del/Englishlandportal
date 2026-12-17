@@ -828,7 +828,7 @@ window.SHADOW = {
 /* Session 6 of Level 3 finishes: a weekly planner in the past, responding to news, and a blog
  about a crazy day. Read from the Level 3 Session 6 session. */
 window.PREP = {
- "next": null,
+ "next": 6,
  "vocab": [
   {
    "en": "Good for you!",

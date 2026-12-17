@@ -891,7 +891,7 @@ window.SHADOW = {
 /* Session 7 of Level 4 continues from the Level 4 Session 7 session. The vocabulary and the
  questions here review Session 6's own pages, 26 to 32. */
 window.PREP = {
- "next": null,
+ "next": 7,
  "vocab": [
   {
    "en": "stay up",

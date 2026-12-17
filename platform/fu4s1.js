@@ -758,7 +758,7 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 2 ---------- */
 window.PREP = {
- "next": null,
+ "next": 2,
  "vocab": [
   {
    "en": "long",

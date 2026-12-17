@@ -876,7 +876,7 @@ window.SHADOW = {
 /* Session 7 of Level 3 is the pages 75 to 77 on vacations: the questions about a trip, and the
  memories of trips with get. Read from the Level 3 Session 7 session. */
 window.PREP = {
- "next": null,
+ "next": 7,
  "vocab": [
   {
    "en": "got home",

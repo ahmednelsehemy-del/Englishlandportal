@@ -910,7 +910,7 @@ window.SHADOW = {
 /* Session 3 is already live: what language is it from, with a kind of and kind of like. This preparation
  is written from that session's own material, so the two fit together. */
 window.PREP = {
- "next": null,
+ "next": 3,
  "vocab": [
   {
    "en": "a snack",

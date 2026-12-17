@@ -598,7 +598,7 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 5 ---------- */
 window.PREP = {
- "next": null,
+ "next": 5,
  "vocab": [
   {
    "en": "It is eleven (o clock).",

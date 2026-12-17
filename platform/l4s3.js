@@ -661,7 +661,7 @@ window.SHADOW = {
  words here are the free-time words this unit has used so far, and the check is the language of the
  last two sessions. To be replaced from the Session 4 session once its material is found. */
 window.PREP = {
- "next": null,
+ "next": 4,
  "vocab": [
   {
    "en": "do a job-share",

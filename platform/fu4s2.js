@@ -784,7 +784,7 @@ window.SHADOW = {
 
 /* ---------- 6. PREPARATION FOR SESSION 3 ---------- */
 window.PREP = {
- "next": null,
+ "next": 3,
  "vocab": [
   {
    "id": "l1",

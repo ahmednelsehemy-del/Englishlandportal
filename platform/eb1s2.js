@@ -907,7 +907,7 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 3 ---------- */
 window.PREP = {
- "next": null,
+ "next": 3,
  "title": {
   "en": "Words to memorise before the next session",
   "ar": "كلمات تحفظها قبل الجلسة الجاية"

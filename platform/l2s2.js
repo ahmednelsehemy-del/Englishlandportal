@@ -802,7 +802,7 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 3 ---------- */
 window.PREP = {
- "next": null,
+ "next": 3,
  "vocab": [
   {
    "en": "go straight home",

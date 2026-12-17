@@ -656,7 +656,7 @@ window.SHADOW = {
 /* Session 6 continues: the health problems with if and when, and the comment questions with
  Really? and Oh!. The words here are the ones this unit has used so far; the check is its grammar. */
 window.PREP = {
- "next": null,
+ "next": 6,
  "vocab": [
   {
    "en": "Oh!",

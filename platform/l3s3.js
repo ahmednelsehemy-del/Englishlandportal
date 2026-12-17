@@ -952,7 +952,7 @@ window.SHADOW = {
  The words and the grammar here are from the Session 4 session. The video for Session 4 is not built yet,
  so there are no video questions and no video step in this preparation. */
 window.PREP = {
- "next": null,
+ "next": 4,
  "vocab": [
   {
    "en": "an island",

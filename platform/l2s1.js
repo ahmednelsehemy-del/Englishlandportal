@@ -1024,7 +1024,7 @@ window.SHADOW = {
 
 /* ---------- 7. PREPARATION FOR SESSION 2 (from Level2 - Session2.file) ---------- */
 window.PREP = {
- "next": null,
+ "next": 2,
  "vocab": [
   {
    "en": "a cartoon",

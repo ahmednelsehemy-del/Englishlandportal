@@ -715,7 +715,7 @@ window.SHADOW = {
 /* Session 2 of Level 4 stays in: the contractions of be, do and does questions, and the responses
  with too and either, then the listening about Eve and Chris. Read from the Level 4 Session 2 session. */
 window.PREP = {
- "next": null,
+ "next": 2,
  "vocab": [
   {
    "en": "major",

@@ -934,7 +934,7 @@ window.SHADOW = {
 /* Session 2 of Level 3 is the same unit carried further: can and can't, the pronunciation of can and
  can't, and the countries and the languages they speak. Read from the Level 3 Session 2 session. */
 window.PREP = {
- "next": null,
+ "next": 2,
  "vocab": [
   {
    "en": "You can sit at outdoor cafes at night.",

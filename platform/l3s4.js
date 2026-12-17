@@ -911,7 +911,7 @@ window.SHADOW = {
 /* Session 5 of Level 3 stays in and goes further: the -ed endings again, with the three sounds,
  and then the news conversations, good news and bad news. Read from the Level 3 Session 5 session. */
 window.PREP = {
- "next": null,
+ "next": 5,
  "vocab": [
   {
    "en": "fixed",

@@ -838,7 +838,7 @@ window.SHADOW = {
 /* Session 3 of Level 4 is the next part of: compliments as an opener, saying no in a friendly way,
  the hobbies on, and Sara and Greg talking about theirs. Read from the Level 4 Session 3 session. */
 window.PREP = {
- "next": null,
+ "next": 3,
  "vocab": [
   {
    "en": "hobby",
