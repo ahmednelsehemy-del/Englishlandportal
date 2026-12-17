@@ -277,6 +277,7 @@
     return EL.shell('writing', `<p class="eyebrow">${EL.stageOf('writing')}</p><h1 class="q">${esc(L(W.prompt))}</h1>${EL.pic(W.pic)}
       ${st.text ? '' : EL.tutor('greeting', 'writing', null, { size: 66, cls: 'mini' })}<ul class="hints">${W.help.map((h) => `<li>${esc(L(h))}</li>`).join('')}</ul>
       <details class="tr"><summary>${t('wStarters')}</summary><ul class="starters" dir="ltr" lang="en">${W.starters.map((s) => `<li>${esc(s)}</li>`).join('')}</ul></details>
+      <p class="callout"><b>${t('wLimits')}</b> ${t('wLimitsBody', { s: W.sentences, w: W.minWords, p: W.needPhrases })}</p>
       <textarea id="writeIn" class="area tall" rows="12" dir="ltr" lang="en" spellcheck="true" placeholder="${esc(t('wPlaceholder'))}">${esc(st.text)}</textarea>
       <div class="meters"><div><b id="wc1">${a.sents.length}</b>/${W.sentences}<small>${t('wCount')}</small></div><div><b id="wc2">${a.words}</b><small>${t('wWords')}</small></div><div><b id="wc3">${a.used.length}</b>/${W.needPhrases}<small>${t('wPhrases')}</small></div></div>
       <div id="wIssues">${st.tries && st.lastIssues && st.lastIssues.length ? `<div class="callout bad"><b>${t('wIssues')}</b><ul>${st.lastIssues.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}</div>`,
@@ -513,7 +514,9 @@
       if (run) { const left = run.ids.filter((id) => { const v = run.ans[id]; return v == null || String(v).trim() === ''; });
         const sb = document.querySelector('[data-qsubmit]'); if (sb && !left.length) { sb.removeAttribute('data-act'); sb.removeAttribute('data-msg'); } } }
     if (e.target.id === 'personalIn') { STG().reading.personal = e.target.value; EL.save(); const n = wc(e.target.value); document.getElementById('pw').textContent = n; document.getElementById('rsubmit').disabled = n < (window.READING.personal.minWords || 10); }
-    if (e.target.id === 'writeIn') { const W = window.WRITING; STG().writing.text = e.target.value; const a = analyse(e.target.value); document.getElementById('wc1').textContent = a.sents.length; document.getElementById('wc2').textContent = a.words; document.getElementById('wc3').textContent = a.used.length; EL.save(); }
+    if (e.target.id === 'writeIn') { const W = window.WRITING; const wst = STG().writing; wst.text = e.target.value;
+      /* the previous correction belongs to the previous text: the moment the student edits, it goes */
+      if (wst.lastIssues && wst.lastIssues.length) { wst.lastIssues = []; const box = document.getElementById('wIssues'); if (box) box.innerHTML = ''; } const a = analyse(e.target.value); document.getElementById('wc1').textContent = a.sents.length; document.getElementById('wc2').textContent = a.words; document.getElementById('wc3').textContent = a.used.length; EL.save(); }
   });
   document.addEventListener('change', async (e) => {
     const inp = e.target.closest('input[type=file][data-up]');
