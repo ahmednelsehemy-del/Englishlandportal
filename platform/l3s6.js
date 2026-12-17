@@ -148,6 +148,164 @@ window.STUDY = [
     ask: ['What was your first day at school like?', 'Who was your first friend, and are you still in touch?', 'What was the first trip you remember? How old were you?', 'Were you a quiet child or a loud one?', 'What was the first thing you bought with your own money?'],
     tell: ['Tell the class one first you remember well.', 'Say what it was like in three sentences: it was, we were, they weren\'t.'] },
 
+  {
+    "id": "begame",
+    "type": "game",
+    "src": "deck",
+    "title": {
+      "en": "Game: was, were, wasn't, weren't",
+      "ar": "لعبة: was و were و wasn't و weren't"
+    },
+    "lead": {
+      "en": "The grammar card of this session is the past of be. These sentences are made from what the session's recordings say about firsts, and you choose the missing word.",
+      "ar": "كارت القواعد في الجلسة هو ماضي فعل be. الجمل دي مبنية على كلام التسجيلات عن أول مرة، وانت تختار الكلمة الناقصة."
+    },
+    "rules": {
+      "en": "Type one word in each gap, then check. One point for each right answer, and you can play again.",
+      "ar": "اكتب كلمة واحدة في كل فراغ، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."
+    },
+    "qs": [
+      {
+        "q": "Ryan's first teacher ___ very kind to him.",
+        "a": "was",
+        "why": {
+          "en": "One person in the past takes was.",
+          "ar": "شخص واحد في الماضي بياخد was."
+        }
+      },
+      {
+        "q": "Melissa's first job ___ in a restaurant.",
+        "a": "was",
+        "why": {
+          "en": "One job, one person: was.",
+          "ar": "وظيفة واحدة وشخص واحد: was."
+        }
+      },
+      {
+        "q": "Jason ___ in Hawaii last week.",
+        "a": "was",
+        "why": {
+          "en": "Jason is one person, so was.",
+          "ar": "جيسون شخص واحد، فـ was."
+        }
+      },
+      {
+        "q": "The beaches ___ beautiful.",
+        "a": "were",
+        "why": {
+          "en": "Beaches is plural, so were.",
+          "ar": "beaches جمع، فـ were."
+        }
+      },
+      {
+        "q": "His friends ___ not at the airport.",
+        "a": "were",
+        "why": {
+          "en": "Friends is plural: they were not there.",
+          "ar": "friends جمع: they were not there."
+        }
+      },
+      {
+        "q": "I ___ not at school yesterday.",
+        "a": "was",
+        "why": {
+          "en": "With I the past is was, and the negative is wasn't.",
+          "ar": "مع I الماضي was، والنفي wasn't."
+        }
+      },
+      {
+        "q": "___ you at home last night?",
+        "a": "Were",
+        "why": {
+          "en": "A past question with you starts with were.",
+          "ar": "سؤال في الماضي مع you بيبدأ بـ were."
+        }
+      },
+      {
+        "q": "Where ___ you go on vacation?",
+        "a": "did",
+        "why": {
+          "en": "A past question with a main verb takes did.",
+          "ar": "سؤال في الماضي مع فعل أساسي بياخد did."
+        }
+      },
+      {
+        "q": "What ___ the weather like?",
+        "a": "was",
+        "why": {
+          "en": "The weather is one thing, so was.",
+          "ar": "الطقس شيء واحد، فـ was."
+        }
+      },
+      {
+        "q": "They ___ not go to the beach. It rained.",
+        "a": "did",
+        "why": {
+          "en": "The negative past of go is didn't go.",
+          "ar": "النفي في الماضي لـ go هو didn't go."
+        }
+      }
+    ]
+  },
+  {
+    "id": "firstsrp",
+    "type": "roleplay",
+    "src": "deck",
+    "title": {
+      "en": "Role-play: tell the class about a first",
+      "ar": "تمثيل: احكي للفصل عن أول مرة"
+    },
+    "lead": {
+      "en": "The deck closes this session with a discussion about firsts. Done here in pairs, with the deck's own questions: your first teacher, your first job, and a first you remember. Then swap and tell the class one thing about your partner.",
+      "ar": "العرض بيقفل الجلسة بمناقشة عن أول مرة. بتتعمل هنا في أزواج بأسئلة العرض نفسه: أول مدرس، وأول شغل، وأول مرة تفتكرها. وبعدين اتبادلوا وقولوا للفصل حاجة عن زميلكم."
+    },
+    "rules": {
+      "en": "English only. Use was, were and did in your answers. Tick each step when you have done it.",
+      "ar": "إنجليزي بس. استخدم was و were و did في إجاباتك. علّم على كل خطوة بعد ما تعملها."
+    },
+    "done": {
+      "en": "Both roles done",
+      "ar": "الدورين خلصوا"
+    },
+    "hint": {
+      "en": "Tick each step as you do it",
+      "ar": "علّم على كل خطوة بعد ما تعملها"
+    },
+    "roles": [
+      {
+        "role": "A: you ask",
+        "brief": "Ask about firsts.",
+        "tasks": [
+          "Ask: Do you remember your first teacher? What was he or she like?",
+          "Ask: What was your first job or your first school like?",
+          "Ask: Where were you, and how old were you?",
+          "Ask: Do you have a similar situation to Ryan or Melissa? Tell me about it."
+        ],
+        "phrases": [
+          "Do you remember your first ...?",
+          "What was it like?",
+          "Where were you?"
+        ]
+      },
+      {
+        "role": "B: you answer",
+        "brief": "Answer with was and were.",
+        "tasks": [
+          "Answer about your first teacher: who, and what he or she was like.",
+          "Answer about your first job or school.",
+          "Say where you were and how old you were.",
+          "Tell one first of your own, in three sentences.",
+          "Then swap roles and ask A."
+        ],
+        "phrases": [
+          "My first teacher was ...",
+          "I was ... years old.",
+          "It was ..."
+        ]
+      }
+    ]
+  },
+
   { id: 'home', type: 'home', src: 'deck',
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [

@@ -114,6 +114,226 @@ window.STUDY = [
     ask: ['Where did you go, and who did you go with?', 'What did you do there?', 'What was the weather like?', 'How long were you there?', 'Did anything go wrong? Did you get lost, or get sick, or get scared?'],
     tell: ['Tell the class one trip in six sentences.', 'Then say which phrase above fits your trip.'] },
 
+  {
+    "id": "tripgame",
+    "type": "game",
+    "src": "deck",
+    "title": {
+      "en": "Game: the four questions about a trip",
+      "ar": "لعبة: الأسئلة الأربعة عن الرحلة"
+    },
+    "lead": {
+      "en": "The deck asks the same four questions twice, once about a trip you took and once about a trip someone else took, and it gives a page of trip phrases. Both are played here.",
+      "ar": "العرض بيسأل نفس الأسئلة الأربعة مرتين، مرة عن رحلتك ومرة عن رحلة حد تاني، وبيعطي صفحة عبارات عن الرحلات. الاتنين بيتلعبوا هنا."
+    },
+    "rules": {
+      "en": "Choose the right answer, then check. One point for each right answer, and you can play again.",
+      "ar": "اختار الإجابة الصح، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."
+    },
+    "qs": [
+      {
+        "q": "\"Where did you go exactly?\" asks about ...",
+        "o": [
+          "the place",
+          "the weather",
+          "the price",
+          "the date"
+        ],
+        "a": 0,
+        "why": {
+          "en": "Exactly asks for the place itself.",
+          "ar": "exactly بتسأل عن المكان نفسه."
+        }
+      },
+      {
+        "q": "\"What was the weather like?\" asks about ...",
+        "o": [
+          "the food",
+          "the weather",
+          "the hotel",
+          "the transport"
+        ],
+        "a": 1,
+        "why": {
+          "en": "The question names the weather.",
+          "ar": "السؤال بيذكر الطقس."
+        }
+      },
+      {
+        "q": "\"What did you do there?\" asks about ...",
+        "o": [
+          "the price",
+          "the date",
+          "the activities",
+          "the weather"
+        ],
+        "a": 2,
+        "why": {
+          "en": "Do there asks about the activities.",
+          "ar": "do there بتسأل عن الأنشطة."
+        }
+      },
+      {
+        "q": "\"How long were you there?\" asks about ...",
+        "o": [
+          "the cost",
+          "the time you spent",
+          "the weather",
+          "the food"
+        ],
+        "a": 1,
+        "why": {
+          "en": "How long asks for the time.",
+          "ar": "how long بتسأل عن الوقت."
+        }
+      },
+      {
+        "q": "Which phrase means you burned your skin in the sun?",
+        "o": [
+          "a gift",
+          "on vacation",
+          "scared",
+          "a bad sunburn"
+        ],
+        "a": 3,
+        "why": {
+          "en": "A sunburn is the skin burned by the sun.",
+          "ar": "sunburn هي الجلد اللي اتحرق من الشمس."
+        }
+      },
+      {
+        "q": "Which phrase means travelling for several days by car?",
+        "o": [
+          "on a road trip",
+          "hiking",
+          "snorkeling",
+          "up early"
+        ],
+        "a": 0,
+        "why": {
+          "en": "A road trip is a journey by car.",
+          "ar": "road trip رحلة بالعربية."
+        }
+      },
+      {
+        "q": "Which word means you were afraid?",
+        "o": [
+          "sick",
+          "married",
+          "scared",
+          "up early"
+        ],
+        "a": 2,
+        "why": {
+          "en": "Scared means afraid.",
+          "ar": "scared معناها خايف."
+        }
+      },
+      {
+        "q": "Which phrase means you were not at work or school?",
+        "o": [
+          "to bed",
+          "on vacation",
+          "a gift",
+          "an autograph"
+        ],
+        "a": 1,
+        "why": {
+          "en": "On vacation is time away from work or school.",
+          "ar": "on vacation وقت بعيد عن الشغل أو المدرسة."
+        }
+      },
+      {
+        "q": "Which one is something you give someone?",
+        "o": [
+          "a view of",
+          "a gift",
+          "hiking",
+          "camping"
+        ],
+        "a": 1,
+        "why": {
+          "en": "A gift is something you give.",
+          "ar": "gift حاجة بتديها لحد."
+        }
+      },
+      {
+        "q": "Which one means you got out of bed early?",
+        "o": [
+          "up early",
+          "to bed",
+          "on vacation",
+          "sick"
+        ],
+        "a": 0,
+        "why": {
+          "en": "Up early is the opposite of staying in bed.",
+          "ar": "up early عكس إنك تفضل في السرير."
+        }
+      }
+    ]
+  },
+  {
+    "id": "triprp",
+    "type": "roleplay",
+    "src": "deck",
+    "title": {
+      "en": "Role-play: ask about a trip",
+      "ar": "تمثيل: اسأل عن رحلة"
+    },
+    "lead": {
+      "en": "The deck gives five questions about a trip and asks them twice, once about you and once about someone else. Done here as the pair conversation it describes.",
+      "ar": "العرض بيدي خمس أسئلة عن رحلة وبيسألها مرتين، مرة عنك ومرة عن حد تاني. بتتعمل هنا كمحادثة ثنائية زي ما هو بيوصفها."
+    },
+    "rules": {
+      "en": "English only. Ask every question, answer in a full sentence, then swap roles and report one answer to the class. Tick each step when you have done it.",
+      "ar": "إنجليزي بس. اسأل كل الأسئلة، وجاوب بجملة كاملة، وبعدين اتبادلوا وقولوا إجابة واحدة للفصل. علّم على كل خطوة بعد ما تعملها."
+    },
+    "done": {
+      "en": "Both roles done",
+      "ar": "الدورين خلصوا"
+    },
+    "hint": {
+      "en": "Tick each step as you do it",
+      "ar": "علّم على كل خطوة بعد ما تعملها"
+    },
+    "roles": [
+      {
+        "role": "A: you ask",
+        "brief": "Ask about your partner's last trip.",
+        "tasks": [
+          "Ask: Where did you go exactly?",
+          "Ask: Who did you go with?",
+          "Ask: What did you do there?",
+          "Ask: What was the weather like?",
+          "Ask: How long were you there?"
+        ],
+        "phrases": [
+          "Where did you go exactly?",
+          "What was the weather like?",
+          "How long were you there?"
+        ]
+      },
+      {
+        "role": "B: you answer",
+        "brief": "Answer every question in a full sentence.",
+        "tasks": [
+          "Answer: I went to ...",
+          "Answer: I went with ...",
+          "Answer: I ... and I ...",
+          "Answer: It was ...",
+          "Answer: I was there for ...",
+          "Then swap roles and ask A the same five questions."
+        ],
+        "phrases": [
+          "I went to ...",
+          "It was sunny and hot.",
+          "I was there for three days."
+        ]
+      }
+    ]
+  },
+
   { id: 'home', type: 'home', src: 'deck',
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [

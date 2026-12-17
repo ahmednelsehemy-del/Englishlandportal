@@ -127,6 +127,218 @@ window.STUDY = [
     ask: ['Who cooked last night\'s dinner for you?', 'Did you like the last movie you saw?', 'Did you walk here today?', 'What did you last thank someone for?', 'When was the last time you shopped? Where did you shop?', 'Did you exercise yesterday? For how long did you exercise?', 'What interesting topic did you talk about recently?', 'Which games or sports did you play this month?', 'When you travelled to another city, where did you stay?'],
     tell: ['Answer with the past, not the present: I cooked, I liked, I walked.', 'Then ask your partner the same question.'] },
 
+  {
+    "id": "edgame",
+    "type": "game",
+    "src": "deck",
+    "title": {
+      "en": "Game: /t/, /d/ or /ɪd/",
+      "ar": "لعبة: /t/ أم /d/ أم /ɪd/"
+    },
+    "lead": {
+      "en": "The deck spends a page on the three sounds of -ed, and the session has the recording for it. Here are the deck's own verbs, and you choose the sound each ending makes.",
+      "ar": "العرض بيدّي صفحة كاملة لثلاث أصوات النهاية ed، والجلسة فيها التسجيل بتاعها. دي أفعال العرض نفسها، وانت تختار صوت كل نهاية."
+    },
+    "rules": {
+      "en": "Choose the sound for each past verb, then check. One point for each right answer.",
+      "ar": "اختار الصوت لكل فعل في الماضي، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
+    },
+    "qs": [
+      {
+        "q": "demanded",
+        "o": [
+          "/t/",
+          "/d/",
+          "/ɪd/"
+        ],
+        "a": 2,
+        "why": {
+          "en": "After d or t the ending is /ɪd/: demanded.",
+          "ar": "بعد d أو t النهاية /ɪd/: demanded."
+        }
+      },
+      {
+        "q": "fixed",
+        "o": [
+          "/t/",
+          "/d/",
+          "/ɪd/"
+        ],
+        "a": 0,
+        "why": {
+          "en": "After an unvoiced sound like x the ending is /t/: fixed.",
+          "ar": "بعد صوت مهموس زي x النهاية /t/: fixed."
+        }
+      },
+      {
+        "q": "prepared",
+        "o": [
+          "/ɪd/",
+          "/t/",
+          "/d/"
+        ],
+        "a": 2,
+        "why": {
+          "en": "After a voiced sound like r the ending is /d/: prepared.",
+          "ar": "بعد صوت مجهور زي r النهاية /d/: prepared."
+        }
+      },
+      {
+        "q": "watched",
+        "o": [
+          "/d/",
+          "/t/",
+          "/ɪd/"
+        ],
+        "a": 1,
+        "why": {
+          "en": "After ch the ending is /t/: watched.",
+          "ar": "بعد ch النهاية /t/: watched."
+        }
+      },
+      {
+        "q": "uploaded",
+        "o": [
+          "/t/",
+          "/ɪd/",
+          "/d/"
+        ],
+        "a": 1,
+        "why": {
+          "en": "After d the ending is /ɪd/: uploaded.",
+          "ar": "بعد d النهاية /ɪd/: uploaded."
+        }
+      },
+      {
+        "q": "wanted",
+        "o": [
+          "/d/",
+          "/ɪd/",
+          "/t/"
+        ],
+        "a": 1,
+        "why": {
+          "en": "After t the ending is /ɪd/: wanted.",
+          "ar": "بعد t النهاية /ɪd/: wanted."
+        }
+      },
+      {
+        "q": "washed",
+        "o": [
+          "/t/",
+          "/d/",
+          "/ɪd/"
+        ],
+        "a": 0,
+        "why": {
+          "en": "After sh the ending is /t/: washed.",
+          "ar": "بعد sh النهاية /t/: washed."
+        }
+      },
+      {
+        "q": "tried",
+        "o": [
+          "/t/",
+          "/ɪd/",
+          "/d/"
+        ],
+        "a": 2,
+        "why": {
+          "en": "After a vowel the ending is /d/: tried.",
+          "ar": "بعد حرف متحرك النهاية /d/: tried."
+        }
+      },
+      {
+        "q": "laughed",
+        "o": [
+          "/d/",
+          "/t/",
+          "/ɪd/"
+        ],
+        "a": 1,
+        "why": {
+          "en": "After f the ending is /t/: laughed.",
+          "ar": "بعد f النهاية /t/: laughed."
+        }
+      },
+      {
+        "q": "phoned",
+        "o": [
+          "/ɪd/",
+          "/t/",
+          "/d/"
+        ],
+        "a": 2,
+        "why": {
+          "en": "After n the ending is /d/: phoned.",
+          "ar": "بعد n النهاية /d/: phoned."
+        }
+      }
+    ]
+  },
+  {
+    "id": "warmrp",
+    "type": "roleplay",
+    "src": "deck",
+    "title": {
+      "en": "Role-play: the deck's six warm-up questions",
+      "ar": "تمثيل: أسئلة الإحماء الستة من العرض"
+    },
+    "lead": {
+      "en": "The deck starts this session with six questions to discuss in pairs. Done here, one of you asks and answers, then swap, and the card scores it.",
+      "ar": "العرض بيبدأ الجلسة بستة أسئلة للنقاش في أزواج. بتتعمل هنا: واحد يسأل ويجاوب، وبعدين اتبادلوا، والكارت بيحسب."
+    },
+    "rules": {
+      "en": "English only. Answer in a full sentence with a reason, and ask one follow-up question of your own. Tick each step when you have done it.",
+      "ar": "إنجليزي بس. جاوب بجملة كاملة ومعاها سبب، واسأل سؤال متابعة من عندك. علّم على كل خطوة بعد ما تعملها."
+    },
+    "done": {
+      "en": "Both roles done",
+      "ar": "الدورين خلصوا"
+    },
+    "hint": {
+      "en": "Tick each step as you do it",
+      "ar": "علّم على كل خطوة بعد ما تعملها"
+    },
+    "roles": [
+      {
+        "role": "A: you ask",
+        "brief": "Ask the six questions in order.",
+        "tasks": [
+          "Ask: What is the worst advice you have given?",
+          "Ask: Have you ever stalked someone on social media?",
+          "Ask: What is one thing you should never say at a wedding?",
+          "Ask: What is the worst pickup line you have ever heard?",
+          "Ask: Have you ever been on a blind date?",
+          "Ask: If you could do anything illegal without getting caught, what would you do?"
+        ],
+        "phrases": [
+          "Have you ever ...?",
+          "What is the worst ... you have ever ...?",
+          "Why do you think so?"
+        ]
+      },
+      {
+        "role": "B: you answer",
+        "brief": "Answer each one, then ask it back.",
+        "tasks": [
+          "Answer the first question with a reason.",
+          "Answer the second with yes or no, and say what happened.",
+          "Answer the third and say why.",
+          "Answer the fourth, or say you have not heard one.",
+          "Answer the fifth with a short story.",
+          "Answer the sixth, then ask A the same question.",
+          "Then swap roles and take the questions."
+        ],
+        "phrases": [
+          "I have never ...",
+          "Once I ...",
+          "I think you should never ..."
+        ]
+      }
+    ]
+  },
+
   { id: 'home', type: 'home', src: 'deck',
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
