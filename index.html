@@ -1407,7 +1407,7 @@ async function submitGameScoreToDB() {
     try {
         await fetch(GAS_URL, {
             method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-            body: `action=submitGameScore&studentId=${encodeURIComponent(sId)}&score=${encodeURIComponent(gameTotalScore)}`
+            body: `action=submitGameScore&studentId=${encodeURIComponent(sId)}&pass=${encodeURIComponent(loggedInPass)}&score=${encodeURIComponent(gameTotalScore)}`
         });
         exitActiveGame(); alert("🎉 Your points have been successfully saved!");
     } catch(e) { alert("Network connection error occurred."); }
@@ -1424,7 +1424,7 @@ async function submitStudentHomework() {
     if(!writing && !shadowing) { msgBox.style.color = "red"; msgBox.innerText = "Please write your text or provide a link first."; return; }
     msgBox.style.color = "orange"; msgBox.innerText = "Uploading homework to system (POST)...";
     try {
-        const res = await fetch(GAS_URL, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: `action=submitHomework&studentId=${encodeURIComponent(sId)}&lecture=${encodeURIComponent(lec)}&writing=${encodeURIComponent(writing)}&shadowing=${encodeURIComponent(shadowing)}` });
+        const res = await fetch(GAS_URL, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: `action=submitHomework&studentId=${encodeURIComponent(sId)}&pass=${encodeURIComponent(loggedInPass)}&lecture=${encodeURIComponent(lec)}&writing=${encodeURIComponent(writing)}&shadowing=${encodeURIComponent(shadowing)}` });
         const d = await res.json();
         if(d.success) { msgBox.style.color = "green"; msgBox.innerText = "✅ Homework submitted successfully!"; let wObj = parseJSONSafe(cachedUserData.student.homework.writing); wObj[lec] = writing; cachedUserData.student.homework.writing = JSON.stringify(wObj); let shObj = parseJSONSafe(cachedUserData.student.homework.shadowing); shObj[lec] = shadowing; cachedUserData.student.homework.shadowing = JSON.stringify(shObj); } else { msgBox.style.color = "red"; msgBox.innerText = "Error: " + d.error; }
     } catch(e) { msgBox.style.color = "red"; msgBox.innerText = "Connection failed."; }
@@ -1520,7 +1520,7 @@ async function attemptExamSubmission(sId, examKey, scaledScore, maxGrade, attemp
     try {
         const controller = new AbortController();
         const timeoutId = setTimeout(() => controller.abort(), 20000); // مهلة 20 ثانية لكل محاولة عشان الاتصال البطيء ميفضلش معلق للأبد
-        const res = await fetch(GAS_URL, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: `action=updateStudentFullInfo&studentId=${encodeURIComponent(sId)}&${examKey}=${scaledScore}`, signal: controller.signal });
+        const res = await fetch(GAS_URL, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: `action=updateStudentFullInfo&studentId=${encodeURIComponent(sId)}&pass=${encodeURIComponent(loggedInPass)}&${examKey}=${scaledScore}`, signal: controller.signal });
         clearTimeout(timeoutId);
         const data = await res.json();
         if (!res.ok || data.error) {
