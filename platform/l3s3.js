@@ -390,7 +390,7 @@ window.WRITING = {
     { en: 'Then say what it is like: It is kind of like ...', ar: 'وبعدها قول شبه إيه: It is kind of like ...' },
     { en: 'Say what is in it, when people eat it, and where a tourist can find it.', ar: 'قول فيه إيه، والناس بتاكله امتى، والسائح يلاقيه فين.' }
   ],
-  starters: ['The dish I want to describe is ...', 'It is a kind of ...', 'It is kind of like ...', 'People eat it in ...', 'You can find it in ...', 'I like it because ...'],
+  starters: ['The dish I want to describe is ...', 'It is a kind of ...', 'It is kind of like ...', 'People eat it in ...', 'You can find it in ...', 'You can get it at the market near my house ...', 'I like it because ...'],
   phrases: ['a kind of', 'kind of like', 'You can get it', 'It is from', 'a snack', 'a dessert', 'a soup', 'a drink'],
   model: 'Kushari is a dish from Egypt. It is a kind of main dish, and it is kind of like a bowl of rice with pasta and lentils. There are also chickpeas and fried onions on top. It is not a dessert and it is not a soup. People eat it for lunch, and you can get it in small restaurants in every street in Cairo. It is cheap and very filling. I eat it every Friday with my friends. A tourist should try it on the first day.'
 };

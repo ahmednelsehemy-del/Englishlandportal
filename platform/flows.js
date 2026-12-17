@@ -252,7 +252,7 @@
     const W = window.WRITING;
     const sents = (text.match(/[^.!?]+[.!?]*/g) || []).map((s) => s.trim()).filter((s) => s.split(/\s+/).length >= 2);
     const words = wc(text), low = text.toLowerCase();
-    const used = W.phrases.filter((p) => low.includes(p));
+    const used = W.phrases.filter((p) => low.includes(String(p).toLowerCase().replace(/[\u2018\u2019]/g, "'")));
     const caps = sents.filter((s) => !/^[A-Z]/.test(s)).length, dots = sents.filter((s) => !/[.!?]$/.test(s)).length, lowI = /(^|[^A-Za-z'])i([^A-Za-z']|$)/.test(text);
     const issues = [];
     if (sents.length < W.sentences) issues.push(t('wNeedSent', { n: W.sentences, c: sents.length }));

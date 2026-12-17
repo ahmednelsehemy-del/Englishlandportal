@@ -300,7 +300,7 @@ window.WRITING = {
     { en: 'Use at least three of: there\'s a, there\'s no, there are some, there are a couple of, there are a lot of, there are no.', ar: 'استخدم ثلاثة على الأقل من: there\'s a وthere\'s no وthere are some وthere are a couple of وthere are a lot of وthere are no.' },
     { en: 'Finish with one thing you would like to add to your neighborhood.', ar: 'اختم بشيء تريد إضافته إلى حيّك.' }
   ],
-  starters: ['In my neighborhood there is …', 'There are a lot of …', 'There is no …', 'I like my neighborhood because …', 'I would like to add …'],
+  starters: ['In my neighborhood there is …', 'There are a lot of …', 'There is no …', 'I like my neighborhood because …', 'I would like to add …', 'There is a big supermarket near my flat, and …'],
   phrases: ['there is a', 'there\'s a', 'there is no', 'there\'s no', 'there are some', 'there are a couple of', 'there are a lot of', 'there are no', 'a mall', 'a stadium', 'a museum', 'a park', 'a supermarket', 'an outdoor cafe', 'a movie theater', 'a swimming pool', 'neighbors'],
   model: [
     'My neighborhood is called Heliopolis.',
