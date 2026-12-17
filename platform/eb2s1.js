@@ -922,7 +922,7 @@ window.PREP = {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
- "dialoguePending": true,
+ "dialoguePending": false,
  "videoNote": {
   "en": "There is no next session in this track, so this part prepares you for the exam with the words you have just learned.",
   "ar": "مفيش جلسة جاية في المسار ده، فالجزء ده بيجهزك للامتحان بالكلمات اللي خلصتها."

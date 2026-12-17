@@ -851,7 +851,7 @@ window.PREP = {
   "en": "There is no next session in this track, so this part prepares you for the exam with the words you have just learned.",
   "ar": "مفيش جلسة جاية في المسار ده، فالجزء ده بيجهزك للامتحان بالكلمات اللي خلصتها."
  },
- "dialoguePending": true
+ "dialoguePending": false
 };
 
 /* ---------- 9. THE STORY, PART SIX ---------- */
