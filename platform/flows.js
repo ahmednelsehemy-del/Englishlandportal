@@ -239,7 +239,7 @@
       const att = st.last, items = R.qs.map((q) => ({ id: q.id, kind: 'mc', q: q.q, o: q.o, a: q.a, why: q.why }));
       const pass = att.pct >= R.pass * 100, words = wc(st.personal);
       return EL.shell('reading', `<p class="eyebrow">${t('attemptN', { n: st.attempts.length })}</p><h1>${t('rKey')}</h1>${resultHead(att, R.pass, '')}${resultTutor(att, R.pass, 'reading', items)}${review(items, att, 'reading')}
-        <section class="card pad"><h2 class="h3">${t('rPersonal')}</h2><p class="muted sm">${esc(L(R.personal.q || R.personal))}</p><p class="yours" dir="auto">${esc(st.personal)}</p><p class="muted xs">${t('toTeacherNote')}</p><details class="alt"><summary>${t('wModel')}</summary><p dir="ltr" lang="en">${esc((R.personal.model || {}).en || '')}</p></details></section>`,
+        <section class="card pad"><h2 class="h3">${t('rPersonal')}</h2><p class="muted sm">${esc(L(R.personal.q || R.personal))}</p><p class="yours" dir="auto">${esc(st.personal)}</p><p class="muted xs">${t('toTeacherNote')}</p>${(R.personal.model && ((R.personal.model.en || '') + (typeof R.personal.model === 'string' ? R.personal.model : '')).trim()) ? `<details class="alt"><summary>${t('wModel')}</summary><p dir="ltr" lang="en">${esc(typeof R.personal.model === 'string' ? R.personal.model : R.personal.model.en)}</p></details>` : ''}</section>`,
         pass ? `<a class="btn ghost" href="#/session/${EL.SKEY}/reading">${t('retry')}</a><a class="btn primary" href="#/session/${EL.SKEY}">${t('continue')}</a>` : `<a class="btn ghost" href="#/session/${EL.SKEY}">${t('backToSession')}</a><button class="btn primary" type="button" data-rstart="1">${icon('retry')}<span>${t('retry')}</span></button>`);
     }
     const best = st.attempts.length ? Math.max(...st.attempts.map((a) => a.pct)) : null;
@@ -263,12 +263,15 @@
   }
   V.writing = (sub) => {
     const W = window.WRITING, st = STG().writing;
+    /* a model paragraph may be written as one piece of text or as a list of sentences; both are the
+       same thing to the student, and neither may break the results page */
+    const modelSents = Array.isArray(W.model) ? W.model : (String(W.model || '').match(/[^.!?]+[.!?]+/g) || []).map((x) => x.trim()).filter(Boolean);
     if (sub === 'feedback' && st.result) {
       const a = analyse(st.text);
       return EL.shell('writing', `<p class="eyebrow">${EL.stageOf('writing')}</p><h1>${t('wSent')}</h1>${EL.tutor('pleased', 'writingDone', null, { size: 72, cls: 'mini' })}<p class="muted sm">${t('wAuto')}</p>
         <ul class="checks"><li class="ok">${icon('check')}${t('wCount')}: <b>${a.sents.length}</b> / ${W.sentences}</li><li class="ok">${icon('check')}${t('wWords')}: <b>${a.words}</b></li><li class="ok">${icon('check')}${t('wPhrases')}: <b>${a.used.length}</b><small dir="ltr" lang="en"> ${a.used.slice(0, 6).map(esc).join(' · ')}</small></li></ul>
         <h2 class="h3 sec">${t('wYours')}</h2><ol class="sent" dir="ltr" lang="en">${a.sents.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
-        <h2 class="h3 sec">${t('wModel')}</h2><ol class="sent model" dir="ltr" lang="en">${W.model.map((s, si) => `<li>${esc(s)}${EL.mean((W.modelAr || [])[si])}</li>`).join('')}</ol>
+        <h2 class="h3 sec">${t('wModel')}</h2><ol class="sent model" dir="ltr" lang="en">${modelSents.map((s, si) => `<li>${esc(s)}${EL.mean((W.modelAr || [])[si])}</li>`).join('')}</ol>
         <h2 class="h3">${t('wModelWhy')}</h2><ul class="notes"><li>${t('wWhy1')}</li><li>${t('wWhy2')}</li><li>${t('wWhy3')}</li><li>${t('wWhy4')}</li></ul>
         <p class="callout tip" id="wEnd">${t('wPressContinue')}</p>`,
         `<a class="btn ghost" href="#/session/${EL.SKEY}/writing">${t('wYours')}</a><a class="btn primary pulse" data-wdone="1" href="#/session/${EL.SKEY}">${t('continue')}</a>`);
