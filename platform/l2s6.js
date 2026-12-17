@@ -607,7 +607,7 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 7 ---------- */
 window.PREP = {
- "next": 7,
+ "next": null,
  "vocab": [
   {
    "en": "How much is this?",
@@ -713,27 +713,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 7",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 7"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "dialogue": [
   {
-   "who": "Kyoko",
-   "text": "Well, we do not have to wear uniforms at our school, so I like to wear pants, a T-shirt, and sneakers. So yeah, I am lucky. My friend has to wear a uniform, and she hates it.",
-   "ar": "",
-   "audio": "l2s7-s01-slow.wav"
+   "who": "Walid",
+   "text": "I am looking for a jacket.",
+   "ar": "أنا بدور على جاكيت.",
+   "audio": "prep-l2s6-s01.wav"
   },
   {
-   "who": "Emre",
-   "text": "I have to wear a suit and tie to work. After work, I just want to go home and put on jeans and an old sweater. You know, something comfortable.",
-   "ar": "",
-   "audio": "l2s7-s02-slow.wav"
+   "who": "Amira",
+   "text": "How much is this one?",
+   "ar": "ده بكام؟",
+   "audio": "prep-l2s6-s02.wav"
   },
   {
-   "who": "Bethany",
-   "text": "Well, my boss likes to wear designer clothes, so I need to look good, too. I usually wear a nice skirt or dressy pants with a silk blouse and a jacket. Oh, and high heels.",
-   "ar": "",
-   "audio": "l2s7-s03-slow.wav"
+   "who": "Walid",
+   "text": "And how much are these shoes?",
+   "ar": "والجزمة دي بكام؟",
+   "audio": "prep-l2s6-s03.wav"
+  },
+  {
+   "who": "Amira",
+   "text": "It is rainy today, so take the coat too.",
+   "ar": "النهاردة مطرة، خد البالطو كمان.",
+   "audio": "prep-l2s6-s04.wav"
   }
  ],
  "marks": [
@@ -752,102 +758,24 @@ window.PREP = {
    "4",
    "5"
   ],
-  "a": 1,
+  "a": 0,
   "why": {
-   "en": "3 people speak: Kyoko, Emre, Bethany.",
-   "ar": "3 أشخاص بيتكلموا: Kyoko، Emre، Bethany."
+   "en": "2 people speak: Walid and Amira.",
+   "ar": "2 أشخاص بيتكلموا: Walid و Amira."
   }
  },
- "videoQs": [
-  {
-   "id": "v1",
-   "q": "Which sentence is correct?",
-   "o": [
-    "She has to wear a uniform.",
-    "She have to wear a uniform.",
-    "She haves to wear a uniform.",
-    "She is have to wear a uniform."
-   ],
-   "a": 0,
-   "why": {
-    "en": "She takes has to.",
-    "ar": "مع she بنقول has to."
-   }
-  },
-  {
-   "id": "v2",
-   "q": "How much ___ those shoes?",
-   "o": [
-    "are",
-    "is",
-    "do",
-    "am"
-   ],
-   "a": 0,
-   "why": {
-    "en": "Shoes is plural, so are.",
-    "ar": "shoes جمع، فبنقول are."
-   }
-  },
-  {
-   "id": "v3",
-   "q": "How many questions are in the Level 2 exam?",
-   "o": [
-    "24",
-    "20",
-    "25",
-    "60"
-   ],
-   "a": 0,
-   "why": {
-    "en": "24 questions in 25 minutes.",
-    "ar": "24 سؤال في 25 دقيقة."
-   }
-  },
-  {
-   "id": "v4",
-   "q": "What does a bargain mean?",
-   "o": [
-    "a very good price",
-    "a big shop",
-    "a cheap colour",
-    "a long queue"
-   ],
-   "a": 0,
-   "why": {
-    "en": "A bargain is something at a very good price.",
-    "ar": "a bargain حاجة بسعر كويس جداً."
-   }
-  }
- ],
- "video": {
-  "title": {
-   "en": "Watch before the Level 2 exam: shopping, and what the exam covers",
-   "ar": "شاهد قبل اختبار المستوى 2: التسوق، وإيه اللي في الاختبار"
-  },
-  "file": "final-prep-s7.mp4",
-  "minutes": 2.7,
-  "covers": [
-   {
-    "en": "have to and has to, and the negative does not have to",
-    "ar": "have to و has to، والنفي does not have to"
-   },
-   {
-    "en": "How much is it? and How much are they? with the ten things to buy",
-    "ar": "How much is it؟ و How much are they؟ مع العشرة حاجات"
-   },
-   {
-    "en": "The exam: 24 questions, 25 minutes, 60 percent to pass",
-    "ar": "الاختبار: 24 سؤال، 25 دقيقة، و60 في المية للنجاح"
-   }
-  ]
- },
+ "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 7",
-  "ar": "كلمات تحفظها قبل الجلسة 7"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "dialoguePending": true,
+ "videoNote": {
+  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
+  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
  }
 };

@@ -952,7 +952,7 @@ window.SHADOW = {
  The words and the grammar here are from the Session 4 session. The video for Session 4 is not built yet,
  so there are no video questions and no video step in this preparation. */
 window.PREP = {
- "next": 4,
+ "next": null,
  "vocab": [
   {
    "en": "an island",
@@ -1065,39 +1065,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 4",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 4"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "dialogue": [
   {
-   "who": "Dina",
-   "text": "Good morning. You look tired. What did you do last night?",
-   "ar": "صباح الخير. شكلك تعبان. عملت إيه امبارح بالليل؟",
-   "audio": "l3s4-s01-slow.wav"
+   "who": "Amir",
+   "text": "Look, a castle on the island.",
+   "ar": "بص، قلعة على الجزيرة.",
+   "audio": "prep-l3s3-s01.wav"
   },
   {
-   "who": "Bassem",
-   "text": "I didn't sleep much. I studied for the test and then cleaned the flat.",
-   "ar": "ما نمتش كتير. ذاكرت للامتحان وبعدين نضفت الشقة.",
-   "audio": "l3s4-s02-slow.wav"
+   "who": "Hoda",
+   "text": "We can take a ferry and see the statue.",
+   "ar": "نقدر ناخد معدية ونشوف التمثال.",
+   "audio": "prep-l3s3-s02.wav"
   },
   {
-   "who": "Dina",
-   "text": "You cleaned the flat at midnight?",
-   "ar": "نضفت الشقة نص الليل؟",
-   "audio": "l3s4-s03-slow.wav"
+   "who": "Amir",
+   "text": "The beach is near the pyramids.",
+   "ar": "الشط قريب من الأهرامات.",
+   "audio": "prep-l3s3-s03.wav"
   },
   {
-   "who": "Bassem",
-   "text": "Yes, I did. And I listened to music while I cooked.",
-   "ar": "أيوه عملت. وسمعت موسيقى وأنا بطخ.",
-   "audio": "l3s4-s04-slow.wav"
-  },
-  {
-   "who": "Dina",
-   "text": "What did you cook?",
-   "ar": "طبخت إيه؟",
-   "audio": "l3s4-s05-slow.wav"
+   "who": "Hoda",
+   "text": "Let's go tomorrow.",
+   "ar": "يلا نروح بكرة.",
+   "audio": "prep-l3s3-s04.wav"
   }
  ],
  "readQ": {
@@ -1111,8 +1105,8 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Dina, Bassem.",
-   "ar": "2 أشخاص بيتكلموا: Dina، Bassem."
+   "en": "2 people speak: Amir and Hoda.",
+   "ar": "2 أشخاص بيتكلموا: Amir و Hoda."
   }
  },
  "marks": [
@@ -1125,15 +1119,16 @@ window.PREP = {
  ],
  "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 4",
-  "ar": "كلمات تحفظها قبل الجلسة 4"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
  "videoNote": {
-  "en": "The video for Session 4 is not available yet. The words and the conversation above are from that session.",
-  "ar": "فيديو الجلسة 4 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
- }
+  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
+  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
+ },
+ "dialoguePending": true
 };

@@ -802,7 +802,7 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 3 ---------- */
 window.PREP = {
- "next": 3,
+ "next": null,
  "vocab": [
   {
    "en": "go straight home",
@@ -915,39 +915,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 3",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 3"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "dialogue": [
   {
-   "who": "Interviewer",
-   "text": "So, what do you do after class?",
-   "ar": "",
-   "audio": "l2s3-s01-slow.wav"
+   "who": "Yara",
+   "text": "Do you go straight home after class?",
+   "ar": "بتروح البيت على طول بعد الحصة؟",
+   "audio": "prep-l2s2-s01.wav"
   },
   {
-   "who": "Interviewer",
-   "text": "Do you go straight home?",
-   "ar": "",
-   "audio": "l2s3-s02-slow.wav"
+   "who": "Karim",
+   "text": "No, I go to the gym, then I meet a friend for dinner.",
+   "ar": "لأ، بروح الجيم وبعدين أقابل صاحبي على العشا.",
+   "audio": "prep-l2s2-s02.wav"
   },
   {
-   "who": "Gabby",
-   "text": "Well, usually. Sometimes I meet a friend for dinner.",
-   "ar": "",
-   "audio": "l2s3-s03-slow.wav"
+   "who": "Yara",
+   "text": "On Friday I hang out with friends.",
+   "ar": "يوم الجمعة بخرج مع أصحابي.",
+   "audio": "prep-l2s2-s03.wav"
   },
   {
-   "who": "Interviewer",
-   "text": "Oh, where do you go? I mean, do you go somewhere nice?",
-   "ar": "",
-   "audio": "l2s3-s04-slow.wav"
-  },
-  {
-   "who": "Interviewer",
-   "text": "Do you know Fabio's?",
-   "ar": "",
-   "audio": "l2s3-s05-slow.wav"
+   "who": "Karim",
+   "text": "I go shopping, then take a short break.",
+   "ar": "بروح أتسوق وبعدين آخد بريك قصير.",
+   "audio": "prep-l2s2-s04.wav"
   }
  ],
  "marks": [
@@ -969,23 +963,24 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Interviewer, Gabby.",
-   "ar": "2 أشخاص بيتكلموا: Interviewer، Gabby."
+   "en": "2 people speak: Yara and Karim.",
+   "ar": "2 أشخاص بيتكلموا: Yara و Karim."
   }
  },
  "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 3",
-  "ar": "كلمات تحفظها قبل الجلسة 3"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
  "videoNote": {
-  "en": "The video for Session 3 is not available yet. The words and the conversation above are from that session.",
-  "ar": "فيديو الجلسة 3 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
- }
+  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
+  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
+ },
+ "dialoguePending": true
 };
 
 /* ---------- 10. GAME: How often? ----------

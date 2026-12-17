@@ -814,37 +814,48 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "Listen again: the three events",
-  "ar": "اسمع تاني: التلات مناسبات"
+  "en": "A new conversation with the words for the exam",
+  "ar": "محادثة جديدة بكلمات الامتحان"
  },
  "dialogue": [
   {
-   "who": "A",
-   "text": "It's mom's birthday on the first. She's going to be 50.",
-   "ar": "عيد ميلاد ماما في الأول. هتبقى خمسين."
+   "who": "Tarek",
+   "text": "It is my mother's birthday on the twenty-third.",
+   "ar": "عيد ميلاد أمي يوم 23.",
+   "audio": "prep-l4s7-s01.wav"
   },
   {
-   "who": "B",
-   "text": "What are you going to get her?",
-   "ar": "هتجيبلها إيه؟"
+   "who": "Salma",
+   "text": "What present are you going to buy?",
+   "ar": "هتشتري هدية إيه؟",
+   "audio": "prep-l4s7-s02.wav"
   },
   {
-   "who": "A",
-   "text": "I'm going to buy her something special, like a necklace. And it's their anniversary on the tenth, so let's send them some flowers.",
-   "ar": "هشتري لها حاجة مميزة، زي قلادة. وعيد جوازهم في العاشر، فتعالى نبعتلهم شوية ورد."
+   "who": "Tarek",
+   "text": "Flowers and a card. We are going to celebrate at home.",
+   "ar": "ورد وكارت. هنتحتفل في البيت.",
+   "audio": "prep-l4s7-s03.wav"
+  },
+  {
+   "who": "Salma",
+   "text": "And your anniversary is the same week.",
+   "ar": "وعيد جوازكم نفس الأسبوع.",
+   "audio": "prep-l4s7-s04.wav"
   }
  ],
  "readQ": {
-  "q": "In \"I'm going to buy her something special\", which word tells you who gets the present?",
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
   "o": [
-   "her",
-   "buy",
-   "special"
+   "2",
+   "3",
+   "4",
+   "5"
   ],
   "a": 0,
   "why": {
-   "en": "her is the indirect object: the person who receives.",
-   "ar": "her هي المفعول غير المباشر: الشخص اللي بياخد."
+   "en": "2 people speak: Tarek and Salma.",
+   "ar": "2 أشخاص بيتكلموا: Tarek و Salma."
   }
  },
  "marks": [
@@ -863,7 +874,8 @@ window.PREP = {
   "ar": "قبل الامتحان"
  },
  "videoNote": {
-  "en": "There is no next session in this level, so this part prepares you for the exam with the words you have just learned.",
-  "ar": "مفيش جلسة جاية في المستوى ده، فالجزء ده بيجهزك للامتحان بكلمات الجلسة اللي خلصتها."
- }
+  "en": "There is no next session in this track, so this part prepares you for the exam with the words you have just learned.",
+  "ar": "مفيش جلسة جاية في المسار ده، فالجزء ده بيجهزك للامتحان بالكلمات اللي خلصتها."
+ },
+ "dialoguePending": true
 };

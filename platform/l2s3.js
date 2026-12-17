@@ -773,7 +773,7 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 4 ---------- */
 window.PREP = {
- "next": 4,
+ "next": null,
  "vocab": [
   {
    "en": "I mean, …",
@@ -879,39 +879,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 4",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 4"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "dialogue": [
   {
-   "who": "Amy",
-   "text": "Well, Parkview is convenient.",
-   "ar": "",
-   "audio": "l2s4-s01-slow.wav"
+   "who": "Bassem",
+   "text": "What do you do for a living?",
+   "ar": "بتشتغل إيه؟",
+   "audio": "prep-l2s3-s01.wav"
   },
   {
-   "who": "Amy",
-   "text": "There's a big supermarket and some nice stores.",
-   "ar": "",
-   "audio": "l2s4-s02-slow.wav"
+   "who": "Laila",
+   "text": "I am a nurse. I mean, I work nights.",
+   "ar": "أنا ممرضة. يعني بشتغل بالليل.",
+   "audio": "prep-l2s3-s02.wav"
   },
   {
-   "who": "Amy",
-   "text": "But there's no mall.",
-   "ar": "",
-   "audio": "l2s4-s03-slow.wav"
+   "who": "Bassem",
+   "text": "I hang out with my brother after work.",
+   "ar": "بخرج مع أخويا بعد الشغل.",
+   "audio": "prep-l2s3-s03.wav"
   },
   {
-   "who": "Paul",
-   "text": "Um, it's nice.",
-   "ar": "",
-   "audio": "l2s4-s04-slow.wav"
-  },
-  {
-   "who": "Paul",
-   "text": "There are two nice outdoor cafés and a couple of movie theaters.",
-   "ar": "",
-   "audio": "l2s4-s05-slow.wav"
+   "who": "Laila",
+   "text": "I go straight home and take a break.",
+   "ar": "بروح البيت على طول وآخد بريك.",
+   "audio": "prep-l2s3-s04.wav"
   }
  ],
  "marks": [
@@ -932,100 +926,22 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Amy, Paul.",
-   "ar": "2 أشخاص بيتكلموا: Amy، Paul."
+   "en": "2 people speak: Bassem and Laila.",
+   "ar": "2 أشخاص بيتكلموا: Bassem و Laila."
   }
  },
- "videoQs": [
-  {
-   "id": "v1",
-   "q": "What time does the concert start?",
-   "o": [
-    "At 7:45",
-    "At 5:30",
-    "At 10:00",
-    "At 4:15"
-   ],
-   "a": 0,
-   "why": {
-    "en": "The video says: It starts at 7:45.",
-    "ar": "الفيديو بيقول: It starts at 7:45."
-   }
-  },
-  {
-   "id": "v2",
-   "q": "How do you say 4:15 the other way?",
-   "o": [
-    "a quarter after four",
-    "a quarter to four",
-    "four to fifteen",
-    "half past four"
-   ],
-   "a": 0,
-   "why": {
-    "en": "Four-fifteen is also a quarter after four.",
-    "ar": "four-fifteen هي نفسها a quarter after four."
-   }
-  },
-  {
-   "id": "v3",
-   "q": "Which one comes after a negative sentence?",
-   "o": [
-    "Me neither",
-    "Me too",
-    "Me also",
-    "So do I"
-   ],
-   "a": 0,
-   "why": {
-    "en": "After a negative sentence we say me neither.",
-    "ar": "بعد الجملة المنفية بنقول me neither."
-   }
-  },
-  {
-   "id": "v4",
-   "q": "What is missing in \"What time the concert starts?\"",
-   "o": [
-    "does",
-    "is",
-    "a subject",
-    "nothing"
-   ],
-   "a": 0,
-   "why": {
-    "en": "The question needs does: What time does the concert start?",
-    "ar": "السؤال محتاج does: What time does the concert start؟"
-   }
-  }
- ],
- "video": {
-  "title": {
-   "en": "Watch before Session 5: the time, and me too / me neither",
-   "ar": "شاهد قبل الجلسة 5: الساعة، و me too و me neither"
-  },
-  "file": "final-prep-s4.mp4",
-  "minutes": 2.3,
-  "covers": [
-   {
-    "en": "The time two ways: four-fifteen and a quarter after four",
-    "ar": "الساعة بطريقتين: four-fifteen و a quarter after four"
-   },
-   {
-    "en": "What time does it start? and the answer with at",
-    "ar": "What time does it start؟ والجواب بـ at"
-   },
-   {
-    "en": "Me too after a positive sentence, me neither after a negative",
-    "ar": "Me too بعد الجملة المثبتة، و me neither بعد المنفية"
-   }
-  ]
- },
+ "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 4",
-  "ar": "كلمات تحفظها قبل الجلسة 4"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "dialoguePending": true,
+ "videoNote": {
+  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
+  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
  }
 };

@@ -598,7 +598,7 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 5 ---------- */
 window.PREP = {
- "next": 5,
+ "next": null,
  "vocab": [
   {
    "en": "It is eleven (o clock).",
@@ -711,39 +711,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 5",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 5"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "dialogue": [
   {
-   "who": "Ross",
-   "text": "Hi everybody. You are listening to KYMZ on 98.6. My name is Ross Williams. So, what is on this weekend?",
-   "ar": "",
-   "audio": "l2s5-s01-slow.wav"
+   "who": "Sherif",
+   "text": "The film starts at ten to nine.",
+   "ar": "الفيلم يبدأ تمانية وخمسين.",
+   "audio": "prep-l2s4-s01.wav"
   },
   {
-   "who": "Ross",
-   "text": "Okay, now on Saturday night there is a children concert at the park. There is music, dancing, and games. Sounds like a lot of fun. The concert starts at 5:30 p.m. So, that is 5:30 p.m. tomorrow at the park.",
-   "ar": "",
-   "audio": "l2s5-s02-slow.wav"
+   "who": "Dina",
+   "text": "I finish work at eight-fifty.",
+   "ar": "أنا بخلص شغل تمانية وخمسين.",
+   "audio": "prep-l2s4-s02.wav"
   },
   {
-   "who": "Ross",
-   "text": "On Sunday, there is an art exhibit at the museum all afternoon. The exhibit is called Computer Crazy. There is work from local artists, so go down to the museum on Sunday. Um, it starts at 12:00 noon. That is 12:00 on Sunday.",
-   "ar": "",
-   "audio": "l2s5-s03-slow.wav"
+   "who": "Sherif",
+   "text": "Meet me at ten-thirty, after the film.",
+   "ar": "قابليني عشرة ونص بعد الفيلم.",
+   "audio": "prep-l2s4-s03.wav"
   },
   {
-   "who": "Ross",
-   "text": "Okay, soccer fans, listen up. The 3:00 match on Saturday at the stadium is now at 3:30. That is 3:30 there at the stadium.",
-   "ar": "",
-   "audio": "l2s5-s04-slow.wav"
-  },
-  {
-   "who": "Ross",
-   "text": "Finally, if you like theater, go and see the play Are You Okay? It is on Saturday night at the city theater. They say it is very funny. It starts at 7:45.",
-   "ar": "",
-   "audio": "l2s5-s05-slow.wav"
+   "who": "Dina",
+   "text": "At midnight? I am starving by then.",
+   "ar": "الساعة 12 بالليل؟ هكون جعانة قوي.",
+   "audio": "prep-l2s4-s04.wav"
   }
  ],
  "marks": [
@@ -765,21 +759,22 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "1 people speak: Ross.",
-   "ar": "1 أشخاص بيتكلموا: Ross."
+   "en": "2 people speak: Sherif and Dina.",
+   "ar": "2 أشخاص بيتكلموا: Sherif و Dina."
   }
  },
  "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 5",
-  "ar": "كلمات تحفظها قبل الجلسة 5"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
  "videoNote": {
-  "en": "The video for Session 5 is not available yet. The words and the conversation above are from that session.",
-  "ar": "فيديو الجلسة 5 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
- }
+  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
+  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
+ },
+ "dialoguePending": true
 };

@@ -838,7 +838,7 @@ window.SHADOW = {
 /* Session 3 of Level 4 is the next part of: compliments as an opener, saying no in a friendly way,
  the hobbies on, and Sara and Greg talking about theirs. Read from the Level 4 Session 3 session. */
 window.PREP = {
- "next": 3,
+ "next": null,
  "vocab": [
   {
    "en": "hobby",
@@ -965,39 +965,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 3",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 3"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "dialogue": [
   {
-   "who": "Tarek",
-   "text": "Morning. Are you into running, or is the treadmill just a good place to think?",
-   "ar": "صباح الخير. إنت بتحبي الجري ولا المشاية مجرد مكان حلو للتفكير؟",
-   "audio": "l4s3-s01-slow.wav"
+   "who": "Hazem",
+   "text": "Are you into photography?",
+   "ar": "إنت بتحب التصوير؟",
+   "audio": "prep-l4s2-s01.wav"
   },
   {
-   "who": "Hana",
-   "text": "Both, actually. I run three times a week, but I am not really into races.",
-   "ar": "الاتنين في الحقيقة. بجري تلات مرات في الأسبوع، بس مش بحب السباقات أوي.",
-   "audio": "l4s3-s02-slow.wav"
+   "who": "Mona",
+   "text": "Not really. Board games are my hobby.",
+   "ar": "مش قوي. ألعاب الطاولة هي هوايتي.",
+   "audio": "prep-l4s2-s02.wav"
   },
   {
-   "who": "Tarek",
-   "text": "Me neither. I am more of a bike person. Do you live in this building?",
-   "ar": "وأنا كمان لأ. أنا بحب العجلة أكتر. إنتي ساكنة في العمارة دي؟",
-   "audio": "l4s3-s03-slow.wav"
+   "who": "Hazem",
+   "text": "I am good at fixing things, and interested in martial arts.",
+   "ar": "أنا شاطر في التصليح، ومهتم بالفنون القتالية.",
+   "audio": "prep-l4s2-s03.wav"
   },
   {
-   "who": "Hana",
-   "text": "I do. Third floor. Are you good at anything else, or only bikes?",
-   "ar": "أيوه. الدور التالت. إنت شاطر في حاجة تانية ولا العجل بس؟",
-   "audio": "l4s3-s04-slow.wav"
-  },
-  {
-   "who": "Tarek",
-   "text": "I am good at fixing things, actually. Bikes, doors, phones. Anything with screws.",
-   "ar": "أنا شاطر في التصليح في الحقيقة. عجل، أبواب، موبايلات. أي حاجة فيها مسامير.",
-   "audio": "l4s3-s05-slow.wav"
+   "who": "Mona",
+   "text": "Then we have something in common.",
+   "ar": "يبقى بينا حاجة مشتركة.",
+   "audio": "prep-l4s2-s04.wav"
   }
  ],
  "readQ": {
@@ -1011,8 +1005,8 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Tarek, Hana.",
-   "ar": "2 أشخاص بيتكلموا: Tarek، Hana."
+   "en": "2 people speak: Hazem and Mona.",
+   "ar": "2 أشخاص بيتكلموا: Hazem و Mona."
   }
  },
  "marks": [
@@ -1027,15 +1021,16 @@ window.PREP = {
  ],
  "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 3",
-  "ar": "كلمات تحفظها قبل الجلسة 3"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
  "videoNote": {
-  "en": "The video for Session 3 is not available yet. The words and the conversation above are from that session.",
-  "ar": "فيديو الجلسة 3 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
- }
+  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
+  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
+ },
+ "dialoguePending": true
 };

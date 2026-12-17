@@ -706,10 +706,10 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 5 ---------- */
 window.PREP = {
- "next": 5,
+ "next": null,
  "title": {
-  "en": "Words to memorise before Session 5",
-  "ar": "كلمات تحفظها قبل الجلسة 5"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "lead": {
   "en": "Six words from the pre-session page, and the seven sentences that use them. Say each one out loud three times.",
@@ -911,8 +911,8 @@ window.PREP = {
   }
  ],
  "readingTitle": {
-  "en": "The conversation you will hear in Session 5",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 5"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "marks": [
   "What's your phone number?",
@@ -924,34 +924,28 @@ window.PREP = {
  ],
  "dialogue": [
   {
-   "who": "Hany",
-   "text": "Good morning. I lost my bag.",
-   "ar": "صباح الخير. أنا ضيّعت شنطتي.",
-   "audio": "eb1s5-talk.mp3"
+   "who": "Sam",
+   "text": "Are you a member of the club?",
+   "ar": "إنت عضو في النادي؟",
+   "audio": "prep-eb1s4-s01.wav"
   },
   {
-   "who": "Dina",
-   "text": "What colour is it?",
-   "ar": "لونها إيه؟",
-   "audio": "eb1s5-talk.mp3"
+   "who": "Hoda",
+   "text": "Yes, I am. My middle initial is M.",
+   "ar": "أيوه. الحرف الأول من اسمي الأوسط M.",
+   "audio": "prep-eb1s4-s02.wav"
   },
   {
-   "who": "Hany",
-   "text": "It is black, and it is very old.",
-   "ar": "لونها أسود، وهي قديمة جداً.",
-   "audio": "eb1s5-talk.mp3"
+   "who": "Sam",
+   "text": "What's your teacher's name?",
+   "ar": "اسم مدرسك إيه؟",
+   "audio": "prep-eb1s4-s03.wav"
   },
   {
-   "who": "Dina",
-   "text": "Is there a name inside?",
-   "ar": "في اسم جواها؟",
-   "audio": "eb1s5-talk.mp3"
-  },
-  {
-   "who": "Hany",
-   "text": "Yes. There is a pen and a book, and my ID card.",
-   "ar": "أيوه. في قلم وكتاب، وكارت هويتي.",
-   "audio": "eb1s5-talk.mp3"
+   "who": "Hoda",
+   "text": "Mr Kamal. I am an English student here.",
+   "ar": "أستاذ كمال. أنا طالبة إنجليزي هنا.",
+   "audio": "prep-eb1s4-s04.wav"
   }
  ],
  "readQ": {
@@ -965,14 +959,15 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Hany, Dina.",
-   "ar": "2 أشخاص بيتكلموا: Hany، Dina."
+   "en": "2 people speak: Sam and Hoda.",
+   "ar": "2 أشخاص بيتكلموا: Sam و Hoda."
   }
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
- }
+ },
+ "dialoguePending": true
 };
 
 /* ---------- 9. THE STORY, PART FOUR ---------- */

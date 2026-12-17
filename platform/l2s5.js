@@ -675,7 +675,7 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 6 ---------- */
 window.PREP = {
- "next": 6,
+ "next": null,
  "vocab": [
   {
    "en": "apartment buildings",
@@ -788,33 +788,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 6",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 6"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "dialogue": [
   {
-   "who": "Narrator",
-   "text": "It is 2:30 p.m. on Saturday, and Anita is at work in San Francisco. She usually relaxes on Saturdays, but she is working this weekend. Right now, she is taking a break and listening to her voicemail. All her friends are having fun.",
-   "ar": "",
-   "audio": "l2s6-s01-slow.wav"
+   "who": "Tarek",
+   "text": "Are there fast-food places near here?",
+   "ar": "في مطاعم فاست فود قريبة؟",
+   "audio": "prep-l2s5-s01.wav"
   },
   {
-   "who": "Yoko",
-   "text": "Saturday, 8:45 a.m. Hi Anita, this is Yoko. I am calling from a ski resort in Lake Tahoe. Lisa and I are skiing today. It is so beautiful here, and there is lots of snow. It is snowing right now. I am sorry you are working. What is the weather like in San Francisco? Give me a call. Bye.",
-   "ar": "",
-   "audio": "l2s6-s02-slow.wav"
+   "who": "Salma",
+   "text": "Yes, and a supermarket next to the park.",
+   "ar": "أيوه، وسوبر ماركت جنب الجنينة.",
+   "audio": "prep-l2s5-s02.wav"
   },
   {
-   "who": "Bill",
-   "text": "Saturday, 10:20 a.m. Hi, it is Bill. Listen, Marcos and I are at the beach in Santa Cruz. Come and join us. Do not worry, we are not swimming. It is too cold and cloudy. See you.",
-   "ar": "",
-   "audio": "l2s6-s03-slow.wav"
+   "who": "Tarek",
+   "text": "I like the museum, but there are no restaurants.",
+   "ar": "بحب المتحف، بس مفيش مطاعم.",
+   "audio": "prep-l2s5-s03.wav"
   },
   {
-   "who": "Nathan",
-   "text": "Saturday, 11:15 a.m. Hey Anita, this is Nathan. I am in San Jose with Katie and Rob. They are playing tennis, and I am watching. It is nice and sunny. I hope it is not raining there. Call me. Bye.",
-   "ar": "",
-   "audio": "l2s6-s04-slow.wav"
+   "who": "Salma",
+   "text": "There are apartment buildings and one small park.",
+   "ar": "في عمارات وجنينة صغيرة واحدة.",
+   "audio": "prep-l2s5-s04.wav"
   }
  ],
  "marks": [
@@ -834,87 +834,24 @@ window.PREP = {
    "4",
    "5"
   ],
-  "a": 2,
+  "a": 0,
   "why": {
-   "en": "4 people speak: Narrator, Yoko, Bill, Nathan.",
-   "ar": "4 أشخاص بيتكلموا: Narrator، Yoko، Bill، Nathan."
+   "en": "2 people speak: Tarek and Salma.",
+   "ar": "2 أشخاص بيتكلموا: Tarek و Salma."
   }
  },
- "videoQs": [
-  {
-   "id": "v1",
-   "q": "Which spelling is correct?",
-   "o": [
-    "swimming",
-    "swiming",
-    "swim",
-    "swims"
-   ],
-   "a": 0,
-   "why": {
-    "en": "Swim ends in one vowel and one consonant, so the consonant doubles: swimming.",
-    "ar": "swim تنتهي بحرف متحرك وحرف ساكن، فيتضاعف الساكن: swimming."
-   }
-  },
-  {
-   "id": "v2",
-   "q": "A: Are you working today? B: ___",
-   "o": [
-    "No, I am not.",
-    "No, I am.",
-    "No, I do not.",
-    "No, I not."
-   ],
-   "a": 0,
-   "why": {
-    "en": "The short answer to a question with are is No, I am not, or No, I am not working.",
-    "ar": "الجواب القصير لسؤال بـ are هو No, I am not."
-   }
-  },
-  {
-   "id": "v3",
-   "q": "Which sentence is about right now?",
-   "o": [
-    "It is raining now.",
-    "It rains every winter.",
-    "It snows in winter.",
-    "It is cold in winter."
-   ],
-   "a": 0,
-   "why": {
-    "en": "Now means the present continuous: it is raining.",
-    "ar": "now تعني المضارع المستمر: it is raining."
-   }
-  }
- ],
- "video": {
-  "title": {
-   "en": "Watch before Session 6: what are you doing, and what is the weather like?",
-   "ar": "شاهد قبل الجلسة 6: ماذا تفعل، وكيف الطقس؟"
-  },
-  "file": "final-prep-s6.mp4",
-  "minutes": 3.3,
-  "covers": [
-   {
-    "en": "The present continuous: am, is, are plus the verb with -ing, and the three spelling rules",
-    "ar": "المضارع المستمر: am وis وare مع الفعل وing، وقواعد الإضافة الثلاث"
-   },
-   {
-    "en": "The negative and the short answers, and the two mistakes to avoid",
-    "ar": "النفي والأجوبة القصيرة، والخطأان الشائعان"
-   },
-   {
-    "en": "The seasons and the weather, and the five sentences to repeat aloud",
-    "ar": "الفصول والطقس، والجمل الخمس التي تكررها بصوت عالٍ"
-   }
-  ]
- },
+ "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 6",
-  "ar": "كلمات تحفظها قبل الجلسة 6"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "dialoguePending": true,
+ "videoNote": {
+  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
+  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
  }
 };

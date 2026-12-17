@@ -689,10 +689,10 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 2 ---------- */
 window.PREP = {
- "next": 2,
+ "next": null,
  "title": {
-  "en": "Words to memorise before Session 2",
-  "ar": "كلمات تحفظها قبل الجلسة 2"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "lead": {
   "en": "Five words and one sentence. Say each one out loud three times.",
@@ -894,8 +894,8 @@ window.PREP = {
   }
  ],
  "readingTitle": {
-  "en": "The conversation you will hear in Session 2",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 2"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "marks": [
   "A car",
@@ -907,34 +907,28 @@ window.PREP = {
  ],
  "dialogue": [
   {
-   "who": "Hoda",
-   "text": "Good morning! Are you new here?",
-   "ar": "صباح الخير! هل أنت جديد هنا؟",
-   "audio": "eb1s2-newtalk.mp3"
+   "who": "Sami",
+   "text": "No bus today. I go by train.",
+   "ar": "مفيش أتوبيس النهاردة. أنا بروح بالقطر.",
+   "audio": "prep-eb1s1-s01.wav"
   },
   {
-   "who": "Youssef",
-   "text": "Yes, I am. My name is Youssef.",
-   "ar": "نعم. اسمي يوسف.",
-   "audio": "eb1s2-newtalk.mp3"
+   "who": "Layla",
+   "text": "My car is at my sister's. I walk with my dog.",
+   "ar": "عربيتي عند أختي. أنا بمشي مع كلبي.",
+   "audio": "prep-eb1s1-s02.wav"
   },
   {
-   "who": "Hoda",
-   "text": "Nice to meet you, Youssef. I am Hoda.",
-   "ar": "تشرّفت بمعرفتك يا يوسف. أنا هدى.",
-   "audio": "eb1s2-newtalk.mp3"
+   "who": "Sami",
+   "text": "A bike is faster than a bus.",
+   "ar": "العجلة أسرع من الأتوبيس.",
+   "audio": "prep-eb1s1-s03.wav"
   },
   {
-   "who": "Youssef",
-   "text": "Nice to meet you too. Sorry, how do you say this word in English?",
-   "ar": "وأنا أيضاً تشرّفت. آسف، كيف تقول هذه الكلمة بالإنجليزية؟",
-   "audio": "eb1s2-newtalk.mp3"
-  },
-  {
-   "who": "Hoda",
-   "text": "Notebook. Can you repeat that?",
-   "ar": "دفتر. هل يمكنك إعادة ذلك؟",
-   "audio": "eb1s2-newtalk.mp3"
+   "who": "Layla",
+   "text": "Then buy a plane! Ha!",
+   "ar": "يبقى اشتري طيارة! ها!",
+   "audio": "prep-eb1s1-s04.wav"
   }
  ],
  "readQ": {
@@ -948,14 +942,15 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Hoda, Youssef.",
-   "ar": "2 أشخاص بيتكلموا: Hoda، Youssef."
+   "en": "2 people speak: Sami and Layla.",
+   "ar": "2 أشخاص بيتكلموا: Sami و Layla."
   }
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
- }
+ },
+ "dialoguePending": true
 };
 
 /* ---------- 9. STORY: part one of the seven, one part for this session ---------- */

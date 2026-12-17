@@ -907,10 +907,10 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 3 ---------- */
 window.PREP = {
- "next": 3,
+ "next": null,
  "title": {
-  "en": "Words to memorise before Session 3",
-  "ar": "كلمات تحفظها قبل الجلسة 3"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "lead": {
   "en": "Five words from today, and one line to keep using. Say each one out loud three times.",
@@ -1112,8 +1112,8 @@ window.PREP = {
   }
  ],
  "readingTitle": {
-  "en": "The conversation you will hear in Session 3",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 3"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "marks": [
   "first name",
@@ -1125,34 +1125,28 @@ window.PREP = {
  ],
  "dialogue": [
   {
-   "who": "Rania",
-   "text": "Good morning! Are you here for the reading club?",
-   "ar": "صباح الخير! أنت هنا عشان نادي القراءة؟",
-   "audio": "eb1s3-talk.mp3"
+   "who": "Mr Adel",
+   "text": "What is your full name, please?",
+   "ar": "إيه اسمك الكامل لو سمحت؟",
+   "audio": "prep-eb1s2-s01.wav"
   },
   {
-   "who": "Amr",
-   "text": "Yes, I am. My name is Amr Hassan Fahmy.",
-   "ar": "أيوه. اسمي عمرو حسن فهمي.",
-   "audio": "eb1s3-talk.mp3"
+   "who": "Nadia",
+   "text": "Nadia Samir Hassan. Nadia is my first name.",
+   "ar": "نادية سمير حسن. نادية اسمي الأول.",
+   "audio": "prep-eb1s2-s02.wav"
   },
   {
-   "who": "Rania",
-   "text": "Welcome, Amr. How do you spell your last name?",
-   "ar": "أهلاً يا عمرو. إزاي تتهجّى اسم العائلة؟",
-   "audio": "eb1s3-talk.mp3"
+   "who": "Mr Adel",
+   "text": "And your middle name?",
+   "ar": "واسمك الأوسط؟",
+   "audio": "prep-eb1s2-s03.wav"
   },
   {
-   "who": "Amr",
-   "text": "F-A-H-M-Y.",
-   "ar": "F-A-H-M-Y.",
-   "audio": "eb1s3-talk.mp3"
-  },
-  {
-   "who": "Rania",
-   "text": "Thank you. My name is Rania. I am the librarian here.",
-   "ar": "شكراً. اسمي رانيا. أنا أمينة المكتبة هنا.",
-   "audio": "eb1s3-talk.mp3"
+   "who": "Nadia",
+   "text": "Samir. Everyone calls me Nana.",
+   "ar": "سمير. كل الناس بتناديني نانا.",
+   "audio": "prep-eb1s2-s04.wav"
   }
  ],
  "readQ": {
@@ -1166,14 +1160,15 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Rania, Amr.",
-   "ar": "2 أشخاص بيتكلموا: Rania، Amr."
+   "en": "2 people speak: Mr Adel and Nadia.",
+   "ar": "2 أشخاص بيتكلموا: Mr Adel و Nadia."
   }
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
- }
+ },
+ "dialoguePending": true
 };
 
 

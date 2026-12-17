@@ -671,7 +671,7 @@ window.SHADOW = {
 
 /* ---------- PREPARATION ---------- */
 window.PREP = {
- "next": 4,
+ "next": "exam",
  "vocab": [
   {
    "en": "do a job-share",
@@ -784,8 +784,8 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 4",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 4"
+  "en": "A new conversation with the words for the exam",
+  "ar": "محادثة جديدة بكلمات الامتحان"
  },
  "marks": [
   "do a job-share",
@@ -806,45 +806,39 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Interviewer, Applicant.",
-   "ar": "2 أشخاص بيتكلموا: Interviewer، Applicant."
+   "en": "2 people speak: Teacher and Nour.",
+   "ar": "2 أشخاص بيتكلموا: Teacher و Nour."
   }
  },
  "dialogue": [
   {
-   "who": "Interviewer",
-   "text": "Thanks for coming to the interview today. It's nice to meet you. To begin with, why don't you tell us a little bit about yourself?",
-   "ar": "شكراً لمجيئك للمقابلة النهاردة. سعيد بلقائك. في البداية، ما تحكيش لنا شوية عن نفسك؟",
-   "audio": "l4s4-s01-slow.wav"
+   "who": "Teacher",
+   "text": "Do a job-share with me this term.",
+   "ar": "خد شغل بالمشاركة معايا الترم ده.",
+   "audio": "prep-fu4s3-s01.wav"
   },
   {
-   "who": "Applicant",
-   "text": "Well, I've always been interested in teaching in a language program like this, and I graduated with a degree in English and Psychology eight years ago. Then I landed my first job overseas in Japan.",
-   "ar": "بص، أنا دايماً كنت مهتم إني أدرّس في برنامج لغات زي ده، واتخرجت في إنجليزي وعلم نفس من تمان سنين. وبعدها لقيت أول شغل ليا برة في اليابان.",
-   "audio": "l4s4-s02-slow.wav"
+   "who": "Nour",
+   "text": "One of the perks is a shorter day.",
+   "ar": "من مميزاتها يوم أقصر.",
+   "audio": "prep-fu4s3-s02.wav"
   },
   {
-   "who": "Applicant",
-   "text": "I worked full-time for a private language school in Tokyo for the first two years, and then I found a job at a community college.",
-   "ar": "اشتغلت فُل تايم في مدرسة لغات خاصة في طوكيو أول سنتين، وبعدها لقيت شغل في كلية مجتمع.",
-   "audio": "l4s4-s03-slow.wav"
+   "who": "Teacher",
+   "text": "I am self-employed, not nine-to-five.",
+   "ar": "أنا بشتغل لحسابي مش من 9 لـ5.",
+   "audio": "prep-fu4s3-s03.wav"
   },
   {
-   "who": "Interviewer",
-   "text": "So exactly what did you do in your work there?",
-   "ar": "طب بالظبط عملت إيه في شغلك هناك؟",
-   "audio": "l4s4-s04-slow.wav"
-  },
-  {
-   "who": "Applicant",
-   "text": "Well, I taught English and culinary arts.",
-   "ar": "طيب، درّست إنجليزي وفنون طبخ.",
-   "audio": "l4s4-s05-slow.wav"
+   "who": "Nour",
+   "text": "I am stuck in a rut, not in a dead-end job.",
+   "ar": "أنا واقف في مكاني، بس مش شغل مسدود.",
+   "audio": "prep-fu4s3-s04.wav"
   }
  ],
  "title": {
-  "en": "Words to memorise before Session 4",
-  "ar": "كلمات تحفظها قبل الجلسة 4"
+  "en": "Before the exam",
+  "ar": "قبل الامتحان"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
@@ -852,9 +846,10 @@ window.PREP = {
  },
  "videoQs": [],
  "videoNote": {
-  "en": "The video for Session 4 is not available yet. The words and the conversation above are from that session.",
-  "ar": "فيديو الجلسة 4 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
- }
+  "en": "There is no next session in this track, so this part prepares you for the exam with the words you have just learned.",
+  "ar": "مفيش جلسة جاية في المسار ده، فالجزء ده بيجهزك للامتحان بالكلمات اللي خلصتها."
+ },
+ "dialoguePending": true
 };
 
 /* ---------- THE STORY: the part ----------

@@ -876,7 +876,7 @@ window.SHADOW = {
 /* Session 7 of Level 3 is the pages 75 to 77 on vacations: the questions about a trip, and the
  memories of trips with get. Read from the Level 3 Session 7 session. */
 window.PREP = {
- "next": 7,
+ "next": null,
  "vocab": [
   {
    "en": "got home",
@@ -989,39 +989,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 7",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 7"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "dialogue": [
   {
-   "who": "Yara",
-   "text": "You're back! Where did you go exactly?",
-   "ar": "رجعت! رحت فين بالظبط؟",
-   "audio": "l3s7-s01-slow.wav"
+   "who": "Tamer",
+   "text": "I got home late and went to bed.",
+   "ar": "وصلت البيت متأخر ونمت.",
+   "audio": "prep-l3s6-s01.wav"
   },
   {
-   "who": "Tarek",
-   "text": "We went to Aswan, my brother and I. We took the train on Thursday night.",
-   "ar": "رحنا أسوان، أنا وأخويا. خدنا القطر ليلة الخميس.",
-   "audio": "l3s7-s02-slow.wav"
+   "who": "Nada",
+   "text": "I went hiking and got sick after.",
+   "ar": "طلعت جبل واتعبت بعدها.",
+   "audio": "prep-l3s6-s02.wav"
   },
   {
-   "who": "Yara",
-   "text": "Nice. How long were you there?",
-   "ar": "حلو. قعدتوا هناك قد إيه؟",
-   "audio": "l3s7-s03-slow.wav"
+   "who": "Tamer",
+   "text": "My sister got a gift from her boss.",
+   "ar": "أختي خدت هدية من مديرها.",
+   "audio": "prep-l3s6-s03.wav"
   },
   {
-   "who": "Tarek",
-   "text": "Four days. We came back yesterday afternoon.",
-   "ar": "أربع أيام. رجعنا امبارح بعد الضهر.",
-   "audio": "l3s7-s04-slow.wav"
-  },
-  {
-   "who": "Yara",
-   "text": "What did you do there?",
-   "ar": "عملتوا إيه هناك؟",
-   "audio": "l3s7-s05-slow.wav"
+   "who": "Nada",
+   "text": "We went biking on Friday.",
+   "ar": "إحنا رحنا بالعجلة يوم الجمعة.",
+   "audio": "prep-l3s6-s04.wav"
   }
  ],
  "readQ": {
@@ -1035,8 +1029,8 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Yara, Tarek.",
-   "ar": "2 أشخاص بيتكلموا: Yara، Tarek."
+   "en": "2 people speak: Tamer and Nada.",
+   "ar": "2 أشخاص بيتكلموا: Tamer و Nada."
   }
  },
  "marks": [
@@ -1049,15 +1043,16 @@ window.PREP = {
  ],
  "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 7",
-  "ar": "كلمات تحفظها قبل الجلسة 7"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
  "videoNote": {
-  "en": "The video for Session 7 is not available yet. The words and the conversation above are from that session.",
-  "ar": "فيديو الجلسة 7 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
- }
+  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
+  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
+ },
+ "dialoguePending": true
 };

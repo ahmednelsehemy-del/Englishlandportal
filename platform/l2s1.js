@@ -1024,7 +1024,7 @@ window.SHADOW = {
 
 /* ---------- 7. PREPARATION FOR SESSION 2 (from Level2 - Session2.file) ---------- */
 window.PREP = {
- "next": 2,
+ "next": null,
  "vocab": [
   {
    "en": "a cartoon",
@@ -1137,39 +1137,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 2",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 2"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "dialogue": [
   {
-   "who": "Eric",
-   "text": "This soup is delicious. What is in it? Mandy? Mandy?",
-   "ar": "",
-   "audio": "l2s2-s01-slow.wav"
+   "who": "Nour",
+   "text": "Is the talk show on tonight?",
+   "ar": "برنامج الحوار بيتعرض النهاردة؟",
+   "audio": "prep-l2s1-s01.wav"
   },
   {
-   "who": "Mandy",
-   "text": "I am sorry. What?",
-   "ar": "",
-   "audio": "l2s2-s02-slow.wav"
+   "who": "Hassan",
+   "text": "Yes, after the reality show.",
+   "ar": "أيوه، بعد برنامج الواقع.",
+   "audio": "prep-l2s1-s02.wav"
   },
   {
-   "who": "Eric",
-   "text": "You know, sometimes I think you watch too much TV.",
-   "ar": "",
-   "audio": "l2s2-s03-slow.wav"
+   "who": "Nour",
+   "text": "I only watch a cartoon with my daughter.",
+   "ar": "أنا بتفرج على كرتون مع بنتي بس.",
+   "audio": "prep-l2s1-s03.wav"
   },
   {
-   "who": "Mandy",
-   "text": "Oh, I hardly ever watch TV.",
-   "ar": "",
-   "audio": "l2s2-s04-slow.wav"
-  },
-  {
-   "who": "Eric",
-   "text": "Are you serious?",
-   "ar": "",
-   "audio": "l2s2-s05-slow.wav"
+   "who": "Hassan",
+   "text": "I like a documentary better.",
+   "ar": "أنا بفضل الفيلم الوثائقي.",
+   "audio": "prep-l2s1-s04.wav"
   }
  ],
  "marks": [
@@ -1191,85 +1185,22 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Eric, Mandy.",
-   "ar": "2 أشخاص بيتكلموا: Eric، Mandy."
+   "en": "2 people speak: Nour and Hassan.",
+   "ar": "2 أشخاص بيتكلموا: Nour و Hassan."
   }
  },
- "videoQs": [
-  {
-   "id": "v1",
-   "q": "Where does the frequency word go in the sentence?",
-   "o": [
-    "Before the main verb, after the subject",
-    "At the end of the sentence",
-    "Before the subject",
-    "Nowhere, it is optional"
-   ],
-   "a": 0,
-   "why": {
-    "en": "I always watch the news. The word sits before the verb, after the subject.",
-    "ar": "I always watch the news. الكلمة تأتي قبل الفعل وبعد الفاعل."
-   }
-  },
-  {
-   "id": "v2",
-   "q": "Which word is more often: usually or sometimes?",
-   "o": [
-    "usually",
-    "sometimes",
-    "They are the same",
-    "It depends on the verb"
-   ],
-   "a": 0,
-   "why": {
-    "en": "usually is about 80 percent, sometimes about 30.",
-    "ar": "usually نحو 80 بالمئة، وsometimes نحو 30."
-   }
-  },
-  {
-   "id": "v3",
-   "q": "Which question asks about frequency?",
-   "o": [
-    "Do you watch TV?",
-    "How often do you watch TV?",
-    "Where do you watch TV?",
-    "Who watches TV?"
-   ],
-   "a": 1,
-   "why": {
-    "en": "How often asks about frequency. \"Do you watch TV?\" only asks yes or no.",
-    "ar": "How often تسأل عن التكرار، أما Do you watch TV? فإجابتها نعم أو لا."
-   }
-  }
- ],
- "video": {
-  "title": {
-   "en": "Watch again: frequency adverbs",
-   "ar": "شاهد مرة أخرى: ظروف التكرار"
-  },
-  "file": "final-prep-s2.mp4",
-  "minutes": 2.7,
-  "covers": [
-   {
-    "en": "The five words from always to never on one scale",
-    "ar": "الكلمات الخمس من always إلى never على مقياس واحد"
-   },
-   {
-    "en": "Where the word goes in the sentence, and how to ask with How often",
-    "ar": "مكان الكلمة في الجملة، وكيف تسأل بـ How often"
-   },
-   {
-    "en": "Four things to do before the next lecture",
-    "ar": "أربع أشياء تعملها قبل المحاضرة القادمة"
-   }
-  ]
- },
+ "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 2",
-  "ar": "كلمات تحفظها قبل الجلسة 2"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "dialoguePending": true,
+ "videoNote": {
+  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
+  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
  }
 };

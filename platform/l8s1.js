@@ -832,37 +832,48 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "Listen again: the two classmates",
-  "ar": "اسمع تاني: الزميلين"
+  "en": "A new conversation with the words for the exam",
+  "ar": "محادثة جديدة بكلمات الامتحان"
  },
  "dialogue": [
   {
-   "who": "A",
-   "text": "I am going to leave in September. I got a place on a course in Berlin.",
-   "ar": "أنا هسافر في سبتمبر. جالي مكان في كورس في برلين."
+   "who": "Nour",
+   "text": "What is your prediction for 2050?",
+   "ar": "توقعك إيه لـ2050؟",
+   "audio": "prep-l8s1-s01.wav"
   },
   {
-   "who": "B",
-   "text": "If you pass the exam, you will start in September? And you might not come back at Christmas?",
-   "ar": "لو نجحت في الامتحان هتبدأ في سبتمبر؟ وممكن ما ترجعش في الكريسماس؟"
+   "who": "Karim",
+   "text": "Self-driving cars, and artificial intelligence in every job.",
+   "ar": "عربيات بتسوق نفسها، وذكاء اصطناعي في كل شغل.",
+   "audio": "prep-l8s1-s02.wav"
   },
   {
-   "who": "A",
-   "text": "I will come back, but maybe not to live. I am saving money so that I can pay the first month of rent.",
-   "ar": "هرجع، بس يمكن مش أعيش هنا. بجمع فلوس عشان أقدر أدفع أول شهر إيجار."
+   "who": "Nour",
+   "text": "In the next few decades the job market will change.",
+   "ar": "في العقود الجاية سوق الشغل هيتغير.",
+   "audio": "prep-l8s1-s03.wav"
+  },
+  {
+   "who": "Karim",
+   "text": "I doubt that a career change will be easy.",
+   "ar": "أشك إن تغيير المهنة هيبقى سهل.",
+   "audio": "prep-l8s1-s04.wav"
   }
  ],
  "readQ": {
-  "q": "In \"If you pass the exam, you will start in September\", which half takes will?",
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
   "o": [
-   "The second half, after the comma",
-   "The if half",
-   "Both halves"
+   "2",
+   "3",
+   "4",
+   "5"
   ],
   "a": 0,
   "why": {
-   "en": "The if half takes the present, and the other half takes will.",
-   "ar": "نص if بياخد المضارع، والنص التاني بياخد will."
+   "en": "2 people speak: Nour and Karim.",
+   "ar": "2 أشخاص بيتكلموا: Nour و Karim."
   }
  },
  "marks": [
@@ -881,7 +892,8 @@ window.PREP = {
   "ar": "قبل الامتحان"
  },
  "videoNote": {
-  "en": "There is no next session in this level, so this part prepares you for the exam with the words you have just learned.",
-  "ar": "مفيش جلسة جاية في المستوى ده، فالجزء ده بيجهزك للامتحان بكلمات الجلسة اللي خلصتها."
- }
+  "en": "There is no next session in this track, so this part prepares you for the exam with the words you have just learned.",
+  "ar": "مفيش جلسة جاية في المسار ده، فالجزء ده بيجهزك للامتحان بالكلمات اللي خلصتها."
+ },
+ "dialoguePending": true
 };

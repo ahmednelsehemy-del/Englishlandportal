@@ -912,7 +912,7 @@ window.SHADOW = {
  nationalities, be in the affirmative and negative, questions and short answers, question words,
  possessive adjectives, and the writing task on. */
 window.PREP = {
- "next": 4,
+ "next": "exam",
  "vocab": [
   {
    "en": "an island",
@@ -1025,39 +1025,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 4",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 4"
+  "en": "A new conversation with the words for the exam",
+  "ar": "محادثة جديدة بكلمات الامتحان"
  },
  "dialogue": [
   {
-   "who": "Dina",
-   "text": "Good morning. You look tired. What did you do last night?",
-   "ar": "صباح الخير. شكلك تعبان. عملت إيه امبارح بالليل؟",
-   "audio": "l3s4-s01-slow.wav"
-  },
-  {
-   "who": "Bassem",
-   "text": "I didn't sleep much. I studied for the test and then cleaned the flat.",
-   "ar": "ما نمتش كتير. ذاكرت للامتحان وبعدين نضفت الشقة.",
-   "audio": "l3s4-s02-slow.wav"
+   "who": "Sami",
+   "text": "Is there a ferry to the island?",
+   "ar": "في معدية للجزيرة؟",
+   "audio": "prep-eb3s3-s01.wav"
   },
   {
    "who": "Dina",
-   "text": "You cleaned the flat at midnight?",
-   "ar": "نضفت الشقة نص الليل؟",
-   "audio": "l3s4-s03-slow.wav"
+   "text": "Yes, and a castle near the beach.",
+   "ar": "أيوه، وقلعة جنب الشط.",
+   "audio": "prep-eb3s3-s02.wav"
   },
   {
-   "who": "Bassem",
-   "text": "Yes, I did. And I listened to music while I cooked.",
-   "ar": "أيوه عملت. وسمعت موسيقى وأنا بطخ.",
-   "audio": "l3s4-s04-slow.wav"
+   "who": "Sami",
+   "text": "I want to see the pyramids, not a statue.",
+   "ar": "أنا عايز أشوف الأهرامات مش تمثال.",
+   "audio": "prep-eb3s3-s03.wav"
   },
   {
    "who": "Dina",
-   "text": "What did you cook?",
-   "ar": "طبخت إيه؟",
-   "audio": "l3s4-s05-slow.wav"
+   "text": "Then take the train south.",
+   "ar": "يبقى خد القطر لجنوب.",
+   "audio": "prep-eb3s3-s04.wav"
   }
  ],
  "readQ": {
@@ -1071,8 +1065,8 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Dina, Bassem.",
-   "ar": "2 أشخاص بيتكلموا: Dina، Bassem."
+   "en": "2 people speak: Sami and Dina.",
+   "ar": "2 أشخاص بيتكلموا: Sami و Dina."
   }
  },
  "marks": [
@@ -1085,15 +1079,16 @@ window.PREP = {
  ],
  "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 4",
-  "ar": "كلمات تحفظها قبل الجلسة 4"
+  "en": "Before the exam",
+  "ar": "قبل الامتحان"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
  "videoNote": {
-  "en": "The video for Session 4 is not available yet. The words and the conversation above are from that session.",
-  "ar": "فيديو الجلسة 4 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
- }
+  "en": "There is no next session in this track, so this part prepares you for the exam with the words you have just learned.",
+  "ar": "مفيش جلسة جاية في المسار ده، فالجزء ده بيجهزك للامتحان بالكلمات اللي خلصتها."
+ },
+ "dialoguePending": true
 };

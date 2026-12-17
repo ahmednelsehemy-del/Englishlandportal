@@ -721,19 +721,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "Listen again: three people, three wardrobes",
-  "ar": "اسمع مرة أخرى: ثلاثة أشخاص وثلاث خزائن"
+  "en": "A new conversation with the words for the exam",
+  "ar": "محادثة جديدة بكلمات الامتحان"
  },
  "dialogue": [
   {
-   "who": "Kyoko, Emre and Bethany",
-   "text": "Listen again to the three people, and hear have to in each one: does not have to, has to, needs to.",
-   "audio": "au-s7-media1.mp3"
+   "who": "Nader",
+   "text": "How much is it?",
+   "ar": "ده بكام؟",
+   "audio": "prep-l2s7-s01.wav"
   },
   {
-   "who": "Things to buy",
-   "text": "Listen and repeat the ten items again. Then say which ones you have.",
-   "audio": "au-s7-media4.mp3"
+   "who": "Hala",
+   "text": "It is a bargain. How much are they?",
+   "ar": "ده رخيص. ودول بكام؟",
+   "audio": "prep-l2s7-s02.wav"
+  },
+  {
+   "who": "Nader",
+   "text": "I have to wear a shirt to work.",
+   "ar": "لازم ألبس قميص للشغل.",
+   "audio": "prep-l2s7-s03.wav"
+  },
+  {
+   "who": "Hala",
+   "text": "I would like to try this on.",
+   "ar": "عايزة أقيس ده.",
+   "audio": "prep-l2s7-s04.wav"
   }
  ],
  "marks": [
@@ -744,16 +758,18 @@ window.PREP = {
   "those"
  ],
  "readQ": {
-  "q": "What does Emre put on after work?",
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
   "o": [
-   "Jeans and an old sweater",
-   "A suit and tie",
-   "A uniform"
+   "2",
+   "3",
+   "4",
+   "5"
   ],
   "a": 0,
   "why": {
-   "en": "He has to wear a suit and tie at work, and after work he puts on jeans and an old sweater.",
-   "ar": "يجب عليه بدلة وربطة عنق في العمل، وبعده يلبس جينز وسترة قديمة."
+   "en": "2 people speak: Nader and Hala.",
+   "ar": "2 أشخاص بيتكلموا: Nader و Hala."
   }
  },
  "videoQs": [],
@@ -762,7 +778,8 @@ window.PREP = {
   "ar": "قبل الامتحان"
  },
  "videoNote": {
-  "en": "There is no next session in this level, so this part prepares you for the exam with the words you have just learned.",
-  "ar": "مفيش جلسة جاية في المستوى ده، فالجزء ده بيجهزك للامتحان بكلمات الجلسة اللي خلصتها."
- }
+  "en": "There is no next session in this track, so this part prepares you for the exam with the words you have just learned.",
+  "ar": "مفيش جلسة جاية في المسار ده، فالجزء ده بيجهزك للامتحان بالكلمات اللي خلصتها."
+ },
+ "dialoguePending": true
 };

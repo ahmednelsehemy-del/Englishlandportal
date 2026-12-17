@@ -365,7 +365,7 @@ window.SPEAKING = {"minSeconds": 30, "fastSeconds": 20, "tips": [{"en": "Answer 
 window.SHADOW = {"minTakes":1,"audio":"l4s4-listen.mp3","lines":[{"id":"s01","slow":"l4s4-s01-slow.wav","who":"Interviewer","text":"So exactly what did you do in your work there?","ar":"طب بالظبط عملت إيه في شغلك هناك؟","tip":{"en":"The question rises at the end; exactly carries the stress.","ar":"السؤال بيرتفع في الآخر، و exactly عليها النبر."},"start":35.41,"end":38.71},{"id":"s02","slow":"l4s4-s02-slow.wav","who":"Applicant","text":"Well, I taught English and culinary arts.","ar":"طيب، درّست إنجليزي وفنون طبخ.","tip":{"en":"taught is one beat; culinary arts runs together.","ar":"taught ضربة واحدة، و culinary arts بتتصلوا."},"start":39.07,"end":42.14},{"id":"s03","slow":"l4s4-s03-slow.wav","who":"Interviewer","text":"You've got quite a background, but why don't you tell me three reasons why you would be the best person for this job?","ar":"عندك خلفية قوية، بس ما تقولّيش تلات أسباب تخليك أفضل واحد للوظيفة دي؟","tip":{"en":"The question is long: keep going and rise only at the end.","ar":"السؤال طويل: كمّل لحد الآخر وارفع صوتك في النهاية بس."},"start":152.7,"end":158.41},{"id":"s04","slow":"l4s4-s04-slow.wav","who":"Applicant","text":"First of all, I understand that different students have different learning styles.","ar":"أول حاجة، أنا فاهم إن الطلاب مختلفين في طريقة تعلمهم.","tip":{"en":"First of all is a signpost: say it clearly, then pause.","ar":"First of all علامة: قولها بوضوح وبعدين وقفة قصيرة."},"start":161.85,"end":166.21},{"id":"s05","slow":"l4s4-s05-slow.wav","who":"Applicant","text":"For that reason, I've used iPads, video, music, cooking, drama, role plays, and games to reach every student.","ar":"وعشان كده استخدمت آيباد وفيديو وموسيقى وطبخ ودراما ولعب أدوار وألعاب عشان أوصل لكل طالب.","tip":{"en":"A list: keep each item short and flat, then land on every student.","ar":"دي لستة: خلي كل عنصر قصير ومستوي، وبعدين انزل على every student."},"start":166.78,"end":175.56},{"id":"s06","slow":"l4s4-s06-slow.wav","who":"Applicant","text":"And finally, I speak four different languages.","ar":"وأخيراً، أنا بتكلم أربع لغات مختلفة.","tip":{"en":"And finally signals the last reason; four is stressed.","ar":"And finally بتعلن آخر سبب، و four عليها النبر."},"start":201.25,"end":204.29}],"src":{"en":"These are the lines from the interview that carry this unit's own language: asking about work, and giving reasons. The slow version is a separate clip; the natural version is that line's own place in the interview.","ar":"دي السطور من المقابلة اللي فيها لغة الوحدة: السؤال عن الشغل، وإعطاء الأسباب. النسخة البطيئة تسجيل لوحده، والطبيعية هي مكان السطر في المقابلة."}};
 
 window.PREP = {
- "next": 5,
+ "next": null,
  "vocab": [
   {
    "en": "health",
@@ -471,39 +471,33 @@ window.PREP = {
  ],
  "pass": 0.66,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 5",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 5"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "dialogue": [
   {
-   "who": "Dina",
-   "text": "Is that all you are eating? That is a very small lunch.",
-   "ar": "ده كل اللي بتاكله؟ ده غدا صغير قوي.",
-   "audio": "l4s5-s01-slow.wav"
+   "who": "Dr Nabil",
+   "text": "How is your health this month?",
+   "ar": "صحتك إيه الشهر ده؟",
+   "audio": "prep-l4s4-s01.wav"
   },
   {
-   "who": "Sherif",
-   "text": "I am trying to lose weight before my sister's wedding, so I am eating salad every day.",
-   "ar": "بحاول أخس قبل فرح أختي، فباكل سلطة كل يوم.",
-   "audio": "l4s5-s02-slow.wav"
+   "who": "Heba",
+   "text": "My energy is low and my weight is up.",
+   "ar": "طاقتي واطية ووزني زاد.",
+   "audio": "prep-l4s4-s02.wav"
   },
   {
-   "who": "Dina",
-   "text": "Good for you. Do you exercise too, or only salad?",
-   "ar": "برافو عليك. بتتمرن كمان ولا سلطة بس؟",
-   "audio": "l4s5-s03-slow.wav"
+   "who": "Dr Nabil",
+   "text": "One habit and one piece of advice: walk every day.",
+   "ar": "عادة ونصيحة: امشي كل يوم.",
+   "audio": "prep-l4s4-s03.wav"
   },
   {
-   "who": "Sherif",
-   "text": "I go to the gym every other day, and I walk to work. What about you?",
-   "ar": "بروح الجيم يوم ويوم، وبمشي للشغل. وإنتي؟",
-   "audio": "l4s5-s04-slow.wav"
-  },
-  {
-   "who": "Dina",
-   "text": "I hardly ever go to the gym. I play basketball once in a while, that is all.",
-   "ar": "أنا تقريباً ما بروحش الجيم. بلعب باسكت من وقت للتاني، وده كل حاجة.",
-   "audio": "l4s5-s05-slow.wav"
+   "who": "Heba",
+   "text": "I will try that.",
+   "ar": "هجرب.",
+   "audio": "prep-l4s4-s04.wav"
   }
  ],
  "readQ": {
@@ -517,8 +511,8 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Dina, Sherif.",
-   "ar": "2 أشخاص بيتكلموا: Dina، Sherif."
+   "en": "2 people speak: Dr Nabil and Heba.",
+   "ar": "2 أشخاص بيتكلموا: Dr Nabil و Heba."
   }
  },
  "marks": [
@@ -532,15 +526,16 @@ window.PREP = {
  ],
  "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 5",
-  "ar": "كلمات تحفظها قبل الجلسة 5"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
  "videoNote": {
-  "en": "The video for Session 5 is not available yet. The words and the conversation above are from that session.",
-  "ar": "فيديو الجلسة 5 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
- }
+  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
+  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
+ },
+ "dialoguePending": true
 };

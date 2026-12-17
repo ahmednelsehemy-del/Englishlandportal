@@ -891,7 +891,7 @@ window.SHADOW = {
 /* Session 7 of Level 4 continues from the Level 4 Session 7 session. The vocabulary and the
  questions here review Session 6's own pages, 26 to 32. */
 window.PREP = {
- "next": 7,
+ "next": null,
  "vocab": [
   {
    "en": "stay up",
@@ -1018,39 +1018,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 7",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 7"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "dialogue": [
   {
-   "who": "Alicia",
-   "text": "It's mom's birthday on the first, remember? She's going to be 50.",
-   "ar": "عيد ميلاد ماما في الأول، فاكرة؟ هتبقى خمسين.",
-   "audio": "l4s7-s01-slow.wav"
+   "who": "Lamia",
+   "text": "How come you stay up so late?",
+   "ar": "إزاي بتسهر لحد متأخر كده؟",
+   "audio": "prep-l4s6-s01.wav"
   },
   {
-   "who": "Dave",
-   "text": "Oh, that's right. What are you going to get her?",
-   "ar": "أوه، صح. هتجيبلها إيه؟",
-   "audio": "l4s7-s02-slow.wav"
+   "who": "Adel",
+   "text": "I take a nap, then I fall asleep late.",
+   "ar": "باخد قيلولة، وبعدين بنام متأخر.",
+   "audio": "prep-l4s6-s02.wav"
   },
   {
-   "who": "Alicia",
-   "text": "I'm going to buy her something special, like a necklace. Then it's mom and dad's anniversary on the tenth.",
-   "ar": "هشتري لها حاجة مميزة، زي قلادة. وبعدها عيد جواز ماما وبابا في العاشر.",
-   "audio": "l4s7-s03-slow.wav"
+   "who": "Lamia",
+   "text": "Junk food makes it worse, you know.",
+   "ar": "الأكل الجاهز بيوحّش الموضوع.",
+   "audio": "prep-l4s6-s03.wav"
   },
   {
-   "who": "Dave",
-   "text": "Right. We usually give them something.",
-   "ar": "صح. إحنا عادةً بنديهم حاجة.",
-   "audio": "l4s7-s04-slow.wav"
-  },
-  {
-   "who": "Alicia",
-   "text": "We? You mean I do. Let's, um, send them some flowers.",
-   "ar": "إحنا؟ يعني أنا اللي بدي. تعالى، أمم، نبعتلهم شوية ورد.",
-   "audio": "l4s7-s05-slow.wav"
+   "who": "Adel",
+   "text": "I know. I can't cope with it some nights.",
+   "ar": "عارف. مش قادر أتعامل معاه بعض الليالي.",
+   "audio": "prep-l4s6-s04.wav"
   }
  ],
  "readQ": {
@@ -1064,8 +1058,8 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Alicia, Dave.",
-   "ar": "2 أشخاص بيتكلموا: Alicia، Dave."
+   "en": "2 people speak: Lamia and Adel.",
+   "ar": "2 أشخاص بيتكلموا: Lamia و Adel."
   }
  },
  "marks": [
@@ -1080,15 +1074,16 @@ window.PREP = {
  ],
  "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 7",
-  "ar": "كلمات تحفظها قبل الجلسة 7"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
  "videoNote": {
-  "en": "The video for Session 7 is not available yet. The words and the conversation above are from that session.",
-  "ar": "فيديو الجلسة 7 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
- }
+  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
+  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
+ },
+ "dialoguePending": true
 };

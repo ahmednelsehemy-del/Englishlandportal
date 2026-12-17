@@ -828,7 +828,7 @@ window.SHADOW = {
 /* Session 6 of Level 3 finishes: a weekly planner in the past, responding to news, and a blog
  about a crazy day. Read from the Level 3 Session 6 session. */
 window.PREP = {
- "next": 6,
+ "next": null,
  "vocab": [
   {
    "en": "Good for you!",
@@ -955,39 +955,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 6",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 6"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "dialogue": [
   {
-   "who": "Amir",
-   "text": "So, how was your first week?",
-   "ar": "إيه أخبار أول أسبوع ليكي؟",
-   "audio": "l3s6-s01-slow.wav"
+   "who": "Fady",
+   "text": "Congratulations! I heard about the job.",
+   "ar": "مبروك! سمعت عن الشغل.",
+   "audio": "prep-l3s5-s01.wav"
   },
   {
-   "who": "Nada",
-   "text": "Hard, honestly. The first day was awful. I was so nervous that I forgot everybody's name.",
-   "ar": "صعب بصراحة. أول يوم كان فظيع. كنت متوترة لدرجة إني نسيت أسماء كل الناس.",
-   "audio": "l3s6-s02-slow.wav"
+   "who": "Rania",
+   "text": "Thank goodness! I have an appointment at four.",
+   "ar": "الحمد لله! عندي ميعاد الساعة أربعة.",
+   "audio": "prep-l3s5-s02.wav"
   },
   {
-   "who": "Amir",
-   "text": "Were the people nice to you?",
-   "ar": "كانوا الناس لطفاء معاكي؟",
-   "audio": "l3s6-s03-slow.wav"
+   "who": "Fady",
+   "text": "Good luck with the dentist.",
+   "ar": "بالتوفيق مع الدكتور.",
+   "audio": "prep-l3s5-s03.wav"
   },
   {
-   "who": "Nada",
-   "text": "Yes, they were. A woman called Salma showed me everything and she was very patient.",
-   "ar": "أيوه كانوا. ست اسمها سلمى وراتني كل حاجة وكانت صبورة جداً.",
-   "audio": "l3s6-s04-slow.wav"
-  },
-  {
-   "who": "Amir",
-   "text": "My first day was bad too. I was sixteen and I worked as a server in a restaurant.",
-   "ar": "أول يوم ليا كان وحش كمان. كان عندي ستاشر سنة واشتغلت ويتر في مطعم.",
-   "audio": "l3s6-s05-slow.wav"
+   "who": "Rania",
+   "text": "I'm sorry to hear that you waited an hour.",
+   "ar": "آسفة إنك استنيت ساعة.",
+   "audio": "prep-l3s5-s04.wav"
   }
  ],
  "readQ": {
@@ -1001,8 +995,8 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Amir, Nada.",
-   "ar": "2 أشخاص بيتكلموا: Amir، Nada."
+   "en": "2 people speak: Fady and Rania.",
+   "ar": "2 أشخاص بيتكلموا: Fady و Rania."
   }
  },
  "marks": [
@@ -1017,15 +1011,16 @@ window.PREP = {
  ],
  "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 6",
-  "ar": "كلمات تحفظها قبل الجلسة 6"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
  "videoNote": {
-  "en": "The video for Session 6 is not available yet. The words and the conversation above are from that session.",
-  "ar": "فيديو الجلسة 6 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
- }
+  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
+  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
+ },
+ "dialoguePending": true
 };

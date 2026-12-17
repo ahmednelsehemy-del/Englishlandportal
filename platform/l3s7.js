@@ -1032,26 +1032,48 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "Looking back: the four sessions of this level",
-  "ar": "ننظر لورا: أربع جلسات من المستوى ده"
+  "en": "A new conversation with the words for the exam",
+  "ar": "محادثة جديدة بكلمات الامتحان"
  },
  "dialogue": [
   {
-   "who": "this session",
-   "text": "This is the last session of Level 3. Sessions 4 to 7 were and: last night with the simple past and the -ed endings, a busy week with had to and the answers to news, my first with was and were, and vacations with the four questions about a trip. Before the next level, read the four Grammar cards again and say these out loud: What did you do last night? I had to work late. She was very strict. Where did you go exactly?"
+   "who": "Youssef",
+   "text": "We went snorkeling, but I didn't like the boat.",
+   "ar": "رُحنا سنوركل، بس معجبنيش المركب.",
+   "audio": "prep-l3s7-s01.wav"
+  },
+  {
+   "who": "Mariam",
+   "text": "I got lost in the old town and had to ask.",
+   "ar": "تهت في البلد القديمة واضطريت أسأل.",
+   "audio": "prep-l3s7-s02.wav"
+  },
+  {
+   "who": "Youssef",
+   "text": "My teacher was strict, but I got the job.",
+   "ar": "مدرسي كان متشدد، بس أخدت الشغل.",
+   "audio": "prep-l3s7-s03.wav"
+  },
+  {
+   "who": "Mariam",
+   "text": "The weather was perfect.",
+   "ar": "الجو كان جميل.",
+   "audio": "prep-l3s7-s04.wav"
   }
  ],
  "readQ": {
-  "q": "Which sentence describes how something was?",
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
   "o": [
-   "It was awful.",
-   "I went to Aswan.",
-   "I got a sunburn."
+   "2",
+   "3",
+   "4",
+   "5"
   ],
   "a": 0,
   "why": {
-   "en": "It was awful describes it; the others say what happened.",
-   "ar": "It was awful بتوصف، والباقي بيقول حصل إيه."
+   "en": "2 people speak: Youssef and Mariam.",
+   "ar": "2 أشخاص بيتكلموا: Youssef و Mariam."
   }
  },
  "marks": [
@@ -1070,7 +1092,8 @@ window.PREP = {
   "ar": "قبل الامتحان"
  },
  "videoNote": {
-  "en": "There is no next session in this level, so this part prepares you for the exam with the words you have just learned.",
-  "ar": "مفيش جلسة جاية في المستوى ده، فالجزء ده بيجهزك للامتحان بكلمات الجلسة اللي خلصتها."
- }
+  "en": "There is no next session in this track, so this part prepares you for the exam with the words you have just learned.",
+  "ar": "مفيش جلسة جاية في المسار ده، فالجزء ده بيجهزك للامتحان بالكلمات اللي خلصتها."
+ },
+ "dialoguePending": true
 };

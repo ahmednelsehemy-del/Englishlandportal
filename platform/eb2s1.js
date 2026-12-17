@@ -748,7 +748,7 @@ window.SHADOW = {
 /* Session 2 of EB2 is pronouns with am, is and are, the days of the week, and the time.
  The words and the grammar here are from the EB2 Session2 session. No video exists for it yet. */
 window.PREP = {
- "next": 2,
+ "next": "exam",
  "vocab": [
   {
    "en": "a cartoon",
@@ -861,39 +861,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 2",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 2"
+  "en": "A new conversation with the words for the exam",
+  "ar": "محادثة جديدة بكلمات الامتحان"
  },
  "dialogue": [
   {
-   "who": "Eric",
-   "text": "This soup is delicious. What is in it? Mandy? Mandy?",
-   "ar": "",
-   "audio": "l2s2-s01-slow.wav"
+   "who": "Hany",
+   "text": "Do you watch the game show at eight?",
+   "ar": "بتتفرج على برنامج المسابقات الساعة تمانية؟",
+   "audio": "prep-eb2s1-s01.wav"
   },
   {
-   "who": "Mandy",
-   "text": "I am sorry. What?",
-   "ar": "",
-   "audio": "l2s2-s02-slow.wav"
+   "who": "Sara",
+   "text": "No. I watch a documentary about Egypt.",
+   "ar": "لأ. أنا بتفرج على فيلم وثائقي عن مصر.",
+   "audio": "prep-eb2s1-s02.wav"
   },
   {
-   "who": "Eric",
-   "text": "You know, sometimes I think you watch too much TV.",
-   "ar": "",
-   "audio": "l2s2-s03-slow.wav"
+   "who": "Hany",
+   "text": "My sister watches a soap opera every night.",
+   "ar": "أختي بتتفرج على مسلسل كل ليلة.",
+   "audio": "prep-eb2s1-s03.wav"
   },
   {
-   "who": "Mandy",
-   "text": "Oh, I hardly ever watch TV.",
-   "ar": "",
-   "audio": "l2s2-s04-slow.wav"
-  },
-  {
-   "who": "Eric",
-   "text": "Are you serious?",
-   "ar": "",
-   "audio": "l2s2-s05-slow.wav"
+   "who": "Sara",
+   "text": "I prefer a cartoon with my son.",
+   "ar": "أنا بفضل كرتون مع ابني.",
+   "audio": "prep-eb2s1-s04.wav"
   }
  ],
  "readQ": {
@@ -907,8 +901,8 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Eric, Mandy.",
-   "ar": "2 أشخاص بيتكلموا: Eric، Mandy."
+   "en": "2 people speak: Hany and Sara.",
+   "ar": "2 أشخاص بيتكلموا: Hany و Sara."
   }
  },
  "marks": [
@@ -919,81 +913,18 @@ window.PREP = {
   "a documentary",
   "a reality show"
  ],
- "videoQs": [
-  {
-   "id": "v1",
-   "q": "Where does the frequency word go in the sentence?",
-   "o": [
-    "Before the main verb, after the subject",
-    "At the end of the sentence",
-    "Before the subject",
-    "Nowhere, it is optional"
-   ],
-   "a": 0,
-   "why": {
-    "en": "I always watch the news. The word sits before the verb, after the subject.",
-    "ar": "I always watch the news. الكلمة تأتي قبل الفعل وبعد الفاعل."
-   }
-  },
-  {
-   "id": "v2",
-   "q": "Which word is more often: usually or sometimes?",
-   "o": [
-    "usually",
-    "sometimes",
-    "They are the same",
-    "It depends on the verb"
-   ],
-   "a": 0,
-   "why": {
-    "en": "usually is about 80 percent, sometimes about 30.",
-    "ar": "usually نحو 80 بالمئة، وsometimes نحو 30."
-   }
-  },
-  {
-   "id": "v3",
-   "q": "Which question asks about frequency?",
-   "o": [
-    "Do you watch TV?",
-    "How often do you watch TV?",
-    "Where do you watch TV?",
-    "Who watches TV?"
-   ],
-   "a": 1,
-   "why": {
-    "en": "How often asks about frequency. \"Do you watch TV?\" only asks yes or no.",
-    "ar": "How often تسأل عن التكرار، أما Do you watch TV? فإجابتها نعم أو لا."
-   }
-  }
- ],
+ "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 2",
-  "ar": "كلمات تحفظها قبل الجلسة 2"
+  "en": "Before the exam",
+  "ar": "قبل الامتحان"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
- "video": {
-  "title": {
-   "en": "Watch again: frequency adverbs",
-   "ar": "شاهد مرة أخرى: ظروف التكرار"
-  },
-  "file": "final-prep-s2.mp4",
-  "minutes": 2.7,
-  "covers": [
-   {
-    "en": "The five words from always to never on one scale",
-    "ar": "الكلمات الخمس من always إلى never على مقياس واحد"
-   },
-   {
-    "en": "Where the word goes in the sentence, and how to ask with How often",
-    "ar": "مكان الكلمة في الجملة، وكيف تسأل بـ How often"
-   },
-   {
-    "en": "Four things to do before the next lecture",
-    "ar": "أربع أشياء تعملها قبل المحاضرة القادمة"
-   }
-  ]
+ "dialoguePending": true,
+ "videoNote": {
+  "en": "There is no next session in this track, so this part prepares you for the exam with the words you have just learned.",
+  "ar": "مفيش جلسة جاية في المسار ده، فالجزء ده بيجهزك للامتحان بالكلمات اللي خلصتها."
  }
 };

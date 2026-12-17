@@ -715,7 +715,7 @@ window.SHADOW = {
 /* Session 2 of Level 4 stays in: the contractions of be, do and does questions, and the responses
  with too and either, then the listening about Eve and Chris. Read from the Level 4 Session 2 session. */
 window.PREP = {
- "next": 2,
+ "next": null,
  "vocab": [
   {
    "en": "major",
@@ -842,39 +842,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 2",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 2"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "dialogue": [
   {
-   "who": "Nour",
-   "text": "It's cold tonight, isn't it? Are you waiting for this session signing too?",
-   "ar": "الليلة برد، صح؟ إنت مستني حفل توقيع النص كمان؟",
-   "audio": "l4s2-s01-slow.wav"
+   "who": "Rami",
+   "text": "What do you do for a living?",
+   "ar": "بتشتغل إيه؟",
+   "audio": "prep-l4s1-s01.wav"
   },
   {
-   "who": "Karim",
-   "text": "Yeah, I am. I've been here for an hour. My name's Karim.",
-   "ar": "أيوه. أنا هنا من ساعة. اسمي كريم.",
-   "audio": "l4s2-s02-slow.wav"
+   "who": "Yasmin",
+   "text": "I have a full-time job nearby. I live alone.",
+   "ar": "عندي شغل فُل تايم قريب. ساكنة لوحدي.",
+   "audio": "prep-l4s1-s02.wav"
   },
   {
-   "who": "Nour",
-   "text": "I'm Nour. Do you read a lot, or is this your first one?",
-   "ar": "أنا نور. بتقرأ كتير ولا ده أول واحد؟",
-   "audio": "l4s2-s03-slow.wav"
+   "who": "Rami",
+   "text": "I am an only child. On weekends I rest.",
+   "ar": "أنا وحيد. في الويكند برتاح.",
+   "audio": "prep-l4s1-s03.wav"
   },
   {
-   "who": "Karim",
-   "text": "I do actually. I read on the metro every morning. What about you?",
-   "ar": "بقرأ في الحقيقة. بقرأ في المترو كل صباح. وإنتي؟",
-   "audio": "l4s2-s04-slow.wav"
-  },
-  {
-   "who": "Nour",
-   "text": "Me too. But I don't read on the metro. It gets really crowded.",
-   "ar": "وأنا كمان. بس ما بقراش في المترو. بيتزحم قوي.",
-   "audio": "l4s2-s05-slow.wav"
+   "who": "Yasmin",
+   "text": "We have that in common.",
+   "ar": "إحنا مشتركين في ده.",
+   "audio": "prep-l4s1-s04.wav"
   }
  ],
  "readQ": {
@@ -888,8 +882,8 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Nour, Karim.",
-   "ar": "2 أشخاص بيتكلموا: Nour، Karim."
+   "en": "2 people speak: Rami and Yasmin.",
+   "ar": "2 أشخاص بيتكلموا: Rami و Yasmin."
   }
  },
  "marks": [
@@ -904,15 +898,16 @@ window.PREP = {
  ],
  "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 2",
-  "ar": "كلمات تحفظها قبل الجلسة 2"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
  "videoNote": {
-  "en": "The video for Session 2 is not available yet. The words and the conversation above are from that session.",
-  "ar": "فيديو الجلسة 2 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
- }
+  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
+  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
+ },
+ "dialoguePending": true
 };

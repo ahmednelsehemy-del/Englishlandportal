@@ -723,10 +723,10 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 4 ---------- */
 window.PREP = {
- "next": 4,
+ "next": null,
  "title": {
-  "en": "Words to memorise before Session 4",
-  "ar": "كلمات تحفظها قبل الجلسة 4"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "lead": {
   "en": "Six words from the pre-session page, and the seven sentences that use them. Say each one out loud three times.",
@@ -928,8 +928,8 @@ window.PREP = {
   }
  ],
  "readingTitle": {
-  "en": "The conversation you will hear in Session 4",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 4"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "marks": [
   "What's your name?",
@@ -941,34 +941,28 @@ window.PREP = {
  ],
  "dialogue": [
   {
-   "who": "Salma",
-   "text": "Good afternoon. Can I have your name, please?",
-   "ar": "مساء الخير. اسمك إيه من فضلك؟",
-   "audio": "eb1s4-talk.mp3"
+   "who": "Dina",
+   "text": "What's your last name?",
+   "ar": "اسمك الأخير إيه؟",
+   "audio": "prep-eb1s3-s01.wav"
   },
   {
-   "who": "Tarek",
-   "text": "Yes. My name is Tarek Fouad.",
-   "ar": "أيوه. اسمي طارق فؤاد.",
-   "audio": "eb1s4-talk.mp3"
+   "who": "Rami",
+   "text": "It's Fahmy. My phone number is 0100 555 7788.",
+   "ar": "فحمي. رقم تليفوني 0100 555 7788.",
+   "audio": "prep-eb1s3-s02.wav"
   },
   {
-   "who": "Salma",
-   "text": "Thank you, Mr. Fouad. What's your phone number?",
-   "ar": "شكراً يا مستر فؤاد. رقم تليفونك إيه؟",
-   "audio": "eb1s4-talk.mp3"
-  },
-  {
-   "who": "Tarek",
-   "text": "It's 0100-555-2231.",
-   "ar": "هو 0100-555-2231.",
-   "audio": "eb1s4-talk.mp3"
-  },
-  {
-   "who": "Salma",
+   "who": "Dina",
    "text": "And your email address?",
-   "ar": "وإيميلك؟",
-   "audio": "eb1s4-talk.mp3"
+   "ar": "وعنوان إيميلك؟",
+   "audio": "prep-eb1s3-s03.wav"
+  },
+  {
+   "who": "Rami",
+   "text": "It's rami.fahmy@mail.com.",
+   "ar": "rami.fahmy@mail.com.",
+   "audio": "prep-eb1s3-s04.wav"
   }
  ],
  "readQ": {
@@ -982,14 +976,15 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Salma, Tarek.",
-   "ar": "2 أشخاص بيتكلموا: Salma، Tarek."
+   "en": "2 people speak: Dina and Rami.",
+   "ar": "2 أشخاص بيتكلموا: Dina و Rami."
   }
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
- }
+ },
+ "dialoguePending": true
 };
 
 

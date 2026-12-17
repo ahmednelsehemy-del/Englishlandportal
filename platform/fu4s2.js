@@ -784,7 +784,7 @@ window.SHADOW = {
 
 /* ---------- 6. PREPARATION FOR SESSION 3 ---------- */
 window.PREP = {
- "next": 3,
+ "next": null,
  "vocab": [
   {
    "id": "l1",
@@ -919,8 +919,8 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 3",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 3"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "marks": [
   "ball",
@@ -942,45 +942,39 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Tarek, Hana.",
-   "ar": "2 أشخاص بيتكلموا: Tarek، Hana."
+   "en": "2 people speak: Sara and Ali.",
+   "ar": "2 أشخاص بيتكلموا: Sara و Ali."
   }
  },
  "dialogue": [
   {
-   "who": "Tarek",
-   "text": "Morning. Are you into running, or is the treadmill just a good place to think?",
-   "ar": "صباح الخير. إنت بتحبي الجري ولا المشاية مجرد مكان حلو للتفكير؟",
-   "audio": "l4s3-s01-slow.wav"
+   "who": "Sara",
+   "text": "My favourite colour is purple.",
+   "ar": "لوني المفضل بنفسجي.",
+   "audio": "prep-fu4s2-s01.wav"
   },
   {
-   "who": "Hana",
-   "text": "Both, actually. I run three times a week, but I am not really into races.",
-   "ar": "الاتنين في الحقيقة. بجري تلات مرات في الأسبوع، بس مش بحب السباقات أوي.",
-   "audio": "l4s3-s02-slow.wav"
+   "who": "Ali",
+   "text": "I have a red car and a blue bike.",
+   "ar": "عندي عربية حمرا وعجلة زرقا.",
+   "audio": "prep-fu4s2-s02.wav"
   },
   {
-   "who": "Tarek",
-   "text": "Me neither. I am more of a bike person. Do you live in this building?",
-   "ar": "وأنا كمان لأ. أنا بحب العجلة أكتر. إنتي ساكنة في العمارة دي؟",
-   "audio": "l4s3-s03-slow.wav"
+   "who": "Sara",
+   "text": "On Monday I play with my teddy.",
+   "ar": "يوم الاتنين بلعب بالدبدوب.",
+   "audio": "prep-fu4s2-s03.wav"
   },
   {
-   "who": "Hana",
-   "text": "I do. Third floor. Are you good at anything else, or only bikes?",
-   "ar": "أيوه. الدور التالت. إنت شاطر في حاجة تانية ولا العجل بس؟",
-   "audio": "l4s3-s04-slow.wav"
-  },
-  {
-   "who": "Tarek",
-   "text": "I am good at fixing things, actually. Bikes, doors, phones. Anything with screws.",
-   "ar": "أنا شاطر في التصليح في الحقيقة. عجل، أبواب، موبايلات. أي حاجة فيها مسامير.",
-   "audio": "l4s3-s05-slow.wav"
+   "who": "Ali",
+   "text": "On Friday I ride my bike.",
+   "ar": "يوم الجمعة بركب عجلتي.",
+   "audio": "prep-fu4s2-s04.wav"
   }
  ],
  "title": {
-  "en": "Words to memorise before Session 3",
-  "ar": "كلمات تحفظها قبل الجلسة 3"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
@@ -988,7 +982,8 @@ window.PREP = {
  },
  "videoQs": [],
  "videoNote": {
-  "en": "The video for Session 3 is not available yet. The words and the conversation above are from that session.",
-  "ar": "فيديو الجلسة 3 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
- }
+  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
+  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
+ },
+ "dialoguePending": true
 };

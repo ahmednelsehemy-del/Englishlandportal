@@ -911,7 +911,7 @@ window.SHADOW = {
 /* Session 5 of Level 3 stays in and goes further: the -ed endings again, with the three sounds,
  and then the news conversations, good news and bad news. Read from the Level 3 Session 5 session. */
 window.PREP = {
- "next": 5,
+ "next": null,
  "vocab": [
   {
    "en": "fixed",
@@ -1038,39 +1038,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 5",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 5"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "dialogue": [
   {
-   "who": "Hala",
-   "text": "Sherif! I didn't see you last week. How did it go?",
-   "ar": "شريف! ما شفتكش الأسبوع اللي فات. الدنيا مشيت إزاي؟",
-   "audio": "l3s5-s01-slow.wav"
+   "who": "Nabil",
+   "text": "I fixed the printer and phoned the company.",
+   "ar": "صلّحت الطابعة واتصلت بالشركة.",
+   "audio": "prep-l3s4-s01.wav"
   },
   {
-   "who": "Sherif",
-   "text": "Not great, actually. I had to work all weekend, so I missed my sister's wedding.",
-   "ar": "مش حلو بصراحة. كان لازم أشتغل الويك إند كله، ففاتتني فرح أختي.",
-   "audio": "l3s5-s02-slow.wav"
+   "who": "Soha",
+   "text": "I prepared the report and uploaded it.",
+   "ar": "حضّرت التقرير ورفعته.",
+   "audio": "prep-l3s4-s02.wav"
   },
   {
-   "who": "Hala",
-   "text": "You did? I'm sorry to hear that.",
-   "ar": "بجد؟ أنا آسفة أسمع كده.",
-   "audio": "l3s5-s03-slow.wav"
+   "who": "Nabil",
+   "text": "We laughed at the old photos.",
+   "ar": "ضحكنا على الصور القديمة.",
+   "audio": "prep-l3s4-s03.wav"
   },
   {
-   "who": "Sherif",
-   "text": "Yeah. My boss had to finish a project, and I had to stay with him.",
-   "ar": "أيوه. مديري كان لازم يخلص مشروع، وأنا كان لازم أستنى معاه.",
-   "audio": "l3s5-s04-slow.wav"
-  },
-  {
-   "who": "Hala",
-   "text": "That's too bad. But listen, I have news too. I passed my driving test.",
-   "ar": "ده وحش. بس اسمع، أنا عندي خبر كمان. نجحت في اختبار السواقة.",
-   "audio": "l3s5-s05-slow.wav"
+   "who": "Soha",
+   "text": "I washed the cups and wanted to go home.",
+   "ar": "غسلت المجات وعايزة أروح البيت.",
+   "audio": "prep-l3s4-s04.wav"
   }
  ],
  "readQ": {
@@ -1084,8 +1078,8 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Hala, Sherif.",
-   "ar": "2 أشخاص بيتكلموا: Hala، Sherif."
+   "en": "2 people speak: Nabil and Soha.",
+   "ar": "2 أشخاص بيتكلموا: Nabil و Soha."
   }
  },
  "marks": [
@@ -1100,15 +1094,16 @@ window.PREP = {
  ],
  "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 5",
-  "ar": "كلمات تحفظها قبل الجلسة 5"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
  "videoNote": {
-  "en": "The video for Session 5 is not available yet. The words and the conversation above are from that session.",
-  "ar": "فيديو الجلسة 5 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
- }
+  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
+  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
+ },
+ "dialoguePending": true
 };

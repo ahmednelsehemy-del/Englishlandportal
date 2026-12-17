@@ -934,7 +934,7 @@ window.SHADOW = {
 /* Session 2 of Level 3 is the same unit carried further: can and can't, the pronunciation of can and
  can't, and the countries and the languages they speak. Read from the Level 3 Session 2 session. */
 window.PREP = {
- "next": 2,
+ "next": null,
  "vocab": [
   {
    "en": "You can sit at outdoor cafes at night.",
@@ -1047,39 +1047,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 2",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 2"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "dialogue": [
   {
-   "who": "Nour",
-   "text": "Look at all these countries in one place. What can we try first?",
-   "ar": "بص، كل البلاد دي في مكان واحد. نجرب إيه الأول؟",
-   "audio": "l3s2-s01-slow.wav"
+   "who": "Emma",
+   "text": "Can we take a ferry to the island?",
+   "ar": "نقدر ناخد معدية للجزيرة؟",
+   "audio": "prep-l3s1-s01.wav"
   },
   {
-   "who": "Karim",
-   "text": "I can eat almost anything, but I can't eat spicy food.",
-   "ar": "أنا أقدر آكل أي حاجة تقريباً، بس ما أقدرش آكل حار.",
-   "audio": "l3s2-s02-slow.wav"
+   "who": "Khaled",
+   "text": "You can, but you can't go up the tower today.",
+   "ar": "تقدروا، بس مش تقدروا تطلعوا البرج النهاردة.",
+   "audio": "prep-l3s1-s02.wav"
   },
   {
-   "who": "Nour",
-   "text": "Then no Indian food for you. What about Mexican?",
-   "ar": "يبقى مفيش هندي ليك. والمكسيكي؟",
-   "audio": "l3s2-s03-slow.wav"
+   "who": "Emma",
+   "text": "Can we spend a day at the beach?",
+   "ar": "نقدر نقضي يوم على الشط؟",
+   "audio": "prep-l3s1-s03.wav"
   },
   {
-   "who": "Karim",
-   "text": "Mexican is fine. I love it. Can you eat it?",
-   "ar": "المكسيكي تمام، بحبه. وتقدر تاكله؟",
-   "audio": "l3s2-s04-slow.wav"
-  },
-  {
-   "who": "Nour",
-   "text": "Yes, I can. I can eat anything from Italy or Japan too.",
-   "ar": "أيوه أقدر. وأقدر آكل أي حاجة من إيطاليا أو اليابان كمان.",
-   "audio": "l3s2-s05-slow.wav"
+   "who": "Khaled",
+   "text": "You can sit at outdoor cafes at night.",
+   "ar": "تقدروا تقعدوا في كافيهات برة بالليل.",
+   "audio": "prep-l3s1-s04.wav"
   }
  ],
  "readQ": {
@@ -1093,8 +1087,8 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Nour, Karim.",
-   "ar": "2 أشخاص بيتكلموا: Nour، Karim."
+   "en": "2 people speak: Emma and Khaled.",
+   "ar": "2 أشخاص بيتكلموا: Emma و Khaled."
   }
  },
  "marks": [
@@ -1107,15 +1101,16 @@ window.PREP = {
  ],
  "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 2",
-  "ar": "كلمات تحفظها قبل الجلسة 2"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
  "videoNote": {
-  "en": "The video for Session 2 is not available yet. The words and the conversation above are from that session.",
-  "ar": "فيديو الجلسة 2 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
- }
+  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
+  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
+ },
+ "dialoguePending": true
 };

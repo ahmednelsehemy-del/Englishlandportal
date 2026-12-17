@@ -910,7 +910,7 @@ window.SHADOW = {
 /* Session 3 is already live: what language is it from, with a kind of and kind of like. This preparation
  is written from that session's own material, so the two fit together. */
 window.PREP = {
- "next": 3,
+ "next": null,
  "vocab": [
   {
    "en": "a snack",
@@ -1023,39 +1023,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 3",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 3"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "dialogue": [
   {
-   "who": "Youssef",
-   "text": "What is that? It looks like a kind of bread.",
-   "ar": "ده إيه؟ شكله نوع من العيش.",
-   "audio": "l3s3-s01-slow.wav"
+   "who": "Rana",
+   "text": "Is there a soup today?",
+   "ar": "في شوربة النهاردة؟",
+   "audio": "prep-l3s2-s01.wav"
   },
   {
-   "who": "Hana",
-   "text": "That is a baladi loaf. It is a kind of bread, and it is kind of like a big pancake.",
-   "ar": "ده رغيف بلدي. هو نوع من العيش، وشبه البان كيك الكبير.",
-   "audio": "l3s3-s02-slow.wav"
+   "who": "Omar",
+   "text": "Yes, and bread with a sandwich.",
+   "ar": "أيوه، وعيش مع ساندويتش.",
+   "audio": "prep-l3s2-s02.wav"
   },
   {
-   "who": "Youssef",
-   "text": "And this yellow one?",
-   "ar": "والصفرا دي؟",
-   "audio": "l3s3-s03-slow.wav"
+   "who": "Rana",
+   "text": "I want a snack, not a dessert.",
+   "ar": "عايزة سناك مش حلو.",
+   "audio": "prep-l3s2-s03.wav"
   },
   {
-   "who": "Hana",
-   "text": "That is karkadeh. It is a kind of drink. It is kind of like tea, but it is cold and it is red.",
-   "ar": "ده كركديه. هو نوع من المشروبات، وشبه الشاي، بس بارد وأحمر.",
-   "audio": "l3s3-s04-slow.wav"
-  },
-  {
-   "who": "Youssef",
-   "text": "I know tea. So you can drink it hot too?",
-   "ar": "أنا أعرف الشاي. يعني ممكن تشربها سخنة كمان؟",
-   "audio": "l3s3-s05-slow.wav"
+   "who": "Omar",
+   "text": "Take a drink too.",
+   "ar": "خد مشروب كمان.",
+   "audio": "prep-l3s2-s04.wav"
   }
  ],
  "readQ": {
@@ -1069,8 +1063,8 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Youssef, Hana.",
-   "ar": "2 أشخاص بيتكلموا: Youssef، Hana."
+   "en": "2 people speak: Rana and Omar.",
+   "ar": "2 أشخاص بيتكلموا: Rana و Omar."
   }
  },
  "marks": [
@@ -1083,15 +1077,16 @@ window.PREP = {
  ],
  "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 3",
-  "ar": "كلمات تحفظها قبل الجلسة 3"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
  "videoNote": {
-  "en": "The video for Session 3 is not available yet. The words and the conversation above are from that session.",
-  "ar": "فيديو الجلسة 3 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
- }
+  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
+  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
+ },
+ "dialoguePending": true
 };

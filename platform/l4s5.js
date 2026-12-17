@@ -656,7 +656,7 @@ window.SHADOW = {
 /* Session 6 continues: the health problems with if and when, and the comment questions with
  Really? and Oh!. The words here are the ones this unit has used so far; the check is its grammar. */
 window.PREP = {
- "next": 6,
+ "next": null,
  "vocab": [
   {
    "en": "Oh!",
@@ -769,39 +769,33 @@ window.PREP = {
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "The conversation you will hear in Session 6",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 6"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "dialogue": [
   {
-   "who": "Nour",
-   "text": "You look exhausted. Are you sleeping at all?",
-   "ar": "شكلك تعبان قوي. إنت بتنام أصلاً؟",
-   "audio": "l4s6-s01-slow.wav"
+   "who": "Ghada",
+   "text": "Oh! You look tired.",
+   "ar": "أوه! شكلك تعبان.",
+   "audio": "prep-l4s5-s01.wav"
   },
   {
-   "who": "Hany",
-   "text": "Not much. I am working two jobs this month, so I am getting up at five.",
-   "ar": "مش كتير. شغال شغلانتين الشهر ده، فبصحى الساعة خمسة.",
-   "audio": "l4s6-s02-slow.wav"
+   "who": "Maged",
+   "text": "Gosh! I slept four hours.",
+   "ar": "يا خبر! نمت أربع ساعات.",
+   "audio": "prep-l4s5-s02.wav"
   },
   {
-   "who": "Nour",
-   "text": "Really? How come two jobs?",
-   "ar": "بجد؟ إزاي شغلانتين؟",
-   "audio": "l4s6-s03-slow.wav"
+   "who": "Ghada",
+   "text": "Really? You're kidding!",
+   "ar": "بجد؟ بتهزر!",
+   "audio": "prep-l4s5-s03.wav"
   },
   {
-   "who": "Hany",
-   "text": "My brother is getting married in June, and I am paying for half of it.",
-   "ar": "أخويا بيتجوز في يونيو، وأنا بدفع نص التكاليف.",
-   "audio": "l4s6-s04-slow.wav"
-  },
-  {
-   "who": "Nour",
-   "text": "You are kidding! That is a lot of money.",
-   "ar": "بتهزر! ده مبلغ كبير.",
-   "audio": "l4s6-s05-slow.wav"
+   "who": "Maged",
+   "text": "Wow! I need a holiday.",
+   "ar": "واو! محتاج أجازة.",
+   "audio": "prep-l4s5-s04.wav"
   }
  ],
  "readQ": {
@@ -815,8 +809,8 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Nour, Hany.",
-   "ar": "2 أشخاص بيتكلموا: Nour، Hany."
+   "en": "2 people speak: Ghada and Maged.",
+   "ar": "2 أشخاص بيتكلموا: Ghada و Maged."
   }
  },
  "marks": [
@@ -829,15 +823,16 @@ window.PREP = {
  ],
  "videoQs": [],
  "title": {
-  "en": "Words to memorise before Session 6",
-  "ar": "كلمات تحفظها قبل الجلسة 6"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
  "videoNote": {
-  "en": "The video for Session 6 is not available yet. The words and the conversation above are from that session.",
-  "ar": "فيديو الجلسة 6 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
- }
+  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
+  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
+ },
+ "dialoguePending": true
 };

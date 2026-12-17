@@ -543,6 +543,7 @@
       <ul class="flips">${P.vocab.map((v, i) => { const on = st.flipped.includes(i);
         return `<li><button type="button" class="flip-c ${on ? 'open' : ''}" data-flip="${i}" aria-expanded="${on}"><span class="fw">${en(esc(v.en))}<span class="scale"><i style="width:${v.pct}%"></i></span></span>${on ? `<span class="fb"><span class="ar-gloss" lang="ar" dir="rtl">${esc(v.ar)}</span>${en('<small>' + esc(v.ex) + '</small>', 'ex')}</span>` : `<span class="muted sm">${t('tapEnlarge')}</span>`}</button></li>`; }).join('')}</ul>
       <p class="callout"><b>${t('prError')}.</b> ${esc(EL.S.lang === 'ar' && P.errorNote.ar ? P.errorNote.ar : P.errorNote.en)}</p>
+      ${P.dialoguePending ? `<p class="callout">${esc(LP({ en: 'Read the conversation aloud with a partner. The two recordings of this conversation are not in yet.', ar: 'اقرا المحادثة بصوت عالي مع حد. التسجيلين بتوع المحادثة دي لسه مش موجودين.' }))}</p>` : ''}
       ${P.videoNote ? `<p class="callout">${esc(LP(P.videoNote))}</p>` : ''}`;
     if (s === 'quiz') {
       const q = st.quizAns || {};
@@ -556,7 +557,7 @@
       const q = P.readQ;
       inner = `<p class="eyebrow">${stageOf('prep')} · ${k + 1}/${steps.length}</p><h1>${esc(LP(P.readingTitle))}</h1>
         <p class="muted sm">${t('prTapLine')}</p>
-        ${extra}<div class="dlg" dir="ltr" lang="en">${P.dialogue.map((l, i) => `<div class="dl-line"><b>${esc(l.who)}</b><span>${mark(l.text)}</span><span class="l-aud">${EL.player(l.audio, { compact: true, label: l.who + ' line ' + (i + 1) })}</span></div>`).join('')}</div>
+        ${extra}<div class="dlg" dir="ltr" lang="en">${P.dialogue.map((l, i) => `<div class="dl-line"><b>${esc(l.who)}</b><span>${mark(l.text)}</span>${P.dialoguePending ? '' : `<span class="l-aud">${EL.player(l.audio, { compact: true, label: l.who + ' line ' + (i + 1) })}</span>`}</div>`).join('')}</div>
         <div class="lq"><p class="qn">${en(esc(q.q))}</p><div class="opts">${EL.order('pr-' + (q.id || 'read'), q.o.length).map((i) => { const o = q.o[i]; const sel = st.readAns; const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-pr="1" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`; }).join('')}</div>${st.readAns != null ? `<p class="why ${st.readAns === q.a ? 'ok' : 'no'}"><b>${st.readAns === q.a ? t('correct') : t('wrong')}.</b> ${esc(LP(q.why))}</p>` : ''}</div>`;
     }
     if (s === 'video') {

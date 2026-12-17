@@ -798,29 +798,49 @@ window.PREP = {
   }
  ],
  "readingTitle": {
-  "en": "Listen, then answer: at the family party",
-  "ar": "استمع ثم أجب: في الحفلة العائلية"
+  "en": "A new conversation with the words for the exam",
+  "ar": "محادثة جديدة بكلمات الامتحان"
  },
  "marks": [],
  "dialogue": [
   {
-   "who": "Yasmin and Omar",
-   "text": "Who is that woman near the door? That is my aunt Layla. She is a singer. Is her voice good? Yes, it is. Her voice is awesome. And who is the tall man with the children? He is my cousin Hany. He is a football player, and his matches are exciting. Their children are very quiet. Yes, they are shy. But they are happy today.",
-   "audio": "eb1s6-talk.mp3"
+   "who": "Adel",
+   "text": "Who is your favourite celebrity?",
+   "ar": "مين المشهور المفضل عندك؟",
+   "audio": "prep-eb1s6-s01.wav"
+  },
+  {
+   "who": "Rami",
+   "text": "A football player. His matches are exciting.",
+   "ar": "لاعب كورة. ماتشاته مشوقة.",
+   "audio": "prep-eb1s6-s02.wav"
+  },
+  {
+   "who": "Adel",
+   "text": "My favourite is a singer with a strong voice.",
+   "ar": "المفضل عندي مغنية صوتها قوي.",
+   "audio": "prep-eb1s6-s03.wav"
+  },
+  {
+   "who": "Rami",
+   "text": "Good choice.",
+   "ar": "اختيار حلو.",
+   "audio": "prep-eb1s6-s04.wav"
   }
  ],
  "readQ": {
-  "q": "What is Layla's job?",
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
   "o": [
-   "A singer",
-   "A teacher",
-   "A football player",
-   "A nurse"
+   "2",
+   "3",
+   "4",
+   "5"
   ],
   "a": 0,
   "why": {
-   "en": "Omar says \"She is a singer.\"",
-   "ar": "عمر يقول \"She is a singer.\""
+   "en": "2 people speak: Adel and Rami.",
+   "ar": "2 أشخاص بيتكلموا: Adel و Rami."
   }
  },
  "task": {
@@ -828,9 +848,10 @@ window.PREP = {
   "ar": "اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة."
  },
  "videoNote": {
-  "en": "There is no next session in this level, so this part prepares you for the exam with the words you have just learned.",
-  "ar": "مفيش جلسة جاية في المستوى ده، فالجزء ده بيجهزك للامتحان بكلمات الجلسة اللي خلصتها."
- }
+  "en": "There is no next session in this track, so this part prepares you for the exam with the words you have just learned.",
+  "ar": "مفيش جلسة جاية في المسار ده، فالجزء ده بيجهزك للامتحان بالكلمات اللي خلصتها."
+ },
+ "dialoguePending": true
 };
 
 /* ---------- 9. THE STORY, PART SIX ---------- */

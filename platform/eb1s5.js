@@ -834,10 +834,10 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 6 ---------- */
 window.PREP = {
- "next": 6,
+ "next": null,
  "title": {
-  "en": "Words to memorise before Session 6",
-  "ar": "كلمات تحفظها قبل الجلسة 6"
+  "en": "Words to memorise before the next session",
+  "ar": "كلمات تحفظها قبل الجلسة الجاية"
  },
  "lead": {
   "en": "Six words from the pre-session page, and the seven sentences that use them. Say each one out loud three times.",
@@ -1039,8 +1039,8 @@ window.PREP = {
   }
  ],
  "readingTitle": {
-  "en": "The conversation you will hear in Session 6",
-  "ar": "المحادثة اللي هتسمعها في الجلسة 6"
+  "en": "A new conversation with the words for the next session",
+  "ar": "محادثة جديدة بكلمات الجلسة الجاية"
  },
  "marks": [
   "He is Johnny Depp.",
@@ -1052,34 +1052,28 @@ window.PREP = {
  ],
  "dialogue": [
   {
-   "who": "Yasmin",
-   "text": "Who is that woman near the door?",
-   "ar": "مين الست اللي عند الباب؟",
-   "audio": "eb1s6-talk.mp3"
+   "who": "Mona",
+   "text": "Who is your favourite actor?",
+   "ar": "مين ممثلك المفضل؟",
+   "audio": "prep-eb1s5-s01.wav"
   },
   {
-   "who": "Omar",
-   "text": "That is my aunt Layla. She is a singer.",
-   "ar": "دي خالتي ليلى. هي مغنية.",
-   "audio": "eb1s6-talk.mp3"
+   "who": "Tarek",
+   "text": "He is Idris Elba. He is an actor from London.",
+   "ar": "هو إدريس إلبا. ممثل من لندن.",
+   "audio": "prep-eb1s5-s02.wav"
   },
   {
-   "who": "Yasmin",
-   "text": "Is her voice good?",
-   "ar": "صوتها حلو؟",
-   "audio": "eb1s6-talk.mp3"
+   "who": "Mona",
+   "text": "Her name is Adele. She is a popular singer.",
+   "ar": "اسمها أديل. مغنية مشهورة.",
+   "audio": "prep-eb1s5-s03.wav"
   },
   {
-   "who": "Omar",
-   "text": "Yes, it is. Her voice is awesome.",
-   "ar": "أيوه. صوتها تحفة.",
-   "audio": "eb1s6-talk.mp3"
-  },
-  {
-   "who": "Yasmin",
-   "text": "And who is the tall man with the children?",
-   "ar": "ومين الراجل الطويل اللي مع الأطفال؟",
-   "audio": "eb1s6-talk.mp3"
+   "who": "Tarek",
+   "text": "Her songs are great.",
+   "ar": "أغانيها حلوة.",
+   "audio": "prep-eb1s5-s04.wav"
   }
  ],
  "readQ": {
@@ -1093,14 +1087,15 @@ window.PREP = {
   ],
   "a": 0,
   "why": {
-   "en": "2 people speak: Yasmin, Omar.",
-   "ar": "2 أشخاص بيتكلموا: Yasmin، Omar."
+   "en": "2 people speak: Mona and Tarek.",
+   "ar": "2 أشخاص بيتكلموا: Mona و Tarek."
   }
  },
  "task": {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
- }
+ },
+ "dialoguePending": true
 };
 
 /* ---------- 9. THE STORY, PART FIVE ---------- */
