@@ -421,6 +421,19 @@
     </div>`;
   };
   const audios = new Set();
+  /* one ticker for every player on the page: the bar and the time follow the audio even when a
+     timeupdate is late or a re-render has just swapped the controls, and a seek moves them at once */
+  EL.syncPlayers = () => {
+    audios.forEach((a) => {
+      const u = a._ui;
+      if (!u || !u.p || !u.p.isConnected) return;
+      const d = isFinite(a.duration) && a.duration > 0 ? a.duration : 0;
+      if (d) { u.rg.value = Math.round((a.currentTime / d) * 1000); u.dur.textContent = fmt(d); }
+      u.cur.textContent = fmt(a.currentTime || 0);
+      if (!a.paused) { u.btn.innerHTML = icon('pause'); u.p.classList.add('on'); }
+    });
+  };
+  if (!EL._syncTimer) EL._syncTimer = setInterval(() => { try { EL.syncPlayers(); } catch (e) {} }, 250);
   EL.stopAudio = () => { audios.forEach((a) => { try { a.pause(); } catch (e) {} }); };
   /* one Audio object per source, held outside the view: a re-render re-points the controls at it
      and never remounts the recording, so answering a question does not stop the audio */
@@ -446,8 +459,9 @@
       const btn = p.querySelector('.pl-btn'), rg = p.querySelector('.pl-range'), cur = p.querySelector('.pl-cur'), dur = p.querySelector('.pl-dur'), sp = p.querySelector('.pl-speed');
       a._ui = { btn: btn, rg: rg, cur: cur, dur: dur, sp: sp, p: p };
       const known = (x) => (isFinite(x.duration) && x.duration > 0 ? x.duration : 0);
-      btn.onclick = () => { if (a.paused) a.play().catch(() => {}); else a.pause(); };
-      rg.oninput = () => { const d = known(a); if (d) a.currentTime = (rg.value / 1000) * d; };
+      btn.onclick = () => { if (a.paused) { a._stopAt = null; a._armEnd = null; a.play().catch(() => {}); } else a.pause(); };
+      const seek = () => { const d = known(a); if (!d) return; a._stopAt = null; a._armEnd = null; a.currentTime = (rg.value / 1000) * d; cur.textContent = fmt(a.currentTime); };
+      rg.oninput = seek; rg.onchange = seek;
       if (sp) sp.onclick = () => { const r = a.playbackRate === 1 ? 0.75 : 1; a.playbackRate = r; sp.textContent = r === 1 ? '1×' : '0.75×'; };
       /* put the new controls in step with a recording that may already be running */
       if (!a.paused) { btn.innerHTML = icon('pause'); p.classList.add('on'); }
@@ -643,7 +657,9 @@
      that hit it, so a student who moves on and comes back gets the player again */
   window.addEventListener('hashchange', () => { EL.dlgBroken = false; EL.stopAll(); EL.render(); });
   window.addEventListener('pagehide', () => EL.stopAll());
-  document.addEventListener('visibilitychange', () => { if (document.hidden) EL.stopAll(); });
+  /* a phone hides the page for a call, a screenshot or the app switcher: the lesson must not stop
+     under the student, so only leaving the page itself stops the sound */
+  document.addEventListener('visibilitychange', () => {});
   /* a recording from the dialogue player and a recording from a card player are two different
      elements, so each system tells the other to stop before it starts */
   EL.quiet = () => { EL.stopAudio(); if (EL._dlgA) { try { EL._dlgA.pause(); } catch (e) {} } };
