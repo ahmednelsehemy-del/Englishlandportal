@@ -119,7 +119,7 @@ window.STUDY = [
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
         { en: 'Reading: the passage in the reading part again, and answer its questions without the text.', ar: 'قراءة: القطعة في جزء القراءة تاني، وجاوب أسئلتها من غير النص.' },
         { en: 'Shadowing: listen again and speak with the recording, on this page.', ar: 'التقليد الصوتي: اسمع تاني واتكلم مع التسجيل، على الصفحة دي.' },
-        { en: 'esl-lab: family recreation.', ar: 'esl-lab: family recreation.', link: 'https://www.esl-lab.com/easy/family-recreation', linkLabel: { en: 'Open the listening', ar: 'افتح الاستماع' } }
+        { en: "Shadowing: every line in this session's Shadowing stage, slow first and then natural, until all of them are done.", ar: "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم." }
       ] },
       { d: { en: 'Day 3', ar: 'اليوم الثالث' }, t: [
         { en: 'Prepare a short presentation about your favourite country and its landmarks.', ar: 'حضّر عرض قصير عن بلدك المفضل ومعالمه.' },

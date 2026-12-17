@@ -165,7 +165,7 @@ window.STUDY = [
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
         { en: 'Reading: the passage in the reading part again, and its questions.', ar: 'قراءة: القطعة في جزء القراءة تاني، وأسئلتها.' },
-        { en: 'Shadowing task: the camping gear conversation on esl-lab.', ar: 'مهمة التقليد الصوتي: محادثة أدوات التخييم على esl-lab.', link: 'https://www.esl-lab.com/easy/camping-gear/', linkLabel: { en: 'Open the conversation', ar: 'افتح المحادثة' } }
+        { en: "Shadowing: every line in this session's Shadowing stage, slow first and then natural, until all of them are done.", ar: "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم." }
       ] }
     ] }
 ];

@@ -135,8 +135,8 @@ window.STUDY = [
         { en: 'Shadowing: listen and speak with the recording on this page.', ar: 'التقليد الصوتي: اسمع واتكلم مع التسجيل على الصفحة دي.' }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
-        { en: 'Shadowing task: the acting school conversation on esl-lab.', ar: 'مهمة التقليد الصوتي: محادثة مدرسة التمثيل على esl-lab.', link: 'https://www.esl-lab.com/easy/acting-school/', linkLabel: { en: 'Open the conversation', ar: 'افتح المحادثة' } },
-        { en: 'Watch this video about the simple past and write five sentences from it in the past.', ar: 'شاهد الفيديو ده عن الماضي البسيط واكتب منه خمس جمل في الماضي.', link: 'https://www.youtube.com/watch?v=MI3S3kdkofo', linkLabel: { en: 'Open the video', ar: 'افتح الفيديو' } }
+        { en: "Shadowing: every line in this session's Shadowing stage, slow first and then natural, until all of them are done.", ar: "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم." },
+        { en: "Grammar: write five sentences in the simple past about your last weekend, then check them in this session's grammar part.", ar: "قواعد: اكتب خمس جمل في الماضي البسيط عن آخر ويكند، وبعدين راجعهم في جزء القواعد بتاع الجلسة دي." }
       ] }
     ] }
 ];

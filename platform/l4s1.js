@@ -146,7 +146,7 @@ window.STUDY = [
         { en: 'Prepare a short presentation: What is a friend?', ar: 'حضّر عرض قصير: إيه هو الصاحب؟' }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
-        { en: 'Shadowing task: the Christmas gifts conversation on esl-lab.', ar: 'مهمة التقليد الصوتي: محادثة هدايا الكريسماس على esl-lab.', link: 'https://www.esl-lab.com/easy/christmas-gifts/', linkLabel: { en: 'Open the conversation', ar: 'افتح المحادثة' } },
+        { en: "Shadowing: every line in this session's Shadowing stage, slow first and then natural, until all of them are done.", ar: "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم." },
         { en: 'Write five questions you can ask a new classmate, using be for two of them and do or does for three.', ar: 'اكتب خمس أسئلة تسألها لزميل جديد، اتنين بـ be وتلاتة بـ do أو does.' }
       ] }
     ] }
