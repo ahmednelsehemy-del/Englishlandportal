@@ -162,7 +162,7 @@ window.PRACTICE = {
       'A consonant + y becomes -ied: studied.', 'ساكن + y بتتحول لـ ied: studied.'),
     mc('g5', '-ed', 'He ___ to study, but his roommate practiced the flute.', ['tried', 'tryed', 'try', 'tries'], 0,
       'try → tried, the same y rule.', 'try تبقى tried بنفس قاعدة الـ y.'),
-    mc('g6', "didn't", 'I ___ want to go out, so I stayed home.', ["didn't", "don't", "wasn't", "not"], 0,
+    mc('g6', '', 'I ___ want to go out, so I stayed home.', ["didn't", "don't", "wasn't", "not"], 0,
       "The past negative is didn't + the verb.", "نفي الماضي هو didn't + الفعل."),
     mc('g7', "didn't", 'We ___ cook dinner. We ordered food.', ["didn't", "don't", "didn't cooked", "not cook"], 0,
       "didn't cook, never didn't cooked.", "didn't cook، مش didn't cooked."),

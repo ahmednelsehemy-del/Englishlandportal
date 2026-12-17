@@ -165,7 +165,7 @@ window.PRACTICE = {
       'A lot means often.', 'a lot يعني كتير.'),
     mc('g11', 'can', 'Which sentence is correct?', ['He can\'t come today.', 'He can\'t to come today.', 'He not can come today.', 'He doesn\'t can come today.'], 0,
       'can\'t + the verb, nothing between them.', 'can\'t + الفعل، مفيش حاجة بينهم.'),
-    mc('g12', 'can', 'Which question asks about possibility?', ['Can you eat Indian food?', 'Are you eating now?', 'Did you eat?', 'Is food ready?'], 0,
+    mc('g12', '', 'Which question asks about possibility?', ['Can you eat Indian food?', 'Are you eating now?', 'Did you eat?', 'Is food ready?'], 0,
       'Can asks what is possible for you.', 'Can بتسأل عن الممكن ليك.'),
 
     mc('v1', 'Countries', 'Which country is in Africa?', ['Egypt', 'Italy', 'Japan', 'Brazil'], 0,

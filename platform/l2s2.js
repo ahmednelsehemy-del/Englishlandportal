@@ -150,7 +150,7 @@ window.PRACTICE = {
       'Cartoons are drawn shows for children.', 'cartoons برامج مرسومة للأطفال.'),
     mc('v7', 'On the sofa', 'A ___ has a host, a sofa and famous guests who talk.', ['talk show', 'game show', 'soap opera', 'cartoon'], 0,
       'A talk show is a conversation with a host and guests.', 'talk show حوار مع مقدم وضيوف.'),
-    mc('v8', 'Reality', 'In a ___, real people live or compete together and cameras follow them.', ['reality show', 'documentary', 'sitcom', 'the news'], 0,
+    mc('v8', '', 'In a ___, real people live or compete together and cameras follow them.', ['reality show', 'documentary', 'sitcom', 'the news'], 0,
       'A reality show follows real people, not actors.', 'reality show يتابع أشخاصاً حقيقيين وليس ممثلين.'),
     mc('g1', 'Habits', 'I ___ watch TV in the morning. I am at work then.', ['never', 'always', 'usually', 'often'], 0,
       'You are at work, so it does not happen at any time: never.', 'أنت في العمل، فلا يحدث أبداً: never.'),

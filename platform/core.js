@@ -284,6 +284,14 @@
   /* Two people in a conversation must not sound like one person. Each speaker takes a different
      voice from the device's own list; when a device has only one English voice, the second speaker
      is pitched away from the first, which is the best that device can do. */
+  /* The order a question's choices are shown in. Shuffled once and then kept, so the right answer is
+     not always in the same place and the page never reshuffles under the student's finger. */
+  EL.order = (key, n) => {
+    const st = EL.S.orders || (EL.S.orders = {});
+    const cur = st[key];
+    if (!Array.isArray(cur) || cur.length !== n) { st[key] = EL.shuffle(Array.from({ length: n }, (_, i) => i)); EL.save(); }
+    return st[key];
+  };
   EL.speakerVoice = (idx) => {
     const pool = SPK.pool.length ? SPK.pool : pickPool();
     if (!pool.length) return null;

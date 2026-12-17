@@ -403,7 +403,7 @@
         <h1>${esc(L(D.title))}</h1>${EL.tutor('greeting', 'listening', null, { size: 62, cls: 'mini' })}
         <div class="stick-audio">${(D.dlg.audio && !EL.dlgBroken) ? EL.player(D.dlg.audio, { compact: true, speed: true, label: 'Dialogue' }) : `<button class="btn ghost block" type="button" data-act="dlg-play">${icon('play')} ${esc(t('playAll'))}</button>`}</div>
         <p class="muted sm">${t('lsTryFirst')}</p>
-        ${D.qs.map((q, qi) => `<div class="lq"><p class="qn">${qi + 1}. ${esc(L(q.q))}</p><div class="opts">${q.o.map((o, i) => {
+        ${D.qs.map((q, qi) => `<div class="lq"><p class="qn">${qi + 1}. ${esc(L(q.q))}</p><div class="opts">${EL.order('li-' + q.id, q.o.length).map((i) => { const o = q.o[i];
           const sel = st.ans[q.id]; const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim';
           return `<button type="button" class="opt ${cls}" data-la="${q.id}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`;
         }).join('')}</div>${st.ans[q.id] != null ? `<p class="why ${st.ans[q.id] === q.a ? 'ok' : 'no'}"><b>${st.ans[q.id] === q.a ? t('correct') : t('wrong')}.</b> ${esc(L(q.why))}</p>${EL.tutor(st.ans[q.id] === q.a ? 'celebrating' : 'correcting', st.ans[q.id] === q.a ? 'rightL' : 'wrongL', null, { size: 56, cls: 'mini', seed: q.id })}` : ''}</div>`).join('')}
@@ -445,7 +445,7 @@
       <p class="callout"><b>${t('prError')}.</b> ${esc(EL.S.lang === 'ar' && P.errorNote.ar ? P.errorNote.ar : P.errorNote.en)}</p>`;
     if (s === 'quiz') {
       const q = st.quizAns || {};
-      inner = `<p class="eyebrow">${stageOf('prep')} · ${k + 1}/${steps.length}</p><h1>${t('prQuiz')}</h1><p class="muted sm">${t('storyQDone', { a: quizAnswered, b: P.quiz.length })}</p>${P.quiz.map((x, qi) => `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + x.q))}</p><div class="opts">${x.o.map((o, i) => { const sel = q[x.id]; const cls = sel == null ? '' : i === x.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-pq="${x.id}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === x.a ? icon('check') : ''}</button>`; }).join('')}</div>${q[x.id] != null ? `<p class="why ${q[x.id] === x.a ? 'ok' : 'no'}"><b>${q[x.id] === x.a ? t('correct') : t('wrong')}.</b> ${esc(LP(x.why))}</p>${EL.tutor(q[x.id] === x.a ? 'celebrating' : 'correcting', q[x.id] === x.a ? 'rightL' : 'wrongL', null, { size: 52, cls: 'mini', seed: x.id })}` : ''}</div>`).join('')}
+      inner = `<p class="eyebrow">${stageOf('prep')} · ${k + 1}/${steps.length}</p><h1>${t('prQuiz')}</h1><p class="muted sm">${t('storyQDone', { a: quizAnswered, b: P.quiz.length })}</p>${P.quiz.map((x, qi) => `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + x.q))}</p><div class="opts">${EL.order('pq-' + x.id, x.o.length).map((i) => { const o = x.o[i]; const sel = q[x.id]; const cls = sel == null ? '' : i === x.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-pq="${x.id}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === x.a ? icon('check') : ''}</button>`; }).join('')}</div>${q[x.id] != null ? `<p class="why ${q[x.id] === x.a ? 'ok' : 'no'}"><b>${q[x.id] === x.a ? t('correct') : t('wrong')}.</b> ${esc(LP(x.why))}</p>${EL.tutor(q[x.id] === x.a ? 'celebrating' : 'correcting', q[x.id] === x.a ? 'rightL' : 'wrongL', null, { size: 52, cls: 'mini', seed: x.id })}` : ''}</div>`).join('')}
         ${st.quiz ? `<div class="result ${st.quiz.pass ? 'pass' : 'fail'}"><b>${st.quiz.correct} / ${P.quiz.length}</b> ${t('correct').toLowerCase()} · ${st.quiz.pass ? t('passed') : t('notYet')}${st.quiz.pass ? '' : `<button class="btn small" type="button" data-act="prep-retry">${icon('retry')} ${t('retry')}</button>`}</div>` : ''}`;
     }
     if (s === 'read') {
@@ -456,7 +456,7 @@
       inner = `<p class="eyebrow">${stageOf('prep')} · ${k + 1}/${steps.length}</p><h1>${esc(LP(P.readingTitle))}</h1>
         <p class="muted sm">${t('prTapLine')}</p>
         ${extra}<div class="dlg" dir="ltr" lang="en">${P.dialogue.map((l, i) => `<div class="dl-line"><b>${esc(l.who)}</b><span>${mark(l.text)}</span><span class="l-aud">${EL.player(l.audio, { compact: true, label: l.who + ' line ' + (i + 1) })}</span></div>`).join('')}</div>
-        <div class="lq"><p class="qn">${en(esc(q.q))}</p><div class="opts">${q.o.map((o, i) => { const sel = st.readAns; const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-pr="1" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`; }).join('')}</div>${st.readAns != null ? `<p class="why ${st.readAns === q.a ? 'ok' : 'no'}"><b>${st.readAns === q.a ? t('correct') : t('wrong')}.</b> ${esc(LP(q.why))}</p>` : ''}</div>`;
+        <div class="lq"><p class="qn">${en(esc(q.q))}</p><div class="opts">${EL.order('pr-' + (q.id || 'read'), q.o.length).map((i) => { const o = q.o[i]; const sel = st.readAns; const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-pr="1" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`; }).join('')}</div>${st.readAns != null ? `<p class="why ${st.readAns === q.a ? 'ok' : 'no'}"><b>${st.readAns === q.a ? t('correct') : t('wrong')}.</b> ${esc(LP(q.why))}</p>` : ''}</div>`;
     }
     if (s === 'video') {
       const vd = P.video, answered = P.videoQs.filter((x) => st.vq[x.id] != null).length;
@@ -467,7 +467,7 @@
         <p class="muted sm">${t('prVideoHint')}</p>
         <button class="btn ${st.videoDone ? 'ghost' : 'primary'} block" type="button" data-act="prep-video" ${st.videoDone ? 'disabled' : ''}>${st.videoDone ? icon('check') : ''}${t('prWatched')}</button>
         <h2 class="h3 sec">${t('prVideoQs')}</h2>${st.videoDone ? '' : `<p class="muted sm">${t('prWatchFirst')}</p>`}
-        ${P.videoQs.map((x, qi) => `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + x.q))}</p><div class="opts">${x.o.map((o, i) => {
+        ${P.videoQs.map((x, qi) => `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + x.q))}</p><div class="opts">${EL.order('vq-' + x.id, x.o.length).map((i) => { const o = x.o[i];
           const sel = st.vq[x.id]; const cls = sel == null ? '' : i === x.a ? 'right' : i === sel ? 'wrong' : 'dim';
           return `<button type="button" class="opt ${cls}" data-vq="${x.id}" data-i="${i}" ${sel != null || !st.videoDone ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === x.a ? icon('check') : ''}</button>`;
         }).join('')}</div>${st.vq[x.id] != null ? `<p class="why ${st.vq[x.id] === x.a ? 'ok' : 'no'}"><b>${st.vq[x.id] === x.a ? t('correct') : t('wrong')}.</b> ${esc(LP(x.why))}</p>` : ''}</div>`).join('')}
@@ -518,7 +518,7 @@
       <h2 class="h3">${t('storyQTitle')}</h2>
       <p class="muted sm">${t('storyQNote')} <b>${esc(t('storyQDone', { a: answered, b: qs.length }))}</b></p>
       ${qs.map((q, qi) => { const sel = st.ans[keyOf(q)];
-        return `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + q.q))}</p><div class="opts">${q.o.map((o, i) => {
+        return `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + q.q))}</p><div class="opts">${EL.order('sq-' + q.id, q.o.length).map((i) => { const o = q.o[i];
           const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim';
           return `<button type="button" class="opt ${cls}" data-act="story-answer" data-sp="${esc(part.id)}" data-sq="${esc(q.id)}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`; }).join('')}</div>${sel != null ? `<p class="why ${sel === q.a ? 'ok' : 'no'}"><b>${sel === q.a ? t('correct') : t('wrong')}.</b> ${esc(LP(q.why))}</p>` : ''}</div>`; }).join('')}
     </div>` : '';

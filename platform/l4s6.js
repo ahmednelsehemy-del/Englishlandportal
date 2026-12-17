@@ -213,7 +213,7 @@ window.PRACTICE = {
       o: ['What time do you go to bed?', 'That\'s not much.', 'Gosh.'],
       a: 0, why: 'A question asks about what the person said; the other two only comment.', ar: 'السؤال بيسأل عن اللي قاله الشخص؛ والاتنين التانيين تعليق بس.' }
 
-    ,{ id: 'v1', kind: 'mc', ctx: 'Sleep',
+    ,{ id: 'v1', kind: 'mc', ctx: '',
       q: 'To go to bed later than usual, and stay awake, is to ___.',
       o: ['stay up', 'get up', 'wake up'],
       a: 0, why: 'I often stay up until 2:00 or 3:00 a.m.', ar: 'بسهر لحد 2 أو 3 الفجر.' },
@@ -225,7 +225,7 @@ window.PRACTICE = {
       q: 'A short sleep in the middle of the day is ___.',
       o: ['a nap', 'a dream', 'an alarm'],
       a: 0, why: 'I often take a nap during my lunch break.', ar: 'كتير باخد قيلولة في بريك الغدا.' },
-    { id: 'v4', kind: 'mc', ctx: 'Sleep',
+    { id: 'v4', kind: 'mc', ctx: '',
       q: 'If you ___ in a lecture, you are asleep in class.',
       o: ['fall asleep', 'wake up', 'stay up'],
       a: 0, why: 'I sometimes fall asleep in lectures.', ar: 'ساعات بنام في المحاضرات.' },
