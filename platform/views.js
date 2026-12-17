@@ -278,11 +278,11 @@
     const rightN = gr ? qs.filter((q, i) => { const p = picked(i); return p.length === q.a.length && q.a.every((x) => p.includes(x)); }).length : 0;
     return `<div class="lq"><h2 class="h3 sec">Answer the survey as Robert</h2>
       <p class="muted sm">Listen again if you need to. Tick every answer that is true for Robert, then check. Some questions have more than one right answer.</p>
-      <div class="sv-bar">${gr ? `<button class="btn ghost small" type="button" data-svagain="${c.id}">Try again</button><span class="muted sm">${rightN}/${qs.length} right</span>` : `<button class="btn primary" type="button" data-svcheck="${c.id}">Check answers</button><span class="muted sm">Tick, then check</span>`}</div>
+      ${checkBar(Object.assign({}, c, { qs }), 'sv')}
       <div class="survey" dir="ltr" lang="en"><div class="sv-h"><b>Free Time Survey</b><span>Name: ${c.form.name}</span><span>Occupation: ${c.form.job}</span></div>${qs.map((q, i) => {
         const p = picked(i), isRight = p.length === q.a.length && q.a.every((x) => p.includes(x));
         return `<div class="sv-q ${gr ? (isRight ? 'ok' : 'no') : ''}"><b>${i + 1}. ${esc(q.q)}</b><ul>${q.o.map((o, oi) => { const on = p.includes(oi), okOpt = gr && q.a.includes(oi), badOpt = gr && on && !q.a.includes(oi); return `<li><button type="button" class="sv-o ${on ? 'on' : ''} ${okOpt ? 'ok' : ''} ${badOpt ? 'no' : ''}" data-sv="${c.id}:${i}:${oi}" aria-pressed="${on}" ${gr ? 'disabled' : ''}><span class="box">${on ? icon('check') : ''}</span>${esc(o)}</button></li>`; }).join('')}</ul>${gr ? `<p class="why ${isRight ? 'ok' : 'no'}"><b>${isRight ? 'Correct' : 'Not quite'}.</b> ${esc(q.why.en)}</p>${EL.tutor(isRight ? 'celebrating' : 'correcting', isRight ? 'rightL' : 'wrongL', null, { size: 48, cls: 'mini', seed: c.id + i })}` : ''}</div>`;
-      }).join('')}</div></div>`;
+      }).join('')}</div>${checkBar(Object.assign({}, c, { qs }), 'sv')}</div>`;
   }
 
   /* the deck's lead-in asks how often the student does these; a personal answer, nothing graded */
@@ -317,12 +317,27 @@
     return `<div class="rp-bar"><span class="muted sm">${done}/${total}</span><span class="muted sm">${esc(hint || '')}</span></div>
       <ul class="rp-t rp-solo" dir="ltr" lang="en">${list.map((x, i) => { const on = !!tick[key + ':' + i]; return `<li><button type="button" class="rp-tick ${on ? 'on' : ''}" data-rp="${c.id}:${key}:${i}" aria-pressed="${on}"><span class="box">${on ? icon('check') : ''}</span>${esc(String(typeof x === 'string' ? x : L(x)))}</button></li>`; }).join('')}</ul>`;
   }
+
+  /* the check bar: one above the questions and one below them, so the button and the score are
+     always in reach on a phone, and the student never has to hunt for the way to check */
+  function checkBar(c, kind) {
+    const lec = S().stages.lecture;
+    const graded = kind === 'sv' ? !!(lec.svGraded || {})[c.id] : !!(lec.gameGraded || {})[c.id];
+    const data = kind === 'sv' ? ((lec.survey || {})[c.id] || {}) : ((lec.game || {})[c.id] || {});
+    let rightN = 0;
+    if (graded) {
+      if (kind === 'sv') rightN = c.qs.filter((q, i) => { const p = Array.isArray(data[i]) ? data[i] : []; return p.length === q.a.length && q.a.every((x) => p.includes(x)); }).length;
+      else rightN = c.qs.filter((q, i) => (typeof q.a === 'string' ? gmRight(data[i], q.a) : data[i] === q.a)).length;
+    }
+    const again = kind === 'sv' ? `data-svagain="${c.id}"` : `data-gmagain="${c.id}"`;
+    const check = kind === 'sv' ? `data-svcheck="${c.id}"` : `data-gmcheck="${c.id}"`;
+    return `<div class="sv-bar">${graded ? `<button class="btn ghost small" type="button" ${again}>Try again</button><span class="muted sm"><b>${rightN}/${c.qs.length}</b> right</span>` : `<button class="btn primary" type="button" ${check}>Check answers</button><span class="muted sm">${c.qs.length} questions, then check</span>`}</div>`;
+  }
   /* the scored exercise: the same block a game card uses, so a grammar card is worked, not read */
   function qsBlock(c) {
     const lec = S().stages.lecture, g = (lec.game || {})[c.id] || {}, gr = !!(lec.gameGraded || {})[c.id];
-    const rightN = gr ? c.qs.filter((q, i) => (typeof q.a === 'string' ? gmRight(g[i], q.a) : g[i] === q.a)).length : 0;
-    return `<div class="sv-bar">${gr ? `<button class="btn ghost small" type="button" data-gmagain="${c.id}">Try again</button><span class="muted sm">${rightN}/${c.qs.length} right</span>` : `<button class="btn primary" type="button" data-gmcheck="${c.id}">Check answers</button><span class="muted sm">${c.qs.length} questions</span>`}</div>
-      <ol class="qrows gm">${c.qs.map((q, i) => { const typed = typeof q.a === 'string'; const val = g[i] == null ? '' : String(g[i]); const isRight = typed ? gmRight(val, q.a) : g[i] === q.a; return `<li class="gm-q ${gr ? (isRight ? 'ok' : 'no') : ''}"><b>${i + 1}. ${esc(q.q)}</b>${q.img ? `<img class="gm-img" src="${esc(q.img)}" alt="" loading="lazy">` : ''}${typed ? `<input class="gm-in" type="text" dir="ltr" lang="en" autocomplete="off" spellcheck="false" data-gmin="${c.id}:${i}" value="${esc(val)}" ${gr ? 'disabled' : ''} placeholder="type the missing word">` : `<div class="gm-o">${q.o.map((o, oi) => `<button type="button" class="gm-b ${g[i] === oi ? 'on' : ''} ${gr && oi === q.a ? 'ok' : ''} ${gr && g[i] === oi && !isRight ? 'no' : ''}" data-gm="${c.id}:${i}:${oi}" ${gr ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>`}${gr ? `<p class="why ${isRight ? 'ok' : 'no'}">${esc(L(q.why))}</p>` : ''}</li>`; }).join('')}</ol>`;
+    return `${checkBar(c, 'gm')}
+      <ol class="qrows gm">${c.qs.map((q, i) => { const typed = typeof q.a === 'string'; const val = g[i] == null ? '' : String(g[i]); const isRight = typed ? gmRight(val, q.a) : g[i] === q.a; return `<li class="gm-q ${gr ? (isRight ? 'ok' : 'no') : ''}"><b>${i + 1}. ${esc(q.q)}</b>${q.img ? `<img class="gm-img" src="${esc(q.img)}" alt="" loading="lazy">` : ''}${typed ? `<input class="gm-in" type="text" dir="ltr" lang="en" autocomplete="off" spellcheck="false" data-gmin="${c.id}:${i}" value="${esc(val)}" ${gr ? 'disabled' : ''} placeholder="type the missing word">` : `<div class="gm-o">${q.o.map((o, oi) => `<button type="button" class="gm-b ${g[i] === oi ? 'on' : ''} ${gr && oi === q.a ? 'ok' : ''} ${gr && g[i] === oi && !isRight ? 'no' : ''}" data-gm="${c.id}:${i}:${oi}" ${gr ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>`}${gr ? `<p class="why ${isRight ? 'ok' : 'no'}">${esc(L(q.why))}</p>` : ''}</li>`; }).join('')}</ol>${checkBar(c, 'gm')}`;
   }
   /* a grammar card is worked, not read: the student types the word each sentence needs */
   const GRAM_W = ["i'm","you're","he's","she's","it's","we're","they're","don't","doesn't","didn't","isn't","aren't","wasn't","weren't","can't","couldn't","won't","wouldn't","haven't","hasn't","am","is","are","was","were","be","been","do","does","did","have","has","had","can","could","will","would","should","may","might","must","too","either","neither"];
@@ -376,10 +391,9 @@
     /* a game from the deck, played here: the deck's own questions and rules, scored on this card */
     if (c.type === 'game') {
       const lec = S().stages.lecture, g = (lec.game || {})[c.id] || {}, gr = !!(lec.gameGraded || {})[c.id];
-      const rightN = gr ? c.qs.filter((q, i) => (typeof q.a === 'string' ? gmRight(g[i], q.a) : g[i] === q.a)).length : 0;
       return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}<p class="rules">${esc(L(c.rules))}</p>
-      <div class="sv-bar">${gr ? `<button class="btn ghost small" type="button" data-gmagain="${c.id}">Try again</button><span class="muted sm">${rightN}/${c.qs.length} right</span>` : `<button class="btn primary" type="button" data-gmcheck="${c.id}">Check answers</button><span class="muted sm">${c.qs.length} questions</span>`}</div>
-      <ol class="qrows gm">${c.qs.map((q, i) => { const typed = typeof q.a === 'string'; const val = g[i] == null ? '' : String(g[i]); const isRight = typed ? gmRight(val, q.a) : g[i] === q.a; return `<li class="gm-q ${gr ? (isRight ? 'ok' : 'no') : ''}"><b>${i + 1}. ${esc(q.q)}</b>${q.img ? `<img class="gm-img" src="${esc(q.img)}" alt="" loading="lazy">` : ''}${typed ? `<input class="gm-in" type="text" dir="ltr" lang="en" autocomplete="off" spellcheck="false" data-gmin="${c.id}:${i}" value="${esc(val)}" ${gr ? 'disabled' : ''} placeholder="type the missing words">` : `<div class="gm-o">${q.o.map((o, oi) => `<button type="button" class="gm-b ${g[i] === oi ? 'on' : ''} ${gr && oi === q.a ? 'ok' : ''} ${gr && g[i] === oi && !isRight ? 'no' : ''}" data-gm="${c.id}:${i}:${oi}" ${gr ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>`}${gr ? `<p class="why ${isRight ? 'ok' : 'no'}">${esc(q.why.en)}</p>` : ''}</li>`; }).join('')}</ol>`;
+      ${checkBar(c, 'gm')}
+      <ol class="qrows gm">${c.qs.map((q, i) => { const typed = typeof q.a === 'string'; const val = g[i] == null ? '' : String(g[i]); const isRight = typed ? gmRight(val, q.a) : g[i] === q.a; return `<li class="gm-q ${gr ? (isRight ? 'ok' : 'no') : ''}"><b>${i + 1}. ${esc(q.q)}</b>${q.img ? `<img class="gm-img" src="${esc(q.img)}" alt="" loading="lazy">` : ''}${typed ? `<input class="gm-in" type="text" dir="ltr" lang="en" autocomplete="off" spellcheck="false" data-gmin="${c.id}:${i}" value="${esc(val)}" ${gr ? 'disabled' : ''} placeholder="type the missing words">` : `<div class="gm-o">${q.o.map((o, oi) => `<button type="button" class="gm-b ${g[i] === oi ? 'on' : ''} ${gr && oi === q.a ? 'ok' : ''} ${gr && g[i] === oi && !isRight ? 'no' : ''}" data-gm="${c.id}:${i}:${oi}" ${gr ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>`}${gr ? `<p class="why ${isRight ? 'ok' : 'no'}">${esc(q.why.en)}</p>` : ''}</li>`; }).join('')}</ol>${checkBar(c, 'gm')}`;
     }
     /* a role-play from the deck, done here: each role has its tasks, and the card scores the ticks */
     if (c.type === 'roleplay') {
