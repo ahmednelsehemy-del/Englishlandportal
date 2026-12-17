@@ -35,90 +35,90 @@ window.STUDY = [
  title: { en: 'Picture game: what is this?', ar: 'لعبة الصور: ما هذا؟' },
  lead: { en: 'Ten pictures from this session. Say the English word before you read it. Then check under the picture.', ar: 'عشر صور من الجلسة. قُل الكلمة بالإنجليزية قبل أن تقرأها، ثم تحقق تحت الصورة.' },
  figs: [
- { img: 'eb1s1-game-car.jpg', cap: { en: 'a car', ar: 'سيارة' },
+ { img: 'eb1s1-game-car.jpg', cap: { en: 'A car', ar: 'سيارة' },
  words: [
- { en: 'a car', pron: 'كار', ar: 'سيارة', ok: true },
+ { en: 'A car', pron: 'كار', ar: 'سيارة', ok: true },
  { en: 'a bus', pron: 'باص', ar: 'أتوبيس' },
  { en: 'a bike', pron: 'بايك', ar: 'دراجة' },
  { en: 'a train', pron: 'ترين', ar: 'قطار' },
  { en: 'a plane', pron: 'بلين', ar: 'طائرة' }
  ]
  },
- { img: 'eb1s1-game-dog.jpg', cap: { en: 'a dog', ar: 'كلب' },
+ { img: 'eb1s1-game-dog.jpg', cap: { en: 'A dog', ar: 'كلب' },
  words: [
- { en: 'a dog', pron: 'دوج', ar: 'كلب', ok: true },
+ { en: 'A dog', pron: 'دوج', ar: 'كلب', ok: true },
  { en: 'a cat', pron: 'كات', ar: 'قطة' },
  { en: 'a bird', pron: 'بيرد', ar: 'عصفور' },
  { en: 'a cow', pron: 'كاو', ar: 'بقرة' },
  { en: 'a horse', pron: 'هورس', ar: 'حصان' }
  ]
  },
- { img: 'eb1s1-game-snake.jpg', cap: { en: 'a snake', ar: 'ثعبان' },
+ { img: 'eb1s1-game-snake.jpg', cap: { en: 'A snake', ar: 'ثعبان' },
  words: [
- { en: 'a snake', pron: 'سنيك', ar: 'ثعبان', ok: true },
+ { en: 'A snake', pron: 'سنيك', ar: 'ثعبان', ok: true },
  { en: 'a fish', pron: 'فيش', ar: 'سمكة' },
  { en: 'a frog', pron: 'فروج', ar: 'ضفدع' },
  { en: 'a mouse', pron: 'ماوس', ar: 'فأر' },
  { en: 'a bird', pron: 'بيرد', ar: 'عصفور' }
  ]
  },
- { img: 'eb1s1-game-oldman.jpg', cap: { en: 'an old man', ar: 'رجل عجوز' },
+ { img: 'eb1s1-game-oldman.jpg', cap: { en: 'An old man', ar: 'رجل عجوز' },
  words: [
- { en: 'an old man', pron: 'أولد مان', ar: 'رجل عجوز', ok: true },
+ { en: 'An old man', pron: 'أولد مان', ar: 'رجل عجوز', ok: true },
  { en: 'a boy', pron: 'بوي', ar: 'ولد' },
  { en: 'a girl', pron: 'جيرل', ar: 'بنت' },
  { en: 'a baby', pron: 'بيبي', ar: 'رضيع' },
  { en: 'a young man', pron: 'يونج مان', ar: 'شاب' }
  ]
  },
- { img: 'eb1s1-game-hospital.jpg', cap: { en: 'a hospital', ar: 'مستشفى' },
+ { img: 'eb1s1-game-hospital.jpg', cap: { en: 'A hospital', ar: 'مستشفى' },
  words: [
- { en: 'a hospital', pron: 'هوسبيتل', ar: 'مستشفى', ok: true },
+ { en: 'A hospital', pron: 'هوسبيتل', ar: 'مستشفى', ok: true },
  { en: 'a school', pron: 'سكول', ar: 'مدرسة' },
  { en: 'a shop', pron: 'شوب', ar: 'دكان' },
  { en: 'a house', pron: 'هاوس', ar: 'بيت' },
  { en: 'a hotel', pron: 'هوتيل', ar: 'فندق' }
  ]
  },
- { img: 'eb1s1-game-food.jpg', cap: { en: 'pasta', ar: 'مكرونة' },
+ { img: 'eb1s1-game-food.jpg', cap: { en: 'Pasta', ar: 'مكرونة' },
  words: [
- { en: 'pasta', pron: 'باستا', ar: 'مكرونة', ok: true },
+ { en: 'Pasta', pron: 'باستا', ar: 'مكرونة', ok: true },
  { en: 'bread', pron: 'بريد', ar: 'خبز' },
  { en: 'rice', pron: 'رايس', ar: 'أرز' },
  { en: 'milk', pron: 'ميلك', ar: 'لبن' },
  { en: 'an egg', pron: 'إج', ar: 'بيضة' }
  ]
  },
- { img: 'eb1s1-game-sheep.jpg', cap: { en: 'sheep', ar: 'خراف' },
+ { img: 'eb1s1-game-Sheep.jpg', cap: { en: 'Sheep', ar: 'خراف' },
  words: [
- { en: 'sheep', pron: 'شيب', ar: 'خراف', ok: true },
+ { en: 'Sheep', pron: 'شيب', ar: 'خراف', ok: true },
  { en: 'a goat', pron: 'جوت', ar: 'معزة' },
  { en: 'a horse', pron: 'هورس', ar: 'حصان' },
  { en: 'a duck', pron: 'داك', ar: 'بطة' },
  { en: 'a cow', pron: 'كاو', ar: 'بقرة' }
  ]
  },
- { img: 'eb1s1-game-children.jpg', cap: { en: 'children', ar: 'أطفال' },
+ { img: 'eb1s1-game-Children.jpg', cap: { en: 'Children', ar: 'أطفال' },
  words: [
- { en: 'children', pron: 'تشيلدرن', ar: 'أطفال', ok: true },
- { en: 'a man', pron: 'مان', ar: 'رجل' },
+ { en: 'Children', pron: 'تشيلدرن', ar: 'أطفال', ok: true },
+ { en: 'A man', pron: 'مان', ar: 'رجل' },
  { en: 'women', pron: 'ويمن', ar: 'نساء' },
  { en: 'babies', pron: 'بيبيز', ar: 'رُضّع' },
  { en: 'teachers', pron: 'تيتشرز', ar: 'مدرسون' }
  ]
  },
- { img: 'eb1s1-game-player.jpg', cap: { en: 'a football player', ar: 'لاعب كرة قدم' },
+ { img: 'eb1s1-game-player.jpg', cap: { en: 'A football player', ar: 'لاعب كرة قدم' },
  words: [
- { en: 'a football player', pron: 'فوتبول بلاير', ar: 'لاعب كرة قدم', ok: true },
+ { en: 'A football player', pron: 'فوتبول بلاير', ar: 'لاعب كرة قدم', ok: true },
  { en: 'a teacher', pron: 'تيتشر', ar: 'مدرس' },
  { en: 'a doctor', pron: 'دكتور', ar: 'طبيب' },
  { en: 'a driver', pron: 'درايفر', ar: 'سائق' },
  { en: 'a farmer', pron: 'فارمر', ar: 'فلاح' }
  ]
  },
- { img: 'eb1s1-game-man.jpg', cap: { en: 'a man', ar: 'رجل' },
+ { img: 'eb1s1-game-man.jpg', cap: { en: 'A man', ar: 'رجل' },
  words: [
- { en: 'a man', pron: 'مان', ar: 'رجل', ok: true },
+ { en: 'A man', pron: 'مان', ar: 'رجل', ok: true },
  { en: 'a woman', pron: 'وومان', ar: 'امرأة' },
  { en: 'a boy', pron: 'بوي', ar: 'ولد' },
  { en: 'a girl', pron: 'جيرل', ar: 'بنت' },
@@ -253,7 +253,7 @@ window.STUDY = [
  "q": "What is this?",
  "img": "eb1s1-game-car.jpg",
  "o": [
- "a car",
+ "A car",
  "a bus",
  "a bike",
  "a train",
@@ -261,7 +261,7 @@ window.STUDY = [
  ],
  "a": 0,
  "why": {
- "en": "The picture shows a car.",
+ "en": "It is a car.",
  "ar": "الصورة فيها سيارة."
  }
  },
@@ -270,14 +270,14 @@ window.STUDY = [
  "img": "eb1s1-game-dog.jpg",
  "o": [
  "a cat",
- "a dog",
+ "A dog",
  "a bird",
  "a cow",
  "a horse"
  ],
  "a": 1,
  "why": {
- "en": "The picture shows a dog.",
+ "en": "It is a dog.",
  "ar": "الصورة فيها كلب."
  }
  },
@@ -287,13 +287,13 @@ window.STUDY = [
  "o": [
  "a fish",
  "a frog",
- "a snake",
+ "A snake",
  "a mouse",
  "a bird"
  ],
  "a": 2,
  "why": {
- "en": "The picture shows a snake.",
+ "en": "It is a snake.",
  "ar": "الصورة فيها ثعبان."
  }
  },
@@ -304,12 +304,12 @@ window.STUDY = [
  "a boy",
  "a girl",
  "a baby",
- "an old man",
+ "An old man",
  "a young man"
  ],
  "a": 3,
  "why": {
- "en": "The picture shows an old man.",
+ "en": "It is an old man.",
  "ar": "الصورة فيها رجل عجوز."
  }
  },
@@ -321,11 +321,11 @@ window.STUDY = [
  "a shop",
  "a house",
  "a hotel",
- "a hospital"
+ "A hospital"
  ],
  "a": 4,
  "why": {
- "en": "The picture shows a hospital.",
+ "en": "It is a hospital.",
  "ar": "الصورة فيها مستشفى."
  }
  },
@@ -333,7 +333,7 @@ window.STUDY = [
  "q": "What is this?",
  "img": "eb1s1-game-food.jpg",
  "o": [
- "pasta",
+ "Pasta",
  "bread",
  "rice",
  "milk",
@@ -341,39 +341,39 @@ window.STUDY = [
  ],
  "a": 0,
  "why": {
- "en": "The picture shows pasta.",
+ "en": "It is pasta.",
  "ar": "الصورة فيها مكرونة."
  }
  },
  {
  "q": "What is this?",
- "img": "eb1s1-game-sheep.jpg",
+ "img": "eb1s1-game-Sheep.jpg",
  "o": [
  "a goat",
- "sheep",
+ "Sheep",
  "a horse",
  "a duck",
  "a cow"
  ],
  "a": 1,
  "why": {
- "en": "The picture shows sheep.",
+ "en": "It is sheep.",
  "ar": "الصورة فيها خراف."
  }
  },
  {
  "q": "What is this?",
- "img": "eb1s1-game-children.jpg",
+ "img": "eb1s1-game-Children.jpg",
  "o": [
- "a man",
+ "A man",
  "women",
- "children",
+ "Children",
  "babies",
  "teachers"
  ],
  "a": 2,
  "why": {
- "en": "The picture shows children.",
+ "en": "It is children.",
  "ar": "الصورة فيها أطفال."
  }
  },
@@ -384,12 +384,12 @@ window.STUDY = [
  "a teacher",
  "a doctor",
  "a driver",
- "a football player",
+ "A football player",
  "a farmer"
  ],
  "a": 3,
  "why": {
- "en": "The picture shows a football player.",
+ "en": "It is a football player.",
  "ar": "الصورة فيها لاعب كرة قدم."
  }
  },
@@ -401,11 +401,11 @@ window.STUDY = [
  "a boy",
  "a girl",
  "a baby",
- "a man"
+ "A man"
  ],
  "a": 4,
  "why": {
- "en": "The picture shows a man.",
+ "en": "It is a man.",
  "ar": "الصورة فيها رجل."
  }
  }

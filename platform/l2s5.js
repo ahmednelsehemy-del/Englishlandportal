@@ -122,7 +122,7 @@ window.STUDY = [
  lead: { en: 'Pair work C in the reading. Choose one of the three situations, make suggestions and choose a place to go together. In class you do the same with a partner, out loud, using the times you have just practised. The three situations are transcribed from this session picture.', ar: 'العمل في أزواج C في النص. اختر واحدة من المواقف الثلاثة، واقترح، واختارا معاً مكاناً للذهاب. في الحصة تفعل الشيء نفسه مع زميلك بصوت عالٍ، مستخدماً الأوقات التي تدربت عليها. المواقف الثلاثة منقولة من صورة الجلسة.' },
  ask: [
  'It is a beautiful day. Choose a place to sit in the sun.',
- 'It is Friday night. Choose a place to have some fun.',
+ 'It is friday night. Choose a place to have some fun.',
  'It is noon and you are hungry. Choose a place to eat together.'
  ],
  tell: ['Say what time you will meet, and why you chose that place.'] },

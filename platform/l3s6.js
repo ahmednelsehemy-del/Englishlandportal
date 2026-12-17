@@ -40,7 +40,7 @@ window.STUDY = [
  lead: { en: 'This session opens with three pictures, below: my first friend, my first home, my first pet. In pairs, say what you remember about each one, and then about other firsts: your first teacher, your first job, your first trip. Use the past of be: it was, they were, it was not.', ar: 'الجلسة بيبدأ بتلات صور: أول صاحب، وأول بيت، وأول حيوان. في أزواج، قول فاكر إيه عن كل واحدة، وبعدين عن أول مرة تانية: أول مدرس، وأول شغل، وأول سفر. واستخدم ماضي be: it was و they were و it was not.' },
  figs: [
  { img: 'img-l3s6-firsts.png',
- cap: { en: 'my first friend, my first home, my first pet, and the question under them: what do you remember about these things?', ar: 'من الجلسة: أول صاحب، وأول بيت، وأول حيوان، والسؤال تحتهم: فاكر إيه عن الحاجات دي؟' } }
+ cap: { en: 'My first friend, my first home, my first pet, and the question under them: what do you remember about these things?', ar: 'من الجلسة: أول صاحب، وأول بيت، وأول حيوان، والسؤال تحتهم: فاكر إيه عن الحاجات دي؟' } }
  ],
  note: { en: '', ar: 'الصورة من الجلسة.' },
  ask: ['What do you remember about your first friend?', 'What do you remember about your first home?', 'Did you have a pet? What was its name?', 'Who was your first English teacher?', 'What was your first job, or your first day at work?'],
@@ -51,7 +51,7 @@ window.STUDY = [
  lead: { en: 'The page from this session: my first friend, my first home, my first pet, and the question under it: what do you remember about these things?', ar: 'المن الجلسة: أول صاحب، وأول بيت، وأول حيوان، والسؤال تحتها: فاكر إيه عن الحاجات دي؟' },
  figs: [
  { img: 'img-l3s6-firsts.png',
- cap: { en: 'my first friend, my first home, my first pet. Before you begin: what do you remember about these things? What other firsts do you remember?', ar: 'من الجلسة: أول صاحب وأول بيت وأول حيوان. قبل ما تبدأ: فاكر إيه عن الحاجات دي؟ وفاكر أول مرة إيه تانية؟' } }
+ cap: { en: 'My first friend, my first home, my first pet. Before you begin: what do you remember about these things? What other firsts do you remember?', ar: 'من الجلسة: أول صاحب وأول بيت وأول حيوان. قبل ما تبدأ: فاكر إيه عن الحاجات دي؟ وفاكر أول مرة إيه تانية؟' } }
  ],
  note: { en: '', ar: 'الصورة من الجلسة.' } },
 
@@ -60,7 +60,7 @@ window.STUDY = [
  lead: { en: 'The page from this session. Eight pairs of sentences about Jenna\'s week, and in each pair one sentence is positive and one is negative. This is the past with did not: she saw a movie, she didn\'t see a play.', ar: 'المن الجلسة. تمانية أزواج من الجمل عن أسبوع جينا، وفي كل زوج جملة مثبتة وجملة منفية. ده الماضي بـ did not: she saw a movie و she didn\'t see a play.' },
  figs: [
  { img: 'img-l3s6-planner.png',
- cap: { en: 'Complete the sentences about Jenna with the simple past of buy, do, go, have, make, read, see and write.', ar: ' من الجلسة: كمل الجمل عن جينا بالماضي البسيط لـ buy و do و go و have و make و read و see و write.' } }
+ cap: { en: 'Complete the sentences about Jenna with the simple past of buy, do, go, have, make, read, see and write.', ar: 'من الجلسة: كمل الجمل عن جينا بالماضي البسيط لـ buy و do و go و have و make و read و see و write.' } }
  ],
  note: { en: '', ar: 'الصورة من الجلسة.' } },
 
@@ -138,7 +138,7 @@ window.STUDY = [
  lead: { en: 'This session ends with a blog post from this session. Peter Miller writes about a crazy day: he woke up early, fell asleep again, missed the start of his exam, and the teacher never came. Read it and sum it up in three sentences, in the past.', ar: 'الجلسة بينتهي ببوست بلوج من النص. بيتر ميلر بيكتب عن يوم مجنون: صحي بدري، ونام تاني، وفوّت بداية الامتحان، والمدرس ما جاش. اقراه ولخصه في تلات جمل في الماضي.' },
  figs: [
  { img: 'img-l3s6-blog.png',
- cap: { en: 'the blog post for Friday, May 28, by Peter Miller, about his first exam day and his birthday.', ar: 'من الجلسة: بوست الجمعة 28 مايو لبيتر ميلر، عن يوم امتحانه وعيد ميلاده.' } }
+ cap: { en: 'The blog post for Friday, May 28, by Peter Miller, about his first exam day and his birthday.', ar: 'من الجلسة: بوست الجمعة 28 مايو لبيتر ميلر، عن يوم امتحانه وعيد ميلاده.' } }
  ],
  note: { en: '', ar: 'الصورة من الجلسة.' } },
 

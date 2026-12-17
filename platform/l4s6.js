@@ -108,10 +108,10 @@ window.STUDY = [
  title: { en: 'Coping with stress: four pictures', ar: 'التعامل مع الضغط: أربع صور' },
  lead: { en: 'This session\'s, Listening: Coping with stress. Four people, four ways of dealing with stress. this session has two recordings for this page (1.31 and 1.32) and neither is in the session, so work from the pictures: say what each person is doing, guess one more thing they might do when they feel stressed, then answer for yourself.', ar: ' في الجلسة، Listening: Coping with stress. أربعة أشخاص وأربع طرق للتعامل مع الضغط. النص فيه تسجيلين للدي (1.31 و 1.32) ومفيش واحد منهم في ملف الجلسة، فاشتغل من الصور: قول كل واحد بيعمل إيه، وخمّن حاجة تانية ممكن يعملها لما يحس بضغط، وبعدها جاوب عن نفسك.' },
  figs: [
- { img: 'img-l4s6-stress1.png', cap: { en: 'Picture a woman painting at an easel outdoors. What is she doing, and why does that help with stress?', ar: 'صورة 1 من الجلسة: ست بترسم على ستاند بره. بتعمل إيه، وليه ده بيساعد مع الضغط؟' } },
- { img: 'img-l4s6-stress2.png', cap: { en: 'Picture a woman on an exercise bike. She is moving fast. What is the other thing she might do when she is stressed?', ar: 'صورة 2 من الجلسة: ست على دراجة تمرين. بتتحرك بسرعة. إيه الحاجة التانية اللي ممكن تعملها لما تكون مضغوطة؟' } },
- { img: 'img-l4s6-stress3.png', cap: { en: 'Picture a woman sitting quietly on the grass by the water. She is not moving at all. What is she doing with her breathing?', ar: 'صورة 3 من الجلسة: ست قاعدة بهدوء على النجيلة جنب المية. مش بتتحرك خالص. بتعمل إيه في نفسها؟' } },
- { img: 'img-l4s6-stress4.png', cap: { en: 'Picture a man on a mountain bike in the mountains. What kind of exercise is this, and where is it?', ar: 'صورة 4 من الجلسة: راجل على دراجة جبلية في الجبال. ده نوع رياضة إيه، وفين؟' } }
+ { img: 'img-l4s6-stress1.png', cap: { en: 'A woman painting at an easel outdoors. What is she doing, and why does that help with stress?', ar: 'من الجلسة: ست بترسم على ستاند بره. بتعمل إيه، وليه ده بيساعد مع الضغط؟' } },
+ { img: 'img-l4s6-stress2.png', cap: { en: 'A woman on an exercise bike. She is moving fast. What is the other thing she might do when she is stressed?', ar: 'من الجلسة: ست على دراجة تمرين. بتتحرك بسرعة. إيه الحاجة التانية اللي ممكن تعملها لما تكون مضغوطة؟' } },
+ { img: 'img-l4s6-stress3.png', cap: { en: 'A woman sitting quietly on the grass by the water. She is not moving at all. What is she doing with her breathing?', ar: 'من الجلسة: ست قاعدة بهدوء على النجيلة جنب المية. مش بتتحرك خالص. بتعمل إيه في نفسها؟' } },
+ { img: 'img-l4s6-stress4.png', cap: { en: 'A man on a mountain bike in the mountains. What kind of exercise is this, and where is it?', ar: 'من الجلسة: راجل على دراجة جبلية في الجبال. ده نوع رياضة إيه، وفين؟' } }
  ],
  note: { en: 'Pictures from this session.', ar: 'الصور من الجلسة.' } },{ id: 'sweet', type: 'class', src: 'session',
  title: { en: 'Sweet dreams: ask, and keep asking', ar: 'أحلام حلوة: اسأل، وكمّل تسأل' },

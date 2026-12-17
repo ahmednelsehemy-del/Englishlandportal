@@ -663,7 +663,7 @@ window.PREP = {
  why: { en: 'Where asks about a place.', ar: 'Where تسأل عن المكان.' } },
  { id: 'vq2', q: 'Two friends are at home. Which sentence is right?', o: ['They are at home.', 'They is at home.', 'They am at home.', 'They be at home.'], a: 0,
  why: { en: 'Two people take are.', ar: 'اتنين يأخذون are.' } },
- { id: 'vq3', q: 'Which one is right?', o: ['It is an umbrella.', 'It is a umbrella.', 'It is an pen.', 'It is a eraser.'], a: 0,
+ { id: 'vq3', q: 'Which one is right?', o: ['It is an umbrella.', 'It is an umbrella.', 'It is a pen.', 'It is an eraser.'], a: 0,
  why: { en: 'an before a vowel sound: an umbrella, an eraser. a before a consonant sound: a pen.', ar: 'an قبل الصوت المتحرك، و a قبل الصوت الساكن.' } },
  { id: 'vq4', q: 'How many sentences does the video ask you to learn?', o: ['Seven', 'Six', 'Five', 'Eight'], a: 0,
  why: { en: 'The video says seven sentences, and says each one twice.', ar: 'الفيديو يقول سبع جمل، ويقول كل واحدة مرتين.' } }

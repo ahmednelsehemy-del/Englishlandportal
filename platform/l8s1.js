@@ -43,11 +43,11 @@ window.STUDY = [
  lead: { en: 'This session opens with three pictures and one question of its own: what can you see in these pictures? Look at each one and say what is happening, who is doing it, and what it has to do with the future. Then this session asks its second question: how do you envision the world and society evolving in the next few decades? Answer that one too, in three sentences, before you go on.', ar: 'الجلسة بيفتح بتلات صور وسؤال من عنده: شايف إيه في الصور دي؟ بص على كل صورة وقول بيحصل إيه، ومين اللي بيعمله، وإيه علاقته بالمستقبل. وبعدها الجلسة بيسأل سؤاله التاني: إزاي تتخيل العالم والمجتمع يتطوروا في الكام عقد الجايين؟ جاوب على ده كمان، في تلات جمل، قبل ما تكمل.' },
  figs: [
  { img: 'img-l8s1-vr.jpg',
- cap: { en: 'Picture a woman wearing a virtual reality headset, with her hands out in front of her. What is she looking at, and where is she really?', ar: 'صورة 1 من الجلسة: ست لابسة نضارة واقع افتراضي، وإيديها ممدودة قدامها. هي بصّة على إيه، وهي أصلاً فين؟' } },
+ cap: { en: 'A woman wearing a virtual reality headset, with her hands out in front of her. What is she looking at, and where is she really?', ar: 'من الجلسة: ست لابسة نضارة واقع افتراضي، وإيديها ممدودة قدامها. هي بصّة على إيه، وهي أصلاً فين؟' } },
  { img: 'img-l8s1-network.png',
- cap: { en: 'Picture a group of people around a laptop, with lines drawn from one screen to another. What do the lines show, and why is that about the future?', ar: 'صورة 2 من الجلسة: مجموعة ناس حوالين لاب توب، وفي خطوط مرسومة من شاشة لشاشة. الخطوط بتوري إيه، وليه ده عن المستقبل؟' } },
+ cap: { en: 'A group of people around a laptop, with lines drawn from one screen to another. What do the lines show, and why is that about the future?', ar: 'من الجلسة: مجموعة ناس حوالين لاب توب، وفي خطوط مرسومة من شاشة لشاشة. الخطوط بتوري إيه، وليه ده عن المستقبل؟' } },
  { img: 'img-l8s1-world.jpg',
- cap: { en: 'Picture people working on laptops, with a map of the world behind them. Where are these people working, and where is their office?', ar: 'صورة 3 من الجلسة: ناس بتشتغل على لاب توب، وخريطة العالم وراهم. الناس دول بيشتغلوا فين، ومكتبهم فين؟' } }
+ cap: { en: 'People working on laptops, with a map of the world behind them. Where are these people working, and where is their office?', ar: 'من الجلسة: ناس بتشتغل على لاب توب، وخريطة العالم وراهم. الناس دول بيشتغلوا فين، ومكتبهم فين؟' } }
  ],
  note: { en: 'The three pictures are this session\'s own, from and.', ar: 'التلات صور من الجلسة نفسها، من الجزء والجزء.' } },
 

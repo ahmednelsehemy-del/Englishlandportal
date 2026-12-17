@@ -487,7 +487,7 @@ window.READING = {
  pass: 0.6,
  title: { en: 'Salma\'s birthday box', ar: 'علبة عيد ميلاد سلمى' },
  text: [
- 'It is Salma\'s birthday. She is nine today.',
+ 'It is salma\'s birthday. She is nine today.',
  'Her friend Mariam comes to the house. "Hello, Salma! How are you?" she says.',
  '"I\'m fine, thank you," says Salma. "Come in!"',
  'Mariam has got a big box. "This is for you," she says.',

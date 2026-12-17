@@ -62,7 +62,7 @@ window.STUDY = [
  lead: { en: 'This session\'s: listen to Alicia and her brother Dave, and find the three events on their calendar. Look at the picture first: Alicia is holding a pen, Dave is standing by a wall calendar, and both of them are looking at it. Say what you can see, then guess the three dates before you hear the conversation. The recording is in the listening stage, right after the grammar, and you will check your three guesses there.', ar: ' في الجلسة: اسمع أليسيا وأخوها ديف، ولاقي التلات مناسبات اللي على كالندرهم. بص على الصورة الأول: أليسيا ماسكة قلم، وديف واقف جنب كالندر على الحيطة، والاتنين بيبصوا عليه. قول شايف إيه، وبعدها خمّن التلات تواريخ قبل ما تسمع المحادثة. التسجيل موجود في مرحلة الاستماع، بعد القواعد على طول، وهتتأكد من تخميناتك هناك.' },
  figs: [
  { img: 'img-l4s7-calendar.png',
- cap: { en: 'a young woman with a pen in her hand and a young man standing beside a wall calendar for May. The dates 1, 10 and 23 are marked on it. What is the woman about to write, and why is the man smiling?', ar: 'من الجلسة: شابة ماسكة قلم، وشاب واقف جنب كالندر على الحيطة لشهر مايو. التواريخ 1 و 10 و 23 متعلّم عليهم. الست هتكتب إيه، والراجل بيبتسم ليه؟' } }
+ cap: { en: 'A young woman with a pen in her hand and a young man standing beside a wall calendar for May. The dates 1, 10 and 23 are marked on it. What is the woman about to write, and why is the man smiling?', ar: 'من الجلسة: شابة ماسكة قلم، وشاب واقف جنب كالندر على الحيطة لشهر مايو. التواريخ 1 و 10 و 23 متعلّم عليهم. الست هتكتب إيه، والراجل بيبتسم ليه؟' } }
  ],
  note: { en: 'The picture is this session\'s own, from.', ar: 'الصورة من الجلسة نفسها، من.' } },
 

@@ -311,10 +311,18 @@
     if (pool.length > 1) return 1;
     return (idx || 0) === 0 ? 1.12 : 0.82;
   };
+  /* one sound at a time: any new sound, and any move to another card, stops whatever is playing.
+     The device voice and the recordings are two different machines, so both are stopped together. */
+  EL.stopAll = () => {
+    try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
+    EL.stopAudio();
+    if (EL._dlgA) { try { EL._dlgA.pause(); } catch (e) {} }
+  };
   EL.say = (text, btn, onEnd, opts) => {
     try {
       const syn = window.speechSynthesis, U = window.SpeechSynthesisUtterance;
       if (!syn || !U || !text) return;
+      EL.stopAll();
       syn.cancel();
       const ut = new U(String(text));
       const who = (opts && opts.who) || 0;
@@ -423,7 +431,7 @@
     a.addEventListener('timeupdate', () => { const u = a._ui; if (!u) return; const d = known(a); if (d) u.rg.value = (a.currentTime / d) * 1000; u.cur.textContent = fmt(a.currentTime); });
     a.addEventListener('ended', () => { const u = a._ui; if (!u) return; u.btn.innerHTML = icon('play'); u.p.classList.remove('on'); u.rg.value = 0; u.p.dispatchEvent(new CustomEvent('plended', { bubbles: true })); });
     a.addEventListener('pause', () => { const u = a._ui; if (!u) return; u.btn.innerHTML = icon('play'); u.p.classList.remove('on'); });
-    a.addEventListener('play', () => { audios.forEach((o) => { if (o !== a) o.pause(); }); if (EL._dlgA && EL._dlgA !== a) { try { EL._dlgA.pause(); } catch (e) {} } const u = a._ui; if (!u) return; u.btn.innerHTML = icon('pause'); u.p.classList.add('on'); u.p.dispatchEvent(new CustomEvent('plplay', { bubbles: true })); });
+    a.addEventListener('play', () => { try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {} audios.forEach((o) => { if (o !== a) o.pause(); }); if (EL._dlgA && EL._dlgA !== a) { try { EL._dlgA.pause(); } catch (e) {} } const u = a._ui; if (!u) return; u.btn.innerHTML = icon('pause'); u.p.classList.add('on'); u.p.dispatchEvent(new CustomEvent('plplay', { bubbles: true })); });
     return a;
   };
   EL.bindPlayers = (root) => {
@@ -507,7 +515,7 @@
     const wasBroken = !!EL.dlgBroken;
     EL.dlgBroken = false;
     if (wasBroken) a.addEventListener('play', function back() { a.removeEventListener('play', back); try { EL.render(); } catch (e) {} });
-    EL.stopAudio();
+    EL.stopAll();
     /* the element may have been made by the player on the card, so the stop rule is attached here,
        once, where it is always the same element the taps play */
     if (!a._stopWired) {
@@ -633,7 +641,9 @@
   };
   /* a new stage is a new chance for the recording: the broken mark lasts only as long as the view
      that hit it, so a student who moves on and comes back gets the player again */
-  window.addEventListener('hashchange', () => { EL.dlgBroken = false; EL.stopAudio(); if (EL._dlgA) { try { EL._dlgA.pause(); } catch (e) {} } EL.render(); });
+  window.addEventListener('hashchange', () => { EL.dlgBroken = false; EL.stopAll(); EL.render(); });
+  window.addEventListener('pagehide', () => EL.stopAll());
+  document.addEventListener('visibilitychange', () => { if (document.hidden) EL.stopAll(); });
   /* a recording from the dialogue player and a recording from a card player are two different
      elements, so each system tells the other to stop before it starts */
   EL.quiet = () => { EL.stopAudio(); if (EL._dlgA) { try { EL._dlgA.pause(); } catch (e) {} } };

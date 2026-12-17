@@ -323,7 +323,7 @@ window.READING = {
  'It is two thirty on Saturday afternoon and Nadia is at work. She usually stays at home on Saturdays, but this week she is working because a colleague is ill. Right now she is drinking coffee and looking at her phone. Her friends are all away for the weekend, and they are sending her photos.',
  'Her brother Tarek is in the mountains with two friends. It is snowing and the road is icy, but they are skiing and they are happy. "The weather is beautiful," he writes. "It is cold, but the sun is out." He is not coming home before Monday.',
  'Her friend Salma is at the beach with her family. It is warm and sunny, but the water is cold, so the children are not swimming. They are playing football on the sand and Salma is watching them. She is drinking tea and reading a book.',
- 'At four o\'clock Nadia finishes work. It is raining in the city and she does not have an umbrella. She is standing at the bus stop when her phone rings. It is Salma. "We are having dinner at the fish restaurant tonight. Are you coming?" Nadia is smiling for the first time all day. "I am coming," she says. "I am not working tomorrow."'
+ 'At four o\'clock Nadia finishes work. It is raining in the city and she does not have an umbrella. She is standing at the bus stop when her phone rings. It is salma. "We are having dinner at the fish restaurant tonight. Are you coming?" Nadia is smiling for the first time all day. "I am coming," she says. "I am not working tomorrow."'
  ],
  qs: [
  { id: 'r1', q: 'Why is Nadia working this Saturday?', o: ['A colleague is ill', 'She always works on Saturdays', 'She needs the money', 'Her friends are away'], a: 0,
@@ -358,7 +358,7 @@ window.WRITING = {
  starters: ['Right now I am …', 'My friend is …', 'They are not …', 'It is … today.', 'At the moment I am not …'],
  phrases: ['i am', 'is working', 'is playing', 'are not', 'is not', 'it is raining', 'right now', 'at the moment', 'today'],
  model: [
- 'It is Saturday afternoon and I am at home.',
+ 'It is saturday afternoon and I am at home.',
  'My friends are away for the weekend, so I am alone today.',
  'Right now I am sitting in the kitchen and drinking tea.',
  'My brother is playing football with his friends in the street.',
