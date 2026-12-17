@@ -112,6 +112,7 @@ window.STUDY = [
       { en: 'October, November, December', ar: 'أكتوبر، نوفمبر، ديسمبر', ex: 'My birthday is on November 4th.' }
     ] },
 
+  {"id": "rp1", "type": "roleplay", "title": {"en": "Game: three truths and a lie", "ar": "لعبة: تلات حقيقة وكدبة"}, "lead": {"en": "The deck's opening game, played here. Four sentences about yourself, three true and one false. Your partner guesses the false one. Then swap.", "ar": "لعبة بداية العرض، بتتلعب هنا. أربع جمل عن نفسك، تلاتة صح وواحدة كدب. زميلك يخمّن الكدبة، وبعدين اتبادلوا."}, "rules": {"en": "English only. Write the four sentences first, then say them. Do not show your list. Tick each step when you have done it.", "ar": "إنجليزي بس. اكتب الأربع جمل الأول، وبعدين قولهم. متوريش الورقة. علّم على كل خطوة بعد ما تعملها."}, "done": {"en": "Both roles done", "ar": "الدورين خلصوا"}, "hint": {"en": "Tick each step as you do it", "ar": "علّم على كل خطوة بعد ما تعملها"}, "roles": [{"role": "A: you tell, B guesses", "brief": "Four sentences about you, three true and one false.", "tasks": ["Write four sentences about yourself: name, age, city, family, or your class.", "Read all four to your partner without saying which is false.", "Say which one was false after your partner guesses.", "Ask your partner one question about their sentences."], "phrases": ["My name is ...", "I am ... years old.", "I live in ...", "That one is false."]}, {"role": "B: you listen and guess", "brief": "Listen to all four, then guess the false one.", "tasks": ["Listen to all four sentences.", "Guess which sentence is false.", "Say why you think so.", "Then swap and play the other way round."], "phrases": ["I think number ... is false.", "Is it ...?", "You're right.", "No, that one is true."]}]},
   { id: 'home', type: 'home', src: 'deck',
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
@@ -122,7 +123,7 @@ window.STUDY = [
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
         { en: 'Write the numbers 1 to 31 in words, then the ordinals first to thirty-first.', ar: 'اكتب الأرقام من 1 لـ 31 بالحروف، وبعدين الترتيبية من first لـ thirty-first.' },
         { en: 'Shadowing: listen again and speak with the recording, on this page.', ar: 'التقليد الصوتي: اسمع تاني واتكلم مع التسجيل على الصفحة دي.' },
-        { en: 'Watch this video about ordinal numbers.', ar: 'شاهد الفيديو ده عن الأرقام الترتيبية.', link: 'https://www.youtube.com/watch?v=gMXFsO6PU-g&t=4s', linkLabel: { en: 'Open the video', ar: 'افتح الفيديو' } }
+        { en: "Numbers: count from 0 to 100 out loud, then say the ordinal numbers for 1st to 31st, which are in this session's grammar part.", ar: "الأرقام: اعد من 0 لـ 100 بصوت عالي، وبعدين قول الأرقام الترتيبية من 1 لـ 31، وهي موجودة في جزء القواعد بتاع الجلسة دي." }
       ] }
     ] }
 ];
