@@ -371,7 +371,8 @@
     if (d.vf) { const lec = STG().lecture; lec.vf = lec.vf || {}; const p = d.vf.split(':'); lec.vf[+p[0]] = +p[1]; EL.save(); keep(EL.render); return; }
     if (d.sv) { const lec = STG().lecture; lec.survey = lec.survey || {}; const p = d.sv.split(':'); const card = p[0], qi = +p[1], oi = +p[2]; lec.survey[card] = lec.survey[card] || {}; const cur = Array.isArray(lec.survey[card][qi]) ? lec.survey[card][qi] : []; lec.survey[card][qi] = cur.includes(oi) ? cur.filter((x) => x !== oi) : cur.concat([oi]); EL.save(); keep(EL.render); return; }
     if (d.gm) { const lec = STG().lecture; lec.game = lec.game || {}; const p = d.gm.split(':'); lec.game[p[0]] = lec.game[p[0]] || {}; lec.game[p[0]][+p[1]] = +p[2]; EL.save(); keep(EL.render); return; }
-    if (d.gmcheck) { const lec = STG().lecture, card = window.STUDY.find((x) => x.id === d.gmcheck), g = (lec.game || {})[d.gmcheck] || {}; const allRight = card.qs.every((q, i) => g[i] === q.a); lec.gameGraded = lec.gameGraded || {}; lec.gameGraded[d.gmcheck] = true; EL.sfx(allRight ? 'correct' : 'wrong'); EL.save(); keep(EL.render); return; }
+    if (d.gmin != null && d.gmv != null) { const lec = STG().lecture; lec.game = lec.game || {}; const p = d.gmin.split(':'); lec.game[p[0]] = lec.game[p[0]] || {}; lec.game[p[0]][+p[1]] = d.gmv; EL.save(); return; }
+    if (d.gmcheck) { const lec = STG().lecture, card = window.STUDY.find((x) => x.id === d.gmcheck), g = (lec.game || {})[d.gmcheck] || {}; const norm = (x) => String(x || '').toLowerCase().replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim(); const allRight = card.qs.every((q, i) => typeof q.a === 'string' ? norm(g[i]) === norm(q.a) : g[i] === q.a); lec.gameGraded = lec.gameGraded || {}; lec.gameGraded[d.gmcheck] = true; EL.sfx(allRight ? 'correct' : 'wrong'); EL.save(); keep(EL.render); return; }
     if (d.gmagain) { const lec = STG().lecture; if (lec.gameGraded) delete lec.gameGraded[d.gmagain]; EL.save(); keep(EL.render); return; }
     if (d.rp) { const lec = STG().lecture; lec.rp = lec.rp || {}; const p = d.rp.split(':'); const id = p[0], key = p[1] + ':' + p[2]; lec.rp[id] = lec.rp[id] || {}; lec.rp[id].tick = lec.rp[id].tick || {}; lec.rp[id].tick[key] = !lec.rp[id].tick[key]; EL.save(); keep(EL.render); return; }
     if (d.svcheck) {
@@ -520,6 +521,7 @@
     if (e.target.id === 'fillIn') { saveFill(); const run = bankRun();
       if (run) { const left = run.ids.filter((id) => { const v = run.ans[id]; return v == null || String(v).trim() === ''; });
         const sb = document.querySelector('[data-qsubmit]'); if (sb && !left.length) { sb.removeAttribute('data-act'); sb.removeAttribute('data-msg'); } } }
+    if (e.target.getAttribute && e.target.getAttribute('data-gmin')) { const lec = STG().lecture; lec.game = lec.game || {}; const p = e.target.getAttribute('data-gmin').split(':'); lec.game[p[0]] = lec.game[p[0]] || {}; lec.game[p[0]][+p[1]] = e.target.value; EL.save(); }
     if (e.target.id === 'personalIn') { STG().reading.personal = e.target.value; EL.save(); const n = wc(e.target.value); document.getElementById('pw').textContent = n; document.getElementById('rsubmit').disabled = n < (window.READING.personal.minWords || 10); }
     if (e.target.id === 'writeIn') { const W = window.WRITING; const wst = STG().writing; wst.text = e.target.value;
       /* the previous correction belongs to the previous text: the moment the student edits, it goes */

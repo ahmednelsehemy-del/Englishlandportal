@@ -42,7 +42,6 @@ window.STUDY = [
     lead: { en: 'We start with a game in class. Then, in pairs: how do you like your neighborhood? Say one thing you like and one thing you would change.', ar: 'نبدأ بلعبة في الحصة. ثم في أزواج: كيف تحب حيّك؟ قل شيئاً واحداً تحبه وشيئاً تريد تغييره.' },
     ask: ['How do you like your neighborhood?', 'What do you like about it?', 'What would you change?'],
     tell: ['Tell the class one thing your partner likes about their neighborhood.'],
-    link: 'https://www.baamboozle.com/game/1589396',
     linkLabel: { en: 'Open the game', ar: 'افتح اللعبة' } },
 
   { id: 'places', type: 'pics', src: 'deck',
@@ -114,6 +113,7 @@ window.STUDY = [
     ],
     tell: ['Tell the class about your partner\'s neighborhood.', 'Which answer from your partner surprised you?'] },
 
+  {"id": "g1", "type": "game", "title": {"en": "Game: present simple", "ar": "لعبة: المضارع البسيط"}, "lead": {"en": "The deck's game, played here. The deck links to a Present Simple quiz game; this is that game's own questions, typed and checked on this card.", "ar": "لعبة العرض، بتتلعب هنا. العرض بيحط لينك لعبة Present Simple؛ دي أسئلة اللعبة نفسها، بتتكتب وبتتصحح على الكارت ده."}, "rules": {"en": "Type the missing words, then check. One point for each right answer, and you can play again.", "ar": "اكتب الكلمات الناقصة، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."}, "qs": [{"q": "He ______ (earn) a lot of money every month.", "a": "earns", "why": {"en": "he takes the -s: earns.", "ar": "he بتاخد s: earns."}}, {"q": "Janet always ______ (want) to be a singer.", "a": "wants", "why": {"en": "she takes the -s: wants.", "ar": "she بتاخد s: wants."}}, {"q": "She doesn't ______ (live) with her parents.", "a": "live", "why": {"en": "After doesn't the verb has no -s.", "ar": "بعد doesn't الفعل من غير s."}}, {"q": "Bees ______ (make) honey.", "a": "make", "why": {"en": "Bees is plural, so no -s.", "ar": "Bees جمع، فمفيش s."}}, {"q": "The Sun ______ (rise) in the East and ______ (set) in the West.", "a": "rises sets", "why": {"en": "The Sun is one thing, so rises and sets.", "ar": "الشمس واحدة، فـ rises و sets."}}, {"q": "My friend and I ______ (go) to the cinema very often.", "a": "go", "why": {"en": "Two people, so go with no -s.", "ar": "اتنين، فـ go من غير s."}}, {"q": "My mother ______ (not want) me to go out at night.", "a": "doesn't want", "why": {"en": "A negative with she takes doesn't and the verb has no -s.", "ar": "النفي مع she بـ doesn't والفعل من غير s."}}]},
   { id: 'home', type: 'home', src: 'deck',
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [

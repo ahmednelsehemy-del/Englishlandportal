@@ -291,6 +291,11 @@
     return `<div class="vf"><p class="vf-q">${esc(L(c.lead))}</p><ul class="vf-list">${c.items.map((v, i) => `<li class="vf-i"><p class="vf-n">${esc(v.en)}</p><div class="vf-b">${(c.ask || []).map((k, oi) => `<button class="vf-btn${st[i] === oi ? ' on' : ''}" type="button" data-vf="${i}:${oi}" aria-pressed="${st[i] === oi}">${esc(k)}</button>`).join('')}</div></li>`).join('')}</ul><p class="vf-note">${esc('There is no right answer. Your answers are saved so your teacher can see them.')}</p></div>`;
   };
   const STUTOR = { how: ['greeting', 'study'], vocab: ['pointing', 'cVocab'], grammar: ['thinking', 'cGrammar'], audio: ['pointing', 'cListen'], clip: ['pointing', 'cListen'], home: ['thinking', 'cHome'] };
+  /* a typed answer counts when the words are the same, whatever the case or the punctuation */
+  function gmRight(val, want) {
+    const n = (x) => String(x || '').toLowerCase().replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+    return n(val) === n(want);
+  }
   function studyCard(c) { const x = studyCard0(c); const tt = STUTOR[c.type]; return x.replace(/<\/h1>/, '</h1>' + (tt ? EL.tutor(tt[0], tt[1], null, { size: 66, cls: 'mini' }) : '')); }
   function studyCard0(c) {
     if (c.type === 'how') return `<h1>${esc(L(c.title))}</h1><dl class="facts">${c.facts.map((f) => `<div><dt>${esc(L(f.k))}</dt><dd>${esc(L(f.v))}</dd></div>`).join('')}</dl>
@@ -319,7 +324,7 @@
       const rightN = gr ? c.qs.filter((q, i) => g[i] === q.a).length : 0;
       return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><p class="rules">${esc(L(c.rules))}</p>
       <div class="sv-bar">${gr ? `<button class="btn ghost small" type="button" data-gmagain="${c.id}">Try again</button><span class="muted sm">${rightN}/${c.qs.length} right</span>` : `<button class="btn primary" type="button" data-gmcheck="${c.id}">Check answers</button><span class="muted sm">${c.qs.length} questions</span>`}</div>
-      <ol class="qrows gm">${c.qs.map((q, i) => { const pick = g[i], isRight = pick === q.a; return `<li class="gm-q ${gr ? (isRight ? 'ok' : 'no') : ''}"><b>${i + 1}. ${esc(q.q)}</b><div class="gm-o">${q.o.map((o, oi) => `<button type="button" class="gm-b ${pick === oi ? 'on' : ''} ${gr && oi === q.a ? 'ok' : ''} ${gr && pick === oi && !isRight ? 'no' : ''}" data-gm="${c.id}:${i}:${oi}" ${gr ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>${gr ? `<p class="why ${isRight ? 'ok' : 'no'}">${esc(q.why.en)}</p>` : ''}</li>`; }).join('')}</ol>`;
+      <ol class="qrows gm">${c.qs.map((q, i) => { const typed = typeof q.a === 'string'; const val = g[i] == null ? '' : String(g[i]); const isRight = typed ? gmRight(val, q.a) : g[i] === q.a; return `<li class="gm-q ${gr ? (isRight ? 'ok' : 'no') : ''}"><b>${i + 1}. ${esc(q.q)}</b>${typed ? `<input class="gm-in" type="text" dir="ltr" lang="en" autocomplete="off" spellcheck="false" data-gmin="${c.id}:${i}" value="${esc(val)}" ${gr ? 'disabled' : ''} placeholder="type the missing words">` : `<div class="gm-o">${q.o.map((o, oi) => `<button type="button" class="gm-b ${g[i] === oi ? 'on' : ''} ${gr && oi === q.a ? 'ok' : ''} ${gr && g[i] === oi && !isRight ? 'no' : ''}" data-gm="${c.id}:${i}:${oi}" ${gr ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>`}${gr ? `<p class="why ${isRight ? 'ok' : 'no'}">${esc(q.why.en)}</p>` : ''}</li>`; }).join('')}</ol>`;
     }
     /* a role-play from the deck, done here: each role has its tasks, and the card scores the ticks */
     if (c.type === 'roleplay') {

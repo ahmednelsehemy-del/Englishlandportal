@@ -48,7 +48,6 @@ window.STUDY = [
       'You are at the beach and it is hot and humid. What are you doing, and what are the people around you doing?'
     ],
     tell: ['Tell the class one thing your partner is doing this weekend.'],
-    link: 'https://www.baamboozle.com/game/102062',
     linkLabel: { en: 'Open the game', ar: 'افتح اللعبة' } },
 
   { id: 'places', type: 'phrases', src: 'deck-t',
@@ -162,6 +161,7 @@ window.STUDY = [
     ],
     noteSrc: { en: 'Picture from the deck, page 68.', ar: 'الصورة من العرض صفحة 68.' } },
 
+  {"id": "g1", "type": "game", "title": {"en": "Game: present simple or present continuous", "ar": "لعبة: المضارع البسيط ولا المستمر"}, "lead": {"en": "The deck's game, played here. The deck links to a present simple and present continuous game; these are that game's own sentences, typed and checked on this card.", "ar": "لعبة العرض، بتتلعب هنا. العرض بيحط لينك لعبة بين المضارع البسيط والمستمر؛ دي جمل اللعبة نفسها، بتتكتب وبتتصحح على الكارت ده."}, "rules": {"en": "Type the missing words, then check. One point for each right answer, and you can play again.", "ar": "اكتب الكلمات الناقصة، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."}, "qs": [{"q": "She ______ (not/cook) fish for dinner today.", "a": "isn't cooking", "why": {"en": "Today and right now take the continuous: isn't cooking.", "ar": "today ودلوقتي بياخدوا المستمر: isn't cooking."}}, {"q": "Tina ______ (usually/wear) a dress to school.", "a": "usually wears", "why": {"en": "Usually is a habit, so the simple present: usually wears.", "ar": "usually عادة، فالمضارع البسيط: usually wears."}}, {"q": "My mum ______ (often/clean) the house on Saturdays.", "a": "often cleans", "why": {"en": "Often is a habit, so the simple present: often cleans.", "ar": "often عادة، فالمضارع البسيط: often cleans."}}]},
   { id: 'home', type: 'home', src: 'deck',
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [

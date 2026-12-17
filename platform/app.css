@@ -649,3 +649,5 @@ button,.btn,.opt,.chip,.srow{touch-action:manipulation}
 .rp-ph{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 
 .rp-p{display:inline-block;padding:4px 10px;border-radius:999px;background:#f2ede0;color:var(--ink2);font-size:13px;line-height:1.6}
+.gm-in{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:12px;font:inherit;font-size:15px;background:#fff}
+.gm-in:disabled{opacity:.85}

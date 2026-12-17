@@ -42,7 +42,6 @@ window.STUDY = [
     lead: { en: 'We start with a game in class. Then, in pairs: what is on in your city this weekend? Say one event you would like to go to, and what time it starts.', ar: 'نبدأ بلعبة في الحصة. ثم في أزواج: ما الفعاليات في مدينتك هذا الأسبوع؟ قل فعالية واحدة تود الذهاب إليها، ووقت بدايتها.' },
     ask: ['What time do you usually go out?', 'What is on in your city this weekend?', 'Do you like to arrive early, on time, or late?'],
     tell: ['Tell the class one thing your partner does at the weekend.'],
-    link: 'https://www.baamboozle.com/game/1705267',
     linkLabel: { en: 'Open the game', ar: 'افتح اللعبة' } },
 
   { id: 'clock', type: 'pics', src: 'deck',
@@ -150,6 +149,7 @@ window.STUDY = [
     ],
     tell: ['Tell the class about your partner\'s plan for the weekend.', 'Which answer from your partner was different from yours?'] },
 
+  {"id": "g1", "type": "game", "title": {"en": "Game: present simple, choose the verb", "ar": "لعبة: المضارع البسيط، اختار الفعل"}, "lead": {"en": "The deck's game, played here. The deck links to a Present Simple quiz game; these are that game's own sentences, typed and checked on this card.", "ar": "لعبة العرض، بتتلعب هنا. العرض بيحط لينك لعبة Present Simple؛ دي جمل اللعبة نفسها، بتتكتب وبتتصحح على الكارت ده."}, "rules": {"en": "Type the missing words, then check. One point for each right answer, and you can play again.", "ar": "اكتب الكلمات الناقصة، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."}, "qs": [{"q": "My mother ______ my favourite person.", "a": "is", "why": {"en": "My mother is she, so is.", "ar": "My mother يعني she، فـ is."}}, {"q": "Can you ______ a picture of me?", "a": "draw", "why": {"en": "After can the verb is bare: draw.", "ar": "بعد can الفعل من غير إضافات: draw."}}, {"q": "Elsa ______ Ice and Snow powers.", "a": "has", "why": {"en": "Elsa is she, so has.", "ar": "Elsa يعني she، فـ has."}}, {"q": "He ______ eating burgers.", "a": "loves", "why": {"en": "He takes the -s: loves.", "ar": "He بتاخد s: loves."}}, {"q": "He ______ like seafood.", "a": "doesn't", "why": {"en": "A negative with he: doesn't.", "ar": "النفي مع he: doesn't."}}, {"q": "Luffy ______ very hungry!", "a": "is", "why": {"en": "Luffy is he, so is.", "ar": "Luffy يعني he، فـ is."}}, {"q": "My cat ______ want to take a bath.", "a": "doesn't", "why": {"en": "A negative with my cat: doesn't.", "ar": "النفي مع my cat: doesn't."}}, {"q": "Moana ______ want to stay on the island.", "a": "doesn't", "why": {"en": "A negative with Moana: doesn't.", "ar": "النفي مع Moana: doesn't."}}]},
   { id: 'home', type: 'home', src: 'deck',
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
