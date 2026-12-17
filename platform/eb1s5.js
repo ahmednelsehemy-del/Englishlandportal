@@ -463,68 +463,265 @@ window.PRACTICE = {
 
 /* ---------- 3. LISTENING ---------- */
 window.LISTEN = {
- title: { en: 'Listening: at the lost property desk', ar: 'الاستماع: عند مكتب المفقودات' },
- sub: { en: 'A new conversation, then five questions.', ar: 'محادثة جديدة، ثم خمسة أسئلة.' },
- lead: { en: 'A woman has lost her bag at a station and asks where it is. It is not the conversation from the lecture: new people, new place, the same English.', ar: 'ست ضيّعت شنطتها في المحطة وتسأل هي فين. هذه ليست محادثة الشرح: أشخاص جدد ومكان جديد، ونفس الإنجليزية.' },
- src: { en: 'Written for this session, using where is / where are and a/an from the lecture.', ar: 'مكتوبة لهذه الجلسة، وتستخدم Where is و Where are و a و an من الشرح.' },
- pass: 0.6,
- people: { Dina: { en: 'Dina', ar: 'دينا' }, Hany: { en: 'Hany', ar: 'هاني' } },
- points: [
- { head: { en: 'Before you listen', ar: 'قبل أن تستمع' },
- body: { en: 'Listen for three things: what the bag looks like, where it is, and what is inside it.', ar: 'استمع لتلاتة أشياء: الشنطة شكلها إيه، وهي فين، وإيه اللي جواها.' },
- phrase: 'Good morning. I lost my bag.',
- line: 'l1',
- careful: { label: { en: 'One line, slowly', ar: 'سطر واحد، ببطء' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say each line out loud after you hear it.', ar: 'قُل كل سطر بصوت عالٍ بعد أن تسمعه.' } }
- ],
- dlg: {
- tts: true,
- audio: 'eb1s5-talk.mp3',
- note: { en: 'Play it twice before the questions.', ar: 'شغّلها مرتين قبل الأسئلة.' },
- lines: [
- { id: 'l1', start: 0.00, end: 2.84, who: 'Hany', text: 'Good morning. I lost my bag.',
- ar: 'صباح الخير. أنا ضيّعت شنطتي.',
- tip: { en: 'Good morning flat, then lost is stressed.', ar: 'Good morning بلا نبر، والنبر على lost.' } },
- { id: 'l2', start: 3.09, end: 4.65, who: 'Dina', text: 'What colour is it?',
- ar: 'لونها إيه؟',
- tip: { en: 'The question rises on colour.', ar: 'السؤال يرتفع على colour.' } },
- { id: 'l3', start: 4.90, end: 8.70, who: 'Hany', text: 'It is black, and it is very old.',
- ar: 'لونها أسود، وهي قديمة جداً.',
- tip: { en: 'Two short sentences, falling at the end.', ar: 'جملتان قصيرتان تنزلان في النهاية.' } },
- { id: 'l4', start: 8.95, end: 10.99, who: 'Dina', text: 'Is there a name inside?',
- ar: 'في اسم جواها؟',
- tip: { en: 'Rise on inside.', ar: 'ارفع صوتك على inside.' } },
- { id: 'l5', start: 11.24, end: 17.28, who: 'Hany', text: 'Yes. There is a pen and a book, and my ID card.',
- ar: 'أيوه. في قلم وكتاب، وكارت هويتي.',
- tip: { en: 'List them slowly, with a small stop between.', ar: 'اذكرهم ببطء، مع وقفة صغيرة بينهم.' } },
- { id: 'l6', start: 17.53, end: 20.57, who: 'Dina', text: 'Here it is. It is under the desk.',
- ar: 'أهي. هي تحت المكتب.',
- tip: { en: 'Stress HERE and UNDER.', ar: 'شدّد على HERE و UNDER.' } },
- { id: 'l7', start: 20.82, end: 22.90, who: 'Hany', text: 'Thank you very much!',
- ar: 'شكراً جزيلاً!',
- tip: { en: 'Warm, and falling at the end.', ar: 'دافئة وتنزل في النهاية.' } },
- { id: 'l8', start: 23.15, end: 25.71, who: 'Dina', text: 'You are welcome. Have a good day.',
- ar: 'على الرحب والسعة. يوم سعيد.',
- tip: { en: 'One block, then a small fall on day.', ar: 'كتلة واحدة، ثم نزول صغير على day.' } }
- ]
+ "title": {
+  "en": "Listening: at the lost property desk",
+  "ar": "الاستماع: عند مكتب المفقودات"
  },
- qs: [
- { id: 'q1', item: 'where', q: { en: 'Where are they?', ar: 'أين هما؟' },
- o: ['At the lost property desk in a station', 'At the clinic desk', 'At the library desk', 'In a classroom'], a: 0,
- why: { en: 'The situation: a lost bag, and a desk that keeps lost things.', ar: 'الموقف: شنطة ضايعة، ومكتب بيحفظ المفقودات.' } },
- { id: 'q2', item: 'colour', q: { en: 'What colour is the bag?', ar: 'ما لون الشنطة؟' },
- o: ['Black', 'Brown', 'Blue', 'White'], a: 0,
- why: { en: 'Hany says "It is black."', ar: 'هاني يقول "It is black."' } },
- { id: 'q3', item: 'inside', q: { en: 'What is inside the bag?', ar: 'ماذا يوجد داخل الشنطة؟' },
- o: ['A pen, a book and an ID card', 'A pen and an umbrella', 'A book and a phone', 'An ID card only'], a: 0,
- why: { en: 'He says "There is a pen and a book, and my ID card."', ar: 'يقول "There is a pen and a book, and my ID card."' } },
- { id: 'q4', item: 'where2', q: { en: 'Where is the bag?', ar: 'أين الشنطة؟' },
- o: ['Under the desk', 'On the desk', 'In the car', 'In the cafeteria'], a: 0,
- why: { en: 'Dina says "It is under the desk."', ar: 'دينا تقول "It is under the desk."' } },
- { id: 'q5', item: 'who', q: { en: 'Who is Dina?', ar: 'من هي دينا؟' },
- o: ['The woman at the desk', 'Hany\'s sister', 'A teacher', 'A student'], a: 0,
- why: { en: 'She works at the desk and finds the bag.', ar: 'هي اللي على المكتب وهي اللي لقيت الشنطة.' } }
+ "sub": {
+  "en": "A new conversation, then five questions.",
+  "ar": "محادثة جديدة، ثم خمسة أسئلة."
+ },
+ "lead": {
+  "en": "A woman has lost her bag at a station and asks where it is. It is not the conversation from the lecture: new people, new place, the same English.",
+  "ar": "ست ضيّعت شنطتها في المحطة وتسأل هي فين. هذه ليست محادثة الشرح: أشخاص جدد ومكان جديد، ونفس الإنجليزية."
+ },
+ "src": {
+  "en": "Written for this session, using where is / where are and a/an from the lecture.",
+  "ar": "مكتوبة لهذه الجلسة، وتستخدم Where is و Where are و a و an من الشرح."
+ },
+ "pass": 0.6,
+ "people": {
+  "Dina": {
+   "en": "Dina",
+   "ar": "دينا"
+  },
+  "Hany": {
+   "en": "Hany",
+   "ar": "هاني"
+  }
+ },
+ "points": [
+  {
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل أن تستمع"
+   },
+   "body": {
+    "en": "Listen for three things: what the bag looks like, where it is, and what is inside it.",
+    "ar": "استمع لتلاتة أشياء: الشنطة شكلها إيه، وهي فين، وإيه اللي جواها."
+   },
+   "phrase": "Is there a name inside?",
+   "line": "l4",
+   "careful": {
+    "label": {
+     "en": "One line, slowly",
+     "ar": "سطر واحد، ببطء"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"Is there a\" runs together as /ɪz ðərə/, and the question rises on \"inside\".",
+    "ar": "«Is there a» بتتقال /ɪz ðərə/، والسؤال بيطلع عند inside."
+   }
+  }
+ ],
+ "dlg": {
+  "tts": true,
+  "audio": "eb1s5-talk.mp3",
+  "note": {
+   "en": "Play it twice before the questions.",
+   "ar": "شغّلها مرتين قبل الأسئلة."
+  },
+  "lines": [
+   {
+    "id": "l1",
+    "start": 0,
+    "end": 2.84,
+    "who": "Hany",
+    "text": "Good morning. I lost my bag.",
+    "ar": "صباح الخير. أنا ضيّعت شنطتي.",
+    "tip": {
+     "en": "Good morning flat, then lost is stressed.",
+     "ar": "Good morning بلا نبر، والنبر على lost."
+    }
+   },
+   {
+    "id": "l2",
+    "start": 3.09,
+    "end": 4.65,
+    "who": "Dina",
+    "text": "What colour is it?",
+    "ar": "لونها إيه؟",
+    "tip": {
+     "en": "The question rises on colour.",
+     "ar": "السؤال يرتفع على colour."
+    }
+   },
+   {
+    "id": "l3",
+    "start": 4.9,
+    "end": 8.7,
+    "who": "Hany",
+    "text": "It is black, and it is very old.",
+    "ar": "لونها أسود، وهي قديمة جداً.",
+    "tip": {
+     "en": "Two short sentences, falling at the end.",
+     "ar": "جملتان قصيرتان تنزلان في النهاية."
+    }
+   },
+   {
+    "id": "l4",
+    "start": 8.95,
+    "end": 10.99,
+    "who": "Dina",
+    "text": "Is there a name inside?",
+    "ar": "في اسم جواها؟",
+    "tip": {
+     "en": "Rise on inside.",
+     "ar": "ارفع صوتك على inside."
+    }
+   },
+   {
+    "id": "l5",
+    "start": 11.24,
+    "end": 17.28,
+    "who": "Hany",
+    "text": "Yes. There is a pen and a book, and my ID card.",
+    "ar": "أيوه. في قلم وكتاب، وكارت هويتي.",
+    "tip": {
+     "en": "List them slowly, with a small stop between.",
+     "ar": "اذكرهم ببطء، مع وقفة صغيرة بينهم."
+    }
+   },
+   {
+    "id": "l6",
+    "start": 17.53,
+    "end": 20.57,
+    "who": "Dina",
+    "text": "Here it is. It is under the desk.",
+    "ar": "أهي. هي تحت المكتب.",
+    "tip": {
+     "en": "Stress HERE and UNDER.",
+     "ar": "شدّد على HERE و UNDER."
+    }
+   },
+   {
+    "id": "l7",
+    "start": 20.82,
+    "end": 22.9,
+    "who": "Hany",
+    "text": "Thank you very much!",
+    "ar": "شكراً جزيلاً!",
+    "tip": {
+     "en": "Warm, and falling at the end.",
+     "ar": "دافئة وتنزل في النهاية."
+    }
+   },
+   {
+    "id": "l8",
+    "start": 23.15,
+    "end": 25.71,
+    "who": "Dina",
+    "text": "You are welcome. Have a good day.",
+    "ar": "على الرحب والسعة. يوم سعيد.",
+    "tip": {
+     "en": "One block, then a small fall on day.",
+     "ar": "كتلة واحدة، ثم نزول صغير على day."
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "item": "where",
+   "q": {
+    "en": "Where are they?",
+    "ar": "أين هما؟"
+   },
+   "o": [
+    "At the lost property desk in a station",
+    "At the clinic desk",
+    "At the library desk",
+    "In a classroom"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The situation: a lost bag, and a desk that keeps lost things.",
+    "ar": "الموقف: شنطة ضايعة، ومكتب بيحفظ المفقودات."
+   }
+  },
+  {
+   "id": "q2",
+   "item": "colour",
+   "q": {
+    "en": "What colour is the bag?",
+    "ar": "ما لون الشنطة؟"
+   },
+   "o": [
+    "Black",
+    "Brown",
+    "Blue",
+    "White"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Hany says \"It is black.\"",
+    "ar": "هاني يقول \"It is black.\""
+   }
+  },
+  {
+   "id": "q3",
+   "item": "inside",
+   "q": {
+    "en": "What is inside the bag?",
+    "ar": "ماذا يوجد داخل الشنطة؟"
+   },
+   "o": [
+    "A pen, a book and an ID card",
+    "A pen and an umbrella",
+    "A book and a phone",
+    "An ID card only"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"There is a pen and a book, and my ID card.\"",
+    "ar": "يقول \"There is a pen and a book, and my ID card.\""
+   }
+  },
+  {
+   "id": "q4",
+   "item": "where2",
+   "q": {
+    "en": "Where is the bag?",
+    "ar": "أين الشنطة؟"
+   },
+   "o": [
+    "Under the desk",
+    "On the desk",
+    "In the car",
+    "In the cafeteria"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Dina says \"It is under the desk.\"",
+    "ar": "دينا تقول \"It is under the desk.\""
+   }
+  },
+  {
+   "id": "q5",
+   "item": "who",
+   "q": {
+    "en": "Who is Dina?",
+    "ar": "من هي دينا؟"
+   },
+   "o": [
+    "The woman at the desk",
+    "Hany's sister",
+    "A teacher",
+    "A student"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She works at the desk and finds the bag.",
+    "ar": "هي اللي على المكتب وهي اللي لقيت الشنطة."
+   }
+  }
  ]
 };
 

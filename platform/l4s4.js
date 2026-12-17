@@ -38,7 +38,323 @@ window.STUDY = [{"id": "talk", "type": "class", "src": "unit plan", "title": {"e
 
 window.PRACTICE = {"pass":0.75,"draw":6,"gIntro":{"en":"Grammar: the language of work and interviews","ar":"قواعد: لغة الشغل والمقابلات"},"gBody":{"en":"Six questions on the questions and sentences from the unit plan's interview language page.","ar":"ست أسئلة على الأسئلة والجمل من لغة المقابلات."},"vIntro":{"en":"Vocabulary: the unit's nine words","ar":"المفردات: تسع كلمات الوحدة"},"vBody":{"en":"Five questions on the words the unit plan's glossary teaches.","ar":"خمس أسئلة على الكلمات اللي قاموس الجلسة بيعلمها."},"grammarIds":["g1","g2","g3","g4","g5","g6"],"vocabIds":["v1","v2","v3","v4","v5"],"bank":[{"id":"g1","kind":"mc","ctx":"asking about work","q":"___ do you do for a living?","o":["Who","What","Where"],"a":1,"why":"What do you do for a living asks about the job.","ar":"What do you do for a living بيسأل عن الوظيفة."},{"id":"g2","kind":"mc","ctx":"asking about work","q":"What line of work ___ you in?","o":["do","is","are"],"a":2,"why":"The phrase is what line of work are you in.","ar":"التعبير هو what line of work are you in."},{"id":"g3","kind":"mc","ctx":"describing a job","q":"My job is ___, but the work is quite tiring.","o":["interesting","interest","interested"],"a":0,"why":"A job is interesting: the -ing adjective describes the job.","ar":"الشغل interesting: الصفة بـ ing بتوصف الشغل."},{"id":"g4","kind":"mc","ctx":"describing a job","q":"The work is rather ___ and repetitive.","o":["dully","dull","dullness"],"a":1,"why":"Dull is the adjective that describes the work.","ar":"dull هي الصفة اللي بتوصف الشغل."},{"id":"g5","kind":"mc","ctx":"employment status","q":"I have got a ___ job: I work five days a week.","o":["fully-time","full-time","full time job"],"a":1,"why":"Full-time is written with a hyphen.","ar":"full-time بتتكتب بشرطة."},{"id":"g6","kind":"mc","ctx":"employment status","q":"She does not work for an employer. She is ___.","o":["self-employing","employed self","self-employed"],"a":2,"why":"Working for yourself is being self-employed.","ar":"اللي بيشتغل لنفسه هو self-employed."},{"id":"v1","kind":"mc","ctx":"unit vocabulary","q":"Extra things you get from a job, like meals or a car, are ___.","o":["one of the perks","a dead-end job","sick leave"],"a":0,"why":"Perks are the extra benefits.","ar":"الperks هي المميزات الزيادة."},{"id":"v2","kind":"mc","ctx":"unit vocabulary","q":"A job with no chance of promotion is ___.","o":["a job-share","a dead-end job","holiday entitlement"],"a":1,"why":"A dead-end job has no future.","ar":"dead-end job ملهوش مستقبل."},{"id":"v3","kind":"mc","ctx":"unit vocabulary","q":"The paid days off you are entitled to are your ___.","o":["sick leave","maternity leave","holiday entitlement"],"a":2,"why":"Holiday entitlement is the paid holiday.","ar":"holiday entitlement هي الإجازة المدفوعة."},{"id":"v4","kind":"mc","ctx":"unit vocabulary","q":"Being too fixed in one job for years is being ___.","o":["stuck in a rut","nine-to-five","high-powered"],"a":0,"why":"Stuck in a rut means too fixed.","ar":"stuck in a rut يعني واقف مكانك."},{"id":"v5","kind":"mc","ctx":"unit vocabulary","q":"Time off work because you are ill is ___.","o":["holiday entitlement","sick leave","a perk"],"a":1,"why":"Sick leave is the leave for illness.","ar":"sick leave هي الإجازة المرضية."}]};
 
-window.LISTEN = {"title":{"en":"Listening: a real job interview","ar":"الاستماع: مقابلة شغل حقيقية"},"lead":{"en":"A real interview, three minutes and fifty-five seconds, recorded at natural speed. An interviewer asks a candidate about his teaching background, his reasons for coming back to the United States, and the three reasons he would be the best person for the job. It is not the cafe conversation from the lecture.","ar":"مقابلة حقيقية، تلات دقايق وخمسة وخمسين ثانية، بسرعة طبيعية. المحاور بيسأل المتقدم عن خلفيته في التدريس، وليه رجع أمريكا، وتلات أسباب تخليه أفضل واحد للوظيفة. وهي مش محادثة الكافيه اللي في المحاضرة."},"src":{"en":"The recording is the unit's own interview file, Job Interview.mp3, used whole.","ar":"التسجيل هو تسجيل المقابلة بتاع الوحدة، Job Interview.mp3، مستخدم كامل."},"people":{"Interviewer":{"en":"Interviewer","ar":"المحاور"},"Applicant":{"en":"Applicant","ar":"المتقدم"}},"points":[{"id":"p1","head":{"en":"Before you listen","ar":"قبل ما تسمع"},"body":{"en":"Listen for three things: what the candidate taught in Japan, why he came back, and the three reasons he gives at the end.","ar":"اسمع تلات حاجات: المتقدم درّس إيه في اليابان، وليه رجع، والتلات أسباب اللي بيقولها في الآخر."},"phrase":"Why don't you tell us a little bit about yourself?", "line":"l01"}],"dlg":{"tts":false,"audio":"l4s4-listen.mp3","note":{"en":"Sixteen lines. The candidate speaks most of them, as he would in a real interview.","ar":"ستاشر سطر. المتقدم بيقول معظمهم، زي المقابلة الحقيقية."},"lines":[{"id":"l01","who":"Interviewer","text":"Thanks for coming to the interview today. It's nice to meet you. To begin with, why don't you tell us a little bit about yourself?","ar":"شكراً لمجيئك للمقابلة النهاردة. سعيد بلقائك. في البداية، ما تحكيش لنا شوية عن نفسك؟","tip":{"en":"A warm opening, then one open question. Say it slowly and leave a short pause before the question.","ar":"A warm opening, then one open question. Say it slowly and leave a short pause before the question."},"start":1.53,"end":7.71},{"id":"l02","who":"Applicant","text":"Well, I've always been interested in teaching in a language program like this, and I graduated with a degree in English and Psychology eight years ago. Then I landed my first job overseas in Japan.","ar":"بص، أنا دايماً كنت مهتم إني أدرّس في برنامج لغات زي ده، واتخرجت في إنجليزي وعلم نفس من تمان سنين. وبعدها لقيت أول شغل ليا برة في اليابان.","tip":{"en":"always is stressed; the two degrees run together quickly.","ar":"always is stressed; the two degrees run together quickly."},"start":8.48,"end":27.39},{"id":"l03","who":"Applicant","text":"I worked full-time for a private language school in Tokyo for the first two years, and then I found a job at a community college.","ar":"اشتغلت فُل تايم في مدرسة لغات خاصة في طوكيو أول سنتين، وبعدها لقيت شغل في كلية مجتمع.","tip":{"en":"full-time is one word with the stress on full; community college falls at the end.","ar":"full-time is one word with the stress on full; community college falls at the end."},"start":27.97,"end":35.03},{"id":"l04","who":"Interviewer","text":"So exactly what did you do in your work there?","ar":"طب بالظبط عملت إيه في شغلك هناك؟","tip":{"en":"The question rises at the end; exactly carries the stress.","ar":"The question rises at the end; exactly carries the stress."},"start":35.41,"end":38.71},{"id":"l05","who":"Applicant","text":"Well, I taught English and culinary arts.","ar":"طيب، درّست إنجليزي وفنون طبخ.","tip":{"en":"taught is one beat; culinary arts runs together.","ar":"taught is one beat; culinary arts runs together."},"start":39.07,"end":42.14},{"id":"l06","who":"Interviewer","text":"What exactly, how did you teach, and what exactly did you do?","ar":"إيه بالظبط، إزاي درّست، وعملت إيه بالظبط؟","tip":{"en":"Two questions in one breath, each one rising.","ar":"Two questions in one breath, each one rising."},"start":55.94,"end":59.77},{"id":"l07","who":"Applicant","text":"Many of my students wanted to become chefs in restaurants, or they wanted to start their own restaurants. In our area there were many tourist spots, so with English they could communicate with their suppliers and with their customers. I taught them English and cooking at the same time.","ar":"كتير من طلابي كانوا عايزين يبقوا شيفات في مطاعم، أو يفتحوا مطاعمهم. وفي منطقتنا كان فيه أماكن سياحية كتير، فبالإنجليزي قدروا يتكلموا مع الموردين ومع الزباين. فدرّستلهم إنجليزي وطبخ في نفس الوقت.","tip":{"en":"Long answer: keep the list flat, and stress suppliers and customers.","ar":"Long answer: keep the list flat, and stress suppliers and customers."},"start":60.45,"end":86.44},{"id":"l08","who":"Interviewer","text":"That's pretty impressive. So why did you return to the United States? How long have you been back?","ar":"ده كلام impressive بجد. طب ليه رجعت أمريكا؟ بقالك قد إيه راجع؟","tip":{"en":"pretty impressive is warm; the two questions rise.","ar":"pretty impressive is warm; the two questions rise."},"start":86.97,"end":95.88},{"id":"l09","who":"Applicant","text":"I've been back for about a year now. One of my former students opened a sushi restaurant in town, and he asked me to work with him.","ar":"بقالي حوالي سنة راجع. واحد من طلابي القدامى فتح مطعم سوشي في البلد، وطلب مني أشتغل معاه.","tip":{"en":"about a year runs together; former student is the key phrase.","ar":"about a year runs together; former student is the key phrase."},"start":96.55,"end":105.69},{"id":"l10","who":"Interviewer","text":"To be honest, we have 15 people who are applying for this position.","ar":"بصراحة، عندنا 15 واحد متقدمين للوظيفة دي.","tip":{"en":"To be honest is a low, flat opener.","ar":"To be honest is a low, flat opener."},"start":148.38,"end":152.07},{"id":"l11","who":"Interviewer","text":"You've got quite a background, but why don't you tell me three reasons why you would be the best person for this job?","ar":"عندك خلفية قوية، بس ما تقولّيش تلات أسباب تخليك أفضل واحد للوظيفة دي؟","tip":{"en":"The question is long: keep going and rise only at the end.","ar":"The question is long: keep going and rise only at the end."},"start":152.7,"end":158.41},{"id":"l12","who":"Applicant","text":"First of all, I understand that different students have different learning styles.","ar":"أول حاجة، أنا فاهم إن الطلاب مختلفين في طريقة تعلمهم.","tip":{"en":"First of all is a signpost: say it clearly, then pause.","ar":"First of all is a signpost: say it clearly, then pause."},"start":161.85,"end":166.21},{"id":"l13","who":"Applicant","text":"For that reason, I've used iPads, video, music, cooking, drama, role plays, and games to reach every student.","ar":"وعشان كده استخدمت آيباد وفيديو وموسيقى وطبخ ودراما ولعب أدوار وألعاب عشان أوصل لكل طالب.","tip":{"en":"A list: keep each item short and flat, then land on every student.","ar":"A list: keep each item short and flat, then land on every student."},"start":166.78,"end":175.56},{"id":"l14","who":"Applicant","text":"And finally, I speak four different languages.","ar":"وأخيراً، أنا بتكلم أربع لغات مختلفة.","tip":{"en":"And finally signals the last reason; four is stressed.","ar":"And finally signals the last reason; four is stressed."},"start":201.25,"end":204.29},{"id":"l15","who":"Applicant","text":"I speak Spanish, Portuguese and Japanese at an advanced level, and I also speak Arabic at a high intermediate level.","ar":"بتكلم إسباني وبرتغالي وياباني في مستوى متقدم، وبتكلم عربي في مستوى فوق المتوسط.","tip":{"en":"Language names are stressed; advanced level falls at the end.","ar":"Language names are stressed; advanced level falls at the end."},"start":207.6,"end":221.3},{"id":"l16","who":"Interviewer","text":"We're going to have two rounds of interviews. We will contact you on Friday and let you know whether or not you'll be coming back for the second round.","ar":"هنعمل جولتين مقابلات. هنتواصل معاك يوم الجمعة ونقولك هترجع للجولة التانية ولا لأ.","tip":{"en":"A calm closing: two rounds and on Friday carry the stress.","ar":"A calm closing: two rounds and on Friday carry the stress."},"start":221.83,"end":233.87}]},"qs":[{"id":"q1","q":"What did the candidate teach in Japan?","o":["English and cooking","Only English","Psychology"],"a":0,"why":{"en":"He says: I taught English and culinary arts.","ar":"بيقول: I taught English and culinary arts."}},{"id":"q2","q":"Why did he return to the United States?","o":["He lost his job in Japan","He wanted to study again","A former student asked him to work with him"],"a":2,"why":{"en":"One of my former students opened a sushi restaurant and he asked me to work with him.","ar":"واحد من طلابي القدامى فتح مطعم سوشي وطلب مني أشتغل معاه."}},{"id":"q3","q":"How many people are applying for the position?","o":["Five","Fifteen","Fifty"],"a":1,"why":{"en":"We have 15 people who are applying for this position.","ar":"عندنا 15 واحد متقدمين للوظيفة."}},{"id":"q4","q":"What is his second reason for being the best person for the job?","o":["He speaks four languages","He has a background in counselling and advising","He has used games in class"],"a":1,"why":{"en":"Second, he says he has a background in academic and psychological counselling and advising.","ar":"تاني سبب: عنده خلفية في الإرشاد الأكاديمي والنفسي."}},{"id":"q5","q":"What happens next?","o":["There are two rounds of interviews","He starts on Monday","He has to send an email"],"a":0,"why":{"en":"We're going to have two rounds of interviews, and they will contact him on Friday.","ar":"فيه جولتين مقابلات، وهيكلموه يوم الجمعة."}}]};
+window.LISTEN = {
+ "title": {
+  "en": "Listening: a real job interview",
+  "ar": "الاستماع: مقابلة شغل حقيقية"
+ },
+ "lead": {
+  "en": "A real interview, three minutes and fifty-five seconds, recorded at natural speed. An interviewer asks a candidate about his teaching background, his reasons for coming back to the United States, and the three reasons he would be the best person for the job. It is not the cafe conversation from the lecture.",
+  "ar": "مقابلة حقيقية، تلات دقايق وخمسة وخمسين ثانية، بسرعة طبيعية. المحاور بيسأل المتقدم عن خلفيته في التدريس، وليه رجع أمريكا، وتلات أسباب تخليه أفضل واحد للوظيفة. وهي مش محادثة الكافيه اللي في المحاضرة."
+ },
+ "src": {
+  "en": "The recording is the unit's own interview file, Job Interview.mp3, used whole.",
+  "ar": "التسجيل هو تسجيل المقابلة بتاع الوحدة، Job Interview.mp3، مستخدم كامل."
+ },
+ "people": {
+  "Interviewer": {
+   "en": "Interviewer",
+   "ar": "المحاور"
+  },
+  "Applicant": {
+   "en": "Applicant",
+   "ar": "المتقدم"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Listen for three things: what the candidate taught in Japan, why he came back, and the three reasons he gives at the end.",
+    "ar": "اسمع تلات حاجات: المتقدم درّس إيه في اليابان، وليه رجع، والتلات أسباب اللي بيقولها في الآخر."
+   },
+   "phrase": "Why don't you tell us a little bit about yourself?",
+   "line": "l01",
+   "where": {
+    "en": "\"why don't you\" runs together as /waɪ dəʊntʃə/, and the question falls at the end.",
+    "ar": "«why don't you» بتتقال /waɪ dəʊntʃə/، والسؤال بينزل في آخره."
+   }
+  }
+ ],
+ "dlg": {
+  "tts": false,
+  "audio": "l4s4-listen.mp3",
+  "note": {
+   "en": "Sixteen lines. The candidate speaks most of them, as he would in a real interview.",
+   "ar": "ستاشر سطر. المتقدم بيقول معظمهم، زي المقابلة الحقيقية."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "who": "Interviewer",
+    "text": "Thanks for coming to the interview today. It's nice to meet you. To begin with, why don't you tell us a little bit about yourself?",
+    "ar": "شكراً لمجيئك للمقابلة النهاردة. سعيد بلقائك. في البداية، ما تحكيش لنا شوية عن نفسك؟",
+    "tip": {
+     "en": "A warm opening, then one open question. Say it slowly and leave a short pause before the question.",
+     "ar": "A warm opening, then one open question. Say it slowly and leave a short pause before the question."
+    },
+    "start": 1.53,
+    "end": 7.71
+   },
+   {
+    "id": "l02",
+    "who": "Applicant",
+    "text": "Well, I've always been interested in teaching in a language program like this, and I graduated with a degree in English and Psychology eight years ago. Then I landed my first job overseas in Japan.",
+    "ar": "بص، أنا دايماً كنت مهتم إني أدرّس في برنامج لغات زي ده، واتخرجت في إنجليزي وعلم نفس من تمان سنين. وبعدها لقيت أول شغل ليا برة في اليابان.",
+    "tip": {
+     "en": "always is stressed; the two degrees run together quickly.",
+     "ar": "always is stressed; the two degrees run together quickly."
+    },
+    "start": 8.48,
+    "end": 27.39
+   },
+   {
+    "id": "l03",
+    "who": "Applicant",
+    "text": "I worked full-time for a private language school in Tokyo for the first two years, and then I found a job at a community college.",
+    "ar": "اشتغلت فُل تايم في مدرسة لغات خاصة في طوكيو أول سنتين، وبعدها لقيت شغل في كلية مجتمع.",
+    "tip": {
+     "en": "full-time is one word with the stress on full; community college falls at the end.",
+     "ar": "full-time is one word with the stress on full; community college falls at the end."
+    },
+    "start": 27.97,
+    "end": 35.03
+   },
+   {
+    "id": "l04",
+    "who": "Interviewer",
+    "text": "So exactly what did you do in your work there?",
+    "ar": "طب بالظبط عملت إيه في شغلك هناك؟",
+    "tip": {
+     "en": "The question rises at the end; exactly carries the stress.",
+     "ar": "The question rises at the end; exactly carries the stress."
+    },
+    "start": 35.41,
+    "end": 38.71
+   },
+   {
+    "id": "l05",
+    "who": "Applicant",
+    "text": "Well, I taught English and culinary arts.",
+    "ar": "طيب، درّست إنجليزي وفنون طبخ.",
+    "tip": {
+     "en": "taught is one beat; culinary arts runs together.",
+     "ar": "taught is one beat; culinary arts runs together."
+    },
+    "start": 39.07,
+    "end": 42.14
+   },
+   {
+    "id": "l06",
+    "who": "Interviewer",
+    "text": "What exactly, how did you teach, and what exactly did you do?",
+    "ar": "إيه بالظبط، إزاي درّست، وعملت إيه بالظبط؟",
+    "tip": {
+     "en": "Two questions in one breath, each one rising.",
+     "ar": "Two questions in one breath, each one rising."
+    },
+    "start": 55.94,
+    "end": 59.77
+   },
+   {
+    "id": "l07",
+    "who": "Applicant",
+    "text": "Many of my students wanted to become chefs in restaurants, or they wanted to start their own restaurants. In our area there were many tourist spots, so with English they could communicate with their suppliers and with their customers. I taught them English and cooking at the same time.",
+    "ar": "كتير من طلابي كانوا عايزين يبقوا شيفات في مطاعم، أو يفتحوا مطاعمهم. وفي منطقتنا كان فيه أماكن سياحية كتير، فبالإنجليزي قدروا يتكلموا مع الموردين ومع الزباين. فدرّستلهم إنجليزي وطبخ في نفس الوقت.",
+    "tip": {
+     "en": "Long answer: keep the list flat, and stress suppliers and customers.",
+     "ar": "Long answer: keep the list flat, and stress suppliers and customers."
+    },
+    "start": 60.45,
+    "end": 86.44
+   },
+   {
+    "id": "l08",
+    "who": "Interviewer",
+    "text": "That's pretty impressive. So why did you return to the United States? How long have you been back?",
+    "ar": "ده كلام impressive بجد. طب ليه رجعت أمريكا؟ بقالك قد إيه راجع؟",
+    "tip": {
+     "en": "pretty impressive is warm; the two questions rise.",
+     "ar": "pretty impressive is warm; the two questions rise."
+    },
+    "start": 86.97,
+    "end": 95.88
+   },
+   {
+    "id": "l09",
+    "who": "Applicant",
+    "text": "I've been back for about a year now. One of my former students opened a sushi restaurant in town, and he asked me to work with him.",
+    "ar": "بقالي حوالي سنة راجع. واحد من طلابي القدامى فتح مطعم سوشي في البلد، وطلب مني أشتغل معاه.",
+    "tip": {
+     "en": "about a year runs together; former student is the key phrase.",
+     "ar": "about a year runs together; former student is the key phrase."
+    },
+    "start": 96.55,
+    "end": 105.69
+   },
+   {
+    "id": "l10",
+    "who": "Interviewer",
+    "text": "To be honest, we have 15 people who are applying for this position.",
+    "ar": "بصراحة، عندنا 15 واحد متقدمين للوظيفة دي.",
+    "tip": {
+     "en": "To be honest is a low, flat opener.",
+     "ar": "To be honest is a low, flat opener."
+    },
+    "start": 148.38,
+    "end": 152.07
+   },
+   {
+    "id": "l11",
+    "who": "Interviewer",
+    "text": "You've got quite a background, but why don't you tell me three reasons why you would be the best person for this job?",
+    "ar": "عندك خلفية قوية، بس ما تقولّيش تلات أسباب تخليك أفضل واحد للوظيفة دي؟",
+    "tip": {
+     "en": "The question is long: keep going and rise only at the end.",
+     "ar": "The question is long: keep going and rise only at the end."
+    },
+    "start": 152.7,
+    "end": 158.41
+   },
+   {
+    "id": "l12",
+    "who": "Applicant",
+    "text": "First of all, I understand that different students have different learning styles.",
+    "ar": "أول حاجة، أنا فاهم إن الطلاب مختلفين في طريقة تعلمهم.",
+    "tip": {
+     "en": "First of all is a signpost: say it clearly, then pause.",
+     "ar": "First of all is a signpost: say it clearly, then pause."
+    },
+    "start": 161.85,
+    "end": 166.21
+   },
+   {
+    "id": "l13",
+    "who": "Applicant",
+    "text": "For that reason, I've used iPads, video, music, cooking, drama, role plays, and games to reach every student.",
+    "ar": "وعشان كده استخدمت آيباد وفيديو وموسيقى وطبخ ودراما ولعب أدوار وألعاب عشان أوصل لكل طالب.",
+    "tip": {
+     "en": "A list: keep each item short and flat, then land on every student.",
+     "ar": "A list: keep each item short and flat, then land on every student."
+    },
+    "start": 166.78,
+    "end": 175.56
+   },
+   {
+    "id": "l14",
+    "who": "Applicant",
+    "text": "And finally, I speak four different languages.",
+    "ar": "وأخيراً، أنا بتكلم أربع لغات مختلفة.",
+    "tip": {
+     "en": "And finally signals the last reason; four is stressed.",
+     "ar": "And finally signals the last reason; four is stressed."
+    },
+    "start": 201.25,
+    "end": 204.29
+   },
+   {
+    "id": "l15",
+    "who": "Applicant",
+    "text": "I speak Spanish, Portuguese and Japanese at an advanced level, and I also speak Arabic at a high intermediate level.",
+    "ar": "بتكلم إسباني وبرتغالي وياباني في مستوى متقدم، وبتكلم عربي في مستوى فوق المتوسط.",
+    "tip": {
+     "en": "Language names are stressed; advanced level falls at the end.",
+     "ar": "Language names are stressed; advanced level falls at the end."
+    },
+    "start": 207.6,
+    "end": 221.3
+   },
+   {
+    "id": "l16",
+    "who": "Interviewer",
+    "text": "We're going to have two rounds of interviews. We will contact you on Friday and let you know whether or not you'll be coming back for the second round.",
+    "ar": "هنعمل جولتين مقابلات. هنتواصل معاك يوم الجمعة ونقولك هترجع للجولة التانية ولا لأ.",
+    "tip": {
+     "en": "A calm closing: two rounds and on Friday carry the stress.",
+     "ar": "A calm closing: two rounds and on Friday carry the stress."
+    },
+    "start": 221.83,
+    "end": 233.87
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": "What did the candidate teach in Japan?",
+   "o": [
+    "English and cooking",
+    "Only English",
+    "Psychology"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says: I taught English and culinary arts.",
+    "ar": "بيقول: I taught English and culinary arts."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Why did he return to the United States?",
+   "o": [
+    "He lost his job in Japan",
+    "He wanted to study again",
+    "A former student asked him to work with him"
+   ],
+   "a": 2,
+   "why": {
+    "en": "One of my former students opened a sushi restaurant and he asked me to work with him.",
+    "ar": "واحد من طلابي القدامى فتح مطعم سوشي وطلب مني أشتغل معاه."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "How many people are applying for the position?",
+   "o": [
+    "Five",
+    "Fifteen",
+    "Fifty"
+   ],
+   "a": 1,
+   "why": {
+    "en": "We have 15 people who are applying for this position.",
+    "ar": "عندنا 15 واحد متقدمين للوظيفة."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "What is his second reason for being the best person for the job?",
+   "o": [
+    "He speaks four languages",
+    "He has a background in counselling and advising",
+    "He has used games in class"
+   ],
+   "a": 1,
+   "why": {
+    "en": "Second, he says he has a background in academic and psychological counselling and advising.",
+    "ar": "تاني سبب: عنده خلفية في الإرشاد الأكاديمي والنفسي."
+   }
+  },
+  {
+   "id": "q5",
+   "q": "What happens next?",
+   "o": [
+    "There are two rounds of interviews",
+    "He starts on Monday",
+    "He has to send an email"
+   ],
+   "a": 0,
+   "why": {
+    "en": "We're going to have two rounds of interviews, and they will contact him on Friday.",
+    "ar": "فيه جولتين مقابلات، وهيكلموه يوم الجمعة."
+   }
+  }
+ ]
+};
 
 window.READING = {"pass":0.6,"title":{"en":"Reading: Mohsen, Shalaby and Said talk about work","ar":"القراءة: محسن وشلبي وسعيد بيتكلموا عن الشغل"},"text":["Now Mohsen is sitting with his friends Shalaby and Said at the cafe, talking about the job market and their dreams.","Mohsen: I do a job-share with a friend of mine in a boutique and I enjoy it. I like working with customers, but unfortunately it's only temporary work. One of the perks of the job is I get discounts on the clothes.","Shalaby: I'd like to be my own boss one day. I'm interested in sales and I'd like to have a team to help me. I know being self-employed would be a challenge, but the idea of doing a nine-to-five job doesn't appeal to me at all.","Said: I'd hope to be working, not a high-powered job. I'm quite a creative person, so something where I can work with my hands would be nice, as long as I'm not stuck in a rut doing something boring in a dead-end job.","Then Mohsen asked them: what are the important things that anyone should find out before accepting any job?","Shalaby: I think you need to know about your area of responsibility and your salary, of course, and then all the things like holiday entitlement, maternity or paternity leave if you're thinking of having children, and what the situation is regarding sick leave."],"qs":[{"id":"r1","q":"What is Mohsen's job?","o":["He does a job-share in a boutique","He is self-employed","He works in an office"],"a":0,"why":{"en":"I do a job-share with a friend of mine in a boutique.","ar":"بيعمل job-share مع صاحبه في بوتيك."}},{"id":"r2","q":"What does Mohsen like about it?","o":["The salary","Working with customers and the discount","The long holiday"],"a":1,"why":{"en":"He likes working with customers, and one of the perks is discounts on the clothes.","ar":"بيحب الشغل مع الزباين، ومن مميزات الشغل الخصم على الهدوم."}},{"id":"r3","q":"What does Shalaby want to be?","o":["A manager in a big company","A teacher","His own boss"],"a":2,"why":{"en":"I'd like to be my own boss one day.","ar":"عايز يبقى رئيس نفسه يوم من الأيام."}},{"id":"r4","q":"Why does Said not want a high-powered job?","o":["He is a creative person and wants to work with his hands","He does not like money","He wants a nine-to-five job"],"a":0,"why":{"en":"I'm quite a creative person, so something where I can work with my hands would be nice.","ar":"إنسان مبدع، فحاجة بيشتغل بإيديه تناسبه."}},{"id":"r5","q":"What does Shalaby say you should find out before accepting a job?","o":["Only the salary","Your area of responsibility, your salary, holiday entitlement, leave and sick leave","The name of your boss"],"a":1,"why":{"en":"He lists area of responsibility, salary, holiday entitlement, maternity or paternity leave, and sick leave.","ar":"بيعدّ المسؤوليات والراتب والإجازات و leave و sick leave."}}],"personal":{"minWords":25,"prompt":{"en":"Which of the three friends is most like you, and why? Write three or four sentences.","ar":"مين من التلاتة أقرب ليك، وليه؟ اكتب تلات أو أربع جمل."}}};
 

@@ -418,79 +418,376 @@ window.PRACTICE = {
 /* ---------- 3. LISTENING ---------- */
 /* A conversation written for the platform. The recording. */
 window.LISTEN = {
- title: { en: 'Listening: a very long night', ar: 'الاستماع: ليلة طويلة قوي' },
- lead: { en: 'A new conversation: two colleagues at work in the morning, one of them did too much last night and the other one did nothing.', ar: 'محادثة جديدة مكتوبة للجلسة دي: زميلين في الشغل الصبح، واحد عمل حاجات كتير قوي امبارح بالليل والتاني ما عملش حاجة. وهي مش التسجيل؛ التسجيل في المحاضرة.' },
- src: { en: 'Written for this session, using the simple past, didn\'t and the -ed endings from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم الماضي البسيط و didn\'t ونهايات ed من المحاضرة.' },
- people: { Dina: { en: 'Dina', ar: 'دينا' }, Bassem: { en: 'Bassem', ar: 'باسم' } },
- points: [
- { id: 'p1',
- head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
- body: { en: 'It is nine in the morning and Bassem looks tired. Dina asks him about last night. Listen for four things he did, one thing he did not do, and what Dina did instead.', ar: 'الساعة تسعة الصبح وباسم شكله تعبان. دينا بتسأله عن امبارح بالليل. اسمع أربع حاجات عملها، وحاجة واحدة ما عملهاش، ودينا عملت إيه هي.' },
- phrase: 'Good morning. You look tired. What did you do last night?', line: 'l01',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
- { id: 'p2',
- head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
- body: { en: 'Three joins carry this conversation. First, "what did you" runs together as /wɒdʒə/ and "did you" as /dɪdʒə/: "What did you do?" sounds like "wodja do", and "Did you sleep?" like "didja sleep". Second, didn\'t takes the verb with no ending: "I didn\'t sleep", never "I didn\'t slept". Third, the -ed ending has three sounds and only one of them adds a syllable: /t/ in worked and watched, /d/ in played and cleaned, /ɪd/ in wanted and invited. "Last night" is /lɑːs naɪt/, the t moving onto the next word.', ar: 'تلات وصلات في المحادثة دي. الأول: what did you بتتصل /wɒdʒə/ و did you بتتصل /dɪdʒə/، فـ What did you do؟ بتتقال wodja do، و Did you sleep؟ بتتقال didja sleep. التاني: didn\'t بياخد الفعل من غير نهاية: I didn\'t sleep، مش I didn\'t slept. التالت: نهاية ed ليها تلات أصوات وواحد بس فيهم بيزود مقطع: /t/ في worked و watched، و /d/ في played و cleaned، و /ɪd/ في wanted و invited. و last night بتتقال /lɑːs naɪt/ والتاء بتنتقل للكلمة اللي بعدها.' },
- phrase: 'I didn\'t sleep at all. What did you do? Did you stay home?', line: 'l10',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say "What did you do?" and "Did you sleep?" five times each, quickly, until the two words become one.', ar: 'قول What did you do؟ و Did you sleep؟ خمس مرات كل واحدة بسرعة، لحد ما الكلمتين يبقوا كلمة واحدة.' } },
- { id: 'p3',
- head: { en: 'The answers', ar: 'الإجابات' },
- body: { en: 'A past question with did takes a short answer with did too: "Yes, I did" and "No, I didn\'t". Listen for the two answers Dina gives, and for the one question Bassem asks her back at the end.', ar: 'سؤال الماضي بـ did بياخد إجابة قصيرة بـ did كمان: Yes, I did و No, I didn\'t. اسمع الإجابتين اللي دينا بتديهم، والسؤال اللي باسم بيسألهولها في الآخر.' },
- phrase: 'Yes, I did. And I listened to music while I cooked.', line: 'l04',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
- ],
- dlg: {
- audio: 'l3s4-listen.mp3',
- tts: true,
- note: { en: 'Dina and Bassem work in the same office. Bassem had a very long night. Ten lines.', ar: 'دينا وباسم في نفس المكتب. باسم كانت ليلته طويلة قوي. عشر سطور.' },
- lines: [
- {"id":"l01","who":"Dina","text":"Good morning. You look tired. What did you do last night?","ar":"صباح الخير. شكلك تعبان. عملت إيه امبارح بالليل؟","tip":{"en":"What did you runs together: /wɒdʒə/.","ar":"What did you بتتصل: /wɒdʒə/."},"start":0.35,"end":5.51},
- {"id":"l02","who":"Bassem","text":"I didn't sleep much. I studied for the test and then cleaned the flat.","ar":"ما نمتش كتير. ذاكرت للامتحان وبعدين نضفت الشقة.","tip":{"en":"didn't sleep, never didn't slept.","ar":"didn't sleep، مش didn't slept."},"start":5.86,"end":10.54},
- {"id":"l03","who":"Dina","text":"You cleaned the flat at midnight?","ar":"نضفت الشقة نص الليل؟","tip":{"en":"The question repeats his words: a surprise, voice up.","ar":"السؤال بيعيد كلامه: استغراب، والصوت يرتفع."},"start":10.89,"end":13.17},
- {"id":"l04","who":"Bassem","text":"Yes, I did. And I listened to music while I cooked.","ar":"أيوه عملت. وسمعت موسيقى وأنا بطخ.","tip":{"en":"listened and cooked are both /d/.","ar":"listened و cooked الاتنين /d/."},"start":13.52,"end":18.12},
- {"id":"l05","who":"Dina","text":"What did you cook?","ar":"طبخت إيه؟","tip":{"en":"cook is /ʊ/, short and round.","ar":"cook فيها /ʊ/ قصيرة ومستديرة."},"start":18.47,"end":19.83},
- {"id":"l06","who":"Bassem","text":"I tried a new pasta recipe. I didn't like it, but my brother loved it.","ar":"جربت وصفة مكرونة جديدة. ما عجبتنيش، بس أخويا حبها.","tip":{"en":"tried is /d/; didn't like, not didn't liked.","ar":"tried فيها /d/، و didn't like مش didn't liked."},"start":20.18,"end":25.54},
- {"id":"l07","who":"Dina","text":"Did you invite anyone?","ar":"عزمت حد؟","tip":{"en":"Did you runs together: /dɪdʒə/.","ar":"Did you بتتصل: /dɪdʒə/."},"start":25.89,"end":27.89},
- {"id":"l08","who":"Bassem","text":"I invited two friends over, and they stayed until two in the morning.","ar":"عزمت صاحبين عندي، وقعدوا لحد اتنين الصبح.","tip":{"en":"invited has the extra syllable /ɪd/.","ar":"invited فيها المقطع الزيادة /ɪd/."},"start":28.24,"end":33.12},
- {"id":"l09","who":"Dina","text":"So you worked, cooked, cleaned and talked until two. No wonder you are tired.","ar":"يعني اشتغلت وطبخت ونضفت واتكلمت لحد اتنين. مش غريبة إنك تعبان.","tip":{"en":"Four past verbs in one line: keep the endings clear.","ar":"أربع أفعال ماضي في سطر واحد: خلّي النهايات واضحة."},"start":33.47,"end":40.15},
- {"id":"l10","who":"Bassem","text":"I didn't sleep at all. What did you do? Did you stay home?","ar":"ما نمتش خالص. أنت عملت إيه؟ قعدت في البيت؟","tip":{"en":"Two questions, two rises. The second one joins: didja.","ar":"سؤالين وارتفاعين. والتاني بيتصل: didja."},"start":40.5,"end":44.5}
- ]
+ "title": {
+  "en": "Listening: a very long night",
+  "ar": "الاستماع: ليلة طويلة قوي"
  },
- qs: [
- { id: 'q1', q: 'What time of day is the conversation?',
- o: ['In the morning, at work', 'At night, at home', 'In the afternoon, in a cafe'], a: 0,
- why: { en: 'Dina says good morning and they are at work.', ar: 'دينا بتقول صباح الخير وهما في الشغل.' } },
- { id: 'q2', q: 'How much did Bassem sleep?',
- o: ['Not much', 'Eight hours', 'All night'], a: 0,
- why: { en: 'He says: I didn\'t sleep much.', ar: 'هو بيقول: I didn\'t sleep much.' } },
- { id: 'q3', q: 'What did Bassem do first?',
- o: ['He studied for the test', 'He cleaned the flat', 'He cooked dinner'], a: 0,
- why: { en: 'He studied, and then he cleaned the flat.', ar: 'ذاكر، وبعدين نضف الشقة.' } },
- { id: 'q4', q: 'What did he listen to while he cooked?',
- o: ['Music', 'The radio news', 'Nothing'], a: 0,
- why: { en: 'He says: I listened to music while I cooked.', ar: 'هو بيقول: I listened to music while I cooked.' } },
- { id: 'q5', q: 'Did Bassem like his pasta?',
- o: ['No, he didn\'t', 'Yes, he did', 'He didn\'t cook pasta'], a: 0,
- why: { en: 'He says: I didn\'t like it.', ar: 'هو بيقول: I didn\'t like it.' } },
- { id: 'q6', q: 'Who liked the pasta?',
- o: ['His brother', 'Dina', 'Nobody'], a: 0,
- why: { en: 'But my brother loved it, he says.', ar: 'بيقول: my brother loved it.' } },
- { id: 'q7', q: 'Who did Bassem invite?',
- o: ['Two friends', 'His brother', 'His teacher'], a: 0,
- why: { en: 'He invited two friends over.', ar: 'عزم صاحبين عنده.' } },
- { id: 'q8', q: 'When did his friends leave?',
- o: ['At two in the morning', 'At midnight', 'At nine'], a: 0,
- why: { en: 'They stayed until two in the morning.', ar: 'قعدوا لحد اتنين الصبح.' } },
- { id: 'q9', q: 'In "What did you do?", how do the two words "did you" sound?',
- o: ['Like one word: /dɪdʒə/', 'Like two clear words', 'Like "did juice"'], a: 0,
- why: { en: 'did you runs together as /dɪdʒə/ in fast speech.', ar: 'did you بتتصل /dɪdʒə/ في الكلام السريع.' } },
- { id: 'q10', q: 'Which of these words has an extra syllable in the -ed ending?',
- o: ['invited', 'worked', 'cleaned'], a: 0,
- why: { en: 'invited is /ɪd/: in-vi-ted. worked is /t/ and cleaned is /d/.', ar: 'invited فيها /ɪd/، و worked فيها /t/ و cleaned فيها /d/.' } }
+ "lead": {
+  "en": "A new conversation: two colleagues at work in the morning, one of them did too much last night and the other one did nothing.",
+  "ar": "محادثة جديدة مكتوبة للجلسة دي: زميلين في الشغل الصبح، واحد عمل حاجات كتير قوي امبارح بالليل والتاني ما عملش حاجة. وهي مش التسجيل؛ التسجيل في المحاضرة."
+ },
+ "src": {
+  "en": "Written for this session, using the simple past, didn't and the -ed endings from the lecture.",
+  "ar": "مكتوبة للجلسة دي، وبتستخدم الماضي البسيط و didn't ونهايات ed من المحاضرة."
+ },
+ "people": {
+  "Dina": {
+   "en": "Dina",
+   "ar": "دينا"
+  },
+  "Bassem": {
+   "en": "Bassem",
+   "ar": "باسم"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "It is nine in the morning and Bassem looks tired. Dina asks him about last night. Listen for four things he did, one thing he did not do, and what Dina did instead.",
+    "ar": "الساعة تسعة الصبح وباسم شكله تعبان. دينا بتسأله عن امبارح بالليل. اسمع أربع حاجات عملها، وحاجة واحدة ما عملهاش، ودينا عملت إيه هي."
+   },
+   "phrase": "Good morning. You look tired. What did you do last night?",
+   "line": "l01",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"did you\" runs together as /dɪdʒə/, so \"What did you do\" sounds like \"Whadja do\".",
+    "ar": "«did you» بتتقال /dɪdʒə/، فـ What did you do بتسمعها Whadja do."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "How the words join",
+    "ar": "الكلمات بتتصل إزاي"
+   },
+   "body": {
+    "en": "Three joins carry this conversation. First, \"what did you\" runs together as /wɒdʒə/ and \"did you\" as /dɪdʒə/: \"What did you do?\" sounds like \"wodja do\", and \"Did you sleep?\" like \"didja sleep\". Second, didn't takes the verb with no ending: \"I didn't sleep\", never \"I didn't slept\". Third, the -ed ending has three sounds and only one of them adds a syllable: /t/ in worked and watched, /d/ in played and cleaned, /ɪd/ in wanted and invited. \"Last night\" is /lɑːs naɪt/, the t moving onto the next word.",
+    "ar": "تلات وصلات في المحادثة دي. الأول: what did you بتتصل /wɒdʒə/ و did you بتتصل /dɪdʒə/، فـ What did you do؟ بتتقال wodja do، و Did you sleep؟ بتتقال didja sleep. التاني: didn't بياخد الفعل من غير نهاية: I didn't sleep، مش I didn't slept. التالت: نهاية ed ليها تلات أصوات وواحد بس فيهم بيزود مقطع: /t/ في worked و watched، و /d/ في played و cleaned، و /ɪd/ في wanted و invited. و last night بتتقال /lɑːs naɪt/ والتاء بتنتقل للكلمة اللي بعدها."
+   },
+   "phrase": "I didn't sleep at all. What did you do? Did you stay home?",
+   "line": "l10",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"didn't\" keeps its t, and both \"did you\"s run together as /dɪdʒə/.",
+    "ar": "«didn't» الـ t بتفضل، والـ did you الاتنين بيتقالوا /dɪdʒə/."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "The answers",
+    "ar": "الإجابات"
+   },
+   "body": {
+    "en": "A past question with did takes a short answer with did too: \"Yes, I did\" and \"No, I didn't\". Listen for the two answers Dina gives, and for the one question Bassem asks her back at the end.",
+    "ar": "سؤال الماضي بـ did بياخد إجابة قصيرة بـ did كمان: Yes, I did و No, I didn't. اسمع الإجابتين اللي دينا بتديهم، والسؤال اللي باسم بيسألهولها في الآخر."
+   },
+   "phrase": "Yes, I did. And I listened to music while I cooked.",
+   "line": "l04",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "The -ed ending has two sounds here: listened ends /d/, cooked ends /t/.",
+    "ar": "نهاية -ed ليها صوتين هنا: listened بتخلص /d/، و cooked بتخلص /t/."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "l3s4-listen.mp3",
+  "tts": true,
+  "note": {
+   "en": "Dina and Bassem work in the same office. Bassem had a very long night. Ten lines.",
+   "ar": "دينا وباسم في نفس المكتب. باسم كانت ليلته طويلة قوي. عشر سطور."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "who": "Dina",
+    "text": "Good morning. You look tired. What did you do last night?",
+    "ar": "صباح الخير. شكلك تعبان. عملت إيه امبارح بالليل؟",
+    "tip": {
+     "en": "What did you runs together: /wɒdʒə/.",
+     "ar": "What did you بتتصل: /wɒdʒə/."
+    },
+    "start": 0.35,
+    "end": 5.51
+   },
+   {
+    "id": "l02",
+    "who": "Bassem",
+    "text": "I didn't sleep much. I studied for the test and then cleaned the flat.",
+    "ar": "ما نمتش كتير. ذاكرت للامتحان وبعدين نضفت الشقة.",
+    "tip": {
+     "en": "didn't sleep, never didn't slept.",
+     "ar": "didn't sleep، مش didn't slept."
+    },
+    "start": 5.86,
+    "end": 10.54
+   },
+   {
+    "id": "l03",
+    "who": "Dina",
+    "text": "You cleaned the flat at midnight?",
+    "ar": "نضفت الشقة نص الليل؟",
+    "tip": {
+     "en": "The question repeats his words: a surprise, voice up.",
+     "ar": "السؤال بيعيد كلامه: استغراب، والصوت يرتفع."
+    },
+    "start": 10.89,
+    "end": 13.17
+   },
+   {
+    "id": "l04",
+    "who": "Bassem",
+    "text": "Yes, I did. And I listened to music while I cooked.",
+    "ar": "أيوه عملت. وسمعت موسيقى وأنا بطخ.",
+    "tip": {
+     "en": "listened and cooked are both /d/.",
+     "ar": "listened و cooked الاتنين /d/."
+    },
+    "start": 13.52,
+    "end": 18.12
+   },
+   {
+    "id": "l05",
+    "who": "Dina",
+    "text": "What did you cook?",
+    "ar": "طبخت إيه؟",
+    "tip": {
+     "en": "cook is /ʊ/, short and round.",
+     "ar": "cook فيها /ʊ/ قصيرة ومستديرة."
+    },
+    "start": 18.47,
+    "end": 19.83
+   },
+   {
+    "id": "l06",
+    "who": "Bassem",
+    "text": "I tried a new pasta recipe. I didn't like it, but my brother loved it.",
+    "ar": "جربت وصفة مكرونة جديدة. ما عجبتنيش، بس أخويا حبها.",
+    "tip": {
+     "en": "tried is /d/; didn't like, not didn't liked.",
+     "ar": "tried فيها /d/، و didn't like مش didn't liked."
+    },
+    "start": 20.18,
+    "end": 25.54
+   },
+   {
+    "id": "l07",
+    "who": "Dina",
+    "text": "Did you invite anyone?",
+    "ar": "عزمت حد؟",
+    "tip": {
+     "en": "Did you runs together: /dɪdʒə/.",
+     "ar": "Did you بتتصل: /dɪdʒə/."
+    },
+    "start": 25.89,
+    "end": 27.89
+   },
+   {
+    "id": "l08",
+    "who": "Bassem",
+    "text": "I invited two friends over, and they stayed until two in the morning.",
+    "ar": "عزمت صاحبين عندي، وقعدوا لحد اتنين الصبح.",
+    "tip": {
+     "en": "invited has the extra syllable /ɪd/.",
+     "ar": "invited فيها المقطع الزيادة /ɪd/."
+    },
+    "start": 28.24,
+    "end": 33.12
+   },
+   {
+    "id": "l09",
+    "who": "Dina",
+    "text": "So you worked, cooked, cleaned and talked until two. No wonder you are tired.",
+    "ar": "يعني اشتغلت وطبخت ونضفت واتكلمت لحد اتنين. مش غريبة إنك تعبان.",
+    "tip": {
+     "en": "Four past verbs in one line: keep the endings clear.",
+     "ar": "أربع أفعال ماضي في سطر واحد: خلّي النهايات واضحة."
+    },
+    "start": 33.47,
+    "end": 40.15
+   },
+   {
+    "id": "l10",
+    "who": "Bassem",
+    "text": "I didn't sleep at all. What did you do? Did you stay home?",
+    "ar": "ما نمتش خالص. أنت عملت إيه؟ قعدت في البيت؟",
+    "tip": {
+     "en": "Two questions, two rises. The second one joins: didja.",
+     "ar": "سؤالين وارتفاعين. والتاني بيتصل: didja."
+    },
+    "start": 40.5,
+    "end": 44.5
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": "What time of day is the conversation?",
+   "o": [
+    "In the morning, at work",
+    "At night, at home",
+    "In the afternoon, in a cafe"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Dina says good morning and they are at work.",
+    "ar": "دينا بتقول صباح الخير وهما في الشغل."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "How much did Bassem sleep?",
+   "o": [
+    "Not much",
+    "Eight hours",
+    "All night"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says: I didn't sleep much.",
+    "ar": "هو بيقول: I didn't sleep much."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "What did Bassem do first?",
+   "o": [
+    "He studied for the test",
+    "He cleaned the flat",
+    "He cooked dinner"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He studied, and then he cleaned the flat.",
+    "ar": "ذاكر، وبعدين نضف الشقة."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "What did he listen to while he cooked?",
+   "o": [
+    "Music",
+    "The radio news",
+    "Nothing"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says: I listened to music while I cooked.",
+    "ar": "هو بيقول: I listened to music while I cooked."
+   }
+  },
+  {
+   "id": "q5",
+   "q": "Did Bassem like his pasta?",
+   "o": [
+    "No, he didn't",
+    "Yes, he did",
+    "He didn't cook pasta"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says: I didn't like it.",
+    "ar": "هو بيقول: I didn't like it."
+   }
+  },
+  {
+   "id": "q6",
+   "q": "Who liked the pasta?",
+   "o": [
+    "His brother",
+    "Dina",
+    "Nobody"
+   ],
+   "a": 0,
+   "why": {
+    "en": "But my brother loved it, he says.",
+    "ar": "بيقول: my brother loved it."
+   }
+  },
+  {
+   "id": "q7",
+   "q": "Who did Bassem invite?",
+   "o": [
+    "Two friends",
+    "His brother",
+    "His teacher"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He invited two friends over.",
+    "ar": "عزم صاحبين عنده."
+   }
+  },
+  {
+   "id": "q8",
+   "q": "When did his friends leave?",
+   "o": [
+    "At two in the morning",
+    "At midnight",
+    "At nine"
+   ],
+   "a": 0,
+   "why": {
+    "en": "They stayed until two in the morning.",
+    "ar": "قعدوا لحد اتنين الصبح."
+   }
+  },
+  {
+   "id": "q9",
+   "q": "In \"What did you do?\", how do the two words \"did you\" sound?",
+   "o": [
+    "Like one word: /dɪdʒə/",
+    "Like two clear words",
+    "Like \"did juice\""
+   ],
+   "a": 0,
+   "why": {
+    "en": "did you runs together as /dɪdʒə/ in fast speech.",
+    "ar": "did you بتتصل /dɪdʒə/ في الكلام السريع."
+   }
+  },
+  {
+   "id": "q10",
+   "q": "Which of these words has an extra syllable in the -ed ending?",
+   "o": [
+    "invited",
+    "worked",
+    "cleaned"
+   ],
+   "a": 0,
+   "why": {
+    "en": "invited is /ɪd/: in-vi-ted. worked is /t/ and cleaned is /d/.",
+    "ar": "invited فيها /ɪd/، و worked فيها /t/ و cleaned فيها /d/."
+   }
+  }
  ]
 };
 

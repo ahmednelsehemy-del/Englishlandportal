@@ -306,119 +306,474 @@ window.PRACTICE = {
  words; is the cell phone; tracks 37 and 38 are the photo questions. Each recording opens with
  the instruction, and that instruction is the first line of its transcript. */
 window.LISTEN = {
- title: { en: 'Listening: who is who?', ar: 'الاستماع: مين ده؟' },
- lead: { en: 'Four recordings from the reading. In the main one, Brooklyn shows a friend a family photo and answers questions about the people in it. Listen to the instruction at the start of each one: it is part of the recording and it tells you the exercise.', ar: 'أربع تسجيلات من النص. في الأساسي، بروكلين بتوري صاحبتها صورة عيلة وبتجاوب عن الناس اللي فيها. اسمع التعليمات في أول كل تسجيل: هي جزء من التسجيل وبتقولك التمرين إيه.' },
- src: { en: 'The recordings are the own audio, tracks 33 to 38. Nothing here is a new conversation.', ar: 'التسجيلات هي صوت الجلسة نفسها، من تراك 33 لـ 38. مفيش هنا محادثة جديدة.' },
- people: {
- Book: { en: 'this session', ar: 'النص' },
- Friend: { en: 'Friend', ar: 'الصاحب' },
- Brooklyn: { en: 'Brooklyn', ar: 'بروكلين' },
- Karen: { en: 'Karen', ar: 'كارين' }
+ "title": {
+  "en": "Listening: who is who?",
+  "ar": "الاستماع: مين ده؟"
  },
- points: [
- { id: 'p1',
- head: { en: 'First: the nine family words ()', ar: 'الأول: كلمات العيلة التسعة (تراك 33)' },
- body: { en: 'Nine words, one after another, in the order this session uses them: grandmother, grandfather, mother, father, aunt, uncle, brother, sister, cousin. Say each one after you hear it.', ar: 'تسع كلمات ورا بعض بالترتيب اللي النص بيستخدمه. قول كل واحدة بعد ما تسمعها.' },
- phrase: 'He\'s my father, Sam.', line: 'l06',
- careful: { label: { en: 'The nine words', ar: 'الكلمات التسعة' }, audio: 'eb3s3-a2.mp3' },
- natural: { label: { en: 'The same recording again', ar: 'نفس التسجيل تاني' }, audio: 'eb3s3-a2.mp3' },
- where: { en: 'Exercise 1 on.', ar: 'التمرين 1 في النص.' } },
- { id: 'p2',
- head: { en: 'The main listening: who is who? ()', ar: 'الاستماع الأساسي: مين ده؟ (تراك 34)' },
- body: { en: 'Brooklyn shows a family photo. Listen once and answer: who is in the photo, and who is not? Then listen again for each person\'s name and relation, and for what her aunt does.', ar: 'بروكلين بتوري صورة عيلة. اسمع مرة وجاوب: مين في الصورة ومين مش فيها؟ وبعدين اسمع تاني لأسماء كل واحد وصلته، وبتاعة خالتها شغلها إيه.' },
- phrase: 'Is that your family in that picture?', line: 'l04',
- careful: { label: { en: 'The conversation', ar: 'المحادثة' }, audio: 'eb3s3-a1.mp3' },
- natural: { label: { en: 'The same recording again', ar: 'نفس التسجيل تاني' }, audio: 'eb3s3-a1.mp3' },
- where: { en: 'Exercises 1 and 2 on.', ar: 'التمرين 1 و2 في النص.' } },
- { id: 'p3',
- head: { en: 'Then: the cell phone ()', ar: 'وبعدين: الموبايل (تراك 35)' },
- body: { en: 'Four short sentences about two phones. Listen for the two ways of saying who owns each one: his, her, and the \'s.', ar: 'أربع جمل قصيرة عن موبايلين. اسمع الطريقتين لقول مين صاحب كل واحد: his و her وعلامة الملكية.' },
- phrase: 'Listening. Exercises 1 and 2.', line: 'l01',
- careful: { label: { en: 'The cell phone', ar: 'الموبايل' }, audio: 'eb3s3-a3.mp3' },
- natural: { label: { en: 'The same recording again', ar: 'نفس التسجيل تاني' }, audio: 'eb3s3-a3.mp3' },
- where: { en: 'Listen for the first part.', ar: ' من النص.' } },
- { id: 'p4',
- head: { en: 'Last: the photo questions (tracks 37 and 38)', ar: 'الأخير: أسئلة الصورة (تراك 37 و38)' },
- body: { en: 'Someone asks Who\'s he? Who\'s she? Who are they? about a photo, and gets short answers with ages. Listen for the ages: six, ten, seventy-six.', ar: 'حد بيسأل Who\'s he? و Who\'s she? و Who are they? عن صورة، وبياخد إجابات قصيرة فيها أعمار. اسمع الأعمار: ستة وعشرة وستة وسبعين.' },
- phrase: 'He\'s my father, Sam.', line: 'l06',
- careful: { label: { en: 'The photo questions', ar: 'أسئلة الصورة' }, audio: 'eb3s3-a4.mp3' },
- natural: { label: { en: 'The same recording again', ar: 'نفس التسجيل تاني' }, audio: 'eb3s3-a4.mp3' },
- where: { en: 'Listen for the second part.', ar: ' من النص.' } }
+ "lead": {
+  "en": "Four recordings from the reading. In the main one, Brooklyn shows a friend a family photo and answers questions about the people in it. Listen to the instruction at the start of each one: it is part of the recording and it tells you the exercise.",
+  "ar": "أربع تسجيلات من النص. في الأساسي، بروكلين بتوري صاحبتها صورة عيلة وبتجاوب عن الناس اللي فيها. اسمع التعليمات في أول كل تسجيل: هي جزء من التسجيل وبتقولك التمرين إيه."
+ },
+ "src": {
+  "en": "The recordings are the own audio, tracks 33 to 38. Nothing here is a new conversation.",
+  "ar": "التسجيلات هي صوت الجلسة نفسها، من تراك 33 لـ 38. مفيش هنا محادثة جديدة."
+ },
+ "people": {
+  "Book": {
+   "en": "this session",
+   "ar": "النص"
+  },
+  "Friend": {
+   "en": "Friend",
+   "ar": "الصاحب"
+  },
+  "Brooklyn": {
+   "en": "Brooklyn",
+   "ar": "بروكلين"
+  },
+  "Karen": {
+   "en": "Karen",
+   "ar": "كارين"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "First: the nine family words ()",
+    "ar": "الأول: كلمات العيلة التسعة (تراك 33)"
+   },
+   "body": {
+    "en": "Nine words, one after another, in the order this session uses them: grandmother, grandfather, mother, father, aunt, uncle, brother, sister, cousin. Say each one after you hear it.",
+    "ar": "تسع كلمات ورا بعض بالترتيب اللي النص بيستخدمه. قول كل واحدة بعد ما تسمعها."
+   },
+   "phrase": "He's my father, Sam.",
+   "line": "l06",
+   "careful": {
+    "label": {
+     "en": "The nine words",
+     "ar": "الكلمات التسعة"
+    },
+    "audio": "eb3s3-a2.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "The same recording again",
+     "ar": "نفس التسجيل تاني"
+    },
+    "audio": "eb3s3-a2.mp3"
+   },
+   "where": {
+    "en": "\"He's\" contracts to one syllable, /hiːz/, and the name at the end carries the stress.",
+    "ar": "«He's» بتتقال مقطع واحد /hiːz/، والاسم في الآخر عليه النبرة."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "The main listening: who is who? ()",
+    "ar": "الاستماع الأساسي: مين ده؟ (تراك 34)"
+   },
+   "body": {
+    "en": "Brooklyn shows a family photo. Listen once and answer: who is in the photo, and who is not? Then listen again for each person's name and relation, and for what her aunt does.",
+    "ar": "بروكلين بتوري صورة عيلة. اسمع مرة وجاوب: مين في الصورة ومين مش فيها؟ وبعدين اسمع تاني لأسماء كل واحد وصلته، وبتاعة خالتها شغلها إيه."
+   },
+   "phrase": "Is that your family in that picture?",
+   "line": "l04",
+   "careful": {
+    "label": {
+     "en": "The conversation",
+     "ar": "المحادثة"
+    },
+    "audio": "eb3s3-a1.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "The same recording again",
+     "ar": "نفس التسجيل تاني"
+    },
+    "audio": "eb3s3-a1.mp3"
+   },
+   "where": {
+    "en": "\"that your\" runs together as /ðætʃə/, and the question rises on \"picture\".",
+    "ar": "«that your» بتتقال /ðætʃə/، والسؤال بيطلع عند picture."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "Then: the cell phone ()",
+    "ar": "وبعدين: الموبايل (تراك 35)"
+   },
+   "body": {
+    "en": "Four short sentences about two phones. Listen for the two ways of saying who owns each one: his, her, and the 's.",
+    "ar": "أربع جمل قصيرة عن موبايلين. اسمع الطريقتين لقول مين صاحب كل واحد: his و her وعلامة الملكية."
+   },
+   "phrase": "My mother isn't in the picture.",
+   "line": "l08",
+   "careful": {
+    "label": {
+     "en": "The cell phone",
+     "ar": "الموبايل"
+    },
+    "audio": "eb3s3-a3.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "The same recording again",
+     "ar": "نفس التسجيل تاني"
+    },
+    "audio": "eb3s3-a3.mp3"
+   },
+   "where": {
+    "en": "\"isn't\" keeps its long vowel and takes the stress: \"my mother ISN'T in the picture\".",
+    "ar": "«isn't» بتيجي مشددة وواضحة: my mother ISN'T in the picture."
+   }
+  },
+  {
+   "id": "p4",
+   "head": {
+    "en": "Last: the photo questions (tracks 37 and 38)",
+    "ar": "الأخير: أسئلة الصورة (تراك 37 و38)"
+   },
+   "body": {
+    "en": "Someone asks Who's he? Who's she? Who are they? about a photo, and gets short answers with ages. Listen for the ages: six, ten, seventy-six.",
+    "ar": "حد بيسأل Who's he? و Who's she? و Who are they? عن صورة، وبياخد إجابات قصيرة فيها أعمار. اسمع الأعمار: ستة وعشرة وستة وسبعين."
+   },
+   "phrase": "Where's your mother in the picture?",
+   "line": "l07",
+   "careful": {
+    "label": {
+     "en": "The photo questions",
+     "ar": "أسئلة الصورة"
+    },
+    "audio": "eb3s3-a4.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "The same recording again",
+     "ar": "نفس التسجيل تاني"
+    },
+    "audio": "eb3s3-a4.mp3"
+   },
+   "where": {
+    "en": "\"Where's your\" contracts to one word, /weəz jə/, and the question falls at the end.",
+    "ar": "«Where's your» بتتقال كلمة واحدة /weəz jə/، والسؤال بينزل في آخره."
+   }
+  }
  ],
- dlg: {
- audio: 'eb3s3-a1.mp3',
- lines: [
- { id: 'l01', who: 'Book', text: 'Listening. Exercises 1 and 2.',
- tip: { en: 'the instruction, read aloud, before the conversation starts.', ar: 'تعليمات النص بصوت عالي قبل ما المحادثة تبدأ.' } },
- { id: 'l02', who: 'Friend', text: 'Hey, Brooklyn.',
- tip: { en: 'Friendly and quick.', ar: 'ودودة وسريعة.' } },
- { id: 'l03', who: 'Brooklyn', text: 'Oh, hi.',
- tip: { en: 'Short, warm.', ar: 'قصيرة ودافية.' } },
- { id: 'l04', who: 'Friend', text: 'Is that your family in that picture?',
- tip: { en: 'A yes or no question: voice up at the end.', ar: 'سؤال نعم أو لا: ارفع صوتك في الآخر.' } },
- { id: 'l05', who: 'Brooklyn', text: 'Yes, look. They\'re my brother and sister. My brother is Lucas, and my sister is Mary.',
- tip: { en: 'Two names, both clear. they\'re runs together.', ar: 'اسمين، والاتنين واضحين. they\'re متصلة.' } },
- { id: 'l06', who: 'Brooklyn', text: 'He\'s my father, Sam.',
- tip: { en: 'The name falls at the end.', ar: 'الاسم ينزل في الآخر.' } },
- { id: 'l07', who: 'Friend', text: 'Uh-huh. Where\'s your mother in the picture?',
- tip: { en: 'where carries the question: voice up.', ar: 'where هي السؤال: ارفع صوتك.' } },
- { id: 'l08', who: 'Brooklyn', text: 'My mother isn\'t in the picture. But her sister, my aunt Liz, is here.',
- tip: { en: 'isn\'t is the negative of is; her sister, my aunt Liz is an aside.', ar: 'isn\'t نفي is، و her sister, my aunt Liz جملة اعتراضية.' } },
- { id: 'l09', who: 'Brooklyn', text: 'Liz is very cool. She\'s a singer in a band.',
- tip: { en: 'very cool with the stress on cool.', ar: 'very cool والنبر على cool.' } },
- { id: 'l10', who: 'Brooklyn', text: 'My family and I are big fans of her band.',
- tip: { en: 'My family and I are: are, not is, because there are two subjects.', ar: 'My family and I are: بنقول are لأن الفاعل اتنين.' } }
- ]
+ "dlg": {
+  "audio": "eb3s3-a1.mp3",
+  "lines": [
+   {
+    "id": "l01",
+    "who": "Book",
+    "text": "Listening. Exercises 1 and 2.",
+    "tip": {
+     "en": "the instruction, read aloud, before the conversation starts.",
+     "ar": "تعليمات النص بصوت عالي قبل ما المحادثة تبدأ."
+    }
+   },
+   {
+    "id": "l02",
+    "who": "Friend",
+    "text": "Hey, Brooklyn.",
+    "tip": {
+     "en": "Friendly and quick.",
+     "ar": "ودودة وسريعة."
+    }
+   },
+   {
+    "id": "l03",
+    "who": "Brooklyn",
+    "text": "Oh, hi.",
+    "tip": {
+     "en": "Short, warm.",
+     "ar": "قصيرة ودافية."
+    }
+   },
+   {
+    "id": "l04",
+    "who": "Friend",
+    "text": "Is that your family in that picture?",
+    "tip": {
+     "en": "A yes or no question: voice up at the end.",
+     "ar": "سؤال نعم أو لا: ارفع صوتك في الآخر."
+    }
+   },
+   {
+    "id": "l05",
+    "who": "Brooklyn",
+    "text": "Yes, look. They're my brother and sister. My brother is Lucas, and my sister is Mary.",
+    "tip": {
+     "en": "Two names, both clear. they're runs together.",
+     "ar": "اسمين، والاتنين واضحين. they're متصلة."
+    }
+   },
+   {
+    "id": "l06",
+    "who": "Brooklyn",
+    "text": "He's my father, Sam.",
+    "tip": {
+     "en": "The name falls at the end.",
+     "ar": "الاسم ينزل في الآخر."
+    }
+   },
+   {
+    "id": "l07",
+    "who": "Friend",
+    "text": "Uh-huh. Where's your mother in the picture?",
+    "tip": {
+     "en": "where carries the question: voice up.",
+     "ar": "where هي السؤال: ارفع صوتك."
+    }
+   },
+   {
+    "id": "l08",
+    "who": "Brooklyn",
+    "text": "My mother isn't in the picture. But her sister, my aunt Liz, is here.",
+    "tip": {
+     "en": "isn't is the negative of is; her sister, my aunt Liz is an aside.",
+     "ar": "isn't نفي is، و her sister, my aunt Liz جملة اعتراضية."
+    }
+   },
+   {
+    "id": "l09",
+    "who": "Brooklyn",
+    "text": "Liz is very cool. She's a singer in a band.",
+    "tip": {
+     "en": "very cool with the stress on cool.",
+     "ar": "very cool والنبر على cool."
+    }
+   },
+   {
+    "id": "l10",
+    "who": "Brooklyn",
+    "text": "My family and I are big fans of her band.",
+    "tip": {
+     "en": "My family and I are: are, not is, because there are two subjects.",
+     "ar": "My family and I are: بنقول are لأن الفاعل اتنين."
+    }
+   }
+  ]
  },
- qs: [
- { id: 'q1', item: 'family',
- q: { en: 'What does the friend ask about at the start?', ar: 'الصاحبة بتسأل عن إيه في الأول؟' },
- o: ['The family in the picture', 'Brooklyn\'s school', 'The weather'], a: 0,
- why: { en: 'She asks: Is that your family in that picture?', ar: 'بتسأل: Is that your family in that picture?' } },
- { id: 'q2', item: 'family',
- q: { en: 'Who are the brother and sister?', ar: 'مين الأخ والأخت؟' },
- o: ['Lucas and Mary', 'Sam and Liz', 'Nick and Alicia'], a: 0,
- why: { en: 'Brooklyn says: My brother is Lucas, and my sister is Mary.', ar: 'بروكلين بتقول: My brother is Lucas, and my sister is Mary.' } },
- { id: 'q3', item: 'family',
- q: { en: 'Who is Sam?', ar: 'مين سام؟' },
- o: ['Her father', 'Her brother', 'Her uncle'], a: 0,
- why: { en: 'She says: He\'s my father, Sam.', ar: 'بتقول: He\'s my father, Sam.' } },
- { id: 'q4', item: 'family',
- q: { en: 'Where is her mother?', ar: 'فين أمها؟' },
- o: ['She is not in the picture', 'She is next to her father', 'She is in the car'], a: 0,
- why: { en: 'She says: My mother isn\'t in the picture.', ar: 'بتقول: My mother isn\'t in the picture.' } },
- { id: 'q5', item: 'family',
- q: { en: 'Who is Liz?', ar: 'مين ليز؟' },
- o: ['Her aunt, her mother\'s sister', 'Her sister', 'Her cousin'], a: 0,
- why: { en: 'She says: her sister, my aunt Liz.', ar: 'بتقول: her sister, my aunt Liz.' } },
- { id: 'q6', item: 'family',
- q: { en: 'What does Liz do?', ar: 'ليز بتشتغل إيه؟' },
- o: ['She is a singer in a band', 'She is a teacher', 'She is a doctor'], a: 0,
- why: { en: 'She says: She\'s a singer in a band.', ar: 'بتقول: She\'s a singer in a band.' } },
- { id: 'q7', item: 'cell phone',
- q: { en: 'Whose phone is black?', ar: 'موبايل مين الأسود؟' },
- o: ['Nick\'s', 'Alicia\'s', 'Karen\'s'], a: 0,
- why: { en: 'The recording says: No, Nick\'s phone isn\'t purple. His phone is black.', ar: 'التسجيل بيقول: Nick\'s phone isn\'t purple. His phone is black.' } },
- { id: 'q8', item: 'cell phone',
- q: { en: 'Whose phone is purple?', ar: 'موبايل مين البنفسجي؟' },
- o: ['Alicia\'s', 'Nick\'s', 'Her brother\'s'], a: 0,
- why: { en: 'It\'s Alicia\'s. Her phone is purple.', ar: 'It\'s Alicia\'s. Her phone is purple.' } },
- { id: 'q9', item: 'photo',
- q: { en: 'How old is Sophia?', ar: 'صوفيا عندها كام سنة؟' },
- o: ['Six', 'Ten', 'Sixteen'], a: 0,
- why: { en: 'Sophia\'s six and Emma\'s ten.', ar: 'Sophia عندها ستة و Emma عشرة.' } },
- { id: 'q10', item: 'photo',
- q: { en: 'How old is Emma?', ar: 'إيما عندها كام سنة؟' },
- o: ['Ten', 'Six', 'Seventy-six'], a: 0,
- why: { en: 'Emma\'s ten.', ar: 'Emma عندها عشرة.' } },
- { id: 'q11', item: 'photo',
- q: { en: 'How old is the grandma?', ar: 'الجدة عندها كام سنة؟' },
- o: ['76', '67', '66'], a: 0,
- why: { en: 'She says: She\'s 76. She\'s great.', ar: 'بتقول: She\'s 76.' } },
- { id: 'q12', item: 'photo',
- q: { en: 'Are the grandma and grandpa in the photo?', ar: 'الجد والجدة في الصورة؟' },
- o: ['Yes, they are', 'No, they are not', 'Only the grandma'], a: 0,
- why: { en: 'The answer is: Yes, they are. My grandma and grandpa are great.', ar: 'الإجابة: Yes, they are.' } }
+ "qs": [
+  {
+   "id": "q1",
+   "item": "family",
+   "q": {
+    "en": "What does the friend ask about at the start?",
+    "ar": "الصاحبة بتسأل عن إيه في الأول؟"
+   },
+   "o": [
+    "The family in the picture",
+    "Brooklyn's school",
+    "The weather"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She asks: Is that your family in that picture?",
+    "ar": "بتسأل: Is that your family in that picture?"
+   }
+  },
+  {
+   "id": "q2",
+   "item": "family",
+   "q": {
+    "en": "Who are the brother and sister?",
+    "ar": "مين الأخ والأخت؟"
+   },
+   "o": [
+    "Lucas and Mary",
+    "Sam and Liz",
+    "Nick and Alicia"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Brooklyn says: My brother is Lucas, and my sister is Mary.",
+    "ar": "بروكلين بتقول: My brother is Lucas, and my sister is Mary."
+   }
+  },
+  {
+   "id": "q3",
+   "item": "family",
+   "q": {
+    "en": "Who is Sam?",
+    "ar": "مين سام؟"
+   },
+   "o": [
+    "Her father",
+    "Her brother",
+    "Her uncle"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: He's my father, Sam.",
+    "ar": "بتقول: He's my father, Sam."
+   }
+  },
+  {
+   "id": "q4",
+   "item": "family",
+   "q": {
+    "en": "Where is her mother?",
+    "ar": "فين أمها؟"
+   },
+   "o": [
+    "She is not in the picture",
+    "She is next to her father",
+    "She is in the car"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: My mother isn't in the picture.",
+    "ar": "بتقول: My mother isn't in the picture."
+   }
+  },
+  {
+   "id": "q5",
+   "item": "family",
+   "q": {
+    "en": "Who is Liz?",
+    "ar": "مين ليز؟"
+   },
+   "o": [
+    "Her aunt, her mother's sister",
+    "Her sister",
+    "Her cousin"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: her sister, my aunt Liz.",
+    "ar": "بتقول: her sister, my aunt Liz."
+   }
+  },
+  {
+   "id": "q6",
+   "item": "family",
+   "q": {
+    "en": "What does Liz do?",
+    "ar": "ليز بتشتغل إيه؟"
+   },
+   "o": [
+    "She is a singer in a band",
+    "She is a teacher",
+    "She is a doctor"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: She's a singer in a band.",
+    "ar": "بتقول: She's a singer in a band."
+   }
+  },
+  {
+   "id": "q7",
+   "item": "cell phone",
+   "q": {
+    "en": "Whose phone is black?",
+    "ar": "موبايل مين الأسود؟"
+   },
+   "o": [
+    "Nick's",
+    "Alicia's",
+    "Karen's"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The recording says: No, Nick's phone isn't purple. His phone is black.",
+    "ar": "التسجيل بيقول: Nick's phone isn't purple. His phone is black."
+   }
+  },
+  {
+   "id": "q8",
+   "item": "cell phone",
+   "q": {
+    "en": "Whose phone is purple?",
+    "ar": "موبايل مين البنفسجي؟"
+   },
+   "o": [
+    "Alicia's",
+    "Nick's",
+    "Her brother's"
+   ],
+   "a": 0,
+   "why": {
+    "en": "It's Alicia's. Her phone is purple.",
+    "ar": "It's Alicia's. Her phone is purple."
+   }
+  },
+  {
+   "id": "q9",
+   "item": "photo",
+   "q": {
+    "en": "How old is Sophia?",
+    "ar": "صوفيا عندها كام سنة؟"
+   },
+   "o": [
+    "Six",
+    "Ten",
+    "Sixteen"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Sophia's six and Emma's ten.",
+    "ar": "Sophia عندها ستة و Emma عشرة."
+   }
+  },
+  {
+   "id": "q10",
+   "item": "photo",
+   "q": {
+    "en": "How old is Emma?",
+    "ar": "إيما عندها كام سنة؟"
+   },
+   "o": [
+    "Ten",
+    "Six",
+    "Seventy-six"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Emma's ten.",
+    "ar": "Emma عندها عشرة."
+   }
+  },
+  {
+   "id": "q11",
+   "item": "photo",
+   "q": {
+    "en": "How old is the grandma?",
+    "ar": "الجدة عندها كام سنة؟"
+   },
+   "o": [
+    "76",
+    "67",
+    "66"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: She's 76. She's great.",
+    "ar": "بتقول: She's 76."
+   }
+  },
+  {
+   "id": "q12",
+   "item": "photo",
+   "q": {
+    "en": "Are the grandma and grandpa in the photo?",
+    "ar": "الجد والجدة في الصورة؟"
+   },
+   "o": [
+    "Yes, they are",
+    "No, they are not",
+    "Only the grandma"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The answer is: Yes, they are. My grandma and grandpa are great.",
+    "ar": "الإجابة: Yes, they are."
+   }
+  }
  ]
 };
 

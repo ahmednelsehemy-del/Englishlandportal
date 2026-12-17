@@ -365,51 +365,214 @@ window.PRACTICE = {
  conversation plays from the real recording and a single line is spoken by the device voice.
  If fu4s3-dialogue.mp3 is not in the repository yet, everything falls back to the device voice. */
 window.LISTEN = {
- pic: 'fu4s3-listen-classroom.png',
- title: { en: 'Listening: our new classroom', ar: 'الاستماع: فصلنا الجديد' },
- sub: { en: 'The recording. ', ar: 'التسجيل نفسه، ثم خمسة أسئلة.' },
- lead: { en: 'A teacher shows a new pupil round the classroom. Listen once without reading, then listen again.', ar: 'معلمة تُري تلميذاً جديداً الفصل. استمع مرة دون قراءة، ثم استمع مرة أخرى.' },
- src: { en: 'The recording. Tap a line to hear it in the device voice.', ar: 'التسجيل لمحادثة. المس سطراً لتسمعه بصوت الجهاز.' },
- pass: 0.6,
- people: { Teacher: { en: 'Teacher', ar: 'المعلمة' }, Children: { en: 'Children', ar: 'الأطفال' }, Rosie: { en: 'Rosie', ar: 'روزي' } },
- points: [
- { head: { en: 'Before you listen', ar: 'قبل أن تستمع' },
- body: { en: 'A teacher and a new pupil. Listen for the things in the classroom and for the word that says near or far.', ar: 'معلمة وتلميذ جديد. استمع لأشياء الفصل وللكلمة التي تقول قريب أو بعيد.' },
- phrase: 'Those are your new pegs.', line: 'l3',
- careful: { label: { en: 'One line, slowly', ar: 'سطر واحد، ببطء' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say each line out loud after you hear it. Nobody is listening but you.', ar: 'قُل كل سطر بصوت عالٍ بعد أن تسمعه. لا أحد يسمعك غيرك.' } }
- ],
- dlg: {
- tts: true,
- audio: 'fu4s3-dialogue.mp3',
- note: { en: 'Play the conversation twice before the questions.', ar: 'شغّل المحادثة مرتين قبل الأسئلة.' },
- lines: [
- { id: 'l1', who: 'Teacher', text: 'Look at the classroom.' },
- { id: 'l2', who: 'Teacher', text: 'These are your new tables and chairs.' },
- { id: 'l3', who: 'Teacher', text: 'Those are your new pegs.' },
- { id: 'l4', who: 'Children', text: 'Animal pegs!' },
- { id: 'l5', who: 'Teacher', text: 'That is our new whiteboard.' },
- { id: 'l6', who: 'Teacher', text: 'And this is the new computer.' },
- { id: 'l7', who: 'Children', text: 'Look! Wow.' },
- { id: 'l8', who: 'Teacher', text: 'Do you like our new things?' },
- { id: 'l9', who: 'Children', text: 'Yes, we do.' },
- { id: 'l10', who: 'Teacher', text: 'And is this a new teddy, Rosie?' },
- { id: 'l11', who: 'Rosie', text: 'No. This is my new pencil case.' },
- { id: 'l12', who: 'Rosie', text: 'Look. New pencils and pens.' }
- ]
+ "pic": "fu4s3-listen-classroom.png",
+ "title": {
+  "en": "Listening: our new classroom",
+  "ar": "الاستماع: فصلنا الجديد"
  },
- qs: [
- { id: 'l1q', q: 'What are the new tables and chairs?', o: ['Yours, the new pupil\'s', 'The teacher\'s', 'Rosie\'s', 'The school\'s old ones'], a: 0,
- why: { en: 'The teacher says "These are your new tables and chairs."', ar: 'المعلمة تقول "These are your new tables and chairs."' } },
- { id: 'l2q', q: 'What are the new pegs like?', o: ['Animal pegs', 'Star pegs', 'Number pegs', 'Plain white pegs'], a: 0,
- why: { en: 'The children say "Animal pegs!"', ar: 'الأطفال يقولون "Animal pegs!"' } },
- { id: 'l3q', q: 'What is new and white?', o: ['The whiteboard', 'The door', 'The window', 'The cupboard'], a: 0,
- why: { en: 'The teacher says "That is our new whiteboard."', ar: 'المعلمة تقول "That is our new whiteboard."' } },
- { id: 'l4q', q: 'What is in Rosie\'s new pencil case?', o: ['Pencils and pens', 'A teddy', 'Some pegs', 'A book'], a: 0,
- why: { en: 'She says "New pencils and pens."', ar: 'هي تقول "New pencils and pens."' } },
- { id: 'l5q', q: 'Do the children like the new things?', o: ['Yes, they do', 'No, they do not', 'Only Rosie does', 'The conversation does not say'], a: 0,
- why: { en: 'They answer "Yes, we do."', ar: 'هم يجيبون "Yes, we do."' } }
+ "sub": {
+  "en": "The recording. ",
+  "ar": "التسجيل نفسه، ثم خمسة أسئلة."
+ },
+ "lead": {
+  "en": "A teacher shows a new pupil round the classroom. Listen once without reading, then listen again.",
+  "ar": "معلمة تُري تلميذاً جديداً الفصل. استمع مرة دون قراءة، ثم استمع مرة أخرى."
+ },
+ "src": {
+  "en": "The recording. Tap a line to hear it in the device voice.",
+  "ar": "التسجيل لمحادثة. المس سطراً لتسمعه بصوت الجهاز."
+ },
+ "pass": 0.6,
+ "people": {
+  "Teacher": {
+   "en": "Teacher",
+   "ar": "المعلمة"
+  },
+  "Children": {
+   "en": "Children",
+   "ar": "الأطفال"
+  },
+  "Rosie": {
+   "en": "Rosie",
+   "ar": "روزي"
+  }
+ },
+ "points": [
+  {
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل أن تستمع"
+   },
+   "body": {
+    "en": "A teacher and a new pupil. Listen for the things in the classroom and for the word that says near or far.",
+    "ar": "معلمة وتلميذ جديد. استمع لأشياء الفصل وللكلمة التي تقول قريب أو بعيد."
+   },
+   "phrase": "Those are your new pegs.",
+   "line": "l3",
+   "careful": {
+    "label": {
+     "en": "One line, slowly",
+     "ar": "سطر واحد، ببطء"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"Those are your\" runs together as /ðəʊzə jə/, and the stress falls on \"pegs\".",
+    "ar": "«Those are your» بتتقال /ðəʊzə jə/، والنبرة على pegs."
+   }
+  }
+ ],
+ "dlg": {
+  "tts": true,
+  "audio": "fu4s3-dialogue.mp3",
+  "note": {
+   "en": "Play the conversation twice before the questions.",
+   "ar": "شغّل المحادثة مرتين قبل الأسئلة."
+  },
+  "lines": [
+   {
+    "id": "l1",
+    "who": "Teacher",
+    "text": "Look at the classroom."
+   },
+   {
+    "id": "l2",
+    "who": "Teacher",
+    "text": "These are your new tables and chairs."
+   },
+   {
+    "id": "l3",
+    "who": "Teacher",
+    "text": "Those are your new pegs."
+   },
+   {
+    "id": "l4",
+    "who": "Children",
+    "text": "Animal pegs!"
+   },
+   {
+    "id": "l5",
+    "who": "Teacher",
+    "text": "That is our new whiteboard."
+   },
+   {
+    "id": "l6",
+    "who": "Teacher",
+    "text": "And this is the new computer."
+   },
+   {
+    "id": "l7",
+    "who": "Children",
+    "text": "Look! Wow."
+   },
+   {
+    "id": "l8",
+    "who": "Teacher",
+    "text": "Do you like our new things?"
+   },
+   {
+    "id": "l9",
+    "who": "Children",
+    "text": "Yes, we do."
+   },
+   {
+    "id": "l10",
+    "who": "Teacher",
+    "text": "And is this a new teddy, Rosie?"
+   },
+   {
+    "id": "l11",
+    "who": "Rosie",
+    "text": "No. This is my new pencil case."
+   },
+   {
+    "id": "l12",
+    "who": "Rosie",
+    "text": "Look. New pencils and pens."
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "l1q",
+   "q": "What are the new tables and chairs?",
+   "o": [
+    "Yours, the new pupil's",
+    "The teacher's",
+    "Rosie's",
+    "The school's old ones"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The teacher says \"These are your new tables and chairs.\"",
+    "ar": "المعلمة تقول \"These are your new tables and chairs.\""
+   }
+  },
+  {
+   "id": "l2q",
+   "q": "What are the new pegs like?",
+   "o": [
+    "Animal pegs",
+    "Star pegs",
+    "Number pegs",
+    "Plain white pegs"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The children say \"Animal pegs!\"",
+    "ar": "الأطفال يقولون \"Animal pegs!\""
+   }
+  },
+  {
+   "id": "l3q",
+   "q": "What is new and white?",
+   "o": [
+    "The whiteboard",
+    "The door",
+    "The window",
+    "The cupboard"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The teacher says \"That is our new whiteboard.\"",
+    "ar": "المعلمة تقول \"That is our new whiteboard.\""
+   }
+  },
+  {
+   "id": "l4q",
+   "q": "What is in Rosie's new pencil case?",
+   "o": [
+    "Pencils and pens",
+    "A teddy",
+    "Some pegs",
+    "A book"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says \"New pencils and pens.\"",
+    "ar": "هي تقول \"New pencils and pens.\""
+   }
+  },
+  {
+   "id": "l5q",
+   "q": "Do the children like the new things?",
+   "o": [
+    "Yes, they do",
+    "No, they do not",
+    "Only Rosie does",
+    "The conversation does not say"
+   ],
+   "a": 0,
+   "why": {
+    "en": "They answer \"Yes, we do.\"",
+    "ar": "هم يجيبون \"Yes, we do.\""
+   }
+  }
  ]
 };
 

@@ -548,52 +548,205 @@ window.SPEAKING = {
 
 /* ---------- 5b. LISTENING: no audio yet (see the status note at the top) ---------- */
 window.LISTEN = {
- title: { en: 'Listening: at the school gate', ar: '\u0627\u0644\u0627\u0633\u062a\u0645\u0627\u0639: \u0639\u0646\u062f \u0628\u0627\u0628 \u0627\u0644\u0645\u062f\u0631\u0633\u0629' },
- sub: { en: 'Two children talk at the school gate, then five questions.', ar: '\u0637\u0641\u0644\u0627\u0646 \u064a\u062a\u0643\u0644\u0645\u0627\u0646 \u0639\u0646\u062f \u0628\u0627\u0628 \u0627\u0644\u0645\u062f\u0631\u0633\u0629\u060c \u062b\u0645 \u062e\u0645\u0633\u0629 \u0623\u0633\u0626\u0644\u0629.' },
- lead: { en: 'You will hear Hana and Omar at the school gate. Listen once without reading, then listen again.', ar: '\u0633\u062a\u0633\u0645\u0639 \u0647\u0646\u0627 \u0648\u0639\u0645\u0631 \u0639\u0646\u062f \u0628\u0627\u0628 \u0627\u0644\u0645\u062f\u0631\u0633\u0629. \u0627\u0633\u062a\u0645\u0639 \u0645\u0631\u0629 \u062f\u0648\u0646 \u0623\u0646 \u062a\u0642\u0631\u0623\u060c \u062b\u0645 \u0627\u0633\u062a\u0645\u0639 \u0645\u0631\u0629 \u0623\u062e\u0631\u0649.' },
- src: { en: 'A conversation written for this lesson. It is played by the device voice for now, one line at a time, and a recorded version can replace it with the same lines.', ar: '\u0645\u062d\u0627\u062f\u062b\u0629 \u0643\u062a\u0628\u062a \u0644\u0647\u0630\u0627 \u0627\u0644\u062f\u0631\u0633. \u062a\u064f\u0634\u063a\u0651\u0644 \u0627\u0644\u0622\u0646 \u0628\u0635\u0648\u062a \u0627\u0644\u062c\u0647\u0627\u0632\u060c \u0633\u0637\u0631\u0627\u064b \u0633\u0637\u0631\u0627\u064b\u060c \u0648\u064a\u0645\u0643\u0646 \u0627\u0633\u062a\u0628\u062f\u0627\u0644\u0647 \u0628\u062a\u0633\u062c\u064a\u0644 \u0628\u0646\u0641\u0633 \u0627\u0644\u0633\u0637\u0648\u0631.' },
- pass: 0.6,
- people: {
- Hana: { en: 'Hana', ar: '\u0647\u0646\u0627' },
- Omar: { en: 'Omar', ar: '\u0639\u0645\u0631' }
+ "title": {
+  "en": "Listening: at the school gate",
+  "ar": "الاستماع: عند باب المدرسة"
  },
- points: [
- { head: { en: 'Before you listen', ar: '\u0642\u0628\u0644 \u0623\u0646 \u062a\u0633\u062a\u0645\u0639' },
- body: { en: 'Two children meet at the school gate. Hana has got a new bag. Listen for the colour, and for where everybody is.', ar: '\u0637\u0641\u0644\u0627\u0646 \u064a\u0644\u062a\u0642\u064a\u0627\u0646 \u0639\u0646\u062f \u0628\u0627\u0628 \u0627\u0644\u0645\u062f\u0631\u0633\u0629. \u0647\u0646\u0627 \u0645\u0639\u0647\u0627 \u0634\u0646\u0637\u0629 \u062c\u062f\u064a\u062f\u0629. \u0627\u0633\u062a\u0645\u0639 \u0644\u0644\u0648\u0646\u060c \u0648\u0644\u0645\u0643\u0627\u0646 \u0643\u0644 \u0648\u0627\u062d\u062f.' },
- phrase: 'No, she isn\'t. She\'s under the tree. She\'s got a small red bag.', line: 'l6',
- careful: { label: { en: 'One line, slowly', ar: '\u0633\u0637\u0631 \u0648\u0627\u062d\u062f\u060c \u0628\u0628\u0637\u0621' } },
- natural: { label: { en: 'The whole conversation', ar: '\u0627\u0644\u0645\u062d\u0627\u062f\u062b\u0629 \u0643\u0644\u0647\u0627' } },
- where: { en: 'Say each line out loud after you hear it. Nobody is listening but you.', ar: '\u0642\u0644 \u0643\u0644 \u0633\u0637\u0631 \u0628\u0635\u0648\u062a \u0639\u0627\u0644\u064d \u0628\u0639\u062f \u0623\u0646 \u062a\u0633\u0645\u0639\u0647. \u0644\u0627 \u0623\u062d\u062f \u064a\u0633\u0645\u0639\u0643 \u063a\u064a\u0631\u0643.' } }
+ "sub": {
+  "en": "Two children talk at the school gate, then five questions.",
+  "ar": "طفلان يتكلمان عند باب المدرسة، ثم خمسة أسئلة."
+ },
+ "lead": {
+  "en": "You will hear Hana and Omar at the school gate. Listen once without reading, then listen again.",
+  "ar": "ستسمع هنا وعمر عند باب المدرسة. استمع مرة دون أن تقرأ، ثم استمع مرة أخرى."
+ },
+ "src": {
+  "en": "A conversation written for this lesson. It is played by the device voice for now, one line at a time, and a recorded version can replace it with the same lines.",
+  "ar": "محادثة كتبت لهذا الدرس. تُشغّل الآن بصوت الجهاز، سطراً سطراً، ويمكن استبداله بتسجيل بنفس السطور."
+ },
+ "pass": 0.6,
+ "people": {
+  "Hana": {
+   "en": "Hana",
+   "ar": "هنا"
+  },
+  "Omar": {
+   "en": "Omar",
+   "ar": "عمر"
+  }
+ },
+ "points": [
+  {
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل أن تستمع"
+   },
+   "body": {
+    "en": "Two children meet at the school gate. Hana has got a new bag. Listen for the colour, and for where everybody is.",
+    "ar": "طفلان يلتقيان عند باب المدرسة. هنا معها شنطة جديدة. استمع للون، ولمكان كل واحد."
+   },
+   "phrase": "No, she isn't. She's under the tree. She's got a small red bag.",
+   "line": "l6",
+   "careful": {
+    "label": {
+     "en": "One line, slowly",
+     "ar": "سطر واحد، ببطء"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"isn't\" is said clearly and takes the stress, while \"she's\" stays short and weak: /ʃiːz/.",
+    "ar": "«isn't» بتتقال واضحة وعليها النبرة، و«she's» بتفضل قصيرة وضعيفة: /ʃiːz/."
+   }
+  }
  ],
- dlg: {
- tts: true,
- /* the recorded conversation, once it is in the repo: the same eight lines, in order, with
- each line's own start and end inside the file. If the file is missing, the device voice
- below keeps working and nothing breaks. */
- audio: 'fu4s1-gate.mp3',
- note: { en: 'Hana and Omar meet at the school gate. Play it twice before the questions.', ar: '\u0647\u0646\u0627 \u0648\u0639\u0645\u0631 \u064a\u0644\u062a\u0642\u064a\u0627\u0646 \u0639\u0646\u062f \u0628\u0627\u0628 \u0627\u0644\u0645\u062f\u0631\u0633\u0629. \u0634\u063a\u0651\u0644\u0647\u0627 \u0645\u0631\u062a\u064a\u0646 \u0642\u0628\u0644 \u0627\u0644\u0623\u0633\u0626\u0644\u0629.' },
- lines: [
- { id: 'l1', who: 'Hana', text: 'Hello, Omar! I\'ve got a new bag.', start: 0.00, end: 3.21 },
- { id: 'l2', who: 'Omar', text: 'A new bag? What colour is it?', start: 4.49, end: 6.72 },
- { id: 'l3', who: 'Hana', text: 'It\'s blue. Look! My books are in it.', start: 7.98, end: 11.33 },
- { id: 'l4', who: 'Omar', text: 'I\'ve got a big bag too. My football is in my bag.', start: 12.60, end: 16.22 },
- { id: 'l5', who: 'Hana', text: 'Where\'s your sister? Is she at home?', start: 17.48, end: 19.95 },
- { id: 'l6', who: 'Omar', text: 'No, she isn\'t. She\'s under the tree. She\'s got a small red bag.', start: 21.21, end: 26.24 },
- { id: 'l7', who: 'Hana', text: 'Your sister is funny! Where\'s my bag now?', start: 27.51, end: 30.67 },
- { id: 'l8', who: 'Omar', text: 'It\'s on the chair! Your bag is on the chair.', start: 31.98, end: 34.78 }
- ]
+ "dlg": {
+  "tts": true,
+  "audio": "fu4s1-gate.mp3",
+  "note": {
+   "en": "Hana and Omar meet at the school gate. Play it twice before the questions.",
+   "ar": "هنا وعمر يلتقيان عند باب المدرسة. شغّلها مرتين قبل الأسئلة."
+  },
+  "lines": [
+   {
+    "id": "l1",
+    "who": "Hana",
+    "text": "Hello, Omar! I've got a new bag.",
+    "start": 0,
+    "end": 3.21
+   },
+   {
+    "id": "l2",
+    "who": "Omar",
+    "text": "A new bag? What colour is it?",
+    "start": 4.49,
+    "end": 6.72
+   },
+   {
+    "id": "l3",
+    "who": "Hana",
+    "text": "It's blue. Look! My books are in it.",
+    "start": 7.98,
+    "end": 11.33
+   },
+   {
+    "id": "l4",
+    "who": "Omar",
+    "text": "I've got a big bag too. My football is in my bag.",
+    "start": 12.6,
+    "end": 16.22
+   },
+   {
+    "id": "l5",
+    "who": "Hana",
+    "text": "Where's your sister? Is she at home?",
+    "start": 17.48,
+    "end": 19.95
+   },
+   {
+    "id": "l6",
+    "who": "Omar",
+    "text": "No, she isn't. She's under the tree. She's got a small red bag.",
+    "start": 21.21,
+    "end": 26.24
+   },
+   {
+    "id": "l7",
+    "who": "Hana",
+    "text": "Your sister is funny! Where's my bag now?",
+    "start": 27.51,
+    "end": 30.67
+   },
+   {
+    "id": "l8",
+    "who": "Omar",
+    "text": "It's on the chair! Your bag is on the chair.",
+    "start": 31.98,
+    "end": 34.78
+   }
+  ]
  },
- qs: [
- { id: 'l1q', q: 'What colour is Hana\'s new bag?', o: ['Blue', 'Red', 'Green', 'Black'], a: 0,
- why: { en: 'She says "It\'s blue."', ar: '\u062a\u0642\u0648\u0644 "It\'s blue."' } },
- { id: 'l2q', q: 'What is in Omar\'s bag?', o: ['A football', 'Books', 'A lunch', 'A pencil case'], a: 0,
- why: { en: 'He says "My football is in my bag."', ar: '\u064a\u0642\u0648\u0644 "My football is in my bag."' } },
- { id: 'l3q', q: 'Where is Omar\'s sister?', o: ['Under the tree', 'At home', 'On the chair', 'In the kitchen'], a: 0,
- why: { en: 'He says "She\'s under the tree."', ar: '\u064a\u0642\u0648\u0644 "She\'s under the tree."' } },
- { id: 'l4q', q: 'Is Omar\'s sister at home?', o: ['No, she isn\'t.', 'Yes, she is.', 'Yes, she\'s in the kitchen.', 'The conversation does not say.'], a: 0,
- why: { en: '"No, she isn\'t," says Omar.', ar: '\u0639\u0645\u0631 \u064a\u0642\u0648\u0644 "No, she isn\'t."' } },
- { id: 'l5q', q: 'Where is Hana\'s bag at the end?', o: ['On the chair', 'Under the tree', 'In her hand', 'On the table'], a: 0,
- why: { en: 'Omar says "It\'s on the chair!"', ar: '\u0639\u0645\u0631 \u064a\u0642\u0648\u0644 "It\'s on the chair!"' } }
+ "qs": [
+  {
+   "id": "l1q",
+   "q": "What colour is Hana's new bag?",
+   "o": [
+    "Blue",
+    "Red",
+    "Green",
+    "Black"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says \"It's blue.\"",
+    "ar": "تقول \"It's blue.\""
+   }
+  },
+  {
+   "id": "l2q",
+   "q": "What is in Omar's bag?",
+   "o": [
+    "A football",
+    "Books",
+    "A lunch",
+    "A pencil case"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"My football is in my bag.\"",
+    "ar": "يقول \"My football is in my bag.\""
+   }
+  },
+  {
+   "id": "l3q",
+   "q": "Where is Omar's sister?",
+   "o": [
+    "Under the tree",
+    "At home",
+    "On the chair",
+    "In the kitchen"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"She's under the tree.\"",
+    "ar": "يقول \"She's under the tree.\""
+   }
+  },
+  {
+   "id": "l4q",
+   "q": "Is Omar's sister at home?",
+   "o": [
+    "No, she isn't.",
+    "Yes, she is.",
+    "Yes, she's in the kitchen.",
+    "The conversation does not say."
+   ],
+   "a": 0,
+   "why": {
+    "en": "\"No, she isn't,\" says Omar.",
+    "ar": "عمر يقول \"No, she isn't.\""
+   }
+  },
+  {
+   "id": "l5q",
+   "q": "Where is Hana's bag at the end?",
+   "o": [
+    "On the chair",
+    "Under the tree",
+    "In her hand",
+    "On the table"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Omar says \"It's on the chair!\"",
+    "ar": "عمر يقول \"It's on the chair!\""
+   }
+  }
  ]
 };
 

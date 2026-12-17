@@ -402,89 +402,416 @@ window.PRACTICE = {
 /* ---------- 3. LISTENING ---------- */
 /* A conversation written for the platform. The recording. */
 window.LISTEN = {
- title: { en: 'Listening: a day out in Cairo', ar: 'الاستماع: يوم خروج في القاهرة' },
- lead: { en: 'A new conversation: a visitor has one free day in Cairo and a friend plans it with can, can\'t and let\'s.', ar: 'محادثة جديدة مكتوبة للجلسة دي: زائر عنده يوم فاضي في القاهرة وصاحبه بيخططه بـ can و can\'t و let\'s. وهي مش التسجيل؛ التسجيل في المحاضرة.' },
- src: { en: 'Written for this session, using can, can\'t and the sightseeing words from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم can و can\'t وكلمات السياحة من المحاضرة.' },
- people: { Salma: { en: 'Salma', ar: 'سلمى' }, Tom: { en: 'Tom', ar: 'توم' } },
- points: [
- { id: 'p1',
- head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
- body: { en: 'Tom has one day in Cairo. Listen for three things: what Salma suggests first, why they cannot do it, and what they agree on at the end.', ar: 'توم عنده يوم واحد في القاهرة. اسمع تلات حاجات: سلمى اقترحت إيه الأول، وليه ما يقدروش يعملوه، واتفقوا على إيه في الآخر.' },
- phrase: 'So I have one free day. What can we do?', line: 'l01',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
- { id: 'p2',
- head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
- body: { en: 'The two words that carry this lesson are can and can\'t, and in fast speech they are not the same length at all. can is short and weak, /kən/: "we kən go". can\'t is long and strong, /kɑːnt/, and it takes the stress: "we CAN\'T go". Listen for the length and the stress, not for the letter t. Two more joins: "let\'s go" is /letsɡəʊ/ as one word, and "what can we" runs together as /ˈwɒtkənwi/.', ar: 'الكلمتين اللي عليهم الدرس هما can و can\'t، وفي الكلام السريع طولهم مختلف خالص. can قصيرة وضعيفة، و can\'t طويلة وقوية وبتاخد النبر. اسمع الطول والنبر، مش حرف الـ t. وفيه اتصالين كمان: let\'s go كلمة واحدة، و what can we بتتصل.' },
- phrase: 'No, it isn\'t. It is closed on Mondays. So we can\'t go there today.', line: 'l04',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say "we can go" and "we can\'t go" five times each, and make the second one longer.', ar: 'قول we can go و we can\'t go خمس مرات كل واحدة، وخلّي التانية أطول.' } },
- { id: 'p3',
- head: { en: 'The suggestions', ar: 'الاقتراحات' },
- body: { en: 'Salma suggests with can and with let\'s, and Tom answers with can\'t and with a reason. Listen for the shape: a suggestion, then a reason, then the next suggestion.', ar: 'سلمى بتقترح بـ can و let\'s، وتوم بيرد بـ can\'t وبسبب. اسمع الشكل: اقتراح، وبعده سبب، وبعده اقتراح تاني.' },
- phrase: 'Let\'s go to the market in the evening. You can buy gifts there, and we can eat outside.', line: 'l08',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
- ],
- dlg: {
- audio: 'l3s1-listen.mp3',
- tts: true,
- note: { en: 'Salma lives in Cairo; Tom is visiting for two days and has one free day. Ten lines.', ar: 'سلمى ساكنة في القاهرة، وتوم زائر ليومين وعنده يوم فاضي واحد. عشر سطور.' },
- lines: [
- {"id":"l01","who":"Tom","text":"So I have one free day. What can we do?","ar":"يعني عندي يوم فاضي واحد. نعمل إيه؟","tip":{"en":"can is weak; the question rises at the end.","ar":"can ضعيفة، والسؤال يرتفع في الآخر."},"start":0.35,"end":4.15},
- {"id":"l02","who":"Salma","text":"We can go to the museum first. It is near here.","ar":"نقدر نروح المتحف الأول. قريب من هنا.","tip":{"en":"we can runs together: /wiːkən/.","ar":"we can بتتصل."},"start":4.5,"end":7.98},
- {"id":"l03","who":"Tom","text":"I can't today, I think. Is it open on Monday?","ar":"ما أقدرش النهاردة أظن. هو مفتوح يوم الاتنين؟","tip":{"en":"can't is long and strong: the point of the lesson.","ar":"can't طويلة وقوية: هدف الدرس."},"start":8.33,"end":12.45},
- {"id":"l04","who":"Salma","text":"No, it isn't. It is closed on Mondays. So we can't go there today.","ar":"لأ مش مفتوح. مقفول يوم الاتنين. يعني ما نقدرش نروح النهاردة.","tip":{"en":"Two can'ts in one answer, both stressed.","ar":"can't مرتين في إجابة واحدة، والاتنين عليهم نبر."},"start":12.8,"end":17.88},
- {"id":"l05","who":"Tom","text":"Okay. Can we take a boat on the river?","ar":"طيب. نقدر ناخد مركب في النهر؟","tip":{"en":"Can we.: voice up on the question.","ar":"Can we …: ارفع صوتك في السؤال."},"start":18.23,"end":21.79},
- {"id":"l06","who":"Salma","text":"Yes, we can. There is a boat every twenty minutes, and you can see the whole city from the water.","ar":"أيوه نقدر. فيه مركب كل عشرين دقيقة، وتقدر تشوف المدينة كلها من المية.","tip":{"en":"Yes, we can: the can is strong here because it is the answer.","ar":"Yes, we can: الـ can قوية هنا لأنها الإجابة."},"start":22.14,"end":27.86},
- {"id":"l07","who":"Tom","text":"That sounds great. And in the evening?","ar":"ده يبان حلو. وبالليل؟","tip":{"en":"Short, rising.","ar":"قصير ويرتفع."},"start":28.21,"end":30.85},
- {"id":"l08","who":"Salma","text":"Let's go to the market in the evening. You can buy gifts there, and we can eat outside.","ar":"يلا نروح السوق بالليل. تقدر تشتري هدايا هناك، ونقدر ناكل برة.","tip":{"en":"Let's go as one word; can in the middle is weak.","ar":"let's go كلمة واحدة، و can في النص ضعيفة."},"start":31.2,"end":36.56},
- {"id":"l09","who":"Tom","text":"Perfect. And can I buy the boat ticket online?","ar":"تمام. وأقدر أشتري تذكرة المركب أونلاين؟","tip":{"en":"can I: quick and polite.","ar":"can I سريعة ومؤدبة."},"start":36.91,"end":40.39},
- {"id":"l10","who":"Salma","text":"Yes, you can. But you can't buy it after six, so do it now.","ar":"أيوه تقدر. بس ما تقدرش تشتريها بعد ستة، فاعملها دلوقتي.","tip":{"en":"can then can't: listen for the length change.","ar":"can وبعدها can't: اسمع فرق الطول."},"start":40.74,"end":45.58}
- ]
+ "title": {
+  "en": "Listening: a day out in Cairo",
+  "ar": "الاستماع: يوم خروج في القاهرة"
  },
- qs: [
- { id: 'q1', item: 'plan',
- q: { en: 'How many free days does Tom have?', ar: 'توم عنده كام يوم فاضي؟' },
- o: ['One', 'Two', 'Three'], a: 0,
- why: { en: 'He says: I have one free day.', ar: 'بيقول: I have one free day.' } },
- { id: 'q2', item: 'plan',
- q: { en: 'What does Salma suggest first?', ar: 'سلمى اقترحت إيه الأول؟' },
- o: ['The museum', 'The market', 'A boat on the river'], a: 0,
- why: { en: 'She says: We can go to the museum first.', ar: 'بتقول: We can go to the museum first.' } },
- { id: 'q3', item: 'plan',
- q: { en: 'Why can\'t they go to the museum?', ar: 'ليه ما يقدروش يروحوا المتحف؟' },
- o: ['It is closed on Mondays', 'It is too expensive', 'It is too far'], a: 0,
- why: { en: 'Salma says: It is closed on Mondays.', ar: 'بتقول: It is closed on Mondays.' } },
- { id: 'q4', item: 'plan',
- q: { en: 'What do they decide to do in the day?', ar: 'قرروا يعملوا إيه في النهار؟' },
- o: ['Take a boat on the river', 'Go to the museum', 'Go shopping'], a: 0,
- why: { en: 'Tom asks: Can we take a boat on the river? and Salma says yes.', ar: 'توم بيسأل عن المركب وسلمى بتقول أيوه.' } },
- { id: 'q5', item: 'plan',
- q: { en: 'How often is there a boat?', ar: 'المركب كل قد إيه؟' },
- o: ['Every twenty minutes', 'Every hour', 'Every ten minutes'], a: 0,
- why: { en: 'She says: There is a boat every twenty minutes.', ar: 'بتقول: every twenty minutes.' } },
- { id: 'q6', item: 'plan',
- q: { en: 'What can they do in the evening?', ar: 'يعملوا إيه بالليل؟' },
- o: ['Go to the market, buy gifts and eat outside', 'Go to the museum', 'Stay at home'], a: 0,
- why: { en: 'Salma says: Let\'s go to the market. You can buy gifts there, and we can eat outside.', ar: 'سلمى بتقول: يلا نروح السوق، تشتري هدايا وناكل برة.' } },
- { id: 'q7', item: 'detail',
- q: { en: 'When can\'t Tom buy the boat ticket?', ar: 'توم ما يقدرش يشتري التذكرة امتى؟' },
- o: ['After six', 'Before six', 'On Monday'], a: 0,
- why: { en: 'Salma says: you can\'t buy it after six.', ar: 'سلمى بتقول: you can\'t buy it after six.' } },
- { id: 'q8', item: 'sound',
- q: { en: 'In this conversation, which word is long and strong?', ar: 'في المحادثة دي، أنهي كلمة طويلة وقوية؟' },
- o: ['can\'t', 'can', 'the'], a: 0,
- why: { en: 'can\'t is always strong; can is weak in a sentence.', ar: 'can\'t دايمًا قوية، و can ضعيفة في الجملة.' } },
- { id: 'q9', item: 'sound',
- q: { en: 'How does "we can" sound?', ar: 'we can بتتقال إزاي؟' },
- o: ['Like one word, /wiːkən/', 'Like two clear words', 'Like "we cann"'], a: 0,
- why: { en: 'we can runs together as one word.', ar: 'we can بتتصل كلمة واحدة.' } },
- { id: 'q10', item: 'meaning',
- q: { en: '"Yes, we can" answers which question?', ar: '"Yes, we can" بترد على أنهي سؤال؟' },
- o: ['Can we take a boat?', 'What is the museum?', 'Where is the market?'], a: 0,
- why: { en: 'It answers Can we take a boat on the river?', ar: 'بترد على Can we take a boat on the river?' } }
+ "lead": {
+  "en": "A new conversation: a visitor has one free day in Cairo and a friend plans it with can, can't and let's.",
+  "ar": "محادثة جديدة مكتوبة للجلسة دي: زائر عنده يوم فاضي في القاهرة وصاحبه بيخططه بـ can و can't و let's. وهي مش التسجيل؛ التسجيل في المحاضرة."
+ },
+ "src": {
+  "en": "Written for this session, using can, can't and the sightseeing words from the lecture.",
+  "ar": "مكتوبة للجلسة دي، وبتستخدم can و can't وكلمات السياحة من المحاضرة."
+ },
+ "people": {
+  "Salma": {
+   "en": "Salma",
+   "ar": "سلمى"
+  },
+  "Tom": {
+   "en": "Tom",
+   "ar": "توم"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Tom has one day in Cairo. Listen for three things: what Salma suggests first, why they cannot do it, and what they agree on at the end.",
+    "ar": "توم عنده يوم واحد في القاهرة. اسمع تلات حاجات: سلمى اقترحت إيه الأول، وليه ما يقدروش يعملوه، واتفقوا على إيه في الآخر."
+   },
+   "phrase": "So I have one free day. What can we do?",
+   "line": "l01",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"can\" is weak and short, /kən/, and the question rises at the end.",
+    "ar": "«can» ضعيفة وقصيرة /kən/، والسؤال بيطلع في آخره."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "How the words join",
+    "ar": "الكلمات بتتصل إزاي"
+   },
+   "body": {
+    "en": "The two words that carry this lesson are can and can't, and in fast speech they are not the same length at all. can is short and weak, /kən/: \"we kən go\". can't is long and strong, /kɑːnt/, and it takes the stress: \"we CAN'T go\". Listen for the length and the stress, not for the letter t. Two more joins: \"let's go\" is /letsɡəʊ/ as one word, and \"what can we\" runs together as /ˈwɒtkənwi/.",
+    "ar": "الكلمتين اللي عليهم الدرس هما can و can't، وفي الكلام السريع طولهم مختلف خالص. can قصيرة وضعيفة، و can't طويلة وقوية وبتاخد النبر. اسمع الطول والنبر، مش حرف الـ t. وفيه اتصالين كمان: let's go كلمة واحدة، و what can we بتتصل."
+   },
+   "phrase": "No, it isn't. It is closed on Mondays. So we can't go there today.",
+   "line": "l04",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"can't\" is long and strong, /kɑːnt/, and it takes the stress: we CAN'T go there.",
+    "ar": "«can't» طويلة وقوية /kɑːnt/ وعليها النبرة: we CAN'T go there."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "The suggestions",
+    "ar": "الاقتراحات"
+   },
+   "body": {
+    "en": "Salma suggests with can and with let's, and Tom answers with can't and with a reason. Listen for the shape: a suggestion, then a reason, then the next suggestion.",
+    "ar": "سلمى بتقترح بـ can و let's، وتوم بيرد بـ can't وبسبب. اسمع الشكل: اقتراح، وبعده سبب، وبعده اقتراح تاني."
+   },
+   "phrase": "Let's go to the market in the evening. You can buy gifts there, and we can eat outside.",
+   "line": "l08",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"Let's\" runs together as /lets/, and both \"can\"s in the line are weak: /kən/.",
+    "ar": "«Let's» بتتقال /lets/، والـ can الاتنين في السطر ضعيفة: /kən/."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "l3s1-listen.mp3",
+  "tts": true,
+  "note": {
+   "en": "Salma lives in Cairo; Tom is visiting for two days and has one free day. Ten lines.",
+   "ar": "سلمى ساكنة في القاهرة، وتوم زائر ليومين وعنده يوم فاضي واحد. عشر سطور."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "who": "Tom",
+    "text": "So I have one free day. What can we do?",
+    "ar": "يعني عندي يوم فاضي واحد. نعمل إيه؟",
+    "tip": {
+     "en": "can is weak; the question rises at the end.",
+     "ar": "can ضعيفة، والسؤال يرتفع في الآخر."
+    },
+    "start": 0.35,
+    "end": 4.15
+   },
+   {
+    "id": "l02",
+    "who": "Salma",
+    "text": "We can go to the museum first. It is near here.",
+    "ar": "نقدر نروح المتحف الأول. قريب من هنا.",
+    "tip": {
+     "en": "we can runs together: /wiːkən/.",
+     "ar": "we can بتتصل."
+    },
+    "start": 4.5,
+    "end": 7.98
+   },
+   {
+    "id": "l03",
+    "who": "Tom",
+    "text": "I can't today, I think. Is it open on Monday?",
+    "ar": "ما أقدرش النهاردة أظن. هو مفتوح يوم الاتنين؟",
+    "tip": {
+     "en": "can't is long and strong: the point of the lesson.",
+     "ar": "can't طويلة وقوية: هدف الدرس."
+    },
+    "start": 8.33,
+    "end": 12.45
+   },
+   {
+    "id": "l04",
+    "who": "Salma",
+    "text": "No, it isn't. It is closed on Mondays. So we can't go there today.",
+    "ar": "لأ مش مفتوح. مقفول يوم الاتنين. يعني ما نقدرش نروح النهاردة.",
+    "tip": {
+     "en": "Two can'ts in one answer, both stressed.",
+     "ar": "can't مرتين في إجابة واحدة، والاتنين عليهم نبر."
+    },
+    "start": 12.8,
+    "end": 17.88
+   },
+   {
+    "id": "l05",
+    "who": "Tom",
+    "text": "Okay. Can we take a boat on the river?",
+    "ar": "طيب. نقدر ناخد مركب في النهر؟",
+    "tip": {
+     "en": "Can we.: voice up on the question.",
+     "ar": "Can we …: ارفع صوتك في السؤال."
+    },
+    "start": 18.23,
+    "end": 21.79
+   },
+   {
+    "id": "l06",
+    "who": "Salma",
+    "text": "Yes, we can. There is a boat every twenty minutes, and you can see the whole city from the water.",
+    "ar": "أيوه نقدر. فيه مركب كل عشرين دقيقة، وتقدر تشوف المدينة كلها من المية.",
+    "tip": {
+     "en": "Yes, we can: the can is strong here because it is the answer.",
+     "ar": "Yes, we can: الـ can قوية هنا لأنها الإجابة."
+    },
+    "start": 22.14,
+    "end": 27.86
+   },
+   {
+    "id": "l07",
+    "who": "Tom",
+    "text": "That sounds great. And in the evening?",
+    "ar": "ده يبان حلو. وبالليل؟",
+    "tip": {
+     "en": "Short, rising.",
+     "ar": "قصير ويرتفع."
+    },
+    "start": 28.21,
+    "end": 30.85
+   },
+   {
+    "id": "l08",
+    "who": "Salma",
+    "text": "Let's go to the market in the evening. You can buy gifts there, and we can eat outside.",
+    "ar": "يلا نروح السوق بالليل. تقدر تشتري هدايا هناك، ونقدر ناكل برة.",
+    "tip": {
+     "en": "Let's go as one word; can in the middle is weak.",
+     "ar": "let's go كلمة واحدة، و can في النص ضعيفة."
+    },
+    "start": 31.2,
+    "end": 36.56
+   },
+   {
+    "id": "l09",
+    "who": "Tom",
+    "text": "Perfect. And can I buy the boat ticket online?",
+    "ar": "تمام. وأقدر أشتري تذكرة المركب أونلاين؟",
+    "tip": {
+     "en": "can I: quick and polite.",
+     "ar": "can I سريعة ومؤدبة."
+    },
+    "start": 36.91,
+    "end": 40.39
+   },
+   {
+    "id": "l10",
+    "who": "Salma",
+    "text": "Yes, you can. But you can't buy it after six, so do it now.",
+    "ar": "أيوه تقدر. بس ما تقدرش تشتريها بعد ستة، فاعملها دلوقتي.",
+    "tip": {
+     "en": "can then can't: listen for the length change.",
+     "ar": "can وبعدها can't: اسمع فرق الطول."
+    },
+    "start": 40.74,
+    "end": 45.58
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "item": "plan",
+   "q": {
+    "en": "How many free days does Tom have?",
+    "ar": "توم عنده كام يوم فاضي؟"
+   },
+   "o": [
+    "One",
+    "Two",
+    "Three"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says: I have one free day.",
+    "ar": "بيقول: I have one free day."
+   }
+  },
+  {
+   "id": "q2",
+   "item": "plan",
+   "q": {
+    "en": "What does Salma suggest first?",
+    "ar": "سلمى اقترحت إيه الأول؟"
+   },
+   "o": [
+    "The museum",
+    "The market",
+    "A boat on the river"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: We can go to the museum first.",
+    "ar": "بتقول: We can go to the museum first."
+   }
+  },
+  {
+   "id": "q3",
+   "item": "plan",
+   "q": {
+    "en": "Why can't they go to the museum?",
+    "ar": "ليه ما يقدروش يروحوا المتحف؟"
+   },
+   "o": [
+    "It is closed on Mondays",
+    "It is too expensive",
+    "It is too far"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Salma says: It is closed on Mondays.",
+    "ar": "بتقول: It is closed on Mondays."
+   }
+  },
+  {
+   "id": "q4",
+   "item": "plan",
+   "q": {
+    "en": "What do they decide to do in the day?",
+    "ar": "قرروا يعملوا إيه في النهار؟"
+   },
+   "o": [
+    "Take a boat on the river",
+    "Go to the museum",
+    "Go shopping"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Tom asks: Can we take a boat on the river? and Salma says yes.",
+    "ar": "توم بيسأل عن المركب وسلمى بتقول أيوه."
+   }
+  },
+  {
+   "id": "q5",
+   "item": "plan",
+   "q": {
+    "en": "How often is there a boat?",
+    "ar": "المركب كل قد إيه؟"
+   },
+   "o": [
+    "Every twenty minutes",
+    "Every hour",
+    "Every ten minutes"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: There is a boat every twenty minutes.",
+    "ar": "بتقول: every twenty minutes."
+   }
+  },
+  {
+   "id": "q6",
+   "item": "plan",
+   "q": {
+    "en": "What can they do in the evening?",
+    "ar": "يعملوا إيه بالليل؟"
+   },
+   "o": [
+    "Go to the market, buy gifts and eat outside",
+    "Go to the museum",
+    "Stay at home"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Salma says: Let's go to the market. You can buy gifts there, and we can eat outside.",
+    "ar": "سلمى بتقول: يلا نروح السوق، تشتري هدايا وناكل برة."
+   }
+  },
+  {
+   "id": "q7",
+   "item": "detail",
+   "q": {
+    "en": "When can't Tom buy the boat ticket?",
+    "ar": "توم ما يقدرش يشتري التذكرة امتى؟"
+   },
+   "o": [
+    "After six",
+    "Before six",
+    "On Monday"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Salma says: you can't buy it after six.",
+    "ar": "سلمى بتقول: you can't buy it after six."
+   }
+  },
+  {
+   "id": "q8",
+   "item": "sound",
+   "q": {
+    "en": "In this conversation, which word is long and strong?",
+    "ar": "في المحادثة دي، أنهي كلمة طويلة وقوية؟"
+   },
+   "o": [
+    "can't",
+    "can",
+    "the"
+   ],
+   "a": 0,
+   "why": {
+    "en": "can't is always strong; can is weak in a sentence.",
+    "ar": "can't دايمًا قوية، و can ضعيفة في الجملة."
+   }
+  },
+  {
+   "id": "q9",
+   "item": "sound",
+   "q": {
+    "en": "How does \"we can\" sound?",
+    "ar": "we can بتتقال إزاي؟"
+   },
+   "o": [
+    "Like one word, /wiːkən/",
+    "Like two clear words",
+    "Like \"we cann\""
+   ],
+   "a": 0,
+   "why": {
+    "en": "we can runs together as one word.",
+    "ar": "we can بتتصل كلمة واحدة."
+   }
+  },
+  {
+   "id": "q10",
+   "item": "meaning",
+   "q": {
+    "en": "\"Yes, we can\" answers which question?",
+    "ar": "\"Yes, we can\" بترد على أنهي سؤال؟"
+   },
+   "o": [
+    "Can we take a boat?",
+    "What is the museum?",
+    "Where is the market?"
+   ],
+   "a": 0,
+   "why": {
+    "en": "It answers Can we take a boat on the river?",
+    "ar": "بترد على Can we take a boat on the river?"
+   }
+  }
  ]
 };
 

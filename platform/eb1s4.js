@@ -335,68 +335,265 @@ window.PRACTICE = {
 
 /* ---------- 3. LISTENING: a new conversation ---------- */
 window.LISTEN = {
- title: { en: 'Listening: at the clinic desk', ar: 'الاستماع: عند مكتب العيادة' },
- sub: { en: 'A new conversation, then five questions.', ar: 'محادثة جديدة، ثم خمسة أسئلة.' },
- lead: { en: 'A man books an appointment at a clinic and gives his name, his phone number and his email. It is not the conversation from the lecture: new people, new place, the same English.', ar: 'راجل يحجز ميعاد في عيادة ويعطي اسمه ورقم تليفونه وإيمه. هذه ليست محادثة الشرح: أشخاص جدد ومكان جديد، ونفس الإنجليزية.' },
- src: { en: 'Written for this session, using the personal-information questions from the lecture.', ar: 'مكتوبة لهذه الجلسة، وتستخدم أسئلة البيانات الشخصية من الشرح.' },
- pass: 0.6,
- people: { Salma: { en: 'Salma', ar: 'سلمى' }, Tarek: { en: 'Tarek', ar: 'طارق' } },
- points: [
- { head: { en: 'Before you listen', ar: 'قبل أن تستمع' },
- body: { en: 'Listen for three things: the day of the appointment, the phone number, and the email address.', ar: 'استمع لتلاتة أشياء: يوم الميعاد، ورقم التليفون، والإيميل.' },
- phrase: 'Good afternoon. Can I have your name, please?',
- line: 'l1',
- careful: { label: { en: 'One line, slowly', ar: 'سطر واحد، ببطء' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say each line out loud after you hear it.', ar: 'قُل كل سطر بصوت عالٍ بعد أن تسمعه.' } }
- ],
- dlg: {
- tts: true,
- audio: 'eb1s4-talk.mp3',
- note: { en: 'Play it twice before the questions.', ar: 'شغّلها مرتين قبل الأسئلة.' },
- lines: [
- { id: 'l1', start: 0, end: 3.48, who: 'Salma', text: 'Good afternoon. Can I have your name, please?',
- ar: 'مساء الخير. اسمك إيه من فضلك؟',
- tip: { en: 'Good afternoon flat, then the question rises on please.', ar: 'Good afternoon بلا نبر، ثم يرتفع السؤال على please.' } },
- { id: 'l2', start: 3.73, end: 7.09, who: 'Tarek', text: 'Yes. My name is Tarek Fouad.',
- ar: 'أيوه. اسمي طارق فؤاد.',
- tip: { en: 'The two names as one block.', ar: 'الاسمين ككتلة واحدة.' } },
- { id: 'l3', start: 7.34, end: 12.02, who: 'Salma', text: 'Thank you, Mr. Fouad. What\'s your phone number?',
- ar: 'شكراً يا مستر فؤاد. رقم تليفونك إيه؟',
- tip: { en: 'Rise on number.', ar: 'ارفع صوتك على number.' } },
- { id: 'l4', start: 12.27, end: 19.75, who: 'Tarek', text: 'It\'s 0100-555-2231.',
- ar: 'هو 0100-555-2231.',
- tip: { en: 'Say the digits in small groups, with a stop between them.', ar: 'قُل الأرقام في مجموعات صغيرة، مع وقفة بينها.' } },
- { id: 'l5', start: 20, end: 22.72, who: 'Salma', text: 'And your email address?',
- ar: 'وإيميلك؟',
- tip: { en: 'Short question, rising at the end.', ar: 'سؤال قصير يرتفع في النهاية.' } },
- { id: 'l6', start: 22.97, end: 28.69, who: 'Tarek', text: 'It\'s tarek.fouad@mail.com.',
- ar: 'هو tarek.fouad@mail.com.',
- tip: { en: 'Slowly: tarek dot fouad at mail dot com.', ar: 'ببطء: طارق دوت فؤاد آت ميل دوت كوم.' } },
- { id: 'l7', start: 28.94, end: 34.26, who: 'Salma', text: 'Thank you. Your appointment is on Tuesday at four.',
- ar: 'شكراً. ميعادك يوم التلات الساعة أربعة.',
- tip: { en: 'Stress TUESDAY and FOUR.', ar: 'شدّد على TUESDAY و FOUR.' } },
- { id: 'l8', start: 34.51, end: 38.11, who: 'Tarek', text: 'Tuesday at four. Thank you very much!',
- ar: 'التلات الساعة أربعة. شكراً جزيلاً!',
- tip: { en: 'Repeat the day and the time, then fall on thank you.', ar: 'أعد اليوم والوقت، ثم أنزل على thank you.' } }
- ]
+ "title": {
+  "en": "Listening: at the clinic desk",
+  "ar": "الاستماع: عند مكتب العيادة"
  },
- qs: [
- { id: 'q1', item: 'where', q: { en: 'Where are they?', ar: 'أين هما؟' },
- o: ['At the clinic desk', 'At the gym', 'At the library desk', 'At school'], a: 0,
- why: { en: 'The situation: a clinic, and a man booking an appointment.', ar: 'الموقف: عيادة، وراجل يحجز ميعاد.' } },
- { id: 'q2', item: 'name', q: { en: 'What is the man\'s name?', ar: 'ما اسم الرجل؟' },
- o: ['Tarek Fouad', 'Victor Lopez', 'Tarek Fahmy', 'Fouad Tarek'], a: 0,
- why: { en: 'He says "My name is Tarek Fouad."', ar: 'يقول "My name is Tarek Fouad."' } },
- { id: 'q3', item: 'phone', q: { en: 'What is his phone number?', ar: 'ما رقم تليفونه؟' },
- o: ['0100-555-2231', '0100-555-2312', '646-555-3048', '0100-555-3221'], a: 0,
- why: { en: 'He says "It\'s 0100-555-2231."', ar: 'يقول "It\'s 0100-555-2231."' } },
- { id: 'q4', item: 'when', q: { en: 'When is the appointment?', ar: 'متى الميعاد؟' },
- o: ['Tuesday at four', 'Tuesday at five', 'Thursday at four', 'Monday at four'], a: 0,
- why: { en: 'Salma says "Your appointment is on Tuesday at four."', ar: 'سلمى تقول "Your appointment is on Tuesday at four."' } },
- { id: 'q5', item: 'email', q: { en: 'What is his email address?', ar: 'ما إيميله؟' },
- o: ['tarek.fouad@mail.com', 'tarekfouad@mail.com', 'tarek.fouad@cup.org', 'fouad.tarek@mail.com'], a: 0,
- why: { en: 'He says "It\'s tarek.fouad@mail.com."', ar: 'يقول "It\'s tarek.fouad@mail.com."' } }
+ "sub": {
+  "en": "A new conversation, then five questions.",
+  "ar": "محادثة جديدة، ثم خمسة أسئلة."
+ },
+ "lead": {
+  "en": "A man books an appointment at a clinic and gives his name, his phone number and his email. It is not the conversation from the lecture: new people, new place, the same English.",
+  "ar": "راجل يحجز ميعاد في عيادة ويعطي اسمه ورقم تليفونه وإيمه. هذه ليست محادثة الشرح: أشخاص جدد ومكان جديد، ونفس الإنجليزية."
+ },
+ "src": {
+  "en": "Written for this session, using the personal-information questions from the lecture.",
+  "ar": "مكتوبة لهذه الجلسة، وتستخدم أسئلة البيانات الشخصية من الشرح."
+ },
+ "pass": 0.6,
+ "people": {
+  "Salma": {
+   "en": "Salma",
+   "ar": "سلمى"
+  },
+  "Tarek": {
+   "en": "Tarek",
+   "ar": "طارق"
+  }
+ },
+ "points": [
+  {
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل أن تستمع"
+   },
+   "body": {
+    "en": "Listen for three things: the day of the appointment, the phone number, and the email address.",
+    "ar": "استمع لتلاتة أشياء: يوم الميعاد، ورقم التليفون، والإيميل."
+   },
+   "phrase": "Good afternoon. Can I have your name, please?",
+   "line": "l1",
+   "careful": {
+    "label": {
+     "en": "One line, slowly",
+     "ar": "سطر واحد، ببطء"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"Can I\" runs together as /kənaɪ/ with a weak can, and the voice falls at the end of the request.",
+    "ar": "«Can I» بتتقال /kənaɪ/ و can ضعيفة، والصوت بينزل في آخر الطلب."
+   }
+  }
+ ],
+ "dlg": {
+  "tts": true,
+  "audio": "eb1s4-talk.mp3",
+  "note": {
+   "en": "Play it twice before the questions.",
+   "ar": "شغّلها مرتين قبل الأسئلة."
+  },
+  "lines": [
+   {
+    "id": "l1",
+    "start": 0,
+    "end": 3.48,
+    "who": "Salma",
+    "text": "Good afternoon. Can I have your name, please?",
+    "ar": "مساء الخير. اسمك إيه من فضلك؟",
+    "tip": {
+     "en": "Good afternoon flat, then the question rises on please.",
+     "ar": "Good afternoon بلا نبر، ثم يرتفع السؤال على please."
+    }
+   },
+   {
+    "id": "l2",
+    "start": 3.73,
+    "end": 7.09,
+    "who": "Tarek",
+    "text": "Yes. My name is Tarek Fouad.",
+    "ar": "أيوه. اسمي طارق فؤاد.",
+    "tip": {
+     "en": "The two names as one block.",
+     "ar": "الاسمين ككتلة واحدة."
+    }
+   },
+   {
+    "id": "l3",
+    "start": 7.34,
+    "end": 12.02,
+    "who": "Salma",
+    "text": "Thank you, Mr. Fouad. What's your phone number?",
+    "ar": "شكراً يا مستر فؤاد. رقم تليفونك إيه؟",
+    "tip": {
+     "en": "Rise on number.",
+     "ar": "ارفع صوتك على number."
+    }
+   },
+   {
+    "id": "l4",
+    "start": 12.27,
+    "end": 19.75,
+    "who": "Tarek",
+    "text": "It's 0100-555-2231.",
+    "ar": "هو 0100-555-2231.",
+    "tip": {
+     "en": "Say the digits in small groups, with a stop between them.",
+     "ar": "قُل الأرقام في مجموعات صغيرة، مع وقفة بينها."
+    }
+   },
+   {
+    "id": "l5",
+    "start": 20,
+    "end": 22.72,
+    "who": "Salma",
+    "text": "And your email address?",
+    "ar": "وإيميلك؟",
+    "tip": {
+     "en": "Short question, rising at the end.",
+     "ar": "سؤال قصير يرتفع في النهاية."
+    }
+   },
+   {
+    "id": "l6",
+    "start": 22.97,
+    "end": 28.69,
+    "who": "Tarek",
+    "text": "It's tarek.fouad@mail.com.",
+    "ar": "هو tarek.fouad@mail.com.",
+    "tip": {
+     "en": "Slowly: tarek dot fouad at mail dot com.",
+     "ar": "ببطء: طارق دوت فؤاد آت ميل دوت كوم."
+    }
+   },
+   {
+    "id": "l7",
+    "start": 28.94,
+    "end": 34.26,
+    "who": "Salma",
+    "text": "Thank you. Your appointment is on Tuesday at four.",
+    "ar": "شكراً. ميعادك يوم التلات الساعة أربعة.",
+    "tip": {
+     "en": "Stress TUESDAY and FOUR.",
+     "ar": "شدّد على TUESDAY و FOUR."
+    }
+   },
+   {
+    "id": "l8",
+    "start": 34.51,
+    "end": 38.11,
+    "who": "Tarek",
+    "text": "Tuesday at four. Thank you very much!",
+    "ar": "التلات الساعة أربعة. شكراً جزيلاً!",
+    "tip": {
+     "en": "Repeat the day and the time, then fall on thank you.",
+     "ar": "أعد اليوم والوقت، ثم أنزل على thank you."
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "item": "where",
+   "q": {
+    "en": "Where are they?",
+    "ar": "أين هما؟"
+   },
+   "o": [
+    "At the clinic desk",
+    "At the gym",
+    "At the library desk",
+    "At school"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The situation: a clinic, and a man booking an appointment.",
+    "ar": "الموقف: عيادة، وراجل يحجز ميعاد."
+   }
+  },
+  {
+   "id": "q2",
+   "item": "name",
+   "q": {
+    "en": "What is the man's name?",
+    "ar": "ما اسم الرجل؟"
+   },
+   "o": [
+    "Tarek Fouad",
+    "Victor Lopez",
+    "Tarek Fahmy",
+    "Fouad Tarek"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"My name is Tarek Fouad.\"",
+    "ar": "يقول \"My name is Tarek Fouad.\""
+   }
+  },
+  {
+   "id": "q3",
+   "item": "phone",
+   "q": {
+    "en": "What is his phone number?",
+    "ar": "ما رقم تليفونه؟"
+   },
+   "o": [
+    "0100-555-2231",
+    "0100-555-2312",
+    "646-555-3048",
+    "0100-555-3221"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"It's 0100-555-2231.\"",
+    "ar": "يقول \"It's 0100-555-2231.\""
+   }
+  },
+  {
+   "id": "q4",
+   "item": "when",
+   "q": {
+    "en": "When is the appointment?",
+    "ar": "متى الميعاد؟"
+   },
+   "o": [
+    "Tuesday at four",
+    "Tuesday at five",
+    "Thursday at four",
+    "Monday at four"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Salma says \"Your appointment is on Tuesday at four.\"",
+    "ar": "سلمى تقول \"Your appointment is on Tuesday at four.\""
+   }
+  },
+  {
+   "id": "q5",
+   "item": "email",
+   "q": {
+    "en": "What is his email address?",
+    "ar": "ما إيميله؟"
+   },
+   "o": [
+    "tarek.fouad@mail.com",
+    "tarekfouad@mail.com",
+    "tarek.fouad@cup.org",
+    "fouad.tarek@mail.com"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"It's tarek.fouad@mail.com.\"",
+    "ar": "يقول \"It's tarek.fouad@mail.com.\""
+   }
+  }
  ]
 };
 

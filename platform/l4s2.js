@@ -405,87 +405,320 @@ window.PRACTICE = {
 
 /* ---------- 3. LISTENING: a new conversation, same target language ---------- */
 window.LISTEN = {
- title: { en: 'Listening: a queue at this sessionshop', ar: 'الاستماع: طابور في المكتبة' },
- lead: { en: 'A new conversation: two people wait in the same queue and start talking about the queue, this session and the weather.', ar: 'محادثة جديدة مكتوبة للجلسة دي: شخصين واقفين في نفس الطابور وبيبدأوا يتكلموا عن الطابور والنص والجو. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
- src: { en: 'Written for this session, using the openers, the do and are questions, the short answers, and actually, by the way and really from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم البدايات، وأسئلة do و are، والإجابات القصيرة، و actually و by the way و really من المحاضرة.' },
- people: { Nour: { en: 'Nour', ar: 'نور' }, Karim: { en: 'Karim', ar: 'كريم' } },
- points: [
- { id: 'p1',
- head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
- body: { en: 'Nour and Karim are in a long queue outside a bookshop on a cold evening. Listen for three things: what they are both waiting for, what Karim says about this session, and the thing they both dislike.', ar: 'نور وكريم في طابور طويل برة مكتبة في ليلة باردة. اسمع تلات حاجات: الاتنين مستنيين إيه، وكريم قال إيه عن النص، والحاجة اللي الاتنين ما بيحبهاش.' },
- phrase: 'It\'s cold tonight, isn\'t it? Are you waiting for this session signing too?', line: 'l01',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
- { id: 'p2',
- head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
- body: { en: 'Three joins. First, the opener with a question on the end: "It\'s cold, isn\'t it?" rises a little on the last two words. Second, "do you" runs together as /dʒə/, so "Do you read a lot?" sounds like "Dja read a lot?". Third, the short answer is one beat: "Yeah, I do", "No, I\'m not", and the small words are quick and quiet: actually, by the way, kind of.', ar: 'تلات وصلات. الأول: البداية بسؤال في الآخر: It\'s cold, isn\'t it؟ بترتفع شوية في آخر كلمتين. التاني: do you بتتصل /dʒə/، فـ Do you read a lot؟ بتتقال Dja read a lot؟. التالت: الإجابة القصيرة نبضة واحدة: Yeah, I do و No, I\'m not، والكلمات الصغيرة سريعة وهادية: actually و by the way و kind of.' },
- phrase: 'I\'m Nour. Do you read a lot, or is this your first one?', line: 'l03',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say "It\'s cold, isn\'t it?" five times, letting the end rise, then "Do you read a lot?" five times until do you is one word.', ar: 'قول It\'s cold, isn\'t it؟ خمس مرات وخلي الآخر يطلع، وبعدين Do you read a lot؟ خمس مرات لحد ما do you تبقى كلمة واحدة.' } },
- { id: 'p3',
- head: { en: 'The answers', ar: 'الإجابات' },
- body: { en: 'Listen for the moment they stop talking about the queue and start talking about themselves: that is where a conversation really starts. Then answer the questions.', ar: 'اسمع اللحظة اللي بطلوا فيها يتكلموا عن الطابور وبدأوا يتكلموا عن نفسهم: هنا الكلام بيبدأ بجد. وبعدها جاوب الأسئلة.' },
- phrase: 'Me too. But I don\'t read on the metro. It gets really crowded.', line: 'l05',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
- ],
- dlg: {
- tts: true,
- audio: 'l4s2-listen.mp3',
- note: { en: 'Nour and Karim wait in the same queue on a cold evening. Ten lines.', ar: 'نور وكريم واقفين في نفس الطابور في ليلة باردة. عشر سطور.' },
- lines: [
- { id: 'l01', start: 0, end: 4.28, who: 'Nour', text: 'It\'s cold tonight, isn\'t it? Are you waiting for this session signing too?',
- ar: 'الليلة برد، صح؟ إنت مستني حفل توقيع النص كمان؟',
- tip: { en: 'The end rises: isn\'t it?', ar: 'الآخر بيطلع: isn\'t it؟' } },
- { id: 'l02', start: 4.73, end: 8.81, who: 'Karim', text: 'Yeah, I am. I\'ve been here for an hour. My name\'s Karim.',
- ar: 'أيوه. أنا هنا من ساعة. اسمي كريم.',
- tip: { en: 'Yeah, I am: the short answer.', ar: 'Yeah, I am: الإجابة القصيرة.' } },
- { id: 'l03', start: 9.26, end: 13.78, who: 'Nour', text: 'I\'m Nour. Do you read a lot, or is this your first one?',
- ar: 'أنا نور. بتقرأ كتير ولا ده أول واحد؟',
- tip: { en: 'Do you joins: /dʒə/.', ar: 'Do you بتتصل: /dʒə/.' } },
- { id: 'l04', start: 14.23, end: 18.75, who: 'Karim', text: 'I do actually. I read on the metro every morning. What about you?',
- ar: 'بقرأ في الحقيقة. بقرأ في المترو كل صباح. وإنتي؟',
- tip: { en: 'actually comes after the short answer.', ar: 'actually بتيجي بعد الإجابة القصيرة.' } },
- { id: 'l05', start: 19.2, end: 24.04, who: 'Nour', text: 'Me too. But I don\'t read on the metro. It gets really crowded.',
- ar: 'وأنا كمان. بس ما بقراش في المترو. بيتزحم قوي.',
- tip: { en: 'Me too, then a negative.', ar: 'Me too، وبعدها نفي.' } },
- { id: 'l06', start: 24.49, end: 28.93, who: 'Karim', text: 'I don\'t either. I listen to music instead. Are you a big reader?',
- ar: 'وأنا كمان لأ. أنا بسمع موسيقى بدالها. إنتي قارية كبيرة؟',
- tip: { en: 'I don\'t either agrees with the negative.', ar: 'I don\'t either موافقة على النفي.' } },
- { id: 'l07', start: 29.38, end: 33.98, who: 'Nour', text: 'Not really. This is my second book this year, actually.',
- ar: 'مش أوي. ده تاني كتاب ليا السنة دي في الحقيقة.',
- tip: { en: 'Not really is a soft no.', ar: 'Not really رفض لطيف.' } },
- { id: 'l08', start: 34.43, end: 37.87, who: 'Karim', text: 'By the way, the queue is moving. Do you want to go first?',
- ar: 'بالمناسبة، الطابور بيتحرك. تحبي تدخلي الأول؟',
- tip: { en: 'by the way opens a new, small point.', ar: 'by the way بتفتح نقطة جديدة صغيرة.' } },
- { id: 'l09', start: 38.32, end: 42.72, who: 'Nour', text: 'No, it\'s fine. You were here first. Are you from this city?',
- ar: 'لأ، خلاص. إنت هنا قبلي. إنت من المدينة دي؟',
- tip: { en: 'Are you is weak: /əjə/.', ar: 'Are you ضعيفة: /əjə/.' } },
- { id: 'l10', start: 43.17, end: 47.61, who: 'Karim', text: 'No, I\'m not. I moved here last year, and I\'m still finding good bookshops.',
- ar: 'لأ. انتقلت هنا السنة اللي فاتت، ولسه بدور على مكتبات حلوة.',
- tip: { en: 'No, I\'m not: the short negative answer.', ar: 'No, I\'m not: الإجابة المنفية القصيرة.' } }
- ]
+ "title": {
+  "en": "Listening: a queue at this sessionshop",
+  "ar": "الاستماع: طابور في المكتبة"
  },
- qs: [
- { id: 'q1', q: 'Where are Nour and Karim?',
- o: ['In a queue outside a bookshop', 'At a party', 'In a cafe'], a: 0,
- why: { en: 'They are waiting for a book signing.', ar: 'مستنيين حفل توقيع كتاب.' } },
- { id: 'q2', q: 'How long has Karim been there?',
- o: ['For an hour', 'For ten minutes', 'Since the morning'], a: 0,
- why: { en: 'I\'ve been here for an hour.', ar: 'أنا هنا من ساعة.' } },
- { id: 'q3', q: 'When does Karim read?',
- o: ['On the metro every morning', 'At night at home', 'In this shop'], a: 0,
- why: { en: 'I read on the metro every morning.', ar: 'بقرأ في المترو كل صباح.' } },
- { id: 'q4', q: 'What do they both dislike about the metro?',
- o: ['It gets crowded', 'It is cold', 'It is expensive'], a: 0,
- why: { en: 'It gets really crowded, and Karim says I don\'t either.', ar: 'بيتزحم قوي، وكريم بيقول وأنا كمان.' } },
- { id: 'q5', q: 'Is Nour a big reader?',
- o: ['Not really, it is her second book this year', 'Yes, she reads every day', 'No, she never reads'], a: 0,
- why: { en: 'She says: not really, my second book this year.', ar: 'بتقول: مش أوي، تاني كتاب السنة دي.' } },
- { id: 'q6', q: 'Who is from this city?',
- o: ['Nour is, Karim moved here last year', 'Karim is, Nour moved here', 'Neither of them'], a: 0,
- why: { en: 'Karim says: no, I\'m not, I moved here last year.', ar: 'كريم بيقول: لأ، انتقلت هنا السنة اللي فاتت.' } }
+ "lead": {
+  "en": "A new conversation: two people wait in the same queue and start talking about the queue, this session and the weather.",
+  "ar": "محادثة جديدة مكتوبة للجلسة دي: شخصين واقفين في نفس الطابور وبيبدأوا يتكلموا عن الطابور والنص والجو. وهي مش التسجيل؛ التسجيلات في المحاضرة."
+ },
+ "src": {
+  "en": "Written for this session, using the openers, the do and are questions, the short answers, and actually, by the way and really from the lecture.",
+  "ar": "مكتوبة للجلسة دي، وبتستخدم البدايات، وأسئلة do و are، والإجابات القصيرة، و actually و by the way و really من المحاضرة."
+ },
+ "people": {
+  "Nour": {
+   "en": "Nour",
+   "ar": "نور"
+  },
+  "Karim": {
+   "en": "Karim",
+   "ar": "كريم"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Nour and Karim are in a long queue outside a bookshop on a cold evening. Listen for three things: what they are both waiting for, what Karim says about this session, and the thing they both dislike.",
+    "ar": "نور وكريم في طابور طويل برة مكتبة في ليلة باردة. اسمع تلات حاجات: الاتنين مستنيين إيه، وكريم قال إيه عن النص، والحاجة اللي الاتنين ما بيحبهاش."
+   },
+   "phrase": "It's cold tonight, isn't it? Are you waiting for this session signing too?",
+   "line": "l01",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "The tag \"isn't it?\" rises a little at the end, and \"Are you\" runs together as /əjə/.",
+    "ar": "السؤال المذيل «isn't it?» بيطلع شوية في آخره، و«Are you» بتتقال /əjə/."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "How the words join",
+    "ar": "الكلمات بتتصل إزاي"
+   },
+   "body": {
+    "en": "Three joins. First, the opener with a question on the end: \"It's cold, isn't it?\" rises a little on the last two words. Second, \"do you\" runs together as /dʒə/, so \"Do you read a lot?\" sounds like \"Dja read a lot?\". Third, the short answer is one beat: \"Yeah, I do\", \"No, I'm not\", and the small words are quick and quiet: actually, by the way, kind of.",
+    "ar": "تلات وصلات. الأول: البداية بسؤال في الآخر: It's cold, isn't it؟ بترتفع شوية في آخر كلمتين. التاني: do you بتتصل /dʒə/، فـ Do you read a lot؟ بتتقال Dja read a lot؟. التالت: الإجابة القصيرة نبضة واحدة: Yeah, I do و No, I'm not، والكلمات الصغيرة سريعة وهادية: actually و by the way و kind of."
+   },
+   "phrase": "I'm Nour. Do you read a lot, or is this your first one?",
+   "line": "l03",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"Do you\" runs together as /dʒə/, and the choice question rises on the first part and falls at the end.",
+    "ar": "«Do you» بتتقال /dʒə/، وسؤال الاختيار بيطلع في أوله وينزل في آخره."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "The answers",
+    "ar": "الإجابات"
+   },
+   "body": {
+    "en": "Listen for the moment they stop talking about the queue and start talking about themselves: that is where a conversation really starts. Then answer the questions.",
+    "ar": "اسمع اللحظة اللي بطلوا فيها يتكلموا عن الطابور وبدأوا يتكلموا عن نفسهم: هنا الكلام بيبدأ بجد. وبعدها جاوب الأسئلة."
+   },
+   "phrase": "Me too. But I don't read on the metro. It gets really crowded.",
+   "line": "l05",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"Me too\" is short with the stress on \"too\", and the \"don't\" in the next sentence is stressed too.",
+    "ar": "«Me too» قصيرة والنبرة على too، و«don't» في الجملة اللي بعدها عليها نبرة كمان."
+   }
+  }
+ ],
+ "dlg": {
+  "tts": true,
+  "audio": "l4s2-listen.mp3",
+  "note": {
+   "en": "Nour and Karim wait in the same queue on a cold evening. Ten lines.",
+   "ar": "نور وكريم واقفين في نفس الطابور في ليلة باردة. عشر سطور."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "start": 0,
+    "end": 4.28,
+    "who": "Nour",
+    "text": "It's cold tonight, isn't it? Are you waiting for this session signing too?",
+    "ar": "الليلة برد، صح؟ إنت مستني حفل توقيع النص كمان؟",
+    "tip": {
+     "en": "The end rises: isn't it?",
+     "ar": "الآخر بيطلع: isn't it؟"
+    }
+   },
+   {
+    "id": "l02",
+    "start": 4.73,
+    "end": 8.81,
+    "who": "Karim",
+    "text": "Yeah, I am. I've been here for an hour. My name's Karim.",
+    "ar": "أيوه. أنا هنا من ساعة. اسمي كريم.",
+    "tip": {
+     "en": "Yeah, I am: the short answer.",
+     "ar": "Yeah, I am: الإجابة القصيرة."
+    }
+   },
+   {
+    "id": "l03",
+    "start": 9.26,
+    "end": 13.78,
+    "who": "Nour",
+    "text": "I'm Nour. Do you read a lot, or is this your first one?",
+    "ar": "أنا نور. بتقرأ كتير ولا ده أول واحد؟",
+    "tip": {
+     "en": "Do you joins: /dʒə/.",
+     "ar": "Do you بتتصل: /dʒə/."
+    }
+   },
+   {
+    "id": "l04",
+    "start": 14.23,
+    "end": 18.75,
+    "who": "Karim",
+    "text": "I do actually. I read on the metro every morning. What about you?",
+    "ar": "بقرأ في الحقيقة. بقرأ في المترو كل صباح. وإنتي؟",
+    "tip": {
+     "en": "actually comes after the short answer.",
+     "ar": "actually بتيجي بعد الإجابة القصيرة."
+    }
+   },
+   {
+    "id": "l05",
+    "start": 19.2,
+    "end": 24.04,
+    "who": "Nour",
+    "text": "Me too. But I don't read on the metro. It gets really crowded.",
+    "ar": "وأنا كمان. بس ما بقراش في المترو. بيتزحم قوي.",
+    "tip": {
+     "en": "Me too, then a negative.",
+     "ar": "Me too، وبعدها نفي."
+    }
+   },
+   {
+    "id": "l06",
+    "start": 24.49,
+    "end": 28.93,
+    "who": "Karim",
+    "text": "I don't either. I listen to music instead. Are you a big reader?",
+    "ar": "وأنا كمان لأ. أنا بسمع موسيقى بدالها. إنتي قارية كبيرة؟",
+    "tip": {
+     "en": "I don't either agrees with the negative.",
+     "ar": "I don't either موافقة على النفي."
+    }
+   },
+   {
+    "id": "l07",
+    "start": 29.38,
+    "end": 33.98,
+    "who": "Nour",
+    "text": "Not really. This is my second book this year, actually.",
+    "ar": "مش أوي. ده تاني كتاب ليا السنة دي في الحقيقة.",
+    "tip": {
+     "en": "Not really is a soft no.",
+     "ar": "Not really رفض لطيف."
+    }
+   },
+   {
+    "id": "l08",
+    "start": 34.43,
+    "end": 37.87,
+    "who": "Karim",
+    "text": "By the way, the queue is moving. Do you want to go first?",
+    "ar": "بالمناسبة، الطابور بيتحرك. تحبي تدخلي الأول؟",
+    "tip": {
+     "en": "by the way opens a new, small point.",
+     "ar": "by the way بتفتح نقطة جديدة صغيرة."
+    }
+   },
+   {
+    "id": "l09",
+    "start": 38.32,
+    "end": 42.72,
+    "who": "Nour",
+    "text": "No, it's fine. You were here first. Are you from this city?",
+    "ar": "لأ، خلاص. إنت هنا قبلي. إنت من المدينة دي؟",
+    "tip": {
+     "en": "Are you is weak: /əjə/.",
+     "ar": "Are you ضعيفة: /əjə/."
+    }
+   },
+   {
+    "id": "l10",
+    "start": 43.17,
+    "end": 47.61,
+    "who": "Karim",
+    "text": "No, I'm not. I moved here last year, and I'm still finding good bookshops.",
+    "ar": "لأ. انتقلت هنا السنة اللي فاتت، ولسه بدور على مكتبات حلوة.",
+    "tip": {
+     "en": "No, I'm not: the short negative answer.",
+     "ar": "No, I'm not: الإجابة المنفية القصيرة."
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": "Where are Nour and Karim?",
+   "o": [
+    "In a queue outside a bookshop",
+    "At a party",
+    "In a cafe"
+   ],
+   "a": 0,
+   "why": {
+    "en": "They are waiting for a book signing.",
+    "ar": "مستنيين حفل توقيع كتاب."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "How long has Karim been there?",
+   "o": [
+    "For an hour",
+    "For ten minutes",
+    "Since the morning"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I've been here for an hour.",
+    "ar": "أنا هنا من ساعة."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "When does Karim read?",
+   "o": [
+    "On the metro every morning",
+    "At night at home",
+    "In this shop"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I read on the metro every morning.",
+    "ar": "بقرأ في المترو كل صباح."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "What do they both dislike about the metro?",
+   "o": [
+    "It gets crowded",
+    "It is cold",
+    "It is expensive"
+   ],
+   "a": 0,
+   "why": {
+    "en": "It gets really crowded, and Karim says I don't either.",
+    "ar": "بيتزحم قوي، وكريم بيقول وأنا كمان."
+   }
+  },
+  {
+   "id": "q5",
+   "q": "Is Nour a big reader?",
+   "o": [
+    "Not really, it is her second book this year",
+    "Yes, she reads every day",
+    "No, she never reads"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: not really, my second book this year.",
+    "ar": "بتقول: مش أوي، تاني كتاب السنة دي."
+   }
+  },
+  {
+   "id": "q6",
+   "q": "Who is from this city?",
+   "o": [
+    "Nour is, Karim moved here last year",
+    "Karim is, Nour moved here",
+    "Neither of them"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Karim says: no, I'm not, I moved here last year.",
+    "ar": "كريم بيقول: لأ، انتقلت هنا السنة اللي فاتت."
+   }
+  }
  ]
 };
 

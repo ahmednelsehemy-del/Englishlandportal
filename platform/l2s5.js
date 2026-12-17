@@ -235,87 +235,343 @@ window.PRACTICE = {
 
 /* ---------- 3. LISTENING ---------- */
 window.LISTEN = {
- title: { en: 'Listening: what is on this weekend', ar: 'الاستماع: ما الفعاليات هذا الأسبوع' },
- lead: { en: 'Ross Williams reads the weekend events on the radio. Listen once for the five questions below, then listen again and read the conversation in the reading.', ar: 'روس ويليامز يقرأ فعاليات نهاية الأسبوع في الإذاعة. اسمع مرة واحدة للأسئلة الخمسة أدناه، ثم اسمع مرة أخرى واقرأ المحادثة في النص.' },
- src: { en: 'The recording and the questions are. The four recordings are all here: the radio show, the concert plan, the cafe and the three pairs choosing a place.', ar: 'التسجيل والأسئلة تسجيلات الجلسة الأربعة كلها هنا: البرنامج الإذاعي، وخطة الحفل، والمقهى، والأزواج الثلاثة الذين يختارون مكاناً.' },
- people: { Ross: { en: 'Ross Williams, KYMZ 98.6', ar: 'روس ويليامز، كي واي إم زد 98.6' } },
- points: [
- { id: 'p1',
- head: { en: 'Listen for the four events', ar: 'اسمع الفعاليات الأربع' },
- body: { en: 'One man, one radio show, four things to do this weekend: a concert, an art exhibit, a soccer match and a play. Do not write yet. Just find the four.', ar: 'رجل واحد، وبرنامج إذاعي واحد، وأربعة أشياء لفعلها هذا الأسبوع: حفل، ومعرض فنون، ومباراة كرة قدم، ومسرحية. لا تكتب بعد. اكتفِ بإيجاد الأربعة.' },
- phrase: 'What is on this weekend?',
- line: 'l01',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s5-media1.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s5-media1.mp3' },
- where: { en: 'Listen to the whole recording here, then fill the chart in the reading on.', ar: 'اسمع التسجيل كله هنا، ثم أكمل الجدول في النص.' } },
- { id: 'p2',
- head: { en: 'Listen for the times', ar: 'اسمع الأوقات' },
- body: { en: 'Four times, four events: 5:30 p.m., 12:00 noon, 3:30 and 7:45. One of them changed. Which one? The match was at 3:00 and it is now at 3:30.', ar: 'أربعة أوقات، أربع فعاليات: 5:30 مساءً، و12:00 ظهراً، و3:30، و7:45. أحدها تغيّر. أيهما؟ المباراة كانت 3:00 وأصبحت 3:30.' },
- phrase: 'It starts at 7:45.',
- line: 'l05',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s5-media1.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s5-media1.mp3' },
- where: { en: 'Times are on the chart in the reading.', ar: 'الأوقات في الجدول في النص.' } },
- { id: 'p3',
- head: { en: 'Listen for two people finding a time', ar: 'اسمع شخصين يجدان وقتاً' },
- body: { en: 'Kyle and Erin want to go to a concert together. Listen to how the time moves: the concert starts at 7:30, it is 5:30 now, she finishes at about 6:00, they say 7:00, and then 6:45.', ar: 'كايل وإيرين يريدان الذهاب إلى حفل معاً. اسمع كيف يتغير الوقت: الحفل يبدأ 7:30، والساعة الآن 5:30، وهي تنتهي حوالي 6:00، فيقولان 7:00، ثم 6:45.' },
- phrase: 'Okay, now on Saturday night there is a children concert at the park. There is music, dancing, and games. Sounds like a lot of fun. The concert starts at 5:30 p.m. So, that is 5:30 p.m. tomorrow at the park.', line: 'l02',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s5-media2.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s5-media2.mp3' },
- where: { en: 'The conversation is in the reading.', ar: 'المحادثة مطبوعة في النص.' } },
- { id: 'p4',
- head: { en: 'Listen for me too and me neither', ar: 'اسمع me too وme neither' },
- body: { en: 'Two people, one cafe, and two short answers that show they agree. Listen for what comes before each one: a positive sentence takes me too, a negative sentence takes me neither.', ar: 'شخصان، ومقهى واحد، وجوابان قصيران يظهران الاتفاق. اسمع ما يأتي قبل كل جواب: الجملة المثبتة تأخذ me too، والمنفية تأخذ me neither.' },
- phrase: 'Hi everybody. You are listening to KYMZ on 98.6. My name is Ross Williams. So, what is on this weekend?', line: 'l01',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s5-media3.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s5-media3.mp3' },
- where: { en: 'The conversation is in the reading.', ar: 'المحادثة مطبوعة في النص.' } },
- { id: 'p5',
- head: { en: 'Listen for the reason', ar: 'اسمع السبب' },
- body: { en: 'Three pairs choose where to go, and each choice has a reason: big department stores are always busy, Jen is not a fan of jazz, and Michael never eats fast food. Listen for the reason, not only the place.', ar: 'ثلاثة أزواج يختارون مكاناً، ولكل اختيار سبب: المتاجر الكبيرة مزدحمة دائماً، وجين لا تحب الجاز، ومايكل لا يأكل الطعام السريع أبداً. اسمع السبب، لا المكان فقط.' },
- phrase: 'Hi everybody. You are listening to KYMZ on 98.6. My name is Ross Williams. So, what is on this weekend?', line: 'l01',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s5-media4.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s5-media4.mp3' },
- where: { en: 'The exercise is in the reading.', ar: 'التمرين مطبوع في النص.' } }
- ],
- dlg: {
- audio: 'au-s5-media1.mp3',
- lines: [
- { id: 'l01', start: 0, end: 8.92, who: 'Ross', text: 'Hi everybody. You are listening to KYMZ on 98.6. My name is Ross Williams. So, what is on this weekend?',
- tip: { en: 'Greet bright and high, then let the question fall: what is ON this WEEKEND? The letters come one at a time, K-Y-M-Z, and 98.6 is ninety-eight point six.', ar: 'ابدأ التحية بصوت مرتفع ومشرق، ثم أنزل السؤال: what is ON this WEEKEND؟ الحروف تأتي واحداً واحداً K-Y-M-Z، و98.6 تُقال ninety-eight point six.' } },
- { id: 'l02', start: 9.17, end: 23.33, who: 'Ross', text: 'Okay, now on Saturday night there is a children concert at the park. There is music, dancing, and games. Sounds like a lot of fun. The concert starts at 5:30 p.m. So, that is 5:30 p.m. tomorrow at the park.',
- tip: { en: 'The words that carry this line are Saturday NIGHT and the time. He says the time twice, slowly, so say it the same way: FIVE THIRTY, stress on FIVE.', ar: 'الكلمتان المهمتان هنا Saturday NIGHT والوقت. يقول الوقت مرتين ببطء، فقله بنفس الطريقة: FIVE THIRTY والنبر على FIVE.' } },
- { id: 'l03', start: 23.58, end: 39.02, who: 'Ross', text: 'On Sunday, there is an art exhibit at the museum all afternoon. The exhibit is called Computer Crazy. There is work from local artists, so go down to the museum on Sunday. Um, it starts at 12:00 noon. That is 12:00 on Sunday.',
- tip: { en: 'Keep all afternoon flat and quick. Computer Crazy is one phrase with the stress on CRAZY, and twelve noon is two even words.', ar: 'قل all afternoon بسرعة وبلا نبر. Computer Crazy عبارة واحدة والنبر على CRAZY، و twelve noon كلمتان متساويتان.' } },
- { id: 'l04', start: 39.27, end: 49.07, who: 'Ross', text: 'Okay, soccer fans, listen up. The 3:00 match on Saturday at the stadium is now at 3:30. That is 3:30 there at the stadium.',
- tip: { en: 'Listen up is sharp, like a call to the crowd. The point of the line is the change, so lean on NOW and on the second 3:30.', ar: 'listen up حادة مثل نداء للجمهور. جوهر الجملة هو التغيير، فشدّد على NOW وعلى 3:30 الثانية.' } },
- { id: 'l05', start: 49.32, end: 60.76, who: 'Ross', text: 'Finally, if you like theater, go and see the play Are You Okay? It is on Saturday night at the city theater. They say it is very funny. It starts at 7:45.',
- tip: { en: 'The title rises like a question because it is one: Are You OKAY? Then 7:45 is seven forty-five, stress on FORTY.', ar: 'العنوان يرتفع كأنه سؤال لأنه كذلك: Are You OKAY؟ ثم 7:45 تُقال seven forty-five والنبر على FORTY.' } },
- { id: 'l06', start: 61.01, end: 66.57, who: 'Ross', text: 'So, have a great weekend, folks. There is a lot to do in town here this weekend.',
- tip: { en: 'Warm and quick to close. Stress GREAT, and keep folks light, the way a radio host talks to people he cannot see.', ar: 'أغلق بحرارة وسرعة. شدّد على GREAT وقل folks بخفة، كما يتحدث مذيع الراديو إلى ناس لا يراهم.' } }
- ]
+ "title": {
+  "en": "Listening: what is on this weekend",
+  "ar": "الاستماع: ما الفعاليات هذا الأسبوع"
  },
- qs: [
- { id: 'q1', item: 'events',
- q: { en: 'How many events does Ross Williams talk about?', ar: 'كم فعالية يتحدث عنها روس ويليامز؟' },
- o: ['Four', 'Three', 'Five'], a: 0,
- why: { en: 'Four: a concert at the park, an art exhibit at the museum, a soccer match at the stadium and a play at the city theatre.', ar: 'أربع: حفل في الحديقة، ومعرض فنون في المتحف، ومباراة في الاستاد، ومسرحية في مسرح المدينة.' } },
- { id: 'q2', item: 'concert',
- q: { en: 'Where is the children concert, and what time does it start?', ar: 'أين حفل الأطفال، وفي أي ساعة يبدأ؟' },
- o: ['At the park, at 5:30 p.m.', 'At the stadium, at 3:30', 'At the museum, at 12:00 noon'], a: 0,
- why: { en: 'There is a children concert at the park on Saturday night, and it starts at 5:30 p.m.', ar: 'هناك حفل للأطفال في الحديقة ليلة السبت، ويبدأ 5:30 مساءً.' } },
- { id: 'q3', item: 'match',
- q: { en: 'What time is the soccer match on Saturday now?', ar: 'في أي ساعة مباراة السبت الآن؟' },
- o: ['3:30', '3:00', '5:30'], a: 0,
- why: { en: 'The 3:00 match at the stadium is now at 3:30.', ar: 'مباراة 3:00 في الاستاد أصبحت 3:30.' } },
- { id: 'q4', item: 'exhibit',
- q: { en: 'What is the name of the art exhibit at the museum?', ar: 'ما اسم معرض الفنون في المتحف؟' },
- o: ['Computer Crazy', 'Are You Okay?', 'Local Artists'], a: 0,
- why: { en: 'The exhibit is called Computer Crazy, and there is work from local artists.', ar: 'اسم المعرض Computer Crazy، وفيه أعمال من فنانين محليين.' } },
- { id: 'q5', item: 'play',
- q: { en: 'Which event is at the city theatre, and when?', ar: 'أي فعالية في مسرح المدينة، ومتى؟' },
- o: ['The play Are You Okay?, Saturday night at 7:45', 'The art exhibit, Sunday afternoon', 'The concert, Saturday at 5:30'], a: 0,
- why: { en: 'The play Are You Okay? is at the city theatre on Saturday night and it starts at 7:45.', ar: 'المسرحية Are You Okay? في مسرح المدينة ليلة السبت وتبدأ 7:45.' } }
+ "lead": {
+  "en": "Ross Williams reads the weekend events on the radio. Listen once for the five questions below, then listen again and read the conversation in the reading.",
+  "ar": "روس ويليامز يقرأ فعاليات نهاية الأسبوع في الإذاعة. اسمع مرة واحدة للأسئلة الخمسة أدناه، ثم اسمع مرة أخرى واقرأ المحادثة في النص."
+ },
+ "src": {
+  "en": "The recording and the questions are. The four recordings are all here: the radio show, the concert plan, the cafe and the three pairs choosing a place.",
+  "ar": "التسجيل والأسئلة تسجيلات الجلسة الأربعة كلها هنا: البرنامج الإذاعي، وخطة الحفل، والمقهى، والأزواج الثلاثة الذين يختارون مكاناً."
+ },
+ "people": {
+  "Ross": {
+   "en": "Ross Williams, KYMZ 98.6",
+   "ar": "روس ويليامز، كي واي إم زد 98.6"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Listen for the four events",
+    "ar": "اسمع الفعاليات الأربع"
+   },
+   "body": {
+    "en": "One man, one radio show, four things to do this weekend: a concert, an art exhibit, a soccer match and a play. Do not write yet. Just find the four.",
+    "ar": "رجل واحد، وبرنامج إذاعي واحد، وأربعة أشياء لفعلها هذا الأسبوع: حفل، ومعرض فنون، ومباراة كرة قدم، ومسرحية. لا تكتب بعد. اكتفِ بإيجاد الأربعة."
+   },
+   "phrase": "So, what is on this weekend?",
+   "line": "l01",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "au-s5-media1.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "au-s5-media1.mp3"
+   },
+   "where": {
+    "en": "The wh-question falls at the end, and \"what is on\" runs together as /wɒtɪzɒn/.",
+    "ar": "سؤال wh بينزل في آخره، و«what is on» بتتقال /wɒtɪzɒn/."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "Listen for the times",
+    "ar": "اسمع الأوقات"
+   },
+   "body": {
+    "en": "Four times, four events: 5:30 p.m., 12:00 noon, 3:30 and 7:45. One of them changed. Which one? The match was at 3:00 and it is now at 3:30.",
+    "ar": "أربعة أوقات، أربع فعاليات: 5:30 مساءً، و12:00 ظهراً، و3:30، و7:45. أحدها تغيّر. أيهما؟ المباراة كانت 3:00 وأصبحت 3:30."
+   },
+   "phrase": "It starts at 7:45.",
+   "line": "l05",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "au-s5-media1.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "au-s5-media1.mp3"
+   },
+   "where": {
+    "en": "The time carries the stress, and the hour and minutes run together: at SEVEN forty-five.",
+    "ar": "الوقت هو اللي عليه النبرة، والساعة والدقايق بيمشوا مع بعض: at SEVEN forty-five."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "Listen for two people finding a time",
+    "ar": "اسمع شخصين يجدان وقتاً"
+   },
+   "body": {
+    "en": "Kyle and Erin want to go to a concert together. Listen to how the time moves: the concert starts at 7:30, it is 5:30 now, she finishes at about 6:00, they say 7:00, and then 6:45.",
+    "ar": "كايل وإيرين يريدان الذهاب إلى حفل معاً. اسمع كيف يتغير الوقت: الحفل يبدأ 7:30، والساعة الآن 5:30، وهي تنتهي حوالي 6:00، فيقولان 7:00، ثم 6:45."
+   },
+   "phrase": "Kyle and Erin plan an evening out",
+   "line": "",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "au-s5-media2.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "au-s5-media2.mp3"
+   },
+   "where": {
+    "en": "The times carry the stress and \"at\" stays weak, /ət/: at /ət/ seven thirty.",
+    "ar": "الأوقات عليها النبرة و«at» بتفضل ضعيفة /ət/: at /ət/ seven thirty."
+   }
+  },
+  {
+   "id": "p4",
+   "head": {
+    "en": "Listen for me too and me neither",
+    "ar": "اسمع me too وme neither"
+   },
+   "body": {
+    "en": "Two people, one cafe, and two short answers that show they agree. Listen for what comes before each one: a positive sentence takes me too, a negative sentence takes me neither.",
+    "ar": "شخصان، ومقهى واحد، وجوابان قصيران يظهران الاتفاق. اسمع ما يأتي قبل كل جواب: الجملة المثبتة تأخذ me too، والمنفية تأخذ me neither."
+   },
+   "phrase": "Two short answers that agree",
+   "line": "",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "au-s5-media3.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "au-s5-media3.mp3"
+   },
+   "where": {
+    "en": "The short answer repeats the other person's verb and takes the stress: \"Me TOO\", \"I DO too\".",
+    "ar": "الإجابة القصيرة بتعيد فعل الشخص التاني وعليها النبرة: Me TOO و I DO too."
+   }
+  },
+  {
+   "id": "p5",
+   "head": {
+    "en": "Listen for the reason",
+    "ar": "اسمع السبب"
+   },
+   "body": {
+    "en": "Three pairs choose where to go, and each choice has a reason: big department stores are always busy, Jen is not a fan of jazz, and Michael never eats fast food. Listen for the reason, not only the place.",
+    "ar": "ثلاثة أزواج يختارون مكاناً، ولكل اختيار سبب: المتاجر الكبيرة مزدحمة دائماً، وجين لا تحب الجاز، ومايكل لا يأكل الطعام السريع أبداً. اسمع السبب، لا المكان فقط."
+   },
+   "phrase": "Three pairs choose where to go",
+   "line": "",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "au-s5-media4.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "au-s5-media4.mp3"
+   },
+   "where": {
+    "en": "Each reason ends on the stressed word: BUSY, JAZZ, PRICE, and the words before it are weak.",
+    "ar": "كل سبب بينتهي بالكلمة المشددة: BUSY و JAZZ و PRICE، والكلام اللي قبلها ضعيف."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "au-s5-media1.mp3",
+  "lines": [
+   {
+    "id": "l01",
+    "start": 0,
+    "end": 8.92,
+    "who": "Ross",
+    "text": "Hi everybody. You are listening to KYMZ on 98.6. My name is Ross Williams. So, what is on this weekend?",
+    "tip": {
+     "en": "Greet bright and high, then let the question fall: what is ON this WEEKEND? The letters come one at a time, K-Y-M-Z, and 98.6 is ninety-eight point six.",
+     "ar": "ابدأ التحية بصوت مرتفع ومشرق، ثم أنزل السؤال: what is ON this WEEKEND؟ الحروف تأتي واحداً واحداً K-Y-M-Z، و98.6 تُقال ninety-eight point six."
+    }
+   },
+   {
+    "id": "l02",
+    "start": 9.17,
+    "end": 23.33,
+    "who": "Ross",
+    "text": "Okay, now on Saturday night there is a children concert at the park. There is music, dancing, and games. Sounds like a lot of fun. The concert starts at 5:30 p.m. So, that is 5:30 p.m. tomorrow at the park.",
+    "tip": {
+     "en": "The words that carry this line are Saturday NIGHT and the time. He says the time twice, slowly, so say it the same way: FIVE THIRTY, stress on FIVE.",
+     "ar": "الكلمتان المهمتان هنا Saturday NIGHT والوقت. يقول الوقت مرتين ببطء، فقله بنفس الطريقة: FIVE THIRTY والنبر على FIVE."
+    }
+   },
+   {
+    "id": "l03",
+    "start": 23.58,
+    "end": 39.02,
+    "who": "Ross",
+    "text": "On Sunday, there is an art exhibit at the museum all afternoon. The exhibit is called Computer Crazy. There is work from local artists, so go down to the museum on Sunday. Um, it starts at 12:00 noon. That is 12:00 on Sunday.",
+    "tip": {
+     "en": "Keep all afternoon flat and quick. Computer Crazy is one phrase with the stress on CRAZY, and twelve noon is two even words.",
+     "ar": "قل all afternoon بسرعة وبلا نبر. Computer Crazy عبارة واحدة والنبر على CRAZY، و twelve noon كلمتان متساويتان."
+    }
+   },
+   {
+    "id": "l04",
+    "start": 39.27,
+    "end": 49.07,
+    "who": "Ross",
+    "text": "Okay, soccer fans, listen up. The 3:00 match on Saturday at the stadium is now at 3:30. That is 3:30 there at the stadium.",
+    "tip": {
+     "en": "Listen up is sharp, like a call to the crowd. The point of the line is the change, so lean on NOW and on the second 3:30.",
+     "ar": "listen up حادة مثل نداء للجمهور. جوهر الجملة هو التغيير، فشدّد على NOW وعلى 3:30 الثانية."
+    }
+   },
+   {
+    "id": "l05",
+    "start": 49.32,
+    "end": 60.76,
+    "who": "Ross",
+    "text": "Finally, if you like theater, go and see the play Are You Okay? It is on Saturday night at the city theater. They say it is very funny. It starts at 7:45.",
+    "tip": {
+     "en": "The title rises like a question because it is one: Are You OKAY? Then 7:45 is seven forty-five, stress on FORTY.",
+     "ar": "العنوان يرتفع كأنه سؤال لأنه كذلك: Are You OKAY؟ ثم 7:45 تُقال seven forty-five والنبر على FORTY."
+    }
+   },
+   {
+    "id": "l06",
+    "start": 61.01,
+    "end": 66.57,
+    "who": "Ross",
+    "text": "So, have a great weekend, folks. There is a lot to do in town here this weekend.",
+    "tip": {
+     "en": "Warm and quick to close. Stress GREAT, and keep folks light, the way a radio host talks to people he cannot see.",
+     "ar": "أغلق بحرارة وسرعة. شدّد على GREAT وقل folks بخفة، كما يتحدث مذيع الراديو إلى ناس لا يراهم."
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "item": "events",
+   "q": {
+    "en": "How many events does Ross Williams talk about?",
+    "ar": "كم فعالية يتحدث عنها روس ويليامز؟"
+   },
+   "o": [
+    "Four",
+    "Three",
+    "Five"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Four: a concert at the park, an art exhibit at the museum, a soccer match at the stadium and a play at the city theatre.",
+    "ar": "أربع: حفل في الحديقة، ومعرض فنون في المتحف، ومباراة في الاستاد، ومسرحية في مسرح المدينة."
+   }
+  },
+  {
+   "id": "q2",
+   "item": "concert",
+   "q": {
+    "en": "Where is the children concert, and what time does it start?",
+    "ar": "أين حفل الأطفال، وفي أي ساعة يبدأ؟"
+   },
+   "o": [
+    "At the park, at 5:30 p.m.",
+    "At the stadium, at 3:30",
+    "At the museum, at 12:00 noon"
+   ],
+   "a": 0,
+   "why": {
+    "en": "There is a children concert at the park on Saturday night, and it starts at 5:30 p.m.",
+    "ar": "هناك حفل للأطفال في الحديقة ليلة السبت، ويبدأ 5:30 مساءً."
+   }
+  },
+  {
+   "id": "q3",
+   "item": "match",
+   "q": {
+    "en": "What time is the soccer match on Saturday now?",
+    "ar": "في أي ساعة مباراة السبت الآن؟"
+   },
+   "o": [
+    "3:30",
+    "3:00",
+    "5:30"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The 3:00 match at the stadium is now at 3:30.",
+    "ar": "مباراة 3:00 في الاستاد أصبحت 3:30."
+   }
+  },
+  {
+   "id": "q4",
+   "item": "exhibit",
+   "q": {
+    "en": "What is the name of the art exhibit at the museum?",
+    "ar": "ما اسم معرض الفنون في المتحف؟"
+   },
+   "o": [
+    "Computer Crazy",
+    "Are You Okay?",
+    "Local Artists"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The exhibit is called Computer Crazy, and there is work from local artists.",
+    "ar": "اسم المعرض Computer Crazy، وفيه أعمال من فنانين محليين."
+   }
+  },
+  {
+   "id": "q5",
+   "item": "play",
+   "q": {
+    "en": "Which event is at the city theatre, and when?",
+    "ar": "أي فعالية في مسرح المدينة، ومتى؟"
+   },
+   "o": [
+    "The play Are You Okay?, Saturday night at 7:45",
+    "The art exhibit, Sunday afternoon",
+    "The concert, Saturday at 5:30"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The play Are You Okay? is at the city theatre on Saturday night and it starts at 7:45.",
+    "ar": "المسرحية Are You Okay? في مسرح المدينة ليلة السبت وتبدأ 7:45."
+   }
+  }
  ]
 };
 

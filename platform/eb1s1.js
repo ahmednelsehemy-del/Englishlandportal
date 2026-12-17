@@ -308,68 +308,265 @@ window.PRACTICE = {
 
 /* ---------- 3. LISTENING: the recording, ---------- */
 window.LISTEN = {
- title: { en: 'Listening: after the first class', ar: 'الاستماع: بعد أول حصة' },
- sub: { en: 'A new conversation, then five questions.', ar: 'محادثة جديدة، ثم خمسة أسئلة.' },
- lead: { en: 'Two students meet in the schoolyard after the first English class. It is not the conversation from the lecture: new people, new place, the same English.', ar: 'طالبان يتقابلان في فناء المدرسة بعد أول حصة إنجليزي. هذه ليست محادثة الشرح: أشخاص جدد ومكان جديد، ونفس الإنجليزية.' },
- src: { en: 'Written for this session, using the verb to be and the words from the lecture.', ar: 'مكتوبة لهذه الجلسة، وتستخدم فعل to be وكلمات الشرح.' },
- pass: 0.6,
- people: { Salma: { en: 'Salma', ar: 'سلمى' }, Karim: { en: 'Karim', ar: 'كريم' } },
- points: [
- { head: { en: 'Before you listen', ar: 'قبل أن تستمع' },
- body: { en: 'Listen for three things: the two names, where Karim is from, and what he likes.', ar: 'استمع لثلاثة أشياء: الاسمين، ومن أين كريم، وما يحبه.' },
- phrase: 'Hi! Are you in the new English class?',
- line: 'l1',
- careful: { label: { en: 'One line, slowly', ar: 'سطر واحد، ببطء' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say each line out loud after you hear it.', ar: 'قُل كل سطر بصوت عالٍ بعد أن تسمعه.' } }
- ],
- dlg: {
- tts: true,
- audio: 'eb1s1-talk.mp3',
- note: { en: 'Play it twice before the questions.', ar: 'شغّلها مرتين قبل الأسئلة.' },
- lines: [
- { id: 'l1', start: 0.24, end: 3.25, who: 'Salma', text: 'Hi! Are you in the new English class?',
- ar: 'أهلاً! هل أنت في فصل الإنجليزي الجديد؟',
- tip: { en: 'Hi is short and warm; the question rises at the end.', ar: 'Hi قصيرة ودافئة، والسؤال يرتفع في النهاية.' } },
- { id: 'l2', start: 4.31, end: 8.38, who: 'Karim', text: 'Yes, I am. My name is Karim.',
- ar: 'نعم. اسمي كريم.',
- tip: { en: 'Short yes, then the name as one block.', ar: 'نعم قصيرة، ثم الاسم ككتلة واحدة.' } },
- { id: 'l3', start: 9.31, end: 12.06, who: 'Salma', text: 'I am Salma. Where are you from?',
- ar: 'أنا سلمى. من أين أنت؟',
- tip: { en: 'Stress SALma; the question rises on from.', ar: 'شدّد على SALma، والسؤال يرتفع على from.' } },
- { id: 'l4', start: 13.08, end: 17.52, who: 'Karim', text: 'I am from Tanta. I live in Cairo now.',
- ar: 'أنا من طنطا. أسكن في القاهرة الآن.',
- tip: { en: 'Two sentences: the first falls, the second stays flat.', ar: 'جملتان: الأولى تنزل والثانية بلا نبر.' } },
- { id: 'l5', start: 18.73, end: 21.92, who: 'Salma', text: 'Me too! What is your favourite subject?',
- ar: 'وأنا أيضاً! ما مادتك المفضلة؟',
- tip: { en: 'Me too quick and high; the question rises on subject.', ar: 'Me too سريعة ومرتفعة، والسؤال يرتفع على subject.' } },
- { id: 'l6', start: 22.77, end: 26.83, who: 'Karim', text: 'English. I like reading short stories.',
- ar: 'الإنجليزية. أحب قراءة القصص القصيرة.',
- tip: { en: 'Stress ENGlish, then the second sentence flows.', ar: 'شدّد على ENGlish، ثم تسير الجملة الثانية.' } },
- { id: 'l7', start: 27.86, end: 29.83, who: 'Salma', text: 'Great. See you on Thursday!',
- ar: 'عظيم. أراك الخميس!',
- tip: { en: 'Great is quick; the goodbye falls.', ar: 'Great سريعة، والوداع ينزل.' } },
- { id: 'l8', start: 30.80, end: 31.50, who: 'Karim', text: 'See you!',
- ar: 'أراك!',
- tip: { en: 'Two words, falling.', ar: 'كلمتان تنزلان.' } }
- ]
+ "title": {
+  "en": "Listening: after the first class",
+  "ar": "الاستماع: بعد أول حصة"
  },
- qs: [
- { id: 'q1', item: 'where', q: { en: 'Where are they talking?', ar: 'أين يتحدثان؟' },
- o: ['In the schoolyard', 'At the school gate', 'In a shop', 'At home'], a: 0,
- why: { en: 'The situation: after the first English class, in the schoolyard.', ar: 'الموقف: بعد أول حصة إنجليزي في فناء المدرسة.' } },
- { id: 'q2', item: 'names', q: { en: 'What are the two names?', ar: 'ما الاسمان؟' },
- o: ['Salma and Karim', 'Nadia and Peter', 'Hoda and Youssef', 'Matt and Sarah'], a: 0,
- why: { en: 'The girl is Salma and the boy is Karim.', ar: 'البنت سلمى والولد كريم.' } },
- { id: 'q3', item: 'from', q: { en: 'Where is Karim from?', ar: 'من أين كريم؟' },
- o: ['Tanta', 'Cairo', 'Alexandria', 'Giza'], a: 0,
- why: { en: 'He says "I am from Tanta."', ar: 'يقول "I am from Tanta."' } },
- { id: 'q4', item: 'fav', q: { en: 'What is Karim\'s favourite subject?', ar: 'ما مادة كريم المفضلة؟' },
- o: ['English', 'Maths', 'Science', 'Arabic'], a: 0,
- why: { en: 'He says "English. I like reading short stories."', ar: 'يقول "English. I like reading short stories."' } },
- { id: 'q5', item: 'when', q: { en: 'When will they meet again?', ar: 'متى سيتقابلان مرة أخرى؟' },
- o: ['On Thursday', 'Tomorrow', 'On Friday', 'Next month'], a: 0,
- why: { en: 'Salma says "See you on Thursday!"', ar: 'سلمى تقول "See you on Thursday!"' } }
+ "sub": {
+  "en": "A new conversation, then five questions.",
+  "ar": "محادثة جديدة، ثم خمسة أسئلة."
+ },
+ "lead": {
+  "en": "Two students meet in the schoolyard after the first English class. It is not the conversation from the lecture: new people, new place, the same English.",
+  "ar": "طالبان يتقابلان في فناء المدرسة بعد أول حصة إنجليزي. هذه ليست محادثة الشرح: أشخاص جدد ومكان جديد، ونفس الإنجليزية."
+ },
+ "src": {
+  "en": "Written for this session, using the verb to be and the words from the lecture.",
+  "ar": "مكتوبة لهذه الجلسة، وتستخدم فعل to be وكلمات الشرح."
+ },
+ "pass": 0.6,
+ "people": {
+  "Salma": {
+   "en": "Salma",
+   "ar": "سلمى"
+  },
+  "Karim": {
+   "en": "Karim",
+   "ar": "كريم"
+  }
+ },
+ "points": [
+  {
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل أن تستمع"
+   },
+   "body": {
+    "en": "Listen for three things: the two names, where Karim is from, and what he likes.",
+    "ar": "استمع لثلاثة أشياء: الاسمين، ومن أين كريم، وما يحبه."
+   },
+   "phrase": "Hi! Are you in the new English class?",
+   "line": "l1",
+   "careful": {
+    "label": {
+     "en": "One line, slowly",
+     "ar": "سطر واحد، ببطء"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"Are you\" runs together as one sound, /əjə/, and the voice rises on the last word, \"class\".",
+    "ar": "«Are you» بتتقال كصوت واحد /əjə/، والصوت بيطلع في آخر كلمة class."
+   }
+  }
+ ],
+ "dlg": {
+  "tts": true,
+  "audio": "eb1s1-talk.mp3",
+  "note": {
+   "en": "Play it twice before the questions.",
+   "ar": "شغّلها مرتين قبل الأسئلة."
+  },
+  "lines": [
+   {
+    "id": "l1",
+    "start": 0.24,
+    "end": 3.25,
+    "who": "Salma",
+    "text": "Hi! Are you in the new English class?",
+    "ar": "أهلاً! هل أنت في فصل الإنجليزي الجديد؟",
+    "tip": {
+     "en": "Hi is short and warm; the question rises at the end.",
+     "ar": "Hi قصيرة ودافئة، والسؤال يرتفع في النهاية."
+    }
+   },
+   {
+    "id": "l2",
+    "start": 4.31,
+    "end": 8.38,
+    "who": "Karim",
+    "text": "Yes, I am. My name is Karim.",
+    "ar": "نعم. اسمي كريم.",
+    "tip": {
+     "en": "Short yes, then the name as one block.",
+     "ar": "نعم قصيرة، ثم الاسم ككتلة واحدة."
+    }
+   },
+   {
+    "id": "l3",
+    "start": 9.31,
+    "end": 12.06,
+    "who": "Salma",
+    "text": "I am Salma. Where are you from?",
+    "ar": "أنا سلمى. من أين أنت؟",
+    "tip": {
+     "en": "Stress SALma; the question rises on from.",
+     "ar": "شدّد على SALma، والسؤال يرتفع على from."
+    }
+   },
+   {
+    "id": "l4",
+    "start": 13.08,
+    "end": 17.52,
+    "who": "Karim",
+    "text": "I am from Tanta. I live in Cairo now.",
+    "ar": "أنا من طنطا. أسكن في القاهرة الآن.",
+    "tip": {
+     "en": "Two sentences: the first falls, the second stays flat.",
+     "ar": "جملتان: الأولى تنزل والثانية بلا نبر."
+    }
+   },
+   {
+    "id": "l5",
+    "start": 18.73,
+    "end": 21.92,
+    "who": "Salma",
+    "text": "Me too! What is your favourite subject?",
+    "ar": "وأنا أيضاً! ما مادتك المفضلة؟",
+    "tip": {
+     "en": "Me too quick and high; the question rises on subject.",
+     "ar": "Me too سريعة ومرتفعة، والسؤال يرتفع على subject."
+    }
+   },
+   {
+    "id": "l6",
+    "start": 22.77,
+    "end": 26.83,
+    "who": "Karim",
+    "text": "English. I like reading short stories.",
+    "ar": "الإنجليزية. أحب قراءة القصص القصيرة.",
+    "tip": {
+     "en": "Stress ENGlish, then the second sentence flows.",
+     "ar": "شدّد على ENGlish، ثم تسير الجملة الثانية."
+    }
+   },
+   {
+    "id": "l7",
+    "start": 27.86,
+    "end": 29.83,
+    "who": "Salma",
+    "text": "Great. See you on Thursday!",
+    "ar": "عظيم. أراك الخميس!",
+    "tip": {
+     "en": "Great is quick; the goodbye falls.",
+     "ar": "Great سريعة، والوداع ينزل."
+    }
+   },
+   {
+    "id": "l8",
+    "start": 30.8,
+    "end": 31.5,
+    "who": "Karim",
+    "text": "See you!",
+    "ar": "أراك!",
+    "tip": {
+     "en": "Two words, falling.",
+     "ar": "كلمتان تنزلان."
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "item": "where",
+   "q": {
+    "en": "Where are they talking?",
+    "ar": "أين يتحدثان؟"
+   },
+   "o": [
+    "In the schoolyard",
+    "At the school gate",
+    "In a shop",
+    "At home"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The situation: after the first English class, in the schoolyard.",
+    "ar": "الموقف: بعد أول حصة إنجليزي في فناء المدرسة."
+   }
+  },
+  {
+   "id": "q2",
+   "item": "names",
+   "q": {
+    "en": "What are the two names?",
+    "ar": "ما الاسمان؟"
+   },
+   "o": [
+    "Salma and Karim",
+    "Nadia and Peter",
+    "Hoda and Youssef",
+    "Matt and Sarah"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The girl is Salma and the boy is Karim.",
+    "ar": "البنت سلمى والولد كريم."
+   }
+  },
+  {
+   "id": "q3",
+   "item": "from",
+   "q": {
+    "en": "Where is Karim from?",
+    "ar": "من أين كريم؟"
+   },
+   "o": [
+    "Tanta",
+    "Cairo",
+    "Alexandria",
+    "Giza"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"I am from Tanta.\"",
+    "ar": "يقول \"I am from Tanta.\""
+   }
+  },
+  {
+   "id": "q4",
+   "item": "fav",
+   "q": {
+    "en": "What is Karim's favourite subject?",
+    "ar": "ما مادة كريم المفضلة؟"
+   },
+   "o": [
+    "English",
+    "Maths",
+    "Science",
+    "Arabic"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"English. I like reading short stories.\"",
+    "ar": "يقول \"English. I like reading short stories.\""
+   }
+  },
+  {
+   "id": "q5",
+   "item": "when",
+   "q": {
+    "en": "When will they meet again?",
+    "ar": "متى سيتقابلان مرة أخرى؟"
+   },
+   "o": [
+    "On Thursday",
+    "Tomorrow",
+    "On Friday",
+    "Next month"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Salma says \"See you on Thursday!\"",
+    "ar": "سلمى تقول \"See you on Thursday!\""
+   }
+  }
  ]
 };
 

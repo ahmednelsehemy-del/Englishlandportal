@@ -425,68 +425,280 @@ window.PRACTICE = {
 
 /* ---------- 3. LISTENING ---------- */
 window.LISTEN = {
- title: { en: 'Listening: Mandy and Eric', ar: 'الاستماع: ماندى وإريك' },
- lead: { en: 'Mandy and Eric are at home. Listen once for the five questions below, then listen again in class and choose the frequency words on this session page.', ar: 'ماندى وإريك في البيت. اسمع مرة واحدة للأسئلة الخمسة، ثم اسمع مرة أخرى في الحصة واختر ظروف التكرار في أسئلة الجلسة.' },
- src: { en: 'The recording and the five questions are, pages 14 and 15.', ar: 'التسجيل والأسئلة الخمسة صفحتا 14 و15.' },
- people: { Clips: { en: 'Eight TV clips', ar: 'ثمانية مقاطع تلفازية' }, Mandy: { en: 'Mandy', ar: 'ماندى' }, Eric: { en: 'Eric', ar: 'إريك' } },
- points: [
- { id: 'p1',
- head: { en: 'Listen for the situation first', ar: 'اسمع الموقف أولاً' },
- body: { en: 'You do not need every word. First answer: who, where, what are they doing? The answers are on this session page, so you can check yourself.', ar: 'لا تحتاج كل كلمة. أجب أولاً: من، وأين، وماذا يفعلون؟ الإجابات في أسئلة الجلسة، فتحقق منها بنفسك.' },
- phrase: 'You know, sometimes I think you watch too much TV.', line: 'l03',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s2-media4.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s2-media4.mp3' },
- where: { en: 'Listen to the whole conversation here, then read it in the reading on.', ar: 'اسمع المحادثة كلها هنا، ثم اقرأها في النص.' } },
- { id: 'p2',
- head: { en: 'Listen for how often', ar: 'اسمع كم مرة' },
- body: { en: 'The second time, listen for always, usually, sometimes, hardly ever and never. In class you choose the right word for each sentence on this session page.', ar: 'في المرة الثانية اسمع always وusually وsometimes وhardly ever وnever. في الحصة تختار الكلمة الصحيحة لكل جملة في أسئلة الجلسة.' },
- phrase: 'You know, sometimes I think you watch too much TV.', line: 'l03',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s2-media4.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s2-media4.mp3' },
- where: { en: 'The answers to the frequency choices are checked in class, with your teacher and the recording.', ar: 'إجابات ظروف التكرار تُراجع في الحصة مع معلمك والتسجيل.' } }
- ],
- dlg: {
- audio: 'au-s2-media4.mp3',
- lines: [
- { id: 'l01', start: 0, end: 6.32, who: 'Eric', text: 'This soup is delicious. What is in it? Mandy? Mandy?',
- tip: { en: 'Stress delicious, then call her name twice, a little louder the second time.', ar: 'شدّد على delicious، ثم نادِ اسمها مرتين، أعلى قليلاً في المرة الثانية.' } },
- { id: 'l02', start: 6.57, end: 9.01, who: 'Mandy', text: 'I am sorry. What?',
- tip: { en: 'She was not listening. Say it flat and a little surprised.', ar: 'لم تكن تسمع. قل الجملة بنبرة مسطحة وبعض الدهشة.' } },
- { id: 'l03', start: 9.26, end: 12.42, who: 'Eric', text: 'You know, sometimes I think you watch too much TV.',
- tip: { en: 'Stress too much. That is the complaint.', ar: 'شدّد على too much، فهي الشكوى.' } },
- { id: 'l04', start: 12.67, end: 15.51, who: 'Mandy', text: 'Oh, I hardly ever watch TV.',
- tip: { en: 'hardly ever is one block, with the stress on hardly.', ar: 'hardly ever كتلة واحدة، والنبرة على hardly.' } },
- { id: 'l05', start: 15.76, end: 17.48, who: 'Eric', text: 'Are you serious?',
- tip: { en: 'A question. Your voice goes up at the end.', ar: 'سؤال. ارفع صوتك في النهاية.' } },
- { id: 'l06', start: 17.73, end: 22.57, who: 'Mandy', text: 'Well, sometimes I watch the morning shows, and I usually watch the late movie.',
- tip: { en: 'sometimes and usually carry the rhythm; keep them clear.', ar: 'sometimes وusually تحملان الإيقاع، اجعلهما واضحتين.' } },
- { id: 'l07', start: 22.82, end: 28.7, who: 'Eric', text: 'And you always have dinner in front of the TV. I mean, you never talk to me.',
- tip: { en: 'always and never are the two strong words here.', ar: 'always وnever هما الكلمتان القويتان هنا.' } },
- { id: 'l08', start: 28.95, end: 33.51, who: 'Mandy', text: 'Yes, I do. I talk to you during the commercials.',
- tip: { en: 'A short answer, then the joke. Keep it light.', ar: 'إجابة قصيرة ثم الطرفة. اجعلها خفيفة.' } }
- ]
+ "title": {
+  "en": "Listening: Mandy and Eric",
+  "ar": "الاستماع: ماندى وإريك"
  },
- qs: [
- { id: 'q1', item: 'people',
- q: { en: 'How many people are they?', ar: 'كم عدد الأشخاص؟' },
- o: ['Two people', 'Three people', 'One person'], a: 0,
- why: { en: 'Two people speak: Mandy and Eric. This session page says "2 people".', ar: 'شخصان يتحدثان: ماندى وإريك، والإجابة تقول 2 people.' } },
- { id: 'q2', item: 'doing',
- q: { en: 'What are they doing?', ar: 'ماذا يفعلون؟' },
- o: ['Eating dinner and watching TV', 'Cooking in the kitchen', 'Getting ready for work'], a: 0,
- why: { en: 'They are eating dinner in front of the TV. This session page says "Eating dinner and watching TV".', ar: 'يأكلان العشاء أمام التلفاز، والإجابة تقول Eating dinner and watching TV.' } },
- { id: 'q3', item: 'where',
- q: { en: 'Where are they?', ar: 'أين هما؟' },
- o: ['At home', 'At a restaurant', 'At the cinema'], a: 0,
- why: { en: 'They are at home. This session page says "At home".', ar: 'هما في البيت، والإجابة تقول At home.' } },
- { id: 'q4', item: 'relation',
- q: { en: 'What is the relationship between them?', ar: 'ما العلاقة بينهما؟' },
- o: ['Married', 'Teacher and student', 'Two colleagues'], a: 0,
- why: { en: 'They are husband and wife. This session page says "Married".', ar: 'هما زوجان، والإجابة تقول Married.' } },
- { id: 'q5', item: 'frequency',
- q: { en: 'The conversation is about how often Mandy does something. What?', ar: 'المحادثة عن كم مرة تفعل ماندى شيئاً. ما هو؟' },
- o: ['Watching TV', 'Going to the cinema', 'Cooking dinner'], a: 0,
- why: { en: 'The whole conversation is about Mandy\'s TV habits, which is why the next page asks about always, usually and never.', ar: 'المحادثة كلها عن عادات ماندى في مشاهدة التلفاز، ولهذا تسأل الأسئلة التالية عن always وusually وnever.' } }
+ "lead": {
+  "en": "Mandy and Eric are at home. Listen once for the five questions below, then listen again in class and choose the frequency words on this session page.",
+  "ar": "ماندى وإريك في البيت. اسمع مرة واحدة للأسئلة الخمسة، ثم اسمع مرة أخرى في الحصة واختر ظروف التكرار في أسئلة الجلسة."
+ },
+ "src": {
+  "en": "The recording and the five questions are, pages 14 and 15.",
+  "ar": "التسجيل والأسئلة الخمسة صفحتا 14 و15."
+ },
+ "people": {
+  "Clips": {
+   "en": "Eight TV clips",
+   "ar": "ثمانية مقاطع تلفازية"
+  },
+  "Mandy": {
+   "en": "Mandy",
+   "ar": "ماندى"
+  },
+  "Eric": {
+   "en": "Eric",
+   "ar": "إريك"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Listen for the situation first",
+    "ar": "اسمع الموقف أولاً"
+   },
+   "body": {
+    "en": "You do not need every word. First answer: who, where, what are they doing? The answers are on this session page, so you can check yourself.",
+    "ar": "لا تحتاج كل كلمة. أجب أولاً: من، وأين، وماذا يفعلون؟ الإجابات في أسئلة الجلسة، فتحقق منها بنفسك."
+   },
+   "phrase": "And you always have dinner in front of the TV. I mean, you never talk to me.",
+   "line": "l07",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "au-s2-media4.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "au-s2-media4.mp3"
+   },
+   "where": {
+    "en": "The frequency words carry the stress: ALways, NEver, and the rest of the line runs under them.",
+    "ar": "كلمات التكرار هي اللي عليها النبرة: ALways و NEver، والباقي بيمشي تحتيهم."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "Listen for how often",
+    "ar": "اسمع كم مرة"
+   },
+   "body": {
+    "en": "The second time, listen for always, usually, sometimes, hardly ever and never. In class you choose the right word for each sentence on this session page.",
+    "ar": "في المرة الثانية اسمع always وusually وsometimes وhardly ever وnever. في الحصة تختار الكلمة الصحيحة لكل جملة في أسئلة الجلسة."
+   },
+   "phrase": "Well, sometimes I watch the morning shows, and I usually watch the late movie.",
+   "line": "l06",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "au-s2-media4.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "au-s2-media4.mp3"
+   },
+   "where": {
+    "en": "The stress lands on the frequency word: SOMETIMES ... USUALLY, and the rest is said quickly.",
+    "ar": "النبرة على كلمة التكرار: SOMETIMES ... USUALLY، والباقي بيتقال بسرعة."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "au-s2-media4.mp3",
+  "lines": [
+   {
+    "id": "l01",
+    "start": 0,
+    "end": 6.32,
+    "who": "Eric",
+    "text": "This soup is delicious. What is in it? Mandy? Mandy?",
+    "tip": {
+     "en": "Stress delicious, then call her name twice, a little louder the second time.",
+     "ar": "شدّد على delicious، ثم نادِ اسمها مرتين، أعلى قليلاً في المرة الثانية."
+    }
+   },
+   {
+    "id": "l02",
+    "start": 6.57,
+    "end": 9.01,
+    "who": "Mandy",
+    "text": "I am sorry. What?",
+    "tip": {
+     "en": "She was not listening. Say it flat and a little surprised.",
+     "ar": "لم تكن تسمع. قل الجملة بنبرة مسطحة وبعض الدهشة."
+    }
+   },
+   {
+    "id": "l03",
+    "start": 9.26,
+    "end": 12.42,
+    "who": "Eric",
+    "text": "You know, sometimes I think you watch too much TV.",
+    "tip": {
+     "en": "Stress too much. That is the complaint.",
+     "ar": "شدّد على too much، فهي الشكوى."
+    }
+   },
+   {
+    "id": "l04",
+    "start": 12.67,
+    "end": 15.51,
+    "who": "Mandy",
+    "text": "Oh, I hardly ever watch TV.",
+    "tip": {
+     "en": "hardly ever is one block, with the stress on hardly.",
+     "ar": "hardly ever كتلة واحدة، والنبرة على hardly."
+    }
+   },
+   {
+    "id": "l05",
+    "start": 15.76,
+    "end": 17.48,
+    "who": "Eric",
+    "text": "Are you serious?",
+    "tip": {
+     "en": "A question. Your voice goes up at the end.",
+     "ar": "سؤال. ارفع صوتك في النهاية."
+    }
+   },
+   {
+    "id": "l06",
+    "start": 17.73,
+    "end": 22.57,
+    "who": "Mandy",
+    "text": "Well, sometimes I watch the morning shows, and I usually watch the late movie.",
+    "tip": {
+     "en": "sometimes and usually carry the rhythm; keep them clear.",
+     "ar": "sometimes وusually تحملان الإيقاع، اجعلهما واضحتين."
+    }
+   },
+   {
+    "id": "l07",
+    "start": 22.82,
+    "end": 28.7,
+    "who": "Eric",
+    "text": "And you always have dinner in front of the TV. I mean, you never talk to me.",
+    "tip": {
+     "en": "always and never are the two strong words here.",
+     "ar": "always وnever هما الكلمتان القويتان هنا."
+    }
+   },
+   {
+    "id": "l08",
+    "start": 28.95,
+    "end": 33.51,
+    "who": "Mandy",
+    "text": "Yes, I do. I talk to you during the commercials.",
+    "tip": {
+     "en": "A short answer, then the joke. Keep it light.",
+     "ar": "إجابة قصيرة ثم الطرفة. اجعلها خفيفة."
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "item": "people",
+   "q": {
+    "en": "How many people are they?",
+    "ar": "كم عدد الأشخاص؟"
+   },
+   "o": [
+    "Two people",
+    "Three people",
+    "One person"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Two people speak: Mandy and Eric. This session page says \"2 people\".",
+    "ar": "شخصان يتحدثان: ماندى وإريك، والإجابة تقول 2 people."
+   }
+  },
+  {
+   "id": "q2",
+   "item": "doing",
+   "q": {
+    "en": "What are they doing?",
+    "ar": "ماذا يفعلون؟"
+   },
+   "o": [
+    "Eating dinner and watching TV",
+    "Cooking in the kitchen",
+    "Getting ready for work"
+   ],
+   "a": 0,
+   "why": {
+    "en": "They are eating dinner in front of the TV. This session page says \"Eating dinner and watching TV\".",
+    "ar": "يأكلان العشاء أمام التلفاز، والإجابة تقول Eating dinner and watching TV."
+   }
+  },
+  {
+   "id": "q3",
+   "item": "where",
+   "q": {
+    "en": "Where are they?",
+    "ar": "أين هما؟"
+   },
+   "o": [
+    "At home",
+    "At a restaurant",
+    "At the cinema"
+   ],
+   "a": 0,
+   "why": {
+    "en": "They are at home. This session page says \"At home\".",
+    "ar": "هما في البيت، والإجابة تقول At home."
+   }
+  },
+  {
+   "id": "q4",
+   "item": "relation",
+   "q": {
+    "en": "What is the relationship between them?",
+    "ar": "ما العلاقة بينهما؟"
+   },
+   "o": [
+    "Married",
+    "Teacher and student",
+    "Two colleagues"
+   ],
+   "a": 0,
+   "why": {
+    "en": "They are husband and wife. This session page says \"Married\".",
+    "ar": "هما زوجان، والإجابة تقول Married."
+   }
+  },
+  {
+   "id": "q5",
+   "item": "frequency",
+   "q": {
+    "en": "The conversation is about how often Mandy does something. What?",
+    "ar": "المحادثة عن كم مرة تفعل ماندى شيئاً. ما هو؟"
+   },
+   "o": [
+    "Watching TV",
+    "Going to the cinema",
+    "Cooking dinner"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The whole conversation is about Mandy's TV habits, which is why the next page asks about always, usually and never.",
+    "ar": "المحادثة كلها عن عادات ماندى في مشاهدة التلفاز، ولهذا تسأل الأسئلة التالية عن always وusually وnever."
+   }
+  }
  ]
 };
 

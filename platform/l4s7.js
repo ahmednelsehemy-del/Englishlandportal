@@ -258,79 +258,303 @@ window.PRACTICE = {
 };
 /* ---------- 3. LISTENING ---------- */
 window.LISTEN = {
- title: { en: 'Listening: Alicia and Dave, and their mother\'s birthday', ar: 'الاستماع: أليسيا وديف، وعيد ميلاد مامتهم' },
- lead: { en: 'The conversation, exercise C: Alicia and her brother Dave, in front of the calendar on the wall. Three events are on that calendar and the two of them work through all three. Listen once for the three events, and once for who is going to do what.', ar: 'محادثة الجلسة نفسها، تمرين C: أليسيا وأخوها ديف، قدام الكالندر اللي على الحيطة. تلات مناسبات على الكالندر، والاتنين بيمشوا عليهم واحدة واحدة. اسمع مرة للتلات مناسبات، ومرة لمين هيعمل إيه.' },
- src: { en: 'The recording for, 2.02, with the two speakers: a woman for Alicia and a man for Dave. The file opens with the page announcement, which runs to 8.6 seconds, and the conversation starts at 9 seconds. Each line below carries the exact point in the file where it starts.', ar: 'تسجيل الجلسة نفسها ل، 2.02، بصوتين من النص: ست لأليسيا وراجل لديف. التسجيل بيبدأ بإعلان النص من النص، وبيكمل لحد 8.6 ثانية، والمحادثة بتبدأ عند 9 ثانية. وكل سطر تحت معاه بالظبط مكان بدايته في الملف.' },
- people: { Alicia: { en: 'Alicia', ar: 'أليسيا' }, Dave: { en: 'Dave', ar: 'ديف' } },
- points: [
- { id: 'p1',
- head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
- body: { en: 'Three events are on the calendar. Listen and write down the three dates and what each one is. The dates are in the conversation as ordinals: the first, the tenth, the twenty-third. Do not read the transcript first; the whole point of the exercise is to hear the three dates.', ar: 'تلات مناسبات على الكالندر. اسمع واكتب التلات تواريخ وكل واحدة إيه. التواريخ في المحادثة بالترتيب: the first و the tenth و the twenty-third. ما تقراش النص الأول؛ كل هدف التمرين إنك تسمع التلات تواريخ.' },
- phrase: 'It\'s mom\'s birthday on the first, remember? She\'s going to be 50.', line: 'l01',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'The seven lines are under the recording, in order, each with the point in the file where it starts.', ar: 'السطور السبعة تحت التسجيل، بالترتيب، وكل واحد معاه مكان بدايته في الملف.' } },
-
- { id: 'p2',
- head: { en: 'How they talk about a plan', ar: 'إزاي بيتكلموا عن خطة' },
- body: { en: 'Everything they plan takes be going to, not will: I\'m going to buy her something special, she\'s going to be 50, we\'re going to send them some flowers. The difference matters here. Going to is for something already decided, a plan in their heads; will would sound like a promise made on the spot. Listen for how many going to sentences they use in seven lines.', ar: 'كل حاجة بيخططوا ليها بـ be going to، مش will: I\'m going to buy her something special و she\'s going to be 50 و we\'re going to send them some flowers. والفرق مهم هنا. going to لحاجة متقررة خلاص، خطة في دماغهم؛ أما will فبتطلع وعد اتقال في اللحظة. اسمع هما استخدموا كام جملة going to في سبع سطور.' },
- phrase: 'I\'m going to buy her something special, like a necklace. Then it\'s mom and dad\'s anniversary on the tenth.', line: 'l03',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Count them: line 1, line 3 twice, line 5 and line 7. Five going to sentences in seven lines.', ar: 'عدّهم: سطر 1، وسطر 3 مرتين، وسطر 5، وسطر 7. خمس جمل going to في سبع سطور.' } },
-
- { id: 'p3',
- head: { en: 'Who gets what', ar: 'مين هياخد إيه' },
- body: { en: 'This is where the indirect object lives. Buy her something special: her is Alicia\'s mother, and she comes straight after the verb. Send them some flowers: them is mom and dad. Give Dave anything: Dave is the person, so he comes before anything. Every present in this conversation is said person first, thing second.', ar: 'هنا المفعول غير المباشر. buy her something special: الـ her دي مامتهم، وبتيجي بعد الفعل على طول. و send them some flowers: الـ them دي ماما وبابا. و give Dave anything: ديف هو الشخص، فبييجي قبل anything. كل هدية في المحادثة بتتقال الشخص الأول والحاجة التانية.' },
- phrase: 'We? You mean I do. Let\'s, um, send them some flowers.', line: 'l05',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'Then say the same three sentences again with the person at the end: buy something special for her, send some flowers to them. Both are correct English, but the conversation uses the first one every time.', ar: 'وبعدها قول نفس التلات جمل وحط الشخص في الآخر: buy something special for her و send some flowers to them. الاتنين إنجليزي صح، بس المحادثة بتستخدم الأول كل مرة.' } },
-
- { id: 'p4',
- head: { en: 'The last line, and why it is funny', ar: 'السطر الأخير، وليه مضحك' },
- body: { en: 'Dave\'s birthday is on the twenty-third, and Alicia answers with the same present he gave her: nothing. The joke works because she uses the same pattern as before, going to get you something, and then takes it away. Listen to the last two lines together, then answer the questions.', ar: 'عيد ميلاد ديف في التالت والعشرين، وأليسيا بترد بنفس الهدية اللي هو ديهالها: ولا حاجة. النكتة شغالة لأنها بتستخدم نفس الشكل اللي قبله، going to get you something، وبعدها بتشيله. اسمع السطرين الأخيرين مع بعض، وبعدها جاوب الأسئلة.' },
- phrase: 'Yeah, I know. I\'m going to get you the same thing you got me. Nothing.', line: 'l07',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'Then answer the six questions, and say which of the three events you would forget, and why.', ar: 'وبعدها جاوب الأسئلة الستة، وقول أنهي مناسبة من التلاتة إنت ممكن تنساها، وليه.' } }
- ],
- dlg: {
- tts: true,
- audio: 'l4s7-a1.mp3',
- lines: [
- { id: 'l01', start: 0.15, end: 4.17, who: 'Alicia', text: 'It\'s mom\'s birthday on the first, remember? She\'s going to be 50.', ar: 'عيد ميلاد ماما في الأول، فاكرة؟ هتبقى خمسين.',
- tip: { en: 'going to be 50: a plan that is certain.', ar: 'going to be 50: حاجة متأكد منها.' } },
- { id: 'l02', start: 4.67, end: 7.21, who: 'Dave', text: 'Oh, that\'s right. What are you going to get her?', ar: 'أوه، صح. هتجيبلها إيه؟',
- tip: { en: 'get her: the person comes right after the verb.', ar: 'get her: الشخص بييجي بعد الفعل على طول.' } },
- { id: 'l03', start: 8.04, end: 14.42, who: 'Alicia', text: 'I\'m going to buy her something special, like a necklace. Then it\'s mom and dad\'s anniversary on the tenth.', ar: 'هشتري لها حاجة مميزة، زي قلادة. وبعدها عيد جواز ماما وبابا في العاشر.',
- tip: { en: 'buy her something: person, then thing.', ar: 'buy her something: الشخص وبعده الحاجة.' } },
- { id: 'l04', start: 14.78, end: 17.67, who: 'Dave', text: 'Right. We usually give them something.', ar: 'صح. إحنا عادةً بنديهم حاجة.',
- tip: { en: 'usually: this is a habit, so no going to.', ar: 'usually: دي عادة، فمفيش going to.' } },
- { id: 'l05', start: 18.01, end: 22.93, who: 'Alicia', text: 'We? You mean I do. Let\'s, um, send them some flowers.', ar: 'إحنا؟ يعني أنا اللي بدي. تعالى، أمم، نبعتلهم شوية ورد.',
- tip: { en: 'Let\'s send them: a suggestion, with them for mom and dad.', ar: 'Let\'s send them: اقتراح، والـ them لماما وبابا.' } },
- { id: 'l06', start: 23.27, end: 26.59, who: 'Dave', text: 'Okay. And it\'s my birthday on the twenty-third.', ar: 'ماشي. وعيد ميلادي أنا في التالت والعشرين.',
- tip: { en: 'twenty-third: the ordinal, not twenty-three.', ar: 'twenty-third: بالترتيب، مش twenty-three.' } },
- { id: 'l07', start: 27.07, end: 32.16, who: 'Alicia', text: 'Yeah, I know. I\'m going to get you the same thing you got me. Nothing.', ar: 'أيوه، عارفة. هجيبلك نفس الحاجة اللي جبتها لي. ولا حاجة.',
- tip: { en: 'get you. you got me: the same pattern, turned round.', ar: 'get you. you got me: نفس الشكل، بس بالعكس.' } }
- ]
+ "title": {
+  "en": "Listening: Alicia and Dave, and their mother's birthday",
+  "ar": "الاستماع: أليسيا وديف، وعيد ميلاد مامتهم"
  },
- qs: [
- { id: 'q1', q: 'What are the three events on the calendar?',
- o: ['Their mother\'s birthday on the first, their parents\' anniversary on the tenth, and Dave\'s birthday on the twenty-third.', 'Two birthdays and a wedding.', 'A birthday, a holiday and an exam.'], a: 0,
- why: { en: 'It\'s mom\'s birthday on the first. mom and dad\'s anniversary on the tenth. it\'s my birthday on the twenty-third.', ar: 'عيد ميلاد ماما في الأول. وعيد جواز ماما وبابا في العاشر. وعيد ميلادي في التالت والعشرين.' } },
- { id: 'q2', q: 'How old is their mother going to be?',
- o: ['50', '40', '60'], a: 0,
- why: { en: 'She\'s going to be 50.', ar: 'هتبقى خمسين.' } },
- { id: 'q3', q: 'What is Alicia going to buy her mother?',
- o: ['Something special, like a necklace.', 'Some flowers.', 'A card and nothing else.'], a: 0,
- why: { en: 'I\'m going to buy her something special, like a necklace.', ar: 'هشتري لها حاجة مميزة، زي قلادة.' } },
- { id: 'q4', q: 'What do they decide to send their parents for the anniversary?',
- o: ['Some flowers.', 'A necklace.', 'A card.'], a: 0,
- why: { en: 'Let\'s, um, send them some flowers.', ar: 'تعالى نبعتلهم شوية ورد.' } },
- { id: 'q5', q: 'Who does the giving, according to Dave and Alicia?',
- o: ['Alicia says she is the one who does it.', 'Dave says he always does it.', 'Their mother does it herself.'], a: 0,
- why: { en: 'Dave: We usually give them something. Alicia: We? You mean I do.', ar: 'ديف: إحنا عادةً بنديهم حاجة. أليسيا: إحنا؟ يعني أنا اللي بدي.' } },
- { id: 'q6', q: 'What is Alicia going to get Dave for his birthday?',
- o: ['Nothing - the same thing he got her.', 'A necklace.', 'Some flowers.'], a: 0,
- why: { en: 'I\'m going to get you the same thing you got me. Nothing.', ar: 'هجيبلك نفس الحاجة اللي جبتها لي. ولا حاجة.' } }
+ "lead": {
+  "en": "The conversation, exercise C: Alicia and her brother Dave, in front of the calendar on the wall. Three events are on that calendar and the two of them work through all three. Listen once for the three events, and once for who is going to do what.",
+  "ar": "محادثة الجلسة نفسها، تمرين C: أليسيا وأخوها ديف، قدام الكالندر اللي على الحيطة. تلات مناسبات على الكالندر، والاتنين بيمشوا عليهم واحدة واحدة. اسمع مرة للتلات مناسبات، ومرة لمين هيعمل إيه."
+ },
+ "src": {
+  "en": "The recording for, 2.02, with the two speakers: a woman for Alicia and a man for Dave. The file opens with the page announcement, which runs to 8.6 seconds, and the conversation starts at 9 seconds. Each line below carries the exact point in the file where it starts.",
+  "ar": "تسجيل الجلسة نفسها ل، 2.02، بصوتين من النص: ست لأليسيا وراجل لديف. التسجيل بيبدأ بإعلان النص من النص، وبيكمل لحد 8.6 ثانية، والمحادثة بتبدأ عند 9 ثانية. وكل سطر تحت معاه بالظبط مكان بدايته في الملف."
+ },
+ "people": {
+  "Alicia": {
+   "en": "Alicia",
+   "ar": "أليسيا"
+  },
+  "Dave": {
+   "en": "Dave",
+   "ar": "ديف"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Three events are on the calendar. Listen and write down the three dates and what each one is. The dates are in the conversation as ordinals: the first, the tenth, the twenty-third. Do not read the transcript first; the whole point of the exercise is to hear the three dates.",
+    "ar": "تلات مناسبات على الكالندر. اسمع واكتب التلات تواريخ وكل واحدة إيه. التواريخ في المحادثة بالترتيب: the first و the tenth و the twenty-third. ما تقراش النص الأول؛ كل هدف التمرين إنك تسمع التلات تواريخ."
+   },
+   "phrase": "It's mom's birthday on the first, remember? She's going to be 50.",
+   "line": "l01",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"going to\" becomes /ɡənə/, and \"remember?\" rises at the end.",
+    "ar": "«going to» بتبقى /ɡənə/، و«remember?» بتطلع في آخرها."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "How they talk about a plan",
+    "ar": "إزاي بيتكلموا عن خطة"
+   },
+   "body": {
+    "en": "Everything they plan takes be going to, not will: I'm going to buy her something special, she's going to be 50, we're going to send them some flowers. The difference matters here. Going to is for something already decided, a plan in their heads; will would sound like a promise made on the spot. Listen for how many going to sentences they use in seven lines.",
+    "ar": "كل حاجة بيخططوا ليها بـ be going to، مش will: I'm going to buy her something special و she's going to be 50 و we're going to send them some flowers. والفرق مهم هنا. going to لحاجة متقررة خلاص، خطة في دماغهم؛ أما will فبتطلع وعد اتقال في اللحظة. اسمع هما استخدموا كام جملة going to في سبع سطور."
+   },
+   "phrase": "I'm going to buy her something special, like a necklace.",
+   "line": "l03",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"buy her\" runs together as /baɪə/, and \"going to\" becomes /ɡənə/.",
+    "ar": "«buy her» بتتقال /baɪə/، و«going to» بتبقى /ɡənə/."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "Who gets what",
+    "ar": "مين هياخد إيه"
+   },
+   "body": {
+    "en": "This is where the indirect object lives. Buy her something special: her is Alicia's mother, and she comes straight after the verb. Send them some flowers: them is mom and dad. Give Dave anything: Dave is the person, so he comes before anything. Every present in this conversation is said person first, thing second.",
+    "ar": "هنا المفعول غير المباشر. buy her something special: الـ her دي مامتهم، وبتيجي بعد الفعل على طول. و send them some flowers: الـ them دي ماما وبابا. و give Dave anything: ديف هو الشخص، فبييجي قبل anything. كل هدية في المحادثة بتتقال الشخص الأول والحاجة التانية."
+   },
+   "phrase": "We? You mean I do. Let's, um, send them some flowers.",
+   "line": "l05",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"send them\" runs together as /senəm/, and the stress falls on \"flowers\".",
+    "ar": "«send them» بتتقال /senəm/، والنبرة على flowers."
+   }
+  },
+  {
+   "id": "p4",
+   "head": {
+    "en": "The last line, and why it is funny",
+    "ar": "السطر الأخير، وليه مضحك"
+   },
+   "body": {
+    "en": "Dave's birthday is on the twenty-third, and Alicia answers with the same present he gave her: nothing. The joke works because she uses the same pattern as before, going to get you something, and then takes it away. Listen to the last two lines together, then answer the questions.",
+    "ar": "عيد ميلاد ديف في التالت والعشرين، وأليسيا بترد بنفس الهدية اللي هو ديهالها: ولا حاجة. النكتة شغالة لأنها بتستخدم نفس الشكل اللي قبله، going to get you something، وبعدها بتشيله. اسمع السطرين الأخيرين مع بعض، وبعدها جاوب الأسئلة."
+   },
+   "phrase": "Yeah, I know. I'm going to get you the same thing you got me. Nothing.",
+   "line": "l07",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"get you\" runs together as /ɡetʃə/, and \"Nothing\" takes the strongest stress.",
+    "ar": "«get you» بتتقال /ɡetʃə/، و«Nothing» عليها أقوى نبرة."
+   }
+  }
+ ],
+ "dlg": {
+  "tts": true,
+  "audio": "l4s7-a1.mp3",
+  "lines": [
+   {
+    "id": "l01",
+    "start": 0.15,
+    "end": 4.17,
+    "who": "Alicia",
+    "text": "It's mom's birthday on the first, remember? She's going to be 50.",
+    "ar": "عيد ميلاد ماما في الأول، فاكرة؟ هتبقى خمسين.",
+    "tip": {
+     "en": "going to be 50: a plan that is certain.",
+     "ar": "going to be 50: حاجة متأكد منها."
+    }
+   },
+   {
+    "id": "l02",
+    "start": 4.67,
+    "end": 7.21,
+    "who": "Dave",
+    "text": "Oh, that's right. What are you going to get her?",
+    "ar": "أوه، صح. هتجيبلها إيه؟",
+    "tip": {
+     "en": "get her: the person comes right after the verb.",
+     "ar": "get her: الشخص بييجي بعد الفعل على طول."
+    }
+   },
+   {
+    "id": "l03",
+    "start": 8.04,
+    "end": 14.42,
+    "who": "Alicia",
+    "text": "I'm going to buy her something special, like a necklace. Then it's mom and dad's anniversary on the tenth.",
+    "ar": "هشتري لها حاجة مميزة، زي قلادة. وبعدها عيد جواز ماما وبابا في العاشر.",
+    "tip": {
+     "en": "buy her something: person, then thing.",
+     "ar": "buy her something: الشخص وبعده الحاجة."
+    }
+   },
+   {
+    "id": "l04",
+    "start": 14.78,
+    "end": 17.67,
+    "who": "Dave",
+    "text": "Right. We usually give them something.",
+    "ar": "صح. إحنا عادةً بنديهم حاجة.",
+    "tip": {
+     "en": "usually: this is a habit, so no going to.",
+     "ar": "usually: دي عادة، فمفيش going to."
+    }
+   },
+   {
+    "id": "l05",
+    "start": 18.01,
+    "end": 22.93,
+    "who": "Alicia",
+    "text": "We? You mean I do. Let's, um, send them some flowers.",
+    "ar": "إحنا؟ يعني أنا اللي بدي. تعالى، أمم، نبعتلهم شوية ورد.",
+    "tip": {
+     "en": "Let's send them: a suggestion, with them for mom and dad.",
+     "ar": "Let's send them: اقتراح، والـ them لماما وبابا."
+    }
+   },
+   {
+    "id": "l06",
+    "start": 23.27,
+    "end": 26.59,
+    "who": "Dave",
+    "text": "Okay. And it's my birthday on the twenty-third.",
+    "ar": "ماشي. وعيد ميلادي أنا في التالت والعشرين.",
+    "tip": {
+     "en": "twenty-third: the ordinal, not twenty-three.",
+     "ar": "twenty-third: بالترتيب، مش twenty-three."
+    }
+   },
+   {
+    "id": "l07",
+    "start": 27.07,
+    "end": 32.16,
+    "who": "Alicia",
+    "text": "Yeah, I know. I'm going to get you the same thing you got me. Nothing.",
+    "ar": "أيوه، عارفة. هجيبلك نفس الحاجة اللي جبتها لي. ولا حاجة.",
+    "tip": {
+     "en": "get you. you got me: the same pattern, turned round.",
+     "ar": "get you. you got me: نفس الشكل، بس بالعكس."
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": "What are the three events on the calendar?",
+   "o": [
+    "Their mother's birthday on the first, their parents' anniversary on the tenth, and Dave's birthday on the twenty-third.",
+    "Two birthdays and a wedding.",
+    "A birthday, a holiday and an exam."
+   ],
+   "a": 0,
+   "why": {
+    "en": "It's mom's birthday on the first. mom and dad's anniversary on the tenth. it's my birthday on the twenty-third.",
+    "ar": "عيد ميلاد ماما في الأول. وعيد جواز ماما وبابا في العاشر. وعيد ميلادي في التالت والعشرين."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "How old is their mother going to be?",
+   "o": [
+    "50",
+    "40",
+    "60"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She's going to be 50.",
+    "ar": "هتبقى خمسين."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "What is Alicia going to buy her mother?",
+   "o": [
+    "Something special, like a necklace.",
+    "Some flowers.",
+    "A card and nothing else."
+   ],
+   "a": 0,
+   "why": {
+    "en": "I'm going to buy her something special, like a necklace.",
+    "ar": "هشتري لها حاجة مميزة، زي قلادة."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "What do they decide to send their parents for the anniversary?",
+   "o": [
+    "Some flowers.",
+    "A necklace.",
+    "A card."
+   ],
+   "a": 0,
+   "why": {
+    "en": "Let's, um, send them some flowers.",
+    "ar": "تعالى نبعتلهم شوية ورد."
+   }
+  },
+  {
+   "id": "q5",
+   "q": "Who does the giving, according to Dave and Alicia?",
+   "o": [
+    "Alicia says she is the one who does it.",
+    "Dave says he always does it.",
+    "Their mother does it herself."
+   ],
+   "a": 0,
+   "why": {
+    "en": "Dave: We usually give them something. Alicia: We? You mean I do.",
+    "ar": "ديف: إحنا عادةً بنديهم حاجة. أليسيا: إحنا؟ يعني أنا اللي بدي."
+   }
+  },
+  {
+   "id": "q6",
+   "q": "What is Alicia going to get Dave for his birthday?",
+   "o": [
+    "Nothing - the same thing he got her.",
+    "A necklace.",
+    "Some flowers."
+   ],
+   "a": 0,
+   "why": {
+    "en": "I'm going to get you the same thing you got me. Nothing.",
+    "ar": "هجيبلك نفس الحاجة اللي جبتها لي. ولا حاجة."
+   }
+  }
  ]
 };
 /* ---------- 4. READING ---------- */

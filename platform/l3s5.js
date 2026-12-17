@@ -335,79 +335,376 @@ window.PRACTICE = {
 /* ---------- 3. LISTENING ---------- */
 /* A conversation written for the platform. The recording. */
 window.LISTEN = {
- title: { en: 'Listening: two pieces of news', ar: 'الاستماع: خبرين' },
- lead: { en: 'A new conversation: two friends meet after a week, one of them had a bad week and the other one has good news.', ar: 'محادثة جديدة مكتوبة للجلسة دي: صاحبين بيتقابلوا بعد أسبوع، واحد منهم أسبوعه كان وحش والتاني عنده خبر حلو. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
- src: { en: 'Written for this session, using past questions with did, short answers, had to and the answers to news from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم أسئلة الماضي بـ did والإجابات القصيرة و had to والردود على الأخبار من المحاضرة.' },
- people: { Hala: { en: 'Hala', ar: 'هالة' }, Sherif: { en: 'Sherif', ar: 'شريف' } },
- points: [
- { id: 'p1',
- head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
- body: { en: 'Hala and Sherif have not met for a week. Sherif starts with bad news and Hala answers it, then Hala gives her own news. Listen for what happened to Sherif, what Hala did, and the two different answers they give each other.', ar: 'هالة وشريف ما اتقابلوش أسبوع. شريف بيبدأ بخبر وحش وهالة بترد عليه، وبعدين هالة بتقول خبرها هي. اسمع حصل لشريف إيه، وهالة عملت إيه، والردين المختلفين اللي كل واحد ديهم للتاني.' },
- phrase: 'Sherif! I didn\'t see you last week. How did it go?', line: 'l01',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
- { id: 'p2',
- head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
- body: { en: 'Three joins. First, "did you" runs together as /dɪdʒə/ and "how did it" as /haʊdɪdɪt/, so "How did it go?" comes out almost as one word: how-did-it-go. Second, the "to" in "had to" is weak: /hætə/, so "I had to work" sounds like "I hatto work", and the stress falls on work. Third, the voice tells you which news it is: good news rises and gets louder (I passed my driving test), and bad news falls and gets quieter (I missed my sister\'s wedding).', ar: 'تلات وصلات. الأول: did you بتتصل /dɪdʒə/ و how did it بتتصل /haʊdɪdɪt/، فـ How did it go؟ بتطلع تقريباً كلمة واحدة. التاني: to في had to ضعيفة /hætə/، فـ I had to work بتتقال زي I hatto work، والنبر على work. التالت: الصوت بيقولك الخبر نوعه إيه: الخبر الحلو بيرتفع وبيبقى أعلى، والخبر الوحش بينزل وبيبقى أهدى.' },
- phrase: 'Not great, actually. I had to work all weekend, so I missed my sister\'s wedding.', line: 'l02',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say "How did it go?" and "I had to work" five times each, quickly, until the words join.', ar: 'قول How did it go؟ و I had to work خمس مرات كل واحدة بسرعة، لحد ما الكلمات تتصل.' } },
- { id: 'p3',
- head: { en: 'The answers', ar: 'الإجابات' },
- body: { en: 'Both of them answer the same way: first You did? with surprise, then the response that fits the news. Listen for which response goes with which piece of news, and for the short answers with did at the end.', ar: 'الاتنين بيردوا بنفس الطريقة: الأول You did? باستغراب، وبعدين الرد اللي يناسب الخبر. اسمع أنهي رد مع أنهي خبر، والإجابات القصيرة بـ did في الآخر.' },
- phrase: 'You did? I\'m sorry to hear that.', line: 'l03',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
- ],
- dlg: {
- audio: 'l3s5-listen.mp3',
- tts: true,
- note: { en: 'Hala and Sherif are friends. They did not meet last week. Ten lines.', ar: 'هالة وشريف أصحاب. ما اتقابلوش الأسبوع اللي فات. عشر سطور.' },
- lines: [
- {"id":"l01","who":"Hala","text":"Sherif! I didn't see you last week. How did it go?","ar":"شريف! ما شفتكش الأسبوع اللي فات. الدنيا مشيت إزاي؟","tip":{"en":"How did it joins: /haʊdɪdɪt/.","ar":"How did it بتتصل: /haʊdɪdɪt/."},"start":0.35,"end":4.47},
- {"id":"l02","who":"Sherif","text":"Not great, actually. I had to work all weekend, so I missed my sister's wedding.","ar":"مش حلو بصراحة. كان لازم أشتغل الويك إند كله، ففاتتني فرح أختي.","tip":{"en":"had to is weak: /hætə/. The voice falls: bad news.","ar":"had to ضعيفة: /hætə/. والصوت ينزل: خبر وحش."},"start":4.82,"end":11.3},
- {"id":"l03","who":"Hala","text":"You did? I'm sorry to hear that.","ar":"بجد؟ أنا آسفة أسمع كده.","tip":{"en":"You did? rises; the answer falls.","ar":"You did? بترتفع، والرد بينزل."},"start":11.65,"end":14.37},
- {"id":"l04","who":"Sherif","text":"Yeah. My boss had to finish a project, and I had to stay with him.","ar":"أيوه. مديري كان لازم يخلص مشروع، وأنا كان لازم أستنى معاه.","tip":{"en":"Two had to in one line: keep them weak.","ar":"اتنين had to في سطر: خليهم ضعاف."},"start":14.72,"end":19.48},
- {"id":"l05","who":"Hala","text":"That's too bad. But listen, I have news too. I passed my driving test.","ar":"ده وحش. بس اسمع، أنا عندي خبر كمان. نجحت في اختبار السواقة.","tip":{"en":"The voice rises on passed: good news.","ar":"الصوت بيرتفع على passed: خبر حلو."},"start":19.83,"end":27.67},
- {"id":"l06","who":"Sherif","text":"You did? That's great. Congratulations!","ar":"بجد؟ ده عظيم. مبروك!","tip":{"en":"Congratulations is long: keep every syllable.","ar":"Congratulations طويلة: طلع كل مقطع."},"start":28.02,"end":32.22},
- {"id":"l07","who":"Hala","text":"Thanks. I failed it twice before, so this time I practiced every day.","ar":"شكراً. سقطت فيها مرتين قبل كده، فالمرة دي اتدربت كل يوم.","tip":{"en":"failed and practiced both end in /t/.","ar":"failed و practiced الاتنين بينتهوا بـ /t/."},"start":32.57,"end":38.09},
- {"id":"l08","who":"Sherif","text":"Good for you. Did you drive here today?","ar":"برافو عليكي. سوّقتي لحد هنا النهاردة؟","tip":{"en":"Did you joins: /dɪdʒə/.","ar":"Did you بتتصل: /dɪdʒə/."},"start":38.44,"end":41.32},
- {"id":"l09","who":"Hala","text":"No, I didn't. I don't have a car yet. But I drove my father's car on Sunday.","ar":"لأ. لسه ما عنديش عربية. بس سوّقت عربية بابا يوم الحد.","tip":{"en":"drove is irregular; didn't takes the plain verb.","ar":"drove شاذة، و didn't بياخد الفعل الأساسي."},"start":41.67,"end":46.63},
- {"id":"l10","who":"Sherif","text":"Nice. So next week you can drive me to work.","ar":"حلو. يعني الأسبوع الجاي تقدر تسوقني للشغل.","tip":{"en":"A joke at the end: the voice stays light and rises.","ar":"نكتة في الآخر: الصوت يفضل خفيف ويرتفع."},"start":46.98,"end":50.46}
- ]
+ "title": {
+  "en": "Listening: two pieces of news",
+  "ar": "الاستماع: خبرين"
  },
- qs: [
- { id: 'q1', q: 'When did Hala and Sherif last meet?',
- o: ['A week ago', 'Yesterday', 'A month ago'], a: 0,
- why: { en: 'Hala says: I didn\'t see you last week.', ar: 'هالة بتقول: I didn\'t see you last week.' } },
- { id: 'q2', q: 'What did Sherif have to do at the weekend?',
- o: ['Work', 'Travel', 'Study'], a: 0,
- why: { en: 'He says: I had to work all weekend.', ar: 'بيقول: I had to work all weekend.' } },
- { id: 'q3', q: 'What did Sherif miss?',
- o: ['His sister\'s wedding', 'A football match', 'A meeting'], a: 0,
- why: { en: 'So I missed my sister\'s wedding.', ar: 'فاتتني فرح أختي.' } },
- { id: 'q4', q: 'Why did Sherif stay with his boss?',
- o: ['His boss had to finish a project', 'His boss was ill', 'They had a meeting'], a: 0,
- why: { en: 'My boss had to finish a project, and I had to stay with him.', ar: 'مديري كان لازم يخلص مشروع، وأنا كان لازم أستنى معاه.' } },
- { id: 'q5', q: 'What is Hala\'s news?',
- o: ['She passed her driving test', 'She got a new job', 'She bought a car'], a: 0,
- why: { en: 'I passed my driving test, she says.', ar: 'بتقول: I passed my driving test.' } },
- { id: 'q6', q: 'How many times did Hala fail before?',
- o: ['Twice', 'Once', 'Three times'], a: 0,
- why: { en: 'I failed it twice before.', ar: 'سقطت فيها مرتين قبل كده.' } },
- { id: 'q7', q: 'Did Hala drive to the meeting today?',
- o: ['No, she didn\'t', 'Yes, she did', 'She walked'], a: 0,
- why: { en: 'No, I didn\'t. I don\'t have a car yet.', ar: 'لأ. لسه ما عنديش عربية.' } },
- { id: 'q8', q: 'Whose car did she drive on Sunday?',
- o: ['Her father\'s', 'Her sister\'s', 'Sherif\'s'], a: 0,
- why: { en: 'I drove my father\'s car on Sunday.', ar: 'سوّقت عربية بابا يوم الحد.' } },
- { id: 'q9', q: 'What does Sherif say after Hala\'s good news?',
- o: ['That\'s great. Congratulations!', 'I\'m sorry to hear that.', 'That\'s too bad.'], a: 0,
- why: { en: 'Good news takes congratulations.', ar: 'الخبر الحلو بياخد مبروك.' } },
- { id: 'q10', q: 'In "I had to work", how does "had to" sound?',
- o: ['Like one weak word: /hætə/', 'Like two strong words', 'Like "had two"'], a: 0,
- why: { en: 'The to is weak, so had to sounds like hatto.', ar: 'الـ to ضعيفة، فـ had to بتتقال زي hatto.' } }
+ "lead": {
+  "en": "A new conversation: two friends meet after a week, one of them had a bad week and the other one has good news.",
+  "ar": "محادثة جديدة مكتوبة للجلسة دي: صاحبين بيتقابلوا بعد أسبوع، واحد منهم أسبوعه كان وحش والتاني عنده خبر حلو. وهي مش التسجيل؛ التسجيلات في المحاضرة."
+ },
+ "src": {
+  "en": "Written for this session, using past questions with did, short answers, had to and the answers to news from the lecture.",
+  "ar": "مكتوبة للجلسة دي، وبتستخدم أسئلة الماضي بـ did والإجابات القصيرة و had to والردود على الأخبار من المحاضرة."
+ },
+ "people": {
+  "Hala": {
+   "en": "Hala",
+   "ar": "هالة"
+  },
+  "Sherif": {
+   "en": "Sherif",
+   "ar": "شريف"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Hala and Sherif have not met for a week. Sherif starts with bad news and Hala answers it, then Hala gives her own news. Listen for what happened to Sherif, what Hala did, and the two different answers they give each other.",
+    "ar": "هالة وشريف ما اتقابلوش أسبوع. شريف بيبدأ بخبر وحش وهالة بترد عليه، وبعدين هالة بتقول خبرها هي. اسمع حصل لشريف إيه، وهالة عملت إيه، والردين المختلفين اللي كل واحد ديهم للتاني."
+   },
+   "phrase": "Sherif! I didn't see you last week. How did it go?",
+   "line": "l01",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"did it\" runs together as /dɪdɪt/, so \"How did it go\" sounds like one word.",
+    "ar": "«did it» بتتقال /dɪdɪt/، فـ How did it go بتسمعها كلمة واحدة."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "How the words join",
+    "ar": "الكلمات بتتصل إزاي"
+   },
+   "body": {
+    "en": "Three joins. First, \"did you\" runs together as /dɪdʒə/ and \"how did it\" as /haʊdɪdɪt/, so \"How did it go?\" comes out almost as one word: how-did-it-go. Second, the \"to\" in \"had to\" is weak: /hætə/, so \"I had to work\" sounds like \"I hatto work\", and the stress falls on work. Third, the voice tells you which news it is: good news rises and gets louder (I passed my driving test), and bad news falls and gets quieter (I missed my sister's wedding).",
+    "ar": "تلات وصلات. الأول: did you بتتصل /dɪdʒə/ و how did it بتتصل /haʊdɪdɪt/، فـ How did it go؟ بتطلع تقريباً كلمة واحدة. التاني: to في had to ضعيفة /hætə/، فـ I had to work بتتقال زي I hatto work، والنبر على work. التالت: الصوت بيقولك الخبر نوعه إيه: الخبر الحلو بيرتفع وبيبقى أعلى، والخبر الوحش بينزل وبيبقى أهدى."
+   },
+   "phrase": "Not great, actually. I had to work all weekend, so I missed my sister's wedding.",
+   "line": "l02",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"had to\" runs together as /hædtə/, and the stress falls on \"weekend\" and \"wedding\".",
+    "ar": "«had to» بتتقال /hædtə/، والنبرة على weekend و wedding."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "The answers",
+    "ar": "الإجابات"
+   },
+   "body": {
+    "en": "Both of them answer the same way: first You did? with surprise, then the response that fits the news. Listen for which response goes with which piece of news, and for the short answers with did at the end.",
+    "ar": "الاتنين بيردوا بنفس الطريقة: الأول You did? باستغراب، وبعدين الرد اللي يناسب الخبر. اسمع أنهي رد مع أنهي خبر، والإجابات القصيرة بـ did في الآخر."
+   },
+   "phrase": "You did? I'm sorry to hear that.",
+   "line": "l03",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"You did?\" is an echo question: it rises sharply on \"did\".",
+    "ar": "«You did?» سؤال استغراب: بيطلع بحدة عند did."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "l3s5-listen.mp3",
+  "tts": true,
+  "note": {
+   "en": "Hala and Sherif are friends. They did not meet last week. Ten lines.",
+   "ar": "هالة وشريف أصحاب. ما اتقابلوش الأسبوع اللي فات. عشر سطور."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "who": "Hala",
+    "text": "Sherif! I didn't see you last week. How did it go?",
+    "ar": "شريف! ما شفتكش الأسبوع اللي فات. الدنيا مشيت إزاي؟",
+    "tip": {
+     "en": "How did it joins: /haʊdɪdɪt/.",
+     "ar": "How did it بتتصل: /haʊdɪdɪt/."
+    },
+    "start": 0.35,
+    "end": 4.47
+   },
+   {
+    "id": "l02",
+    "who": "Sherif",
+    "text": "Not great, actually. I had to work all weekend, so I missed my sister's wedding.",
+    "ar": "مش حلو بصراحة. كان لازم أشتغل الويك إند كله، ففاتتني فرح أختي.",
+    "tip": {
+     "en": "had to is weak: /hætə/. The voice falls: bad news.",
+     "ar": "had to ضعيفة: /hætə/. والصوت ينزل: خبر وحش."
+    },
+    "start": 4.82,
+    "end": 11.3
+   },
+   {
+    "id": "l03",
+    "who": "Hala",
+    "text": "You did? I'm sorry to hear that.",
+    "ar": "بجد؟ أنا آسفة أسمع كده.",
+    "tip": {
+     "en": "You did? rises; the answer falls.",
+     "ar": "You did? بترتفع، والرد بينزل."
+    },
+    "start": 11.65,
+    "end": 14.37
+   },
+   {
+    "id": "l04",
+    "who": "Sherif",
+    "text": "Yeah. My boss had to finish a project, and I had to stay with him.",
+    "ar": "أيوه. مديري كان لازم يخلص مشروع، وأنا كان لازم أستنى معاه.",
+    "tip": {
+     "en": "Two had to in one line: keep them weak.",
+     "ar": "اتنين had to في سطر: خليهم ضعاف."
+    },
+    "start": 14.72,
+    "end": 19.48
+   },
+   {
+    "id": "l05",
+    "who": "Hala",
+    "text": "That's too bad. But listen, I have news too. I passed my driving test.",
+    "ar": "ده وحش. بس اسمع، أنا عندي خبر كمان. نجحت في اختبار السواقة.",
+    "tip": {
+     "en": "The voice rises on passed: good news.",
+     "ar": "الصوت بيرتفع على passed: خبر حلو."
+    },
+    "start": 19.83,
+    "end": 27.67
+   },
+   {
+    "id": "l06",
+    "who": "Sherif",
+    "text": "You did? That's great. Congratulations!",
+    "ar": "بجد؟ ده عظيم. مبروك!",
+    "tip": {
+     "en": "Congratulations is long: keep every syllable.",
+     "ar": "Congratulations طويلة: طلع كل مقطع."
+    },
+    "start": 28.02,
+    "end": 32.22
+   },
+   {
+    "id": "l07",
+    "who": "Hala",
+    "text": "Thanks. I failed it twice before, so this time I practiced every day.",
+    "ar": "شكراً. سقطت فيها مرتين قبل كده، فالمرة دي اتدربت كل يوم.",
+    "tip": {
+     "en": "failed and practiced both end in /t/.",
+     "ar": "failed و practiced الاتنين بينتهوا بـ /t/."
+    },
+    "start": 32.57,
+    "end": 38.09
+   },
+   {
+    "id": "l08",
+    "who": "Sherif",
+    "text": "Good for you. Did you drive here today?",
+    "ar": "برافو عليكي. سوّقتي لحد هنا النهاردة؟",
+    "tip": {
+     "en": "Did you joins: /dɪdʒə/.",
+     "ar": "Did you بتتصل: /dɪdʒə/."
+    },
+    "start": 38.44,
+    "end": 41.32
+   },
+   {
+    "id": "l09",
+    "who": "Hala",
+    "text": "No, I didn't. I don't have a car yet. But I drove my father's car on Sunday.",
+    "ar": "لأ. لسه ما عنديش عربية. بس سوّقت عربية بابا يوم الحد.",
+    "tip": {
+     "en": "drove is irregular; didn't takes the plain verb.",
+     "ar": "drove شاذة، و didn't بياخد الفعل الأساسي."
+    },
+    "start": 41.67,
+    "end": 46.63
+   },
+   {
+    "id": "l10",
+    "who": "Sherif",
+    "text": "Nice. So next week you can drive me to work.",
+    "ar": "حلو. يعني الأسبوع الجاي تقدر تسوقني للشغل.",
+    "tip": {
+     "en": "A joke at the end: the voice stays light and rises.",
+     "ar": "نكتة في الآخر: الصوت يفضل خفيف ويرتفع."
+    },
+    "start": 46.98,
+    "end": 50.46
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": "When did Hala and Sherif last meet?",
+   "o": [
+    "A week ago",
+    "Yesterday",
+    "A month ago"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Hala says: I didn't see you last week.",
+    "ar": "هالة بتقول: I didn't see you last week."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "What did Sherif have to do at the weekend?",
+   "o": [
+    "Work",
+    "Travel",
+    "Study"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says: I had to work all weekend.",
+    "ar": "بيقول: I had to work all weekend."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "What did Sherif miss?",
+   "o": [
+    "His sister's wedding",
+    "A football match",
+    "A meeting"
+   ],
+   "a": 0,
+   "why": {
+    "en": "So I missed my sister's wedding.",
+    "ar": "فاتتني فرح أختي."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Why did Sherif stay with his boss?",
+   "o": [
+    "His boss had to finish a project",
+    "His boss was ill",
+    "They had a meeting"
+   ],
+   "a": 0,
+   "why": {
+    "en": "My boss had to finish a project, and I had to stay with him.",
+    "ar": "مديري كان لازم يخلص مشروع، وأنا كان لازم أستنى معاه."
+   }
+  },
+  {
+   "id": "q5",
+   "q": "What is Hala's news?",
+   "o": [
+    "She passed her driving test",
+    "She got a new job",
+    "She bought a car"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I passed my driving test, she says.",
+    "ar": "بتقول: I passed my driving test."
+   }
+  },
+  {
+   "id": "q6",
+   "q": "How many times did Hala fail before?",
+   "o": [
+    "Twice",
+    "Once",
+    "Three times"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I failed it twice before.",
+    "ar": "سقطت فيها مرتين قبل كده."
+   }
+  },
+  {
+   "id": "q7",
+   "q": "Did Hala drive to the meeting today?",
+   "o": [
+    "No, she didn't",
+    "Yes, she did",
+    "She walked"
+   ],
+   "a": 0,
+   "why": {
+    "en": "No, I didn't. I don't have a car yet.",
+    "ar": "لأ. لسه ما عنديش عربية."
+   }
+  },
+  {
+   "id": "q8",
+   "q": "Whose car did she drive on Sunday?",
+   "o": [
+    "Her father's",
+    "Her sister's",
+    "Sherif's"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I drove my father's car on Sunday.",
+    "ar": "سوّقت عربية بابا يوم الحد."
+   }
+  },
+  {
+   "id": "q9",
+   "q": "What does Sherif say after Hala's good news?",
+   "o": [
+    "That's great. Congratulations!",
+    "I'm sorry to hear that.",
+    "That's too bad."
+   ],
+   "a": 0,
+   "why": {
+    "en": "Good news takes congratulations.",
+    "ar": "الخبر الحلو بياخد مبروك."
+   }
+  },
+  {
+   "id": "q10",
+   "q": "In \"I had to work\", how does \"had to\" sound?",
+   "o": [
+    "Like one weak word: /hætə/",
+    "Like two strong words",
+    "Like \"had two\""
+   ],
+   "a": 0,
+   "why": {
+    "en": "The to is weak, so had to sounds like hatto.",
+    "ar": "الـ to ضعيفة، فـ had to بتتقال زي hatto."
+   }
+  }
  ]
 };
 

@@ -223,87 +223,320 @@ window.PRACTICE = {
 
 /* ---------- 3. LISTENING: a new conversation, same target language ---------- */
 window.LISTEN = {
- title: { en: 'Listening: two colleagues at lunch', ar: 'الاستماع: زميلين على الغدا' },
- lead: { en: 'A new conversation: two colleagues eat lunch together and find out how healthy each of them really is.', ar: 'محادثة جديدة مكتوبة للجلسة دي: زميلين بياكلوا الغدا مع بعض وعرفوا كل واحد فيهم صحي قد إيه بجد. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
- src: { en: 'Written for this session, using the simple present for habits, the present continuous for these days, and the frequency words from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم المضارع البسيط للعادات، والمستمر للأيام دي، وكلمات التكرار من المحاضرة.' },
- people: { Dina: { en: 'Dina', ar: 'دينا' }, Sherif: { en: 'Sherif', ar: 'شريف' } },
- points: [
- { id: 'p1',
- head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
- body: { en: 'Dina and Sherif share a table at lunch. Listen for three things: the habit Sherif is trying to change, the exercise Dina does, and who sleeps less than seven hours.', ar: 'دينا وشريف قاعدين على نفس الترابيزة في الغدا. اسمع تلات حاجات: العادة اللي شريف بيحاول يغيرها، والرياضة اللي دينا بتعملها، ومين بينام أقل من سبع ساعات.' },
- phrase: 'And coffee? I am drinking eight cups a day these days, and I want to cut down.', line: 'l06',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
- { id: 'p2',
- head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
- body: { en: 'Three joins. First, the contraction carries the tense: "I\'m trying" and "I\'m not sleeping" are two beats, and the -ing is quiet. Second, frequency words are unstressed and fast: "every other day", "once in a while", "hardly ever". Third, "cut down on" runs together as one word, with the stress on DOWN.', ar: 'تلات وصلات. الأول: الاختصار بيشيل الزمن: I\'m trying و I\'m not sleeping نغمتين، والـ ing هادية. التاني: كلمات التكرار من غير نبر وسريعة: every other day و once in a while و hardly ever. التالت: cut down on بتتصل كلمة واحدة، والنبر على DOWN.' },
- phrase: 'I hardly ever go to the gym. I play basketball once in a while, that is all.', line: 'l05',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say "I\'m trying to cut down on coffee" five times, keeping DOWN strong.', ar: 'قول I\'m trying to cut down on coffee خمس مرات، وخلي DOWN قوية.' } },
- { id: 'p3',
- head: { en: 'The answers', ar: 'الإجابات' },
- body: { en: 'Listen for the moment one of them admits a bad habit without being asked twice: that is where the real language of this unit lives. Then answer the questions.', ar: 'اسمع اللحظة اللي واحد فيهم بيعترف بعادة وحشة من غير ما حد يسأله تاني: هنا لغة الوحدة دي الحقيقية. وبعدها جاوب الأسئلة.' },
- phrase: 'You sound like my doctor. But you are right, actually.', line: 'l10',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
- ],
- dlg: {
- tts: true,
- audio: 'l4s5-listen.mp3',
- note: { en: 'Dina and Sherif eat lunch at the same table. Ten lines.', ar: 'دينا وشريف بياكلوا على نفس الترابيزة. عشر سطور.' },
- lines: [
- { id: 'l01', start: 0, end: 4.8, who: 'Dina', text: 'Is that all you are eating? That is a very small lunch.',
- ar: 'ده كل اللي بتاكله؟ ده غدا صغير قوي.',
- tip: { en: 'are eating: the continuous for today.', ar: 'are eating: مستمر لليوم.' } },
- { id: 'l02', start: 5.25, end: 11.13, who: 'Sherif', text: 'I am trying to lose weight before my sister\'s wedding, so I am eating salad every day.',
- ar: 'بحاول أخس قبل فرح أختي، فباكل سلطة كل يوم.',
- tip: { en: 'I am trying runs together as I\'m trying.', ar: 'I am trying بتتصل I\'m trying.' } },
- { id: 'l03', start: 11.58, end: 16.42, who: 'Dina', text: 'Good for you. Do you exercise too, or only salad?',
- ar: 'برافو عليك. بتتمرن كمان ولا سلطة بس؟',
- tip: { en: 'Do you becomes /dʒə/.', ar: 'Do you بتبقى /dʒə/.' } },
- { id: 'l04', start: 16.87, end: 22.11, who: 'Sherif', text: 'I go to the gym every other day, and I walk to work. What about you?',
- ar: 'بروح الجيم يوم ويوم، وبمشي للشغل. وإنتي؟',
- tip: { en: 'every other day: two quick beats.', ar: 'every other day: نغمتين سريعين.' } },
- { id: 'l05', start: 22.56, end: 28.76, who: 'Dina', text: 'I hardly ever go to the gym. I play basketball once in a while, that is all.',
- ar: 'أنا تقريباً ما بروحش الجيم. بلعب باسكت من وقت للتاني، وده كل حاجة.',
- tip: { en: 'hardly ever is fast and flat.', ar: 'hardly ever سريعة ومستوية.' } },
- { id: 'l06', start: 29.21, end: 35.13, who: 'Sherif', text: 'And coffee? I am drinking eight cups a day these days, and I want to cut down.',
- ar: 'والقهوة؟ بشرب تمانية كوبايات في اليوم الأيام دي، وعايز أقلل.',
- tip: { en: 'cut down: stress DOWN.', ar: 'cut down: النبر على DOWN.' } },
- { id: 'l07', start: 35.58, end: 42.5, who: 'Dina', text: 'I gave up coffee last year. I drink water now, and I sleep seven hours every night.',
- ar: 'أنا بطلت القهوة السنة اللي فاتت. بشرب مياه دلوقتي، وبنام سبع ساعات كل ليلة.',
- tip: { en: 'gave up: the past of give up.', ar: 'gave up: ماضي give up.' } },
- { id: 'l08', start: 42.95, end: 49.31, who: 'Sherif', text: 'Seven hours? I am not sleeping more than five this month. I have exams.',
- ar: 'سبع ساعات؟ أنا ما بنامش أكتر من خمسة الشهر ده. عندي امتحانات.',
- tip: { en: 'I am not sleeping runs together.', ar: 'I am not sleeping بتتصل.' } },
- { id: 'l09', start: 49.76, end: 54.2, who: 'Dina', text: 'Then cut down on the coffee, not the sleep. Sleep is the healthy part.',
- ar: 'طب قلل القهوة، مش النوم. النوم هو الجزء الصحي.',
- tip: { en: 'The advice falls on SLEEP.', ar: 'النصيحة بتنزل على SLEEP.' } },
- { id: 'l10', start: 54.65, end: 59.85, who: 'Sherif', text: 'You sound like my doctor. But you are right, actually.',
- ar: 'إنتي بتتكلمي زي الدكتور بتاعي. بس إنتي صح في الحقيقة.',
- tip: { en: 'actually at the end softens the agreement.', ar: 'actually في الآخر بتلطف الموافقة.' } }
- ]
+ "title": {
+  "en": "Listening: two colleagues at lunch",
+  "ar": "الاستماع: زميلين على الغدا"
  },
- qs: [
- { id: 'q1', q: 'What is Sherif eating?',
- o: ['A salad', 'A sandwich', 'Fast food'], a: 0,
- why: { en: 'He is eating salad every day.', ar: 'باكل سلطة كل يوم.' } },
- { id: 'q2', q: 'Why is he trying to lose weight?',
- o: ['Before his sister\'s wedding', 'For a school reunion', 'For a checkup'], a: 0,
- why: { en: 'Before my sister\'s wedding, he says.', ar: 'بيقول: قبل فرح أختي.' } },
- { id: 'q3', q: 'How often does Sherif go to the gym?',
- o: ['Every other day', 'Every day', 'Once in a while'], a: 0,
- why: { en: 'I go to the gym every other day.', ar: 'بروح الجيم يوم ويوم.' } },
- { id: 'q4', q: 'What exercise does Dina do?',
- o: ['Basketball once in a while', 'The gym every day', 'Swimming'], a: 0,
- why: { en: 'I play basketball once in a while.', ar: 'بلعب باسكت من وقت للتاني.' } },
- { id: 'q5', q: 'How much coffee is Sherif drinking?',
- o: ['Eight cups a day', 'Two cups a day', 'None'], a: 0,
- why: { en: 'Eight cups a day these days.', ar: 'تمانبة كوبايات في اليوم الأيام دي.' } },
- { id: 'q6', q: 'What does Dina tell him to cut down on?',
- o: ['Coffee, not sleep', 'Sleep, not coffee', 'Salad'], a: 0,
- why: { en: 'Cut down on the coffee, not the sleep.', ar: 'قلل القهوة، مش النوم.' } }
+ "lead": {
+  "en": "A new conversation: two colleagues eat lunch together and find out how healthy each of them really is.",
+  "ar": "محادثة جديدة مكتوبة للجلسة دي: زميلين بياكلوا الغدا مع بعض وعرفوا كل واحد فيهم صحي قد إيه بجد. وهي مش التسجيل؛ التسجيلات في المحاضرة."
+ },
+ "src": {
+  "en": "Written for this session, using the simple present for habits, the present continuous for these days, and the frequency words from the lecture.",
+  "ar": "مكتوبة للجلسة دي، وبتستخدم المضارع البسيط للعادات، والمستمر للأيام دي، وكلمات التكرار من المحاضرة."
+ },
+ "people": {
+  "Dina": {
+   "en": "Dina",
+   "ar": "دينا"
+  },
+  "Sherif": {
+   "en": "Sherif",
+   "ar": "شريف"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Dina and Sherif share a table at lunch. Listen for three things: the habit Sherif is trying to change, the exercise Dina does, and who sleeps less than seven hours.",
+    "ar": "دينا وشريف قاعدين على نفس الترابيزة في الغدا. اسمع تلات حاجات: العادة اللي شريف بيحاول يغيرها، والرياضة اللي دينا بتعملها، ومين بينام أقل من سبع ساعات."
+   },
+   "phrase": "And coffee? I am drinking eight cups a day these days, and I want to cut down.",
+   "line": "l06",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"want to\" becomes /wɒnə/, and \"these days\" carries the stress.",
+    "ar": "«want to» بتبقى /wɒnə/، و«these days» عليها النبرة."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "How the words join",
+    "ar": "الكلمات بتتصل إزاي"
+   },
+   "body": {
+    "en": "Three joins. First, the contraction carries the tense: \"I'm trying\" and \"I'm not sleeping\" are two beats, and the -ing is quiet. Second, frequency words are unstressed and fast: \"every other day\", \"once in a while\", \"hardly ever\". Third, \"cut down on\" runs together as one word, with the stress on DOWN.",
+    "ar": "تلات وصلات. الأول: الاختصار بيشيل الزمن: I'm trying و I'm not sleeping نغمتين، والـ ing هادية. التاني: كلمات التكرار من غير نبر وسريعة: every other day و once in a while و hardly ever. التالت: cut down on بتتصل كلمة واحدة، والنبر على DOWN."
+   },
+   "phrase": "I hardly ever go to the gym. I play basketball once in a while, that is all.",
+   "line": "l05",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"hardly ever\" and \"once in a while\" carry the stress, and \"to\" is weak: /tə/.",
+    "ar": "«hardly ever» و«once in a while» عليهم النبرة، و«to» ضعيفة: /tə/."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "The answers",
+    "ar": "الإجابات"
+   },
+   "body": {
+    "en": "Listen for the moment one of them admits a bad habit without being asked twice: that is where the real language of this unit lives. Then answer the questions.",
+    "ar": "اسمع اللحظة اللي واحد فيهم بيعترف بعادة وحشة من غير ما حد يسأله تاني: هنا لغة الوحدة دي الحقيقية. وبعدها جاوب الأسئلة."
+   },
+   "phrase": "You sound like my doctor. But you are right, actually.",
+   "line": "l10",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"you are\" is said /jə/, and \"right\" takes the stress.",
+    "ar": "«you are» بتتقال /jə/، والنبرة على right."
+   }
+  }
+ ],
+ "dlg": {
+  "tts": true,
+  "audio": "l4s5-listen.mp3",
+  "note": {
+   "en": "Dina and Sherif eat lunch at the same table. Ten lines.",
+   "ar": "دينا وشريف بياكلوا على نفس الترابيزة. عشر سطور."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "start": 0,
+    "end": 4.8,
+    "who": "Dina",
+    "text": "Is that all you are eating? That is a very small lunch.",
+    "ar": "ده كل اللي بتاكله؟ ده غدا صغير قوي.",
+    "tip": {
+     "en": "are eating: the continuous for today.",
+     "ar": "are eating: مستمر لليوم."
+    }
+   },
+   {
+    "id": "l02",
+    "start": 5.25,
+    "end": 11.13,
+    "who": "Sherif",
+    "text": "I am trying to lose weight before my sister's wedding, so I am eating salad every day.",
+    "ar": "بحاول أخس قبل فرح أختي، فباكل سلطة كل يوم.",
+    "tip": {
+     "en": "I am trying runs together as I'm trying.",
+     "ar": "I am trying بتتصل I'm trying."
+    }
+   },
+   {
+    "id": "l03",
+    "start": 11.58,
+    "end": 16.42,
+    "who": "Dina",
+    "text": "Good for you. Do you exercise too, or only salad?",
+    "ar": "برافو عليك. بتتمرن كمان ولا سلطة بس؟",
+    "tip": {
+     "en": "Do you becomes /dʒə/.",
+     "ar": "Do you بتبقى /dʒə/."
+    }
+   },
+   {
+    "id": "l04",
+    "start": 16.87,
+    "end": 22.11,
+    "who": "Sherif",
+    "text": "I go to the gym every other day, and I walk to work. What about you?",
+    "ar": "بروح الجيم يوم ويوم، وبمشي للشغل. وإنتي؟",
+    "tip": {
+     "en": "every other day: two quick beats.",
+     "ar": "every other day: نغمتين سريعين."
+    }
+   },
+   {
+    "id": "l05",
+    "start": 22.56,
+    "end": 28.76,
+    "who": "Dina",
+    "text": "I hardly ever go to the gym. I play basketball once in a while, that is all.",
+    "ar": "أنا تقريباً ما بروحش الجيم. بلعب باسكت من وقت للتاني، وده كل حاجة.",
+    "tip": {
+     "en": "hardly ever is fast and flat.",
+     "ar": "hardly ever سريعة ومستوية."
+    }
+   },
+   {
+    "id": "l06",
+    "start": 29.21,
+    "end": 35.13,
+    "who": "Sherif",
+    "text": "And coffee? I am drinking eight cups a day these days, and I want to cut down.",
+    "ar": "والقهوة؟ بشرب تمانية كوبايات في اليوم الأيام دي، وعايز أقلل.",
+    "tip": {
+     "en": "cut down: stress DOWN.",
+     "ar": "cut down: النبر على DOWN."
+    }
+   },
+   {
+    "id": "l07",
+    "start": 35.58,
+    "end": 42.5,
+    "who": "Dina",
+    "text": "I gave up coffee last year. I drink water now, and I sleep seven hours every night.",
+    "ar": "أنا بطلت القهوة السنة اللي فاتت. بشرب مياه دلوقتي، وبنام سبع ساعات كل ليلة.",
+    "tip": {
+     "en": "gave up: the past of give up.",
+     "ar": "gave up: ماضي give up."
+    }
+   },
+   {
+    "id": "l08",
+    "start": 42.95,
+    "end": 49.31,
+    "who": "Sherif",
+    "text": "Seven hours? I am not sleeping more than five this month. I have exams.",
+    "ar": "سبع ساعات؟ أنا ما بنامش أكتر من خمسة الشهر ده. عندي امتحانات.",
+    "tip": {
+     "en": "I am not sleeping runs together.",
+     "ar": "I am not sleeping بتتصل."
+    }
+   },
+   {
+    "id": "l09",
+    "start": 49.76,
+    "end": 54.2,
+    "who": "Dina",
+    "text": "Then cut down on the coffee, not the sleep. Sleep is the healthy part.",
+    "ar": "طب قلل القهوة، مش النوم. النوم هو الجزء الصحي.",
+    "tip": {
+     "en": "The advice falls on SLEEP.",
+     "ar": "النصيحة بتنزل على SLEEP."
+    }
+   },
+   {
+    "id": "l10",
+    "start": 54.65,
+    "end": 59.85,
+    "who": "Sherif",
+    "text": "You sound like my doctor. But you are right, actually.",
+    "ar": "إنتي بتتكلمي زي الدكتور بتاعي. بس إنتي صح في الحقيقة.",
+    "tip": {
+     "en": "actually at the end softens the agreement.",
+     "ar": "actually في الآخر بتلطف الموافقة."
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": "What is Sherif eating?",
+   "o": [
+    "A salad",
+    "A sandwich",
+    "Fast food"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He is eating salad every day.",
+    "ar": "باكل سلطة كل يوم."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Why is he trying to lose weight?",
+   "o": [
+    "Before his sister's wedding",
+    "For a school reunion",
+    "For a checkup"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Before my sister's wedding, he says.",
+    "ar": "بيقول: قبل فرح أختي."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "How often does Sherif go to the gym?",
+   "o": [
+    "Every other day",
+    "Every day",
+    "Once in a while"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I go to the gym every other day.",
+    "ar": "بروح الجيم يوم ويوم."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "What exercise does Dina do?",
+   "o": [
+    "Basketball once in a while",
+    "The gym every day",
+    "Swimming"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I play basketball once in a while.",
+    "ar": "بلعب باسكت من وقت للتاني."
+   }
+  },
+  {
+   "id": "q5",
+   "q": "How much coffee is Sherif drinking?",
+   "o": [
+    "Eight cups a day",
+    "Two cups a day",
+    "None"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Eight cups a day these days.",
+    "ar": "تمانبة كوبايات في اليوم الأيام دي."
+   }
+  },
+  {
+   "id": "q6",
+   "q": "What does Dina tell him to cut down on?",
+   "o": [
+    "Coffee, not sleep",
+    "Sleep, not coffee",
+    "Salad"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Cut down on the coffee, not the sleep.",
+    "ar": "قلل القهوة، مش النوم."
+   }
+  }
  ]
 };
 

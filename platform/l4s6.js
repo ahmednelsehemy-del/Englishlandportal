@@ -424,81 +424,344 @@ window.PRACTICE = {
 
 /* ---------- 3. LISTENING ---------- */
 window.LISTEN = {
- title: { en: 'Listening: two colleagues at the coffee machine', ar: 'الاستماع: زميلين عند ماكينة القهوة' },
- lead: { en: 'A new conversation. Nour notices that Hany looks exhausted, and she does exactly what Yuki does: she comments, and she asks a follow-up question, again and again, until he tells her the whole story. Count how many times she does it.', ar: 'محادثة جديدة مكتوبة للجلسة دي. نور لاحظت إن هاني شكله تعبان قوي، وعملت بالظبط زي يوكي في النص: بتعلّق، وبتسأل سؤال تابع، مرة ورا مرة، لحد ما قالها الحكاية كلها. عدّ عملتها كام مرة.' },
- src: { en: 'Written for this session. It uses the surprise expressions (Really? How come? You\'re kidding! Gosh. No way!) and its follow-up question forms from pages 26 and 27, and the stress and sleep words from pages 28 and 31.', ar: 'مكتوبة للجلسة دي. بتستخدم تعبيرات المفاجأة من الجلسة نفسها (Really? How come? You\'re kidding! Gosh. No way!) وصيغ الأسئلة التابعة من صفحتين 26 و27، وكلمات النوم والضغط من صفحتين 28 و31.' },
- people: { Nour: { en: 'Nour', ar: 'نور' }, Hany: { en: 'Hany', ar: 'هاني' } },
- points: [
- { id: 'p1',
- head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
- body: { en: 'Two colleagues meet at the coffee machine at work. Listen for three things: why Hany is not sleeping, what he has to pay for, and the one piece of advice Nour gives him at the end.', ar: 'زميلين قابلوا بعض عند ماكينة القهوة في الشغل. اسمع تلات حاجات: هاني مش بينام ليه، وبيعمل إيه عشان يدفع، والنصيحة الواحدة اللي نور قالتهاله في الآخر.' },
- phrase: 'You look exhausted. Are you sleeping at all?', line: 'l01',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
- { id: 'p2',
- head: { en: 'How Nour keeps him talking', ar: 'نور بتخليه يكمل إزاي' },
- body: { en: 'Three moves. First she comments: You look exhausted. Then she shows surprise: Really? You\'re kidding! Gosh. No way! Then every time, she asks about the detail he just gave her: How come two jobs? Four hours a night? So when do you sleep?', ar: 'تلات حركات. الأول بتعلّق: You look exhausted. وبعدها بتوري مفاجأة: Really? You\'re kidding! Gosh. No way! وبعد كل مرة بتسأل عن التفصيلة اللي قالها حالاً: How come two jobs? Four hours a night? So when do you sleep?' },
- phrase: 'Really? How come two jobs?', line: 'l03',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say "Really? How come?" five times, with the surprise rising on Really and falling on come.', ar: 'قول Really? How come? خمس مرات، والمفاجأة تطلع على Really وتنزل على come.' } },
- { id: 'p3',
- head: { en: 'The advice at the end', ar: 'النصيحة في الآخر' },
- body: { en: 'Nour gives one piece of advice, and it is not "work less". Listen for it, then answer the questions. The transcript stays on the page if you need it.', ar: 'نور بتدي نصيحة واحدة، ومش "اشتغل أقل". اسمعها، وبعدها جاوب الأسئلة. والنص موجود في النص لو احتجته.' },
- phrase: 'That is good advice. I will try the nap first.', line: 'l12',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'Then answer the questions, and say which of Nour\'s questions was the best follow-up, and why.', ar: 'وبعدها جاوب الأسئلة، وقول أنهي سؤال من أسئلة نور كان أحسن سؤال تابع، وليه.' } }
- ],
- dlg: {
- tts: true,
- audio: 'l4s6-listen.mp3',
- note: { en: 'Nour and Hany work in the same office. Twelve lines.', ar: 'نور وهاني في نفس المكتب. اتناشر سطر.' },
- lines: [
- { id: 'l01', start: 0, end: 3.28, who: 'Nour', text: 'You look exhausted. Are you sleeping at all?', ar: 'شكلك تعبان قوي. إنت بتنام أصلاً؟',
- tip: { en: 'exhausted is stronger than tired.', ar: 'exhausted أقوى من tired.' } },
- { id: 'l02', start: 3.73, end: 9.49, who: 'Hany', text: 'Not much. I am working two jobs this month, so I am getting up at five.', ar: 'مش كتير. شغال شغلانتين الشهر ده، فبصحى الساعة خمسة.',
- tip: { en: 'so joins the reason to the result.', ar: 'so بتربط السبب بالنتيجة.' } },
- { id: 'l03', start: 9.94, end: 12.82, who: 'Nour', text: 'Really? How come two jobs?', ar: 'بجد؟ إزاي شغلانتين؟',
- tip: { en: 'How come is flat, and it asks for the reason.', ar: 'How come بنغمة هادية، وبتسأل عن السبب.' } },
- { id: 'l04', start: 13.27, end: 19.15, who: 'Hany', text: 'My brother is getting married in June, and I am paying for half of it.', ar: 'أخويا بيتجوز في يونيو، وأنا بدفع نص التكاليف.',
- tip: { en: 'am paying: it is happening these weeks.', ar: 'am paying: بيحصل الأيام دي.' } },
- { id: 'l05', start: 19.6, end: 23.24, who: 'Nour', text: 'You are kidding! That is a lot of money.', ar: 'بتهزر! ده مبلغ كبير.',
- tip: { en: 'You are kidding! is surprise, not a question.', ar: 'You are kidding! مفاجأة، مش سؤال.' } },
- { id: 'l06', start: 23.69, end: 31.25, who: 'Hany', text: 'I know. And I am studying for an exam too, so I go to bed at about two.', ar: 'عارف. وكمان بذاكر لامتحان، فبنام حوالي الساعة اتنين.',
- tip: { en: 'go to bed at about two: no preposition before the time.', ar: 'go to bed at about two: مفيش حرف جر قبل الوقت.' } },
- { id: 'l07', start: 31.7, end: 35.3, who: 'Nour', text: 'Gosh. So you are getting four hours a night?', ar: 'يا إلهي. يعني بتاخد أربع ساعات نوم في الليلة؟',
- tip: { en: 'So repeats his fact back to him before the question.', ar: 'So بترجع تفصيلته قبل السؤال.' } },
- { id: 'l08', start: 35.75, end: 42.63, who: 'Hany', text: 'About that. And I cannot sleep late at the weekend either, because I have a class on Saturday morning.', ar: 'حوالي كده. وما بقدرش أنام لوقت متأخر في الويك إند كمان، لأن عندي حصة صباح السبت.',
- tip: { en: 'cannot sleep late: the negative of sleep late.', ar: 'cannot sleep late: نفي sleep late.' } },
- { id: 'l09', start: 43.08, end: 48.64, who: 'Nour', text: 'No way! That is not healthy. What are you doing about it?', ar: 'مستحيل! ده مش صحي. بتعمل إيه في الموضوع؟',
- tip: { en: 'No way! then a real question.', ar: 'No way! وبعدها سؤال حقيقي.' } },
- { id: 'l10', start: 49.09, end: 52.33, who: 'Hany', text: 'Nothing yet. Do you have any ideas?', ar: 'ولا حاجة لحد دلوقتي. عندك أفكار؟',
- tip: { en: 'any ideas, not some ideas, in a question.', ar: 'any ideas مش some ideas في السؤال.' } },
- { id: 'l11', start: 52.78, end: 58.34, who: 'Nour', text: 'Take a nap after work, even twenty minutes. And do not drink coffee after four.', ar: 'خد قيلولة بعد الشغل، ولو عشرين دقيقة. وما تشربش قهوة بعد الأربعة.',
- tip: { en: 'The imperative is the advice form: take, do not drink.', ar: 'صيغة الأمر هي صيغة النصيحة: take و do not drink.' } },
- { id: 'l12', start: 58.79, end: 63.79, who: 'Hany', text: 'That is good advice. I will try the nap first.', ar: 'دي نصيحة حلوة. هجرب القيلولة الأول.',
- tip: { en: 'I will try: a plan, so will.', ar: 'I will try: خطة، فبنستخدم will.' } }
- ]
+ "title": {
+  "en": "Listening: two colleagues at the coffee machine",
+  "ar": "الاستماع: زميلين عند ماكينة القهوة"
  },
- qs: [
- { id: 'q1', q: 'Why is Hany getting up at five?',
- o: ['He is working two jobs this month.', 'He has a class at five.', 'He cannot sleep.'], a: 0,
- why: { en: 'I am working two jobs this month, so I am getting up at five.', ar: 'شغال شغلانتين الشهر ده، فبصحى خمسة.' } },
- { id: 'q2', q: 'Why is he working two jobs?',
- o: ['He is paying for half of his brother\'s wedding.', 'He is buying a car.', 'He is paying for an exam.'], a: 0,
- why: { en: 'My brother is getting married in June, and I am paying for half of it.', ar: 'أخويا بيتجوز في يونيو، وأنا بدفع نص التكاليف.' } },
- { id: 'q3', q: 'What time does he go to bed?',
- o: ['About two.', 'About five.', 'About eleven.'], a: 0,
- why: { en: 'I go to bed at about two.', ar: 'بنام حوالي الساعة اتنين.' } },
- { id: 'q4', q: 'Why can he not sleep late at the weekend?',
- o: ['He has a class on Saturday morning.', 'He works on Saturday morning.', 'He has an exam on Saturday.'], a: 0,
- why: { en: 'I cannot sleep late at the weekend either, because I have a class on Saturday morning.', ar: 'ما بقدرش أنام لوقت متأخر في الويك إند، لأن عندي حصة صباح السبت.' } },
- { id: 'q5', q: 'What is Nour\'s advice?',
- o: ['Take a nap after work, and no coffee after four.', 'Give up the second job.', 'Go to bed at eleven every night.'], a: 0,
- why: { en: 'Take a nap after work, even twenty minutes. And do not drink coffee after four.', ar: 'خد قيلولة بعد الشغل، وما تشربش قهوة بعد الأربعة.' } },
- { id: 'q6', q: 'Which of these does Nour say?',
- o: ['No way! That is not healthy.', 'You should work less.', 'I am sorry to hear that.'], a: 0,
- why: { en: 'No way! is the surprise expression, and then she asks what he is doing about it.', ar: 'No way! من تعبيرات الجلسة، وبعدها سألته بيعمل إيه في الموضوع.' } }
+ "lead": {
+  "en": "A new conversation. Nour notices that Hany looks exhausted, and she does exactly what Yuki does: she comments, and she asks a follow-up question, again and again, until he tells her the whole story. Count how many times she does it.",
+  "ar": "محادثة جديدة مكتوبة للجلسة دي. نور لاحظت إن هاني شكله تعبان قوي، وعملت بالظبط زي يوكي في النص: بتعلّق، وبتسأل سؤال تابع، مرة ورا مرة، لحد ما قالها الحكاية كلها. عدّ عملتها كام مرة."
+ },
+ "src": {
+  "en": "Written for this session. It uses the surprise expressions (Really? How come? You're kidding! Gosh. No way!) and its follow-up question forms from pages 26 and 27, and the stress and sleep words from pages 28 and 31.",
+  "ar": "مكتوبة للجلسة دي. بتستخدم تعبيرات المفاجأة من الجلسة نفسها (Really? How come? You're kidding! Gosh. No way!) وصيغ الأسئلة التابعة من صفحتين 26 و27، وكلمات النوم والضغط من صفحتين 28 و31."
+ },
+ "people": {
+  "Nour": {
+   "en": "Nour",
+   "ar": "نور"
+  },
+  "Hany": {
+   "en": "Hany",
+   "ar": "هاني"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Two colleagues meet at the coffee machine at work. Listen for three things: why Hany is not sleeping, what he has to pay for, and the one piece of advice Nour gives him at the end.",
+    "ar": "زميلين قابلوا بعض عند ماكينة القهوة في الشغل. اسمع تلات حاجات: هاني مش بينام ليه، وبيعمل إيه عشان يدفع، والنصيحة الواحدة اللي نور قالتهاله في الآخر."
+   },
+   "phrase": "You look exhausted. Are you sleeping at all?",
+   "line": "l01",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"Are you\" runs together as /əjə/, and the question rises on \"all\".",
+    "ar": "«Are you» بتتقال /əjə/، والسؤال بيطلع عند all."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "How Nour keeps him talking",
+    "ar": "نور بتخليه يكمل إزاي"
+   },
+   "body": {
+    "en": "Three moves. First she comments: You look exhausted. Then she shows surprise: Really? You're kidding! Gosh. No way! Then every time, she asks about the detail he just gave her: How come two jobs? Four hours a night? So when do you sleep?",
+    "ar": "تلات حركات. الأول بتعلّق: You look exhausted. وبعدها بتوري مفاجأة: Really? You're kidding! Gosh. No way! وبعد كل مرة بتسأل عن التفصيلة اللي قالها حالاً: How come two jobs? Four hours a night? So when do you sleep?"
+   },
+   "phrase": "Really? How come two jobs?",
+   "line": "l03",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"Really?\" rises sharply, and \"How come\" falls at the end.",
+    "ar": "«Really?» بتطلع بحدة، و«How come» بينزل في آخره."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "The advice at the end",
+    "ar": "النصيحة في الآخر"
+   },
+   "body": {
+    "en": "Nour gives one piece of advice, and it is not \"work less\". Listen for it, then answer the questions. The transcript stays on the page if you need it.",
+    "ar": "نور بتدي نصيحة واحدة، ومش \"اشتغل أقل\". اسمعها، وبعدها جاوب الأسئلة. والنص موجود في النص لو احتجته."
+   },
+   "phrase": "That is good advice. I will try the nap first.",
+   "line": "l12",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"I will\" contracts to /aɪl/, and the stress falls on \"nap\".",
+    "ar": "«I will» بتبقى /aɪl/، والنبرة على nap."
+   }
+  }
+ ],
+ "dlg": {
+  "tts": true,
+  "audio": "l4s6-listen.mp3",
+  "note": {
+   "en": "Nour and Hany work in the same office. Twelve lines.",
+   "ar": "نور وهاني في نفس المكتب. اتناشر سطر."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "start": 0,
+    "end": 3.28,
+    "who": "Nour",
+    "text": "You look exhausted. Are you sleeping at all?",
+    "ar": "شكلك تعبان قوي. إنت بتنام أصلاً؟",
+    "tip": {
+     "en": "exhausted is stronger than tired.",
+     "ar": "exhausted أقوى من tired."
+    }
+   },
+   {
+    "id": "l02",
+    "start": 3.73,
+    "end": 9.49,
+    "who": "Hany",
+    "text": "Not much. I am working two jobs this month, so I am getting up at five.",
+    "ar": "مش كتير. شغال شغلانتين الشهر ده، فبصحى الساعة خمسة.",
+    "tip": {
+     "en": "so joins the reason to the result.",
+     "ar": "so بتربط السبب بالنتيجة."
+    }
+   },
+   {
+    "id": "l03",
+    "start": 9.94,
+    "end": 12.82,
+    "who": "Nour",
+    "text": "Really? How come two jobs?",
+    "ar": "بجد؟ إزاي شغلانتين؟",
+    "tip": {
+     "en": "How come is flat, and it asks for the reason.",
+     "ar": "How come بنغمة هادية، وبتسأل عن السبب."
+    }
+   },
+   {
+    "id": "l04",
+    "start": 13.27,
+    "end": 19.15,
+    "who": "Hany",
+    "text": "My brother is getting married in June, and I am paying for half of it.",
+    "ar": "أخويا بيتجوز في يونيو، وأنا بدفع نص التكاليف.",
+    "tip": {
+     "en": "am paying: it is happening these weeks.",
+     "ar": "am paying: بيحصل الأيام دي."
+    }
+   },
+   {
+    "id": "l05",
+    "start": 19.6,
+    "end": 23.24,
+    "who": "Nour",
+    "text": "You are kidding! That is a lot of money.",
+    "ar": "بتهزر! ده مبلغ كبير.",
+    "tip": {
+     "en": "You are kidding! is surprise, not a question.",
+     "ar": "You are kidding! مفاجأة، مش سؤال."
+    }
+   },
+   {
+    "id": "l06",
+    "start": 23.69,
+    "end": 31.25,
+    "who": "Hany",
+    "text": "I know. And I am studying for an exam too, so I go to bed at about two.",
+    "ar": "عارف. وكمان بذاكر لامتحان، فبنام حوالي الساعة اتنين.",
+    "tip": {
+     "en": "go to bed at about two: no preposition before the time.",
+     "ar": "go to bed at about two: مفيش حرف جر قبل الوقت."
+    }
+   },
+   {
+    "id": "l07",
+    "start": 31.7,
+    "end": 35.3,
+    "who": "Nour",
+    "text": "Gosh. So you are getting four hours a night?",
+    "ar": "يا إلهي. يعني بتاخد أربع ساعات نوم في الليلة؟",
+    "tip": {
+     "en": "So repeats his fact back to him before the question.",
+     "ar": "So بترجع تفصيلته قبل السؤال."
+    }
+   },
+   {
+    "id": "l08",
+    "start": 35.75,
+    "end": 42.63,
+    "who": "Hany",
+    "text": "About that. And I cannot sleep late at the weekend either, because I have a class on Saturday morning.",
+    "ar": "حوالي كده. وما بقدرش أنام لوقت متأخر في الويك إند كمان، لأن عندي حصة صباح السبت.",
+    "tip": {
+     "en": "cannot sleep late: the negative of sleep late.",
+     "ar": "cannot sleep late: نفي sleep late."
+    }
+   },
+   {
+    "id": "l09",
+    "start": 43.08,
+    "end": 48.64,
+    "who": "Nour",
+    "text": "No way! That is not healthy. What are you doing about it?",
+    "ar": "مستحيل! ده مش صحي. بتعمل إيه في الموضوع؟",
+    "tip": {
+     "en": "No way! then a real question.",
+     "ar": "No way! وبعدها سؤال حقيقي."
+    }
+   },
+   {
+    "id": "l10",
+    "start": 49.09,
+    "end": 52.33,
+    "who": "Hany",
+    "text": "Nothing yet. Do you have any ideas?",
+    "ar": "ولا حاجة لحد دلوقتي. عندك أفكار؟",
+    "tip": {
+     "en": "any ideas, not some ideas, in a question.",
+     "ar": "any ideas مش some ideas في السؤال."
+    }
+   },
+   {
+    "id": "l11",
+    "start": 52.78,
+    "end": 58.34,
+    "who": "Nour",
+    "text": "Take a nap after work, even twenty minutes. And do not drink coffee after four.",
+    "ar": "خد قيلولة بعد الشغل، ولو عشرين دقيقة. وما تشربش قهوة بعد الأربعة.",
+    "tip": {
+     "en": "The imperative is the advice form: take, do not drink.",
+     "ar": "صيغة الأمر هي صيغة النصيحة: take و do not drink."
+    }
+   },
+   {
+    "id": "l12",
+    "start": 58.79,
+    "end": 63.79,
+    "who": "Hany",
+    "text": "That is good advice. I will try the nap first.",
+    "ar": "دي نصيحة حلوة. هجرب القيلولة الأول.",
+    "tip": {
+     "en": "I will try: a plan, so will.",
+     "ar": "I will try: خطة، فبنستخدم will."
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": "Why is Hany getting up at five?",
+   "o": [
+    "He is working two jobs this month.",
+    "He has a class at five.",
+    "He cannot sleep."
+   ],
+   "a": 0,
+   "why": {
+    "en": "I am working two jobs this month, so I am getting up at five.",
+    "ar": "شغال شغلانتين الشهر ده، فبصحى خمسة."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Why is he working two jobs?",
+   "o": [
+    "He is paying for half of his brother's wedding.",
+    "He is buying a car.",
+    "He is paying for an exam."
+   ],
+   "a": 0,
+   "why": {
+    "en": "My brother is getting married in June, and I am paying for half of it.",
+    "ar": "أخويا بيتجوز في يونيو، وأنا بدفع نص التكاليف."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "What time does he go to bed?",
+   "o": [
+    "About two.",
+    "About five.",
+    "About eleven."
+   ],
+   "a": 0,
+   "why": {
+    "en": "I go to bed at about two.",
+    "ar": "بنام حوالي الساعة اتنين."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Why can he not sleep late at the weekend?",
+   "o": [
+    "He has a class on Saturday morning.",
+    "He works on Saturday morning.",
+    "He has an exam on Saturday."
+   ],
+   "a": 0,
+   "why": {
+    "en": "I cannot sleep late at the weekend either, because I have a class on Saturday morning.",
+    "ar": "ما بقدرش أنام لوقت متأخر في الويك إند، لأن عندي حصة صباح السبت."
+   }
+  },
+  {
+   "id": "q5",
+   "q": "What is Nour's advice?",
+   "o": [
+    "Take a nap after work, and no coffee after four.",
+    "Give up the second job.",
+    "Go to bed at eleven every night."
+   ],
+   "a": 0,
+   "why": {
+    "en": "Take a nap after work, even twenty minutes. And do not drink coffee after four.",
+    "ar": "خد قيلولة بعد الشغل، وما تشربش قهوة بعد الأربعة."
+   }
+  },
+  {
+   "id": "q6",
+   "q": "Which of these does Nour say?",
+   "o": [
+    "No way! That is not healthy.",
+    "You should work less.",
+    "I am sorry to hear that."
+   ],
+   "a": 0,
+   "why": {
+    "en": "No way! is the surprise expression, and then she asks what he is doing about it.",
+    "ar": "No way! من تعبيرات الجلسة، وبعدها سألته بيعمل إيه في الموضوع."
+   }
+  }
  ]
 };
 

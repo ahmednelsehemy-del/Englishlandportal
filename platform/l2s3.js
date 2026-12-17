@@ -407,67 +407,269 @@ window.PRACTICE = {
 
 /* ---------- 3. LISTENING ---------- */
 window.LISTEN = {
- title: { en: 'Listening: Gabby and Stan', ar: 'الاستماع: جابي وستان' },
- lead: { en: 'Gabby and Stan talk after class. Listen once for the five questions below, then listen again and read the conversation in the reading.', ar: 'تتحدث جابي وستان بعد الحصة. اسمع مرة واحدة للأسئلة الخمسة أدناه، ثم اسمع مرة أخرى واقرأ المحادثة في النص.' },
- src: { en: 'The recording and the questions are, pages 47 and 48.', ar: 'التسجيل والأسئلة من الجلسة صفحتي 47 و48.' },
- people: { Gabby: { en: 'Gabby', ar: 'جابي' }, Stan: { en: 'Stan', ar: 'ستان' }, Interviewer: { en: 'Interviewer', ar: 'المحاور' } },
- points: [
- { id: 'p1',
- head: { en: 'Listen for the situation first', ar: 'اسمع الموقف أولاً' },
- body: { en: 'You do not need every word. First answer: who is talking, and what are they talking about? Then read the conversation in the reading and check.', ar: 'لا تحتاج كل كلمة. أجب أولاً: من يتحدث، وعن ماذا؟ ثم اقرأ المحادثة في النص وتحقق.' },
- phrase: 'So, what do you do after class?', line: 'l01',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s3-media1.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s3-media1.mp3' },
- where: { en: 'Listen to the whole conversation here, then read it in the reading on.', ar: 'اسمع المحادثة كلها هنا، ثم اقرأها في النص.' } },
- { id: 'p2',
- head: { en: 'Listen for the two ways of asking', ar: 'اسمع طريقتَي السؤال' },
- body: { en: 'The second time, listen for Stan\'s second question: "I mean, do you go somewhere nice?" Notice how he asks the same idea twice, in two ways.', ar: 'في المرة الثانية اسمع سؤال ستان الثاني: I mean, do you go somewhere nice? لاحظ كيف يسأل الفكرة نفسها مرتين بطريقتين.' },
- phrase: 'I mean, do you go somewhere nice?',
- line: 'l04',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s3-media1.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s3-media1.mp3' },
- where: { en: 'The pairs of questions are in exercise D in the reading.', ar: 'أزواج الأسئلة في التمرين D في النص.' } }
- ],
- dlg: {
- audio: 'au-s3-media1.mp3',
- lines: [
- { id: 'l01', start: 0, end: 2.16, who: 'Interviewer', text: 'So, what do you do after class?',
- tip: { en: 'Two questions in one breath; the voice rises on each.', ar: 'سؤالان في نفس واحد، وارفع صوتك في نهاية كل سؤال.' } },
- { id: 'l02', start: 2.41, end: 4.33, who: 'Interviewer', text: 'Do you go straight home?',
- tip: { en: 'Stress straight. That is the word the answer turns on.', ar: 'شدّد على straight، فهي الكلمة التي تدور حولها الإجابة.' } },
- { id: 'l03', start: 4.58, end: 8.9, who: 'Gabby', text: 'Well, usually. Sometimes I meet a friend for dinner.',
- tip: { en: 'usually first, then sometimes. Both are frequency words and both stay clear.', ar: 'usually أولاً ثم sometimes. كلتاهما ظرف تكرار وكلتاهما واضحة.' } },
- { id: 'l04', start: 9.15, end: 12.83, who: 'Interviewer', text: 'Oh, where do you go? I mean, do you go somewhere nice?',
- tip: { en: 'I mean is a rephrase. Say it lower and faster than the question.', ar: 'I mean إعادة صياغة. قلّها أخفض وأسرع من السؤال.' } },
- { id: 'l05', start: 13.08, end: 14.72, who: 'Interviewer', text: 'Do you know Fabio\'s?',
- tip: { en: 'A name question. Stress Fabio\'s.', ar: 'سؤال عن اسم. شدّد على Fabio\'s.' } },
- { id: 'l06', start: 14.97, end: 22.97, who: 'Gabby', text: 'It is okay. The food is good and it is cheap, but the service is terrible. Do you know it?',
- tip: { en: 'The voice lifts on good and cheap, then drops hard on terrible.', ar: 'ارفع صوتك على good وcheap، ثم أنزله بقوة على terrible.' } },
- { id: 'l07', start: 23.22, end: 26.3, who: 'Interviewer', text: 'Well, actually, I work there. I am a server.',
- tip: { en: 'actually is the surprise. Slow down on it.', ar: 'actually هي المفاجأة. تمهّل عندها.' } }
- ]
+ "title": {
+  "en": "Listening: Gabby and Stan",
+  "ar": "الاستماع: جابي وستان"
  },
- qs: [
- { id: 'q1', item: 'people',
- q: { en: 'How many people speak?', ar: 'كم شخصاً يتحدث؟' },
- o: ['Two people', 'Three people', 'One person'], a: 0,
- why: { en: 'Two people speak: Stan and Gabby.', ar: 'شخصان يتحدثان: ستان وجابي.' } },
- { id: 'q2', item: 'usually',
- q: { en: 'What does Gabby usually do after class?', ar: 'ماذا تفعل جابي عادة بعد الحصة؟' },
- o: ['She goes straight home', 'She goes to the gym', 'She goes shopping'], a: 0,
- why: { en: 'She says "Well, usually", answering "Do you go straight home?".', ar: 'تقول Well, usually رداً على Do you go straight home?' } },
- { id: 'q3', item: 'sometimes',
- q: { en: 'What does she sometimes do?', ar: 'وماذا تفعل أحياناً؟' },
- o: ['She meets a friend for dinner', 'She meets her teacher', 'She goes to the cinema'], a: 0,
- why: { en: '"Sometimes I meet a friend for dinner."', ar: 'تقول Sometimes I meet a friend for dinner.' } },
- { id: 'q4', item: 'place',
- q: { en: 'What is Fabio\'s?', ar: 'ما هو فابيوز؟' },
- o: ['A restaurant', 'A gym', 'A cinema'], a: 0,
- why: { en: 'Gabby says the food is good and it is cheap, but the service is terrible, so Fabio\'s is a restaurant.', ar: 'تقول جابي إن الطعام جيد ورخيص لكن الخدمة سيئة، ففابيوز مطعم.' } },
- { id: 'q5', item: 'job',
- q: { en: 'Where does Stan work, and what does he do?', ar: 'أين يعمل ستان، وماذا يعمل؟' },
- o: ['At Fabio\'s, as a server', 'At a school, as a teacher', 'At a gym, as a trainer'], a: 0,
- why: { en: '"Well, actually, I work there. I\'m a server."', ar: 'يقول Well, actually, I work there. I\'m a server.' } }
+ "lead": {
+  "en": "Gabby and Stan talk after class. Listen once for the five questions below, then listen again and read the conversation in the reading.",
+  "ar": "تتحدث جابي وستان بعد الحصة. اسمع مرة واحدة للأسئلة الخمسة أدناه، ثم اسمع مرة أخرى واقرأ المحادثة في النص."
+ },
+ "src": {
+  "en": "The recording and the questions are, pages 47 and 48.",
+  "ar": "التسجيل والأسئلة من الجلسة صفحتي 47 و48."
+ },
+ "people": {
+  "Gabby": {
+   "en": "Gabby",
+   "ar": "جابي"
+  },
+  "Stan": {
+   "en": "Stan",
+   "ar": "ستان"
+  },
+  "Interviewer": {
+   "en": "Interviewer",
+   "ar": "المحاور"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Listen for the situation first",
+    "ar": "اسمع الموقف أولاً"
+   },
+   "body": {
+    "en": "You do not need every word. First answer: who is talking, and what are they talking about? Then read the conversation in the reading and check.",
+    "ar": "لا تحتاج كل كلمة. أجب أولاً: من يتحدث، وعن ماذا؟ ثم اقرأ المحادثة في النص وتحقق."
+   },
+   "phrase": "So, what do you do after class?",
+   "line": "l01",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "au-s3-media1.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "au-s3-media1.mp3"
+   },
+   "where": {
+    "en": "\"what do you\" runs together as /wɒdʒə/, so it sounds like \"whaddaya do\".",
+    "ar": "«what do you» بتتقال /wɒdʒə/، فبتسمعها زي whaddaya do."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "Listen for the two ways of asking",
+    "ar": "اسمع طريقتَي السؤال"
+   },
+   "body": {
+    "en": "The second time, listen for Stan's second question: \"I mean, do you go somewhere nice?\" Notice how he asks the same idea twice, in two ways.",
+    "ar": "في المرة الثانية اسمع سؤال ستان الثاني: I mean, do you go somewhere nice? لاحظ كيف يسأل الفكرة نفسها مرتين بطريقتين."
+   },
+   "phrase": "Oh, where do you go? I mean, do you go somewhere nice?",
+   "line": "l04",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "au-s3-media1.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "au-s3-media1.mp3"
+   },
+   "where": {
+    "en": "\"I mean\" is said quickly and low, and the second question is softer than the first.",
+    "ar": "«I mean» بتتقال بسرعة وبصوت واطي، والسؤال التاني أهدى من الأول."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "au-s3-media1.mp3",
+  "lines": [
+   {
+    "id": "l01",
+    "start": 0,
+    "end": 2.16,
+    "who": "Interviewer",
+    "text": "So, what do you do after class?",
+    "tip": {
+     "en": "Two questions in one breath; the voice rises on each.",
+     "ar": "سؤالان في نفس واحد، وارفع صوتك في نهاية كل سؤال."
+    }
+   },
+   {
+    "id": "l02",
+    "start": 2.41,
+    "end": 4.33,
+    "who": "Interviewer",
+    "text": "Do you go straight home?",
+    "tip": {
+     "en": "Stress straight. That is the word the answer turns on.",
+     "ar": "شدّد على straight، فهي الكلمة التي تدور حولها الإجابة."
+    }
+   },
+   {
+    "id": "l03",
+    "start": 4.58,
+    "end": 8.9,
+    "who": "Gabby",
+    "text": "Well, usually. Sometimes I meet a friend for dinner.",
+    "tip": {
+     "en": "usually first, then sometimes. Both are frequency words and both stay clear.",
+     "ar": "usually أولاً ثم sometimes. كلتاهما ظرف تكرار وكلتاهما واضحة."
+    }
+   },
+   {
+    "id": "l04",
+    "start": 9.15,
+    "end": 12.83,
+    "who": "Interviewer",
+    "text": "Oh, where do you go? I mean, do you go somewhere nice?",
+    "tip": {
+     "en": "I mean is a rephrase. Say it lower and faster than the question.",
+     "ar": "I mean إعادة صياغة. قلّها أخفض وأسرع من السؤال."
+    }
+   },
+   {
+    "id": "l05",
+    "start": 13.08,
+    "end": 14.72,
+    "who": "Interviewer",
+    "text": "Do you know Fabio's?",
+    "tip": {
+     "en": "A name question. Stress Fabio's.",
+     "ar": "سؤال عن اسم. شدّد على Fabio's."
+    }
+   },
+   {
+    "id": "l06",
+    "start": 14.97,
+    "end": 22.97,
+    "who": "Gabby",
+    "text": "It is okay. The food is good and it is cheap, but the service is terrible. Do you know it?",
+    "tip": {
+     "en": "The voice lifts on good and cheap, then drops hard on terrible.",
+     "ar": "ارفع صوتك على good وcheap، ثم أنزله بقوة على terrible."
+    }
+   },
+   {
+    "id": "l07",
+    "start": 23.22,
+    "end": 26.3,
+    "who": "Interviewer",
+    "text": "Well, actually, I work there. I am a server.",
+    "tip": {
+     "en": "actually is the surprise. Slow down on it.",
+     "ar": "actually هي المفاجأة. تمهّل عندها."
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "item": "people",
+   "q": {
+    "en": "How many people speak?",
+    "ar": "كم شخصاً يتحدث؟"
+   },
+   "o": [
+    "Two people",
+    "Three people",
+    "One person"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Two people speak: Stan and Gabby.",
+    "ar": "شخصان يتحدثان: ستان وجابي."
+   }
+  },
+  {
+   "id": "q2",
+   "item": "usually",
+   "q": {
+    "en": "What does Gabby usually do after class?",
+    "ar": "ماذا تفعل جابي عادة بعد الحصة؟"
+   },
+   "o": [
+    "She goes straight home",
+    "She goes to the gym",
+    "She goes shopping"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says \"Well, usually\", answering \"Do you go straight home?\".",
+    "ar": "تقول Well, usually رداً على Do you go straight home?"
+   }
+  },
+  {
+   "id": "q3",
+   "item": "sometimes",
+   "q": {
+    "en": "What does she sometimes do?",
+    "ar": "وماذا تفعل أحياناً؟"
+   },
+   "o": [
+    "She meets a friend for dinner",
+    "She meets her teacher",
+    "She goes to the cinema"
+   ],
+   "a": 0,
+   "why": {
+    "en": "\"Sometimes I meet a friend for dinner.\"",
+    "ar": "تقول Sometimes I meet a friend for dinner."
+   }
+  },
+  {
+   "id": "q4",
+   "item": "place",
+   "q": {
+    "en": "What is Fabio's?",
+    "ar": "ما هو فابيوز؟"
+   },
+   "o": [
+    "A restaurant",
+    "A gym",
+    "A cinema"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Gabby says the food is good and it is cheap, but the service is terrible, so Fabio's is a restaurant.",
+    "ar": "تقول جابي إن الطعام جيد ورخيص لكن الخدمة سيئة، ففابيوز مطعم."
+   }
+  },
+  {
+   "id": "q5",
+   "item": "job",
+   "q": {
+    "en": "Where does Stan work, and what does he do?",
+    "ar": "أين يعمل ستان، وماذا يعمل؟"
+   },
+   "o": [
+    "At Fabio's, as a server",
+    "At a school, as a teacher",
+    "At a gym, as a trainer"
+   ],
+   "a": 0,
+   "why": {
+    "en": "\"Well, actually, I work there. I'm a server.\"",
+    "ar": "يقول Well, actually, I work there. I'm a server."
+   }
+  }
  ]
 };
 

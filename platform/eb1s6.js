@@ -322,68 +322,265 @@ window.PRACTICE = {
 
 /* ---------- 3. LISTENING ---------- */
 window.LISTEN = {
- title: { en: 'Listening: at a family party', ar: 'الاستماع: في حفلة عائلية' },
- sub: { en: 'A new conversation, then five questions.', ar: 'محادثة جديدة، ثم خمسة أسئلة.' },
- lead: { en: 'Two cousins talk about the people at a family party: one is a singer, one is a football player, and one is a teacher. It is not the conversation from the lecture: new people, new place, the same English.', ar: 'اتنين من العيلة بيتكلموا عن الناس في حفلة عائلية: واحدة مغنية، وواحد لاعب كورة، وواحد مدرّس. هذه ليست محادثة الشرح: أشخاص جدد ومكان جديد، ونفس الإنجليزية.' },
- src: { en: 'Written for this session, using he, she, they and the possessive words from the lecture.', ar: 'مكتوبة لهذه الجلسة، وتستخدم he وshe وthey وكلمات الملكية من الشرح.' },
- pass: 0.6,
- people: { Yasmin: { en: 'Yasmin', ar: 'ياسمين' }, Omar: { en: 'Omar', ar: 'عمر' } },
- points: [
- { head: { en: 'Before you listen', ar: 'قبل أن تستمع' },
- body: { en: 'Listen for three things: who the singer is, whose matches are exciting, and where the party is.', ar: 'استمع لتلاتة أشياء: مين المغنية، وماتشات مين الحماسية، والحفلة فين.' },
- phrase: 'Who is that woman near the door?',
- line: 'l1',
- careful: { label: { en: 'One line, slowly', ar: 'سطر واحد، ببطء' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say each line out loud after you hear it.', ar: 'قُل كل سطر بصوت عالٍ بعد أن تسمعه.' } },
- ],
- dlg: {
- tts: true,
- audio: 'eb1s6-talk.mp3',
- note: { en: 'Play it twice before the questions.', ar: 'شغّلها مرتين قبل الأسئلة.' },
- lines: [
- { id: 'l1', start: 0.00, end: 2.40, who: 'Yasmin', text: 'Who is that woman near the door?',
- ar: 'مين الست اللي عند الباب؟',
- tip: { en: 'The question rises on door.', ar: 'السؤال يرتفع على door.' } },
- { id: 'l2', start: 2.65, end: 6.53, who: 'Omar', text: 'That is my aunt Layla. She is a singer.',
- ar: 'دي خالتي ليلى. هي مغنية.',
- tip: { en: 'Stress AUNT and SING.', ar: 'شدّد على AUNT و SING.' } },
- { id: 'l3', start: 6.78, end: 8.54, who: 'Yasmin', text: 'Is her voice good?',
- ar: 'صوتها حلو؟',
- tip: { en: 'Short question, rising at the end.', ar: 'سؤال قصير يرتفع في النهاية.' } },
- { id: 'l4', start: 8.79, end: 11.75, who: 'Omar', text: 'Yes, it is. Her voice is awesome.',
- ar: 'أيوه. صوتها تحفة.',
- tip: { en: 'Fall on awesome.', ar: 'أنزل على awesome.' } },
- { id: 'l5', start: 12.00, end: 15.16, who: 'Yasmin', text: 'And who is the tall man with the children?',
- ar: 'ومين الراجل الطويل اللي مع الأطفال؟',
- tip: { en: 'Rise on children.', ar: 'ارفع صوتك على children.' } },
- { id: 'l6', start: 15.41, end: 22.01, who: 'Omar', text: 'He is my cousin Hany. He is a football player, and his matches are exciting.',
- ar: 'ده ابن عمي هاني. هو لاعب كورة، وماتشاته حماسية.',
- tip: { en: 'Two short sentences; stress MATCHES.', ar: 'جملتان قصيرتان، وشدّد على MATCHES.' } },
- { id: 'l7', start: 22.26, end: 24.82, who: 'Yasmin', text: 'Their children are very quiet.',
- ar: 'عيالهم هادية جداً.',
- tip: { en: 'Stress QUIET.', ar: 'شدّد على QUIET.' } },
- { id: 'l8', start: 25.07, end: 28.71, who: 'Omar', text: 'Yes, they are shy. But they are happy today.',
- ar: 'أيوه، هما خجولين. بس هما مبسوطين النهاردة.',
- tip: { en: 'But lifts the sentence; happy falls.', ar: 'But ترفع الجملة، و happy تنزل.' } }
- ]
+ "title": {
+  "en": "Listening: at a family party",
+  "ar": "الاستماع: في حفلة عائلية"
  },
- qs: [
- { id: 'q1', item: 'where', q: { en: 'Where are they?', ar: 'أين هما؟' },
- o: ['At a family party', 'At school', 'At the gym', 'At a concert'], a: 0,
- why: { en: 'The situation: a family party, with cousins and aunts.', ar: 'الموقف: حفلة عائلية، فيها ولاد العم والخالات.' } },
- { id: 'q2', item: 'who', q: { en: 'Who is Layla?', ar: 'من هي ليلى؟' },
- o: ['Omar\'s aunt, a singer', 'Omar\'s teacher', 'Yasmin\'s sister', 'A football player'], a: 0,
- why: { en: 'Omar says "That is my aunt Layla. She is a singer."', ar: 'عمر يقول إنها خالته ليلى وإنها مغنية.' } },
- { id: 'q3', item: 'job', q: { en: 'What is Hany\'s job?', ar: 'ما وظيفة هاني؟' },
- o: ['A football player', 'A singer', 'A teacher', 'A student'], a: 0,
- why: { en: 'Omar says "He is a football player."', ar: 'عمر يقول إنه لاعب كورة.' } },
- { id: 'q4', item: 'kids', q: { en: 'How are Hany\'s children?', ar: 'كيف حال عيال هاني؟' },
- o: ['Quiet and shy, but happy today', 'Loud and angry', 'Sad and tired', 'Sick'], a: 0,
- why: { en: 'Yasmin says they are very quiet, and Omar says they are shy but happy today.', ar: 'ياسمين تقول إنهم هاديين، وعمر يقول إنهم خجولين بس مبسوطين النهاردة.' } },
- { id: 'q5', item: 'voice', q: { en: 'What does Omar say about Layla\'s voice?', ar: 'ماذا يقول عمر عن صوت ليلى؟' },
- o: ['It is awesome', 'It is not good', 'It is very quiet', 'He does not know'], a: 0,
- why: { en: 'He says "Her voice is awesome."', ar: 'يقول "Her voice is awesome."' } }
+ "sub": {
+  "en": "A new conversation, then five questions.",
+  "ar": "محادثة جديدة، ثم خمسة أسئلة."
+ },
+ "lead": {
+  "en": "Two cousins talk about the people at a family party: one is a singer, one is a football player, and one is a teacher. It is not the conversation from the lecture: new people, new place, the same English.",
+  "ar": "اتنين من العيلة بيتكلموا عن الناس في حفلة عائلية: واحدة مغنية، وواحد لاعب كورة، وواحد مدرّس. هذه ليست محادثة الشرح: أشخاص جدد ومكان جديد، ونفس الإنجليزية."
+ },
+ "src": {
+  "en": "Written for this session, using he, she, they and the possessive words from the lecture.",
+  "ar": "مكتوبة لهذه الجلسة، وتستخدم he وshe وthey وكلمات الملكية من الشرح."
+ },
+ "pass": 0.6,
+ "people": {
+  "Yasmin": {
+   "en": "Yasmin",
+   "ar": "ياسمين"
+  },
+  "Omar": {
+   "en": "Omar",
+   "ar": "عمر"
+  }
+ },
+ "points": [
+  {
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل أن تستمع"
+   },
+   "body": {
+    "en": "Listen for three things: who the singer is, whose matches are exciting, and where the party is.",
+    "ar": "استمع لتلاتة أشياء: مين المغنية، وماتشات مين الحماسية، والحفلة فين."
+   },
+   "phrase": "Who is that woman near the door?",
+   "line": "l1",
+   "careful": {
+    "label": {
+     "en": "One line, slowly",
+     "ar": "سطر واحد، ببطء"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"Who is\" joins as /huːwɪz/, and a wh-question falls at the end.",
+    "ar": "«Who is» بتتقال /huːwɪz/، وسؤال who بينزل في آخره."
+   }
+  }
+ ],
+ "dlg": {
+  "tts": true,
+  "audio": "eb1s6-talk.mp3",
+  "note": {
+   "en": "Play it twice before the questions.",
+   "ar": "شغّلها مرتين قبل الأسئلة."
+  },
+  "lines": [
+   {
+    "id": "l1",
+    "start": 0,
+    "end": 2.4,
+    "who": "Yasmin",
+    "text": "Who is that woman near the door?",
+    "ar": "مين الست اللي عند الباب؟",
+    "tip": {
+     "en": "The question rises on door.",
+     "ar": "السؤال يرتفع على door."
+    }
+   },
+   {
+    "id": "l2",
+    "start": 2.65,
+    "end": 6.53,
+    "who": "Omar",
+    "text": "That is my aunt Layla. She is a singer.",
+    "ar": "دي خالتي ليلى. هي مغنية.",
+    "tip": {
+     "en": "Stress AUNT and SING.",
+     "ar": "شدّد على AUNT و SING."
+    }
+   },
+   {
+    "id": "l3",
+    "start": 6.78,
+    "end": 8.54,
+    "who": "Yasmin",
+    "text": "Is her voice good?",
+    "ar": "صوتها حلو؟",
+    "tip": {
+     "en": "Short question, rising at the end.",
+     "ar": "سؤال قصير يرتفع في النهاية."
+    }
+   },
+   {
+    "id": "l4",
+    "start": 8.79,
+    "end": 11.75,
+    "who": "Omar",
+    "text": "Yes, it is. Her voice is awesome.",
+    "ar": "أيوه. صوتها تحفة.",
+    "tip": {
+     "en": "Fall on awesome.",
+     "ar": "أنزل على awesome."
+    }
+   },
+   {
+    "id": "l5",
+    "start": 12,
+    "end": 15.16,
+    "who": "Yasmin",
+    "text": "And who is the tall man with the children?",
+    "ar": "ومين الراجل الطويل اللي مع الأطفال؟",
+    "tip": {
+     "en": "Rise on children.",
+     "ar": "ارفع صوتك على children."
+    }
+   },
+   {
+    "id": "l6",
+    "start": 15.41,
+    "end": 22.01,
+    "who": "Omar",
+    "text": "He is my cousin Hany. He is a football player, and his matches are exciting.",
+    "ar": "ده ابن عمي هاني. هو لاعب كورة، وماتشاته حماسية.",
+    "tip": {
+     "en": "Two short sentences; stress MATCHES.",
+     "ar": "جملتان قصيرتان، وشدّد على MATCHES."
+    }
+   },
+   {
+    "id": "l7",
+    "start": 22.26,
+    "end": 24.82,
+    "who": "Yasmin",
+    "text": "Their children are very quiet.",
+    "ar": "عيالهم هادية جداً.",
+    "tip": {
+     "en": "Stress QUIET.",
+     "ar": "شدّد على QUIET."
+    }
+   },
+   {
+    "id": "l8",
+    "start": 25.07,
+    "end": 28.71,
+    "who": "Omar",
+    "text": "Yes, they are shy. But they are happy today.",
+    "ar": "أيوه، هما خجولين. بس هما مبسوطين النهاردة.",
+    "tip": {
+     "en": "But lifts the sentence; happy falls.",
+     "ar": "But ترفع الجملة، و happy تنزل."
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "item": "where",
+   "q": {
+    "en": "Where are they?",
+    "ar": "أين هما؟"
+   },
+   "o": [
+    "At a family party",
+    "At school",
+    "At the gym",
+    "At a concert"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The situation: a family party, with cousins and aunts.",
+    "ar": "الموقف: حفلة عائلية، فيها ولاد العم والخالات."
+   }
+  },
+  {
+   "id": "q2",
+   "item": "who",
+   "q": {
+    "en": "Who is Layla?",
+    "ar": "من هي ليلى؟"
+   },
+   "o": [
+    "Omar's aunt, a singer",
+    "Omar's teacher",
+    "Yasmin's sister",
+    "A football player"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Omar says \"That is my aunt Layla. She is a singer.\"",
+    "ar": "عمر يقول إنها خالته ليلى وإنها مغنية."
+   }
+  },
+  {
+   "id": "q3",
+   "item": "job",
+   "q": {
+    "en": "What is Hany's job?",
+    "ar": "ما وظيفة هاني؟"
+   },
+   "o": [
+    "A football player",
+    "A singer",
+    "A teacher",
+    "A student"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Omar says \"He is a football player.\"",
+    "ar": "عمر يقول إنه لاعب كورة."
+   }
+  },
+  {
+   "id": "q4",
+   "item": "kids",
+   "q": {
+    "en": "How are Hany's children?",
+    "ar": "كيف حال عيال هاني؟"
+   },
+   "o": [
+    "Quiet and shy, but happy today",
+    "Loud and angry",
+    "Sad and tired",
+    "Sick"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Yasmin says they are very quiet, and Omar says they are shy but happy today.",
+    "ar": "ياسمين تقول إنهم هاديين، وعمر يقول إنهم خجولين بس مبسوطين النهاردة."
+   }
+  },
+  {
+   "id": "q5",
+   "item": "voice",
+   "q": {
+    "en": "What does Omar say about Layla's voice?",
+    "ar": "ماذا يقول عمر عن صوت ليلى؟"
+   },
+   "o": [
+    "It is awesome",
+    "It is not good",
+    "It is very quiet",
+    "He does not know"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"Her voice is awesome.\"",
+    "ar": "يقول \"Her voice is awesome.\""
+   }
+  }
  ]
 };
 

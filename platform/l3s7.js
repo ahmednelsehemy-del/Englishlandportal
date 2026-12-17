@@ -414,79 +414,376 @@ window.PRACTICE = {
 /* A conversation written for the platform. The session carries no recording of its own, so the
  whole listening stage is written here: a different story on the language of the four questions. */
 window.LISTEN = {
- title: { en: 'Listening: the trip to Aswan', ar: 'الاستماع: رحلة أسوان' },
- lead: { en: 'A new conversation: two friends meet after the holiday and one of them asks the four questions about the other\'s trip to Aswan. It uses the questions and the trip words.', ar: 'محادثة جديدة مكتوبة للجلسة دي: صاحبين بيتقابلوا بعد الأجازة وواحد منهم بيسأل الأربع أسئلة عن رحلة التاني لأسوان. بتستخدم أسئلة الجلسة دي وكلمات الرحلات.' },
- src: { en: 'Written for this session, using the four questions about a trip, was and were, and the get phrases from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم الأربع أسئلة عن الرحلة و was و were وعبارات get من المحاضرة.' },
- people: { Yara: { en: 'Yara', ar: 'يارا' }, Tarek: { en: 'Tarek', ar: 'طارق' } },
- points: [
- { id: 'p1',
- head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
- body: { en: 'Tarek went to Aswan for four days. Yara stayed at home. Listen for where he went, who he went with, what he did, what the weather was like, and how long he was there.', ar: 'طارق راح أسوان أربع أيام. يارا قعدت في البيت. اسمع راح فين، وراح مع مين، وعمل إيه، والجو كان إيه، وقعد قد إيه.' },
- phrase: 'You\'re back! Where did you go exactly?', line: 'l01',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
- { id: 'p2',
- head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
- body: { en: 'Three joins. First, "where did you" runs together as /weədɪdʒə/ and "what did you" as /wɒdʒə/, so "Where did you go?" comes out as one long word. Second, was is weak: /wəz/, so "the weather was hot" sounds like "the weather wuz hot", with the stress on HOT. Third, "how long were you" joins as /haʊlɒŋwəjə/, the were almost disappearing.', ar: 'تلات وصلات. الأول: where did you بتتصل /weədɪdʒə/ و what did you بتتصل /wɒdʒə/، فـ Where did you go؟ بتطلع كلمة طويلة واحدة. التاني: was ضعيفة /wəz/، فـ the weather was hot بتتقال the weather wuz hot، والنبر على HOT. التالت: how long were you بتتصل /haʊlɒŋwəjə/، و were بتختفي تقريباً.' },
- phrase: 'Nice. How long were you there?', line: 'l03',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say "Where did you go?" and "How long were you there?" five times each, quickly, until the words join.', ar: 'قول Where did you go؟ و How long were you there؟ خمس مرات كل واحدة بسرعة، لحد ما الكلمات تتصل.' } },
- { id: 'p3',
- head: { en: 'The answers', ar: 'الإجابات' },
- body: { en: 'Every answer is short and in the past: we went, we stayed, it was, we got. Listen for the answer to each of the four questions, and for the one thing that went wrong on the trip.', ar: 'كل إجابة قصيرة وفي الماضي: we went و we stayed و it was و we got. اسمع الإجابة لكل سؤال من الأربعة، والحاجة الوحيدة اللي حصلت وحشة في الرحلة.' },
- phrase: 'We went to Aswan, my brother and I. We took the train on Thursday night.', line: 'l02',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
- ],
- dlg: {
- audio: 'l3s7-listen.mp3',
- tts: true,
- note: { en: 'Yara and Tarek are friends. Tarek came back from Aswan yesterday. Ten lines.', ar: 'يارا وطارق أصحاب. طارق رجع من أسوان امبارح. عشر سطور.' },
- lines: [
- {"id":"l01","who":"Yara","text":"You're back! Where did you go exactly?","ar":"رجعت! رحت فين بالظبط؟","tip":{"en":"Where did you joins: /weədɪdʒə/.","ar":"Where did you بتتصل: /weədɪdʒə/."},"start":0.35,"end":3.63},
- {"id":"l02","who":"Tarek","text":"We went to Aswan, my brother and I. We took the train on Thursday night.","ar":"رحنا أسوان، أنا وأخويا. خدنا القطر ليلة الخميس.","tip":{"en":"went and took: both irregular.","ar":"went و took: الاتنين شاذين."},"start":3.98,"end":9.46},
- {"id":"l03","who":"Yara","text":"Nice. How long were you there?","ar":"حلو. قعدتوا هناك قد إيه؟","tip":{"en":"How long were you joins: /haʊlɒŋwəjə/.","ar":"How long were you بتتصل: /haʊlɒŋwəjə/."},"start":9.81,"end":12.29},
- {"id":"l04","who":"Tarek","text":"Four days. We came back yesterday afternoon.","ar":"أربع أيام. رجعنا امبارح بعد الضهر.","tip":{"en":"came and back: came is irregular.","ar":"came شاذة."},"start":12.64,"end":15.24},
- {"id":"l05","who":"Yara","text":"What did you do there?","ar":"عملتوا إيه هناك؟","tip":{"en":"What did you joins: /wɒdʒə/.","ar":"What did you بتتصل: /wɒdʒə/."},"start":15.59,"end":17.11},
- {"id":"l06","who":"Tarek","text":"We went on a boat trip, we visited the temple in the evening, and we went swimming in the Nile.","ar":"عملنا رحلة مركب، وزرنا المعبد بالليل، وعمنا في النيل.","tip":{"en":"went, visited, went: keep the past clear.","ar":"went و visited و went: خلّي الماضي واضح."},"start":17.46,"end":23.82},
- {"id":"l07","who":"Yara","text":"What was the weather like?","ar":"الجو كان إيه؟","tip":{"en":"was is weak: /wəz/, stress on WEATHER.","ar":"was ضعيفة، والنبر على WEATHER."},"start":24.17,"end":25.97},
- {"id":"l08","who":"Tarek","text":"It was hot in the day, about forty degrees, but it was beautiful in the evening.","ar":"كان حر في النهار، حوالي أربعين درجة، بس كان جميل بالليل.","tip":{"en":"HOT and BEAUTIFUL carry the stress.","ar":"HOT و BEAUTIFUL عليهم النبر."},"start":26.32,"end":31.8},
- {"id":"l09","who":"Yara","text":"Did anything go wrong?","ar":"حصل حاجة وحشة؟","tip":{"en":"Did anything: the t joins anything.","ar":"Did anything: التاء بتتصل."},"start":32.15,"end":34.27},
- {"id":"l10","who":"Tarek","text":"Yes. I got a bad sunburn on the first day, and my brother got sick on the boat. But we got home fine.","ar":"أيوه. اتحرقت من الشمس جامد أول يوم، وأخويا مرض في المركب. بس وصلنا البيت تمام.","tip":{"en":"Three got phrases in one line.","ar":"تلات عبارات بـ got في سطر واحد."},"start":34.62,"end":42.66}
- ]
+ "title": {
+  "en": "Listening: the trip to Aswan",
+  "ar": "الاستماع: رحلة أسوان"
  },
- qs: [
- { id: 'q1', q: 'Where did Tarek go?',
- o: ['Aswan', 'Alexandria', 'Luxor'], a: 0,
- why: { en: 'We went to Aswan, he says.', ar: 'بيقول: we went to Aswan.' } },
- { id: 'q2', q: 'Who did he go with?',
- o: ['His brother', 'His wife', 'Yara'], a: 0,
- why: { en: 'My brother and I.', ar: 'أنا وأخويا.' } },
- { id: 'q3', q: 'How did they travel there?',
- o: ['By train', 'By plane', 'By car'], a: 0,
- why: { en: 'We took the train on Thursday night.', ar: 'خدنا القطر ليلة الخميس.' } },
- { id: 'q4', q: 'How long were they there?',
- o: ['Four days', 'Two days', 'A week'], a: 0,
- why: { en: 'Four days, and they came back yesterday afternoon.', ar: 'أربع أيام، ورجعوا امبارح بعد الضهر.' } },
- { id: 'q5', q: 'What did they visit in the evening?',
- o: ['The temple', 'The market', 'A museum'], a: 0,
- why: { en: 'We visited the temple in the evening.', ar: 'زرنا المعبد بالليل.' } },
- { id: 'q6', q: 'Where did they swim?',
- o: ['In the Nile', 'In the sea', 'In a pool'], a: 0,
- why: { en: 'We went swimming in the Nile.', ar: 'عمنا في النيل.' } },
- { id: 'q7', q: 'What was the weather like in the day?',
- o: ['Hot, about forty degrees', 'Cold and rainy', 'Windy'], a: 0,
- why: { en: 'It was hot in the day, about forty degrees.', ar: 'كان حر في النهار، حوالي أربعين درجة.' } },
- { id: 'q8', q: 'What happened to Tarek on the first day?',
- o: ['He got a bad sunburn', 'He got lost', 'He lost his phone'], a: 0,
- why: { en: 'I got a bad sunburn on the first day.', ar: 'اتحرقت من الشمس جامد أول يوم.' } },
- { id: 'q9', q: 'What happened to his brother?',
- o: ['He got sick on the boat', 'He got a sunburn', 'He got married'], a: 0,
- why: { en: 'My brother got sick on the boat.', ar: 'أخويا مرض في المركب.' } },
- { id: 'q10', q: 'In "Where did you go?", how does "did you" sound?',
- o: ['Like one word: /dɪdʒə/', 'Like two clear words', 'Like "did Jew"'], a: 0,
- why: { en: 'did you runs together in fast speech.', ar: 'did you بتتصل في الكلام السريع.' } }
+ "lead": {
+  "en": "A new conversation: two friends meet after the holiday and one of them asks the four questions about the other's trip to Aswan. It uses the questions and the trip words.",
+  "ar": "محادثة جديدة مكتوبة للجلسة دي: صاحبين بيتقابلوا بعد الأجازة وواحد منهم بيسأل الأربع أسئلة عن رحلة التاني لأسوان. بتستخدم أسئلة الجلسة دي وكلمات الرحلات."
+ },
+ "src": {
+  "en": "Written for this session, using the four questions about a trip, was and were, and the get phrases from the lecture.",
+  "ar": "مكتوبة للجلسة دي، وبتستخدم الأربع أسئلة عن الرحلة و was و were وعبارات get من المحاضرة."
+ },
+ "people": {
+  "Yara": {
+   "en": "Yara",
+   "ar": "يارا"
+  },
+  "Tarek": {
+   "en": "Tarek",
+   "ar": "طارق"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Tarek went to Aswan for four days. Yara stayed at home. Listen for where he went, who he went with, what he did, what the weather was like, and how long he was there.",
+    "ar": "طارق راح أسوان أربع أيام. يارا قعدت في البيت. اسمع راح فين، وراح مع مين، وعمل إيه، والجو كان إيه، وقعد قد إيه."
+   },
+   "phrase": "You're back! Where did you go exactly?",
+   "line": "l01",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"where did you\" runs together as /weədɪdʒə/, and the wh-question falls on \"exactly\".",
+    "ar": "«where did you» بتتقال /weədɪdʒə/، والسؤال بينزل عند exactly."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "How the words join",
+    "ar": "الكلمات بتتصل إزاي"
+   },
+   "body": {
+    "en": "Three joins. First, \"where did you\" runs together as /weədɪdʒə/ and \"what did you\" as /wɒdʒə/, so \"Where did you go?\" comes out as one long word. Second, was is weak: /wəz/, so \"the weather was hot\" sounds like \"the weather wuz hot\", with the stress on HOT. Third, \"how long were you\" joins as /haʊlɒŋwəjə/, the were almost disappearing.",
+    "ar": "تلات وصلات. الأول: where did you بتتصل /weədɪdʒə/ و what did you بتتصل /wɒdʒə/، فـ Where did you go؟ بتطلع كلمة طويلة واحدة. التاني: was ضعيفة /wəz/، فـ the weather was hot بتتقال the weather wuz hot، والنبر على HOT. التالت: how long were you بتتصل /haʊlɒŋwəjə/، و were بتختفي تقريباً."
+   },
+   "phrase": "What did you do there?",
+   "line": "l05",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"what did you\" runs together as /wɒdʒə/, so it sounds like \"Whadja do there?\".",
+    "ar": "«what did you» بتتقال /wɒdʒə/، فبتسمعها Whadja do there?."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "The answers",
+    "ar": "الإجابات"
+   },
+   "body": {
+    "en": "Every answer is short and in the past: we went, we stayed, it was, we got. Listen for the answer to each of the four questions, and for the one thing that went wrong on the trip.",
+    "ar": "كل إجابة قصيرة وفي الماضي: we went و we stayed و it was و we got. اسمع الإجابة لكل سؤال من الأربعة، والحاجة الوحيدة اللي حصلت وحشة في الرحلة."
+   },
+   "phrase": "We went to Aswan, my brother and I. We took the train on Thursday night.",
+   "line": "l02",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "The past verbs carry the stress: we WENT, we TOOK, and the words around them are weak.",
+    "ar": "أفعال الماضي عليها النبرة: we WENT و we TOOK، والكلام حواليهم ضعيف."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "l3s7-listen.mp3",
+  "tts": true,
+  "note": {
+   "en": "Yara and Tarek are friends. Tarek came back from Aswan yesterday. Ten lines.",
+   "ar": "يارا وطارق أصحاب. طارق رجع من أسوان امبارح. عشر سطور."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "who": "Yara",
+    "text": "You're back! Where did you go exactly?",
+    "ar": "رجعت! رحت فين بالظبط؟",
+    "tip": {
+     "en": "Where did you joins: /weədɪdʒə/.",
+     "ar": "Where did you بتتصل: /weədɪdʒə/."
+    },
+    "start": 0.35,
+    "end": 3.63
+   },
+   {
+    "id": "l02",
+    "who": "Tarek",
+    "text": "We went to Aswan, my brother and I. We took the train on Thursday night.",
+    "ar": "رحنا أسوان، أنا وأخويا. خدنا القطر ليلة الخميس.",
+    "tip": {
+     "en": "went and took: both irregular.",
+     "ar": "went و took: الاتنين شاذين."
+    },
+    "start": 3.98,
+    "end": 9.46
+   },
+   {
+    "id": "l03",
+    "who": "Yara",
+    "text": "Nice. How long were you there?",
+    "ar": "حلو. قعدتوا هناك قد إيه؟",
+    "tip": {
+     "en": "How long were you joins: /haʊlɒŋwəjə/.",
+     "ar": "How long were you بتتصل: /haʊlɒŋwəjə/."
+    },
+    "start": 9.81,
+    "end": 12.29
+   },
+   {
+    "id": "l04",
+    "who": "Tarek",
+    "text": "Four days. We came back yesterday afternoon.",
+    "ar": "أربع أيام. رجعنا امبارح بعد الضهر.",
+    "tip": {
+     "en": "came and back: came is irregular.",
+     "ar": "came شاذة."
+    },
+    "start": 12.64,
+    "end": 15.24
+   },
+   {
+    "id": "l05",
+    "who": "Yara",
+    "text": "What did you do there?",
+    "ar": "عملتوا إيه هناك؟",
+    "tip": {
+     "en": "What did you joins: /wɒdʒə/.",
+     "ar": "What did you بتتصل: /wɒdʒə/."
+    },
+    "start": 15.59,
+    "end": 17.11
+   },
+   {
+    "id": "l06",
+    "who": "Tarek",
+    "text": "We went on a boat trip, we visited the temple in the evening, and we went swimming in the Nile.",
+    "ar": "عملنا رحلة مركب، وزرنا المعبد بالليل، وعمنا في النيل.",
+    "tip": {
+     "en": "went, visited, went: keep the past clear.",
+     "ar": "went و visited و went: خلّي الماضي واضح."
+    },
+    "start": 17.46,
+    "end": 23.82
+   },
+   {
+    "id": "l07",
+    "who": "Yara",
+    "text": "What was the weather like?",
+    "ar": "الجو كان إيه؟",
+    "tip": {
+     "en": "was is weak: /wəz/, stress on WEATHER.",
+     "ar": "was ضعيفة، والنبر على WEATHER."
+    },
+    "start": 24.17,
+    "end": 25.97
+   },
+   {
+    "id": "l08",
+    "who": "Tarek",
+    "text": "It was hot in the day, about forty degrees, but it was beautiful in the evening.",
+    "ar": "كان حر في النهار، حوالي أربعين درجة، بس كان جميل بالليل.",
+    "tip": {
+     "en": "HOT and BEAUTIFUL carry the stress.",
+     "ar": "HOT و BEAUTIFUL عليهم النبر."
+    },
+    "start": 26.32,
+    "end": 31.8
+   },
+   {
+    "id": "l09",
+    "who": "Yara",
+    "text": "Did anything go wrong?",
+    "ar": "حصل حاجة وحشة؟",
+    "tip": {
+     "en": "Did anything: the t joins anything.",
+     "ar": "Did anything: التاء بتتصل."
+    },
+    "start": 32.15,
+    "end": 34.27
+   },
+   {
+    "id": "l10",
+    "who": "Tarek",
+    "text": "Yes. I got a bad sunburn on the first day, and my brother got sick on the boat. But we got home fine.",
+    "ar": "أيوه. اتحرقت من الشمس جامد أول يوم، وأخويا مرض في المركب. بس وصلنا البيت تمام.",
+    "tip": {
+     "en": "Three got phrases in one line.",
+     "ar": "تلات عبارات بـ got في سطر واحد."
+    },
+    "start": 34.62,
+    "end": 42.66
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": "Where did Tarek go?",
+   "o": [
+    "Aswan",
+    "Alexandria",
+    "Luxor"
+   ],
+   "a": 0,
+   "why": {
+    "en": "We went to Aswan, he says.",
+    "ar": "بيقول: we went to Aswan."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Who did he go with?",
+   "o": [
+    "His brother",
+    "His wife",
+    "Yara"
+   ],
+   "a": 0,
+   "why": {
+    "en": "My brother and I.",
+    "ar": "أنا وأخويا."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "How did they travel there?",
+   "o": [
+    "By train",
+    "By plane",
+    "By car"
+   ],
+   "a": 0,
+   "why": {
+    "en": "We took the train on Thursday night.",
+    "ar": "خدنا القطر ليلة الخميس."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "How long were they there?",
+   "o": [
+    "Four days",
+    "Two days",
+    "A week"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Four days, and they came back yesterday afternoon.",
+    "ar": "أربع أيام، ورجعوا امبارح بعد الضهر."
+   }
+  },
+  {
+   "id": "q5",
+   "q": "What did they visit in the evening?",
+   "o": [
+    "The temple",
+    "The market",
+    "A museum"
+   ],
+   "a": 0,
+   "why": {
+    "en": "We visited the temple in the evening.",
+    "ar": "زرنا المعبد بالليل."
+   }
+  },
+  {
+   "id": "q6",
+   "q": "Where did they swim?",
+   "o": [
+    "In the Nile",
+    "In the sea",
+    "In a pool"
+   ],
+   "a": 0,
+   "why": {
+    "en": "We went swimming in the Nile.",
+    "ar": "عمنا في النيل."
+   }
+  },
+  {
+   "id": "q7",
+   "q": "What was the weather like in the day?",
+   "o": [
+    "Hot, about forty degrees",
+    "Cold and rainy",
+    "Windy"
+   ],
+   "a": 0,
+   "why": {
+    "en": "It was hot in the day, about forty degrees.",
+    "ar": "كان حر في النهار، حوالي أربعين درجة."
+   }
+  },
+  {
+   "id": "q8",
+   "q": "What happened to Tarek on the first day?",
+   "o": [
+    "He got a bad sunburn",
+    "He got lost",
+    "He lost his phone"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I got a bad sunburn on the first day.",
+    "ar": "اتحرقت من الشمس جامد أول يوم."
+   }
+  },
+  {
+   "id": "q9",
+   "q": "What happened to his brother?",
+   "o": [
+    "He got sick on the boat",
+    "He got a sunburn",
+    "He got married"
+   ],
+   "a": 0,
+   "why": {
+    "en": "My brother got sick on the boat.",
+    "ar": "أخويا مرض في المركب."
+   }
+  },
+  {
+   "id": "q10",
+   "q": "In \"Where did you go?\", how does \"did you\" sound?",
+   "o": [
+    "Like one word: /dɪdʒə/",
+    "Like two clear words",
+    "Like \"did Jew\""
+   ],
+   "a": 0,
+   "why": {
+    "en": "did you runs together in fast speech.",
+    "ar": "did you بتتصل في الكلام السريع."
+   }
+  }
  ]
 };
 

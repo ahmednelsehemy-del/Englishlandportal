@@ -227,87 +227,320 @@ window.PRACTICE = {
 
 /* ---------- 3. LISTENING: a new conversation, same target language ---------- */
 window.LISTEN = {
- title: { en: 'Listening: two neighbours in the gym', ar: 'الاستماع: جيران في الجيم' },
- lead: { en: 'A new conversation: two neighbours meet in the small gym in their building and find out what each of them does in their free time.', ar: 'محادثة جديدة مكتوبة للجلسة دي: جيران اتقابلوا في الجيم الصغير في عمارتهم وعرفوا كل واحد بيعمل إيه في وقت فراغه. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
- src: { en: 'Written for this session, using the hobby questions with do, be and can, the soft no in three steps, and actually from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم أسئلة الهوايات بـ do و be و can، والرفض اللطيف بتلات خطوات، و actually من المحاضرة.' },
- people: { Hana: { en: 'Hana', ar: 'هنا' }, Tarek: { en: 'Tarek', ar: 'طارق' } },
- points: [
- { id: 'p1',
- head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
- body: { en: 'Hana and Tarek live in the same building and meet on the treadmill. Listen for three things: what each of them is good at, the hobby they both say no to, and what they decide to do together.', ar: 'هنا وطارق ساكنين في نفس العمارة واتقابلوا على المشاية. اسمع تلات حاجات: كل واحد شاطر في إيه، والهواية اللي الاتنين قالوا عليها لأ، واللي قرروا يعملوه مع بعض.' },
- phrase: 'Morning. Are you into running, or is the treadmill just a good place to think?', line: 'l01',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
- { id: 'p2',
- head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
- body: { en: 'Three joins. First, "Are you into" runs together as /əjə wɪntə/, so "Are you into running?" sounds like one long word. Second, the soft no is three quick pieces with a pause after the first: "Um, no, not really." Third, actually is quiet and fast wherever it sits: "I\'m not really into it, actually."', ar: 'تلات وصلات. الأول: Are you into بتتصل /əjə wɪntə/، فـ Are you into running؟ بتطلع كلمة طويلة واحدة. التاني: الرفض اللطيف تلات قطع سريعة ووقفة بعد الأولى: Um, no, not really. التالت: actually هادية وسريعة في أي مكان: I\'m not really into it, actually.' },
- phrase: 'Morning. Are you into running, or is the treadmill just a good place to think?', line: 'l01',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say "Are you into running?" five times until are you into is one sound.', ar: 'قول Are you into running؟ خمس مرات لحد ما are you into تبقى صوت واحد.' } },
- { id: 'p3',
- head: { en: 'The answers', ar: 'الإجابات' },
- body: { en: 'Listen for the moment one of them says no without stopping the conversation: that is the whole lesson in one turn. Then answer the questions.', ar: 'اسمع اللحظة اللي واحد فيهم بيقول لأ من غير ما يوقف الكلام: دي الدرس كله في دور واحد. وبعدها جاوب الأسئلة.' },
- phrase: 'Both, actually. I run three times a week, but I am not really into races.', line: 'l02',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
- ],
- dlg: {
- tts: true,
- audio: 'l4s3-listen.mp3',
- note: { en: 'Hana and Tarek meet in the gym in their building. Ten lines.', ar: 'هنا وطارق اتقابلوا في جيم العمارة. عشر سطور.' },
- lines: [
- { id: 'l01', start: 0, end: 5.36, who: 'Tarek', text: 'Morning. Are you into running, or is the treadmill just a good place to think?',
- ar: 'صباح الخير. إنت بتحبي الجري ولا المشاية مجرد مكان حلو للتفكير؟',
- tip: { en: 'Are you into runs together.', ar: 'Are you into بتتصل.' } },
- { id: 'l02', start: 5.81, end: 11.53, who: 'Hana', text: 'Both, actually. I run three times a week, but I am not really into races.',
- ar: 'الاتنين في الحقيقة. بجري تلات مرات في الأسبوع، بس مش بحب السباقات أوي.',
- tip: { en: 'actually after the short answer.', ar: 'actually بعد الإجابة القصيرة.' } },
- { id: 'l03', start: 11.98, end: 16.78, who: 'Tarek', text: 'Me neither. I am more of a bike person. Do you live in this building?',
- ar: 'وأنا كمان لأ. أنا بحب العجلة أكتر. إنتي ساكنة في العمارة دي؟',
- tip: { en: 'Me neither agrees with the negative.', ar: 'Me neither موافقة على النفي.' } },
- { id: 'l04', start: 17.23, end: 21.79, who: 'Hana', text: 'I do. Third floor. Are you good at anything else, or only bikes?',
- ar: 'أيوه. الدور التالت. إنت شاطر في حاجة تانية ولا العجل بس؟',
- tip: { en: 'good at + noun.', ar: 'good at + اسم.' } },
- { id: 'l05', start: 22.24, end: 30.64, who: 'Tarek', text: 'I am good at fixing things, actually. Bikes, doors, phones. Anything with screws.',
- ar: 'أنا شاطر في التصليح في الحقيقة. عجل، أبواب، موبايلات. أي حاجة فيها مسامير.',
- tip: { en: 'actually at the end softens the boast.', ar: 'actually في الآخر بتلطف الكلام.' } },
- { id: 'l06', start: 31.09, end: 35.49, who: 'Hana', text: 'That is useful. Can you play anything? Music, I mean.',
- ar: 'ده مفيد. بتعرف تعزف حاجة؟ موسيقى يعني.',
- tip: { en: 'Can you + verb.', ar: 'Can you + فعل.' } },
- { id: 'l07', start: 35.94, end: 43.86, who: 'Tarek', text: 'Um, no, not really. I tried the guitar for a year and gave up.',
- ar: 'لأ، مش أوي. جربت الجيتار سنة وبطلت.',
- tip: { en: 'The soft no: um, no, not really.', ar: 'الرفض اللطيف: um, no, not really.' } },
- { id: 'l08', start: 44.31, end: 50.47, who: 'Hana', text: 'I am not into music either. But I am interested in board games. Do you play?',
- ar: 'أنا كمان مش بحب الموسيقى أوي. بس مهتمة بألعاب الطاولة. بتلعب؟',
- tip: { en: 'interested in + noun.', ar: 'interested in + اسم.' } },
- { id: 'l09', start: 50.92, end: 56.72, who: 'Tarek', text: 'I do, actually. There is a games cafe on the next street. Do you want to go on Friday?',
- ar: 'بلعب في الحقيقة. فيه كافيه ألعاب في الشارع اللي بعدنا. تحبي نروح الجمعة؟',
- tip: { en: 'Do you want to rises at the end.', ar: 'Do you want to بترتفع في الآخر.' } },
- { id: 'l10', start: 57.17, end: 61.25, who: 'Hana', text: 'Sure. And bring your screwdriver, my door handle is loose.',
- ar: 'أكيد. وهات المفك بتاعك، أكرة الباب عندي مهزوزة.',
- tip: { en: 'A joke closes the conversation.', ar: 'نكتة بتقفل المحادثة.' } }
- ]
+ "title": {
+  "en": "Listening: two neighbours in the gym",
+  "ar": "الاستماع: جيران في الجيم"
  },
- qs: [
- { id: 'q1', q: 'Where are Hana and Tarek?',
- o: ['In the gym in their building', 'In a cafe', 'At work'], a: 0,
- why: { en: 'They meet on the treadmill.', ar: 'اتقابلوا على المشاية.' } },
- { id: 'q2', q: 'How often does Hana run?',
- o: ['Three times a week', 'Every day', 'Once a month'], a: 0,
- why: { en: 'I run three times a week.', ar: 'بجري تلات مرات في الأسبوع.' } },
- { id: 'q3', q: 'What is Tarek good at?',
- o: ['Fixing things', 'Running races', 'Playing the guitar'], a: 0,
- why: { en: 'I am good at fixing things, he says.', ar: 'بيقول: أنا شاطر في التصليح.' } },
- { id: 'q4', q: 'What do they both say no to?',
- o: ['Music', 'Board games', 'Running'], a: 0,
- why: { en: 'He is not into music and she is not either.', ar: 'هو مش بيحب الموسيقى وهي كمان.' } },
- { id: 'q5', q: 'What do they decide to do on Friday?',
- o: ['Go to a games cafe', 'Run together', 'Fix her door'], a: 0,
- why: { en: 'There is a games cafe on the next street.', ar: 'فيه كافيه ألعاب في الشارع اللي بعدهم.' } },
- { id: 'q6', q: 'What does Hana ask him to bring?',
- o: ['A screwdriver', 'A guitar', 'A board game'], a: 0,
- why: { en: 'My door handle is loose, she says.', ar: 'بتقول: أكرة الباب عندي مهزوزة.' } }
+ "lead": {
+  "en": "A new conversation: two neighbours meet in the small gym in their building and find out what each of them does in their free time.",
+  "ar": "محادثة جديدة مكتوبة للجلسة دي: جيران اتقابلوا في الجيم الصغير في عمارتهم وعرفوا كل واحد بيعمل إيه في وقت فراغه. وهي مش التسجيل؛ التسجيلات في المحاضرة."
+ },
+ "src": {
+  "en": "Written for this session, using the hobby questions with do, be and can, the soft no in three steps, and actually from the lecture.",
+  "ar": "مكتوبة للجلسة دي، وبتستخدم أسئلة الهوايات بـ do و be و can، والرفض اللطيف بتلات خطوات، و actually من المحاضرة."
+ },
+ "people": {
+  "Hana": {
+   "en": "Hana",
+   "ar": "هنا"
+  },
+  "Tarek": {
+   "en": "Tarek",
+   "ar": "طارق"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Hana and Tarek live in the same building and meet on the treadmill. Listen for three things: what each of them is good at, the hobby they both say no to, and what they decide to do together.",
+    "ar": "هنا وطارق ساكنين في نفس العمارة واتقابلوا على المشاية. اسمع تلات حاجات: كل واحد شاطر في إيه، والهواية اللي الاتنين قالوا عليها لأ، واللي قرروا يعملوه مع بعض."
+   },
+   "phrase": "Morning. Are you into running, or is the treadmill just a good place to think?",
+   "line": "l01",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"Are you into\" runs together as /əjə wɪntə/, and the choice question rises on the first part and falls at the end.",
+    "ar": "«Are you into» بتتقال /əjə wɪntə/، وسؤال الاختيار بيطلع في أوله وينزل في آخره."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "How the words join",
+    "ar": "الكلمات بتتصل إزاي"
+   },
+   "body": {
+    "en": "Three joins. First, \"Are you into\" runs together as /əjə wɪntə/, so \"Are you into running?\" sounds like one long word. Second, the soft no is three quick pieces with a pause after the first: \"Um, no, not really.\" Third, actually is quiet and fast wherever it sits: \"I'm not really into it, actually.\"",
+    "ar": "تلات وصلات. الأول: Are you into بتتصل /əjə wɪntə/، فـ Are you into running؟ بتطلع كلمة طويلة واحدة. التاني: الرفض اللطيف تلات قطع سريعة ووقفة بعد الأولى: Um, no, not really. التالت: actually هادية وسريعة في أي مكان: I'm not really into it, actually."
+   },
+   "phrase": "I do. Third floor. Are you good at anything else, or only bikes?",
+   "line": "l04",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"good at\" runs together as /ɡʊdət/, and \"Are you\" as /əjə/.",
+    "ar": "«good at» بتتقال /ɡʊdət/، و«Are you» /əjə/."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "The answers",
+    "ar": "الإجابات"
+   },
+   "body": {
+    "en": "Listen for the moment one of them says no without stopping the conversation: that is the whole lesson in one turn. Then answer the questions.",
+    "ar": "اسمع اللحظة اللي واحد فيهم بيقول لأ من غير ما يوقف الكلام: دي الدرس كله في دور واحد. وبعدها جاوب الأسئلة."
+   },
+   "phrase": "Both, actually. I run three times a week, but I am not really into races.",
+   "line": "l02",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"not really\" is said quickly, and the stress falls on \"races\".",
+    "ar": "«not really» بتتقال بسرعة، والنبرة على races."
+   }
+  }
+ ],
+ "dlg": {
+  "tts": true,
+  "audio": "l4s3-listen.mp3",
+  "note": {
+   "en": "Hana and Tarek meet in the gym in their building. Ten lines.",
+   "ar": "هنا وطارق اتقابلوا في جيم العمارة. عشر سطور."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "start": 0,
+    "end": 5.36,
+    "who": "Tarek",
+    "text": "Morning. Are you into running, or is the treadmill just a good place to think?",
+    "ar": "صباح الخير. إنت بتحبي الجري ولا المشاية مجرد مكان حلو للتفكير؟",
+    "tip": {
+     "en": "Are you into runs together.",
+     "ar": "Are you into بتتصل."
+    }
+   },
+   {
+    "id": "l02",
+    "start": 5.81,
+    "end": 11.53,
+    "who": "Hana",
+    "text": "Both, actually. I run three times a week, but I am not really into races.",
+    "ar": "الاتنين في الحقيقة. بجري تلات مرات في الأسبوع، بس مش بحب السباقات أوي.",
+    "tip": {
+     "en": "actually after the short answer.",
+     "ar": "actually بعد الإجابة القصيرة."
+    }
+   },
+   {
+    "id": "l03",
+    "start": 11.98,
+    "end": 16.78,
+    "who": "Tarek",
+    "text": "Me neither. I am more of a bike person. Do you live in this building?",
+    "ar": "وأنا كمان لأ. أنا بحب العجلة أكتر. إنتي ساكنة في العمارة دي؟",
+    "tip": {
+     "en": "Me neither agrees with the negative.",
+     "ar": "Me neither موافقة على النفي."
+    }
+   },
+   {
+    "id": "l04",
+    "start": 17.23,
+    "end": 21.79,
+    "who": "Hana",
+    "text": "I do. Third floor. Are you good at anything else, or only bikes?",
+    "ar": "أيوه. الدور التالت. إنت شاطر في حاجة تانية ولا العجل بس؟",
+    "tip": {
+     "en": "good at + noun.",
+     "ar": "good at + اسم."
+    }
+   },
+   {
+    "id": "l05",
+    "start": 22.24,
+    "end": 30.64,
+    "who": "Tarek",
+    "text": "I am good at fixing things, actually. Bikes, doors, phones. Anything with screws.",
+    "ar": "أنا شاطر في التصليح في الحقيقة. عجل، أبواب، موبايلات. أي حاجة فيها مسامير.",
+    "tip": {
+     "en": "actually at the end softens the boast.",
+     "ar": "actually في الآخر بتلطف الكلام."
+    }
+   },
+   {
+    "id": "l06",
+    "start": 31.09,
+    "end": 35.49,
+    "who": "Hana",
+    "text": "That is useful. Can you play anything? Music, I mean.",
+    "ar": "ده مفيد. بتعرف تعزف حاجة؟ موسيقى يعني.",
+    "tip": {
+     "en": "Can you + verb.",
+     "ar": "Can you + فعل."
+    }
+   },
+   {
+    "id": "l07",
+    "start": 35.94,
+    "end": 43.86,
+    "who": "Tarek",
+    "text": "Um, no, not really. I tried the guitar for a year and gave up.",
+    "ar": "لأ، مش أوي. جربت الجيتار سنة وبطلت.",
+    "tip": {
+     "en": "The soft no: um, no, not really.",
+     "ar": "الرفض اللطيف: um, no, not really."
+    }
+   },
+   {
+    "id": "l08",
+    "start": 44.31,
+    "end": 50.47,
+    "who": "Hana",
+    "text": "I am not into music either. But I am interested in board games. Do you play?",
+    "ar": "أنا كمان مش بحب الموسيقى أوي. بس مهتمة بألعاب الطاولة. بتلعب؟",
+    "tip": {
+     "en": "interested in + noun.",
+     "ar": "interested in + اسم."
+    }
+   },
+   {
+    "id": "l09",
+    "start": 50.92,
+    "end": 56.72,
+    "who": "Tarek",
+    "text": "I do, actually. There is a games cafe on the next street. Do you want to go on Friday?",
+    "ar": "بلعب في الحقيقة. فيه كافيه ألعاب في الشارع اللي بعدنا. تحبي نروح الجمعة؟",
+    "tip": {
+     "en": "Do you want to rises at the end.",
+     "ar": "Do you want to بترتفع في الآخر."
+    }
+   },
+   {
+    "id": "l10",
+    "start": 57.17,
+    "end": 61.25,
+    "who": "Hana",
+    "text": "Sure. And bring your screwdriver, my door handle is loose.",
+    "ar": "أكيد. وهات المفك بتاعك، أكرة الباب عندي مهزوزة.",
+    "tip": {
+     "en": "A joke closes the conversation.",
+     "ar": "نكتة بتقفل المحادثة."
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": "Where are Hana and Tarek?",
+   "o": [
+    "In the gym in their building",
+    "In a cafe",
+    "At work"
+   ],
+   "a": 0,
+   "why": {
+    "en": "They meet on the treadmill.",
+    "ar": "اتقابلوا على المشاية."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "How often does Hana run?",
+   "o": [
+    "Three times a week",
+    "Every day",
+    "Once a month"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I run three times a week.",
+    "ar": "بجري تلات مرات في الأسبوع."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "What is Tarek good at?",
+   "o": [
+    "Fixing things",
+    "Running races",
+    "Playing the guitar"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I am good at fixing things, he says.",
+    "ar": "بيقول: أنا شاطر في التصليح."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "What do they both say no to?",
+   "o": [
+    "Music",
+    "Board games",
+    "Running"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He is not into music and she is not either.",
+    "ar": "هو مش بيحب الموسيقى وهي كمان."
+   }
+  },
+  {
+   "id": "q5",
+   "q": "What do they decide to do on Friday?",
+   "o": [
+    "Go to a games cafe",
+    "Run together",
+    "Fix her door"
+   ],
+   "a": 0,
+   "why": {
+    "en": "There is a games cafe on the next street.",
+    "ar": "فيه كافيه ألعاب في الشارع اللي بعدهم."
+   }
+  },
+  {
+   "id": "q6",
+   "q": "What does Hana ask him to bring?",
+   "o": [
+    "A screwdriver",
+    "A guitar",
+    "A board game"
+   ],
+   "a": 0,
+   "why": {
+    "en": "My door handle is loose, she says.",
+    "ar": "بتقول: أكرة الباب عندي مهزوزة."
+   }
+  }
  ]
 };
 

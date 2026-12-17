@@ -224,99 +224,376 @@ window.PRACTICE = {
 /* ---------- 3. LISTENING ---------- */
 /* A conversation written for the platform. The recording. */
 window.LISTEN = {
- title: { en: 'Listening: two new classmates', ar: 'الاستماع: زميلين جداد' },
- lead: { en: 'A new conversation: two people meet on the first day of a class and find out what they have in common.', ar: 'محادثة جديدة مكتوبة للجلسة دي: شخصين بيتقابلوا أول يوم في كلاس ويعرفوا إيه اللي بينهم من شبه. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
- src: { en: 'Written for this session, using be and do questions, the short answers, and the responses with too and either from the lecture. It is recorded: Salma and Ziad are two different voices, a woman and a man, so you can tell who is speaking with your eyes shut.', ar: 'مكتوبة للجلسة دي، وبتستخدم أسئلة be و do، والإجابات القصيرة، والردود بـ too و either من المحاضرة. وهي متسجلة: سلمى وزياد بصوتين مختلفين، ست وراجل، فتقدر تعرف مين اللي بيتكلم وعينك مقفولة.' },
- people: { Salma: { en: 'Salma', ar: 'سلمى' }, Ziad: { en: 'Ziad', ar: 'زياد' } },
- points: [
- { id: 'p1',
- head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
- body: { en: 'It is the first day of a new class. Salma and Ziad sit next to each other and ask questions to get to know each other. Listen for three things: what Ziad does, what they both like, and the one thing they both do not do.', ar: 'أول يوم في كلاس جديد. سلمى وزياد قاعدين جنب بعض وبيسألوا أسئلة عشان يتعرفوا. اسمع تلات حاجات: زياد بيعمل إيه، وإيه اللي الاتنين بيحبوه، والحاجة الواحدة اللي الاتنين ما بيعملوهاش.' },
- phrase: 'Hi, is this seat free? Are you in this class too?', line: 'l01',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
- { id: 'p2',
- head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
- body: { en: 'Three joins. First, "do you" runs together as /dʒə/, so "Do you work?" sounds like "Dja work?" and "What do you do?" like "Whadja do?". Second, "are you" is weak too: /əjə/, so "Are you a student?" comes out almost as one word. Third, the answer is short and it leans on the same verb: "Yes, I do", "No, I\'m not", "I do too", "I don\'t either". The verb in the answer is the verb you heard in the question.', ar: 'تلات وصلات. الأول: do you بتتصل /dʒə/، فـ Do you work؟ بتتقال Dja work؟ و What do you do؟ بتتقال Whadja do؟. التاني: are you ضعيفة كمان /əjə/، فـ Are you a student؟ بتطلع تقريباً كلمة واحدة. التالت: الإجابة قصيرة وبتتسند على نفس الفعل: Yes, I do و No, I\'m not و I do too و I don\'t either. والفعل في الإجابة هو نفسه اللي سمعته في السؤال.' },
- phrase: 'I\'m Salma. Do you work, or are you a full-time student?', line: 'l03',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say "Do you work?" and "Are you a student?" five times each, quickly, until the two words become one.', ar: 'قول Do you work؟ و Are you a student؟ خمس مرات كل واحدة بسرعة، لحد ما الكلمتين يبقوا كلمة واحدة.' } },
- { id: 'p3',
- head: { en: 'The answers', ar: 'الإجابات' },
- body: { en: 'Listen for the moment one of them says "me too" or "I don\'t either". That is the point of the whole lesson: you ask, you listen, and then you say what you have in common.', ar: 'اسمع اللحظة اللي واحد فيهم بيقول me too أو I don\'t either. دي فكرة الدرس كله: بتسأل، وتسمع، وبعدين تقول إيه اللي بينكم من شبه.' },
- phrase: 'I don\'t either. Not before coffee.', line: 'l08',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
- ],
- dlg: {
- tts: true,
- audio: 'l4s1-listen.mp3',
- note: { en: 'Salma and Ziad meet on the first day of an evening class. Ten lines.', ar: 'سلمى وزياد اتقابلوا أول يوم في كلاس مسائي. عشر سطور.' },
- lines: [
- { id: 'l01', start: 0, end: 3.84, who: 'Salma', text: 'Hi, is this seat free? Are you in this class too?',
- ar: 'أهلاً، الكرسي ده فاضي؟ إنت في الكلاس ده كمان؟',
- tip: { en: 'Are you is weak: /əjə/.', ar: 'Are you ضعيفة: /əjə/.' } },
- { id: 'l02', start: 4.29, end: 8.13, who: 'Ziad', text: 'Yes, I am. It\'s my first day. My name\'s Ziad.',
- ar: 'أيوه. ده أول يوم ليا. اسمي زياد.',
- tip: { en: 'Yes, I am: the short answer repeats am.', ar: 'Yes, I am: الإجابة القصيرة بتعيد am.' } },
- { id: 'l03', start: 8.58, end: 13.02, who: 'Salma', text: 'I\'m Salma. Do you work, or are you a full-time student?',
- ar: 'أنا سلمى. بتشتغل ولا طالب متفرغ؟',
- tip: { en: 'Do you joins: /dʒə/.', ar: 'Do you بتتصل: /dʒə/.' } },
- { id: 'l04', start: 13.47, end: 17.43, who: 'Ziad', text: 'I work in the morning, so I\'m a part-time student. What about you?',
- ar: 'بشتغل الصبح، فأنا طالب جزء من الوقت. وإنتي؟',
- tip: { en: 'What about you rises at the end.', ar: 'What about you بترتفع في الآخر.' } },
- { id: 'l05', start: 17.88, end: 22, who: 'Salma', text: 'Me too. I\'m a nurse, and I study here in the evening.',
- ar: 'وأنا كمان. أنا ممرضة، وبدرس هنا بالليل.',
- tip: { en: 'Me too: the same, in two words.', ar: 'Me too: نفس الحاجة في كلمتين.' } },
- { id: 'l06', start: 22.45, end: 25.89, who: 'Ziad', text: 'Do you like music? I listen to a lot of music when I drive.',
- ar: 'بتحبي الموسيقى؟ أنا بسمع موسيقى كتير وأنا بسوق.',
- tip: { en: 'Do you again: /dʒə/.', ar: 'Do you تاني: /dʒə/.' } },
- { id: 'l07', start: 26.34, end: 30.7, who: 'Salma', text: 'I do too. But I don\'t like loud music in the morning.',
- ar: 'وأنا كمان. بس ما بحبش الموسيقى العالية الصبح.',
- tip: { en: 'I do too, then the negative: don\'t like.', ar: 'I do too، وبعدها النفي: don\'t like.' } },
- { id: 'l08', start: 31.15, end: 33.71, who: 'Ziad', text: 'I don\'t either. Not before coffee.',
- ar: 'وأنا كمان لأ. مش قبل القهوة.',
- tip: { en: 'I don\'t either agrees with a negative.', ar: 'I don\'t either موافقة على نفي.' } },
- { id: 'l09', start: 34.16, end: 38.16, who: 'Salma', text: 'Are you good at English? I\'m not, but I\'m trying.',
- ar: 'إنت شاطر في الإنجليزي؟ أنا لأ، بس بحاول.',
- tip: { en: 'I\'m not: the short negative answer.', ar: 'I\'m not: الإجابة المنفية القصيرة.' } },
- { id: 'l10', start: 38.61, end: 42.17, who: 'Ziad', text: 'I\'m not either. That\'s why we are here, right?',
- ar: 'وأنا كمان لأ. عشان كده احنا هنا، صح؟',
- tip: { en: 'I\'m not either, then a short question: right?', ar: 'I\'m not either، وبعدها سؤال قصير: right؟' } }
- ]
+ "title": {
+  "en": "Listening: two new classmates",
+  "ar": "الاستماع: زميلين جداد"
  },
- qs: [
- { id: 'q1', q: 'Where are Salma and Ziad?',
- o: ['In a class, on the first day', 'In a cafe, at lunch', 'At work, in the morning'], a: 0,
- why: { en: 'Ziad says: it\'s my first day.', ar: 'زياد بيقول: it\'s my first day.' } },
- { id: 'q2', q: 'What does Ziad do in the morning?',
- o: ['He works', 'He studies', 'He sleeps'], a: 0,
- why: { en: 'I work in the morning, he says.', ar: 'بيقول: I work in the morning.' } },
- { id: 'q3', q: 'Is Ziad a full-time student?',
- o: ['No, he is a part-time student', 'Yes, he is', 'He is not a student'], a: 0,
- why: { en: 'So I\'m a part-time student.', ar: 'فأنا طالب جزء من الوقت.' } },
- { id: 'q4', q: 'What is Salma\'s job?',
- o: ['She is a nurse', 'She is a teacher', 'She is a driver'], a: 0,
- why: { en: 'I\'m a nurse, and I study here in the evening.', ar: 'أنا ممرضة، وبدرس هنا بالليل.' } },
- { id: 'q5', q: 'What do they both like?',
- o: ['Music', 'Loud music in the morning', 'Coffee before class'], a: 0,
- why: { en: 'I do too, Salma says about music.', ar: 'سلمى بتقول I do too عن الموسيقى.' } },
- { id: 'q6', q: 'What do they both not like?',
- o: ['Loud music in the morning', 'Music when driving', 'English classes'], a: 0,
- why: { en: 'I don\'t like loud music in the morning. I don\'t either.', ar: 'ما بحبش الموسيقى العالية الصبح. وأنا كمان.' } },
- { id: 'q7', q: 'Who is good at English?',
- o: ['Neither of them', 'Salma', 'Ziad'], a: 0,
- why: { en: 'I\'m not, and I\'m not either: neither of them is.', ar: 'I\'m not و I\'m not either: ولا واحد فيهم.' } },
- { id: 'q8', q: 'How does Salma answer "Do you work"?',
- o: ['Me too', 'I don\'t either', 'So am I'], a: 0,
- why: { en: 'She is a nurse, so she says me too.', ar: 'هي ممرضة، فبتقول me too.' } },
- { id: 'q9', q: 'In "Do you work?", how do the two words sound?',
- o: ['Like one word: /dʒə/', 'Like two clear words', 'Like "do you" slowly'], a: 0,
- why: { en: 'Do you runs together in fast speech.', ar: 'Do you بتتصل في الكلام السريع.' } },
- { id: 'q10', q: 'Which answer agrees with a negative?',
- o: ['I don\'t either', 'I do too', 'Me too'], a: 0,
- why: { en: 'Either agrees with a negative; too agrees with a positive.', ar: 'either للاتفاق على نفي، و too للاتفاق على مثبت.' } }
+ "lead": {
+  "en": "A new conversation: two people meet on the first day of a class and find out what they have in common.",
+  "ar": "محادثة جديدة مكتوبة للجلسة دي: شخصين بيتقابلوا أول يوم في كلاس ويعرفوا إيه اللي بينهم من شبه. وهي مش التسجيل؛ التسجيلات في المحاضرة."
+ },
+ "src": {
+  "en": "Written for this session, using be and do questions, the short answers, and the responses with too and either from the lecture. It is recorded: Salma and Ziad are two different voices, a woman and a man, so you can tell who is speaking with your eyes shut.",
+  "ar": "مكتوبة للجلسة دي، وبتستخدم أسئلة be و do، والإجابات القصيرة، والردود بـ too و either من المحاضرة. وهي متسجلة: سلمى وزياد بصوتين مختلفين، ست وراجل، فتقدر تعرف مين اللي بيتكلم وعينك مقفولة."
+ },
+ "people": {
+  "Salma": {
+   "en": "Salma",
+   "ar": "سلمى"
+  },
+  "Ziad": {
+   "en": "Ziad",
+   "ar": "زياد"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "It is the first day of a new class. Salma and Ziad sit next to each other and ask questions to get to know each other. Listen for three things: what Ziad does, what they both like, and the one thing they both do not do.",
+    "ar": "أول يوم في كلاس جديد. سلمى وزياد قاعدين جنب بعض وبيسألوا أسئلة عشان يتعرفوا. اسمع تلات حاجات: زياد بيعمل إيه، وإيه اللي الاتنين بيحبوه، والحاجة الواحدة اللي الاتنين ما بيعملوهاش."
+   },
+   "phrase": "Hi, is this seat free? Are you in this class too?",
+   "line": "l01",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"Are you\" runs together as /əjə/, and the question rises on \"too\".",
+    "ar": "«Are you» بتتقال /əjə/، والسؤال بيطلع عند too."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "How the words join",
+    "ar": "الكلمات بتتصل إزاي"
+   },
+   "body": {
+    "en": "Three joins. First, \"do you\" runs together as /dʒə/, so \"Do you work?\" sounds like \"Dja work?\" and \"What do you do?\" like \"Whadja do?\". Second, \"are you\" is weak too: /əjə/, so \"Are you a student?\" comes out almost as one word. Third, the answer is short and it leans on the same verb: \"Yes, I do\", \"No, I'm not\", \"I do too\", \"I don't either\". The verb in the answer is the verb you heard in the question.",
+    "ar": "تلات وصلات. الأول: do you بتتصل /dʒə/، فـ Do you work؟ بتتقال Dja work؟ و What do you do؟ بتتقال Whadja do؟. التاني: are you ضعيفة كمان /əjə/، فـ Are you a student؟ بتطلع تقريباً كلمة واحدة. التالت: الإجابة قصيرة وبتتسند على نفس الفعل: Yes, I do و No, I'm not و I do too و I don't either. والفعل في الإجابة هو نفسه اللي سمعته في السؤال."
+   },
+   "phrase": "I'm Salma. Do you work, or are you a full-time student?",
+   "line": "l03",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"Do you\" runs together as /dʒə/, so \"Do you work\" sounds like \"Dja work\".",
+    "ar": "«Do you» بتتقال /dʒə/، فـ Do you work بتسمعها Dja work."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "The answers",
+    "ar": "الإجابات"
+   },
+   "body": {
+    "en": "Listen for the moment one of them says \"me too\" or \"I don't either\". That is the point of the whole lesson: you ask, you listen, and then you say what you have in common.",
+    "ar": "اسمع اللحظة اللي واحد فيهم بيقول me too أو I don't either. دي فكرة الدرس كله: بتسأل، وتسمع، وبعدين تقول إيه اللي بينكم من شبه."
+   },
+   "phrase": "I don't either. Not before coffee.",
+   "line": "l08",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "The stress falls on \"either\", and \"don't\" stays weak before it: I don't EIther.",
+    "ar": "النبرة على either، و«don't» بتفضل ضعيفة قبلها: I don't EIther."
+   }
+  }
+ ],
+ "dlg": {
+  "tts": true,
+  "audio": "l4s1-listen.mp3",
+  "note": {
+   "en": "Salma and Ziad meet on the first day of an evening class. Ten lines.",
+   "ar": "سلمى وزياد اتقابلوا أول يوم في كلاس مسائي. عشر سطور."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "start": 0,
+    "end": 3.84,
+    "who": "Salma",
+    "text": "Hi, is this seat free? Are you in this class too?",
+    "ar": "أهلاً، الكرسي ده فاضي؟ إنت في الكلاس ده كمان؟",
+    "tip": {
+     "en": "Are you is weak: /əjə/.",
+     "ar": "Are you ضعيفة: /əjə/."
+    }
+   },
+   {
+    "id": "l02",
+    "start": 4.29,
+    "end": 8.13,
+    "who": "Ziad",
+    "text": "Yes, I am. It's my first day. My name's Ziad.",
+    "ar": "أيوه. ده أول يوم ليا. اسمي زياد.",
+    "tip": {
+     "en": "Yes, I am: the short answer repeats am.",
+     "ar": "Yes, I am: الإجابة القصيرة بتعيد am."
+    }
+   },
+   {
+    "id": "l03",
+    "start": 8.58,
+    "end": 13.02,
+    "who": "Salma",
+    "text": "I'm Salma. Do you work, or are you a full-time student?",
+    "ar": "أنا سلمى. بتشتغل ولا طالب متفرغ؟",
+    "tip": {
+     "en": "Do you joins: /dʒə/.",
+     "ar": "Do you بتتصل: /dʒə/."
+    }
+   },
+   {
+    "id": "l04",
+    "start": 13.47,
+    "end": 17.43,
+    "who": "Ziad",
+    "text": "I work in the morning, so I'm a part-time student. What about you?",
+    "ar": "بشتغل الصبح، فأنا طالب جزء من الوقت. وإنتي؟",
+    "tip": {
+     "en": "What about you rises at the end.",
+     "ar": "What about you بترتفع في الآخر."
+    }
+   },
+   {
+    "id": "l05",
+    "start": 17.88,
+    "end": 22,
+    "who": "Salma",
+    "text": "Me too. I'm a nurse, and I study here in the evening.",
+    "ar": "وأنا كمان. أنا ممرضة، وبدرس هنا بالليل.",
+    "tip": {
+     "en": "Me too: the same, in two words.",
+     "ar": "Me too: نفس الحاجة في كلمتين."
+    }
+   },
+   {
+    "id": "l06",
+    "start": 22.45,
+    "end": 25.89,
+    "who": "Ziad",
+    "text": "Do you like music? I listen to a lot of music when I drive.",
+    "ar": "بتحبي الموسيقى؟ أنا بسمع موسيقى كتير وأنا بسوق.",
+    "tip": {
+     "en": "Do you again: /dʒə/.",
+     "ar": "Do you تاني: /dʒə/."
+    }
+   },
+   {
+    "id": "l07",
+    "start": 26.34,
+    "end": 30.7,
+    "who": "Salma",
+    "text": "I do too. But I don't like loud music in the morning.",
+    "ar": "وأنا كمان. بس ما بحبش الموسيقى العالية الصبح.",
+    "tip": {
+     "en": "I do too, then the negative: don't like.",
+     "ar": "I do too، وبعدها النفي: don't like."
+    }
+   },
+   {
+    "id": "l08",
+    "start": 31.15,
+    "end": 33.71,
+    "who": "Ziad",
+    "text": "I don't either. Not before coffee.",
+    "ar": "وأنا كمان لأ. مش قبل القهوة.",
+    "tip": {
+     "en": "I don't either agrees with a negative.",
+     "ar": "I don't either موافقة على نفي."
+    }
+   },
+   {
+    "id": "l09",
+    "start": 34.16,
+    "end": 38.16,
+    "who": "Salma",
+    "text": "Are you good at English? I'm not, but I'm trying.",
+    "ar": "إنت شاطر في الإنجليزي؟ أنا لأ، بس بحاول.",
+    "tip": {
+     "en": "I'm not: the short negative answer.",
+     "ar": "I'm not: الإجابة المنفية القصيرة."
+    }
+   },
+   {
+    "id": "l10",
+    "start": 38.61,
+    "end": 42.17,
+    "who": "Ziad",
+    "text": "I'm not either. That's why we are here, right?",
+    "ar": "وأنا كمان لأ. عشان كده احنا هنا، صح؟",
+    "tip": {
+     "en": "I'm not either, then a short question: right?",
+     "ar": "I'm not either، وبعدها سؤال قصير: right؟"
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": "Where are Salma and Ziad?",
+   "o": [
+    "In a class, on the first day",
+    "In a cafe, at lunch",
+    "At work, in the morning"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Ziad says: it's my first day.",
+    "ar": "زياد بيقول: it's my first day."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "What does Ziad do in the morning?",
+   "o": [
+    "He works",
+    "He studies",
+    "He sleeps"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I work in the morning, he says.",
+    "ar": "بيقول: I work in the morning."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Is Ziad a full-time student?",
+   "o": [
+    "No, he is a part-time student",
+    "Yes, he is",
+    "He is not a student"
+   ],
+   "a": 0,
+   "why": {
+    "en": "So I'm a part-time student.",
+    "ar": "فأنا طالب جزء من الوقت."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "What is Salma's job?",
+   "o": [
+    "She is a nurse",
+    "She is a teacher",
+    "She is a driver"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I'm a nurse, and I study here in the evening.",
+    "ar": "أنا ممرضة، وبدرس هنا بالليل."
+   }
+  },
+  {
+   "id": "q5",
+   "q": "What do they both like?",
+   "o": [
+    "Music",
+    "Loud music in the morning",
+    "Coffee before class"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I do too, Salma says about music.",
+    "ar": "سلمى بتقول I do too عن الموسيقى."
+   }
+  },
+  {
+   "id": "q6",
+   "q": "What do they both not like?",
+   "o": [
+    "Loud music in the morning",
+    "Music when driving",
+    "English classes"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I don't like loud music in the morning. I don't either.",
+    "ar": "ما بحبش الموسيقى العالية الصبح. وأنا كمان."
+   }
+  },
+  {
+   "id": "q7",
+   "q": "Who is good at English?",
+   "o": [
+    "Neither of them",
+    "Salma",
+    "Ziad"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I'm not, and I'm not either: neither of them is.",
+    "ar": "I'm not و I'm not either: ولا واحد فيهم."
+   }
+  },
+  {
+   "id": "q8",
+   "q": "How does Salma answer \"Do you work\"?",
+   "o": [
+    "Me too",
+    "I don't either",
+    "So am I"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She is a nurse, so she says me too.",
+    "ar": "هي ممرضة، فبتقول me too."
+   }
+  },
+  {
+   "id": "q9",
+   "q": "In \"Do you work?\", how do the two words sound?",
+   "o": [
+    "Like one word: /dʒə/",
+    "Like two clear words",
+    "Like \"do you\" slowly"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Do you runs together in fast speech.",
+    "ar": "Do you بتتصل في الكلام السريع."
+   }
+  },
+  {
+   "id": "q10",
+   "q": "Which answer agrees with a negative?",
+   "o": [
+    "I don't either",
+    "I do too",
+    "Me too"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Either agrees with a negative; too agrees with a positive.",
+    "ar": "either للاتفاق على نفي، و too للاتفاق على مثبت."
+   }
+  }
  ]
 };
 

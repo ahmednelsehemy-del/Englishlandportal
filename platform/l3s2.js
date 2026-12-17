@@ -404,87 +404,392 @@ window.PRACTICE = {
 /* A conversation written for the platform: a food festival, and two friends deciding what they can and
  cannot eat. The recording. */
 window.LISTEN = {
- title: { en: 'Listening: at the food festival', ar: 'الاستماع: في مهرجان الأكل' },
- lead: { en: 'A new conversation: two friends at an international food festival, saying what they can and cannot eat.', ar: 'محادثة جديدة مكتوبة للجلسة دي: صاحبان في مهرجان أكل عالمي، بيقولوا ياكلوا إيه وما ياكلوش إيه. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
- src: { en: 'Written for this session, using can, can\'t, the countries and the food words from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم can و can\'t والبلاد وكلمات الأكل من المحاضرة.' },
- people: { Nour: { en: 'Nour', ar: 'نور' }, Karim: { en: 'Karim', ar: 'كريم' } },
- points: [
- { id: 'p1',
- head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
- body: { en: 'Two friends, eight countries, one problem: Karim cannot eat spicy food. Listen for what he can eat and what he cannot, and for what they decide to take home.', ar: 'صاحبان، تمان بلاد، ومشكلة واحدة: كريم ما يقدرش ياكل حار. اسمع ياكل إيه وما ياكلش إيه، وقرروا ياخدوا إيه للبيت.' },
- phrase: 'I can eat almost anything, but I can\'t eat spicy food.', line: 'l02',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
- { id: 'p2',
- head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
- body: { en: 'can is weak and short in a sentence, /kən/, and can\'t is long and strong, /kɑːnt/. That is the whole difference, and the t is often almost silent. Watch three more joins here: "I can eat" is /aɪkən iːt/, with can squeezed into one sound; "can\'t eat" keeps both words clear because the negative is important; and "what about" runs together as /ˈwɒtəbaʊt/.', ar: 'can ضعيفة وقصيرة في الجملة، و can\'t طويلة وقوية. وده الفرق كله، والـ t غالباً مش مسموع. وفيه تلات اتصالات: I can eat بيتقالوا كتلة واحدة، و can\'t eat الكلمتين واضحين لأن النفي مهم، و what about بتتصل.' },
- phrase: 'I can eat almost anything, but I can\'t eat spicy food.', line: 'l02',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say "I can eat it" and "I can\'t eat it" five times each, and listen to yourself: the second one is longer.', ar: 'قول I can eat it و I can\'t eat it خمس مرات كل واحدة، واسمع نفسك: التانية أطول.' } },
- { id: 'p3',
- head: { en: 'The countries and the food', ar: 'البلاد والأكل' },
- body: { en: 'Every food in this conversation has a country, and the name of the food is often the name of the country with a different ending: Mexico, Mexican; Italy, Italian; Japan, Japanese; Thailand, Thai. Listen for the pair each time.', ar: 'كل أكل في المحادثة دي ليه بلد، واسم الأكل غالباً اسم البلد بنهاية مختلفة: Mexico و Mexican، Italy و Italian، Japan و Japanese، Thailand و Thai. اسمع الزوجين كل مرة.' },
- phrase: 'Then no Indian food for you. What about Mexican?', line: 'l03',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
- ],
- dlg: {
- audio: 'l3s2-listen.mp3',
- tts: true,
- note: { en: 'Nour and Karim at a food festival in Cairo. Eight countries, one problem. Eight lines.', ar: 'نور وكريم في مهرجان أكل في القاهرة. تمان بلاد ومشكلة واحدة. تمان سطور.' },
- lines: [
- {"id":"l01","who":"Nour","text":"Look at all these countries in one place. What can we try first?","ar":"بص، كل البلاد دي في مكان واحد. نجرب إيه الأول؟","tip":{"en":"can is weak; the question rises.","ar":"can ضعيفة، والسؤال يرتفع."},"start":0.35,"end":4.55},
- {"id":"l02","who":"Karim","text":"I can eat almost anything, but I can't eat spicy food.","ar":"أنا أقدر آكل أي حاجة تقريباً، بس ما أقدرش آكل حار.","tip":{"en":"can then can't: the second one is longer.","ar":"can وبعدها can't: التانية أطول."},"start":4.9,"end":8.78},
- {"id":"l03","who":"Nour","text":"Then no Indian food for you. What about Mexican?","ar":"يبقى مفيش هندي ليك. والمكسيكي؟","tip":{"en":"What about runs together: /ˈwɒtəbaʊt/.","ar":"What about بتتصل."},"start":9.13,"end":12.89},
- {"id":"l04","who":"Karim","text":"Mexican is fine. I love it. Can you eat it?","ar":"المكسيكي تمام، بحبه. وتقدر تاكله؟","tip":{"en":"Can you: quick, voice up.","ar":"Can you سريعة والصوت يرتفع."},"start":13.24,"end":16.24},
- {"id":"l05","who":"Nour","text":"Yes, I can. I can eat anything from Italy or Japan too.","ar":"أيوه أقدر. وأقدر آكل أي حاجة من إيطاليا أو اليابان كمان.","tip":{"en":"I can, I can: both weak in the middle of the sentence.","ar":"I can مرتين، والاتنين ضعيفة في وسط الجملة."},"start":16.59,"end":21.91},
- {"id":"l06","who":"Karim","text":"There is a Thai stand over there, but you can't eat Thai food, can you?","ar":"فيه ستاند تايلاندي هناك، بس ما تقدرش تاكل تايلاندي، صح؟","tip":{"en":"can't is strong; can you at the end rises.","ar":"can't قوية، و can you في الآخر ترتفع."},"start":22.26,"end":26.9},
- {"id":"l07","who":"Nour","text":"I can, but I don't want to. It is very spicy for me too.","ar":"أقدر، بس مش عايزة. هو حار جداً عليّا أنا كمان.","tip":{"en":"I can with a strong can: it is the whole answer.","ar":"I can بـ can قوية: هي الإجابة كلها."},"start":27.25,"end":32.37},
- {"id":"l08","who":"Karim","text":"So let's take the Mexican food and the Italian bread, and we can eat at home.","ar":"يبقى ناخد المكسيكي والعيش الإيطالي، ونقدر ناكل في البيت.","tip":{"en":"let's take as one word; we can weak again.","ar":"let's take كلمة واحدة، و we can ضعيفة تاني."},"start":32.72,"end":38.24}
- ]
+ "title": {
+  "en": "Listening: at the food festival",
+  "ar": "الاستماع: في مهرجان الأكل"
  },
- qs: [
- { id: 'q1', item: 'place',
- q: { en: 'Where are Nour and Karim?', ar: 'نور وكريم فين؟' },
- o: ['At a food festival', 'In a supermarket', 'At school'], a: 0,
- why: { en: 'They are at a food festival with many countries in one place.', ar: 'هم في مهرجان أكل فيه بلاد كتير في مكان واحد.' } },
- { id: 'q2', item: 'food',
- q: { en: 'What can\'t Karim eat?', ar: 'كريم ما يقدرش ياكل إيه؟' },
- o: ['Spicy food', 'Mexican food', 'Italian food'], a: 0,
- why: { en: 'He says: I can\'t eat spicy food.', ar: 'بيقول: I can\'t eat spicy food.' } },
- { id: 'q3', item: 'food',
- q: { en: 'Which food is impossible for him because it is spicy?', ar: 'أنهي أكل مستحيل عليه لأنه حار؟' },
- o: ['Indian', 'Italian', 'Japanese'], a: 0,
- why: { en: 'Nour says: Then no Indian food for you.', ar: 'نور بتقول: يبقى مفيش هندي ليك.' } },
- { id: 'q4', item: 'food',
- q: { en: 'What does Nour say about Mexican food?', ar: 'نور بتقول إيه عن المكسيكي؟' },
- o: ['She can eat it', 'She can\'t eat it', 'She does not know it'], a: 0,
- why: { en: 'She answers: Yes, I can.', ar: 'بترد: Yes, I can.' } },
- { id: 'q5', item: 'food',
- q: { en: 'Which two countries\' food can Nour eat?', ar: 'أكل أنهي بلدين نور تقدر تاكله؟' },
- o: ['Italy and Japan', 'India and Thailand', 'Turkey and Mexico'], a: 0,
- why: { en: 'She says: I can eat anything from Italy or Japan too.', ar: 'بتقول: I can eat anything from Italy or Japan too.' } },
- { id: 'q6', item: 'food',
- q: { en: 'Can Nour eat Thai food?', ar: 'نور تقدر تاكل تايلاندي؟' },
- o: ['She can, but she does not want to', 'She can\'t at all', 'She loves it'], a: 0,
- why: { en: 'She says: I can, but I don\'t want to. It is very spicy for me too.', ar: 'بتقول: I can, but I don\'t want to.' } },
- { id: 'q7', item: 'plan',
- q: { en: 'What do they decide to take home?', ar: 'قرروا ياخدوا إيه للبيت؟' },
- o: ['Mexican food and Italian bread', 'Thai food and Indian food', 'Nothing'], a: 0,
- why: { en: 'Karim says: let\'s take the Mexican food and the Italian bread.', ar: 'كريم بيقول: let\'s take the Mexican food and the Italian bread.' } },
- { id: 'q8', item: 'sound',
- q: { en: 'Which word is longer and stronger?', ar: 'أنهي كلمة أطول وأقوى؟' },
- o: ['can\'t', 'can', 'the'], a: 0,
- why: { en: 'can\'t is long and strong; can is weak.', ar: 'can\'t طويلة وقوية، و can ضعيفة.' } },
- { id: 'q9', item: 'sound',
- q: { en: 'How does "what about" sound?', ar: 'what about بتتقال إزاي؟' },
- o: ['Like one word', 'Like three words', 'Like "what is about"'], a: 0,
- why: { en: 'The two words join: /ˈwɒtəbaʊt/.', ar: 'الكلمتين بيتصلوا.' } },
- { id: 'q10', item: 'countries',
- q: { en: 'Food from Thailand is called ___.', ar: 'أكل تايلاند اسمه إيه؟' },
- o: ['Thai', 'Thailand food', 'Thaish'], a: 0,
- why: { en: 'Thai food, from Thailand.', ar: 'Thai food من تايلاند.' } }
+ "lead": {
+  "en": "A new conversation: two friends at an international food festival, saying what they can and cannot eat.",
+  "ar": "محادثة جديدة مكتوبة للجلسة دي: صاحبان في مهرجان أكل عالمي، بيقولوا ياكلوا إيه وما ياكلوش إيه. وهي مش التسجيل؛ التسجيلات في المحاضرة."
+ },
+ "src": {
+  "en": "Written for this session, using can, can't, the countries and the food words from the lecture.",
+  "ar": "مكتوبة للجلسة دي، وبتستخدم can و can't والبلاد وكلمات الأكل من المحاضرة."
+ },
+ "people": {
+  "Nour": {
+   "en": "Nour",
+   "ar": "نور"
+  },
+  "Karim": {
+   "en": "Karim",
+   "ar": "كريم"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Two friends, eight countries, one problem: Karim cannot eat spicy food. Listen for what he can eat and what he cannot, and for what they decide to take home.",
+    "ar": "صاحبان، تمان بلاد، ومشكلة واحدة: كريم ما يقدرش ياكل حار. اسمع ياكل إيه وما ياكلش إيه، وقرروا ياخدوا إيه للبيت."
+   },
+   "phrase": "I can eat almost anything, but I can't eat spicy food.",
+   "line": "l02",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "The two forms are not the same length: can is /kən/, can't is /kɑːnt/ and takes the stress.",
+    "ar": "الشكلين مش نفس الطول: can بتبقى /kən/، و can't بتبقى /kɑːnt/ وعليها النبرة."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "How the words join",
+    "ar": "الكلمات بتتصل إزاي"
+   },
+   "body": {
+    "en": "can is weak and short in a sentence, /kən/, and can't is long and strong, /kɑːnt/. That is the whole difference, and the t is often almost silent. Watch three more joins here: \"I can eat\" is /aɪkən iːt/, with can squeezed into one sound; \"can't eat\" keeps both words clear because the negative is important; and \"what about\" runs together as /ˈwɒtəbaʊt/.",
+    "ar": "can ضعيفة وقصيرة في الجملة، و can't طويلة وقوية. وده الفرق كله، والـ t غالباً مش مسموع. وفيه تلات اتصالات: I can eat بيتقالوا كتلة واحدة، و can't eat الكلمتين واضحين لأن النفي مهم، و what about بتتصل."
+   },
+   "phrase": "There is a Thai stand over there, but you can't eat Thai food, can you?",
+   "line": "l06",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"can't\" takes the stress, and the tag \"can you?\" rises at the end.",
+    "ar": "«can't» عليها النبرة، والسؤال المذيل «can you?» بيطلع في آخره."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "The countries and the food",
+    "ar": "البلاد والأكل"
+   },
+   "body": {
+    "en": "Every food in this conversation has a country, and the name of the food is often the name of the country with a different ending: Mexico, Mexican; Italy, Italian; Japan, Japanese; Thailand, Thai. Listen for the pair each time.",
+    "ar": "كل أكل في المحادثة دي ليه بلد، واسم الأكل غالباً اسم البلد بنهاية مختلفة: Mexico و Mexican، Italy و Italian، Japan و Japanese، Thailand و Thai. اسمع الزوجين كل مرة."
+   },
+   "phrase": "Then no Indian food for you. What about Mexican?",
+   "line": "l03",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "The country name carries the stress: INdian, MEXican, and the words around it are weak.",
+    "ar": "اسم البلد هو اللي عليه النبرة: INdian و MEXican، والكلام حواليه ضعيف."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "l3s2-listen.mp3",
+  "tts": true,
+  "note": {
+   "en": "Nour and Karim at a food festival in Cairo. Eight countries, one problem. Eight lines.",
+   "ar": "نور وكريم في مهرجان أكل في القاهرة. تمان بلاد ومشكلة واحدة. تمان سطور."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "who": "Nour",
+    "text": "Look at all these countries in one place. What can we try first?",
+    "ar": "بص، كل البلاد دي في مكان واحد. نجرب إيه الأول؟",
+    "tip": {
+     "en": "can is weak; the question rises.",
+     "ar": "can ضعيفة، والسؤال يرتفع."
+    },
+    "start": 0.35,
+    "end": 4.55
+   },
+   {
+    "id": "l02",
+    "who": "Karim",
+    "text": "I can eat almost anything, but I can't eat spicy food.",
+    "ar": "أنا أقدر آكل أي حاجة تقريباً، بس ما أقدرش آكل حار.",
+    "tip": {
+     "en": "can then can't: the second one is longer.",
+     "ar": "can وبعدها can't: التانية أطول."
+    },
+    "start": 4.9,
+    "end": 8.78
+   },
+   {
+    "id": "l03",
+    "who": "Nour",
+    "text": "Then no Indian food for you. What about Mexican?",
+    "ar": "يبقى مفيش هندي ليك. والمكسيكي؟",
+    "tip": {
+     "en": "What about runs together: /ˈwɒtəbaʊt/.",
+     "ar": "What about بتتصل."
+    },
+    "start": 9.13,
+    "end": 12.89
+   },
+   {
+    "id": "l04",
+    "who": "Karim",
+    "text": "Mexican is fine. I love it. Can you eat it?",
+    "ar": "المكسيكي تمام، بحبه. وتقدر تاكله؟",
+    "tip": {
+     "en": "Can you: quick, voice up.",
+     "ar": "Can you سريعة والصوت يرتفع."
+    },
+    "start": 13.24,
+    "end": 16.24
+   },
+   {
+    "id": "l05",
+    "who": "Nour",
+    "text": "Yes, I can. I can eat anything from Italy or Japan too.",
+    "ar": "أيوه أقدر. وأقدر آكل أي حاجة من إيطاليا أو اليابان كمان.",
+    "tip": {
+     "en": "I can, I can: both weak in the middle of the sentence.",
+     "ar": "I can مرتين، والاتنين ضعيفة في وسط الجملة."
+    },
+    "start": 16.59,
+    "end": 21.91
+   },
+   {
+    "id": "l06",
+    "who": "Karim",
+    "text": "There is a Thai stand over there, but you can't eat Thai food, can you?",
+    "ar": "فيه ستاند تايلاندي هناك، بس ما تقدرش تاكل تايلاندي، صح؟",
+    "tip": {
+     "en": "can't is strong; can you at the end rises.",
+     "ar": "can't قوية، و can you في الآخر ترتفع."
+    },
+    "start": 22.26,
+    "end": 26.9
+   },
+   {
+    "id": "l07",
+    "who": "Nour",
+    "text": "I can, but I don't want to. It is very spicy for me too.",
+    "ar": "أقدر، بس مش عايزة. هو حار جداً عليّا أنا كمان.",
+    "tip": {
+     "en": "I can with a strong can: it is the whole answer.",
+     "ar": "I can بـ can قوية: هي الإجابة كلها."
+    },
+    "start": 27.25,
+    "end": 32.37
+   },
+   {
+    "id": "l08",
+    "who": "Karim",
+    "text": "So let's take the Mexican food and the Italian bread, and we can eat at home.",
+    "ar": "يبقى ناخد المكسيكي والعيش الإيطالي، ونقدر ناكل في البيت.",
+    "tip": {
+     "en": "let's take as one word; we can weak again.",
+     "ar": "let's take كلمة واحدة، و we can ضعيفة تاني."
+    },
+    "start": 32.72,
+    "end": 38.24
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "item": "place",
+   "q": {
+    "en": "Where are Nour and Karim?",
+    "ar": "نور وكريم فين؟"
+   },
+   "o": [
+    "At a food festival",
+    "In a supermarket",
+    "At school"
+   ],
+   "a": 0,
+   "why": {
+    "en": "They are at a food festival with many countries in one place.",
+    "ar": "هم في مهرجان أكل فيه بلاد كتير في مكان واحد."
+   }
+  },
+  {
+   "id": "q2",
+   "item": "food",
+   "q": {
+    "en": "What can't Karim eat?",
+    "ar": "كريم ما يقدرش ياكل إيه؟"
+   },
+   "o": [
+    "Spicy food",
+    "Mexican food",
+    "Italian food"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says: I can't eat spicy food.",
+    "ar": "بيقول: I can't eat spicy food."
+   }
+  },
+  {
+   "id": "q3",
+   "item": "food",
+   "q": {
+    "en": "Which food is impossible for him because it is spicy?",
+    "ar": "أنهي أكل مستحيل عليه لأنه حار؟"
+   },
+   "o": [
+    "Indian",
+    "Italian",
+    "Japanese"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Nour says: Then no Indian food for you.",
+    "ar": "نور بتقول: يبقى مفيش هندي ليك."
+   }
+  },
+  {
+   "id": "q4",
+   "item": "food",
+   "q": {
+    "en": "What does Nour say about Mexican food?",
+    "ar": "نور بتقول إيه عن المكسيكي؟"
+   },
+   "o": [
+    "She can eat it",
+    "She can't eat it",
+    "She does not know it"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She answers: Yes, I can.",
+    "ar": "بترد: Yes, I can."
+   }
+  },
+  {
+   "id": "q5",
+   "item": "food",
+   "q": {
+    "en": "Which two countries' food can Nour eat?",
+    "ar": "أكل أنهي بلدين نور تقدر تاكله؟"
+   },
+   "o": [
+    "Italy and Japan",
+    "India and Thailand",
+    "Turkey and Mexico"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: I can eat anything from Italy or Japan too.",
+    "ar": "بتقول: I can eat anything from Italy or Japan too."
+   }
+  },
+  {
+   "id": "q6",
+   "item": "food",
+   "q": {
+    "en": "Can Nour eat Thai food?",
+    "ar": "نور تقدر تاكل تايلاندي؟"
+   },
+   "o": [
+    "She can, but she does not want to",
+    "She can't at all",
+    "She loves it"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: I can, but I don't want to. It is very spicy for me too.",
+    "ar": "بتقول: I can, but I don't want to."
+   }
+  },
+  {
+   "id": "q7",
+   "item": "plan",
+   "q": {
+    "en": "What do they decide to take home?",
+    "ar": "قرروا ياخدوا إيه للبيت؟"
+   },
+   "o": [
+    "Mexican food and Italian bread",
+    "Thai food and Indian food",
+    "Nothing"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Karim says: let's take the Mexican food and the Italian bread.",
+    "ar": "كريم بيقول: let's take the Mexican food and the Italian bread."
+   }
+  },
+  {
+   "id": "q8",
+   "item": "sound",
+   "q": {
+    "en": "Which word is longer and stronger?",
+    "ar": "أنهي كلمة أطول وأقوى؟"
+   },
+   "o": [
+    "can't",
+    "can",
+    "the"
+   ],
+   "a": 0,
+   "why": {
+    "en": "can't is long and strong; can is weak.",
+    "ar": "can't طويلة وقوية، و can ضعيفة."
+   }
+  },
+  {
+   "id": "q9",
+   "item": "sound",
+   "q": {
+    "en": "How does \"what about\" sound?",
+    "ar": "what about بتتقال إزاي؟"
+   },
+   "o": [
+    "Like one word",
+    "Like three words",
+    "Like \"what is about\""
+   ],
+   "a": 0,
+   "why": {
+    "en": "The two words join: /ˈwɒtəbaʊt/.",
+    "ar": "الكلمتين بيتصلوا."
+   }
+  },
+  {
+   "id": "q10",
+   "item": "countries",
+   "q": {
+    "en": "Food from Thailand is called ___.",
+    "ar": "أكل تايلاند اسمه إيه؟"
+   },
+   "o": [
+    "Thai",
+    "Thailand food",
+    "Thaish"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Thai food, from Thailand.",
+    "ar": "Thai food من تايلاند."
+   }
+  }
  ]
 };
 

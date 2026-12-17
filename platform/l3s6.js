@@ -384,79 +384,376 @@ window.PRACTICE = {
 /* ---------- 3. LISTENING ---------- */
 /* A conversation written for the platform. The recording. */
 window.LISTEN = {
- title: { en: 'Listening: my first day', ar: 'الاستماع: أول يوم ليا' },
- lead: { en: 'A new conversation: two friends talk about their first day at a new job, one of them ten years ago and one of them last week.', ar: 'محادثة جديدة مكتوبة للجلسة دي: صاحبين بيتكلموا عن أول يوم في شغل جديد، واحد منهم من عشر سنين وواحد الأسبوع اللي فات. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
- src: { en: 'Written for this session, using was and were, past questions with did, and the first-job words from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم was و were وأسئلة الماضي بـ did وكلمات أول شغل من المحاضرة.' },
- people: { Nada: { en: 'Nada', ar: 'ندى' }, Amir: { en: 'Amir', ar: 'أمير' } },
- points: [
- { id: 'p1',
- head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
- body: { en: 'Nada started a new job last week. Amir started his first job ten years ago. Listen for how each first day was, what went wrong for each one, and who helped them.', ar: 'ندى بدأت شغل جديد الأسبوع اللي فات. أمير بدأ أول شغل ليه عشر سنين. اسمع أول يوم كل واحد كان إزاي، وحصل إيه وحش لكل واحد، ومين ساعدهم.' },
- phrase: 'Hard, honestly. The first day was awful. I was so nervous that I forgot everybody\'s name.', line: 'l02',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
- { id: 'p2',
- head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
- body: { en: 'Two things to hear. First, was and were are weak inside a sentence: /wəz/ and /wə/, so "it was awful" sounds like "it wuz awful" and "we were busy" like "we wuh busy". The stress falls on the word that carries the meaning: AWFUL, BUSY. Second, a past question joins too: "what did you" is /wɒdʒə/ and "did you" is /dɪdʒə/, so "Did you like it?" sounds like "didja like it".', ar: 'حاجتين تسمعهم. الأول: was و were ضعاف جوة الجملة: /wəz/ و /wə/، فـ it was awful بتتقال it wuz awful و we were busy بتتقال we wuh busy. والنبر على الكلمة اللي فيها المعنى: AWFUL و BUSY. التاني: سؤال الماضي بيتصل كمان: what did you بتتقال /wɒdʒə/ و did you بتتقال /dɪdʒə/، فـ Did you like it؟ بتتقال didja like it.' },
- phrase: 'What did you do then?', line: 'l08',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say "it was awful" and "we were busy" five times each, quickly, keeping was and were weak.', ar: 'قول it was awful و we were busy خمس مرات كل واحدة بسرعة، وخلّي was و were ضعاف.' } },
- { id: 'p3',
- head: { en: 'The answers', ar: 'الإجابات' },
- body: { en: 'Both of them answer a past question in the past, and both of them answer a question about be with was or were: Were they nice? Yes, they were. Listen for which answer goes with which question.', ar: 'الاتنين بيجاوبوا سؤال الماضي بالماضي، والاتنين بيجاوبوا سؤال be بـ was أو were: Were they nice؟ Yes, they were. اسمع أنهي إجابة مع أنهي سؤال.' },
- phrase: 'Were the people nice to you?', line: 'l03',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
- ],
- dlg: {
- audio: 'l3s6-listen.mp3',
- tts: true,
- note: { en: 'Nada and Amir work in the same office now. Nada started last week; Amir started his first job ten years ago. Ten lines.', ar: 'ندى وأمير في نفس المكتب دلوقتي. ندى بدأت الأسبوع اللي فات، وأمير بدأ أول شغل ليه عشر سنين. عشر سطور.' },
- lines: [
- {"id":"l01","who":"Amir","text":"So, how was your first week?","ar":"إيه أخبار أول أسبوع ليكي؟","tip":{"en":"was is weak: /wəz/.","ar":"was ضعيفة: /wəz/."},"start":0.35,"end":2.79},
- {"id":"l02","who":"Nada","text":"Hard, honestly. The first day was awful. I was so nervous that I forgot everybody's name.","ar":"صعب بصراحة. أول يوم كان فظيع. كنت متوترة لدرجة إني نسيت أسماء كل الناس.","tip":{"en":"The stress falls on AWFUL and NERVOUS.","ar":"النبر على AWFUL و NERVOUS."},"start":3.14,"end":9.1},
- {"id":"l03","who":"Amir","text":"Were the people nice to you?","ar":"كانوا الناس لطفاء معاكي؟","tip":{"en":"Were at the start of the question, voice up.","ar":"Were في أول السؤال، والصوت يرتفع."},"start":9.45,"end":11.21},
- {"id":"l04","who":"Nada","text":"Yes, they were. A woman called Salma showed me everything and she was very patient.","ar":"أيوه كانوا. ست اسمها سلمى وراتني كل حاجة وكانت صبورة جداً.","tip":{"en":"Yes, they were: the short answer repeats were.","ar":"Yes, they were: الإجابة القصيرة بتعيد were."},"start":11.56,"end":17.96},
- {"id":"l05","who":"Amir","text":"My first day was bad too. I was sixteen and I worked as a server in a restaurant.","ar":"أول يوم ليا كان وحش كمان. كان عندي ستاشر سنة واشتغلت ويتر في مطعم.","tip":{"en":"was bad, was sixteen, worked: three past forms.","ar":"was bad و was sixteen و worked: تلات صيغ ماضي."},"start":18.31,"end":23.75},
- {"id":"l06","who":"Nada","text":"Did you make mistakes?","ar":"عملت أخطاء؟","tip":{"en":"Did you joins: /dɪdʒə/.","ar":"Did you بتتصل: /dɪdʒə/."},"start":24.1,"end":25.46},
- {"id":"l07","who":"Amir","text":"A lot. I dropped a plate in front of the whole restaurant and my boss wasn't happy at all.","ar":"كتير. وقعت طبق قدام المطعم كله ومديري ما كانش مبسوط خالص.","tip":{"en":"wasn't happy: the negative of was.","ar":"wasn't happy: نفي was."},"start":25.81,"end":31.69},
- {"id":"l08","who":"Nada","text":"What did you do then?","ar":"عملت إيه ساعتها؟","tip":{"en":"What did you joins: /wɒdʒə/.","ar":"What did you بتتصل: /wɒdʒə/."},"start":32.04,"end":33.48},
- {"id":"l09","who":"Amir","text":"I said sorry and I cleaned it up. Then an old waiter helped me and we got along well after that.","ar":"اتأسفت ونضفت. وبعدين ويتر كبير ساعدني واتفقنا كويس بعد كده.","tip":{"en":"got along: get becomes got in the past.","ar":"got along: get بتبقى got في الماضي."},"start":33.83,"end":40.95},
- {"id":"l10","who":"Nada","text":"So a bad first day is normal. Good. I feel better now.","ar":"يعني أول يوم وحش حاجة عادية. كويس. أنا حاسة أحسن دلوقتي.","tip":{"en":"Light voice at the end: she is joking.","ar":"صوت خفيف في الآخر: هي بتهزر."},"start":41.3,"end":45.1}
- ]
+ "title": {
+  "en": "Listening: my first day",
+  "ar": "الاستماع: أول يوم ليا"
  },
- qs: [
- { id: 'q1', q: 'When did Nada start her job?',
- o: ['Last week', 'Ten years ago', 'Last month'], a: 0,
- why: { en: 'Amir asks about her first week, and she started last week.', ar: 'أمير بيسأل عن أول أسبوع، وهي بدأت الأسبوع اللي فات.' } },
- { id: 'q2', q: 'How was Nada\'s first day?',
- o: ['Awful', 'Wonderful', 'Quiet'], a: 0,
- why: { en: 'She says: the first day was awful.', ar: 'بتقول: the first day was awful.' } },
- { id: 'q3', q: 'What did Nada forget?',
- o: ['Everybody\'s name', 'Her password', 'Her phone'], a: 0,
- why: { en: 'I forgot everybody\'s name, she says.', ar: 'بتقول: I forgot everybody\'s name.' } },
- { id: 'q4', q: 'Who helped Nada?',
- o: ['A woman called Salma', 'Her boss', 'Amir'], a: 0,
- why: { en: 'A woman called Salma showed me everything.', ar: 'ست اسمها سلمى وراتني كل حاجة.' } },
- { id: 'q5', q: 'How old was Amir on his first day of work?',
- o: ['Sixteen', 'Eighteen', 'Twenty'], a: 0,
- why: { en: 'I was sixteen, he says.', ar: 'بيقول: I was sixteen.' } },
- { id: 'q6', q: 'What was Amir\'s job?',
- o: ['A server in a restaurant', 'A teacher', 'A driver'], a: 0,
- why: { en: 'I worked as a server in a restaurant.', ar: 'اشتغلت ويتر في مطعم.' } },
- { id: 'q7', q: 'What did Amir drop?',
- o: ['A plate', 'A glass', 'A tray of food'], a: 0,
- why: { en: 'I dropped a plate in front of the whole restaurant.', ar: 'وقعت طبق قدام المطعم كله.' } },
- { id: 'q8', q: 'How did his boss feel?',
- o: ['He wasn\'t happy at all', 'He was very kind', 'He was not there'], a: 0,
- why: { en: 'My boss wasn\'t happy at all.', ar: 'مديري ما كانش مبسوط خالص.' } },
- { id: 'q9', q: 'Who helped Amir?',
- o: ['An old waiter', 'A customer', 'His mother'], a: 0,
- why: { en: 'Then an old waiter helped me.', ar: 'ويتر كبير ساعدني.' } },
- { id: 'q10', q: 'In "it was awful", how does "was" sound?',
- o: ['Short and weak: /wəz/', 'Long and strong', 'Like "were"'], a: 0,
- why: { en: 'was is weak inside a sentence; the stress is on awful.', ar: 'was ضعيفة جوة الجملة، والنبر على awful.' } }
+ "lead": {
+  "en": "A new conversation: two friends talk about their first day at a new job, one of them ten years ago and one of them last week.",
+  "ar": "محادثة جديدة مكتوبة للجلسة دي: صاحبين بيتكلموا عن أول يوم في شغل جديد، واحد منهم من عشر سنين وواحد الأسبوع اللي فات. وهي مش التسجيل؛ التسجيلات في المحاضرة."
+ },
+ "src": {
+  "en": "Written for this session, using was and were, past questions with did, and the first-job words from the lecture.",
+  "ar": "مكتوبة للجلسة دي، وبتستخدم was و were وأسئلة الماضي بـ did وكلمات أول شغل من المحاضرة."
+ },
+ "people": {
+  "Nada": {
+   "en": "Nada",
+   "ar": "ندى"
+  },
+  "Amir": {
+   "en": "Amir",
+   "ar": "أمير"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Nada started a new job last week. Amir started his first job ten years ago. Listen for how each first day was, what went wrong for each one, and who helped them.",
+    "ar": "ندى بدأت شغل جديد الأسبوع اللي فات. أمير بدأ أول شغل ليه عشر سنين. اسمع أول يوم كل واحد كان إزاي، وحصل إيه وحش لكل واحد، ومين ساعدهم."
+   },
+   "phrase": "Hard, honestly. The first day was awful. I was so nervous that I forgot everybody's name.",
+   "line": "l02",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"was\" is weak inside the sentence, /wəz/, and the stress falls on \"awful\" and \"nervous\".",
+    "ar": "«was» ضعيفة جوه الجملة /wəz/، والنبرة على awful و nervous."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "How the words join",
+    "ar": "الكلمات بتتصل إزاي"
+   },
+   "body": {
+    "en": "Two things to hear. First, was and were are weak inside a sentence: /wəz/ and /wə/, so \"it was awful\" sounds like \"it wuz awful\" and \"we were busy\" like \"we wuh busy\". The stress falls on the word that carries the meaning: AWFUL, BUSY. Second, a past question joins too: \"what did you\" is /wɒdʒə/ and \"did you\" is /dɪdʒə/, so \"Did you like it?\" sounds like \"didja like it\".",
+    "ar": "حاجتين تسمعهم. الأول: was و were ضعاف جوة الجملة: /wəz/ و /wə/، فـ it was awful بتتقال it wuz awful و we were busy بتتقال we wuh busy. والنبر على الكلمة اللي فيها المعنى: AWFUL و BUSY. التاني: سؤال الماضي بيتصل كمان: what did you بتتقال /wɒdʒə/ و did you بتتقال /dɪdʒə/، فـ Did you like it؟ بتتقال didja like it."
+   },
+   "phrase": "What did you do then?",
+   "line": "l08",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"did you\" runs together as /dɪdʒə/, and the wh-question falls at the end.",
+    "ar": "«did you» بتتقال /dɪdʒə/، وسؤال wh بينزل في آخره."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "The answers",
+    "ar": "الإجابات"
+   },
+   "body": {
+    "en": "Both of them answer a past question in the past, and both of them answer a question about be with was or were: Were they nice? Yes, they were. Listen for which answer goes with which question.",
+    "ar": "الاتنين بيجاوبوا سؤال الماضي بالماضي، والاتنين بيجاوبوا سؤال be بـ was أو were: Were they nice؟ Yes, they were. اسمع أنهي إجابة مع أنهي سؤال."
+   },
+   "phrase": "Were the people nice to you?",
+   "line": "l03",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"Were\" is weak, /wə/, and the yes/no question rises at the end.",
+    "ar": "«Were» ضعيفة /wə/، وسؤال أيوه/لأ بيطلع في آخره."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "l3s6-listen.mp3",
+  "tts": true,
+  "note": {
+   "en": "Nada and Amir work in the same office now. Nada started last week; Amir started his first job ten years ago. Ten lines.",
+   "ar": "ندى وأمير في نفس المكتب دلوقتي. ندى بدأت الأسبوع اللي فات، وأمير بدأ أول شغل ليه عشر سنين. عشر سطور."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "who": "Amir",
+    "text": "So, how was your first week?",
+    "ar": "إيه أخبار أول أسبوع ليكي؟",
+    "tip": {
+     "en": "was is weak: /wəz/.",
+     "ar": "was ضعيفة: /wəz/."
+    },
+    "start": 0.35,
+    "end": 2.79
+   },
+   {
+    "id": "l02",
+    "who": "Nada",
+    "text": "Hard, honestly. The first day was awful. I was so nervous that I forgot everybody's name.",
+    "ar": "صعب بصراحة. أول يوم كان فظيع. كنت متوترة لدرجة إني نسيت أسماء كل الناس.",
+    "tip": {
+     "en": "The stress falls on AWFUL and NERVOUS.",
+     "ar": "النبر على AWFUL و NERVOUS."
+    },
+    "start": 3.14,
+    "end": 9.1
+   },
+   {
+    "id": "l03",
+    "who": "Amir",
+    "text": "Were the people nice to you?",
+    "ar": "كانوا الناس لطفاء معاكي؟",
+    "tip": {
+     "en": "Were at the start of the question, voice up.",
+     "ar": "Were في أول السؤال، والصوت يرتفع."
+    },
+    "start": 9.45,
+    "end": 11.21
+   },
+   {
+    "id": "l04",
+    "who": "Nada",
+    "text": "Yes, they were. A woman called Salma showed me everything and she was very patient.",
+    "ar": "أيوه كانوا. ست اسمها سلمى وراتني كل حاجة وكانت صبورة جداً.",
+    "tip": {
+     "en": "Yes, they were: the short answer repeats were.",
+     "ar": "Yes, they were: الإجابة القصيرة بتعيد were."
+    },
+    "start": 11.56,
+    "end": 17.96
+   },
+   {
+    "id": "l05",
+    "who": "Amir",
+    "text": "My first day was bad too. I was sixteen and I worked as a server in a restaurant.",
+    "ar": "أول يوم ليا كان وحش كمان. كان عندي ستاشر سنة واشتغلت ويتر في مطعم.",
+    "tip": {
+     "en": "was bad, was sixteen, worked: three past forms.",
+     "ar": "was bad و was sixteen و worked: تلات صيغ ماضي."
+    },
+    "start": 18.31,
+    "end": 23.75
+   },
+   {
+    "id": "l06",
+    "who": "Nada",
+    "text": "Did you make mistakes?",
+    "ar": "عملت أخطاء؟",
+    "tip": {
+     "en": "Did you joins: /dɪdʒə/.",
+     "ar": "Did you بتتصل: /dɪdʒə/."
+    },
+    "start": 24.1,
+    "end": 25.46
+   },
+   {
+    "id": "l07",
+    "who": "Amir",
+    "text": "A lot. I dropped a plate in front of the whole restaurant and my boss wasn't happy at all.",
+    "ar": "كتير. وقعت طبق قدام المطعم كله ومديري ما كانش مبسوط خالص.",
+    "tip": {
+     "en": "wasn't happy: the negative of was.",
+     "ar": "wasn't happy: نفي was."
+    },
+    "start": 25.81,
+    "end": 31.69
+   },
+   {
+    "id": "l08",
+    "who": "Nada",
+    "text": "What did you do then?",
+    "ar": "عملت إيه ساعتها؟",
+    "tip": {
+     "en": "What did you joins: /wɒdʒə/.",
+     "ar": "What did you بتتصل: /wɒdʒə/."
+    },
+    "start": 32.04,
+    "end": 33.48
+   },
+   {
+    "id": "l09",
+    "who": "Amir",
+    "text": "I said sorry and I cleaned it up. Then an old waiter helped me and we got along well after that.",
+    "ar": "اتأسفت ونضفت. وبعدين ويتر كبير ساعدني واتفقنا كويس بعد كده.",
+    "tip": {
+     "en": "got along: get becomes got in the past.",
+     "ar": "got along: get بتبقى got في الماضي."
+    },
+    "start": 33.83,
+    "end": 40.95
+   },
+   {
+    "id": "l10",
+    "who": "Nada",
+    "text": "So a bad first day is normal. Good. I feel better now.",
+    "ar": "يعني أول يوم وحش حاجة عادية. كويس. أنا حاسة أحسن دلوقتي.",
+    "tip": {
+     "en": "Light voice at the end: she is joking.",
+     "ar": "صوت خفيف في الآخر: هي بتهزر."
+    },
+    "start": 41.3,
+    "end": 45.1
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": "When did Nada start her job?",
+   "o": [
+    "Last week",
+    "Ten years ago",
+    "Last month"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Amir asks about her first week, and she started last week.",
+    "ar": "أمير بيسأل عن أول أسبوع، وهي بدأت الأسبوع اللي فات."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "How was Nada's first day?",
+   "o": [
+    "Awful",
+    "Wonderful",
+    "Quiet"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: the first day was awful.",
+    "ar": "بتقول: the first day was awful."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "What did Nada forget?",
+   "o": [
+    "Everybody's name",
+    "Her password",
+    "Her phone"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I forgot everybody's name, she says.",
+    "ar": "بتقول: I forgot everybody's name."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Who helped Nada?",
+   "o": [
+    "A woman called Salma",
+    "Her boss",
+    "Amir"
+   ],
+   "a": 0,
+   "why": {
+    "en": "A woman called Salma showed me everything.",
+    "ar": "ست اسمها سلمى وراتني كل حاجة."
+   }
+  },
+  {
+   "id": "q5",
+   "q": "How old was Amir on his first day of work?",
+   "o": [
+    "Sixteen",
+    "Eighteen",
+    "Twenty"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I was sixteen, he says.",
+    "ar": "بيقول: I was sixteen."
+   }
+  },
+  {
+   "id": "q6",
+   "q": "What was Amir's job?",
+   "o": [
+    "A server in a restaurant",
+    "A teacher",
+    "A driver"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I worked as a server in a restaurant.",
+    "ar": "اشتغلت ويتر في مطعم."
+   }
+  },
+  {
+   "id": "q7",
+   "q": "What did Amir drop?",
+   "o": [
+    "A plate",
+    "A glass",
+    "A tray of food"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I dropped a plate in front of the whole restaurant.",
+    "ar": "وقعت طبق قدام المطعم كله."
+   }
+  },
+  {
+   "id": "q8",
+   "q": "How did his boss feel?",
+   "o": [
+    "He wasn't happy at all",
+    "He was very kind",
+    "He was not there"
+   ],
+   "a": 0,
+   "why": {
+    "en": "My boss wasn't happy at all.",
+    "ar": "مديري ما كانش مبسوط خالص."
+   }
+  },
+  {
+   "id": "q9",
+   "q": "Who helped Amir?",
+   "o": [
+    "An old waiter",
+    "A customer",
+    "His mother"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Then an old waiter helped me.",
+    "ar": "ويتر كبير ساعدني."
+   }
+  },
+  {
+   "id": "q10",
+   "q": "In \"it was awful\", how does \"was\" sound?",
+   "o": [
+    "Short and weak: /wəz/",
+    "Long and strong",
+    "Like \"were\""
+   ],
+   "a": 0,
+   "why": {
+    "en": "was is weak inside a sentence; the stress is on awful.",
+    "ar": "was ضعيفة جوة الجملة، والنبر على awful."
+   }
+  }
  ]
 };
 

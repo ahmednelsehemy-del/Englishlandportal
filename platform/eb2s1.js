@@ -191,108 +191,425 @@ window.PRACTICE = {
  from zero to thirty-one the ordinals the months. Each one opens with the
  instruction, read aloud, and that instruction is shown as the first line of the transcript. */
 window.LISTEN = {
- title: { en: 'Listening: classroom language, numbers and months', ar: 'الاستماع: لغة الفصل والأرقام والشهور' },
- lead: { en: 'Four recordings. Each one starts with the instruction, read aloud, and then the words. Listen to the instruction as part of the recording: it tells you which exercise it is.', ar: 'أربع تسجيلات من النص. كل واحد بيبدأ بتعليمات النص بصوت عالي، وبعدها الكلام. اسمع التعليمات كجزء من التسجيل: هي اللي بتقولك التمرين إيه.' },
- src: { en: 'The four recordings are this session\'s own audio, tracks 5 to 8. Nothing here is a new conversation.', ar: 'التسجيلات الأربعة هي صوت الجلسة نفسها، من التراك 5 للتراك 8. مفيش هنا محادثة جديدة.' },
- people: {
- A: { en: 'Student A', ar: 'الطالب A' },
- B: { en: 'Student B', ar: 'الطالب B' },
- Book: { en: 'this session', ar: 'النص' }
+ "title": {
+  "en": "Listening: classroom language, numbers and months",
+  "ar": "الاستماع: لغة الفصل والأرقام والشهور"
  },
- points: [
- { id: 'p1',
- head: { en: 'First: classroom language ()', ar: 'الأول: لغة الفصل (تراك 5)' },
- body: { en: 'Two short conversations. In the first, one student asks what a thing is. In the second, one student asks how to spell a word. Listen and answer: what is the object, and how is the word spelled?', ar: 'محادثتين قصيرتين. في الأولى طالب بيسأل الحاجة دي إيه، وفي التانية طالب بيسأل الكلمة بتتكتب إزاي. اسمع وجاوب: الحاجة إيه، والكلمة بتتكتب إزاي؟' },
- phrase: 'How do you spell book?', line: 'l04',
- careful: { label: { en: 'The classroom recording', ar: 'تسجيل الفصل' }, audio: 'eb2s1-a1.mp3' },
- natural: { label: { en: 'The same recording again', ar: 'نفس التسجيل تاني' }, audio: 'eb2s1-a1.mp3' },
- where: { en: 'The page is exercise 5 on.', ar: 'ده التمرين 5 في النص.' } },
- { id: 'p2',
- head: { en: 'Second: the numbers ()', ar: 'التاني: الأرقام (تراك 6)' },
- body: { en: 'Every number from zero to thirty-one, one after another. Listen for the pairs that sound alike: thirteen and thirty, fourteen and forty.', ar: 'كل رقم من صفر لـ 31 ورا بعض. اسمع الأزواج اللي بتتشابه: thirteen و thirty، و fourteen و forty.' },
- phrase: 'Track five. Welcome one. Exercise five.', line: 'l01',
- careful: { label: { en: 'The numbers', ar: 'الأرقام' }, audio: 'eb2s1-a2.mp3' },
- natural: { label: { en: 'The same recording again', ar: 'نفس التسجيل تاني' }, audio: 'eb2s1-a2.mp3' },
- where: { en: 'Exercise 1 on.', ar: 'التمرين 1 في النص.' } },
- { id: 'p3',
- head: { en: 'Third: the ordinals ()', ar: 'التالت: الأرقام الترتيبية (تراك 7)' },
- body: { en: 'First to twelfth, then twentieth, twenty-first and thirtieth. Listen for the ending: first, second, third are different, and from fourth on it is -th.', ar: 'من first لـ twelfth، وبعدها twentieth و twenty-first و thirtieth. اسمع النهاية: first و second و third مختلفين، ومن fourth النهاية th.' },
- phrase: 'Track five. Welcome one. Exercise five.', line: 'l01',
- careful: { label: { en: 'The ordinals', ar: 'الترتيبية' }, audio: 'eb2s1-a3.mp3' },
- natural: { label: { en: 'The same recording again', ar: 'نفس التسجيل تاني' }, audio: 'eb2s1-a3.mp3' },
- where: { en: 'Exercise 3 on.', ar: 'التمرين 3 في النص.' } },
- { id: 'p4',
- head: { en: 'Fourth: the months ()', ar: 'الرابع: الشهور (تراك 8)' },
- body: { en: 'All twelve months in order. Say them with the recording, then answer: which month is tenth, and which is last?', ar: 'الاتناشر شهر بالترتيب. قولهم مع التسجيل، وبعدين جاوب: الشهر العاشر مين، والأخير مين؟' },
- phrase: 'Track five. Welcome one. Exercise five.', line: 'l01',
- careful: { label: { en: 'The months', ar: 'الشهور' }, audio: 'eb2s1-a4.mp3' },
- natural: { label: { en: 'The same recording again', ar: 'نفس التسجيل تاني' }, audio: 'eb2s1-a4.mp3' },
- where: { en: 'Exercise 5 on.', ar: 'التمرين 5 في النص.' } }
+ "lead": {
+  "en": "Four recordings. Each one starts with the instruction, read aloud, and then the words. Listen to the instruction as part of the recording: it tells you which exercise it is.",
+  "ar": "أربع تسجيلات من النص. كل واحد بيبدأ بتعليمات النص بصوت عالي، وبعدها الكلام. اسمع التعليمات كجزء من التسجيل: هي اللي بتقولك التمرين إيه."
+ },
+ "src": {
+  "en": "The four recordings are this session's own audio, tracks 5 to 8. Nothing here is a new conversation.",
+  "ar": "التسجيلات الأربعة هي صوت الجلسة نفسها، من التراك 5 للتراك 8. مفيش هنا محادثة جديدة."
+ },
+ "people": {
+  "A": {
+   "en": "Student A",
+   "ar": "الطالب A"
+  },
+  "B": {
+   "en": "Student B",
+   "ar": "الطالب B"
+  },
+  "Book": {
+   "en": "this session",
+   "ar": "النص"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "First: classroom language ()",
+    "ar": "الأول: لغة الفصل (تراك 5)"
+   },
+   "body": {
+    "en": "Two short conversations. In the first, one student asks what a thing is. In the second, one student asks how to spell a word. Listen and answer: what is the object, and how is the word spelled?",
+    "ar": "محادثتين قصيرتين. في الأولى طالب بيسأل الحاجة دي إيه، وفي التانية طالب بيسأل الكلمة بتتكتب إزاي. اسمع وجاوب: الحاجة إيه، والكلمة بتتكتب إزاي؟"
+   },
+   "phrase": "How do you spell book?",
+   "line": "l04",
+   "careful": {
+    "label": {
+     "en": "The classroom recording",
+     "ar": "تسجيل الفصل"
+    },
+    "audio": "eb2s1-a1.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "The same recording again",
+     "ar": "نفس التسجيل تاني"
+    },
+    "audio": "eb2s1-a1.mp3"
+   },
+   "where": {
+    "en": "\"do you\" runs together as /dʒə/, so \"How do you\" sounds like \"Howdja\", and the question rises at the end.",
+    "ar": "«do you» بتتقال /dʒə/، فـ How do you بتبقى Howdja، والسؤال بيطلع في آخره."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "Second: the numbers ()",
+    "ar": "التاني: الأرقام (تراك 6)"
+   },
+   "body": {
+    "en": "Every number from zero to thirty-one, one after another. Listen for the pairs that sound alike: thirteen and thirty, fourteen and forty.",
+    "ar": "كل رقم من صفر لـ 31 ورا بعض. اسمع الأزواج اللي بتتشابه: thirteen و thirty، و fourteen و forty."
+   },
+   "phrase": "The numbers, zero to thirty-one",
+   "line": "",
+   "careful": {
+    "label": {
+     "en": "The numbers",
+     "ar": "الأرقام"
+    },
+    "audio": "eb2s1-a2.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "The same recording again",
+     "ar": "نفس التسجيل تاني"
+    },
+    "audio": "eb2s1-a2.mp3"
+   },
+   "where": {
+    "en": "Thirteen and thirty differ only in where the stress falls: thirTEEN, THIRty. The same for fourteen and forty.",
+    "ar": "thirteen و thirty الفرق بينهم في النبرة بس: thirTEEN و THIRty. ونفس الحكاية في fourteen و forty."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "Third: the ordinals ()",
+    "ar": "التالت: الأرقام الترتيبية (تراك 7)"
+   },
+   "body": {
+    "en": "First to twelfth, then twentieth, twenty-first and thirtieth. Listen for the ending: first, second, third are different, and from fourth on it is -th.",
+    "ar": "من first لـ twelfth، وبعدها twentieth و twenty-first و thirtieth. اسمع النهاية: first و second و third مختلفين، ومن fourth النهاية th."
+   },
+   "phrase": "The ordinal numbers",
+   "line": "",
+   "careful": {
+    "label": {
+     "en": "The ordinals",
+     "ar": "الترتيبية"
+    },
+    "audio": "eb2s1-a3.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "The same recording again",
+     "ar": "نفس التسجيل تاني"
+    },
+    "audio": "eb2s1-a3.mp3"
+   },
+   "where": {
+    "en": "First, second and third are their own words; from fourth on the ending is -th, said /θ/.",
+    "ar": "first و second و third كلمات لوحدها، ومن fourth وانت طالع النهاية -th وبتتقال /θ/."
+   }
+  },
+  {
+   "id": "p4",
+   "head": {
+    "en": "Fourth: the months ()",
+    "ar": "الرابع: الشهور (تراك 8)"
+   },
+   "body": {
+    "en": "All twelve months in order. Say them with the recording, then answer: which month is tenth, and which is last?",
+    "ar": "الاتناشر شهر بالترتيب. قولهم مع التسجيل، وبعدين جاوب: الشهر العاشر مين، والأخير مين؟"
+   },
+   "phrase": "The twelve months",
+   "line": "",
+   "careful": {
+    "label": {
+     "en": "The months",
+     "ar": "الشهور"
+    },
+    "audio": "eb2s1-a4.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "The same recording again",
+     "ar": "نفس التسجيل تاني"
+    },
+    "audio": "eb2s1-a4.mp3"
+   },
+   "where": {
+    "en": "Each month is stressed on its first syllable: JANuary, FEBruary, SEPtember.",
+    "ar": "كل شهر النبرة على أوله: JANuary و FEBruary و SEPtember."
+   }
+  }
  ],
- dlg: {
- audio: 'eb2s1-a1.mp3',
- lines: [
- { id: 'l01', who: 'Book', text: 'Track five. Welcome one. Exercise five.',
- tip: { en: 'the instruction, read aloud. It tells you the exercise before the conversation starts.', ar: 'تعليمات النص بصوت عالي. بتقولك التمرين قبل ما الكلام يبدأ.' } },
- { id: 'l02', who: 'A', text: 'What\'s this in English?',
- tip: { en: 'One question, voice up at the end.', ar: 'سؤال واحد، والصوت يرتفع في الآخر.' } },
- { id: 'l03', who: 'B', text: 'An orange pencil.',
- tip: { en: 'an orange runs together; pencil falls.', ar: 'an orange متصلة، و pencil تنزل.' } },
- { id: 'l04', who: 'A', text: 'How do you spell book?',
- tip: { en: 'spell carries the stress.', ar: 'spell عليها النبر.' } },
- { id: 'l05', who: 'B', text: 'B, O, O, K.',
- tip: { en: 'Four letters, one at a time, with a small pause between them.', ar: 'أربع حروف، واحد واحد، ووقفة صغيرة بينهم.' } }
- ]
+ "dlg": {
+  "audio": "eb2s1-a1.mp3",
+  "lines": [
+   {
+    "id": "l01",
+    "who": "Book",
+    "text": "Track five. Welcome one. Exercise five.",
+    "tip": {
+     "en": "the instruction, read aloud. It tells you the exercise before the conversation starts.",
+     "ar": "تعليمات النص بصوت عالي. بتقولك التمرين قبل ما الكلام يبدأ."
+    }
+   },
+   {
+    "id": "l02",
+    "who": "A",
+    "text": "What's this in English?",
+    "tip": {
+     "en": "One question, voice up at the end.",
+     "ar": "سؤال واحد، والصوت يرتفع في الآخر."
+    }
+   },
+   {
+    "id": "l03",
+    "who": "B",
+    "text": "An orange pencil.",
+    "tip": {
+     "en": "an orange runs together; pencil falls.",
+     "ar": "an orange متصلة، و pencil تنزل."
+    }
+   },
+   {
+    "id": "l04",
+    "who": "A",
+    "text": "How do you spell book?",
+    "tip": {
+     "en": "spell carries the stress.",
+     "ar": "spell عليها النبر."
+    }
+   },
+   {
+    "id": "l05",
+    "who": "B",
+    "text": "B, O, O, K.",
+    "tip": {
+     "en": "Four letters, one at a time, with a small pause between them.",
+     "ar": "أربع حروف، واحد واحد، ووقفة صغيرة بينهم."
+    }
+   }
+  ]
  },
- qs: [
- { id: 'q1', item: 'classroom',
- q: { en: 'What is the object in the first conversation?', ar: 'الحاجة في المحادثة الأولى إيه؟' },
- o: ['An orange pencil', 'A red pen', 'A blue book'], a: 0,
- why: { en: 'The answer is: An orange pencil.', ar: 'الإجابة: An orange pencil.' } },
- { id: 'q2', item: 'classroom',
- q: { en: 'How do you spell book?', ar: 'كلمة book بتتكتب إزاي؟' },
- o: ['B-O-O-K', 'B-O-K', 'B-O-O-C-K'], a: 0,
- why: { en: 'The recording spells it B, O, O, K.', ar: 'التسجيل بيقول B, O, O, K.' } },
- { id: 'q3', item: 'classroom',
- q: { en: 'Which two questions do you hear?', ar: 'أنهي سؤالين بتسمعهم؟' },
- o: ['What\'s this in English? and How do you spell book?', 'What\'s your name? and How old are you?', 'Where are you from? and What do you do?'], a: 0,
- why: { en: 'The two questions are about a thing and about spelling.', ar: 'السؤالين عن حاجة وعن التهجئة.' } },
- { id: 'q4', item: 'numbers',
- q: { en: 'What is the last number in the numbers recording?', ar: 'آخر رقم في تسجيل الأرقام إيه؟' },
- o: ['Thirty-one', 'Thirty', 'Twenty-one'], a: 0,
- why: { en: 'The recording counts to thirty-one.', ar: 'التسجيل بيعد لـ 31.' } },
- { id: 'q5', item: 'numbers',
- q: { en: 'Which number do you hear: 13 or 30?', ar: 'أنهي رقم بتسمعه: 13 ولا 30؟' },
- o: ['Both are in the recording', 'Only 13', 'Only 30'], a: 0,
- why: { en: 'The recording counts every number from zero, so both thirteen and thirty are in it.', ar: 'التسجيل بيعد كل رقم من صفر، فالاتنين موجودين.' } },
- { id: 'q6', item: 'ordinals',
- q: { en: 'What is the ordinal of three?', ar: 'الرقم الترتيبي لـ 3 إيه؟' },
- o: ['Third', 'Threeth', 'Thirth'], a: 0,
- why: { en: 'The recording says first, second, third.', ar: 'التسجيل بيقول first و second و third.' } },
- { id: 'q7', item: 'ordinals',
- q: { en: 'What is the ordinal of twenty-one?', ar: 'الرقم الترتيبي لـ 21 إيه؟' },
- o: ['Twenty-first', 'Twenty-oneth', 'Twenty-one'], a: 0,
- why: { en: 'Twenty-one becomes twenty-first.', ar: 'twenty-one بتبقى twenty-first.' } },
- { id: 'q8', item: 'ordinals',
- q: { en: 'Which ordinal comes last in that recording?', ar: 'آخر رقم ترتيبي في التسجيل إيه؟' },
- o: ['Thirtieth', 'Twelfth', 'Twentieth'], a: 0,
- why: { en: 'The recording ends with thirtieth.', ar: 'التسجيل بينتهي بـ thirtieth.' } },
- { id: 'q9', item: 'months',
- q: { en: 'What is the first month in the recording?', ar: 'أول شهر في التسجيل إيه؟' },
- o: ['January', 'February', 'March'], a: 0,
- why: { en: 'The months are said in order, and January is first.', ar: 'الشهور بتتقال بالترتيب، و January الأول.' } },
- { id: 'q10', item: 'months',
- q: { en: 'What is the tenth month?', ar: 'الشهر العاشر إيه؟' },
- o: ['October', 'November', 'September'], a: 0,
- why: { en: 'January is one, so October is ten.', ar: 'يناير واحد، فأكتوبر عشرة.' } },
- { id: 'q11', item: 'months',
- q: { en: 'What is the last month in the recording?', ar: 'آخر شهر في التسجيل إيه؟' },
- o: ['December', 'November', 'January'], a: 0,
- why: { en: 'The recording ends with December.', ar: 'التسجيل بينتهي بـ December.' } },
- { id: 'q12', item: 'months',
- q: { en: 'How many months do you hear?', ar: 'كام شهر بتسمع؟' },
- o: ['Twelve', 'Ten', 'Eleven'], a: 0,
- why: { en: 'All twelve months are in the recording.', ar: 'الاتناشر شهر كلهم في التسجيل.' } }
+ "qs": [
+  {
+   "id": "q1",
+   "item": "classroom",
+   "q": {
+    "en": "What is the object in the first conversation?",
+    "ar": "الحاجة في المحادثة الأولى إيه؟"
+   },
+   "o": [
+    "An orange pencil",
+    "A red pen",
+    "A blue book"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The answer is: An orange pencil.",
+    "ar": "الإجابة: An orange pencil."
+   }
+  },
+  {
+   "id": "q2",
+   "item": "classroom",
+   "q": {
+    "en": "How do you spell book?",
+    "ar": "كلمة book بتتكتب إزاي؟"
+   },
+   "o": [
+    "B-O-O-K",
+    "B-O-K",
+    "B-O-O-C-K"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The recording spells it B, O, O, K.",
+    "ar": "التسجيل بيقول B, O, O, K."
+   }
+  },
+  {
+   "id": "q3",
+   "item": "classroom",
+   "q": {
+    "en": "Which two questions do you hear?",
+    "ar": "أنهي سؤالين بتسمعهم؟"
+   },
+   "o": [
+    "What's this in English? and How do you spell book?",
+    "What's your name? and How old are you?",
+    "Where are you from? and What do you do?"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The two questions are about a thing and about spelling.",
+    "ar": "السؤالين عن حاجة وعن التهجئة."
+   }
+  },
+  {
+   "id": "q4",
+   "item": "numbers",
+   "q": {
+    "en": "What is the last number in the numbers recording?",
+    "ar": "آخر رقم في تسجيل الأرقام إيه؟"
+   },
+   "o": [
+    "Thirty-one",
+    "Thirty",
+    "Twenty-one"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The recording counts to thirty-one.",
+    "ar": "التسجيل بيعد لـ 31."
+   }
+  },
+  {
+   "id": "q5",
+   "item": "numbers",
+   "q": {
+    "en": "Which number do you hear: 13 or 30?",
+    "ar": "أنهي رقم بتسمعه: 13 ولا 30؟"
+   },
+   "o": [
+    "Both are in the recording",
+    "Only 13",
+    "Only 30"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The recording counts every number from zero, so both thirteen and thirty are in it.",
+    "ar": "التسجيل بيعد كل رقم من صفر، فالاتنين موجودين."
+   }
+  },
+  {
+   "id": "q6",
+   "item": "ordinals",
+   "q": {
+    "en": "What is the ordinal of three?",
+    "ar": "الرقم الترتيبي لـ 3 إيه؟"
+   },
+   "o": [
+    "Third",
+    "Threeth",
+    "Thirth"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The recording says first, second, third.",
+    "ar": "التسجيل بيقول first و second و third."
+   }
+  },
+  {
+   "id": "q7",
+   "item": "ordinals",
+   "q": {
+    "en": "What is the ordinal of twenty-one?",
+    "ar": "الرقم الترتيبي لـ 21 إيه؟"
+   },
+   "o": [
+    "Twenty-first",
+    "Twenty-oneth",
+    "Twenty-one"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Twenty-one becomes twenty-first.",
+    "ar": "twenty-one بتبقى twenty-first."
+   }
+  },
+  {
+   "id": "q8",
+   "item": "ordinals",
+   "q": {
+    "en": "Which ordinal comes last in that recording?",
+    "ar": "آخر رقم ترتيبي في التسجيل إيه؟"
+   },
+   "o": [
+    "Thirtieth",
+    "Twelfth",
+    "Twentieth"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The recording ends with thirtieth.",
+    "ar": "التسجيل بينتهي بـ thirtieth."
+   }
+  },
+  {
+   "id": "q9",
+   "item": "months",
+   "q": {
+    "en": "What is the first month in the recording?",
+    "ar": "أول شهر في التسجيل إيه؟"
+   },
+   "o": [
+    "January",
+    "February",
+    "March"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The months are said in order, and January is first.",
+    "ar": "الشهور بتتقال بالترتيب، و January الأول."
+   }
+  },
+  {
+   "id": "q10",
+   "item": "months",
+   "q": {
+    "en": "What is the tenth month?",
+    "ar": "الشهر العاشر إيه؟"
+   },
+   "o": [
+    "October",
+    "November",
+    "September"
+   ],
+   "a": 0,
+   "why": {
+    "en": "January is one, so October is ten.",
+    "ar": "يناير واحد، فأكتوبر عشرة."
+   }
+  },
+  {
+   "id": "q11",
+   "item": "months",
+   "q": {
+    "en": "What is the last month in the recording?",
+    "ar": "آخر شهر في التسجيل إيه؟"
+   },
+   "o": [
+    "December",
+    "November",
+    "January"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The recording ends with December.",
+    "ar": "التسجيل بينتهي بـ December."
+   }
+  },
+  {
+   "id": "q12",
+   "item": "months",
+   "q": {
+    "en": "How many months do you hear?",
+    "ar": "كام شهر بتسمع؟"
+   },
+   "o": [
+    "Twelve",
+    "Ten",
+    "Eleven"
+   ],
+   "a": 0,
+   "why": {
+    "en": "All twelve months are in the recording.",
+    "ar": "الاتناشر شهر كلهم في التسجيل."
+   }
+  }
  ]
 };
 

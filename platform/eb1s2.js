@@ -535,68 +535,265 @@ window.PRACTICE = {
 
 /* ---------- 3. LISTENING: a new conversation, not the lecture's ---------- */
 window.LISTEN = {
- title: { en: 'Listening: at the classroom door', ar: 'الاستماع: عند باب الفصل' },
- sub: { en: 'A new conversation, then five questions.', ar: 'محادثة جديدة، ثم خمسة أسئلة.' },
- lead: { en: 'Two students meet at the door of a classroom on the first day. It is not the conversation from the lecture: new people, new place, the same English.', ar: 'طالبان يتقابلان عند باب الفصل في أول يوم. هذه ليست محادثة الشرح: أشخاص جدد ومكان جديد، ونفس الإنجليزية.' },
- src: { en: 'Written for this session, using the greetings and the classroom language from the lecture.', ar: 'مكتوبة لهذه الجلسة، وتستخدم التحيات ولغة الفصل من الشرح.' },
- pass: 0.6,
- people: { Hoda: { en: 'Hoda', ar: 'هدى' }, Youssef: { en: 'Youssef', ar: 'يوسف' } },
- points: [
- { head: { en: 'Before you listen', ar: 'قبل أن تستمع' },
- body: { en: 'Listen for three things: the greeting, the two names, and what Youssef does not understand.', ar: 'استمع لثلاثة أشياء: التحية، والاسمين، والشيء الذي لم يفهمه يوسف.' },
- phrase: 'Good morning! Are you new here?',
- line: 'l1',
- careful: { label: { en: 'One line, slowly', ar: 'سطر واحد، ببطء' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say each line out loud after you hear it.', ar: 'قُل كل سطر بصوت عالٍ بعد أن تسمعه.' } }
- ],
- dlg: {
- tts: true,
- audio: 'eb1s2-newtalk.mp3',
- note: { en: 'Play it twice before the questions.', ar: 'شغّلها مرتين قبل الأسئلة.' },
- lines: [
- { id: 'l1', start: 0.00, end: 2.65, who: 'Hoda', text: 'Good morning! Are you new here?',
- ar: 'صباح الخير! هل أنت جديد هنا؟',
- tip: { en: 'Good morning flat, then the question rises on here.', ar: 'Good morning بلا نبر، ثم يرتفع السؤال على here.' } },
- { id: 'l2', start: 3.65, end: 7.53, who: 'Youssef', text: 'Yes, I am. My name is Youssef.',
- ar: 'نعم. اسمي يوسف.',
- tip: { en: 'Short yes, then the name as one block.', ar: 'نعم قصيرة، ثم الاسم ككتلة واحدة.' } },
- { id: 'l3', start: 8.56, end: 11.92, who: 'Hoda', text: 'Nice to meet you, Youssef. I am Hoda.',
- ar: 'تشرّفت بمعرفتك يا يوسف. أنا هدى.',
- tip: { en: 'Stress HOda, and keep nice to meet you smooth.', ar: 'شدّد على HOda، وقل nice to meet you بسلاسة.' } },
- { id: 'l4', start: 12.58, end: 19.18, who: 'Youssef', text: 'Nice to meet you too. Sorry, how do you say this word in English?',
- ar: 'وأنا أيضاً تشرّفت. آسف، كيف تقول هذه الكلمة بالإنجليزية؟',
- tip: { en: 'Two sentences: the first falls, the second rises.', ar: 'جملتان: الأولى تنزل والثانية ترتفع.' } },
- { id: 'l5', start: 20.13, end: 22.72, who: 'Hoda', text: 'Notebook. Can you repeat that?',
- ar: 'دفتر. هل يمكنك إعادة ذلك؟',
- tip: { en: 'Say the word clearly, then the question rises.', ar: 'قل الكلمة بوضوح، ثم يرتفع السؤال.' } },
- { id: 'l6', start: 23.69, end: 25.32, who: 'Youssef', text: 'Notebook. Thank you.',
- ar: 'دفتر. شكراً.',
- tip: { en: 'Repeat it the same way you heard it.', ar: 'أعدها بنفس الطريقة التي سمعتها.' } },
- { id: 'l7', start: 26.35, end: 28.80, who: 'Hoda', text: 'You are welcome. See you tomorrow!',
- ar: 'على الرحب والسعة. أراك غداً!',
- tip: { en: 'Warm and quick; the last two words fall like a goodbye.', ar: 'دافئة وسريعة، والكلمتان الأخيرتان تنزلان كالوداع.' } },
- { id: 'l8', start: 29.47, end: 31.03, who: 'Youssef', text: 'See you tomorrow!',
- ar: 'أراك غداً!',
- tip: { en: 'The same fall as Hoda, a little lower.', ar: 'نفس النزول الذي عند هدى، وأخفض قليلاً.' } }
- ]
+ "title": {
+  "en": "Listening: at the classroom door",
+  "ar": "الاستماع: عند باب الفصل"
  },
- qs: [
- { id: 'q1', item: 'time', q: { en: 'What time of day is it?', ar: 'أي وقت من اليوم؟' },
- o: ['Morning', 'Afternoon', 'Evening', 'Night'], a: 0,
- why: { en: 'Hoda says "Good morning!"', ar: 'هدى تقول "Good morning!"' } },
- { id: 'q2', item: 'names', q: { en: 'What are the two names?', ar: 'ما الاسمان؟' },
- o: ['Hoda and Youssef', 'Nadia and Peter', 'Matt and Sarah', 'Sara and Mona'], a: 0,
- why: { en: 'The girl is Hoda and the new student is Youssef.', ar: 'البنت هدى والطالب الجديد يوسف.' } },
- { id: 'q3', item: 'where', q: { en: 'Where are they?', ar: 'أين هما؟' },
- o: ['At the classroom door', 'At the school gate', 'In a shop', 'At home'], a: 0,
- why: { en: 'The situation: the first day, at the door of a classroom.', ar: 'الموقف: أول يوم عند باب الفصل.' } },
- { id: 'q4', item: 'what', q: { en: 'What does Youssef not know?', ar: 'ما الشيء الذي لا يعرفه يوسف؟' },
- o: ['One word in English', "Hoda's name", 'The time', 'His classroom'], a: 0,
- why: { en: 'He asks "how do you say this word in English?"', ar: 'يسأل "how do you say this word in English؟"' } },
- { id: 'q5', item: 'bye', q: { en: 'What do they say before they leave?', ar: 'ماذا يقولان قبل أن يمشيا؟' },
- o: ['See you tomorrow', 'Good night', 'Nice to meet you', 'Sorry, I am late'], a: 0,
- why: { en: 'Both say "See you tomorrow!"', ar: 'كلاهما يقول "See you tomorrow!"' } }
+ "sub": {
+  "en": "A new conversation, then five questions.",
+  "ar": "محادثة جديدة، ثم خمسة أسئلة."
+ },
+ "lead": {
+  "en": "Two students meet at the door of a classroom on the first day. It is not the conversation from the lecture: new people, new place, the same English.",
+  "ar": "طالبان يتقابلان عند باب الفصل في أول يوم. هذه ليست محادثة الشرح: أشخاص جدد ومكان جديد، ونفس الإنجليزية."
+ },
+ "src": {
+  "en": "Written for this session, using the greetings and the classroom language from the lecture.",
+  "ar": "مكتوبة لهذه الجلسة، وتستخدم التحيات ولغة الفصل من الشرح."
+ },
+ "pass": 0.6,
+ "people": {
+  "Hoda": {
+   "en": "Hoda",
+   "ar": "هدى"
+  },
+  "Youssef": {
+   "en": "Youssef",
+   "ar": "يوسف"
+  }
+ },
+ "points": [
+  {
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل أن تستمع"
+   },
+   "body": {
+    "en": "Listen for three things: the greeting, the two names, and what Youssef does not understand.",
+    "ar": "استمع لثلاثة أشياء: التحية، والاسمين، والشيء الذي لم يفهمه يوسف."
+   },
+   "phrase": "Nice to meet you, Youssef. I am Hoda.",
+   "line": "l3",
+   "careful": {
+    "label": {
+     "en": "One line, slowly",
+     "ar": "سطر واحد، ببطء"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"meet you\" runs together as /miːtʃə/, so the two words sound like one.",
+    "ar": "«meet you» بتتقال /miːtʃə/، فالكلمتين بيبقوا صوت واحد."
+   }
+  }
+ ],
+ "dlg": {
+  "tts": true,
+  "audio": "eb1s2-newtalk.mp3",
+  "note": {
+   "en": "Play it twice before the questions.",
+   "ar": "شغّلها مرتين قبل الأسئلة."
+  },
+  "lines": [
+   {
+    "id": "l1",
+    "start": 0,
+    "end": 2.65,
+    "who": "Hoda",
+    "text": "Good morning! Are you new here?",
+    "ar": "صباح الخير! هل أنت جديد هنا؟",
+    "tip": {
+     "en": "Good morning flat, then the question rises on here.",
+     "ar": "Good morning بلا نبر، ثم يرتفع السؤال على here."
+    }
+   },
+   {
+    "id": "l2",
+    "start": 3.65,
+    "end": 7.53,
+    "who": "Youssef",
+    "text": "Yes, I am. My name is Youssef.",
+    "ar": "نعم. اسمي يوسف.",
+    "tip": {
+     "en": "Short yes, then the name as one block.",
+     "ar": "نعم قصيرة، ثم الاسم ككتلة واحدة."
+    }
+   },
+   {
+    "id": "l3",
+    "start": 8.56,
+    "end": 11.92,
+    "who": "Hoda",
+    "text": "Nice to meet you, Youssef. I am Hoda.",
+    "ar": "تشرّفت بمعرفتك يا يوسف. أنا هدى.",
+    "tip": {
+     "en": "Stress HOda, and keep nice to meet you smooth.",
+     "ar": "شدّد على HOda، وقل nice to meet you بسلاسة."
+    }
+   },
+   {
+    "id": "l4",
+    "start": 12.58,
+    "end": 19.18,
+    "who": "Youssef",
+    "text": "Nice to meet you too. Sorry, how do you say this word in English?",
+    "ar": "وأنا أيضاً تشرّفت. آسف، كيف تقول هذه الكلمة بالإنجليزية؟",
+    "tip": {
+     "en": "Two sentences: the first falls, the second rises.",
+     "ar": "جملتان: الأولى تنزل والثانية ترتفع."
+    }
+   },
+   {
+    "id": "l5",
+    "start": 20.13,
+    "end": 22.72,
+    "who": "Hoda",
+    "text": "Notebook. Can you repeat that?",
+    "ar": "دفتر. هل يمكنك إعادة ذلك؟",
+    "tip": {
+     "en": "Say the word clearly, then the question rises.",
+     "ar": "قل الكلمة بوضوح، ثم يرتفع السؤال."
+    }
+   },
+   {
+    "id": "l6",
+    "start": 23.69,
+    "end": 25.32,
+    "who": "Youssef",
+    "text": "Notebook. Thank you.",
+    "ar": "دفتر. شكراً.",
+    "tip": {
+     "en": "Repeat it the same way you heard it.",
+     "ar": "أعدها بنفس الطريقة التي سمعتها."
+    }
+   },
+   {
+    "id": "l7",
+    "start": 26.35,
+    "end": 28.8,
+    "who": "Hoda",
+    "text": "You are welcome. See you tomorrow!",
+    "ar": "على الرحب والسعة. أراك غداً!",
+    "tip": {
+     "en": "Warm and quick; the last two words fall like a goodbye.",
+     "ar": "دافئة وسريعة، والكلمتان الأخيرتان تنزلان كالوداع."
+    }
+   },
+   {
+    "id": "l8",
+    "start": 29.47,
+    "end": 31.03,
+    "who": "Youssef",
+    "text": "See you tomorrow!",
+    "ar": "أراك غداً!",
+    "tip": {
+     "en": "The same fall as Hoda, a little lower.",
+     "ar": "نفس النزول الذي عند هدى، وأخفض قليلاً."
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "item": "time",
+   "q": {
+    "en": "What time of day is it?",
+    "ar": "أي وقت من اليوم؟"
+   },
+   "o": [
+    "Morning",
+    "Afternoon",
+    "Evening",
+    "Night"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Hoda says \"Good morning!\"",
+    "ar": "هدى تقول \"Good morning!\""
+   }
+  },
+  {
+   "id": "q2",
+   "item": "names",
+   "q": {
+    "en": "What are the two names?",
+    "ar": "ما الاسمان؟"
+   },
+   "o": [
+    "Hoda and Youssef",
+    "Nadia and Peter",
+    "Matt and Sarah",
+    "Sara and Mona"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The girl is Hoda and the new student is Youssef.",
+    "ar": "البنت هدى والطالب الجديد يوسف."
+   }
+  },
+  {
+   "id": "q3",
+   "item": "where",
+   "q": {
+    "en": "Where are they?",
+    "ar": "أين هما؟"
+   },
+   "o": [
+    "At the classroom door",
+    "At the school gate",
+    "In a shop",
+    "At home"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The situation: the first day, at the door of a classroom.",
+    "ar": "الموقف: أول يوم عند باب الفصل."
+   }
+  },
+  {
+   "id": "q4",
+   "item": "what",
+   "q": {
+    "en": "What does Youssef not know?",
+    "ar": "ما الشيء الذي لا يعرفه يوسف؟"
+   },
+   "o": [
+    "One word in English",
+    "Hoda's name",
+    "The time",
+    "His classroom"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He asks \"how do you say this word in English?\"",
+    "ar": "يسأل \"how do you say this word in English؟\""
+   }
+  },
+  {
+   "id": "q5",
+   "item": "bye",
+   "q": {
+    "en": "What do they say before they leave?",
+    "ar": "ماذا يقولان قبل أن يمشيا؟"
+   },
+   "o": [
+    "See you tomorrow",
+    "Good night",
+    "Nice to meet you",
+    "Sorry, I am late"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Both say \"See you tomorrow!\"",
+    "ar": "كلاهما يقول \"See you tomorrow!\""
+   }
+  }
  ]
 };
 

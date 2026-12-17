@@ -581,86 +581,436 @@ window.SPEAKING = {
 
 /* ---------- 5b. LISTENING (written for this lesson) ---------- */
 window.LISTEN = {
- title: { en: 'Listening: Moving day', ar: 'الاستماع: يوم الانتقال' },
- lead: { en: 'Salma meets Omar outside his building on moving day. First learn how two words join together. Then hear the whole conversation. Then answer seven questions.', ar: 'سلمى تقابل عمر أمام العمارة يوم انتقاله. أولاً تعلّم كيف تتصل كلمتان. ثم اسمع المحادثة كلها. ثم أجب عن سبعة أسئلة.' },
- src: { en: 'Written and recorded for this prototype. Not from the coursebook.', ar: 'كُتبت وسُجلت لهذا النموذج، وليست من كتاب المقرر.' },
- people: { Salma: { en: 'Salma', ar: 'سلمى' }, Omar: { en: 'Omar', ar: 'عمر' } },
- points: [
- { id: 'p1',
- head: { en: 'Two words can sound like one', ar: 'كلمتان قد تبدوان كلمة واحدة' },
- body: { en: 'In real speech the words do not stop. When a word ends with a consonant and the next word starts with a vowel, they join. Say pick, it, up on their own, then listen to the same three words at real speed.', ar: 'في الكلام الطبيعي لا تتوقف الكلمات. إذا انتهت كلمة بحرف ساكن وبدأت التالية بحرف متحرك فإنهما تتصلان. قل pick وit وup منفصلة، ثم استمع إلى الكلمات الثلاث نفسها بسرعة طبيعية.' },
- phrase: 'Yes, please. Can you pick it up?', line: 'l06',
- line: 'l06',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'dlg-d1a.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'dlg-d1b.mp3' },
- where: { en: 'Omar says it when he asks Salma for help with the box. In the dialogue it sounds like "pi-ki-tup".', ar: 'يقولها عمر عندما يطلب من سلمى المساعدة في الصندوق. في المحادثة تُسمع مثل pi-ki-tup.' } },
- { id: 'p2',
- head: { en: '"going to" becomes "gonna"', ar: '"going to" تصبح "gonna"' },
- body: { en: 'When people speak fast, "going to" loses two sounds. Listen to the same sentence twice: once slowly, once at real speed.', ar: 'عندما يتكلم الناس بسرعة تفقد going to بعض الأصوات. استمع إلى الجملة نفسها مرتين: مرة ببطء ومرة بسرعة طبيعية.' },
- phrase: 'Are you going to help me?',
- line: 'l14',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'dlg-d2a.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'dlg-d2b.mp3' },
- where: { en: 'Omar asks this about tomorrow, and Salma answers "Tomorrow I am going to sleep". Both are "gonna" in real speech.', ar: 'يسأل عمر عن الغد، وتجيب سلمى: Tomorrow I am going to sleep. الاثنتان تُنطقان gonna في الكلام الطبيعي.' } }
- ],
- dlg: {
- audio: 'dlg-full.mp3',
- note: { en: 'Two speakers. Salma helps Omar carry his boxes to the third floor.', ar: 'متحدثان. سلمى تساعد عمر في حمل صناديقه إلى الطابق الثالث.' },
- lines: [
- { id: 'l01', start: 0, end: 2.68, who: 'Salma', text: 'Hi Omar! Are you moving today?', audio: 'dlg-l01.mp3', slow: 'l2s1-l01-slow.wav', tip: { en: 'Say "Hi Omar" as one word. Your voice goes up at the end.', ar: 'قل Hi Omar ككلمة واحدة. ارفع صوتك في النهاية.' } },
- { id: 'l02', start: 2.93, end: 6.33, who: 'Omar', text: 'Yes! The new flat is on the third floor.', audio: 'dlg-l02.mp3', slow: 'l2s1-l02-slow.wav', tip: { en: 'Stress "third floor". Do not stop after "flat".', ar: 'شدّ على third floor. لا تتوقف بعد flat.' } },
- { id: 'l03', start: 6.58, end: 9.62, who: 'Salma', text: 'Third floor, and no lift?', audio: 'dlg-l03.mp3', slow: 'l2s1-l03-slow.wav', tip: { en: 'Your voice goes up on "floor", down on "lift".', ar: 'صوتك يرتفع عند floor وينخفض عند lift.' } },
- { id: 'l04', start: 9.87, end: 12.87, who: 'Omar', text: 'No lift. That\'s the problem.', audio: 'dlg-l04.mp3', slow: 'l2s1-l04-slow.wav', tip: { en: '"That\'s the" runs together: "thats-thuh".', ar: 'That\'s the تُنطق متصلة: thats-thuh.' } },
- { id: 'l05', start: 13.12, end: 14.36, who: 'Salma', text: 'Do you need help?', audio: 'dlg-l05.mp3', slow: 'l2s1-l05-slow.wav', tip: { en: '"Do you" sounds like "dya".', ar: 'Do you تُنطق قريبة من dya.' } },
- { id: 'l06', start: 14.61, end: 16.93, who: 'Omar', text: 'Yes, please. Can you pick it up?', audio: 'dlg-l06.mp3', slow: 'l2s1-l06-slow.wav', tip: { en: 'Join "pick it up": "pi-ki-tup".', ar: 'صِل pick it up لتصبح pi-ki-tup.' } },
- { id: 'l07', start: 17.18, end: 21.74, who: 'Salma', text: 'Sure. Oh, it\'s heavy! What\'s in it?', audio: 'dlg-l07.mp3', slow: 'l2s1-l07-slow.wav', tip: { en: 'Stress "heavy". "What\'s in it" runs together.', ar: 'شدّ على heavy. What\'s in it تُنطق متصلة.' } },
- { id: 'l08', start: 21.99, end: 24.39, who: 'Omar', text: 'My books. Sorry.', audio: 'dlg-l08.mp3', slow: 'l2s1-l08-slow.wav', tip: { en: 'Short and flat. Stress "books".', ar: 'قصيرة وهادئة. شدّ على books.' } },
- { id: 'l09', start: 24.64, end: 28.52, who: 'Salma', text: 'Put it down. Let\'s carry the small boxes first.', audio: 'dlg-l09.mp3', slow: 'l2s1-l09-slow.wav', tip: { en: '"Put it down" sounds like "pu-i-down". Stress "small".', ar: 'Put it down تُنطق pu-i-down. شدّ على small.' } },
- { id: 'l10', start: 28.77, end: 33.17, who: 'Omar', text: 'Good idea. Can I borrow your car for one hour?', audio: 'dlg-l10.mp3', slow: 'l2s1-l10-slow.wav', tip: { en: 'Stress "borrow" and "car". "for one hour" sounds like "fer-wun-our".', ar: 'شدّ على borrow وcar. for one hour تُنطق fer-wun-our.' } },
- { id: 'l11', start: 33.42, end: 36.66, who: 'Salma', text: 'Yes, but give me the keys back tonight.', audio: 'dlg-l11.mp3', slow: 'l2s1-l11-slow.wav', tip: { en: '"give me" sounds like "gimme". Stress "keys" and "tonight".', ar: 'give me تُنطق gimme. شدّ على keys وtonight.' } },
- { id: 'l12', start: 36.91, end: 42.83, who: 'Omar', text: 'Of course. And can you lend me a lamp? The flat is dark.', audio: 'dlg-l12.mp3', slow: 'l2s1-l12-slow.wav', tip: { en: 'Stress "lend" and "lamp". "lend me a" runs together.', ar: 'شدّ على lend وlamp. lend me a تُنطق متصلة.' } },
- { id: 'l13', start: 43.08, end: 45.6, who: 'Salma', text: 'I have two. You can borrow one.', audio: 'dlg-l13.mp3', slow: 'l2s1-l13-slow.wav', tip: { en: 'Stress "two" and "borrow".', ar: 'شدّ على two وborrow.' } },
- { id: 'l14', start: 45.85, end: 49.77, who: 'Omar', text: 'Thank you! Are you going to help me tomorrow too?', audio: 'dlg-l14.mp3', slow: 'l2s1-l14-slow.wav', tip: { en: '"going to" becomes "gonna". Your voice goes up at the end.', ar: 'going to تصبح gonna. ارفع صوتك في النهاية.' } },
- { id: 'l15', start: 50.02, end: 54.06, who: 'Salma', text: 'Tomorrow? No! Tomorrow I\'m going to sleep.', audio: 'dlg-l15.mp3', slow: 'l2s1-l15-slow.wav', tip: { en: 'Strong "No!". "I\'m going to" becomes "I\'m gonna".', ar: 'قل No! بقوة. I\'m going to تصبح I\'m gonna.' } },
- { id: 'l16', start: 54.31, end: 58.39, who: 'Omar', text: 'Ha! Okay. Come up and see the flat when we finish.', audio: 'dlg-l16.mp3', slow: 'l2s1-l16-slow.wav', tip: { en: '"Come up and see" runs together: "co-mu-pan-see".', ar: 'Come up and see تُنطق متصلة: co-mu-pan-see.' } }
- ]
+ "title": {
+  "en": "Listening: Moving day",
+  "ar": "الاستماع: يوم الانتقال"
  },
- qs: [
- { id: 'q1', item: 'flat',
- q: { en: 'Where is Omar\'s new flat?', ar: 'أين شقة عمر الجديدة؟' },
- o: ['On the first floor', 'On the third floor', 'In a house'],
- a: 1,
- why: { en: 'Salma asks "Third floor, and no lift?" and Omar says "No lift. That\'s the problem."', ar: 'تسأل سلمى: Third floor, and no lift? فيجيب عمر: No lift. That\'s the problem.' } },
- { id: 'q2', item: 'heavy',
- q: { en: 'What is in the heavy box?', ar: 'ما الذي في الصندوق الثقيل؟' },
- o: ['Books', 'Clothes', 'Plates'],
- a: 0,
- why: { en: 'Salma says "It\'s heavy!" and Omar answers "My books. Sorry."', ar: 'تقول سلمى: It\'s heavy! فيجيب عمر: My books. Sorry.' } },
- { id: 'q3', item: 'carry',
- q: { en: 'What does Salma say to carry first?', ar: 'ما الذي تطلب سلمى حمله أولاً؟' },
- o: ['The small boxes', 'this sessions', 'The lamp'],
- a: 0,
- why: { en: 'She says "Put it down. Let\'s carry the small boxes first."', ar: 'تقول: Put it down. Let\'s carry the small boxes first.' } },
- { id: 'q4', item: 'borrow',
- q: { en: 'What does Omar want to borrow?', ar: 'ماذا يريد عمر أن يستعير؟' },
- o: ['A car', 'A lamp', 'A box'],
- a: 0,
- why: { en: 'He asks "Can I borrow your car for one hour?" Borrow means take something and give it back later.', ar: 'يسأل: Can I borrow your car for one hour? معنى borrow أن تأخذ شيئاً وتعيده بعدين.' } },
- { id: 'q5', item: 'give back',
- q: { en: 'What must Omar give back tonight?', ar: 'ماذا يجب أن يعيد عمر الليلة؟' },
- o: ['The lamp', 'The keys', 'The car'],
- a: 1,
- why: { en: 'Salma says "give me the keys back tonight".', ar: 'تقول سلمى: give me the keys back tonight.' } },
- { id: 'q6', item: 'lend',
- q: { en: 'Which word means give something to someone for a short time?', ar: 'أي كلمة تعني أن تعطي شيئاً لشخص لفترة قصيرة؟' },
- o: ['borrow', 'lend', 'carry'],
- a: 1,
- why: { en: 'Omar asks "can you lend me a lamp?" and Salma answers "I have two. You can borrow one." Lend is the person who gives. Borrow is the person who takes.', ar: 'يسأل عمر: can you lend me a lamp? فتجيب سلمى: I have two. You can borrow one. lend لمن يعطي، وborrow لمن يأخذ.' } },
- { id: 'q7', item: 'going to',
- q: { en: 'What is Salma going to do tomorrow?', ar: 'ماذا ستفعل سلمى غداً؟' },
- o: ['Help Omar again', 'Sleep', 'Go to work'],
- a: 1,
- why: { en: 'She says "Tomorrow? No! Tomorrow I\'m going to sleep." In fast speech "going to" sounds like "gonna".', ar: 'تقول: Tomorrow? No! Tomorrow I\'m going to sleep. وفي الكلام السريع تُنطق going to كأنها gonna.' } }
+ "lead": {
+  "en": "Salma meets Omar outside his building on moving day. First learn how two words join together. Then hear the whole conversation. Then answer seven questions.",
+  "ar": "سلمى تقابل عمر أمام العمارة يوم انتقاله. أولاً تعلّم كيف تتصل كلمتان. ثم اسمع المحادثة كلها. ثم أجب عن سبعة أسئلة."
+ },
+ "src": {
+  "en": "Written and recorded for this prototype. Not from the coursebook.",
+  "ar": "كُتبت وسُجلت لهذا النموذج، وليست من كتاب المقرر."
+ },
+ "people": {
+  "Salma": {
+   "en": "Salma",
+   "ar": "سلمى"
+  },
+  "Omar": {
+   "en": "Omar",
+   "ar": "عمر"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Two words can sound like one",
+    "ar": "كلمتان قد تبدوان كلمة واحدة"
+   },
+   "body": {
+    "en": "In real speech the words do not stop. When a word ends with a consonant and the next word starts with a vowel, they join. Say pick, it, up on their own, then listen to the same three words at real speed.",
+    "ar": "في الكلام الطبيعي لا تتوقف الكلمات. إذا انتهت كلمة بحرف ساكن وبدأت التالية بحرف متحرك فإنهما تتصلان. قل pick وit وup منفصلة، ثم استمع إلى الكلمات الثلاث نفسها بسرعة طبيعية."
+   },
+   "phrase": "Yes, please. Can you pick it up?",
+   "line": "l06",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "dlg-d1a.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "dlg-d1b.mp3"
+   },
+   "where": {
+    "en": "\"pick it up\" joins into one run, /pɪkɪtʌp/, because each word ends with a consonant and the next begins with a vowel.",
+    "ar": "«pick it up» بتتقال مرة واحدة /pɪkɪtʌp/، لأن كل كلمة بتخلص بحرف ساكن واللي بعدها بيبدأ بحرف متحرك."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "\"going to\" becomes \"gonna\"",
+    "ar": "\"going to\" تصبح \"gonna\""
+   },
+   "body": {
+    "en": "When people speak fast, \"going to\" loses two sounds. Listen to the same sentence twice: once slowly, once at real speed.",
+    "ar": "عندما يتكلم الناس بسرعة تفقد going to بعض الأصوات. استمع إلى الجملة نفسها مرتين: مرة ببطء ومرة بسرعة طبيعية."
+   },
+   "phrase": "Are you going to help me tomorrow too?",
+   "line": "l14",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "dlg-d2a.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "dlg-d2b.mp3"
+   },
+   "where": {
+    "en": "\"going to\" loses two sounds and becomes /ɡənə/, so it sounds like \"gonna\".",
+    "ar": "«going to» بتفقد صوتين وتبقى /ɡənə/، يعني زي gonna."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "dlg-full.mp3",
+  "note": {
+   "en": "Two speakers. Salma helps Omar carry his boxes to the third floor.",
+   "ar": "متحدثان. سلمى تساعد عمر في حمل صناديقه إلى الطابق الثالث."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "start": 0,
+    "end": 2.68,
+    "who": "Salma",
+    "text": "Hi Omar! Are you moving today?",
+    "audio": "dlg-l01.mp3",
+    "slow": "l2s1-l01-slow.wav",
+    "tip": {
+     "en": "Say \"Hi Omar\" as one word. Your voice goes up at the end.",
+     "ar": "قل Hi Omar ككلمة واحدة. ارفع صوتك في النهاية."
+    }
+   },
+   {
+    "id": "l02",
+    "start": 2.93,
+    "end": 6.33,
+    "who": "Omar",
+    "text": "Yes! The new flat is on the third floor.",
+    "audio": "dlg-l02.mp3",
+    "slow": "l2s1-l02-slow.wav",
+    "tip": {
+     "en": "Stress \"third floor\". Do not stop after \"flat\".",
+     "ar": "شدّ على third floor. لا تتوقف بعد flat."
+    }
+   },
+   {
+    "id": "l03",
+    "start": 6.58,
+    "end": 9.62,
+    "who": "Salma",
+    "text": "Third floor, and no lift?",
+    "audio": "dlg-l03.mp3",
+    "slow": "l2s1-l03-slow.wav",
+    "tip": {
+     "en": "Your voice goes up on \"floor\", down on \"lift\".",
+     "ar": "صوتك يرتفع عند floor وينخفض عند lift."
+    }
+   },
+   {
+    "id": "l04",
+    "start": 9.87,
+    "end": 12.87,
+    "who": "Omar",
+    "text": "No lift. That's the problem.",
+    "audio": "dlg-l04.mp3",
+    "slow": "l2s1-l04-slow.wav",
+    "tip": {
+     "en": "\"That's the\" runs together: \"thats-thuh\".",
+     "ar": "That's the تُنطق متصلة: thats-thuh."
+    }
+   },
+   {
+    "id": "l05",
+    "start": 13.12,
+    "end": 14.36,
+    "who": "Salma",
+    "text": "Do you need help?",
+    "audio": "dlg-l05.mp3",
+    "slow": "l2s1-l05-slow.wav",
+    "tip": {
+     "en": "\"Do you\" sounds like \"dya\".",
+     "ar": "Do you تُنطق قريبة من dya."
+    }
+   },
+   {
+    "id": "l06",
+    "start": 14.61,
+    "end": 16.93,
+    "who": "Omar",
+    "text": "Yes, please. Can you pick it up?",
+    "audio": "dlg-l06.mp3",
+    "slow": "l2s1-l06-slow.wav",
+    "tip": {
+     "en": "Join \"pick it up\": \"pi-ki-tup\".",
+     "ar": "صِل pick it up لتصبح pi-ki-tup."
+    }
+   },
+   {
+    "id": "l07",
+    "start": 17.18,
+    "end": 21.74,
+    "who": "Salma",
+    "text": "Sure. Oh, it's heavy! What's in it?",
+    "audio": "dlg-l07.mp3",
+    "slow": "l2s1-l07-slow.wav",
+    "tip": {
+     "en": "Stress \"heavy\". \"What's in it\" runs together.",
+     "ar": "شدّ على heavy. What's in it تُنطق متصلة."
+    }
+   },
+   {
+    "id": "l08",
+    "start": 21.99,
+    "end": 24.39,
+    "who": "Omar",
+    "text": "My books. Sorry.",
+    "audio": "dlg-l08.mp3",
+    "slow": "l2s1-l08-slow.wav",
+    "tip": {
+     "en": "Short and flat. Stress \"books\".",
+     "ar": "قصيرة وهادئة. شدّ على books."
+    }
+   },
+   {
+    "id": "l09",
+    "start": 24.64,
+    "end": 28.52,
+    "who": "Salma",
+    "text": "Put it down. Let's carry the small boxes first.",
+    "audio": "dlg-l09.mp3",
+    "slow": "l2s1-l09-slow.wav",
+    "tip": {
+     "en": "\"Put it down\" sounds like \"pu-i-down\". Stress \"small\".",
+     "ar": "Put it down تُنطق pu-i-down. شدّ على small."
+    }
+   },
+   {
+    "id": "l10",
+    "start": 28.77,
+    "end": 33.17,
+    "who": "Omar",
+    "text": "Good idea. Can I borrow your car for one hour?",
+    "audio": "dlg-l10.mp3",
+    "slow": "l2s1-l10-slow.wav",
+    "tip": {
+     "en": "Stress \"borrow\" and \"car\". \"for one hour\" sounds like \"fer-wun-our\".",
+     "ar": "شدّ على borrow وcar. for one hour تُنطق fer-wun-our."
+    }
+   },
+   {
+    "id": "l11",
+    "start": 33.42,
+    "end": 36.66,
+    "who": "Salma",
+    "text": "Yes, but give me the keys back tonight.",
+    "audio": "dlg-l11.mp3",
+    "slow": "l2s1-l11-slow.wav",
+    "tip": {
+     "en": "\"give me\" sounds like \"gimme\". Stress \"keys\" and \"tonight\".",
+     "ar": "give me تُنطق gimme. شدّ على keys وtonight."
+    }
+   },
+   {
+    "id": "l12",
+    "start": 36.91,
+    "end": 42.83,
+    "who": "Omar",
+    "text": "Of course. And can you lend me a lamp? The flat is dark.",
+    "audio": "dlg-l12.mp3",
+    "slow": "l2s1-l12-slow.wav",
+    "tip": {
+     "en": "Stress \"lend\" and \"lamp\". \"lend me a\" runs together.",
+     "ar": "شدّ على lend وlamp. lend me a تُنطق متصلة."
+    }
+   },
+   {
+    "id": "l13",
+    "start": 43.08,
+    "end": 45.6,
+    "who": "Salma",
+    "text": "I have two. You can borrow one.",
+    "audio": "dlg-l13.mp3",
+    "slow": "l2s1-l13-slow.wav",
+    "tip": {
+     "en": "Stress \"two\" and \"borrow\".",
+     "ar": "شدّ على two وborrow."
+    }
+   },
+   {
+    "id": "l14",
+    "start": 45.85,
+    "end": 49.77,
+    "who": "Omar",
+    "text": "Thank you! Are you going to help me tomorrow too?",
+    "audio": "dlg-l14.mp3",
+    "slow": "l2s1-l14-slow.wav",
+    "tip": {
+     "en": "\"going to\" becomes \"gonna\". Your voice goes up at the end.",
+     "ar": "going to تصبح gonna. ارفع صوتك في النهاية."
+    }
+   },
+   {
+    "id": "l15",
+    "start": 50.02,
+    "end": 54.06,
+    "who": "Salma",
+    "text": "Tomorrow? No! Tomorrow I'm going to sleep.",
+    "audio": "dlg-l15.mp3",
+    "slow": "l2s1-l15-slow.wav",
+    "tip": {
+     "en": "Strong \"No!\". \"I'm going to\" becomes \"I'm gonna\".",
+     "ar": "قل No! بقوة. I'm going to تصبح I'm gonna."
+    }
+   },
+   {
+    "id": "l16",
+    "start": 54.31,
+    "end": 58.39,
+    "who": "Omar",
+    "text": "Ha! Okay. Come up and see the flat when we finish.",
+    "audio": "dlg-l16.mp3",
+    "slow": "l2s1-l16-slow.wav",
+    "tip": {
+     "en": "\"Come up and see\" runs together: \"co-mu-pan-see\".",
+     "ar": "Come up and see تُنطق متصلة: co-mu-pan-see."
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "item": "flat",
+   "q": {
+    "en": "Where is Omar's new flat?",
+    "ar": "أين شقة عمر الجديدة؟"
+   },
+   "o": [
+    "On the first floor",
+    "On the third floor",
+    "In a house"
+   ],
+   "a": 1,
+   "why": {
+    "en": "Salma asks \"Third floor, and no lift?\" and Omar says \"No lift. That's the problem.\"",
+    "ar": "تسأل سلمى: Third floor, and no lift? فيجيب عمر: No lift. That's the problem."
+   }
+  },
+  {
+   "id": "q2",
+   "item": "heavy",
+   "q": {
+    "en": "What is in the heavy box?",
+    "ar": "ما الذي في الصندوق الثقيل؟"
+   },
+   "o": [
+    "Books",
+    "Clothes",
+    "Plates"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Salma says \"It's heavy!\" and Omar answers \"My books. Sorry.\"",
+    "ar": "تقول سلمى: It's heavy! فيجيب عمر: My books. Sorry."
+   }
+  },
+  {
+   "id": "q3",
+   "item": "carry",
+   "q": {
+    "en": "What does Salma say to carry first?",
+    "ar": "ما الذي تطلب سلمى حمله أولاً؟"
+   },
+   "o": [
+    "The small boxes",
+    "this sessions",
+    "The lamp"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says \"Put it down. Let's carry the small boxes first.\"",
+    "ar": "تقول: Put it down. Let's carry the small boxes first."
+   }
+  },
+  {
+   "id": "q4",
+   "item": "borrow",
+   "q": {
+    "en": "What does Omar want to borrow?",
+    "ar": "ماذا يريد عمر أن يستعير؟"
+   },
+   "o": [
+    "A car",
+    "A lamp",
+    "A box"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He asks \"Can I borrow your car for one hour?\" Borrow means take something and give it back later.",
+    "ar": "يسأل: Can I borrow your car for one hour? معنى borrow أن تأخذ شيئاً وتعيده بعدين."
+   }
+  },
+  {
+   "id": "q5",
+   "item": "give back",
+   "q": {
+    "en": "What must Omar give back tonight?",
+    "ar": "ماذا يجب أن يعيد عمر الليلة؟"
+   },
+   "o": [
+    "The lamp",
+    "The keys",
+    "The car"
+   ],
+   "a": 1,
+   "why": {
+    "en": "Salma says \"give me the keys back tonight\".",
+    "ar": "تقول سلمى: give me the keys back tonight."
+   }
+  },
+  {
+   "id": "q6",
+   "item": "lend",
+   "q": {
+    "en": "Which word means give something to someone for a short time?",
+    "ar": "أي كلمة تعني أن تعطي شيئاً لشخص لفترة قصيرة؟"
+   },
+   "o": [
+    "borrow",
+    "lend",
+    "carry"
+   ],
+   "a": 1,
+   "why": {
+    "en": "Omar asks \"can you lend me a lamp?\" and Salma answers \"I have two. You can borrow one.\" Lend is the person who gives. Borrow is the person who takes.",
+    "ar": "يسأل عمر: can you lend me a lamp? فتجيب سلمى: I have two. You can borrow one. lend لمن يعطي، وborrow لمن يأخذ."
+   }
+  },
+  {
+   "id": "q7",
+   "item": "going to",
+   "q": {
+    "en": "What is Salma going to do tomorrow?",
+    "ar": "ماذا ستفعل سلمى غداً؟"
+   },
+   "o": [
+    "Help Omar again",
+    "Sleep",
+    "Go to work"
+   ],
+   "a": 1,
+   "why": {
+    "en": "She says \"Tomorrow? No! Tomorrow I'm going to sleep.\" In fast speech \"going to\" sounds like \"gonna\".",
+    "ar": "تقول: Tomorrow? No! Tomorrow I'm going to sleep. وفي الكلام السريع تُنطق going to كأنها gonna."
+   }
+  }
  ]
 };
 

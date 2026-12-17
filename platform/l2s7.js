@@ -231,73 +231,287 @@ window.PRACTICE = {
 
 /* ---------- 3. LISTENING ---------- */
 window.LISTEN = {
- title: { en: 'Listening: three people, three wardrobes', ar: 'الاستماع: ثلاثة أشخاص وثلاث خزائن' },
- lead: { en: 'Three people answer the same question: what do you wear to school or to work, and what do you like to wear? Listen once for the five questions, then listen again and read the page in the reading.', ar: 'ثلاثة أشخاص يجيبون عن السؤال نفسه: ماذا تلبس في المدرسة أو العمل، وماذا تحب أن تلبس؟ اسمع مرة للأسئلة الخمسة، ثم اسمع مرة أخرى واقرأ النص.' },
- src: { en: 'The recording and the questions are. The other three recordings are the three listen-for points below: the reductions, the questions, and the things to buy.', ar: 'التسجيل والأسئلة والتسجيلات الثلاثة الأخرى هي نقاط الاستماع أدناه: الاختصارات، والأسئلة، وأشياء للشراء.' },
- people: { Kyoko: { en: 'Kyoko Takano, 16, high school student', ar: 'كيوكو تاكانو، 16، طالبة ثانوية' }, Emre: { en: 'Emre Yilmaz, 27, accountant', ar: 'إمره يلماز، 27، محاسب' }, Bethany: { en: 'Bethany Phillips, 32, advertising executive', ar: 'بيثاني فيليبس، 32، مديرة إعلانات' } },
- points: [
- { id: 'p1',
- head: { en: 'Listen for have to', ar: 'اسمع have to' },
- body: { en: 'Who must wear something, and who does not? Kyoko does not have to wear a uniform. Emre has to wear a suit and tie. Bethany needs to look good because of her boss.', ar: 'من يجب عليه أن يلبس شيئاً، ومن لا؟ كيوكو لا يجب عليها لبس زي مدرسي. إمره يجب عليه بدلة وربطة عنق. بيثاني تحتاج أن تبدو حسنة بسبب مديرها.' },
- phrase: 'I have to wear a suit and tie to work.',
- line: 'l02',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s7-media1.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s7-media1.mp3' },
- where: { en: 'Listen to the whole recording here, then read the page in the reading.', ar: 'اسمع التسجيل كله هنا، ثم اقرأ النص.' } },
- { id: 'p2',
- head: { en: 'Listen for wanna and hafta', ar: 'اسمع wanna وhafta' },
- body: { en: 'In fast speech want to becomes wanna and have to becomes hafta. Listen for the reduction, then say the sentence again with the full words.', ar: 'في الكلام السريع تصبح want to هي wanna وhave to هي hafta. اسمع الاختصار، ثم قل الجملة مرة أخرى بالكلمات الكاملة.' },
- phrase: 'Well, my boss likes to wear designer clothes, so I need to look good, too. I usually wear a nice skirt or dressy pants with a silk blouse and a jacket. Oh, and high heels.', line: 'l03',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s7-media2.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s7-media2.mp3' },
- where: { en: 'The sentences are in the reading.', ar: 'الجمل مطبوعة في النص.' } },
- { id: 'p3',
- head: { en: 'Listen for the questions', ar: 'اسمع الأسئلة' },
- body: { en: 'Six questions with have to and want to, then a short answer after each one. Listen for where the voice rises, and copy it.', ar: 'ستة أسئلة بـ have to وwant to، ثم جواب قصير بعد كل سؤال. اسمع أين يرتفع الصوت وقلّده.' },
- phrase: 'I have to wear a suit and tie to work. After work, I just want to go home and put on jeans and an old sweater. You know, something comfortable.', line: 'l02',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s7-media3.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s7-media3.mp3' },
- where: { en: 'The questions are in the reading.', ar: 'الأسئلة مطبوعة في النص.' } },
- { id: 'p4',
- head: { en: 'Listen and say the words', ar: 'اسمع وقل الكلمات' },
- body: { en: 'Ten things to buy, one after another. Say each one with the recording, then say which you have and which you want to buy.', ar: 'عشرة أشياء للشراء، واحداً بعد الآخر. قل كل واحدة مع التسجيل، ثم قل أيها تملك وأيها تريد شراءه.' },
- phrase: 'Well, we do not have to wear uniforms at our school, so I like to wear pants, a T-shirt, and sneakers. So yeah, I am lucky. My friend has to wear a uniform, and she hates it.', line: 'l01',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s7-media4.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s7-media4.mp3' },
- where: { en: 'The pictures are in the reading.', ar: 'الصور في النص.' } }
- ],
- dlg: {
- audio: 'au-s7-media1.mp3',
- lines: [
- { id: 'l01', start: 0, end: 13.92, who: 'Kyoko', text: 'Well, we do not have to wear uniforms at our school, so I like to wear pants, a T-shirt, and sneakers. So yeah, I am lucky. My friend has to wear a uniform, and she hates it.',
- tip: { en: 'Kyoko is young and quick, a little pleased with herself. Stress UNIFORMS and LUCKY, then let the last sentence drop, because her friend hates it.', ar: 'كيوكو شابة وسريعة، ومعجبة بنفسها قليلاً. شدّد على UNIFORMS و LUCKY، ثم أنزل الجملة الأخيرة لأن صديقتها تكرهها.' } },
- { id: 'l02', start: 14.17, end: 23.37, who: 'Emre', text: 'I have to wear a suit and tie to work. After work, I just want to go home and put on jeans and an old sweater. You know, something comfortable.',
- tip: { en: 'Emre sounds tired of it. The first half is duty, the second half is relief, so slow down on comfortable and let it land.', ar: 'إمره يبدو متعباً من ذلك. النصف الأول واجب والنصف الثاني راحة، فتمهّل على comfortable ودعها تستقر.' } },
- { id: 'l03', start: 23.62, end: 37.58, who: 'Bethany', text: 'Well, my boss likes to wear designer clothes, so I need to look good, too. I usually wear a nice skirt or dressy pants with a silk blouse and a jacket. Oh, and high heels.',
- tip: { en: 'Bethany is brisk and polished. Stress DESIGNER and SILK, and the last two words come as an afterthought, the way she remembers them.', ar: 'بيثاني سريعة وأنيقة. شدّد على DESIGNER و SILK، والكلمتان الأخيرتان تأتيان كفكرة عارضة كما تتذكرها.' } }
- ]
+ "title": {
+  "en": "Listening: three people, three wardrobes",
+  "ar": "الاستماع: ثلاثة أشخاص وثلاث خزائن"
  },
- qs: [
- { id: 'q1', item: 'who',
- q: { en: 'How many people speak?', ar: 'كم شخصاً يتحدث؟' },
- o: ['Three', 'Two', 'Four'], a: 0,
- why: { en: 'Three: Kyoko, Emre and Bethany.', ar: 'ثلاثة: كيوكو وإمره وبيثاني.' } },
- { id: 'q2', item: 'kyoko',
- q: { en: 'What does Kyoko like to wear to school?', ar: 'ماذا تحب كيوكو أن تلبس في المدرسة؟' },
- o: ['Pants, a T-shirt and sneakers', 'A uniform', 'A suit and tie'], a: 0,
- why: { en: 'Her school has no uniform, so she wears pants, a T-shirt and sneakers.', ar: 'مدرستها بلا زي، فتلعب بنطالاً وتي شيرت وحذاء رياضياً.' } },
- { id: 'q3', item: 'emre',
- q: { en: 'What does Emre have to wear to work?', ar: 'ماذا يجب أن يلبس إمره في العمل؟' },
- o: ['A suit and tie', 'Jeans and a sweater', 'A uniform'], a: 0,
- why: { en: 'He has to wear a suit and tie, and after work he puts on jeans and an old sweater.', ar: 'يجب عليه بدلة وربطة عنق، وبعد العمل يلبس جينز وسترة قديمة.' } },
- { id: 'q4', item: 'bethany',
- q: { en: 'Why does Bethany need to look good?', ar: 'لماذا تحتاج بيثاني أن تبدو حسنة؟' },
- o: ['Her boss wears designer clothes', 'She works in a shop', 'Her office has a uniform'], a: 0,
- why: { en: 'Her boss likes designer clothes, so she needs to look good too.', ar: 'مديرها يحب ماركات الملابس، فتحتاج أن تبدو حسنة أيضاً.' } },
- { id: 'q5', item: 'clothes',
- q: { en: 'What does Bethany usually wear?', ar: 'ماذا تلبس بيثاني عادة؟' },
- o: ['A skirt or dressy pants with a silk blouse and a jacket', 'Jeans and a T-shirt', 'A uniform and sneakers'], a: 0,
- why: { en: 'She wears a nice skirt or dressy pants, a silk blouse, a jacket and high heels.', ar: 'تلعب جيبة أو بنطالاً أنيقاً، وبلوزة حريرية، وجاكيت، وكعباً عالياً.' } }
+ "lead": {
+  "en": "Three people answer the same question: what do you wear to school or to work, and what do you like to wear? Listen once for the five questions, then listen again and read the page in the reading.",
+  "ar": "ثلاثة أشخاص يجيبون عن السؤال نفسه: ماذا تلبس في المدرسة أو العمل، وماذا تحب أن تلبس؟ اسمع مرة للأسئلة الخمسة، ثم اسمع مرة أخرى واقرأ النص."
+ },
+ "src": {
+  "en": "The recording and the questions are. The other three recordings are the three listen-for points below: the reductions, the questions, and the things to buy.",
+  "ar": "التسجيل والأسئلة والتسجيلات الثلاثة الأخرى هي نقاط الاستماع أدناه: الاختصارات، والأسئلة، وأشياء للشراء."
+ },
+ "people": {
+  "Kyoko": {
+   "en": "Kyoko Takano, 16, high school student",
+   "ar": "كيوكو تاكانو، 16، طالبة ثانوية"
+  },
+  "Emre": {
+   "en": "Emre Yilmaz, 27, accountant",
+   "ar": "إمره يلماز، 27، محاسب"
+  },
+  "Bethany": {
+   "en": "Bethany Phillips, 32, advertising executive",
+   "ar": "بيثاني فيليبس، 32، مديرة إعلانات"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Listen for have to",
+    "ar": "اسمع have to"
+   },
+   "body": {
+    "en": "Who must wear something, and who does not? Kyoko does not have to wear a uniform. Emre has to wear a suit and tie. Bethany needs to look good because of her boss.",
+    "ar": "من يجب عليه أن يلبس شيئاً، ومن لا؟ كيوكو لا يجب عليها لبس زي مدرسي. إمره يجب عليه بدلة وربطة عنق. بيثاني تحتاج أن تبدو حسنة بسبب مديرها."
+   },
+   "phrase": "I have to wear a suit and tie to work.",
+   "line": "l02",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "au-s7-media1.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "au-s7-media1.mp3"
+   },
+   "where": {
+    "en": "\"have to\" is said /hæftə/: the v turns into an f and the two words run together.",
+    "ar": "«have to» بتتقال /hæftə/: الـ v بتبقى f والكلمتين بيمشوا مع بعض."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "Listen for wanna and hafta",
+    "ar": "اسمع wanna وhafta"
+   },
+   "body": {
+    "en": "In fast speech want to becomes wanna and have to becomes hafta. Listen for the reduction, then say the sentence again with the full words.",
+    "ar": "في الكلام السريع تصبح want to هي wanna وhave to هي hafta. اسمع الاختصار، ثم قل الجملة مرة أخرى بالكلمات الكاملة."
+   },
+   "phrase": "After work, I just want to go home.",
+   "line": "l02",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "au-s7-media2.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "au-s7-media2.mp3"
+   },
+   "where": {
+    "en": "\"want to\" becomes /wɒnə/, wanna, and the \"to\" almost disappears.",
+    "ar": "«want to» بتبقى /wɒnə/ يعني wanna، و«to» بتختفي تقريبًا."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "Listen for the questions",
+    "ar": "اسمع الأسئلة"
+   },
+   "body": {
+    "en": "Six questions with have to and want to, then a short answer after each one. Listen for where the voice rises, and copy it.",
+    "ar": "ستة أسئلة بـ have to وwant to، ثم جواب قصير بعد كل سؤال. اسمع أين يرتفع الصوت وقلّده."
+   },
+   "phrase": "Six questions with have to and want to",
+   "line": "",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "au-s7-media3.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "au-s7-media3.mp3"
+   },
+   "where": {
+    "en": "The yes/no question rises at the end, and \"have to\" stays weak inside it: /hæftə/.",
+    "ar": "سؤال أيوه/لأ بيطلع في آخره، و«have to» بتفضل ضعيفة جواه: /hæftə/."
+   }
+  },
+  {
+   "id": "p4",
+   "head": {
+    "en": "Listen and say the words",
+    "ar": "اسمع وقل الكلمات"
+   },
+   "body": {
+    "en": "Ten things to buy, one after another. Say each one with the recording, then say which you have and which you want to buy.",
+    "ar": "عشرة أشياء للشراء، واحداً بعد الآخر. قل كل واحدة مع التسجيل، ثم قل أيها تملك وأيها تريد شراءه."
+   },
+   "phrase": "Ten things to buy",
+   "line": "",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "au-s7-media4.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "au-s7-media4.mp3"
+   },
+   "where": {
+    "en": "Each item ends on a stressed noun, and the words before it are weak: a BRACElet, a RING.",
+    "ar": "كل حاجة بتخلص باسم عليه النبرة، والكلام اللي قبله ضعيف: a BRACElet و a RING."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "au-s7-media1.mp3",
+  "lines": [
+   {
+    "id": "l01",
+    "start": 0,
+    "end": 13.92,
+    "who": "Kyoko",
+    "text": "Well, we do not have to wear uniforms at our school, so I like to wear pants, a T-shirt, and sneakers. So yeah, I am lucky. My friend has to wear a uniform, and she hates it.",
+    "tip": {
+     "en": "Kyoko is young and quick, a little pleased with herself. Stress UNIFORMS and LUCKY, then let the last sentence drop, because her friend hates it.",
+     "ar": "كيوكو شابة وسريعة، ومعجبة بنفسها قليلاً. شدّد على UNIFORMS و LUCKY، ثم أنزل الجملة الأخيرة لأن صديقتها تكرهها."
+    }
+   },
+   {
+    "id": "l02",
+    "start": 14.17,
+    "end": 23.37,
+    "who": "Emre",
+    "text": "I have to wear a suit and tie to work. After work, I just want to go home and put on jeans and an old sweater. You know, something comfortable.",
+    "tip": {
+     "en": "Emre sounds tired of it. The first half is duty, the second half is relief, so slow down on comfortable and let it land.",
+     "ar": "إمره يبدو متعباً من ذلك. النصف الأول واجب والنصف الثاني راحة، فتمهّل على comfortable ودعها تستقر."
+    }
+   },
+   {
+    "id": "l03",
+    "start": 23.62,
+    "end": 37.58,
+    "who": "Bethany",
+    "text": "Well, my boss likes to wear designer clothes, so I need to look good, too. I usually wear a nice skirt or dressy pants with a silk blouse and a jacket. Oh, and high heels.",
+    "tip": {
+     "en": "Bethany is brisk and polished. Stress DESIGNER and SILK, and the last two words come as an afterthought, the way she remembers them.",
+     "ar": "بيثاني سريعة وأنيقة. شدّد على DESIGNER و SILK، والكلمتان الأخيرتان تأتيان كفكرة عارضة كما تتذكرها."
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "item": "who",
+   "q": {
+    "en": "How many people speak?",
+    "ar": "كم شخصاً يتحدث؟"
+   },
+   "o": [
+    "Three",
+    "Two",
+    "Four"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Three: Kyoko, Emre and Bethany.",
+    "ar": "ثلاثة: كيوكو وإمره وبيثاني."
+   }
+  },
+  {
+   "id": "q2",
+   "item": "kyoko",
+   "q": {
+    "en": "What does Kyoko like to wear to school?",
+    "ar": "ماذا تحب كيوكو أن تلبس في المدرسة؟"
+   },
+   "o": [
+    "Pants, a T-shirt and sneakers",
+    "A uniform",
+    "A suit and tie"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Her school has no uniform, so she wears pants, a T-shirt and sneakers.",
+    "ar": "مدرستها بلا زي، فتلعب بنطالاً وتي شيرت وحذاء رياضياً."
+   }
+  },
+  {
+   "id": "q3",
+   "item": "emre",
+   "q": {
+    "en": "What does Emre have to wear to work?",
+    "ar": "ماذا يجب أن يلبس إمره في العمل؟"
+   },
+   "o": [
+    "A suit and tie",
+    "Jeans and a sweater",
+    "A uniform"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He has to wear a suit and tie, and after work he puts on jeans and an old sweater.",
+    "ar": "يجب عليه بدلة وربطة عنق، وبعد العمل يلبس جينز وسترة قديمة."
+   }
+  },
+  {
+   "id": "q4",
+   "item": "bethany",
+   "q": {
+    "en": "Why does Bethany need to look good?",
+    "ar": "لماذا تحتاج بيثاني أن تبدو حسنة؟"
+   },
+   "o": [
+    "Her boss wears designer clothes",
+    "She works in a shop",
+    "Her office has a uniform"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Her boss likes designer clothes, so she needs to look good too.",
+    "ar": "مديرها يحب ماركات الملابس، فتحتاج أن تبدو حسنة أيضاً."
+   }
+  },
+  {
+   "id": "q5",
+   "item": "clothes",
+   "q": {
+    "en": "What does Bethany usually wear?",
+    "ar": "ماذا تلبس بيثاني عادة؟"
+   },
+   "o": [
+    "A skirt or dressy pants with a silk blouse and a jacket",
+    "Jeans and a T-shirt",
+    "A uniform and sneakers"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She wears a nice skirt or dressy pants, a silk blouse, a jacket and high heels.",
+    "ar": "تلعب جيبة أو بنطالاً أنيقاً، وبلوزة حريرية، وجاكيت، وكعباً عالياً."
+   }
+  }
  ]
 };
 

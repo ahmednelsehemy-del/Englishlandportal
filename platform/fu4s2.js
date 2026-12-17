@@ -561,46 +561,217 @@ window.SPEAKING = {
 
 /* ---------- 5. LISTENING: a new situation again, played by the device voice ---------- */
 window.LISTEN = {
- title: { en: 'Listening: the first day', ar: 'الاستماع: اليوم الأول' },
- sub: { en: 'Three children meet on the first day, then five questions.', ar: 'ثلاثة أطفال يتقابلون في اليوم الأول، ثم خمسة أسئلة.' },
- lead: { en: 'You will hear Yara, Karim and Lina on the first day of class. Listen once without reading, then listen again.', ar: 'ستسمع يارا وكريم ولينا في أول يوم دراسي. استمع مرة دون أن تقرأ، ثم استمع مرة أخرى.' },
- src: { en: 'A conversation written for this lesson. It is played by the device voice for now, one line at a time, and a recorded version can replace it with the same lines.', ar: 'محادثة كتبت لهذا الدرس. تُشغّل الآن بصوت الجهاز، سطراً سطراً، ويمكن استبدالها بتسجيل بنفس السطور.' },
- pass: 0.6,
- people: { Yara: { en: 'Yara', ar: 'يارا' }, Karim: { en: 'Karim', ar: 'كريم' }, Lina: { en: 'Lina', ar: 'لينا' } },
- points: [
- { head: { en: 'Before you listen', ar: 'قبل أن تستمع' },
- body: { en: 'It is the first day. Three children say their names and their ages. Listen for the names, the ages and the colour of one bag.', ar: 'إنه اليوم الأول. ثلاثة أطفال يقولون أسماءهم وأعمارهم. استمع للأسماء والأعمار ولون شنطة واحدة.' },
- phrase: 'Hello! My name\'s Yara. What\'s your name?', line: 'l1',
- careful: { label: { en: 'One line, slowly', ar: 'سطر واحد، ببطء' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say each line out loud after you hear it. Nobody is listening but you.', ar: 'قل كل سطر بصوت عالٍ بعد أن تسمعه. لا أحد يسمعك غيرك.' } }
- ],
- dlg: {
- audio: 'fu4s2-listen.mp3',
- tts: true,
- note: { en: 'Yara, Karim and Lina meet on the first day. Play it twice before the questions.', ar: 'يارا وكريم ولينا يتقابلون في اليوم الأول. شغّلها مرتين قبل الأسئلة.' },
- lines: [
- {"id":"l1","slow":"fu4s2-l1-slow.wav","who":"Yara","text":"Hello! My name's Yara. What's your name?","start":0.35,"end":3.91},
- {"id":"l2","slow":"fu4s2-l2-slow.wav","who":"Karim","text":"Hi, Yara. I'm Karim.","start":4.26,"end":6.98},
- {"id":"l3","slow":"fu4s2-l3-slow.wav","who":"Yara","text":"How old are you, Karim?","start":7.33,"end":9.13},
- {"id":"l4","slow":"fu4s2-l4-slow.wav","who":"Karim","text":"I'm ten. And you?","start":9.48,"end":11.24},
- {"id":"l5","slow":"fu4s2-l5-slow.wav","who":"Yara","text":"I'm nine. This is my friend. Her name's Lina.","start":11.59,"end":15.47},
- {"id":"l6","slow":"fu4s2-l6-slow.wav","who":"Karim","text":"Hello, Lina. How are you?","start":15.82,"end":18.26},
- {"id":"l7","slow":"fu4s2-l7-slow.wav","who":"Lina","text":"I'm fine, thank you. Welcome to our class!","start":18.61,"end":22.49},
- {"id":"l8","slow":"fu4s2-l8-slow.wav","who":"Karim","text":"Thank you! I've got a new bag. It's blue.","start":22.84,"end":26.12}
- ]
+ "title": {
+  "en": "Listening: the first day",
+  "ar": "الاستماع: اليوم الأول"
  },
- qs: [
- { id: 'l1q', q: 'What is the boy\'s name?', o: ['Karim', 'Yara', 'Lina', 'Omar'], a: 0,
- why: { en: 'He says "I\'m Karim."', ar: 'يقول "I\'m Karim."' } },
- { id: 'l2q', q: 'How old is Karim?', o: ['Ten', 'Nine', 'Twelve', 'Eight'], a: 0,
- why: { en: 'He says "I\'m ten."', ar: 'يقول "I\'m ten."' } },
- { id: 'l3q', q: 'How old is Yara?', o: ['Nine', 'Ten', 'Eleven', 'Seven'], a: 0,
- why: { en: 'She says "I\'m nine."', ar: 'تقول "I\'m nine."' } },
- { id: 'l4q', q: 'Who is Lina?', o: ['Yara\'s friend', 'Karim\'s sister', 'The teacher', 'Yara\'s cousin'], a: 0,
- why: { en: 'Yara says "This is my friend. Her name\'s Lina."', ar: 'يارا تقول "This is my friend. Her name\'s Lina."' } },
- { id: 'l5q', q: 'What colour is Karim\'s bag?', o: ['Blue', 'Red', 'Green', 'Black'], a: 0,
- why: { en: 'He says "I\'ve got a new bag. It\'s blue."', ar: 'يقول "I\'ve got a new bag. It\'s blue."' } }
+ "sub": {
+  "en": "Three children meet on the first day, then five questions.",
+  "ar": "ثلاثة أطفال يتقابلون في اليوم الأول، ثم خمسة أسئلة."
+ },
+ "lead": {
+  "en": "You will hear Yara, Karim and Lina on the first day of class. Listen once without reading, then listen again.",
+  "ar": "ستسمع يارا وكريم ولينا في أول يوم دراسي. استمع مرة دون أن تقرأ، ثم استمع مرة أخرى."
+ },
+ "src": {
+  "en": "A conversation written for this lesson. It is played by the device voice for now, one line at a time, and a recorded version can replace it with the same lines.",
+  "ar": "محادثة كتبت لهذا الدرس. تُشغّل الآن بصوت الجهاز، سطراً سطراً، ويمكن استبدالها بتسجيل بنفس السطور."
+ },
+ "pass": 0.6,
+ "people": {
+  "Yara": {
+   "en": "Yara",
+   "ar": "يارا"
+  },
+  "Karim": {
+   "en": "Karim",
+   "ar": "كريم"
+  },
+  "Lina": {
+   "en": "Lina",
+   "ar": "لينا"
+  }
+ },
+ "points": [
+  {
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل أن تستمع"
+   },
+   "body": {
+    "en": "It is the first day. Three children say their names and their ages. Listen for the names, the ages and the colour of one bag.",
+    "ar": "إنه اليوم الأول. ثلاثة أطفال يقولون أسماءهم وأعمارهم. استمع للأسماء والأعمار ولون شنطة واحدة."
+   },
+   "phrase": "Hello! My name's Yara. What's your name?",
+   "line": "l1",
+   "careful": {
+    "label": {
+     "en": "One line, slowly",
+     "ar": "سطر واحد، ببطء"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"What's your\" contracts to /wɒts jə/, and the question rises at the end.",
+    "ar": "«What's your» بتتقال /wɒts jə/، والسؤال بيطلع في آخره."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "fu4s2-listen.mp3",
+  "tts": true,
+  "note": {
+   "en": "Yara, Karim and Lina meet on the first day. Play it twice before the questions.",
+   "ar": "يارا وكريم ولينا يتقابلون في اليوم الأول. شغّلها مرتين قبل الأسئلة."
+  },
+  "lines": [
+   {
+    "id": "l1",
+    "slow": "fu4s2-l1-slow.wav",
+    "who": "Yara",
+    "text": "Hello! My name's Yara. What's your name?",
+    "start": 0.35,
+    "end": 3.91
+   },
+   {
+    "id": "l2",
+    "slow": "fu4s2-l2-slow.wav",
+    "who": "Karim",
+    "text": "Hi, Yara. I'm Karim.",
+    "start": 4.26,
+    "end": 6.98
+   },
+   {
+    "id": "l3",
+    "slow": "fu4s2-l3-slow.wav",
+    "who": "Yara",
+    "text": "How old are you, Karim?",
+    "start": 7.33,
+    "end": 9.13
+   },
+   {
+    "id": "l4",
+    "slow": "fu4s2-l4-slow.wav",
+    "who": "Karim",
+    "text": "I'm ten. And you?",
+    "start": 9.48,
+    "end": 11.24
+   },
+   {
+    "id": "l5",
+    "slow": "fu4s2-l5-slow.wav",
+    "who": "Yara",
+    "text": "I'm nine. This is my friend. Her name's Lina.",
+    "start": 11.59,
+    "end": 15.47
+   },
+   {
+    "id": "l6",
+    "slow": "fu4s2-l6-slow.wav",
+    "who": "Karim",
+    "text": "Hello, Lina. How are you?",
+    "start": 15.82,
+    "end": 18.26
+   },
+   {
+    "id": "l7",
+    "slow": "fu4s2-l7-slow.wav",
+    "who": "Lina",
+    "text": "I'm fine, thank you. Welcome to our class!",
+    "start": 18.61,
+    "end": 22.49
+   },
+   {
+    "id": "l8",
+    "slow": "fu4s2-l8-slow.wav",
+    "who": "Karim",
+    "text": "Thank you! I've got a new bag. It's blue.",
+    "start": 22.84,
+    "end": 26.12
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "l1q",
+   "q": "What is the boy's name?",
+   "o": [
+    "Karim",
+    "Yara",
+    "Lina",
+    "Omar"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"I'm Karim.\"",
+    "ar": "يقول \"I'm Karim.\""
+   }
+  },
+  {
+   "id": "l2q",
+   "q": "How old is Karim?",
+   "o": [
+    "Ten",
+    "Nine",
+    "Twelve",
+    "Eight"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"I'm ten.\"",
+    "ar": "يقول \"I'm ten.\""
+   }
+  },
+  {
+   "id": "l3q",
+   "q": "How old is Yara?",
+   "o": [
+    "Nine",
+    "Ten",
+    "Eleven",
+    "Seven"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says \"I'm nine.\"",
+    "ar": "تقول \"I'm nine.\""
+   }
+  },
+  {
+   "id": "l4q",
+   "q": "Who is Lina?",
+   "o": [
+    "Yara's friend",
+    "Karim's sister",
+    "The teacher",
+    "Yara's cousin"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Yara says \"This is my friend. Her name's Lina.\"",
+    "ar": "يارا تقول \"This is my friend. Her name's Lina.\""
+   }
+  },
+  {
+   "id": "l5q",
+   "q": "What colour is Karim's bag?",
+   "o": [
+    "Blue",
+    "Red",
+    "Green",
+    "Black"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"I've got a new bag. It's blue.\"",
+    "ar": "يقول \"I've got a new bag. It's blue.\""
+   }
+  }
  ]
 };
 

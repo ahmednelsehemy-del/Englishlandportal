@@ -239,69 +239,271 @@ window.PRACTICE = {
 
 /* ---------- 3. LISTENING ---------- */
 window.LISTEN = {
- title: { en: 'Listening: three voicemails', ar: 'الاستماع: ثلاث رسائل صوتية' },
- lead: { en: 'Anita is at work on Saturday while her friends are away for the weekend. Listen to the three voicemails, answer the five questions, then listen again and read the page in the reading.', ar: 'أنيتا في العمل يوم السبت بينما أصدقاؤها بعيدون في نهاية الأسبوع. اسمع الرسائل الثلاث، أجب عن الأسئلة الخمسة، ثم اسمع مرة أخرى واقرأ النص.' },
- src: { en: 'The recording and the questions are. The second recording, the call with Carl and his father, is the third listen-for point below.', ar: 'التسجيل والأسئلة والتسجيل الثاني، مكالمة كارل ووالده، هو نقطة الاستماع الثالثة أدناه.' },
- people: { Narrator: { en: 'Narrator', ar: 'الراوي' }, Yoko: { en: 'Yoko, at a ski resort', ar: 'يوكو، في منتجع تزلج' }, Bill: { en: 'Bill, at the beach', ar: 'بيل، على الشاطئ' }, Nathan: { en: 'Nathan, at the tennis courts', ar: 'ناثان، في ملاعب التنس' } },
- points: [
- { id: 'p1',
- head: { en: 'Listen for the weather', ar: 'اسمع الطقس' },
- body: { en: 'Each friend is in a different place, and each place has different weather. Listen for snowing, cold and cloudy, and nice and sunny.', ar: 'كل صديق في مكان مختلف، ولكل مكان طقس مختلف. اسمع snowing وcold and cloudy وnice and sunny.' },
- phrase: 'It is snowing right now.',
- line: 'l02',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s6-media1.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s6-media1.mp3' },
- where: { en: 'Listen to the whole recording here, then look at the page in the reading.', ar: 'اسمع التسجيل كله هنا، ثم انظر إلى النص.' } },
- { id: 'p2',
- head: { en: 'Listen for what each person is doing', ar: 'اسمع ما يفعله كل شخص' },
- body: { en: 'Every voicemail says what people are doing at that moment: skiing, not swimming, playing tennis, watching. That is the present continuous doing its job.', ar: 'كل رسالة تقول ما يفعله الناس في تلك اللحظة: skiing وnot swimming وplaying tennis وwatching. هذا عمل المضارع المستمر.' },
- phrase: 'We are not swimming. It is too cold.',
- line: 'l03',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s6-media1.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s6-media1.mp3' },
- where: { en: 'The times of each call are printed on the page: 8:45 a.m., 10:20 a.m. and 11:15 a.m.', ar: 'أوقات كل مكالمة مطبوعة في المهمة: 8:45 و10:20 و11:15 صباحاً.' } },
- { id: 'p3',
- head: { en: 'Listen to a father who knows', ar: 'اسمع أباً يعرف الحقيقة' },
- body: { en: 'Carl says he is working very hard this semester, and that is true. But right now he is watching baseball, and his father hears it. Listen for the two tenses in one short call.', ar: 'كارل يقول إنه يعمل بجد هذا الفصل، وهذا صحيح. لكنه الآن يشاهد البيسبول، ووالده يسمع ذلك. اسمع الزمنين في مكالمة قصيرة.' },
- phrase: 'It is 2:30 p.m. on Saturday, and Anita is at work in San Francisco. She usually relaxes on Saturdays, but she is working this weekend. Right now, she is taking a break and listening to her voicemail. All her friends are having fun.', line: 'l01',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s6-media2.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s6-media2.mp3' },
- where: { en: 'The conversation is in the reading.', ar: 'المحادثة مطبوعة في النص.' } }
- ],
- dlg: {
- audio: 'au-s6-media1.mp3',
- lines: [
- { id: 'l01', start: 0, end: 18.24, who: 'Narrator', text: 'It is 2:30 p.m. on Saturday, and Anita is at work in San Francisco. She usually relaxes on Saturdays, but she is working this weekend. Right now, she is taking a break and listening to her voicemail. All her friends are having fun.',
- tip: { en: 'Read it as a narrator: even and calm. The day and the time open the scene, and the surprise is that she is WORKING this weekend, so lean on that.', ar: 'اقرأها كراوٍ: هادئ ومسطح. اليوم والوقت يفتحان المشهد، والمفاجأة أنها WORKING هذا الأسبوع، فشدّد عليها.' } },
- { id: 'l02', start: 18.49, end: 40.41, who: 'Yoko', text: 'Saturday, 8:45 a.m. Hi Anita, this is Yoko. I am calling from a ski resort in Lake Tahoe. Lisa and I are skiing today. It is so beautiful here, and there is lots of snow. It is snowing right now. I am sorry you are working. What is the weather like in San Francisco? Give me a call. Bye.',
- tip: { en: 'Yoko is happy and quick. Stress SKIING and LOTS of snow, keep sorry you are working soft, and let the question about San Francisco rise at the end.', ar: 'يوكو سعيدة وسريعة. شدّد على SKIING و LOTS of snow، وقل sorry you are working بهدوء، ودع سؤال سان فرانسيسكو يرتفع في النهاية.' } },
- { id: 'l03', start: 40.66, end: 54.54, who: 'Bill', text: 'Saturday, 10:20 a.m. Hi, it is Bill. Listen, Marcos and I are at the beach in Santa Cruz. Come and join us. Do not worry, we are not swimming. It is too cold and cloudy. See you.',
- tip: { en: 'Bill is relaxed, and the whole message is an invitation. Do not worry is quick and light, and COLD is the strong word that explains why they are not swimming.', ar: 'بيل هادئ والرسالة كلها دعوة. Do not worry سريعة وخفيفة، و COLD هي الكلمة القوية التي تفسر لماذا لا يسبحون.' } },
- { id: 'l04', start: 54.79, end: 70.39, who: 'Nathan', text: 'Saturday, 11:15 a.m. Hey Anita, this is Nathan. I am in San Jose with Katie and Rob. They are playing tennis, and I am watching. It is nice and sunny. I hope it is not raining there. Call me. Bye.',
- tip: { en: 'Nathan is bright and chatty. Stress SUNNY, and let the hope that it is not raining there fall a little, the way a real wish does.', ar: 'ناثان مشرق وودود. شدّد على SUNNY، ودع الأمل ألا تمطر هناك ينزل قليلاً كما يفعل التمني الحقيقي.' } }
- ]
+ "title": {
+  "en": "Listening: three voicemails",
+  "ar": "الاستماع: ثلاث رسائل صوتية"
  },
- qs: [
- { id: 'q1', item: 'count',
- q: { en: 'How many voicemails does Anita listen to?', ar: 'كم رسالة صوتية تسمع أنيتا؟' },
- o: ['Three', 'Two', 'Four'], a: 0,
- why: { en: 'Three: Yoko, Bill and Nathan.', ar: 'ثلاث: يوكو وبيل وناثان.' } },
- { id: 'q2', item: 'yoko',
- q: { en: 'What is Yoko doing today?', ar: 'ماذا تفعل يوكو اليوم؟' },
- o: ['She is skiing at a ski resort', 'She is swimming at the beach', 'She is playing tennis'], a: 0,
- why: { en: 'She is calling from a ski resort in Lake Tahoe, and she and Lisa are skiing.', ar: 'تتصل من منتجع تزلج في بحيرة تاهو، وهي وليزا تتزلجان.' } },
- { id: 'q3', item: 'weather',
- q: { en: 'What is the weather like at the beach in Santa Cruz?', ar: 'كيف الطقس على الشاطئ في سانتا كروز؟' },
- o: ['Cold and cloudy', 'Hot and sunny', 'Snowing'], a: 0,
- why: { en: 'Bill says it is too cold and cloudy, so they are not swimming.', ar: 'يقول بيل إن الجو بارد وغائم، لذلك لا يسبحان.' } },
- { id: 'q4', item: 'nathan',
- q: { en: 'What are Katie and Rob doing?', ar: 'ماذا تفعل كاتي وروب؟' },
- o: ['They are playing tennis', 'They are watching TV', 'They are swimming'], a: 0,
- why: { en: 'Nathan says they are playing tennis and he is watching.', ar: 'يقول ناثان إنهما يلعبان التنس وهو يشاهد.' } },
- { id: 'q5', item: 'anita',
- q: { en: 'Where is Anita, and what is she doing?', ar: 'أين أنيتا، وماذا تفعل؟' },
- o: ['At work in San Francisco; she is working this weekend', 'At the beach with Bill', 'At home, relaxing'], a: 0,
- why: { en: 'She usually relaxes on Saturdays, but she is at work in San Francisco this weekend.', ar: 'عادة تستريح السبت، لكنها في العمل في سان فرانسيسكو هذا الأسبوع.' } }
+ "lead": {
+  "en": "Anita is at work on Saturday while her friends are away for the weekend. Listen to the three voicemails, answer the five questions, then listen again and read the page in the reading.",
+  "ar": "أنيتا في العمل يوم السبت بينما أصدقاؤها بعيدون في نهاية الأسبوع. اسمع الرسائل الثلاث، أجب عن الأسئلة الخمسة، ثم اسمع مرة أخرى واقرأ النص."
+ },
+ "src": {
+  "en": "The recording and the questions are. The second recording, the call with Carl and his father, is the third listen-for point below.",
+  "ar": "التسجيل والأسئلة والتسجيل الثاني، مكالمة كارل ووالده، هو نقطة الاستماع الثالثة أدناه."
+ },
+ "people": {
+  "Narrator": {
+   "en": "Narrator",
+   "ar": "الراوي"
+  },
+  "Yoko": {
+   "en": "Yoko, at a ski resort",
+   "ar": "يوكو، في منتجع تزلج"
+  },
+  "Bill": {
+   "en": "Bill, at the beach",
+   "ar": "بيل، على الشاطئ"
+  },
+  "Nathan": {
+   "en": "Nathan, at the tennis courts",
+   "ar": "ناثان، في ملاعب التنس"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Listen for the weather",
+    "ar": "اسمع الطقس"
+   },
+   "body": {
+    "en": "Each friend is in a different place, and each place has different weather. Listen for snowing, cold and cloudy, and nice and sunny.",
+    "ar": "كل صديق في مكان مختلف، ولكل مكان طقس مختلف. اسمع snowing وcold and cloudy وnice and sunny."
+   },
+   "phrase": "It is snowing right now.",
+   "line": "l02",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "au-s6-media1.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "au-s6-media1.mp3"
+   },
+   "where": {
+    "en": "\"It is\" is said quickly as /ɪts/, and the stress is on \"snowing\".",
+    "ar": "«It is» بتتقال بسرعة /ɪts/، والنبرة على snowing."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "Listen for what each person is doing",
+    "ar": "اسمع ما يفعله كل شخص"
+   },
+   "body": {
+    "en": "Every voicemail says what people are doing at that moment: skiing, not swimming, playing tennis, watching. That is the present continuous doing its job.",
+    "ar": "كل رسالة تقول ما يفعله الناس في تلك اللحظة: skiing وnot swimming وplaying tennis وwatching. هذا عمل المضارع المستمر."
+   },
+   "phrase": "We are not swimming. It is too cold.",
+   "line": "l03",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "au-s6-media1.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "au-s6-media1.mp3"
+   },
+   "where": {
+    "en": "\"We are not\" runs together, and \"not\" takes the stress so the negative is clear: we are NOT swimming.",
+    "ar": "«We are not» بيمشوا مع بعض، و«not» عليها النبرة عشان النفي يبان: we are NOT swimming."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "Listen to a father who knows",
+    "ar": "اسمع أباً يعرف الحقيقة"
+   },
+   "body": {
+    "en": "Carl says he is working very hard this semester, and that is true. But right now he is watching baseball, and his father hears it. Listen for the two tenses in one short call.",
+    "ar": "كارل يقول إنه يعمل بجد هذا الفصل، وهذا صحيح. لكنه الآن يشاهد البيسبول، ووالده يسمع ذلك. اسمع الزمنين في مكالمة قصيرة."
+   },
+   "phrase": "Carl's phone call",
+   "line": "",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "au-s6-media2.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "au-s6-media2.mp3"
+   },
+   "where": {
+    "en": "The present continuous carries the stress: he is WATCHing baseball, and the words around it are weak.",
+    "ar": "المضارع المستمر هو اللي عليه النبرة: he is WATCHing baseball، والكلام حواليه ضعيف."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "au-s6-media1.mp3",
+  "lines": [
+   {
+    "id": "l01",
+    "start": 0,
+    "end": 18.24,
+    "who": "Narrator",
+    "text": "It is 2:30 p.m. on Saturday, and Anita is at work in San Francisco. She usually relaxes on Saturdays, but she is working this weekend. Right now, she is taking a break and listening to her voicemail. All her friends are having fun.",
+    "tip": {
+     "en": "Read it as a narrator: even and calm. The day and the time open the scene, and the surprise is that she is WORKING this weekend, so lean on that.",
+     "ar": "اقرأها كراوٍ: هادئ ومسطح. اليوم والوقت يفتحان المشهد، والمفاجأة أنها WORKING هذا الأسبوع، فشدّد عليها."
+    }
+   },
+   {
+    "id": "l02",
+    "start": 18.49,
+    "end": 40.41,
+    "who": "Yoko",
+    "text": "Saturday, 8:45 a.m. Hi Anita, this is Yoko. I am calling from a ski resort in Lake Tahoe. Lisa and I are skiing today. It is so beautiful here, and there is lots of snow. It is snowing right now. I am sorry you are working. What is the weather like in San Francisco? Give me a call. Bye.",
+    "tip": {
+     "en": "Yoko is happy and quick. Stress SKIING and LOTS of snow, keep sorry you are working soft, and let the question about San Francisco rise at the end.",
+     "ar": "يوكو سعيدة وسريعة. شدّد على SKIING و LOTS of snow، وقل sorry you are working بهدوء، ودع سؤال سان فرانسيسكو يرتفع في النهاية."
+    }
+   },
+   {
+    "id": "l03",
+    "start": 40.66,
+    "end": 54.54,
+    "who": "Bill",
+    "text": "Saturday, 10:20 a.m. Hi, it is Bill. Listen, Marcos and I are at the beach in Santa Cruz. Come and join us. Do not worry, we are not swimming. It is too cold and cloudy. See you.",
+    "tip": {
+     "en": "Bill is relaxed, and the whole message is an invitation. Do not worry is quick and light, and COLD is the strong word that explains why they are not swimming.",
+     "ar": "بيل هادئ والرسالة كلها دعوة. Do not worry سريعة وخفيفة، و COLD هي الكلمة القوية التي تفسر لماذا لا يسبحون."
+    }
+   },
+   {
+    "id": "l04",
+    "start": 54.79,
+    "end": 70.39,
+    "who": "Nathan",
+    "text": "Saturday, 11:15 a.m. Hey Anita, this is Nathan. I am in San Jose with Katie and Rob. They are playing tennis, and I am watching. It is nice and sunny. I hope it is not raining there. Call me. Bye.",
+    "tip": {
+     "en": "Nathan is bright and chatty. Stress SUNNY, and let the hope that it is not raining there fall a little, the way a real wish does.",
+     "ar": "ناثان مشرق وودود. شدّد على SUNNY، ودع الأمل ألا تمطر هناك ينزل قليلاً كما يفعل التمني الحقيقي."
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "item": "count",
+   "q": {
+    "en": "How many voicemails does Anita listen to?",
+    "ar": "كم رسالة صوتية تسمع أنيتا؟"
+   },
+   "o": [
+    "Three",
+    "Two",
+    "Four"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Three: Yoko, Bill and Nathan.",
+    "ar": "ثلاث: يوكو وبيل وناثان."
+   }
+  },
+  {
+   "id": "q2",
+   "item": "yoko",
+   "q": {
+    "en": "What is Yoko doing today?",
+    "ar": "ماذا تفعل يوكو اليوم؟"
+   },
+   "o": [
+    "She is skiing at a ski resort",
+    "She is swimming at the beach",
+    "She is playing tennis"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She is calling from a ski resort in Lake Tahoe, and she and Lisa are skiing.",
+    "ar": "تتصل من منتجع تزلج في بحيرة تاهو، وهي وليزا تتزلجان."
+   }
+  },
+  {
+   "id": "q3",
+   "item": "weather",
+   "q": {
+    "en": "What is the weather like at the beach in Santa Cruz?",
+    "ar": "كيف الطقس على الشاطئ في سانتا كروز؟"
+   },
+   "o": [
+    "Cold and cloudy",
+    "Hot and sunny",
+    "Snowing"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Bill says it is too cold and cloudy, so they are not swimming.",
+    "ar": "يقول بيل إن الجو بارد وغائم، لذلك لا يسبحان."
+   }
+  },
+  {
+   "id": "q4",
+   "item": "nathan",
+   "q": {
+    "en": "What are Katie and Rob doing?",
+    "ar": "ماذا تفعل كاتي وروب؟"
+   },
+   "o": [
+    "They are playing tennis",
+    "They are watching TV",
+    "They are swimming"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Nathan says they are playing tennis and he is watching.",
+    "ar": "يقول ناثان إنهما يلعبان التنس وهو يشاهد."
+   }
+  },
+  {
+   "id": "q5",
+   "item": "anita",
+   "q": {
+    "en": "Where is Anita, and what is she doing?",
+    "ar": "أين أنيتا، وماذا تفعل؟"
+   },
+   "o": [
+    "At work in San Francisco; she is working this weekend",
+    "At the beach with Bill",
+    "At home, relaxing"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She usually relaxes on Saturdays, but she is at work in San Francisco this weekend.",
+    "ar": "عادة تستريح السبت، لكنها في العمل في سان فرانسيسكو هذا الأسبوع."
+   }
+  }
  ]
 };
 

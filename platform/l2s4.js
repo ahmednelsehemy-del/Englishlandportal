@@ -199,62 +199,302 @@ window.PRACTICE = {
 
 /* ---------- 3. LISTENING ---------- */
 window.LISTEN = {
- title: { en: 'Listening: Amy, Paul and Stacy', ar: 'الاستماع: إيمي وبول وستايسي' },
- lead: { en: 'Three people talk about the neighborhood called Parkview. Do they like it? Listen once for the five questions below, then listen again and read the conversation in the reading.', ar: 'ثلاثة أشخاص يتحدثون عن حيّ اسمه باركفيو. هل يحبونه؟ اسمع مرة واحدة للأسئلة الخمسة أدناه، ثم اسمع مرة أخرى واقرأ المحادثة في النص.' },
- src: { en: 'The recording and the questions are, pages 54 and 55.', ar: 'التسجيل والأسئلة من الجلسة صفحتي 54 و55.' },
- people: { Amy: { en: 'Amy Johnson, 32, medical researcher', ar: 'إيمي جونسون، 32، باحثة طبية' }, Paul: { en: 'Paul Johnson, 33, stockbroker', ar: 'بول جونسون، 33، سمسار بورصة' }, Stacy: { en: 'Stacy King, 19, college student', ar: 'ستايسي كينج، 19، طالبة جامعية' } },
- points: [
- { id: 'p1',
- head: { en: 'Listen for who likes Parkview', ar: 'اسمع من يحب باركفيو' },
- body: { en: 'Three people answer the same question: how do you like your neighborhood? Two of them like Parkview and one does not. Listen for the words convenient, nice and boring.', ar: 'ثلاثة أشخاص يجيبون عن السؤال نفسه: كيف تحب حيّك؟ اثنان يحبان باركفيو وواحد لا. اسمع الكلمات convenient وnice وboring.' },
- phrase: 'Well, Parkview is convenient.', line: 'l01',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s4-media1.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s4-media1.mp3' },
- where: { en: 'Listen to the whole recording here, then read it in the reading on.', ar: 'اسمع التسجيل كله هنا، ثم اقرأه في النص.' } },
- { id: 'p2',
- head: { en: 'Listen for there is and there are', ar: 'اسمع there is وthere are' },
- body: { en: 'The second time, listen for what each person says about places: there is a big supermarket, there are two outdoor cafes, there is no mall, there are no fast food places.', ar: 'في المرة الثانية اسمع ما يقوله كل شخص عن الأماكن: there is a big supermarket، there are two outdoor cafes، there is no mall، there are no fast food places.' },
- phrase: 'But there\'s no mall.', line: 'l03',
- careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s4-media1.mp3' },
- natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s4-media1.mp3' },
- where: { en: 'The places they name are on the map in the reading.', ar: 'الأماكن التي يذكرونها على الخريطة في النص.' } }
- ],
- dlg: {
- audio: 'au-s4-media1.mp3',
- lines: [
- { id: 'l01', start: 0, end: 2.8, who: 'Amy', text: 'Well, Parkview is convenient.', tip: { en: 'Say "Well" softly, then start the sentence. It means Parkview is convenient.', ar: 'قل "Well" بهدوء ثم ابدأ الجملة. المعنى: باركفيو مريح.' } },
- { id: 'l02', start: 3.05, end: 6.89, who: 'Amy', text: 'There\'s a big supermarket and some nice stores.', tip: { en: 'There\'s is short for There is. Do not say two separate words.', ar: 'There\'s اختصار There is. لا تنطقها كلمتين منفصلتين.' } },
- { id: 'l03', start: 7.14, end: 9.54, who: 'Amy', text: 'But there\'s no mall.', tip: { en: 'Let your voice fall on no; it denies that a mall exists.', ar: 'انزل بنبرتك على no، فهي تنفي وجود المول.' } },
- { id: 'l04', start: 9.79, end: 11.43, who: 'Paul', text: 'Um, it\'s nice.', tip: { en: 'Say "Um" short. It is a natural hesitation in speech.', ar: 'قل "Um" قصيرة، فهي تردد طبيعي في الكلام.' } },
- { id: 'l05', start: 11.68, end: 17.28, who: 'Paul', text: 'There are two nice outdoor cafés and a couple of movie theaters.', tip: { en: 'There are with plurals, then keep outdoor cafés together.', ar: 'There are مع الجمع، ثم الصق outdoor cafés كوحدة واحدة.' } },
- { id: 'l06', start: 17.53, end: 20.65, who: 'Paul', text: 'There\'s a new swimming pool in the park.', tip: { en: 'Make swimming pool one word, with the stress on new.', ar: 'اجعل swimming pool كلمة واحدة، والنبرة على new.' } },
- { id: 'l07', start: 20.9, end: 24.42, who: 'Paul', text: 'We have a beautiful little park. Yeah, it\'s good.', tip: { en: 'Say beautiful little park at a natural speed, then Yeah with a smile.', ar: 'قل beautiful little park بسرعة طبيعية، ثم Yeah بابتسامة.' } },
- { id: 'l08', start: 24.67, end: 27.67, who: 'Stacy', text: 'Parkview is boring.', tip: { en: 'Let your voice fall on boring. It is the complaint.', ar: 'انزل بنبرتك على boring، فهي الشكوى.' } },
- { id: 'l09', start: 27.92, end: 30.56, who: 'Stacy', text: 'There\'s no place to go.', tip: { en: 'Keep no place to go as one block, with the stress on no.', ar: 'no place to go كتلة واحدة، والنبرة على no.' } },
- { id: 'l10', start: 30.81, end: 37.77, who: 'Stacy', text: 'There\'s no mall, no fast food places, just a lot of expensive restaurants.', tip: { en: 'Count the three things in one rhythm, and lift your voice a little on expensive.', ar: 'عدّ الأشياء الثلاثة بإيقاع واحد، وارفع صوتك قليلاً على expensive.' } }
- ]
+ "title": {
+  "en": "Listening: Amy, Paul and Stacy",
+  "ar": "الاستماع: إيمي وبول وستايسي"
  },
- qs: [
- { id: 'q1', item: 'people',
- q: { en: 'How many people speak about Parkview?', ar: 'كم شخصاً يتحدث عن باركفيو؟' },
- o: ['Three people', 'Two people', 'Four people'], a: 0,
- why: { en: 'Three: Amy Johnson, Paul Johnson and Stacy King.', ar: 'ثلاثة: إيمي جونسون وبول جونسون وستايسي كينج.' } },
- { id: 'q2', item: 'amy',
- q: { en: 'What does Amy like about Parkview?', ar: 'ما الذي تحبه إيمي في باركفيو؟' },
- o: ['It is convenient: a big supermarket and some nice stores', 'It has a big mall', 'It has a lot of fast food places'], a: 0,
- why: { en: 'She says Parkview is convenient. There is a big supermarket and some nice stores, but there is no mall.', ar: 'تقول إن باركفيو convenient، فيه سوق كبير ومتاجر جيدة، لكن لا يوجد مول.' } },
- { id: 'q3', item: 'paul',
- q: { en: 'What does Paul say about Parkview?', ar: 'ماذا يقول بول عن باركفيو؟' },
- o: ['There are two outdoor cafes and a couple of movie theaters', 'There is no swimming pool', 'The restaurants are expensive'], a: 0,
- why: { en: 'He says there are two nice outdoor cafes, a couple of movie theaters, and a new swimming pool in the park.', ar: 'يقول إن هناك مقهيين خارجيين وسينماتين أو ثلاث، ومسبحاً جديداً في الحديقة.' } },
- { id: 'q4', item: 'stacy',
- q: { en: 'Why does Stacy think Parkview is boring?', ar: 'لماذا ترى ستايسي أن باركفيو ممل؟' },
- o: ['There is no mall and no fast food places', 'There are no parks', 'There are no schools'], a: 0,
- why: { en: 'She says there is no mall, no fast food places, just a lot of expensive restaurants, and a small park.', ar: 'تقول لا يوجد مول ولا مطاعم سريعة، فقط مطاعم غالية كثيرة وحديقة صغيرة.' } },
- { id: 'q5', item: 'who',
- q: { en: 'Who likes Parkview?', ar: 'من يحب باركفيو؟' },
- o: ['Amy and Paul', 'Stacy only', 'All three of them'], a: 0,
- why: { en: 'Amy says it is convenient and Paul says it is nice. Stacy says it is boring.', ar: 'إيمي تقول إنه convenient وبول يقول إنه nice، أما ستايسي فتقول إنه boring.' } }
+ "lead": {
+  "en": "Three people talk about the neighborhood called Parkview. Do they like it? Listen once for the five questions below, then listen again and read the conversation in the reading.",
+  "ar": "ثلاثة أشخاص يتحدثون عن حيّ اسمه باركفيو. هل يحبونه؟ اسمع مرة واحدة للأسئلة الخمسة أدناه، ثم اسمع مرة أخرى واقرأ المحادثة في النص."
+ },
+ "src": {
+  "en": "The recording and the questions are, pages 54 and 55.",
+  "ar": "التسجيل والأسئلة من الجلسة صفحتي 54 و55."
+ },
+ "people": {
+  "Amy": {
+   "en": "Amy Johnson, 32, medical researcher",
+   "ar": "إيمي جونسون، 32، باحثة طبية"
+  },
+  "Paul": {
+   "en": "Paul Johnson, 33, stockbroker",
+   "ar": "بول جونسون، 33، سمسار بورصة"
+  },
+  "Stacy": {
+   "en": "Stacy King, 19, college student",
+   "ar": "ستايسي كينج، 19، طالبة جامعية"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Listen for who likes Parkview",
+    "ar": "اسمع من يحب باركفيو"
+   },
+   "body": {
+    "en": "Three people answer the same question: how do you like your neighborhood? Two of them like Parkview and one does not. Listen for the words convenient, nice and boring.",
+    "ar": "ثلاثة أشخاص يجيبون عن السؤال نفسه: كيف تحب حيّك؟ اثنان يحبان باركفيو وواحد لا. اسمع الكلمات convenient وnice وboring."
+   },
+   "phrase": "Well, Parkview is convenient.",
+   "line": "l01",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "au-s4-media1.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "au-s4-media1.mp3"
+   },
+   "where": {
+    "en": "The voice falls on \"convenient\", the word that carries the answer, and \"Well\" is said quickly and low.",
+    "ar": "الصوت بينزل على convenient، الكلمة اللي فيها الإجابة، و«Well» بتتقال بسرعة وبصوت واطي."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "Listen for there is and there are",
+    "ar": "اسمع there is وthere are"
+   },
+   "body": {
+    "en": "The second time, listen for what each person says about places: there is a big supermarket, there are two outdoor cafes, there is no mall, there are no fast food places.",
+    "ar": "في المرة الثانية اسمع ما يقوله كل شخص عن الأماكن: there is a big supermarket، there are two outdoor cafes، there is no mall، there are no fast food places."
+   },
+   "phrase": "But there's no mall.",
+   "line": "l03",
+   "careful": {
+    "label": {
+     "en": "Word by word",
+     "ar": "كلمة كلمة"
+    },
+    "audio": "au-s4-media1.mp3"
+   },
+   "natural": {
+    "label": {
+     "en": "Real speech",
+     "ar": "كلام طبيعي"
+    },
+    "audio": "au-s4-media1.mp3"
+   },
+   "where": {
+    "en": "\"there's no\" runs together as /ðeəz nəʊ/, and the stress lands on \"mall\", the thing that is missing.",
+    "ar": "«there's no» بتتقال /ðeəz nəʊ/، والنبرة على mall، الحاجة اللي مش موجودة."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "au-s4-media1.mp3",
+  "lines": [
+   {
+    "id": "l01",
+    "start": 0,
+    "end": 2.8,
+    "who": "Amy",
+    "text": "Well, Parkview is convenient.",
+    "tip": {
+     "en": "Say \"Well\" softly, then start the sentence. It means Parkview is convenient.",
+     "ar": "قل \"Well\" بهدوء ثم ابدأ الجملة. المعنى: باركفيو مريح."
+    }
+   },
+   {
+    "id": "l02",
+    "start": 3.05,
+    "end": 6.89,
+    "who": "Amy",
+    "text": "There's a big supermarket and some nice stores.",
+    "tip": {
+     "en": "There's is short for There is. Do not say two separate words.",
+     "ar": "There's اختصار There is. لا تنطقها كلمتين منفصلتين."
+    }
+   },
+   {
+    "id": "l03",
+    "start": 7.14,
+    "end": 9.54,
+    "who": "Amy",
+    "text": "But there's no mall.",
+    "tip": {
+     "en": "Let your voice fall on no; it denies that a mall exists.",
+     "ar": "انزل بنبرتك على no، فهي تنفي وجود المول."
+    }
+   },
+   {
+    "id": "l04",
+    "start": 9.79,
+    "end": 11.43,
+    "who": "Paul",
+    "text": "Um, it's nice.",
+    "tip": {
+     "en": "Say \"Um\" short. It is a natural hesitation in speech.",
+     "ar": "قل \"Um\" قصيرة، فهي تردد طبيعي في الكلام."
+    }
+   },
+   {
+    "id": "l05",
+    "start": 11.68,
+    "end": 17.28,
+    "who": "Paul",
+    "text": "There are two nice outdoor cafés and a couple of movie theaters.",
+    "tip": {
+     "en": "There are with plurals, then keep outdoor cafés together.",
+     "ar": "There are مع الجمع، ثم الصق outdoor cafés كوحدة واحدة."
+    }
+   },
+   {
+    "id": "l06",
+    "start": 17.53,
+    "end": 20.65,
+    "who": "Paul",
+    "text": "There's a new swimming pool in the park.",
+    "tip": {
+     "en": "Make swimming pool one word, with the stress on new.",
+     "ar": "اجعل swimming pool كلمة واحدة، والنبرة على new."
+    }
+   },
+   {
+    "id": "l07",
+    "start": 20.9,
+    "end": 24.42,
+    "who": "Paul",
+    "text": "We have a beautiful little park. Yeah, it's good.",
+    "tip": {
+     "en": "Say beautiful little park at a natural speed, then Yeah with a smile.",
+     "ar": "قل beautiful little park بسرعة طبيعية، ثم Yeah بابتسامة."
+    }
+   },
+   {
+    "id": "l08",
+    "start": 24.67,
+    "end": 27.67,
+    "who": "Stacy",
+    "text": "Parkview is boring.",
+    "tip": {
+     "en": "Let your voice fall on boring. It is the complaint.",
+     "ar": "انزل بنبرتك على boring، فهي الشكوى."
+    }
+   },
+   {
+    "id": "l09",
+    "start": 27.92,
+    "end": 30.56,
+    "who": "Stacy",
+    "text": "There's no place to go.",
+    "tip": {
+     "en": "Keep no place to go as one block, with the stress on no.",
+     "ar": "no place to go كتلة واحدة، والنبرة على no."
+    }
+   },
+   {
+    "id": "l10",
+    "start": 30.81,
+    "end": 37.77,
+    "who": "Stacy",
+    "text": "There's no mall, no fast food places, just a lot of expensive restaurants.",
+    "tip": {
+     "en": "Count the three things in one rhythm, and lift your voice a little on expensive.",
+     "ar": "عدّ الأشياء الثلاثة بإيقاع واحد، وارفع صوتك قليلاً على expensive."
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "item": "people",
+   "q": {
+    "en": "How many people speak about Parkview?",
+    "ar": "كم شخصاً يتحدث عن باركفيو؟"
+   },
+   "o": [
+    "Three people",
+    "Two people",
+    "Four people"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Three: Amy Johnson, Paul Johnson and Stacy King.",
+    "ar": "ثلاثة: إيمي جونسون وبول جونسون وستايسي كينج."
+   }
+  },
+  {
+   "id": "q2",
+   "item": "amy",
+   "q": {
+    "en": "What does Amy like about Parkview?",
+    "ar": "ما الذي تحبه إيمي في باركفيو؟"
+   },
+   "o": [
+    "It is convenient: a big supermarket and some nice stores",
+    "It has a big mall",
+    "It has a lot of fast food places"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says Parkview is convenient. There is a big supermarket and some nice stores, but there is no mall.",
+    "ar": "تقول إن باركفيو convenient، فيه سوق كبير ومتاجر جيدة، لكن لا يوجد مول."
+   }
+  },
+  {
+   "id": "q3",
+   "item": "paul",
+   "q": {
+    "en": "What does Paul say about Parkview?",
+    "ar": "ماذا يقول بول عن باركفيو؟"
+   },
+   "o": [
+    "There are two outdoor cafes and a couple of movie theaters",
+    "There is no swimming pool",
+    "The restaurants are expensive"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says there are two nice outdoor cafes, a couple of movie theaters, and a new swimming pool in the park.",
+    "ar": "يقول إن هناك مقهيين خارجيين وسينماتين أو ثلاث، ومسبحاً جديداً في الحديقة."
+   }
+  },
+  {
+   "id": "q4",
+   "item": "stacy",
+   "q": {
+    "en": "Why does Stacy think Parkview is boring?",
+    "ar": "لماذا ترى ستايسي أن باركفيو ممل؟"
+   },
+   "o": [
+    "There is no mall and no fast food places",
+    "There are no parks",
+    "There are no schools"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says there is no mall, no fast food places, just a lot of expensive restaurants, and a small park.",
+    "ar": "تقول لا يوجد مول ولا مطاعم سريعة، فقط مطاعم غالية كثيرة وحديقة صغيرة."
+   }
+  },
+  {
+   "id": "q5",
+   "item": "who",
+   "q": {
+    "en": "Who likes Parkview?",
+    "ar": "من يحب باركفيو؟"
+   },
+   "o": [
+    "Amy and Paul",
+    "Stacy only",
+    "All three of them"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Amy says it is convenient and Paul says it is nice. Stacy says it is boring.",
+    "ar": "إيمي تقول إنه convenient وبول يقول إنه nice، أما ستايسي فتقول إنه boring."
+   }
+  }
  ]
 };
 

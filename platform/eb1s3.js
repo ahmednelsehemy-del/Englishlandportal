@@ -347,68 +347,265 @@ window.PRACTICE = {
 
 /* ---------- 3. LISTENING: a new conversation, not the lecture's ---------- */
 window.LISTEN = {
- title: { en: 'Listening: at the library desk', ar: 'الاستماع: عند مكتب المكتبة' },
- sub: { en: 'A new conversation, then five questions.', ar: 'محادثة جديدة، ثم خمسة أسئلة.' },
- lead: { en: 'A boy joins a reading club at the library and gives his name at the desk. It is not the conversation from the lecture: new people, new place, the same English.', ar: 'ولد ينضم لنادي قراءة في المكتبة ويعطي اسمه عند المكتب. هذه ليست محادثة الشرح: أشخاص جدد ومكان جديد، ونفس الإنجليزية.' },
- src: { en: 'Written for this session, using the name questions, the spelling and the class lines from the lecture.', ar: 'مكتوبة لهذه الجلسة، وتستخدم أسئلة الاسم والتهجئة وجمل الفصل من الشرح.' },
- pass: 0.6,
- people: { Rania: { en: 'Rania', ar: 'رانيا' }, Amr: { en: 'Amr', ar: 'عمرو' } },
- points: [
- { head: { en: 'Before you listen', ar: 'قبل أن تستمع' },
- body: { en: 'Listen for three things: the boy\'s full name, the letters he spells, and the room he is in.', ar: 'استمع لتلاتة أشياء: الاسم الكامل للولد، والحروف اللي يتهجّاها، والقاعة اللي هو فيها.' },
- phrase: 'Good morning! Are you here for the reading club?',
- line: 'l1',
- careful: { label: { en: 'One line, slowly', ar: 'سطر واحد، ببطء' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say each line out loud after you hear it.', ar: 'قُل كل سطر بصوت عالٍ بعد أن تسمعه.' } }
- ],
- dlg: {
- tts: true,
- audio: 'eb1s3-talk.mp3',
- note: { en: 'Play it twice before the questions.', ar: 'شغّلها مرتين قبل الأسئلة.' },
- lines: [
- { id: 'l1', start: 0, end: 2.8, who: 'Rania', text: 'Good morning! Are you here for the reading club?',
- ar: 'صباح الخير! أنت هنا عشان نادي القراءة؟',
- tip: { en: 'Good morning flat, then the question rises on club.', ar: 'Good morning بلا نبر، ثم يرتفع السؤال على club.' } },
- { id: 'l2', start: 3.05, end: 6.69, who: 'Amr', text: 'Yes, I am. My name is Amr Hassan Fahmy.',
- ar: 'أيوه. اسمي عمرو حسن فهمي.',
- tip: { en: 'Short yes, then the three names as one block.', ar: 'نعم قصيرة، ثم الأسماء التلاتة ككتلة واحدة.' } },
- { id: 'l3', start: 6.94, end: 10.26, who: 'Rania', text: 'Welcome, Amr. How do you spell your last name?',
- ar: 'أهلاً يا عمرو. إزاي تتهجّى اسم العائلة؟',
- tip: { en: 'Rise on name; the rest stays flat.', ar: 'ارفع صوتك على name، والباقي بلا نبر.' } },
- { id: 'l4', start: 10.51, end: 13.91, who: 'Amr', text: 'F-A-H-M-Y.',
- ar: 'F-A-H-M-Y.',
- tip: { en: 'Say the letters slowly, one by one, with a small stop after each.', ar: 'قُل الحروف ببطء، واحداً واحداً، مع وقفة صغيرة بعد كل حرف.' } },
- { id: 'l5', start: 14.16, end: 18.48, who: 'Rania', text: 'Thank you. My name is Rania. I am the librarian here.',
- ar: 'شكراً. اسمي رانيا. أنا أمينة المكتبة هنا.',
- tip: { en: 'Stress RA-nia, then keep the last sentence smooth.', ar: 'شدّد على RA-nia، وقل الجملة الأخيرة بسلاسة.' } },
- { id: 'l6', start: 18.73, end: 21.69, who: 'Amr', text: 'Nice to meet you, Rania. Am I in Room C?',
- ar: 'تشرّفت بمعرفتك يا رانيا. أنا في قاعة C؟',
- tip: { en: 'The question rises on C.', ar: 'السؤال يرتفع على C.' } },
- { id: 'l7', start: 21.94, end: 27.66, who: 'Rania', text: 'No, you are not. You are in Room A, with the other new students.',
- ar: 'لا. أنت في قاعة A، مع باقي الطلبة الجدد.',
- tip: { en: 'Firm no, then the correction falls.', ar: 'لا حاسمة، ثم التصحيح ينزل.' } },
- { id: 'l8', start: 27.91, end: 29.99, who: 'Amr', text: 'Thank you! See you on Saturday.',
- ar: 'شكراً! أشوفك السبت.',
- tip: { en: 'Warm and quick; the last words fall like a goodbye.', ar: 'دافئة وسريعة، والكلمات الأخيرة تنزل كالوداع.' } }
- ]
+ "title": {
+  "en": "Listening: at the library desk",
+  "ar": "الاستماع: عند مكتب المكتبة"
  },
- qs: [
- { id: 'q1', item: 'where', q: { en: 'Where are they?', ar: 'أين هما؟' },
- o: ['At the library desk', 'At the classroom door', 'In a shop', 'At home'], a: 0,
- why: { en: 'The situation: the reading club, at the library desk.', ar: 'الموقف: نادي القراءة عند مكتب المكتبة.' } },
- { id: 'q2', item: 'name', q: { en: 'What is the boy\'s full name?', ar: 'ما الاسم الكامل للولد؟' },
- o: ['Amr Hassan Fahmy', 'Amr Hassan Ali', 'Rania Hassan Fahmy', 'Amr Fahmy Hassan'], a: 0,
- why: { en: 'He says "My name is Amr Hassan Fahmy."', ar: 'يقول "My name is Amr Hassan Fahmy."' } },
- { id: 'q3', item: 'spell', q: { en: 'How does he spell his last name?', ar: 'كيف يتهجّى اسم العائلة؟' },
- o: ['F-A-H-M-Y', 'F-A-H-M-I', 'F-A-H-M-E-Y', 'F-A-M-H-Y'], a: 0,
- why: { en: 'He says "F-A-H-M-Y."', ar: 'يقول "F-A-H-M-Y."' } },
- { id: 'q4', item: 'room', q: { en: 'Which room is he in?', ar: 'في أي قاعة هو؟' },
- o: ['Room A', 'Room C', 'Room B', 'Room G'], a: 0,
- why: { en: 'Rania says "You are in Room A." He asked about Room C and the answer was no.', ar: 'رانيا تقول "You are in Room A." سأل عن قاعة C والجواب لا.' } },
- { id: 'q5', item: 'who', q: { en: 'Who is Rania?', ar: 'من هي رانيا؟' },
- o: ['The librarian', 'The teacher', 'A student', 'Amr\'s sister'], a: 0,
- why: { en: 'She says "I am the librarian here."', ar: 'تقول "I am the librarian here."' } }
+ "sub": {
+  "en": "A new conversation, then five questions.",
+  "ar": "محادثة جديدة، ثم خمسة أسئلة."
+ },
+ "lead": {
+  "en": "A boy joins a reading club at the library and gives his name at the desk. It is not the conversation from the lecture: new people, new place, the same English.",
+  "ar": "ولد ينضم لنادي قراءة في المكتبة ويعطي اسمه عند المكتب. هذه ليست محادثة الشرح: أشخاص جدد ومكان جديد، ونفس الإنجليزية."
+ },
+ "src": {
+  "en": "Written for this session, using the name questions, the spelling and the class lines from the lecture.",
+  "ar": "مكتوبة لهذه الجلسة، وتستخدم أسئلة الاسم والتهجئة وجمل الفصل من الشرح."
+ },
+ "pass": 0.6,
+ "people": {
+  "Rania": {
+   "en": "Rania",
+   "ar": "رانيا"
+  },
+  "Amr": {
+   "en": "Amr",
+   "ar": "عمرو"
+  }
+ },
+ "points": [
+  {
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل أن تستمع"
+   },
+   "body": {
+    "en": "Listen for three things: the boy's full name, the letters he spells, and the room he is in.",
+    "ar": "استمع لتلاتة أشياء: الاسم الكامل للولد، والحروف اللي يتهجّاها، والقاعة اللي هو فيها."
+   },
+   "phrase": "Nice to meet you, Rania. Am I in Room C?",
+   "line": "l6",
+   "careful": {
+    "label": {
+     "en": "One line, slowly",
+     "ar": "سطر واحد، ببطء"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"Am I\" joins as /əmaɪ/, and the yes/no question rises at the end, on \"C\".",
+    "ar": "«Am I» بتتقال /əmaɪ/، والسؤال بيطلع في آخره عند C."
+   }
+  }
+ ],
+ "dlg": {
+  "tts": true,
+  "audio": "eb1s3-talk.mp3",
+  "note": {
+   "en": "Play it twice before the questions.",
+   "ar": "شغّلها مرتين قبل الأسئلة."
+  },
+  "lines": [
+   {
+    "id": "l1",
+    "start": 0,
+    "end": 2.8,
+    "who": "Rania",
+    "text": "Good morning! Are you here for the reading club?",
+    "ar": "صباح الخير! أنت هنا عشان نادي القراءة؟",
+    "tip": {
+     "en": "Good morning flat, then the question rises on club.",
+     "ar": "Good morning بلا نبر، ثم يرتفع السؤال على club."
+    }
+   },
+   {
+    "id": "l2",
+    "start": 3.05,
+    "end": 6.69,
+    "who": "Amr",
+    "text": "Yes, I am. My name is Amr Hassan Fahmy.",
+    "ar": "أيوه. اسمي عمرو حسن فهمي.",
+    "tip": {
+     "en": "Short yes, then the three names as one block.",
+     "ar": "نعم قصيرة، ثم الأسماء التلاتة ككتلة واحدة."
+    }
+   },
+   {
+    "id": "l3",
+    "start": 6.94,
+    "end": 10.26,
+    "who": "Rania",
+    "text": "Welcome, Amr. How do you spell your last name?",
+    "ar": "أهلاً يا عمرو. إزاي تتهجّى اسم العائلة؟",
+    "tip": {
+     "en": "Rise on name; the rest stays flat.",
+     "ar": "ارفع صوتك على name، والباقي بلا نبر."
+    }
+   },
+   {
+    "id": "l4",
+    "start": 10.51,
+    "end": 13.91,
+    "who": "Amr",
+    "text": "F-A-H-M-Y.",
+    "ar": "F-A-H-M-Y.",
+    "tip": {
+     "en": "Say the letters slowly, one by one, with a small stop after each.",
+     "ar": "قُل الحروف ببطء، واحداً واحداً، مع وقفة صغيرة بعد كل حرف."
+    }
+   },
+   {
+    "id": "l5",
+    "start": 14.16,
+    "end": 18.48,
+    "who": "Rania",
+    "text": "Thank you. My name is Rania. I am the librarian here.",
+    "ar": "شكراً. اسمي رانيا. أنا أمينة المكتبة هنا.",
+    "tip": {
+     "en": "Stress RA-nia, then keep the last sentence smooth.",
+     "ar": "شدّد على RA-nia، وقل الجملة الأخيرة بسلاسة."
+    }
+   },
+   {
+    "id": "l6",
+    "start": 18.73,
+    "end": 21.69,
+    "who": "Amr",
+    "text": "Nice to meet you, Rania. Am I in Room C?",
+    "ar": "تشرّفت بمعرفتك يا رانيا. أنا في قاعة C؟",
+    "tip": {
+     "en": "The question rises on C.",
+     "ar": "السؤال يرتفع على C."
+    }
+   },
+   {
+    "id": "l7",
+    "start": 21.94,
+    "end": 27.66,
+    "who": "Rania",
+    "text": "No, you are not. You are in Room A, with the other new students.",
+    "ar": "لا. أنت في قاعة A، مع باقي الطلبة الجدد.",
+    "tip": {
+     "en": "Firm no, then the correction falls.",
+     "ar": "لا حاسمة، ثم التصحيح ينزل."
+    }
+   },
+   {
+    "id": "l8",
+    "start": 27.91,
+    "end": 29.99,
+    "who": "Amr",
+    "text": "Thank you! See you on Saturday.",
+    "ar": "شكراً! أشوفك السبت.",
+    "tip": {
+     "en": "Warm and quick; the last words fall like a goodbye.",
+     "ar": "دافئة وسريعة، والكلمات الأخيرة تنزل كالوداع."
+    }
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "item": "where",
+   "q": {
+    "en": "Where are they?",
+    "ar": "أين هما؟"
+   },
+   "o": [
+    "At the library desk",
+    "At the classroom door",
+    "In a shop",
+    "At home"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The situation: the reading club, at the library desk.",
+    "ar": "الموقف: نادي القراءة عند مكتب المكتبة."
+   }
+  },
+  {
+   "id": "q2",
+   "item": "name",
+   "q": {
+    "en": "What is the boy's full name?",
+    "ar": "ما الاسم الكامل للولد؟"
+   },
+   "o": [
+    "Amr Hassan Fahmy",
+    "Amr Hassan Ali",
+    "Rania Hassan Fahmy",
+    "Amr Fahmy Hassan"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"My name is Amr Hassan Fahmy.\"",
+    "ar": "يقول \"My name is Amr Hassan Fahmy.\""
+   }
+  },
+  {
+   "id": "q3",
+   "item": "spell",
+   "q": {
+    "en": "How does he spell his last name?",
+    "ar": "كيف يتهجّى اسم العائلة؟"
+   },
+   "o": [
+    "F-A-H-M-Y",
+    "F-A-H-M-I",
+    "F-A-H-M-E-Y",
+    "F-A-M-H-Y"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"F-A-H-M-Y.\"",
+    "ar": "يقول \"F-A-H-M-Y.\""
+   }
+  },
+  {
+   "id": "q4",
+   "item": "room",
+   "q": {
+    "en": "Which room is he in?",
+    "ar": "في أي قاعة هو؟"
+   },
+   "o": [
+    "Room A",
+    "Room C",
+    "Room B",
+    "Room G"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Rania says \"You are in Room A.\" He asked about Room C and the answer was no.",
+    "ar": "رانيا تقول \"You are in Room A.\" سأل عن قاعة C والجواب لا."
+   }
+  },
+  {
+   "id": "q5",
+   "item": "who",
+   "q": {
+    "en": "Who is Rania?",
+    "ar": "من هي رانيا؟"
+   },
+   "o": [
+    "The librarian",
+    "The teacher",
+    "A student",
+    "Amr's sister"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says \"I am the librarian here.\"",
+    "ar": "تقول \"I am the librarian here.\""
+   }
+  }
  ]
 };
 

@@ -384,100 +384,448 @@ window.PRACTICE = {
  card in the lecture. Same language as the lecture, a different story, and the explanation of how the
  words join comes before the conversation so the student knows what to listen for. */
 window.LISTEN = {
- title: { en: 'Listening: at the Friday market', ar: 'الاستماع: في سوق الجمعة' },
- lead: { en: 'A new conversation: two friends at a food market, and one of them explains three words the other does not know. It uses the same language as the lecture, a kind of and kind of like, and it is not this session\'s recording: that one is in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: صاحبان في سوق أكل، وواحد فيهم بيشرح تلات كلمات التاني ما يعرفهمش. بتستخدم نفس لغة المحاضرة: a kind of و kind of like، وهي مش التسجيل: التسجيل في المحاضرة.' },
- src: { en: 'Written for this session, using a kind of, kind of like and the food words from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم a kind of و kind of like وكلمات الأكل من المحاضرة.' },
- people: {
- Hana: { en: 'Hana', ar: 'هنا' },
- Youssef: { en: 'Youssef', ar: 'يوسف' }
+ "title": {
+  "en": "Listening: at the Friday market",
+  "ar": "الاستماع: في سوق الجمعة"
  },
- points: [
- { id: 'p1',
- head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
- body: { en: 'Three things to listen for: the three words Youssef does not know, the group each one belongs to, and the thing Hana compares it to. Do not try to catch every word; catch the pattern.', ar: 'تلات حاجات تسمعها: الكلمات التلاتة اللي يوسف ما يعرفهاش، والمجموعة اللي كل واحدة فيها، والحاجة اللي هنا بتقارنها بيها. متحاولش تمسك كل كلمة، امسك الشكل.' },
- phrase: 'What is that? It looks like a kind of bread.', line: 'l01',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
- { id: 'p2',
- head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
- body: { en: 'In real speech the words run into each other, and that is why a phrase you know can sound strange. Here is what happens in this conversation. "A kind of" is said as one word, almost /əˈkaɪndə/, so the a disappears into kind. "Kind of like" is /ˈkaɪndə laɪk/: the f of kind of is not said, and the two words join. "What is that" becomes /ˈwɒts æt/, with the t joining the next word. Listen for the group, not for the single words.', ar: 'في الكلام الحقيقي الكلمات بتدخل في بعض، وعشان كده عبارة تعرفها ممكن تسمعها غريبة. اللي بيحصل في المحادثة دي: a kind of بتتقال كلمة واحدة تقريباً، فالألف تدوب في kind. و kind of like بتتقال من غير صوت الـ f، والكلمتين بيتصلوا. و What is that بيتصلوا كلمة واحدة، والـ t بتدخل على اللي بعدها. اسمع المجموعة، مش الكلمة لوحدها.' },
- phrase: 'What is that? It looks like a kind of bread.', line: 'l01',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'Say each phrase out loud three times, slowly and then quickly, until the two words become one.', ar: 'قول كل عبارة تلات مرات بصوت عالي، ببطء وبعدين بسرعة، لحد ما الكلمتين يبقوا كلمة.' } },
- { id: 'p3',
- head: { en: 'The three explanations', ar: 'التلات شروح' },
- body: { en: 'Each time, Hana does two things: she says what kind of thing it is, then what it is like. Listen for the two steps in the same answer.', ar: 'كل مرة هنا بتعمل حاجتين: بتقول الحاجة نوع إيه، وبعدين شبه إيه. اسمع الخطوتين في نفس الإجابة.' },
- phrase: 'What is that? It looks like a kind of bread.', line: 'l01',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة. والنص موجود لو احتجته.' } }
+ "lead": {
+  "en": "A new conversation: two friends at a food market, and one of them explains three words the other does not know. It uses the same language as the lecture, a kind of and kind of like, and it is not this session's recording: that one is in the lecture.",
+  "ar": "محادثة جديدة مكتوبة للجلسة دي: صاحبان في سوق أكل، وواحد فيهم بيشرح تلات كلمات التاني ما يعرفهمش. بتستخدم نفس لغة المحاضرة: a kind of و kind of like، وهي مش التسجيل: التسجيل في المحاضرة."
+ },
+ "src": {
+  "en": "Written for this session, using a kind of, kind of like and the food words from the lecture.",
+  "ar": "مكتوبة للجلسة دي، وبتستخدم a kind of و kind of like وكلمات الأكل من المحاضرة."
+ },
+ "people": {
+  "Hana": {
+   "en": "Hana",
+   "ar": "هنا"
+  },
+  "Youssef": {
+   "en": "Youssef",
+   "ar": "يوسف"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Three things to listen for: the three words Youssef does not know, the group each one belongs to, and the thing Hana compares it to. Do not try to catch every word; catch the pattern.",
+    "ar": "تلات حاجات تسمعها: الكلمات التلاتة اللي يوسف ما يعرفهاش، والمجموعة اللي كل واحدة فيها، والحاجة اللي هنا بتقارنها بيها. متحاولش تمسك كل كلمة، امسك الشكل."
+   },
+   "phrase": "What is that? It looks like a kind of bread.",
+   "line": "l01",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"kind of\" is said /ˈkaɪndə/: the \"of\" loses its v and the two words become one.",
+    "ar": "«kind of» بتتقال /ˈkaɪndə/: الـ of بتفقد الـ v والكلمتين بيبقوا واحدة."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "How the words join",
+    "ar": "الكلمات بتتصل إزاي"
+   },
+   "body": {
+    "en": "In real speech the words run into each other, and that is why a phrase you know can sound strange. Here is what happens in this conversation. \"A kind of\" is said as one word, almost /əˈkaɪndə/, so the a disappears into kind. \"Kind of like\" is /ˈkaɪndə laɪk/: the f of kind of is not said, and the two words join. \"What is that\" becomes /ˈwɒts æt/, with the t joining the next word. Listen for the group, not for the single words.",
+    "ar": "في الكلام الحقيقي الكلمات بتدخل في بعض، وعشان كده عبارة تعرفها ممكن تسمعها غريبة. اللي بيحصل في المحادثة دي: a kind of بتتقال كلمة واحدة تقريباً، فالألف تدوب في kind. و kind of like بتتقال من غير صوت الـ f، والكلمتين بيتصلوا. و What is that بيتصلوا كلمة واحدة، والـ t بتدخل على اللي بعدها. اسمع المجموعة، مش الكلمة لوحدها."
+   },
+   "phrase": "That is a baladi loaf. It is a kind of bread, and it is kind of like a big pancake.",
+   "line": "l02",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"kind of like\" runs together as /ˈkaɪndə laɪk/, four words in three sounds.",
+    "ar": "«kind of like» بتتقال /ˈkaɪndə laɪk/، أربع كلمات في تلات أصوات."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "The three explanations",
+    "ar": "التلات شروح"
+   },
+   "body": {
+    "en": "Each time, Hana does two things: she says what kind of thing it is, then what it is like. Listen for the two steps in the same answer.",
+    "ar": "كل مرة هنا بتعمل حاجتين: بتقول الحاجة نوع إيه، وبعدين شبه إيه. اسمع الخطوتين في نفس الإجابة."
+   },
+   "phrase": "Okay, I understand now. So if I say \"it is a kind of\", people know what I mean?",
+   "line": "l09",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "The quoted phrase is said slowly and clearly, and the question rises on \"mean\".",
+    "ar": "العبارة المقتبسة بتتقال ببطء ووضوح، والسؤال بيطلع عند mean."
+   }
+  }
  ],
- dlg: {
- audio: 'l3s3-listen.mp3',
- tts: true,
- note: { en: 'Hana and Youssef at a Friday market. Hana knows the food; Youssef does not. Ten lines.', ar: 'هنا ويوسف في سوق الجمعة. هنا تعرف الأكل ويوسف لأ. عشر سطور.' },
- lines: [
- {"id":"l01","who":"Youssef","text":"What is that? It looks like a kind of bread.","ar":"ده إيه؟ شكله نوع من العيش.","tip":{"en":"Two short sentences: the question rises, the second falls.","ar":"جملتين قصيرتين: السؤال يرتفع والتانية تنزل."},"start":0.35,"end":4.47},
- {"id":"l02","who":"Hana","text":"That is a baladi loaf. It is a kind of bread, and it is kind of like a big pancake.","ar":"ده رغيف بلدي. هو نوع من العيش، وشبه البان كيك الكبير.","tip":{"en":"a kind of as one word; kind of like as one word.","ar":"a kind of كلمة واحدة، و kind of like كلمة واحدة."},"start":4.82,"end":10.98},
- {"id":"l03","who":"Youssef","text":"And this yellow one?","ar":"والصفرا دي؟","tip":{"en":"Short, rising.","ar":"قصير، ويرتفع."},"start":11.33,"end":12.97},
- {"id":"l04","who":"Hana","text":"That is karkadeh. It is a kind of drink. It is kind of like tea, but it is cold and it is red.","ar":"ده كركديه. هو نوع من المشروبات، وشبه الشاي، بس بارد وأحمر.","tip":{"en":"Three short sentences: kind of, then like, then two more facts.","ar":"تلات جمل: kind of ثم like ثم معلومتين."},"start":13.32,"end":21.88},
- {"id":"l05","who":"Youssef","text":"I know tea. So you can drink it hot too?","ar":"أنا أعرف الشاي. يعني ممكن تشربها سخنة كمان؟","tip":{"en":"can is weak here.","ar":"can ضعيفة هنا."},"start":22.23,"end":25.59},
- {"id":"l06","who":"Hana","text":"Yes, you can. And this is basbousa. It is a kind of dessert, and it is kind of like a cake with syrup.","ar":"أيوه تقدر. ودي بسبوسة. هي نوع من الحلو، وشبه الكيك بالشربات.","tip":{"en":"The two phrases again, same shape as before.","ar":"العبارتين تاني بنفس الشكل."},"start":25.94,"end":34.62},
- {"id":"l07","who":"Youssef","text":"A cake with syrup? What is syrup?","ar":"كيك بالشربات؟ والشربات إيه؟","tip":{"en":"The question repeats the new word, then asks about it.","ar":"السؤال بيعيد الكلمة الجديدة وبعدها بيسأل عنها."},"start":34.97,"end":38.13},
- {"id":"l08","who":"Hana","text":"It is a kind of sweet sauce. It is kind of like honey, but it is thinner.","ar":"هو نوع من الصوص الحلو، وشبه العسل، بس أخف.","tip":{"en":"thinner is the important word at the end.","ar":"thinner هي الكلمة المهمة في الآخر."},"start":38.48,"end":44.68},
- {"id":"l09","who":"Youssef","text":"Okay, I understand now. So if I say \"it is a kind of\", people know what I mean?","ar":"تمام، فهمت. يعني لو قلت it is a kind of، الناس تفهم قصدي؟","tip":{"en":"One long question: voice up at the very end.","ar":"سؤال طويل: ارفع صوتك في الآخر خالص."}},
- {"id":"l10","who":"Hana","text":"Yes. Say what kind of thing it is, then say what it is like, and anyone can understand you.","ar":"أيوه. قول الحاجة نوع إيه، وبعدين شبه إيه، وأي حد يفهمك.","tip":{"en":"Two steps, both falling: the rule of the lesson.","ar":"خطوتين نازلتين: قاعدة الدرس."}}
- ]
+ "dlg": {
+  "audio": "l3s3-listen.mp3",
+  "tts": true,
+  "note": {
+   "en": "Hana and Youssef at a Friday market. Hana knows the food; Youssef does not. Ten lines.",
+   "ar": "هنا ويوسف في سوق الجمعة. هنا تعرف الأكل ويوسف لأ. عشر سطور."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "who": "Youssef",
+    "text": "What is that? It looks like a kind of bread.",
+    "ar": "ده إيه؟ شكله نوع من العيش.",
+    "tip": {
+     "en": "Two short sentences: the question rises, the second falls.",
+     "ar": "جملتين قصيرتين: السؤال يرتفع والتانية تنزل."
+    },
+    "start": 0.35,
+    "end": 4.47
+   },
+   {
+    "id": "l02",
+    "who": "Hana",
+    "text": "That is a baladi loaf. It is a kind of bread, and it is kind of like a big pancake.",
+    "ar": "ده رغيف بلدي. هو نوع من العيش، وشبه البان كيك الكبير.",
+    "tip": {
+     "en": "a kind of as one word; kind of like as one word.",
+     "ar": "a kind of كلمة واحدة، و kind of like كلمة واحدة."
+    },
+    "start": 4.82,
+    "end": 10.98
+   },
+   {
+    "id": "l03",
+    "who": "Youssef",
+    "text": "And this yellow one?",
+    "ar": "والصفرا دي؟",
+    "tip": {
+     "en": "Short, rising.",
+     "ar": "قصير، ويرتفع."
+    },
+    "start": 11.33,
+    "end": 12.97
+   },
+   {
+    "id": "l04",
+    "who": "Hana",
+    "text": "That is karkadeh. It is a kind of drink. It is kind of like tea, but it is cold and it is red.",
+    "ar": "ده كركديه. هو نوع من المشروبات، وشبه الشاي، بس بارد وأحمر.",
+    "tip": {
+     "en": "Three short sentences: kind of, then like, then two more facts.",
+     "ar": "تلات جمل: kind of ثم like ثم معلومتين."
+    },
+    "start": 13.32,
+    "end": 21.88
+   },
+   {
+    "id": "l05",
+    "who": "Youssef",
+    "text": "I know tea. So you can drink it hot too?",
+    "ar": "أنا أعرف الشاي. يعني ممكن تشربها سخنة كمان؟",
+    "tip": {
+     "en": "can is weak here.",
+     "ar": "can ضعيفة هنا."
+    },
+    "start": 22.23,
+    "end": 25.59
+   },
+   {
+    "id": "l06",
+    "who": "Hana",
+    "text": "Yes, you can. And this is basbousa. It is a kind of dessert, and it is kind of like a cake with syrup.",
+    "ar": "أيوه تقدر. ودي بسبوسة. هي نوع من الحلو، وشبه الكيك بالشربات.",
+    "tip": {
+     "en": "The two phrases again, same shape as before.",
+     "ar": "العبارتين تاني بنفس الشكل."
+    },
+    "start": 25.94,
+    "end": 34.62
+   },
+   {
+    "id": "l07",
+    "who": "Youssef",
+    "text": "A cake with syrup? What is syrup?",
+    "ar": "كيك بالشربات؟ والشربات إيه؟",
+    "tip": {
+     "en": "The question repeats the new word, then asks about it.",
+     "ar": "السؤال بيعيد الكلمة الجديدة وبعدها بيسأل عنها."
+    },
+    "start": 34.97,
+    "end": 38.13
+   },
+   {
+    "id": "l08",
+    "who": "Hana",
+    "text": "It is a kind of sweet sauce. It is kind of like honey, but it is thinner.",
+    "ar": "هو نوع من الصوص الحلو، وشبه العسل، بس أخف.",
+    "tip": {
+     "en": "thinner is the important word at the end.",
+     "ar": "thinner هي الكلمة المهمة في الآخر."
+    },
+    "start": 38.48,
+    "end": 44.68
+   },
+   {
+    "id": "l09",
+    "who": "Youssef",
+    "text": "Okay, I understand now. So if I say \"it is a kind of\", people know what I mean?",
+    "ar": "تمام، فهمت. يعني لو قلت it is a kind of، الناس تفهم قصدي؟",
+    "tip": {
+     "en": "One long question: voice up at the very end.",
+     "ar": "سؤال طويل: ارفع صوتك في الآخر خالص."
+    }
+   },
+   {
+    "id": "l10",
+    "who": "Hana",
+    "text": "Yes. Say what kind of thing it is, then say what it is like, and anyone can understand you.",
+    "ar": "أيوه. قول الحاجة نوع إيه، وبعدين شبه إيه، وأي حد يفهمك.",
+    "tip": {
+     "en": "Two steps, both falling: the rule of the lesson.",
+     "ar": "خطوتين نازلتين: قاعدة الدرس."
+    }
+   }
+  ]
  },
- qs: [
- { id: 'q1', item: 'place',
- q: { en: 'Where are Hana and Youssef?', ar: 'هنا ويوسف فين؟' },
- o: ['At a food market', 'In a classroom', 'At the airport'], a: 0,
- why: { en: 'They are at a Friday market, looking at food.', ar: 'هم في سوق الجمعة بيبصوا على أكل.' } },
- { id: 'q2', item: 'words',
- q: { en: 'What is a baladi loaf?', ar: 'الرغيف البلدي إيه؟' },
- o: ['A kind of bread', 'A kind of drink', 'A kind of dessert'], a: 0,
- why: { en: 'Hana says: It is a kind of bread.', ar: 'هنا بتقول: It is a kind of bread.' } },
- { id: 'q3', item: 'words',
- q: { en: 'What is karkadeh?', ar: 'الكركديه إيه؟' },
- o: ['A kind of drink', 'A kind of bread', 'A kind of sauce'], a: 0,
- why: { en: 'She says: It is a kind of drink.', ar: 'بتقول: It is a kind of drink.' } },
- { id: 'q4', item: 'words',
- q: { en: 'What is basbousa kind of like?', ar: 'البسبوسة شبه إيه؟' },
- o: ['A cake with syrup', 'A pancake', 'Honey'], a: 0,
- why: { en: 'She says: it is kind of like a cake with syrup.', ar: 'بتقول: it is kind of like a cake with syrup.' } },
- { id: 'q5', item: 'words',
- q: { en: 'What is syrup?', ar: 'الشربات إيه؟' },
- o: ['A kind of sweet sauce', 'A kind of bread', 'A kind of tea'], a: 0,
- why: { en: 'She says: It is a kind of sweet sauce.', ar: 'بتقول: It is a kind of sweet sauce.' } },
- { id: 'q6', item: 'words',
- q: { en: 'What is syrup kind of like?', ar: 'الشربات شبه إيه؟' },
- o: ['Honey, but thinner', 'Tea, but cold', 'A pancake, but bigger'], a: 0,
- why: { en: 'She says: It is kind of like honey, but it is thinner.', ar: 'بتقول: It is kind of like honey, but it is thinner.' } },
- { id: 'q7', item: 'meaning',
- q: { en: 'How many words does Hana explain?', ar: 'هنا شرحت كام كلمة؟' },
- o: ['Three: baladi loaf, karkadeh, basbousa', 'Two: bread and tea', 'Four'], a: 0,
- why: { en: 'She explains the loaf, the drink and the dessert; syrup is the fourth word, asked by Youssef.', ar: 'شرحت الرغيف والمشروب والحلو، والشربات كلمة رابعة سأل عنها يوسف.' } },
- { id: 'q8', item: 'strategy',
- q: { en: 'What are the two steps in every explanation?', ar: 'الخطوتين في كل شرح إيه؟' },
- o: ['What kind of thing it is, then what it is like', 'The price, then the name', 'The country, then the colour'], a: 0,
- why: { en: 'Hana says it at the end: say what kind of thing it is, then say what it is like.', ar: 'هنا بتقولها في الآخر: قول نوعها إيه، وبعدين شبه إيه.' } },
- { id: 'q9', item: 'sound',
- q: { en: 'How does "a kind of" sound in fast speech?', ar: 'a kind of بتتقال إزاي في الكلام السريع؟' },
- o: ['Like one word, with the a almost gone', 'Like three separate words', 'Like "a kind off"'], a: 0,
- why: { en: 'The a disappears into kind: almost /əˈkaɪndə/.', ar: 'الألف بتدوب في kind.' } },
- { id: 'q10', item: 'sound',
- q: { en: 'In "kind of like", which sound is dropped?', ar: 'في kind of like، أنهي صوت بيتشال؟' },
- o: ['The f', 'The k', 'The l'], a: 0,
- why: { en: 'The f is not said: /ˈkaɪndə laɪk/.', ar: 'الـ f مش بيتقال.' } },
- { id: 'q11', item: 'detail',
- q: { en: 'Can you drink karkadeh hot?', ar: 'ممكن تشرب الكركديه سخن؟' },
- o: ['Yes, you can', 'No, only cold', 'Only in the market'], a: 0,
- why: { en: 'Youssef asks and Hana answers: Yes, you can.', ar: 'يوسف بيسأل وهنا بترد: Yes, you can.' } },
- { id: 'q12', item: 'detail',
- q: { en: 'What does Youssef understand at the end?', ar: 'يوسف فهم إيه في الآخر؟' },
- o: ['That saying "it is a kind of" makes people understand', 'That he does not like basbousa', 'That the market is closed'], a: 0,
- why: { en: 'He asks: so if I say "it is a kind of", people know what I mean?', ar: 'بيسأل: يعني لو قلت it is a kind of، الناس تفهم قصدي؟' } }
+ "qs": [
+  {
+   "id": "q1",
+   "item": "place",
+   "q": {
+    "en": "Where are Hana and Youssef?",
+    "ar": "هنا ويوسف فين؟"
+   },
+   "o": [
+    "At a food market",
+    "In a classroom",
+    "At the airport"
+   ],
+   "a": 0,
+   "why": {
+    "en": "They are at a Friday market, looking at food.",
+    "ar": "هم في سوق الجمعة بيبصوا على أكل."
+   }
+  },
+  {
+   "id": "q2",
+   "item": "words",
+   "q": {
+    "en": "What is a baladi loaf?",
+    "ar": "الرغيف البلدي إيه؟"
+   },
+   "o": [
+    "A kind of bread",
+    "A kind of drink",
+    "A kind of dessert"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Hana says: It is a kind of bread.",
+    "ar": "هنا بتقول: It is a kind of bread."
+   }
+  },
+  {
+   "id": "q3",
+   "item": "words",
+   "q": {
+    "en": "What is karkadeh?",
+    "ar": "الكركديه إيه؟"
+   },
+   "o": [
+    "A kind of drink",
+    "A kind of bread",
+    "A kind of sauce"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: It is a kind of drink.",
+    "ar": "بتقول: It is a kind of drink."
+   }
+  },
+  {
+   "id": "q4",
+   "item": "words",
+   "q": {
+    "en": "What is basbousa kind of like?",
+    "ar": "البسبوسة شبه إيه؟"
+   },
+   "o": [
+    "A cake with syrup",
+    "A pancake",
+    "Honey"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: it is kind of like a cake with syrup.",
+    "ar": "بتقول: it is kind of like a cake with syrup."
+   }
+  },
+  {
+   "id": "q5",
+   "item": "words",
+   "q": {
+    "en": "What is syrup?",
+    "ar": "الشربات إيه؟"
+   },
+   "o": [
+    "A kind of sweet sauce",
+    "A kind of bread",
+    "A kind of tea"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: It is a kind of sweet sauce.",
+    "ar": "بتقول: It is a kind of sweet sauce."
+   }
+  },
+  {
+   "id": "q6",
+   "item": "words",
+   "q": {
+    "en": "What is syrup kind of like?",
+    "ar": "الشربات شبه إيه؟"
+   },
+   "o": [
+    "Honey, but thinner",
+    "Tea, but cold",
+    "A pancake, but bigger"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: It is kind of like honey, but it is thinner.",
+    "ar": "بتقول: It is kind of like honey, but it is thinner."
+   }
+  },
+  {
+   "id": "q7",
+   "item": "meaning",
+   "q": {
+    "en": "How many words does Hana explain?",
+    "ar": "هنا شرحت كام كلمة؟"
+   },
+   "o": [
+    "Three: baladi loaf, karkadeh, basbousa",
+    "Two: bread and tea",
+    "Four"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She explains the loaf, the drink and the dessert; syrup is the fourth word, asked by Youssef.",
+    "ar": "شرحت الرغيف والمشروب والحلو، والشربات كلمة رابعة سأل عنها يوسف."
+   }
+  },
+  {
+   "id": "q8",
+   "item": "strategy",
+   "q": {
+    "en": "What are the two steps in every explanation?",
+    "ar": "الخطوتين في كل شرح إيه؟"
+   },
+   "o": [
+    "What kind of thing it is, then what it is like",
+    "The price, then the name",
+    "The country, then the colour"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Hana says it at the end: say what kind of thing it is, then say what it is like.",
+    "ar": "هنا بتقولها في الآخر: قول نوعها إيه، وبعدين شبه إيه."
+   }
+  },
+  {
+   "id": "q9",
+   "item": "sound",
+   "q": {
+    "en": "How does \"a kind of\" sound in fast speech?",
+    "ar": "a kind of بتتقال إزاي في الكلام السريع؟"
+   },
+   "o": [
+    "Like one word, with the a almost gone",
+    "Like three separate words",
+    "Like \"a kind off\""
+   ],
+   "a": 0,
+   "why": {
+    "en": "The a disappears into kind: almost /əˈkaɪndə/.",
+    "ar": "الألف بتدوب في kind."
+   }
+  },
+  {
+   "id": "q10",
+   "item": "sound",
+   "q": {
+    "en": "In \"kind of like\", which sound is dropped?",
+    "ar": "في kind of like، أنهي صوت بيتشال؟"
+   },
+   "o": [
+    "The f",
+    "The k",
+    "The l"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The f is not said: /ˈkaɪndə laɪk/.",
+    "ar": "الـ f مش بيتقال."
+   }
+  },
+  {
+   "id": "q11",
+   "item": "detail",
+   "q": {
+    "en": "Can you drink karkadeh hot?",
+    "ar": "ممكن تشرب الكركديه سخن؟"
+   },
+   "o": [
+    "Yes, you can",
+    "No, only cold",
+    "Only in the market"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Youssef asks and Hana answers: Yes, you can.",
+    "ar": "يوسف بيسأل وهنا بترد: Yes, you can."
+   }
+  },
+  {
+   "id": "q12",
+   "item": "detail",
+   "q": {
+    "en": "What does Youssef understand at the end?",
+    "ar": "يوسف فهم إيه في الآخر؟"
+   },
+   "o": [
+    "That saying \"it is a kind of\" makes people understand",
+    "That he does not like basbousa",
+    "That the market is closed"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He asks: so if I say \"it is a kind of\", people know what I mean?",
+    "ar": "بيسأل: يعني لو قلت it is a kind of، الناس تفهم قصدي؟"
+   }
+  }
  ]
 };
 

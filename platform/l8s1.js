@@ -236,77 +236,349 @@ window.PRACTICE = {
 };
 /* ---------- 3. LISTENING ---------- */
 window.LISTEN = {
- title: { en: 'Listening: two classmates and a plan for 2050', ar: 'الاستماع: زميلين وخطة لـ 2050' },
- lead: { en: 'A new conversation. The teacher asks the class to write one prediction about their city in 2050. Karim has bigger news than a prediction: he is going to leave in September. Salma does not believe he will come back. Count how many future forms the two of them use, and write down every join you hear.', ar: 'محادثة جديدة مكتوبة للجلسة دي. المدرس طلب من الفصل يكتبوا توقع واحد عن مدينتهم في 2050. كريم عنده خبر أكبر من توقع: هو هيسافر في سبتمبر. وسلمى مش مصدقة إنه هيرجع. عدّ كام صيغة مستقبل استخدموها، واكتب كل أداة ربط تسمعها.' },
- src: { en: 'Written for this session. It uses the future forms from the video and the questions: will, going to, might, may, probably, by 2050, and the more., the more. The conversation itself is not.', ar: 'مكتوبة للجلسة دي. بتستخدم صيغ المستقبل من الفيديو ومن أسئلة الجلسة نفسها: will و going to و might و may و probably و by 2050 و the more. the more. أما المحادثة نفسها فمش من الجلسة.' },
- people: { Salma: { en: 'Salma', ar: 'سلمى' }, Karim: { en: 'Karim', ar: 'كريم' } },
- points: [
- { id: 'p1',
- head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
- body: { en: 'Two classmates, after the lesson, in the corridor. Listen for three things: where Karim is going in September, what he says he will do when he comes back, and the one thing Salma says she doubts.', ar: 'زميلين، بعد الحصة، في الكوريدور. اسمع تلات حاجات: كريم رايح فين في سبتمبر، وبيقول هيعمل إيه لما يرجع، والحاجة الواحدة اللي سلمى بتقول إنها بتشك فيها.' },
- phrase: 'I did not do it. I have bigger news. I am going to leave in September.', line: 'l02',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'The ten lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'العشر سطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
-
- { id: 'p2',
- head: { en: 'The joins, first: reason and result', ar: 'أدوات الربط الأول: السبب والنتيجة' },
- body: { en: 'Two joins carry most of this conversation. Because gives the reason, and it can come in the middle: I am going to leave, because I got a place on the course. So gives the result, and it always comes before the result: I got a place on the course, so I am going to leave. The reason can also come first with so: I got a place, so. Read the four pairs below out loud before you play the recording, and notice that because and so say the same fact from two sides.', ar: 'فيه أداتين ربط شايلين أغلب المحادثة دي. because بتدي السبب، وممكن تيجي في النص: I am going to leave, because I got a place on the course. و so بتدي النتيجة، وبتيجي دايماً قبل النتيجة: I got a place on the course, so I am going to leave. والسبب ممكن ييجي الأول مع so. اقرأ الأربع أزواج اللي تحت بصوت عالي قبل ما تشغّل التسجيل، وخد بالك إن because و so بيقولوا نفس الحقيقة من ناحيتين.' },
- phrase: 'I got a place on a course in Berlin, so I am going to leave in September, because the course is two years.', line: 'l04',
- careful: { label: { en: 'Read the pairs first', ar: 'اقرأ الأزواج الأول' } },
- natural: { label: { en: 'Then the conversation', ar: 'وبعدها المحادثة' } },
- where: { en: 'In the dialogue: I got a place on the course, so I am going to leave in September (line 3), and. because the course is two years (line 4).', ar: 'في الحوار: I got a place on the course, so I am going to leave in September (سطر 3)، و. because the course is two years (سطر 4).' } },
-
- { id: 'p3',
- head: { en: 'The joins, second: if, but, so that, which means', ar: 'أدوات الربط التانية: if و but و so that و which means' },
- body: { en: 'If sets the condition and the other half says the result: If I pass the exam, I will start in September. After if there is no will, only the present. But turns the sentence round: I will come back, but maybe not to live. So that gives the purpose, and it takes can or will: I am saving money so that I can pay the first month. Which means explains what the fact in front of it involves: the course is two years, which means I will be away for a long time.', ar: 'if بتحط الشرط والنص التاني بيقول النتيجة: If I pass the exam, I will start in September. وبعد if مفيش will، مضارع بس. و but بتلف الجملة: I will come back, but maybe not to live. و so that بتدي الهدف، وبتاخد can أو will: I am saving money so that I can pay the first month. و which means بتفسر يعني إيه الحقيقة اللي قبلها: the course is two years, which means I will be away for a long time.' },
- phrase: 'If you pass the exam, you will start in September? That is four weeks away.', line: 'l05',
- careful: { label: { en: 'No will after if', ar: 'مفيش will بعد if' } },
- natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
- where: { en: 'In the dialogue: line 5 (if), line 7 (but), line 8 (so that), line 9 (which means).', ar: 'في الحوار: سطر 5 (if)، سطر 7 (but)، سطر 8 (so that)، سطر 9 (which means).' } },
-
- { id: 'p4',
- head: { en: 'The future forms, and what to do after', ar: 'صيغ المستقبل، وبعدها تعمل إيه' },
- body: { en: 'Four forms, and each one says something different about how sure the speaker is. Going to: it is planned or already starting (I am going to leave in September). Will: a prediction, said with confidence (you will hate the winter). Might and may: possible, not sure (I might come back at Christmas). Probably and most likely sit with will and make it softer (I will probably stay two years). Listen once for the joins, once for the forms, then answer the questions.', ar: 'أربع صيغ، وكل واحدة بتقول حاجة مختلفة عن مدى تأكد المتكلم. going to: متخططة أو بدأت خلاص (I am going to leave in September). will: توقع بيتقال بثقة (you will hate the winter). might و may: ممكن، مش متأكد (I might come back at Christmas). و probably و most likely بيقعدوا مع will وبيخففوه (I will probably stay two years). اسمع مرة لأدوات الربط، ومرة للصيغ، وبعدها جاوب الأسئلة.' },
- phrase: 'So you will come back after two years?', line: 'l07',
- careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
- where: { en: 'Then answer the questions, and say which join did the most work in this conversation, and why.', ar: 'وبعدها جاوب الأسئلة، وقول أنهي أداة ربط عملت أكتر شغل في المحادثة دي، وليه.' } }
- ],
- dlg: {
- audio: 'l8s1-listen.mp3',
- tts: true,
- note: { en: 'Salma and Karim are in the same class. Ten lines.', ar: 'سلمى وكريم في نفس الفصل. عشر سطر.' },
- lines: [
- {"id":"l01","who":"Salma","text":"So what did you write for the 2050 homework? I wrote about the metro. It will probably reach the airport by then.","ar":"فكتبت إيه في واجب 2050؟ أنا كتبت عن المترو. على الأغلب هيوصل المطار بحلول الوقت ده.","tip":{"en":"will probably: sure, but not certain.","ar":"will probably: متأكد، بس مش قوي."},"start":0.35,"end":8.11},
- {"id":"l02","who":"Karim","text":"I did not do it. I have bigger news. I am going to leave in September.","ar":"أنا ما عملتهوش. عندي خبر أكبر. أنا هسافر في سبتمبر.","tip":{"en":"going to: it is planned and paid for.","ar":"going to: متخططة ومدفوع فيها."},"start":8.46,"end":13.82},
- {"id":"l03","who":"Salma","text":"Leave? Why? You only started in January.","ar":"تسافر؟ ليه؟ إنت بدأت في يناير بس.","tip":{"en":"The short question asks for the reason.","ar":"السؤال القصير بيسأل عن السبب."},"start":14.17,"end":18.49},
- {"id":"l04","who":"Karim","text":"I got a place on a course in Berlin, so I am going to leave in September, because the course is two years.","ar":"جالي مكان في كورس في برلين، فهسافر في سبتمبر، لأن الكورس سنتين.","tip":{"en":"so gives the result, because gives the reason.","ar":"so بتدي النتيجة، و because بتدي السبب."},"start":18.84,"end":26.72},
- {"id":"l05","who":"Salma","text":"If you pass the exam, you will start in September? That is four weeks away.","ar":"لو نجحت في الامتحان هتبدأ في سبتمبر؟ ده أربع أسابيع بعيد.","tip":{"en":"If plus the present, then will: no will after if.","ar":"if مع المضارع، وبعدها will: مفيش will بعد if."},"start":27.07,"end":33.43},
- {"id":"l06","who":"Karim","text":"If I pass, I will start in September. And I might not come back at Christmas, because the flights are expensive.","ar":"لو نجحت، هبدأ في سبتمبر. وممكن ما أرجعش في الكريسماس، لأن الطيران غالي.","tip":{"en":"might not: possible, but you are not sure.","ar":"might not: ممكن، بس إنت مش متأكد."},"start":33.78,"end":42.06},
- {"id":"l07","who":"Salma","text":"So you will come back after two years?","ar":"فهرجع بعد سنتين؟","tip":{"en":"So here is a conclusion, not a result.","ar":"so هنا استنتاج، مش نتيجة."},"start":42.41,"end":45.53},
- {"id":"l08","who":"Karim","text":"I will come back, but maybe not to live. I am saving money so that I can pay the first month of rent in Berlin.","ar":"هرجع، بس يمكن مش أعيش هنا. بجمع فلوس عشان أقدر أدفع أول شهر إيجار في برلين.","tip":{"en":"so that plus can gives the purpose.","ar":"so that مع can بتدي الهدف."},"start":45.88,"end":52.44},
- {"id":"l09","who":"Salma","text":"The course is two years, which means you will be away for a long time. I doubt that you will come back at all.","ar":"الكورس سنتين، وده معناه إنك هتبقى بعيد فترة طويلة. أنا أشك إنك هترجع أصلاً.","tip":{"en":"which means explains the fact before it; I doubt that plus will.","ar":"which means بتفسر الحقيقة اللي قبلها؛ و I doubt that مع will."},"start":52.79,"end":60.27},
- {"id":"l10","who":"Karim","text":"The more I think about it, the more I want to try. Write your metro prediction, and I will send you a photo of Berlin in September.","ar":"كل ما أفكر فيها، كل ما أحب أجرب. اكتبي توقعك عن المترو، وأنا هبعتلك صورة لبرلين في سبتمبر.","tip":{"en":"The more., the more.: two changes that move together.","ar":"the more. the more.: تغييرين بيتحركوا مع بعض."},"start":60.62,"end":68.66}
- ]
+ "title": {
+  "en": "Listening: two classmates and a plan for 2050",
+  "ar": "الاستماع: زميلين وخطة لـ 2050"
  },
- qs: [
- { id: 'q1', q: 'What is Karim going to do in September?',
- o: ['He is going to leave for a two-year course in Berlin.', 'He is going to start a new job in Cairo.', 'He is going to take the exam again.'], a: 0,
- why: { en: 'I got a place on a course in Berlin, so I am going to leave in September, because the course is two years.', ar: 'جالي مكان في كورس في برلين، فهسافر في سبتمبر، لأن الكورس سنتين.' } },
- { id: 'q2', q: 'What does he say about Christmas?',
- o: ['He might not come back, because the flights are expensive.', 'He will definitely come back for Christmas.', 'He is going to spend Christmas in Cairo.'], a: 0,
- why: { en: 'And I might not come back at Christmas, because the flights are expensive.', ar: 'وممكن ما أرجعش في الكريسماس، لأن الطيران غالي.' } },
- { id: 'q3', q: 'Why is he saving money?',
- o: ['So that he can pay the first month of rent in Berlin.', 'So that he can pay for the exam.', 'So that he can fly home at Christmas.'], a: 0,
- why: { en: 'I am saving money so that I can pay the first month of rent in Berlin.', ar: 'بجمع فلوس عشان أقدر أدفع أول شهر إيجار في برلين.' } },
- { id: 'q4', q: 'What does Salma doubt?',
- o: ['That he will come back at all.', 'That he will pass the exam.', 'That the metro will reach the airport.'], a: 0,
- why: { en: 'I doubt that you will come back at all.', ar: 'أنا أشك إنك هترجع أصلاً.' } },
- { id: 'q5', q: 'Which join does Karim use to give a purpose?',
- o: ['so that', 'so', 'because'], a: 0,
- why: { en: 'I am saving money so that I can pay. - so that plus can is the purpose.', ar: 'so that مع can بتدي الهدف.' } },
- { id: 'q6', q: 'What does "which means" do in line 9?',
- o: ['It explains what the fact before it involves.', 'It gives the reason for the fact before it.', 'It asks a question about the fact before it.'], a: 0,
- why: { en: 'The course is two years, which means you will be away for a long time - it spells out the result of the fact.', ar: 'الكورس سنتين، وده معناه إنك هتبقى بعيد - بتفسر نتيجة الحقيقة دي.' } }
+ "lead": {
+  "en": "A new conversation. The teacher asks the class to write one prediction about their city in 2050. Karim has bigger news than a prediction: he is going to leave in September. Salma does not believe he will come back. Count how many future forms the two of them use, and write down every join you hear.",
+  "ar": "محادثة جديدة مكتوبة للجلسة دي. المدرس طلب من الفصل يكتبوا توقع واحد عن مدينتهم في 2050. كريم عنده خبر أكبر من توقع: هو هيسافر في سبتمبر. وسلمى مش مصدقة إنه هيرجع. عدّ كام صيغة مستقبل استخدموها، واكتب كل أداة ربط تسمعها."
+ },
+ "src": {
+  "en": "Written for this session. It uses the future forms from the video and the questions: will, going to, might, may, probably, by 2050, and the more., the more. The conversation itself is not.",
+  "ar": "مكتوبة للجلسة دي. بتستخدم صيغ المستقبل من الفيديو ومن أسئلة الجلسة نفسها: will و going to و might و may و probably و by 2050 و the more. the more. أما المحادثة نفسها فمش من الجلسة."
+ },
+ "people": {
+  "Salma": {
+   "en": "Salma",
+   "ar": "سلمى"
+  },
+  "Karim": {
+   "en": "Karim",
+   "ar": "كريم"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Two classmates, after the lesson, in the corridor. Listen for three things: where Karim is going in September, what he says he will do when he comes back, and the one thing Salma says she doubts.",
+    "ar": "زميلين، بعد الحصة، في الكوريدور. اسمع تلات حاجات: كريم رايح فين في سبتمبر، وبيقول هيعمل إيه لما يرجع، والحاجة الواحدة اللي سلمى بتقول إنها بتشك فيها."
+   },
+   "phrase": "I did not do it. I have bigger news. I am going to leave in September.",
+   "line": "l02",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"going to\" becomes /ɡənə/, and \"September\" carries the stress.",
+    "ar": "«going to» بتبقى /ɡənə/، والنبرة على September."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "The joins, first: reason and result",
+    "ar": "أدوات الربط الأول: السبب والنتيجة"
+   },
+   "body": {
+    "en": "Two joins carry most of this conversation. Because gives the reason, and it can come in the middle: I am going to leave, because I got a place on the course. So gives the result, and it always comes before the result: I got a place on the course, so I am going to leave. The reason can also come first with so: I got a place, so. Read the four pairs below out loud before you play the recording, and notice that because and so say the same fact from two sides.",
+    "ar": "فيه أداتين ربط شايلين أغلب المحادثة دي. because بتدي السبب، وممكن تيجي في النص: I am going to leave, because I got a place on the course. و so بتدي النتيجة، وبتيجي دايماً قبل النتيجة: I got a place on the course, so I am going to leave. والسبب ممكن ييجي الأول مع so. اقرأ الأربع أزواج اللي تحت بصوت عالي قبل ما تشغّل التسجيل، وخد بالك إن because و so بيقولوا نفس الحقيقة من ناحيتين."
+   },
+   "phrase": "I got a place on a course in Berlin, so I am going to leave in September.",
+   "line": "l04",
+   "careful": {
+    "label": {
+     "en": "Read the pairs first",
+     "ar": "اقرأ الأزواج الأول"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "Then the conversation",
+     "ar": "وبعدها المحادثة"
+    }
+   },
+   "where": {
+    "en": "\"got a\" runs together as /ɡɒtə/, and \"so\" stays weak before the result.",
+    "ar": "«got a» بتتقال /ɡɒtə/، و«so» بتفضل ضعيفة قبل النتيجة."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "The joins, second: if, but, so that, which means",
+    "ar": "أدوات الربط التانية: if و but و so that و which means"
+   },
+   "body": {
+    "en": "If sets the condition and the other half says the result: If I pass the exam, I will start in September. After if there is no will, only the present. But turns the sentence round: I will come back, but maybe not to live. So that gives the purpose, and it takes can or will: I am saving money so that I can pay the first month. Which means explains what the fact in front of it involves: the course is two years, which means I will be away for a long time.",
+    "ar": "if بتحط الشرط والنص التاني بيقول النتيجة: If I pass the exam, I will start in September. وبعد if مفيش will، مضارع بس. و but بتلف الجملة: I will come back, but maybe not to live. و so that بتدي الهدف، وبتاخد can أو will: I am saving money so that I can pay the first month. و which means بتفسر يعني إيه الحقيقة اللي قبلها: the course is two years, which means I will be away for a long time."
+   },
+   "phrase": "If you pass the exam, you will start in September? That is four weeks away.",
+   "line": "l05",
+   "careful": {
+    "label": {
+     "en": "No will after if",
+     "ar": "مفيش will بعد if"
+    }
+   },
+   "natural": {
+    "label": {
+     "en": "The whole conversation",
+     "ar": "المحادثة كلها"
+    }
+   },
+   "where": {
+    "en": "\"If you\" runs together as /ɪfjə/, and the echo question rises at the end.",
+    "ar": "«If you» بتتقال /ɪfjə/، وسؤال الاستغراب بيطلع في آخره."
+   }
+  },
+  {
+   "id": "p4",
+   "head": {
+    "en": "The future forms, and what to do after",
+    "ar": "صيغ المستقبل، وبعدها تعمل إيه"
+   },
+   "body": {
+    "en": "Four forms, and each one says something different about how sure the speaker is. Going to: it is planned or already starting (I am going to leave in September). Will: a prediction, said with confidence (you will hate the winter). Might and may: possible, not sure (I might come back at Christmas). Probably and most likely sit with will and make it softer (I will probably stay two years). Listen once for the joins, once for the forms, then answer the questions.",
+    "ar": "أربع صيغ، وكل واحدة بتقول حاجة مختلفة عن مدى تأكد المتكلم. going to: متخططة أو بدأت خلاص (I am going to leave in September). will: توقع بيتقال بثقة (you will hate the winter). might و may: ممكن، مش متأكد (I might come back at Christmas). و probably و most likely بيقعدوا مع will وبيخففوه (I will probably stay two years). اسمع مرة لأدوات الربط، ومرة للصيغ، وبعدها جاوب الأسئلة."
+   },
+   "phrase": "So you will come back after two years?",
+   "line": "l07",
+   "careful": {
+    "label": {
+     "en": "One line at a time",
+     "ar": "سطر سطر"
+    }
+   },
+   "where": {
+    "en": "\"will\" is weak here, /wɪl/, and the question rises on \"years\".",
+    "ar": "«will» ضعيفة هنا /wɪl/، والسؤال بيطلع عند years."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "l8s1-listen.mp3",
+  "tts": true,
+  "note": {
+   "en": "Salma and Karim are in the same class. Ten lines.",
+   "ar": "سلمى وكريم في نفس الفصل. عشر سطر."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "who": "Salma",
+    "text": "So what did you write for the 2050 homework? I wrote about the metro. It will probably reach the airport by then.",
+    "ar": "فكتبت إيه في واجب 2050؟ أنا كتبت عن المترو. على الأغلب هيوصل المطار بحلول الوقت ده.",
+    "tip": {
+     "en": "will probably: sure, but not certain.",
+     "ar": "will probably: متأكد، بس مش قوي."
+    },
+    "start": 0.35,
+    "end": 8.11
+   },
+   {
+    "id": "l02",
+    "who": "Karim",
+    "text": "I did not do it. I have bigger news. I am going to leave in September.",
+    "ar": "أنا ما عملتهوش. عندي خبر أكبر. أنا هسافر في سبتمبر.",
+    "tip": {
+     "en": "going to: it is planned and paid for.",
+     "ar": "going to: متخططة ومدفوع فيها."
+    },
+    "start": 8.46,
+    "end": 13.82
+   },
+   {
+    "id": "l03",
+    "who": "Salma",
+    "text": "Leave? Why? You only started in January.",
+    "ar": "تسافر؟ ليه؟ إنت بدأت في يناير بس.",
+    "tip": {
+     "en": "The short question asks for the reason.",
+     "ar": "السؤال القصير بيسأل عن السبب."
+    },
+    "start": 14.17,
+    "end": 18.49
+   },
+   {
+    "id": "l04",
+    "who": "Karim",
+    "text": "I got a place on a course in Berlin, so I am going to leave in September, because the course is two years.",
+    "ar": "جالي مكان في كورس في برلين، فهسافر في سبتمبر، لأن الكورس سنتين.",
+    "tip": {
+     "en": "so gives the result, because gives the reason.",
+     "ar": "so بتدي النتيجة، و because بتدي السبب."
+    },
+    "start": 18.84,
+    "end": 26.72
+   },
+   {
+    "id": "l05",
+    "who": "Salma",
+    "text": "If you pass the exam, you will start in September? That is four weeks away.",
+    "ar": "لو نجحت في الامتحان هتبدأ في سبتمبر؟ ده أربع أسابيع بعيد.",
+    "tip": {
+     "en": "If plus the present, then will: no will after if.",
+     "ar": "if مع المضارع، وبعدها will: مفيش will بعد if."
+    },
+    "start": 27.07,
+    "end": 33.43
+   },
+   {
+    "id": "l06",
+    "who": "Karim",
+    "text": "If I pass, I will start in September. And I might not come back at Christmas, because the flights are expensive.",
+    "ar": "لو نجحت، هبدأ في سبتمبر. وممكن ما أرجعش في الكريسماس، لأن الطيران غالي.",
+    "tip": {
+     "en": "might not: possible, but you are not sure.",
+     "ar": "might not: ممكن، بس إنت مش متأكد."
+    },
+    "start": 33.78,
+    "end": 42.06
+   },
+   {
+    "id": "l07",
+    "who": "Salma",
+    "text": "So you will come back after two years?",
+    "ar": "فهرجع بعد سنتين؟",
+    "tip": {
+     "en": "So here is a conclusion, not a result.",
+     "ar": "so هنا استنتاج، مش نتيجة."
+    },
+    "start": 42.41,
+    "end": 45.53
+   },
+   {
+    "id": "l08",
+    "who": "Karim",
+    "text": "I will come back, but maybe not to live. I am saving money so that I can pay the first month of rent in Berlin.",
+    "ar": "هرجع، بس يمكن مش أعيش هنا. بجمع فلوس عشان أقدر أدفع أول شهر إيجار في برلين.",
+    "tip": {
+     "en": "so that plus can gives the purpose.",
+     "ar": "so that مع can بتدي الهدف."
+    },
+    "start": 45.88,
+    "end": 52.44
+   },
+   {
+    "id": "l09",
+    "who": "Salma",
+    "text": "The course is two years, which means you will be away for a long time. I doubt that you will come back at all.",
+    "ar": "الكورس سنتين، وده معناه إنك هتبقى بعيد فترة طويلة. أنا أشك إنك هترجع أصلاً.",
+    "tip": {
+     "en": "which means explains the fact before it; I doubt that plus will.",
+     "ar": "which means بتفسر الحقيقة اللي قبلها؛ و I doubt that مع will."
+    },
+    "start": 52.79,
+    "end": 60.27
+   },
+   {
+    "id": "l10",
+    "who": "Karim",
+    "text": "The more I think about it, the more I want to try. Write your metro prediction, and I will send you a photo of Berlin in September.",
+    "ar": "كل ما أفكر فيها، كل ما أحب أجرب. اكتبي توقعك عن المترو، وأنا هبعتلك صورة لبرلين في سبتمبر.",
+    "tip": {
+     "en": "The more., the more.: two changes that move together.",
+     "ar": "the more. the more.: تغييرين بيتحركوا مع بعض."
+    },
+    "start": 60.62,
+    "end": 68.66
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": "What is Karim going to do in September?",
+   "o": [
+    "He is going to leave for a two-year course in Berlin.",
+    "He is going to start a new job in Cairo.",
+    "He is going to take the exam again."
+   ],
+   "a": 0,
+   "why": {
+    "en": "I got a place on a course in Berlin, so I am going to leave in September, because the course is two years.",
+    "ar": "جالي مكان في كورس في برلين، فهسافر في سبتمبر، لأن الكورس سنتين."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "What does he say about Christmas?",
+   "o": [
+    "He might not come back, because the flights are expensive.",
+    "He will definitely come back for Christmas.",
+    "He is going to spend Christmas in Cairo."
+   ],
+   "a": 0,
+   "why": {
+    "en": "And I might not come back at Christmas, because the flights are expensive.",
+    "ar": "وممكن ما أرجعش في الكريسماس، لأن الطيران غالي."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Why is he saving money?",
+   "o": [
+    "So that he can pay the first month of rent in Berlin.",
+    "So that he can pay for the exam.",
+    "So that he can fly home at Christmas."
+   ],
+   "a": 0,
+   "why": {
+    "en": "I am saving money so that I can pay the first month of rent in Berlin.",
+    "ar": "بجمع فلوس عشان أقدر أدفع أول شهر إيجار في برلين."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "What does Salma doubt?",
+   "o": [
+    "That he will come back at all.",
+    "That he will pass the exam.",
+    "That the metro will reach the airport."
+   ],
+   "a": 0,
+   "why": {
+    "en": "I doubt that you will come back at all.",
+    "ar": "أنا أشك إنك هترجع أصلاً."
+   }
+  },
+  {
+   "id": "q5",
+   "q": "Which join does Karim use to give a purpose?",
+   "o": [
+    "so that",
+    "so",
+    "because"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I am saving money so that I can pay. - so that plus can is the purpose.",
+    "ar": "so that مع can بتدي الهدف."
+   }
+  },
+  {
+   "id": "q6",
+   "q": "What does \"which means\" do in line 9?",
+   "o": [
+    "It explains what the fact before it involves.",
+    "It gives the reason for the fact before it.",
+    "It asks a question about the fact before it."
+   ],
+   "a": 0,
+   "why": {
+    "en": "The course is two years, which means you will be away for a long time - it spells out the result of the fact.",
+    "ar": "الكورس سنتين، وده معناه إنك هتبقى بعيد - بتفسر نتيجة الحقيقة دي."
+   }
+  }
  ]
 };
 /* ---------- 4. READING ---------- */
