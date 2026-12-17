@@ -57,7 +57,10 @@
     /* one model everywhere: a choice is answered and corrected on the tap itself, so the footer
        offers the next question; a typed answer needs its Check. */
     const needsCheck = getKind() !== 'mc' && !revealed;
-    const foot = `${navBtn}${needsCheck ? checkBtn : nextBtn}`;
+    /* a choice is corrected on the tap, so the footer offers Next straight away - but only once
+       this question has been answered, so nobody can walk through the bank unanswered */
+    const blocked = getKind() === 'mc' && !revealed;
+    const foot = `${navBtn}${needsCheck ? checkBtn : (blocked && !last ? `<button class="btn primary" type="button" disabled>${t('next')}</button>` : nextBtn)}`;
     return EL.shell(stage, `<p class="eyebrow">${t('question')} ${run.idx + 1} ${t('ofN')} ${total}${it.ctx ? ` · <span class="ctx">${esc(L(it.ctx))}</span>` : ''}</p>
       ${cueTxt ? `<p class="q-cue" dir="rtl" lang="ar">${esc(cueTxt)}</p>` : ''}
       ${picSrc ? `<figure class="q-pic"><img src="${esc(picSrc)}" alt="" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>` : ''}
