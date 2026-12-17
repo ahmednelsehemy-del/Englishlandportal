@@ -225,33 +225,18 @@ window.LISTEN = {
       where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
   ],
   dlg: {
+      audio: 'l3s2-listen.mp3',
     tts: true,
     note: { en: 'Nour and Karim at a food festival in Cairo. Eight countries, one problem. Eight lines.', ar: 'نور وكريم في مهرجان أكل في القاهرة. تمان بلاد ومشكلة واحدة. تمان سطور.' },
     lines: [
-      { id: 'l01', who: 'Nour', text: 'Look at all these countries in one place. What can we try first?',
-        ar: 'بص، كل البلاد دي في مكان واحد. نجرب إيه الأول؟',
-        tip: { en: 'can is weak; the question rises.', ar: 'can ضعيفة، والسؤال يرتفع.' } },
-      { id: 'l02', who: 'Karim', text: 'I can eat almost anything, but I can\'t eat spicy food.',
-        ar: 'أنا أقدر آكل أي حاجة تقريباً، بس ما أقدرش آكل حار.',
-        tip: { en: 'can then can\'t: the second one is longer.', ar: 'can وبعدها can\'t: التانية أطول.' } },
-      { id: 'l03', who: 'Nour', text: 'Then no Indian food for you. What about Mexican?',
-        ar: 'يبقى مفيش هندي ليك. والمكسيكي؟',
-        tip: { en: 'What about runs together: /ˈwɒtəbaʊt/.', ar: 'What about بتتصل.' } },
-      { id: 'l04', who: 'Karim', text: 'Mexican is fine. I love it. Can you eat it?',
-        ar: 'المكسيكي تمام، بحبه. وتقدر تاكله؟',
-        tip: { en: 'Can you: quick, voice up.', ar: 'Can you سريعة والصوت يرتفع.' } },
-      { id: 'l05', who: 'Nour', text: 'Yes, I can. I can eat anything from Italy or Japan too.',
-        ar: 'أيوه أقدر. وأقدر آكل أي حاجة من إيطاليا أو اليابان كمان.',
-        tip: { en: 'I can, I can: both weak in the middle of the sentence.', ar: 'I can مرتين، والاتنين ضعيفة في وسط الجملة.' } },
-      { id: 'l06', who: 'Karim', text: 'There is a Thai stand over there, but you can\'t eat Thai food, can you?',
-        ar: 'فيه ستاند تايلاندي هناك، بس ما تقدرش تاكل تايلاندي، صح؟',
-        tip: { en: 'can\'t is strong; can you at the end rises.', ar: 'can\'t قوية، و can you في الآخر ترتفع.' } },
-      { id: 'l07', who: 'Nour', text: 'I can, but I don\'t want to. It is very spicy for me too.',
-        ar: 'أقدر، بس مش عايزة. هو حار جداً عليّا أنا كمان.',
-        tip: { en: 'I can with a strong can: it is the whole answer.', ar: 'I can بـ can قوية: هي الإجابة كلها.' } },
-      { id: 'l08', who: 'Karim', text: 'So let\'s take the Mexican food and the Italian bread, and we can eat at home.',
-        ar: 'يبقى ناخد المكسيكي والعيش الإيطالي، ونقدر ناكل في البيت.',
-        tip: { en: 'let\'s take as one word; we can weak again.', ar: 'let\'s take كلمة واحدة، و we can ضعيفة تاني.' } }
+      {"id":"l01","who":"Nour","text":"Look at all these countries in one place. What can we try first?","ar":"بص، كل البلاد دي في مكان واحد. نجرب إيه الأول؟","tip":{"en":"can is weak; the question rises.","ar":"can ضعيفة، والسؤال يرتفع."},"start":0.35,"end":4.55},
+      {"id":"l02","who":"Karim","text":"I can eat almost anything, but I can't eat spicy food.","ar":"أنا أقدر آكل أي حاجة تقريباً، بس ما أقدرش آكل حار.","tip":{"en":"can then can't: the second one is longer.","ar":"can وبعدها can't: التانية أطول."},"start":4.9,"end":8.78},
+      {"id":"l03","who":"Nour","text":"Then no Indian food for you. What about Mexican?","ar":"يبقى مفيش هندي ليك. والمكسيكي؟","tip":{"en":"What about runs together: /ˈwɒtəbaʊt/.","ar":"What about بتتصل."},"start":9.13,"end":12.89},
+      {"id":"l04","who":"Karim","text":"Mexican is fine. I love it. Can you eat it?","ar":"المكسيكي تمام، بحبه. وتقدر تاكله؟","tip":{"en":"Can you: quick, voice up.","ar":"Can you سريعة والصوت يرتفع."},"start":13.24,"end":16.24},
+      {"id":"l05","who":"Nour","text":"Yes, I can. I can eat anything from Italy or Japan too.","ar":"أيوه أقدر. وأقدر آكل أي حاجة من إيطاليا أو اليابان كمان.","tip":{"en":"I can, I can: both weak in the middle of the sentence.","ar":"I can مرتين، والاتنين ضعيفة في وسط الجملة."},"start":16.59,"end":21.91},
+      {"id":"l06","who":"Karim","text":"There is a Thai stand over there, but you can't eat Thai food, can you?","ar":"فيه ستاند تايلاندي هناك، بس ما تقدرش تاكل تايلاندي، صح؟","tip":{"en":"can't is strong; can you at the end rises.","ar":"can't قوية، و can you في الآخر ترتفع."},"start":22.26,"end":26.9},
+      {"id":"l07","who":"Nour","text":"I can, but I don't want to. It is very spicy for me too.","ar":"أقدر، بس مش عايزة. هو حار جداً عليّا أنا كمان.","tip":{"en":"I can with a strong can: it is the whole answer.","ar":"I can بـ can قوية: هي الإجابة كلها."},"start":27.25,"end":32.37},
+      {"id":"l08","who":"Karim","text":"So let's take the Mexican food and the Italian bread, and we can eat at home.","ar":"يبقى ناخد المكسيكي والعيش الإيطالي، ونقدر ناكل في البيت.","tip":{"en":"let's take as one word; we can weak again.","ar":"let's take كلمة واحدة، و we can ضعيفة تاني."},"start":32.72,"end":38.24}
     ]
   },
   qs: [
@@ -397,33 +382,17 @@ window.SPEAKING = {
 /* Every line is a sentence from the deck's own page 89 recording, in the order it is spoken. */
 window.SHADOW = {
   minTakes: 1,
-  audio: 'l3s2-a4.mp3',
+  audio: 'l3s2-listen.mp3',
   lines: [
-    { id: 's01', who: 'Richard', text: 'Do you want to go out for dinner tonight?',
-      ar: 'عايز ناكل برة الليلة؟',
-      tip: { en: 'One invitation, voice up at the end.', ar: 'دعوة واحدة، والصوت يرتفع في الآخر.' } },
-    { id: 's02', who: 'Friend', text: 'Sure, let\'s go out. I love to eat out.',
-      ar: 'أكيد، يلا نخرج. بحب آكل برة.',
-      tip: { en: 'Sure quick; eat out strong.', ar: 'Sure سريعة، و eat out قوية.' } },
-    { id: 's03', who: 'Richard', text: 'So, where can we go?',
-      ar: 'طيب نروح فين؟',
-      tip: { en: 'can is weak; go carries the stress.', ar: 'can ضعيفة، و go عليها النبر.' } },
-    { id: 's04', who: 'Friend', text: 'I can always eat Mexican food. It\'s my favorite.',
-      ar: 'أنا دايماً أقدر آكل مكسيكي. ده المفضل عندي.',
-      tip: { en: 'always is the strong word.', ar: 'always هي الكلمة القوية.' } },
-    { id: 's05', who: 'Richard', text: 'I like it, but I\'m not really in the mood for it tonight.',
-      ar: 'بحبه، بس مش نفسي فيه الليلة.',
-      tip: { en: 'not really in the mood runs together.', ar: 'not really in the mood متصلة.' } },
-    { id: 's06', who: 'Richard', text: 'Can we try somewhere new?',
-      ar: 'نقدر نجرب حاجة جديدة؟',
-      tip: { en: 'Can weak, new strong.', ar: 'Can ضعيفة، و new قوية.' } },
-    { id: 's07', who: 'Richard', text: 'I can\'t eat Indian food. You see, I can\'t eat spicy food.',
-      ar: 'ما أقدرش آكل هندي. أصل أنا ما أقدرش آكل حار.',
-      tip: { en: 'can\'t twice, both strong and long.', ar: 'can\'t مرتين، والاتنين قوية وطويلة.' } },
-    { id: 's08', who: 'Friend', text: 'Let\'s go to that new place near the movie theater. You can eat hamburgers, right?',
-      ar: 'يلا نروح المكان الجديد اللي جنب السينما. تقدر تاكل برجر، صح؟',
-      tip: { en: 'right? rises at the end.', ar: 'right? ترتفع في الآخر.' } }
-  ],
+      {"id":"s01","slow":"l3s2-s01-slow.wav","who":"Nour","text":"Look at all these countries in one place. What can we try first?","ar":"بص، كل البلاد دي في مكان واحد. نجرب إيه الأول؟","tip":{"en":"can is weak; the question rises.","ar":"can ضعيفة، والسؤال يرتفع."},"start":0.35,"end":4.55},
+      {"id":"s02","slow":"l3s2-s02-slow.wav","who":"Karim","text":"I can eat almost anything, but I can't eat spicy food.","ar":"أنا أقدر آكل أي حاجة تقريباً، بس ما أقدرش آكل حار.","tip":{"en":"can then can't: the second one is longer.","ar":"can وبعدها can't: التانية أطول."},"start":4.9,"end":8.78},
+      {"id":"s03","slow":"l3s2-s03-slow.wav","who":"Nour","text":"Then no Indian food for you. What about Mexican?","ar":"يبقى مفيش هندي ليك. والمكسيكي؟","tip":{"en":"What about runs together: /ˈwɒtəbaʊt/.","ar":"What about بتتصل."},"start":9.13,"end":12.89},
+      {"id":"s04","slow":"l3s2-s04-slow.wav","who":"Karim","text":"Mexican is fine. I love it. Can you eat it?","ar":"المكسيكي تمام، بحبه. وتقدر تاكله؟","tip":{"en":"Can you: quick, voice up.","ar":"Can you سريعة والصوت يرتفع."},"start":13.24,"end":16.24},
+      {"id":"s05","slow":"l3s2-s05-slow.wav","who":"Nour","text":"Yes, I can. I can eat anything from Italy or Japan too.","ar":"أيوه أقدر. وأقدر آكل أي حاجة من إيطاليا أو اليابان كمان.","tip":{"en":"I can, I can: both weak in the middle of the sentence.","ar":"I can مرتين، والاتنين ضعيفة في وسط الجملة."},"start":16.59,"end":21.91},
+      {"id":"s06","slow":"l3s2-s06-slow.wav","who":"Karim","text":"There is a Thai stand over there, but you can't eat Thai food, can you?","ar":"فيه ستاند تايلاندي هناك، بس ما تقدرش تاكل تايلاندي، صح؟","tip":{"en":"can't is strong; can you at the end rises.","ar":"can't قوية، و can you في الآخر ترتفع."},"start":22.26,"end":26.9},
+      {"id":"s07","slow":"l3s2-s07-slow.wav","who":"Nour","text":"I can, but I don't want to. It is very spicy for me too.","ar":"أقدر، بس مش عايزة. هو حار جداً عليّا أنا كمان.","tip":{"en":"I can with a strong can: it is the whole answer.","ar":"I can بـ can قوية: هي الإجابة كلها."},"start":27.25,"end":32.37},
+      {"id":"s08","slow":"l3s2-s08-slow.wav","who":"Karim","text":"So let's take the Mexican food and the Italian bread, and we can eat at home.","ar":"يبقى ناخد المكسيكي والعيش الإيطالي، ونقدر ناكل في البيت.","tip":{"en":"let's take as one word; we can weak again.","ar":"let's take كلمة واحدة، و we can ضعيفة تاني."},"start":32.72,"end":38.24}
+    ],
   src: { en: 'Lines from the recording you heard in Listening, page 89, in the order they are spoken. The deck has no pause between some turns, so the model for each line is the device voice until the line has its own time in the file; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في الاستماع، صفحة 89، بالترتيب. التسجيل مفيهوش وقفة بين بعض الأدوار، فالموديل بصوت الجهاز لحد ما يكون للسطر وقته في الملف؛ والتسجيل كله بيتشغل فوق.' }
 };
 
