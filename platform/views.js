@@ -313,6 +313,24 @@
         return `<div class="sv-q ${gr ? (isRight ? 'ok' : 'no') : ''}"><b>${i + 1}. ${esc(q.q)}</b><ul>${q.o.map((o, oi) => { const on = p.includes(oi), okOpt = gr && q.a.includes(oi), badOpt = gr && on && !q.a.includes(oi); return `<li><button type="button" class="sv-o ${on ? 'on' : ''} ${okOpt ? 'ok' : ''} ${badOpt ? 'no' : ''}" data-sv="${c.id}:${i}:${oi}" aria-pressed="${on}" ${gr ? 'disabled' : ''}><span class="box">${on ? icon('check') : ''}</span>${esc(o)}</button></li>`; }).join('')}</ul>${gr ? `<p class="why ${isRight ? 'ok' : 'no'}"><b>${isRight ? t('correct') : t('wrong')}.</b> ${esc(q.why.en)}</p>${EL.tutor(isRight ? 'celebrating' : 'correcting', isRight ? 'rightL' : 'wrongL', null, { size: 48, cls: 'mini', seed: c.id + i })}` : ''}</div>`;
       }).join('')}</div>`;
     }
+    /* a game from the deck, played here: the deck's own questions and rules, scored on this card */
+    if (c.type === 'game') {
+      const lec = S().stages.lecture, g = (lec.game || {})[c.id] || {}, gr = !!(lec.gameGraded || {})[c.id];
+      const rightN = gr ? c.qs.filter((q, i) => g[i] === q.a).length : 0;
+      return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><p class="rules">${esc(L(c.rules))}</p>
+      <div class="sv-bar">${gr ? `<button class="btn ghost small" type="button" data-gmagain="${c.id}">Try again</button><span class="muted sm">${rightN}/${c.qs.length} right</span>` : `<button class="btn primary" type="button" data-gmcheck="${c.id}">Check answers</button><span class="muted sm">${c.qs.length} ${t('question')}</span>`}</div>
+      <ol class="qrows gm">${c.qs.map((q, i) => { const pick = g[i], isRight = pick === q.a; return `<li class="gm-q ${gr ? (isRight ? 'ok' : 'no') : ''}"><b>${i + 1}. ${esc(q.q)}</b><div class="gm-o">${q.o.map((o, oi) => `<button type="button" class="gm-b ${pick === oi ? 'on' : ''} ${gr && oi === q.a ? 'ok' : ''} ${gr && pick === oi && !isRight ? 'no' : ''}" data-gm="${c.id}:${i}:${oi}" ${gr ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>${gr ? `<p class="why ${isRight ? 'ok' : 'no'}">${esc(q.why.en)}</p>` : ''}</li>`; }).join('')}</ol>`;
+    }
+    /* a role-play from the deck, done here: each role has its tasks, and the card scores the ticks */
+    if (c.type === 'roleplay') {
+      const lec = S().stages.lecture, rp = (lec.rp || {})[c.id] || {}, tick = rp.tick || {};
+      const total = c.roles.reduce((n, r) => n + r.tasks.length, 0);
+      const done = Object.keys(tick).filter((k) => tick[k]).length;
+      const all = done >= total;
+      return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p><p class="rules">${esc(L(c.rules))}</p>
+      <div class="rp-bar"><span class="muted sm">${done}/${total}</span>${all ? `<span class="chip on">${esc(L(c.done))}</span>` : `<span class="muted sm">${esc(L(c.hint))}</span>`}</div>
+      <div class="rp-grid" dir="ltr" lang="en">${c.roles.map((r, ri) => `<div class="rp-card"><h3>${esc(r.role)}</h3><p class="muted sm">${esc(r.brief)}</p><ul class="rp-t">${r.tasks.map((t2, ti) => { const key = ri + ':' + ti, on = !!tick[key]; return `<li><button type="button" class="rp-tick ${on ? 'on' : ''}" data-rp="${c.id}:${key}" aria-pressed="${on}"><span class="box">${on ? icon('check') : ''}</span>${esc(t2)}</button></li>`; }).join('')}</ul>${r.phrases && r.phrases.length ? `<p class="rp-ph">${r.phrases.map((x) => `<span class="chip">${esc(x)}</span>`).join(' ')}</p>` : ''}</div>`).join('')}</div>`;
+    }
     if (c.type === 'grammar') return `<h1>${esc(L(c.title))}</h1><p class="lead">${esc(L(c.lead))}</p>
       <div class="qa" dir="ltr" lang="en">${c.rows.map((r) => `<div class="qa-r"><button class="say-line bare" type="button" data-say="${esc(r.q)}" aria-label="${esc(t('sayIt'))}"><span class="say-t q">${esc(r.q)}</span>${icon('ear')}</button><div class="a">${esc(L(r.a))}</div></div>`).join('')}</div>
       <ul class="notes">${c.rules.map((r) => `<li>${esc(L(r))}</li>`).join('')}</ul>`;

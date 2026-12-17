@@ -370,6 +370,10 @@
     /* lecture listening checks: answered on the card that plays the recording */
     if (d.vf) { const lec = STG().lecture; lec.vf = lec.vf || {}; const p = d.vf.split(':'); lec.vf[+p[0]] = +p[1]; EL.save(); keep(EL.render); return; }
     if (d.sv) { const lec = STG().lecture; lec.survey = lec.survey || {}; const p = d.sv.split(':'); const card = p[0], qi = +p[1], oi = +p[2]; lec.survey[card] = lec.survey[card] || {}; const cur = Array.isArray(lec.survey[card][qi]) ? lec.survey[card][qi] : []; lec.survey[card][qi] = cur.includes(oi) ? cur.filter((x) => x !== oi) : cur.concat([oi]); EL.save(); keep(EL.render); return; }
+    if (d.gm) { const lec = STG().lecture; lec.game = lec.game || {}; const p = d.gm.split(':'); lec.game[p[0]] = lec.game[p[0]] || {}; lec.game[p[0]][+p[1]] = +p[2]; EL.save(); keep(EL.render); return; }
+    if (d.gmcheck) { const lec = STG().lecture, card = window.STUDY.find((x) => x.id === d.gmcheck), g = (lec.game || {})[d.gmcheck] || {}; const allRight = card.qs.every((q, i) => g[i] === q.a); lec.gameGraded = lec.gameGraded || {}; lec.gameGraded[d.gmcheck] = true; EL.sfx(allRight ? 'correct' : 'wrong'); EL.save(); keep(EL.render); return; }
+    if (d.gmagain) { const lec = STG().lecture; if (lec.gameGraded) delete lec.gameGraded[d.gmagain]; EL.save(); keep(EL.render); return; }
+    if (d.rp) { const lec = STG().lecture; lec.rp = lec.rp || {}; const p = d.rp.split(':'); const id = p[0], key = p[1] + ':' + p[2]; lec.rp[id] = lec.rp[id] || {}; lec.rp[id].tick = lec.rp[id].tick || {}; lec.rp[id].tick[key] = !lec.rp[id].tick[key]; EL.save(); keep(EL.render); return; }
     if (d.svcheck) {
       const lec = STG().lecture, card = window.STUDY.find((x) => x.id === d.svcheck), sv = (lec.survey || {})[d.svcheck] || {};
       const allRight = (card.survey || []).every((q, i) => { const p = Array.isArray(sv[i]) ? sv[i] : []; return p.length === q.a.length && q.a.every((x) => p.includes(x)); });

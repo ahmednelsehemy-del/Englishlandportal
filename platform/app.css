@@ -627,3 +627,23 @@ button,.btn,.opt,.chip,.srow{touch-action:manipulation}
 .pic-words .pron{color:#666;font-size:.85em}
 .pic-words .war{color:#333}
 .pic-words li.ok b::after{content:' ✓';color:#2f9e44}
+
+/* stage 6: games and role-plays, played on the card */
+.gm-q{padding:12px 0;border-bottom:1px solid var(--line)} .gm-q:last-child{border:0}
+.gm-q b{display:block;font-size:15.5px;margin-bottom:8px}
+.gm-o{display:grid;gap:8px}
+.gm-b{text-align:left;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit;font-size:15px}
+.gm-b.on{border-color:var(--brand);box-shadow:0 0 0 2px rgba(0,0,0,.04)}
+.gm-b.ok{border-color:#1f8a4c;background:#eef8f1} .gm-b.no{border-color:#c0392b;background:#fdeeec}
+.gm-q .why{margin-top:8px;font-size:14px}
+.rules{font-size:14.5px;color:var(--ink2);background:#f7f4ec;border-radius:12px;padding:10px 12px;margin:10px 0}
+.rp-bar{display:flex;align-items:center;gap:10px;margin:10px 0}
+.rp-grid{display:grid;gap:12px}
+@media(min-width:760px){.rp-grid{grid-template-columns:1fr 1fr}}
+.rp-card{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:#fff}
+.rp-card h3{font-size:15.5px;margin:0 0 4px}
+.rp-t{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+.rp-tick{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;border:0;background:transparent;font:inherit;font-size:14.5px;padding:6px 0;color:var(--ink2)}
+.rp-tick .box{flex:0 0 18px;height:18px;border:1.5px solid var(--line);border-radius:5px;display:grid;place-items:center}
+.rp-tick.on{color:var(--ink)} .rp-tick.on .box{background:var(--brand);border-color:var(--brand);color:#fff}
+.rp-ph{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
