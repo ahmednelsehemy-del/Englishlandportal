@@ -162,6 +162,227 @@ window.STUDY = [
     ask: ['What\'s your name?', 'What do you do for a living?', 'How old are you?', 'What\'s your favorite food?', 'What\'s your favorite color?', 'What\'s your favorite movie?', 'Where are you from?', 'Where do you live?'],
     tell: ['What\'s their name?', 'What do they do?', 'How old are they?', 'What\'s their favorite food?', 'What\'s their favorite color?', 'What\'s their favorite movie?', 'Where are they from?', 'Where do they live?'] },
 
+  {
+    "id": "qgame",
+    "type": "game",
+    "src": "auth",
+    "title": {
+      "en": "Game: the right question, and the right answer",
+      "ar": "لعبة: السؤال الصح، والإجابة الصح"
+    },
+    "lead": {
+      "en": "This session's deck could not be pulled, so this game is a rebuild from the session itself: the six question-and-answer pairs its grammar card teaches, and the how-often words from its phrase card.",
+      "ar": "عرض الجلسة ما اتسحبش، فاللعبة دي مبنية من الجلسة نفسها: الست أزواج سؤال وجواب اللي في كارت القواعد، وكلمات how often اللي في كارت العبارات."
+    },
+    "rules": {
+      "en": "Choose the answer that fits the question, then check. One point for each right answer, and you can play again.",
+      "ar": "اختار الإجابة اللي تناسب السؤال، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."
+    },
+    "qs": [
+      {
+        "q": "\"How often do you go out?\"",
+        "o": [
+          "Once or twice a week.",
+          "To the movies.",
+          "With my friends.",
+          "On weekends."
+        ],
+        "a": 0,
+        "why": {
+          "en": "How often asks for a frequency, so once or twice a week.",
+          "ar": "how often بتسأل عن التكرار، فالإجابة once or twice a week."
+        }
+      },
+      {
+        "q": "\"When do you usually go out?\"",
+        "o": [
+          "To the movies.",
+          "On weekends.",
+          "With my friends.",
+          "Twice a month."
+        ],
+        "a": 1,
+        "why": {
+          "en": "When asks for the time, so on weekends.",
+          "ar": "when بتسأل عن الوقت، فالإجابة on weekends."
+        }
+      },
+      {
+        "q": "\"Where do you go?\"",
+        "o": [
+          "With my friends.",
+          "Once a week.",
+          "To the movies.",
+          "On weekends."
+        ],
+        "a": 2,
+        "why": {
+          "en": "Where asks for the place.",
+          "ar": "where بتسأل عن المكان."
+        }
+      },
+      {
+        "q": "\"Who do you go out with?\"",
+        "o": [
+          "With my friends.",
+          "To the movies.",
+          "Twice a month.",
+          "On weekends."
+        ],
+        "a": 0,
+        "why": {
+          "en": "Who asks about the person.",
+          "ar": "who بتسأل عن الشخص."
+        }
+      },
+      {
+        "q": "\"What do you do in your free time?\"",
+        "o": [
+          "On weekends.",
+          "I go on the Internet.",
+          "With my friends.",
+          "Once a week."
+        ],
+        "a": 1,
+        "why": {
+          "en": "What asks about the activity.",
+          "ar": "what بتسأل عن النشاط."
+        }
+      },
+      {
+        "q": "\"How often does your family eat out together?\"",
+        "o": [
+          "In a restaurant near home.",
+          "With my parents.",
+          "Twice a month.",
+          "On Fridays."
+        ],
+        "a": 2,
+        "why": {
+          "en": "How often asks for a frequency, so twice a month.",
+          "ar": "how often بتسأل عن التكرار، فالإجابة twice a month."
+        }
+      },
+      {
+        "q": "Which question asks about frequency?",
+        "o": [
+          "Where do you go?",
+          "How often do you go out?",
+          "Who do you go with?",
+          "What do you do?"
+        ],
+        "a": 1,
+        "why": {
+          "en": "How often is the frequency question.",
+          "ar": "how often هو سؤال التكرار."
+        }
+      },
+      {
+        "q": "Which question word asks about a person?",
+        "o": [
+          "When",
+          "Where",
+          "Who",
+          "What"
+        ],
+        "a": 2,
+        "why": {
+          "en": "Who asks about a person.",
+          "ar": "who بتسأل عن شخص."
+        }
+      },
+      {
+        "q": "\"___ does she go?\" She goes on Fridays.",
+        "o": [
+          "When",
+          "Who",
+          "What",
+          "How often"
+        ],
+        "a": 0,
+        "why": {
+          "en": "The answer is a day, so the question is when.",
+          "ar": "الإجابة يوم، فالسؤال when."
+        }
+      },
+      {
+        "q": "\"___ do you go with?\" With my sister.",
+        "o": [
+          "Where",
+          "Who",
+          "When",
+          "What"
+        ],
+        "a": 1,
+        "why": {
+          "en": "The answer is a person, so who.",
+          "ar": "الإجابة شخص، فالسؤال who."
+        }
+      }
+    ]
+  },
+  {
+    "id": "freetimerp",
+    "type": "roleplay",
+    "src": "deck",
+    "title": {
+      "en": "Role-play: ask a partner, then tell the class",
+      "ar": "تمثيل: اسأل زميلك، وبعدين احكي للفصل"
+    },
+    "lead": {
+      "en": "Rebuilt from this session, whose deck could not be pulled: the deck's pair work asks these questions, then each student tells the class about the partner. The questions are the session's own.",
+      "ar": "مبنية من الجلسة دي، لأن عرضها ما اتسحبش: شغل الأزواج في العرض بيسأل الأسئلة دي، وبعدين كل طالب يحكي للفصل عن زميله. الأسئلة من الجلسة نفسها."
+    },
+    "rules": {
+      "en": "English only. Ask every question, answer in a full sentence, then swap. Tick each step when you have done it.",
+      "ar": "إنجليزي بس. اسأل كل الأسئلة، وجاوب بجملة كاملة، وبعدين اتبادلوا. علّم على كل خطوة بعد ما تعملها."
+    },
+    "done": {
+      "en": "Both roles done",
+      "ar": "الدورين خلصوا"
+    },
+    "hint": {
+      "en": "Tick each step as you do it",
+      "ar": "علّم على كل خطوة بعد ما تعملها"
+    },
+    "roles": [
+      {
+        "role": "A: you ask",
+        "brief": "Ask about free time and about the person.",
+        "tasks": [
+          "Ask: What do you do in your free time?",
+          "Ask: How often do you go out?",
+          "Ask: When do you usually go out?",
+          "Ask: Where do you go?",
+          "Ask: Who do you go out with?"
+        ],
+        "phrases": [
+          "How often do you ...?",
+          "When do you usually ...?",
+          "Who do you go out with?"
+        ]
+      },
+      {
+        "role": "B: you answer",
+        "brief": "Answer, then tell the class about your partner.",
+        "tasks": [
+          "Answer: I ... in my free time.",
+          "Answer: I go out ...",
+          "Answer: I usually go out ...",
+          "Answer: I go to ...",
+          "Answer: I go out with ...",
+          "Tell the class: My partner is ... He/She goes out ...",
+          "Then swap roles and take the questions."
+        ],
+        "phrases": [
+          "My partner is ...",
+          "He usually ...",
+          "She hardly ever ..."
+        ]
+      }
+    ]
+  },
+
   { id: 'home', type: 'home', src: 'deck',
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [

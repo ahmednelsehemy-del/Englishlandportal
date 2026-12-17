@@ -106,6 +106,226 @@ window.STUDY = [
     ],
     tell: ['Tell the class about your partner: what does your partner do after class?', 'Which answer from your partner surprised you?'] },
 
+  {
+    "id": "secondq",
+    "type": "game",
+    "src": "deck",
+    "title": {
+      "en": "Game: the second question",
+      "ar": "لعبة: السؤال التاني"
+    },
+    "lead": {
+      "en": "This session's deck could not be pulled, so this game is a rebuild from the session itself: the deck's exercise on asking a clear question and then a softer second one, with its own pairs.",
+      "ar": "عرض الجلسة ما اتسحبش، فاللعبة دي مبنية من الجلسة نفسها: تمرين العرض عن السؤال الواضح وبعده سؤال تاني ألطف، بأزواجه نفسها."
+    },
+    "rules": {
+      "en": "Choose the second question that goes with the first, then check. One point for each right answer.",
+      "ar": "اختار السؤال التاني اللي يمشي مع الأول، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
+    },
+    "qs": [
+      {
+        "q": "\"So what do you do after class?\"",
+        "o": [
+          "I mean, do you have a job in the evening?",
+          "Do you like coffee?",
+          "Where are you from?",
+          "How old are you?"
+        ],
+        "a": 0,
+        "why": {
+          "en": "The second question follows the same topic: what you do after class.",
+          "ar": "السؤال التاني بيكمل نفس الموضوع: تعمل إيه بعد الحصة."
+        }
+      },
+      {
+        "q": "\"Do you go to the gym in the mornings?\"",
+        "o": [
+          "What is your name?",
+          "I mean, do you exercise before class?",
+          "Do you like the gym teacher?",
+          "How often do you sleep?"
+        ],
+        "a": 1,
+        "why": {
+          "en": "I mean, do you exercise before class? softens the same idea.",
+          "ar": "I mean, do you exercise before class? بيلطّف نفس الفكرة."
+        }
+      },
+      {
+        "q": "\"How often do you go shopping?\"",
+        "o": [
+          "Do you have a car?",
+          "Where do you live?",
+          "I mean, do you go every weekend?",
+          "What is your favorite colour?"
+        ],
+        "a": 2,
+        "why": {
+          "en": "The second question asks the same thing more exactly.",
+          "ar": "السؤال التاني بيسأل نفس الحاجة بدقة أكتر."
+        }
+      },
+      {
+        "q": "\"Who do you hang out with from work?\"",
+        "o": [
+          "I mean, do you have friends from work?",
+          "Do you like your job?",
+          "When do you start?",
+          "What do you eat?"
+        ],
+        "a": 0,
+        "why": {
+          "en": "Friends from work is the softer second version.",
+          "ar": "friends from work هي الصيغة التانية الألطف."
+        }
+      },
+      {
+        "q": "\"Do you ever feel tired after class?\"",
+        "o": [
+          "Where is the class?",
+          "I mean, do you need coffee?",
+          "How old are you?",
+          "What is your job?"
+        ],
+        "a": 1,
+        "why": {
+          "en": "Needing coffee follows being tired.",
+          "ar": "الحاجة للقهوة بتيجي بعد التعب."
+        }
+      },
+      {
+        "q": "Which one is the softer second question?",
+        "o": [
+          "Where do you go?",
+          "Do you go straight home?",
+          "I mean, do you go somewhere nice?",
+          "How often do you go?"
+        ],
+        "a": 2,
+        "why": {
+          "en": "I mean makes it softer and more personal.",
+          "ar": "I mean بتخليها ألطف وأقرب."
+        }
+      },
+      {
+        "q": "Which one is a question about frequency?",
+        "o": [
+          "Do you have a favorite restaurant?",
+          "How often do you go shopping?",
+          "What do you do for a living?",
+          "Where do you go?"
+        ],
+        "a": 1,
+        "why": {
+          "en": "How often asks about frequency.",
+          "ar": "how often بتسأل عن التكرار."
+        }
+      },
+      {
+        "q": "Which one asks politely about someone's job?",
+        "o": [
+          "What do you do for a living?",
+          "Who are you?",
+          "Do you work?",
+          "What is work?"
+        ],
+        "a": 0,
+        "why": {
+          "en": "What do you do for a living? is the polite question about a job.",
+          "ar": "What do you do for a living? هي السؤال المؤدب عن الشغل."
+        }
+      },
+      {
+        "q": "Which one is a yes or no question with one clear idea?",
+        "o": [
+          "Where do you go?",
+          "Do you go straight home?",
+          "How often do you go?",
+          "What do you do?"
+        ],
+        "a": 1,
+        "why": {
+          "en": "It starts with do and has one idea.",
+          "ar": "بتبدأ بـ do وفيها فكرة واحدة."
+        }
+      },
+      {
+        "q": "\"What is your favorite restaurant?\" What is the good second question?",
+        "o": [
+          "Do you have a favorite?",
+          "How old are you?",
+          "Where do you work?",
+          "Do you like music?"
+        ],
+        "a": 0,
+        "why": {
+          "en": "Do you have a favorite? asks the same thing again, softly.",
+          "ar": "Do you have a favorite? بتسأل نفس الحاجة تاني بلطف."
+        }
+      }
+    ]
+  },
+  {
+    "id": "afterclassrp",
+    "type": "roleplay",
+    "src": "deck",
+    "title": {
+      "en": "Role-play: ask in two ways",
+      "ar": "تمثيل: اسأل بطريقتين"
+    },
+    "lead": {
+      "en": "Rebuilt from this session, whose deck could not be pulled: the deck's pair work asks each question twice, once clearly and once softly with I mean. The questions are the session's own.",
+      "ar": "مبنية من الجلسة دي، لأن عرضها ما اتسحبش: شغل الأزواج في العرض بيسأل كل سؤال مرتين، مرة واضح ومرة ألطف بـ I mean. الأسئلة من الجلسة نفسها."
+    },
+    "rules": {
+      "en": "English only. Ask the clear question, then the softer one with I mean. Tick each step when you have done it, then swap roles and tell the class one thing about your partner.",
+      "ar": "إنجليزي بس. اسأل السؤال الواضح، وبعده الألطف بـ I mean. علّم على كل خطوة بعد ما تعملها، وبعدين اتبادلوا وقولوا للفصل حاجة عن زميلكم."
+    },
+    "done": {
+      "en": "Both roles done",
+      "ar": "الدورين خلصوا"
+    },
+    "hint": {
+      "en": "Tick each step as you do it",
+      "ar": "علّم على كل خطوة بعد ما تعملها"
+    },
+    "roles": [
+      {
+        "role": "A: you ask",
+        "brief": "Ask, then soften with I mean.",
+        "tasks": [
+          "Ask: What do you do after class? Then: I mean, do you have a job in the evening?",
+          "Ask: Do you go to the gym in the mornings? Then: I mean, do you exercise before class?",
+          "Ask: How often do you go shopping? Then: I mean, do you go every weekend?",
+          "Ask: Who do you hang out with from work? Then: I mean, do you have friends from work?",
+          "Ask: Do you ever feel tired after class? Then: I mean, do you need coffee?"
+        ],
+        "phrases": [
+          "I mean, ...",
+          "Do you ...?",
+          "How often ...?"
+        ]
+      },
+      {
+        "role": "B: you answer",
+        "brief": "Answer both questions each time.",
+        "tasks": [
+          "Answer the first pair in two sentences.",
+          "Answer the gym pair.",
+          "Answer the shopping pair with a frequency word.",
+          "Answer the work-friends pair.",
+          "Answer the tiredness pair, and say why.",
+          "Tell the class one thing about your partner, then swap roles."
+        ],
+        "phrases": [
+          "I usually ...",
+          "Yes, I do.",
+          "No, I don't. I ..."
+        ]
+      }
+    ]
+  },
+
   { id: 'home', type: 'home', src: 'deck',
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
