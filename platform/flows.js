@@ -351,7 +351,7 @@
     /* grammar and vocabulary keep their own run, and the stage in the URL says which one a tap
        belongs to. Taking whichever run happened to exist sent every vocabulary tap into a
        grammar run that was still open, so the vocabulary page never saw the answer. */
-    const runOf = () => { const p = EL.route() || []; const id = (p[2] === 'vocab' || p[2] === 'grammar') ? p[2] : null; return id ? st[id].run : null; };
+    const runOf = bankRun;
     if (b.dataset.act === 'locked' && !d.qsubmit) return;
     if (d.la) { const LQ = window.LISTEN.qs.find((q) => q.id === d.la); STG().listen.ans[d.la] = +d.i; EL.sfx(LQ && +d.i === LQ.a ? 'correct' : 'wrong'); EL.save(); keep(EL.render); return; }
     if (d.login) { location.hash = '#/home'; EL.render(); return; }
@@ -500,9 +500,12 @@
     }
   });
   const tickBar = () => {};
-  function saveFill() { const el = document.getElementById('fillIn'); const run = STG().grammar.run || STG().vocab.run; if (el && run) { run.ans[run.ids[run.idx]] = el.value; EL.save(); } }
+  /* the bank stage in the URL owns the run: grammar and vocabulary each keep their own, and a tap
+     or a typed answer must land in the one the student is looking at */
+  const bankRun = () => { const p = EL.route() || []; const id = (p[2] === 'vocab' || p[2] === 'grammar') ? p[2] : null; return id ? STG()[id].run : null; };
+  function saveFill() { const el = document.getElementById('fillIn'); const run = bankRun(); if (el && run) { run.ans[run.ids[run.idx]] = el.value; EL.save(); } }
   document.addEventListener('input', (e) => {
-    if (e.target.id === 'fillIn') { saveFill(); const run = STG().grammar.run || STG().vocab.run;
+    if (e.target.id === 'fillIn') { saveFill(); const run = bankRun();
       if (run) { const left = run.ids.filter((id) => { const v = run.ans[id]; return v == null || String(v).trim() === ''; });
         const sb = document.querySelector('[data-qsubmit]'); if (sb && !left.length) { sb.removeAttribute('data-act'); sb.removeAttribute('data-msg'); } } }
     if (e.target.id === 'personalIn') { STG().reading.personal = e.target.value; EL.save(); const n = wc(e.target.value); document.getElementById('pw').textContent = n; document.getElementById('rsubmit').disabled = n < (window.READING.personal.minWords || 10); }
