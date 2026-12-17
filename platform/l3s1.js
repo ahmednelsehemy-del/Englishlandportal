@@ -90,6 +90,223 @@ window.STUDY = [
     ],
     noteSrc: { en: 'The sentences are the deck\'s and its recording\'s own. The explanations are written for this session.', ar: 'الجمل من العرض وتسجيله، والشرح مكتوب للجلسة دي.' } },
 
+  {
+    "id": "nycgame",
+    "type": "game",
+    "src": "auth",
+    "title": {
+      "en": "Game: the sightseeing words, and can",
+      "ar": "لعبة: كلمات السياحة، و can"
+    },
+    "lead": {
+      "en": "This session's deck is the file named \"Introduction session\" in the Level 3 folder, which calls itself Session 1. It opens with a game on an outside site, and that game is rebuilt here from the session's own eight sightseeing words and the can rule its grammar card teaches.",
+      "ar": "عرض الجلسة دي هو الملف المسمى Introduction session في فولدر Level 3، وهو بيسجل نفسه Session 1. العرض بيفتح بلعبة على موقع خارجي، واللعبة دي اتبنت هنا من كلمات السياحة التمانية اللي في الجلسة وقاعدة can اللي في كارت القواعد."
+    },
+    "rules": {
+      "en": "Choose the answer, then check. One point for each right answer, and you can play again.",
+      "ar": "اختار الإجابة، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."
+    },
+    "qs": [
+      {
+        "q": "Which one takes people across the water?",
+        "o": [
+          "a ferry",
+          "a store",
+          "a show",
+          "the weather"
+        ],
+        "a": 0,
+        "why": {
+          "en": "A ferry is the boat that crosses the water.",
+          "ar": "ferry هي المعدية اللي بتعدي الماية."
+        }
+      },
+      {
+        "q": "Which one is a famous statue in New York?",
+        "o": [
+          "the Empire State Building",
+          "the Statue of Liberty",
+          "a Broadway show",
+          "a ferry"
+        ],
+        "a": 1,
+        "why": {
+          "en": "The Statue of Liberty is the statue.",
+          "ar": "تمثال الحرية هو التمثال."
+        }
+      },
+      {
+        "q": "Which one is a very tall building?",
+        "o": [
+          "a store",
+          "a ferry",
+          "the Empire State Building",
+          "an umbrella"
+        ],
+        "a": 2,
+        "why": {
+          "en": "The Empire State Building is the tall one.",
+          "ar": "الإمباير ستيت هو العمارة العالية."
+        }
+      },
+      {
+        "q": "What do you take when it is raining?",
+        "o": [
+          "an umbrella",
+          "a store",
+          "a show",
+          "a ferry"
+        ],
+        "a": 0,
+        "why": {
+          "en": "When it is raining you take an umbrella.",
+          "ar": "لما بتمطر بتاخد شمسية."
+        }
+      },
+      {
+        "q": "\"It is raining.\" What is the weather like?",
+        "o": [
+          "sunny",
+          "rainy",
+          "snowy",
+          "hot"
+        ],
+        "a": 1,
+        "why": {
+          "en": "Raining means rainy.",
+          "ar": "بتمطر معناها الجو مطير."
+        }
+      },
+      {
+        "q": "Which one is a place where you buy things?",
+        "o": [
+          "a show",
+          "a store",
+          "a ferry",
+          "the weather"
+        ],
+        "a": 1,
+        "why": {
+          "en": "A store is where you buy things.",
+          "ar": "store هو المكان اللي بتشتري منه."
+        }
+      },
+      {
+        "q": "\"___ we go to a Broadway show?\" It is possible.",
+        "o": [
+          "Can",
+          "Can't",
+          "Are",
+          "Do"
+        ],
+        "a": 0,
+        "why": {
+          "en": "Can asks about what is possible.",
+          "ar": "can بتسأل عن الممكن."
+        }
+      },
+      {
+        "q": "After can, the verb is ...",
+        "o": [
+          "with to",
+          "with -s",
+          "the bare verb",
+          "in the past"
+        ],
+        "a": 2,
+        "why": {
+          "en": "Can takes the bare verb: can go, can see.",
+          "ar": "can بتاخد الفعل مجرد: can go و can see."
+        }
+      },
+      {
+        "q": "\"You ___ see the whole city from the top.\" It is not possible.",
+        "o": [
+          "can",
+          "can't"
+        ],
+        "a": 1,
+        "why": {
+          "en": "Can't is the negative: it is not possible.",
+          "ar": "can't هي النفي: مش ممكن."
+        }
+      },
+      {
+        "q": "Which question asks what is possible?",
+        "o": [
+          "Where do you live?",
+          "What can we do here?",
+          "How old are you?",
+          "What is your name?"
+        ],
+        "a": 1,
+        "why": {
+          "en": "What can we do here? asks about possibility.",
+          "ar": "What can we do here? بتسأل عن الممكن."
+        }
+      }
+    ]
+  },
+  {
+    "id": "aboutmerp",
+    "type": "roleplay",
+    "src": "deck",
+    "title": {
+      "en": "Role-play: five things about me, and four numbers",
+      "ar": "تمثيل: خمس حاجات عني، وأربع أرقام"
+    },
+    "lead": {
+      "en": "The deck's own opening activity, done here. Write five things about yourself, one of them not true; your partner asks questions to find it. Then four numbers, and your partner asks until each one is explained.",
+      "ar": "نشاط بداية العرض، بيتعمل هنا. اكتب خمس حاجات عن نفسك، واحدة منهم مش صح، وزميلك يسأل عشان يلاقيها. وبعدها أربع أرقام، وزميلك يسأل لحد ما كل رقم يتفسر."
+    },
+    "rules": {
+      "en": "English only. Ask questions, do not just guess. Tick each step when you have done it, then swap roles.",
+      "ar": "إنجليزي بس. اسأل أسئلة، ومتخمنش على طول. علّم على كل خطوة بعد ما تعملها، وبعدين اتبادلوا الأدوار."
+    },
+    "done": {
+      "en": "Both roles done",
+      "ar": "الدورين خلصوا"
+    },
+    "hint": {
+      "en": "Tick each step as you do it",
+      "ar": "علّم على كل خطوة بعد ما تعملها"
+    },
+    "roles": [
+      {
+        "role": "A: you tell",
+        "brief": "Write five things, one false, and four numbers.",
+        "tasks": [
+          "Write five sentences about yourself: family, job, city, food, a trip.",
+          "Make one of the five not true.",
+          "Read all five to your partner without saying which is false.",
+          "Write four numbers about yourself, for example 179, 11, 1 and 94.",
+          "Answer your partner's questions about the numbers."
+        ],
+        "phrases": [
+          "I have ...",
+          "I have been to ...",
+          "My favourite ... is ..."
+        ]
+      },
+      {
+        "role": "B: you ask",
+        "brief": "Ask questions until you find the false one.",
+        "tasks": [
+          "Listen to all five sentences.",
+          "Ask two questions about each sentence.",
+          "Say which one you think is false, and why.",
+          "Ask questions about the four numbers until you know what each one means.",
+          "Then swap roles and write your own five."
+        ],
+        "phrases": [
+          "Is it true that ...?",
+          "How often ...?",
+          "What does 179 mean?"
+        ]
+      }
+    ]
+  },
+
   { id: 'home', type: 'home', src: 'deck',
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
