@@ -413,7 +413,7 @@ window.LISTEN = {
 };
 
 /* ---------- 4. READING ---------- */
-/* The text retells the three conversations from the recording for. No new events. */
+/* The text retells the three conversations from The recording. No new events. */
 window.READING = {
  pass: 0.6,
  title: { en: 'Three weeks, three stories', ar: 'تلات أسابيع، تلات حكايات' },

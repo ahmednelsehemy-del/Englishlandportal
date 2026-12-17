@@ -463,7 +463,7 @@ window.LISTEN = {
 };
 
 /* ---------- 4. READING ---------- */
-/* The text retells the two interviews from the recording for. No new events. */
+/* The text retells the two interviews from The recording. No new events. */
 window.READING = {
  pass: 0.6,
  title: { en: 'Two students, two firsts', ar: 'طالبين، أول مرتين' },

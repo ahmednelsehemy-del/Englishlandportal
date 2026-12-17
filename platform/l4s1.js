@@ -315,7 +315,7 @@ window.LISTEN = {
 };
 
 /* ---------- 4. READING ---------- */
-/* The text retells Miranda's six answers from the recording for. No new events. */
+/* The text retells Miranda's six answers from The recording. No new events. */
 window.READING = {
  pass: 0.6,
  title: { en: 'Miranda answers six questions', ar: 'ميراندا بتجاوب ست أسئلة' },

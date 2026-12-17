@@ -496,7 +496,7 @@ window.LISTEN = {
 };
 
 /* ---------- 4. READING ---------- */
-/* The text retells the six answers from the recording for. No new events. */
+/* The text retells the six answers from The recording. No new events. */
 window.READING = {
  pass: 0.6,
  title: { en: 'Six people, one question', ar: 'ست أشخاص وسؤال واحد' },

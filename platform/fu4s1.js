@@ -233,7 +233,7 @@ window.STUDY = [
  title: { en: 'Rosy\'s family', ar: '\u0639\u0627\u0626\u0644\u0629 \u0631\u0648\u0632\u064a' },
  /* the page's own listen-and-number recording: one to nine, the people in the picture, in this order */
  audio: 'fu4s1-track03.mp3',
- lead: { en: 'The family picture from. Play the recording, then point at each person in the order it numbers them.', ar: '\u0635\u0648\u0631\u0629 \u0627\u0644\u0639\u0627\u0626\u0644\u0629 \u0645\u0646 \u0635\u0641\u062d\u0629 5. \u0634\u063a\u0651\u0644 \u0627\u0644\u062a\u0633\u062c\u064a\u0644\u060c \u062b\u0645 \u0623\u0634\u0631 \u0625\u0644\u0649 \u0643\u0644 \u0634\u062e\u0635 \u0628\u0627\u0644\u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0630\u064a \u064a\u0631\u0642\u0651\u0645\u0647.' },
+ lead: { en: 'The family picture from. Play the recording, then point at each person in the order it numbers them.', ar: '\u0635\u0648\u0631\u0629 \u0627\u0644\u0639\u0627\u0626\u0644\u0629. \u0634\u063a\u0651\u0644 \u0627\u0644\u062a\u0633\u062c\u064a\u0644\u060c \u062b\u0645 \u0623\u0634\u0631 \u0625\u0644\u0649 \u0643\u0644 \u0634\u062e\u0635 \u0628\u0627\u0644\u062a\u0631\u062a\u064a\u0628.' },
  figs: [
  { img: 'fu4s1-family.jpg', cap: { en: '1 mum · 2 dad · 3 Billy · 4 Rosy · 5 grandma · 6 grandpa · 7 aunt · 8 uncle · 9 cousin Tim', ar: '1 \u0645\u0627\u0645\u0627 · 2 \u0628\u0627\u0628\u0627 · 3 \u0628\u064a\u0644\u064a · 4 \u0631\u0648\u0632\u064a · 5 \u0627\u0644\u062c\u062f\u0629 · 6 \u0627\u0644\u062c\u062f · 7 \u0627\u0644\u062e\u0627\u0644\u0629 · 8 \u0627\u0644\u062e\u0627\u0644 · 9 \u062a\u064a\u0645 \u0627\u0628\u0646 \u0627\u0644\u0639\u0645' } }
  ]
@@ -248,7 +248,7 @@ window.STUDY = [
  'Welcome back, it\'s a happy day.',
  'A day for learning, a day for play!'
  ],
- note: { en: ', this session\'s own recording.', ar: '\u0641\u0627\u0645\u064a\u0644\u064a \u0623\u0646\u062f \u0641\u0631\u064a\u0646\u062f\u0632 2\u060c \u0635\u0641\u062d\u0629 4\u060c \u0627\u0644\u062a\u0633\u062c\u064a\u0644 01.' }
+ note: { en: ', this session\'s own recording.', ar: '' }
  },
  {
  "id": "wheregame",
