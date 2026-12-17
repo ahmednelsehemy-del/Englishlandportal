@@ -394,33 +394,17 @@ window.SPEAKING = {
 /* ---------- 7. SHADOWING ---------- */
 window.SHADOW = {
   minTakes: 1,
-  audio: 'l4s2-a1.mp3',
+  audio: 'l4s2-listen.mp3',
   lines: [
-    { id: 's01', who: 'Eve', text: 'Ooh, it\'s cold tonight.',
-      ar: 'الليلة برد.',
-      tip: { en: 'COLD carries the stress, and it\'s runs into cold.', ar: 'COLD عليها النبر، و it\'s بتتصل بـ cold.' } },
-    { id: 's02', who: 'Chris', text: 'Yeah, it is. But actually, I kind of like cold weather.',
-      ar: 'أيوه. بس أنا في الحقيقة بحب الجو البارد.',
-      tip: { en: 'actually and kind of are quick and quiet.', ar: 'actually و kind of سريعين وهاديين.' } },
-    { id: 's03', who: 'Eve', text: 'You do? Really?',
-      ar: 'بجد؟',
-      tip: { en: 'Both questions rise. You do repeats his verb.', ar: 'السؤالين بيطلعوا. و You do بتعيد فعله.' } },
-    { id: 's04', who: 'Chris', text: 'Boy, there are a lot of people out here tonight.',
-      ar: 'في ناس كتير برة الليلة.',
-      tip: { en: 'a lot of people runs together.', ar: 'a lot of people بتتصل.' } },
-    { id: 's05', who: 'Eve', text: 'Yeah, it gets pretty crowded on weekends. Do you come here a lot?',
-      ar: 'أيوه، بيتزحم في الويك إند. بتيجي هنا كتير؟',
-      tip: { en: 'Do you becomes /dʒə/.', ar: 'Do you بتبقى /dʒə/.' } },
-    { id: 's06', who: 'Chris', text: 'Uh, yeah, I do actually. So, are you a big hip-hop fan?',
-      ar: 'أيوه باجي. إنتي من عشاق الهيب هوب؟',
-      tip: { en: 'I do actually: the short answer, then the small word.', ar: 'I do actually: الإجابة القصيرة وبعدها الكلمة الصغيرة.' } },
-    { id: 's07', who: 'Eve', text: 'Yeah, I am. Are you? Actually, no, but my brother\'s in the band tonight.',
-      ar: 'أيوه. وإنت؟ لأ بصراحة، بس أخويا في الباند الليلة.',
-      tip: { en: 'Are you is weak: /əjə/.', ar: 'Are you ضعيفة: /əjə/.' } },
-    { id: 's08', who: 'Chris', text: 'Oh, really? Cool. By the way, my name\'s Chris. Nice to meet you. I\'m Eve.',
-      ar: 'بجد؟ جامد. بالمناسبة اسمي كريس. تشرفنا. أنا إيف.',
-      tip: { en: 'By the way leads into the names, and they are fast.', ar: 'By the way بتوصل للأسماء، والأسماء سريعة.' } }
-  ],
+      {"id":"s01","slow":"l4s2-s01-slow.wav","who":"Nour","text":"It's cold tonight, isn't it? Are you waiting for the book signing too?","ar":"الليلة برد، صح؟ إنت مستني حفل توقيع الكتاب كمان؟","tip":{"en":"The end rises: isn't it?","ar":"الآخر بيطلع: isn't it؟"},"start":0,"end":4.28},
+      {"id":"s02","slow":"l4s2-s02-slow.wav","who":"Karim","text":"Yeah, I am. I've been here for an hour. My name's Karim.","ar":"أيوه. أنا هنا من ساعة. اسمي كريم.","tip":{"en":"Yeah, I am: the short answer.","ar":"Yeah, I am: الإجابة القصيرة."},"start":4.73,"end":8.81},
+      {"id":"s03","slow":"l4s2-s03-slow.wav","who":"Nour","text":"I'm Nour. Do you read a lot, or is this your first one?","ar":"أنا نور. بتقرأ كتير ولا ده أول واحد؟","tip":{"en":"Do you joins: /dʒə/.","ar":"Do you بتتصل: /dʒə/."},"start":9.26,"end":13.78},
+      {"id":"s04","slow":"l4s2-s04-slow.wav","who":"Karim","text":"I do actually. I read on the metro every morning. What about you?","ar":"بقرأ في الحقيقة. بقرأ في المترو كل صباح. وإنتي؟","tip":{"en":"actually comes after the short answer.","ar":"actually بتيجي بعد الإجابة القصيرة."},"start":14.23,"end":18.75},
+      {"id":"s05","slow":"l4s2-s05-slow.wav","who":"Nour","text":"Me too. But I don't read on the metro. It gets really crowded.","ar":"وأنا كمان. بس ما بقراش في المترو. بيتزحم قوي.","tip":{"en":"Me too, then a negative.","ar":"Me too، وبعدها نفي."},"start":19.2,"end":24.04},
+      {"id":"s06","slow":"l4s2-s06-slow.wav","who":"Karim","text":"I don't either. I listen to music instead. Are you a big reader?","ar":"وأنا كمان لأ. أنا بسمع موسيقى بدالها. إنتي قارية كبيرة؟","tip":{"en":"I don't either agrees with the negative.","ar":"I don't either موافقة على النفي."},"start":24.49,"end":28.93},
+      {"id":"s07","slow":"l4s2-s07-slow.wav","who":"Nour","text":"Not really. This is my second book this year, actually.","ar":"مش أوي. ده تاني كتاب ليا السنة دي في الحقيقة.","tip":{"en":"Not really is a soft no.","ar":"Not really رفض لطيف."},"start":29.38,"end":33.98},
+      {"id":"s08","slow":"l4s2-s08-slow.wav","who":"Karim","text":"By the way, the queue is moving. Do you want to go first?","ar":"بالمناسبة، الطابور بيتحرك. تحبي تدخلي الأول؟","tip":{"en":"by the way opens a new, small point.","ar":"by the way بتفتح نقطة جديدة صغيرة."},"start":34.43,"end":37.87}
+    ],
   src: { en: 'Lines from the recording you heard in the lecture, page 6, in the order they are spoken. The recording has no pause after each line, so the model for each line is the device voice; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في المحاضرة، صفحة 6، بالترتيب. التسجيل مفيهوش وقفة بعد كل سطر، فالموديل بصوت الجهاز؛ والتسجيل كله بيتشغل فوق.' }
 };
 

@@ -413,33 +413,17 @@ window.SPEAKING = {
 /* Every line is a sentence from the deck's own recording for page 4, in the order it is spoken. */
 window.SHADOW = {
   minTakes: 1,
-  audio: 'l4s1-a3.mp3',
+  audio: 'l4s1-listen.mp3',
   lines: [
-    { id: 's01', slow: 'l4s1-s01-slow.wav', who: 'Friend', text: 'Dogs are so noisy, and they always wreck things.',
-      ar: 'الكلاب صوتها عالي وبتخرب كل حاجة.',
-      tip: { en: 'NOISY and WRECK carry the stress.', ar: 'NOISY و WRECK عليهم النبر.' } },
-    { id: 's02', slow: 'l4s1-s02-slow.wav', start: 25.87, end: 28.55, who: 'Other', text: 'I\'m just not an animal lover, I guess.',
-      ar: 'أظن أنا مش بحب الحيوانات.',
-      tip: { en: 'I\'m just not runs together.', ar: 'I\'m just not بتتصل.' } },
-    { id: 's03', slow: 'l4s1-s03-slow.wav', start: 29.20, end: 30.86, who: 'Friend', text: 'Well, I\'m not either.',
-      ar: 'وأنا كمان مش بحبهم.',
-      tip: { en: 'I\'m not either: three short words, even.', ar: 'I\'m not either: تلات كلمات قصيرة بالتساوي.' } },
-    { id: 's04', slow: 'l4s1-s04-slow.wav', start: 37.66, end: 42.42, who: 'Other', text: 'I don\'t watch much television.',
-      ar: 'أنا ما بتفرجش على تلفزيون كتير.',
-      tip: { en: 'don\'t watch joins: /dəʊntwɒtʃ/.', ar: 'don\'t watch بتتصل.' } },
-    { id: 's05', slow: 'l4s1-s05-slow.wav', who: 'Friend', text: 'No, I don\'t either. I mean, I watch pro football.',
-      ar: 'وأنا كمان لأ. قصدي بتفرج على كرة القدم الاحترافية.',
-      tip: { en: 'I mean is a filler: keep it quick.', ar: 'I mean حشو: خليها سريعة.' } },
-    { id: 's06', slow: 'l4s1-s06-slow.wav', who: 'Other', text: 'Yeah, I do too, but that\'s about it.',
-      ar: 'أيوه وأنا كمان، بس ده كل حاجة.',
-      tip: { en: 'I do too rises, that\'s about it falls.', ar: 'I do too بترتفع، و that\'s about it بتنزل.' } },
-    { id: 's07', slow: 'l4s1-s07-slow.wav', start: 62.27, end: 64.55, who: 'Friend', text: 'Too bad I can\'t afford anything new.',
-      ar: 'للأسف ما أقدرش أشتري حاجة جديدة.',
-      tip: { en: 'can\'t afford: the stress on AFFORD.', ar: 'can\'t afford: النبر على AFFORD.' } },
-    { id: 's08', slow: 'l4s1-s08-slow.wav', start: 65.10, end: 67.90, who: 'Other', text: 'I know. I can\'t either. I\'m broke.',
-      ar: 'أنا عارف. وأنا كمان ما أقدرش. أنا مفلس.',
-      tip: { en: 'Three short pieces, each one falling.', ar: 'تلات أجزاء قصيرة، كل واحدة بتنزل.' } }
-  ],
+      {"id":"s01","slow":"l4s1-s01-slow.wav","who":"Salma","text":"Hi, is this seat free? Are you in this class too?","ar":"أهلاً، الكرسي ده فاضي؟ إنت في الكلاس ده كمان؟","tip":{"en":"Are you is weak: /əjə/.","ar":"Are you ضعيفة: /əjə/."},"start":0,"end":3.84},
+      {"id":"s02","slow":"l4s1-s02-slow.wav","who":"Ziad","text":"Yes, I am. It's my first day. My name's Ziad.","ar":"أيوه. ده أول يوم ليا. اسمي زياد.","tip":{"en":"Yes, I am: the short answer repeats am.","ar":"Yes, I am: الإجابة القصيرة بتعيد am."},"start":4.29,"end":8.13},
+      {"id":"s03","slow":"l4s1-s03-slow.wav","who":"Salma","text":"I'm Salma. Do you work, or are you a full-time student?","ar":"أنا سلمى. بتشتغل ولا طالب متفرغ؟","tip":{"en":"Do you joins: /dʒə/.","ar":"Do you بتتصل: /dʒə/."},"start":8.58,"end":13.02},
+      {"id":"s04","slow":"l4s1-s04-slow.wav","who":"Ziad","text":"I work in the morning, so I'm a part-time student. What about you?","ar":"بشتغل الصبح، فأنا طالب جزء من الوقت. وإنتي؟","tip":{"en":"What about you rises at the end.","ar":"What about you بترتفع في الآخر."},"start":13.47,"end":17.43},
+      {"id":"s05","slow":"l4s1-s05-slow.wav","who":"Salma","text":"Me too. I'm a nurse, and I study here in the evening.","ar":"وأنا كمان. أنا ممرضة، وبدرس هنا بالليل.","tip":{"en":"Me too: the same, in two words.","ar":"Me too: نفس الحاجة في كلمتين."},"start":17.88,"end":22},
+      {"id":"s06","slow":"l4s1-s06-slow.wav","who":"Ziad","text":"Do you like music? I listen to a lot of music when I drive.","ar":"بتحبي الموسيقى؟ أنا بسمع موسيقى كتير وأنا بسوق.","tip":{"en":"Do you again: /dʒə/.","ar":"Do you تاني: /dʒə/."},"start":22.45,"end":25.89},
+      {"id":"s07","slow":"l4s1-s07-slow.wav","who":"Salma","text":"I do too. But I don't like loud music in the morning.","ar":"وأنا كمان. بس ما بحبش الموسيقى العالية الصبح.","tip":{"en":"I do too, then the negative: don't like.","ar":"I do too، وبعدها النفي: don't like."},"start":26.34,"end":30.7},
+      {"id":"s08","slow":"l4s1-s08-slow.wav","who":"Ziad","text":"I don't either. Not before coffee.","ar":"وأنا كمان لأ. مش قبل القهوة.","tip":{"en":"I don't either agrees with a negative.","ar":"I don't either موافقة على نفي."},"start":31.15,"end":33.71}
+    ],
   src: { en: 'Lines from the recording you heard in the lecture, page 4, in the order they are spoken. The recording has no pause between the conversations, so the model for each line is the device voice; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في المحاضرة، صفحة 4، بالترتيب. التسجيل مفيهوش وقفة بين المحادثات، فالموديل بصوت الجهاز؛ والتسجيل كله بيتشغل فوق.' }
 };
 

@@ -409,33 +409,17 @@ window.SPEAKING = {
 /* ---------- 7. SHADOWING ---------- */
 window.SHADOW = {
   minTakes: 1,
-  audio: 'l4s3-a2.mp3',
+  audio: 'l4s3-listen.mp3',
   lines: [
-    { id: 's01', who: 'Sara', text: 'Hmm, that smells really good. What is it?',
-      ar: 'ريحته حلوة قوي. ده إيه؟',
-      tip: { en: 'SMELLS and GOOD carry the stress.', ar: 'SMELLS و GOOD عليهم النبر.' } },
-    { id: 's02', who: 'Greg', text: 'Homemade lasagna.',
-      ar: 'لازانيا بيتي.',
-      tip: { en: 'Two words, falling.', ar: 'كلمتين وبينزلوا.' } },
-    { id: 's03', who: 'Sara', text: 'Do you do a lot of cooking?',
-      ar: 'بتطبخ كتير؟',
-      tip: { en: 'Do you becomes /dʒə/.', ar: 'Do you بتبقى /dʒə/.' } },
-    { id: 's04', who: 'Greg', text: 'Not really. But I like to make pasta dishes.',
-      ar: 'مش أوي. بس بحب أعمل أطباق مكرونة.',
-      tip: { en: 'Not really is fast and flat.', ar: 'Not really سريعة ومستوية.' } },
-    { id: 's05', who: 'Sara', text: 'Um, no, not really. I mean, I cook every day, but I am not really into it.',
-      ar: 'لأ، مش أوي. يعني بطبخ كل يوم، بس مش متحمسة ليه.',
-      tip: { en: 'Three pieces, then the reason.', ar: 'تلات قطع وبعدها السبب.' } },
-    { id: 's06', who: 'Greg', text: 'So what do you do in your free time?',
-      ar: 'طب بتعملي إيه في وقت فراغك؟',
-      tip: { en: 'What do you runs together.', ar: 'What do you بتتصل.' } },
-    { id: 's07', who: 'Sara', text: 'But I do a little photography. I have a blog and post my photos on it.',
-      ar: 'بس بعمل تصوير شوية. عندي بلوج وبنزل صوري عليه.',
-      tip: { en: 'a little photography: stress PHOTOGRAPHY.', ar: 'a little photography: النبر على PHOTOGRAPHY.' } },
-    { id: 's08', who: 'Greg', text: 'Yeah? I would really like to take a look sometime.',
-      ar: 'بجد؟ نفسي أشوفه.',
-      tip: { en: 'I would really like runs together as I\'d really like.', ar: 'I would really like بتتصل I\'d really like.' } }
-  ],
+      {"id":"s01","slow":"l4s3-s01-slow.wav","who":"Tarek","text":"Morning. Are you into running, or is the treadmill just a good place to think?","ar":"صباح الخير. إنت بتحبي الجري ولا المشاية مجرد مكان حلو للتفكير؟","tip":{"en":"Are you into runs together.","ar":"Are you into بتتصل."},"start":0,"end":5.36},
+      {"id":"s02","slow":"l4s3-s02-slow.wav","who":"Hana","text":"Both, actually. I run three times a week, but I am not really into races.","ar":"الاتنين في الحقيقة. بجري تلات مرات في الأسبوع، بس مش بحب السباقات أوي.","tip":{"en":"actually after the short answer.","ar":"actually بعد الإجابة القصيرة."},"start":5.81,"end":11.53},
+      {"id":"s03","slow":"l4s3-s03-slow.wav","who":"Tarek","text":"Me neither. I am more of a bike person. Do you live in this building?","ar":"وأنا كمان لأ. أنا بحب العجلة أكتر. إنتي ساكنة في العمارة دي؟","tip":{"en":"Me neither agrees with the negative.","ar":"Me neither موافقة على النفي."},"start":11.98,"end":16.78},
+      {"id":"s04","slow":"l4s3-s04-slow.wav","who":"Hana","text":"I do. Third floor. Are you good at anything else, or only bikes?","ar":"أيوه. الدور التالت. إنت شاطر في حاجة تانية ولا العجل بس؟","tip":{"en":"good at + noun.","ar":"good at + اسم."},"start":17.23,"end":21.79},
+      {"id":"s05","slow":"l4s3-s05-slow.wav","who":"Tarek","text":"I am good at fixing things, actually. Bikes, doors, phones. Anything with screws.","ar":"أنا شاطر في التصليح في الحقيقة. عجل، أبواب، موبايلات. أي حاجة فيها مسامير.","tip":{"en":"actually at the end softens the boast.","ar":"actually في الآخر بتلطف الكلام."},"start":22.24,"end":30.64},
+      {"id":"s06","slow":"l4s3-s06-slow.wav","who":"Hana","text":"That is useful. Can you play anything? Music, I mean.","ar":"ده مفيد. بتعرف تعزف حاجة؟ موسيقى يعني.","tip":{"en":"Can you + verb.","ar":"Can you + فعل."},"start":31.09,"end":35.49},
+      {"id":"s07","slow":"l4s3-s07-slow.wav","who":"Tarek","text":"Um, no, not really. I tried the guitar for a year and gave up.","ar":"لأ، مش أوي. جربت الجيتار سنة وبطلت.","tip":{"en":"The soft no: um, no, not really.","ar":"الرفض اللطيف: um, no, not really."},"start":35.94,"end":43.86},
+      {"id":"s08","slow":"l4s3-s08-slow.wav","who":"Hana","text":"I am not into music either. But I am interested in board games. Do you play?","ar":"أنا كمان مش بحب الموسيقى أوي. بس مهتمة بألعاب الطاولة. بتلعب؟","tip":{"en":"interested in + noun.","ar":"interested in + اسم."},"start":44.31,"end":50.47}
+    ],
   src: { en: 'Lines from the recording you heard in the lecture, page 21, in the order they are spoken. The recording has no pause after each line, so the model for each line is the device voice; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في المحاضرة، صفحة 21، بالترتيب. التسجيل مفيهوش وقفة بعد كل سطر، فالموديل بصوت الجهاز؛ والتسجيل كله بيتشغل فوق.' }
 };
 
