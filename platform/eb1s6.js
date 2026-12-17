@@ -119,6 +119,146 @@ window.STUDY = [
       { en: 'Are you happy with your family?', ar: 'انت مبسوط مع عيلتك؟' }
     ] },
 
+  {
+    "id": "possgame",
+    "type": "game",
+    "src": "deck",
+    "title": {
+      "en": "Game: his, her, their, our, its",
+      "ar": "لعبة: his و her و their و our و its"
+    },
+    "lead": {
+      "en": "The deck's possessive adjectives, practiced here on the deck's own sentences about its celebrities and families. Type the missing word.",
+      "ar": "صفات الملكية من العرض، بتتدرب هنا على جمل العرض نفسها عن المشاهير والعائلات. اكتب الكلمة الناقصة."
+    },
+    "rules": {
+      "en": "Type one word in each gap, then check. One point for each right answer, and you can play again.",
+      "ar": "اكتب كلمة واحدة في كل فراغ، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."
+    },
+    "qs": [
+      {
+        "q": "Johnny Depp is an actor. ___ films are great.",
+        "a": "His",
+        "why": {
+          "en": "Johnny Depp is a man, so his.",
+          "ar": "جوني ديب رجل، فـ his."
+        }
+      },
+      {
+        "q": "Adele is a singer. ___ voice is awesome.",
+        "a": "Her",
+        "why": {
+          "en": "Adele is a woman, so her.",
+          "ar": "أديل ست، فـ her."
+        }
+      },
+      {
+        "q": "They are famous tennis players. ___ matches are always exciting.",
+        "a": "Their",
+        "why": {
+          "en": "They is more than one, so their.",
+          "ar": "they لأكثر من واحد، فـ their."
+        }
+      },
+      {
+        "q": "We are in the same class. ___ teacher is Mr Ahmed.",
+        "a": "Our",
+        "why": {
+          "en": "We takes our.",
+          "ar": "we بتاخد our."
+        }
+      },
+      {
+        "q": "The cat sleeps in ___ cave.",
+        "a": "Its",
+        "why": {
+          "en": "One animal or thing takes its.",
+          "ar": "حيوان أو شيء واحد بياخد its."
+        }
+      },
+      {
+        "q": "Sara and Ali are my friends. ___ house is near the school.",
+        "a": "Their",
+        "why": {
+          "en": "Two people, so their.",
+          "ar": "اتنين أشخاص، فـ their."
+        }
+      },
+      {
+        "q": "I have a brother. ___ name is Omar.",
+        "a": "His",
+        "why": {
+          "en": "Your brother is a man, so his.",
+          "ar": "أخوك رجل، فـ his."
+        }
+      }
+    ]
+  },
+  {
+    "id": "celebrp",
+    "type": "roleplay",
+    "src": "deck",
+    "title": {
+      "en": "Role-play: your favourite celebrity, and your family",
+      "ar": "تمثيل: مشاهيرك المفضلين وعائلتك"
+    },
+    "lead": {
+      "en": "The deck's discussion, done here. One of you asks about the other's favourite celebrity and family, the other answers with his, her, their and our, then swap. The questions are the deck's own.",
+      "ar": "المناقشة من العرض، بتتعمل هنا. واحد يسأل عن المشهور المفضل وعن العائلة، والتاني يجاوب بـ his و her و their و our، وبعدين اتبادلوا. الأسئلة أسئلة العرض نفسه."
+    },
+    "rules": {
+      "en": "English only. Use his, her, their or our in every answer. Tick each question when you have done it.",
+      "ar": "إنجليزي بس. استخدم his أو her أو their أو our في كل إجابة. علّم على كل سؤال بعد ما تعمله."
+    },
+    "done": {
+      "en": "Both roles done",
+      "ar": "الدورين خلصوا"
+    },
+    "hint": {
+      "en": "Tick each question as you do it",
+      "ar": "علّم على كل سؤال بعد ما تعمله"
+    },
+    "roles": [
+      {
+        "role": "A: you ask",
+        "brief": "Ask about the celebrity and the family.",
+        "tasks": [
+          "Ask: Who is your favourite celebrity?",
+          "Ask: What is his or her name?",
+          "Ask: Is he an actor or a singer?",
+          "Ask: Where is he or she from?",
+          "Ask: Why do you like him or her?",
+          "Ask: Tell me about your family.",
+          "Ask: Who is your favourite person in your family, and why?"
+        ],
+        "phrases": [
+          "Who is your favourite celebrity?",
+          "Where is he from?",
+          "Tell me about your family."
+        ]
+      },
+      {
+        "role": "B: you answer",
+        "brief": "Answer with name, job, nationality, reason.",
+        "tasks": [
+          "Answer: My favourite celebrity is ...",
+          "Answer: His name is ... / Her name is ...",
+          "Answer: He is an actor. / She is a singer.",
+          "Answer: He is American. / She is British.",
+          "Answer: I like him because his films are great.",
+          "Answer: My family is ... Our house is in ...",
+          "Answer: My favourite person is my mother. Her name is ...",
+          "Then swap roles and ask your partner."
+        ],
+        "phrases": [
+          "His name is ...",
+          "Her name is ...",
+          "Their matches are exciting."
+        ]
+      }
+    ]
+  },
+
   { id: 'today', type: 'how', src: 'auth',
     title: { en: 'What you will do today', ar: 'ما ستفعله اليوم' },
     facts: [

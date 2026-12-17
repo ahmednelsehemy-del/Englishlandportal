@@ -116,6 +116,162 @@ window.STUDY = [
       { en: 'Who is your favorite family member?', ar: 'مين أحب حد في عيلتك؟' }
     ] },
 
+  {
+    "id": "matchgame",
+    "type": "game",
+    "src": "deck",
+    "title": {
+      "en": "Game: the deck's matching exercise",
+      "ar": "لعبة: تمرين التوصيل من العرض"
+    },
+    "lead": {
+      "en": "The deck's Match! exercise on page 8, played here. Five of its own pairs, and you choose the meaning of each one.",
+      "ar": "تمرين التوصيل Match! من صفحة 8 في العرض، بيتلعب هنا. خمس أزواج من التمرين نفسه، وانت تختار معنى كل واحد."
+    },
+    "rules": {
+      "en": "Choose the meaning for each phrase, then check. One point for each right answer.",
+      "ar": "اختار معنى كل عبارة، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
+    },
+    "qs": [
+      {
+        "q": "In the deck's exercise, \"Concert\" means ...",
+        "o": [
+          "a party with music",
+          "a holiday",
+          "very good",
+          "how are you?"
+        ],
+        "a": 0,
+        "why": {
+          "en": "The deck matches concert with a party with music.",
+          "ar": "العرض بيوصّل concert بـ a party with music."
+        }
+      },
+      {
+        "q": "\"Pretty good\" means ...",
+        "o": [
+          "a party with music",
+          "very good",
+          "a holiday",
+          "and you?"
+        ],
+        "a": 1,
+        "why": {
+          "en": "The deck matches pretty good with very good.",
+          "ar": "العرض بيوصّل pretty good بـ very good."
+        }
+      },
+      {
+        "q": "\"How about you?\" means ...",
+        "o": [
+          "a holiday",
+          "very good",
+          "and you?",
+          "a party with music"
+        ],
+        "a": 2,
+        "why": {
+          "en": "How about you? is and you?",
+          "ar": "How about you? معناها and you?."
+        }
+      },
+      {
+        "q": "\"Vacation\" means ...",
+        "o": [
+          "a party with music",
+          "and you?",
+          "very good",
+          "a holiday"
+        ],
+        "a": 3,
+        "why": {
+          "en": "Vacation is a holiday.",
+          "ar": "vacation معناها holiday."
+        }
+      },
+      {
+        "q": "\"How are you doing?\" means ...",
+        "o": [
+          "How are you?",
+          "And you?",
+          "Very good",
+          "Goodbye"
+        ],
+        "a": 0,
+        "why": {
+          "en": "How are you doing? is another way to say how are you?",
+          "ar": "How are you doing? طريقة تانية لقول how are you?."
+        }
+      }
+    ]
+  },
+  {
+    "id": "boxesrp",
+    "type": "roleplay",
+    "src": "deck",
+    "title": {
+      "en": "Role-play: the questions game",
+      "ar": "تمثيل: لعبة الأسئلة"
+    },
+    "lead": {
+      "en": "The deck opens with a team game: answer the questions to get points. Done here, one of you asks and keeps the points, the other answers, then swap. The questions are the deck's own list.",
+      "ar": "العرض بيفتح بلعبة فرق: جاوب الأسئلة وخد نقاط. بتتعمل هنا: واحد يسأل ويحسب النقاط، والتاني يجاوب، وبعدين اتبادلوا. الأسئلة من قائمة العرض نفسها."
+    },
+    "rules": {
+      "en": "English only. A full sentence is a point; one word is not. Tick each question you have asked or answered, then swap roles.",
+      "ar": "إنجليزي بس. الجملة الكاملة بنقطة، والكلمة الواحدة لأ. علّم على كل سؤال سألته أو جاوبته، وبعدين اتبادلوا الأدوار."
+    },
+    "done": {
+      "en": "Both roles done",
+      "ar": "الدورين خلصوا"
+    },
+    "hint": {
+      "en": "Tick each question as you do it",
+      "ar": "علّم على كل سؤال بعد ما تعمله"
+    },
+    "roles": [
+      {
+        "role": "A: you ask",
+        "brief": "Ask the deck's questions, one at a time.",
+        "tasks": [
+          "Ask: What's your name?",
+          "Ask: Where are you from?",
+          "Ask: Tell me about your family.",
+          "Ask: What's your favourite food?",
+          "Ask: Who is your best friend?",
+          "Ask: What's your favourite country?",
+          "Ask: What do you have for breakfast?",
+          "Ask: Do you have any pets?"
+        ],
+        "phrases": [
+          "What's your name?",
+          "Tell me about your family.",
+          "What's your favourite country?"
+        ]
+      },
+      {
+        "role": "B: you answer",
+        "brief": "Answer every question in a full sentence.",
+        "tasks": [
+          "Answer: My name is ...",
+          "Answer: I am from ...",
+          "Answer: My family is ...",
+          "Answer: My favourite food is ...",
+          "Answer: My best friend is ...",
+          "Answer: My favourite country is ...",
+          "Answer: I have ... for breakfast.",
+          "Answer: Yes, I have a ... / No, I don't have any pets.",
+          "Then swap roles and take the questions."
+        ],
+        "phrases": [
+          "My name is ...",
+          "I am from ...",
+          "My favourite food is ..."
+        ]
+      }
+    ]
+  },
+
   { id: 'today', type: 'how', src: 'auth',
     title: { en: 'What you will do today', ar: 'ما ستفعله اليوم' },
     facts: [

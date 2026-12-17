@@ -74,6 +74,172 @@ window.STUDY = [
       { en: 'In my free time, I …', ar: 'في وقت فراغي، أنا … (اقرأ، ألعب كرة القدم، أشاهد التلفاز، أرسم)' }
     ] },
 
+  {
+    "id": "emoji",
+    "type": "game",
+    "src": "deck",
+    "title": {
+      "en": "Game: the film from the emoji",
+      "ar": "لعبة: الفيلم من الإيموجي"
+    },
+    "lead": {
+      "en": "The deck's opening game, played here. The deck plays it from a video: you see emoji, and you say the film. Here the emoji are on the card and you choose the film.",
+      "ar": "لعبة بداية العرض، بتتلعب هنا. العرض بيلعبها من فيديو: تشوف إيموجي وتقول الفيلم. هنا الإيموجي على الكارت وانت تختار الفيلم."
+    },
+    "rules": {
+      "en": "Six films. Choose the film the emoji show, then check. One point for each right answer.",
+      "ar": "ستة أفلام. اختار الفيلم اللي الإيموجي بتظهره، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
+    },
+    "qs": [
+      {
+        "q": "🦁👑  Which film is this?",
+        "o": [
+          "Frozen",
+          "Cars",
+          "The Lion King",
+          "Finding Nemo"
+        ],
+        "a": 2,
+        "why": {
+          "en": "A lion and a crown: The Lion King.",
+          "ar": "أسد وتاج: The Lion King."
+        }
+      },
+      {
+        "q": "❄️👸  Which film is this?",
+        "o": [
+          "Frozen",
+          "Cars",
+          "Spider-Man",
+          "The Lion King"
+        ],
+        "a": 0,
+        "why": {
+          "en": "Snow and a princess: Frozen.",
+          "ar": "تلج وأميرة: Frozen."
+        }
+      },
+      {
+        "q": "🐠🌊  Which film is this?",
+        "o": [
+          "Cars",
+          "Frozen",
+          "Jurassic Park",
+          "Finding Nemo"
+        ],
+        "a": 3,
+        "why": {
+          "en": "A fish in the sea: Finding Nemo.",
+          "ar": "سمكة في البحر: Finding Nemo."
+        }
+      },
+      {
+        "q": "🕷️🦸  Which film is this?",
+        "o": [
+          "Cars",
+          "Spider-Man",
+          "Frozen",
+          "The Lion King"
+        ],
+        "a": 1,
+        "why": {
+          "en": "A spider and a hero: Spider-Man.",
+          "ar": "عنكبوت وبطل: Spider-Man."
+        }
+      },
+      {
+        "q": "🚗🏁  Which film is this?",
+        "o": [
+          "Spider-Man",
+          "Frozen",
+          "Cars",
+          "Finding Nemo"
+        ],
+        "a": 2,
+        "why": {
+          "en": "Cars and a race: Cars.",
+          "ar": "عربيات وسباق: Cars."
+        }
+      },
+      {
+        "q": "🦖🌴  Which film is this?",
+        "o": [
+          "Jurassic Park",
+          "Cars",
+          "Spider-Man",
+          "The Lion King"
+        ],
+        "a": 0,
+        "why": {
+          "en": "A dinosaur and trees: Jurassic Park.",
+          "ar": "ديناصور وشجر: Jurassic Park."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pairs",
+    "type": "roleplay",
+    "src": "deck",
+    "title": {
+      "en": "Role-play: ask your partner, then tell the class",
+      "ar": "تمثيل: اسأل زميلك، وبعدين احكي للفصل"
+    },
+    "lead": {
+      "en": "The deck's pairs part, done here. Ask the questions on the card, answer your partner's, then tell the class one sentence about your partner. The questions are the deck's own.",
+      "ar": "جزء العمل في أزواج من العرض، بيتعمل هنا. اسأل الأسئلة اللي على الكارت، وجاوب أسئلة زميلك، وبعدين قول للفصل جملة واحدة عن زميلك. الأسئلة أسئلة العرض نفسه."
+    },
+    "rules": {
+      "en": "English only. The teacher does it first with one student as a model. Ask every question in your list, then swap roles. Tick each step when you have done it.",
+      "ar": "إنجليزي بس. المدرس بيعملها الأول مع طالب كمثال. اسأل كل الأسئلة اللي في قائمتك، وبعدين اتبادلوا الأدوار. علّم على كل خطوة بعد ما تعملها."
+    },
+    "done": {
+      "en": "Both roles done",
+      "ar": "الدورين خلصوا"
+    },
+    "hint": {
+      "en": "Tick each step as you do it",
+      "ar": "علّم على كل خطوة بعد ما تعملها"
+    },
+    "roles": [
+      {
+        "role": "A: you ask",
+        "brief": "Ask your partner these questions, one at a time.",
+        "tasks": [
+          "Ask: What's your name?",
+          "Ask: Where are you from?",
+          "Ask: Where do you live?",
+          "Ask: How old are you?",
+          "Ask: What is your favourite food?",
+          "Ask: What is your favourite film?"
+        ],
+        "phrases": [
+          "What's your name?",
+          "Where are you from?",
+          "How old are you?"
+        ]
+      },
+      {
+        "role": "B: you answer",
+        "brief": "Answer in a full sentence, then ask the same question back.",
+        "tasks": [
+          "Answer: My name is ...",
+          "Answer: I am from ...",
+          "Answer: I live in ...",
+          "Answer: I am ... years old.",
+          "Answer: My favourite food is ...",
+          "Answer: My favourite film is ...",
+          "Tell the class one sentence about your partner: My partner is Sara. She is from Cairo."
+        ],
+        "phrases": [
+          "My name is ...",
+          "I am from ...",
+          "I live in ..."
+        ]
+      }
+    ]
+  },
+
   { id: 'today', type: 'how', src: 'auth',
     title: { en: 'What you will do today', ar: 'ما ستفعله اليوم' },
     facts: [

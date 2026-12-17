@@ -123,6 +123,283 @@ window.STUDY = [
       { en: 'Goodbye. Bye.', ar: 'إلى اللقاء. سلام.' }
     ] },
 
+  {
+    "id": "aangame",
+    "type": "game",
+    "src": "deck",
+    "title": {
+      "en": "Game: a or an, with the deck's pictures",
+      "ar": "لعبة: a أم an، بصور العرض"
+    },
+    "lead": {
+      "en": "The deck's classroom-things exercise, played here. Each card shows one of the deck's own pictures and you choose a or an.",
+      "ar": "تمرين أدوات الفصل من العرض، بيتلعب هنا. كل كارت بيوري صورة من العرض نفسه وانت تختار a أو an."
+    },
+    "rules": {
+      "en": "Fifteen pictures. Choose a or an for each one, then check. One point for each right answer.",
+      "ar": "خمستاشر صورة. اختار a أو an لكل واحدة، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
+    },
+    "qs": [
+      {
+        "q": "Choose: ___ water bottle",
+        "img": "eb1s5-aan-waterbottle.png",
+        "o": [
+          "a",
+          "an"
+        ],
+        "a": 0,
+        "why": {
+          "en": "A comes before a consonant sound: a water bottle.",
+          "ar": "a قبل صوت ساكن: a water bottle."
+        }
+      },
+      {
+        "q": "Choose: ___ notebook",
+        "img": "eb1s5-aan-notebook.png",
+        "o": [
+          "a",
+          "an"
+        ],
+        "a": 0,
+        "why": {
+          "en": "A comes before a consonant sound: a notebook.",
+          "ar": "a قبل صوت ساكن: a notebook."
+        }
+      },
+      {
+        "q": "Choose: ___ English book",
+        "img": "eb1s5-aan-englishbook.png",
+        "o": [
+          "a",
+          "an"
+        ],
+        "a": 1,
+        "why": {
+          "en": "An comes before a vowel sound: an English book.",
+          "ar": "an قبل صوت متحرك: an English book."
+        }
+      },
+      {
+        "q": "Choose: ___ cell phone",
+        "img": "eb1s5-aan-cellphone.png",
+        "o": [
+          "a",
+          "an"
+        ],
+        "a": 0,
+        "why": {
+          "en": "A comes before a consonant sound: a cell phone.",
+          "ar": "a قبل صوت ساكن: a cell phone."
+        }
+      },
+      {
+        "q": "Choose: ___ pen",
+        "img": "eb1s5-aan-pen.png",
+        "o": [
+          "a",
+          "an"
+        ],
+        "a": 0,
+        "why": {
+          "en": "A comes before a consonant sound: a pen.",
+          "ar": "a قبل صوت ساكن: a pen."
+        }
+      },
+      {
+        "q": "Choose: ___ pencil",
+        "img": "eb1s5-aan-pencil.png",
+        "o": [
+          "a",
+          "an"
+        ],
+        "a": 0,
+        "why": {
+          "en": "A comes before a consonant sound: a pencil.",
+          "ar": "a قبل صوت ساكن: a pencil."
+        }
+      },
+      {
+        "q": "Choose: ___ eraser",
+        "img": "eb1s5-aan-eraser.png",
+        "o": [
+          "a",
+          "an"
+        ],
+        "a": 1,
+        "why": {
+          "en": "An comes before a vowel sound: an eraser.",
+          "ar": "an قبل صوت متحرك: an eraser."
+        }
+      },
+      {
+        "q": "Choose: ___ watch",
+        "img": "eb1s5-aan-watch.png",
+        "o": [
+          "a",
+          "an"
+        ],
+        "a": 0,
+        "why": {
+          "en": "A comes before a consonant sound: a watch.",
+          "ar": "a قبل صوت ساكن: a watch."
+        }
+      },
+      {
+        "q": "Choose: ___ umbrella",
+        "img": "eb1s5-aan-umbrella.png",
+        "o": [
+          "a",
+          "an"
+        ],
+        "a": 1,
+        "why": {
+          "en": "An comes before a vowel sound: an umbrella.",
+          "ar": "an قبل صوت متحرك: an umbrella."
+        }
+      },
+      {
+        "q": "Choose: ___ wallet",
+        "img": "eb1s5-aan-wallet.png",
+        "o": [
+          "a",
+          "an"
+        ],
+        "a": 0,
+        "why": {
+          "en": "A comes before a consonant sound: a wallet.",
+          "ar": "a قبل صوت ساكن: a wallet."
+        }
+      },
+      {
+        "q": "Choose: ___ bag",
+        "img": "eb1s5-aan-bag.png",
+        "o": [
+          "a",
+          "an"
+        ],
+        "a": 0,
+        "why": {
+          "en": "A comes before a consonant sound: a bag.",
+          "ar": "a قبل صوت ساكن: a bag."
+        }
+      },
+      {
+        "q": "Choose: ___ laptop",
+        "img": "eb1s5-aan-laptop.png",
+        "o": [
+          "a",
+          "an"
+        ],
+        "a": 0,
+        "why": {
+          "en": "A comes before a consonant sound: a laptop.",
+          "ar": "a قبل صوت ساكن: a laptop."
+        }
+      },
+      {
+        "q": "Choose: ___ online dictionary",
+        "img": "eb1s5-aan-dictionary.png",
+        "o": [
+          "a",
+          "an"
+        ],
+        "a": 1,
+        "why": {
+          "en": "An comes before a vowel sound: an online dictionary.",
+          "ar": "an قبل صوت متحرك: an online dictionary."
+        }
+      },
+      {
+        "q": "Choose: ___ highlighter",
+        "img": "eb1s5-aan-highlighter.png",
+        "o": [
+          "a",
+          "an"
+        ],
+        "a": 0,
+        "why": {
+          "en": "A comes before a consonant sound: a highlighter.",
+          "ar": "a قبل صوت ساكن: a highlighter."
+        }
+      },
+      {
+        "q": "Choose: ___ snack",
+        "img": "eb1s5-aan-snack.png",
+        "o": [
+          "a",
+          "an"
+        ],
+        "a": 0,
+        "why": {
+          "en": "A comes before a consonant sound: a snack.",
+          "ar": "a قبل صوت ساكن: a snack."
+        }
+      }
+    ]
+  },
+  {
+    "id": "idcardrp",
+    "type": "roleplay",
+    "src": "deck",
+    "title": {
+      "en": "Role-play: at the reception desk",
+      "ar": "تمثيل: على مكتب الاستقبال"
+    },
+    "lead": {
+      "en": "The deck's ID card conversation, done here. One of you is the receptionist and asks, the other is Mark and answers with the card's own answers, then swap.",
+      "ar": "محادثة كارت الهوية من العرض، بتتعمل هنا. واحد موظف الاستقبال ويسأل، والتاني مارك ويجاوب بإجابات الكارت نفسه، وبعدين اتبادلوا."
+    },
+    "rules": {
+      "en": "English only. The answers on the card are the deck's own: It's Mark, 740-555-2968, mab@cup.org, Mrs Roberts. Tick each step when you have done it.",
+      "ar": "إنجليزي بس. الإجابات اللي على الكارت من العرض نفسه: It's Mark و 740-555-2968 و mab@cup.org و Mrs Roberts. علّم على كل خطوة بعد ما تعملها."
+    },
+    "done": {
+      "en": "Both roles done",
+      "ar": "الدورين خلصوا"
+    },
+    "hint": {
+      "en": "Tick each step as you do it",
+      "ar": "علّم على كل خطوة بعد ما تعملها"
+    },
+    "roles": [
+      {
+        "role": "A: the receptionist",
+        "brief": "Ask the questions at the desk.",
+        "tasks": [
+          "Ask: What's your name?",
+          "Ask: What's your middle initial?",
+          "Ask: What's your phone number?",
+          "Ask: What's your email address?",
+          "Ask: Are you here for an English class?",
+          "Ask: How are you doing?"
+        ],
+        "phrases": [
+          "What's your name?",
+          "What's your phone number?",
+          "What's your email address?"
+        ]
+      },
+      {
+        "role": "B: you are Mark",
+        "brief": "Answer with the ID card.",
+        "tasks": [
+          "Answer: It's Mark.",
+          "Answer: My middle initial is A.",
+          "Answer: 740-555-2968.",
+          "Answer: It's mab@cup.org.",
+          "Answer: Yes, I'm.",
+          "Answer: Pretty good, thanks.",
+          "Then swap roles."
+        ],
+        "phrases": [
+          "It's Mark.",
+          "My middle initial is A.",
+          "It's mab@cup.org."
+        ]
+      }
+    ]
+  },
+
   { id: 'today', type: 'how', src: 'auth',
     title: { en: 'What you will do today', ar: 'ما ستفعله اليوم' },
     facts: [

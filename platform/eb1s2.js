@@ -236,6 +236,245 @@ window.STUDY = [
       { en: 'See you tomorrow!', ar: 'أراك غداً!' }
     ] },
 
+  {
+    "id": "picturegame",
+    "type": "game",
+    "src": "deck",
+    "title": {
+      "en": "Game: what is this? (the deck's ten pictures)",
+      "ar": "لعبة: ما هذا؟ (عشر صور من العرض)"
+    },
+    "lead": {
+      "en": "The deck's opening game, played here. The deck shows a picture and the fastest student says the word. Here you see the deck's own picture and choose the word, and the card keeps the score.",
+      "ar": "لعبة بداية العرض، بتتلعب هنا. العرض بيوري صورة وأسرع طالب يقول الكلمة. هنا بتشوف صورة العرض نفسها وتختار الكلمة، والكارت بيحسب النتيجة."
+    },
+    "rules": {
+      "en": "Ten pictures. Choose the word for each picture, then check. One point for each right answer.",
+      "ar": "عشر صور. اختار الكلمة لكل صورة، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
+    },
+    "qs": [
+      {
+        "q": "What is this?",
+        "img": "eb1s1-game-car.jpg",
+        "o": [
+          "a car",
+          "a bus",
+          "a bike",
+          "a train",
+          "a plane"
+        ],
+        "a": 0,
+        "why": {
+          "en": "The picture shows a car.",
+          "ar": "الصورة فيها سيارة."
+        }
+      },
+      {
+        "q": "What is this?",
+        "img": "eb1s1-game-dog.jpg",
+        "o": [
+          "a dog",
+          "a cat",
+          "a bird",
+          "a cow",
+          "a horse"
+        ],
+        "a": 0,
+        "why": {
+          "en": "The picture shows a dog.",
+          "ar": "الصورة فيها كلب."
+        }
+      },
+      {
+        "q": "What is this?",
+        "img": "eb1s1-game-snake.jpg",
+        "o": [
+          "a snake",
+          "a fish",
+          "a frog",
+          "a mouse",
+          "a bird"
+        ],
+        "a": 0,
+        "why": {
+          "en": "The picture shows a snake.",
+          "ar": "الصورة فيها ثعبان."
+        }
+      },
+      {
+        "q": "What is this?",
+        "img": "eb1s1-game-oldman.jpg",
+        "o": [
+          "an old man",
+          "a boy",
+          "a girl",
+          "a baby",
+          "a young man"
+        ],
+        "a": 0,
+        "why": {
+          "en": "The picture shows an old man.",
+          "ar": "الصورة فيها رجل عجوز."
+        }
+      },
+      {
+        "q": "What is this?",
+        "img": "eb1s1-game-hospital.jpg",
+        "o": [
+          "a hospital",
+          "a school",
+          "a shop",
+          "a house",
+          "a hotel"
+        ],
+        "a": 0,
+        "why": {
+          "en": "The picture shows a hospital.",
+          "ar": "الصورة فيها مستشفى."
+        }
+      },
+      {
+        "q": "What is this?",
+        "img": "eb1s1-game-food.jpg",
+        "o": [
+          "pasta",
+          "bread",
+          "rice",
+          "milk",
+          "an egg"
+        ],
+        "a": 0,
+        "why": {
+          "en": "The picture shows pasta.",
+          "ar": "الصورة فيها مكرونة."
+        }
+      },
+      {
+        "q": "What is this?",
+        "img": "eb1s1-game-sheep.jpg",
+        "o": [
+          "sheep",
+          "a goat",
+          "a horse",
+          "a duck",
+          "a cow"
+        ],
+        "a": 0,
+        "why": {
+          "en": "The picture shows sheep.",
+          "ar": "الصورة فيها خراف."
+        }
+      },
+      {
+        "q": "What is this?",
+        "img": "eb1s1-game-children.jpg",
+        "o": [
+          "children",
+          "a man",
+          "women",
+          "babies",
+          "teachers"
+        ],
+        "a": 0,
+        "why": {
+          "en": "The picture shows children.",
+          "ar": "الصورة فيها أطفال."
+        }
+      },
+      {
+        "q": "What is this?",
+        "img": "eb1s1-game-player.jpg",
+        "o": [
+          "a football player",
+          "a teacher",
+          "a doctor",
+          "a driver",
+          "a farmer"
+        ],
+        "a": 0,
+        "why": {
+          "en": "The picture shows a football player.",
+          "ar": "الصورة فيها لاعب كرة قدم."
+        }
+      },
+      {
+        "q": "What is this?",
+        "img": "eb1s1-game-man.jpg",
+        "o": [
+          "a man",
+          "a woman",
+          "a boy",
+          "a girl",
+          "a baby"
+        ],
+        "a": 0,
+        "why": {
+          "en": "The picture shows a man.",
+          "ar": "الصورة فيها رجل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "greetrp",
+    "type": "roleplay",
+    "src": "deck",
+    "title": {
+      "en": "Role-play: greetings, hello and goodbye",
+      "ar": "تمثيل: التحيات، مرحبا ووداعا"
+    },
+    "lead": {
+      "en": "The deck's greetings practice, done here as the conversation it is. One of you greets and asks, the other answers, then swap. The lines are the deck's own greetings.",
+      "ar": "تمرين التحيات من العرض، بيتعمل هنا كمحادثة. واحد يسلّم ويسأل، والتاني يجاوب، وبعدين اتبادلوا. الجمل هي تحيات العرض نفسها."
+    },
+    "rules": {
+      "en": "English only. Say every line out loud. Tick each step when you have done it, then swap roles and do it again.",
+      "ar": "إنجليزي بس. قُل كل جملة بصوت عالٍ. علّم على كل خطوة بعد ما تعملها، وبعدين اتبادلوا الأدوار واعملوها تاني."
+    },
+    "done": {
+      "en": "Both roles done",
+      "ar": "الدورين خلصوا"
+    },
+    "hint": {
+      "en": "Tick each step as you do it",
+      "ar": "علّم على كل خطوة بعد ما تعملها"
+    },
+    "roles": [
+      {
+        "role": "A: you say hello",
+        "brief": "You start the conversation.",
+        "tasks": [
+          "Say: Good morning!",
+          "Ask: How are you?",
+          "Say: Nice to meet you.",
+          "Ask: What is your name?",
+          "Say: See you tomorrow."
+        ],
+        "phrases": [
+          "Good morning!",
+          "How are you?",
+          "Nice to meet you."
+        ]
+      },
+      {
+        "role": "B: you answer",
+        "brief": "Answer, then ask back.",
+        "tasks": [
+          "Answer: Good morning!",
+          "Answer: I'm fine, thank you. And you?",
+          "Answer: Nice to meet you too.",
+          "Answer: My name is ...",
+          "Say: Goodbye. Have a good day!"
+        ],
+        "phrases": [
+          "I'm fine, thank you.",
+          "Nice to meet you too.",
+          "Have a good day!"
+        ]
+      }
+    ]
+  },
+
   { id: 'today', type: 'how', src: 'auth',
     title: { en: 'What you will do today', ar: 'ما ستفعله اليوم' },
     facts: [

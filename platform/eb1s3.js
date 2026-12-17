@@ -136,6 +136,153 @@ window.STUDY = [
       { en: 'When you spell, say the letters slowly, one by one.', ar: 'عند التهجئة، قُل الحروف ببطء، واحداً واحداً.' }
     ] },
 
+  {
+    "id": "beverb",
+    "type": "game",
+    "src": "deck",
+    "title": {
+      "en": "Game: am, is or are",
+      "ar": "لعبة: am أم is أم are"
+    },
+    "lead": {
+      "en": "The deck's own grammar exercise, played here. Five sentences from the deck, and you choose the verb that fits.",
+      "ar": "تمرين القواعد من العرض نفسه، بيتلعب هنا. خمس جمل من العرض، وانت تختار الفعل المناسب."
+    },
+    "rules": {
+      "en": "Choose am, is or are for each sentence, then check. One point for each right answer.",
+      "ar": "اختار am أو is أو are لكل جملة، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
+    },
+    "qs": [
+      {
+        "q": "I ___ American.",
+        "o": [
+          "am",
+          "is",
+          "are"
+        ],
+        "a": 0,
+        "why": {
+          "en": "With I the verb is am.",
+          "ar": "مع I الفعل هو am."
+        }
+      },
+      {
+        "q": "We ___ hot.",
+        "o": [
+          "is",
+          "are",
+          "am"
+        ],
+        "a": 1,
+        "why": {
+          "en": "We takes are.",
+          "ar": "we بتاخد are."
+        }
+      },
+      {
+        "q": "Ahmed and Mohamed ___ from Egypt.",
+        "o": [
+          "am",
+          "is",
+          "are"
+        ],
+        "a": 2,
+        "why": {
+          "en": "Two people: are.",
+          "ar": "اتنين أشخاص: are."
+        }
+      },
+      {
+        "q": "He ___ really intelligent.",
+        "o": [
+          "is",
+          "am",
+          "are"
+        ],
+        "a": 0,
+        "why": {
+          "en": "He takes is.",
+          "ar": "he بتاخد is."
+        }
+      },
+      {
+        "q": "The books ___ red and white.",
+        "o": [
+          "am",
+          "are",
+          "is"
+        ],
+        "a": 1,
+        "why": {
+          "en": "Books is plural, so are.",
+          "ar": "books جمع، فـ are."
+        }
+      }
+    ]
+  },
+  {
+    "id": "namesrp",
+    "type": "roleplay",
+    "src": "deck",
+    "title": {
+      "en": "Role-play: names, and how to spell them",
+      "ar": "تمثيل: الأسماء وإزاي تتكتب حرف حرف"
+    },
+    "lead": {
+      "en": "The deck's names conversation, done here. One of you asks the questions on the card, the other answers and spells, then swap. The questions are the deck's own.",
+      "ar": "محادثة الأسماء من العرض، بتتعمل هنا. واحد يسأل الأسئلة اللي على الكارت، والتاني يجاوب ويقول الحروف، وبعدين اتبادلوا. الأسئلة أسئلة العرض نفسه."
+    },
+    "rules": {
+      "en": "English only. Spell every name out loud, letter by letter. Tick each step when you have done it.",
+      "ar": "إنجليزي بس. قُل كل اسم حرف حرف بصوت عالٍ. علّم على كل خطوة بعد ما تعملها."
+    },
+    "done": {
+      "en": "Both roles done",
+      "ar": "الدورين خلصوا"
+    },
+    "hint": {
+      "en": "Tick each step as you do it",
+      "ar": "علّم على كل خطوة بعد ما تعملها"
+    },
+    "roles": [
+      {
+        "role": "A: you ask",
+        "brief": "Ask, and ask for the spelling.",
+        "tasks": [
+          "Ask: What's your first name?",
+          "Ask: How do you spell your first name?",
+          "Ask: What's your last name?",
+          "Ask: How do you spell it?",
+          "Ask: What's your teacher's name?",
+          "Ask: How do you spell your teacher's name?"
+        ],
+        "phrases": [
+          "What's your first name?",
+          "How do you spell it?",
+          "What's your last name?"
+        ]
+      },
+      {
+        "role": "B: you answer",
+        "brief": "Answer, then spell the name.",
+        "tasks": [
+          "Answer: My first name is ...",
+          "Spell your first name, letter by letter.",
+          "Answer: My last name is ...",
+          "Spell your last name.",
+          "Answer: My teacher's name is ...",
+          "Spell the teacher's name.",
+          "Then swap roles and ask your partner."
+        ],
+        "phrases": [
+          "My first name is ...",
+          "It is spelled ...",
+          "My last name is ..."
+        ]
+      }
+    ]
+  },
+
   { id: 'today', type: 'how', src: 'auth',
     title: { en: 'What you will do today', ar: 'ما ستفعله اليوم' },
     facts: [
