@@ -109,6 +109,166 @@ window.STUDY = [
     ask: ['What are good souvenirs to buy?', 'Do you ever see people in traditional clothes? What are they like?', 'Can you buy any traditional musical instruments?', 'Where are good places to visit?'],
     tell: ['Answer with "You can buy things like …"', 'Which answer did your partner give that you did not think of?'] },
 
+  {
+    "id": "kindgame",
+    "type": "game",
+    "src": "auth",
+    "title": {
+      "en": "Game: explain the word",
+      "ar": "لعبة: اشرح الكلمة"
+    },
+    "lead": {
+      "en": "The deck opens this session with a game, played from an outside site. That game is rebuilt here from the session's own words: the twelve words the recordings use, and the two phrases the grammar card teaches.",
+      "ar": "العرض بيفتح الجلسة بلعبة من موقع خارجي. اللعبة اتبنت هنا من كلمات الجلسة نفسها: الاتناشر كلمة اللي في التسجيلات، والعبارتين اللي بيعلمهم كارت القواعد."
+    },
+    "rules": {
+      "en": "Choose the sentence that explains the word, then check. One point for each right answer, and you can play again.",
+      "ar": "اختار الجملة اللي بتشرح الكلمة، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."
+    },
+    "qs": [
+      {
+        "q": "Sprinkles. Which sentence explains them?",
+        "o": [
+          "They are a kind of candy.",
+          "They are a kind of soup.",
+          "They are a kind of drink.",
+          "They are kind of like a country."
+        ],
+        "a": 0,
+        "why": {
+          "en": "A kind of puts the word in a group, and sprinkles are in the candy group.",
+          "ar": "a kind of بتحط الكلمة في مجموعة، والـ sprinkles في مجموعة الكاندي."
+        }
+      },
+      {
+        "q": "A tortilla. Which sentence explains it?",
+        "o": [
+          "It is kind of like a country.",
+          "It is a kind of bread.",
+          "It is a kind of instrument.",
+          "It is a kind of dessert."
+        ],
+        "a": 1,
+        "why": {
+          "en": "A tortilla goes in the bread group.",
+          "ar": "التورتيا في مجموعة العيش."
+        }
+      },
+      {
+        "q": "Kimbap. Which sentence explains it?",
+        "o": [
+          "It is a kind of snack.",
+          "It is a kind of drink.",
+          "It is a musical instrument.",
+          "It is kind of like a country."
+        ],
+        "a": 0,
+        "why": {
+          "en": "Kimbap is food you eat between meals, so a kind of snack.",
+          "ar": "الكيمباب أكل بين الوجبات، فهو a kind of snack."
+        }
+      },
+      {
+        "q": "A rababa. Which sentence explains it?",
+        "o": [
+          "It is a kind of food.",
+          "It is a kind of drink.",
+          "It is a musical instrument.",
+          "It is a country."
+        ],
+        "a": 2,
+        "why": {
+          "en": "A rababa is played, so it is a musical instrument.",
+          "ar": "الربابة بتتعزف، فهي musical instrument."
+        }
+      },
+      {
+        "q": "Which question asks for the explanation of a word?",
+        "o": [
+          "Where are you from?",
+          "What are sprinkles?",
+          "How old are you?",
+          "What time is it?"
+        ],
+        "a": 1,
+        "why": {
+          "en": "What are sprinkles? asks what the word means.",
+          "ar": "What are sprinkles? بتسأل عن معنى الكلمة."
+        }
+      },
+      {
+        "q": "A crêpe. Which sentence explains it?",
+        "o": [
+          "It is a kind of soup.",
+          "It is a musical instrument.",
+          "It is a country in Asia.",
+          "It is kind of like a thin pancake."
+        ],
+        "a": 3,
+        "why": {
+          "en": "Kind of like compares it to something you already know: a thin pancake.",
+          "ar": "kind of like بتقارنها بحاجة تعرفها: بان كيك رفيع."
+        }
+      },
+      {
+        "q": "Gazpacho. Which sentence explains it?",
+        "o": [
+          "It is a kind of cold soup.",
+          "It is a kind of bread.",
+          "It is a drink from India.",
+          "It is a musical instrument."
+        ],
+        "a": 0,
+        "why": {
+          "en": "Gazpacho is a cold soup from Spain.",
+          "ar": "الجازباتشو شوربة باردة من إسبانيا."
+        }
+      },
+      {
+        "q": "Lassi. Which sentence explains it?",
+        "o": [
+          "It is a kind of bread.",
+          "It is a kind of drink.",
+          "It is a country.",
+          "It is a dessert."
+        ],
+        "a": 1,
+        "why": {
+          "en": "Lassi is something you drink, so a kind of drink.",
+          "ar": "اللاسي بيتشرب، فهو a kind of drink."
+        }
+      },
+      {
+        "q": "South Korea, France, Spain and India are ___.",
+        "o": [
+          "kinds of food",
+          "countries",
+          "musical instruments",
+          "drinks"
+        ],
+        "a": 1,
+        "why": {
+          "en": "They are countries, and the recordings name them.",
+          "ar": "دول، والتسجيلات بتذكرهم."
+        }
+      },
+      {
+        "q": "Which sentence compares the word to something you already know?",
+        "o": [
+          "It is a kind of dessert.",
+          "It is from Spain.",
+          "It is kind of like a sweet soup.",
+          "What is it?"
+        ],
+        "a": 2,
+        "why": {
+          "en": "Kind of like makes the comparison; a kind of only puts it in a group.",
+          "ar": "kind of like بتعمل المقارنة، أما a kind of فبتحطها في مجموعة بس."
+        }
+      }
+    ]
+  },
+
   { id: 'home', type: 'home', src: 'deck',
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [

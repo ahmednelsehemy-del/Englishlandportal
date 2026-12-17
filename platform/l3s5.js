@@ -156,6 +156,106 @@ window.STUDY = [
     ask: ['demanded', 'fixed', 'prepared', 'watched', 'uploaded', 'wanted', 'washed', 'tried', 'laughed', 'phoned'],
     tell: ['Say each word, then the sound: /ɪd/, /t/ or /d/.', 'Which pair sounds the most similar to you?'] },
 
+  {
+    "id": "pastgame",
+    "type": "game",
+    "src": "deck",
+    "title": {
+      "en": "Game: the simple past of these verbs",
+      "ar": "لعبة: الماضي البسيط للأفعال دي"
+    },
+    "lead": {
+      "en": "The deck revises the simple past with a game from an outside site. That game is rebuilt here from the deck's own verbs, the ones on its last-week page and its pronunciation page.",
+      "ar": "العرض بيراجع الماضي البسيط بلعبة من موقع خارجي. اللعبة اتبنت هنا من أفعال العرض نفسه، اللي في صفحة الأسبوع اللي فات وصفحة النطق."
+    },
+    "rules": {
+      "en": "Type the past of the verb in brackets, then check. One point for each right answer, and you can play again.",
+      "ar": "اكتب ماضي الفعل اللي بين القوسين، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."
+    },
+    "qs": [
+      {
+        "q": "Last week I ___ (invite) my friends over.",
+        "a": "invited",
+        "why": {
+          "en": "Invite takes -d: invited.",
+          "ar": "invite بتاخد d: invited."
+        }
+      },
+      {
+        "q": "She ___ (play) chess with her brother.",
+        "a": "played",
+        "why": {
+          "en": "A vowel before the y keeps the y: played.",
+          "ar": "حرف متحرك قبل الـ y فبتفضل y: played."
+        }
+      },
+      {
+        "q": "We ___ (stay) at home last night.",
+        "a": "stayed",
+        "why": {
+          "en": "Stay becomes stayed.",
+          "ar": "stay بتبقى stayed."
+        }
+      },
+      {
+        "q": "They ___ (walk) to school yesterday.",
+        "a": "walked",
+        "why": {
+          "en": "Walk takes -ed: walked, and the ending sounds like /t/.",
+          "ar": "walk بتاخد ed: walked، والنهاية بتتنطق /t/."
+        }
+      },
+      {
+        "q": "I ___ (watch) a movie last night.",
+        "a": "watched",
+        "why": {
+          "en": "Watch takes -ed: watched, with the /t/ sound.",
+          "ar": "watch بتاخد ed: watched، بصوت /t/."
+        }
+      },
+      {
+        "q": "My mother ___ (cook) dinner for us.",
+        "a": "cooked",
+        "why": {
+          "en": "Cook takes -ed: cooked, with the /t/ sound.",
+          "ar": "cook بتاخد ed: cooked، بصوت /t/."
+        }
+      },
+      {
+        "q": "She ___ (study) English at school.",
+        "a": "studied",
+        "why": {
+          "en": "A consonant before the y changes it to i: studied.",
+          "ar": "حرف ساكن قبل الـ y بيحولها i: studied."
+        }
+      },
+      {
+        "q": "He ___ (clean) his room on Friday.",
+        "a": "cleaned",
+        "why": {
+          "en": "Clean takes -ed: cleaned, with the /d/ sound.",
+          "ar": "clean بتاخد ed: cleaned، بصوت /d/."
+        }
+      },
+      {
+        "q": "They ___ (not watch) the match.",
+        "a": "didn't watch",
+        "why": {
+          "en": "After didn't the verb stays in the base form: didn't watch.",
+          "ar": "بعد didn't الفعل بيفضل في صورته الأصلية: didn't watch."
+        }
+      },
+      {
+        "q": "I ___ (not call) my friend yesterday.",
+        "a": "didn't call",
+        "why": {
+          "en": "The past is in didn't, so call stays as it is.",
+          "ar": "الماضي في didn't، فـ call بتفضل زي ما هي."
+        }
+      }
+    ]
+  },
+
   { id: 'home', type: 'home', src: 'deck',
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
