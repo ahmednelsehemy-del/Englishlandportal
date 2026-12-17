@@ -787,68 +787,46 @@ window.PREP = {
  "next": 3,
  "vocab": [
   {
-   "id": "l1",
-   "slow": "fu4s2-l1-slow.wav",
-   "who": "Yara",
-   "text": "Hello! My name's Yara. What's your name?",
-   "start": 0.35,
-   "end": 3.91
+   "en": "Hello!",
+   "ar": "أهلاً!",
+   "pct": 100,
+   "ex": "Hello! My name's Yara.",
+   "src": "session"
   },
   {
-   "id": "l2",
-   "slow": "fu4s2-l2-slow.wav",
-   "who": "Karim",
-   "text": "Hi, Yara. I'm Karim.",
-   "start": 4.26,
-   "end": 6.98
+   "en": "What's your name?",
+   "ar": "اسمك إيه؟",
+   "pct": 95,
+   "ex": "Hello! My name's Yara. What's your name?",
+   "src": "session"
   },
   {
-   "id": "l3",
-   "slow": "fu4s2-l3-slow.wav",
-   "who": "Yara",
-   "text": "How old are you, Karim?",
-   "start": 7.33,
-   "end": 9.13
+   "en": "How old are you?",
+   "ar": "عندك كام سنة؟",
+   "pct": 90,
+   "ex": "How old are you, Karim?",
+   "src": "session"
   },
   {
-   "id": "l4",
-   "slow": "fu4s2-l4-slow.wav",
-   "who": "Karim",
-   "text": "I'm ten. And you?",
-   "start": 9.48,
-   "end": 11.24
+   "en": "I'm ten.",
+   "ar": "عندي عشر سنين.",
+   "pct": 85,
+   "ex": "I'm ten. And you?",
+   "src": "session"
   },
   {
-   "id": "l5",
-   "slow": "fu4s2-l5-slow.wav",
-   "who": "Yara",
-   "text": "I'm nine. This is my friend. Her name's Lina.",
-   "start": 11.59,
-   "end": 15.47
+   "en": "a bag",
+   "ar": "شنطة",
+   "pct": 75,
+   "ex": "Look at the colour of her bag.",
+   "src": "session"
   },
   {
-   "id": "l6",
-   "slow": "fu4s2-l6-slow.wav",
-   "who": "Karim",
-   "text": "Hello, Lina. How are you?",
-   "start": 15.82,
-   "end": 18.26
-  },
-  {
-   "id": "l7",
-   "slow": "fu4s2-l7-slow.wav",
-   "who": "Lina",
-   "text": "I'm fine, thank you. Welcome to our class!",
-   "start": 18.61,
-   "end": 22.49
-  },
-  {
-   "id": "l8",
-   "slow": "fu4s2-l8-slow.wav",
-   "who": "Karim",
-   "text": "Thank you! I've got a new bag. It's blue.",
-   "start": 22.84,
-   "end": 26.12
+   "en": "a toy",
+   "ar": "لعبة",
+   "pct": 70,
+   "ex": "I have a toy in my bag.",
+   "src": "session"
   }
  ],
  "errorNote": {
@@ -858,62 +836,62 @@ window.PREP = {
  "quiz": [
   {
    "id": "q1",
-   "q": "Which word means \"undefined\"?",
+   "q": "Which word means \"أهلاً\"?",
    "o": [
-    null,
-    null,
-    null,
-    null
+    "Hello!",
+    "a bag",
+    "a toy",
+    "I'm ten."
    ],
    "a": 0,
    "why": {
-    "en": "undefined means undefined.",
-    "ar": "undefined معناها undefined."
+    "en": "Hello! is what you say when you meet someone.",
+    "ar": "Hello! هي اللي بتقولها لما تقابل حد."
    }
   },
   {
    "id": "q2",
-   "q": "Which word means \"undefined\"?",
+   "q": "Which question asks about age?",
    "o": [
-    null,
-    null,
-    null,
-    null
+    "What's your name?",
+    "How old are you?",
+    "How are you?",
+    "Where is my bag?"
    ],
-   "a": 0,
+   "a": 1,
    "why": {
-    "en": "undefined means undefined.",
-    "ar": "undefined معناها undefined."
+    "en": "How old are you? asks for a number of years.",
+    "ar": "How old are you? بتسأل عن عدد السنين."
    }
   },
   {
    "id": "q3",
-   "q": "Which word means \"undefined\"?",
+   "q": "You are nine. Which answer is right?",
    "o": [
-    null,
-    null,
-    null,
-    null
+    "I'm nine.",
+    "I'm fine.",
+    "I'm Yara.",
+    "I'm here."
    ],
    "a": 0,
    "why": {
-    "en": "undefined means undefined.",
-    "ar": "undefined معناها undefined."
+    "en": "I'm nine gives your age.",
+    "ar": "I'm nine بتقول عمرك."
    }
   },
   {
    "id": "q4",
-   "q": "Which word means \"undefined\"?",
+   "q": "Which one is a thing you play with?",
    "o": [
-    null,
-    null,
-    null,
-    null
+    "a bag",
+    "a toy",
+    "a colour",
+    "a day"
    ],
-   "a": 0,
+   "a": 1,
    "why": {
-    "en": "undefined means undefined.",
-    "ar": "undefined معناها undefined."
+    "en": "A toy is what you play with.",
+    "ar": "a toy هي اللي بتلعب بيها."
    }
   }
  ],
