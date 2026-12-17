@@ -405,33 +405,17 @@ window.SPEAKING = {
 /* ---------- 7. SHADOWING ---------- */
 window.SHADOW = {
   minTakes: 1,
-  audio: 'l4s5-a1.mp3',
+  audio: 'l4s5-listen.mp3',
   lines: [
-    { id: 's01', who: 'Brian', text: 'Well, I generally don\'t eat a lot of junk food, and I don\'t eat red meat at all.',
-      ar: 'عموماً ما باكلش أكل سريع كتير، وما باكلش لحمة حمراء خالص.',
-      tip: { en: 'GENERALLY and AT ALL carry the stress.', ar: 'GENERALLY و AT ALL عليهم النبر.' } },
-    { id: 's02', who: 'Brian', text: 'And right now I\'m doing karate. It\'s getting me in shape quick.',
-      ar: 'ودلوقتي بتدرب كاراتيه. بيدخلني في الفورمة بسرعة.',
-      tip: { en: 'I\'m doing runs together.', ar: 'I\'m doing بتتصل.' } },
-    { id: 's03', who: 'Lisa', text: 'Not really. I kind of eat everything I want.',
-      ar: 'مش أوي. باكل كل اللي أنا عايزاه.',
-      tip: { en: 'kind of is quick and quiet.', ar: 'kind of سريعة وهادية.' } },
-    { id: 's04', who: 'Michael', text: 'To be honest, I\'m not doing anything right now.',
-      ar: 'بصراحة أنا ما بعملش حاجة دلوقتي.',
-      tip: { en: 'To be honest is one fast phrase.', ar: 'To be honest عبارة سريعة واحدة.' } },
-    { id: 's05', who: 'Michael', text: 'I\'m studying for exams this month, so I\'m eating a lot of snacks.',
-      ar: 'بذاكر للامتحانات الشهر ده، فباكل سناكس كتير.',
-      tip: { en: 'a lot of runs together.', ar: 'a lot of بتتصل.' } },
-    { id: 's06', who: 'Carmen', text: 'Right now I\'m trying to lose weight before my school reunion.',
-      ar: 'دلوقتي بحاول أخس قبل حفلة زمايل المدرسة.',
-      tip: { en: 'trying to lose: three quick beats.', ar: 'trying to lose: تلات نغمات سريعة.' } },
-    { id: 's07', who: 'Mei Ling', text: 'I walk everywhere I go because I don\'t have a car.',
-      ar: 'بمشي في كل حتة بروحها لأن معنديش عربية.',
-      tip: { en: 'everywhere I go runs together.', ar: 'everywhere I go بتتصل.' } },
-    { id: 's08', who: 'The Parks', text: 'We go swimming every other day, and in between we go to the gym.',
-      ar: 'بنروح نسبح يوم بعد يوم، وبينهم بنروح الجيم.',
-      tip: { en: 'every other day: two beats, DOWN on OTHER.', ar: 'every other day: نغمتين، والنبر على OTHER.' } }
-  ],
+      {"id":"s01","slow":"l4s5-s01-slow.wav","who":"Dina","text":"Is that all you are eating? That is a very small lunch.","ar":"ده كل اللي بتاكله؟ ده غدا صغير قوي.","tip":{"en":"are eating: the continuous for today.","ar":"are eating: مستمر لليوم."},"start":0,"end":4.8},
+      {"id":"s02","slow":"l4s5-s02-slow.wav","who":"Sherif","text":"I am trying to lose weight before my sister's wedding, so I am eating salad every day.","ar":"بحاول أخس قبل فرح أختي، فباكل سلطة كل يوم.","tip":{"en":"I am trying runs together as I'm trying.","ar":"I am trying بتتصل I'm trying."},"start":5.25,"end":11.13},
+      {"id":"s03","slow":"l4s5-s03-slow.wav","who":"Dina","text":"Good for you. Do you exercise too, or only salad?","ar":"برافو عليك. بتتمرن كمان ولا سلطة بس؟","tip":{"en":"Do you becomes /dʒə/.","ar":"Do you بتبقى /dʒə/."},"start":11.58,"end":16.42},
+      {"id":"s04","slow":"l4s5-s04-slow.wav","who":"Sherif","text":"I go to the gym every other day, and I walk to work. What about you?","ar":"بروح الجيم يوم ويوم، وبمشي للشغل. وإنتي؟","tip":{"en":"every other day: two quick beats.","ar":"every other day: نغمتين سريعين."},"start":16.87,"end":22.11},
+      {"id":"s05","slow":"l4s5-s05-slow.wav","who":"Dina","text":"I hardly ever go to the gym. I play basketball once in a while, that is all.","ar":"أنا تقريباً ما بروحش الجيم. بلعب باسكت من وقت للتاني، وده كل حاجة.","tip":{"en":"hardly ever is fast and flat.","ar":"hardly ever سريعة ومستوية."},"start":22.56,"end":28.76},
+      {"id":"s06","slow":"l4s5-s06-slow.wav","who":"Sherif","text":"And coffee? I am drinking eight cups a day these days, and I want to cut down.","ar":"والقهوة؟ بشرب تمانية كوبايات في اليوم الأيام دي، وعايز أقلل.","tip":{"en":"cut down: stress DOWN.","ar":"cut down: النبر على DOWN."},"start":29.21,"end":35.13},
+      {"id":"s07","slow":"l4s5-s07-slow.wav","who":"Dina","text":"I gave up coffee last year. I drink water now, and I sleep seven hours every night.","ar":"أنا بطلت القهوة السنة اللي فاتت. بشرب مياه دلوقتي، وبنام سبع ساعات كل ليلة.","tip":{"en":"gave up: the past of give up.","ar":"gave up: ماضي give up."},"start":35.58,"end":42.5},
+      {"id":"s08","slow":"l4s5-s08-slow.wav","who":"Sherif","text":"Seven hours? I am not sleeping more than five this month. I have exams.","ar":"سبع ساعات؟ أنا ما بنامش أكتر من خمسة الشهر ده. عندي امتحانات.","tip":{"en":"I am not sleeping runs together.","ar":"I am not sleeping بتتصل."},"start":42.95,"end":49.31}
+    ],
   src: { en: 'Lines from the recording you heard in the lecture, page 22, in the order they are spoken. The recording has no pause after each line, so the model for each line is the device voice; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في المحاضرة، صفحة 22، بالترتيب. التسجيل مفيهوش وقفة بعد كل سطر، فالموديل بصوت الجهاز؛ والتسجيل كله بيتشغل فوق.' }
 };
 

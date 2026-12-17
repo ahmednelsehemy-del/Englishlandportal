@@ -452,25 +452,17 @@ window.SPEAKING = {
 /* ---------- 7. SHADOWING ---------- */
 window.SHADOW = {
   minTakes: 1,
-  audio: 'l4s6-a1.mp3',
+  audio: 'l4s6-listen.mp3',
   lines: [
-    { id: 's01', who: 'Stan', text: 'I\'m so tired.', ar: 'أنا تعبان قوي.',
-      tip: { en: 'SO carries the stress, and tired falls.', ar: 'النبر على SO، و tired بتنزل.' } },
-    { id: 's02', who: 'Yuki', text: 'Really? How come?', ar: 'بجد؟ إزاي كده؟',
-      tip: { en: 'Really rises; come falls.', ar: 'Really بتطلع، و come بتنزل.' } },
-    { id: 's03', who: 'Stan', text: 'Well, I\'m working two jobs this semester, so I\'m getting up at, like, 5:30 to study.', ar: 'أصل أنا شغال شغلانتين الترم ده، فبصحى حوالي 5:30 أذاكر.',
-      tip: { en: 'two JOBS, and the time is said quickly.', ar: 'النبر على JOBS، والوقت بيتقال بسرعة.' } },
-    { id: 's04', who: 'Yuki', text: 'You\'re kidding! Two jobs? Wow.', ar: 'بتهزر! شغلانتين؟ واو.',
-      tip: { en: 'Three beats: kidding, jobs, wow.', ar: 'تلات نغمات: kidding و jobs و wow.' } },
-    { id: 's05', who: 'Stan', text: 'I\'m working in a supermarket after class, and then I have my regular job at the restaurant till 11:00.', ar: 'بشتغل في سوبرماركت بعد الحصة، وبعدها شغلي العادي في المطعم لحد 11.',
-      tip: { en: 'supermarket and restaurant are the two long words.', ar: 'supermarket و restaurant أطول كلمتين.' } },
-    { id: 's06', who: 'Yuki', text: 'Oh, that\'s late. So, what time do you go to bed?', ar: 'أوه، ده متأخر. فبتنام الساعة كام؟',
-      tip: { en: 'So is short, then the question rises at the end.', ar: 'So قصيرة، وبعدها السؤال بيطلع في الآخر.' } },
-    { id: 's07', who: 'Stan', text: 'About 1:00 . . . 1:30.', ar: 'حوالي 1:00... 1:30.',
-      tip: { en: 'The pause is part of the answer.', ar: 'الوقفة جزء من الإجابة.' } },
-    { id: 's08', who: 'Yuki', text: 'Gosh. So you\'re only getting about four hours\' sleep? That\'s not much.', ar: 'يا إلهي. يعني بتاخد حوالي أربع ساعات نوم بس؟ ده مش كتير.',
-      tip: { en: 'Gosh is one flat beat; only is strong.', ar: 'Gosh نغمة واحدة هادية؛ والنبر على only.' } }
-  ],
+      {"id":"s01","slow":"l4s6-s01-slow.wav","who":"Nour","text":"You look exhausted. Are you sleeping at all?","ar":"شكلك تعبان قوي. إنت بتنام أصلاً؟","tip":{"en":"exhausted is stronger than tired.","ar":"exhausted أقوى من tired."},"start":0,"end":3.28},
+      {"id":"s02","who":"Hany","text":"Not much. I am working two jobs this month, so I am getting up at five.","ar":"مش كتير. شغال شغلانتين الشهر ده، فبصحى الساعة خمسة.","tip":{"en":"so joins the reason to the result.","ar":"so بتربط السبب بالنتيجة."},"start":3.73,"end":9.49},
+      {"id":"s03","slow":"l4s6-s03-slow.wav","who":"Nour","text":"Really? How come two jobs?","ar":"بجد؟ إزاي شغلانتين؟","tip":{"en":"How come is flat, and it asks for the reason.","ar":"How come بنغمة هادية، وبتسأل عن السبب."},"start":9.94,"end":12.82},
+      {"id":"s04","slow":"l4s6-s04-slow.wav","who":"Hany","text":"My brother is getting married in June, and I am paying for half of it.","ar":"أخويا بيتجوز في يونيو، وأنا بدفع نص التكاليف.","tip":{"en":"am paying: it is happening these weeks.","ar":"am paying: بيحصل الأيام دي."},"start":13.27,"end":19.15},
+      {"id":"s05","slow":"l4s6-s05-slow.wav","who":"Nour","text":"You are kidding! That is a lot of money.","ar":"بتهزر! ده مبلغ كبير.","tip":{"en":"You are kidding! is surprise, not a question.","ar":"You are kidding! مفاجأة، مش سؤال."},"start":19.6,"end":23.24},
+      {"id":"s06","slow":"l4s6-s06-slow.wav","who":"Hany","text":"I know. And I am studying for an exam too, so I go to bed at about two.","ar":"عارف. وكمان بذاكر لامتحان، فبنام حوالي الساعة اتنين.","tip":{"en":"go to bed at about two: no preposition before the time.","ar":"go to bed at about two: مفيش حرف جر قبل الوقت."},"start":23.69,"end":31.25},
+      {"id":"s07","slow":"l4s6-s07-slow.wav","who":"Nour","text":"Gosh. So you are getting four hours a night?","ar":"يا إلهي. يعني بتاخد أربع ساعات نوم في الليلة؟","tip":{"en":"So repeats his fact back to him before the question.","ar":"So بترجع تفصيلته قبل السؤال."},"start":31.7,"end":35.3},
+      {"id":"s08","slow":"l4s6-s08-slow.wav","who":"Hany","text":"About that. And I cannot sleep late at the weekend either, because I have a class on Saturday morning.","ar":"حوالي كده. وما بقدرش أنام لوقت متأخر في الويك إند كمان، لأن عندي حصة صباح السبت.","tip":{"en":"cannot sleep late: the negative of sleep late.","ar":"cannot sleep late: نفي sleep late."},"start":35.75,"end":42.63}
+    ],
   src: { en: 'Lines from the recording you heard in the lecture, page 26, in the order they are spoken. The recording starts with the book\'s own page announcement before the conversation, so the first spoken line of the dialogue comes a few seconds in. The recording has no pause between the speakers, so the model for each line is the device voice; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في المحاضرة، صفحة 26، بالترتيب. التسجيل بيبدأ بإعلان الصفحة من الكتاب قبل المحادثة، فأول سطر في الحوار بييجي بعد كام ثانية. والتسجيل مفيهوش وقفة بين المتكلمين، فالموديل لكل سطر بصوت الجهاز؛ والتسجيل كله بيتشغل فوق.' }
 };
 
