@@ -119,8 +119,8 @@ window.STUDY = [
       { d: { en: 'Day 1', ar: 'اليوم الأول' },
         t: [
           { en: 'Write the narrative story the deck asks for: a time you were worried about something in the future. Eight sentences, past tenses for the story and will or might for the ending. The writing stage below has the plan, the starters and a model.', ar: 'اكتب القصة اللي العرض بيطلبها: مرة كنت قلقان من حاجة في المستقبل. تماني جمل، ماضي في الحكاية و will أو might في الآخر. مرحلة الكتابة تحت فيها الخطة والبدايات ومثال.' },
-          { en: 'Watch the video the deck links to, and write down three predictions it makes that the session video did not make.', ar: 'اتفرج على الفيديو اللي العرض حاطط لينك بتاعه، واكتب تلات توقعات بيقولها مش موجودة في فيديو الجلسة.', link: 'https://www.youtube.com/watch?v=j648moM5j0w', linkLabel: { en: 'The deck\'s video', ar: 'فيديو العرض' } },
-          { en: 'Listen to the repetition recording the deck links to, twice, and shadow five sentences from it.', ar: 'اسمع تسجيل التكرار اللي العرض حاطط لينك بتاعه، مرتين، وردد خمس جمل منه.', link: 'https://drive.google.com/file/d/1ZMKeZNh46nRi0JwhAdB-EWG35EJaCGWy/view?usp=sharing', linkLabel: { en: 'The repetition recording', ar: 'تسجيل التكرار' } },
+          { en: "Write three predictions of your own about 2050 that the session video did not make, using will or might.", ar: "اكتب تلات توقعات من عندك عن 2050 مش موجودة في فيديو الجلسة، بـ will أو might." },
+          { en: "Shadowing: every line in this session's Shadowing stage, slow first and then natural, until all of them are done.", ar: "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم." },
           { en: 'Bring your three predictions to the next class and say which one you think will really happen.', ar: 'هات توقعاتك التلاتة للحصة الجاية وقول أنهي واحدة فيهم هتحصل فعلاً.' }
         ] }
     ] }
