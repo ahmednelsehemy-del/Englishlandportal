@@ -167,12 +167,12 @@ window.STUDY = [
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
         { en: 'Prepare a presentation introducing yourself to give in class.', ar: 'حضّر عرضاً تقديمياً تعرّف فيه بنفسك لتقدمه في الحصة.' },
-        { en: 'Study the video.', ar: 'ادرس الفيديو.', link: 'https://www.youtube.com/watch?v=0k0Uc9uAJwk', linkLabel: { en: 'Open the video', ar: 'افتح الفيديو' } },
+        { en: "Study the lecture video again, then write five sentences about your free time with the phrases from this session.", ar: "ذاكر فيديو المحاضرة تاني، وبعدين اكتب خمس جمل عن وقت فراغك بالعبارات اللي في الجلسة دي." },
         { en: 'Prepare a presentation about your free time activities.', ar: 'حضّر عرضاً عن أنشطة وقت فراغك.' }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
         { en: 'Revise the presentation.', ar: 'راجع العرض التقديمي.' },
-        { en: 'Read the article about free time activities.', ar: 'اقرأ المقال عن أنشطة وقت الفراغ.', link: 'https://drive.google.com/file/d/1DKyzNc7WBy7SuPkZyCnpoLAgi7WFoymr/view?usp=sharing', linkLabel: { en: 'Open the article', ar: 'افتح المقال' } }
+        { en: "Read the Reading text in this session again, then answer its questions without looking back at it.", ar: "اقرا نص القراءة في الجلسة دي تاني، وبعدين جاوب أسئلته من غير ما تبص فيه." }
       ] }
     ] }
 ];

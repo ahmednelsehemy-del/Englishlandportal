@@ -46,7 +46,6 @@ window.STUDY = [
       'Do you usually go shopping at the weekend? Are you going shopping this week?'
     ],
     tell: ['Tell the class one thing your partner usually does, and one thing they are doing today.'],
-    link: 'https://kahoot.it/challenge/009753269',
     linkLabel: { en: 'Open the quiz', ar: 'افتح الاختبار' } },
 
   { id: 'hwweather', type: 'pics', src: 'deck',
@@ -153,6 +152,7 @@ window.STUDY = [
     ],
     tell: ['Tell the class how your shopping habits and your partner\'s are the same, and how they are different.', 'Use the book\'s model: "Josh and I both like to go shopping. We go shopping every weekend."'] },
 
+  {"id": "g1", "type": "game", "title": {"en": "Warm-up game: have to, wanna, hafta and how much", "ar": "لعبة تحضير: have to و wanna و hafta و how much"}, "lead": {"en": "The deck's warm-up is a quiz game that lives on another site. This card was built for this session from the grammar this session actually teaches, so nothing sends you outside. Six sentences, one right answer each.", "ar": "تحضير العرض لعبة كويز على موقع تاني. الكارت ده اتعمل للجلسة دي من القواعد اللي الجلسة بتعلمها فعلاً، فمفيش حاجة توديك برة. ست جمل، إجابة صح واحدة لكل جملة."}, "rules": {"en": "Six sentences. One right answer each. Your score is kept on this card, and you can play again.", "ar": "ست جمل. إجابة صح واحدة لكل جملة. درجتك محفوظة على الكارت ده، وتقدر تلعب تاني."}, "qs": [{"q": "I ___ wear a suit to work. It is the rule.", "o": ["has to", "have to", "having to", "am have to"], "a": 1, "why": {"en": "I takes have to: I have to wear a suit.", "ar": "I بتاخد have to: I have to wear a suit."}}, {"q": "She ___ wear a uniform at her school.", "o": ["have to", "haves to", "has to", "is have to"], "a": 2, "why": {"en": "She takes has to.", "ar": "She بتاخد has to."}}, {"q": "We ___ wear a uniform. We are lucky.", "o": ["do not have to", "does not have to", "are not have to", "not have to"], "a": 0, "why": {"en": "The negative of have to is do not have to.", "ar": "النفي بتاع have to هو do not have to."}}, {"q": "What do you ___ buy?", "o": ["want", "wants", "wanting", "wanna"], "a": 3, "why": {"en": "Wanna is want to in fast speech.", "ar": "wanna هي want to في الكلام السريع."}}, {"q": "I ___ go shopping this week. There is no food in the house.", "o": ["hasta", "have", "hafta", "having"], "a": 2, "why": {"en": "Hafta is have to in fast speech.", "ar": "hafta هي have to في الكلام السريع."}}, {"q": "How much ___ this scarf?", "o": ["are", "is", "do", "does"], "a": 1, "why": {"en": "One scarf takes is: how much is this scarf?", "ar": "سكارف واحد بياخد is: how much is this scarf?"}}]},
   { id: 'home', type: 'home', src: 'deck',
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [

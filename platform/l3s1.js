@@ -99,7 +99,7 @@ window.STUDY = [
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
         { en: 'Writing: your paragraph about a rainy day again, and add one thing you can do in the evening.', ar: 'كتابة: فقرتك عن اليوم المطير تاني، وزوّد حاجة واحدة تقدر تعملها بالليل.' },
-        { en: 'Watch this video about New York city and write the script.', ar: 'شاهد الفيديو ده عن مدينة نيويورك واكتب النص.', link: 'https://www.youtube.com/watch?v=ljEP_ywBm7I', linkLabel: { en: 'Open the video', ar: 'افتح الفيديو' } }
+        { en: "Write six lines of a conversation in New York with can and can't, then say them out loud with a partner.", ar: "اكتب ست سطور محادثة في نيويورك بـ can و can't، وبعدين قولهم بصوت عالي مع زميل." }
       ] }
     ] },
   { id: 'clip', type: 'clip', src: 'audio',

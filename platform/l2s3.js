@@ -111,7 +111,7 @@ window.STUDY = [
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
         { en: 'Words: every word in the words part, each one in a question you can ask a friend after class.', ar: 'كلمات: كل كلمة في جزء الكلمات، وكل واحدة في سؤال تقدر تسأله لصاحبك بعد الحصة.' },
-        { en: 'Watch this grammar lesson about asking questions.', ar: 'شاهد درس القواعد هذا عن طرح الأسئلة.', link: 'https://www.youtube.com/watch?v=R0j9KiW_uBo', linkLabel: { en: 'Open the video', ar: 'افتح الفيديو' } }
+        { en: "Grammar: write five questions with do, does and did about the people in your class, then answer each one in the short way.", ar: "قواعد: اكتب خمس أسئلة بـ do و does و did عن اللي في كلاستك، وبعدين جاوب كل واحد بالإجابة القصيرة." }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
         { en: 'Grammar: every question in the grammar part again, and say why each answer is right.', ar: 'قواعد: كل سؤال في جزء القواعد تاني، وقول ليه كل إجابة صح.' },

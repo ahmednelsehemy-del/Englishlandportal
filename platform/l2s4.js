@@ -119,7 +119,7 @@ window.STUDY = [
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
         { en: 'Grammar: every question in the grammar part again: there is and there are.', ar: 'قواعد: كل سؤال في جزء القواعد تاني: there is و there are.' },
-        { en: 'Watch this video about there\'s and there are.', ar: 'شاهد هذا الفيديو عن there\'s وthere are.', link: 'https://www.youtube.com/watch?v=eho1gm_rekU', linkLabel: { en: 'Open the video', ar: 'افتح الفيديو' } }
+        { en: "Grammar: describe your street in six sentences with there's, there are and there isn't.", ar: "قواعد: اوصف شارعك في ست جمل بـ there's و there are و there isn't." }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
         { en: 'Shadowing: listen again and speak with the recording.', ar: 'التظليل الصوتي: اسمع مرة أخرى وتحدث مع التسجيل.' },

@@ -167,7 +167,7 @@ window.STUDY = [
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
         { en: 'Words: every word in the words part, say each one with a, an or some.', ar: 'كلمات: كل كلمة في جزء الكلمات، قول كل واحدة بـ a أو an أو some.' },
-        { en: 'Watch this video about the present continuous.', ar: 'شاهد هذا الفيديو عن المضارع المستمر.', link: 'https://www.youtube.com/watch?v=rFdhrR6Dpco', linkLabel: { en: 'Open the video', ar: 'افتح الفيديو' } }
+        { en: "Grammar: write six sentences about what people around you are doing right now, then check them in this session's grammar part.", ar: "قواعد: اكتب ست جمل عن اللي الناس حواليك بيعملوه دلوقتي، وبعدين راجعهم في جزء القواعد بتاع الجلسة دي." }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
         { en: 'Shadowing: listen again and speak with the recording.', ar: 'التظليل الصوتي: اسمع مرة أخرى وتحدث مع التسجيل.' },

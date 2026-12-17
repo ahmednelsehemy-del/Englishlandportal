@@ -114,7 +114,7 @@ window.STUDY = [
     days: [
       { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
         { en: 'Grammar: every question in the grammar part again, and say why each answer is right.', ar: 'قواعد: كل سؤال في جزء القواعد تاني، وقول ليه كل إجابة صح.' },
-        { en: 'Watch this video about frequency adverbs.', ar: 'شاهد هذا الفيديو عن ظروف التكرار.', link: 'https://www.youtube.com/watch?v=SqfhrDUUqWU&t=137s', linkLabel: { en: 'Open the video', ar: 'افتح الفيديو' } }
+        { en: "Grammar: say five true sentences about yourself with always, usually, sometimes and never, then check them in this session's grammar part.", ar: "قواعد: قول خمس جمل صح عن نفسك بـ always و usually و sometimes و never، وبعدين راجعهم في جزء القواعد بتاع الجلسة دي." }
       ] },
       { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
         { en: 'Words: every word in the words part, each one in a sentence about what you watch on TV.', ar: 'كلمات: كل كلمة في جزء الكلمات، وكل واحدة في جملة عن اللي بتتفرج عليه في التلفزيون.' },
