@@ -139,6 +139,173 @@ window.STUDY = [
     ],
     noteSrc: { en: 'The sentences are the deck\'s own, page 32. The rule is written for this session.', ar: 'الجمل من العرض نفسه صفحة 32. والقاعدة مكتوبة للجلسة دي.' } },
 
+  {
+    "id": "matchgame6",
+    "type": "game",
+    "src": "deck",
+    "title": {
+      "en": "Game: match the sentence with the reply",
+      "ar": "لعبة: وصّل الجملة بالرد"
+    },
+    "lead": {
+      "en": "The deck's own matching exercise on page 26: six statements about sleep, and the reply that comments first and then asks a question. Played here with the deck's own replies.",
+      "ar": "تمرين التوصيل من العرض صفحة 26: ست جمل عن النوم، والرد اللي بيعلّق الأول وبعدين يسأل سؤال. بيتلعب هنا بردود العرض نفسها."
+    },
+    "rules": {
+      "en": "Choose the reply that fits, then check. One point for each right answer.",
+      "ar": "اختار الرد المناسب، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
+    },
+    "qs": [
+      {
+        "q": "\"I often stay up until 2:00 or 3:00 a.m.\"",
+        "o": [
+          "Me too. What time do you get up on Sundays?",
+          "Really? What do you do all night?",
+          "At work? How long do you sleep?",
+          "You do? Does the professor notice?"
+        ],
+        "a": 1,
+        "why": {
+          "en": "Staying up late goes with Really? What do you do all night?",
+          "ar": "السهر لآخر الليل بيرد عليه Really? What do you do all night?"
+        }
+      },
+      {
+        "q": "\"I love sleeping late on weekends.\"",
+        "o": [
+          "That's not much. Do you get tired during the day?",
+          "At work? How long do you sleep?",
+          "Me too. What time do you get up on Sundays?",
+          "You do? Does the professor notice?"
+        ],
+        "a": 2,
+        "why": {
+          "en": "Loving a lie-in goes with Me too, then the time question.",
+          "ar": "حب النوم لحد متأخر بيرد عليه Me too وبعده سؤال الوقت."
+        }
+      },
+      {
+        "q": "\"I often take a nap during my lunch break.\"",
+        "o": [
+          "At work? How long do you sleep?",
+          "Me too. What time do you get up on Sundays?",
+          "Really? What do you do all night?",
+          "That's not much. Do you get tired during the day?"
+        ],
+        "a": 0,
+        "why": {
+          "en": "A nap at lunch goes with At work? How long do you sleep?",
+          "ar": "قيلولة وقت الغدا بيرد عليها At work? How long do you sleep?"
+        }
+      },
+      {
+        "q": "\"I only sleep about five hours a night.\"",
+        "o": [
+          "You do? Does the professor notice?",
+          "At work? How long do you sleep?",
+          "Me too. What time do you get up on Sundays?",
+          "That's not much. Do you get tired during the day?"
+        ],
+        "a": 3,
+        "why": {
+          "en": "Five hours is little, so That's not much, then the tiredness question.",
+          "ar": "خمس ساعات قليلة، فـ That's not much وبعدها سؤال التعب."
+        }
+      },
+      {
+        "q": "\"I sometimes fall asleep in lectures.\"",
+        "o": [
+          "Really? What do you do all night?",
+          "You do? Does the professor notice?",
+          "Me too. What time do you get up on Sundays?",
+          "At work? How long do you sleep?"
+        ],
+        "a": 1,
+        "why": {
+          "en": "Falling asleep in a lecture goes with You do? Does the professor notice?",
+          "ar": "النوم في المحاضرة بيرد عليه You do? Does the professor notice?"
+        }
+      },
+      {
+        "q": "Which reply comments first and then asks?",
+        "o": [
+          "What time do you get up?",
+          "Really? What do you do all night?",
+          "Do you sleep well?",
+          "I sleep eight hours."
+        ],
+        "a": 1,
+        "why": {
+          "en": "Really? is the comment, and the question comes after it.",
+          "ar": "Really? هي التعليق، والسؤال بييجي بعدها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "sleeprp",
+    "type": "roleplay",
+    "src": "deck",
+    "title": {
+      "en": "Role-play: sweet dreams, ask and keep asking",
+      "ar": "تمثيل: أحلام حلوة، اسأل وكمّل تسأل"
+    },
+    "lead": {
+      "en": "The deck's group work on page 28. Done here in pairs: ask about sleep habits, comment, and ask a follow-up question every time. The questions are the deck's own.",
+      "ar": "الشغل الجماعي في العرض صفحة 28. بيتعمل هنا في أزواج: اسأل عن عادات النوم، وعلّق، واسأل سؤال تابع كل مرة. الأسئلة من العرض نفسه."
+    },
+    "rules": {
+      "en": "English only. Every answer gets a comment and a follow-up question. Tick each step when you have done it, then swap roles.",
+      "ar": "إنجليزي بس. كل إجابة معاها تعليق وسؤال تابع. علّم على كل خطوة بعد ما تعملها، وبعدين اتبادلوا الأدوار."
+    },
+    "done": {
+      "en": "Both roles done",
+      "ar": "الدورين خلصوا"
+    },
+    "hint": {
+      "en": "Tick each step as you do it",
+      "ar": "علّم على كل خطوة بعد ما تعملها"
+    },
+    "roles": [
+      {
+        "role": "A: you ask",
+        "brief": "Ask, comment, and ask again.",
+        "tasks": [
+          "Ask: What do you do if you can't sleep?",
+          "Comment on the answer, then ask a follow-up question of your own.",
+          "Ask: Do you ever wake up during the night?",
+          "Comment, then ask: Are you tired today? If so, why?",
+          "Ask: Do you ever take naps during the daytime?",
+          "Ask: Do you ever have vivid dreams or nightmares?",
+          "Find one thing you both do."
+        ],
+        "phrases": [
+          "Really?",
+          "Me too.",
+          "That's not much.",
+          "What about you?"
+        ]
+      },
+      {
+        "role": "B: you answer",
+        "brief": "Answer honestly, then ask back.",
+        "tasks": [
+          "Answer the first question in two sentences.",
+          "Answer the wake-up question with how often.",
+          "Answer the tiredness question with a reason.",
+          "Answer about naps.",
+          "Answer about dreams, and give one example.",
+          "Ask A the same questions, then swap roles."
+        ],
+        "phrases": [
+          "I usually ...",
+          "Sometimes I ...",
+          "I never ..."
+        ]
+      }
+    ]
+  },
+
   { id: 'home', type: 'home', src: 'deck',
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [

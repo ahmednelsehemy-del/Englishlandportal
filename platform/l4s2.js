@@ -133,6 +133,201 @@ window.STUDY = [
     ask: ['What topics did Eve and Chris talk about?', 'What did you find out about Tom at his party?', 'Which opener would you use in a queue, and which at a party?', 'How do you answer "Do you come here a lot?" if the answer is no?'],
     tell: ['Start a conversation with someone in the room and keep it going for one minute.', 'Then tell the class the one thing you found out about them.'] },
 
+  {
+    "id": "agreegame",
+    "type": "game",
+    "src": "deck",
+    "title": {
+      "en": "Game: agree with too and either",
+      "ar": "لعبة: وافق بـ too و either"
+    },
+    "lead": {
+      "en": "The deck gives a page of short agreements: I do too, I don't either, I can too, I can't either, I'm not either. Here is that page played as a game, with the deck's own kinds of sentence.",
+      "ar": "العرض بيدي صفحة كاملة من الموافقات القصيرة: I do too و I don't either و I can too و I can't either و I'm not either. دي الصفحة بتتلعب هنا كلعبة، بنفس أنواع جمل العرض."
+    },
+    "rules": {
+      "en": "Someone says the sentence. Choose the reply that agrees with them, then check. One point for each right answer.",
+      "ar": "حد بيقول الجملة. اختار الرد اللي بيوافقه، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
+    },
+    "qs": [
+      {
+        "q": "\"I love hip-hop.\"",
+        "o": [
+          "I do too.",
+          "I don't either.",
+          "I'm not either.",
+          "I can't either."
+        ],
+        "a": 0,
+        "why": {
+          "en": "A positive sentence with a verb takes I do too.",
+          "ar": "جملة مثبتة بفعل بتاخد I do too."
+        }
+      },
+      {
+        "q": "\"I don't like jazz.\"",
+        "o": [
+          "I do too.",
+          "I don't either.",
+          "I can too.",
+          "I'm not either."
+        ],
+        "a": 1,
+        "why": {
+          "en": "A negative sentence with a verb takes I don't either.",
+          "ar": "جملة منفية بفعل بتاخد I don't either."
+        }
+      },
+      {
+        "q": "\"I'm not a big fan of country music.\"",
+        "o": [
+          "I do too.",
+          "I can too.",
+          "I'm not either.",
+          "I don't either."
+        ],
+        "a": 2,
+        "why": {
+          "en": "With be, the agreement is I'm not either.",
+          "ar": "مع be الموافقة هي I'm not either."
+        }
+      },
+      {
+        "q": "\"I can play the guitar.\"",
+        "o": [
+          "I can't either.",
+          "I can too.",
+          "I don't either.",
+          "I'm not either."
+        ],
+        "a": 1,
+        "why": {
+          "en": "With can, the positive agreement is I can too.",
+          "ar": "مع can الموافقة المثبتة هي I can too."
+        }
+      },
+      {
+        "q": "\"I can't sing well.\"",
+        "o": [
+          "I can too.",
+          "I do too.",
+          "I'm not either.",
+          "I can't either."
+        ],
+        "a": 3,
+        "why": {
+          "en": "With can, the negative agreement is I can't either.",
+          "ar": "مع can الموافقة المنفية هي I can't either."
+        }
+      },
+      {
+        "q": "\"I don't have a full-time job.\"",
+        "o": [
+          "I don't either.",
+          "I do too.",
+          "I can too.",
+          "I'm not either."
+        ],
+        "a": 0,
+        "why": {
+          "en": "A negative with do takes I don't either.",
+          "ar": "النفي مع do بياخد I don't either."
+        }
+      },
+      {
+        "q": "\"I go to the movies every weekend.\"",
+        "o": [
+          "I don't either.",
+          "I do too.",
+          "I can too.",
+          "I'm not either."
+        ],
+        "a": 1,
+        "why": {
+          "en": "A positive with go takes I do too.",
+          "ar": "المثبت مع go بياخد I do too."
+        }
+      },
+      {
+        "q": "\"I'm a student here.\"",
+        "o": [
+          "I do too.",
+          "I don't either.",
+          "I am too.",
+          "I can't either."
+        ],
+        "a": 2,
+        "why": {
+          "en": "With be the agreement is I am too; the deck writes it short as I'm too.",
+          "ar": "مع be الموافقة هي I am too، والعرض بيكتبها مختصرة I'm too."
+        }
+      }
+    ]
+  },
+  {
+    "id": "party_rp",
+    "type": "roleplay",
+    "src": "deck",
+    "title": {
+      "en": "Role-play: start a conversation with a stranger",
+      "ar": "تمثيل: ابدأ كلام مع حد ما تعرفهوش"
+    },
+    "lead": {
+      "en": "The deck's own task: start a conversation with someone in the class you do not know well, using only things you can both see, and keep it going with comments and short questions. The questions on the card are the deck's own.",
+      "ar": "مهمة العرض نفسها: ابدأ كلام مع حد في الفصل ما تعرفهوش كويس، باستخدام حاجات الاتنين شايفينها بس، وكمّل الكلام بالتعليقات والأسئلة القصيرة. الأسئلة اللي على الكارت من العرض نفسه."
+    },
+    "rules": {
+      "en": "English only. Open with something you can both see, then ask the questions. Answer with yes, I do or no, I'm not and a reason. Tick each step when you have done it.",
+      "ar": "إنجليزي بس. ابدأ بحاجة الاتنين شايفينها، وبعدين اسأل الأسئلة. جاوب بـ yes, I do أو no, I'm not ومعاها سبب. علّم على كل خطوة بعد ما تعملها."
+    },
+    "done": {
+      "en": "Both roles done",
+      "ar": "الدورين خلصوا"
+    },
+    "hint": {
+      "en": "Tick each step as you do it",
+      "ar": "علّم على كل خطوة بعد ما تعملها"
+    },
+    "roles": [
+      {
+        "role": "A: you start",
+        "brief": "Open the conversation, then ask.",
+        "tasks": [
+          "Start with something you can both see: the room, the weather, the music, the food.",
+          "Ask: Do you have a full-time job?",
+          "Ask: Does your best friend live nearby?",
+          "Ask: What do you do on weekends?",
+          "Ask: What does your neighbor do for a living?",
+          "Ask: Do you live alone?",
+          "Agree with one of the answers: I do too, or I don't either."
+        ],
+        "phrases": [
+          "Do you come here a lot?",
+          "Are you a big hip-hop fan?",
+          "By the way, ..."
+        ]
+      },
+      {
+        "role": "B: you answer",
+        "brief": "Answer, add a reason, then ask back.",
+        "tasks": [
+          "Answer the opening with a comment of your own.",
+          "Answer: Yes, I do. / No, I don't. Then say why.",
+          "Answer: Yes, he does. / No, she doesn't.",
+          "Answer about your weekends in two sentences.",
+          "Answer about your neighbor.",
+          "Answer: Yes, I do. / No, I live with my family.",
+          "Ask A one of the same questions, then swap roles."
+        ],
+        "phrases": [
+          "Yes, I do.",
+          "No, I'm not.",
+          "Really? Why?"
+        ]
+      }
+    ]
+  },
+
   { id: 'home', type: 'home', src: 'deck',
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
