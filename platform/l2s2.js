@@ -109,6 +109,240 @@ window.STUDY = [
     ask: ['Do you relax in your free time? What do you do?', 'Do you go to the movies? How often do you go?', 'What was the last thing you watched on TV? Did you like it?'],
     tell: ['Tell the class about your partner. How often does your partner watch TV?', 'What does your partner never watch? Why?'] },
 
+  {
+    "id": "tvgame",
+    "type": "game",
+    "src": "deck",
+    "title": {
+      "en": "Game: the eight kinds of show, and how often",
+      "ar": "لعبة: الأنواع التمانية للبرامج، وكم مرة"
+    },
+    "lead": {
+      "en": "This session's deck could not be pulled, so this game is a rebuild from the session itself: the eight kinds of show its vocabulary card lists, and the five words of its how-often ladder.",
+      "ar": "عرض الجلسة ما اتسحبش، فاللعبة دي مبنية من الجلسة نفسها: الأنواع التمانية اللي في كارت الكلمات، والكلمات الخمسة في سلم how often."
+    },
+    "rules": {
+      "en": "Choose the answer, then check. One point for each right answer, and you can play again.",
+      "ar": "اختار الإجابة، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."
+    },
+    "qs": [
+      {
+        "q": "Which one is a show where people answer questions and win prizes?",
+        "o": [
+          "a game show",
+          "a soap opera",
+          "a documentary",
+          "the news"
+        ],
+        "a": 0,
+        "why": {
+          "en": "A game show is the quiz with prizes.",
+          "ar": "game show هو برنامج المسابقات بالجوائز."
+        }
+      },
+      {
+        "q": "Which one tells the true story of a real subject?",
+        "o": [
+          "a sitcom",
+          "a documentary",
+          "a reality show",
+          "a cartoon"
+        ],
+        "a": 1,
+        "why": {
+          "en": "A documentary is about real people and facts.",
+          "ar": "documentary عن ناس وحقائق حقيقية."
+        }
+      },
+      {
+        "q": "Which one is a funny series with the same characters every week?",
+        "o": [
+          "a talk show",
+          "the news",
+          "a sitcom",
+          "a soap opera"
+        ],
+        "a": 2,
+        "why": {
+          "en": "A sitcom is the short funny series.",
+          "ar": "sitcom هو المسلسل الكوميدي القصير."
+        }
+      },
+      {
+        "q": "Which one is a story about the same families, week after week?",
+        "o": [
+          "a soap opera",
+          "a game show",
+          "a documentary",
+          "a cartoon"
+        ],
+        "a": 0,
+        "why": {
+          "en": "A soap opera follows the same families.",
+          "ar": "soap opera بتابع نفس العيلات."
+        }
+      },
+      {
+        "q": "Which one has a host who interviews guests?",
+        "o": [
+          "a sitcom",
+          "a talk show",
+          "a reality show",
+          "a cartoon"
+        ],
+        "a": 1,
+        "why": {
+          "en": "A talk show is the host and the guests.",
+          "ar": "talk show هو المذيع والضيوف."
+        }
+      },
+      {
+        "q": "Which one is drawn, not filmed with actors?",
+        "o": [
+          "a soap opera",
+          "the news",
+          "a cartoon",
+          "a documentary"
+        ],
+        "a": 2,
+        "why": {
+          "en": "A cartoon is drawn.",
+          "ar": "الكرتون مرسوم."
+        }
+      },
+      {
+        "q": "\"I ___ watch the news.\" It is every single day, without a miss.",
+        "o": [
+          "always",
+          "usually",
+          "sometimes",
+          "never"
+        ],
+        "a": 0,
+        "why": {
+          "en": "Every time is always.",
+          "ar": "كل مرة معناها always."
+        }
+      },
+      {
+        "q": "\"I ___ watch in the evening.\" Most times, about 80%.",
+        "o": [
+          "never",
+          "usually",
+          "hardly ever",
+          "sometimes"
+        ],
+        "a": 1,
+        "why": {
+          "en": "About 80% is usually.",
+          "ar": "حوالي 80% معناها usually."
+        }
+      },
+      {
+        "q": "\"___ I watch in the morning.\" About 30%, not every time.",
+        "o": [
+          "Always",
+          "Never",
+          "Sometimes",
+          "Usually"
+        ],
+        "a": 2,
+        "why": {
+          "en": "About 30% is sometimes.",
+          "ar": "حوالي 30% معناها sometimes."
+        }
+      },
+      {
+        "q": "\"I ___ watch in the afternoon.\" Almost never, about 10%.",
+        "o": [
+          "always",
+          "usually",
+          "hardly ever",
+          "sometimes"
+        ],
+        "a": 2,
+        "why": {
+          "en": "About 10% is hardly ever.",
+          "ar": "حوالي 10% معناها hardly ever."
+        }
+      },
+      {
+        "q": "Where does the frequency word go?",
+        "o": [
+          "Before the subject",
+          "After the subject and before the main verb",
+          "At the end of the sentence",
+          "After the object only"
+        ],
+        "a": 1,
+        "why": {
+          "en": "I always watch the news: after I, before watch.",
+          "ar": "I always watch the news: بعد I وقبل watch."
+        }
+      }
+    ]
+  },
+  {
+    "id": "tvpair",
+    "type": "roleplay",
+    "src": "deck",
+    "title": {
+      "en": "Role-play: how often do you watch?",
+      "ar": "تمثيل: بتتفرج كم مرة؟"
+    },
+    "lead": {
+      "en": "Rebuilt from this session, whose deck could not be pulled: the deck's pair work on the eight kinds of show and the how-often question, using the session's own questions.",
+      "ar": "مبنية من الجلسة دي، لأن عرضها ما اتسحبش: شغل الأزواج في العرض عن الأنواع التمانية وسؤال how often، بأسئلة الجلسة نفسها."
+    },
+    "rules": {
+      "en": "English only. Answer with a frequency word in every answer. Tick each step when you have done it, then swap roles.",
+      "ar": "إنجليزي بس. جاوب بكلمة تكرار في كل إجابة. علّم على كل خطوة بعد ما تعملها، وبعدين اتبادلوا الأدوار."
+    },
+    "done": {
+      "en": "Both roles done",
+      "ar": "الدورين خلصوا"
+    },
+    "hint": {
+      "en": "Tick each step as you do it",
+      "ar": "علّم على كل خطوة بعد ما تعملها"
+    },
+    "roles": [
+      {
+        "role": "A: you ask",
+        "brief": "Ask about TV.",
+        "tasks": [
+          "Ask: How often do you watch TV?",
+          "Ask: Which kinds of show do you watch?",
+          "Ask: How often do you watch the news?",
+          "Ask: What do you never watch? Why?",
+          "Ask: What did you watch last? Did you like it?"
+        ],
+        "phrases": [
+          "How often do you ...?",
+          "Which kinds of show ...?",
+          "What do you never watch?"
+        ]
+      },
+      {
+        "role": "B: you answer",
+        "brief": "Answer with always, usually, sometimes, hardly ever or never.",
+        "tasks": [
+          "Answer: I ... watch TV.",
+          "Name two kinds of show you watch.",
+          "Answer about the news with a frequency word.",
+          "Answer what you never watch, and why.",
+          "Answer about the last thing you watched.",
+          "Then swap roles and ask A."
+        ],
+        "phrases": [
+          "I usually ...",
+          "I hardly ever ...",
+          "I never ..."
+        ]
+      }
+    ]
+  },
+
   { id: 'home', type: 'home', src: 'deck',
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [

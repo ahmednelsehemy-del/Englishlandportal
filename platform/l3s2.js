@@ -88,6 +88,212 @@ window.STUDY = [
     ],
     noteSrc: { en: 'Every sentence is from the deck\'s own recordings, pages 87 and 89. The explanations are written for this session.', ar: 'كل جملة من تسجيلات العرض صفحتي 87 و89. والشرح مكتوب للجلسة دي.' } },
 
+  {
+    "id": "cancant",
+    "type": "game",
+    "src": "auth",
+    "title": {
+      "en": "Game: can or can't, in your city",
+      "ar": "لعبة: can أم can't، في مدينتك"
+    },
+    "lead": {
+      "en": "This session has its own deck, but the file is too large to pull from Drive, so this game is a rebuild from the session itself: the six sentences of its page 87 recording and the can and can't rules its grammar card teaches.",
+      "ar": "الجلسة دي ليها عرض خاص بيها، بس الملف كبير أوي على السحب من درايف، فاللعبة دي مبنية من الجلسة نفسها: الست جمل من تسجيل صفحة 87 وقواعد can و can't اللي في كارت القواعد."
+    },
+    "rules": {
+      "en": "Choose can or can't so that the sentence is true for the recording, then check. One point for each right answer.",
+      "ar": "اختار can أو can't بحيث الجملة تبقى صح حسب التسجيل، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
+    },
+    "qs": [
+      {
+        "q": "___ sit at outdoor cafes at night.",
+        "o": [
+          "You can",
+          "You can't"
+        ],
+        "a": 0,
+        "why": {
+          "en": "The recording says you can sit at outdoor cafes at night.",
+          "ar": "التسجيل بيقول إنك تقدر تقعد في كافيهات برة بالليل."
+        }
+      },
+      {
+        "q": "___ go to a show every night.",
+        "o": [
+          "You can",
+          "You can't"
+        ],
+        "a": 1,
+        "why": {
+          "en": "Not every night: you can't.",
+          "ar": "مش كل ليلة: you can't."
+        }
+      },
+      {
+        "q": "___ spend a day at the beach.",
+        "o": [
+          "You can",
+          "You can't"
+        ],
+        "a": 0,
+        "why": {
+          "en": "A day at the beach is possible.",
+          "ar": "يوم على الشاطئ ممكن."
+        }
+      },
+      {
+        "q": "___ see live music at a club.",
+        "o": [
+          "You can",
+          "You can't"
+        ],
+        "a": 1,
+        "why": {
+          "en": "In the recording that one is the negative.",
+          "ar": "في التسجيل دي الجملة المنفية."
+        }
+      },
+      {
+        "q": "___ take a ferry to an island.",
+        "o": [
+          "You can",
+          "You can't"
+        ],
+        "a": 0,
+        "why": {
+          "en": "You can take a ferry.",
+          "ar": "تقدر تاخد معدية للجزيرة."
+        }
+      },
+      {
+        "q": "___ go up a tower.",
+        "o": [
+          "You can",
+          "You can't"
+        ],
+        "a": 0,
+        "why": {
+          "en": "You can go up a tower.",
+          "ar": "تقدر تطلع برج."
+        }
+      },
+      {
+        "q": "Which question asks about possibility?",
+        "o": [
+          "Can we try somewhere new?",
+          "Where do you live?",
+          "How old are you?",
+          "What is your name?"
+        ],
+        "a": 0,
+        "why": {
+          "en": "Can asks if something is possible.",
+          "ar": "can بتسأل إذا كان الحاجة ممكنة."
+        }
+      },
+      {
+        "q": "After can, the verb is ...",
+        "o": [
+          "the verb with -s",
+          "the verb with to",
+          "the verb with no to and no -s",
+          "the verb in the past"
+        ],
+        "a": 2,
+        "why": {
+          "en": "Can takes the bare verb: can go, can sit.",
+          "ar": "can بتاخد الفعل مجرد: can go و can sit."
+        }
+      },
+      {
+        "q": "Which one is a question word, then can, then the person?",
+        "o": [
+          "Can you swim?",
+          "Where can we go?",
+          "You can swim.",
+          "We can't go."
+        ],
+        "a": 1,
+        "why": {
+          "en": "Where, then can, then we.",
+          "ar": "Where وبعدها can وبعدها we."
+        }
+      },
+      {
+        "q": "\"I ___ eat spicy food.\" Which is the negative that means it is not possible?",
+        "o": [
+          "can",
+          "can't"
+        ],
+        "a": 1,
+        "why": {
+          "en": "Can't is the negative of can.",
+          "ar": "can't هي نفي can."
+        }
+      }
+    ]
+  },
+  {
+    "id": "cityrp",
+    "type": "roleplay",
+    "src": "auth",
+    "title": {
+      "en": "Role-play: what can you do in your city?",
+      "ar": "تمثيل: تعمل إيه في مدينتك؟"
+    },
+    "lead": {
+      "en": "Rebuilt from this session, whose deck could not be pulled: the deck's own warm-up asks what fun things you can do in your city and what you can't, and the session's sentences answer it. Done here in pairs, then reported to the class.",
+      "ar": "مبنية من الجلسة دي، لأن عرضها ما اتسحبش: الإحماء في العرض بيسأل تعمل إيه الحاجات الممتعة في مدينتك وإيه اللي ما تقدرش تعمله، وجمل الجلسة بترد. بتتعمل هنا في أزواج، وبعدين تتقال للفصل."
+    },
+    "rules": {
+      "en": "English only. Use can and can't in every answer, and say where. Tick each step when you have done it, then swap roles.",
+      "ar": "إنجليزي بس. استخدم can و can't في كل إجابة، وقول المكان. علّم على كل خطوة بعد ما تعملها، وبعدين اتبادلوا الأدوار."
+    },
+    "done": {
+      "en": "Both roles done",
+      "ar": "الدورين خلصوا"
+    },
+    "hint": {
+      "en": "Tick each step as you do it",
+      "ar": "علّم على كل خطوة بعد ما تعملها"
+    },
+    "roles": [
+      {
+        "role": "A: you ask",
+        "brief": "Ask about your partner's city.",
+        "tasks": [
+          "Ask: What fun things can you do in your city?",
+          "Ask: What can't you do there?",
+          "Ask: Where can you sit at night?",
+          "Ask: Can you see live music? Where?",
+          "Ask: Can you go to the beach from your city? How?"
+        ],
+        "phrases": [
+          "What can you do in your city?",
+          "Can you ...?",
+          "Where can you ...?"
+        ]
+      },
+      {
+        "role": "B: you answer",
+        "brief": "Answer with can and can't.",
+        "tasks": [
+          "Answer: You can ... and you can ...",
+          "Answer: You can't ...",
+          "Answer: You can sit at ...",
+          "Answer: Yes, you can. / No, you can't.",
+          "Answer: Yes, you can take a ...",
+          "Then swap roles and ask A."
+        ],
+        "phrases": [
+          "You can go to ...",
+          "You can't ...",
+          "You can take a ferry."
+        ]
+      }
+    ]
+  },
+
   { id: 'home', type: 'home', src: 'deck',
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [
