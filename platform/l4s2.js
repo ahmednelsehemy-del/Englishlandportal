@@ -2,29 +2,29 @@
 window.SESSION_KEY = 'l4s2';
 window.SESSION_LEVEL = 4;
 window.SESSION_N = 2;
-/* English Land, Level 4, Session 2. Unit 1: Making friends, Lesson C: starting a conversation, and the
-   small talk of Lesson D.
-   src: "deck" = from Session2-lvl4.pptx, "deck-t" = transcribed from a picture in the deck,
-        "audio" = from the deck's own recordings, "auth" = written for this session. */
+/* English Land, Level 4, Session 2. : Making friends, : starting a conversation, and the
+ small talk of.
+ src: "session" = from Session2-lvl4.file, "session-t" = transcribed from a picture in this session,
+ "audio" = from this session's own recordings, "auth" = written for this session. */
 window.COURSE = {
-  student: { name: 'Omar' },
-  cefr: ['A1', 'A2', 'B1', 'B2'],
-  bands: [
-    { band: 'A1', levels: [1, 2, 3, 4], now: 4 },
-    { band: 'A2', levels: [5, 6, 7, 8] },
-    { band: 'B1', levels: [9, 10, 11, 12], sixMonth: true },
-    { band: 'B2', levels: [13, 14, 15, 16], goal: true }
-  ],
-  levelNow: 4,
-  session: {
-    n: 2,
-    title: { en: 'Starting a conversation', ar: 'إزاي تبدأ كلام' },
-    unit: { en: 'Unit 1: Making friends — Lesson C: starting a conversation', ar: 'الوحدة 1: تكوين صداقات — الدرس C: بداية الكلام' }
-  },
-  sessions: [
-    { n: 1, title: { en: 'Making friends: getting to know you', ar: 'نتعرف على بعض' }, src: 'deck' },
-    { n: 2, title: { en: 'Starting a conversation', ar: 'إزاي تبدأ كلام' }, src: 'deck' }
-  ]
+ student: { name: 'Omar' },
+ cefr: ['A1', 'A2', 'B1', 'B2'],
+ bands: [
+ { band: 'A1', levels: [1, 2, 3, 4], now: 4 },
+ { band: 'A2', levels: [5, 6, 7, 8] },
+ { band: 'B1', levels: [9, 10, 11, 12], sixMonth: true },
+ { band: 'B2', levels: [13, 14, 15, 16], goal: true }
+ ],
+ levelNow: 4,
+ session: {
+ n: 2,
+ title: { en: 'Starting a conversation', ar: 'إزاي تبدأ كلام' },
+ unit: { en: ': Making friends — : starting a conversation', ar: 'الوحدة 1: تكوين صداقات — الدرس C: بداية الكلام' }
+ },
+ sessions: [
+ { n: 1, title: { en: 'Making friends: getting to know you', ar: 'نتعرف على بعض' }, src: 'session' },
+ { n: 2, title: { en: 'Starting a conversation', ar: 'إزاي تبدأ كلام' }, src: 'session' }
+ ]
 };
 
 window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
@@ -32,613 +32,613 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 
 /* ---------- 1. THE LECTURE ---------- */
 window.STUDY = [
-  { id: 'warm', type: 'class', src: 'deck',
-    title: { en: 'Warm-up: homework check', ar: 'التحضير: تصحيح الواجب' },
-    lead: { en: 'The deck starts by checking the homework from Session 1, and the words on the page are the ones you needed: college, job, major, movies, only child, parents, TV. Answer each one about yourself, then tell the class one thing you found out about your partner.', ar: 'العرض بيبدأ بتصحيح واجب الجلسة 1، والكلمات اللي على الصفحة هي اللي احتجتها: college و job و major و movies و only child و parents و TV. جاوب كل واحدة عن نفسك، وبعدين قول للفصل حاجة عرفتها عن زميلك.' },
-    ask: ['Where do you study, and what is your major?', 'Do you have a job? What do you do?', 'Do you have brothers and sisters, or are you an only child?', 'Where do your parents live?', 'What do you watch on TV, or do you watch movies?'],
-    tell: ['Tell the class one new thing you found out about your partner.', 'Which of these questions was the most interesting to answer?'] },
+ { id: 'warm', type: 'class', src: 'session',
+ title: { en: 'Warm-up: homework check', ar: 'التحضير: تصحيح الواجب' },
+ lead: { en: 'This session starts by checking the homework from Session 1, and the words on the page are the ones you needed: college, job, major, movies, only child, parents, TV. Answer each one about yourself, then tell the class one thing you found out about your partner.', ar: 'الجلسة بيبدأ بتصحيح واجب الجلسة 1، والكلمات اللي في المهمة هي اللي احتجتها: college و job و major و movies و only child و parents و TV. جاوب كل واحدة عن نفسك، وبعدين قول للفصل حاجة عرفتها عن زميلك.' },
+ ask: ['Where do you study, and what is your major?', 'Do you have a job? What do you do?', 'Do you have brothers and sisters, or are you an only child?', 'Where do your parents live?', 'What do you watch on TV, or do you watch movies?'],
+ tell: ['Tell the class one new thing you found out about your partner.', 'Which of these questions was the most interesting to answer?'] },
 
-  { id: 'pics1', type: 'pics', src: 'deck-t',
-    title: { en: 'You and me: be, with contractions', ar: 'إنت وأنا: be مع الاختصارات' },
-    lead: { en: 'The page from the deck. Koji and Isabel meet before class and the conversation is all be: I am, you are, they are, it is. In speech almost every one of them becomes a contraction: I\'m, you\'re, they\'re, it\'s, isn\'t, aren\'t.', ar: 'الصفحة من العرض. كوجي وإيزابيل بيتقابلوا قبل الكلاس والمحادثة كلها be: I am و you are و they are و it is. وفي الكلام تقريباً كلهم بيبقوا اختصارات: I\'m و you\'re و they\'re و it\'s و isn\'t و aren\'t.' },
-    figs: [
-      { img: 'img-l4s2-youandme.png',
-        cap: { en: 'From the deck, page 2: complete the conversation with the verb be, using contractions where possible. Koji and Isabel meet before class: I\'m Koji. I\'m Isabel. Where are you from, Koji? I\'m from Japan. My friends Manuel and Rosa are from Mexico too. Are they here now? No, they aren\'t. Is the teacher here? Yes, she is. What is her name? I think it\'s Ms. Barnes.', ar: 'من العرض صفحة 2: كمل المحادثة بفعل be، وبالاختصارات لو ينفع. كوجي وإيزابيل بيتقابلوا قبل الكلاس: I\'m Koji و I\'m Isabel و Where are you from, Koji؟ و I\'m from Japan. وصحابي مانويل وروزا من المكسيك كمان. Are they here now؟ No, they aren\'t. Is the teacher here؟ Yes, she is. What is her name؟ I think it\'s Ms. Barnes.' } }
-    ],
-    note: { en: 'Picture from the deck.', ar: 'الصورة من العرض.' } },
+ { id: 'pics1', type: 'pics', src: 'session-t',
+ title: { en: 'You and me: be, with contractions', ar: 'إنت وأنا: be مع الاختصارات' },
+ lead: { en: 'The page from this session. Koji and Isabel meet before class and the conversation is all be: I am, you are, they are, it is. In speech almost every one of them becomes a contraction: I\'m, you\'re, they\'re, it\'s, isn\'t, aren\'t.', ar: 'المن الجلسة. كوجي وإيزابيل بيتقابلوا قبل الكلاس والمحادثة كلها be: I am و you are و they are و it is. وفي الكلام تقريباً كلهم بيبقوا اختصارات: I\'m و you\'re و they\'re و it\'s و isn\'t و aren\'t.' },
+ figs: [
+ { img: 'img-l4s2-youandme.png',
+ cap: { en: 'complete the conversation with the verb be, using contractions where possible. Koji and Isabel meet before class: I\'m Koji. I\'m Isabel. Where are you from, Koji? I\'m from Japan. My friends Manuel and Rosa are from Mexico too. Are they here now? No, they aren\'t. Is the teacher here? Yes, she is. What is her name? I think it\'s Ms. Barnes.', ar: 'من الجلسة: كمل المحادثة بفعل be، وبالاختصارات لو ينفع. كوجي وإيزابيل بيتقابلوا قبل الكلاس: I\'m Koji و I\'m Isabel و Where are you from, Koji؟ و I\'m from Japan. وصحابي مانويل وروزا من المكسيك كمان. Are they here now؟ No, they aren\'t. Is the teacher here؟ Yes, she is. What is her name؟ I think it\'s Ms. Barnes.' } }
+ ],
+ note: { en: '', ar: 'الصورة من الجلسة.' } },
 
-  { id: 'pics2', type: 'pics', src: 'deck-t',
-    title: { en: 'About you: six questions to unscramble', ar: 'عنك: ست أسئلة رتبها' },
-    lead: { en: 'The other page from the deck. Six questions with their words in the wrong order, and one is done: name / What\'s / first / your becomes What\'s your first name? Put the other five in order, then answer every question about yourself.', ar: 'الصفحة التانية من العرض. ست أسئلة كلماتها مبعوترة، وواحدة معمولة: name / What\'s / first / your تبقى What\'s your first name؟ رتّب الخمسة التانية، وبعدين جاوب كل سؤال عن نفسك.' },
-    figs: [
-      { img: 'img-l4s2-aboutyou.png',
-        cap: { en: 'From the deck, page 3: unscramble the questions, then answer them with your own information. 1 What\'s your first name? 2 Do you have a full-time job? 3 Does your best friend live nearby? 4 What do you do on weekends? 5 What does your neighbour do for a living? 6 Do you live alone?', ar: 'من العرض صفحة 3: رتّب الأسئلة، وبعدين جاوبها بمعلوماتك. 1 What\'s your first name؟ 2 Do you have a full-time job؟ 3 Does your best friend live nearby؟ 4 What do you do on weekends؟ 5 What does your neighbour do for a living؟ 6 Do you live alone؟' } }
-    ],
-    note: { en: 'Picture from the deck.', ar: 'الصورة من العرض.' } },
+ { id: 'pics2', type: 'pics', src: 'session-t',
+ title: { en: 'About you: six questions to unscramble', ar: 'عنك: ست أسئلة رتبها' },
+ lead: { en: 'The other page from this session. Six questions with their words in the wrong order, and one is done: name / What\'s / first / your becomes What\'s your first name? Put the other five in order, then answer every question about yourself.', ar: 'النص التانية من الجلسة. ست أسئلة كلماتها مبعوترة، وواحدة معمولة: name / What\'s / first / your تبقى What\'s your first name؟ رتّب الخمسة التانية، وبعدين جاوب كل سؤال عن نفسك.' },
+ figs: [
+ { img: 'img-l4s2-aboutyou.png',
+ cap: { en: 'unscramble the questions, then answer them with your own information. 1 What\'s your first name? 2 Do you have a full-time job? 3 Does your best friend live nearby? 4 What do you do on weekends? 5 What does your neighbour do for a living? 6 Do you live alone?', ar: 'من الجلسة: رتّب الأسئلة، وبعدين جاوبها بمعلوماتك. 1 What\'s your first name؟ 2 Do you have a full-time job؟ 3 Does your best friend live nearby؟ 4 What do you do on weekends؟ 5 What does your neighbour do for a living؟ 6 Do you live alone؟' } }
+ ],
+ note: { en: '', ar: 'الصورة من الجلسة.' } },
 
-  { id: 'clip1', type: 'clip', src: 'audio',
-    title: { en: 'The recording: Eve and Chris', ar: 'التسجيل: إيف وكريس' },
-    lead: { en: 'The book\'s own recording for page 6, Lesson C. Eve and Chris stand outside a club on a cold night and neither of them knows the other. Listen to how they start: the weather, the crowd, then a question about the band, and then names.', ar: 'تسجيل الكتاب نفسه صفحة 6، الدرس C. إيف وكريس واقفين برة كلوب في ليلة باردة وكل واحد ما يعرفش التاني. اسمع بدأوا إزاي: الجو، والزحمة، وبعدها سؤال عن الباند، وبعدها الأسماء.' },
-    audio: 'l4s2-a1.mp3',
-    lines: [
-      { en: 'Ooh, it\'s cold tonight.', ar: 'الليلة برد.' },
-      { en: 'Yeah, it is. But actually, I kind of like cold weather.', ar: 'أيوه. بس أنا في الحقيقة بحب الجو البارد.' },
-      { en: 'You do? Really?', ar: 'بجد؟' },
-      { en: 'Boy, there are a lot of people out here tonight.', ar: 'في ناس كتير برة الليلة.' },
-      { en: 'Yeah, it gets pretty crowded on weekends. Do you come here a lot?', ar: 'أيوه، بيتزحم في الويك إند. بتيجي هنا كتير؟' },
-      { en: 'Uh, yeah, I do actually. So, are you a big hip-hop fan?', ar: 'أيوه باجي. إنتي من عشاق الهيب هوب؟' },
-      { en: 'Yeah, I am. Are you? Actually, no, but my brother\'s in the band tonight.', ar: 'أيوه. وإنت؟ لأ بصراحة، بس أخويا في الباند الليلة.' },
-      { en: 'Oh, really? Cool. By the way, my name\'s Chris. Nice to meet you. I\'m Eve.', ar: 'بجد؟ جامد. بالمناسبة اسمي كريس. تشرفنا. أنا إيف.' }
-    ] },
+ { id: 'clip1', type: 'clip', src: 'audio',
+ title: { en: 'The recording: Eve and Chris', ar: 'التسجيل: إيف وكريس' },
+ lead: { en: 'The recording. Eve and Chris stand outside a club on a cold night and neither of them knows the other. Listen to how they start: the weather, the crowd, then a question about the band, and then names.', ar: 'التسجيل نفسه، الدرس C. إيف وكريس واقفين برة كلوب في ليلة باردة وكل واحد ما يعرفش التاني. اسمع بدأوا إزاي: الجو، والزحمة، وبعدها سؤال عن الباند، وبعدها الأسماء.' },
+ audio: 'l4s2-a1.mp3',
+ lines: [
+ { en: 'Ooh, it\'s cold tonight.', ar: 'الليلة برد.' },
+ { en: 'Yeah, it is. But actually, I kind of like cold weather.', ar: 'أيوه. بس أنا في الحقيقة بحب الجو البارد.' },
+ { en: 'You do? Really?', ar: 'بجد؟' },
+ { en: 'Boy, there are a lot of people out here tonight.', ar: 'في ناس كتير برة الليلة.' },
+ { en: 'Yeah, it gets pretty crowded on weekends. Do you come here a lot?', ar: 'أيوه، بيتزحم في الويك إند. بتيجي هنا كتير؟' },
+ { en: 'Uh, yeah, I do actually. So, are you a big hip-hop fan?', ar: 'أيوه باجي. إنتي من عشاق الهيب هوب؟' },
+ { en: 'Yeah, I am. Are you? Actually, no, but my brother\'s in the band tonight.', ar: 'أيوه. وإنت؟ لأ بصراحة، بس أخويا في الباند الليلة.' },
+ { en: 'Oh, really? Cool. By the way, my name\'s Chris. Nice to meet you. I\'m Eve.', ar: 'بجد؟ جامد. بالمناسبة اسمي كريس. تشرفنا. أنا إيف.' }
+ ] },
 
-  { id: 'grammar', type: 'grammar', src: 'deck-t',
-    title: { en: 'Grammar: how a conversation starts, and the questions in it', ar: 'القواعد: الكلام بيبدأ إزاي والأسئلة اللي جواه' },
-    lead: { en: 'Three things from this session. First, a conversation starts with something both people can see: the weather, the crowd, the music, the food. Second, the first question is short and easy: Do you come here a lot? Are you a big hip-hop fan? Third, the small words carry the conversation: actually, by the way, really, cool. And the answer to a yes or no question is not just yes: it is yes, I do, or no, I\'m not, with a reason after it.', ar: 'تلات حاجات في الجلسة دي. الأول: الكلام بيبدأ بحاجة الاتنين شايفينها: الجو، أو الزحمة، أو الموسيقى، أو الأكل. التاني: أول سؤال قصير وسهل: Do you come here a lot؟ Are you a big hip-hop fan؟ التالت: الكلمات الصغيرة هي اللي ماشية بالكلام: actually و by the way و really و cool. والإجابة على سؤال أيوه/لأ مش أيوه بس: بتبقى yes, I do أو no, I\'m not، ومعاها سبب.' },
-    rows: [
-      { q: 'Ooh, it\'s cold tonight.',
-        a: { en: 'An opener about something both people feel. The other person agrees first: yeah, it is.', ar: 'بداية عن حاجة الاتنين حاسينها. والتاني بيوافق الأول: yeah, it is.' } },
-      { q: 'Do you come here a lot?',
-        a: { en: 'The first question is short, easy and about the place.', ar: 'أول سؤال قصير وسهل وعن المكان.' } },
-      { q: 'Are you a big hip-hop fan?',
-        a: { en: 'be + person + noun: are you a fan?', ar: 'be + الشخص + اسم: are you a fan؟' } },
-      { q: 'Yeah, I do actually.',
-        a: { en: 'actually softens the answer and adds information.', ar: 'actually بتلطف الإجابة وبتزود معلومة.' } },
-      { q: 'By the way, my name\'s Chris.',
-        a: { en: 'by the way introduces a new, small piece of information.', ar: 'by the way بتقدم معلومة جديدة صغيرة.' } },
-      { q: 'You do? Really?',
-        a: { en: 'Repeating the other person\'s verb shows you are listening.', ar: 'تكرار فعل الشخص التاني بيوضح إنك بتسمع.' } },
-      { q: 'I\'m Eve. Nice to meet you.',
-        a: { en: 'Names come at the end of the opener, not the beginning.', ar: 'الأسماء بتيجي في آخر البداية مش في أولها.' } }
-    ],
-    rules: [
-      { en: 'Start with something you can both see or feel: the weather, the crowd, the music, the food.', ar: 'ابدأ بحاجة الاتنين شايفينها أو حاسينها: الجو أو الزحمة أو الموسيقى أو الأكل.' },
-      { en: 'Then one short question: Do you come here a lot? Are you a big fan?', ar: 'وبعدها سؤال قصير: Do you come here a lot؟ Are you a big fan؟' },
-      { en: 'Answer with the verb of the question: Yes, I do. No, I\'m not. Never just yes.', ar: 'جاوب بفعل السؤال: Yes, I do و No, I\'m not. ومش أيوه بس.' },
-      { en: 'actually adds a fact, by the way adds a new topic, really shows surprise.', ar: 'actually بتزود حقيقة، و by the way بتفتح موضوع جديد، و really بتوضح الاستغراب.' },
-      { en: 'Contractions everywhere in speech: I\'m, you\'re, it\'s, they\'re, isn\'t, aren\'t.', ar: 'الاختصارات في الكلام في كل حتة: I\'m و you\'re و it\'s و they\'re و isn\'t و aren\'t.' }
-    ],
-    noteSrc: { en: 'The sentences are the recordings\' and the deck\'s own, pages 2, 3 and 6. The explanations are written for this session.', ar: 'الجمل من التسجيلات والعرض، صفحات 2 و3 و6. والشرح مكتوب للجلسة دي.' } },
+ { id: 'grammar', type: 'grammar', src: 'session-t',
+ title: { en: 'Grammar: how a conversation starts, and the questions in it', ar: 'القواعد: الكلام بيبدأ إزاي والأسئلة اللي جواه' },
+ lead: { en: 'Three things from this session. First, a conversation starts with something both people can see: the weather, the crowd, the music, the food. Second, the first question is short and easy: Do you come here a lot? Are you a big hip-hop fan? Third, the small words carry the conversation: actually, by the way, really, cool. And the answer to a yes or no question is not just yes: it is yes, I do, or no, I\'m not, with a reason after it.', ar: 'تلات حاجات في الجلسة دي. الأول: الكلام بيبدأ بحاجة الاتنين شايفينها: الجو، أو الزحمة، أو الموسيقى، أو الأكل. التاني: أول سؤال قصير وسهل: Do you come here a lot؟ Are you a big hip-hop fan؟ التالت: الكلمات الصغيرة هي اللي ماشية بالكلام: actually و by the way و really و cool. والإجابة على سؤال أيوه/لأ مش أيوه بس: بتبقى yes, I do أو no, I\'m not، ومعاها سبب.' },
+ rows: [
+ { q: 'Ooh, it\'s cold tonight.',
+ a: { en: 'An opener about something both people feel. The other person agrees first: yeah, it is.', ar: 'بداية عن حاجة الاتنين حاسينها. والتاني بيوافق الأول: yeah, it is.' } },
+ { q: 'Do you come here a lot?',
+ a: { en: 'The first question is short, easy and about the place.', ar: 'أول سؤال قصير وسهل وعن المكان.' } },
+ { q: 'Are you a big hip-hop fan?',
+ a: { en: 'be + person + noun: are you a fan?', ar: 'be + الشخص + اسم: are you a fan؟' } },
+ { q: 'Yeah, I do actually.',
+ a: { en: 'actually softens the answer and adds information.', ar: 'actually بتلطف الإجابة وبتزود معلومة.' } },
+ { q: 'By the way, my name\'s Chris.',
+ a: { en: 'by the way introduces a new, small piece of information.', ar: 'by the way بتقدم معلومة جديدة صغيرة.' } },
+ { q: 'You do? Really?',
+ a: { en: 'Repeating the other person\'s verb shows you are listening.', ar: 'تكرار فعل الشخص التاني بيوضح إنك بتسمع.' } },
+ { q: 'I\'m Eve. Nice to meet you.',
+ a: { en: 'Names come at the end of the opener, not the beginning.', ar: 'الأسماء بتيجي في آخر البداية مش في أولها.' } }
+ ],
+ rules: [
+ { en: 'Start with something you can both see or feel: the weather, the crowd, the music, the food.', ar: 'ابدأ بحاجة الاتنين شايفينها أو حاسينها: الجو أو الزحمة أو الموسيقى أو الأكل.' },
+ { en: 'Then one short question: Do you come here a lot? Are you a big fan?', ar: 'وبعدها سؤال قصير: Do you come here a lot؟ Are you a big fan؟' },
+ { en: 'Answer with the verb of the question: Yes, I do. No, I\'m not. Never just yes.', ar: 'جاوب بفعل السؤال: Yes, I do و No, I\'m not. ومش أيوه بس.' },
+ { en: 'actually adds a fact, by the way adds a new topic, really shows surprise.', ar: 'actually بتزود حقيقة، و by the way بتفتح موضوع جديد، و really بتوضح الاستغراب.' },
+ { en: 'Contractions everywhere in speech: I\'m, you\'re, it\'s, they\'re, isn\'t, aren\'t.', ar: 'الاختصارات في الكلام في كل حتة: I\'m و you\'re و it\'s و they\'re و isn\'t و aren\'t.' }
+ ],
+ noteSrc: { en: 'The sentences are the recordings\' and this session\'s own, pages 2, 3 and 6. The explanations are written for this session.', ar: 'الجمل من التسجيلات والجلسة، صفحات 2 و3 و6. والشرح مكتوب للجلسة دي.' } },
 
-  { id: 'clip2', type: 'clip', src: 'audio',
-    title: { en: 'The recording: six answers at a party', ar: 'التسجيل: ست إجابات في حفلة' },
-    lead: { en: 'The book\'s own recording for page 7, exercise A. Six people answer six different conversation openers at Tom\'s party, and you only hear the answers. Listen for what each answer tells you the opener was.', ar: 'تسجيل الكتاب نفسه صفحة 7 تمرين A. ست أشخاص بيجاوبوا على ست بدايات مختلفة في حفلة توم، وإنت بتسمع الإجابات بس. اسمع كل إجابة بتقولك إيه عن البداية اللي قبلها.' },
-    audio: 'l4s2-a2.mp3',
-    lines: [
-      { en: 'Yeah, it\'s fun. Tom always has good parties. There\'s always great music and wonderful food. Actually, he has a party like once a month.', ar: 'أيوه حلوة. توم دايمًا حفلاته حلوة. فيه موسيقى وأكل رائع. في الحقيقة بيعمل حفلة تقريباً كل شهر.' },
-      { en: 'Well, there\'s a lot of people in here. Plus, Tom\'s cooking, so that doesn\'t help either. I guess we could open a window. It is pretty warm.', ar: 'في ناس كتير هنا. وكمان توم بيطبخ، فده مش مساعد. نقدر نفتح شباك. الجو حر.' },
-      { en: 'Well, actually, I\'m his sister. Well, one of his sisters.', ar: 'أنا في الحقيقة أخته. واحدة من أخواته.' },
-      { en: 'Yeah, they do. Tom\'s a great cook. This cheesecake is really good. It has peanut butter in it.', ar: 'أيوه. توم بيطبخ حلو. التشيز كيك ده حلو قوي. فيه زبدة فول سوداني.' },
-      { en: 'No, not really. I think a lot of these people are Tom\'s friends from work, so I don\'t know them. I just know Tom from the gym.', ar: 'لأ مش كتير. أظن ناس كتير هنا أصحاب توم من الشغل، فأنا ما أعرفهمش. أنا أعرف توم من الجيم.' },
-      { en: 'Yeah, it is. I like it. Who is it? Do you know? There are so many new bands these days.', ar: 'أيوه. أنا بحبه. مين ده؟ تعرفه؟ فيه باندات جديدة كتير الأيام دي.' }
-    ] },
+ { id: 'clip2', type: 'clip', src: 'audio',
+ title: { en: 'The recording: six answers at a party', ar: 'التسجيل: ست إجابات في حفلة' },
+ lead: { en: 'The recording. Six people answer six different conversation openers at Tom\'s party, and you only hear the answers. Listen for what each answer tells you the opener was.', ar: 'التسجيل نفسه تمرين A. ست أشخاص بيجاوبوا على ست بدايات مختلفة في حفلة توم، وإنت بتسمع الإجابات بس. اسمع كل إجابة بتقولك إيه عن البداية اللي قبلها.' },
+ audio: 'l4s2-a2.mp3',
+ lines: [
+ { en: 'Yeah, it\'s fun. Tom always has good parties. There\'s always great music and wonderful food. Actually, he has a party like once a month.', ar: 'أيوه حلوة. توم دايمًا حفلاته حلوة. فيه موسيقى وأكل رائع. في الحقيقة بيعمل حفلة تقريباً كل شهر.' },
+ { en: 'Well, there\'s a lot of people in here. Plus, Tom\'s cooking, so that doesn\'t help either. I guess we could open a window. It is pretty warm.', ar: 'في ناس كتير هنا. وكمان توم بيطبخ، فده مش مساعد. نقدر نفتح شباك. الجو حر.' },
+ { en: 'Well, actually, I\'m his sister. Well, one of his sisters.', ar: 'أنا في الحقيقة أخته. واحدة من أخواته.' },
+ { en: 'Yeah, they do. Tom\'s a great cook. This cheesecake is really good. It has peanut butter in it.', ar: 'أيوه. توم بيطبخ حلو. التشيز كيك ده حلو قوي. فيه زبدة فول سوداني.' },
+ { en: 'No, not really. I think a lot of these people are Tom\'s friends from work, so I don\'t know them. I just know Tom from the gym.', ar: 'لأ مش كتير. أظن ناس كتير هنا أصحاب توم من الشغل، فأنا ما أعرفهمش. أنا أعرف توم من الجيم.' },
+ { en: 'Yeah, it is. I like it. Who is it? Do you know? There are so many new bands these days.', ar: 'أيوه. أنا بحبه. مين ده؟ تعرفه؟ فيه باندات جديدة كتير الأيام دي.' }
+ ] },
 
-  { id: 'clip3', type: 'clip', src: 'audio',
-    title: { en: 'The recording: six conversations at Tom\'s party', ar: 'التسجيل: ست محادثات في حفلة توم' },
-    lead: { en: 'The book\'s own recording for page 7, exercise B, the full conversations. Six things to find out about Tom: he has a party once a month, he cooks, he takes photographs, he has four sisters, he is allergic to peanuts, and he sings in a band.', ar: 'تسجيل الكتاب نفسه صفحة 7 تمرين B، المحادثات كاملة. ست حاجات تعرفها عن توم: بيعمل حفلة كل شهر، وبيطبخ، وبيصوّر، وعنده أربع أخوات، وعنده حساسية من الفول السوداني، وبيغني في باند.' },
-    audio: 'l4s2-a3.mp3',
-    lines: [
-      { en: 'This is a great party. Yeah, it\'s fun. Tom always has good parties. Actually, he has a party like once a month.', ar: 'الحفلة حلوة. أيوه حلوة. توم دايمًا حفلاته حلوة. في الحقيقة بيعمل حفلة كل شهر تقريباً.' },
-      { en: 'And I always meet really interesting people. Actually, I met my girlfriend Angela at one of Tom\'s parties.', ar: 'ودايمًا بقابل ناس مثيرة. في الحقيقة قابلت صاحبتي أنجيلا في حفلة من حفلات توم.' },
-      { en: 'Is it me or is it really hot in here? Well, there\'s a lot of people in here. Plus, Tom\'s cooking, so that doesn\'t help either.', ar: 'هو الجو حر هنا ولا أنا؟ في ناس كتير. وكمان توم بيطبخ، فده مش مساعد.' },
-      { en: 'Look at all these photographs he has up. They\'re gorgeous. Actually, Tom took these all himself.', ar: 'بص على الصور دي كلها. جميلة. في الحقيقة توم صوّرهم كلهم بنفسه.' },
-      { en: 'Hi, I\'m Jeff. Are you a friend of Tom\'s? Well, actually, I\'m his sister. How many sisters does he have? Actually, there are four of us.', ar: 'أهلاً أنا جيف. إنتي صاحبة توم؟ أنا في الحقيقة أخته. عنده كام أخت؟ احنا أربعة.' },
-      { en: 'This cheesecake is really good. It has peanut butter in it. Actually, I think that\'s black sesame. Tom\'s allergic to peanuts.', ar: 'التشيز كيك ده حلو قوي. فيه زبدة فول سوداني. أظن ده سمسم أسود. توم عنده حساسية من الفول السوداني.' },
-      { en: 'I don\'t really know anyone here. Do you? No, not really. I just know Tom from the gym. Actually, Tom\'s training to run a marathon this year.', ar: 'أنا ما أعرفش حد هنا. وإنتي؟ لأ مش كتير. أنا أعرف توم من الجيم. في الحقيقة توم بيتدرب يجري ماراثون السنة دي.' },
-      { en: 'Great music, huh? Yeah, it is. Who is it? Do you know? Actually, maybe it\'s Tom. He sings in a band, you know.', ar: 'الموسيقى حلوة، صح؟ أيوه. مين ده؟ تعرفه؟ يمكن يكون توم. هو بيغني في باند.' }
-    ] },
+ { id: 'clip3', type: 'clip', src: 'audio',
+ title: { en: 'The recording: six conversations at Tom\'s party', ar: 'التسجيل: ست محادثات في حفلة توم' },
+ lead: { en: 'The recording. Six things to find out about Tom: he has a party once a month, he cooks, he takes photographs, he has four sisters, he is allergic to peanuts, and he sings in a band.', ar: 'التسجيل نفسه تمرين B، المحادثات كاملة. ست حاجات تعرفها عن توم: بيعمل حفلة كل شهر، وبيطبخ، وبيصوّر، وعنده أربع أخوات، وعنده حساسية من الفول السوداني، وبيغني في باند.' },
+ audio: 'l4s2-a3.mp3',
+ lines: [
+ { en: 'This is a great party. Yeah, it\'s fun. Tom always has good parties. Actually, he has a party like once a month.', ar: 'الحفلة حلوة. أيوه حلوة. توم دايمًا حفلاته حلوة. في الحقيقة بيعمل حفلة كل شهر تقريباً.' },
+ { en: 'And I always meet really interesting people. Actually, I met my girlfriend Angela at one of Tom\'s parties.', ar: 'ودايمًا بقابل ناس مثيرة. في الحقيقة قابلت صاحبتي أنجيلا في حفلة من حفلات توم.' },
+ { en: 'Is it me or is it really hot in here? Well, there\'s a lot of people in here. Plus, Tom\'s cooking, so that doesn\'t help either.', ar: 'هو الجو حر هنا ولا أنا؟ في ناس كتير. وكمان توم بيطبخ، فده مش مساعد.' },
+ { en: 'Look at all these photographs he has up. They\'re gorgeous. Actually, Tom took these all himself.', ar: 'بص على الصور دي كلها. جميلة. في الحقيقة توم صوّرهم كلهم بنفسه.' },
+ { en: 'Hi, I\'m Jeff. Are you a friend of Tom\'s? Well, actually, I\'m his sister. How many sisters does he have? Actually, there are four of us.', ar: 'أهلاً أنا جيف. إنتي صاحبة توم؟ أنا في الحقيقة أخته. عنده كام أخت؟ احنا أربعة.' },
+ { en: 'This cheesecake is really good. It has peanut butter in it. Actually, I think that\'s black sesame. Tom\'s allergic to peanuts.', ar: 'التشيز كيك ده حلو قوي. فيه زبدة فول سوداني. أظن ده سمسم أسود. توم عنده حساسية من الفول السوداني.' },
+ { en: 'I don\'t really know anyone here. Do you? No, not really. I just know Tom from the gym. Actually, Tom\'s training to run a marathon this year.', ar: 'أنا ما أعرفش حد هنا. وإنتي؟ لأ مش كتير. أنا أعرف توم من الجيم. في الحقيقة توم بيتدرب يجري ماراثون السنة دي.' },
+ { en: 'Great music, huh? Yeah, it is. Who is it? Do you know? Actually, maybe it\'s Tom. He sings in a band, you know.', ar: 'الموسيقى حلوة، صح؟ أيوه. مين ده؟ تعرفه؟ يمكن يكون توم. هو بيغني في باند.' }
+ ] },
 
-  { id: 'talk', type: 'class', src: 'deck',
-    title: { en: 'Discuss: which topics did they talk about?', ar: 'ناقش: اتكلموا في أنهي مواضيع؟' },
-    lead: { en: 'The deck asks what topics Eve and Chris talked about. Answer that first, then do the same thing yourselves: start a conversation with someone in the class you do not know well, using only things you can both see.', ar: 'العرض بيسأل إتكلموا في أنهي مواضيع. جاوب ده الأول، وبعدين اعملوا نفس الحاجة: ابدأ كلام مع حد في الفصل ما تعرفهوش كويس، باستخدام حاجات الاتنين شايفينها بس.' },
-    ask: ['What topics did Eve and Chris talk about?', 'What did you find out about Tom at his party?', 'Which opener would you use in a queue, and which at a party?', 'How do you answer "Do you come here a lot?" if the answer is no?'],
-    tell: ['Start a conversation with someone in the room and keep it going for one minute.', 'Then tell the class the one thing you found out about them.'] },
+ { id: 'talk', type: 'class', src: 'session',
+ title: { en: 'Discuss: which topics did they talk about?', ar: 'ناقش: اتكلموا في أنهي مواضيع؟' },
+ lead: { en: 'This session asks what topics Eve and Chris talked about. Answer that first, then do the same thing yourselves: start a conversation with someone in the class you do not know well, using only things you can both see.', ar: 'الجلسة بيسأل إتكلموا في أنهي مواضيع. جاوب ده الأول، وبعدين اعملوا نفس الحاجة: ابدأ كلام مع حد في الفصل ما تعرفهوش كويس، باستخدام حاجات الاتنين شايفينها بس.' },
+ ask: ['What topics did Eve and Chris talk about?', 'What did you find out about Tom at his party?', 'Which opener would you use in a queue, and which at a party?', 'How do you answer "Do you come here a lot?" if the answer is no?'],
+ tell: ['Start a conversation with someone in the room and keep it going for one minute.', 'Then tell the class the one thing you found out about them.'] },
 
-  {
-    "id": "agreegame",
-    "type": "game",
-    "src": "deck",
-    "title": {
-      "en": "Game: agree with too and either",
-      "ar": "لعبة: وافق بـ too و either"
-    },
-    "lead": {
-      "en": "The deck gives a page of short agreements: I do too, I don't either, I can too, I can't either, I'm not either. Here is that page played as a game, with the deck's own kinds of sentence.",
-      "ar": "العرض بيدي صفحة كاملة من الموافقات القصيرة: I do too و I don't either و I can too و I can't either و I'm not either. دي الصفحة بتتلعب هنا كلعبة، بنفس أنواع جمل العرض."
-    },
-    "rules": {
-      "en": "Someone says the sentence. Choose the reply that agrees with them, then check. One point for each right answer.",
-      "ar": "حد بيقول الجملة. اختار الرد اللي بيوافقه، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
-    },
-    "qs": [
-      {
-        "q": "\"I love hip-hop.\"",
-        "o": [
-          "I do too.",
-          "I don't either.",
-          "I'm not either.",
-          "I can't either."
-        ],
-        "a": 0,
-        "why": {
-          "en": "A positive sentence with a verb takes I do too.",
-          "ar": "جملة مثبتة بفعل بتاخد I do too."
-        }
-      },
-      {
-        "q": "\"I don't like jazz.\"",
-        "o": [
-          "I do too.",
-          "I don't either.",
-          "I can too.",
-          "I'm not either."
-        ],
-        "a": 1,
-        "why": {
-          "en": "A negative sentence with a verb takes I don't either.",
-          "ar": "جملة منفية بفعل بتاخد I don't either."
-        }
-      },
-      {
-        "q": "\"I'm not a big fan of country music.\"",
-        "o": [
-          "I do too.",
-          "I can too.",
-          "I'm not either.",
-          "I don't either."
-        ],
-        "a": 2,
-        "why": {
-          "en": "With be, the agreement is I'm not either.",
-          "ar": "مع be الموافقة هي I'm not either."
-        }
-      },
-      {
-        "q": "\"I can play the guitar.\"",
-        "o": [
-          "I can't either.",
-          "I can too.",
-          "I don't either.",
-          "I'm not either."
-        ],
-        "a": 1,
-        "why": {
-          "en": "With can, the positive agreement is I can too.",
-          "ar": "مع can الموافقة المثبتة هي I can too."
-        }
-      },
-      {
-        "q": "\"I can't sing well.\"",
-        "o": [
-          "I can too.",
-          "I do too.",
-          "I'm not either.",
-          "I can't either."
-        ],
-        "a": 3,
-        "why": {
-          "en": "With can, the negative agreement is I can't either.",
-          "ar": "مع can الموافقة المنفية هي I can't either."
-        }
-      },
-      {
-        "q": "\"I don't have a full-time job.\"",
-        "o": [
-          "I don't either.",
-          "I do too.",
-          "I can too.",
-          "I'm not either."
-        ],
-        "a": 0,
-        "why": {
-          "en": "A negative with do takes I don't either.",
-          "ar": "النفي مع do بياخد I don't either."
-        }
-      },
-      {
-        "q": "\"I go to the movies every weekend.\"",
-        "o": [
-          "I don't either.",
-          "I do too.",
-          "I can too.",
-          "I'm not either."
-        ],
-        "a": 1,
-        "why": {
-          "en": "A positive with go takes I do too.",
-          "ar": "المثبت مع go بياخد I do too."
-        }
-      },
-      {
-        "q": "\"I'm a student here.\"",
-        "o": [
-          "I do too.",
-          "I don't either.",
-          "I am too.",
-          "I can't either."
-        ],
-        "a": 2,
-        "why": {
-          "en": "With be the agreement is I am too; the deck writes it short as I'm too.",
-          "ar": "مع be الموافقة هي I am too، والعرض بيكتبها مختصرة I'm too."
-        }
-      }
-    ]
-  },
-  {
-    "id": "party_rp",
-    "type": "roleplay",
-    "src": "deck",
-    "title": {
-      "en": "Role-play: start a conversation with a stranger",
-      "ar": "تمثيل: ابدأ كلام مع حد ما تعرفهوش"
-    },
-    "lead": {
-      "en": "The deck's own task: start a conversation with someone in the class you do not know well, using only things you can both see, and keep it going with comments and short questions. The questions on the card are the deck's own.",
-      "ar": "مهمة العرض نفسها: ابدأ كلام مع حد في الفصل ما تعرفهوش كويس، باستخدام حاجات الاتنين شايفينها بس، وكمّل الكلام بالتعليقات والأسئلة القصيرة. الأسئلة اللي على الكارت من العرض نفسه."
-    },
-    "rules": {
-      "en": "English only. Open with something you can both see, then ask the questions. Answer with yes, I do or no, I'm not and a reason. Tick each step when you have done it.",
-      "ar": "إنجليزي بس. ابدأ بحاجة الاتنين شايفينها، وبعدين اسأل الأسئلة. جاوب بـ yes, I do أو no, I'm not ومعاها سبب. علّم على كل خطوة بعد ما تعملها."
-    },
-    "done": {
-      "en": "Both roles done",
-      "ar": "الدورين خلصوا"
-    },
-    "hint": {
-      "en": "Tick each step as you do it",
-      "ar": "علّم على كل خطوة بعد ما تعملها"
-    },
-    "roles": [
-      {
-        "role": "A: you start",
-        "brief": "Open the conversation, then ask.",
-        "tasks": [
-          "Start with something you can both see: the room, the weather, the music, the food.",
-          "Ask: Do you have a full-time job?",
-          "Ask: Does your best friend live nearby?",
-          "Ask: What do you do on weekends?",
-          "Ask: What does your neighbor do for a living?",
-          "Ask: Do you live alone?",
-          "Agree with one of the answers: I do too, or I don't either."
-        ],
-        "phrases": [
-          "Do you come here a lot?",
-          "Are you a big hip-hop fan?",
-          "By the way, ..."
-        ]
-      },
-      {
-        "role": "B: you answer",
-        "brief": "Answer, add a reason, then ask back.",
-        "tasks": [
-          "Answer the opening with a comment of your own.",
-          "Answer: Yes, I do. / No, I don't. Then say why.",
-          "Answer: Yes, he does. / No, she doesn't.",
-          "Answer about your weekends in two sentences.",
-          "Answer about your neighbor.",
-          "Answer: Yes, I do. / No, I live with my family.",
-          "Ask A one of the same questions, then swap roles."
-        ],
-        "phrases": [
-          "Yes, I do.",
-          "No, I'm not.",
-          "Really? Why?"
-        ]
-      }
-    ]
-  },
+ {
+ "id": "agreegame",
+ "type": "game",
+ "src": "session",
+ "title": {
+ "en": "Game: agree with too and either",
+ "ar": "لعبة: وافق بـ too و either"
+ },
+ "lead": {
+ "en": "This session gives a page of short agreements: I do too, I don't either, I can too, I can't either, I'm not either. Here is that page played as a game, with this session's own kinds of sentence.",
+ "ar": "الجلسة بيدي جزء كامل من الموافقات القصيرة: I do too و I don't either و I can too و I can't either و I'm not either. دي النص بتتلعب هنا كلعبة، بنفس أنواع جمل الجلسة."
+ },
+ "rules": {
+ "en": "Someone says the sentence. Choose the reply that agrees with them, then check. One point for each right answer.",
+ "ar": "حد بيقول الجملة. اختار الرد اللي بيوافقه، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
+ },
+ "qs": [
+ {
+ "q": "\"I love hip-hop.\"",
+ "o": [
+ "I do too.",
+ "I don't either.",
+ "I'm not either.",
+ "I can't either."
+ ],
+ "a": 0,
+ "why": {
+ "en": "A positive sentence with a verb takes I do too.",
+ "ar": "جملة مثبتة بفعل بتاخد I do too."
+ }
+ },
+ {
+ "q": "\"I don't like jazz.\"",
+ "o": [
+ "I do too.",
+ "I don't either.",
+ "I can too.",
+ "I'm not either."
+ ],
+ "a": 1,
+ "why": {
+ "en": "A negative sentence with a verb takes I don't either.",
+ "ar": "جملة منفية بفعل بتاخد I don't either."
+ }
+ },
+ {
+ "q": "\"I'm not a big fan of country music.\"",
+ "o": [
+ "I do too.",
+ "I can too.",
+ "I'm not either.",
+ "I don't either."
+ ],
+ "a": 2,
+ "why": {
+ "en": "With be, the agreement is I'm not either.",
+ "ar": "مع be الموافقة هي I'm not either."
+ }
+ },
+ {
+ "q": "\"I can play the guitar.\"",
+ "o": [
+ "I can't either.",
+ "I can too.",
+ "I don't either.",
+ "I'm not either."
+ ],
+ "a": 1,
+ "why": {
+ "en": "With can, the positive agreement is I can too.",
+ "ar": "مع can الموافقة المثبتة هي I can too."
+ }
+ },
+ {
+ "q": "\"I can't sing well.\"",
+ "o": [
+ "I can too.",
+ "I do too.",
+ "I'm not either.",
+ "I can't either."
+ ],
+ "a": 3,
+ "why": {
+ "en": "With can, the negative agreement is I can't either.",
+ "ar": "مع can الموافقة المنفية هي I can't either."
+ }
+ },
+ {
+ "q": "\"I don't have a full-time job.\"",
+ "o": [
+ "I don't either.",
+ "I do too.",
+ "I can too.",
+ "I'm not either."
+ ],
+ "a": 0,
+ "why": {
+ "en": "A negative with do takes I don't either.",
+ "ar": "النفي مع do بياخد I don't either."
+ }
+ },
+ {
+ "q": "\"I go to the movies every weekend.\"",
+ "o": [
+ "I don't either.",
+ "I do too.",
+ "I can too.",
+ "I'm not either."
+ ],
+ "a": 1,
+ "why": {
+ "en": "A positive with go takes I do too.",
+ "ar": "المثبت مع go بياخد I do too."
+ }
+ },
+ {
+ "q": "\"I'm a student here.\"",
+ "o": [
+ "I do too.",
+ "I don't either.",
+ "I am too.",
+ "I can't either."
+ ],
+ "a": 2,
+ "why": {
+ "en": "With be the agreement is I am too; this session writes it short as I'm too.",
+ "ar": "مع be الموافقة هي I am too، والجلسة بيكتبها مختصرة I'm too."
+ }
+ }
+ ]
+ },
+ {
+ "id": "party_rp",
+ "type": "roleplay",
+ "src": "session",
+ "title": {
+ "en": "Role-play: start a conversation with a stranger",
+ "ar": "تمثيل: ابدأ كلام مع حد ما تعرفهوش"
+ },
+ "lead": {
+ "en": "This session's own task: start a conversation with someone in the class you do not know well, using only things you can both see, and keep it going with comments and short questions. The questions on the card are this session's own.",
+ "ar": "مهمة الجلسة نفسهاا: ابدأ كلام مع حد في الفصل ما تعرفهوش كويس، باستخدام حاجات الاتنين شايفينها بس، وكمّل الكلام بالتعليقات والأسئلة القصيرة. الأسئلة اللي على الكارت من الجلسة نفسها."
+ },
+ "rules": {
+ "en": "English only. Open with something you can both see, then ask the questions. Answer with yes, I do or no, I'm not and a reason. Tick each step when you have done it.",
+ "ar": "إنجليزي بس. ابدأ بحاجة الاتنين شايفينها، وبعدين اسأل الأسئلة. جاوب بـ yes, I do أو no, I'm not ومعاها سبب. علّم على كل خطوة بعد ما تعملها."
+ },
+ "done": {
+ "en": "Both roles done",
+ "ar": "الدورين خلصوا"
+ },
+ "hint": {
+ "en": "Tick each step as you do it",
+ "ar": "علّم على كل خطوة بعد ما تعملها"
+ },
+ "roles": [
+ {
+ "role": "A: you start",
+ "brief": "Open the conversation, then ask.",
+ "tasks": [
+ "Start with something you can both see: the room, the weather, the music, the food.",
+ "Ask: Do you have a full-time job?",
+ "Ask: Does your best friend live nearby?",
+ "Ask: What do you do on weekends?",
+ "Ask: What does your neighbor do for a living?",
+ "Ask: Do you live alone?",
+ "Agree with one of the answers: I do too, or I don't either."
+ ],
+ "phrases": [
+ "Do you come here a lot?",
+ "Are you a big hip-hop fan?",
+ "By the way."
+ ]
+ },
+ {
+ "role": "B: you answer",
+ "brief": "Answer, add a reason, then ask back.",
+ "tasks": [
+ "Answer the opening with a comment of your own.",
+ "Answer: Yes, I do. / No, I don't. Then say why.",
+ "Answer: Yes, he does. / No, she doesn't.",
+ "Answer about your weekends in two sentences.",
+ "Answer about your neighbor.",
+ "Answer: Yes, I do. / No, I live with my family.",
+ "Ask A one of the same questions, then swap roles."
+ ],
+ "phrases": [
+ "Yes, I do.",
+ "No, I'm not.",
+ "Really? Why?"
+ ]
+ }
+ ]
+ },
 
-  { id: 'home', type: 'home', src: 'deck',
-    title: { en: 'Tasks at home', ar: 'مهام المنزل' },
-    days: [
-      { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Listening: the recording in the listening part again, and answer its questions without the transcript.', ar: 'استماع: التسجيل في جزء الاستماع تاني، وجاوب أسئلته من غير النص.' },
-        { en: 'Listen to the page 6 recording again and write the six topics Eve and Chris talked about.', ar: 'اسمع تسجيل صفحة 6 تاني واكتب الست مواضيع اللي إيف وكريس اتكلموا فيها.' }
-      ] },
-      { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
-        { en: 'Write ten conversation openers you could use in your city: in a queue, in a cafe, at a bus stop, at a party.', ar: 'اكتب عشر بدايات كلام تقدر تستخدمها في مدينتك: في طابور، وفي كافيه، وفي موقف، وفي حفلة.' },
-        { en: 'Shadowing: the page 6 recording, the Eve and Chris conversation.', ar: 'التقليد الصوتي: تسجيل صفحة 6، محادثة إيف وكريس.' }
-      ] }
-    ] }
+ { id: 'home', type: 'home', src: 'session',
+ title: { en: 'Tasks at home', ar: 'مهام المنزل' },
+ days: [
+ { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
+ { en: 'Listening: the recording in the listening part again, and answer its questions without the transcript.', ar: 'استماع: التسجيل في جزء الاستماع تاني، وجاوب أسئلته من غير النص.' },
+ { en: 'Listen to the recording again and write the six topics Eve and Chris talked about.', ar: 'اسمع تسجيل تاني واكتب الست مواضيع اللي إيف وكريس اتكلموا فيها.' }
+ ] },
+ { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
+ { en: 'Write ten conversation openers you could use in your city: in a queue, in a cafe, at a bus stop, at a party.', ar: 'اكتب عشر بدايات كلام تقدر تستخدمها في مدينتك: في طابور، وفي كافيه، وفي موقف، وفي حفلة.' },
+ { en: 'Shadowing: the recording, the Eve and Chris conversation.', ar: 'التقليد الصوتي: تسجيل، محادثة إيف وكريس.' }
+ ] }
+ ] }
 ];
 
 /* ---------- 2. PRACTICE BANK ---------- */
 const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, ar });
 window.PRACTICE = {
-  pass: 0.7, draw: 15,
-  gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
-  gBody: { en: 'Grammar only: be or do in a question, do and does, the contractions, the short answers, and where actually and by the way go.', ar: 'قواعد بس: be ولا do في السؤال، و do و does، والاختصارات، والإجابات القصيرة، ومكان actually و by the way.' },
-  vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
-  vBody: { en: 'Words only: the party and small-talk words from the recordings, and what actually and by the way do in a sentence.', ar: 'كلمات بس: كلمات الحفلة والكلام الخفيف من التسجيلات، و actually و by the way بيعملوا إيه في الجملة.' },
-  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
-  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
-  bank: [
-    mc('g1', 'be or do', '___ you come here a lot?', ['Do', 'Are', 'Does', 'Is'], 0,
-      'come is a verb, so the question takes do.', 'come فعل، فالسؤال بياخد do.'),
-    mc('g2', 'be or do', '___ you a big hip-hop fan?', ['Are', 'Do', 'Does', 'Is'], 0,
-      'a fan is a noun, so the question takes be: are you.', 'a fan اسم، فالسؤال بياخد be: are you.'),
-    mc('g3', 'be or do', '___ your sister live nearby?', ['Does', 'Do', 'Is', 'Are'], 0,
-      'your sister is she, so does, and live stays plain.', 'أختك = she، فبنستخدم does، و live بتفضل زي ما هي.'),
-    mc('g4', 'short answers', '"Do you like jazz?" "Yes, I ___."', ['do', 'am', 'is', 'does'], 0,
-      'The short answer repeats the verb of the question: do.', 'الإجابة القصيرة بتعيد فعل السؤال: do.'),
-    mc('g5', 'short answers', '"Are you a student here?" "No, I ___."', ["'m not", "don't", "doesn't", 'not'], 0,
-      'are takes I\'m not.', 'are بتاخد I\'m not.'),
-    mc('g6', 'short answers', '"Does Tom cook?" "Yes, he ___."', ['does', 'do', 'is', 'cooks'], 0,
-      'does in the question, does in the answer, and cook loses its -s in the question.', 'does في السؤال و does في الإجابة، والفعل بيفقد الـ s في السؤال.'),
-    mc('g7', 'short answers', '"It\'s cold tonight." "Yeah, it ___."', ['is', 'does', 'do', 'are'], 0,
-      'The opener is be, so the answer repeats is.', 'البداية بـ be، فالإجابة بتعيد is.'),
-    mc('g8', 'contractions', 'Which is the contraction of "I am"?', ["I'm", 'Im', "I'am", "I is"], 0,
-      'I am becomes I\'m, with the apostrophe where the a was.', 'I am بتبقى I\'m، والأبوستروف في مكان الـ a.'),
-    mc('g9', 'contractions', 'Which is the contraction of "they are not"?', ["They aren't", 'They arent', "They're not aren't", "They don't"], 0,
-      'are not becomes aren\'t. They\'re not is also correct.', 'are not بتبقى aren\'t. و They\'re not صح كمان.'),
-    mc('g10', 'word order', 'Put the question in order: here / a lot / do / come / you', ['Do you come here a lot?', 'Do you here come a lot?', 'You do come here a lot?', 'Come you here a lot do?'], 0,
-      'do + you + verb + the rest.', 'do + you + الفعل + الباقي.'),
-    mc('g11', 'small words', '"___, my name\'s Chris." Which word introduces new information?', ['By the way', 'Actually', 'Really', 'Either'], 0,
-      'by the way adds a new, small piece of information.', 'by the way بتضيف معلومة جديدة صغيرة.'),
-    mc('g12', 'small words', '"I kind of like cold weather." "You do? ___" Which word shows surprise?', ['Really?', 'Actually?', 'Either?', 'Too?'], 0,
-      'Really? shows surprise, and you repeat the verb first: you do?', 'Really? بتوضح الاستغراب، وبتعيد الفعل الأول: you do؟'),
+ pass: 0.7, draw: 15,
+ gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
+ gBody: { en: 'Grammar only: be or do in a question, do and does, the contractions, the short answers, and where actually and by the way go.', ar: 'قواعد بس: be ولا do في السؤال، و do و does، والاختصارات، والإجابات القصيرة، ومكان actually و by the way.' },
+ vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
+ vBody: { en: 'Words only: the party and small-talk words from the recordings, and what actually and by the way do in a sentence.', ar: 'كلمات بس: كلمات الحفلة والكلام الخفيف من التسجيلات، و actually و by the way بيعملوا إيه في الجملة.' },
+ grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
+ vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
+ bank: [
+ mc('g1', 'be or do', '___ you come here a lot?', ['Do', 'Are', 'Does', 'Is'], 0,
+ 'come is a verb, so the question takes do.', 'come فعل، فالسؤال بياخد do.'),
+ mc('g2', 'be or do', '___ you a big hip-hop fan?', ['Are', 'Do', 'Does', 'Is'], 0,
+ 'a fan is a noun, so the question takes be: are you.', 'a fan اسم، فالسؤال بياخد be: are you.'),
+ mc('g3', 'be or do', '___ your sister live nearby?', ['Does', 'Do', 'Is', 'Are'], 0,
+ 'your sister is she, so does, and live stays plain.', 'أختك = she، فبنستخدم does، و live بتفضل زي ما هي.'),
+ mc('g4', 'short answers', '"Do you like jazz?" "Yes, I ___."', ['do', 'am', 'is', 'does'], 0,
+ 'The short answer repeats the verb of the question: do.', 'الإجابة القصيرة بتعيد فعل السؤال: do.'),
+ mc('g5', 'short answers', '"Are you a student here?" "No, I ___."', ["'m not", "don't", "doesn't", 'not'], 0,
+ 'are takes I\'m not.', 'are بتاخد I\'m not.'),
+ mc('g6', 'short answers', '"Does Tom cook?" "Yes, he ___."', ['does', 'do', 'is', 'cooks'], 0,
+ 'does in the question, does in the answer, and cook loses its -s in the question.', 'does في السؤال و does في الإجابة، والفعل بيفقد الـ s في السؤال.'),
+ mc('g7', 'short answers', '"It\'s cold tonight." "Yeah, it ___."', ['is', 'does', 'do', 'are'], 0,
+ 'The opener is be, so the answer repeats is.', 'البداية بـ be، فالإجابة بتعيد is.'),
+ mc('g8', 'contractions', 'Which is the contraction of "I am"?', ["I'm", 'Im', "I'am", "I is"], 0,
+ 'I am becomes I\'m, with the apostrophe where the a was.', 'I am بتبقى I\'m، والأبوستروف في مكان الـ a.'),
+ mc('g9', 'contractions', 'Which is the contraction of "they are not"?', ["They aren't", 'They arent', "They're not aren't", "They don't"], 0,
+ 'are not becomes aren\'t. They\'re not is also correct.', 'are not بتبقى aren\'t. و They\'re not صح كمان.'),
+ mc('g10', 'word order', 'Put the question in order: here / a lot / do / come / you', ['Do you come here a lot?', 'Do you here come a lot?', 'You do come here a lot?', 'Come you here a lot do?'], 0,
+ 'do + you + verb + the rest.', 'do + you + الفعل + الباقي.'),
+ mc('g11', 'small words', '"___, my name\'s Chris." Which word introduces new information?', ['By the way', 'Actually', 'Really', 'Either'], 0,
+ 'by the way adds a new, small piece of information.', 'by the way بتضيف معلومة جديدة صغيرة.'),
+ mc('g12', 'small words', '"I kind of like cold weather." "You do? ___" Which word shows surprise?', ['Really?', 'Actually?', 'Either?', 'Too?'], 0,
+ 'Really? shows surprise, and you repeat the verb first: you do?', 'Really? بتوضح الاستغراب، وبتعيد الفعل الأول: you do؟'),
 
-    mc('v1', 'Party words', 'There are too many people in the room. It is ___.', ['crowded', 'gorgeous', 'allergic'], 0,
-      'It gets pretty crowded on weekends.', 'بيتزحم في الويك إند.'),
-    mc('v2', 'Party words', 'You love hip-hop and you know every artist. You are a big hip-hop ___.', ['fan', 'band', 'club'], 0,
-      'Are you a big hip-hop fan?', 'إنت من عشاق الهيب هوب؟'),
-    mc('v3', 'Party words', 'A group of people who play music together is a ___.', ['band', 'fan', 'gym'], 0,
-      'My brother\'s in the band tonight.', 'أخويا في الباند الليلة.'),
-    mc('v4', 'Food', 'A sweet cake made with soft cheese is a ___.', ['cheesecake', 'peanut', 'marathon'], 0,
-      'This cheesecake is really good.', 'التشيز كيك ده حلو قوي.'),
-    mc('v5', 'Food', 'Peanuts make you ill, so you are ___ to them.', ['allergic', 'crowded', 'gorgeous'], 0,
-      'Tom\'s allergic to peanuts.', 'توم عنده حساسية من الفول السوداني.'),
-    mc('v6', 'Food', 'A small nut that many people cannot eat is a ___.', ['peanut', 'cheesecake', 'band'], 0,
-      'It has peanut butter in it.', 'فيه زبدة فول سوداني.'),
-    mc('v7', 'Sport', 'A race of about forty-two kilometres is a ___.', ['marathon', 'gym', 'club'], 0,
-      'Tom\'s training to run a marathon this year.', 'توم بيتدرب يجري ماراثون السنة دي.'),
-    mc('v8', 'Sport', 'A place where people go to exercise is a ___.', ['gym', 'band', 'season'], 0,
-      'I just know Tom from the gym.', 'أنا أعرف توم من الجيم.'),
-    mc('v9', 'Describing', 'The photographs are beautiful. They are ___.', ['gorgeous', 'crowded', 'allergic'], 0,
-      'They\'re gorgeous, the conversation says.', 'المحادثة بتقول: They\'re gorgeous.'),
-    mc('v10', 'Time', 'He has a party about twelve times a year. He has one ___.', ['once a month', 'once a week', 'once a year'], 0,
-      'He has a party like once a month.', 'بيعمل حفلة تقريباً كل شهر.'),
-    mc('v11', 'Small words', '"___ , I\'m his sister." The word corrects what you would expect.', ['Actually', 'By the way', 'Really'], 0,
-      'actually adds a fact, often a surprising one.', 'actually بتضيف حقيقة، وغالباً مفاجئة.'),
-    mc('v12', 'Small words', '"I kind of like cold weather." Which word makes it softer, not stronger?', ['kind of', 'really', 'very'], 0,
-      'kind of makes it softer: a little.', 'kind of بتلطف المعنى: شوية.')
-  ]
+ mc('v1', 'Party words', 'There are too many people in the room. It is ___.', ['crowded', 'gorgeous', 'allergic'], 0,
+ 'It gets pretty crowded on weekends.', 'بيتزحم في الويك إند.'),
+ mc('v2', 'Party words', 'You love hip-hop and you know every artist. You are a big hip-hop ___.', ['fan', 'band', 'club'], 0,
+ 'Are you a big hip-hop fan?', 'إنت من عشاق الهيب هوب؟'),
+ mc('v3', 'Party words', 'A group of people who play music together is a ___.', ['band', 'fan', 'gym'], 0,
+ 'My brother\'s in the band tonight.', 'أخويا في الباند الليلة.'),
+ mc('v4', 'Food', 'A sweet cake made with soft cheese is a ___.', ['cheesecake', 'peanut', 'marathon'], 0,
+ 'This cheesecake is really good.', 'التشيز كيك ده حلو قوي.'),
+ mc('v5', 'Food', 'Peanuts make you ill, so you are ___ to them.', ['allergic', 'crowded', 'gorgeous'], 0,
+ 'Tom\'s allergic to peanuts.', 'توم عنده حساسية من الفول السوداني.'),
+ mc('v6', 'Food', 'A small nut that many people cannot eat is a ___.', ['peanut', 'cheesecake', 'band'], 0,
+ 'It has peanut butter in it.', 'فيه زبدة فول سوداني.'),
+ mc('v7', 'Sport', 'A race of about forty-two kilometres is a ___.', ['marathon', 'gym', 'club'], 0,
+ 'Tom\'s training to run a marathon this year.', 'توم بيتدرب يجري ماراثون السنة دي.'),
+ mc('v8', 'Sport', 'A place where people go to exercise is a ___.', ['gym', 'band', 'season'], 0,
+ 'I just know Tom from the gym.', 'أنا أعرف توم من الجيم.'),
+ mc('v9', 'Describing', 'The photographs are beautiful. They are ___.', ['gorgeous', 'crowded', 'allergic'], 0,
+ 'They\'re gorgeous, the conversation says.', 'المحادثة بتقول: They\'re gorgeous.'),
+ mc('v10', 'Time', 'He has a party about twelve times a year. He has one ___.', ['once a month', 'once a week', 'once a year'], 0,
+ 'He has a party like once a month.', 'بيعمل حفلة تقريباً كل شهر.'),
+ mc('v11', 'Small words', '"___, I\'m his sister." The word corrects what you would expect.', ['Actually', 'By the way', 'Really'], 0,
+ 'actually adds a fact, often a surprising one.', 'actually بتضيف حقيقة، وغالباً مفاجئة.'),
+ mc('v12', 'Small words', '"I kind of like cold weather." Which word makes it softer, not stronger?', ['kind of', 'really', 'very'], 0,
+ 'kind of makes it softer: a little.', 'kind of بتلطف المعنى: شوية.')
+ ]
 };
 
 /* ---------- 3. LISTENING: a new conversation, same target language ---------- */
 window.LISTEN = {
-  title: { en: 'Listening: a queue at the bookshop', ar: 'الاستماع: طابور في المكتبة' },
-  lead: { en: 'A new conversation, written for this session: two people wait in the same queue and start talking about the queue, the book and the weather. It is not the book\'s recording; those are in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: شخصين واقفين في نفس الطابور وبيبدأوا يتكلموا عن الطابور والكتاب والجو. وهي مش تسجيل الكتاب؛ التسجيلات في المحاضرة.' },
-  src: { en: 'Written for this session, using the openers, the do and are questions, the short answers, and actually, by the way and really from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم البدايات، وأسئلة do و are، والإجابات القصيرة، و actually و by the way و really من المحاضرة.' },
-  people: { Nour: { en: 'Nour', ar: 'نور' }, Karim: { en: 'Karim', ar: 'كريم' } },
-  points: [
-    { id: 'p1',
-      head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
-      body: { en: 'Nour and Karim are in a long queue outside a bookshop on a cold evening. Listen for three things: what they are both waiting for, what Karim says about the book, and the thing they both dislike.', ar: 'نور وكريم في طابور طويل برة مكتبة في ليلة باردة. اسمع تلات حاجات: الاتنين مستنيين إيه، وكريم قال إيه عن الكتاب، والحاجة اللي الاتنين ما بيحبهاش.' },
-      phrase: 'It\'s cold, isn\'t it?',
-      careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
-      where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
-    { id: 'p2',
-      head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
-      body: { en: 'Three joins. First, the opener with a question on the end: "It\'s cold, isn\'t it?" rises a little on the last two words. Second, "do you" runs together as /dʒə/, so "Do you read a lot?" sounds like "Dja read a lot?". Third, the short answer is one beat: "Yeah, I do", "No, I\'m not", and the small words are quick and quiet: actually, by the way, kind of.', ar: 'تلات وصلات. الأول: البداية بسؤال في الآخر: It\'s cold, isn\'t it؟ بترتفع شوية في آخر كلمتين. التاني: do you بتتصل /dʒə/، فـ Do you read a lot؟ بتتقال Dja read a lot؟. التالت: الإجابة القصيرة نبضة واحدة: Yeah, I do و No, I\'m not، والكلمات الصغيرة سريعة وهادية: actually و by the way و kind of.' },
-      phrase: 'Do you / isn\'t it?',
-      careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
-      natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
-      where: { en: 'Say "It\'s cold, isn\'t it?" five times, letting the end rise, then "Do you read a lot?" five times until do you is one word.', ar: 'قول It\'s cold, isn\'t it؟ خمس مرات وخلي الآخر يطلع، وبعدين Do you read a lot؟ خمس مرات لحد ما do you تبقى كلمة واحدة.' } },
-    { id: 'p3',
-      head: { en: 'The answers', ar: 'الإجابات' },
-      body: { en: 'Listen for the moment they stop talking about the queue and start talking about themselves: that is where a conversation really starts. Then answer the questions.', ar: 'اسمع اللحظة اللي بطلوا فيها يتكلموا عن الطابور وبدأوا يتكلموا عن نفسهم: هنا الكلام بيبدأ بجد. وبعدها جاوب الأسئلة.' },
-      phrase: 'Me too. / Not really.',
-      careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
-      where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
-  ],
-  dlg: {
-    tts: true,
-    audio: 'l4s2-listen.mp3',
-    note: { en: 'Nour and Karim wait in the same queue on a cold evening. Ten lines.', ar: 'نور وكريم واقفين في نفس الطابور في ليلة باردة. عشر سطور.' },
-    lines: [
-      { id: 'l01', start: 0, end: 4.28, who: 'Nour', text: 'It\'s cold tonight, isn\'t it? Are you waiting for the book signing too?',
-        ar: 'الليلة برد، صح؟ إنت مستني حفل توقيع الكتاب كمان؟',
-        tip: { en: 'The end rises: isn\'t it?', ar: 'الآخر بيطلع: isn\'t it؟' } },
-      { id: 'l02', start: 4.73, end: 8.81, who: 'Karim', text: 'Yeah, I am. I\'ve been here for an hour. My name\'s Karim.',
-        ar: 'أيوه. أنا هنا من ساعة. اسمي كريم.',
-        tip: { en: 'Yeah, I am: the short answer.', ar: 'Yeah, I am: الإجابة القصيرة.' } },
-      { id: 'l03', start: 9.26, end: 13.78, who: 'Nour', text: 'I\'m Nour. Do you read a lot, or is this your first one?',
-        ar: 'أنا نور. بتقرأ كتير ولا ده أول واحد؟',
-        tip: { en: 'Do you joins: /dʒə/.', ar: 'Do you بتتصل: /dʒə/.' } },
-      { id: 'l04', start: 14.23, end: 18.75, who: 'Karim', text: 'I do actually. I read on the metro every morning. What about you?',
-        ar: 'بقرأ في الحقيقة. بقرأ في المترو كل صباح. وإنتي؟',
-        tip: { en: 'actually comes after the short answer.', ar: 'actually بتيجي بعد الإجابة القصيرة.' } },
-      { id: 'l05', start: 19.2, end: 24.04, who: 'Nour', text: 'Me too. But I don\'t read on the metro. It gets really crowded.',
-        ar: 'وأنا كمان. بس ما بقراش في المترو. بيتزحم قوي.',
-        tip: { en: 'Me too, then a negative.', ar: 'Me too، وبعدها نفي.' } },
-      { id: 'l06', start: 24.49, end: 28.93, who: 'Karim', text: 'I don\'t either. I listen to music instead. Are you a big reader?',
-        ar: 'وأنا كمان لأ. أنا بسمع موسيقى بدالها. إنتي قارية كبيرة؟',
-        tip: { en: 'I don\'t either agrees with the negative.', ar: 'I don\'t either موافقة على النفي.' } },
-      { id: 'l07', start: 29.38, end: 33.98, who: 'Nour', text: 'Not really. This is my second book this year, actually.',
-        ar: 'مش أوي. ده تاني كتاب ليا السنة دي في الحقيقة.',
-        tip: { en: 'Not really is a soft no.', ar: 'Not really رفض لطيف.' } },
-      { id: 'l08', start: 34.43, end: 37.87, who: 'Karim', text: 'By the way, the queue is moving. Do you want to go first?',
-        ar: 'بالمناسبة، الطابور بيتحرك. تحبي تدخلي الأول؟',
-        tip: { en: 'by the way opens a new, small point.', ar: 'by the way بتفتح نقطة جديدة صغيرة.' } },
-      { id: 'l09', start: 38.32, end: 42.72, who: 'Nour', text: 'No, it\'s fine. You were here first. Are you from this city?',
-        ar: 'لأ، خلاص. إنت هنا قبلي. إنت من المدينة دي؟',
-        tip: { en: 'Are you is weak: /əjə/.', ar: 'Are you ضعيفة: /əjə/.' } },
-      { id: 'l10', start: 43.17, end: 47.61, who: 'Karim', text: 'No, I\'m not. I moved here last year, and I\'m still finding good bookshops.',
-        ar: 'لأ. انتقلت هنا السنة اللي فاتت، ولسه بدور على مكتبات حلوة.',
-        tip: { en: 'No, I\'m not: the short negative answer.', ar: 'No, I\'m not: الإجابة المنفية القصيرة.' } }
-    ]
-  },
-  qs: [
-    { id: 'q1', q: 'Where are Nour and Karim?',
-      o: ['In a queue outside a bookshop', 'At a party', 'In a cafe'], a: 0,
-      why: { en: 'They are waiting for a book signing.', ar: 'مستنيين حفل توقيع كتاب.' } },
-    { id: 'q2', q: 'How long has Karim been there?',
-      o: ['For an hour', 'For ten minutes', 'Since the morning'], a: 0,
-      why: { en: 'I\'ve been here for an hour.', ar: 'أنا هنا من ساعة.' } },
-    { id: 'q3', q: 'When does Karim read?',
-      o: ['On the metro every morning', 'At night at home', 'In the bookshop'], a: 0,
-      why: { en: 'I read on the metro every morning.', ar: 'بقرأ في المترو كل صباح.' } },
-    { id: 'q4', q: 'What do they both dislike about the metro?',
-      o: ['It gets crowded', 'It is cold', 'It is expensive'], a: 0,
-      why: { en: 'It gets really crowded, and Karim says I don\'t either.', ar: 'بيتزحم قوي، وكريم بيقول وأنا كمان.' } },
-    { id: 'q5', q: 'Is Nour a big reader?',
-      o: ['Not really, it is her second book this year', 'Yes, she reads every day', 'No, she never reads'], a: 0,
-      why: { en: 'She says: not really, my second book this year.', ar: 'بتقول: مش أوي، تاني كتاب السنة دي.' } },
-    { id: 'q6', q: 'Who is from this city?',
-      o: ['Nour is, Karim moved here last year', 'Karim is, Nour moved here', 'Neither of them'], a: 0,
-      why: { en: 'Karim says: no, I\'m not, I moved here last year.', ar: 'كريم بيقول: لأ، انتقلت هنا السنة اللي فاتت.' } }
-  ]
+ title: { en: 'Listening: a queue at this sessionshop', ar: 'الاستماع: طابور في المكتبة' },
+ lead: { en: 'A new conversation, written for this session: two people wait in the same queue and start talking about the queue, this session and the weather. It is not this session\'s recording; those are in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: شخصين واقفين في نفس الطابور وبيبدأوا يتكلموا عن الطابور والنص والجو. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
+ src: { en: 'Written for this session, using the openers, the do and are questions, the short answers, and actually, by the way and really from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم البدايات، وأسئلة do و are، والإجابات القصيرة، و actually و by the way و really من المحاضرة.' },
+ people: { Nour: { en: 'Nour', ar: 'نور' }, Karim: { en: 'Karim', ar: 'كريم' } },
+ points: [
+ { id: 'p1',
+ head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
+ body: { en: 'Nour and Karim are in a long queue outside a bookshop on a cold evening. Listen for three things: what they are both waiting for, what Karim says about this session, and the thing they both dislike.', ar: 'نور وكريم في طابور طويل برة مكتبة في ليلة باردة. اسمع تلات حاجات: الاتنين مستنيين إيه، وكريم قال إيه عن النص، والحاجة اللي الاتنين ما بيحبهاش.' },
+ phrase: 'It\'s cold, isn\'t it?',
+ careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
+ where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
+ { id: 'p2',
+ head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
+ body: { en: 'Three joins. First, the opener with a question on the end: "It\'s cold, isn\'t it?" rises a little on the last two words. Second, "do you" runs together as /dʒə/, so "Do you read a lot?" sounds like "Dja read a lot?". Third, the short answer is one beat: "Yeah, I do", "No, I\'m not", and the small words are quick and quiet: actually, by the way, kind of.', ar: 'تلات وصلات. الأول: البداية بسؤال في الآخر: It\'s cold, isn\'t it؟ بترتفع شوية في آخر كلمتين. التاني: do you بتتصل /dʒə/، فـ Do you read a lot؟ بتتقال Dja read a lot؟. التالت: الإجابة القصيرة نبضة واحدة: Yeah, I do و No, I\'m not، والكلمات الصغيرة سريعة وهادية: actually و by the way و kind of.' },
+ phrase: 'Do you / isn\'t it?',
+ careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
+ natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
+ where: { en: 'Say "It\'s cold, isn\'t it?" five times, letting the end rise, then "Do you read a lot?" five times until do you is one word.', ar: 'قول It\'s cold, isn\'t it؟ خمس مرات وخلي الآخر يطلع، وبعدين Do you read a lot؟ خمس مرات لحد ما do you تبقى كلمة واحدة.' } },
+ { id: 'p3',
+ head: { en: 'The answers', ar: 'الإجابات' },
+ body: { en: 'Listen for the moment they stop talking about the queue and start talking about themselves: that is where a conversation really starts. Then answer the questions.', ar: 'اسمع اللحظة اللي بطلوا فيها يتكلموا عن الطابور وبدأوا يتكلموا عن نفسهم: هنا الكلام بيبدأ بجد. وبعدها جاوب الأسئلة.' },
+ phrase: 'Me too. / Not really.',
+ careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
+ where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
+ ],
+ dlg: {
+ tts: true,
+ audio: 'l4s2-listen.mp3',
+ note: { en: 'Nour and Karim wait in the same queue on a cold evening. Ten lines.', ar: 'نور وكريم واقفين في نفس الطابور في ليلة باردة. عشر سطور.' },
+ lines: [
+ { id: 'l01', start: 0, end: 4.28, who: 'Nour', text: 'It\'s cold tonight, isn\'t it? Are you waiting for this session signing too?',
+ ar: 'الليلة برد، صح؟ إنت مستني حفل توقيع النص كمان؟',
+ tip: { en: 'The end rises: isn\'t it?', ar: 'الآخر بيطلع: isn\'t it؟' } },
+ { id: 'l02', start: 4.73, end: 8.81, who: 'Karim', text: 'Yeah, I am. I\'ve been here for an hour. My name\'s Karim.',
+ ar: 'أيوه. أنا هنا من ساعة. اسمي كريم.',
+ tip: { en: 'Yeah, I am: the short answer.', ar: 'Yeah, I am: الإجابة القصيرة.' } },
+ { id: 'l03', start: 9.26, end: 13.78, who: 'Nour', text: 'I\'m Nour. Do you read a lot, or is this your first one?',
+ ar: 'أنا نور. بتقرأ كتير ولا ده أول واحد؟',
+ tip: { en: 'Do you joins: /dʒə/.', ar: 'Do you بتتصل: /dʒə/.' } },
+ { id: 'l04', start: 14.23, end: 18.75, who: 'Karim', text: 'I do actually. I read on the metro every morning. What about you?',
+ ar: 'بقرأ في الحقيقة. بقرأ في المترو كل صباح. وإنتي؟',
+ tip: { en: 'actually comes after the short answer.', ar: 'actually بتيجي بعد الإجابة القصيرة.' } },
+ { id: 'l05', start: 19.2, end: 24.04, who: 'Nour', text: 'Me too. But I don\'t read on the metro. It gets really crowded.',
+ ar: 'وأنا كمان. بس ما بقراش في المترو. بيتزحم قوي.',
+ tip: { en: 'Me too, then a negative.', ar: 'Me too، وبعدها نفي.' } },
+ { id: 'l06', start: 24.49, end: 28.93, who: 'Karim', text: 'I don\'t either. I listen to music instead. Are you a big reader?',
+ ar: 'وأنا كمان لأ. أنا بسمع موسيقى بدالها. إنتي قارية كبيرة؟',
+ tip: { en: 'I don\'t either agrees with the negative.', ar: 'I don\'t either موافقة على النفي.' } },
+ { id: 'l07', start: 29.38, end: 33.98, who: 'Nour', text: 'Not really. This is my second book this year, actually.',
+ ar: 'مش أوي. ده تاني كتاب ليا السنة دي في الحقيقة.',
+ tip: { en: 'Not really is a soft no.', ar: 'Not really رفض لطيف.' } },
+ { id: 'l08', start: 34.43, end: 37.87, who: 'Karim', text: 'By the way, the queue is moving. Do you want to go first?',
+ ar: 'بالمناسبة، الطابور بيتحرك. تحبي تدخلي الأول؟',
+ tip: { en: 'by the way opens a new, small point.', ar: 'by the way بتفتح نقطة جديدة صغيرة.' } },
+ { id: 'l09', start: 38.32, end: 42.72, who: 'Nour', text: 'No, it\'s fine. You were here first. Are you from this city?',
+ ar: 'لأ، خلاص. إنت هنا قبلي. إنت من المدينة دي؟',
+ tip: { en: 'Are you is weak: /əjə/.', ar: 'Are you ضعيفة: /əjə/.' } },
+ { id: 'l10', start: 43.17, end: 47.61, who: 'Karim', text: 'No, I\'m not. I moved here last year, and I\'m still finding good bookshops.',
+ ar: 'لأ. انتقلت هنا السنة اللي فاتت، ولسه بدور على مكتبات حلوة.',
+ tip: { en: 'No, I\'m not: the short negative answer.', ar: 'No, I\'m not: الإجابة المنفية القصيرة.' } }
+ ]
+ },
+ qs: [
+ { id: 'q1', q: 'Where are Nour and Karim?',
+ o: ['In a queue outside a bookshop', 'At a party', 'In a cafe'], a: 0,
+ why: { en: 'They are waiting for a book signing.', ar: 'مستنيين حفل توقيع كتاب.' } },
+ { id: 'q2', q: 'How long has Karim been there?',
+ o: ['For an hour', 'For ten minutes', 'Since the morning'], a: 0,
+ why: { en: 'I\'ve been here for an hour.', ar: 'أنا هنا من ساعة.' } },
+ { id: 'q3', q: 'When does Karim read?',
+ o: ['On the metro every morning', 'At night at home', 'In this sessionshop'], a: 0,
+ why: { en: 'I read on the metro every morning.', ar: 'بقرأ في المترو كل صباح.' } },
+ { id: 'q4', q: 'What do they both dislike about the metro?',
+ o: ['It gets crowded', 'It is cold', 'It is expensive'], a: 0,
+ why: { en: 'It gets really crowded, and Karim says I don\'t either.', ar: 'بيتزحم قوي، وكريم بيقول وأنا كمان.' } },
+ { id: 'q5', q: 'Is Nour a big reader?',
+ o: ['Not really, it is her second book this year', 'Yes, she reads every day', 'No, she never reads'], a: 0,
+ why: { en: 'She says: not really, my second book this year.', ar: 'بتقول: مش أوي، تاني كتاب السنة دي.' } },
+ { id: 'q6', q: 'Who is from this city?',
+ o: ['Nour is, Karim moved here last year', 'Karim is, Nour moved here', 'Neither of them'], a: 0,
+ why: { en: 'Karim says: no, I\'m not, I moved here last year.', ar: 'كريم بيقول: لأ، انتقلت هنا السنة اللي فاتت.' } }
+ ]
 };
 
 /* ---------- 4. READING ---------- */
 window.READING = {
-  pass: 0.6,
-  title: { en: 'What Tom found out at his own party', ar: 'توم عرف إيه في حفلته' },
-  text: [
-    'Tom has a party about once a month, and it is always crowded. He cooks for everyone, and the food is good: the cheesecake is the first thing people talk about. He takes photographs too, and the ones on his wall are his own. He is training to run a marathon this year, so he is often at the gym, and that is how he met half of the people in the room.',
-    'At the party, six small conversations started in six different ways. One guest said the music was great, and the answer was that Tom sings in a band. Another asked if the room was hot, and it was, because Tom was cooking. One person asked a woman if she was a friend of Tom\'s, and she said, actually, I\'m his sister, one of four. A guest looked at the cheesecake and said it had peanut butter in it, and someone said no, that is black sesame, because Tom is allergic to peanuts.',
-    'The last two conversations are the most useful. One guest said he did not know anyone, and the other said she did not either, and then they found out they both know Tom from the gym. Another guest asked about the music, and the answer was maybe it is Tom himself. Nobody said anything clever. They said what they could both see, asked one short question, and answered with a little more than yes.'
-  ],
-  qs: [
-    { id: 'r1', q: 'How often does Tom have a party?',
-      o: ['About once a month', 'Every weekend', 'Once a year'], a: 0,
-      why: { en: 'He has a party like once a month.', ar: 'بيعمل حفلة تقريباً كل شهر.' } },
-    { id: 'r2', q: 'Who took the photographs on the wall?',
-      o: ['Tom himself', 'A friend of Tom\'s', 'A photographer from work'], a: 0,
-      why: { en: 'Tom took these all himself.', ar: 'توم صوّرهم كلهم بنفسه.' } },
-    { id: 'r3', q: 'How many sisters does Tom have?',
-      o: ['Four', 'One', 'Two'], a: 0,
-      why: { en: 'There are four of us, she says.', ar: 'بتقول: احنا أربعة.' } },
-    { id: 'r4', q: 'Why was the room hot?',
-      o: ['There were a lot of people and Tom was cooking', 'The window was broken', 'The music was loud'], a: 0,
-      why: { en: 'A lot of people, plus Tom\'s cooking.', ar: 'ناس كتير، وكمان توم بيطبخ.' } },
-    { id: 'r5', q: 'What is Tom allergic to?',
-      o: ['Peanuts', 'Cheesecake', 'Black sesame'], a: 0,
-      why: { en: 'Tom is allergic to peanuts.', ar: 'توم عنده حساسية من الفول السوداني.' } },
-    { id: 'r6', q: 'What did the guests do to start a conversation?',
-      o: ['They said what they could both see and asked one short question', 'They told a long story', 'They asked for a phone number'], a: 0,
-      why: { en: 'They said what they could both see, then one short question.', ar: 'قالوا اللي الاتنين شايفينه، وبعدها سؤال قصير.' } }
-  ],
-  personal: {
-    q: { en: 'Write four sentences about a party or a queue you were in: where it was, what you said to start a conversation, and what you found out about the person.', ar: 'اكتب أربع جمل عن حفلة أو طابور كنت فيه: كان فين، وقلت إيه عشان تبدأ كلام، وعرفت إيه عن الشخص.' },
-    help: [
-      { en: 'Start with: Last month I was at …', ar: 'ابدأ بـ: Last month I was at …' },
-      { en: 'Then the opener: It was crowded, so I said …', ar: 'وبعدها البداية: It was crowded, so I said …' },
-      { en: 'Finish with the question and the answer: I asked: Do you …? She said: Yes, I do.', ar: 'وخلّص بالسؤال والإجابة: I asked: Do you …؟ She said: Yes, I do.' }
-    ]
-  }
+ pass: 0.6,
+ title: { en: 'What Tom found out at his own party', ar: 'توم عرف إيه في حفلته' },
+ text: [
+ 'Tom has a party about once a month, and it is always crowded. He cooks for everyone, and the food is good: the cheesecake is the first thing people talk about. He takes photographs too, and the ones on his wall are his own. He is training to run a marathon this year, so he is often at the gym, and that is how he met half of the people in the room.',
+ 'At the party, six small conversations started in six different ways. One guest said the music was great, and the answer was that Tom sings in a band. Another asked if the room was hot, and it was, because Tom was cooking. One person asked a woman if she was a friend of Tom\'s, and she said, actually, I\'m his sister, one of four. A guest looked at the cheesecake and said it had peanut butter in it, and someone said no, that is black sesame, because Tom is allergic to peanuts.',
+ 'The last two conversations are the most useful. One guest said he did not know anyone, and the other said she did not either, and then they found out they both know Tom from the gym. Another guest asked about the music, and the answer was maybe it is Tom himself. Nobody said anything clever. They said what they could both see, asked one short question, and answered with a little more than yes.'
+ ],
+ qs: [
+ { id: 'r1', q: 'How often does Tom have a party?',
+ o: ['About once a month', 'Every weekend', 'Once a year'], a: 0,
+ why: { en: 'He has a party like once a month.', ar: 'بيعمل حفلة تقريباً كل شهر.' } },
+ { id: 'r2', q: 'Who took the photographs on the wall?',
+ o: ['Tom himself', 'A friend of Tom\'s', 'A photographer from work'], a: 0,
+ why: { en: 'Tom took these all himself.', ar: 'توم صوّرهم كلهم بنفسه.' } },
+ { id: 'r3', q: 'How many sisters does Tom have?',
+ o: ['Four', 'One', 'Two'], a: 0,
+ why: { en: 'There are four of us, she says.', ar: 'بتقول: احنا أربعة.' } },
+ { id: 'r4', q: 'Why was the room hot?',
+ o: ['There were a lot of people and Tom was cooking', 'The window was broken', 'The music was loud'], a: 0,
+ why: { en: 'A lot of people, plus Tom\'s cooking.', ar: 'ناس كتير، وكمان توم بيطبخ.' } },
+ { id: 'r5', q: 'What is Tom allergic to?',
+ o: ['Peanuts', 'Cheesecake', 'Black sesame'], a: 0,
+ why: { en: 'Tom is allergic to peanuts.', ar: 'توم عنده حساسية من الفول السوداني.' } },
+ { id: 'r6', q: 'What did the guests do to start a conversation?',
+ o: ['They said what they could both see and asked one short question', 'They told a long story', 'They asked for a phone number'], a: 0,
+ why: { en: 'They said what they could both see, then one short question.', ar: 'قالوا اللي الاتنين شايفينه، وبعدها سؤال قصير.' } }
+ ],
+ personal: {
+ q: { en: 'Write four sentences about a party or a queue you were in: where it was, what you said to start a conversation, and what you found out about the person.', ar: 'اكتب أربع جمل عن حفلة أو طابور كنت فيه: كان فين، وقلت إيه عشان تبدأ كلام، وعرفت إيه عن الشخص.' },
+ help: [
+ { en: 'Start with: Last month I was at …', ar: 'ابدأ بـ: Last month I was at …' },
+ { en: 'Then the opener: It was crowded, so I said …', ar: 'وبعدها البداية: It was crowded, so I said …' },
+ { en: 'Finish with the question and the answer: I asked: Do you …? She said: Yes, I do.', ar: 'وخلّص بالسؤال والإجابة: I asked: Do you …؟ She said: Yes, I do.' }
+ ]
+ }
 };
 
 /* ---------- 5. WRITING ---------- */
 window.WRITING = {
-  sentences: 8, minWords: 60, needPhrases: 3,
-  prompt: { en: 'Write a paragraph of eight sentences about a conversation you started with someone you did not know: where you were, what you said first, the questions you asked, and what you found out.', ar: 'اكتب فقرة من تماني جمل عن محادثة بدأتها مع حد ما تعرفهوش: كنت فين، وقلت إيه الأول، والأسئلة اللي سألتها، وعرفت إيه.' },
-  help: [
-    { en: 'First sentence: where and when. Last week I was in a long queue at the bank.', ar: 'أول جملة: فين وإمتى. الأسبوع اللي فات كنت في طابور طويل في البنك.' },
-    { en: 'Then the opener, about something you could both see: It was really hot, so I said …', ar: 'وبعدها البداية، عن حاجة الاتنين شايفينها: It was really hot, so I said …' },
-    { en: 'Use at least three of: Do you …? Are you …? actually, by the way, really, me too, I don\'t either.', ar: 'استخدم تلاتة على الأقل من: Do you …؟ Are you …؟ actually و by the way و really و me too و I don\'t either.' }
-  ],
-  starters: ['Last week I was in a long queue at the bank.', 'It was really hot, so I said: It\'s hot today, isn\'t it?', 'I asked: Do you come here a lot?', 'She said: Yes, I do, actually.', 'By the way, my name is …', 'I found out that she …', 'We both …', 'I don\'t either, she said.'],
-  phrases: ['Do you', 'Are you', 'actually', 'by the way', 'me too', 'either'],
-  model: 'Last week I was in a long queue at the bank, and the man in front of me looked at his watch three times. It was really hot, so I said: It\'s hot today, isn\'t it? He said: Yeah, it is, and he smiled. Then I asked: Do you come here a lot? He said: Yes, I do, actually, every week for my father. By the way, my name is Karim, I said, and he told me his name was Adel. I found out that he works in a school and he lives two streets away from me. We both hate waiting in queues, and we both drink a lot of tea, so we talked until the door opened.'
+ sentences: 8, minWords: 60, needPhrases: 3,
+ prompt: { en: 'Write a paragraph of eight sentences about a conversation you started with someone you did not know: where you were, what you said first, the questions you asked, and what you found out.', ar: 'اكتب فقرة من تماني جمل عن محادثة بدأتها مع حد ما تعرفهوش: كنت فين، وقلت إيه الأول، والأسئلة اللي سألتها، وعرفت إيه.' },
+ help: [
+ { en: 'First sentence: where and when. Last week I was in a long queue at the bank.', ar: 'أول جملة: فين وإمتى. الأسبوع اللي فات كنت في طابور طويل في البنك.' },
+ { en: 'Then the opener, about something you could both see: It was really hot, so I said …', ar: 'وبعدها البداية، عن حاجة الاتنين شايفينها: It was really hot, so I said …' },
+ { en: 'Use at least three of: Do you …? Are you …? actually, by the way, really, me too, I don\'t either.', ar: 'استخدم تلاتة على الأقل من: Do you …؟ Are you …؟ actually و by the way و really و me too و I don\'t either.' }
+ ],
+ starters: ['Last week I was in a long queue at the bank.', 'It was really hot, so I said: It\'s hot today, isn\'t it?', 'I asked: Do you come here a lot?', 'She said: Yes, I do, actually.', 'By the way, my name is …', 'I found out that she …', 'We both …', 'I don\'t either, she said.'],
+ phrases: ['Do you', 'Are you', 'actually', 'by the way', 'me too', 'either'],
+ model: 'Last week I was in a long queue at the bank, and the man in front of me looked at his watch three times. It was really hot, so I said: It\'s hot today, isn\'t it? He said: Yeah, it is, and he smiled. Then I asked: Do you come here a lot? He said: Yes, I do, actually, every week for my father. By the way, my name is Karim, I said, and he told me his name was Adel. I found out that he works in a school and he lives two streets away from me. We both hate waiting in queues, and we both drink a lot of tea, so we talked until the door opened.'
 };
 
 /* ---------- 6. SPEAKING ---------- */
 window.SPEAKING = {
-  minSeconds: 20, fastSeconds: 5,
-  tips: [
-    { en: 'Start with something you can both see, then ask one short question.', ar: 'ابدأ بحاجة الاتنين شايفينها، وبعدها اسأل سؤال قصير.' },
-    { en: 'Answer with the verb of the question: Yes, I do. No, I\'m not.', ar: 'جاوب بفعل السؤال: Yes, I do و No, I\'m not.' },
-    { en: 'Add one small word: actually, by the way, or really.', ar: 'زود كلمة صغيرة: actually أو by the way أو really.' }
-  ],
-  qs: [
-    { id: 's1', q: 'You are in a queue at the bank. What do you say first?',
-      qAr: 'إنت في طابور في البنك. بتقول إيه الأول؟',
-      use: ['It\'s … today, isn\'t it?', 'Are you waiting for …?'],
-      model: 'It\'s really hot today, isn\'t it? Are you waiting for the same window?',
-      modelAr: 'الجو حر قوي النهاردة، صح؟ إنت مستني نفس الشباك؟' },
-    { id: 's2', q: 'You meet a new neighbour in the lift. Ask two questions.',
-      qAr: 'قابلت جار جديد في الأسانسير. اسأل سؤالين.',
-      use: ['Do you live …?', 'Are you from …?'],
-      model: 'Do you live on this floor? Are you from this city, or did you move here?',
-      modelAr: 'إنت ساكن في الدور ده؟ إنت من المدينة دي ولا انتقلت هنا؟' },
-    { id: 's3', q: 'Someone says "I don\'t watch much TV." What do you say?',
-      qAr: 'حد قال أنا ما بتفرجش على تلفزيون كتير. بتقول إيه؟',
-      use: ['I don\'t either.', 'Me too.'],
-      model: 'I don\'t either. I listen to music instead, actually.',
-      modelAr: 'وأنا كمان. أنا بسمع موسيقى بدالها في الحقيقة.' },
-    { id: 's4', q: 'Someone says "I love this song." What do you say?',
-      qAr: 'حد قال أنا بحب الأغنية دي. بتقول إيه؟',
-      use: ['Me too.', 'I do too.'],
-      model: 'Me too. Do you know the band? I think they are new.',
-      modelAr: 'وأنا كمان. تعرف الباند؟ أظنهم جداد.' },
-    { id: 's5', q: 'Introduce yourself at the end of a short conversation.',
-      qAr: 'عرّف نفسك في آخر محادثة قصيرة.',
-      use: ['By the way, my name\'s …', 'Nice to meet you.'],
-      model: 'By the way, my name\'s Nour. Nice to meet you. Are you here every week?',
-      modelAr: 'بالمناسبة اسمي نور. تشرفنا. إنت هنا كل أسبوع؟' },
-    { id: 's6', q: 'Tell the class about a conversation you started with a stranger.',
-      qAr: 'احكي للفصل عن محادثة بدأتها مع حد غريب.',
-      use: ['I said …', 'I asked …', 'I found out …'],
-      model: 'Last month I was at the airport and I said: It\'s a long wait, isn\'t it? I asked the man if he was flying to Cairo, and he said yes, he was. I found out he works with my cousin.',
-      modelAr: 'الشهر اللي فات كنت في المطار وقلت: الانتظار طويل، صح؟ سألت الراجل إذا كان مسافر القاهرة، وقال أيوه. عرفت إنه بيشتغل مع ابن خالتي.' }
-  ]
+ minSeconds: 20, fastSeconds: 5,
+ tips: [
+ { en: 'Start with something you can both see, then ask one short question.', ar: 'ابدأ بحاجة الاتنين شايفينها، وبعدها اسأل سؤال قصير.' },
+ { en: 'Answer with the verb of the question: Yes, I do. No, I\'m not.', ar: 'جاوب بفعل السؤال: Yes, I do و No, I\'m not.' },
+ { en: 'Add one small word: actually, by the way, or really.', ar: 'زود كلمة صغيرة: actually أو by the way أو really.' }
+ ],
+ qs: [
+ { id: 's1', q: 'You are in a queue at the bank. What do you say first?',
+ qAr: 'إنت في طابور في البنك. بتقول إيه الأول؟',
+ use: ['It\'s … today, isn\'t it?', 'Are you waiting for …?'],
+ model: 'It\'s really hot today, isn\'t it? Are you waiting for the same window?',
+ modelAr: 'الجو حر قوي النهاردة، صح؟ إنت مستني نفس الشباك؟' },
+ { id: 's2', q: 'You meet a new neighbour in the lift. Ask two questions.',
+ qAr: 'قابلت جار جديد في الأسانسير. اسأل سؤالين.',
+ use: ['Do you live …?', 'Are you from …?'],
+ model: 'Do you live on this floor? Are you from this city, or did you move here?',
+ modelAr: 'إنت ساكن في الدور ده؟ إنت من المدينة دي ولا انتقلت هنا؟' },
+ { id: 's3', q: 'Someone says "I don\'t watch much TV." What do you say?',
+ qAr: 'حد قال أنا ما بتفرجش على تلفزيون كتير. بتقول إيه؟',
+ use: ['I don\'t either.', 'Me too.'],
+ model: 'I don\'t either. I listen to music instead, actually.',
+ modelAr: 'وأنا كمان. أنا بسمع موسيقى بدالها في الحقيقة.' },
+ { id: 's4', q: 'Someone says "I love this song." What do you say?',
+ qAr: 'حد قال أنا بحب الأغنية دي. بتقول إيه؟',
+ use: ['Me too.', 'I do too.'],
+ model: 'Me too. Do you know the band? I think they are new.',
+ modelAr: 'وأنا كمان. تعرف الباند؟ أظنهم جداد.' },
+ { id: 's5', q: 'Introduce yourself at the end of a short conversation.',
+ qAr: 'عرّف نفسك في آخر محادثة قصيرة.',
+ use: ['By the way, my name\'s …', 'Nice to meet you.'],
+ model: 'By the way, my name\'s Nour. Nice to meet you. Are you here every week?',
+ modelAr: 'بالمناسبة اسمي نور. تشرفنا. إنت هنا كل أسبوع؟' },
+ { id: 's6', q: 'Tell the class about a conversation you started with a stranger.',
+ qAr: 'احكي للفصل عن محادثة بدأتها مع حد غريب.',
+ use: ['I said …', 'I asked …', 'I found out …'],
+ model: 'Last month I was at the airport and I said: It\'s a long wait, isn\'t it? I asked the man if he was flying to Cairo, and he said yes, he was. I found out he works with my cousin.',
+ modelAr: 'الشهر اللي فات كنت في المطار وقلت: الانتظار طويل، صح؟ سألت الراجل إذا كان مسافر القاهرة، وقال أيوه. عرفت إنه بيشتغل مع ابن خالتي.' }
+ ]
 };
 
 /* ---------- 7. SHADOWING ---------- */
 window.SHADOW = {
-  minTakes: 1,
-  audio: 'l4s2-listen.mp3',
-  lines: [
-      {"id":"s01","slow":"l4s2-s01-slow.wav","who":"Nour","text":"It's cold tonight, isn't it? Are you waiting for the book signing too?","ar":"الليلة برد، صح؟ إنت مستني حفل توقيع الكتاب كمان؟","tip":{"en":"The end rises: isn't it?","ar":"الآخر بيطلع: isn't it؟"},"start":0,"end":4.28},
-      {"id":"s02","slow":"l4s2-s02-slow.wav","who":"Karim","text":"Yeah, I am. I've been here for an hour. My name's Karim.","ar":"أيوه. أنا هنا من ساعة. اسمي كريم.","tip":{"en":"Yeah, I am: the short answer.","ar":"Yeah, I am: الإجابة القصيرة."},"start":4.73,"end":8.81},
-      {"id":"s03","slow":"l4s2-s03-slow.wav","who":"Nour","text":"I'm Nour. Do you read a lot, or is this your first one?","ar":"أنا نور. بتقرأ كتير ولا ده أول واحد؟","tip":{"en":"Do you joins: /dʒə/.","ar":"Do you بتتصل: /dʒə/."},"start":9.26,"end":13.78},
-      {"id":"s04","slow":"l4s2-s04-slow.wav","who":"Karim","text":"I do actually. I read on the metro every morning. What about you?","ar":"بقرأ في الحقيقة. بقرأ في المترو كل صباح. وإنتي؟","tip":{"en":"actually comes after the short answer.","ar":"actually بتيجي بعد الإجابة القصيرة."},"start":14.23,"end":18.75},
-      {"id":"s05","slow":"l4s2-s05-slow.wav","who":"Nour","text":"Me too. But I don't read on the metro. It gets really crowded.","ar":"وأنا كمان. بس ما بقراش في المترو. بيتزحم قوي.","tip":{"en":"Me too, then a negative.","ar":"Me too، وبعدها نفي."},"start":19.2,"end":24.04},
-      {"id":"s06","slow":"l4s2-s06-slow.wav","who":"Karim","text":"I don't either. I listen to music instead. Are you a big reader?","ar":"وأنا كمان لأ. أنا بسمع موسيقى بدالها. إنتي قارية كبيرة؟","tip":{"en":"I don't either agrees with the negative.","ar":"I don't either موافقة على النفي."},"start":24.49,"end":28.93},
-      {"id":"s07","slow":"l4s2-s07-slow.wav","who":"Nour","text":"Not really. This is my second book this year, actually.","ar":"مش أوي. ده تاني كتاب ليا السنة دي في الحقيقة.","tip":{"en":"Not really is a soft no.","ar":"Not really رفض لطيف."},"start":29.38,"end":33.98},
-      {"id":"s08","slow":"l4s2-s08-slow.wav","who":"Karim","text":"By the way, the queue is moving. Do you want to go first?","ar":"بالمناسبة، الطابور بيتحرك. تحبي تدخلي الأول؟","tip":{"en":"by the way opens a new, small point.","ar":"by the way بتفتح نقطة جديدة صغيرة."},"start":34.43,"end":37.87}
-    ],
-  src: { en: 'Lines from the recording you heard in the lecture, page 6, in the order they are spoken. The recording has no pause after each line, so the model for each line is the device voice; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في المحاضرة، صفحة 6، بالترتيب. التسجيل مفيهوش وقفة بعد كل سطر، فالموديل بصوت الجهاز؛ والتسجيل كله بيتشغل فوق.' }
+ minTakes: 1,
+ audio: 'l4s2-listen.mp3',
+ lines: [
+ {"id":"s01","slow":"l4s2-s01-slow.wav","who":"Nour","text":"It's cold tonight, isn't it? Are you waiting for this session signing too?","ar":"الليلة برد، صح؟ إنت مستني حفل توقيع النص كمان؟","tip":{"en":"The end rises: isn't it?","ar":"الآخر بيطلع: isn't it؟"},"start":0,"end":4.28},
+ {"id":"s02","slow":"l4s2-s02-slow.wav","who":"Karim","text":"Yeah, I am. I've been here for an hour. My name's Karim.","ar":"أيوه. أنا هنا من ساعة. اسمي كريم.","tip":{"en":"Yeah, I am: the short answer.","ar":"Yeah, I am: الإجابة القصيرة."},"start":4.73,"end":8.81},
+ {"id":"s03","slow":"l4s2-s03-slow.wav","who":"Nour","text":"I'm Nour. Do you read a lot, or is this your first one?","ar":"أنا نور. بتقرأ كتير ولا ده أول واحد؟","tip":{"en":"Do you joins: /dʒə/.","ar":"Do you بتتصل: /dʒə/."},"start":9.26,"end":13.78},
+ {"id":"s04","slow":"l4s2-s04-slow.wav","who":"Karim","text":"I do actually. I read on the metro every morning. What about you?","ar":"بقرأ في الحقيقة. بقرأ في المترو كل صباح. وإنتي؟","tip":{"en":"actually comes after the short answer.","ar":"actually بتيجي بعد الإجابة القصيرة."},"start":14.23,"end":18.75},
+ {"id":"s05","slow":"l4s2-s05-slow.wav","who":"Nour","text":"Me too. But I don't read on the metro. It gets really crowded.","ar":"وأنا كمان. بس ما بقراش في المترو. بيتزحم قوي.","tip":{"en":"Me too, then a negative.","ar":"Me too، وبعدها نفي."},"start":19.2,"end":24.04},
+ {"id":"s06","slow":"l4s2-s06-slow.wav","who":"Karim","text":"I don't either. I listen to music instead. Are you a big reader?","ar":"وأنا كمان لأ. أنا بسمع موسيقى بدالها. إنتي قارية كبيرة؟","tip":{"en":"I don't either agrees with the negative.","ar":"I don't either موافقة على النفي."},"start":24.49,"end":28.93},
+ {"id":"s07","slow":"l4s2-s07-slow.wav","who":"Nour","text":"Not really. This is my second book this year, actually.","ar":"مش أوي. ده تاني كتاب ليا السنة دي في الحقيقة.","tip":{"en":"Not really is a soft no.","ar":"Not really رفض لطيف."},"start":29.38,"end":33.98},
+ {"id":"s08","slow":"l4s2-s08-slow.wav","who":"Karim","text":"By the way, the queue is moving. Do you want to go first?","ar":"بالمناسبة، الطابور بيتحرك. تحبي تدخلي الأول؟","tip":{"en":"by the way opens a new, small point.","ar":"by the way بتفتح نقطة جديدة صغيرة."},"start":34.43,"end":37.87}
+ ],
+ src: { en: 'Lines from the recording you heard in the lecture, in the order they are spoken. The recording has no pause after each line, so the model for each line is the device voice; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في المحاضرة، بالترتيب. التسجيل مفيهوش وقفة بعد كل سطر، فالموديل بصوت الجهاز؛ والتسجيل كله بيتشغل فوق.' }
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 3 ---------- */
-/* Session 3 of Level 4 is the next part of Unit 1: compliments as an opener, saying no in a friendly way,
-   the hobbies on page 24, and Sara and Greg talking about theirs. Read from the Level 4 Session 3 deck. */
+/* Session 3 of Level 4 is the next part of : compliments as an opener, saying no in a friendly way,
+ the hobbies on, and Sara and Greg talking about theirs. Read from the Level 4 Session 3 session. */
 window.PREP = {
-  next: 3,
-  vocab: [
-    { en: 'hobby', ar: 'هواية', pct: 100, ex: 'What are Sara\'s hobbies?', src: 'deck' },
-    { en: 'photography', ar: 'التصوير', pct: 90, ex: 'Are you into photography?', src: 'deck' },
-    { en: 'be into', ar: 'مهتم بـ', pct: 80, ex: 'Are you into photography?', src: 'deck' },
-    { en: 'be good at', ar: 'شاطر في', pct: 70, ex: 'Are you good at fixing things?', src: 'deck' },
-    { en: 'be interested in', ar: 'مهتم بـ', pct: 60, ex: 'Are you interested in sports?', src: 'deck' },
-    { en: 'martial arts', ar: 'الفنون القتالية', pct: 50, ex: 'Do you do any martial arts?', src: 'deck' },
-    { en: 'board games', ar: 'ألعاب الطاولة', pct: 40, ex: 'Do you like to play board games?', src: 'deck' },
-    { en: 'fix things', ar: 'يصلّح حاجات', pct: 30, ex: 'Are you good at fixing things?', src: 'deck' }
-  ],
-  errorNote: { en: 'The mistake to watch is the question form for hobbies. A hobby that is a noun takes be: Are you into photography? Are you good at fixing things? A hobby that is an activity takes do: Do you do any martial arts? Do you read a lot? And the answer must be more than yes or no: Yes, I am, I take photos of the river every Friday.', ar: 'الغلطة اللي خد بالك منها هي شكل السؤال عن الهوايات. الهواية اللي اسم بتاخد be: Are you into photography؟ Are you good at fixing things؟ والهواية اللي نشاط بتاخد do: Do you do any martial arts؟ Do you read a lot؟ والإجابة لازم تبقى أكتر من أيوه أو لأ: Yes, I am, I take photos of the river every Friday.' },
-  quiz: [
-    { id: 'q1', q: '"___ you into photography?"', o: ['Are', 'Do', 'Does', 'Is'], a: 0,
-      why: { en: 'into is followed by a noun here, so the question takes be.', ar: 'into هنا بعدها اسم، فالسؤال بياخد be.' } },
-    { id: 'q2', q: '"___ you do any martial arts?"', o: ['Do', 'Are', 'Does', 'Is'], a: 0,
-      why: { en: 'do is a verb, so the question takes do.', ar: 'do فعل، فالسؤال بياخد do.' } },
-    { id: 'q3', q: '"Are you good at fixing things?" "Yes, I ___."', o: ['am', 'do', 'is', 'are'], a: 0,
-      why: { en: 'The question used are, so the answer is am.', ar: 'السؤال بـ are، فالإجابة am.' } },
-    { id: 'q4', q: 'Which answer is the one the book wants?', o: ['Yes, I am. I read a lot of history books.', 'Yes.', 'No.', 'Yes, I do.'], a: 0,
-      why: { en: 'The book asks you to say more than yes or no.', ar: 'الكتاب بيطلب منك تقول أكتر من أيوه أو لأ.' } }
-  ],
-  pass: 0.75,
-  readingTitle: { en: 'Listen again: what do Sara and Greg like doing?', ar: 'اسمع تاني: سارة وجريج بيحبوا يعملوا إيه؟' },
-  dialogue: [
-    { who: 'A', text: 'You look really nice today. That\'s a beautiful jacket.', ar: 'شكلك حلو النهاردة. الجاكيت ده جميل.' },
-    { who: 'B', text: 'Thank you! I got it last week.', ar: 'شكراً! جبته الأسبوع اللي فات.' },
-    { who: 'A', text: 'Are you into photography? You always have your camera.', ar: 'إنت مهتم بالتصوير؟ دايمًا معاك كاميرتك.' }
-  ],
-  readQ: { q: '"Do you like to play board games?" Which answer is the short one?',
-    o: ['Yes, I do.', 'Yes, I am.', 'Yes, I like.', 'Yes, I play.'], a: 0,
-    why: { en: 'The question used do, so the short answer is I do.', ar: 'السؤال بـ do، فالإجابة القصيرة I do.' } },
-  marks: ['hobbies', 'photography', 'be into', 'be good at', 'martial arts', 'board games', 'fix things', 'interested in'],
-  videoQs: []
+ next: 3,
+ vocab: [
+ { en: 'hobby', ar: 'هواية', pct: 100, ex: 'What are Sara\'s hobbies?', src: 'session' },
+ { en: 'photography', ar: 'التصوير', pct: 90, ex: 'Are you into photography?', src: 'session' },
+ { en: 'be into', ar: 'مهتم بـ', pct: 80, ex: 'Are you into photography?', src: 'session' },
+ { en: 'be good at', ar: 'شاطر في', pct: 70, ex: 'Are you good at fixing things?', src: 'session' },
+ { en: 'be interested in', ar: 'مهتم بـ', pct: 60, ex: 'Are you interested in sports?', src: 'session' },
+ { en: 'martial arts', ar: 'الفنون القتالية', pct: 50, ex: 'Do you do any martial arts?', src: 'session' },
+ { en: 'board games', ar: 'ألعاب الطاولة', pct: 40, ex: 'Do you like to play board games?', src: 'session' },
+ { en: 'fix things', ar: 'يصلّح حاجات', pct: 30, ex: 'Are you good at fixing things?', src: 'session' }
+ ],
+ errorNote: { en: 'The mistake to watch is the question form for hobbies. A hobby that is a noun takes be: Are you into photography? Are you good at fixing things? A hobby that is an activity takes do: Do you do any martial arts? Do you read a lot? And the answer must be more than yes or no: Yes, I am, I take photos of the river every Friday.', ar: 'الغلطة اللي خد بالك منها هي شكل السؤال عن الهوايات. الهواية اللي اسم بتاخد be: Are you into photography؟ Are you good at fixing things؟ والهواية اللي نشاط بتاخد do: Do you do any martial arts؟ Do you read a lot؟ والإجابة لازم تبقى أكتر من أيوه أو لأ: Yes, I am, I take photos of the river every Friday.' },
+ quiz: [
+ { id: 'q1', q: '"___ you into photography?"', o: ['Are', 'Do', 'Does', 'Is'], a: 0,
+ why: { en: 'into is followed by a noun here, so the question takes be.', ar: 'into هنا بعدها اسم، فالسؤال بياخد be.' } },
+ { id: 'q2', q: '"___ you do any martial arts?"', o: ['Do', 'Are', 'Does', 'Is'], a: 0,
+ why: { en: 'do is a verb, so the question takes do.', ar: 'do فعل، فالسؤال بياخد do.' } },
+ { id: 'q3', q: '"Are you good at fixing things?" "Yes, I ___."', o: ['am', 'do', 'is', 'are'], a: 0,
+ why: { en: 'The question used are, so the answer is am.', ar: 'السؤال بـ are، فالإجابة am.' } },
+ { id: 'q4', q: 'Which answer is the one this session wants?', o: ['Yes, I am. I read a lot of history books.', 'Yes.', 'No.', 'Yes, I do.'], a: 0,
+ why: { en: 'this session asks you to say more than yes or no.', ar: 'النص بيطلب منك تقول أكتر من أيوه أو لأ.' } }
+ ],
+ pass: 0.75,
+ readingTitle: { en: 'Listen again: what do Sara and Greg like doing?', ar: 'اسمع تاني: سارة وجريج بيحبوا يعملوا إيه؟' },
+ dialogue: [
+ { who: 'A', text: 'You look really nice today. That\'s a beautiful jacket.', ar: 'شكلك حلو النهاردة. الجاكيت ده جميل.' },
+ { who: 'B', text: 'Thank you! I got it last week.', ar: 'شكراً! جبته الأسبوع اللي فات.' },
+ { who: 'A', text: 'Are you into photography? You always have your camera.', ar: 'إنت مهتم بالتصوير؟ دايمًا معاك كاميرتك.' }
+ ],
+ readQ: { q: '"Do you like to play board games?" Which answer is the short one?',
+ o: ['Yes, I do.', 'Yes, I am.', 'Yes, I like.', 'Yes, I play.'], a: 0,
+ why: { en: 'The question used do, so the short answer is I do.', ar: 'السؤال بـ do، فالإجابة القصيرة I do.' } },
+ marks: ['hobbies', 'photography', 'be into', 'be good at', 'martial arts', 'board games', 'fix things', 'interested in'],
+ videoQs: []
 };

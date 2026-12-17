@@ -2,30 +2,30 @@
 window.SESSION_KEY = 'l3s1';
 window.SESSION_LEVEL = 3;
 window.SESSION_N = 1;
-/* English Land, Level 3, Session 1. Unit 9: A wide world, Lesson A: Sightseeing.
-   src: "deck" = from the Introduction session deck, "audio" = from the deck's own recording,
-        "auth" = written for this session. */
+/* English Land, Level 3, Session 1. : A wide world, : Sightseeing.
+ src: "session" = from the Introduction session session, "audio" = from this session's own recording,
+ "auth" = written for this session. */
 window.COURSE = {
-  student: { name: 'Omar' },
-  cefr: ['A1', 'A2', 'B1', 'B2'],
-  bands: [
-    { band: 'A1', levels: [1, 2, 3, 4], now: 3 },
-    { band: 'A2', levels: [5, 6, 7, 8] },
-    { band: 'B1', levels: [9, 10, 11, 12], sixMonth: true },
-    { band: 'B2', levels: [13, 14, 15, 16], goal: true }
-  ],
-  levelNow: 3,
-  session: {
-    n: 1,
-    title: { en: 'A wide world: sightseeing in the rain', ar: 'عالم واسع: نتفرج في المطر' },
-    unit: { en: 'Unit 9: A wide world — Lesson A: Sightseeing', ar: 'الوحدة 9: عالم واسع — الدرس A: السياحة' }
-  },
-  sessions: [
-    { n: 1, title: { en: 'A wide world: sightseeing in the rain', ar: 'عالم واسع: نتفرج في المطر' }, src: 'deck' },
-    { n: 2, title: { en: 'What you can and cannot do', ar: 'اللي تقدر تعمله واللي ما تقدرش' }, src: 'deck' },
-    { n: 3, title: { en: 'What language is it from?', ar: 'الكلمة دي جاية من أنهي لغة؟' }, src: 'deck' },
-    { n: 4, title: { en: 'Last night: the simple past', ar: 'امبارح بالليل: الماضي البسيط' }, src: 'deck' }
-  ]
+ student: { name: 'Omar' },
+ cefr: ['A1', 'A2', 'B1', 'B2'],
+ bands: [
+ { band: 'A1', levels: [1, 2, 3, 4], now: 3 },
+ { band: 'A2', levels: [5, 6, 7, 8] },
+ { band: 'B1', levels: [9, 10, 11, 12], sixMonth: true },
+ { band: 'B2', levels: [13, 14, 15, 16], goal: true }
+ ],
+ levelNow: 3,
+ session: {
+ n: 1,
+ title: { en: 'A wide world: sightseeing in the rain', ar: 'عالم واسع: نتفرج في المطر' },
+ unit: { en: ': A wide world — : Sightseeing', ar: 'الوحدة 9: عالم واسع — الدرس A: السياحة' }
+ },
+ sessions: [
+ { n: 1, title: { en: 'A wide world: sightseeing in the rain', ar: 'عالم واسع: نتفرج في المطر' }, src: 'session' },
+ { n: 2, title: { en: 'What you can and cannot do', ar: 'اللي تقدر تعمله واللي ما تقدرش' }, src: 'session' },
+ { n: 3, title: { en: 'What language is it from?', ar: 'الكلمة دي جاية من أنهي لغة؟' }, src: 'session' },
+ { n: 4, title: { en: 'Last night: the simple past', ar: 'امبارح بالليل: الماضي البسيط' }, src: 'session' }
+ ]
 };
 
 window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
@@ -33,612 +33,611 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 
 /* ---------- 1. THE LECTURE ---------- */
 window.STUDY = [
-  { id: 'warm', type: 'class', src: 'deck',
-    title: { en: 'Welcome to Level 3', ar: 'أهلاً بيك في المستوى 3' },
-    lead: { en: 'Welcome to Level 3, the last level of A1. You have finished Level 2, and that is a real step. We start with a game: names on a wheel, and the name it stops on answers a question.', ar: 'أهلاً بيك في المستوى 3، آخر مستوى في A1. خلصت المستوى 2، ودي خطوة حقيقية. بنبدأ بلعبة: أسماء على عجلة، والاسم اللي تقف عنده بيجاوب على سؤال.' },
-    ask: ['What is your name?', 'Where are you from?', 'What do you do?', 'Why are you learning English?'],
-    tell: ['Say one thing you can do in English now that you could not do three months ago.', 'What do you want to do in English by the end of this level?'] },
+ { id: 'warm', type: 'class', src: 'session',
+ title: { en: 'Welcome to Level 3', ar: 'أهلاً بيك في المستوى 3' },
+ lead: { en: 'Welcome to Level 3, the last level of A1. You have finished Level 2, and that is a real step. We start with a game: names on a wheel, and the name it stops on answers a question.', ar: 'أهلاً بيك في المستوى 3، آخر مستوى في A1. خلصت المستوى 2، ودي خطوة حقيقية. بنبدأ بلعبة: أسماء على عجلة، والاسم اللي تقف عنده بيجاوب على سؤال.' },
+ ask: ['What is your name?', 'Where are you from?', 'What do you do?', 'Why are you learning English?'],
+ tell: ['Say one thing you can do in English now that you could not do three months ago.', 'What do you want to do in English by the end of this level?'] },
 
-  { id: 'aboutme', type: 'class', src: 'deck',
-    title: { en: 'Five things about me, and four numbers', ar: 'خمس حاجات عني، وأربع أرقام' },
-    lead: { en: 'The teacher writes five things about himself, and one of them is not true; the class asks questions to find it. Then you write five about yourself. After that, four numbers: 179, 11, 1 and 94. Ask questions until you know what each number means.', ar: 'المدرس بيكتب خمس حاجات عن نفسه، وواحدة منهم مش صح، والفصل يسأل عشان يلاقيها. وبعدين أنت تكتب خمس حاجات عن نفسك. وبعدها أربع أرقام: 179 و 11 و 1 و 94. اسأل أسئلة لحد ما تعرف كل رقم معناه إيه.' },
-    ask: ['Is it a date?', 'Is it a number of people?', 'Is it a price?', 'Why 94?'],
-    tell: ['Which number was the hardest to guess?', 'What does each number mean?'] },
+ { id: 'aboutme', type: 'class', src: 'session',
+ title: { en: 'Five things about me, and four numbers', ar: 'خمس حاجات عني، وأربع أرقام' },
+ lead: { en: 'The teacher writes five things about himself, and one of them is not true; the class asks questions to find it. Then you write five about yourself. After that, four numbers: 179, 11, 1 and 94. Ask questions until you know what each number means.', ar: 'المدرس بيكتب خمس حاجات عن نفسه، وواحدة منهم مش صح، والفصل يسأل عشان يلاقيها. وبعدين أنت تكتب خمس حاجات عن نفسك. وبعدها أربع أرقام: 179 و 11 و 1 و 94. اسأل أسئلة لحد ما تعرف كل رقم معناه إيه.' },
+ ask: ['Is it a date?', 'Is it a number of people?', 'Is it a price?', 'Why 94?'],
+ tell: ['Which number was the hardest to guess?', 'What does each number mean?'] },
 
-  { id: 'travel', type: 'class', src: 'deck',
-    title: { en: 'Talk about travelling', ar: 'اتكلم عن السفر' },
-    lead: { en: 'Four questions from the deck, in pairs. Then three activities you would like to do in your favourite country.', ar: 'أربع أسئلة من العرض في أزواج. وبعدها تلات أنشطة تحب تعملها في بلدك المفضل.' },
-    ask: ['Have you ever travelled abroad? Where did you go? What did you do?', 'What places have you visited inside your country?', 'What countries would you like to visit? Why?', 'What activities would you like to do in your favourite country?'],
-    tell: ['Tell the class about your partner.', 'Count three things you would like to do there.'] },
+ { id: 'travel', type: 'class', src: 'session',
+ title: { en: 'Talk about travelling', ar: 'اتكلم عن السفر' },
+ lead: { en: 'Four questions from this session, in pairs. Then three activities you would like to do in your favourite country.', ar: 'أربع أسئلة من الجلسة في أزواج. وبعدها تلات أنشطة تحب تعملها في بلدك المفضل.' },
+ ask: ['Have you ever travelled abroad? Where did you go? What did you do?', 'What places have you visited inside your country?', 'What countries would you like to visit? Why?', 'What activities would you like to do in your favourite country?'],
+ tell: ['Tell the class about your partner.', 'Count three things you would like to do there.'] },
 
-  { id: 'words', type: 'phrases', src: 'audio',
-    title: { en: 'Sightseeing words', ar: 'كلمات السياحة' },
-    lead: { en: 'Every one of these comes from the recording you will hear in the Listening stage. The sentences are the recording\'s own sentences.', ar: 'كل واحدة من دي جاية من التسجيل اللي هتسمعه في الاستماع. والجمل هي جمل التسجيل نفسه.' },
-    items: [
-      { en: 'a ferry', ar: 'معدية', ex: 'We can take a ferry to the Statue of Liberty.' },
-      { en: 'the Statue of Liberty', ar: 'تمثال الحرية', ex: 'We can take a ferry to the Statue of Liberty.' },
-      { en: 'the Empire State Building', ar: 'مبنى إمباير ستيت', ex: 'We can go to the top of the Empire State Building.' },
-      { en: 'a Broadway show', ar: 'عرض برودواي', ex: 'Let\'s go to a Broadway show.' },
-      { en: 'an umbrella', ar: 'شمسية', ex: 'Can we buy an umbrella?' },
-      { en: 'it is raining', ar: 'الدنيا بتمطر', ex: 'Oh no, it\'s raining.' },
-      { en: 'the weather', ar: 'الجو', ex: 'A ferry in this weather?' },
-      { en: 'a store', ar: 'دكان', ex: 'Look, there\'s a store over there.' }
-    ] },
+ { id: 'words', type: 'phrases', src: 'audio',
+ title: { en: 'Sightseeing words', ar: 'كلمات السياحة' },
+ lead: { en: 'Every one of these comes from the recording you will hear in the Listening stage. The sentences are the recording\'s own sentences.', ar: 'كل واحدة من دي جاية من التسجيل اللي هتسمعه في الاستماع. والجمل هي جمل التسجيل نفسه.' },
+ items: [
+ { en: 'a ferry', ar: 'معدية', ex: 'We can take a ferry to the Statue of Liberty.' },
+ { en: 'the Statue of Liberty', ar: 'تمثال الحرية', ex: 'We can take a ferry to the Statue of Liberty.' },
+ { en: 'the Empire State Building', ar: 'مبنى إمباير ستيت', ex: 'We can go to the top of the Empire State Building.' },
+ { en: 'a Broadway show', ar: 'عرض برودواي', ex: 'Let\'s go to a Broadway show.' },
+ { en: 'an umbrella', ar: 'شمسية', ex: 'Can we buy an umbrella?' },
+ { en: 'it is raining', ar: 'الدنيا بتمطر', ex: 'Oh no, it\'s raining.' },
+ { en: 'the weather', ar: 'الجو', ex: 'A ferry in this weather?' },
+ { en: 'a store', ar: 'دكان', ex: 'Look, there\'s a store over there.' }
+ ] },
 
-  { id: 'grammar', type: 'grammar', src: 'deck-t',
-    title: { en: 'Grammar: can for what is possible', ar: 'القواعد: can للحاجة الممكنة' },
-    lead: { en: 'The deck asks one question about this: what do we use can to express? The answer is possibility. We can take a ferry. You can\'t see anything in the rain. Can we buy an umbrella?', ar: 'العرض بيسأل سؤال واحد عن ده: بنستخدم can للتعبير عن إيه؟ الإجابة: الإمكانية. We can take a ferry. You can\'t see anything in the rain. Can we buy an umbrella?' },
-    rows: [
-      { q: 'We can take a ferry to the Statue of Liberty.',
-        a: { en: 'can + the verb with no to: can take, not can to take.', ar: 'can + الفعل من غير to: can take مش can to take.' } },
-      { q: 'You can\'t see anything in the rain.',
-        a: { en: 'can\'t is the negative, and it is one word in speech: /kɑːnt/.', ar: 'can\'t هي النفي، وبتتقال كلمة واحدة.' } },
-      { q: 'Can we buy an umbrella?',
-        a: { en: 'A question with can puts can first.', ar: 'السؤال بـ can بيبدأ بـ can.' } },
-      { q: 'Let\'s go to a Broadway show.',
-        a: { en: 'Let\'s + verb is another way to suggest.', ar: 'Let\'s + الفعل طريقة تانية للاقتراح.' } },
-      { q: 'Okay, it\'s a deal.',
-        a: { en: 'Saying yes to a suggestion.', ar: 'موافقة على اقتراح.' } },
-      { q: 'But first, can we buy an umbrella?',
-        a: { en: 'can for asking permission, not only for possibility.', ar: 'can للاستئذان كمان، مش للإمكانية بس.' } }
-    ],
-    rules: [
-      { en: 'can never changes: I can, he can, they can. No -s, no to.', ar: 'can مبتتغيرش: I can و he can و they can. من غير s ومن غير to.' },
-      { en: 'The negative is cannot, or can\'t in speech.', ar: 'النفي cannot، أو can\'t في الكلام.' },
-      { en: 'can is pronounced weak in a sentence: /kən/. can\'t is always strong. That is why can and can\'t sound different in a whole sentence.', ar: 'can بتتقال ضعيفة في الجملة، و can\'t دايمًا قوية. عشان كده بيفرقوا في الجملة.' },
-      { en: 'To suggest, use can or Let\'s: We can go … / Let\'s go …', ar: 'للاقتراح استخدم can أو Let\'s.' }
-    ],
-    noteSrc: { en: 'The sentences are the deck\'s and its recording\'s own. The explanations are written for this session.', ar: 'الجمل من العرض وتسجيله، والشرح مكتوب للجلسة دي.' } },
+ { id: 'grammar', type: 'grammar', src: 'session-t',
+ title: { en: 'Grammar: can for what is possible', ar: 'القواعد: can للحاجة الممكنة' },
+ lead: { en: 'This session asks one question about this: what do we use can to express? The answer is possibility. We can take a ferry. You can\'t see anything in the rain. Can we buy an umbrella?', ar: 'الجلسة بيسأل سؤال واحد عن ده: بنستخدم can للتعبير عن إيه؟ الإجابة: الإمكانية. We can take a ferry. You can\'t see anything in the rain. Can we buy an umbrella?' },
+ rows: [
+ { q: 'We can take a ferry to the Statue of Liberty.',
+ a: { en: 'can + the verb with no to: can take, not can to take.', ar: 'can + الفعل من غير to: can take مش can to take.' } },
+ { q: 'You can\'t see anything in the rain.',
+ a: { en: 'can\'t is the negative, and it is one word in speech: /kɑːnt/.', ar: 'can\'t هي النفي، وبتتقال كلمة واحدة.' } },
+ { q: 'Can we buy an umbrella?',
+ a: { en: 'A question with can puts can first.', ar: 'السؤال بـ can بيبدأ بـ can.' } },
+ { q: 'Let\'s go to a Broadway show.',
+ a: { en: 'Let\'s + verb is another way to suggest.', ar: 'Let\'s + الفعل طريقة تانية للاقتراح.' } },
+ { q: 'Okay, it\'s a deal.',
+ a: { en: 'Saying yes to a suggestion.', ar: 'موافقة على اقتراح.' } },
+ { q: 'But first, can we buy an umbrella?',
+ a: { en: 'can for asking permission, not only for possibility.', ar: 'can للاستئذان كمان، مش للإمكانية بس.' } }
+ ],
+ rules: [
+ { en: 'can never changes: I can, he can, they can. No -s, no to.', ar: 'can مبتتغيرش: I can و he can و they can. من غير s ومن غير to.' },
+ { en: 'The negative is cannot, or can\'t in speech.', ar: 'النفي cannot، أو can\'t في الكلام.' },
+ { en: 'can is pronounced weak in a sentence: /kən/. can\'t is always strong. That is why can and can\'t sound different in a whole sentence.', ar: 'can بتتقال ضعيفة في الجملة، و can\'t دايمًا قوية. عشان كده بيفرقوا في الجملة.' },
+ { en: 'To suggest, use can or Let\'s: We can go … / Let\'s go …', ar: 'للاقتراح استخدم can أو Let\'s.' }
+ ],
+ noteSrc: { en: 'The sentences are this session\'s and its recording\'s own. The explanations are written for this session.', ar: 'الجمل من الجلسة وتسجيله، والشرح مكتوب للجلسة دي.' } },
 
-  {
-    "id": "nycgame",
-    "type": "game",
-    "src": "auth",
-    "title": {
-      "en": "Game: the sightseeing words, and can",
-      "ar": "لعبة: كلمات السياحة، و can"
-    },
-    "lead": {
-      "en": "This session's deck is the file named \"Introduction session\" in the Level 3 folder, which calls itself Session 1. It opens with a game on an outside site, and that game is rebuilt here from the session's own eight sightseeing words and the can rule its grammar card teaches.",
-      "ar": "عرض الجلسة دي هو الملف المسمى Introduction session في فولدر Level 3، وهو بيسجل نفسه Session 1. العرض بيفتح بلعبة على موقع خارجي، واللعبة دي اتبنت هنا من كلمات السياحة التمانية اللي في الجلسة وقاعدة can اللي في كارت القواعد."
-    },
-    "rules": {
-      "en": "Choose the answer, then check. One point for each right answer, and you can play again.",
-      "ar": "اختار الإجابة، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."
-    },
-    "qs": [
-      {
-        "q": "Which one takes people across the water?",
-        "o": [
-          "a ferry",
-          "a store",
-          "a show",
-          "the weather"
-        ],
-        "a": 0,
-        "why": {
-          "en": "A ferry is the boat that crosses the water.",
-          "ar": "ferry هي المعدية اللي بتعدي الماية."
-        }
-      },
-      {
-        "q": "Which one is a famous statue in New York?",
-        "o": [
-          "the Empire State Building",
-          "the Statue of Liberty",
-          "a Broadway show",
-          "a ferry"
-        ],
-        "a": 1,
-        "why": {
-          "en": "The Statue of Liberty is the statue.",
-          "ar": "تمثال الحرية هو التمثال."
-        }
-      },
-      {
-        "q": "Which one is a very tall building?",
-        "o": [
-          "a store",
-          "a ferry",
-          "the Empire State Building",
-          "an umbrella"
-        ],
-        "a": 2,
-        "why": {
-          "en": "The Empire State Building is the tall one.",
-          "ar": "الإمباير ستيت هو العمارة العالية."
-        }
-      },
-      {
-        "q": "What do you take when it is raining?",
-        "o": [
-          "an umbrella",
-          "a store",
-          "a show",
-          "a ferry"
-        ],
-        "a": 0,
-        "why": {
-          "en": "When it is raining you take an umbrella.",
-          "ar": "لما بتمطر بتاخد شمسية."
-        }
-      },
-      {
-        "q": "\"It is raining.\" What is the weather like?",
-        "o": [
-          "sunny",
-          "rainy",
-          "snowy",
-          "hot"
-        ],
-        "a": 1,
-        "why": {
-          "en": "Raining means rainy.",
-          "ar": "بتمطر معناها الجو مطير."
-        }
-      },
-      {
-        "q": "Which one is a place where you buy things?",
-        "o": [
-          "a show",
-          "a store",
-          "a ferry",
-          "the weather"
-        ],
-        "a": 1,
-        "why": {
-          "en": "A store is where you buy things.",
-          "ar": "store هو المكان اللي بتشتري منه."
-        }
-      },
-      {
-        "q": "\"___ we go to a Broadway show?\" It is possible.",
-        "o": [
-          "Can",
-          "Can't",
-          "Are",
-          "Do"
-        ],
-        "a": 0,
-        "why": {
-          "en": "Can asks about what is possible.",
-          "ar": "can بتسأل عن الممكن."
-        }
-      },
-      {
-        "q": "After can, the verb is ...",
-        "o": [
-          "with to",
-          "with -s",
-          "the bare verb",
-          "in the past"
-        ],
-        "a": 2,
-        "why": {
-          "en": "Can takes the bare verb: can go, can see.",
-          "ar": "can بتاخد الفعل مجرد: can go و can see."
-        }
-      },
-      {
-        "q": "\"You ___ see the whole city from the top.\" It is not possible.",
-        "o": [
-          "can",
-          "can't"
-        ],
-        "a": 1,
-        "why": {
-          "en": "Can't is the negative: it is not possible.",
-          "ar": "can't هي النفي: مش ممكن."
-        }
-      },
-      {
-        "q": "Which question asks what is possible?",
-        "o": [
-          "Where do you live?",
-          "What can we do here?",
-          "How old are you?",
-          "What is your name?"
-        ],
-        "a": 1,
-        "why": {
-          "en": "What can we do here? asks about possibility.",
-          "ar": "What can we do here? بتسأل عن الممكن."
-        }
-      }
-    ]
-  },
-  {
-    "id": "aboutmerp",
-    "type": "roleplay",
-    "src": "deck",
-    "title": {
-      "en": "Role-play: five things about me, and four numbers",
-      "ar": "تمثيل: خمس حاجات عني، وأربع أرقام"
-    },
-    "lead": {
-      "en": "The deck's own opening activity, done here. Write five things about yourself, one of them not true; your partner asks questions to find it. Then four numbers, and your partner asks until each one is explained.",
-      "ar": "نشاط بداية العرض، بيتعمل هنا. اكتب خمس حاجات عن نفسك، واحدة منهم مش صح، وزميلك يسأل عشان يلاقيها. وبعدها أربع أرقام، وزميلك يسأل لحد ما كل رقم يتفسر."
-    },
-    "rules": {
-      "en": "English only. Ask questions, do not just guess. Tick each step when you have done it, then swap roles.",
-      "ar": "إنجليزي بس. اسأل أسئلة، ومتخمنش على طول. علّم على كل خطوة بعد ما تعملها، وبعدين اتبادلوا الأدوار."
-    },
-    "done": {
-      "en": "Both roles done",
-      "ar": "الدورين خلصوا"
-    },
-    "hint": {
-      "en": "Tick each step as you do it",
-      "ar": "علّم على كل خطوة بعد ما تعملها"
-    },
-    "roles": [
-      {
-        "role": "A: you tell",
-        "brief": "Write five things, one false, and four numbers.",
-        "tasks": [
-          "Write five sentences about yourself: family, job, city, food, a trip.",
-          "Make one of the five not true.",
-          "Read all five to your partner without saying which is false.",
-          "Write four numbers about yourself, for example 179, 11, 1 and 94.",
-          "Answer your partner's questions about the numbers."
-        ],
-        "phrases": [
-          "I have ...",
-          "I have been to ...",
-          "My favourite ... is ..."
-        ]
-      },
-      {
-        "role": "B: you ask",
-        "brief": "Ask questions until you find the false one.",
-        "tasks": [
-          "Listen to all five sentences.",
-          "Ask two questions about each sentence.",
-          "Say which one you think is false, and why.",
-          "Ask questions about the four numbers until you know what each one means.",
-          "Then swap roles and write your own five."
-        ],
-        "phrases": [
-          "Is it true that ...?",
-          "How often ...?",
-          "What does 179 mean?"
-        ]
-      }
-    ]
-  },
+ {
+ "id": "nycgame",
+ "type": "game",
+ "src": "auth",
+ "title": {
+ "en": "Game: the sightseeing words, and can",
+ "ar": "لعبة: كلمات السياحة، و can"
+ },
+ "lead": {
+ "en": "This session's session is the file named \"Introduction session\" in the Level 3 folder, which calls itself Session 1. It opens with a game on an outside site, and that game is rebuilt here from the session's own eight sightseeing words and the can rule its grammar card teaches.",
+ "ar": "عرض الجلسة دي هو الملف المسمى Introduction session في فولدر Level 3، وهو بيسجل نفسه Session 1. الجلسة بيفتح بلعبة على موقع خارجي، واللعبة دي اتبنت هنا من كلمات السياحة التمانية اللي في الجلسة وقاعدة can اللي في كارت القواعد."
+ },
+ "rules": {
+ "en": "Choose the answer, then check. One point for each right answer, and you can play again.",
+ "ar": "اختار الإجابة، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."
+ },
+ "qs": [
+ {
+ "q": "Which one takes people across the water?",
+ "o": [
+ "a ferry",
+ "a store",
+ "a show",
+ "the weather"
+ ],
+ "a": 0,
+ "why": {
+ "en": "A ferry is the boat that crosses the water.",
+ "ar": "ferry هي المعدية اللي بتعدي الماية."
+ }
+ },
+ {
+ "q": "Which one is a famous statue in New York?",
+ "o": [
+ "the Empire State Building",
+ "the Statue of Liberty",
+ "a Broadway show",
+ "a ferry"
+ ],
+ "a": 1,
+ "why": {
+ "en": "The Statue of Liberty is the statue.",
+ "ar": "تمثال الحرية هو التمثال."
+ }
+ },
+ {
+ "q": "Which one is a very tall building?",
+ "o": [
+ "a store",
+ "a ferry",
+ "the Empire State Building",
+ "an umbrella"
+ ],
+ "a": 2,
+ "why": {
+ "en": "The Empire State Building is the tall one.",
+ "ar": "الإمباير ستيت هو العمارة العالية."
+ }
+ },
+ {
+ "q": "What do you take when it is raining?",
+ "o": [
+ "an umbrella",
+ "a store",
+ "a show",
+ "a ferry"
+ ],
+ "a": 0,
+ "why": {
+ "en": "When it is raining you take an umbrella.",
+ "ar": "لما بتمطر بتاخد شمسية."
+ }
+ },
+ {
+ "q": "\"It is raining.\" What is the weather like?",
+ "o": [
+ "sunny",
+ "rainy",
+ "snowy",
+ "hot"
+ ],
+ "a": 1,
+ "why": {
+ "en": "Raining means rainy.",
+ "ar": "بتمطر معناها الجو مطير."
+ }
+ },
+ {
+ "q": "Which one is a place where you buy things?",
+ "o": [
+ "a show",
+ "a store",
+ "a ferry",
+ "the weather"
+ ],
+ "a": 1,
+ "why": {
+ "en": "A store is where you buy things.",
+ "ar": "store هو المكان اللي بتشتري منه."
+ }
+ },
+ {
+ "q": "\"___ we go to a Broadway show?\" It is possible.",
+ "o": [
+ "Can",
+ "Can't",
+ "Are",
+ "Do"
+ ],
+ "a": 0,
+ "why": {
+ "en": "Can asks about what is possible.",
+ "ar": "can بتسأل عن الممكن."
+ }
+ },
+ {
+ "q": "After can, the verb is.",
+ "o": [
+ "with to",
+ "with -s",
+ "the bare verb",
+ "in the past"
+ ],
+ "a": 2,
+ "why": {
+ "en": "Can takes the bare verb: can go, can see.",
+ "ar": "can بتاخد الفعل مجرد: can go و can see."
+ }
+ },
+ {
+ "q": "\"You ___ see the whole city from the top.\" It is not possible.",
+ "o": [
+ "can",
+ "can't"
+ ],
+ "a": 1,
+ "why": {
+ "en": "Can't is the negative: it is not possible.",
+ "ar": "can't هي النفي: مش ممكن."
+ }
+ },
+ {
+ "q": "Which question asks what is possible?",
+ "o": [
+ "Where do you live?",
+ "What can we do here?",
+ "How old are you?",
+ "What is your name?"
+ ],
+ "a": 1,
+ "why": {
+ "en": "What can we do here? asks about possibility.",
+ "ar": "What can we do here? بتسأل عن الممكن."
+ }
+ }
+ ]
+ },
+ {
+ "id": "aboutmerp",
+ "type": "roleplay",
+ "src": "session",
+ "title": {
+ "en": "Role-play: five things about me, and four numbers",
+ "ar": "تمثيل: خمس حاجات عني، وأربع أرقام"
+ },
+ "lead": {
+ "en": "This session's own opening activity, done here. Write five things about yourself, one of them not true; your partner asks questions to find it. Then four numbers, and your partner asks until each one is explained.",
+ "ar": "نشاط بداية الجلسة، بيتعمل هنا. اكتب خمس حاجات عن نفسك، واحدة منهم مش صح، وزميلك يسأل عشان يلاقيها. وبعدها أربع أرقام، وزميلك يسأل لحد ما كل رقم يتفسر."
+ },
+ "rules": {
+ "en": "English only. Ask questions, do not just guess. Tick each step when you have done it, then swap roles.",
+ "ar": "إنجليزي بس. اسأل أسئلة، ومتخمنش على طول. علّم على كل خطوة بعد ما تعملها، وبعدين اتبادلوا الأدوار."
+ },
+ "done": {
+ "en": "Both roles done",
+ "ar": "الدورين خلصوا"
+ },
+ "hint": {
+ "en": "Tick each step as you do it",
+ "ar": "علّم على كل خطوة بعد ما تعملها"
+ },
+ "roles": [
+ {
+ "role": "A: you tell",
+ "brief": "Write five things, one false, and four numbers.",
+ "tasks": [
+ "Write five sentences about yourself: family, job, city, food, a trip.",
+ "Make one of the five not true.",
+ "Read all five to your partner without saying which is false.",
+ "Write four numbers about yourself, for example 179, 11, 1 and 94.",
+ "Answer your partner's questions about the numbers."
+ ],
+ "phrases": [
+ "I have.",
+ "I have been to.",
+ "My favourite. is."
+ ]
+ },
+ {
+ "role": "B: you ask",
+ "brief": "Ask questions until you find the false one.",
+ "tasks": [
+ "Listen to all five sentences.",
+ "Ask two questions about each sentence.",
+ "Say which one you think is false, and why.",
+ "Ask questions about the four numbers until you know what each one means.",
+ "Then swap roles and write your own five."
+ ],
+ "phrases": [
+ "Is it true that.?",
+ "How often.?",
+ "What does 179 mean?"
+ ]
+ }
+ ]
+ },
 
-  { id: 'home', type: 'home', src: 'deck',
-    title: { en: 'Tasks at home', ar: 'مهام المنزل' },
-    days: [
-      { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Grammar: every question in the grammar part again, and say the rule behind each answer.', ar: 'قواعد: كل سؤال في جزء القواعد تاني، وقول القاعدة اللي ورا كل إجابة.' },
-        { en: 'Shadowing task: listen again and speak with the recording, on this page.', ar: 'مهمة التقليد الصوتي: اسمع تاني واتكلم مع التسجيل على الصفحة دي.' }
-      ] },
-      { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
-        { en: 'Writing: your paragraph about a rainy day again, and add one thing you can do in the evening.', ar: 'كتابة: فقرتك عن اليوم المطير تاني، وزوّد حاجة واحدة تقدر تعملها بالليل.' },
-        { en: "Write six lines of a conversation in New York with can and can't, then say them out loud with a partner.", ar: "اكتب ست سطور محادثة في نيويورك بـ can و can't، وبعدين قولهم بصوت عالي مع زميل." }
-      ] }
-    ] },
-  { id: 'clip', type: 'clip', src: 'audio',
-    title: { en: 'The recording from the book', ar: 'التسجيل من الكتاب' },
-    lead: { en: 'The book\'s own recording for page 86, the one the lesson is built on: Emma and Ethan in New York on a rainy day. Play it here in the lecture; the listening stage then gives you a new conversation on the same language.', ar: 'تسجيل الكتاب نفسه لصفحة 86، اللي الدرس مبني عليه: إيما وإيثان في نيويورك في يوم مطير. شغّله هنا في المحاضرة، وبعدها مرحلة الاستماع بتديك محادثة جديدة على نفس اللغة.' },
-    audio: 'l3s1-a1.mp3',
-    lines: [
-      { en: 'Oh no, it\'s raining.', ar: 'لأ، الدنيا بتمطر.' },
-      { en: 'What can you do in New York on a day like this?', ar: 'تعمل إيه في نيويورك في يوم زي ده؟' },
-      { en: 'Oh, come on. You can do a million things.', ar: 'يا راجل. تقدر تعمل مليون حاجة.' },
-      { en: 'We can take a ferry to the Statue of Liberty.', ar: 'نقدر ناخد معدية لتمثال الحرية.' },
-      { en: 'A ferry in this weather?', ar: 'معدية في الجو ده؟' },
-      { en: 'Well, we can go to the top of the Empire State Building.', ar: 'طيب نقدر نطلع فوق مبنى إمباير ستيت.' },
-      { en: 'But you can\'t see anything in the rain.', ar: 'بس ما تقدرش تشوف حاجة في المطر.' },
-      { en: 'Let\'s go to a Broadway show. There are shows on Wednesday afternoons.', ar: 'يلا نروح عرض برودواي. فيه عروض بعد الضهر يوم الأربع.' },
-      { en: 'Okay, it\'s a deal. But first, can we buy an umbrella?', ar: 'تمام، اتفقنا. بس الأول، نقدر نشتري شمسية؟' },
-      { en: 'Sure we can. Look, there\'s a store over there.', ar: 'أكيد نقدر. بص، فيه دكان هناك.' }
-    ] }
+ { id: 'home', type: 'home', src: 'session',
+ title: { en: 'Tasks at home', ar: 'مهام المنزل' },
+ days: [
+ { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
+ { en: 'Grammar: every question in the grammar part again, and say the rule behind each answer.', ar: 'قواعد: كل سؤال في جزء القواعد تاني، وقول القاعدة اللي ورا كل إجابة.' },
+ { en: 'Shadowing task: listen again and speak with the recording, on this page.', ar: 'مهمة التقليد الصوتي: اسمع تاني واتكلم مع التسجيل مع التسجيل ده.' }
+ ] },
+ { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
+ { en: 'Writing: your paragraph about a rainy day again, and add one thing you can do in the evening.', ar: 'كتابة: فقرتك عن اليوم المطير تاني، وزوّد حاجة واحدة تقدر تعملها بالليل.' },
+ { en: "Write six lines of a conversation in New York with can and can't, then say them out loud with a partner.", ar: "اكتب ست سطور محادثة في نيويورك بـ can و can't، وبعدين قولهم بصوت عالي مع زميل." }
+ ] }
+ ] },
+ { id: 'clip', type: 'clip', src: 'audio',
+ title: { en: 'The recording from this session', ar: 'التسجيل من النص' },
+ lead: { en: 'The recording. Play it here in the lecture; the listening stage then gives you a new conversation on the same language.', ar: 'التسجيل نفسه ل، اللي الدرس مبني عليه: إيما وإيثان في نيويورك في يوم مطير. شغّله هنا في المحاضرة، وبعدها مرحلة الاستماع بتديك محادثة جديدة على نفس اللغة.' },
+ audio: 'l3s1-a1.mp3',
+ lines: [
+ { en: 'Oh no, it\'s raining.', ar: 'لأ، الدنيا بتمطر.' },
+ { en: 'What can you do in New York on a day like this?', ar: 'تعمل إيه في نيويورك في يوم زي ده؟' },
+ { en: 'Oh, come on. You can do a million things.', ar: 'يا راجل. تقدر تعمل مليون حاجة.' },
+ { en: 'We can take a ferry to the Statue of Liberty.', ar: 'نقدر ناخد معدية لتمثال الحرية.' },
+ { en: 'A ferry in this weather?', ar: 'معدية في الجو ده؟' },
+ { en: 'Well, we can go to the top of the Empire State Building.', ar: 'طيب نقدر نطلع فوق مبنى إمباير ستيت.' },
+ { en: 'But you can\'t see anything in the rain.', ar: 'بس ما تقدرش تشوف حاجة في المطر.' },
+ { en: 'Let\'s go to a Broadway show. There are shows on Wednesday afternoons.', ar: 'يلا نروح عرض برودواي. فيه عروض بعد الضهر يوم الأربع.' },
+ { en: 'Okay, it\'s a deal. But first, can we buy an umbrella?', ar: 'تمام، اتفقنا. بس الأول، نقدر نشتري شمسية؟' },
+ { en: 'Sure we can. Look, there\'s a store over there.', ar: 'أكيد نقدر. بص، فيه دكان هناك.' }
+ ] }
 ];
 
 /* ---------- 2. PRACTICE BANK ---------- */
 const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, ar });
 window.PRACTICE = {
-  pass: 0.7, draw: 15,
-  gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
-  gBody: { en: 'Grammar only: can and can\'t, questions with can, Let\'s for suggestions, and what can means.', ar: 'قواعد بس: can و can\'t، والأسئلة بـ can، و Let\'s للاقتراح، ومعنى can.' },
-  vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
-  vBody: { en: 'Words only: the sightseeing words from the recording, a ferry, a statue, a show, an umbrella, the weather.', ar: 'كلمات بس: كلمات السياحة من التسجيل، المعدية والتمثال والعرض والشمسية والجو.' },
-  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
-  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
-  bank: [
-    mc('g1', 'can', 'We ___ take a ferry to the Statue of Liberty.', ['can', 'can to', 'cans', 'are can'], 0,
-      'can + the verb with no to.', 'can + الفعل من غير to.'),
-    mc('g2', 'can', 'She ___ speak three languages.', ['can', 'cans', 'can to', 'is can'], 0,
-      'can never takes -s.', 'can مبتاخدش s أبداً.'),
-    mc('g3', 'can\'t', 'You ___ see anything in the rain.', ['can\'t', 'don\'t can', 'not can', 'can\'t to'], 0,
-      'The negative of can is can\'t.', 'نفي can هو can\'t.'),
-    mc('g4', 'questions', '___ we buy an umbrella?', ['Can', 'Do can', 'Are', 'Is'], 0,
-      'A question with can starts with Can.', 'السؤال بـ can بيبدأ بـ Can.'),
-    mc('g5', 'questions', '___ you read the news in English?', ['Can', 'Are', 'Do', 'Is'], 0,
-      'Can + person + verb.', 'Can + الشخص + الفعل.'),
-    mc('g6', 'suggestions', '___ go to a Broadway show.', ['Let\'s', 'Let', 'We let', 'Let us to'], 0,
-      'Let\'s + the verb makes a suggestion.', 'Let\'s + الفعل بيعمل اقتراح.'),
-    mc('g7', 'suggestions', '"Let\'s go to a show." "Okay, ___."', ['it\'s a deal', 'it is deal', 'a deal is', 'deal it'], 0,
-      'It\'s a deal says yes to the suggestion.', 'It\'s a deal موافقة على الاقتراح.'),
-    mc('g8', 'meaning', 'We use can in "We can go to the top" to express ___.', ['possibility', 'the past', 'a question about time', 'a price'], 0,
-      'The deck says: can expresses possibility.', 'العرض بيقول إن can للتعبير عن الإمكانية.'),
-    mc('g9', 'can / can\'t', 'It is raining and you have no umbrella. You ___ go out now.', ['can\'t', 'can', 'don\'t', 'aren\'t'], 0,
-      'No umbrella and rain: it is not possible, so can\'t.', 'مطر ومن غير شمسية: مش ممكن، فبنقول can\'t.'),
-    mc('g10', 'can / can\'t', 'There is a store over there, so we ___ buy an umbrella.', ['can', 'can\'t', 'aren\'t', 'don\'t'], 0,
-      'The store is there, so it is possible: can.', 'الدكان موجود، فممكن: can.'),
-    mc('g11', 'can / can\'t', 'Which sentence is correct?', ['He can\'t come today.', 'He can\'t to come today.', 'He not can come today.', 'He doesn\'t can come today.'], 0,
-      'can\'t + the verb, with nothing between them.', 'can\'t + الفعل من غير حاجة بينهم.'),
-    mc('g12', 'can / can\'t', 'Which question asks about ability?', ['Can you swim?', 'Are you swimming?', 'Do you swim now?', 'Is swim you?'], 0,
-      'Can you swim? asks what you are able to do.', 'Can you swim? بتسأل عن القدرة.'),
+ pass: 0.7, draw: 15,
+ gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
+ gBody: { en: 'Grammar only: can and can\'t, questions with can, Let\'s for suggestions, and what can means.', ar: 'قواعد بس: can و can\'t، والأسئلة بـ can، و Let\'s للاقتراح، ومعنى can.' },
+ vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
+ vBody: { en: 'Words only: the sightseeing words from the recording, a ferry, a statue, a show, an umbrella, the weather.', ar: 'كلمات بس: كلمات السياحة من التسجيل، المعدية والتمثال والجلسة والشمسية والجو.' },
+ grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
+ vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
+ bank: [
+ mc('g1', 'can', 'We ___ take a ferry to the Statue of Liberty.', ['can', 'can to', 'cans', 'are can'], 0,
+ 'can + the verb with no to.', 'can + الفعل من غير to.'),
+ mc('g2', 'can', 'She ___ speak three languages.', ['can', 'cans', 'can to', 'is can'], 0,
+ 'can never takes -s.', 'can مبتاخدش s أبداً.'),
+ mc('g3', 'can\'t', 'You ___ see anything in the rain.', ['can\'t', 'don\'t can', 'not can', 'can\'t to'], 0,
+ 'The negative of can is can\'t.', 'نفي can هو can\'t.'),
+ mc('g4', 'questions', '___ we buy an umbrella?', ['Can', 'Do can', 'Are', 'Is'], 0,
+ 'A question with can starts with Can.', 'السؤال بـ can بيبدأ بـ Can.'),
+ mc('g5', 'questions', '___ you read the news in English?', ['Can', 'Are', 'Do', 'Is'], 0,
+ 'Can + person + verb.', 'Can + الشخص + الفعل.'),
+ mc('g6', 'suggestions', '___ go to a Broadway show.', ['Let\'s', 'Let', 'We let', 'Let us to'], 0,
+ 'Let\'s + the verb makes a suggestion.', 'Let\'s + الفعل بيعمل اقتراح.'),
+ mc('g7', 'suggestions', '"Let\'s go to a show." "Okay, ___."', ['it\'s a deal', 'it is deal', 'a deal is', 'deal it'], 0,
+ 'It\'s a deal says yes to the suggestion.', 'It\'s a deal موافقة على الاقتراح.'),
+ mc('g8', 'meaning', 'We use can in "We can go to the top" to express ___.', ['possibility', 'the past', 'a question about time', 'a price'], 0,
+ 'This session says: can expresses possibility.', 'الجلسة بيقول إن can للتعبير عن الإمكانية.'),
+ mc('g9', 'can / can\'t', 'It is raining and you have no umbrella. You ___ go out now.', ['can\'t', 'can', 'don\'t', 'aren\'t'], 0,
+ 'No umbrella and rain: it is not possible, so can\'t.', 'مطر ومن غير شمسية: مش ممكن، فبنقول can\'t.'),
+ mc('g10', 'can / can\'t', 'There is a store over there, so we ___ buy an umbrella.', ['can', 'can\'t', 'aren\'t', 'don\'t'], 0,
+ 'The store is there, so it is possible: can.', 'الدكان موجود، فممكن: can.'),
+ mc('g11', 'can / can\'t', 'Which sentence is correct?', ['He can\'t come today.', 'He can\'t to come today.', 'He not can come today.', 'He doesn\'t can come today.'], 0,
+ 'can\'t + the verb, with nothing between them.', 'can\'t + الفعل من غير حاجة بينهم.'),
+ mc('g12', 'can / can\'t', 'Which question asks about ability?', ['Can you swim?', 'Are you swimming?', 'Do you swim now?', 'Is swim you?'], 0,
+ 'Can you swim? asks what you are able to do.', 'Can you swim? بتسأل عن القدرة.'),
 
-    mc('v1', 'Sightseeing', 'You cross the water on it.', ['a ferry', 'a store', 'an umbrella', 'a show'], 0,
-      'A ferry carries people across the water.', 'المعدية بتنقل الناس عبر المية.'),
-    mc('v2', 'Sightseeing', 'It is a very tall building in New York.', ['the Empire State Building', 'the Statue of Liberty', 'a Broadway show', 'a ferry'], 0,
-      'The recording says: the top of the Empire State Building.', 'التسجيل بيقول: the top of the Empire State Building.'),
-    mc('v3', 'Sightseeing', 'It is a very big statue in New York harbour.', ['the Statue of Liberty', 'the Empire State Building', 'a store', 'a ferry'], 0,
-      'You take a ferry to the Statue of Liberty.', 'بتروح بالمعدية لتمثال الحرية.'),
-    mc('v4', 'Sightseeing', 'You watch actors and music there in the evening.', ['a Broadway show', 'a store', 'a ferry', 'the weather'], 0,
-      'A Broadway show is a theatre show.', 'عرض برودواي عرض مسرحي.'),
-    mc('v5', 'Weather', 'You open it when it rains.', ['an umbrella', 'a ferry', 'a show', 'a store'], 0,
-      'An umbrella keeps the rain off you.', 'الشمسية بتحميك من المطر.'),
-    mc('v6', 'Weather', 'What is the weather like in the recording?', ['It is raining', 'It is sunny', 'It is snowing'], 0,
-      'Emma says: Oh no, it\'s raining.', 'إيما بتقول: Oh no, it\'s raining.'),
-    mc('v7', 'Places', 'You buy things in it.', ['a store', 'a ferry', 'a show', 'the weather'], 0,
-      'A store sells things.', 'الدكان بيبيع حاجات.'),
-    mc('v8', 'Places', 'The highest part of a building is its ___.', ['top', 'store', 'ferry', 'deal'], 0,
-      'The top of the Empire State Building.', 'أعلى المبنى هو الـ top.'),
-    mc('v9', 'Phrases', '"It\'s a deal" means ___.', ['I agree', 'I do not agree', 'I do not know', 'It is expensive'], 0,
-      'It\'s a deal closes a suggestion.', 'It\'s a deal بتقفل الاقتراح بموافقة.'),
-    mc('v10', 'Phrases', '"A ferry in this weather?" shows the person ___.', ['does not like the idea', 'loves the idea', 'is asking the price'], 0,
-      'The question repeats the idea because the weather is bad.', 'السؤال بيعيد الفكرة لأن الجو وحش.'),
-    mc('v11', 'Places', 'Broadway shows are on ___ afternoons, in the recording.', ['Wednesday', 'Monday', 'Sunday'], 0,
-      'Emma says: There are shows on Wednesday afternoons.', 'إيما بتقول: There are shows on Wednesday afternoons.'),
-    mc('v12', 'Sightseeing', 'Which three things do they talk about doing?', ['A ferry, the Empire State Building and a show', 'A museum, a park and a beach', 'A store, a ferry and a train'], 0,
-      'The suggestions are the ferry, the building and the show.', 'الاقتراحات: المعدية والمبنى والعرض.')
-  ]
+ mc('v1', 'Sightseeing', 'You cross the water on it.', ['a ferry', 'a store', 'an umbrella', 'a show'], 0,
+ 'A ferry carries people across the water.', 'المعدية بتنقل الناس عبر المية.'),
+ mc('v2', 'Sightseeing', 'It is a very tall building in New York.', ['the Empire State Building', 'the Statue of Liberty', 'a Broadway show', 'a ferry'], 0,
+ 'The recording says: the top of the Empire State Building.', 'التسجيل بيقول: the top of the Empire State Building.'),
+ mc('v3', 'Sightseeing', 'It is a very big statue in New York harbour.', ['the Statue of Liberty', 'the Empire State Building', 'a store', 'a ferry'], 0,
+ 'You take a ferry to the Statue of Liberty.', 'بتروح بالمعدية لتمثال الحرية.'),
+ mc('v4', 'Sightseeing', 'You watch actors and music there in the evening.', ['a Broadway show', 'a store', 'a ferry', 'the weather'], 0,
+ 'A Broadway show is a theatre show.', 'عرض برودواي عرض مسرحي.'),
+ mc('v5', 'Weather', 'You open it when it rains.', ['an umbrella', 'a ferry', 'a show', 'a store'], 0,
+ 'An umbrella keeps the rain off you.', 'الشمسية بتحميك من المطر.'),
+ mc('v6', 'Weather', 'What is the weather like in the recording?', ['It is raining', 'It is sunny', 'It is snowing'], 0,
+ 'Emma says: Oh no, it\'s raining.', 'إيما بتقول: Oh no, it\'s raining.'),
+ mc('v7', 'Places', 'You buy things in it.', ['a store', 'a ferry', 'a show', 'the weather'], 0,
+ 'A store sells things.', 'الدكان بيبيع حاجات.'),
+ mc('v8', 'Places', 'The highest part of a building is its ___.', ['top', 'store', 'ferry', 'deal'], 0,
+ 'The top of the Empire State Building.', 'أعلى المبنى هو الـ top.'),
+ mc('v9', 'Phrases', '"It\'s a deal" means ___.', ['I agree', 'I do not agree', 'I do not know', 'It is expensive'], 0,
+ 'It\'s a deal closes a suggestion.', 'It\'s a deal بتقفل الاقتراح بموافقة.'),
+ mc('v10', 'Phrases', '"A ferry in this weather?" shows the person ___.', ['does not like the idea', 'loves the idea', 'is asking the price'], 0,
+ 'The question repeats the idea because the weather is bad.', 'السؤال بيعيد الفكرة لأن الجو وحش.'),
+ mc('v11', 'Places', 'Broadway shows are on ___ afternoons, in the recording.', ['Wednesday', 'Monday', 'Sunday'], 0,
+ 'Emma says: There are shows on Wednesday afternoons.', 'إيما بتقول: There are shows on Wednesday afternoons.'),
+ mc('v12', 'Sightseeing', 'Which three things do they talk about doing?', ['A ferry, the Empire State Building and a show', 'A museum, a park and a beach', 'A store, a ferry and a train'], 0,
+ 'The suggestions are the ferry, the building and the show.', 'الاقتراحات: المعدية والمبنى والجلسة.')
+ ]
 };
 
 /* ---------- 3. LISTENING ---------- */
-/* A conversation written for the platform. The book's recording is the clip card in the lecture; this is
-   a different story on the same language, and the explanation of how the words join comes first. */
+/* A conversation written for the platform. The recording. */
 window.LISTEN = {
-  title: { en: 'Listening: a day out in Cairo', ar: 'الاستماع: يوم خروج في القاهرة' },
-  lead: { en: 'A new conversation, written for this session: a visitor has one free day in Cairo and a friend plans it with can, can\'t and let\'s. It is not the book\'s recording; that one is in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: زائر عنده يوم فاضي في القاهرة وصاحبه بيخططه بـ can و can\'t و let\'s. وهي مش تسجيل الكتاب؛ التسجيل في المحاضرة.' },
-  src: { en: 'Written for this session, using can, can\'t and the sightseeing words from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم can و can\'t وكلمات السياحة من المحاضرة.' },
-  people: { Salma: { en: 'Salma', ar: 'سلمى' }, Tom: { en: 'Tom', ar: 'توم' } },
-  points: [
-    { id: 'p1',
-      head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
-      body: { en: 'Tom has one day in Cairo. Listen for three things: what Salma suggests first, why they cannot do it, and what they agree on at the end.', ar: 'توم عنده يوم واحد في القاهرة. اسمع تلات حاجات: سلمى اقترحت إيه الأول، وليه ما يقدروش يعملوه، واتفقوا على إيه في الآخر.' },
-      phrase: 'What can we do?',
-      careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
-      where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
-    { id: 'p2',
-      head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
-      body: { en: 'The two words that carry this lesson are can and can\'t, and in fast speech they are not the same length at all. can is short and weak, /kən/: "we kən go". can\'t is long and strong, /kɑːnt/, and it takes the stress: "we CAN\'T go". Listen for the length and the stress, not for the letter t. Two more joins: "let\'s go" is /letsɡəʊ/ as one word, and "what can we" runs together as /ˈwɒtkənwi/.', ar: 'الكلمتين اللي عليهم الدرس هما can و can\'t، وفي الكلام السريع طولهم مختلف خالص. can قصيرة وضعيفة، و can\'t طويلة وقوية وبتاخد النبر. اسمع الطول والنبر، مش حرف الـ t. وفيه اتصالين كمان: let\'s go كلمة واحدة، و what can we بتتصل.' },
-      phrase: 'we can / we can\'t',
-      careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
-      natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
-      where: { en: 'Say "we can go" and "we can\'t go" five times each, and make the second one longer.', ar: 'قول we can go و we can\'t go خمس مرات كل واحدة، وخلّي التانية أطول.' } },
-    { id: 'p3',
-      head: { en: 'The suggestions', ar: 'الاقتراحات' },
-      body: { en: 'Salma suggests with can and with let\'s, and Tom answers with can\'t and with a reason. Listen for the shape: a suggestion, then a reason, then the next suggestion.', ar: 'سلمى بتقترح بـ can و let\'s، وتوم بيرد بـ can\'t وبسبب. اسمع الشكل: اقتراح، وبعده سبب، وبعده اقتراح تاني.' },
-      phrase: 'Let\'s ... / We can ...',
-      careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
-      where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
-  ],
-  dlg: {
-      audio: 'l3s1-listen.mp3',
-    tts: true,
-    note: { en: 'Salma lives in Cairo; Tom is visiting for two days and has one free day. Ten lines.', ar: 'سلمى ساكنة في القاهرة، وتوم زائر ليومين وعنده يوم فاضي واحد. عشر سطور.' },
-    lines: [
-      {"id":"l01","who":"Tom","text":"So I have one free day. What can we do?","ar":"يعني عندي يوم فاضي واحد. نعمل إيه؟","tip":{"en":"can is weak; the question rises at the end.","ar":"can ضعيفة، والسؤال يرتفع في الآخر."},"start":0.35,"end":4.15},
-      {"id":"l02","who":"Salma","text":"We can go to the museum first. It is near here.","ar":"نقدر نروح المتحف الأول. قريب من هنا.","tip":{"en":"we can runs together: /wiːkən/.","ar":"we can بتتصل."},"start":4.5,"end":7.98},
-      {"id":"l03","who":"Tom","text":"I can't today, I think. Is it open on Monday?","ar":"ما أقدرش النهاردة أظن. هو مفتوح يوم الاتنين؟","tip":{"en":"can't is long and strong: the point of the lesson.","ar":"can't طويلة وقوية: هدف الدرس."},"start":8.33,"end":12.45},
-      {"id":"l04","who":"Salma","text":"No, it isn't. It is closed on Mondays. So we can't go there today.","ar":"لأ مش مفتوح. مقفول يوم الاتنين. يعني ما نقدرش نروح النهاردة.","tip":{"en":"Two can'ts in one answer, both stressed.","ar":"can't مرتين في إجابة واحدة، والاتنين عليهم نبر."},"start":12.8,"end":17.88},
-      {"id":"l05","who":"Tom","text":"Okay. Can we take a boat on the river?","ar":"طيب. نقدر ناخد مركب في النهر؟","tip":{"en":"Can we ...: voice up on the question.","ar":"Can we …: ارفع صوتك في السؤال."},"start":18.23,"end":21.79},
-      {"id":"l06","who":"Salma","text":"Yes, we can. There is a boat every twenty minutes, and you can see the whole city from the water.","ar":"أيوه نقدر. فيه مركب كل عشرين دقيقة، وتقدر تشوف المدينة كلها من المية.","tip":{"en":"Yes, we can: the can is strong here because it is the answer.","ar":"Yes, we can: الـ can قوية هنا لأنها الإجابة."},"start":22.14,"end":27.86},
-      {"id":"l07","who":"Tom","text":"That sounds great. And in the evening?","ar":"ده يبان حلو. وبالليل؟","tip":{"en":"Short, rising.","ar":"قصير ويرتفع."},"start":28.21,"end":30.85},
-      {"id":"l08","who":"Salma","text":"Let's go to the market in the evening. You can buy gifts there, and we can eat outside.","ar":"يلا نروح السوق بالليل. تقدر تشتري هدايا هناك، ونقدر ناكل برة.","tip":{"en":"Let's go as one word; can in the middle is weak.","ar":"let's go كلمة واحدة، و can في النص ضعيفة."},"start":31.2,"end":36.56},
-      {"id":"l09","who":"Tom","text":"Perfect. And can I buy the boat ticket online?","ar":"تمام. وأقدر أشتري تذكرة المركب أونلاين؟","tip":{"en":"can I: quick and polite.","ar":"can I سريعة ومؤدبة."},"start":36.91,"end":40.39},
-      {"id":"l10","who":"Salma","text":"Yes, you can. But you can't buy it after six, so do it now.","ar":"أيوه تقدر. بس ما تقدرش تشتريها بعد ستة، فاعملها دلوقتي.","tip":{"en":"can then can't: listen for the length change.","ar":"can وبعدها can't: اسمع فرق الطول."},"start":40.74,"end":45.58}
-    ]
-  },
-  qs: [
-    { id: 'q1', item: 'plan',
-      q: { en: 'How many free days does Tom have?', ar: 'توم عنده كام يوم فاضي؟' },
-      o: ['One', 'Two', 'Three'], a: 0,
-      why: { en: 'He says: I have one free day.', ar: 'بيقول: I have one free day.' } },
-    { id: 'q2', item: 'plan',
-      q: { en: 'What does Salma suggest first?', ar: 'سلمى اقترحت إيه الأول؟' },
-      o: ['The museum', 'The market', 'A boat on the river'], a: 0,
-      why: { en: 'She says: We can go to the museum first.', ar: 'بتقول: We can go to the museum first.' } },
-    { id: 'q3', item: 'plan',
-      q: { en: 'Why can\'t they go to the museum?', ar: 'ليه ما يقدروش يروحوا المتحف؟' },
-      o: ['It is closed on Mondays', 'It is too expensive', 'It is too far'], a: 0,
-      why: { en: 'Salma says: It is closed on Mondays.', ar: 'بتقول: It is closed on Mondays.' } },
-    { id: 'q4', item: 'plan',
-      q: { en: 'What do they decide to do in the day?', ar: 'قرروا يعملوا إيه في النهار؟' },
-      o: ['Take a boat on the river', 'Go to the museum', 'Go shopping'], a: 0,
-      why: { en: 'Tom asks: Can we take a boat on the river? and Salma says yes.', ar: 'توم بيسأل عن المركب وسلمى بتقول أيوه.' } },
-    { id: 'q5', item: 'plan',
-      q: { en: 'How often is there a boat?', ar: 'المركب كل قد إيه؟' },
-      o: ['Every twenty minutes', 'Every hour', 'Every ten minutes'], a: 0,
-      why: { en: 'She says: There is a boat every twenty minutes.', ar: 'بتقول: every twenty minutes.' } },
-    { id: 'q6', item: 'plan',
-      q: { en: 'What can they do in the evening?', ar: 'يعملوا إيه بالليل؟' },
-      o: ['Go to the market, buy gifts and eat outside', 'Go to the museum', 'Stay at home'], a: 0,
-      why: { en: 'Salma says: Let\'s go to the market. You can buy gifts there, and we can eat outside.', ar: 'سلمى بتقول: يلا نروح السوق، تشتري هدايا وناكل برة.' } },
-    { id: 'q7', item: 'detail',
-      q: { en: 'When can\'t Tom buy the boat ticket?', ar: 'توم ما يقدرش يشتري التذكرة امتى؟' },
-      o: ['After six', 'Before six', 'On Monday'], a: 0,
-      why: { en: 'Salma says: you can\'t buy it after six.', ar: 'سلمى بتقول: you can\'t buy it after six.' } },
-    { id: 'q8', item: 'sound',
-      q: { en: 'In this conversation, which word is long and strong?', ar: 'في المحادثة دي، أنهي كلمة طويلة وقوية؟' },
-      o: ['can\'t', 'can', 'the'], a: 0,
-      why: { en: 'can\'t is always strong; can is weak in a sentence.', ar: 'can\'t دايمًا قوية، و can ضعيفة في الجملة.' } },
-    { id: 'q9', item: 'sound',
-      q: { en: 'How does "we can" sound?', ar: 'we can بتتقال إزاي؟' },
-      o: ['Like one word, /wiːkən/', 'Like two clear words', 'Like "we cann"'], a: 0,
-      why: { en: 'we can runs together as one word.', ar: 'we can بتتصل كلمة واحدة.' } },
-    { id: 'q10', item: 'meaning',
-      q: { en: '"Yes, we can" answers which question?', ar: '"Yes, we can" بترد على أنهي سؤال؟' },
-      o: ['Can we take a boat?', 'What is the museum?', 'Where is the market?'], a: 0,
-      why: { en: 'It answers Can we take a boat on the river?', ar: 'بترد على Can we take a boat on the river?' } }
-  ]
+ title: { en: 'Listening: a day out in Cairo', ar: 'الاستماع: يوم خروج في القاهرة' },
+ lead: { en: 'A new conversation, written for this session: a visitor has one free day in Cairo and a friend plans it with can, can\'t and let\'s. It is not this session\'s recording; that one is in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: زائر عنده يوم فاضي في القاهرة وصاحبه بيخططه بـ can و can\'t و let\'s. وهي مش التسجيل؛ التسجيل في المحاضرة.' },
+ src: { en: 'Written for this session, using can, can\'t and the sightseeing words from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم can و can\'t وكلمات السياحة من المحاضرة.' },
+ people: { Salma: { en: 'Salma', ar: 'سلمى' }, Tom: { en: 'Tom', ar: 'توم' } },
+ points: [
+ { id: 'p1',
+ head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
+ body: { en: 'Tom has one day in Cairo. Listen for three things: what Salma suggests first, why they cannot do it, and what they agree on at the end.', ar: 'توم عنده يوم واحد في القاهرة. اسمع تلات حاجات: سلمى اقترحت إيه الأول، وليه ما يقدروش يعملوه، واتفقوا على إيه في الآخر.' },
+ phrase: 'What can we do?',
+ careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
+ where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
+ { id: 'p2',
+ head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
+ body: { en: 'The two words that carry this lesson are can and can\'t, and in fast speech they are not the same length at all. can is short and weak, /kən/: "we kən go". can\'t is long and strong, /kɑːnt/, and it takes the stress: "we CAN\'T go". Listen for the length and the stress, not for the letter t. Two more joins: "let\'s go" is /letsɡəʊ/ as one word, and "what can we" runs together as /ˈwɒtkənwi/.', ar: 'الكلمتين اللي عليهم الدرس هما can و can\'t، وفي الكلام السريع طولهم مختلف خالص. can قصيرة وضعيفة، و can\'t طويلة وقوية وبتاخد النبر. اسمع الطول والنبر، مش حرف الـ t. وفيه اتصالين كمان: let\'s go كلمة واحدة، و what can we بتتصل.' },
+ phrase: 'we can / we can\'t',
+ careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
+ natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
+ where: { en: 'Say "we can go" and "we can\'t go" five times each, and make the second one longer.', ar: 'قول we can go و we can\'t go خمس مرات كل واحدة، وخلّي التانية أطول.' } },
+ { id: 'p3',
+ head: { en: 'The suggestions', ar: 'الاقتراحات' },
+ body: { en: 'Salma suggests with can and with let\'s, and Tom answers with can\'t and with a reason. Listen for the shape: a suggestion, then a reason, then the next suggestion.', ar: 'سلمى بتقترح بـ can و let\'s، وتوم بيرد بـ can\'t وبسبب. اسمع الشكل: اقتراح، وبعده سبب، وبعده اقتراح تاني.' },
+ phrase: 'Let\'s. / We can.',
+ careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
+ where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
+ ],
+ dlg: {
+ audio: 'l3s1-listen.mp3',
+ tts: true,
+ note: { en: 'Salma lives in Cairo; Tom is visiting for two days and has one free day. Ten lines.', ar: 'سلمى ساكنة في القاهرة، وتوم زائر ليومين وعنده يوم فاضي واحد. عشر سطور.' },
+ lines: [
+ {"id":"l01","who":"Tom","text":"So I have one free day. What can we do?","ar":"يعني عندي يوم فاضي واحد. نعمل إيه؟","tip":{"en":"can is weak; the question rises at the end.","ar":"can ضعيفة، والسؤال يرتفع في الآخر."},"start":0.35,"end":4.15},
+ {"id":"l02","who":"Salma","text":"We can go to the museum first. It is near here.","ar":"نقدر نروح المتحف الأول. قريب من هنا.","tip":{"en":"we can runs together: /wiːkən/.","ar":"we can بتتصل."},"start":4.5,"end":7.98},
+ {"id":"l03","who":"Tom","text":"I can't today, I think. Is it open on Monday?","ar":"ما أقدرش النهاردة أظن. هو مفتوح يوم الاتنين؟","tip":{"en":"can't is long and strong: the point of the lesson.","ar":"can't طويلة وقوية: هدف الدرس."},"start":8.33,"end":12.45},
+ {"id":"l04","who":"Salma","text":"No, it isn't. It is closed on Mondays. So we can't go there today.","ar":"لأ مش مفتوح. مقفول يوم الاتنين. يعني ما نقدرش نروح النهاردة.","tip":{"en":"Two can'ts in one answer, both stressed.","ar":"can't مرتين في إجابة واحدة، والاتنين عليهم نبر."},"start":12.8,"end":17.88},
+ {"id":"l05","who":"Tom","text":"Okay. Can we take a boat on the river?","ar":"طيب. نقدر ناخد مركب في النهر؟","tip":{"en":"Can we.: voice up on the question.","ar":"Can we …: ارفع صوتك في السؤال."},"start":18.23,"end":21.79},
+ {"id":"l06","who":"Salma","text":"Yes, we can. There is a boat every twenty minutes, and you can see the whole city from the water.","ar":"أيوه نقدر. فيه مركب كل عشرين دقيقة، وتقدر تشوف المدينة كلها من المية.","tip":{"en":"Yes, we can: the can is strong here because it is the answer.","ar":"Yes, we can: الـ can قوية هنا لأنها الإجابة."},"start":22.14,"end":27.86},
+ {"id":"l07","who":"Tom","text":"That sounds great. And in the evening?","ar":"ده يبان حلو. وبالليل؟","tip":{"en":"Short, rising.","ar":"قصير ويرتفع."},"start":28.21,"end":30.85},
+ {"id":"l08","who":"Salma","text":"Let's go to the market in the evening. You can buy gifts there, and we can eat outside.","ar":"يلا نروح السوق بالليل. تقدر تشتري هدايا هناك، ونقدر ناكل برة.","tip":{"en":"Let's go as one word; can in the middle is weak.","ar":"let's go كلمة واحدة، و can في النص ضعيفة."},"start":31.2,"end":36.56},
+ {"id":"l09","who":"Tom","text":"Perfect. And can I buy the boat ticket online?","ar":"تمام. وأقدر أشتري تذكرة المركب أونلاين؟","tip":{"en":"can I: quick and polite.","ar":"can I سريعة ومؤدبة."},"start":36.91,"end":40.39},
+ {"id":"l10","who":"Salma","text":"Yes, you can. But you can't buy it after six, so do it now.","ar":"أيوه تقدر. بس ما تقدرش تشتريها بعد ستة، فاعملها دلوقتي.","tip":{"en":"can then can't: listen for the length change.","ar":"can وبعدها can't: اسمع فرق الطول."},"start":40.74,"end":45.58}
+ ]
+ },
+ qs: [
+ { id: 'q1', item: 'plan',
+ q: { en: 'How many free days does Tom have?', ar: 'توم عنده كام يوم فاضي؟' },
+ o: ['One', 'Two', 'Three'], a: 0,
+ why: { en: 'He says: I have one free day.', ar: 'بيقول: I have one free day.' } },
+ { id: 'q2', item: 'plan',
+ q: { en: 'What does Salma suggest first?', ar: 'سلمى اقترحت إيه الأول؟' },
+ o: ['The museum', 'The market', 'A boat on the river'], a: 0,
+ why: { en: 'She says: We can go to the museum first.', ar: 'بتقول: We can go to the museum first.' } },
+ { id: 'q3', item: 'plan',
+ q: { en: 'Why can\'t they go to the museum?', ar: 'ليه ما يقدروش يروحوا المتحف؟' },
+ o: ['It is closed on Mondays', 'It is too expensive', 'It is too far'], a: 0,
+ why: { en: 'Salma says: It is closed on Mondays.', ar: 'بتقول: It is closed on Mondays.' } },
+ { id: 'q4', item: 'plan',
+ q: { en: 'What do they decide to do in the day?', ar: 'قرروا يعملوا إيه في النهار؟' },
+ o: ['Take a boat on the river', 'Go to the museum', 'Go shopping'], a: 0,
+ why: { en: 'Tom asks: Can we take a boat on the river? and Salma says yes.', ar: 'توم بيسأل عن المركب وسلمى بتقول أيوه.' } },
+ { id: 'q5', item: 'plan',
+ q: { en: 'How often is there a boat?', ar: 'المركب كل قد إيه؟' },
+ o: ['Every twenty minutes', 'Every hour', 'Every ten minutes'], a: 0,
+ why: { en: 'She says: There is a boat every twenty minutes.', ar: 'بتقول: every twenty minutes.' } },
+ { id: 'q6', item: 'plan',
+ q: { en: 'What can they do in the evening?', ar: 'يعملوا إيه بالليل؟' },
+ o: ['Go to the market, buy gifts and eat outside', 'Go to the museum', 'Stay at home'], a: 0,
+ why: { en: 'Salma says: Let\'s go to the market. You can buy gifts there, and we can eat outside.', ar: 'سلمى بتقول: يلا نروح السوق، تشتري هدايا وناكل برة.' } },
+ { id: 'q7', item: 'detail',
+ q: { en: 'When can\'t Tom buy the boat ticket?', ar: 'توم ما يقدرش يشتري التذكرة امتى؟' },
+ o: ['After six', 'Before six', 'On Monday'], a: 0,
+ why: { en: 'Salma says: you can\'t buy it after six.', ar: 'سلمى بتقول: you can\'t buy it after six.' } },
+ { id: 'q8', item: 'sound',
+ q: { en: 'In this conversation, which word is long and strong?', ar: 'في المحادثة دي، أنهي كلمة طويلة وقوية؟' },
+ o: ['can\'t', 'can', 'the'], a: 0,
+ why: { en: 'can\'t is always strong; can is weak in a sentence.', ar: 'can\'t دايمًا قوية، و can ضعيفة في الجملة.' } },
+ { id: 'q9', item: 'sound',
+ q: { en: 'How does "we can" sound?', ar: 'we can بتتقال إزاي؟' },
+ o: ['Like one word, /wiːkən/', 'Like two clear words', 'Like "we cann"'], a: 0,
+ why: { en: 'we can runs together as one word.', ar: 'we can بتتصل كلمة واحدة.' } },
+ { id: 'q10', item: 'meaning',
+ q: { en: '"Yes, we can" answers which question?', ar: '"Yes, we can" بترد على أنهي سؤال؟' },
+ o: ['Can we take a boat?', 'What is the museum?', 'Where is the market?'], a: 0,
+ why: { en: 'It answers Can we take a boat on the river?', ar: 'بترد على Can we take a boat on the river?' } }
+ ]
 };
 
 /* ---------- 4. READING (written for this session, from the recording's own sentences) ---------- */
 window.READING = {
-  pass: 0.6,
-  title: { en: 'A rainy day in New York', ar: 'يوم مطير في نيويورك' },
-  text: [
-    'Emma and Ethan are in New York for a week. On Wednesday it rains all morning. Emma looks out of the window and says: Oh no, it\'s raining. What can you do in New York on a day like this?',
-    'Ethan says you can do a million things. We can take a ferry to the Statue of Liberty, he says. Emma does not like the idea: a ferry in this weather? So Ethan suggests the top of the Empire State Building. But you can\'t see anything in the rain, Emma says, and she is right.',
-    'Then Ethan has a better idea: let\'s go to a Broadway show. There are shows on Wednesday afternoons, so they can go today. Okay, it\'s a deal, says Emma. But first, can we buy an umbrella? Sure we can, says Ethan. Look, there\'s a store over there.'
-  ],
-  qs: [
-    { id: 'r1', q: 'How long are Emma and Ethan in New York?',
-      o: ['For a week', 'For a day', 'For a month'], a: 0,
-      why: { en: 'The text says they are there for a week.', ar: 'النص بيقول إنهم هناك لمدة أسبوع.' } },
-    { id: 'r2', q: 'Why can\'t they take the ferry?',
-      o: ['Because of the weather', 'Because it is Wednesday', 'Because it is expensive'], a: 0,
-      why: { en: 'Emma says: A ferry in this weather?', ar: 'إيما بتقول: A ferry in this weather?' } },
-    { id: 'r3', q: 'What is the problem with the Empire State Building?',
-      o: ['You can\'t see anything in the rain', 'It is closed on Wednesday', 'It is too far from the store'], a: 0,
-      why: { en: 'Emma says: you can\'t see anything in the rain.', ar: 'إيما بتقول: you can\'t see anything in the rain.' } },
-    { id: 'r4', q: 'Why can they go to a show today?',
-      o: ['Because there are shows on Wednesday afternoons', 'Because the shows are free', 'Because the rain stops'], a: 0,
-      why: { en: 'The text says there are shows on Wednesday afternoons.', ar: 'النص بيقول فيه عروض بعد الضهر يوم الأربع.' } },
-    { id: 'r5', q: 'What does Emma want to buy first?',
-      o: ['An umbrella', 'A ticket', 'A coffee'], a: 0,
-      why: { en: 'She asks: can we buy an umbrella?', ar: 'بتسأل: can we buy an umbrella?' } },
-    { id: 'r6', q: 'Where is the store?',
-      o: ['Over there, near them', 'At the station', 'Inside the theatre'], a: 0,
-      why: { en: 'Ethan says: Look, there\'s a store over there.', ar: 'إيثان بيقول: there\'s a store over there.' } }
-  ],
-  personal: {
-    q: { en: 'It is raining in your city. Write three things you can do, and one thing you can\'t do.', ar: 'الدنيا بتمطر في مدينتك. اكتب تلات حاجات تقدر تعملها، وحاجة واحدة ما تقدرش.' },
-    help: [
-      { en: 'Start with: When it rains in my city, we can …', ar: 'ابدأ بـ: When it rains in my city, we can …' },
-      { en: 'Then the negative: We can\'t …', ar: 'وبعدها النفي: We can\'t …' },
-      { en: 'Say where: You can go to …', ar: 'وقول فين: You can go to …' }
-    ]
-  }
+ pass: 0.6,
+ title: { en: 'A rainy day in New York', ar: 'يوم مطير في نيويورك' },
+ text: [
+ 'Emma and Ethan are in New York for a week. On Wednesday it rains all morning. Emma looks out of the window and says: Oh no, it\'s raining. What can you do in New York on a day like this?',
+ 'Ethan says you can do a million things. We can take a ferry to the Statue of Liberty, he says. Emma does not like the idea: a ferry in this weather? So Ethan suggests the top of the Empire State Building. But you can\'t see anything in the rain, Emma says, and she is right.',
+ 'Then Ethan has a better idea: let\'s go to a Broadway show. There are shows on Wednesday afternoons, so they can go today. Okay, it\'s a deal, says Emma. But first, can we buy an umbrella? Sure we can, says Ethan. Look, there\'s a store over there.'
+ ],
+ qs: [
+ { id: 'r1', q: 'How long are Emma and Ethan in New York?',
+ o: ['For a week', 'For a day', 'For a month'], a: 0,
+ why: { en: 'The text says they are there for a week.', ar: 'النص بيقول إنهم هناك لمدة أسبوع.' } },
+ { id: 'r2', q: 'Why can\'t they take the ferry?',
+ o: ['Because of the weather', 'Because it is Wednesday', 'Because it is expensive'], a: 0,
+ why: { en: 'Emma says: A ferry in this weather?', ar: 'إيما بتقول: A ferry in this weather?' } },
+ { id: 'r3', q: 'What is the problem with the Empire State Building?',
+ o: ['You can\'t see anything in the rain', 'It is closed on Wednesday', 'It is too far from the store'], a: 0,
+ why: { en: 'Emma says: you can\'t see anything in the rain.', ar: 'إيما بتقول: you can\'t see anything in the rain.' } },
+ { id: 'r4', q: 'Why can they go to a show today?',
+ o: ['Because there are shows on Wednesday afternoons', 'Because the shows are free', 'Because the rain stops'], a: 0,
+ why: { en: 'The text says there are shows on Wednesday afternoons.', ar: 'النص بيقول فيه عروض بعد الضهر يوم الأربع.' } },
+ { id: 'r5', q: 'What does Emma want to buy first?',
+ o: ['An umbrella', 'A ticket', 'A coffee'], a: 0,
+ why: { en: 'She asks: can we buy an umbrella?', ar: 'بتسأل: can we buy an umbrella?' } },
+ { id: 'r6', q: 'Where is the store?',
+ o: ['Over there, near them', 'At the station', 'Inside the theatre'], a: 0,
+ why: { en: 'Ethan says: Look, there\'s a store over there.', ar: 'إيثان بيقول: there\'s a store over there.' } }
+ ],
+ personal: {
+ q: { en: 'It is raining in your city. Write three things you can do, and one thing you can\'t do.', ar: 'الدنيا بتمطر في مدينتك. اكتب تلات حاجات تقدر تعملها، وحاجة واحدة ما تقدرش.' },
+ help: [
+ { en: 'Start with: When it rains in my city, we can …', ar: 'ابدأ بـ: When it rains in my city, we can …' },
+ { en: 'Then the negative: We can\'t …', ar: 'وبعدها النفي: We can\'t …' },
+ { en: 'Say where: You can go to …', ar: 'وقول فين: You can go to …' }
+ ]
+ }
 };
 
 /* ---------- 5. WRITING ---------- */
 window.WRITING = {
-  sentences: 8, minWords: 60, needPhrases: 3,
-  prompt: { en: 'Write a paragraph of eight sentences: a rainy day in your city, three things you can do and one thing you can\'t, and what you decide to do.', ar: 'اكتب فقرة من تماني جمل: يوم مطير في مدينتك، تلات حاجات تقدر تعملها وحاجة ما تقدرش، وقررت تعمل إيه.' },
-  help: [
-    { en: 'Use can and can\'t in every sentence about what is possible.', ar: 'استخدم can و can\'t في كل جملة عن الممكن.' },
-    { en: 'Suggest with Let\'s … and answer with It\'s a deal.', ar: 'اقترح بـ Let\'s … ورد بـ It\'s a deal.' },
-    { en: 'Use the sightseeing words: a ferry, a show, a store, an umbrella.', ar: 'استخدم كلمات السياحة: a ferry و a show و a store و an umbrella.' }
-  ],
-  starters: ['When it rains in my city, …', 'We can …', 'We can\'t …', 'Let\'s go to …', 'It\'s a deal.', 'You can buy …'],
-  phrases: ['we can', 'we can\'t', 'Let\'s', 'It\'s a deal', 'you can'],
-  model: 'When it rains in my city, we can do a lot of things. We can go to a museum, and we can drink tea in a small cafe. We can\'t go to the beach, because the sea is cold and the wind is strong. We can\'t take a ferry either. Let\'s go to a show in the evening, I say to my friend, and she answers: it\'s a deal. But first we can buy an umbrella at the store near the station. Then we walk to the theatre together. I like rainy days in Cairo.'
+ sentences: 8, minWords: 60, needPhrases: 3,
+ prompt: { en: 'Write a paragraph of eight sentences: a rainy day in your city, three things you can do and one thing you can\'t, and what you decide to do.', ar: 'اكتب فقرة من تماني جمل: يوم مطير في مدينتك، تلات حاجات تقدر تعملها وحاجة ما تقدرش، وقررت تعمل إيه.' },
+ help: [
+ { en: 'Use can and can\'t in every sentence about what is possible.', ar: 'استخدم can و can\'t في كل جملة عن الممكن.' },
+ { en: 'Suggest with Let\'s … and answer with It\'s a deal.', ar: 'اقترح بـ Let\'s … ورد بـ It\'s a deal.' },
+ { en: 'Use the sightseeing words: a ferry, a show, a store, an umbrella.', ar: 'استخدم كلمات السياحة: a ferry و a show و a store و an umbrella.' }
+ ],
+ starters: ['When it rains in my city, …', 'We can …', 'We can\'t …', 'Let\'s go to …', 'It\'s a deal.', 'You can buy …'],
+ phrases: ['we can', 'we can\'t', 'Let\'s', 'It\'s a deal', 'you can'],
+ model: 'When it rains in my city, we can do a lot of things. We can go to a museum, and we can drink tea in a small cafe. We can\'t go to the beach, because the sea is cold and the wind is strong. We can\'t take a ferry either. Let\'s go to a show in the evening, I say to my friend, and she answers: it\'s a deal. But first we can buy an umbrella at the store near the station. Then we walk to the theatre together. I like rainy days in Cairo.'
 };
 
 /* ---------- 6. SPEAKING ---------- */
 window.SPEAKING = {
-  minSeconds: 20, fastSeconds: 5,
-  tips: [
-    { en: 'Use can and can\'t in every answer.', ar: 'استخدم can و can\'t في كل إجابة.' },
-    { en: 'Answer in full sentences: We can take a ferry.', ar: 'أجب بجمل كاملة: We can take a ferry.' },
-    { en: 'If you stop, give one more thing you can do.', ar: 'لو وقفت، هات حاجة تانية تقدر تعملها.' }
-  ],
-  qs: [
-    { id: 's1', q: 'What can you do in your city on a rainy day?',
-      qAr: 'تعمل إيه في مدينتك في يوم مطير؟',
-      use: ['We can …', 'We can\'t …'],
-      model: 'We can go to a mall or a museum. We can drink tea in a cafe, and we can stay at home and watch a film. We can\'t go to the beach.',
-      modelAr: 'نقدر نروح مول أو متحف. ونشرب شاي في كافيه، ونقعد في البيت نتفرج على فيلم. وما نقدرش نروح البحر.' },
-    { id: 's2', q: 'Have you ever travelled abroad? Where did you go, and what did you do?',
-      qAr: 'سافرت برة قبل كده؟ رحت فين، وعملت إيه؟',
-      use: ['I have travelled to …', 'I went to … and I …'],
-      model: 'I have travelled to Saudi Arabia. I went to Mecca with my family, and we visited the city for a week.',
-      modelAr: 'سافرت السعودية. رحت مكة مع عيلتي، وزارنا المدينة أسبوع.' },
-    { id: 's3', q: 'What places have you visited inside your country?',
-      qAr: 'أماكن إيه زرتها جوة بلدك؟',
-      use: ['I have visited …', 'I went to … last year.'],
-      model: 'I have visited Alexandria and Luxor. In Luxor I saw the temples, and in Alexandria we walked by the sea.',
-      modelAr: 'زرت إسكندرية والأقصر. في الأقصر شفت المعابد، وفي إسكندرية مشينا على البحر.' },
-    { id: 's4', q: 'What countries would you like to visit, and why?',
-      qAr: 'بلاد إيه تحب تزورها، وليه؟',
-      use: ['I would like to visit … because …'],
-      model: 'I would like to visit Japan because I like the food and the trains. I would also like to see Turkey.',
-      modelAr: 'أحب أزور اليابان لأني بحب الأكل والقطارات. وكمان أحب أشوف تركيا.' },
-    { id: 's5', q: 'Three activities you would like to do in your favourite country.',
-      qAr: 'تلات أنشطة تحب تعملها في بلدك المفضل.',
-      use: ['I would like to …', 'I want to try …'],
-      model: 'In Turkey I would like to visit Istanbul, eat baklava, and take a boat on the sea.',
-      modelAr: 'في تركيا أحب أزور إسطنبول، وآكل بقلاوة، وأركب مركب في البحر.' },
-    { id: 's6', q: 'What can you do in English now, and what can\'t you do yet?',
-      qAr: 'تعمل إيه بالإنجليزي دلوقتي، وإيه اللي ما تقدرش تعمله لسه؟',
-      use: ['I can …', 'I can\'t … yet.'],
-      model: 'I can read short texts and I can talk about my day. I can\'t watch a film without subtitles yet.',
-      modelAr: 'أقدر أقرا نصوص قصيرة وأتكلم عن يومي. وما أقدرش أتفرج على فيلم من غير ترجمة لسه.' }
-  ]
+ minSeconds: 20, fastSeconds: 5,
+ tips: [
+ { en: 'Use can and can\'t in every answer.', ar: 'استخدم can و can\'t في كل إجابة.' },
+ { en: 'Answer in full sentences: We can take a ferry.', ar: 'أجب بجمل كاملة: We can take a ferry.' },
+ { en: 'If you stop, give one more thing you can do.', ar: 'لو وقفت، هات حاجة تانية تقدر تعملها.' }
+ ],
+ qs: [
+ { id: 's1', q: 'What can you do in your city on a rainy day?',
+ qAr: 'تعمل إيه في مدينتك في يوم مطير؟',
+ use: ['We can …', 'We can\'t …'],
+ model: 'We can go to a mall or a museum. We can drink tea in a cafe, and we can stay at home and watch a film. We can\'t go to the beach.',
+ modelAr: 'نقدر نروح مول أو متحف. ونشرب شاي في كافيه، ونقعد في البيت نتفرج على فيلم. وما نقدرش نروح البحر.' },
+ { id: 's2', q: 'Have you ever travelled abroad? Where did you go, and what did you do?',
+ qAr: 'سافرت برة قبل كده؟ رحت فين، وعملت إيه؟',
+ use: ['I have travelled to …', 'I went to … and I …'],
+ model: 'I have travelled to Saudi Arabia. I went to Mecca with my family, and we visited the city for a week.',
+ modelAr: 'سافرت السعودية. رحت مكة مع عيلتي، وزارنا المدينة أسبوع.' },
+ { id: 's3', q: 'What places have you visited inside your country?',
+ qAr: 'أماكن إيه زرتها جوة بلدك؟',
+ use: ['I have visited …', 'I went to … last year.'],
+ model: 'I have visited Alexandria and Luxor. In Luxor I saw the temples, and in Alexandria we walked by the sea.',
+ modelAr: 'زرت إسكندرية والأقصر. في الأقصر شفت المعابد، وفي إسكندرية مشينا على البحر.' },
+ { id: 's4', q: 'What countries would you like to visit, and why?',
+ qAr: 'بلاد إيه تحب تزورها، وليه؟',
+ use: ['I would like to visit … because …'],
+ model: 'I would like to visit Japan because I like the food and the trains. I would also like to see Turkey.',
+ modelAr: 'أحب أزور اليابان لأني بحب الأكل والقطارات. وكمان أحب أشوف تركيا.' },
+ { id: 's5', q: 'Three activities you would like to do in your favourite country.',
+ qAr: 'تلات أنشطة تحب تعملها في بلدك المفضل.',
+ use: ['I would like to …', 'I want to try …'],
+ model: 'In Turkey I would like to visit Istanbul, eat baklava, and take a boat on the sea.',
+ modelAr: 'في تركيا أحب أزور إسطنبول، وآكل بقلاوة، وأركب مركب في البحر.' },
+ { id: 's6', q: 'What can you do in English now, and what can\'t you do yet?',
+ qAr: 'تعمل إيه بالإنجليزي دلوقتي، وإيه اللي ما تقدرش تعمله لسه؟',
+ use: ['I can …', 'I can\'t … yet.'],
+ model: 'I can read short texts and I can talk about my day. I can\'t watch a film without subtitles yet.',
+ modelAr: 'أقدر أقرا نصوص قصيرة وأتكلم عن يومي. وما أقدرش أتفرج على فيلم من غير ترجمة لسه.' }
+ ]
 };
 
 /* ---------- 7. SHADOWING ---------- */
-/* Every line is a sentence from the deck's own recording for page 86, in the order it is spoken. */
+/* Every line is a sentence from this session's recording, in the order it is spoken. */
 window.SHADOW = {
-  minTakes: 1,
-  audio: 'l3s1-listen.mp3',
-  lines: [
-      {"id":"s01","slow":"l3s1-s01-slow.wav","who":"Tom","text":"So I have one free day. What can we do?","ar":"يعني عندي يوم فاضي واحد. نعمل إيه؟","tip":{"en":"can is weak; the question rises at the end.","ar":"can ضعيفة، والسؤال يرتفع في الآخر."},"start":0.35,"end":4.15},
-      {"id":"s02","slow":"l3s1-s02-slow.wav","who":"Salma","text":"We can go to the museum first. It is near here.","ar":"نقدر نروح المتحف الأول. قريب من هنا.","tip":{"en":"we can runs together: /wiːkən/.","ar":"we can بتتصل."},"start":4.5,"end":7.98},
-      {"id":"s03","slow":"l3s1-s03-slow.wav","who":"Tom","text":"I can't today, I think. Is it open on Monday?","ar":"ما أقدرش النهاردة أظن. هو مفتوح يوم الاتنين؟","tip":{"en":"can't is long and strong: the point of the lesson.","ar":"can't طويلة وقوية: هدف الدرس."},"start":8.33,"end":12.45},
-      {"id":"s04","slow":"l3s1-s04-slow.wav","who":"Salma","text":"No, it isn't. It is closed on Mondays. So we can't go there today.","ar":"لأ مش مفتوح. مقفول يوم الاتنين. يعني ما نقدرش نروح النهاردة.","tip":{"en":"Two can'ts in one answer, both stressed.","ar":"can't مرتين في إجابة واحدة، والاتنين عليهم نبر."},"start":12.8,"end":17.88},
-      {"id":"s05","slow":"l3s1-s05-slow.wav","who":"Tom","text":"Okay. Can we take a boat on the river?","ar":"طيب. نقدر ناخد مركب في النهر؟","tip":{"en":"Can we ...: voice up on the question.","ar":"Can we …: ارفع صوتك في السؤال."},"start":18.23,"end":21.79},
-      {"id":"s06","slow":"l3s1-s06-slow.wav","who":"Salma","text":"Yes, we can. There is a boat every twenty minutes, and you can see the whole city from the water.","ar":"أيوه نقدر. فيه مركب كل عشرين دقيقة، وتقدر تشوف المدينة كلها من المية.","tip":{"en":"Yes, we can: the can is strong here because it is the answer.","ar":"Yes, we can: الـ can قوية هنا لأنها الإجابة."},"start":22.14,"end":27.86},
-      {"id":"s07","slow":"l3s1-s07-slow.wav","who":"Tom","text":"That sounds great. And in the evening?","ar":"ده يبان حلو. وبالليل؟","tip":{"en":"Short, rising.","ar":"قصير ويرتفع."},"start":28.21,"end":30.85},
-      {"id":"s08","slow":"l3s1-s08-slow.wav","who":"Salma","text":"Let's go to the market in the evening. You can buy gifts there, and we can eat outside.","ar":"يلا نروح السوق بالليل. تقدر تشتري هدايا هناك، ونقدر ناكل برة.","tip":{"en":"Let's go as one word; can in the middle is weak.","ar":"let's go كلمة واحدة، و can في النص ضعيفة."},"start":31.2,"end":36.56},
-      {"id":"s09","slow":"l3s1-s09-slow.wav","who":"Tom","text":"Perfect. And can I buy the boat ticket online?","ar":"تمام. وأقدر أشتري تذكرة المركب أونلاين؟","tip":{"en":"can I: quick and polite.","ar":"can I سريعة ومؤدبة."},"start":36.91,"end":40.39},
-      {"id":"s10","slow":"l3s1-s10-slow.wav","who":"Salma","text":"Yes, you can. But you can't buy it after six, so do it now.","ar":"أيوه تقدر. بس ما تقدرش تشتريها بعد ستة، فاعملها دلوقتي.","tip":{"en":"can then can't: listen for the length change.","ar":"can وبعدها can't: اسمع فرق الطول."},"start":40.74,"end":45.58}
-    ],
-  src: { en: 'Lines from the recording you heard in Listening, page 86, in the order they are spoken. The deck has no pause between some turns, so the model for each line is the device voice until the line has its own time in the file; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في الاستماع، صفحة 86، بالترتيب. التسجيل مفيهوش وقفة بين بعض الأدوار، فالموديل بصوت الجهاز لحد ما يكون للسطر وقته في الملف؛ والتسجيل كله بيتشغل فوق.' }
+ minTakes: 1,
+ audio: 'l3s1-listen.mp3',
+ lines: [
+ {"id":"s01","slow":"l3s1-s01-slow.wav","who":"Tom","text":"So I have one free day. What can we do?","ar":"يعني عندي يوم فاضي واحد. نعمل إيه؟","tip":{"en":"can is weak; the question rises at the end.","ar":"can ضعيفة، والسؤال يرتفع في الآخر."},"start":0.35,"end":4.15},
+ {"id":"s02","slow":"l3s1-s02-slow.wav","who":"Salma","text":"We can go to the museum first. It is near here.","ar":"نقدر نروح المتحف الأول. قريب من هنا.","tip":{"en":"we can runs together: /wiːkən/.","ar":"we can بتتصل."},"start":4.5,"end":7.98},
+ {"id":"s03","slow":"l3s1-s03-slow.wav","who":"Tom","text":"I can't today, I think. Is it open on Monday?","ar":"ما أقدرش النهاردة أظن. هو مفتوح يوم الاتنين؟","tip":{"en":"can't is long and strong: the point of the lesson.","ar":"can't طويلة وقوية: هدف الدرس."},"start":8.33,"end":12.45},
+ {"id":"s04","slow":"l3s1-s04-slow.wav","who":"Salma","text":"No, it isn't. It is closed on Mondays. So we can't go there today.","ar":"لأ مش مفتوح. مقفول يوم الاتنين. يعني ما نقدرش نروح النهاردة.","tip":{"en":"Two can'ts in one answer, both stressed.","ar":"can't مرتين في إجابة واحدة، والاتنين عليهم نبر."},"start":12.8,"end":17.88},
+ {"id":"s05","slow":"l3s1-s05-slow.wav","who":"Tom","text":"Okay. Can we take a boat on the river?","ar":"طيب. نقدر ناخد مركب في النهر؟","tip":{"en":"Can we.: voice up on the question.","ar":"Can we …: ارفع صوتك في السؤال."},"start":18.23,"end":21.79},
+ {"id":"s06","slow":"l3s1-s06-slow.wav","who":"Salma","text":"Yes, we can. There is a boat every twenty minutes, and you can see the whole city from the water.","ar":"أيوه نقدر. فيه مركب كل عشرين دقيقة، وتقدر تشوف المدينة كلها من المية.","tip":{"en":"Yes, we can: the can is strong here because it is the answer.","ar":"Yes, we can: الـ can قوية هنا لأنها الإجابة."},"start":22.14,"end":27.86},
+ {"id":"s07","slow":"l3s1-s07-slow.wav","who":"Tom","text":"That sounds great. And in the evening?","ar":"ده يبان حلو. وبالليل؟","tip":{"en":"Short, rising.","ar":"قصير ويرتفع."},"start":28.21,"end":30.85},
+ {"id":"s08","slow":"l3s1-s08-slow.wav","who":"Salma","text":"Let's go to the market in the evening. You can buy gifts there, and we can eat outside.","ar":"يلا نروح السوق بالليل. تقدر تشتري هدايا هناك، ونقدر ناكل برة.","tip":{"en":"Let's go as one word; can in the middle is weak.","ar":"let's go كلمة واحدة، و can في النص ضعيفة."},"start":31.2,"end":36.56},
+ {"id":"s09","slow":"l3s1-s09-slow.wav","who":"Tom","text":"Perfect. And can I buy the boat ticket online?","ar":"تمام. وأقدر أشتري تذكرة المركب أونلاين؟","tip":{"en":"can I: quick and polite.","ar":"can I سريعة ومؤدبة."},"start":36.91,"end":40.39},
+ {"id":"s10","slow":"l3s1-s10-slow.wav","who":"Salma","text":"Yes, you can. But you can't buy it after six, so do it now.","ar":"أيوه تقدر. بس ما تقدرش تشتريها بعد ستة، فاعملها دلوقتي.","tip":{"en":"can then can't: listen for the length change.","ar":"can وبعدها can't: اسمع فرق الطول."},"start":40.74,"end":45.58}
+ ],
+ src: { en: 'Lines from the recording you heard in Listening, in the order they are spoken. This session has no pause between some turns, so the model for each line is the device voice until the line has its own time in the file; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في الاستماع، بالترتيب. التسجيل مفيهوش وقفة بين بعض الأدوار، فالموديل بصوت الجهاز لحد ما يكون للسطر وقته في الملف؛ والتسجيل كله بيتشغل فوق.' }
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 2 ---------- */
 /* Session 2 of Level 3 is the same unit carried further: can and can't, the pronunciation of can and
-   can't, and the countries and the languages they speak. Read from the Level 3 Session 2 deck. */
+ can't, and the countries and the languages they speak. Read from the Level 3 Session 2 session. */
 window.PREP = {
-  next: 2,
-  vocab: [
-    { en: 'China', ar: 'الصين', pct: 100, ex: 'They speak Chinese in China.', src: 'deck' },
-    { en: 'England', ar: 'إنجلترا', pct: 90, ex: 'They speak English in England.', src: 'deck' },
-    { en: 'France', ar: 'فرنسا', pct: 80, ex: 'They speak French in France.', src: 'deck' },
-    { en: 'Germany', ar: 'ألمانيا', pct: 70, ex: 'They speak German in Germany.', src: 'deck' },
-    { en: 'Italy', ar: 'إيطاليا', pct: 60, ex: 'They speak Italian in Italy.', src: 'deck' },
-    { en: 'Japan', ar: 'اليابان', pct: 50, ex: 'They speak Japanese in Japan.', src: 'deck' },
-    { en: 'Russia', ar: 'روسيا', pct: 40, ex: 'They speak Russian in Russia.', src: 'deck' },
-    { en: 'Turkey', ar: 'تركيا', pct: 30, ex: 'They speak Turkish in Turkey.', src: 'deck' }
-  ],
-  errorNote: { en: 'can is weak in a sentence and can\'t is always strong, so they sound very different: "I can swim" and "I can\'t swim". Listen for the vowel, not only for the -t.', ar: 'can بتتقال ضعيفة في الجملة و can\'t دايمًا قوية، فصوتهم مختلف جداً. اسمع الحركة مش حرف الـ t بس.' },
-  quiz: [
-    { id: 'q1', q: 'They speak ___ in France.', o: ['French', 'France', 'Francish', 'Frence'], a: 0,
-      why: { en: 'The language is French; France is the country.', ar: 'اللغة French، و France هي البلد.' } },
-    { id: 'q2', q: 'Which sentence is correct?', o: ['He can speak Japanese.', 'He cans speak Japanese.', 'He can speaks Japanese.', 'He can to speak Japanese.'], a: 0,
-      why: { en: 'can never takes -s, and the verb after it has no ending.', ar: 'can مبتاخدش s، والفعل بعدها من غير نهاية.' } },
-    { id: 'q3', q: '"___ you read the news in English?"', o: ['Can', 'Are', 'Do', 'Is'], a: 0,
-      why: { en: 'Can asks about ability.', ar: 'Can بتسأل عن القدرة.' } },
-    { id: 'q4', q: 'They speak ___ in Italy.', o: ['Italian', 'Italy', 'Italic', 'Italish'], a: 0,
-      why: { en: 'The language is Italian.', ar: 'اللغة هي Italian.' } }
-  ],
-  pass: 0.75,
-  readingTitle: { en: 'Listen again: can and can\'t', ar: 'اسمع تاني: can و can\'t' },
-  dialogue: [
-    { who: 'The book', text: 'In Session 2 you listen again to the recording from this session and notice how can is weak and can\'t is strong. Before the class, say these two sentences out loud five times: I can swim. I can\'t swim.' }
-  ],
-  readQ: { q: 'Which sentence says it is not possible?',
-    o: ['I can\'t swim.', 'I can swim.', 'I swim.', 'I am swimming.'], a: 0,
-    why: { en: 'can\'t is the negative: it is not possible.', ar: 'can\'t هي النفي: مش ممكن.' } },
-  marks: ['China', 'England', 'France', 'Germany', 'Italy', 'Japan', 'Russia', 'Turkey'],
-  videoQs: []
+ next: 2,
+ vocab: [
+ { en: 'China', ar: 'الصين', pct: 100, ex: 'They speak Chinese in China.', src: 'session' },
+ { en: 'England', ar: 'إنجلترا', pct: 90, ex: 'They speak English in England.', src: 'session' },
+ { en: 'France', ar: 'فرنسا', pct: 80, ex: 'They speak French in France.', src: 'session' },
+ { en: 'Germany', ar: 'ألمانيا', pct: 70, ex: 'They speak German in Germany.', src: 'session' },
+ { en: 'Italy', ar: 'إيطاليا', pct: 60, ex: 'They speak Italian in Italy.', src: 'session' },
+ { en: 'Japan', ar: 'اليابان', pct: 50, ex: 'They speak Japanese in Japan.', src: 'session' },
+ { en: 'Russia', ar: 'روسيا', pct: 40, ex: 'They speak Russian in Russia.', src: 'session' },
+ { en: 'Turkey', ar: 'تركيا', pct: 30, ex: 'They speak Turkish in Turkey.', src: 'session' }
+ ],
+ errorNote: { en: 'can is weak in a sentence and can\'t is always strong, so they sound very different: "I can swim" and "I can\'t swim". Listen for the vowel, not only for the -t.', ar: 'can بتتقال ضعيفة في الجملة و can\'t دايمًا قوية، فصوتهم مختلف جداً. اسمع الحركة مش حرف الـ t بس.' },
+ quiz: [
+ { id: 'q1', q: 'They speak ___ in France.', o: ['French', 'France', 'Francish', 'Frence'], a: 0,
+ why: { en: 'The language is French; France is the country.', ar: 'اللغة French، و France هي البلد.' } },
+ { id: 'q2', q: 'Which sentence is correct?', o: ['He can speak Japanese.', 'He cans speak Japanese.', 'He can speaks Japanese.', 'He can to speak Japanese.'], a: 0,
+ why: { en: 'can never takes -s, and the verb after it has no ending.', ar: 'can مبتاخدش s، والفعل بعدها من غير نهاية.' } },
+ { id: 'q3', q: '"___ you read the news in English?"', o: ['Can', 'Are', 'Do', 'Is'], a: 0,
+ why: { en: 'Can asks about ability.', ar: 'Can بتسأل عن القدرة.' } },
+ { id: 'q4', q: 'They speak ___ in Italy.', o: ['Italian', 'Italy', 'Italic', 'Italish'], a: 0,
+ why: { en: 'The language is Italian.', ar: 'اللغة هي Italian.' } }
+ ],
+ pass: 0.75,
+ readingTitle: { en: 'Listen again: can and can\'t', ar: 'اسمع تاني: can و can\'t' },
+ dialogue: [
+ { who: 'this session', text: 'In Session 2 you listen again to the recording from this session and notice how can is weak and can\'t is strong. Before the class, say these two sentences out loud five times: I can swim. I can\'t swim.' }
+ ],
+ readQ: { q: 'Which sentence says it is not possible?',
+ o: ['I can\'t swim.', 'I can swim.', 'I swim.', 'I am swimming.'], a: 0,
+ why: { en: 'can\'t is the negative: it is not possible.', ar: 'can\'t هي النفي: مش ممكن.' } },
+ marks: ['China', 'England', 'France', 'Germany', 'Italy', 'Japan', 'Russia', 'Turkey'],
+ videoQs: []
 };

@@ -2,31 +2,31 @@
 window.SESSION_KEY = 'l3s5';
 window.SESSION_LEVEL = 3;
 window.SESSION_N = 5;
-/* English Land, Level 3, Session 5. Unit 10: Busy lives, Lesson B and C.
-   src: "deck" = from Session5-lvl3.pptx, "deck-t" = transcribed from a picture in the deck,
-        "audio" = from the deck's own recordings, "auth" = written for this session. */
+/* English Land, Level 3, Session 5. : Busy lives, and C.
+ src: "session" = from Session5-lvl3.file, "session-t" = transcribed from a picture in this session,
+ "audio" = from this session's own recordings, "auth" = written for this session. */
 window.COURSE = {
-  student: { name: 'Omar' },
-  cefr: ['A1', 'A2', 'B1', 'B2'],
-  bands: [
-    { band: 'A1', levels: [1, 2, 3, 4], now: 3 },
-    { band: 'A2', levels: [5, 6, 7, 8] },
-    { band: 'B1', levels: [9, 10, 11, 12], sixMonth: true },
-    { band: 'B2', levels: [13, 14, 15, 16], goal: true }
-  ],
-  levelNow: 3,
-  session: {
-    n: 5,
-    title: { en: 'A busy week: news, good and bad', ar: 'أسبوع مشغول: أخبار حلوة ووحشة' },
-    unit: { en: 'Unit 10: Busy lives — Lessons B and C', ar: 'الوحدة 10: حياة مشغولة — الدروس B و C' }
-  },
-  sessions: [
-    { n: 1, title: { en: 'Introduction', ar: 'مقدمة' }, src: 'deck' },
-    { n: 2, title: { en: 'Session 2', ar: 'الجلسة 2' }, src: 'deck' },
-    { n: 3, title: { en: 'What language is it from?', ar: 'الكلمة دي جاية من أنهي لغة؟' }, src: 'deck' },
-    { n: 4, title: { en: 'Last night: the simple past', ar: 'امبارح بالليل: الماضي البسيط' }, src: 'deck' },
-    { n: 5, title: { en: 'A busy week: news, good and bad', ar: 'أسبوع مشغول: أخبار حلوة ووحشة' }, src: 'deck' }
-  ]
+ student: { name: 'Omar' },
+ cefr: ['A1', 'A2', 'B1', 'B2'],
+ bands: [
+ { band: 'A1', levels: [1, 2, 3, 4], now: 3 },
+ { band: 'A2', levels: [5, 6, 7, 8] },
+ { band: 'B1', levels: [9, 10, 11, 12], sixMonth: true },
+ { band: 'B2', levels: [13, 14, 15, 16], goal: true }
+ ],
+ levelNow: 3,
+ session: {
+ n: 5,
+ title: { en: 'A busy week: news, good and bad', ar: 'أسبوع مشغول: أخبار حلوة ووحشة' },
+ unit: { en: ': Busy lives — Lessons B and C', ar: 'الوحدة 10: حياة مشغولة — الدروس B و C' }
+ },
+ sessions: [
+ { n: 1, title: { en: 'Introduction', ar: 'مقدمة' }, src: 'session' },
+ { n: 2, title: { en: 'Session 2', ar: 'الجلسة 2' }, src: 'session' },
+ { n: 3, title: { en: 'What language is it from?', ar: 'الكلمة دي جاية من أنهي لغة؟' }, src: 'session' },
+ { n: 4, title: { en: 'Last night: the simple past', ar: 'امبارح بالليل: الماضي البسيط' }, src: 'session' },
+ { n: 5, title: { en: 'A busy week: news, good and bad', ar: 'أسبوع مشغول: أخبار حلوة ووحشة' }, src: 'session' }
+ ]
 };
 
 window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
@@ -34,535 +34,534 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 
 /* ---------- 1. THE LECTURE ---------- */
 window.STUDY = [
-  { id: 'warm', type: 'class', src: 'deck',
-    title: { en: 'Warm-up: five things you did yesterday', ar: 'التحضير: خمس حاجات عملتها امبارح' },
-    lead: { en: 'In pairs. One of you says five things you did yesterday, then the other one does the same, and then each of you tells the class about your partner. Everything in the past.', ar: 'في أزواج. واحد يقول خمس حاجات عملها امبارح، والتاني يعمل نفس الحاجة، وبعدين كل واحد يحكي للفصل عن زميله. وكل حاجة في الماضي.' },
-    ask: ['What did you do yesterday morning?', 'What did you do in the afternoon?', 'What did you do in the evening?', 'Did you work or study yesterday?', 'Did you go anywhere?'],
-    tell: ['Tell the class three things your partner did yesterday.', 'Which of the five was the most interesting?'] },
+ { id: 'warm', type: 'class', src: 'session',
+ title: { en: 'Warm-up: five things you did yesterday', ar: 'التحضير: خمس حاجات عملتها امبارح' },
+ lead: { en: 'In pairs. One of you says five things you did yesterday, then the other one does the same, and then each of you tells the class about your partner. Everything in the past.', ar: 'في أزواج. واحد يقول خمس حاجات عملها امبارح، والتاني يعمل نفس الحاجة، وبعدين كل واحد يحكي للفصل عن زميله. وكل حاجة في الماضي.' },
+ ask: ['What did you do yesterday morning?', 'What did you do in the afternoon?', 'What did you do in the evening?', 'Did you work or study yesterday?', 'Did you go anywhere?'],
+ tell: ['Tell the class three things your partner did yesterday.', 'Which of the five was the most interesting?'] },
 
-  { id: 'lastweek', type: 'pics', src: 'deck-t',
-    title: { en: 'Last week: tick what you did', ar: 'الأسبوع اللي فات: علّم على اللي عملته' },
-    lead: { en: 'This is the page from the deck. Nine things people did last week, all in the past, and most of them are irregular: bought, had, made, saw, read, went, took, got, met, did, wrote. Tick the ones you did, then say a full sentence for each tick.', ar: 'دي الصفحة من العرض. تسع حاجات عملها ناس الأسبوع اللي فات، كلها في الماضي، وأغلبها شاذة: bought و had و made و saw و read و went و took و got و met و did و wrote. علّم على اللي عملته، وبعدين قول جملة كاملة لكل واحدة علّمت عليها.' },
-    figs: [
-      { img: 'img-l3s5-lastweek.png',
-        cap: { en: 'From the deck: Last week. I bought a sweater, I had a piano lesson, I made a lot of phone calls, I saw three movies, I read a couple of books, I went to a party, I took an exam and got an A, I met someone interesting, I did a lot of work and I wrote three reports.', ar: 'من العرض: الأسبوع اللي فات. اشتريت بلوفر، وخدت درس بيانو، وعملت مكالمات كتير، وشفت تلات أفلام، وقريت كتابين، ورحت حفلة، وخدت امتحان وجبت A، وقابلت حد مثير، وعملت شغل كتير وكتبت تلات تقارير.' } }
-    ],
-    note: { en: 'Picture from the deck.', ar: 'الصورة من العرض.' } },
+ { id: 'lastweek', type: 'pics', src: 'session-t',
+ title: { en: 'Last week: tick what you did', ar: 'الأسبوع اللي فات: علّم على اللي عملته' },
+ lead: { en: 'This is the page from this session. Nine things people did last week, all in the past, and most of them are irregular: bought, had, made, saw, read, went, took, got, met, did, wrote. Tick the ones you did, then say a full sentence for each tick.', ar: 'دي المن الجلسة. تسع حاجات عملها ناس الأسبوع اللي فات، كلها في الماضي، وأغلبها شاذة: bought و had و made و saw و read و went و took و got و met و did و wrote. علّم على اللي عملته، وبعدين قول جملة كاملة لكل واحدة علّمت عليها.' },
+ figs: [
+ { img: 'img-l3s5-lastweek.png',
+ cap: { en: 'Last week. I bought a sweater, I had a piano lesson, I made a lot of phone calls, I saw three movies, I read a couple of books, I went to a party, I took an exam and got an A, I met someone interesting, I did a lot of work and I wrote three reports.', ar: 'من الجلسة: الأسبوع اللي فات. اشتريت بلوفر، وخدت درس بيانو، وعملت مكالمات كتير، وشفت تلات أفلام، وقريت كتابين، ورحت حفلة، وخدت امتحان وجبت A، وقابلت حد مثير، وعملت شغل كتير وكتبت تلات تقارير.' } }
+ ],
+ note: { en: '', ar: 'الصورة من الجلسة.' } },
 
-  { id: 'ed', type: 'pics', src: 'deck-t',
-    title: { en: 'Pronunciation: the three sounds of -ed', ar: 'النطق: تلات أصوات لـ ed' },
-    lead: { en: 'The deck spends a whole page on this. The ending -ed has three sounds, and the sound depends on the last sound of the verb. After t or d it is /ɪd/ and it adds a syllable: wanted, needed. After the voiceless sounds it is /t/: helped, looked, washed, watched, laughed, kissed, fixed. After the voiced sounds it is /d/: called, cleaned, offered, loved, used, followed, enjoyed. The next card is the recording that practises it.', ar: 'العرض بيصرف صفحة كاملة على ده. نهاية ed ليها تلات أصوات، والصوت بيعتمد على آخر صوت في الفعل. بعد t أو d بتبقى /ɪd/ وبتزود مقطع: wanted و needed. وبعد الأصوات المهموسة بتبقى /t/: helped و looked و washed و watched و laughed و kissed و fixed. وبعد الأصوات المجهورة بتبقى /d/: called و cleaned و offered و loved و used و followed و enjoyed. والكارت اللي بعده هو التسجيل اللي بيتدرب عليه.' },
-    figs: [
-      { img: 'img-l3s5-ed.png',
-        cap: { en: 'The pronunciation chart from the deck: /ɪd/ after t and d, /t/ after the voiceless sounds, /d/ after the voiced sounds.', ar: 'جدول النطق من العرض: /ɪd/ بعد t و d، و /t/ بعد الأصوات المهموسة، و /d/ بعد الأصوات المجهورة.' } }
-    ],
-    note: { en: 'Picture from the deck.', ar: 'الصورة من العرض.' } },
+ { id: 'ed', type: 'pics', src: 'session-t',
+ title: { en: 'Pronunciation: the three sounds of -ed', ar: 'النطق: تلات أصوات لـ ed' },
+ lead: { en: 'This session spends a whole page on this. The ending -ed has three sounds, and the sound depends on the last sound of the verb. After t or d it is /ɪd/ and it adds a syllable: wanted, needed. After the voiceless sounds it is /t/: helped, looked, washed, watched, laughed, kissed, fixed. After the voiced sounds it is /d/: called, cleaned, offered, loved, used, followed, enjoyed. The next card is the recording that practises it.', ar: 'الجلسة بيصرف جزء كامل على ده. نهاية ed ليها تلات أصوات، والصوت بيعتمد على آخر صوت في الفعل. بعد t أو d بتبقى /ɪd/ وبتزود مقطع: wanted و needed. وبعد الأصوات المهموسة بتبقى /t/: helped و looked و washed و watched و laughed و kissed و fixed. وبعد الأصوات المجهورة بتبقى /d/: called و cleaned و offered و loved و used و followed و enjoyed. والكارت اللي بعده هو التسجيل اللي بيتدرب عليه.' },
+ figs: [
+ { img: 'img-l3s5-ed.png',
+ cap: { en: 'The pronunciation chart from this session: /ɪd/ after t and d, /t/ after the voiceless sounds, /d/ after the voiced sounds.', ar: 'جدول النطق من الجلسة: /ɪd/ بعد t و d، و /t/ بعد الأصوات المهموسة، و /d/ بعد الأصوات المجهورة.' } }
+ ],
+ note: { en: '', ar: 'الصورة من الجلسة.' } },
 
-  { id: 'clip1', type: 'clip', src: 'audio',
-    title: { en: 'The recording: listen and repeat the -ed verbs', ar: 'التسجيل: اسمع وكرر أفعال ed' },
-    lead: { en: 'The book\'s own recording for page 99, exercise B. Six verbs, six sentences. Three of them end in /t/ or /d/ and three have the extra syllable /ɪd/. Listen first, then say each line with the recording.', ar: 'تسجيل الكتاب نفسه صفحة 99 تمرين B. ست أفعال وست جمل. تلاتة منهم بينتهوا بـ /t/ أو /d/ وتلاتة فيهم المقطع الزيادة /ɪd/. اسمع الأول، وبعدين قول كل سطر مع التسجيل.' },
-    audio: 'l3s5-a1.mp3',
-    lines: [
-      { en: 'Talked. I talked to some friends from college.', ar: 'اتكلمت. اتكلمت مع أصحاب من الكلية.' },
-      { en: 'Visited. Then I visited a classmate.', ar: 'زرت. وبعدين زرت زميل.' },
-      { en: 'Invited. She invited me over.', ar: 'عزمت. هي عزمتني عندها.' },
-      { en: 'Stayed. I stayed a couple of hours.', ar: 'قعدت. قعدت كام ساعة.' },
-      { en: 'Watched. We watched a movie together.', ar: 'اتفرجنا. اتفرجنا على فيلم مع بعض.' },
-      { en: 'Enjoyed. I really enjoyed my evening.', ar: 'استمتعت. استمتعت بليلتي بجد.' }
-    ] },
+ { id: 'clip1', type: 'clip', src: 'audio',
+ title: { en: 'The recording: listen and repeat the -ed verbs', ar: 'التسجيل: اسمع وكرر أفعال ed' },
+ lead: { en: 'The recording. Six verbs, six sentences. Three of them end in /t/ or /d/ and three have the extra syllable /ɪd/. Listen first, then say each line with the recording.', ar: 'التسجيل نفسه تمرين B. ست أفعال وست جمل. تلاتة منهم بينتهوا بـ /t/ أو /d/ وتلاتة فيهم المقطع الزيادة /ɪd/. اسمع الأول، وبعدين قول كل سطر مع التسجيل.' },
+ audio: 'l3s5-a1.mp3',
+ lines: [
+ { en: 'Talked. I talked to some friends from college.', ar: 'اتكلمت. اتكلمت مع أصحاب من الكلية.' },
+ { en: 'Visited. Then I visited a classmate.', ar: 'زرت. وبعدين زرت زميل.' },
+ { en: 'Invited. She invited me over.', ar: 'عزمت. هي عزمتني عندها.' },
+ { en: 'Stayed. I stayed a couple of hours.', ar: 'قعدت. قعدت كام ساعة.' },
+ { en: 'Watched. We watched a movie together.', ar: 'اتفرجنا. اتفرجنا على فيلم مع بعض.' },
+ { en: 'Enjoyed. I really enjoyed my evening.', ar: 'استمتعت. استمتعت بليلتي بجد.' }
+ ] },
 
-  { id: 'grammar', type: 'grammar', src: 'deck-t',
-    title: { en: 'Grammar: past questions, short answers, and had to', ar: 'القواعد: أسئلة الماضي والإجابات القصيرة و had to' },
-    lead: { en: 'Two things from the recordings of this session. A past question with did takes a short answer with did, and the answer can be long or short: Yes, I did. No, I didn\'t. And when something was necessary, English says had to: I had to work late every night. The verb after had to stays in its plain form.', ar: 'حاجتين من تسجيلات الجلسة دي. سؤال الماضي بـ did بياخد إجابة قصيرة بـ did، والإجابة ممكن تبقى طويلة أو قصيرة: Yes, I did و No, I didn\'t. ولما تكون حاجة ضرورية، الإنجليزي بيقول had to: I had to work late every night. والفعل بعد had to يفضل في صيغته الأساسية.' },
-    rows: [
-      { q: 'Did you have a busy week?',
-        a: { en: 'A past question: Did + person + the plain verb.', ar: 'سؤال ماضي: Did + الشخص + الفعل الأساسي.' } },
-      { q: 'Oh, yes, I did.',
-        a: { en: 'The short answer repeats did, not the verb.', ar: 'الإجابة القصيرة بتعيد did مش الفعل.' } },
-      { q: 'Did you write any reports? Reports? No, I didn\'t.',
-        a: { en: 'No, I didn\'t: the negative short answer.', ar: 'No, I didn\'t: الإجابة القصيرة المنفية.' } },
-      { q: 'I had to work late every night.',
-        a: { en: 'had to + the plain verb, for something necessary in the past.', ar: 'had to + الفعل الأساسي، لحاجة كانت ضرورية في الماضي.' } },
-      { q: 'So, how did your interview go?',
-        a: { en: 'How did it go? asks about a past event, and it is one fixed phrase.', ar: 'How did it go? بتسأل عن حاجة في الماضي، وهي عبارة ثابتة.' } },
-      { q: 'I got the job. You did? Thank goodness.',
-        a: { en: 'You did? repeats the news with surprise before the response.', ar: 'You did? بتعيد الخبر باستغراب قبل الرد.' } },
-      { q: 'I failed. Oh, you did? I\'m sorry to hear that.',
-        a: { en: 'Good news and bad news take different answers: Congratulations, Good for you, or I\'m sorry to hear that.', ar: 'الخبر الحلو والوحش ليهم ردود مختلفة: Congratulations أو Good for you، أو I\'m sorry to hear that.' } }
-    ],
-    rules: [
-      { en: 'Past question: Did + person + verb. Did you write? Did she go?', ar: 'سؤال الماضي: Did + الشخص + الفعل.' },
-      { en: 'Short answer: Yes, I did. / No, I didn\'t. The verb does not come back.', ar: 'الإجابة القصيرة: Yes, I did / No, I didn\'t، والفعل ما بيرجعش.' },
-      { en: 'had to + the plain verb for what was necessary: I had to work late.', ar: 'had to + الفعل الأساسي للضروري: I had to work late.' },
-      { en: 'Good news: That\'s great. Congratulations. Good for you. Thank goodness.', ar: 'الخبر الحلو: That\'s great و Congratulations و Good for you و Thank goodness.' },
-      { en: 'Bad news: I\'m sorry to hear that. That\'s too bad.', ar: 'الخبر الوحش: I\'m sorry to hear that و That\'s too bad.' },
-      { en: 'The -ed ending has three sounds: /ɪd/ in wanted, /t/ in watched, /d/ in played.', ar: 'نهاية ed ليها تلات أصوات: /ɪd/ في wanted و /t/ في watched و /d/ في played.' }
-    ],
-    noteSrc: { en: 'The sentences are the recordings\' own, pages 99 to 103. The explanations are written for this session.', ar: 'الجمل من التسجيلات نفسها، صفحات 99 إلى 103. والشرح مكتوب للجلسة دي.' } },
+ { id: 'grammar', type: 'grammar', src: 'session-t',
+ title: { en: 'Grammar: past questions, short answers, and had to', ar: 'القواعد: أسئلة الماضي والإجابات القصيرة و had to' },
+ lead: { en: 'Two things from the recordings of this session. A past question with did takes a short answer with did, and the answer can be long or short: Yes, I did. No, I didn\'t. And when something was necessary, English says had to: I had to work late every night. The verb after had to stays in its plain form.', ar: 'حاجتين من تسجيلات الجلسة دي. سؤال الماضي بـ did بياخد إجابة قصيرة بـ did، والإجابة ممكن تبقى طويلة أو قصيرة: Yes, I did و No, I didn\'t. ولما تكون حاجة ضرورية، الإنجليزي بيقول had to: I had to work late every night. والفعل بعد had to يفضل في صيغته الأساسية.' },
+ rows: [
+ { q: 'Did you have a busy week?',
+ a: { en: 'A past question: Did + person + the plain verb.', ar: 'سؤال ماضي: Did + الشخص + الفعل الأساسي.' } },
+ { q: 'Oh, yes, I did.',
+ a: { en: 'The short answer repeats did, not the verb.', ar: 'الإجابة القصيرة بتعيد did مش الفعل.' } },
+ { q: 'Did you write any reports? Reports? No, I didn\'t.',
+ a: { en: 'No, I didn\'t: the negative short answer.', ar: 'No, I didn\'t: الإجابة القصيرة المنفية.' } },
+ { q: 'I had to work late every night.',
+ a: { en: 'had to + the plain verb, for something necessary in the past.', ar: 'had to + الفعل الأساسي، لحاجة كانت ضرورية في الماضي.' } },
+ { q: 'So, how did your interview go?',
+ a: { en: 'How did it go? asks about a past event, and it is one fixed phrase.', ar: 'How did it go? بتسأل عن حاجة في الماضي، وهي عبارة ثابتة.' } },
+ { q: 'I got the job. You did? Thank goodness.',
+ a: { en: 'You did? repeats the news with surprise before the response.', ar: 'You did? بتعيد الخبر باستغراب قبل الرد.' } },
+ { q: 'I failed. Oh, you did? I\'m sorry to hear that.',
+ a: { en: 'Good news and bad news take different answers: Congratulations, Good for you, or I\'m sorry to hear that.', ar: 'الخبر الحلو والوحش ليهم ردود مختلفة: Congratulations أو Good for you، أو I\'m sorry to hear that.' } }
+ ],
+ rules: [
+ { en: 'Past question: Did + person + verb. Did you write? Did she go?', ar: 'سؤال الماضي: Did + الشخص + الفعل.' },
+ { en: 'Short answer: Yes, I did. / No, I didn\'t. The verb does not come back.', ar: 'الإجابة القصيرة: Yes, I did / No, I didn\'t، والفعل ما بيرجعش.' },
+ { en: 'had to + the plain verb for what was necessary: I had to work late.', ar: 'had to + الفعل الأساسي للضروري: I had to work late.' },
+ { en: 'Good news: That\'s great. Congratulations. Good for you. Thank goodness.', ar: 'الخبر الحلو: That\'s great و Congratulations و Good for you و Thank goodness.' },
+ { en: 'Bad news: I\'m sorry to hear that. That\'s too bad.', ar: 'الخبر الوحش: I\'m sorry to hear that و That\'s too bad.' },
+ { en: 'The -ed ending has three sounds: /ɪd/ in wanted, /t/ in watched, /d/ in played.', ar: 'نهاية ed ليها تلات أصوات: /ɪd/ في wanted و /t/ في watched و /d/ في played.' }
+ ],
+ noteSrc: { en: 'The sentences are the recordings\' own, pages 99 to 103. The explanations are written for this session.', ar: 'الجمل من التسجيلات نفسها، صفحات 99 إلى 103. والشرح مكتوب للجلسة دي.' } },
 
-  { id: 'clip2', type: 'clip', src: 'audio',
-    title: { en: 'The recording: May Lay takes a survey', ar: 'التسجيل: ماي لاي بتاخد استبيان' },
-    lead: { en: 'The book\'s own recording for page 101. May Lay is taking an online survey about her week, and every question is a past question with did. Listen for her short answers, yes or no, and for the long answer she gives after some of them.', ar: 'تسجيل الكتاب نفسه صفحة 101. ماي لاي بتاخد استبيان أونلاين عن أسبوعها، وكل سؤال سؤال ماضي بـ did. اسمع إجاباتها القصيرة، أيوه أو لأ، والإجابة الطويلة اللي بتديها بعد بعضها.' },
-    audio: 'l3s5-a2.mp3',
-    lines: [
-      { en: 'Hey May Lay. What are you doing?', ar: 'يا ماي لاي. بتعملي إيه؟' },
-      { en: 'Oh, I\'m just taking a survey online.', ar: 'بس باخد استبيان أونلاين.' },
-      { en: 'Did you have a busy week? Oh, yes, I did.', ar: 'كان عندك أسبوع مشغول؟ أيوه.' },
-      { en: 'Did you have to work late every night? Yes, I did. I always work late.', ar: 'كان لازم تتأخري في الشغل كل ليلة؟ أيوه. أنا دايمًا بتأخر.' },
-      { en: 'Did you write any reports? Reports? No, I didn\'t. Not this week.', ar: 'كتبتي تقارير؟ تقارير؟ لأ. مش الأسبوع ده.' },
-      { en: 'Did you get a lot of emails? I got about a hundred emails on Monday, about 75 on Tuesday.', ar: 'وصلك إيميلات كتير؟ وصلني حوالي مية إيميل الاتنين، وحوالي 75 التلات.' },
-      { en: 'Did you have any appointments? Yep, my boss, my assistant, and four or five other people I work with.', ar: 'كان عندك مواعيد؟ أيوه، مديري ومساعدي وأربعة أو خمسة من زمايلي.' },
-      { en: 'Did you make a lot of phone calls? No, I didn\'t. These days I just send a lot of emails.', ar: 'عملتي مكالمات كتير؟ لأ. الأيام دي ببعت إيميلات كتير بس.' },
-      { en: 'Did you go to any meetings? No, I didn\'t.', ar: 'حضرتي اجتماعات؟ لأ.' },
-      { en: 'Well, we had a meeting this morning, but you forgot it. Oh my gosh, I\'m sorry. I think maybe I\'m working too hard.', ar: 'احنا كان عندنا اجتماع الصبح، بس إنتي نسيتيه. يا إلهي، أنا آسفة. أظن أنا بشتغل أكتر من اللازم.' }
-    ] },
+ { id: 'clip2', type: 'clip', src: 'audio',
+ title: { en: 'The recording: May Lay takes a survey', ar: 'التسجيل: ماي لاي بتاخد استبيان' },
+ lead: { en: 'The recording. May Lay is taking an online survey about her week, and every question is a past question with did. Listen for her short answers, yes or no, and for the long answer she gives after some of them.', ar: 'التسجيل نفسه. ماي لاي بتاخد استبيان أونلاين عن أسبوعها، وكل سؤال سؤال ماضي بـ did. اسمع إجاباتها القصيرة، أيوه أو لأ، والإجابة الطويلة اللي بتديها بعد بعضها.' },
+ audio: 'l3s5-a2.mp3',
+ lines: [
+ { en: 'Hey May Lay. What are you doing?', ar: 'يا ماي لاي. بتعملي إيه؟' },
+ { en: 'Oh, I\'m just taking a survey online.', ar: 'بس باخد استبيان أونلاين.' },
+ { en: 'Did you have a busy week? Oh, yes, I did.', ar: 'كان عندك أسبوع مشغول؟ أيوه.' },
+ { en: 'Did you have to work late every night? Yes, I did. I always work late.', ar: 'كان لازم تتأخري في الشغل كل ليلة؟ أيوه. أنا دايمًا بتأخر.' },
+ { en: 'Did you write any reports? Reports? No, I didn\'t. Not this week.', ar: 'كتبتي تقارير؟ تقارير؟ لأ. مش الأسبوع ده.' },
+ { en: 'Did you get a lot of emails? I got about a hundred emails on Monday, about 75 on Tuesday.', ar: 'وصلك إيميلات كتير؟ وصلني حوالي مية إيميل الاتنين، وحوالي 75 التلات.' },
+ { en: 'Did you have any appointments? Yep, my boss, my assistant, and four or five other people I work with.', ar: 'كان عندك مواعيد؟ أيوه، مديري ومساعدي وأربعة أو خمسة من زمايلي.' },
+ { en: 'Did you make a lot of phone calls? No, I didn\'t. These days I just send a lot of emails.', ar: 'عملتي مكالمات كتير؟ لأ. الأيام دي ببعت إيميلات كتير بس.' },
+ { en: 'Did you go to any meetings? No, I didn\'t.', ar: 'حضرتي اجتماعات؟ لأ.' },
+ { en: 'Well, we had a meeting this morning, but you forgot it. Oh my gosh, I\'m sorry. I think maybe I\'m working too hard.', ar: 'احنا كان عندنا اجتماع الصبح، بس إنتي نسيتيه. يا إلهي، أنا آسفة. أظن أنا بشتغل أكتر من اللازم.' }
+ ] },
 
-  { id: 'clip3', type: 'clip', src: 'audio',
-    title: { en: 'The recording: good news, bad news', ar: 'التسجيل: أخبار حلوة وأخبار وحشة' },
-    lead: { en: 'The book\'s own recording for page 102. Four short conversations. Two of them are good news and two are bad news, and the answer is different each time: Thank goodness, Congratulations, I\'m sorry to hear that.', ar: 'تسجيل الكتاب نفسه صفحة 102. أربع محادثات قصيرة. اتنين منهم أخبار حلوة واتنين وحشة، والرد بيختلف في كل مرة: Thank goodness و Congratulations و I\'m sorry to hear that.' },
-    audio: 'l3s5-a3.mp3',
-    lines: [
-      { en: 'Thank goodness it\'s Friday. Yeah, I\'m exhausted.', ar: 'الحمد لله إن النهاردة الجمعة. أيوه، أنا مهدود.' },
-      { en: 'Me too. I had a cold all week. You did? I\'m sorry to hear that.', ar: 'وأنا كمان. كنت مزكوم الأسبوع كله. بجد؟ أنا آسف أسمع كده.' },
-      { en: 'So, how did your interview at the hospital go? Great. I got the job.', ar: 'إيه أخبار المقابلة في المستشفى؟ تمام. خدت الشغل.' },
-      { en: 'You did? Thank goodness. I know you really wanted it.', ar: 'بجد؟ الحمد لله. أنا عارف إنك كنت عايزها قوي.' },
-      { en: 'Yeah, I start on Monday. That\'s great. Congratulations.', ar: 'أيوه، ببدأ الاتنين. ده عظيم. مبروك.' },
-      { en: 'Hey, happy birthday. Did you have a nice day? Yeah, thanks. I went out for lunch with some friends.', ar: 'كل سنة وانت طيب. كان يوم حلو؟ أيوه شكراً. خرجت أتغدى مع أصحابي.' },
-      { en: 'You did? Nice.', ar: 'بجد؟ حلو.' },
-      { en: 'Did you take your driver\'s test yesterday? Yeah, I failed.', ar: 'خدت اختبار السواقة امبارح؟ أيوه، سقطت.' },
-      { en: 'Oh, you did? I\'m sorry to hear that. I can take it again next month, though. Yeah? Well, good luck.', ar: 'بجد؟ أنا آسف أسمع كده. بس أقدر أخده تاني الشهر الجاي. بجد؟ طيب، حظ سعيد.' }
-    ] },
+ { id: 'clip3', type: 'clip', src: 'audio',
+ title: { en: 'The recording: good news, bad news', ar: 'التسجيل: أخبار حلوة وأخبار وحشة' },
+ lead: { en: 'The recording. Four short conversations. Two of them are good news and two are bad news, and the answer is different each time: Thank goodness, Congratulations, I\'m sorry to hear that.', ar: 'التسجيل نفسه. أربع محادثات قصيرة. اتنين منهم أخبار حلوة واتنين وحشة، والرد بيختلف في كل مرة: Thank goodness و Congratulations و I\'m sorry to hear that.' },
+ audio: 'l3s5-a3.mp3',
+ lines: [
+ { en: 'Thank goodness it\'s Friday. Yeah, I\'m exhausted.', ar: 'الحمد لله إن النهاردة الجمعة. أيوه، أنا مهدود.' },
+ { en: 'Me too. I had a cold all week. You did? I\'m sorry to hear that.', ar: 'وأنا كمان. كنت مزكوم الأسبوع كله. بجد؟ أنا آسف أسمع كده.' },
+ { en: 'So, how did your interview at the hospital go? Great. I got the job.', ar: 'إيه أخبار المقابلة في المستشفى؟ تمام. خدت الشغل.' },
+ { en: 'You did? Thank goodness. I know you really wanted it.', ar: 'بجد؟ الحمد لله. أنا عارف إنك كنت عايزها قوي.' },
+ { en: 'Yeah, I start on Monday. That\'s great. Congratulations.', ar: 'أيوه، ببدأ الاتنين. ده عظيم. مبروك.' },
+ { en: 'Hey, happy birthday. Did you have a nice day? Yeah, thanks. I went out for lunch with some friends.', ar: 'كل سنة وانت طيب. كان يوم حلو؟ أيوه شكراً. خرجت أتغدى مع أصحابي.' },
+ { en: 'You did? Nice.', ar: 'بجد؟ حلو.' },
+ { en: 'Did you take your driver\'s test yesterday? Yeah, I failed.', ar: 'خدت اختبار السواقة امبارح؟ أيوه، سقطت.' },
+ { en: 'Oh, you did? I\'m sorry to hear that. I can take it again next month, though. Yeah? Well, good luck.', ar: 'بجد؟ أنا آسف أسمع كده. بس أقدر أخده تاني الشهر الجاي. بجد؟ طيب، حظ سعيد.' }
+ ] },
 
-  { id: 'clip4', type: 'clip', src: 'audio',
-    title: { en: 'The recording: a good week and a bad week', ar: 'التسجيل: أسبوع حلو وأسبوع وحش' },
-    lead: { en: 'The book\'s own recording for page 103. Three people tell a friend about their week: Laura worked late on a big report, Tyler sold a painting, and Lewis lost his job. Listen for what was necessary (had to) and for what happened (got, made, wrote, lost).', ar: 'تسجيل الكتاب نفسه صفحة 103. تلات أشخاص بيحكوا لصاحبهم عن أسبوعهم: لورا اتأخرت في تقرير كبير، وتايلر باع لوحة، ولويس خسر شغله. اسمع الحاجة الضرورية (had to) واللي حصل (got و made و wrote و lost).' },
-    audio: 'l3s5-a4.mp3',
-    lines: [
-      { en: 'Hi Laura. How are things going? Pretty good, but boy, thank goodness it\'s Friday. I\'m exhausted.', ar: 'أهلاً لورا. الدنيا ماشية إزاي؟ كويسة، بس الحمد لله إن النهاردة الجمعة. أنا مهدودة.' },
-      { en: 'On Monday my boss said I had to write a big report, and I had to finish it Thursday.', ar: 'الاتنين مديري قال لازم أكتب تقرير كبير، ولازم أخلصه الخميس.' },
-      { en: 'So I worked late Monday, Tuesday and Wednesday night. Did you finish it on time? Yeah, thank goodness.', ar: 'فاتأخرت الاتنين والتلات وأربع بالليل. خلصتيه في الوقت؟ أيوه الحمد لله.' },
-      { en: 'But then my boss said I had to change some things. I didn\'t have a minute to relax all week.', ar: 'بس بعدين مديري قال لازم أغير حاجات. ما كانش عندي دقيقة أرتاح الأسبوع كله.' },
-      { en: 'I\'m sorry to hear that. But the good news is my boss loved the report.', ar: 'أنا آسف أسمع كده. بس الخبر الحلو إن مديري حب التقرير.' },
-      { en: 'Hey Tyler, how are things? Actually, really good. I just got some great news.', ar: 'يا تايلر، الدنيا ماشية إزاي؟ في الحقيقة كويسة قوي. جالي خبر عظيم.' },
-      { en: 'I finished a painting of my sister and my teacher loved it. She wanted to put it in an art exhibit, and now she wants to buy it.', ar: 'خلصت لوحة لأختي ومدرستي حبتها. عايزة تحطها في معرض، ودلوقتي عايزة تشتريها.' },
-      { en: 'For $1,000. I just sold a painting for $1,000. That\'s amazing.', ar: 'بألف دولار. أنا لسه بايع لوحة بألف دولار. ده مذهل.' },
-      { en: 'Lewis, how are you? Things aren\'t going too well, I guess.', ar: 'لويس، إنت عامل إيه؟ الدنيا مش ماشية كويس أظن.' },
-      { en: 'Last Friday the store closed, just like that. We all lost our jobs overnight. And now I can\'t pay my credit card bill.', ar: 'الجمعة اللي فاتت المحل قفل، كده على طول. كلنا خسرنا شغلنا في ليلة. ودلوقتي ما أقدرش أدفع فاتورة الكريدت كارد.' }
-    ] },
+ { id: 'clip4', type: 'clip', src: 'audio',
+ title: { en: 'The recording: a good week and a bad week', ar: 'التسجيل: أسبوع حلو وأسبوع وحش' },
+ lead: { en: 'The recording. Three people tell a friend about their week: Laura worked late on a big report, Tyler sold a painting, and Lewis lost his job. Listen for what was necessary (had to) and for what happened (got, made, wrote, lost).', ar: 'التسجيل نفسه. تلات أشخاص بيحكوا لصاحبهم عن أسبوعهم: لورا اتأخرت في تقرير كبير، وتايلر باع لوحة، ولويس خسر شغله. اسمع الحاجة الضرورية (had to) واللي حصل (got و made و wrote و lost).' },
+ audio: 'l3s5-a4.mp3',
+ lines: [
+ { en: 'Hi Laura. How are things going? Pretty good, but boy, thank goodness it\'s Friday. I\'m exhausted.', ar: 'أهلاً لورا. الدنيا ماشية إزاي؟ كويسة، بس الحمد لله إن النهاردة الجمعة. أنا مهدودة.' },
+ { en: 'On Monday my boss said I had to write a big report, and I had to finish it Thursday.', ar: 'الاتنين مديري قال لازم أكتب تقرير كبير، ولازم أخلصه الخميس.' },
+ { en: 'So I worked late Monday, Tuesday and Wednesday night. Did you finish it on time? Yeah, thank goodness.', ar: 'فاتأخرت الاتنين والتلات وأربع بالليل. خلصتيه في الوقت؟ أيوه الحمد لله.' },
+ { en: 'But then my boss said I had to change some things. I didn\'t have a minute to relax all week.', ar: 'بس بعدين مديري قال لازم أغير حاجات. ما كانش عندي دقيقة أرتاح الأسبوع كله.' },
+ { en: 'I\'m sorry to hear that. But the good news is my boss loved the report.', ar: 'أنا آسف أسمع كده. بس الخبر الحلو إن مديري حب التقرير.' },
+ { en: 'Hey Tyler, how are things? Actually, really good. I just got some great news.', ar: 'يا تايلر، الدنيا ماشية إزاي؟ في الحقيقة كويسة قوي. جالي خبر عظيم.' },
+ { en: 'I finished a painting of my sister and my teacher loved it. She wanted to put it in an art exhibit, and now she wants to buy it.', ar: 'خلصت لوحة لأختي ومدرستي حبتها. عايزة تحطها في معرض، ودلوقتي عايزة تشتريها.' },
+ { en: 'For $1,000. I just sold a painting for $1,000. That\'s amazing.', ar: 'بألف دولار. أنا لسه بايع لوحة بألف دولار. ده مذهل.' },
+ { en: 'Lewis, how are you? Things aren\'t going too well, I guess.', ar: 'لويس، إنت عامل إيه؟ الدنيا مش ماشية كويس أظن.' },
+ { en: 'Last Friday the store closed, just like that. We all lost our jobs overnight. And now I can\'t pay my credit card bill.', ar: 'الجمعة اللي فاتت المحل قفل، كده على طول. كلنا خسرنا شغلنا في ليلة. ودلوقتي ما أقدرش أدفع فاتورة الكريدت كارد.' }
+ ] },
 
-  { id: 'check', type: 'class', src: 'deck',
-    title: { en: 'In pairs: can you pronounce these words?', ar: 'في أزواج: تقدر تنطق الكلمات دي؟' },
-    lead: { en: 'The deck gives this list for pairs. Read each word and decide which of the three sounds the -ed has, then say it in a sentence. The last line is the one to be careful with: two of these words are said almost the same.', ar: 'العرض بيدي القائمة دي للأزواج. اقرا كل كلمة وقرر نهاية ed فيها أنهي صوت من التلاتة، وبعدين قولها في جملة. والسطر الأخير خد بالك منه: كلمتين منهم بيتقالوا تقريباً زي بعض.' },
-    ask: ['demanded', 'fixed', 'prepared', 'watched', 'uploaded', 'wanted', 'washed', 'tried', 'laughed', 'phoned'],
-    tell: ['Say each word, then the sound: /ɪd/, /t/ or /d/.', 'Which pair sounds the most similar to you?'] },
+ { id: 'check', type: 'class', src: 'session',
+ title: { en: 'In pairs: can you pronounce these words?', ar: 'في أزواج: تقدر تنطق الكلمات دي؟' },
+ lead: { en: 'This session gives this list for pairs. Read each word and decide which of the three sounds the -ed has, then say it in a sentence. The last line is the one to be careful with: two of these words are said almost the same.', ar: 'الجلسة بيدي القائمة دي للأزواج. اقرا كل كلمة وقرر نهاية ed فيها أنهي صوت من التلاتة، وبعدين قولها في جملة. والسطر الأخير خد بالك منه: كلمتين منهم بيتقالوا تقريباً زي بعض.' },
+ ask: ['demanded', 'fixed', 'prepared', 'watched', 'uploaded', 'wanted', 'washed', 'tried', 'laughed', 'phoned'],
+ tell: ['Say each word, then the sound: /ɪd/, /t/ or /d/.', 'Which pair sounds the most similar to you?'] },
 
-  {
-    "id": "pastgame",
-    "type": "game",
-    "src": "deck",
-    "title": {
-      "en": "Game: the simple past of these verbs",
-      "ar": "لعبة: الماضي البسيط للأفعال دي"
-    },
-    "lead": {
-      "en": "The deck revises the simple past with a game from an outside site. That game is rebuilt here from the deck's own verbs, the ones on its last-week page and its pronunciation page.",
-      "ar": "العرض بيراجع الماضي البسيط بلعبة من موقع خارجي. اللعبة اتبنت هنا من أفعال العرض نفسه، اللي في صفحة الأسبوع اللي فات وصفحة النطق."
-    },
-    "rules": {
-      "en": "Type the past of the verb in brackets, then check. One point for each right answer, and you can play again.",
-      "ar": "اكتب ماضي الفعل اللي بين القوسين، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."
-    },
-    "qs": [
-      {
-        "q": "Last week I ___ (invite) my friends over.",
-        "a": "invited",
-        "why": {
-          "en": "Invite takes -d: invited.",
-          "ar": "invite بتاخد d: invited."
-        }
-      },
-      {
-        "q": "She ___ (play) chess with her brother.",
-        "a": "played",
-        "why": {
-          "en": "A vowel before the y keeps the y: played.",
-          "ar": "حرف متحرك قبل الـ y فبتفضل y: played."
-        }
-      },
-      {
-        "q": "We ___ (stay) at home last night.",
-        "a": "stayed",
-        "why": {
-          "en": "Stay becomes stayed.",
-          "ar": "stay بتبقى stayed."
-        }
-      },
-      {
-        "q": "They ___ (walk) to school yesterday.",
-        "a": "walked",
-        "why": {
-          "en": "Walk takes -ed: walked, and the ending sounds like /t/.",
-          "ar": "walk بتاخد ed: walked، والنهاية بتتنطق /t/."
-        }
-      },
-      {
-        "q": "I ___ (watch) a movie last night.",
-        "a": "watched",
-        "why": {
-          "en": "Watch takes -ed: watched, with the /t/ sound.",
-          "ar": "watch بتاخد ed: watched، بصوت /t/."
-        }
-      },
-      {
-        "q": "My mother ___ (cook) dinner for us.",
-        "a": "cooked",
-        "why": {
-          "en": "Cook takes -ed: cooked, with the /t/ sound.",
-          "ar": "cook بتاخد ed: cooked، بصوت /t/."
-        }
-      },
-      {
-        "q": "She ___ (study) English at school.",
-        "a": "studied",
-        "why": {
-          "en": "A consonant before the y changes it to i: studied.",
-          "ar": "حرف ساكن قبل الـ y بيحولها i: studied."
-        }
-      },
-      {
-        "q": "He ___ (clean) his room on Friday.",
-        "a": "cleaned",
-        "why": {
-          "en": "Clean takes -ed: cleaned, with the /d/ sound.",
-          "ar": "clean بتاخد ed: cleaned، بصوت /d/."
-        }
-      },
-      {
-        "q": "They ___ (not watch) the match.",
-        "a": "didn't watch",
-        "why": {
-          "en": "After didn't the verb stays in the base form: didn't watch.",
-          "ar": "بعد didn't الفعل بيفضل في صورته الأصلية: didn't watch."
-        }
-      },
-      {
-        "q": "I ___ (not call) my friend yesterday.",
-        "a": "didn't call",
-        "why": {
-          "en": "The past is in didn't, so call stays as it is.",
-          "ar": "الماضي في didn't، فـ call بتفضل زي ما هي."
-        }
-      }
-    ]
-  },
+ {
+ "id": "pastgame",
+ "type": "game",
+ "src": "session",
+ "title": {
+ "en": "Game: the simple past of these verbs",
+ "ar": "لعبة: الماضي البسيط للأفعال دي"
+ },
+ "lead": {
+ "en": "This session revises the simple past with a game from an outside site. That game is rebuilt here from this session's own verbs, the ones on its last-week page and its pronunciation page.",
+ "ar": "الجلسة بيراجع الماضي البسيط بلعبة. اللعبة اتبنت هنا من أفعال الجلسة نفسها، اللي في لأسبوع اللي فات والنطق."
+ },
+ "rules": {
+ "en": "Type the past of the verb in brackets, then check. One point for each right answer, and you can play again.",
+ "ar": "اكتب ماضي الفعل اللي بين القوسين، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."
+ },
+ "qs": [
+ {
+ "q": "Last week I ___ (invite) my friends over.",
+ "a": "invited",
+ "why": {
+ "en": "Invite takes -d: invited.",
+ "ar": "invite بتاخد d: invited."
+ }
+ },
+ {
+ "q": "She ___ (play) chess with her brother.",
+ "a": "played",
+ "why": {
+ "en": "A vowel before the y keeps the y: played.",
+ "ar": "حرف متحرك قبل الـ y فبتفضل y: played."
+ }
+ },
+ {
+ "q": "We ___ (stay) at home last night.",
+ "a": "stayed",
+ "why": {
+ "en": "Stay becomes stayed.",
+ "ar": "stay بتبقى stayed."
+ }
+ },
+ {
+ "q": "They ___ (walk) to school yesterday.",
+ "a": "walked",
+ "why": {
+ "en": "Walk takes -ed: walked, and the ending sounds like /t/.",
+ "ar": "walk بتاخد ed: walked، والنهاية بتتنطق /t/."
+ }
+ },
+ {
+ "q": "I ___ (watch) a movie last night.",
+ "a": "watched",
+ "why": {
+ "en": "Watch takes -ed: watched, with the /t/ sound.",
+ "ar": "watch بتاخد ed: watched، بصوت /t/."
+ }
+ },
+ {
+ "q": "My mother ___ (cook) dinner for us.",
+ "a": "cooked",
+ "why": {
+ "en": "Cook takes -ed: cooked, with the /t/ sound.",
+ "ar": "cook بتاخد ed: cooked، بصوت /t/."
+ }
+ },
+ {
+ "q": "She ___ (study) English at school.",
+ "a": "studied",
+ "why": {
+ "en": "A consonant before the y changes it to i: studied.",
+ "ar": "حرف ساكن قبل الـ y بيحولها i: studied."
+ }
+ },
+ {
+ "q": "He ___ (clean) his room on Friday.",
+ "a": "cleaned",
+ "why": {
+ "en": "Clean takes -ed: cleaned, with the /d/ sound.",
+ "ar": "clean بتاخد ed: cleaned، بصوت /d/."
+ }
+ },
+ {
+ "q": "They ___ (not watch) the match.",
+ "a": "didn't watch",
+ "why": {
+ "en": "After didn't the verb stays in the base form: didn't watch.",
+ "ar": "بعد didn't الفعل بيفضل في صورته الأصلية: didn't watch."
+ }
+ },
+ {
+ "q": "I ___ (not call) my friend yesterday.",
+ "a": "didn't call",
+ "why": {
+ "en": "The past is in didn't, so call stays as it is.",
+ "ar": "الماضي في didn't، فـ call بتفضل زي ما هي."
+ }
+ }
+ ]
+ },
 
-  { id: 'home', type: 'home', src: 'deck',
-    title: { en: 'Tasks at home', ar: 'مهام المنزل' },
-    days: [
-      { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Listening: the recording in the listening part again, and answer its questions without the transcript.', ar: 'استماع: التسجيل في جزء الاستماع تاني، وجاوب أسئلته من غير النص.' },
-        { en: 'Listen to the recording on page 99 again and repeat the six sentences out loud.', ar: 'اسمع تسجيل صفحة 99 تاني وكرر الست جمل بصوت عالي.' }
-      ] },
-      { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
-        { en: 'Reading: the passage in the reading part again, and its questions.', ar: 'قراءة: القطعة في جزء القراءة تاني، وأسئلتها.' },
-        { en: "Shadowing: every line in this session's Shadowing stage, slow first and then natural, until all of them are done.", ar: "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم." }
-      ] }
-    ] }
+ { id: 'home', type: 'home', src: 'session',
+ title: { en: 'Tasks at home', ar: 'مهام المنزل' },
+ days: [
+ { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
+ { en: 'Listening: the recording in the listening part again, and answer its questions without the transcript.', ar: 'استماع: التسجيل في جزء الاستماع تاني، وجاوب أسئلته من غير النص.' },
+ { en: 'Listen to the recording on again and repeat the six sentences out loud.', ar: 'اسمع تسجيل تاني وكرر الست جمل بصوت عالي.' }
+ ] },
+ { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
+ { en: 'Reading: the passage in the reading part again, and its questions.', ar: 'قراءة: القطعة في جزء القراءة تاني، وأسئلتها.' },
+ { en: "Shadowing: every line in this session's Shadowing stage, slow first and then natural, until all of them are done.", ar: "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم." }
+ ] }
+ ] }
 ];
 
 /* ---------- 2. PRACTICE BANK ---------- */
 const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, ar });
 window.PRACTICE = {
-  pass: 0.7, draw: 15,
-  gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
-  gBody: { en: 'Grammar only: past questions with did, short answers, had to, the irregular past, and the answers to good and bad news.', ar: 'قواعد بس: أسئلة الماضي بـ did، والإجابات القصيرة، و had to، والماضي الشاذ، والردود على الأخبار الحلوة والوحشة.' },
-  vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
-  vBody: { en: 'Words only: the busy week, the survey words, and the news words from the recordings.', ar: 'كلمات بس: الأسبوع المشغول، وكلمات الاستبيان، وكلمات الأخبار من التسجيلات.' },
-  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
-  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
-  bank: [
-    mc('g1', '', '___ you have a busy week?', ['Did', 'Do', 'Are', 'Was'], 0,
-      'A past question starts with Did.', 'سؤال الماضي بيبدأ بـ Did.'),
-    mc('g2', 'did', 'Did you ___ any reports?', ['write', 'wrote', 'written', 'writing'], 0,
-      'After did the verb is plain: write.', 'بعد did الفعل يبقى أساسي: write.'),
-    mc('g3', 'short answers', '"Did you get a lot of emails?" "Yes, I ___."', ['did', 'got', 'do', 'was'], 0,
-      'The short answer repeats did.', 'الإجابة القصيرة بتعيد did.'),
-    mc('g4', 'short answers', '"Did you go to any meetings?" "No, I ___."', ["didn't", "don't", "wasn't", "not"], 0,
-      "The negative short answer is No, I didn't.", "الإجابة المنفية No, I didn't."),
-    mc('g5', '', 'I ___ work late every night last week.', ['had to', 'have to', 'must', 'had'], 0,
-      'had to + the plain verb for what was necessary in the past.', 'had to + الفعل الأساسي للضروري في الماضي.'),
-    mc('g6', '', 'She ___ finish the report on Thursday.', ['had to', 'has to', 'had', 'must to'], 0,
-      'had to does not change with he or she.', 'had to مبتتغيرش مع he أو she.'),
-    mc('g7', 'irregular past', 'I ___ a lot of phone calls last week.', ['made', 'maked', 'make', 'making'], 0,
-      'make → made.', 'make تبقى made.'),
-    mc('g8', 'irregular past', 'She ___ the job at the hospital.', ['got', 'getted', 'get', 'gotten'], 0,
-      'get → got.', 'get تبقى got.'),
-    mc('g9', 'irregular past', 'We ___ to a party on Saturday.', ['went', 'goed', 'go', 'gone'], 0,
-      'go → went.', 'go تبقى went.'),
-    mc('g10', 'news', '"I got the job." "___"', ['Congratulations.', 'I am sorry to hear that.', 'That is too bad.', 'Good luck with the test.'], 0,
-      'A new job is good news: congratulations.', 'الشغل الجديد خبر حلو: مبروك.'),
-    mc('g11', 'news', '"I failed my driver\'s test." "___"', ["I'm sorry to hear that.", 'Congratulations.', 'Good for you.', 'Thank goodness.'], 0,
-      'Bad news takes I am sorry to hear that.', 'الخبر الوحش بياخد I am sorry to hear that.'),
-    mc('g12', 'news', '"I had a cold all week." "You did? ___"', ["I'm sorry to hear that.", 'Congratulations.', 'That is great.', 'Good for you.'], 0,
-      'A cold is bad news, so the answer is sympathy.', 'الزكام خبر وحش، فالرد تعاطف.'),
+ pass: 0.7, draw: 15,
+ gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
+ gBody: { en: 'Grammar only: past questions with did, short answers, had to, the irregular past, and the answers to good and bad news.', ar: 'قواعد بس: أسئلة الماضي بـ did، والإجابات القصيرة، و had to، والماضي الشاذ، والردود على الأخبار الحلوة والوحشة.' },
+ vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
+ vBody: { en: 'Words only: the busy week, the survey words, and the news words from the recordings.', ar: 'كلمات بس: الأسبوع المشغول، وكلمات الاستبيان، وكلمات الأخبار من التسجيلات.' },
+ grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
+ vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
+ bank: [
+ mc('g1', '', '___ you have a busy week?', ['Did', 'Do', 'Are', 'Was'], 0,
+ 'A past question starts with Did.', 'سؤال الماضي بيبدأ بـ Did.'),
+ mc('g2', 'did', 'Did you ___ any reports?', ['write', 'wrote', 'written', 'writing'], 0,
+ 'After did the verb is plain: write.', 'بعد did الفعل يبقى أساسي: write.'),
+ mc('g3', 'short answers', '"Did you get a lot of emails?" "Yes, I ___."', ['did', 'got', 'do', 'was'], 0,
+ 'The short answer repeats did.', 'الإجابة القصيرة بتعيد did.'),
+ mc('g4', 'short answers', '"Did you go to any meetings?" "No, I ___."', ["didn't", "don't", "wasn't", "not"], 0,
+ "The negative short answer is No, I didn't.", "الإجابة المنفية No, I didn't."),
+ mc('g5', '', 'I ___ work late every night last week.', ['had to', 'have to', 'must', 'had'], 0,
+ 'had to + the plain verb for what was necessary in the past.', 'had to + الفعل الأساسي للضروري في الماضي.'),
+ mc('g6', '', 'She ___ finish the report on Thursday.', ['had to', 'has to', 'had', 'must to'], 0,
+ 'had to does not change with he or she.', 'had to مبتتغيرش مع he أو she.'),
+ mc('g7', 'irregular past', 'I ___ a lot of phone calls last week.', ['made', 'maked', 'make', 'making'], 0,
+ 'make → made.', 'make تبقى made.'),
+ mc('g8', 'irregular past', 'She ___ the job at the hospital.', ['got', 'getted', 'get', 'gotten'], 0,
+ 'get → got.', 'get تبقى got.'),
+ mc('g9', 'irregular past', 'We ___ to a party on Saturday.', ['went', 'goed', 'go', 'gone'], 0,
+ 'go → went.', 'go تبقى went.'),
+ mc('g10', 'news', '"I got the job." "___"', ['Congratulations.', 'I am sorry to hear that.', 'That is too bad.', 'Good luck with the test.'], 0,
+ 'A new job is good news: congratulations.', 'الشغل الجديد خبر حلو: مبروك.'),
+ mc('g11', 'news', '"I failed my driver\'s test." "___"', ["I'm sorry to hear that.", 'Congratulations.', 'Good for you.', 'Thank goodness.'], 0,
+ 'Bad news takes I am sorry to hear that.', 'الخبر الوحش بياخد I am sorry to hear that.'),
+ mc('g12', 'news', '"I had a cold all week." "You did? ___"', ["I'm sorry to hear that.", 'Congratulations.', 'That is great.', 'Good for you.'], 0,
+ 'A cold is bad news, so the answer is sympathy.', 'الزكام خبر وحش، فالرد تعاطف.'),
 
-    mc('v1', 'Busy week', 'You are very tired after a long week. You are ___.', ['exhausted', 'excited', 'expensive', 'exact'], 0,
-      'Exhausted means very tired.', 'exhausted يعني مهدود جداً.'),
-    mc('v2', 'Busy week', 'You write it at work and your boss reads it.', ['a report', 'a survey', 'an exhibit', 'a bill'], 0,
-      'Laura had to write a big report.', 'لورا كان لازم تكتب تقرير كبير.'),
-    mc('v3', 'Busy week', 'You meet someone at a fixed time and place.', ['an appointment', 'an exhibit', 'a survey', 'a cold'], 0,
-      'May Lay had a lot of appointments.', 'ماي لاي كان عندها مواعيد كتير.'),
-    mc('v4', 'Busy week', 'You answer questions about yourself online.', ['a survey', 'a report', 'a bill', 'an exhibit'], 0,
-      'May Lay is taking a survey online.', 'ماي لاي بتاخد استبيان أونلاين.'),
-    mc('v5', 'News', 'Your friend tells you about her new job. You say ___.', ['Congratulations', 'I am sorry to hear that', 'That is too bad', 'Good luck'], 0,
-      'A new job is good news.', 'الشغل الجديد خبر حلو.'),
-    mc('v6', 'News', 'Your friend tells you he lost his job. You say ___.', ['I am sorry to hear that', 'Congratulations', 'Good for you', 'How exciting'], 0,
-      'Losing a job is bad news.', 'خسارة الشغل خبر وحش.'),
-    mc('v7', 'News', 'Tyler sold a painting. His friend says ___.', ['That is amazing', 'I am sorry to hear that', 'That is too bad', 'Thank goodness it is Friday'], 0,
-      'Selling a painting for $1,000 is good news.', 'بيع لوحة بألف دولار خبر حلو.'),
-    mc('v8', 'News', 'A shop closes and everybody loses their job ___.', ['overnight', 'on time', 'for lunch', 'at night'], 0,
-      'Lewis says: we all lost our jobs overnight.', 'لويس بيقول: we all lost our jobs overnight.'),
-    mc('v9', 'The -ed sound', 'Which word ends in /ɪd/?', ['wanted', 'watched', 'played'], 0,
-      'After t or d the ending is /ɪd/: wanted.', 'بعد t أو d النهاية /ɪd/: wanted.'),
-    mc('v10', 'The -ed sound', 'Which word ends in /t/?', ['washed', 'cleaned', 'enjoyed'], 0,
-      'After a voiceless sound the ending is /t/: washed.', 'بعد الصوت المهموس النهاية /t/: washed.'),
-    mc('v11', 'The -ed sound', 'Which word ends in /d/?', ['enjoyed', 'visited', 'laughed'], 0,
-      'After a voiced sound the ending is /d/: enjoyed.', 'بعد الصوت المجهور النهاية /d/: enjoyed.'),
-    mc('v12', 'Last week', 'I ___ an exam and got an A.', ['took', 'taked', 'take', 'taken'], 0,
-      'take → took.', 'take تبقى took.')
-  ]
+ mc('v1', 'Busy week', 'You are very tired after a long week. You are ___.', ['exhausted', 'excited', 'expensive', 'exact'], 0,
+ 'Exhausted means very tired.', 'exhausted يعني مهدود جداً.'),
+ mc('v2', 'Busy week', 'You write it at work and your boss reads it.', ['a report', 'a survey', 'an exhibit', 'a bill'], 0,
+ 'Laura had to write a big report.', 'لورا كان لازم تكتب تقرير كبير.'),
+ mc('v3', 'Busy week', 'You meet someone at a fixed time and place.', ['an appointment', 'an exhibit', 'a survey', 'a cold'], 0,
+ 'May Lay had a lot of appointments.', 'ماي لاي كان عندها مواعيد كتير.'),
+ mc('v4', 'Busy week', 'You answer questions about yourself online.', ['a survey', 'a report', 'a bill', 'an exhibit'], 0,
+ 'May Lay is taking a survey online.', 'ماي لاي بتاخد استبيان أونلاين.'),
+ mc('v5', 'News', 'Your friend tells you about her new job. You say ___.', ['Congratulations', 'I am sorry to hear that', 'That is too bad', 'Good luck'], 0,
+ 'A new job is good news.', 'الشغل الجديد خبر حلو.'),
+ mc('v6', 'News', 'Your friend tells you he lost his job. You say ___.', ['I am sorry to hear that', 'Congratulations', 'Good for you', 'How exciting'], 0,
+ 'Losing a job is bad news.', 'خسارة الشغل خبر وحش.'),
+ mc('v7', 'News', 'Tyler sold a painting. His friend says ___.', ['That is amazing', 'I am sorry to hear that', 'That is too bad', 'Thank goodness it is Friday'], 0,
+ 'Selling a painting for $1,000 is good news.', 'بيع لوحة بألف دولار خبر حلو.'),
+ mc('v8', 'News', 'A shop closes and everybody loses their job ___.', ['overnight', 'on time', 'for lunch', 'at night'], 0,
+ 'Lewis says: we all lost our jobs overnight.', 'لويس بيقول: we all lost our jobs overnight.'),
+ mc('v9', 'The -ed sound', 'Which word ends in /ɪd/?', ['wanted', 'watched', 'played'], 0,
+ 'After t or d the ending is /ɪd/: wanted.', 'بعد t أو d النهاية /ɪd/: wanted.'),
+ mc('v10', 'The -ed sound', 'Which word ends in /t/?', ['washed', 'cleaned', 'enjoyed'], 0,
+ 'After a voiceless sound the ending is /t/: washed.', 'بعد الصوت المهموس النهاية /t/: washed.'),
+ mc('v11', 'The -ed sound', 'Which word ends in /d/?', ['enjoyed', 'visited', 'laughed'], 0,
+ 'After a voiced sound the ending is /d/: enjoyed.', 'بعد الصوت المجهور النهاية /d/: enjoyed.'),
+ mc('v12', 'Last week', 'I ___ an exam and got an A.', ['took', 'taked', 'take', 'taken'], 0,
+ 'take → took.', 'take تبقى took.')
+ ]
 };
 
 /* ---------- 3. LISTENING ---------- */
-/* A conversation written for the platform. The book's recordings are the clip cards in the lecture;
-   this is a different story on the same language, and the explanation of how the words join comes first. */
+/* A conversation written for the platform. The recording. */
 window.LISTEN = {
-  title: { en: 'Listening: two pieces of news', ar: 'الاستماع: خبرين' },
-  lead: { en: 'A new conversation, written for this session: two friends meet after a week, one of them had a bad week and the other one has good news. It is not the book\'s recording; those are in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: صاحبين بيتقابلوا بعد أسبوع، واحد منهم أسبوعه كان وحش والتاني عنده خبر حلو. وهي مش تسجيل الكتاب؛ التسجيلات في المحاضرة.' },
-  src: { en: 'Written for this session, using past questions with did, short answers, had to and the answers to news from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم أسئلة الماضي بـ did والإجابات القصيرة و had to والردود على الأخبار من المحاضرة.' },
-  people: { Hala: { en: 'Hala', ar: 'هالة' }, Sherif: { en: 'Sherif', ar: 'شريف' } },
-  points: [
-    { id: 'p1',
-      head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
-      body: { en: 'Hala and Sherif have not met for a week. Sherif starts with bad news and Hala answers it, then Hala gives her own news. Listen for what happened to Sherif, what Hala did, and the two different answers they give each other.', ar: 'هالة وشريف ما اتقابلوش أسبوع. شريف بيبدأ بخبر وحش وهالة بترد عليه، وبعدين هالة بتقول خبرها هي. اسمع حصل لشريف إيه، وهالة عملت إيه، والردين المختلفين اللي كل واحد ديهم للتاني.' },
-      phrase: 'How did it go?',
-      careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
-      where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
-    { id: 'p2',
-      head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
-      body: { en: 'Three joins. First, "did you" runs together as /dɪdʒə/ and "how did it" as /haʊdɪdɪt/, so "How did it go?" comes out almost as one word: how-did-it-go. Second, the "to" in "had to" is weak: /hætə/, so "I had to work" sounds like "I hatto work", and the stress falls on work. Third, the voice tells you which news it is: good news rises and gets louder (I passed my driving test), and bad news falls and gets quieter (I missed my sister\'s wedding).', ar: 'تلات وصلات. الأول: did you بتتصل /dɪdʒə/ و how did it بتتصل /haʊdɪdɪt/، فـ How did it go؟ بتطلع تقريباً كلمة واحدة. التاني: to في had to ضعيفة /hætə/، فـ I had to work بتتقال زي I hatto work، والنبر على work. التالت: الصوت بيقولك الخبر نوعه إيه: الخبر الحلو بيرتفع وبيبقى أعلى، والخبر الوحش بينزل وبيبقى أهدى.' },
-      phrase: 'How did it go? / I had to ...',
-      careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
-      natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
-      where: { en: 'Say "How did it go?" and "I had to work" five times each, quickly, until the words join.', ar: 'قول How did it go؟ و I had to work خمس مرات كل واحدة بسرعة، لحد ما الكلمات تتصل.' } },
-    { id: 'p3',
-      head: { en: 'The answers', ar: 'الإجابات' },
-      body: { en: 'Both of them answer the same way: first You did? with surprise, then the response that fits the news. Listen for which response goes with which piece of news, and for the short answers with did at the end.', ar: 'الاتنين بيردوا بنفس الطريقة: الأول You did? باستغراب، وبعدين الرد اللي يناسب الخبر. اسمع أنهي رد مع أنهي خبر، والإجابات القصيرة بـ did في الآخر.' },
-      phrase: "You did? I'm sorry to hear that. / That's great. Congratulations.",
-      careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
-      where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
-  ],
-  dlg: {
-      audio: 'l3s5-listen.mp3',
-    tts: true,
-    note: { en: 'Hala and Sherif are friends. They did not meet last week. Ten lines.', ar: 'هالة وشريف أصحاب. ما اتقابلوش الأسبوع اللي فات. عشر سطور.' },
-    lines: [
-      {"id":"l01","who":"Hala","text":"Sherif! I didn't see you last week. How did it go?","ar":"شريف! ما شفتكش الأسبوع اللي فات. الدنيا مشيت إزاي؟","tip":{"en":"How did it joins: /haʊdɪdɪt/.","ar":"How did it بتتصل: /haʊdɪdɪt/."},"start":0.35,"end":4.47},
-      {"id":"l02","who":"Sherif","text":"Not great, actually. I had to work all weekend, so I missed my sister's wedding.","ar":"مش حلو بصراحة. كان لازم أشتغل الويك إند كله، ففاتتني فرح أختي.","tip":{"en":"had to is weak: /hætə/. The voice falls: bad news.","ar":"had to ضعيفة: /hætə/. والصوت ينزل: خبر وحش."},"start":4.82,"end":11.3},
-      {"id":"l03","who":"Hala","text":"You did? I'm sorry to hear that.","ar":"بجد؟ أنا آسفة أسمع كده.","tip":{"en":"You did? rises; the answer falls.","ar":"You did? بترتفع، والرد بينزل."},"start":11.65,"end":14.37},
-      {"id":"l04","who":"Sherif","text":"Yeah. My boss had to finish a project, and I had to stay with him.","ar":"أيوه. مديري كان لازم يخلص مشروع، وأنا كان لازم أستنى معاه.","tip":{"en":"Two had to in one line: keep them weak.","ar":"اتنين had to في سطر: خليهم ضعاف."},"start":14.72,"end":19.48},
-      {"id":"l05","who":"Hala","text":"That's too bad. But listen, I have news too. I passed my driving test.","ar":"ده وحش. بس اسمع، أنا عندي خبر كمان. نجحت في اختبار السواقة.","tip":{"en":"The voice rises on passed: good news.","ar":"الصوت بيرتفع على passed: خبر حلو."},"start":19.83,"end":27.67},
-      {"id":"l06","who":"Sherif","text":"You did? That's great. Congratulations!","ar":"بجد؟ ده عظيم. مبروك!","tip":{"en":"Congratulations is long: keep every syllable.","ar":"Congratulations طويلة: طلع كل مقطع."},"start":28.02,"end":32.22},
-      {"id":"l07","who":"Hala","text":"Thanks. I failed it twice before, so this time I practiced every day.","ar":"شكراً. سقطت فيها مرتين قبل كده، فالمرة دي اتدربت كل يوم.","tip":{"en":"failed and practiced both end in /t/.","ar":"failed و practiced الاتنين بينتهوا بـ /t/."},"start":32.57,"end":38.09},
-      {"id":"l08","who":"Sherif","text":"Good for you. Did you drive here today?","ar":"برافو عليكي. سوّقتي لحد هنا النهاردة؟","tip":{"en":"Did you joins: /dɪdʒə/.","ar":"Did you بتتصل: /dɪdʒə/."},"start":38.44,"end":41.32},
-      {"id":"l09","who":"Hala","text":"No, I didn't. I don't have a car yet. But I drove my father's car on Sunday.","ar":"لأ. لسه ما عنديش عربية. بس سوّقت عربية بابا يوم الحد.","tip":{"en":"drove is irregular; didn't takes the plain verb.","ar":"drove شاذة، و didn't بياخد الفعل الأساسي."},"start":41.67,"end":46.63},
-      {"id":"l10","who":"Sherif","text":"Nice. So next week you can drive me to work.","ar":"حلو. يعني الأسبوع الجاي تقدر تسوقني للشغل.","tip":{"en":"A joke at the end: the voice stays light and rises.","ar":"نكتة في الآخر: الصوت يفضل خفيف ويرتفع."},"start":46.98,"end":50.46}
-    ]
-  },
-  qs: [
-    { id: 'q1', q: 'When did Hala and Sherif last meet?',
-      o: ['A week ago', 'Yesterday', 'A month ago'], a: 0,
-      why: { en: 'Hala says: I didn\'t see you last week.', ar: 'هالة بتقول: I didn\'t see you last week.' } },
-    { id: 'q2', q: 'What did Sherif have to do at the weekend?',
-      o: ['Work', 'Travel', 'Study'], a: 0,
-      why: { en: 'He says: I had to work all weekend.', ar: 'بيقول: I had to work all weekend.' } },
-    { id: 'q3', q: 'What did Sherif miss?',
-      o: ['His sister\'s wedding', 'A football match', 'A meeting'], a: 0,
-      why: { en: 'So I missed my sister\'s wedding.', ar: 'فاتتني فرح أختي.' } },
-    { id: 'q4', q: 'Why did Sherif stay with his boss?',
-      o: ['His boss had to finish a project', 'His boss was ill', 'They had a meeting'], a: 0,
-      why: { en: 'My boss had to finish a project, and I had to stay with him.', ar: 'مديري كان لازم يخلص مشروع، وأنا كان لازم أستنى معاه.' } },
-    { id: 'q5', q: 'What is Hala\'s news?',
-      o: ['She passed her driving test', 'She got a new job', 'She bought a car'], a: 0,
-      why: { en: 'I passed my driving test, she says.', ar: 'بتقول: I passed my driving test.' } },
-    { id: 'q6', q: 'How many times did Hala fail before?',
-      o: ['Twice', 'Once', 'Three times'], a: 0,
-      why: { en: 'I failed it twice before.', ar: 'سقطت فيها مرتين قبل كده.' } },
-    { id: 'q7', q: 'Did Hala drive to the meeting today?',
-      o: ['No, she didn\'t', 'Yes, she did', 'She walked'], a: 0,
-      why: { en: 'No, I didn\'t. I don\'t have a car yet.', ar: 'لأ. لسه ما عنديش عربية.' } },
-    { id: 'q8', q: 'Whose car did she drive on Sunday?',
-      o: ['Her father\'s', 'Her sister\'s', 'Sherif\'s'], a: 0,
-      why: { en: 'I drove my father\'s car on Sunday.', ar: 'سوّقت عربية بابا يوم الحد.' } },
-    { id: 'q9', q: 'What does Sherif say after Hala\'s good news?',
-      o: ['That\'s great. Congratulations!', 'I\'m sorry to hear that.', 'That\'s too bad.'], a: 0,
-      why: { en: 'Good news takes congratulations.', ar: 'الخبر الحلو بياخد مبروك.' } },
-    { id: 'q10', q: 'In "I had to work", how does "had to" sound?',
-      o: ['Like one weak word: /hætə/', 'Like two strong words', 'Like "had two"'], a: 0,
-      why: { en: 'The to is weak, so had to sounds like hatto.', ar: 'الـ to ضعيفة، فـ had to بتتقال زي hatto.' } }
-  ]
+ title: { en: 'Listening: two pieces of news', ar: 'الاستماع: خبرين' },
+ lead: { en: 'A new conversation, written for this session: two friends meet after a week, one of them had a bad week and the other one has good news. It is not this session\'s recording; those are in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: صاحبين بيتقابلوا بعد أسبوع، واحد منهم أسبوعه كان وحش والتاني عنده خبر حلو. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
+ src: { en: 'Written for this session, using past questions with did, short answers, had to and the answers to news from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم أسئلة الماضي بـ did والإجابات القصيرة و had to والردود على الأخبار من المحاضرة.' },
+ people: { Hala: { en: 'Hala', ar: 'هالة' }, Sherif: { en: 'Sherif', ar: 'شريف' } },
+ points: [
+ { id: 'p1',
+ head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
+ body: { en: 'Hala and Sherif have not met for a week. Sherif starts with bad news and Hala answers it, then Hala gives her own news. Listen for what happened to Sherif, what Hala did, and the two different answers they give each other.', ar: 'هالة وشريف ما اتقابلوش أسبوع. شريف بيبدأ بخبر وحش وهالة بترد عليه، وبعدين هالة بتقول خبرها هي. اسمع حصل لشريف إيه، وهالة عملت إيه، والردين المختلفين اللي كل واحد ديهم للتاني.' },
+ phrase: 'How did it go?',
+ careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
+ where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
+ { id: 'p2',
+ head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
+ body: { en: 'Three joins. First, "did you" runs together as /dɪdʒə/ and "how did it" as /haʊdɪdɪt/, so "How did it go?" comes out almost as one word: how-did-it-go. Second, the "to" in "had to" is weak: /hætə/, so "I had to work" sounds like "I hatto work", and the stress falls on work. Third, the voice tells you which news it is: good news rises and gets louder (I passed my driving test), and bad news falls and gets quieter (I missed my sister\'s wedding).', ar: 'تلات وصلات. الأول: did you بتتصل /dɪdʒə/ و how did it بتتصل /haʊdɪdɪt/، فـ How did it go؟ بتطلع تقريباً كلمة واحدة. التاني: to في had to ضعيفة /hætə/، فـ I had to work بتتقال زي I hatto work، والنبر على work. التالت: الصوت بيقولك الخبر نوعه إيه: الخبر الحلو بيرتفع وبيبقى أعلى، والخبر الوحش بينزل وبيبقى أهدى.' },
+ phrase: 'How did it go? / I had to.',
+ careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
+ natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
+ where: { en: 'Say "How did it go?" and "I had to work" five times each, quickly, until the words join.', ar: 'قول How did it go؟ و I had to work خمس مرات كل واحدة بسرعة، لحد ما الكلمات تتصل.' } },
+ { id: 'p3',
+ head: { en: 'The answers', ar: 'الإجابات' },
+ body: { en: 'Both of them answer the same way: first You did? with surprise, then the response that fits the news. Listen for which response goes with which piece of news, and for the short answers with did at the end.', ar: 'الاتنين بيردوا بنفس الطريقة: الأول You did? باستغراب، وبعدين الرد اللي يناسب الخبر. اسمع أنهي رد مع أنهي خبر، والإجابات القصيرة بـ did في الآخر.' },
+ phrase: "You did? I'm sorry to hear that. / That's great. Congratulations.",
+ careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
+ where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
+ ],
+ dlg: {
+ audio: 'l3s5-listen.mp3',
+ tts: true,
+ note: { en: 'Hala and Sherif are friends. They did not meet last week. Ten lines.', ar: 'هالة وشريف أصحاب. ما اتقابلوش الأسبوع اللي فات. عشر سطور.' },
+ lines: [
+ {"id":"l01","who":"Hala","text":"Sherif! I didn't see you last week. How did it go?","ar":"شريف! ما شفتكش الأسبوع اللي فات. الدنيا مشيت إزاي؟","tip":{"en":"How did it joins: /haʊdɪdɪt/.","ar":"How did it بتتصل: /haʊdɪdɪt/."},"start":0.35,"end":4.47},
+ {"id":"l02","who":"Sherif","text":"Not great, actually. I had to work all weekend, so I missed my sister's wedding.","ar":"مش حلو بصراحة. كان لازم أشتغل الويك إند كله، ففاتتني فرح أختي.","tip":{"en":"had to is weak: /hætə/. The voice falls: bad news.","ar":"had to ضعيفة: /hætə/. والصوت ينزل: خبر وحش."},"start":4.82,"end":11.3},
+ {"id":"l03","who":"Hala","text":"You did? I'm sorry to hear that.","ar":"بجد؟ أنا آسفة أسمع كده.","tip":{"en":"You did? rises; the answer falls.","ar":"You did? بترتفع، والرد بينزل."},"start":11.65,"end":14.37},
+ {"id":"l04","who":"Sherif","text":"Yeah. My boss had to finish a project, and I had to stay with him.","ar":"أيوه. مديري كان لازم يخلص مشروع، وأنا كان لازم أستنى معاه.","tip":{"en":"Two had to in one line: keep them weak.","ar":"اتنين had to في سطر: خليهم ضعاف."},"start":14.72,"end":19.48},
+ {"id":"l05","who":"Hala","text":"That's too bad. But listen, I have news too. I passed my driving test.","ar":"ده وحش. بس اسمع، أنا عندي خبر كمان. نجحت في اختبار السواقة.","tip":{"en":"The voice rises on passed: good news.","ar":"الصوت بيرتفع على passed: خبر حلو."},"start":19.83,"end":27.67},
+ {"id":"l06","who":"Sherif","text":"You did? That's great. Congratulations!","ar":"بجد؟ ده عظيم. مبروك!","tip":{"en":"Congratulations is long: keep every syllable.","ar":"Congratulations طويلة: طلع كل مقطع."},"start":28.02,"end":32.22},
+ {"id":"l07","who":"Hala","text":"Thanks. I failed it twice before, so this time I practiced every day.","ar":"شكراً. سقطت فيها مرتين قبل كده، فالمرة دي اتدربت كل يوم.","tip":{"en":"failed and practiced both end in /t/.","ar":"failed و practiced الاتنين بينتهوا بـ /t/."},"start":32.57,"end":38.09},
+ {"id":"l08","who":"Sherif","text":"Good for you. Did you drive here today?","ar":"برافو عليكي. سوّقتي لحد هنا النهاردة؟","tip":{"en":"Did you joins: /dɪdʒə/.","ar":"Did you بتتصل: /dɪdʒə/."},"start":38.44,"end":41.32},
+ {"id":"l09","who":"Hala","text":"No, I didn't. I don't have a car yet. But I drove my father's car on Sunday.","ar":"لأ. لسه ما عنديش عربية. بس سوّقت عربية بابا يوم الحد.","tip":{"en":"drove is irregular; didn't takes the plain verb.","ar":"drove شاذة، و didn't بياخد الفعل الأساسي."},"start":41.67,"end":46.63},
+ {"id":"l10","who":"Sherif","text":"Nice. So next week you can drive me to work.","ar":"حلو. يعني الأسبوع الجاي تقدر تسوقني للشغل.","tip":{"en":"A joke at the end: the voice stays light and rises.","ar":"نكتة في الآخر: الصوت يفضل خفيف ويرتفع."},"start":46.98,"end":50.46}
+ ]
+ },
+ qs: [
+ { id: 'q1', q: 'When did Hala and Sherif last meet?',
+ o: ['A week ago', 'Yesterday', 'A month ago'], a: 0,
+ why: { en: 'Hala says: I didn\'t see you last week.', ar: 'هالة بتقول: I didn\'t see you last week.' } },
+ { id: 'q2', q: 'What did Sherif have to do at the weekend?',
+ o: ['Work', 'Travel', 'Study'], a: 0,
+ why: { en: 'He says: I had to work all weekend.', ar: 'بيقول: I had to work all weekend.' } },
+ { id: 'q3', q: 'What did Sherif miss?',
+ o: ['His sister\'s wedding', 'A football match', 'A meeting'], a: 0,
+ why: { en: 'So I missed my sister\'s wedding.', ar: 'فاتتني فرح أختي.' } },
+ { id: 'q4', q: 'Why did Sherif stay with his boss?',
+ o: ['His boss had to finish a project', 'His boss was ill', 'They had a meeting'], a: 0,
+ why: { en: 'My boss had to finish a project, and I had to stay with him.', ar: 'مديري كان لازم يخلص مشروع، وأنا كان لازم أستنى معاه.' } },
+ { id: 'q5', q: 'What is Hala\'s news?',
+ o: ['She passed her driving test', 'She got a new job', 'She bought a car'], a: 0,
+ why: { en: 'I passed my driving test, she says.', ar: 'بتقول: I passed my driving test.' } },
+ { id: 'q6', q: 'How many times did Hala fail before?',
+ o: ['Twice', 'Once', 'Three times'], a: 0,
+ why: { en: 'I failed it twice before.', ar: 'سقطت فيها مرتين قبل كده.' } },
+ { id: 'q7', q: 'Did Hala drive to the meeting today?',
+ o: ['No, she didn\'t', 'Yes, she did', 'She walked'], a: 0,
+ why: { en: 'No, I didn\'t. I don\'t have a car yet.', ar: 'لأ. لسه ما عنديش عربية.' } },
+ { id: 'q8', q: 'Whose car did she drive on Sunday?',
+ o: ['Her father\'s', 'Her sister\'s', 'Sherif\'s'], a: 0,
+ why: { en: 'I drove my father\'s car on Sunday.', ar: 'سوّقت عربية بابا يوم الحد.' } },
+ { id: 'q9', q: 'What does Sherif say after Hala\'s good news?',
+ o: ['That\'s great. Congratulations!', 'I\'m sorry to hear that.', 'That\'s too bad.'], a: 0,
+ why: { en: 'Good news takes congratulations.', ar: 'الخبر الحلو بياخد مبروك.' } },
+ { id: 'q10', q: 'In "I had to work", how does "had to" sound?',
+ o: ['Like one weak word: /hætə/', 'Like two strong words', 'Like "had two"'], a: 0,
+ why: { en: 'The to is weak, so had to sounds like hatto.', ar: 'الـ to ضعيفة، فـ had to بتتقال زي hatto.' } }
+ ]
 };
 
 /* ---------- 4. READING ---------- */
-/* The text retells the three conversations from the book's own recording for page 103. No new events. */
+/* The text retells the three conversations from the recording for. No new events. */
 window.READING = {
-  pass: 0.6,
-  title: { en: 'Three weeks, three stories', ar: 'تلات أسابيع، تلات حكايات' },
-  text: [
-    'Laura had a hard week. On Monday her boss said she had to write a big report, and she had to finish it on Thursday. So she worked late on Monday, Tuesday and Wednesday night, and she finished it on time. Then her boss said she had to change some things, and she worked late again on Thursday and all day Friday. She did not have a minute to relax.',
-    'The good news came at the end: her boss loved the report, and she is going to present it at an important meeting next week. Tyler had a better week. He finished a painting of his sister, his teacher loved it, and she put it in an art exhibit. Then she bought it for $1,000.',
-    'Lewis had a bad week. He got a job at a department store two months ago, and last month he bought new clothes, a computer and an expensive phone, all with a credit card. Last Friday the store closed and everybody lost their jobs overnight. Now he cannot pay his credit card bill.'
-  ],
-  qs: [
-    { id: 'r1', q: 'What did Laura\'s boss ask her to write?',
-      o: ['A big report', 'A letter', 'A book'], a: 0,
-      why: { en: 'She had to write a big report.', ar: 'كان لازم تكتب تقرير كبير.' } },
-    { id: 'r2', q: 'When did she have to finish it?',
-      o: ['On Thursday', 'On Monday', 'Next week'], a: 0,
-      why: { en: 'She had to finish it on Thursday.', ar: 'كان لازم تخلصه الخميس.' } },
-    { id: 'r3', q: 'How did the story end for Laura?',
-      o: ['Her boss loved the report', 'She lost her job', 'She changed jobs'], a: 0,
-      why: { en: 'The good news is that her boss loved the report.', ar: 'الخبر الحلو إن مديرها حب التقرير.' } },
-    { id: 'r4', q: 'What did Tyler\'s teacher do with his painting?',
-      o: ['She put it in an exhibit and bought it', 'She sold it to a museum', 'She kept it at school'], a: 0,
-      why: { en: 'She wanted to put it in an art exhibit, and then she bought it.', ar: 'عايزة تحطها في معرض، وبعدين اشترتها.' } },
-    { id: 'r5', q: 'How much did Tyler get for the painting?',
-      o: ['$1,000', '$100', '$10,000'], a: 0,
-      why: { en: 'For $1,000, he says.', ar: 'بيقول: for $1,000.' } },
-    { id: 'r6', q: 'Why did Lewis lose his job?',
-      o: ['The store closed', 'He was late every day', 'He changed cities'], a: 0,
-      why: { en: 'Last Friday the store closed, and everybody lost their jobs overnight.', ar: 'الجمعة اللي فاتت المحل قفل، وكلهم خسروا شغلهم في ليلة.' } }
-  ],
-  personal: {
-    q: { en: 'Write four sentences about a good week or a bad week you had. Say what happened and how you answered when someone asked about it.', ar: 'اكتب أربع جمل عن أسبوع حلو أو وحش عدى عليك. قول حصل إيه، ورديت إزاي لما حد سألك عنه.' },
-    help: [
-      { en: 'Start with: Last month I had …', ar: 'ابدأ بـ: Last month I had …' },
-      { en: 'Use had to for what was necessary: I had to work late.', ar: 'استخدم had to للضروري: I had to work late.' },
-      { en: 'Say what people answered: Congratulations. I\'m sorry to hear that.', ar: 'قول الناس ردوا إيه: Congratulations و I\'m sorry to hear that.' }
-    ]
-  }
+ pass: 0.6,
+ title: { en: 'Three weeks, three stories', ar: 'تلات أسابيع، تلات حكايات' },
+ text: [
+ 'Laura had a hard week. On Monday her boss said she had to write a big report, and she had to finish it on Thursday. So she worked late on Monday, Tuesday and Wednesday night, and she finished it on time. Then her boss said she had to change some things, and she worked late again on Thursday and all day Friday. She did not have a minute to relax.',
+ 'The good news came at the end: her boss loved the report, and she is going to present it at an important meeting next week. Tyler had a better week. He finished a painting of his sister, his teacher loved it, and she put it in an art exhibit. Then she bought it for $1,000.',
+ 'Lewis had a bad week. He got a job at a department store two months ago, and last month he bought new clothes, a computer and an expensive phone, all with a credit card. Last Friday the store closed and everybody lost their jobs overnight. Now he cannot pay his credit card bill.'
+ ],
+ qs: [
+ { id: 'r1', q: 'What did Laura\'s boss ask her to write?',
+ o: ['A big report', 'A letter', 'A book'], a: 0,
+ why: { en: 'She had to write a big report.', ar: 'كان لازم تكتب تقرير كبير.' } },
+ { id: 'r2', q: 'When did she have to finish it?',
+ o: ['On Thursday', 'On Monday', 'Next week'], a: 0,
+ why: { en: 'She had to finish it on Thursday.', ar: 'كان لازم تخلصه الخميس.' } },
+ { id: 'r3', q: 'How did the story end for Laura?',
+ o: ['Her boss loved the report', 'She lost her job', 'She changed jobs'], a: 0,
+ why: { en: 'The good news is that her boss loved the report.', ar: 'الخبر الحلو إن مديرها حب التقرير.' } },
+ { id: 'r4', q: 'What did Tyler\'s teacher do with his painting?',
+ o: ['She put it in an exhibit and bought it', 'She sold it to a museum', 'She kept it at school'], a: 0,
+ why: { en: 'She wanted to put it in an art exhibit, and then she bought it.', ar: 'عايزة تحطها في معرض، وبعدين اشترتها.' } },
+ { id: 'r5', q: 'How much did Tyler get for the painting?',
+ o: ['$1,000', '$100', '$10,000'], a: 0,
+ why: { en: 'For $1,000, he says.', ar: 'بيقول: for $1,000.' } },
+ { id: 'r6', q: 'Why did Lewis lose his job?',
+ o: ['The store closed', 'He was late every day', 'He changed cities'], a: 0,
+ why: { en: 'Last Friday the store closed, and everybody lost their jobs overnight.', ar: 'الجمعة اللي فاتت المحل قفل، وكلهم خسروا شغلهم في ليلة.' } }
+ ],
+ personal: {
+ q: { en: 'Write four sentences about a good week or a bad week you had. Say what happened and how you answered when someone asked about it.', ar: 'اكتب أربع جمل عن أسبوع حلو أو وحش عدى عليك. قول حصل إيه، ورديت إزاي لما حد سألك عنه.' },
+ help: [
+ { en: 'Start with: Last month I had …', ar: 'ابدأ بـ: Last month I had …' },
+ { en: 'Use had to for what was necessary: I had to work late.', ar: 'استخدم had to للضروري: I had to work late.' },
+ { en: 'Say what people answered: Congratulations. I\'m sorry to hear that.', ar: 'قول الناس ردوا إيه: Congratulations و I\'m sorry to hear that.' }
+ ]
+ }
 };
 
 /* ---------- 5. WRITING ---------- */
 window.WRITING = {
-  sentences: 8, minWords: 60, needPhrases: 3,
-  prompt: { en: 'Write a paragraph of eight sentences about a week you remember, good or bad: what happened, what you had to do, and what people said when you told them.', ar: 'اكتب فقرة من تماني جمل عن أسبوع فاكره، حلو أو وحش: حصل إيه، وكان لازم تعمل إيه، والناس قالت إيه لما حكيتلهم.' },
-  help: [
-    { en: 'Use the past: worked, wrote, made, got, lost, went.', ar: 'استخدم الماضي: worked و wrote و made و got و lost و went.' },
-    { en: 'Use had to + the verb for what was necessary.', ar: 'استخدم had to + الفعل للضروري.' },
-    { en: 'Finish with what someone said: she said congratulations, or I am sorry to hear that.', ar: 'اختم باللي حد قاله: she said congratulations أو I am sorry to hear that.' }
-  ],
-  starters: ['Last month I had …', 'I had to …', 'Then my boss said …', 'In the end, …', 'My friend said …', 'It was a hard week.', 'Last week I …'],
-  phrases: ['had to', 'last week', 'in the end', 'congratulations', 'sorry to hear'],
-  model: 'Last month I had a very hard week. I had to write a big report for my boss, and I had to finish it on Thursday. So I worked late on Monday, Tuesday and Wednesday. On Thursday my boss said I had to change some things, and I worked all day Friday too. I didn\'t have a minute to relax. But the report was good, and my boss loved it. She said congratulations, and I am going to present it next week. My friend said I am sorry to hear that you worked so hard, and then he bought me dinner.'
+ sentences: 8, minWords: 60, needPhrases: 3,
+ prompt: { en: 'Write a paragraph of eight sentences about a week you remember, good or bad: what happened, what you had to do, and what people said when you told them.', ar: 'اكتب فقرة من تماني جمل عن أسبوع فاكره، حلو أو وحش: حصل إيه، وكان لازم تعمل إيه، والناس قالت إيه لما حكيتلهم.' },
+ help: [
+ { en: 'Use the past: worked, wrote, made, got, lost, went.', ar: 'استخدم الماضي: worked و wrote و made و got و lost و went.' },
+ { en: 'Use had to + the verb for what was necessary.', ar: 'استخدم had to + الفعل للضروري.' },
+ { en: 'Finish with what someone said: she said congratulations, or I am sorry to hear that.', ar: 'اختم باللي حد قاله: she said congratulations أو I am sorry to hear that.' }
+ ],
+ starters: ['Last month I had …', 'I had to …', 'Then my boss said …', 'In the end, …', 'My friend said …', 'It was a hard week.', 'Last week I …'],
+ phrases: ['had to', 'last week', 'in the end', 'congratulations', 'sorry to hear'],
+ model: 'Last month I had a very hard week. I had to write a big report for my boss, and I had to finish it on Thursday. So I worked late on Monday, Tuesday and Wednesday. On Thursday my boss said I had to change some things, and I worked all day Friday too. I didn\'t have a minute to relax. But the report was good, and my boss loved it. She said congratulations, and I am going to present it next week. My friend said I am sorry to hear that you worked so hard, and then he bought me dinner.'
 };
 
 /* ---------- 6. SPEAKING ---------- */
 window.SPEAKING = {
-  minSeconds: 20, fastSeconds: 5,
-  tips: [
-    { en: 'Answer with did and had to: I had to work, I didn\'t sleep.', ar: 'أجب بـ did و had to: I had to work و I didn\'t sleep.' },
-    { en: 'Give the news first, then what happened.', ar: 'قول الخبر الأول، وبعدين اللي حصل.' },
-    { en: 'If you stop, answer with the news response: I\'m sorry to hear that.', ar: 'لو وقفت، رد برد الخبر: I\'m sorry to hear that.' }
-  ],
-  qs: [
-    { id: 's1', q: 'Did you have a busy week? What did you have to do?',
-      qAr: 'كان عندك أسبوع مشغول؟ كان لازم تعمل إيه؟',
-      use: ['Yes, I did. I had to …', 'No, I didn\'t.'],
-      model: 'Yes, I did. I had to work late on Tuesday and Wednesday, and I had to finish a report for my manager.',
-      modelAr: 'أيوه. كان لازم أتأخر التلات والأربع، وكان لازم أخلص تقرير لمديري.' },
-    { id: 's2', q: 'Did you get a lot of emails this week?',
-      qAr: 'وصلك إيميلات كتير الأسبوع ده؟',
-      use: ['Yes, I did. I got …', 'No, I didn\'t.'],
-      model: 'Yes, I did. I got about forty emails on Sunday and thirty on Monday. Most of them were from work.',
-      modelAr: 'أيوه. وصلني حوالي أربعين إيميل الحد وتلاتين الاتنين. معظمهم من الشغل.' },
-    { id: 's3', q: 'Did you go to any meetings or appointments this week?',
-      qAr: 'حضرت اجتماعات أو مواعيد الأسبوع ده؟',
-      use: ['Yes, I did. I had …', 'No, I didn\'t.'],
-      model: 'Yes, I did. I had two appointments on Wednesday, one with my boss and one with a client.',
-      modelAr: 'أيوه. كان عندي موعدين الأربع، واحد مع مديري وواحد مع عميل.' },
-    { id: 's4', q: 'Tell me about a piece of good news you heard recently.',
-      qAr: 'حكالي عن خبر حلو سمعته قريب.',
-      use: ['My friend told me …', 'I said congratulations.'],
-      model: 'My friend told me he got a new job in a bank. I said congratulations, and he said he starts next month.',
-      modelAr: 'صاحبي قاللي إنه خد شغل جديد في بنك. قلتله مبروك، وقاللي بيبدأ الشهر الجاي.' },
-    { id: 's5', q: 'Tell me about a piece of bad news, and how you answered.',
-      qAr: 'حكالي عن خبر وحش، ورديت إزاي.',
-      use: ['He told me …', 'I said I\'m sorry to hear that.'],
-      model: 'A friend told me he failed his driving test. I said I\'m sorry to hear that, and I told him he can take it again next month.',
-      modelAr: 'صاحب قاللي إنه سقط في اختبار السواقة. قلتله أنا آسف أسمع كده، وقولتله يقدر يخده تاني الشهر الجاي.' },
-    { id: 's6', q: 'What did you have to do last week that you didn\'t want to do?',
-      qAr: 'كان لازم تعمل إيه الأسبوع اللي فات وإنت ما كنتش عايزه؟',
-      use: ['I had to …', 'I didn\'t want to, but …'],
-      model: 'I had to clean the flat on Friday, and I didn\'t want to. But my family came on Saturday, so I had to do it.',
-      modelAr: 'كان لازم أنضف الشقة الجمعة، وما كنتش عايز. بس عيلتي جت السبت، فكان لازم أعملها.' }
-  ]
+ minSeconds: 20, fastSeconds: 5,
+ tips: [
+ { en: 'Answer with did and had to: I had to work, I didn\'t sleep.', ar: 'أجب بـ did و had to: I had to work و I didn\'t sleep.' },
+ { en: 'Give the news first, then what happened.', ar: 'قول الخبر الأول، وبعدين اللي حصل.' },
+ { en: 'If you stop, answer with the news response: I\'m sorry to hear that.', ar: 'لو وقفت، رد برد الخبر: I\'m sorry to hear that.' }
+ ],
+ qs: [
+ { id: 's1', q: 'Did you have a busy week? What did you have to do?',
+ qAr: 'كان عندك أسبوع مشغول؟ كان لازم تعمل إيه؟',
+ use: ['Yes, I did. I had to …', 'No, I didn\'t.'],
+ model: 'Yes, I did. I had to work late on Tuesday and Wednesday, and I had to finish a report for my manager.',
+ modelAr: 'أيوه. كان لازم أتأخر التلات والأربع، وكان لازم أخلص تقرير لمديري.' },
+ { id: 's2', q: 'Did you get a lot of emails this week?',
+ qAr: 'وصلك إيميلات كتير الأسبوع ده؟',
+ use: ['Yes, I did. I got …', 'No, I didn\'t.'],
+ model: 'Yes, I did. I got about forty emails on Sunday and thirty on Monday. Most of them were from work.',
+ modelAr: 'أيوه. وصلني حوالي أربعين إيميل الحد وتلاتين الاتنين. معظمهم من الشغل.' },
+ { id: 's3', q: 'Did you go to any meetings or appointments this week?',
+ qAr: 'حضرت اجتماعات أو مواعيد الأسبوع ده؟',
+ use: ['Yes, I did. I had …', 'No, I didn\'t.'],
+ model: 'Yes, I did. I had two appointments on Wednesday, one with my boss and one with a client.',
+ modelAr: 'أيوه. كان عندي موعدين الأربع، واحد مع مديري وواحد مع عميل.' },
+ { id: 's4', q: 'Tell me about a piece of good news you heard recently.',
+ qAr: 'حكالي عن خبر حلو سمعته قريب.',
+ use: ['My friend told me …', 'I said congratulations.'],
+ model: 'My friend told me he got a new job in a bank. I said congratulations, and he said he starts next month.',
+ modelAr: 'صاحبي قاللي إنه خد شغل جديد في بنك. قلتله مبروك، وقاللي بيبدأ الشهر الجاي.' },
+ { id: 's5', q: 'Tell me about a piece of bad news, and how you answered.',
+ qAr: 'حكالي عن خبر وحش، ورديت إزاي.',
+ use: ['He told me …', 'I said I\'m sorry to hear that.'],
+ model: 'A friend told me he failed his driving test. I said I\'m sorry to hear that, and I told him he can take it again next month.',
+ modelAr: 'صاحب قاللي إنه سقط في اختبار السواقة. قلتله أنا آسف أسمع كده، وقولتله يقدر يخده تاني الشهر الجاي.' },
+ { id: 's6', q: 'What did you have to do last week that you didn\'t want to do?',
+ qAr: 'كان لازم تعمل إيه الأسبوع اللي فات وإنت ما كنتش عايزه؟',
+ use: ['I had to …', 'I didn\'t want to, but …'],
+ model: 'I had to clean the flat on Friday, and I didn\'t want to. But my family came on Saturday, so I had to do it.',
+ modelAr: 'كان لازم أنضف الشقة الجمعة، وما كنتش عايز. بس عيلتي جت السبت، فكان لازم أعملها.' }
+ ]
 };
 
 /* ---------- 7. SHADOWING ---------- */
-/* Every line is a sentence from the deck's own recording for page 102, in the order it is spoken. */
+/* Every line is a sentence from this session's recording, in the order it is spoken. */
 window.SHADOW = {
-  minTakes: 1,
-  audio: 'l3s5-listen.mp3',
-  lines: [
-      {"id":"s01","slow":"l3s5-s01-slow.wav","who":"Hala","text":"Sherif! I didn't see you last week. How did it go?","ar":"شريف! ما شفتكش الأسبوع اللي فات. الدنيا مشيت إزاي؟","tip":{"en":"How did it joins: /haʊdɪdɪt/.","ar":"How did it بتتصل: /haʊdɪdɪt/."},"start":0.35,"end":4.47},
-      {"id":"s02","slow":"l3s5-s02-slow.wav","who":"Sherif","text":"Not great, actually. I had to work all weekend, so I missed my sister's wedding.","ar":"مش حلو بصراحة. كان لازم أشتغل الويك إند كله، ففاتتني فرح أختي.","tip":{"en":"had to is weak: /hætə/. The voice falls: bad news.","ar":"had to ضعيفة: /hætə/. والصوت ينزل: خبر وحش."},"start":4.82,"end":11.3},
-      {"id":"s03","slow":"l3s5-s03-slow.wav","who":"Hala","text":"You did? I'm sorry to hear that.","ar":"بجد؟ أنا آسفة أسمع كده.","tip":{"en":"You did? rises; the answer falls.","ar":"You did? بترتفع، والرد بينزل."},"start":11.65,"end":14.37},
-      {"id":"s04","slow":"l3s5-s04-slow.wav","who":"Sherif","text":"Yeah. My boss had to finish a project, and I had to stay with him.","ar":"أيوه. مديري كان لازم يخلص مشروع، وأنا كان لازم أستنى معاه.","tip":{"en":"Two had to in one line: keep them weak.","ar":"اتنين had to في سطر: خليهم ضعاف."},"start":14.72,"end":19.48},
-      {"id":"s05","slow":"l3s5-s05-slow.wav","who":"Hala","text":"That's too bad. But listen, I have news too. I passed my driving test.","ar":"ده وحش. بس اسمع، أنا عندي خبر كمان. نجحت في اختبار السواقة.","tip":{"en":"The voice rises on passed: good news.","ar":"الصوت بيرتفع على passed: خبر حلو."},"start":19.83,"end":27.67},
-      {"id":"s06","slow":"l3s5-s06-slow.wav","who":"Sherif","text":"You did? That's great. Congratulations!","ar":"بجد؟ ده عظيم. مبروك!","tip":{"en":"Congratulations is long: keep every syllable.","ar":"Congratulations طويلة: طلع كل مقطع."},"start":28.02,"end":32.22},
-      {"id":"s07","slow":"l3s5-s07-slow.wav","who":"Hala","text":"Thanks. I failed it twice before, so this time I practiced every day.","ar":"شكراً. سقطت فيها مرتين قبل كده، فالمرة دي اتدربت كل يوم.","tip":{"en":"failed and practiced both end in /t/.","ar":"failed و practiced الاتنين بينتهوا بـ /t/."},"start":32.57,"end":38.09},
-      {"id":"s08","slow":"l3s5-s08-slow.wav","who":"Sherif","text":"Good for you. Did you drive here today?","ar":"برافو عليكي. سوّقتي لحد هنا النهاردة؟","tip":{"en":"Did you joins: /dɪdʒə/.","ar":"Did you بتتصل: /dɪdʒə/."},"start":38.44,"end":41.32},
-      {"id":"s09","slow":"l3s5-s09-slow.wav","who":"Hala","text":"No, I didn't. I don't have a car yet. But I drove my father's car on Sunday.","ar":"لأ. لسه ما عنديش عربية. بس سوّقت عربية بابا يوم الحد.","tip":{"en":"drove is irregular; didn't takes the plain verb.","ar":"drove شاذة، و didn't بياخد الفعل الأساسي."},"start":41.67,"end":46.63},
-      {"id":"s10","slow":"l3s5-s10-slow.wav","who":"Sherif","text":"Nice. So next week you can drive me to work.","ar":"حلو. يعني الأسبوع الجاي تقدر تسوقني للشغل.","tip":{"en":"A joke at the end: the voice stays light and rises.","ar":"نكتة في الآخر: الصوت يفضل خفيف ويرتفع."},"start":46.98,"end":50.46}
-    ],
-  src: { en: 'Lines from the recording you heard in the lecture, page 102, in the order they are spoken. The recording has no pause between the conversations, so the model for each line is the device voice; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في المحاضرة، صفحة 102، بالترتيب. التسجيل مفيهوش وقفة بين المحادثات، فالموديل بصوت الجهاز؛ والتسجيل كله بيتشغل فوق.' }
+ minTakes: 1,
+ audio: 'l3s5-listen.mp3',
+ lines: [
+ {"id":"s01","slow":"l3s5-s01-slow.wav","who":"Hala","text":"Sherif! I didn't see you last week. How did it go?","ar":"شريف! ما شفتكش الأسبوع اللي فات. الدنيا مشيت إزاي؟","tip":{"en":"How did it joins: /haʊdɪdɪt/.","ar":"How did it بتتصل: /haʊdɪdɪt/."},"start":0.35,"end":4.47},
+ {"id":"s02","slow":"l3s5-s02-slow.wav","who":"Sherif","text":"Not great, actually. I had to work all weekend, so I missed my sister's wedding.","ar":"مش حلو بصراحة. كان لازم أشتغل الويك إند كله، ففاتتني فرح أختي.","tip":{"en":"had to is weak: /hætə/. The voice falls: bad news.","ar":"had to ضعيفة: /hætə/. والصوت ينزل: خبر وحش."},"start":4.82,"end":11.3},
+ {"id":"s03","slow":"l3s5-s03-slow.wav","who":"Hala","text":"You did? I'm sorry to hear that.","ar":"بجد؟ أنا آسفة أسمع كده.","tip":{"en":"You did? rises; the answer falls.","ar":"You did? بترتفع، والرد بينزل."},"start":11.65,"end":14.37},
+ {"id":"s04","slow":"l3s5-s04-slow.wav","who":"Sherif","text":"Yeah. My boss had to finish a project, and I had to stay with him.","ar":"أيوه. مديري كان لازم يخلص مشروع، وأنا كان لازم أستنى معاه.","tip":{"en":"Two had to in one line: keep them weak.","ar":"اتنين had to في سطر: خليهم ضعاف."},"start":14.72,"end":19.48},
+ {"id":"s05","slow":"l3s5-s05-slow.wav","who":"Hala","text":"That's too bad. But listen, I have news too. I passed my driving test.","ar":"ده وحش. بس اسمع، أنا عندي خبر كمان. نجحت في اختبار السواقة.","tip":{"en":"The voice rises on passed: good news.","ar":"الصوت بيرتفع على passed: خبر حلو."},"start":19.83,"end":27.67},
+ {"id":"s06","slow":"l3s5-s06-slow.wav","who":"Sherif","text":"You did? That's great. Congratulations!","ar":"بجد؟ ده عظيم. مبروك!","tip":{"en":"Congratulations is long: keep every syllable.","ar":"Congratulations طويلة: طلع كل مقطع."},"start":28.02,"end":32.22},
+ {"id":"s07","slow":"l3s5-s07-slow.wav","who":"Hala","text":"Thanks. I failed it twice before, so this time I practiced every day.","ar":"شكراً. سقطت فيها مرتين قبل كده، فالمرة دي اتدربت كل يوم.","tip":{"en":"failed and practiced both end in /t/.","ar":"failed و practiced الاتنين بينتهوا بـ /t/."},"start":32.57,"end":38.09},
+ {"id":"s08","slow":"l3s5-s08-slow.wav","who":"Sherif","text":"Good for you. Did you drive here today?","ar":"برافو عليكي. سوّقتي لحد هنا النهاردة؟","tip":{"en":"Did you joins: /dɪdʒə/.","ar":"Did you بتتصل: /dɪdʒə/."},"start":38.44,"end":41.32},
+ {"id":"s09","slow":"l3s5-s09-slow.wav","who":"Hala","text":"No, I didn't. I don't have a car yet. But I drove my father's car on Sunday.","ar":"لأ. لسه ما عنديش عربية. بس سوّقت عربية بابا يوم الحد.","tip":{"en":"drove is irregular; didn't takes the plain verb.","ar":"drove شاذة، و didn't بياخد الفعل الأساسي."},"start":41.67,"end":46.63},
+ {"id":"s10","slow":"l3s5-s10-slow.wav","who":"Sherif","text":"Nice. So next week you can drive me to work.","ar":"حلو. يعني الأسبوع الجاي تقدر تسوقني للشغل.","tip":{"en":"A joke at the end: the voice stays light and rises.","ar":"نكتة في الآخر: الصوت يفضل خفيف ويرتفع."},"start":46.98,"end":50.46}
+ ],
+ src: { en: 'Lines from the recording you heard in the lecture, in the order they are spoken. The recording has no pause between the conversations, so the model for each line is the device voice; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في المحاضرة، بالترتيب. التسجيل مفيهوش وقفة بين المحادثات، فالموديل بصوت الجهاز؛ والتسجيل كله بيتشغل فوق.' }
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 6 ---------- */
-/* Session 6 of Level 3 finishes Unit 10: a weekly planner in the past, responding to news, and a blog
-   about a crazy day. Read from the Level 3 Session 6 deck. */
+/* Session 6 of Level 3 finishes : a weekly planner in the past, responding to news, and a blog
+ about a crazy day. Read from the Level 3 Session 6 session. */
 window.PREP = {
-  next: 6,
-  vocab: [
-    { en: 'Good for you!', ar: 'برافو عليك!', pct: 100, ex: 'I bought a new TV today. Good for you!', src: 'deck' },
-    { en: 'Congratulations!', ar: 'مبروك!', pct: 90, ex: 'My wife had a baby girl last night. Congratulations!', src: 'deck' },
-    { en: 'Good luck!', ar: 'حظ سعيد!', pct: 80, ex: 'I have a job interview today. Good luck!', src: 'deck' },
-    { en: 'Happy birthday!', ar: 'كل سنة وانت طيب!', pct: 70, ex: 'I am 25 today! Happy birthday!', src: 'deck' },
-    { en: 'Thank goodness!', ar: 'الحمد لله!', pct: 60, ex: 'I finally passed my English exam. Thank goodness!', src: 'deck' },
-    { en: "I'm sorry to hear that.", ar: 'أنا آسف أسمع كده.', pct: 50, ex: "I didn't get the job I wanted. I'm sorry to hear that.", src: 'deck' },
-    { en: 'a planner', ar: 'مفكرة أسبوعية', pct: 40, ex: 'Read Jenna\'s planner for the week.', src: 'deck' },
-    { en: 'an appointment', ar: 'موعد', pct: 30, ex: 'She had a doctor\'s appointment at two.', src: 'deck' }
-  ],
-  errorNote: { en: 'The answer has to match the news. Good for you answers someone\'s good news about themselves, Congratulations answers a birth or a marriage or a new job, Good luck comes before a test or an interview, and I am sorry to hear that answers bad news. An interview is not news yet, so it takes good luck, not congratulations.', ar: 'الرد لازم يناسب الخبر. Good for you بترد على خبر حلو حد عمله لنفسه، و Congratulations للولادة أو الجواز أو الشغل الجديد، و Good luck قبل امتحان أو مقابلة، و I am sorry to hear that للخبر الوحش. والمقابلة لسه مش خبر، فبتاخد good luck مش congratulations.' },
-  quiz: [
-    { id: 'q1', q: '"I have a job interview today." "___"', o: ['Good luck!', 'Congratulations!', 'Happy birthday!', "I'm sorry to hear that."], a: 0,
-      why: { en: 'The interview has not happened yet, so good luck.', ar: 'المقابلة لسه ما حصلتش، فـ good luck.' } },
-    { id: 'q2', q: '"My wife had a baby girl last night." "___"', o: ['Congratulations!', 'Good luck!', 'Thank goodness!', "I'm sorry to hear that."], a: 0,
-      why: { en: 'A birth takes congratulations.', ar: 'الولادة بتاخد congratulations.' } },
-    { id: 'q3', q: '"I didn\'t get the job I wanted." "___"', o: ["I'm sorry to hear that.", 'Congratulations!', 'Good for you!', 'Happy birthday!'], a: 0,
-      why: { en: 'That is bad news, so sympathy.', ar: 'ده خبر وحش، فتعاطف.' } },
-    { id: 'q4', q: 'Which sentence is about a plan for the week?', o: ['I have a piano lesson at 4.30.', 'I had a piano lesson at 4.30.', 'I am having a piano lesson yesterday.'], a: 0,
-      why: { en: 'The planner is for the week ahead.', ar: 'المفكرة للأسبوع الجاي.' } }
-  ],
-  pass: 0.75,
-  readingTitle: { en: 'Listen again: responding to news', ar: 'اسمع تاني: الرد على الأخبار' },
-  dialogue: [
-    { who: 'The book', text: 'In Session 6 the class reads Jenna\'s weekly planner and finishes the sentences with the simple past, then practises responding to news: Good for you, Congratulations, Good luck, Happy birthday, Thank goodness, I am sorry to hear that. After that you read Peter\'s blog about a crazy day. Before the class, say these two out loud: I bought a new TV today. Good for you! and I did not get the job I wanted. I am sorry to hear that.' }
-  ],
-  readQ: { q: '"I finally passed my English exam." Which answer fits?',
-    o: ['Thank goodness!', 'Good luck!', 'Happy birthday!', "I'm sorry to hear that."], a: 0,
-    why: { en: 'Passing an exam is good news after a worry: thank goodness.', ar: 'النجاح في امتحان خبر حلو بعد قلق: thank goodness.' } },
-  marks: ['Good for you', 'Congratulations', 'Good luck', 'Happy birthday', 'Thank goodness', 'Sorry to hear that', 'planner', 'appointment'],
-  videoQs: []
+ next: 6,
+ vocab: [
+ { en: 'Good for you!', ar: 'برافو عليك!', pct: 100, ex: 'I bought a new TV today. Good for you!', src: 'session' },
+ { en: 'Congratulations!', ar: 'مبروك!', pct: 90, ex: 'My wife had a baby girl last night. Congratulations!', src: 'session' },
+ { en: 'Good luck!', ar: 'حظ سعيد!', pct: 80, ex: 'I have a job interview today. Good luck!', src: 'session' },
+ { en: 'Happy birthday!', ar: 'كل سنة وانت طيب!', pct: 70, ex: 'I am 25 today! Happy birthday!', src: 'session' },
+ { en: 'Thank goodness!', ar: 'الحمد لله!', pct: 60, ex: 'I finally passed my English exam. Thank goodness!', src: 'session' },
+ { en: "I'm sorry to hear that.", ar: 'أنا آسف أسمع كده.', pct: 50, ex: "I didn't get the job I wanted. I'm sorry to hear that.", src: 'session' },
+ { en: 'a planner', ar: 'مفكرة أسبوعية', pct: 40, ex: 'Read Jenna\'s planner for the week.', src: 'session' },
+ { en: 'an appointment', ar: 'موعد', pct: 30, ex: 'She had a doctor\'s appointment at two.', src: 'session' }
+ ],
+ errorNote: { en: 'The answer has to match the news. Good for you answers someone\'s good news about themselves, Congratulations answers a birth or a marriage or a new job, Good luck comes before a test or an interview, and I am sorry to hear that answers bad news. An interview is not news yet, so it takes good luck, not congratulations.', ar: 'الرد لازم يناسب الخبر. Good for you بترد على خبر حلو حد عمله لنفسه، و Congratulations للولادة أو الجواز أو الشغل الجديد، و Good luck قبل امتحان أو مقابلة، و I am sorry to hear that للخبر الوحش. والمقابلة لسه مش خبر، فبتاخد good luck مش congratulations.' },
+ quiz: [
+ { id: 'q1', q: '"I have a job interview today." "___"', o: ['Good luck!', 'Congratulations!', 'Happy birthday!', "I'm sorry to hear that."], a: 0,
+ why: { en: 'The interview has not happened yet, so good luck.', ar: 'المقابلة لسه ما حصلتش، فـ good luck.' } },
+ { id: 'q2', q: '"My wife had a baby girl last night." "___"', o: ['Congratulations!', 'Good luck!', 'Thank goodness!', "I'm sorry to hear that."], a: 0,
+ why: { en: 'A birth takes congratulations.', ar: 'الولادة بتاخد congratulations.' } },
+ { id: 'q3', q: '"I didn\'t get the job I wanted." "___"', o: ["I'm sorry to hear that.", 'Congratulations!', 'Good for you!', 'Happy birthday!'], a: 0,
+ why: { en: 'That is bad news, so sympathy.', ar: 'ده خبر وحش، فتعاطف.' } },
+ { id: 'q4', q: 'Which sentence is about a plan for the week?', o: ['I have a piano lesson at 4.30.', 'I had a piano lesson at 4.30.', 'I am having a piano lesson yesterday.'], a: 0,
+ why: { en: 'The planner is for the week ahead.', ar: 'المفكرة للأسبوع الجاي.' } }
+ ],
+ pass: 0.75,
+ readingTitle: { en: 'Listen again: responding to news', ar: 'اسمع تاني: الرد على الأخبار' },
+ dialogue: [
+ { who: 'this session', text: 'In Session 6 the class reads Jenna\'s weekly planner and finishes the sentences with the simple past, then practises responding to news: Good for you, Congratulations, Good luck, Happy birthday, Thank goodness, I am sorry to hear that. After that you read Peter\'s blog about a crazy day. Before the class, say these two out loud: I bought a new TV today. Good for you! and I did not get the job I wanted. I am sorry to hear that.' }
+ ],
+ readQ: { q: '"I finally passed my English exam." Which answer fits?',
+ o: ['Thank goodness!', 'Good luck!', 'Happy birthday!', "I'm sorry to hear that."], a: 0,
+ why: { en: 'Passing an exam is good news after a worry: thank goodness.', ar: 'النجاح في امتحان خبر حلو بعد قلق: thank goodness.' } },
+ marks: ['Good for you', 'Congratulations', 'Good luck', 'Happy birthday', 'Thank goodness', 'Sorry to hear that', 'planner', 'appointment'],
+ videoQs: []
 };

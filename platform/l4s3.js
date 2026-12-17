@@ -2,30 +2,30 @@
 window.SESSION_KEY = 'l4s3';
 window.SESSION_LEVEL = 4;
 window.SESSION_N = 3;
-/* English Land, Level 4, Session 3. Unit 1: Making friends, Lesson C (compliments and saying no) and
-   Lesson D (hobbies and free time).
-   src: "deck" = from Session3-lvl4.pptx, "deck-t" = transcribed from a picture in the deck,
-        "audio" = from the deck's own recordings, "auth" = written for this session. */
+/* English Land, Level 4, Session 3. : Making friends, (compliments and saying no) and
+ (hobbies and free time).
+ src: "session" = from Session3-lvl4.file, "session-t" = transcribed from a picture in this session,
+ "audio" = from this session's own recordings, "auth" = written for this session. */
 window.COURSE = {
-  student: { name: 'Omar' },
-  cefr: ['A1', 'A2', 'B1', 'B2'],
-  bands: [
-    { band: 'A1', levels: [1, 2, 3, 4], now: 4 },
-    { band: 'A2', levels: [5, 6, 7, 8] },
-    { band: 'B1', levels: [9, 10, 11, 12], sixMonth: true },
-    { band: 'B2', levels: [13, 14, 15, 16], goal: true }
-  ],
-  levelNow: 4,
-  session: {
-    n: 3,
-    title: { en: 'Compliments, and saying no nicely', ar: 'المجاملة، والرفض بلطف' },
-    unit: { en: 'Unit 1: Making friends — Lesson C: it\'s cold tonight, Lesson D: hobbies', ar: 'الوحدة 1: تكوين صداقات — الدرس C: الليلة برد، والدرس D: الهوايات' }
-  },
-  sessions: [
-    { n: 1, title: { en: 'Making friends: getting to know you', ar: 'نتعرف على بعض' }, src: 'deck' },
-    { n: 2, title: { en: 'Starting a conversation', ar: 'إزاي تبدأ كلام' }, src: 'deck' },
-    { n: 3, title: { en: 'Compliments, and saying no nicely', ar: 'المجاملة، والرفض بلطف' }, src: 'deck' }
-  ]
+ student: { name: 'Omar' },
+ cefr: ['A1', 'A2', 'B1', 'B2'],
+ bands: [
+ { band: 'A1', levels: [1, 2, 3, 4], now: 4 },
+ { band: 'A2', levels: [5, 6, 7, 8] },
+ { band: 'B1', levels: [9, 10, 11, 12], sixMonth: true },
+ { band: 'B2', levels: [13, 14, 15, 16], goal: true }
+ ],
+ levelNow: 4,
+ session: {
+ n: 3,
+ title: { en: 'Compliments, and saying no nicely', ar: 'المجاملة، والرفض بلطف' },
+ unit: { en: ': Making friends — : it\'s cold tonight, : hobbies', ar: 'الوحدة 1: تكوين صداقات — الدرس C: الليلة برد، والدرس D: الهوايات' }
+ },
+ sessions: [
+ { n: 1, title: { en: 'Making friends: getting to know you', ar: 'نتعرف على بعض' }, src: 'session' },
+ { n: 2, title: { en: 'Starting a conversation', ar: 'إزاي تبدأ كلام' }, src: 'session' },
+ { n: 3, title: { en: 'Compliments, and saying no nicely', ar: 'المجاملة، والرفض بلطف' }, src: 'session' }
+ ]
 };
 
 window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
@@ -33,434 +33,434 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 
 /* ---------- 1. THE LECTURE ---------- */
 window.STUDY = [
-  { id: 'warm', type: 'class', src: 'deck',
-    title: { en: 'Warm-up: homework, then the presentation', ar: 'التحضير: الواجب، وبعدها العرض' },
-    lead: { en: 'The deck opens with the homework from Session 2 and then a presentation. Give your presentation about what you found out: who you talked to, the questions you asked, and the one thing you have in common.', ar: 'العرض بيبدأ بواجب الجلسة 2 وبعدها عرض. اعمل عرضك عن اللي عرفته: اتكلمت مع مين، وسألت إيه، والحاجة الواحدة اللي بينكم من شبه.' },
-    ask: ['Who did you talk to, and where were you?', 'What did you say first?', 'Which questions did you ask?', 'What did you find out about them?', 'What do you have in common?'],
-    tell: ['Give your presentation in one minute, without reading every word.', 'Then say which opener worked best, and why.'] },
+ { id: 'warm', type: 'class', src: 'session',
+ title: { en: 'Warm-up: homework, then the presentation', ar: 'التحضير: الواجب، وبعدها الجلسة' },
+ lead: { en: 'This session opens with the homework from Session 2 and then a presentation. Give your presentation about what you found out: who you talked to, the questions you asked, and the one thing you have in common.', ar: 'الجلسة بيبدأ بواجب الجلسة 2 وبعدها عرض. اعمل عرضك عن اللي عرفته: اتكلمت مع مين، وسألت إيه، والحاجة الواحدة اللي بينكم من شبه.' },
+ ask: ['Who did you talk to, and where were you?', 'What did you say first?', 'Which questions did you ask?', 'What did you find out about them?', 'What do you have in common?'],
+ tell: ['Give your presentation in one minute, without reading every word.', 'Then say which opener worked best, and why.'] },
 
-  { id: 'pics1', type: 'pics', src: 'deck-t',
-    title: { en: 'Starting a conversation: six starters', ar: 'بداية الكلام: ست بدايات' },
-    lead: { en: 'The deck\'s page for Lesson C. Six conversation starters in a box, two short conversations under it, and one answer is given so you can see the pattern. Choose the starter that fits each conversation.', ar: 'صفحة الدرس C من العرض. ست بدايات كلام في صندوق، وتحتهم محادثتين قصيرتين، وإجابة واحدة معمولة عشان تشوف الطريقة. اختار البداية اللي تناسب كل محادثة.' },
-    figs: [
-      { img: 'img-l4s3-starters.png',
-        cap: { en: 'From the deck: the starters are Is this your first English class here? / Hi. Are you new here? Do you live around here? / Is it me, or is it kind of noisy in here? / You look really nice today. That\'s a beautiful jacket. / Boy, the food is great. And this cake is really wonderful. / Oh, it\'s cold. Can I close the window? Conversation 1: A Oh, it\'s cold. Can I close the window? B Sorry, I just opened it. I\'m a little warm, actually. Conversation 2: A You look really nice today. That\'s a beautiful jacket. B Thanks. Actually, it\'s from China.', ar: 'من العرض: البدايات هي Is this your first English class here؟ و Hi. Are you new here? Do you live around here؟ و Is it me, or is it kind of noisy in here؟ و You look really nice today. That\'s a beautiful jacket. و Boy, the food is great. And this cake is really wonderful. و Oh, it\'s cold. Can I close the window؟ المحادثة 1: A Oh, it\'s cold. Can I close the window؟ B Sorry, I just opened it. I\'m a little warm, actually. المحادثة 2: A You look really nice today. That\'s a beautiful jacket. B Thanks. Actually, it\'s from China.' } }
-    ],
-    note: { en: 'Picture from the deck.', ar: 'الصورة من العرض.' } },
+ { id: 'pics1', type: 'pics', src: 'session-t',
+ title: { en: 'Starting a conversation: six starters', ar: 'بداية الكلام: ست بدايات' },
+ lead: { en: 'This session\'s page for. Six conversation starters in a box, two short conversations under it, and one answer is given so you can see the pattern. Choose the starter that fits each conversation.', ar: 'جزء الدرس من الجلسة. ست بدايات كلام في صندوق، وتحتهم محادثتين قصيرتين، وإجابة واحدة معمولة عشان تشوف الطريقة. اختار البداية اللي تناسب كل محادثة.' },
+ figs: [
+ { img: 'img-l4s3-starters.png',
+ cap: { en: 'the starters are Is this your first English class here? / Hi. Are you new here? Do you live around here? / Is it me, or is it kind of noisy in here? / You look really nice today. That\'s a beautiful jacket. / Boy, the food is great. And this cake is really wonderful. / Oh, it\'s cold. Can I close the window? Conversation 1: A Oh, it\'s cold. Can I close the window? B Sorry, I just opened it. I\'m a little warm, actually. Conversation 2: A You look really nice today. That\'s a beautiful jacket. B Thanks. Actually, it\'s from China.', ar: 'من الجلسة: البدايات هي Is this your first English class here؟ و Hi. Are you new here? Do you live around here؟ و Is it me, or is it kind of noisy in here؟ و You look really nice today. That\'s a beautiful jacket. و Boy, the food is great. And this cake is really wonderful. و Oh, it\'s cold. Can I close the window؟ المحادثة 1: A Oh, it\'s cold. Can I close the window؟ B Sorry, I just opened it. I\'m a little warm, actually. المحادثة 2: A You look really nice today. That\'s a beautiful jacket. B Thanks. Actually, it\'s from China.' } }
+ ],
+ note: { en: '', ar: 'الصورة من الجلسة.' } },
 
-  { id: 'pics2', type: 'pics', src: 'deck-t',
-    title: { en: 'Um, actually: match the starter to the answer', ar: 'Um, actually: وصّل البداية بالإجابة' },
-    lead: { en: 'The deck\'s next page, and the heart of this lesson: every answer in the right-hand box uses actually, and actually is doing a different job in each one. It can soften a no, correct what the other person expects, or add a small surprising fact.', ar: 'الصفحة اللي بعدها في العرض، وقلب الدرس ده: كل إجابة في الصندوق اليمين فيها actually، و actually شغالة شغلانة مختلفة في كل واحدة. مرة بتلطف رفض، ومرة بتصحح اللي التاني متوقعه، ومرة بتضيف حقيقة صغيرة مفاجئة.' },
-    figs: [
-      { img: 'img-l4s3-match.png',
-        cap: { en: 'From the deck, with the book\'s answers: 1 It\'s really hot in here. b It often gets hot in here. But I feel OK today, actually. 2 Do you know anyone in this class? c No, um actually, ... I\'m a little shy. 3 Do you live in this neighborhood? e Actually, no, but I work near here. 4 Do you walk to class? a Yes, most days. It\'s actually only five minutes from work. 5 I like your necklace. d Thanks. It\'s actually from Colombia. 6 Do you like coffee? f Yeah, I do. Actually, there\'s a great coffee shop across the street.', ar: 'من العرض، بإجابات الكتاب: 1 It\'s really hot in here. مع b. 2 Do you know anyone in this class؟ مع c No, um actually, ... I\'m a little shy. 3 Do you live in this neighborhood؟ مع e Actually, no, but I work near here. 4 Do you walk to class؟ مع a Yes, most days. It\'s actually only five minutes from work. 5 I like your necklace. مع d Thanks. It\'s actually from Colombia. 6 Do you like coffee؟ مع f Yeah, I do. Actually, there\'s a great coffee shop across the street.' } }
-    ],
-    note: { en: 'Picture from the deck.', ar: 'الصورة من العرض.' } },
+ { id: 'pics2', type: 'pics', src: 'session-t',
+ title: { en: 'Um, actually: match the starter to the answer', ar: 'Um, actually: وصّل البداية بالإجابة' },
+ lead: { en: 'This session\'s next page, and the heart of this lesson: every answer in the right-hand box uses actually, and actually is doing a different job in each one. It can soften a no, correct what the other person expects, or add a small surprising fact.', ar: 'النص اللي بعدها في الجلسة، وقلب الدرس ده: كل إجابة في الصندوق اليمين فيها actually، و actually شغالة شغلانة مختلفة في كل واحدة. مرة بتلطف رفض، ومرة بتصحح اللي التاني متوقعه، ومرة بتضيف حقيقة صغيرة مفاجئة.' },
+ figs: [
+ { img: 'img-l4s3-match.png',
+ cap: { en: 'From this session, with this session\'s answers: 1 It\'s really hot in here. b It often gets hot in here. But I feel OK today, actually. 2 Do you know anyone in this class? c No, um actually. I\'m a little shy. 3 Do you live in this neighborhood? e Actually, no, but I work near here. 4 Do you walk to class? a Yes, most days. It\'s actually only five minutes from work. 5 I like your necklace. d Thanks. It\'s actually from Colombia. 6 Do you like coffee? f Yeah, I do. Actually, there\'s a great coffee shop across the street.', ar: 'من الجلسة، بإجابات النص: 1 It\'s really hot in here. مع b. 2 Do you know anyone in this class؟ مع c No, um actually. I\'m a little shy. 3 Do you live in this neighborhood؟ مع e Actually, no, but I work near here. 4 Do you walk to class؟ مع a Yes, most days. It\'s actually only five minutes from work. 5 I like your necklace. مع d Thanks. It\'s actually from Colombia. 6 Do you like coffee؟ مع f Yeah, I do. Actually, there\'s a great coffee shop across the street.' } }
+ ],
+ note: { en: '', ar: 'الصورة من الجلسة.' } },
 
-  { id: 'pics3', type: 'pics', src: 'deck-t',
-    title: { en: 'Eight tips for great social conversations', ar: 'تمانين نصيحة لكلام اجتماعي حلو' },
-    lead: { en: 'The deck\'s reading page. Read the eight tips, then answer the question above them: which of the five statements are good suggestions? Two of them are, three are the opposite of what the tips say.', ar: 'صفحة القراءة من العرض. اقرأ التمانين نصيحة، وبعدين جاوب السؤال اللي فوقهم: أنهي خمس جمل نصايح حلوة؟ اتنين منهم صح وتلاتة عكس اللي النصايح بتقوله.' },
-    figs: [
-      { img: 'img-l4s3-tips.png',
-        cap: { en: 'From the deck: 1 Have some topics ready to start a conversation. 2 Make the conversation interesting. 3 Be a good listener: eye contact, and say Yes, Hmm, Uh-huh, Right, I know. 4 Don\'t be boring: don\'t just say yes or no. 5 Don\'t talk all the time: ask How about you? 6 Ask information questions: What do you do in your free time? 7 Be positive: negative comments can sound rude, and if you don\'t want to answer, say Oh, I\'m not sure I can answer that, or I\'d rather not say. 8 Smile. The good suggestions are Ask questions that start with what, where, how, or when, and Have some good topics to discuss.', ar: 'من العرض: 1 جهّز مواضيع تبدأ بيها الكلام. 2 خلي الكلام ممتع. 3 اسمع كويس: تواصل بالعين وقول Yes و Hmm و Uh-huh و Right و I know. 4 ما تبقاش ممل: ما تجاوبش أيوه أو لأ بس. 5 ما تتكلمش طول الوقت: اسأل How about you؟ 6 اسأل أسئلة معلومات: What do you do in your free time؟ 7 خليك إيجابي: التعليقات السلبية بتبقى قليلة الأدب، ولو ما عايزش تجاوب قول Oh, I\'m not sure I can answer that أو I\'d rather not say. 8 ابتسم. والنصايح الصح هي Ask questions that start with what, where, how, or when و Have some good topics to discuss.' } }
-    ],
-    note: { en: 'Picture from the deck.', ar: 'الصورة من العرض.' } },
+ { id: 'pics3', type: 'pics', src: 'session-t',
+ title: { en: 'Eight tips for great social conversations', ar: 'تمانين نصيحة لكلام اجتماعي حلو' },
+ lead: { en: 'This session\'s reading page. Read the eight tips, then answer the question above them: which of the five statements are good suggestions? Two of them are, three are the opposite of what the tips say.', ar: 'نص القراءة من الجلسة. اقرأ التمانين نصيحة، وبعدين جاوب السؤال اللي فوقهم: أنهي خمس جمل نصايح حلوة؟ اتنين منهم صح وتلاتة عكس اللي النصايح بتقوله.' },
+ figs: [
+ { img: 'img-l4s3-tips.png',
+ cap: { en: '1 Have some topics ready to start a conversation. 2 Make the conversation interesting. 3 Be a good listener: eye contact, and say Yes, Hmm, Uh-huh, Right, I know. 4 Don\'t be boring: don\'t just say yes or no. 5 Don\'t talk all the time: ask How about you? 6 Ask information questions: What do you do in your free time? 7 Be positive: negative comments can sound rude, and if you don\'t want to answer, say Oh, I\'m not sure I can answer that, or I\'d rather not say. 8 Smile. The good suggestions are Ask questions that start with what, where, how, or when, and Have some good topics to discuss.', ar: 'من الجلسة: 1 جهّز مواضيع تبدأ بيها الكلام. 2 خلي الكلام ممتع. 3 اسمع كويس: تواصل بالعين وقول Yes و Hmm و Uh-huh و Right و I know. 4 ما تبقاش ممل: ما تجاوبش أيوه أو لأ بس. 5 ما تتكلمش طول الوقت: اسأل How about you؟ 6 اسأل أسئلة معلومات: What do you do in your free time؟ 7 خليك إيجابي: التعليقات السلبية بتبقى قليلة الأدب، ولو ما عايزش تجاوب قول Oh, I\'m not sure I can answer that أو I\'d rather not say. 8 ابتسم. والنصايح الصح هي Ask questions that start with what, where, how, or when و Have some good topics to discuss.' } }
+ ],
+ note: { en: '', ar: 'الصورة من الجلسة.' } },
 
-  { id: 'clip1', type: 'clip', src: 'audio',
-    title: { en: 'The recording: Brad answers five questions', ar: 'التسجيل: براد بيجاوب خمس أسئلة' },
-    lead: { en: 'The book\'s own recording, page 13. A student reporter asks Brad five questions and you hear Brad answer them. The order he answers in is: 1 What are your hobbies? 2 What else do you enjoy doing in your free time? 3 Can you play a musical instrument? 4 Are you good at sports? 5 Are you interested in learning new things? Listen once without reading, then again with the lines.', ar: 'تسجيل الكتاب نفسه صفحة 13. مراسل طالب بيسأل براد خمس أسئلة وإنت بتسمع براد بيجاوب. ترتيب إجاباته: 1 What are your hobbies؟ 2 What else do you enjoy doing in your free time؟ 3 Can you play a musical instrument؟ 4 Are you good at sports؟ 5 Are you interested in learning new things؟ اسمع مرة من غير ما تقرا، ومرة تانية مع السطور.' },
-    audio: 'l4s3-a1.mp3',
-    lines: [
-      { en: 'Well, I enjoy writing. I like to do a bit of creative writing every day, in the evenings mostly.', ar: 'بحب الكتابة. بكتب كتابة إبداعية شوية كل يوم، بالليل غالباً.' },
-      { en: 'Someday I want to write a novel, but for now it\'s just a hobby.', ar: 'يوماً ما عايز أكتب رواية، بس دلوقتي دي مجرد هواية.' },
-      { en: 'Well, I design cards. I\'m good at drawing, and I\'m really into computer graphics, so I sit and learn new programs and I play around with them.', ar: 'أنا بصمم كروت. شاطر في الرسم، وبحب الجرافيك بالكمبيوتر قوي، فبقعد أتعلم برامج جديدة وأجرب فيها.' },
-      { en: 'Yeah, I play the saxophone, and I can play the piano a little, but not very well.', ar: 'أيوه بعزف ساكسفون، وبعرف أعزف بيانو شوية، بس مش أوي.' },
-      { en: 'I\'d like to play in a jazz band or something. And I like to sing, but I really can\'t sing at all.', ar: 'نفسي أعزف في باند جاز أو حاجة. وبحب أغني، بس ما بعرفش أغني خالص.' },
-      { en: 'Not really. I prefer to watch sports on TV. I like to play pool.', ar: 'مش أوي. أفضل أتفرج على الرياضة في التلفزيون. وبحب ألعب بلياردو.' },
-      { en: 'I guess I jog occasionally, but I hate going to the gym and working out.', ar: 'بجري أحياناً، بس بكره الجيم والتمرين.' },
-      { en: 'Yeah, I love to do new stuff all the time, learn new skills, you know?', ar: 'أيوه، بحب أعمل حاجات جديدة طول الوقت، وأتعلم مهارات جديدة.' },
-      { en: 'I\'m really excited about writing for The College News.', ar: 'أنا متحمس جداً إني أكتب في جريدة الكلية.' }
-    ] },
+ { id: 'clip1', type: 'clip', src: 'audio',
+ title: { en: 'The recording: Brad answers five questions', ar: 'التسجيل: براد بيجاوب خمس أسئلة' },
+ lead: { en: 'The recording. A student reporter asks Brad five questions and you hear Brad answer them. The order he answers in is: 1 What are your hobbies? 2 What else do you enjoy doing in your free time? 3 Can you play a musical instrument? 4 Are you good at sports? 5 Are you interested in learning new things? Listen once without reading, then again with the lines.', ar: 'التسجيل نفسه. مراسل طالب بيسأل براد خمس أسئلة وإنت بتسمع براد بيجاوب. ترتيب إجاباته: 1 What are your hobbies؟ 2 What else do you enjoy doing in your free time؟ 3 Can you play a musical instrument؟ 4 Are you good at sports؟ 5 Are you interested in learning new things؟ اسمع مرة من غير ما تقرا، ومرة تانية مع السطور.' },
+ audio: 'l4s3-a1.mp3',
+ lines: [
+ { en: 'Well, I enjoy writing. I like to do a bit of creative writing every day, in the evenings mostly.', ar: 'بحب النصة. بكتب كتابة إبداعية شوية كل يوم، بالليل غالباً.' },
+ { en: 'Someday I want to write a novel, but for now it\'s just a hobby.', ar: 'يوماً ما عايز أكتب رواية، بس دلوقتي دي مجرد هواية.' },
+ { en: 'Well, I design cards. I\'m good at drawing, and I\'m really into computer graphics, so I sit and learn new programs and I play around with them.', ar: 'أنا بصمم كروت. شاطر في الرسم، وبحب الجرافيك بالكمبيوتر قوي، فبقعد أتعلم برامج جديدة وأجرب فيها.' },
+ { en: 'Yeah, I play the saxophone, and I can play the piano a little, but not very well.', ar: 'أيوه بعزف ساكسفون، وبعرف أعزف بيانو شوية، بس مش أوي.' },
+ { en: 'I\'d like to play in a jazz band or something. And I like to sing, but I really can\'t sing at all.', ar: 'نفسي أعزف في باند جاز أو حاجة. وبحب أغني، بس ما بعرفش أغني خالص.' },
+ { en: 'Not really. I prefer to watch sports on TV. I like to play pool.', ar: 'مش أوي. أفضل أتفرج على الرياضة في التلفزيون. وبحب ألعب بلياردو.' },
+ { en: 'I guess I jog occasionally, but I hate going to the gym and working out.', ar: 'بجري أحياناً، بس بكره الجيم والتمرين.' },
+ { en: 'Yeah, I love to do new stuff all the time, learn new skills, you know?', ar: 'أيوه، بحب أعمل حاجات جديدة طول الوقت، وأتعلم مهارات جديدة.' },
+ { en: 'I\'m really excited about writing for The College News.', ar: 'أنا متحمس جداً إني أكتب في جريدة الكلية.' }
+ ] },
 
-  { id: 'clip2', type: 'clip', src: 'audio',
-    title: { en: 'The recording: Sara and Greg', ar: 'التسجيل: سارة وجريج' },
-    lead: { en: 'The book\'s own recording, page 21, and the best model in the lesson: two people find out what each other does in their free time, and both say no before they say what they do like. Listen for how Sara says no three times without being rude.', ar: 'تسجيل الكتاب نفسه صفحة 21، وأحسن مثال في الدرس: شخصين بيعرفوا بعض بيعملوا إيه في وقت فراغهم، والاتنين بيقولوا لأ قبل ما يقولوا اللي بيحبوه. اسمع سارة بتقول لأ تلات مرات من غير ما تبقى قليلة الأدب.' },
-    audio: 'l4s3-a2.mp3',
-    lines: [
-      { en: 'Hmm, that smells really good. What is it?', ar: 'ريحته حلوة قوي. ده إيه؟' },
-      { en: 'Homemade lasagna.', ar: 'لازانيا بيتي.' },
-      { en: 'Nice. Do you do a lot of cooking?', ar: 'حلو. بتطبخ كتير؟' },
-      { en: 'Not really. But I like to make pasta dishes. How about you? Do you enjoy cooking?', ar: 'مش أوي. بس بحب أعمل أطباق مكرونة. وإنتي؟ بتحبي الطبخ؟' },
-      { en: 'Um, no, not really. I mean, I cook every day, but I\'m not really into it.', ar: 'لأ، مش أوي. يعني بطبخ كل يوم، بس مش متحمسة ليه.' },
-      { en: 'So what do you do in your free time? Do you have any hobbies, or ...?', ar: 'طب بتعملي إيه في وقت فراغك؟ عندك هوايات ولا ...؟' },
-      { en: 'Well no, I don\'t really have much time. But I do a little photography. I have a blog and post my photos on it.', ar: 'لأ، معنديش وقت كتير بصراحة. بس بعمل تصوير شوية. عندي بلوج وبنزل صوري عليه.' },
-      { en: 'Yeah? I\'d really like to take a look sometime.', ar: 'بجد؟ نفسي أشوفه.' },
-      { en: 'Sure. I can email you the link. Or stop by my desk later, and I can show you some photos.', ar: 'أكيد. أقدر أبعتهولك على الإيميل. أو عدّي على مكتبي بعدين وأوريك صور.' }
-    ] },
+ { id: 'clip2', type: 'clip', src: 'audio',
+ title: { en: 'The recording: Sara and Greg', ar: 'التسجيل: سارة وجريج' },
+ lead: { en: 'The recording. Listen for how Sara says no three times without being rude.', ar: 'التسجيل نفسه، وأحسن مثال في الدرس: شخصين بيعرفوا بعض بيعملوا إيه في وقت فراغهم، والاتنين بيقولوا لأ قبل ما يقولوا اللي بيحبوه. اسمع سارة بتقول لأ تلات مرات من غير ما تبقى قليلة الأدب.' },
+ audio: 'l4s3-a2.mp3',
+ lines: [
+ { en: 'Hmm, that smells really good. What is it?', ar: 'ريحته حلوة قوي. ده إيه؟' },
+ { en: 'Homemade lasagna.', ar: 'لازانيا بيتي.' },
+ { en: 'Nice. Do you do a lot of cooking?', ar: 'حلو. بتطبخ كتير؟' },
+ { en: 'Not really. But I like to make pasta dishes. How about you? Do you enjoy cooking?', ar: 'مش أوي. بس بحب أعمل أطباق مكرونة. وإنتي؟ بتحبي الطبخ؟' },
+ { en: 'Um, no, not really. I mean, I cook every day, but I\'m not really into it.', ar: 'لأ، مش أوي. يعني بطبخ كل يوم، بس مش متحمسة ليه.' },
+ { en: 'So what do you do in your free time? Do you have any hobbies, or.?', ar: 'طب بتعملي إيه في وقت فراغك؟ عندك هوايات ولا.؟' },
+ { en: 'Well no, I don\'t really have much time. But I do a little photography. I have a blog and post my photos on it.', ar: 'لأ، معنديش وقت كتير بصراحة. بس بعمل تصوير شوية. عندي بلوج وبنزل صوري عليه.' },
+ { en: 'Yeah? I\'d really like to take a look sometime.', ar: 'بجد؟ نفسي أشوفه.' },
+ { en: 'Sure. I can email you the link. Or stop by my desk later, and I can show you some photos.', ar: 'أكيد. أقدر أبعتهولك على الإيميل. أو عدّي على مكتبي بعدين وأوريك صور.' }
+ ] },
 
-  { id: 'clip3', type: 'clip', src: 'audio',
-    title: { en: 'The recording: four people, four hobbies', ar: 'التسجيل: أربعة أشخاص وأربع هوايات' },
-    lead: { en: 'The book\'s own recording, page 17. Bill, Sue, Jeff and Laurie talk about their hobbies, and the pictures on the page are in a different order. The order they speak in is: 1 Bill, fixing up motorcycles. 2 Sue, hiking. 3 Jeff, collecting baseball memorabilia. 4 Laurie, editing videos. Every one of them says no before they say what they do like: that is the same soft no from the last session.', ar: 'تسجيل الكتاب نفسه صفحة 17. بيل وسو وجيف ولوري بيتكلموا عن هواياتهم، والصور في الصفحة بترتيب مختلف. ترتيب كلامهم: 1 بيل، تصليح الموتوسيكلات. 2 سو، المشي في الجبال. 3 جيف، تجميع تذكارات البيسبول. 4 لوري، مونتاج الفيديوهات. وكلهم بيقولوا لأ قبل ما يقولوا اللي بيحبوه: وده نفس الرفض اللطيف بتاع الجلسة اللي فاتت.' },
-    audio: 'l4s3-a3.mp3',
-    lines: [
-      { en: 'Well, not really. I mean, I know a bit about them, but I actually prefer motorcycles.', ar: 'مش أوي. يعني أعرف عنهم شوية، بس أنا في الحقيقة بحب الموتوسيكلات أكتر.' },
-      { en: 'I like to fix up old motorcycles. I spend a lot of time on it, like every weekend.', ar: 'بحب أصلح موتوسيكلات قديمة. بصرف وقت كتير عليها، تقريباً كل ويك إند.' },
-      { en: 'Well, I\'m really busy with work and the family, but I really like hiking.', ar: 'أنا مشغولة قوي بالشغل والعيلة، بس بحب المشي في الجبال قوي.' },
-      { en: 'I\'d like to go every weekend, but I only go a few times a year.', ar: 'نفسي أروح كل ويك إند، بس بروح كام مرة في السنة بس.' },
-      { en: 'Well, I like watching baseball and going to games, but I really love collecting baseball memorabilia.', ar: 'بحب أتفرج على البيسبول وأروح الماتشات، بس بحب تجميع تذكارات البيسبول قوي.' },
-      { en: 'Stuff like baseball cards, pictures of players, signed balls, lots of hats.', ar: 'حاجات زي كروت البيسبول، وصور اللاعبين، وكور موقعة، وطواقي كتير.' },
-      { en: 'Well, I like editing videos on the computer. That\'s kind of a hobby, I guess.', ar: 'بحب أعمل مونتاج فيديو على الكمبيوتر. ده نوع من الهواية أظن.' },
-      { en: 'I use the computer to edit the videos, add music, special effects. I try to make them into fun movies.', ar: 'بستخدم الكمبيوتر أعدل الفيديوهات، وأحط موسيقى ومؤثرات. بحاول أخليها أفلام ممتعة.' }
-    ] },
+ { id: 'clip3', type: 'clip', src: 'audio',
+ title: { en: 'The recording: four people, four hobbies', ar: 'التسجيل: أربعة أشخاص وأربع هوايات' },
+ lead: { en: 'The recording. Bill, Sue, Jeff and Laurie talk about their hobbies, and the pictures on the page are in a different order. The order they speak in is: 1 Bill, fixing up motorcycles. 2 Sue, hiking. 3 Jeff, collecting baseball memorabilia. 4 Laurie, editing videos. Every one of them says no before they say what they do like: that is the same soft no from the last session.', ar: 'التسجيل نفسه. بيل وسو وجيف ولوري بيتكلموا عن هواياتهم، والصور في النص بترتيب مختلف. ترتيب كلامهم: 1 بيل، تصليح الموتوسيكلات. 2 سو، المشي في الجبال. 3 جيف، تجميع تذكارات البيسبول. 4 لوري، مونتاج الفيديوهات. وكلهم بيقولوا لأ قبل ما يقولوا اللي بيحبوه: وده نفس الرفض اللطيف بتاع الجلسة اللي فاتت.' },
+ audio: 'l4s3-a3.mp3',
+ lines: [
+ { en: 'Well, not really. I mean, I know a bit about them, but I actually prefer motorcycles.', ar: 'مش أوي. يعني أعرف عنهم شوية، بس أنا في الحقيقة بحب الموتوسيكلات أكتر.' },
+ { en: 'I like to fix up old motorcycles. I spend a lot of time on it, like every weekend.', ar: 'بحب أصلح موتوسيكلات قديمة. بصرف وقت كتير عليها، تقريباً كل ويك إند.' },
+ { en: 'Well, I\'m really busy with work and the family, but I really like hiking.', ar: 'أنا مشغولة قوي بالشغل والعيلة، بس بحب المشي في الجبال قوي.' },
+ { en: 'I\'d like to go every weekend, but I only go a few times a year.', ar: 'نفسي أروح كل ويك إند، بس بروح كام مرة في السنة بس.' },
+ { en: 'Well, I like watching baseball and going to games, but I really love collecting baseball memorabilia.', ar: 'بحب أتفرج على البيسبول وأروح الماتشات، بس بحب تجميع تذكارات البيسبول قوي.' },
+ { en: 'Stuff like baseball cards, pictures of players, signed balls, lots of hats.', ar: 'حاجات زي كروت البيسبول، وصور اللاعبين، وكور موقعة، وطواقي كتير.' },
+ { en: 'Well, I like editing videos on the computer. That\'s kind of a hobby, I guess.', ar: 'بحب أعمل مونتاج فيديو على الكمبيوتر. ده نوع من الهواية أظن.' },
+ { en: 'I use the computer to edit the videos, add music, special effects. I try to make them into fun movies.', ar: 'بستخدم الكمبيوتر أعدل الفيديوهات، وأحط موسيقى ومؤثرات. بحاول أخليها أفلام ممتعة.' }
+ ] },
 
-  { id: 'grammar', type: 'grammar', src: 'deck-t',
-    title: { en: 'Grammar: compliments, actually, and saying no nicely', ar: 'القواعد: المجاملة، و actually، والرفض بلطف' },
-    lead: { en: 'Three things carry this lesson. First, a compliment is a starter like any other: You look really nice today. That\'s a beautiful jacket. Second, actually sits in almost every answer, and its place changes the job: at the front it corrects, at the end it softens. Third, saying no nicely is a skill with a shape: a small no, a reason, and then something you do like.', ar: 'تلات حاجات ماشية الدرس ده. الأول: المجاملة بداية زي أي بداية: You look really nice today. That\'s a beautiful jacket. التاني: actually في كل إجابة تقريباً، ومكانها بيغير شغلها: في الأول بتصحح، وفي الآخر بتلطف. التالت: الرفض بلطف مهارة ليها شكل: لا صغيرة، وبعدها سبب، وبعدها حاجة إنت بتحبها.' },
-    rows: [
-      { q: 'You look really nice today. That\'s a beautiful jacket.',
-        a: { en: 'A compliment is a starter. The answer thanks first, then adds a fact: Thanks. Actually, it\'s from China.', ar: 'المجاملة بداية. والإجابة بتشكر الأول وبعدها بتزود حقيقة: Thanks. Actually, it\'s from China.' } },
-      { q: 'Actually, no, but I work near here.',
-        a: { en: 'actually at the front corrects what the other person expected.', ar: 'actually في الأول بتصحح اللي التاني متوقعه.' } },
-      { q: 'It often gets hot in here. But I feel OK today, actually.',
-        a: { en: 'actually at the end softens the disagreement.', ar: 'actually في الآخر بتلطف الاختلاف.' } },
-      { q: 'Um, no, not really. I mean, I cook every day, but I\'m not really into it.',
-        a: { en: 'A soft no has three steps: not really, a small reason, then the truth.', ar: 'الرفض اللطيف تلات خطوات: not really، وبعدها سبب صغير، وبعدها الحقيقة.' } },
-      { q: 'Oh, I\'m not sure I can answer that. / I\'d rather not say.',
-        a: { en: 'Two sentences that refuse a question without sounding rude.', ar: 'جملتين بيرفضوا سؤال من غير ما يبقوا قليلين الأدب.' } },
-      { q: 'Do you enjoy cooking? / Are you good at sports? / Can you play a musical instrument?',
-        a: { en: 'Hobby questions come in three shapes: do you + verb, are you + adjective, can you + verb.', ar: 'أسئلة الهوايات بتيجي بتلات أشكال: do you + فعل، و are you + صفة، و can you + فعل.' } },
-      { q: 'I\'m not really into it.',
-        a: { en: 'be into something = like it a lot. The negative is a polite way to say no.', ar: 'be into something يعني بتحبه قوي. والنفي طريقة مؤدبة للرفض.' } }
-    ],
-    rules: [
-      { en: 'Thank first, then add something: Thanks. Actually, it\'s from Colombia.', ar: 'اشكر الأول وبعدها زود حاجة: Thanks. Actually, it\'s from Colombia.' },
-      { en: 'A soft no is three steps: not really, a reason, then what you do like.', ar: 'الرفض اللطيف تلات خطوات: not really، وسبب، وبعدها اللي بتحبه.' },
-      { en: 'actually corrects at the front, softens at the end.', ar: 'actually بتصحح في الأول وبتلطف في الآخر.' },
-      { en: 'Hobby questions: Do you cook? Are you good at sports? Can you play the piano?', ar: 'أسئلة الهوايات: Do you cook؟ Are you good at sports؟ Can you play the piano؟' },
-      { en: 'If you do not want to answer, say so politely: I\'d rather not say.', ar: 'لو ما عايزش تجاوب، قولها بأدب: I\'d rather not say.' }
-    ],
-    noteSrc: { en: 'The sentences are the deck\'s and the recordings\' own, pages 3, 5, 7 and 21. The explanations are written for this session.', ar: 'الجمل من العرض والتسجيلات، صفحات 3 و5 و7 و21. والشرح مكتوب للجلسة دي.' } },
+ { id: 'grammar', type: 'grammar', src: 'session-t',
+ title: { en: 'Grammar: compliments, actually, and saying no nicely', ar: 'القواعد: المجاملة، و actually، والرفض بلطف' },
+ lead: { en: 'Three things carry this lesson. First, a compliment is a starter like any other: You look really nice today. That\'s a beautiful jacket. Second, actually sits in almost every answer, and its place changes the job: at the front it corrects, at the end it softens. Third, saying no nicely is a skill with a shape: a small no, a reason, and then something you do like.', ar: 'تلات حاجات ماشية الدرس ده. الأول: المجاملة بداية زي أي بداية: You look really nice today. That\'s a beautiful jacket. التاني: actually في كل إجابة تقريباً، ومكانها بيغير شغلها: في الأول بتصحح، وفي الآخر بتلطف. التالت: الرفض بلطف مهارة ليها شكل: لا صغيرة، وبعدها سبب، وبعدها حاجة إنت بتحبها.' },
+ rows: [
+ { q: 'You look really nice today. That\'s a beautiful jacket.',
+ a: { en: 'A compliment is a starter. The answer thanks first, then adds a fact: Thanks. Actually, it\'s from China.', ar: 'المجاملة بداية. والإجابة بتشكر الأول وبعدها بتزود حقيقة: Thanks. Actually, it\'s from China.' } },
+ { q: 'Actually, no, but I work near here.',
+ a: { en: 'actually at the front corrects what the other person expected.', ar: 'actually في الأول بتصحح اللي التاني متوقعه.' } },
+ { q: 'It often gets hot in here. But I feel OK today, actually.',
+ a: { en: 'actually at the end softens the disagreement.', ar: 'actually في الآخر بتلطف الاختلاف.' } },
+ { q: 'Um, no, not really. I mean, I cook every day, but I\'m not really into it.',
+ a: { en: 'A soft no has three steps: not really, a small reason, then the truth.', ar: 'الرفض اللطيف تلات خطوات: not really، وبعدها سبب صغير، وبعدها الحقيقة.' } },
+ { q: 'Oh, I\'m not sure I can answer that. / I\'d rather not say.',
+ a: { en: 'Two sentences that refuse a question without sounding rude.', ar: 'جملتين بيرفضوا سؤال من غير ما يبقوا قليلين الأدب.' } },
+ { q: 'Do you enjoy cooking? / Are you good at sports? / Can you play a musical instrument?',
+ a: { en: 'Hobby questions come in three shapes: do you + verb, are you + adjective, can you + verb.', ar: 'أسئلة الهوايات بتيجي بتلات أشكال: do you + فعل، و are you + صفة، و can you + فعل.' } },
+ { q: 'I\'m not really into it.',
+ a: { en: 'be into something = like it a lot. The negative is a polite way to say no.', ar: 'be into something يعني بتحبه قوي. والنفي طريقة مؤدبة للرفض.' } }
+ ],
+ rules: [
+ { en: 'Thank first, then add something: Thanks. Actually, it\'s from Colombia.', ar: 'اشكر الأول وبعدها زود حاجة: Thanks. Actually, it\'s from Colombia.' },
+ { en: 'A soft no is three steps: not really, a reason, then what you do like.', ar: 'الرفض اللطيف تلات خطوات: not really، وسبب، وبعدها اللي بتحبه.' },
+ { en: 'actually corrects at the front, softens at the end.', ar: 'actually بتصحح في الأول وبتلطف في الآخر.' },
+ { en: 'Hobby questions: Do you cook? Are you good at sports? Can you play the piano?', ar: 'أسئلة الهوايات: Do you cook؟ Are you good at sports؟ Can you play the piano؟' },
+ { en: 'If you do not want to answer, say so politely: I\'d rather not say.', ar: 'لو ما عايزش تجاوب، قولها بأدب: I\'d rather not say.' }
+ ],
+ noteSrc: { en: 'The sentences are this session\'s and the recordings\' own, pages 3, 5, 7 and 21. The explanations are written for this session.', ar: 'الجمل من الجلسة والتسجيلات، صفحات 3 و5 و7 و21. والشرح مكتوب للجلسة دي.' } },
 
-  { id: 'talk', type: 'class', src: 'deck',
-    title: { en: 'Discuss: answer with more than yes or no', ar: 'ناقش: جاوب أكتر من أيوه أو لأ' },
-    lead: { en: 'The deck ends its discussion with seven questions and one instruction: say more than yes or no. Do that, and use the soft no from this lesson when the true answer is no.', ar: 'العرض بيخلص النقاش بسبع أسئلة وتعليمة واحدة: قول أكتر من أيوه أو لأ. اعمل كده، واستخدم الرفض اللطيف من الدرس ده لما الإجابة الحقيقية تكون لأ.' },
-    ask: ['Are you into photography?', 'Do you read a lot?', 'Are you good at fixing things?', 'Are you interested in sports?', 'Do you do any martial arts?', 'Do you like to play board games?', 'Can you swim? I mean, are you a good swimmer?'],
-    tell: ['Answer two of them with a soft no and a reason.', 'Then ask the class one question of your own that starts with what, where, how or when.'] },
+ { id: 'talk', type: 'class', src: 'session',
+ title: { en: 'Discuss: answer with more than yes or no', ar: 'ناقش: جاوب أكتر من أيوه أو لأ' },
+ lead: { en: 'This session ends its discussion with seven questions and one instruction: say more than yes or no. Do that, and use the soft no from this lesson when the true answer is no.', ar: 'الجلسة بيخلص النقاش بسبع أسئلة وتعليمة واحدة: قول أكتر من أيوه أو لأ. اعمل كده، واستخدم الرفض اللطيف من الدرس ده لما الإجابة الحقيقية تكون لأ.' },
+ ask: ['Are you into photography?', 'Do you read a lot?', 'Are you good at fixing things?', 'Are you interested in sports?', 'Do you do any martial arts?', 'Do you like to play board games?', 'Can you swim? I mean, are you a good swimmer?'],
+ tell: ['Answer two of them with a soft no and a reason.', 'Then ask the class one question of your own that starts with what, where, how or when.'] },
 
-  {"id": "rp1", "type": "roleplay", "title": {"en": "Pair work: are you into it?", "ar": "شغل زوجين: مهتم بإيه؟"}, "lead": {"en": "The deck's pair work, played here. Seven questions, and the deck asks you to say more than yes or no. Ask all seven, answer all seven, then swap.", "ar": "شغل الزوجين في العرض، بيتعمل هنا. سبع أسئلة، والعرض بيطلب منك تقول أكتر من أيوه أو لأ. اسأل السبعة، وجاوب السبعة، وبعدين اتبادلوا."}, "rules": {"en": "English only. Every answer is a full sentence, and add one more thing about yourself. Tick each question when it has been asked and answered.", "ar": "إنجليزي بس. كل إجابة جملة كاملة، وزوّد حاجة عن نفسك. علّم على كل سؤال بعد ما يتسأل ويتجاوب."}, "done": {"en": "Both roles done", "ar": "الدورين خلصوا"}, "hint": {"en": "Tick each question as you do it", "ar": "علّم على كل سؤال بعد ما تعمله"}, "roles": [{"role": "A: you ask first", "brief": "Ask all seven, and react to each answer.", "tasks": ["Are you into photography?", "Do you read a lot?", "Are you good at fixing things?", "Are you interested in sports?", "Do you do any martial arts?", "Do you like to play board games?", "Can you swim? I mean, are you a good swimmer?"], "phrases": ["Are you into ...?", "Do you ...?", "Can you ...?", "Really? Me too."]}, {"role": "B: you answer first", "brief": "Answer with a full sentence, then ask the same question back.", "tasks": ["Answer: Are you into photography?", "Answer: Do you read a lot?", "Answer: Are you good at fixing things?", "Answer: Are you interested in sports?", "Answer: Do you do any martial arts?", "Answer: Do you like to play board games?", "Answer: Can you swim? Are you a good swimmer?"], "phrases": ["I'm into ...", "I do, actually.", "Not really.", "What about you?"]}]},
-  { id: 'home', type: 'home', src: 'deck',
-    title: { en: 'Tasks at home', ar: 'مهام المنزل' },
-    days: [
-      { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
-        { en: 'Words: every word in the words part, each one in a sentence about your free time.', ar: 'كلمات: كل كلمة في جزء الكلمات، وكل واحدة في جملة عن وقت فراغك.' },
-        { en: 'Write the eight tips in your own words, one line each.', ar: 'اكتب التمانين نصيحة بكلامك، سطر لكل واحدة.' }
-      ] },
-      { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
-        { en: 'Reading: the passage in the reading part again, and its questions.', ar: 'قراءة: القطعة في جزء القراءة تاني، وأسئلتها.' },
-        { en: 'Write a paragraph about your interests, and be ready to give a presentation about them.', ar: 'اكتب فقرة عن اهتماماتك، وكن مستعد تعمل عرض عنها.' },
-        { en: 'Shadowing: the daily schedule page on esl-lab.', ar: 'التقليد الصوتي: صفحة الجدول اليومي على esl-lab.' }
-      ] }
-    ] }
+ {"id": "rp1", "type": "roleplay", "title": {"en": "Pair work: are you into it?", "ar": "شغل زوجين: مهتم بإيه؟"}, "lead": {"en": "This session's pair work, played here. Seven questions, and this session asks you to say more than yes or no. Ask all seven, answer all seven, then swap.", "ar": "شغل الزوجين في الجلسة، بيتعمل هنا. سبع أسئلة، والجلسة بيطلب منك تقول أكتر من أيوه أو لأ. اسأل السبعة، وجاوب السبعة، وبعدين اتبادلوا."}, "rules": {"en": "English only. Every answer is a full sentence, and add one more thing about yourself. Tick each question when it has been asked and answered.", "ar": "إنجليزي بس. كل إجابة جملة كاملة، وزوّد حاجة عن نفسك. علّم على كل سؤال بعد ما يتسأل ويتجاوب."}, "done": {"en": "Both roles done", "ar": "الدورين خلصوا"}, "hint": {"en": "Tick each question as you do it", "ar": "علّم على كل سؤال بعد ما تعمله"}, "roles": [{"role": "A: you ask first", "brief": "Ask all seven, and react to each answer.", "tasks": ["Are you into photography?", "Do you read a lot?", "Are you good at fixing things?", "Are you interested in sports?", "Do you do any martial arts?", "Do you like to play board games?", "Can you swim? I mean, are you a good swimmer?"], "phrases": ["Are you into.?", "Do you.?", "Can you.?", "Really? Me too."]}, {"role": "B: you answer first", "brief": "Answer with a full sentence, then ask the same question back.", "tasks": ["Answer: Are you into photography?", "Answer: Do you read a lot?", "Answer: Are you good at fixing things?", "Answer: Are you interested in sports?", "Answer: Do you do any martial arts?", "Answer: Do you like to play board games?", "Answer: Can you swim? Are you a good swimmer?"], "phrases": ["I'm into.", "I do, actually.", "Not really.", "What about you?"]}]},
+ { id: 'home', type: 'home', src: 'session',
+ title: { en: 'Tasks at home', ar: 'مهام المنزل' },
+ days: [
+ { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
+ { en: 'Words: every word in the words part, each one in a sentence about your free time.', ar: 'كلمات: كل كلمة في جزء الكلمات، وكل واحدة في جملة عن وقت فراغك.' },
+ { en: 'Write the eight tips in your own words, one line each.', ar: 'اكتب التمانين نصيحة بكلامك، سطر لكل واحدة.' }
+ ] },
+ { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
+ { en: 'Reading: the passage in the reading part again, and its questions.', ar: 'قراءة: القطعة في جزء القراءة تاني، وأسئلتها.' },
+ { en: 'Write a paragraph about your interests, and be ready to give a presentation about them.', ar: 'اكتب فقرة عن اهتماماتك، وكن مستعد تعمل عرض عنها.' },
+ { en: 'Shadowing: the daily schedule page on esl-lab.', ar: 'التقليد الصوتي: جدولك اليومي.' }
+ ] }
+ ] }
 ];
 
 /* ---------- 2. PRACTICE BANK ---------- */
 const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, ar });
 window.PRACTICE = {
-  pass: 0.7, draw: 15,
-  gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
-  gBody: { en: 'Grammar only: the hobby questions with do, be and can, the short answers, actually in its two places, and the three steps of a soft no.', ar: 'قواعد بس: أسئلة الهوايات بـ do و be و can، والإجابات القصيرة، و actually في مكانيها، وتلات خطوات الرفض اللطيف.' },
-  vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
-  vBody: { en: 'Words only: hobbies and free-time words from the recordings, and the words that soften a no.', ar: 'كلمات بس: الهوايات وكلمات وقت الفراغ من التسجيلات، والكلمات اللي بتلطف الرفض.' },
-  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
-  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
-  bank: [
-    mc('g1', 'hobby questions', '___ you into photography?', ['Are', 'Do', 'Does', 'Can'], 0,
-      'into is followed by a noun, so the question takes be.', 'into بعدها اسم، فالسؤال بياخد be.'),
-    mc('g2', 'hobby questions', '___ you do any martial arts?', ['Do', 'Are', 'Does', 'Is'], 0,
-      'do is a verb, so the question takes do.', 'do فعل، فالسؤال بياخد do.'),
-    mc('g3', 'hobby questions', '___ you play a musical instrument?', ['Can', 'Are', 'Do', 'Is'], 0,
-      'Playing an instrument is an ability, so can.', 'العزف قدرة، فبنستخدم can.'),
-    mc('g4', 'hobby questions', '___ you good at fixing things?', ['Are', 'Do', 'Can', 'Does'], 0,
-      'good at is an adjective phrase, so be.', 'good at صفة، فبنستخدم be.'),
-    mc('g5', 'short answers', '"Do you enjoy cooking?" "No, I ___."', ["don't", "am not", "can't", "not"], 0,
-      'do in the question, do in the answer.', 'do في السؤال و do في الإجابة.'),
-    mc('g6', 'short answers', '"Are you interested in sports?" "Yes, I ___."', ['am', 'do', 'can', 'is'], 0,
-      'are takes am.', 'are بتاخد am.'),
-    mc('g7', 'short answers', '"Can you swim?" "Yes, I ___."', ['can', 'do', 'am', 'could'], 0,
-      'can in the question, can in the answer.', 'can في السؤال و can في الإجابة.'),
-    mc('g8', '', 'Where does actually correct what the other person expects?', ['At the front: Actually, no, but I work near here.', 'At the end only', 'It never corrects'], 0,
-      'At the front it corrects; at the end it softens.', 'في الأول بتصحح، وفي الآخر بتلطف.'),
-    mc('g9', '', 'Where does actually soften a disagreement?', ['At the end: I feel OK today, actually.', 'At the front only', 'Nowhere'], 0,
-      'At the end it makes the disagreement gentler.', 'في الآخر بتخلي الاختلاف أهدى.'),
-    mc('g10', 'soft no', 'Which is the soft no in three steps?', ["Um, no, not really. I cook every day, but I'm not really into it.", 'No.', "I don't like cooking.", 'Cooking is boring.'], 0,
-      'not really, then a reason, then the truth.', 'not really، وبعدها سبب، وبعدها الحقيقة.'),
-    mc('g11', 'soft no', 'You do not want to answer a personal question. What do you say?', ["I'd rather not say.", 'Why do you ask?', 'That is a bad question.', 'Nothing, and you walk away.'], 0,
-      'The deck gives this sentence for exactly this.', 'العرض بيقدم الجملة دي للحالة دي بالظبط.'),
-    mc('g12', 'compliments', '"You look really nice today." Which answer fits?', ['Thanks. Actually, it\'s from China.', 'No, it isn\'t.', 'Yes, I do.', 'You look nice too, actually not.'], 0,
-      'Thank first, then add a fact with actually.', 'اشكر الأول وبعدها زود حقيقة بـ actually.'),
+ pass: 0.7, draw: 15,
+ gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
+ gBody: { en: 'Grammar only: the hobby questions with do, be and can, the short answers, actually in its two places, and the three steps of a soft no.', ar: 'قواعد بس: أسئلة الهوايات بـ do و be و can، والإجابات القصيرة، و actually في مكانيها، وتلات خطوات الرفض اللطيف.' },
+ vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
+ vBody: { en: 'Words only: hobbies and free-time words from the recordings, and the words that soften a no.', ar: 'كلمات بس: الهوايات وكلمات وقت الفراغ من التسجيلات، والكلمات اللي بتلطف الرفض.' },
+ grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
+ vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
+ bank: [
+ mc('g1', 'hobby questions', '___ you into photography?', ['Are', 'Do', 'Does', 'Can'], 0,
+ 'into is followed by a noun, so the question takes be.', 'into بعدها اسم، فالسؤال بياخد be.'),
+ mc('g2', 'hobby questions', '___ you do any martial arts?', ['Do', 'Are', 'Does', 'Is'], 0,
+ 'do is a verb, so the question takes do.', 'do فعل، فالسؤال بياخد do.'),
+ mc('g3', 'hobby questions', '___ you play a musical instrument?', ['Can', 'Are', 'Do', 'Is'], 0,
+ 'Playing an instrument is an ability, so can.', 'العزف قدرة، فبنستخدم can.'),
+ mc('g4', 'hobby questions', '___ you good at fixing things?', ['Are', 'Do', 'Can', 'Does'], 0,
+ 'good at is an adjective phrase, so be.', 'good at صفة، فبنستخدم be.'),
+ mc('g5', 'short answers', '"Do you enjoy cooking?" "No, I ___."', ["don't", "am not", "can't", "not"], 0,
+ 'do in the question, do in the answer.', 'do في السؤال و do في الإجابة.'),
+ mc('g6', 'short answers', '"Are you interested in sports?" "Yes, I ___."', ['am', 'do', 'can', 'is'], 0,
+ 'are takes am.', 'are بتاخد am.'),
+ mc('g7', 'short answers', '"Can you swim?" "Yes, I ___."', ['can', 'do', 'am', 'could'], 0,
+ 'can in the question, can in the answer.', 'can في السؤال و can في الإجابة.'),
+ mc('g8', '', 'Where does actually correct what the other person expects?', ['At the front: Actually, no, but I work near here.', 'At the end only', 'It never corrects'], 0,
+ 'At the front it corrects; at the end it softens.', 'في الأول بتصحح، وفي الآخر بتلطف.'),
+ mc('g9', '', 'Where does actually soften a disagreement?', ['At the end: I feel OK today, actually.', 'At the front only', 'Nowhere'], 0,
+ 'At the end it makes the disagreement gentler.', 'في الآخر بتخلي الاختلاف أهدى.'),
+ mc('g10', 'soft no', 'Which is the soft no in three steps?', ["Um, no, not really. I cook every day, but I'm not really into it.", 'No.', "I don't like cooking.", 'Cooking is boring.'], 0,
+ 'not really, then a reason, then the truth.', 'not really، وبعدها سبب، وبعدها الحقيقة.'),
+ mc('g11', 'soft no', 'You do not want to answer a personal question. What do you say?', ["I'd rather not say.", 'Why do you ask?', 'That is a bad question.', 'Nothing, and you walk away.'], 0,
+ 'This session gives this sentence for exactly this.', 'الجلسة بيقدم الجملة دي للحالة دي بالظبط.'),
+ mc('g12', 'compliments', '"You look really nice today." Which answer fits?', ['Thanks. Actually, it\'s from China.', 'No, it isn\'t.', 'Yes, I do.', 'You look nice too, actually not.'], 0,
+ 'Thank first, then add a fact with actually.', 'اشكر الأول وبعدها زود حقيقة بـ actually.'),
 
-    mc('v1', 'Hobbies', 'You take photos and put them on a blog. You do a little ___.', ['photography', 'cooking', 'hiking'], 0,
-      'I do a little photography.', 'بعمل تصوير شوية.'),
-    mc('v2', 'Hobbies', 'You like to make ___ dishes: spaghetti, lasagna, macaroni.', ['pasta', 'board', 'baseball'], 0,
-      'I like to make pasta dishes.', 'بحب أعمل أطباق مكرونة.'),
-    mc('v3', 'Hobbies', 'You walk a long way in the mountains for a day. You go ___.', ['hiking', 'editing', 'fixing'], 0,
-      'hiking is the picture with the two walkers.', 'hiking هي صورة الاتنين اللي بيمشوا.'),
-    mc('v4', 'Hobbies', 'You cut and arrange video clips on a computer. You are ___ videos.', ['editing', 'hiking', 'collecting'], 0,
-      'editing videos is one of the four hobbies.', 'editing videos واحدة من الأربع هوايات.'),
-    mc('v5', 'Hobbies', 'You repair old motorbikes in your garage. You are ___ motorcycles.', ['fixing up', 'editing', 'taking up'], 0,
-      'fixing up motorcycles.', 'تصليح الموتوسيكلات.'),
-    mc('v6', 'Hobbies', 'You keep old baseball cards and a shirt from your team. You are ___ baseball memorabilia.', ['collecting', 'editing', 'hiking'], 0,
-      'collecting baseball memorabilia.', 'تجميع تذكارات البيسبول.'),
-    mc('v7', 'Free time', 'You like something a lot. You are ___ it.', ['into', 'on', 'at'], 0,
-      'I\'m really into it, or I\'m not really into it.', 'بتحبه قوي، أو مش متحمس ليه.'),
-    mc('v8', 'Free time', 'You can do something well. You are good ___ it.', ['at', 'in', 'on'], 0,
-      'Are you good at sports?', 'إنت شاطر في الرياضة؟'),
-    mc('v9', 'Free time', 'You want to know more about something. You are interested ___ it.', ['in', 'at', 'on'], 0,
-      'Are you interested in learning new things?', 'مهتم تتعلم حاجات جديدة؟'),
-    mc('v10', 'Soft no', 'A word that makes a no gentler, and comes first: ___, no, not really.', ['Um', 'Yes', 'So'], 0,
-      'Um, no, not really.', 'لأ، مش أوي.'),
-    mc('v11', 'Soft no', 'I cook every day, but I\'m not really ___ it.', ['into', 'good', 'interested'], 0,
-      'not really into it.', 'مش متحمس ليه.'),
-    mc('v12', 'Conversation', 'A ___ is a nice thing you say about someone: You look really nice today.', ['compliment', 'question', 'reason'], 0,
-      'A compliment is one of the starters in the deck.', 'المجاملة واحدة من البدايات في العرض.')
-  ]
+ mc('v1', 'Hobbies', 'You take photos and put them on a blog. You do a little ___.', ['photography', 'cooking', 'hiking'], 0,
+ 'I do a little photography.', 'بعمل تصوير شوية.'),
+ mc('v2', 'Hobbies', 'You like to make ___ dishes: spaghetti, lasagna, macaroni.', ['pasta', 'board', 'baseball'], 0,
+ 'I like to make pasta dishes.', 'بحب أعمل أطباق مكرونة.'),
+ mc('v3', 'Hobbies', 'You walk a long way in the mountains for a day. You go ___.', ['hiking', 'editing', 'fixing'], 0,
+ 'hiking is the picture with the two walkers.', 'hiking هي صورة الاتنين اللي بيمشوا.'),
+ mc('v4', 'Hobbies', 'You cut and arrange video clips on a computer. You are ___ videos.', ['editing', 'hiking', 'collecting'], 0,
+ 'editing videos is one of the four hobbies.', 'editing videos واحدة من الأربع هوايات.'),
+ mc('v5', 'Hobbies', 'You repair old motorbikes in your garage. You are ___ motorcycles.', ['fixing up', 'editing', 'taking up'], 0,
+ 'fixing up motorcycles.', 'تصليح الموتوسيكلات.'),
+ mc('v6', 'Hobbies', 'You keep old baseball cards and a shirt from your team. You are ___ baseball memorabilia.', ['collecting', 'editing', 'hiking'], 0,
+ 'collecting baseball memorabilia.', 'تجميع تذكارات البيسبول.'),
+ mc('v7', 'Free time', 'You like something a lot. You are ___ it.', ['into', 'on', 'at'], 0,
+ 'I\'m really into it, or I\'m not really into it.', 'بتحبه قوي، أو مش متحمس ليه.'),
+ mc('v8', 'Free time', 'You can do something well. You are good ___ it.', ['at', 'in', 'on'], 0,
+ 'Are you good at sports?', 'إنت شاطر في الرياضة؟'),
+ mc('v9', 'Free time', 'You want to know more about something. You are interested ___ it.', ['in', 'at', 'on'], 0,
+ 'Are you interested in learning new things?', 'مهتم تتعلم حاجات جديدة؟'),
+ mc('v10', 'Soft no', 'A word that makes a no gentler, and comes first: ___, no, not really.', ['Um', 'Yes', 'So'], 0,
+ 'Um, no, not really.', 'لأ، مش أوي.'),
+ mc('v11', 'Soft no', 'I cook every day, but I\'m not really ___ it.', ['into', 'good', 'interested'], 0,
+ 'not really into it.', 'مش متحمس ليه.'),
+ mc('v12', 'Conversation', 'A ___ is a nice thing you say about someone: You look really nice today.', ['compliment', 'question', 'reason'], 0,
+ 'A compliment is one of the starters in this session.', 'المجاملة واحدة من البدايات في الجلسة.')
+ ]
 };
 
 /* ---------- 3. LISTENING: a new conversation, same target language ---------- */
 window.LISTEN = {
-  title: { en: 'Listening: two neighbours in the gym', ar: 'الاستماع: جيران في الجيم' },
-  lead: { en: 'A new conversation, written for this session: two neighbours meet in the small gym in their building and find out what each of them does in their free time. It is not the book\'s recording; those are in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: جيران اتقابلوا في الجيم الصغير في عمارتهم وعرفوا كل واحد بيعمل إيه في وقت فراغه. وهي مش تسجيل الكتاب؛ التسجيلات في المحاضرة.' },
-  src: { en: 'Written for this session, using the hobby questions with do, be and can, the soft no in three steps, and actually from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم أسئلة الهوايات بـ do و be و can، والرفض اللطيف بتلات خطوات، و actually من المحاضرة.' },
-  people: { Hana: { en: 'Hana', ar: 'هنا' }, Tarek: { en: 'Tarek', ar: 'طارق' } },
-  points: [
-    { id: 'p1',
-      head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
-      body: { en: 'Hana and Tarek live in the same building and meet on the treadmill. Listen for three things: what each of them is good at, the hobby they both say no to, and what they decide to do together.', ar: 'هنا وطارق ساكنين في نفس العمارة واتقابلوا على المشاية. اسمع تلات حاجات: كل واحد شاطر في إيه، والهواية اللي الاتنين قالوا عليها لأ، واللي قرروا يعملوه مع بعض.' },
-      phrase: 'Are you into ...?',
-      careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
-      where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
-    { id: 'p2',
-      head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
-      body: { en: 'Three joins. First, "Are you into" runs together as /əjə wɪntə/, so "Are you into running?" sounds like one long word. Second, the soft no is three quick pieces with a pause after the first: "Um, no, not really." Third, actually is quiet and fast wherever it sits: "I\'m not really into it, actually."', ar: 'تلات وصلات. الأول: Are you into بتتصل /əjə wɪntə/، فـ Are you into running؟ بتطلع كلمة طويلة واحدة. التاني: الرفض اللطيف تلات قطع سريعة ووقفة بعد الأولى: Um, no, not really. التالت: actually هادية وسريعة في أي مكان: I\'m not really into it, actually.' },
-      phrase: 'Are you into ...?',
-      careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
-      natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
-      where: { en: 'Say "Are you into running?" five times until are you into is one sound.', ar: 'قول Are you into running؟ خمس مرات لحد ما are you into تبقى صوت واحد.' } },
-    { id: 'p3',
-      head: { en: 'The answers', ar: 'الإجابات' },
-      body: { en: 'Listen for the moment one of them says no without stopping the conversation: that is the whole lesson in one turn. Then answer the questions.', ar: 'اسمع اللحظة اللي واحد فيهم بيقول لأ من غير ما يوقف الكلام: دي الدرس كله في دور واحد. وبعدها جاوب الأسئلة.' },
-      phrase: 'Not really, but ...',
-      careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
-      where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
-  ],
-  dlg: {
-    tts: true,
-    audio: 'l4s3-listen.mp3',
-    note: { en: 'Hana and Tarek meet in the gym in their building. Ten lines.', ar: 'هنا وطارق اتقابلوا في جيم العمارة. عشر سطور.' },
-    lines: [
-      { id: 'l01', start: 0, end: 5.36, who: 'Tarek', text: 'Morning. Are you into running, or is the treadmill just a good place to think?',
-        ar: 'صباح الخير. إنت بتحبي الجري ولا المشاية مجرد مكان حلو للتفكير؟',
-        tip: { en: 'Are you into runs together.', ar: 'Are you into بتتصل.' } },
-      { id: 'l02', start: 5.81, end: 11.53, who: 'Hana', text: 'Both, actually. I run three times a week, but I am not really into races.',
-        ar: 'الاتنين في الحقيقة. بجري تلات مرات في الأسبوع، بس مش بحب السباقات أوي.',
-        tip: { en: 'actually after the short answer.', ar: 'actually بعد الإجابة القصيرة.' } },
-      { id: 'l03', start: 11.98, end: 16.78, who: 'Tarek', text: 'Me neither. I am more of a bike person. Do you live in this building?',
-        ar: 'وأنا كمان لأ. أنا بحب العجلة أكتر. إنتي ساكنة في العمارة دي؟',
-        tip: { en: 'Me neither agrees with the negative.', ar: 'Me neither موافقة على النفي.' } },
-      { id: 'l04', start: 17.23, end: 21.79, who: 'Hana', text: 'I do. Third floor. Are you good at anything else, or only bikes?',
-        ar: 'أيوه. الدور التالت. إنت شاطر في حاجة تانية ولا العجل بس؟',
-        tip: { en: 'good at + noun.', ar: 'good at + اسم.' } },
-      { id: 'l05', start: 22.24, end: 30.64, who: 'Tarek', text: 'I am good at fixing things, actually. Bikes, doors, phones. Anything with screws.',
-        ar: 'أنا شاطر في التصليح في الحقيقة. عجل، أبواب، موبايلات. أي حاجة فيها مسامير.',
-        tip: { en: 'actually at the end softens the boast.', ar: 'actually في الآخر بتلطف الكلام.' } },
-      { id: 'l06', start: 31.09, end: 35.49, who: 'Hana', text: 'That is useful. Can you play anything? Music, I mean.',
-        ar: 'ده مفيد. بتعرف تعزف حاجة؟ موسيقى يعني.',
-        tip: { en: 'Can you + verb.', ar: 'Can you + فعل.' } },
-      { id: 'l07', start: 35.94, end: 43.86, who: 'Tarek', text: 'Um, no, not really. I tried the guitar for a year and gave up.',
-        ar: 'لأ، مش أوي. جربت الجيتار سنة وبطلت.',
-        tip: { en: 'The soft no: um, no, not really.', ar: 'الرفض اللطيف: um, no, not really.' } },
-      { id: 'l08', start: 44.31, end: 50.47, who: 'Hana', text: 'I am not into music either. But I am interested in board games. Do you play?',
-        ar: 'أنا كمان مش بحب الموسيقى أوي. بس مهتمة بألعاب الطاولة. بتلعب؟',
-        tip: { en: 'interested in + noun.', ar: 'interested in + اسم.' } },
-      { id: 'l09', start: 50.92, end: 56.72, who: 'Tarek', text: 'I do, actually. There is a games cafe on the next street. Do you want to go on Friday?',
-        ar: 'بلعب في الحقيقة. فيه كافيه ألعاب في الشارع اللي بعدنا. تحبي نروح الجمعة؟',
-        tip: { en: 'Do you want to rises at the end.', ar: 'Do you want to بترتفع في الآخر.' } },
-      { id: 'l10', start: 57.17, end: 61.25, who: 'Hana', text: 'Sure. And bring your screwdriver, my door handle is loose.',
-        ar: 'أكيد. وهات المفك بتاعك، أكرة الباب عندي مهزوزة.',
-        tip: { en: 'A joke closes the conversation.', ar: 'نكتة بتقفل المحادثة.' } }
-    ]
-  },
-  qs: [
-    { id: 'q1', q: 'Where are Hana and Tarek?',
-      o: ['In the gym in their building', 'In a cafe', 'At work'], a: 0,
-      why: { en: 'They meet on the treadmill.', ar: 'اتقابلوا على المشاية.' } },
-    { id: 'q2', q: 'How often does Hana run?',
-      o: ['Three times a week', 'Every day', 'Once a month'], a: 0,
-      why: { en: 'I run three times a week.', ar: 'بجري تلات مرات في الأسبوع.' } },
-    { id: 'q3', q: 'What is Tarek good at?',
-      o: ['Fixing things', 'Running races', 'Playing the guitar'], a: 0,
-      why: { en: 'I am good at fixing things, he says.', ar: 'بيقول: أنا شاطر في التصليح.' } },
-    { id: 'q4', q: 'What do they both say no to?',
-      o: ['Music', 'Board games', 'Running'], a: 0,
-      why: { en: 'He is not into music and she is not either.', ar: 'هو مش بيحب الموسيقى وهي كمان.' } },
-    { id: 'q5', q: 'What do they decide to do on Friday?',
-      o: ['Go to a games cafe', 'Run together', 'Fix her door'], a: 0,
-      why: { en: 'There is a games cafe on the next street.', ar: 'فيه كافيه ألعاب في الشارع اللي بعدهم.' } },
-    { id: 'q6', q: 'What does Hana ask him to bring?',
-      o: ['A screwdriver', 'A guitar', 'A board game'], a: 0,
-      why: { en: 'My door handle is loose, she says.', ar: 'بتقول: أكرة الباب عندي مهزوزة.' } }
-  ]
+ title: { en: 'Listening: two neighbours in the gym', ar: 'الاستماع: جيران في الجيم' },
+ lead: { en: 'A new conversation, written for this session: two neighbours meet in the small gym in their building and find out what each of them does in their free time. It is not this session\'s recording; those are in the lecture.', ar: 'محادثة جديدة مكتوبة للجلسة دي: جيران اتقابلوا في الجيم الصغير في عمارتهم وعرفوا كل واحد بيعمل إيه في وقت فراغه. وهي مش التسجيل؛ التسجيلات في المحاضرة.' },
+ src: { en: 'Written for this session, using the hobby questions with do, be and can, the soft no in three steps, and actually from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم أسئلة الهوايات بـ do و be و can، والرفض اللطيف بتلات خطوات، و actually من المحاضرة.' },
+ people: { Hana: { en: 'Hana', ar: 'هنا' }, Tarek: { en: 'Tarek', ar: 'طارق' } },
+ points: [
+ { id: 'p1',
+ head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
+ body: { en: 'Hana and Tarek live in the same building and meet on the treadmill. Listen for three things: what each of them is good at, the hobby they both say no to, and what they decide to do together.', ar: 'هنا وطارق ساكنين في نفس العمارة واتقابلوا على المشاية. اسمع تلات حاجات: كل واحد شاطر في إيه، والهواية اللي الاتنين قالوا عليها لأ، واللي قرروا يعملوه مع بعض.' },
+ phrase: 'Are you into.?',
+ careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
+ where: { en: 'The lines are under the conversation, in order, with the Arabic meaning of each one.', ar: 'السطور تحت المحادثة، بالترتيب، ومع كل واحد معناه بالعربي.' } },
+ { id: 'p2',
+ head: { en: 'How the words join', ar: 'الكلمات بتتصل إزاي' },
+ body: { en: 'Three joins. First, "Are you into" runs together as /əjə wɪntə/, so "Are you into running?" sounds like one long word. Second, the soft no is three quick pieces with a pause after the first: "Um, no, not really." Third, actually is quiet and fast wherever it sits: "I\'m not really into it, actually."', ar: 'تلات وصلات. الأول: Are you into بتتصل /əjə wɪntə/، فـ Are you into running؟ بتطلع كلمة طويلة واحدة. التاني: الرفض اللطيف تلات قطع سريعة ووقفة بعد الأولى: Um, no, not really. التالت: actually هادية وسريعة في أي مكان: I\'m not really into it, actually.' },
+ phrase: 'Are you into.?',
+ careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
+ natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
+ where: { en: 'Say "Are you into running?" five times until are you into is one sound.', ar: 'قول Are you into running؟ خمس مرات لحد ما are you into تبقى صوت واحد.' } },
+ { id: 'p3',
+ head: { en: 'The answers', ar: 'الإجابات' },
+ body: { en: 'Listen for the moment one of them says no without stopping the conversation: that is the whole lesson in one turn. Then answer the questions.', ar: 'اسمع اللحظة اللي واحد فيهم بيقول لأ من غير ما يوقف الكلام: دي الدرس كله في دور واحد. وبعدها جاوب الأسئلة.' },
+ phrase: 'Not really, but.',
+ careful: { label: { en: 'One line at a time', ar: 'سطر سطر' } },
+ where: { en: 'Then answer the questions. The transcript is there if you need it.', ar: 'وبعدها جاوب الأسئلة، والنص موجود لو احتجته.' } }
+ ],
+ dlg: {
+ tts: true,
+ audio: 'l4s3-listen.mp3',
+ note: { en: 'Hana and Tarek meet in the gym in their building. Ten lines.', ar: 'هنا وطارق اتقابلوا في جيم العمارة. عشر سطور.' },
+ lines: [
+ { id: 'l01', start: 0, end: 5.36, who: 'Tarek', text: 'Morning. Are you into running, or is the treadmill just a good place to think?',
+ ar: 'صباح الخير. إنت بتحبي الجري ولا المشاية مجرد مكان حلو للتفكير؟',
+ tip: { en: 'Are you into runs together.', ar: 'Are you into بتتصل.' } },
+ { id: 'l02', start: 5.81, end: 11.53, who: 'Hana', text: 'Both, actually. I run three times a week, but I am not really into races.',
+ ar: 'الاتنين في الحقيقة. بجري تلات مرات في الأسبوع، بس مش بحب السباقات أوي.',
+ tip: { en: 'actually after the short answer.', ar: 'actually بعد الإجابة القصيرة.' } },
+ { id: 'l03', start: 11.98, end: 16.78, who: 'Tarek', text: 'Me neither. I am more of a bike person. Do you live in this building?',
+ ar: 'وأنا كمان لأ. أنا بحب العجلة أكتر. إنتي ساكنة في العمارة دي؟',
+ tip: { en: 'Me neither agrees with the negative.', ar: 'Me neither موافقة على النفي.' } },
+ { id: 'l04', start: 17.23, end: 21.79, who: 'Hana', text: 'I do. Third floor. Are you good at anything else, or only bikes?',
+ ar: 'أيوه. الدور التالت. إنت شاطر في حاجة تانية ولا العجل بس؟',
+ tip: { en: 'good at + noun.', ar: 'good at + اسم.' } },
+ { id: 'l05', start: 22.24, end: 30.64, who: 'Tarek', text: 'I am good at fixing things, actually. Bikes, doors, phones. Anything with screws.',
+ ar: 'أنا شاطر في التصليح في الحقيقة. عجل، أبواب، موبايلات. أي حاجة فيها مسامير.',
+ tip: { en: 'actually at the end softens the boast.', ar: 'actually في الآخر بتلطف الكلام.' } },
+ { id: 'l06', start: 31.09, end: 35.49, who: 'Hana', text: 'That is useful. Can you play anything? Music, I mean.',
+ ar: 'ده مفيد. بتعرف تعزف حاجة؟ موسيقى يعني.',
+ tip: { en: 'Can you + verb.', ar: 'Can you + فعل.' } },
+ { id: 'l07', start: 35.94, end: 43.86, who: 'Tarek', text: 'Um, no, not really. I tried the guitar for a year and gave up.',
+ ar: 'لأ، مش أوي. جربت الجيتار سنة وبطلت.',
+ tip: { en: 'The soft no: um, no, not really.', ar: 'الرفض اللطيف: um, no, not really.' } },
+ { id: 'l08', start: 44.31, end: 50.47, who: 'Hana', text: 'I am not into music either. But I am interested in board games. Do you play?',
+ ar: 'أنا كمان مش بحب الموسيقى أوي. بس مهتمة بألعاب الطاولة. بتلعب؟',
+ tip: { en: 'interested in + noun.', ar: 'interested in + اسم.' } },
+ { id: 'l09', start: 50.92, end: 56.72, who: 'Tarek', text: 'I do, actually. There is a games cafe on the next street. Do you want to go on Friday?',
+ ar: 'بلعب في الحقيقة. فيه كافيه ألعاب في الشارع اللي بعدنا. تحبي نروح الجمعة؟',
+ tip: { en: 'Do you want to rises at the end.', ar: 'Do you want to بترتفع في الآخر.' } },
+ { id: 'l10', start: 57.17, end: 61.25, who: 'Hana', text: 'Sure. And bring your screwdriver, my door handle is loose.',
+ ar: 'أكيد. وهات المفك بتاعك، أكرة الباب عندي مهزوزة.',
+ tip: { en: 'A joke closes the conversation.', ar: 'نكتة بتقفل المحادثة.' } }
+ ]
+ },
+ qs: [
+ { id: 'q1', q: 'Where are Hana and Tarek?',
+ o: ['In the gym in their building', 'In a cafe', 'At work'], a: 0,
+ why: { en: 'They meet on the treadmill.', ar: 'اتقابلوا على المشاية.' } },
+ { id: 'q2', q: 'How often does Hana run?',
+ o: ['Three times a week', 'Every day', 'Once a month'], a: 0,
+ why: { en: 'I run three times a week.', ar: 'بجري تلات مرات في الأسبوع.' } },
+ { id: 'q3', q: 'What is Tarek good at?',
+ o: ['Fixing things', 'Running races', 'Playing the guitar'], a: 0,
+ why: { en: 'I am good at fixing things, he says.', ar: 'بيقول: أنا شاطر في التصليح.' } },
+ { id: 'q4', q: 'What do they both say no to?',
+ o: ['Music', 'Board games', 'Running'], a: 0,
+ why: { en: 'He is not into music and she is not either.', ar: 'هو مش بيحب الموسيقى وهي كمان.' } },
+ { id: 'q5', q: 'What do they decide to do on Friday?',
+ o: ['Go to a games cafe', 'Run together', 'Fix her door'], a: 0,
+ why: { en: 'There is a games cafe on the next street.', ar: 'فيه كافيه ألعاب في الشارع اللي بعدهم.' } },
+ { id: 'q6', q: 'What does Hana ask him to bring?',
+ o: ['A screwdriver', 'A guitar', 'A board game'], a: 0,
+ why: { en: 'My door handle is loose, she says.', ar: 'بتقول: أكرة الباب عندي مهزوزة.' } }
+ ]
 };
 
 /* ---------- 4. READING ---------- */
 window.READING = {
-  pass: 0.6,
-  title: { en: 'Sara and Greg at the office fridge', ar: 'سارة وجريج عند تلاجة المكتب' },
-  text: [
-    'Sara walks into the office kitchen and stops at the fridge. Something smells good, and it is Greg\'s lunch: homemade lasagna. She says so, and that one sentence starts a conversation. Greg asks if she does a lot of cooking. She says no, not really, and then she explains: she cooks every day, but she is not really into it. That is a soft no, and the conversation does not stop.',
-    'Greg does not stop either. He says he likes to make pasta dishes, then turns the question around: how about you, do you enjoy cooking? When Sara says no, he asks the next question instead of the same one again: what do you do in your free time, do you have any hobbies? Sara says she does not really have much time, and then gives the one thing she does do: a little photography, with a blog where she posts her photos.',
-    'Greg says he would like to take a look, and Sara offers two ways: she can email him the link, or he can stop by her desk later and she can show him some photos. Three times in one short conversation Sara says no, and not once does the conversation end, because every no comes with a reason and then something true.'
-  ],
-  qs: [
-    { id: 'r1', q: 'What is Greg\'s lunch?',
-      o: ['Homemade lasagna', 'A pasta salad', 'A sandwich'], a: 0,
-      why: { en: 'Homemade lasagna, he says.', ar: 'بيقول: لازانيا بيتي.' } },
-    { id: 'r2', q: 'Does Sara enjoy cooking?',
-      o: ['No, not really, but she cooks every day', 'Yes, she loves it', 'No, and she never cooks'], a: 0,
-      why: { en: 'She cooks every day but is not into it.', ar: 'بتطبخ كل يوم بس مش متحمسة.' } },
-    { id: 'r3', q: 'What does Greg like to make?',
-      o: ['Pasta dishes', 'Lasagna only', 'Cakes'], a: 0,
-      why: { en: 'I like to make pasta dishes.', ar: 'بحب أعمل أطباق مكرونة.' } },
-    { id: 'r4', q: 'What is Sara\'s hobby?',
-      o: ['A little photography', 'Cooking', 'Hiking'], a: 0,
-      why: { en: 'I do a little photography.', ar: 'بعمل تصوير شوية.' } },
-    { id: 'r5', q: 'Where does she post her photos?',
-      o: ['On her blog', 'On the office wall', 'In a magazine'], a: 0,
-      why: { en: 'I have a blog and post my photos on it.', ar: 'عندي بلوج وبنزل صوري عليه.' } },
-    { id: 'r6', q: 'How does Greg get to see the photos?',
-      o: ['By email, or at her desk later', 'At the weekend', 'He does not ask'], a: 0,
-      why: { en: 'She offers the link by email or her desk.', ar: 'بتقول تبعتله اللينك أو يعدي على مكتبها.' } }
-  ],
-  personal: {
-    q: { en: 'Write four sentences about a hobby of yours: what it is, how often you do it, what you are good at, and one hobby you are not into.', ar: 'اكتب أربع جمل عن هواية عندك: هي إيه، وبتعملها قد إيه، وشاطر في إيه، وهواية واحدة مش متحمس لها.' },
-    help: [
-      { en: 'Start with: I am really into ...', ar: 'ابدأ بـ: I am really into …' },
-      { en: 'Then: I do it ... times a week, and I am good at ...', ar: 'وبعدها: I do it … times a week, and I am good at …' },
-      { en: 'Then the soft no: I am not really into ..., actually.', ar: 'وبعدها الرفض اللطيف: I am not really into …, actually.' }
-    ]
-  }
+ pass: 0.6,
+ title: { en: 'Sara and Greg at the office fridge', ar: 'سارة وجريج عند تلاجة المكتب' },
+ text: [
+ 'Sara walks into the office kitchen and stops at the fridge. Something smells good, and it is Greg\'s lunch: homemade lasagna. She says so, and that one sentence starts a conversation. Greg asks if she does a lot of cooking. She says no, not really, and then she explains: she cooks every day, but she is not really into it. That is a soft no, and the conversation does not stop.',
+ 'Greg does not stop either. He says he likes to make pasta dishes, then turns the question around: how about you, do you enjoy cooking? When Sara says no, he asks the next question instead of the same one again: what do you do in your free time, do you have any hobbies? Sara says she does not really have much time, and then gives the one thing she does do: a little photography, with a blog where she posts her photos.',
+ 'Greg says he would like to take a look, and Sara offers two ways: she can email him the link, or he can stop by her desk later and she can show him some photos. Three times in one short conversation Sara says no, and not once does the conversation end, because every no comes with a reason and then something true.'
+ ],
+ qs: [
+ { id: 'r1', q: 'What is Greg\'s lunch?',
+ o: ['Homemade lasagna', 'A pasta salad', 'A sandwich'], a: 0,
+ why: { en: 'Homemade lasagna, he says.', ar: 'بيقول: لازانيا بيتي.' } },
+ { id: 'r2', q: 'Does Sara enjoy cooking?',
+ o: ['No, not really, but she cooks every day', 'Yes, she loves it', 'No, and she never cooks'], a: 0,
+ why: { en: 'She cooks every day but is not into it.', ar: 'بتطبخ كل يوم بس مش متحمسة.' } },
+ { id: 'r3', q: 'What does Greg like to make?',
+ o: ['Pasta dishes', 'Lasagna only', 'Cakes'], a: 0,
+ why: { en: 'I like to make pasta dishes.', ar: 'بحب أعمل أطباق مكرونة.' } },
+ { id: 'r4', q: 'What is Sara\'s hobby?',
+ o: ['A little photography', 'Cooking', 'Hiking'], a: 0,
+ why: { en: 'I do a little photography.', ar: 'بعمل تصوير شوية.' } },
+ { id: 'r5', q: 'Where does she post her photos?',
+ o: ['On her blog', 'On the office wall', 'In a magazine'], a: 0,
+ why: { en: 'I have a blog and post my photos on it.', ar: 'عندي بلوج وبنزل صوري عليه.' } },
+ { id: 'r6', q: 'How does Greg get to see the photos?',
+ o: ['By email, or at her desk later', 'At the weekend', 'He does not ask'], a: 0,
+ why: { en: 'She offers the link by email or her desk.', ar: 'بتقول تبعتله اللينك أو يعدي على مكتبها.' } }
+ ],
+ personal: {
+ q: { en: 'Write four sentences about a hobby of yours: what it is, how often you do it, what you are good at, and one hobby you are not into.', ar: 'اكتب أربع جمل عن هواية عندك: هي إيه، وبتعملها قد إيه، وشاطر في إيه، وهواية واحدة مش متحمس لها.' },
+ help: [
+ { en: 'Start with: I am really into.', ar: 'ابدأ بـ: I am really into …' },
+ { en: 'Then: I do it. times a week, and I am good at.', ar: 'وبعدها: I do it … times a week, and I am good at …' },
+ { en: 'Then the soft no: I am not really into., actually.', ar: 'وبعدها الرفض اللطيف: I am not really into …, actually.' }
+ ]
+ }
 };
 
 /* ---------- 5. WRITING ---------- */
 window.WRITING = {
-  sentences: 8, minWords: 60, needPhrases: 3,
-  prompt: { en: 'Write a paragraph of eight sentences about your free time: three things you are into, one thing you are good at, one thing you can do, and one soft no about something you are not into.', ar: 'اكتب فقرة من تماني جمل عن وقت فراغك: تلات حاجات بتحبها، وحاجة شاطر فيها، وحاجة بتعرف تعملها، ورفض لطيف لحاجة مش متحمس لها.' },
-  help: [
-    { en: 'First sentence: what you are into. I am really into ...', ar: 'أول جملة: إيه اللي بتحبه. I am really into …' },
-    { en: 'Then the questions you could ask another person: Are you into ...? Do you ...? Can you ...?', ar: 'وبعدها الأسئلة اللي تسألها لحد تاني: Are you into …؟ Do you …؟ Can you …؟' },
-    { en: 'Use at least three of: into, good at, interested in, actually, not really, I would rather.', ar: 'استخدم تلاتة على الأقل من: into و good at و interested in و actually و not really و I would rather.' }
-  ],
-  starters: ['In my free time I am really into ...', 'I do it ... times a week.', 'I am good at ...', 'I can ..., but not very well.', 'I am interested in ...', 'I am not really into ..., actually.', 'People often ask me: Are you into ...?', 'I say: not really, but I ...'],
-  phrases: ['into', 'good at', 'interested in', 'actually', 'not really', 'I would rather'],
-  model: 'In my free time I am really into photography, and I take photos of the river near my building. I do it two or three times a week, usually before work. I am good at fixing things, so I also repair old cameras for my friends. I can play the guitar a little, but not very well, and I am interested in learning the piano one day. People often ask me: are you into sports? I say: not really, but I walk a lot. I am not really into computer games, actually. My brother loves them, and I would rather read a book.'
+ sentences: 8, minWords: 60, needPhrases: 3,
+ prompt: { en: 'Write a paragraph of eight sentences about your free time: three things you are into, one thing you are good at, one thing you can do, and one soft no about something you are not into.', ar: 'اكتب فقرة من تماني جمل عن وقت فراغك: تلات حاجات بتحبها، وحاجة شاطر فيها، وحاجة بتعرف تعملها، ورفض لطيف لحاجة مش متحمس لها.' },
+ help: [
+ { en: 'First sentence: what you are into. I am really into.', ar: 'أول جملة: إيه اللي بتحبه. I am really into …' },
+ { en: 'Then the questions you could ask another person: Are you into.? Do you.? Can you.?', ar: 'وبعدها الأسئلة اللي تسألها لحد تاني: Are you into …؟ Do you …؟ Can you …؟' },
+ { en: 'Use at least three of: into, good at, interested in, actually, not really, I would rather.', ar: 'استخدم تلاتة على الأقل من: into و good at و interested in و actually و not really و I would rather.' }
+ ],
+ starters: ['In my free time I am really into.', 'I do it. times a week.', 'I am good at.', 'I can., but not very well.', 'I am interested in.', 'I am not really into., actually.', 'People often ask me: Are you into.?', 'I say: not really, but I.'],
+ phrases: ['into', 'good at', 'interested in', 'actually', 'not really', 'I would rather'],
+ model: 'In my free time I am really into photography, and I take photos of the river near my building. I do it two or three times a week, usually before work. I am good at fixing things, so I also repair old cameras for my friends. I can play the guitar a little, but not very well, and I am interested in learning the piano one day. People often ask me: are you into sports? I say: not really, but I walk a lot. I am not really into computer games, actually. My brother loves them, and I would rather read a book.'
 };
 
 /* ---------- 6. SPEAKING ---------- */
 window.SPEAKING = {
-  minSeconds: 20, fastSeconds: 5,
-  tips: [
-    { en: 'Ask with do, be or can, and answer with more than yes or no.', ar: 'اسأل بـ do أو be أو can، وجاوب أكتر من أيوه أو لأ.' },
-    { en: 'Say no softly: not really, a reason, then something true.', ar: 'قول لأ بلطف: not really، وسبب، وبعدها حقيقة.' },
-    { en: 'Give a compliment, then answer one.', ar: 'جامِل حد، وبعدها رد على مجاملة.' }
-  ],
-  qs: [
-    { id: 's1', q: 'What are you really into, and how often do you do it?',
-      qAr: 'إيه اللي بتحبه قوي، وبتعمله قد إيه؟',
-      use: ['I am really into ...', 'I do it ... times a week.'],
-      model: 'I am really into hiking. I go two times a month, early on Friday, with two friends from work.',
-      modelAr: 'أنا بحب المشي في الجبال قوي. بروح مرتين في الشهر، بدري يوم الجمعة، مع صاحبين من الشغل.' },
-    { id: 's2', q: 'What are you good at, and what can you do?',
-      qAr: 'إنت شاطر في إيه، وبتعرف تعمل إيه؟',
-      use: ['I am good at ...', 'I can ...'],
-      model: 'I am good at cooking pasta, and I can make a very good cheesecake. I cannot play any instrument.',
-      modelAr: 'أنا شاطر في طبخ المكرونة، وبعرف أعمل تشيز كيك حلو قوي. بس ما بعرفش أعزف أي آلة.' },
-    { id: 's3', q: 'Ask someone if they are into something, and say no nicely about it yourself.',
-      qAr: 'اسأل حد إذا كان بيحب حاجة، وقول لأ بلطف عن نفسك.',
-      use: ['Are you into ...?', 'Not really. I ...'],
-      model: 'Are you into board games? Not really. I mean, I play with my family at Eid, but I am not really into them.',
-      modelAr: 'بتحب ألعاب الطاولة؟ مش أوي. يعني بلعب مع عيلتي في العيد، بس مش متحمس لها.' },
-    { id: 's4', q: 'Someone says: I like your jacket. Answer with a compliment back.',
-      qAr: 'حد قال: أنا بحب الجاكيت بتاعك. رد وجامِل كمان.',
-      use: ['Thanks. Actually, ...', 'And I like your ...'],
-      model: 'Thanks. Actually, it is from my brother, and it is too big for him. And I like your shoes, they look new.',
-      modelAr: 'شكراً. في الحقيقة هو بتاع أخويا وطلع كبير عليه. وأنا بحب الجزمة بتاعتك، شكلها جديدة.' },
-    { id: 's5', q: 'Tell the class about a hobby you tried and gave up.',
-      qAr: 'احكي للفصل عن هواية جربتها وبطلتها.',
-      use: ['I tried ... for a year', 'I gave up because ...'],
-      model: 'I tried the guitar for a year, and I gave up because my hands are small and I could not reach. I still like music, but I am not into playing.',
-      modelAr: 'جربت الجيتار سنة وبطلت لأن إيدي صغيرة وما كنتش بوصل. لسه بحب الموسيقى بس مش بحب العزف.' },
-    { id: 's6', q: 'Which of the eight tips is the hardest for you, and why?',
-      qAr: 'أنهي نصيحة من التمانية أصعب حاجة عليك، وليه؟',
-      use: ['For me, number ... is hard', 'Because I ...'],
-      model: 'For me, number four is hard: do not be boring. I usually answer yes or no, and then the conversation stops.',
-      modelAr: 'بالنسبة لي، النصيحة الرابعة صعبة: ما تبقاش ممل. أنا عادةً بجاوب أيوه أو لأ وبعدها الكلام بيقف.' }
-  ]
+ minSeconds: 20, fastSeconds: 5,
+ tips: [
+ { en: 'Ask with do, be or can, and answer with more than yes or no.', ar: 'اسأل بـ do أو be أو can، وجاوب أكتر من أيوه أو لأ.' },
+ { en: 'Say no softly: not really, a reason, then something true.', ar: 'قول لأ بلطف: not really، وسبب، وبعدها حقيقة.' },
+ { en: 'Give a compliment, then answer one.', ar: 'جامِل حد، وبعدها رد على مجاملة.' }
+ ],
+ qs: [
+ { id: 's1', q: 'What are you really into, and how often do you do it?',
+ qAr: 'إيه اللي بتحبه قوي، وبتعمله قد إيه؟',
+ use: ['I am really into.', 'I do it. times a week.'],
+ model: 'I am really into hiking. I go two times a month, early on Friday, with two friends from work.',
+ modelAr: 'أنا بحب المشي في الجبال قوي. بروح مرتين في الشهر، بدري يوم الجمعة، مع صاحبين من الشغل.' },
+ { id: 's2', q: 'What are you good at, and what can you do?',
+ qAr: 'إنت شاطر في إيه، وبتعرف تعمل إيه؟',
+ use: ['I am good at.', 'I can.'],
+ model: 'I am good at cooking pasta, and I can make a very good cheesecake. I cannot play any instrument.',
+ modelAr: 'أنا شاطر في طبخ المكرونة، وبعرف أعمل تشيز كيك حلو قوي. بس ما بعرفش أعزف أي آلة.' },
+ { id: 's3', q: 'Ask someone if they are into something, and say no nicely about it yourself.',
+ qAr: 'اسأل حد إذا كان بيحب حاجة، وقول لأ بلطف عن نفسك.',
+ use: ['Are you into.?', 'Not really. I.'],
+ model: 'Are you into board games? Not really. I mean, I play with my family at Eid, but I am not really into them.',
+ modelAr: 'بتحب ألعاب الطاولة؟ مش أوي. يعني بلعب مع عيلتي في العيد، بس مش متحمس لها.' },
+ { id: 's4', q: 'Someone says: I like your jacket. Answer with a compliment back.',
+ qAr: 'حد قال: أنا بحب الجاكيت بتاعك. رد وجامِل كمان.',
+ use: ['Thanks. Actually.', 'And I like your.'],
+ model: 'Thanks. Actually, it is from my brother, and it is too big for him. And I like your shoes, they look new.',
+ modelAr: 'شكراً. في الحقيقة هو بتاع أخويا وطلع كبير عليه. وأنا بحب الجزمة بتاعتك، شكلها جديدة.' },
+ { id: 's5', q: 'Tell the class about a hobby you tried and gave up.',
+ qAr: 'احكي للفصل عن هواية جربتها وبطلتها.',
+ use: ['I tried. for a year', 'I gave up because.'],
+ model: 'I tried the guitar for a year, and I gave up because my hands are small and I could not reach. I still like music, but I am not into playing.',
+ modelAr: 'جربت الجيتار سنة وبطلت لأن إيدي صغيرة وما كنتش بوصل. لسه بحب الموسيقى بس مش بحب العزف.' },
+ { id: 's6', q: 'Which of the eight tips is the hardest for you, and why?',
+ qAr: 'أنهي نصيحة من التمانية أصعب حاجة عليك، وليه؟',
+ use: ['For me, number. is hard', 'Because I.'],
+ model: 'For me, number four is hard: do not be boring. I usually answer yes or no, and then the conversation stops.',
+ modelAr: 'بالنسبة لي، النصيحة الرابعة صعبة: ما تبقاش ممل. أنا عادةً بجاوب أيوه أو لأ وبعدها الكلام بيقف.' }
+ ]
 };
 
 /* ---------- 7. SHADOWING ---------- */
 window.SHADOW = {
-  minTakes: 1,
-  audio: 'l4s3-listen.mp3',
-  lines: [
-      {"id":"s01","slow":"l4s3-s01-slow.wav","who":"Tarek","text":"Morning. Are you into running, or is the treadmill just a good place to think?","ar":"صباح الخير. إنت بتحبي الجري ولا المشاية مجرد مكان حلو للتفكير؟","tip":{"en":"Are you into runs together.","ar":"Are you into بتتصل."},"start":0,"end":5.36},
-      {"id":"s02","slow":"l4s3-s02-slow.wav","who":"Hana","text":"Both, actually. I run three times a week, but I am not really into races.","ar":"الاتنين في الحقيقة. بجري تلات مرات في الأسبوع، بس مش بحب السباقات أوي.","tip":{"en":"actually after the short answer.","ar":"actually بعد الإجابة القصيرة."},"start":5.81,"end":11.53},
-      {"id":"s03","slow":"l4s3-s03-slow.wav","who":"Tarek","text":"Me neither. I am more of a bike person. Do you live in this building?","ar":"وأنا كمان لأ. أنا بحب العجلة أكتر. إنتي ساكنة في العمارة دي؟","tip":{"en":"Me neither agrees with the negative.","ar":"Me neither موافقة على النفي."},"start":11.98,"end":16.78},
-      {"id":"s04","slow":"l4s3-s04-slow.wav","who":"Hana","text":"I do. Third floor. Are you good at anything else, or only bikes?","ar":"أيوه. الدور التالت. إنت شاطر في حاجة تانية ولا العجل بس؟","tip":{"en":"good at + noun.","ar":"good at + اسم."},"start":17.23,"end":21.79},
-      {"id":"s05","slow":"l4s3-s05-slow.wav","who":"Tarek","text":"I am good at fixing things, actually. Bikes, doors, phones. Anything with screws.","ar":"أنا شاطر في التصليح في الحقيقة. عجل، أبواب، موبايلات. أي حاجة فيها مسامير.","tip":{"en":"actually at the end softens the boast.","ar":"actually في الآخر بتلطف الكلام."},"start":22.24,"end":30.64},
-      {"id":"s06","slow":"l4s3-s06-slow.wav","who":"Hana","text":"That is useful. Can you play anything? Music, I mean.","ar":"ده مفيد. بتعرف تعزف حاجة؟ موسيقى يعني.","tip":{"en":"Can you + verb.","ar":"Can you + فعل."},"start":31.09,"end":35.49},
-      {"id":"s07","slow":"l4s3-s07-slow.wav","who":"Tarek","text":"Um, no, not really. I tried the guitar for a year and gave up.","ar":"لأ، مش أوي. جربت الجيتار سنة وبطلت.","tip":{"en":"The soft no: um, no, not really.","ar":"الرفض اللطيف: um, no, not really."},"start":35.94,"end":43.86},
-      {"id":"s08","slow":"l4s3-s08-slow.wav","who":"Hana","text":"I am not into music either. But I am interested in board games. Do you play?","ar":"أنا كمان مش بحب الموسيقى أوي. بس مهتمة بألعاب الطاولة. بتلعب؟","tip":{"en":"interested in + noun.","ar":"interested in + اسم."},"start":44.31,"end":50.47}
-    ],
-  src: { en: 'Lines from the recording you heard in the lecture, page 21, in the order they are spoken. The recording has no pause after each line, so the model for each line is the device voice; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في المحاضرة، صفحة 21، بالترتيب. التسجيل مفيهوش وقفة بعد كل سطر، فالموديل بصوت الجهاز؛ والتسجيل كله بيتشغل فوق.' }
+ minTakes: 1,
+ audio: 'l4s3-listen.mp3',
+ lines: [
+ {"id":"s01","slow":"l4s3-s01-slow.wav","who":"Tarek","text":"Morning. Are you into running, or is the treadmill just a good place to think?","ar":"صباح الخير. إنت بتحبي الجري ولا المشاية مجرد مكان حلو للتفكير؟","tip":{"en":"Are you into runs together.","ar":"Are you into بتتصل."},"start":0,"end":5.36},
+ {"id":"s02","slow":"l4s3-s02-slow.wav","who":"Hana","text":"Both, actually. I run three times a week, but I am not really into races.","ar":"الاتنين في الحقيقة. بجري تلات مرات في الأسبوع، بس مش بحب السباقات أوي.","tip":{"en":"actually after the short answer.","ar":"actually بعد الإجابة القصيرة."},"start":5.81,"end":11.53},
+ {"id":"s03","slow":"l4s3-s03-slow.wav","who":"Tarek","text":"Me neither. I am more of a bike person. Do you live in this building?","ar":"وأنا كمان لأ. أنا بحب العجلة أكتر. إنتي ساكنة في العمارة دي؟","tip":{"en":"Me neither agrees with the negative.","ar":"Me neither موافقة على النفي."},"start":11.98,"end":16.78},
+ {"id":"s04","slow":"l4s3-s04-slow.wav","who":"Hana","text":"I do. Third floor. Are you good at anything else, or only bikes?","ar":"أيوه. الدور التالت. إنت شاطر في حاجة تانية ولا العجل بس؟","tip":{"en":"good at + noun.","ar":"good at + اسم."},"start":17.23,"end":21.79},
+ {"id":"s05","slow":"l4s3-s05-slow.wav","who":"Tarek","text":"I am good at fixing things, actually. Bikes, doors, phones. Anything with screws.","ar":"أنا شاطر في التصليح في الحقيقة. عجل، أبواب، موبايلات. أي حاجة فيها مسامير.","tip":{"en":"actually at the end softens the boast.","ar":"actually في الآخر بتلطف الكلام."},"start":22.24,"end":30.64},
+ {"id":"s06","slow":"l4s3-s06-slow.wav","who":"Hana","text":"That is useful. Can you play anything? Music, I mean.","ar":"ده مفيد. بتعرف تعزف حاجة؟ موسيقى يعني.","tip":{"en":"Can you + verb.","ar":"Can you + فعل."},"start":31.09,"end":35.49},
+ {"id":"s07","slow":"l4s3-s07-slow.wav","who":"Tarek","text":"Um, no, not really. I tried the guitar for a year and gave up.","ar":"لأ، مش أوي. جربت الجيتار سنة وبطلت.","tip":{"en":"The soft no: um, no, not really.","ar":"الرفض اللطيف: um, no, not really."},"start":35.94,"end":43.86},
+ {"id":"s08","slow":"l4s3-s08-slow.wav","who":"Hana","text":"I am not into music either. But I am interested in board games. Do you play?","ar":"أنا كمان مش بحب الموسيقى أوي. بس مهتمة بألعاب الطاولة. بتلعب؟","tip":{"en":"interested in + noun.","ar":"interested in + اسم."},"start":44.31,"end":50.47}
+ ],
+ src: { en: 'Lines from the recording you heard in the lecture, in the order they are spoken. The recording has no pause after each line, so the model for each line is the device voice; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيل اللي سمعته في المحاضرة، بالترتيب. التسجيل مفيهوش وقفة بعد كل سطر، فالموديل بصوت الجهاز؛ والتسجيل كله بيتشغل فوق.' }
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 4 ---------- */
-/* Session 4 of Level 4 continues Unit 1. Its deck is the one file missing from the Level4 folder, so the
-   words here are the free-time words this unit has used so far, and the check is the language of the
-   last two sessions. To be replaced from the Session 4 deck once its material is found. */
+/* Session 4 of Level 4 continues. Its session is the one file missing from the Level4 folder, so the
+ words here are the free-time words this unit has used so far, and the check is the language of the
+ last two sessions. To be replaced from the Session 4 session once its material is found. */
 window.PREP = {
-  next: 4,
-  vocab: [
-    { en: 'hobby', ar: 'هواية', pct: 100, ex: 'Do you have any hobbies?', src: 'deck' },
-    { en: 'be into', ar: 'مهتم بـ', pct: 90, ex: 'I am not really into it.', src: 'deck' },
-    { en: 'be good at', ar: 'شاطر في', pct: 80, ex: 'I am good at fixing things.', src: 'deck' },
-    { en: 'be interested in', ar: 'مهتم بـ', pct: 70, ex: 'Are you interested in learning new things?', src: 'deck' },
-    { en: 'free time', ar: 'وقت الفراغ', pct: 60, ex: 'What do you do in your free time?', src: 'deck' },
-    { en: 'give up', ar: 'يبطل', pct: 50, ex: 'I tried the guitar and gave up.', src: 'audio' },
-    { en: 'memorabilia', ar: 'تذكارات', pct: 40, ex: 'collecting baseball memorabilia', src: 'deck' },
-    { en: 'would rather', ar: 'أفضل', pct: 30, ex: 'I would rather not say.', src: 'deck' }
-  ],
-  errorNote: { en: 'The mistake to watch is the question word in front of a hobby. A hobby that is a noun takes be: Are you into photography? A hobby that is a verb takes do: Do you read a lot? An ability takes can: Can you play the piano? And the answer is never just yes or no: Not really, I cook every day, but I am not really into it.', ar: 'الغلطة اللي خد بالك منها هي كلمة السؤال قبل الهواية. الهواية اللي اسم بتاخد be: Are you into photography؟ واللي فعل بتاخد do: Do you read a lot؟ والقدرة بتاخد can: Can you play the piano؟ والإجابة عمرها ما تبقى أيوه أو لأ بس: Not really, I cook every day, but I am not really into it.' },
-  quiz: [
-    { id: 'q1', q: '"___ you play a musical instrument?"', o: ['Can', 'Are', 'Do', 'Is'], a: 0,
-      why: { en: 'Playing an instrument is an ability, so can.', ar: 'العزف قدرة، فبنستخدم can.' } },
-    { id: 'q2', q: '"___ you interested in sports?"', o: ['Are', 'Do', 'Can', 'Does'], a: 0,
-      why: { en: 'interested in is an adjective, so be.', ar: 'interested in صفة، فبنستخدم be.' } },
-    { id: 'q3', q: '"I am not into cooking." "___"', o: ['Me neither.', 'Me too.', 'I am too.', 'So am I.'], a: 0,
-      why: { en: 'A negative takes neither.', ar: 'النفي بياخد neither.' } },
-    { id: 'q4', q: 'Which answer is the soft no?', o: ['Not really, I cook every day, but I am not into it.', 'No.', 'I hate cooking.', 'Cooking is not good.'], a: 0,
-      why: { en: 'not really, then a reason, then the truth.', ar: 'not really، وبعدها سبب، وبعدها الحقيقة.' } }
-  ],
-  pass: 0.75,
-  readingTitle: { en: 'Listen again: what is Sara into, and what is she not into?', ar: 'اسمع تاني: سارة بتحب إيه ومش بتحب إيه؟' },
-  dialogue: [
-    { who: 'A', text: 'Are you into photography?', ar: 'إنت مهتم بالتصوير؟' },
-    { who: 'B', text: 'Not really. I mean, I take photos on my phone, but I am not really into it.', ar: 'مش أوي. يعني بصور بالموبايل، بس مش متحمس له.' },
-    { who: 'A', text: 'What do you do in your free time, then?', ar: 'طب بتعمل إيه في وقت فراغك؟' }
-  ],
-  readQ: { q: '"I am good ___ fixing things."',
-    o: ['at', 'in', 'on', 'for'], a: 0,
-    why: { en: 'good at + noun or -ing.', ar: 'good at + اسم أو فعل بـ ing.' } },
-  marks: ['hobby', 'be into', 'be good at', 'interested in', 'free time', 'give up', 'memorabilia', 'would rather'],
-  videoQs: []
+ next: 4,
+ vocab: [
+ { en: 'hobby', ar: 'هواية', pct: 100, ex: 'Do you have any hobbies?', src: 'session' },
+ { en: 'be into', ar: 'مهتم بـ', pct: 90, ex: 'I am not really into it.', src: 'session' },
+ { en: 'be good at', ar: 'شاطر في', pct: 80, ex: 'I am good at fixing things.', src: 'session' },
+ { en: 'be interested in', ar: 'مهتم بـ', pct: 70, ex: 'Are you interested in learning new things?', src: 'session' },
+ { en: 'free time', ar: 'وقت الفراغ', pct: 60, ex: 'What do you do in your free time?', src: 'session' },
+ { en: 'give up', ar: 'يبطل', pct: 50, ex: 'I tried the guitar and gave up.', src: 'audio' },
+ { en: 'memorabilia', ar: 'تذكارات', pct: 40, ex: 'collecting baseball memorabilia', src: 'session' },
+ { en: 'would rather', ar: 'أفضل', pct: 30, ex: 'I would rather not say.', src: 'session' }
+ ],
+ errorNote: { en: 'The mistake to watch is the question word in front of a hobby. A hobby that is a noun takes be: Are you into photography? A hobby that is a verb takes do: Do you read a lot? An ability takes can: Can you play the piano? And the answer is never just yes or no: Not really, I cook every day, but I am not really into it.', ar: 'الغلطة اللي خد بالك منها هي كلمة السؤال قبل الهواية. الهواية اللي اسم بتاخد be: Are you into photography؟ واللي فعل بتاخد do: Do you read a lot؟ والقدرة بتاخد can: Can you play the piano؟ والإجابة عمرها ما تبقى أيوه أو لأ بس: Not really, I cook every day, but I am not really into it.' },
+ quiz: [
+ { id: 'q1', q: '"___ you play a musical instrument?"', o: ['Can', 'Are', 'Do', 'Is'], a: 0,
+ why: { en: 'Playing an instrument is an ability, so can.', ar: 'العزف قدرة، فبنستخدم can.' } },
+ { id: 'q2', q: '"___ you interested in sports?"', o: ['Are', 'Do', 'Can', 'Does'], a: 0,
+ why: { en: 'interested in is an adjective, so be.', ar: 'interested in صفة، فبنستخدم be.' } },
+ { id: 'q3', q: '"I am not into cooking." "___"', o: ['Me neither.', 'Me too.', 'I am too.', 'So am I.'], a: 0,
+ why: { en: 'A negative takes neither.', ar: 'النفي بياخد neither.' } },
+ { id: 'q4', q: 'Which answer is the soft no?', o: ['Not really, I cook every day, but I am not into it.', 'No.', 'I hate cooking.', 'Cooking is not good.'], a: 0,
+ why: { en: 'not really, then a reason, then the truth.', ar: 'not really، وبعدها سبب، وبعدها الحقيقة.' } }
+ ],
+ pass: 0.75,
+ readingTitle: { en: 'Listen again: what is Sara into, and what is she not into?', ar: 'اسمع تاني: سارة بتحب إيه ومش بتحب إيه؟' },
+ dialogue: [
+ { who: 'A', text: 'Are you into photography?', ar: 'إنت مهتم بالتصوير؟' },
+ { who: 'B', text: 'Not really. I mean, I take photos on my phone, but I am not really into it.', ar: 'مش أوي. يعني بصور بالموبايل، بس مش متحمس له.' },
+ { who: 'A', text: 'What do you do in your free time, then?', ar: 'طب بتعمل إيه في وقت فراغك؟' }
+ ],
+ readQ: { q: '"I am good ___ fixing things."',
+ o: ['at', 'in', 'on', 'for'], a: 0,
+ why: { en: 'good at + noun or -ing.', ar: 'good at + اسم أو فعل بـ ing.' } },
+ marks: ['hobby', 'be into', 'be good at', 'interested in', 'free time', 'give up', 'memorabilia', 'would rather'],
+ videoQs: []
 };
