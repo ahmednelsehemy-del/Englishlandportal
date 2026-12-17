@@ -908,36 +908,169 @@ window.SHADOW = {
 /* Level 3 ends here. The next step is the A2 band, Level 4, and this session for it is not on hand yet, so
  this preparation looks back over the four sessions of and 11 instead of forward. */
 window.PREP = {
- next: 0,
- vocab: [
- { en: 'watched', ar: 'اتفرج', pct: 100, ex: 'We watched a movie last night.', src: 'audio' },
- { en: 'didn\'t like', ar: 'ما عجبنيش', pct: 90, ex: 'I didn\'t like it much.', src: 'audio' },
- { en: 'had to', ar: 'كان لازم', pct: 80, ex: 'I had to work late every night.', src: 'audio' },
- { en: 'got the job', ar: 'خدت الشغل', pct: 70, ex: 'Great. I got the job.', src: 'audio' },
- { en: 'was strict', ar: 'كان متشدد', pct: 60, ex: 'She was very strict.', src: 'audio' },
- { en: 'got lost', ar: 'ضعنا', pct: 50, ex: 'We got lost in Peru.', src: 'audio' },
- { en: 'went snorkeling', ar: 'رحت سنوركلينج', pct: 40, ex: 'I went snorkeling in Thailand.', src: 'audio' },
- { en: 'the weather was', ar: 'الجو كان', pct: 30, ex: 'The weather was hot.', src: 'audio' }
+ "next": "exam",
+ "vocab": [
+  {
+   "en": "watched",
+   "ar": "اتفرج",
+   "pct": 100,
+   "ex": "We watched a movie last night.",
+   "src": "audio"
+  },
+  {
+   "en": "didn't like",
+   "ar": "ما عجبنيش",
+   "pct": 90,
+   "ex": "I didn't like it much.",
+   "src": "audio"
+  },
+  {
+   "en": "had to",
+   "ar": "كان لازم",
+   "pct": 80,
+   "ex": "I had to work late every night.",
+   "src": "audio"
+  },
+  {
+   "en": "got the job",
+   "ar": "خدت الشغل",
+   "pct": 70,
+   "ex": "Great. I got the job.",
+   "src": "audio"
+  },
+  {
+   "en": "was strict",
+   "ar": "كان متشدد",
+   "pct": 60,
+   "ex": "She was very strict.",
+   "src": "audio"
+  },
+  {
+   "en": "got lost",
+   "ar": "ضعنا",
+   "pct": 50,
+   "ex": "We got lost in Peru.",
+   "src": "audio"
+  },
+  {
+   "en": "went snorkeling",
+   "ar": "رحت سنوركلينج",
+   "pct": 40,
+   "ex": "I went snorkeling in Thailand.",
+   "src": "audio"
+  },
+  {
+   "en": "the weather was",
+   "ar": "الجو كان",
+   "pct": 30,
+   "ex": "The weather was hot.",
+   "src": "audio"
+  }
  ],
- errorNote: { en: 'The three things that go wrong most often at this level: putting the verb in the past after did (did you went), answering a question about be with did (were they nice, not did they be nice), and saying every -ed ending as /ɪd/ (worked is /t/, played is /d/, only wanted and chatted take /ɪd/).', ar: 'تلات حاجات بتغلط أكتر من غيرها في المستوى ده: تحط الفعل في الماضي بعد did (did you went)، وترد على سؤال be بـ did (were they nice مش did they be nice)، وتقول كل ed بـ /ɪd/ (worked فيها /t/ و played فيها /d/، و wanted و chatted بس هما اللي فيهم /ɪd/).' },
- quiz: [
- { id: 'q1', q: 'Which sentence is correct?', o: ['Did you go to Aswan?', 'Did you went to Aswan?', 'Did you going to Aswan?'], a: 0,
- why: { en: 'After did the verb is plain.', ar: 'بعد did الفعل أساسي.' } },
- { id: 'q2', q: '"___ they nice?" "Yes, they were."', o: ['Were', 'Did', 'Was', 'Do'], a: 0,
- why: { en: 'they takes were.', ar: 'they بتاخد were.' } },
- { id: 'q3', q: 'Which word ends in /t/?', o: ['worked', 'played', 'wanted'], a: 0,
- why: { en: 'worked is /t/.', ar: 'worked فيها /t/.' } },
- { id: 'q4', q: 'Which question asks about the length of time?', o: ['How long were you there?', 'Where did you go?', 'Who did you go with?'], a: 0,
- why: { en: 'How long asks about time.', ar: 'how long بتسأل عن المدة.' } }
+ "errorNote": {
+  "en": "The three things that go wrong most often at this level: putting the verb in the past after did (did you went), answering a question about be with did (were they nice, not did they be nice), and saying every -ed ending as /ɪd/ (worked is /t/, played is /d/, only wanted and chatted take /ɪd/).",
+  "ar": "تلات حاجات بتغلط أكتر من غيرها في المستوى ده: تحط الفعل في الماضي بعد did (did you went)، وترد على سؤال be بـ did (were they nice مش did they be nice)، وتقول كل ed بـ /ɪd/ (worked فيها /t/ و played فيها /d/، و wanted و chatted بس هما اللي فيهم /ɪd/)."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which sentence is correct?",
+   "o": [
+    "Did you go to Aswan?",
+    "Did you went to Aswan?",
+    "Did you going to Aswan?"
+   ],
+   "a": 0,
+   "why": {
+    "en": "After did the verb is plain.",
+    "ar": "بعد did الفعل أساسي."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "\"___ they nice?\" \"Yes, they were.\"",
+   "o": [
+    "Were",
+    "Did",
+    "Was",
+    "Do"
+   ],
+   "a": 0,
+   "why": {
+    "en": "they takes were.",
+    "ar": "they بتاخد were."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word ends in /t/?",
+   "o": [
+    "worked",
+    "played",
+    "wanted"
+   ],
+   "a": 0,
+   "why": {
+    "en": "worked is /t/.",
+    "ar": "worked فيها /t/."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which question asks about the length of time?",
+   "o": [
+    "How long were you there?",
+    "Where did you go?",
+    "Who did you go with?"
+   ],
+   "a": 0,
+   "why": {
+    "en": "How long asks about time.",
+    "ar": "how long بتسأل عن المدة."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Looking back: the four sessions of this level', ar: 'ننظر لورا: أربع جلسات من المستوى ده' },
- dialogue: [
- { who: 'this session', text: 'This is the last session of Level 3. Sessions 4 to 7 were and: last night with the simple past and the -ed endings, a busy week with had to and the answers to news, my first with was and were, and vacations with the four questions about a trip. Before the next level, read the four Grammar cards again and say these out loud: What did you do last night? I had to work late. She was very strict. Where did you go exactly?' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "Looking back: the four sessions of this level",
+  "ar": "ننظر لورا: أربع جلسات من المستوى ده"
+ },
+ "dialogue": [
+  {
+   "who": "this session",
+   "text": "This is the last session of Level 3. Sessions 4 to 7 were and: last night with the simple past and the -ed endings, a busy week with had to and the answers to news, my first with was and were, and vacations with the four questions about a trip. Before the next level, read the four Grammar cards again and say these out loud: What did you do last night? I had to work late. She was very strict. Where did you go exactly?"
+  }
  ],
- readQ: { q: 'Which sentence describes how something was?',
- o: ['It was awful.', 'I went to Aswan.', 'I got a sunburn.'], a: 0,
- why: { en: 'It was awful describes it; the others say what happened.', ar: 'It was awful بتوصف، والباقي بيقول حصل إيه.' } },
- marks: ['watched', 'didn\'t like', 'had to', 'got the job', 'was strict', 'got lost', 'went snorkeling', 'the weather was'],
- videoQs: []
+ "readQ": {
+  "q": "Which sentence describes how something was?",
+  "o": [
+   "It was awful.",
+   "I went to Aswan.",
+   "I got a sunburn."
+  ],
+  "a": 0,
+  "why": {
+   "en": "It was awful describes it; the others say what happened.",
+   "ar": "It was awful بتوصف، والباقي بيقول حصل إيه."
+  }
+ },
+ "marks": [
+  "watched",
+  "didn't like",
+  "had to",
+  "got the job",
+  "was strict",
+  "got lost",
+  "went snorkeling",
+  "the weather was"
+ ],
+ "videoQs": [],
+ "title": {
+  "en": "Before the exam",
+  "ar": "قبل الامتحان"
+ },
+ "videoNote": {
+  "en": "There is no next session in this level, so this part prepares you for the exam with the words you have just learned.",
+  "ar": "مفيش جلسة جاية في المستوى ده، فالجزء ده بيجهزك للامتحان بكلمات الجلسة اللي خلصتها."
+ }
 };

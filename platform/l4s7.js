@@ -691,38 +691,179 @@ window.SHADOW = {
 /* Session 7 is the last session of Level 4, so the preparation looks back over the level instead of
  forward to a session 8. The words and the questions here review pages 34 and 35. */
 window.PREP = {
- next: 0,
- vocab: [
- { en: 'birthday', ar: 'عيد ميلاد', pct: 100, ex: 'It\'s mom\'s birthday on the first.', src: 'audio' },
- { en: 'anniversary', ar: 'عيد جواز / ذكرى سنوية', pct: 90, ex: 'It\'s mom and dad\'s anniversary on the tenth.', src: 'audio' },
- { en: 'present', ar: 'هدية', pct: 80, ex: 'You\'re going to get a present.', src: 'audio' },
- { en: 'card', ar: 'كارت', pct: 70, ex: 'Are you going to buy any cards this month?', src: 'audio' },
- { en: 'flowers', ar: 'ورد', pct: 60, ex: 'Let\'s send them some flowers.', src: 'audio' },
- { en: 'celebrate', ar: 'يحتفل', pct: 50, ex: 'Are you going to celebrate anyone\'s birthday this month?', src: 'audio' },
- { en: 'going to', ar: 'هيعمل (خطة)', pct: 40, ex: 'I\'m going to buy her something special.', src: 'session' },
- { en: 'the twenty-third', ar: 'التالت والعشرين', pct: 30, ex: 'It\'s my birthday on the twenty-third.', src: 'audio' }
+ "next": "exam",
+ "vocab": [
+  {
+   "en": "birthday",
+   "ar": "عيد ميلاد",
+   "pct": 100,
+   "ex": "It's mom's birthday on the first.",
+   "src": "audio"
+  },
+  {
+   "en": "anniversary",
+   "ar": "عيد جواز / ذكرى سنوية",
+   "pct": 90,
+   "ex": "It's mom and dad's anniversary on the tenth.",
+   "src": "audio"
+  },
+  {
+   "en": "present",
+   "ar": "هدية",
+   "pct": 80,
+   "ex": "You're going to get a present.",
+   "src": "audio"
+  },
+  {
+   "en": "card",
+   "ar": "كارت",
+   "pct": 70,
+   "ex": "Are you going to buy any cards this month?",
+   "src": "audio"
+  },
+  {
+   "en": "flowers",
+   "ar": "ورد",
+   "pct": 60,
+   "ex": "Let's send them some flowers.",
+   "src": "audio"
+  },
+  {
+   "en": "celebrate",
+   "ar": "يحتفل",
+   "pct": 50,
+   "ex": "Are you going to celebrate anyone's birthday this month?",
+   "src": "audio"
+  },
+  {
+   "en": "going to",
+   "ar": "هيعمل (خطة)",
+   "pct": 40,
+   "ex": "I'm going to buy her something special.",
+   "src": "session"
+  },
+  {
+   "en": "the twenty-third",
+   "ar": "التالت والعشرين",
+   "pct": 30,
+   "ex": "It's my birthday on the twenty-third.",
+   "src": "audio"
+  }
  ],
- errorNote: { en: 'The mistake to watch is the order of the two objects. The person comes first: buy my mother something, send them some flowers. Not buy something my mother. The second mistake is will instead of going to: a plan that is already decided takes going to, so I am going to buy her a present, not I will buy her a present. The third is the date: the day of the month is an ordinal, on the twenty-first, never on the twenty-one.', ar: 'الغلطة اللي خد بالك منها هي ترتيب المفعولين. الشخص بييجي الأول: buy my mother something و send them some flowers. مش buy something my mother. والتانية will بدل going to: الخطة المتقررة خلاص بـ going to، فـ I am going to buy her a present، مش I will buy her a present. والتالتة التاريخ: يوم الشهر بالترتيب، on the twenty-first، مش on the twenty-one.' },
- quiz: [
- { id: 'q1', q: '"I\'m going to buy ___ something special." (for my mother)', o: ['her', 'she', 'hers'], a: 0,
- why: { en: 'After buy the person is an object pronoun: her.', ar: 'بعد buy الشخص ضمير مفعول: her.' } },
- { id: 'q2', q: 'Which is right?', o: ['We are going to send them some flowers.', 'We are going to send some flowers them.', 'We going to send them some flowers.'], a: 0,
- why: { en: 'Person first, and be is never dropped: we are going to.', ar: 'الشخص الأول، و be مش بيتشال: we are going to.' } },
- { id: 'q3', q: '"My birthday is on the ___ of May." (23)', o: ['twenty-third', 'twenty-three', 'twenty and third'], a: 0,
- why: { en: 'The day of the month is an ordinal.', ar: 'يوم الشهر بالترتيب.' } },
- { id: 'q4', q: '"A: Are you going to have a party? B: No, we ___."', o: ['aren\'t', 'don\'t', 'not'], a: 0,
- why: { en: 'The short answer repeats be: no, we are not, so aren\'t.', ar: 'الجواب القصير بيكرر be: no, we are not، يعني aren\'t.' } }
+ "errorNote": {
+  "en": "The mistake to watch is the order of the two objects. The person comes first: buy my mother something, send them some flowers. Not buy something my mother. The second mistake is will instead of going to: a plan that is already decided takes going to, so I am going to buy her a present, not I will buy her a present. The third is the date: the day of the month is an ordinal, on the twenty-first, never on the twenty-one.",
+  "ar": "الغلطة اللي خد بالك منها هي ترتيب المفعولين. الشخص بييجي الأول: buy my mother something و send them some flowers. مش buy something my mother. والتانية will بدل going to: الخطة المتقررة خلاص بـ going to، فـ I am going to buy her a present، مش I will buy her a present. والتالتة التاريخ: يوم الشهر بالترتيب، on the twenty-first، مش on the twenty-one."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "\"I'm going to buy ___ something special.\" (for my mother)",
+   "o": [
+    "her",
+    "she",
+    "hers"
+   ],
+   "a": 0,
+   "why": {
+    "en": "After buy the person is an object pronoun: her.",
+    "ar": "بعد buy الشخص ضمير مفعول: her."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which is right?",
+   "o": [
+    "We are going to send them some flowers.",
+    "We are going to send some flowers them.",
+    "We going to send them some flowers."
+   ],
+   "a": 0,
+   "why": {
+    "en": "Person first, and be is never dropped: we are going to.",
+    "ar": "الشخص الأول، و be مش بيتشال: we are going to."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "\"My birthday is on the ___ of May.\" (23)",
+   "o": [
+    "twenty-third",
+    "twenty-three",
+    "twenty and third"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The day of the month is an ordinal.",
+    "ar": "يوم الشهر بالترتيب."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "\"A: Are you going to have a party? B: No, we ___.\"",
+   "o": [
+    "aren't",
+    "don't",
+    "not"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The short answer repeats be: no, we are not, so aren't.",
+    "ar": "الجواب القصير بيكرر be: no, we are not، يعني aren't."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: the three events', ar: 'اسمع تاني: التلات مناسبات' },
- dialogue: [
- { who: 'A', text: 'It\'s mom\'s birthday on the first. She\'s going to be 50.', ar: 'عيد ميلاد ماما في الأول. هتبقى خمسين.' },
- { who: 'B', text: 'What are you going to get her?', ar: 'هتجيبلها إيه؟' },
- { who: 'A', text: 'I\'m going to buy her something special, like a necklace. And it\'s their anniversary on the tenth, so let\'s send them some flowers.', ar: 'هشتري لها حاجة مميزة، زي قلادة. وعيد جوازهم في العاشر، فتعالى نبعتلهم شوية ورد.' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "Listen again: the three events",
+  "ar": "اسمع تاني: التلات مناسبات"
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "text": "It's mom's birthday on the first. She's going to be 50.",
+   "ar": "عيد ميلاد ماما في الأول. هتبقى خمسين."
+  },
+  {
+   "who": "B",
+   "text": "What are you going to get her?",
+   "ar": "هتجيبلها إيه؟"
+  },
+  {
+   "who": "A",
+   "text": "I'm going to buy her something special, like a necklace. And it's their anniversary on the tenth, so let's send them some flowers.",
+   "ar": "هشتري لها حاجة مميزة، زي قلادة. وعيد جوازهم في العاشر، فتعالى نبعتلهم شوية ورد."
+  }
  ],
- readQ: { q: 'In "I\'m going to buy her something special", which word tells you who gets the present?',
- o: ['her', 'buy', 'special'], a: 0,
- why: { en: 'her is the indirect object: the person who receives.', ar: 'her هي المفعول غير المباشر: الشخص اللي بياخد.' } },
- marks: ['birthday', 'anniversary', 'present', 'card', 'flowers', 'celebrate', 'going to', 'the twenty-third'],
- videoQs: []
+ "readQ": {
+  "q": "In \"I'm going to buy her something special\", which word tells you who gets the present?",
+  "o": [
+   "her",
+   "buy",
+   "special"
+  ],
+  "a": 0,
+  "why": {
+   "en": "her is the indirect object: the person who receives.",
+   "ar": "her هي المفعول غير المباشر: الشخص اللي بياخد."
+  }
+ },
+ "marks": [
+  "birthday",
+  "anniversary",
+  "present",
+  "card",
+  "flowers",
+  "celebrate",
+  "going to",
+  "the twenty-third"
+ ],
+ "videoQs": [],
+ "title": {
+  "en": "Before the exam",
+  "ar": "قبل الامتحان"
+ },
+ "videoNote": {
+  "en": "There is no next session in this level, so this part prepares you for the exam with the words you have just learned.",
+  "ar": "مفيش جلسة جاية في المستوى ده، فالجزء ده بيجهزك للامتحان بكلمات الجلسة اللي خلصتها."
+ }
 };

@@ -828,36 +828,204 @@ window.SHADOW = {
 /* Session 6 of Level 3 finishes: a weekly planner in the past, responding to news, and a blog
  about a crazy day. Read from the Level 3 Session 6 session. */
 window.PREP = {
- next: 6,
- vocab: [
- { en: 'Good for you!', ar: 'برافو عليك!', pct: 100, ex: 'I bought a new TV today. Good for you!', src: 'session' },
- { en: 'Congratulations!', ar: 'مبروك!', pct: 90, ex: 'My wife had a baby girl last night. Congratulations!', src: 'session' },
- { en: 'Good luck!', ar: 'حظ سعيد!', pct: 80, ex: 'I have a job interview today. Good luck!', src: 'session' },
- { en: 'Happy birthday!', ar: 'كل سنة وانت طيب!', pct: 70, ex: 'I am 25 today! Happy birthday!', src: 'session' },
- { en: 'Thank goodness!', ar: 'الحمد لله!', pct: 60, ex: 'I finally passed my English exam. Thank goodness!', src: 'session' },
- { en: "I'm sorry to hear that.", ar: 'أنا آسف أسمع كده.', pct: 50, ex: "I didn't get the job I wanted. I'm sorry to hear that.", src: 'session' },
- { en: 'a planner', ar: 'مفكرة أسبوعية', pct: 40, ex: 'Read Jenna\'s planner for the week.', src: 'session' },
- { en: 'an appointment', ar: 'موعد', pct: 30, ex: 'She had a doctor\'s appointment at two.', src: 'session' }
+ "next": 6,
+ "vocab": [
+  {
+   "en": "Good for you!",
+   "ar": "برافو عليك!",
+   "pct": 100,
+   "ex": "I bought a new TV today. Good for you!",
+   "src": "session"
+  },
+  {
+   "en": "Congratulations!",
+   "ar": "مبروك!",
+   "pct": 90,
+   "ex": "My wife had a baby girl last night. Congratulations!",
+   "src": "session"
+  },
+  {
+   "en": "Good luck!",
+   "ar": "حظ سعيد!",
+   "pct": 80,
+   "ex": "I have a job interview today. Good luck!",
+   "src": "session"
+  },
+  {
+   "en": "Happy birthday!",
+   "ar": "كل سنة وانت طيب!",
+   "pct": 70,
+   "ex": "I am 25 today! Happy birthday!",
+   "src": "session"
+  },
+  {
+   "en": "Thank goodness!",
+   "ar": "الحمد لله!",
+   "pct": 60,
+   "ex": "I finally passed my English exam. Thank goodness!",
+   "src": "session"
+  },
+  {
+   "en": "I'm sorry to hear that.",
+   "ar": "أنا آسف أسمع كده.",
+   "pct": 50,
+   "ex": "I didn't get the job I wanted. I'm sorry to hear that.",
+   "src": "session"
+  },
+  {
+   "en": "a planner",
+   "ar": "مفكرة أسبوعية",
+   "pct": 40,
+   "ex": "Read Jenna's planner for the week.",
+   "src": "session"
+  },
+  {
+   "en": "an appointment",
+   "ar": "موعد",
+   "pct": 30,
+   "ex": "She had a doctor's appointment at two.",
+   "src": "session"
+  }
  ],
- errorNote: { en: 'The answer has to match the news. Good for you answers someone\'s good news about themselves, Congratulations answers a birth or a marriage or a new job, Good luck comes before a test or an interview, and I am sorry to hear that answers bad news. An interview is not news yet, so it takes good luck, not congratulations.', ar: 'الرد لازم يناسب الخبر. Good for you بترد على خبر حلو حد عمله لنفسه، و Congratulations للولادة أو الجواز أو الشغل الجديد، و Good luck قبل امتحان أو مقابلة، و I am sorry to hear that للخبر الوحش. والمقابلة لسه مش خبر، فبتاخد good luck مش congratulations.' },
- quiz: [
- { id: 'q1', q: '"I have a job interview today." "___"', o: ['Good luck!', 'Congratulations!', 'Happy birthday!', "I'm sorry to hear that."], a: 0,
- why: { en: 'The interview has not happened yet, so good luck.', ar: 'المقابلة لسه ما حصلتش، فـ good luck.' } },
- { id: 'q2', q: '"My wife had a baby girl last night." "___"', o: ['Congratulations!', 'Good luck!', 'Thank goodness!', "I'm sorry to hear that."], a: 0,
- why: { en: 'A birth takes congratulations.', ar: 'الولادة بتاخد congratulations.' } },
- { id: 'q3', q: '"I didn\'t get the job I wanted." "___"', o: ["I'm sorry to hear that.", 'Congratulations!', 'Good for you!', 'Happy birthday!'], a: 0,
- why: { en: 'That is bad news, so sympathy.', ar: 'ده خبر وحش، فتعاطف.' } },
- { id: 'q4', q: 'Which sentence is about a plan for the week?', o: ['I have a piano lesson at 4.30.', 'I had a piano lesson at 4.30.', 'I am having a piano lesson yesterday.'], a: 0,
- why: { en: 'The planner is for the week ahead.', ar: 'المفكرة للأسبوع الجاي.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"برافو عليك!\"?",
+   "o": [
+    "Congratulations!",
+    "Happy birthday!",
+    "Good luck!",
+    "Good for you!"
+   ],
+   "a": 3,
+   "why": {
+    "en": "Good for you! means برافو عليك!.",
+    "ar": "Good for you! معناها برافو عليك!."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"مبروك!\"?",
+   "o": [
+    "Good luck!",
+    "Congratulations!",
+    "Good for you!",
+    "Happy birthday!"
+   ],
+   "a": 1,
+   "why": {
+    "en": "Congratulations! means مبروك!.",
+    "ar": "Congratulations! معناها مبروك!."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"حظ سعيد!\"?",
+   "o": [
+    "Happy birthday!",
+    "Good luck!",
+    "Good for you!",
+    "Congratulations!"
+   ],
+   "a": 1,
+   "why": {
+    "en": "Good luck! means حظ سعيد!.",
+    "ar": "Good luck! معناها حظ سعيد!."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"كل سنة وانت طيب!\"?",
+   "o": [
+    "Good luck!",
+    "Congratulations!",
+    "Happy birthday!",
+    "Good for you!"
+   ],
+   "a": 2,
+   "why": {
+    "en": "Happy birthday! means كل سنة وانت طيب!.",
+    "ar": "Happy birthday! معناها كل سنة وانت طيب!."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: responding to news', ar: 'اسمع تاني: الرد على الأخبار' },
- dialogue: [
- { who: 'this session', text: 'In Session 6 the class reads Jenna\'s weekly planner and finishes the sentences with the simple past, then practises responding to news: Good for you, Congratulations, Good luck, Happy birthday, Thank goodness, I am sorry to hear that. After that you read Peter\'s blog about a crazy day. Before the class, say these two out loud: I bought a new TV today. Good for you! and I did not get the job I wanted. I am sorry to hear that.' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 6",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 6"
+ },
+ "dialogue": [
+  {
+   "who": "Amir",
+   "text": "So, how was your first week?",
+   "ar": "إيه أخبار أول أسبوع ليكي؟",
+   "audio": "l3s6-s01-slow.wav"
+  },
+  {
+   "who": "Nada",
+   "text": "Hard, honestly. The first day was awful. I was so nervous that I forgot everybody's name.",
+   "ar": "صعب بصراحة. أول يوم كان فظيع. كنت متوترة لدرجة إني نسيت أسماء كل الناس.",
+   "audio": "l3s6-s02-slow.wav"
+  },
+  {
+   "who": "Amir",
+   "text": "Were the people nice to you?",
+   "ar": "كانوا الناس لطفاء معاكي؟",
+   "audio": "l3s6-s03-slow.wav"
+  },
+  {
+   "who": "Nada",
+   "text": "Yes, they were. A woman called Salma showed me everything and she was very patient.",
+   "ar": "أيوه كانوا. ست اسمها سلمى وراتني كل حاجة وكانت صبورة جداً.",
+   "audio": "l3s6-s04-slow.wav"
+  },
+  {
+   "who": "Amir",
+   "text": "My first day was bad too. I was sixteen and I worked as a server in a restaurant.",
+   "ar": "أول يوم ليا كان وحش كمان. كان عندي ستاشر سنة واشتغلت ويتر في مطعم.",
+   "audio": "l3s6-s05-slow.wav"
+  }
  ],
- readQ: { q: '"I finally passed my English exam." Which answer fits?',
- o: ['Thank goodness!', 'Good luck!', 'Happy birthday!', "I'm sorry to hear that."], a: 0,
- why: { en: 'Passing an exam is good news after a worry: thank goodness.', ar: 'النجاح في امتحان خبر حلو بعد قلق: thank goodness.' } },
- marks: ['Good for you', 'Congratulations', 'Good luck', 'Happy birthday', 'Thank goodness', 'Sorry to hear that', 'planner', 'appointment'],
- videoQs: []
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Amir, Nada.",
+   "ar": "2 أشخاص بيتكلموا: Amir، Nada."
+  }
+ },
+ "marks": [
+  "Good for you",
+  "Congratulations",
+  "Good luck",
+  "Happy birthday",
+  "Thank goodness",
+  "Sorry to hear that",
+  "planner",
+  "appointment"
+ ],
+ "videoQs": [],
+ "title": {
+  "en": "Words to memorise before Session 6",
+  "ar": "كلمات تحفظها قبل الجلسة 6"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "videoNote": {
+  "en": "The video for Session 6 is not available yet. The words and the conversation above are from that session.",
+  "ar": "فيديو الجلسة 6 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
+ }
 };

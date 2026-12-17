@@ -834,56 +834,273 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 6 ---------- */
 window.PREP = {
- next: 6,
- title: { en: 'The words to memorise before Session 6', ar: 'الكلمات اللي تحفظها قبل الجلسة 6' },
- lead: { en: 'Six words from the pre-session page, and the seven sentences that use them. Say each one out loud three times.', ar: 'ست كلمات من جزء التحضير، والسبع جمل اللي تستخدمها. قُل كل واحدة بصوت عالٍ تلات مرات.' },
- vocab: [
- { en: 'where', ar: 'فين / أين', pct: 100, ex: 'Where are you now?', src: 'session' },
- { en: 'now', ar: 'دلوقتي', pct: 100, ex: 'I am in class now.', src: 'session' },
- { en: 'brother', ar: 'أخ', pct: 100, ex: 'Where is your brother now?', src: 'session' },
- { en: 'at home', ar: 'في البيت', pct: 100, ex: 'My brother is at home now.', src: 'session' },
- { en: 'pen', ar: 'قلم جاف', pct: 100, ex: 'It\'s a pen.', src: 'session' },
- { en: 'umbrella', ar: 'شمسية', pct: 100, ex: 'It\'s an umbrella.', src: 'session' }
- ],
- video: {
- file: 'eb1s5-presession.mp4',
- title: { en: 'Before Session 5: where you are, and what is in your bag', ar: 'قبل الجلسة 5: أنت فين، وإيه اللي في شنطتك' },
- minutes: 1.7,
- covers: [
- { en: 'Where are you now? I am in class now.', ar: 'Where are you now؟ و I am in class now.' },
- { en: 'Where is your brother? He is at home now.', ar: 'Where is your brother؟ و He is at home now.' },
- { en: 'a pen, an umbrella, and why the little word changes', ar: 'a pen و an umbrella، وليه الكلمة الصغيرة بتتغير' }
- ]
+ "next": 6,
+ "title": {
+  "en": "Words to memorise before Session 6",
+  "ar": "كلمات تحفظها قبل الجلسة 6"
  },
- videoQs: [
- { id: 'vq1', q: 'In the video, which question asks about a place?', o: ['Where are you now?', 'What is your name?', 'How are you?', 'Are you a student?'], a: 0,
- why: { en: 'Where asks about a place.', ar: 'Where تسأل عن المكان.' } },
- { id: 'vq2', q: 'Two friends are at home. Which sentence is right?', o: ['They are at home.', 'They is at home.', 'They am at home.', 'They be at home.'], a: 0,
- why: { en: 'Two people take are.', ar: 'اتنين يأخذون are.' } },
- { id: 'vq3', q: 'Which one is right?', o: ['It is an umbrella.', 'It is an umbrella.', 'It is a pen.', 'It is an eraser.'], a: 0,
- why: { en: 'an before a vowel sound: an umbrella, an eraser. a before a consonant sound: a pen.', ar: 'an قبل الصوت المتحرك، و a قبل الصوت الساكن.' } },
- { id: 'vq4', q: 'How many sentences does the video ask you to learn?', o: ['Seven', 'Six', 'Five', 'Eight'], a: 0,
- why: { en: 'The video says seven sentences, and says each one twice.', ar: 'الفيديو يقول سبع جمل، ويقول كل واحدة مرتين.' } }
+ "lead": {
+  "en": "Six words from the pre-session page, and the seven sentences that use them. Say each one out loud three times.",
+  "ar": "ست كلمات من جزء التحضير، والسبع جمل اللي تستخدمها. قُل كل واحدة بصوت عالٍ تلات مرات."
+ },
+ "vocab": [
+  {
+   "en": "He is Johnny Depp.",
+   "ar": "هو جوني ديب.",
+   "pct": 100,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "He is an actor.",
+   "ar": "هو ممثل.",
+   "pct": 90,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "His movies are great.",
+   "ar": "أفلامه تحفة.",
+   "pct": 80,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "He is American.",
+   "ar": "هو أمريكي.",
+   "pct": 70,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "Her name is Adele.",
+   "ar": "اسمها أديل.",
+   "pct": 60,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "She is a popular singer.",
+   "ar": "هي مغنية مشهورة.",
+   "pct": 50,
+   "ex": "",
+   "src": "next"
+  }
  ],
- errorNote: { en: 'The mistake we hear most: "Where you are now?" The verb comes after where: Where are you now?', ar: 'الغلطة الأشهر: "Where you are now؟" الفعل يأتي بعد where: Where are you now؟' },
- /* the score line compares against this; a stage still completes on all answered, not on this */
- pass: 0.7,
- quiz: [
- { id: 'pq1', q: 'Where ______ you now?', o: ['are', 'is', 'am', 'be'], a: 0,
- why: { en: 'you takes are.', ar: 'you تأخذ are.' } },
- { id: 'pq2', q: 'It\'s ______ umbrella.', o: ['an', 'a', 'the', 'two'], a: 0,
- why: { en: 'an before a vowel sound.', ar: 'an قبل الصوت المتحرك.' } },
- { id: 'pq3', q: 'My brother is ______ home now.', o: ['at', 'in', 'on', 'to'], a: 0,
- why: { en: 'The fixed phrase is at home.', ar: 'التعبير الثابت هو at home.' } }
+ "video": {
+  "file": "eb1s6-presession.mp4",
+  "title": {
+   "en": "Before Session 6: your favorite celebrity and your family",
+   "ar": "قبل الجلسة 6: مشهورك المفضل وعيلتك"
+  },
+  "minutes": 1.8,
+  "covers": [
+   {
+    "en": "Who is your favorite celebrity, and what does he or she do",
+    "ar": "مين مشهورك المفضل، وبيعمل إيه"
+   },
+   {
+    "en": "his, her and their, and when each one is used",
+    "ar": "his و her و their، وكل واحدة بتتقال امتى"
+   },
+   {
+    "en": "The seven sentences you will say in Session 6",
+    "ar": "السبع جمل اللي هتقولها في الجلسة 6"
+   }
+  ]
+ },
+ "videoQs": [
+  {
+   "id": "vq1",
+   "q": "In the video, which word do we use for a woman's voice?",
+   "o": [
+    "Her",
+    "His",
+    "Their",
+    "Our"
+   ],
+   "a": 0,
+   "why": {
+    "en": "For a woman we say her voice.",
+    "ar": "للست بنقول her voice."
+   }
+  },
+  {
+   "id": "vq2",
+   "q": "Adele is a singer. ______ voice is awesome.",
+   "o": [
+    "Her",
+    "His",
+    "Their",
+    "Its"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Adele is a woman, so her.",
+    "ar": "أديل ست، فنقول her."
+   }
+  },
+  {
+   "id": "vq3",
+   "q": "They are tennis players. ______ matches are exciting.",
+   "o": [
+    "Their",
+    "His",
+    "Her",
+    "Our"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Two people take their.",
+    "ar": "اتنين يأخذون their."
+   }
+  },
+  {
+   "id": "vq4",
+   "q": "How many sentences does the video ask you to learn?",
+   "o": [
+    "Seven",
+    "Six",
+    "Five",
+    "Eight"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The video says seven sentences, and says each one twice.",
+    "ar": "الفيديو يقول سبع جمل، ويقول كل واحدة مرتين."
+   }
+  }
  ],
- readingTitle: { en: 'Listen, then answer: at the lost property desk', ar: 'استمع ثم أجب: عند مكتب المفقودات' },
- marks: [],
- dialogue: [
- { who: 'Hany and Dina', text: 'Good morning. I lost my bag. What colour is it? It is black, and it is very old. Is there a name inside? Yes. There is a pen and a book, and my ID card. Here it is. It is under the desk. Thank you very much! You are welcome. Have a good day.', audio: 'eb1s5-talk.mp3' }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "pass": 0.7,
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"هو جوني ديب.\"?",
+   "o": [
+    "He is an actor.",
+    "He is American.",
+    "His movies are great.",
+    "He is Johnny Depp."
+   ],
+   "a": 3,
+   "why": {
+    "en": "He is Johnny Depp. means هو جوني ديب..",
+    "ar": "He is Johnny Depp. معناها هو جوني ديب.."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"هو ممثل.\"?",
+   "o": [
+    "His movies are great.",
+    "He is an actor.",
+    "He is Johnny Depp.",
+    "He is American."
+   ],
+   "a": 1,
+   "why": {
+    "en": "He is an actor. means هو ممثل..",
+    "ar": "He is an actor. معناها هو ممثل.."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"أفلامه تحفة.\"?",
+   "o": [
+    "He is American.",
+    "His movies are great.",
+    "He is Johnny Depp.",
+    "He is an actor."
+   ],
+   "a": 1,
+   "why": {
+    "en": "His movies are great. means أفلامه تحفة..",
+    "ar": "His movies are great. معناها أفلامه تحفة.."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"هو أمريكي.\"?",
+   "o": [
+    "His movies are great.",
+    "He is an actor.",
+    "He is American.",
+    "He is Johnny Depp."
+   ],
+   "a": 2,
+   "why": {
+    "en": "He is American. means هو أمريكي..",
+    "ar": "He is American. معناها هو أمريكي.."
+   }
+  }
  ],
- readQ: { q: 'Where is Hany\'s bag?', o: ['Under the desk', 'On the desk', 'In the car', 'At home'], a: 0,
- why: { en: 'Dina says "It is under the desk."', ar: 'دينا تقول "It is under the desk."' } },
- task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة.' }
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 6",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 6"
+ },
+ "marks": [
+  "He is Johnny Depp.",
+  "He is an actor.",
+  "His movies are great.",
+  "He is American.",
+  "Her name is Adele.",
+  "She is a popular singer."
+ ],
+ "dialogue": [
+  {
+   "who": "Yasmin",
+   "text": "Who is that woman near the door?",
+   "ar": "مين الست اللي عند الباب؟",
+   "audio": "eb1s6-talk.mp3"
+  },
+  {
+   "who": "Omar",
+   "text": "That is my aunt Layla. She is a singer.",
+   "ar": "دي خالتي ليلى. هي مغنية.",
+   "audio": "eb1s6-talk.mp3"
+  },
+  {
+   "who": "Yasmin",
+   "text": "Is her voice good?",
+   "ar": "صوتها حلو؟",
+   "audio": "eb1s6-talk.mp3"
+  },
+  {
+   "who": "Omar",
+   "text": "Yes, it is. Her voice is awesome.",
+   "ar": "أيوه. صوتها تحفة.",
+   "audio": "eb1s6-talk.mp3"
+  },
+  {
+   "who": "Yasmin",
+   "text": "And who is the tall man with the children?",
+   "ar": "ومين الراجل الطويل اللي مع الأطفال؟",
+   "audio": "eb1s6-talk.mp3"
+  }
+ ],
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Yasmin, Omar.",
+   "ar": "2 أشخاص بيتكلموا: Yasmin، Omar."
+  }
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ }
 };
 
 /* ---------- 9. THE STORY, PART FIVE ---------- */

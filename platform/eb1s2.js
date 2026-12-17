@@ -907,55 +907,273 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 3 ---------- */
 window.PREP = {
- next: 3,
- title: { en: 'Words to memorise before Session 3', ar: 'كلمات تحفظها قبل الجلسة 3' },
- lead: { en: 'Five words from today, and one line to keep using. Say each one out loud three times.', ar: 'خمس كلمات من اليوم، وسطر واحد تستمر في استخدامه. قُل كل واحدة بصوت عالٍ ثلاث مرات.' },
- vocab: [
- { en: 'Can you repeat that, please?', ar: 'ممكن تعيد، من فضلك؟', pct: 100, ex: 'Can you repeat that, please? I did not hear you.', src: 'session' },
- { en: 'I do not understand.', ar: 'أنا لا أفهم.', pct: 100, ex: 'Sorry, I do not understand this word.', src: 'session' },
- { en: 'Nice to meet you.', ar: 'تشرّفت بمعرفتك.', pct: 100, ex: 'Nice to meet you, Hoda.', src: 'session' },
- { en: 'See you tomorrow.', ar: 'أراك غداً.', pct: 100, ex: 'Bye! See you tomorrow.', src: 'session' },
- { en: 'How are you?', ar: 'كيف حالك؟', pct: 100, ex: 'Good morning! How are you?', src: 'session' }
- ],
- video: {
- file: 'eb1s2-presession.mp4',
- title: { en: 'Before Session 2: greetings and the language you need in class', ar: 'قبل الجلسة 2: التحيات ولغة الفصل' },
- minutes: 3.1,
- covers: [
- { en: 'The greetings, and which one belongs to which time of day', ar: 'التحيات، وكل تحية لأي وقت في اليوم' },
- { en: 'How are you, and the answer with And you?', ar: 'How are you، والرد مع And you' },
- { en: 'The classroom language, and the six sentences you will say', ar: 'لغة الفصل، والجمل الست التي ستقولها' }
- ]
+ "next": 3,
+ "title": {
+  "en": "Words to memorise before Session 3",
+  "ar": "كلمات تحفظها قبل الجلسة 3"
  },
- videoQs: [
- { id: 'vq1', q: 'In the video, what do you say at nine in the morning?', o: ['Good morning.', 'Good night.', 'See you tomorrow.', 'Sorry, I am late.'], a: 0,
- why: { en: 'Before twelve it is Good morning.', ar: 'قبل الثانية عشرة نقول Good morning.' } },
- { id: 'vq2', q: 'Someone says Nice to meet you. What do you answer?', o: ['Nice to meet you too.', 'Me too.', 'Thank you.', 'Yes, I am.'], a: 0,
- why: { en: 'The video names this as the mistake to avoid: the answer is Nice to meet you too.', ar: 'الفيديو يذكر هذه الغلطة: الرد Nice to meet you too.' } },
- { id: 'vq3', q: 'Your teacher speaks too fast. What do you say?', o: ['Can you repeat that, please?', 'I am fine, thanks.', 'Nice to meet you.', 'Goodbye.'], a: 0,
- why: { en: 'Can you repeat that, please? asks for the same words again.', ar: 'Can you repeat that, please؟ تطلب إعادة الكلام.' } },
- { id: 'vq4', q: 'How many sentences does the video ask you to learn?', o: ['Six', 'Four', 'Eight', 'Ten'], a: 0,
- why: { en: 'The video says six sentences, and names them one by one.', ar: 'الفيديو يقول ست جمل، ويذكرها واحدة واحدة.' } }
+ "lead": {
+  "en": "Five words from today, and one line to keep using. Say each one out loud three times.",
+  "ar": "خمس كلمات من اليوم، وسطر واحد تستمر في استخدامه. قُل كل واحدة بصوت عالٍ ثلاث مرات."
+ },
+ "vocab": [
+  {
+   "en": "first name",
+   "ar": "الاسم الأول",
+   "pct": 100,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "middle name",
+   "ar": "الاسم الأوسط",
+   "pct": 90,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "last name",
+   "ar": "اسم العائلة",
+   "pct": 80,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "full name",
+   "ar": "الاسم الكامل",
+   "pct": 70,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "nickname",
+   "ar": "اسم الدلع",
+   "pct": 60,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "everyone calls me …",
+   "ar": "كل الناس ينادونني …",
+   "pct": 50,
+   "ex": "",
+   "src": "next"
+  }
  ],
- errorNote: { en: 'The mistake we hear most: answering "Me too" to Nice to meet you. The answer is Nice to meet you too.', ar: 'الغلطة الأشهر: الرد بـ Me too على Nice to meet you. الرد الصح Nice to meet you too.' },
- /* the score line compares against this; a stage still completes on all answered, not on this */
- pass: 0.7,
- quiz: [
- { id: 'pq1', q: 'You meet someone at nine in the morning. What do you say?', o: ['Good morning.', 'Good night.', 'See you tomorrow.', 'Sorry, I am late.'], a: 0,
- why: { en: 'Before twelve it is Good morning.', ar: 'قبل الثانية عشرة نقول Good morning.' } },
- { id: 'pq2', q: 'You did not understand. What do you say?', o: ['Can you repeat that, please?', 'Nice to meet you.', 'Goodbye.', 'How are you?'], a: 0,
- why: { en: 'Can you repeat that, please? asks for the words again.', ar: 'Can you repeat that, please؟ تطلب إعادة الكلام.' } },
- { id: 'pq3', q: 'What is the answer to Nice to meet you?', o: ['Nice to meet you too.', 'Me too.', 'Thank you.', 'Yes, I am.'], a: 0,
- why: { en: 'The full answer is Nice to meet you too.', ar: 'الرد الكامل Nice to meet you too.' } }
+ "video": {
+  "file": "eb1s3-presession.mp4",
+  "title": {
+   "en": "Before Session 3: your name, and how to say it",
+   "ar": "قبل الجلسة 3: اسمك، وإزاي تقوله"
+  },
+  "minutes": 2.1,
+  "covers": [
+   {
+    "en": "The three parts of a name: first, middle, last",
+    "ar": "أجزاء الاسم التلاتة: الأول والأوسط والعائلة"
+   },
+   {
+    "en": "The three questions: What is your first name? What is your last name? How do you spell it?",
+    "ar": "الأسئلة التلاتة: What is your first name؟ و What is your last name؟ و How do you spell it؟"
+   },
+   {
+    "en": "The seven sentences you will say in Session 3",
+    "ar": "السبع جمل اللي هتقولها في الجلسة 3"
+   }
+  ]
+ },
+ "videoQs": [
+  {
+   "id": "vq1",
+   "q": "In the video, which name comes first on a form?",
+   "o": [
+    "The first name",
+    "The last name",
+    "The middle name",
+    "The nickname"
+   ],
+   "a": 0,
+   "why": {
+    "en": "A form starts with the first name, then the middle name, then the last name.",
+    "ar": "الاستمارة تبدأ بالاسم الأول، ثم الأوسط، ثم اسم العائلة."
+   }
+  },
+  {
+   "id": "vq2",
+   "q": "How do you ask for the letters of a name?",
+   "o": [
+    "How do you spell it?",
+    "What is your name?",
+    "How are you?",
+    "Are you here?"
+   ],
+   "a": 0,
+   "why": {
+    "en": "How do you spell it? asks for the letters one by one.",
+    "ar": "How do you spell it؟ تطلب الحروف واحداً واحداً."
+   }
+  },
+  {
+   "id": "vq3",
+   "q": "A teacher asks: Are you here for an English class? What is the short answer?",
+   "o": [
+    "Yes, I am.",
+    "Yes, I do.",
+    "Yes, I are.",
+    "Yes, you are."
+   ],
+   "a": 0,
+   "why": {
+    "en": "The short answer repeats the verb of the question: Are you …? Yes, I am.",
+    "ar": "الإجابة القصيرة تعيد فعل السؤال: Are you …؟ Yes, I am."
+   }
+  },
+  {
+   "id": "vq4",
+   "q": "How many sentences does the video ask you to learn?",
+   "o": [
+    "Seven",
+    "Six",
+    "Five",
+    "Eight"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The video says seven sentences, and says each one twice.",
+    "ar": "الفيديو يقول سبع جمل، ويقول كل واحدة مرتين."
+   }
+  }
  ],
- readingTitle: { en: 'Listen, then answer: at the classroom door', ar: 'استمع ثم أجب: عند باب الفصل' },
- marks: [],
- dialogue: [
- { who: 'Hoda and Youssef', text: 'Good morning! Are you new here? Yes, I am. My name is Youssef. Nice to meet you, Youssef. I am Hoda. Nice to meet you too. Sorry, how do you say this word in English? Notebook. Can you repeat that? Notebook. Thank you. You are welcome. See you tomorrow! See you tomorrow!', audio: 'eb1s2-newtalk.mp3' }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "pass": 0.7,
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"الاسم الأول\"?",
+   "o": [
+    "middle name",
+    "full name",
+    "last name",
+    "first name"
+   ],
+   "a": 3,
+   "why": {
+    "en": "first name means الاسم الأول.",
+    "ar": "first name معناها الاسم الأول."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"الاسم الأوسط\"?",
+   "o": [
+    "last name",
+    "middle name",
+    "first name",
+    "full name"
+   ],
+   "a": 1,
+   "why": {
+    "en": "middle name means الاسم الأوسط.",
+    "ar": "middle name معناها الاسم الأوسط."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"اسم العائلة\"?",
+   "o": [
+    "full name",
+    "last name",
+    "first name",
+    "middle name"
+   ],
+   "a": 1,
+   "why": {
+    "en": "last name means اسم العائلة.",
+    "ar": "last name معناها اسم العائلة."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"الاسم الكامل\"?",
+   "o": [
+    "last name",
+    "middle name",
+    "full name",
+    "first name"
+   ],
+   "a": 2,
+   "why": {
+    "en": "full name means الاسم الكامل.",
+    "ar": "full name معناها الاسم الكامل."
+   }
+  }
  ],
- readQ: { q: 'What word does Hoda give Youssef?', o: ['Notebook', 'Pencil', 'Window', 'Chair'], a: 0,
- why: { en: 'Hoda says "Notebook."', ar: 'هدى تقول "Notebook."' } },
- task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة.' }
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 3",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 3"
+ },
+ "marks": [
+  "first name",
+  "middle name",
+  "last name",
+  "full name",
+  "nickname",
+  "everyone calls me …"
+ ],
+ "dialogue": [
+  {
+   "who": "Rania",
+   "text": "Good morning! Are you here for the reading club?",
+   "ar": "صباح الخير! أنت هنا عشان نادي القراءة؟",
+   "audio": "eb1s3-talk.mp3"
+  },
+  {
+   "who": "Amr",
+   "text": "Yes, I am. My name is Amr Hassan Fahmy.",
+   "ar": "أيوه. اسمي عمرو حسن فهمي.",
+   "audio": "eb1s3-talk.mp3"
+  },
+  {
+   "who": "Rania",
+   "text": "Welcome, Amr. How do you spell your last name?",
+   "ar": "أهلاً يا عمرو. إزاي تتهجّى اسم العائلة؟",
+   "audio": "eb1s3-talk.mp3"
+  },
+  {
+   "who": "Amr",
+   "text": "F-A-H-M-Y.",
+   "ar": "F-A-H-M-Y.",
+   "audio": "eb1s3-talk.mp3"
+  },
+  {
+   "who": "Rania",
+   "text": "Thank you. My name is Rania. I am the librarian here.",
+   "ar": "شكراً. اسمي رانيا. أنا أمينة المكتبة هنا.",
+   "audio": "eb1s3-talk.mp3"
+  }
+ ],
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Rania, Amr.",
+   "ar": "2 أشخاص بيتكلموا: Rania، Amr."
+  }
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ }
 };
 
 

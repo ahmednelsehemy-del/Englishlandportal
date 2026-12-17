@@ -615,51 +615,154 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 8 ---------- */
 window.PREP = {
- next: 8,
- vocab: [
- { en: 'How much is it?', ar: 'بكم هذا؟', pct: 100, ex: 'How much is this watch?', src: 'session-t' },
- { en: 'How much are they?', ar: 'بكم هؤلاء؟', pct: 85, ex: 'How much are those shoes?', src: 'session-t' },
- { en: 'I have to wear a shirt.', ar: 'يجب أن ألبس قميصاً.', pct: 70, ex: 'I have to wear a shirt at work.', src: 'session' },
- { en: 'I would like to try this on.', ar: 'أود أن أجرب هذا.', pct: 55, ex: 'I would like to try this on, please.', src: 'auth' },
- { en: 'a bargain', ar: 'سعر جيد جداً', pct: 40, ex: 'Twenty pounds for this coat is a bargain.', src: 'session' }
+ "next": "exam",
+ "vocab": [
+  {
+   "en": "How much is it?",
+   "ar": "بكم هذا؟",
+   "pct": 100,
+   "ex": "How much is this watch?",
+   "src": "session-t"
+  },
+  {
+   "en": "How much are they?",
+   "ar": "بكم هؤلاء؟",
+   "pct": 85,
+   "ex": "How much are those shoes?",
+   "src": "session-t"
+  },
+  {
+   "en": "I have to wear a shirt.",
+   "ar": "يجب أن ألبس قميصاً.",
+   "pct": 70,
+   "ex": "I have to wear a shirt at work.",
+   "src": "session"
+  },
+  {
+   "en": "I would like to try this on.",
+   "ar": "أود أن أجرب هذا.",
+   "pct": 55,
+   "ex": "I would like to try this on, please.",
+   "src": "auth"
+  },
+  {
+   "en": "a bargain",
+   "ar": "سعر جيد جداً",
+   "pct": 40,
+   "ex": "Twenty pounds for this coat is a bargain.",
+   "src": "session"
+  }
  ],
- errorNote: { en: 'One thing takes is and plural takes are: how much is this bag, how much are these shoes. And have to changes with the person: I have to, she has to.', ar: 'المفرد يأخذ is والجمع يأخذ are: how much is this bag، how much are these shoes. وhave to تتغير مع الشخص: I have to، she has to.' },
- quiz: [
- { id: 'q1', q: 'How much ___ that watch?', o: ['is', 'are', 'do', 'does'], a: 0,
- why: { en: 'One watch takes is.', ar: 'ساعة واحدة تأخذ is.' } },
- { id: 'q2', q: 'How much ___ those shoes?', o: ['are', 'is', 'am', 'do'], a: 0,
- why: { en: 'Shoes is plural, so are.', ar: 'shoes جمع، فنستخدم are.' } },
- { id: 'q3', q: 'She ___ wear a uniform at her school.', o: ['has to', 'have to', 'haves to', 'is have to'], a: 0,
- why: { en: 'She takes has to.', ar: 'she تأخذ has to.' } },
- { id: 'q4', q: 'I ___ have to work on Friday. It is a holiday.', o: ['do not', 'does not', 'am not', 'not'], a: 0,
- why: { en: 'The negative of have to with I is do not have to.', ar: 'نفي have to مع I هو do not have to.' } }
+ "errorNote": {
+  "en": "One thing takes is and plural takes are: how much is this bag, how much are these shoes. And have to changes with the person: I have to, she has to.",
+  "ar": "المفرد يأخذ is والجمع يأخذ are: how much is this bag، how much are these shoes. وhave to تتغير مع الشخص: I have to، she has to."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "How much ___ that watch?",
+   "o": [
+    "is",
+    "are",
+    "do",
+    "does"
+   ],
+   "a": 0,
+   "why": {
+    "en": "One watch takes is.",
+    "ar": "ساعة واحدة تأخذ is."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "How much ___ those shoes?",
+   "o": [
+    "are",
+    "is",
+    "am",
+    "do"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Shoes is plural, so are.",
+    "ar": "shoes جمع، فنستخدم are."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "She ___ wear a uniform at her school.",
+   "o": [
+    "has to",
+    "have to",
+    "haves to",
+    "is have to"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She takes has to.",
+    "ar": "she تأخذ has to."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "I ___ have to work on Friday. It is a holiday.",
+   "o": [
+    "do not",
+    "does not",
+    "am not",
+    "not"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The negative of have to with I is do not have to.",
+    "ar": "نفي have to مع I هو do not have to."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: three people, three wardrobes', ar: 'اسمع مرة أخرى: ثلاثة أشخاص وثلاث خزائن' },
- dialogue: [
- { who: 'Kyoko, Emre and Bethany', text: 'Listen again to the three people, and hear have to in each one: does not have to, has to, needs to.', audio: 'au-s7-media1.mp3' },
- { who: 'Things to buy', text: 'Listen and repeat the ten items again. Then say which ones you have.', audio: 'au-s7-media4.mp3' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "Listen again: three people, three wardrobes",
+  "ar": "اسمع مرة أخرى: ثلاثة أشخاص وثلاث خزائن"
+ },
+ "dialogue": [
+  {
+   "who": "Kyoko, Emre and Bethany",
+   "text": "Listen again to the three people, and hear have to in each one: does not have to, has to, needs to.",
+   "audio": "au-s7-media1.mp3"
+  },
+  {
+   "who": "Things to buy",
+   "text": "Listen and repeat the ten items again. Then say which ones you have.",
+   "audio": "au-s7-media4.mp3"
+  }
  ],
- marks: ['how much', 'have to', 'wanna', 'these', 'those'],
- readQ: { q: 'What does Emre put on after work?', o: ['Jeans and an old sweater', 'A suit and tie', 'A uniform'], a: 0,
- why: { en: 'He has to wear a suit and tie at work, and after work he puts on jeans and an old sweater.', ar: 'يجب عليه بدلة وربطة عنق في العمل، وبعده يلبس جينز وسترة قديمة.' } },
- videoQs: [
- { id: 'v1', q: 'Which sentence is correct?', o: ['She has to wear a uniform.', 'She have to wear a uniform.', 'She haves to wear a uniform.', 'She is have to wear a uniform.'], a: 0,
- why: { en: 'She takes has to.', ar: 'مع she بنقول has to.' } },
- { id: 'v2', q: 'How much ___ those shoes?', o: ['are', 'is', 'do', 'am'], a: 0,
- why: { en: 'Shoes is plural, so are.', ar: 'shoes جمع، فبنقول are.' } },
- { id: 'v3', q: 'How many questions are in the Level 2 exam?', o: ['24', '20', '25', '60'], a: 0,
- why: { en: '24 questions in 25 minutes.', ar: '24 سؤال في 25 دقيقة.' } },
- { id: 'v4', q: 'What does a bargain mean?', o: ['a very good price', 'a big shop', 'a cheap colour', 'a long queue'], a: 0,
- why: { en: 'A bargain is something at a very good price.', ar: 'a bargain حاجة بسعر كويس جداً.' } }
+ "marks": [
+  "how much",
+  "have to",
+  "wanna",
+  "these",
+  "those"
  ],
- video: {
- title: { en: 'Watch before the Level 2 exam: shopping, and what the exam covers', ar: 'شاهد قبل اختبار المستوى 2: التسوق، وإيه اللي في الاختبار' },
- file: 'final-prep-s7.mp4',
- minutes: 2.7,
- covers: [
- { en: 'have to and has to, and the negative does not have to', ar: 'have to و has to، والنفي does not have to' },
- { en: 'How much is it? and How much are they? with the ten things to buy', ar: 'How much is it؟ و How much are they؟ مع العشرة حاجات' },
- { en: 'The exam: 24 questions, 25 minutes, 60 percent to pass', ar: 'الاختبار: 24 سؤال، 25 دقيقة، و60 في المية للنجاح' }
- ] }
+ "readQ": {
+  "q": "What does Emre put on after work?",
+  "o": [
+   "Jeans and an old sweater",
+   "A suit and tie",
+   "A uniform"
+  ],
+  "a": 0,
+  "why": {
+   "en": "He has to wear a suit and tie at work, and after work he puts on jeans and an old sweater.",
+   "ar": "يجب عليه بدلة وربطة عنق في العمل، وبعده يلبس جينز وسترة قديمة."
+  }
+ },
+ "videoQs": [],
+ "title": {
+  "en": "Before the exam",
+  "ar": "قبل الامتحان"
+ },
+ "videoNote": {
+  "en": "There is no next session in this level, so this part prepares you for the exam with the words you have just learned.",
+  "ar": "مفيش جلسة جاية في المستوى ده، فالجزء ده بيجهزك للامتحان بكلمات الجلسة اللي خلصتها."
+ }
 };

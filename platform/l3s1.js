@@ -934,36 +934,188 @@ window.SHADOW = {
 /* Session 2 of Level 3 is the same unit carried further: can and can't, the pronunciation of can and
  can't, and the countries and the languages they speak. Read from the Level 3 Session 2 session. */
 window.PREP = {
- next: 2,
- vocab: [
- { en: 'China', ar: 'الصين', pct: 100, ex: 'They speak Chinese in China.', src: 'session' },
- { en: 'England', ar: 'إنجلترا', pct: 90, ex: 'They speak English in England.', src: 'session' },
- { en: 'France', ar: 'فرنسا', pct: 80, ex: 'They speak French in France.', src: 'session' },
- { en: 'Germany', ar: 'ألمانيا', pct: 70, ex: 'They speak German in Germany.', src: 'session' },
- { en: 'Italy', ar: 'إيطاليا', pct: 60, ex: 'They speak Italian in Italy.', src: 'session' },
- { en: 'Japan', ar: 'اليابان', pct: 50, ex: 'They speak Japanese in Japan.', src: 'session' },
- { en: 'Russia', ar: 'روسيا', pct: 40, ex: 'They speak Russian in Russia.', src: 'session' },
- { en: 'Turkey', ar: 'تركيا', pct: 30, ex: 'They speak Turkish in Turkey.', src: 'session' }
+ "next": 2,
+ "vocab": [
+  {
+   "en": "You can sit at outdoor cafes at night.",
+   "ar": "تقدر تقعد في كافيهات برة بالليل.",
+   "pct": 100,
+   "ex": "You can sit at outdoor cafes at night.",
+   "src": "next"
+  },
+  {
+   "en": "You can't go to a show every night.",
+   "ar": "ما تقدرش تروح عرض كل ليلة.",
+   "pct": 90,
+   "ex": "You can't go to a show every night.",
+   "src": "next"
+  },
+  {
+   "en": "You can spend a day at the beach.",
+   "ar": "تقدر تقضي يوم على الشاطئ.",
+   "pct": 80,
+   "ex": "You can spend a day at the beach.",
+   "src": "next"
+  },
+  {
+   "en": "You can't see live music at a club.",
+   "ar": "ما تقدرش تسمع موسيقى حية في كلوب.",
+   "pct": 70,
+   "ex": "You can't see live music at a club.",
+   "src": "next"
+  },
+  {
+   "en": "You can take a ferry to an island.",
+   "ar": "تقدر تاخد معدية لجزيرة.",
+   "pct": 60,
+   "ex": "You can take a ferry to an island.",
+   "src": "next"
+  },
+  {
+   "en": "You can go up a tower.",
+   "ar": "تقدر تطلع برج.",
+   "pct": 50,
+   "ex": "You can go up a tower.",
+   "src": "next"
+  }
  ],
- errorNote: { en: 'can is weak in a sentence and can\'t is always strong, so they sound very different: "I can swim" and "I can\'t swim". Listen for the vowel, not only for the -t.', ar: 'can بتتقال ضعيفة في الجملة و can\'t دايمًا قوية، فصوتهم مختلف جداً. اسمع الحركة مش حرف الـ t بس.' },
- quiz: [
- { id: 'q1', q: 'They speak ___ in France.', o: ['French', 'France', 'Francish', 'Frence'], a: 0,
- why: { en: 'The language is French; France is the country.', ar: 'اللغة French، و France هي البلد.' } },
- { id: 'q2', q: 'Which sentence is correct?', o: ['He can speak Japanese.', 'He cans speak Japanese.', 'He can speaks Japanese.', 'He can to speak Japanese.'], a: 0,
- why: { en: 'can never takes -s, and the verb after it has no ending.', ar: 'can مبتاخدش s، والفعل بعدها من غير نهاية.' } },
- { id: 'q3', q: '"___ you read the news in English?"', o: ['Can', 'Are', 'Do', 'Is'], a: 0,
- why: { en: 'Can asks about ability.', ar: 'Can بتسأل عن القدرة.' } },
- { id: 'q4', q: 'They speak ___ in Italy.', o: ['Italian', 'Italy', 'Italic', 'Italish'], a: 0,
- why: { en: 'The language is Italian.', ar: 'اللغة هي Italian.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"تقدر تقعد في كافيهات برة بالليل.\"?",
+   "o": [
+    "You can't go to a show every night.",
+    "You can't see live music at a club.",
+    "You can spend a day at the beach.",
+    "You can sit at outdoor cafes at night."
+   ],
+   "a": 3,
+   "why": {
+    "en": "You can sit at outdoor cafes at night. means تقدر تقعد في كافيهات برة بالليل..",
+    "ar": "You can sit at outdoor cafes at night. معناها تقدر تقعد في كافيهات برة بالليل.."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"ما تقدرش تروح عرض كل ليلة.\"?",
+   "o": [
+    "You can spend a day at the beach.",
+    "You can't go to a show every night.",
+    "You can sit at outdoor cafes at night.",
+    "You can't see live music at a club."
+   ],
+   "a": 1,
+   "why": {
+    "en": "You can't go to a show every night. means ما تقدرش تروح عرض كل ليلة..",
+    "ar": "You can't go to a show every night. معناها ما تقدرش تروح عرض كل ليلة.."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"تقدر تقضي يوم على الشاطئ.\"?",
+   "o": [
+    "You can't see live music at a club.",
+    "You can spend a day at the beach.",
+    "You can sit at outdoor cafes at night.",
+    "You can't go to a show every night."
+   ],
+   "a": 1,
+   "why": {
+    "en": "You can spend a day at the beach. means تقدر تقضي يوم على الشاطئ..",
+    "ar": "You can spend a day at the beach. معناها تقدر تقضي يوم على الشاطئ.."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"ما تقدرش تسمع موسيقى حية في كلوب.\"?",
+   "o": [
+    "You can spend a day at the beach.",
+    "You can't go to a show every night.",
+    "You can't see live music at a club.",
+    "You can sit at outdoor cafes at night."
+   ],
+   "a": 2,
+   "why": {
+    "en": "You can't see live music at a club. means ما تقدرش تسمع موسيقى حية في كلوب..",
+    "ar": "You can't see live music at a club. معناها ما تقدرش تسمع موسيقى حية في كلوب.."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: can and can\'t', ar: 'اسمع تاني: can و can\'t' },
- dialogue: [
- { who: 'this session', text: 'In Session 2 you listen again to the recording and notice how can is weak and can\'t is strong. Before the class, say these two sentences out loud five times: I can swim. I can\'t swim.' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 2",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 2"
+ },
+ "dialogue": [
+  {
+   "who": "Nour",
+   "text": "Look at all these countries in one place. What can we try first?",
+   "ar": "بص، كل البلاد دي في مكان واحد. نجرب إيه الأول؟",
+   "audio": "l3s2-s01-slow.wav"
+  },
+  {
+   "who": "Karim",
+   "text": "I can eat almost anything, but I can't eat spicy food.",
+   "ar": "أنا أقدر آكل أي حاجة تقريباً، بس ما أقدرش آكل حار.",
+   "audio": "l3s2-s02-slow.wav"
+  },
+  {
+   "who": "Nour",
+   "text": "Then no Indian food for you. What about Mexican?",
+   "ar": "يبقى مفيش هندي ليك. والمكسيكي؟",
+   "audio": "l3s2-s03-slow.wav"
+  },
+  {
+   "who": "Karim",
+   "text": "Mexican is fine. I love it. Can you eat it?",
+   "ar": "المكسيكي تمام، بحبه. وتقدر تاكله؟",
+   "audio": "l3s2-s04-slow.wav"
+  },
+  {
+   "who": "Nour",
+   "text": "Yes, I can. I can eat anything from Italy or Japan too.",
+   "ar": "أيوه أقدر. وأقدر آكل أي حاجة من إيطاليا أو اليابان كمان.",
+   "audio": "l3s2-s05-slow.wav"
+  }
  ],
- readQ: { q: 'Which sentence says it is not possible?',
- o: ['I can\'t swim.', 'I can swim.', 'I swim.', 'I am swimming.'], a: 0,
- why: { en: 'can\'t is the negative: it is not possible.', ar: 'can\'t هي النفي: مش ممكن.' } },
- marks: ['China', 'England', 'France', 'Germany', 'Italy', 'Japan', 'Russia', 'Turkey'],
- videoQs: []
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Nour, Karim.",
+   "ar": "2 أشخاص بيتكلموا: Nour، Karim."
+  }
+ },
+ "marks": [
+  "You can sit at outdoor cafes at night.",
+  "You can't go to a show every night.",
+  "You can spend a day at the beach.",
+  "You can't see live music at a club.",
+  "You can take a ferry to an island.",
+  "You can go up a tower."
+ ],
+ "videoQs": [],
+ "title": {
+  "en": "Words to memorise before Session 2",
+  "ar": "كلمات تحفظها قبل الجلسة 2"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "videoNote": {
+  "en": "The video for Session 2 is not available yet. The words and the conversation above are from that session.",
+  "ar": "فيديو الجلسة 2 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
+ }
 };

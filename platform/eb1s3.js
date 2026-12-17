@@ -723,56 +723,273 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 4 ---------- */
 window.PREP = {
- next: 4,
- title: { en: 'The words to memorise before Session 4', ar: 'الكلمات اللي تحفظها قبل الجلسة 4' },
- lead: { en: 'Six words from the pre-session page, and the seven sentences that use them. Say each one out loud three times.', ar: 'ست كلمات من جزء التحضير، والسبع جمل اللي تستخدمها. قُل كل واحدة بصوت عالٍ تلات مرات.' },
- vocab: [
- { en: 'first name', ar: 'الاسم الأول', pct: 100, ex: 'What is your first name?', src: 'session' },
- { en: 'last name', ar: 'اسم العائلة', pct: 100, ex: 'My last name is Hassan.', src: 'session' },
- { en: 'spell', ar: 'يتهجّى (يقول الحروف)', pct: 100, ex: 'How do you spell your name?', src: 'session' },
- { en: 'class', ar: 'فصل / حصة', pct: 100, ex: 'Are you here for an English class?', src: 'session' },
- { en: 'room', ar: 'قاعة', pct: 100, ex: 'I am in Room B.', src: 'session' },
- { en: 'here', ar: 'هنا', pct: 100, ex: 'Are you here for an English class?', src: 'session' }
- ],
- video: {
- file: 'eb1s3-presession.mp4',
- title: { en: 'Before Session 3: your name, and how to say it', ar: 'قبل الجلسة 3: اسمك، وإزاي تقوله' },
- minutes: 2.1,
- covers: [
- { en: 'The three parts of a name: first, middle, last', ar: 'أجزاء الاسم التلاتة: الأول والأوسط والعائلة' },
- { en: 'The three questions: What is your first name? What is your last name? How do you spell it?', ar: 'الأسئلة التلاتة: What is your first name؟ و What is your last name؟ و How do you spell it؟' },
- { en: 'The seven sentences you will say in Session 3', ar: 'السبع جمل اللي هتقولها في الجلسة 3' }
- ]
+ "next": 4,
+ "title": {
+  "en": "Words to memorise before Session 4",
+  "ar": "كلمات تحفظها قبل الجلسة 4"
  },
- videoQs: [
- { id: 'vq1', q: 'In the video, which name comes first on a form?', o: ['The first name', 'The last name', 'The middle name', 'The nickname'], a: 0,
- why: { en: 'A form starts with the first name, then the middle name, then the last name.', ar: 'الاستمارة تبدأ بالاسم الأول، ثم الأوسط، ثم اسم العائلة.' } },
- { id: 'vq2', q: 'How do you ask for the letters of a name?', o: ['How do you spell it?', 'What is your name?', 'How are you?', 'Are you here?'], a: 0,
- why: { en: 'How do you spell it? asks for the letters one by one.', ar: 'How do you spell it؟ تطلب الحروف واحداً واحداً.' } },
- { id: 'vq3', q: 'A teacher asks: Are you here for an English class? What is the short answer?', o: ['Yes, I am.', 'Yes, I do.', 'Yes, I are.', 'Yes, you are.'], a: 0,
- why: { en: 'The short answer repeats the verb of the question: Are you …? Yes, I am.', ar: 'الإجابة القصيرة تعيد فعل السؤال: Are you …؟ Yes, I am.' } },
- { id: 'vq4', q: 'How many sentences does the video ask you to learn?', o: ['Seven', 'Six', 'Five', 'Eight'], a: 0,
- why: { en: 'The video says seven sentences, and says each one twice.', ar: 'الفيديو يقول سبع جمل، ويقول كل واحدة مرتين.' } }
+ "lead": {
+  "en": "Six words from the pre-session page, and the seven sentences that use them. Say each one out loud three times.",
+  "ar": "ست كلمات من جزء التحضير، والسبع جمل اللي تستخدمها. قُل كل واحدة بصوت عالٍ تلات مرات."
+ },
+ "vocab": [
+  {
+   "en": "What's your name?",
+   "ar": "اسمك إيه؟",
+   "pct": 100,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "What's your last name?",
+   "ar": "اسم عائلتك إيه؟",
+   "pct": 90,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "What's your phone number?",
+   "ar": "رقم تليفونك إيه؟",
+   "pct": 80,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "What's your email address?",
+   "ar": "إيميلك إيه؟",
+   "pct": 70,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "What's your ID number?",
+   "ar": "رقم هويتك إيه؟",
+   "pct": 60,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "It's …",
+   "ar": "هو … (للرد على رقم أو إيميل)",
+   "pct": 50,
+   "ex": "",
+   "src": "next"
+  }
  ],
- errorNote: { en: 'The mistake we hear most: saying "My name is Omar Ali" when the form asks for the last name only. On a form, first, middle and last go in three separate boxes.', ar: 'الغلطة الأشهر: تقول "My name is Omar Ali" والاستمارة بتسأل عن اسم العائلة بس. في الاستمارة، الأول والأوسط والعائلة في تلات خانات منفصلة.' },
- /* the score line compares against this; a stage still completes on all answered, not on this */
- pass: 0.7,
- quiz: [
- { id: 'pq1', q: 'What is your ______ name?', o: ['first', 'room', 'class', 'here'], a: 0,
- why: { en: 'The first name is the name your family gave you.', ar: 'الاسم الأول هو اللي أهلك سمّوك بيه.' } },
- { id: 'pq2', q: 'How do you ______ your name?', o: ['spell', 'read', 'write', 'call'], a: 0,
- why: { en: 'To spell is to say the letters one by one.', ar: 'To spell معناها تقول الحروف واحداً واحداً.' } },
- { id: 'pq3', q: 'Jenny Lim is in Room ______.', o: ['G', 'B', 'A', 'C'], a: 0,
- why: { en: 'Mr. Martin says "You\'re in Room G."', ar: 'مستر مارتن يقول "You\'re in Room G."' } }
+ "video": {
+  "file": "eb1s4-presession.mp4",
+  "title": {
+   "en": "Before Session 4: your number, your email and your food",
+   "ar": "قبل الجلسة 4: رقمك وإيميلك وأكلك"
+  },
+  "minutes": 1.9,
+  "covers": [
+   {
+    "en": "Your phone number and your email address, and how to say them out loud",
+    "ar": "رقم تليفونك وإيميلك، وإزاي تقولهم بصوت عالٍ"
+   },
+   {
+    "en": "Breakfast and lunch: bread and cheese, rice and chicken",
+    "ar": "الفطار والغدا: عيش وجبنة، ورز وفراخ"
+   },
+   {
+    "en": "How do you go to school? By bus.",
+    "ar": "How do you go to school؟ By bus."
+   }
+  ]
+ },
+ "videoQs": [
+  {
+   "id": "vq1",
+   "q": "In the video, how do you ask for a phone number?",
+   "o": [
+    "What is your phone number?",
+    "What is your name?",
+    "How are you?",
+    "Where are you from?"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The video gives the question and the answer: What is your phone number? It is …",
+    "ar": "الفيديو يعطي السؤال والجواب: What is your phone number؟ It is …"
+   }
+  },
+  {
+   "id": "vq2",
+   "q": "In a phone number, how is the digit 0 said?",
+   "o": [
+    "Oh",
+    "Zero only",
+    "Nothing",
+    "One"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The video says 0 is \"oh\" inside a number.",
+    "ar": "الفيديو يقول إن الصفر بنقوله \"oh\" داخل الرقم."
+   }
+  },
+  {
+   "id": "vq3",
+   "q": "Which meal is in the morning?",
+   "o": [
+    "Breakfast",
+    "Lunch",
+    "Dinner",
+    "A snack"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Breakfast is the first meal of the day.",
+    "ar": "الفطار أول وجبة في اليوم."
+   }
+  },
+  {
+   "id": "vq4",
+   "q": "How many sentences does the video ask you to learn?",
+   "o": [
+    "Seven",
+    "Six",
+    "Five",
+    "Eight"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The video says seven sentences, and says each one twice.",
+    "ar": "الفيديو يقول سبع جمل، ويقول كل واحدة مرتين."
+   }
+  }
  ],
- readingTitle: { en: 'Listen, then answer: at the library desk', ar: 'استمع ثم أجب: عند مكتب المكتبة' },
- marks: [],
- dialogue: [
- { who: 'Rania and Amr', text: 'Good morning! Are you here for the reading club? Yes, I am. My name is Amr Hassan Fahmy. Welcome, Amr. How do you spell your last name? F-A-H-M-Y. Thank you. My name is Rania. I am the librarian here. Nice to meet you, Rania. Am I in Room C? No, you are not. You are in Room A, with the other new students. Thank you! See you on Saturday.', audio: 'eb1s3-talk.mp3' }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "pass": 0.7,
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"اسمك إيه؟\"?",
+   "o": [
+    "What's your last name?",
+    "What's your email address?",
+    "What's your phone number?",
+    "What's your name?"
+   ],
+   "a": 3,
+   "why": {
+    "en": "What's your name? means اسمك إيه؟.",
+    "ar": "What's your name? معناها اسمك إيه؟."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"اسم عائلتك إيه؟\"?",
+   "o": [
+    "What's your phone number?",
+    "What's your last name?",
+    "What's your name?",
+    "What's your email address?"
+   ],
+   "a": 1,
+   "why": {
+    "en": "What's your last name? means اسم عائلتك إيه؟.",
+    "ar": "What's your last name? معناها اسم عائلتك إيه؟."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"رقم تليفونك إيه؟\"?",
+   "o": [
+    "What's your email address?",
+    "What's your phone number?",
+    "What's your name?",
+    "What's your last name?"
+   ],
+   "a": 1,
+   "why": {
+    "en": "What's your phone number? means رقم تليفونك إيه؟.",
+    "ar": "What's your phone number? معناها رقم تليفونك إيه؟."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"إيميلك إيه؟\"?",
+   "o": [
+    "What's your phone number?",
+    "What's your last name?",
+    "What's your email address?",
+    "What's your name?"
+   ],
+   "a": 2,
+   "why": {
+    "en": "What's your email address? means إيميلك إيه؟.",
+    "ar": "What's your email address? معناها إيميلك إيه؟."
+   }
+  }
  ],
- readQ: { q: 'Which room is Amr in?', o: ['Room A', 'Room C', 'Room B', 'Room G'], a: 0,
- why: { en: 'Rania says "You are in Room A."', ar: 'رانيا تقول "You are in Room A."' } },
- task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة.' }
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 4",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 4"
+ },
+ "marks": [
+  "What's your name?",
+  "What's your last name?",
+  "What's your phone number?",
+  "What's your email address?",
+  "What's your ID number?",
+  "It's …"
+ ],
+ "dialogue": [
+  {
+   "who": "Salma",
+   "text": "Good afternoon. Can I have your name, please?",
+   "ar": "مساء الخير. اسمك إيه من فضلك؟",
+   "audio": "eb1s4-talk.mp3"
+  },
+  {
+   "who": "Tarek",
+   "text": "Yes. My name is Tarek Fouad.",
+   "ar": "أيوه. اسمي طارق فؤاد.",
+   "audio": "eb1s4-talk.mp3"
+  },
+  {
+   "who": "Salma",
+   "text": "Thank you, Mr. Fouad. What's your phone number?",
+   "ar": "شكراً يا مستر فؤاد. رقم تليفونك إيه؟",
+   "audio": "eb1s4-talk.mp3"
+  },
+  {
+   "who": "Tarek",
+   "text": "It's 0100-555-2231.",
+   "ar": "هو 0100-555-2231.",
+   "audio": "eb1s4-talk.mp3"
+  },
+  {
+   "who": "Salma",
+   "text": "And your email address?",
+   "ar": "وإيميلك؟",
+   "audio": "eb1s4-talk.mp3"
+  }
+ ],
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Salma, Tarek.",
+   "ar": "2 أشخاص بيتكلموا: Salma، Tarek."
+  }
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ }
 };
 
 

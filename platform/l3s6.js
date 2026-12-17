@@ -876,36 +876,188 @@ window.SHADOW = {
 /* Session 7 of Level 3 is the pages 75 to 77 on vacations: the questions about a trip, and the
  memories of trips with get. Read from the Level 3 Session 7 session. */
 window.PREP = {
- next: 7,
- vocab: [
- { en: 'got home', ar: 'وصلت البيت', pct: 100, ex: 'When did you get home? Last night.', src: 'session' },
- { en: 'got sick', ar: 'مرضت', pct: 90, ex: 'I got sick on our honeymoon.', src: 'session' },
- { en: 'went to bed', ar: 'نمت', pct: 80, ex: 'I went to bed early that night.', src: 'session' },
- { en: 'got a gift', ar: 'خدت هدية', pct: 70, ex: 'I got a gift from my sister.', src: 'session' },
- { en: 'went hiking', ar: 'رحت هايكنج', pct: 60, ex: 'We went hiking in Peru.', src: 'session' },
- { en: 'went camping', ar: 'رحت تخييم', pct: 50, ex: 'They went camping by the lake.', src: 'session' },
- { en: 'got married', ar: 'اتجوزت', pct: 40, ex: 'They got married in June.', src: 'session' },
- { en: 'got an autograph', ar: 'خدت توقيع', pct: 30, ex: 'I met the singer and got his autograph.', src: 'session' }
+ "next": 7,
+ "vocab": [
+  {
+   "en": "got home",
+   "ar": "وصلت البيت",
+   "pct": 100,
+   "ex": "We got home at midnight.",
+   "src": "next"
+  },
+  {
+   "en": "got sick",
+   "ar": "مرضت",
+   "pct": 90,
+   "ex": "I got sick on the second day.",
+   "src": "next"
+  },
+  {
+   "en": "went to bed",
+   "ar": "نمت",
+   "pct": 80,
+   "ex": "I went to bed early.",
+   "src": "next"
+  },
+  {
+   "en": "got a gift",
+   "ar": "خدت هدية",
+   "pct": 70,
+   "ex": "I got a gift from my mother.",
+   "src": "next"
+  },
+  {
+   "en": "went hiking",
+   "ar": "رحت هايكنج",
+   "pct": 60,
+   "ex": "We went hiking in the mountains.",
+   "src": "next"
+  },
+  {
+   "en": "went biking",
+   "ar": "رحت بالعجلة",
+   "pct": 50,
+   "ex": "They went biking along the river.",
+   "src": "next"
+  }
  ],
- errorNote: { en: 'The questions about a trip use did with the plain verb, and they do not put the verb in the past twice: Where did you go, not Where did you went. Questions about how it was use be: What was the weather like, How long were you there.', ar: 'أسئلة الرحلة بتستخدم did مع الفعل الأساسي، وما بتحطش الفعل في الماضي مرتين: Where did you go مش Where did you went. وأسئلة الوصف بتستخدم be: What was the weather like و How long were you there.' },
- quiz: [
- { id: 'q1', q: 'Which question is correct?', o: ['Where did you go exactly?', 'Where did you went exactly?', 'Where you did go exactly?'], a: 0,
- why: { en: 'did + the plain verb: go.', ar: 'did + الفعل الأساسي: go.' } },
- { id: 'q2', q: '"___ the weather like?" "It was hot."', o: ['What was', 'What did', 'How did', 'What were'], a: 0,
- why: { en: 'The weather is one thing: what was it like.', ar: 'الجو حاجة واحدة: what was it like.' } },
- { id: 'q3', q: '"How long ___ you there?" "Two weeks."', o: ['were', 'was', 'did', 'are'], a: 0,
- why: { en: 'you takes were.', ar: 'you بتاخد were.' } },
- { id: 'q4', q: 'You cannot find the way in a new city. You got ___.', o: ['lost', 'sick', 'married', 'home'], a: 0,
- why: { en: 'get lost: you cannot find the way.', ar: 'get lost: ما تعرفش الطريق.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"وصلت البيت\"?",
+   "o": [
+    "got sick",
+    "got a gift",
+    "went to bed",
+    "got home"
+   ],
+   "a": 3,
+   "why": {
+    "en": "got home means وصلت البيت.",
+    "ar": "got home معناها وصلت البيت."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"مرضت\"?",
+   "o": [
+    "went to bed",
+    "got sick",
+    "got home",
+    "got a gift"
+   ],
+   "a": 1,
+   "why": {
+    "en": "got sick means مرضت.",
+    "ar": "got sick معناها مرضت."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"نمت\"?",
+   "o": [
+    "got a gift",
+    "went to bed",
+    "got home",
+    "got sick"
+   ],
+   "a": 1,
+   "why": {
+    "en": "went to bed means نمت.",
+    "ar": "went to bed معناها نمت."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"خدت هدية\"?",
+   "o": [
+    "went to bed",
+    "got sick",
+    "got a gift",
+    "got home"
+   ],
+   "a": 2,
+   "why": {
+    "en": "got a gift means خدت هدية.",
+    "ar": "got a gift معناها خدت هدية."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: the questions about a trip', ar: 'اسمع تاني: أسئلة الرحلة' },
- dialogue: [
- { who: 'this session', text: 'In Session 7 you talk about vacations, pages 75 to 77. You ask and answer four questions about a trip: Where did you go exactly? What was the weather like? What did you do there? How long were you there? Then you match the memories of trips with get: got home, got sick, went to bed, got a gift, went hiking, went biking, got scared, went skiing, went camping, got married, went swimming, got an autograph. Before the class, say these two out loud: Where did you go exactly? and What was the weather like?' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 7",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 7"
+ },
+ "dialogue": [
+  {
+   "who": "Yara",
+   "text": "You're back! Where did you go exactly?",
+   "ar": "رجعت! رحت فين بالظبط؟",
+   "audio": "l3s7-s01-slow.wav"
+  },
+  {
+   "who": "Tarek",
+   "text": "We went to Aswan, my brother and I. We took the train on Thursday night.",
+   "ar": "رحنا أسوان، أنا وأخويا. خدنا القطر ليلة الخميس.",
+   "audio": "l3s7-s02-slow.wav"
+  },
+  {
+   "who": "Yara",
+   "text": "Nice. How long were you there?",
+   "ar": "حلو. قعدتوا هناك قد إيه؟",
+   "audio": "l3s7-s03-slow.wav"
+  },
+  {
+   "who": "Tarek",
+   "text": "Four days. We came back yesterday afternoon.",
+   "ar": "أربع أيام. رجعنا امبارح بعد الضهر.",
+   "audio": "l3s7-s04-slow.wav"
+  },
+  {
+   "who": "Yara",
+   "text": "What did you do there?",
+   "ar": "عملتوا إيه هناك؟",
+   "audio": "l3s7-s05-slow.wav"
+  }
  ],
- readQ: { q: '"Where did you go?" Which answer fits?',
- o: ['We went to Hawaii.', 'It was hot.', 'For two weeks.', 'We went swimming.'], a: 0,
- why: { en: 'The question asks about the place.', ar: 'السؤال بيسأل عن المكان.' } },
- marks: ['got home', 'got sick', 'went to bed', 'got a gift', 'went hiking', 'went camping', 'got married', 'autograph'],
- videoQs: []
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Yara, Tarek.",
+   "ar": "2 أشخاص بيتكلموا: Yara، Tarek."
+  }
+ },
+ "marks": [
+  "got home",
+  "got sick",
+  "went to bed",
+  "got a gift",
+  "went hiking",
+  "went biking"
+ ],
+ "videoQs": [],
+ "title": {
+  "en": "Words to memorise before Session 7",
+  "ar": "كلمات تحفظها قبل الجلسة 7"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "videoNote": {
+  "en": "The video for Session 7 is not available yet. The words and the conversation above are from that session.",
+  "ar": "فيديو الجلسة 7 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
+ }
 };

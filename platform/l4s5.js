@@ -656,38 +656,188 @@ window.SHADOW = {
 /* Session 6 continues: the health problems with if and when, and the comment questions with
  Really? and Oh!. The words here are the ones this unit has used so far; the check is its grammar. */
 window.PREP = {
- next: 6,
- vocab: [
- { en: 'fever', ar: 'سخونية', pct: 100, ex: 'I have a fever.', src: 'audio' },
- { en: 'sore throat', ar: 'زور ملتهب', pct: 90, ex: 'I have a cold and a sore throat.', src: 'audio' },
- { en: 'cough', ar: 'كحة', pct: 80, ex: 'I have a bad cough.', src: 'audio' },
- { en: 'allergies', ar: 'حساسية', pct: 70, ex: 'I have allergies.', src: 'audio' },
- { en: 'cut down on', ar: 'يقلل من', pct: 60, ex: 'I want to cut down on fast food.', src: 'audio' },
- { en: 'give up', ar: 'يبطل', pct: 50, ex: 'I need to give up coffee.', src: 'audio' },
- { en: 'in shape', ar: 'في الفورمة', pct: 40, ex: 'It\'s getting me in shape quick.', src: 'audio' },
- { en: 'checkup', ar: 'كشف', pct: 30, ex: 'Get a checkup once a year.', src: 'session' }
+ "next": 6,
+ "vocab": [
+  {
+   "en": "Oh!",
+   "ar": "أوه!",
+   "pct": 100,
+   "ex": "Oh! You are working two jobs?",
+   "src": "next"
+  },
+  {
+   "en": "Gosh!",
+   "ar": "يا إلهي!",
+   "pct": 90,
+   "ex": "Gosh! Four hours of sleep?",
+   "src": "next"
+  },
+  {
+   "en": "Really?",
+   "ar": "بجد؟",
+   "pct": 80,
+   "ex": "Really? How come?",
+   "src": "next"
+  },
+  {
+   "en": "Oh, my gosh!",
+   "ar": "يا إلهي!",
+   "pct": 70,
+   "ex": "Oh, my gosh! That is a lot.",
+   "src": "next"
+  },
+  {
+   "en": "Wow!",
+   "ar": "واو!",
+   "pct": 60,
+   "ex": "Wow! Two jobs?",
+   "src": "next"
+  },
+  {
+   "en": "You're kidding!",
+   "ar": "بتهزر!",
+   "pct": 50,
+   "ex": "You're kidding! Two jobs?",
+   "src": "next"
+  }
  ],
- errorNote: { en: 'The mistake to watch is the tense. A habit takes the simple present: I don\'t eat red meat, I walk everywhere. Something happening now or these days takes the present continuous: I\'m doing karate, I\'m studying for exams this month. And cut down on is not give up: cut down on means less, give up means none.', ar: 'الغلطة اللي خد بالك منها هي الزمن. العادة بتاخد المضارع البسيط: I don\'t eat red meat و I walk everywhere. واللي بيحصل دلوقتي أو الأيام دي بياخد المضارع المستمر: I\'m doing karate و I\'m studying for exams this month. و cut down on مش give up: الأول يعني أقلل، والتاني يعني أبطل خالص.' },
- quiz: [
- { id: 'q1', q: '"___ you doing anything to stay healthy?"', o: ['Are', 'Do', 'Does', 'Is'], a: 0,
- why: { en: 'doing is the -ing form, so the question takes be.', ar: 'doing فعل بـ ing، فالسؤال بياخد be.' } },
- { id: 'q2', q: '"What ___ you do to stay in shape?"', o: ['do', 'are', 'does', 'is'], a: 0,
- why: { en: 'do is the plain verb, so the question takes do.', ar: 'do فعل أساسي، فالسؤال بياخد do.' } },
- { id: 'q3', q: 'We go swimming ___: Monday, Wednesday, Friday.', o: ['every other day', 'once in a while', 'hardly ever'], a: 0,
- why: { en: 'every other day is one day yes, one day no.', ar: 'every other day يعني يوم ويوم.' } },
- { id: 'q4', q: 'You stop something completely. You ___ it.', o: ['give it up', 'cut down on it', 'take it up'], a: 0,
- why: { en: 'give up = stop completely.', ar: 'give up يعني أبطل خالص.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"أوه!\"?",
+   "o": [
+    "Gosh!",
+    "Oh, my gosh!",
+    "Really?",
+    "Oh!"
+   ],
+   "a": 3,
+   "why": {
+    "en": "Oh! means أوه!.",
+    "ar": "Oh! معناها أوه!."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"يا إلهي!\"?",
+   "o": [
+    "Really?",
+    "Gosh!",
+    "Oh!",
+    "Oh, my gosh!"
+   ],
+   "a": 1,
+   "why": {
+    "en": "Gosh! means يا إلهي!.",
+    "ar": "Gosh! معناها يا إلهي!."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"بجد؟\"?",
+   "o": [
+    "Oh, my gosh!",
+    "Really?",
+    "Oh!",
+    "Gosh!"
+   ],
+   "a": 1,
+   "why": {
+    "en": "Really? means بجد؟.",
+    "ar": "Really? معناها بجد؟."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"يا إلهي!\"?",
+   "o": [
+    "Really?",
+    "Gosh!",
+    "Oh, my gosh!",
+    "Oh!"
+   ],
+   "a": 2,
+   "why": {
+    "en": "Oh, my gosh! means يا إلهي!.",
+    "ar": "Oh, my gosh! معناها يا إلهي!."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: what habits do the four people admit?', ar: 'اسمع تاني: الأربعة اعترفوا بأنهي عادات؟' },
- dialogue: [
- { who: 'A', text: 'Are you doing anything to stay healthy?', ar: 'بتعمل حاجة عشان تفضل صحي؟' },
- { who: 'B', text: 'I am trying to sleep seven hours, and I go to the gym every other day.', ar: 'بحاول أنام سبع ساعات، وبروح الجيم يوم ويوم.' },
- { who: 'A', text: 'Really? That is better than me. I hardly ever exercise.', ar: 'بجد؟ ده أحسن مني. أنا تقريباً ما بتمرنش.' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 6",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 6"
+ },
+ "dialogue": [
+  {
+   "who": "Nour",
+   "text": "You look exhausted. Are you sleeping at all?",
+   "ar": "شكلك تعبان قوي. إنت بتنام أصلاً؟",
+   "audio": "l4s6-s01-slow.wav"
+  },
+  {
+   "who": "Hany",
+   "text": "Not much. I am working two jobs this month, so I am getting up at five.",
+   "ar": "مش كتير. شغال شغلانتين الشهر ده، فبصحى الساعة خمسة.",
+   "audio": "l4s6-s02-slow.wav"
+  },
+  {
+   "who": "Nour",
+   "text": "Really? How come two jobs?",
+   "ar": "بجد؟ إزاي شغلانتين؟",
+   "audio": "l4s6-s03-slow.wav"
+  },
+  {
+   "who": "Hany",
+   "text": "My brother is getting married in June, and I am paying for half of it.",
+   "ar": "أخويا بيتجوز في يونيو، وأنا بدفع نص التكاليف.",
+   "audio": "l4s6-s04-slow.wav"
+  },
+  {
+   "who": "Nour",
+   "text": "You are kidding! That is a lot of money.",
+   "ar": "بتهزر! ده مبلغ كبير.",
+   "audio": "l4s6-s05-slow.wav"
+  }
  ],
- readQ: { q: '"I ___ coffee last year." (stop completely)',
- o: ['gave up', 'cut down on', 'give up', 'am giving up'], a: 0,
- why: { en: 'last year is past, so gave up.', ar: 'last year ماضي، فبنستخدم gave up.' } },
- marks: ['fever', 'sore throat', 'cough', 'allergies', 'cut down on', 'give up', 'in shape', 'checkup'],
- videoQs: []
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Nour, Hany.",
+   "ar": "2 أشخاص بيتكلموا: Nour، Hany."
+  }
+ },
+ "marks": [
+  "Oh!",
+  "Gosh!",
+  "Really?",
+  "Oh, my gosh!",
+  "Wow!",
+  "You're kidding!"
+ ],
+ "videoQs": [],
+ "title": {
+  "en": "Words to memorise before Session 6",
+  "ar": "كلمات تحفظها قبل الجلسة 6"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "videoNote": {
+  "en": "The video for Session 6 is not available yet. The words and the conversation above are from that session.",
+  "ar": "فيديو الجلسة 6 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
+ }
 };

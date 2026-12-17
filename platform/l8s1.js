@@ -709,38 +709,179 @@ window.SHADOW = {
 /* Session 2 of Level 8 is "The job interview". This preparation reviews Session 1's own material,
  the future forms and the words from the video, and gets the student ready to talk about work. */
 window.PREP = {
- next: 2,
- vocab: [
- { en: 'prediction', ar: 'توقع', pct: 100, ex: 'A prediction with a date and no money behind it is a wish.', src: 'auth' },
- { en: 'by 2050', ar: 'بحلول 2050', pct: 90, ex: 'By 2050, schools will be digital.', src: 'video' },
- { en: 'in the next few decades', ar: 'في الكام عقد الجايين', pct: 80, ex: 'How will society evolve in the next few decades?', src: 'session' },
- { en: 'artificial intelligence', ar: 'الذكاء الاصطناعي', pct: 70, ex: 'AI will surpass the processing power of living brains.', src: 'video' },
- { en: 'self-driving', ar: 'بيسوق نفسه', pct: 60, ex: 'The technology for fully automated vehicles will exist.', src: 'video' },
- { en: 'career change', ar: 'تغيير المهنة', pct: 50, ex: 'Some of us will definitely need to consider a career change.', src: 'video' },
- { en: 'job market', ar: 'سوق العمل', pct: 40, ex: 'The job market will also face radical change.', src: 'video' },
- { en: 'I doubt that', ar: 'أشك إن', pct: 30, ex: 'I doubt that you will come back at all.', src: 'auth' }
+ "next": "exam",
+ "vocab": [
+  {
+   "en": "prediction",
+   "ar": "توقع",
+   "pct": 100,
+   "ex": "A prediction with a date and no money behind it is a wish.",
+   "src": "auth"
+  },
+  {
+   "en": "by 2050",
+   "ar": "بحلول 2050",
+   "pct": 90,
+   "ex": "By 2050, schools will be digital.",
+   "src": "video"
+  },
+  {
+   "en": "in the next few decades",
+   "ar": "في الكام عقد الجايين",
+   "pct": 80,
+   "ex": "How will society evolve in the next few decades?",
+   "src": "session"
+  },
+  {
+   "en": "artificial intelligence",
+   "ar": "الذكاء الاصطناعي",
+   "pct": 70,
+   "ex": "AI will surpass the processing power of living brains.",
+   "src": "video"
+  },
+  {
+   "en": "self-driving",
+   "ar": "بيسوق نفسه",
+   "pct": 60,
+   "ex": "The technology for fully automated vehicles will exist.",
+   "src": "video"
+  },
+  {
+   "en": "career change",
+   "ar": "تغيير المهنة",
+   "pct": 50,
+   "ex": "Some of us will definitely need to consider a career change.",
+   "src": "video"
+  },
+  {
+   "en": "job market",
+   "ar": "سوق العمل",
+   "pct": 40,
+   "ex": "The job market will also face radical change.",
+   "src": "video"
+  },
+  {
+   "en": "I doubt that",
+   "ar": "أشك إن",
+   "pct": 30,
+   "ex": "I doubt that you will come back at all.",
+   "src": "auth"
+  }
  ],
- errorNote: { en: 'Two mistakes to watch. First, will after if: If I pass, I will start - never If I will pass. Second, going to and will are not the same: going to is for a plan that already exists (I am going to leave in September, I have the place), and will is for a decision made now or a prediction (I will help you, it will probably rain). If you are not sure, might is always safe.', ar: 'غلطتين خد بالك منهم. الأولى: will بعد if: If I pass, I will start، مش If I will pass أبداً. والتانية: going to و will مش زي بعض: going to لخطة موجودة خلاص (هسافر في سبتمبر، والمكان جالي)، و will لقرار بيتاخد دلوقتي أو توقع (هساعدك، على الأغلب هتمطر). ولو مش متأكد، might أأمن حاجة.' },
- quiz: [
- { id: 'q1', q: '"If I ___ the exam, I will start in September."', o: ['pass', 'will pass', 'passed'], a: 0,
- why: { en: 'After if, use the present, never will.', ar: 'بعد if بنستخدم المضارع، مش will.' } },
- { id: 'q2', q: '"Look at those clouds. It ___ rain."', o: ['is going to', 'will', 'might to'], a: 0,
- why: { en: 'You can see the evidence, so going to.', ar: 'إنت شايف الدليل، فـ going to.' } },
- { id: 'q3', q: 'Which sentence is the least sure?', o: ['It may rain.', 'It will rain.', 'It is going to rain.'], a: 0,
- why: { en: 'May is the weakest of the three.', ar: 'may أضعف واحدة من التلاتة.' } },
- { id: 'q4', q: '"___ 2050, every school will have tablets." (finished before then)', o: ['By', 'In', 'At'], a: 0,
- why: { en: 'By a year means at or before it.', ar: 'by مع السنة معناها عندها أو قبلها.' } }
+ "errorNote": {
+  "en": "Two mistakes to watch. First, will after if: If I pass, I will start - never If I will pass. Second, going to and will are not the same: going to is for a plan that already exists (I am going to leave in September, I have the place), and will is for a decision made now or a prediction (I will help you, it will probably rain). If you are not sure, might is always safe.",
+  "ar": "غلطتين خد بالك منهم. الأولى: will بعد if: If I pass, I will start، مش If I will pass أبداً. والتانية: going to و will مش زي بعض: going to لخطة موجودة خلاص (هسافر في سبتمبر، والمكان جالي)، و will لقرار بيتاخد دلوقتي أو توقع (هساعدك، على الأغلب هتمطر). ولو مش متأكد، might أأمن حاجة."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "\"If I ___ the exam, I will start in September.\"",
+   "o": [
+    "pass",
+    "will pass",
+    "passed"
+   ],
+   "a": 0,
+   "why": {
+    "en": "After if, use the present, never will.",
+    "ar": "بعد if بنستخدم المضارع، مش will."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "\"Look at those clouds. It ___ rain.\"",
+   "o": [
+    "is going to",
+    "will",
+    "might to"
+   ],
+   "a": 0,
+   "why": {
+    "en": "You can see the evidence, so going to.",
+    "ar": "إنت شايف الدليل، فـ going to."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which sentence is the least sure?",
+   "o": [
+    "It may rain.",
+    "It will rain.",
+    "It is going to rain."
+   ],
+   "a": 0,
+   "why": {
+    "en": "May is the weakest of the three.",
+    "ar": "may أضعف واحدة من التلاتة."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "\"___ 2050, every school will have tablets.\" (finished before then)",
+   "o": [
+    "By",
+    "In",
+    "At"
+   ],
+   "a": 0,
+   "why": {
+    "en": "By a year means at or before it.",
+    "ar": "by مع السنة معناها عندها أو قبلها."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: the two classmates', ar: 'اسمع تاني: الزميلين' },
- dialogue: [
- { who: 'A', text: 'I am going to leave in September. I got a place on a course in Berlin.', ar: 'أنا هسافر في سبتمبر. جالي مكان في كورس في برلين.' },
- { who: 'B', text: 'If you pass the exam, you will start in September? And you might not come back at Christmas?', ar: 'لو نجحت في الامتحان هتبدأ في سبتمبر؟ وممكن ما ترجعش في الكريسماس؟' },
- { who: 'A', text: 'I will come back, but maybe not to live. I am saving money so that I can pay the first month of rent.', ar: 'هرجع، بس يمكن مش أعيش هنا. بجمع فلوس عشان أقدر أدفع أول شهر إيجار.' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "Listen again: the two classmates",
+  "ar": "اسمع تاني: الزميلين"
+ },
+ "dialogue": [
+  {
+   "who": "A",
+   "text": "I am going to leave in September. I got a place on a course in Berlin.",
+   "ar": "أنا هسافر في سبتمبر. جالي مكان في كورس في برلين."
+  },
+  {
+   "who": "B",
+   "text": "If you pass the exam, you will start in September? And you might not come back at Christmas?",
+   "ar": "لو نجحت في الامتحان هتبدأ في سبتمبر؟ وممكن ما ترجعش في الكريسماس؟"
+  },
+  {
+   "who": "A",
+   "text": "I will come back, but maybe not to live. I am saving money so that I can pay the first month of rent.",
+   "ar": "هرجع، بس يمكن مش أعيش هنا. بجمع فلوس عشان أقدر أدفع أول شهر إيجار."
+  }
  ],
- readQ: { q: 'In "If you pass the exam, you will start in September", which half takes will?',
- o: ['The second half, after the comma', 'The if half', 'Both halves'], a: 0,
- why: { en: 'The if half takes the present, and the other half takes will.', ar: 'نص if بياخد المضارع، والنص التاني بياخد will.' } },
- marks: ['prediction', 'by 2050', 'in the next few decades', 'artificial intelligence', 'self-driving', 'career change', 'job market', 'I doubt that'],
- videoQs: []
+ "readQ": {
+  "q": "In \"If you pass the exam, you will start in September\", which half takes will?",
+  "o": [
+   "The second half, after the comma",
+   "The if half",
+   "Both halves"
+  ],
+  "a": 0,
+  "why": {
+   "en": "The if half takes the present, and the other half takes will.",
+   "ar": "نص if بياخد المضارع، والنص التاني بياخد will."
+  }
+ },
+ "marks": [
+  "prediction",
+  "by 2050",
+  "in the next few decades",
+  "artificial intelligence",
+  "self-driving",
+  "career change",
+  "job market",
+  "I doubt that"
+ ],
+ "videoQs": [],
+ "title": {
+  "en": "Before the exam",
+  "ar": "قبل الامتحان"
+ },
+ "videoNote": {
+  "en": "There is no next session in this level, so this part prepares you for the exam with the words you have just learned.",
+  "ar": "مفيش جلسة جاية في المستوى ده، فالجزء ده بيجهزك للامتحان بكلمات الجلسة اللي خلصتها."
+ }
 };

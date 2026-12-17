@@ -838,38 +838,204 @@ window.SHADOW = {
 /* Session 3 of Level 4 is the next part of: compliments as an opener, saying no in a friendly way,
  the hobbies on, and Sara and Greg talking about theirs. Read from the Level 4 Session 3 session. */
 window.PREP = {
- next: 3,
- vocab: [
- { en: 'hobby', ar: 'هواية', pct: 100, ex: 'What are Sara\'s hobbies?', src: 'session' },
- { en: 'photography', ar: 'التصوير', pct: 90, ex: 'Are you into photography?', src: 'session' },
- { en: 'be into', ar: 'مهتم بـ', pct: 80, ex: 'Are you into photography?', src: 'session' },
- { en: 'be good at', ar: 'شاطر في', pct: 70, ex: 'Are you good at fixing things?', src: 'session' },
- { en: 'be interested in', ar: 'مهتم بـ', pct: 60, ex: 'Are you interested in sports?', src: 'session' },
- { en: 'martial arts', ar: 'الفنون القتالية', pct: 50, ex: 'Do you do any martial arts?', src: 'session' },
- { en: 'board games', ar: 'ألعاب الطاولة', pct: 40, ex: 'Do you like to play board games?', src: 'session' },
- { en: 'fix things', ar: 'يصلّح حاجات', pct: 30, ex: 'Are you good at fixing things?', src: 'session' }
+ "next": 3,
+ "vocab": [
+  {
+   "en": "hobby",
+   "ar": "هواية",
+   "pct": 100,
+   "ex": "What are Sara's hobbies?",
+   "src": "session"
+  },
+  {
+   "en": "photography",
+   "ar": "التصوير",
+   "pct": 90,
+   "ex": "Are you into photography?",
+   "src": "session"
+  },
+  {
+   "en": "be into",
+   "ar": "مهتم بـ",
+   "pct": 80,
+   "ex": "Are you into photography?",
+   "src": "session"
+  },
+  {
+   "en": "be good at",
+   "ar": "شاطر في",
+   "pct": 70,
+   "ex": "Are you good at fixing things?",
+   "src": "session"
+  },
+  {
+   "en": "be interested in",
+   "ar": "مهتم بـ",
+   "pct": 60,
+   "ex": "Are you interested in sports?",
+   "src": "session"
+  },
+  {
+   "en": "martial arts",
+   "ar": "الفنون القتالية",
+   "pct": 50,
+   "ex": "Do you do any martial arts?",
+   "src": "session"
+  },
+  {
+   "en": "board games",
+   "ar": "ألعاب الطاولة",
+   "pct": 40,
+   "ex": "Do you like to play board games?",
+   "src": "session"
+  },
+  {
+   "en": "fix things",
+   "ar": "يصلّح حاجات",
+   "pct": 30,
+   "ex": "Are you good at fixing things?",
+   "src": "session"
+  }
  ],
- errorNote: { en: 'The mistake to watch is the question form for hobbies. A hobby that is a noun takes be: Are you into photography? Are you good at fixing things? A hobby that is an activity takes do: Do you do any martial arts? Do you read a lot? And the answer must be more than yes or no: Yes, I am, I take photos of the river every Friday.', ar: 'الغلطة اللي خد بالك منها هي شكل السؤال عن الهوايات. الهواية اللي اسم بتاخد be: Are you into photography؟ Are you good at fixing things؟ والهواية اللي نشاط بتاخد do: Do you do any martial arts؟ Do you read a lot؟ والإجابة لازم تبقى أكتر من أيوه أو لأ: Yes, I am, I take photos of the river every Friday.' },
- quiz: [
- { id: 'q1', q: '"___ you into photography?"', o: ['Are', 'Do', 'Does', 'Is'], a: 0,
- why: { en: 'into is followed by a noun here, so the question takes be.', ar: 'into هنا بعدها اسم، فالسؤال بياخد be.' } },
- { id: 'q2', q: '"___ you do any martial arts?"', o: ['Do', 'Are', 'Does', 'Is'], a: 0,
- why: { en: 'do is a verb, so the question takes do.', ar: 'do فعل، فالسؤال بياخد do.' } },
- { id: 'q3', q: '"Are you good at fixing things?" "Yes, I ___."', o: ['am', 'do', 'is', 'are'], a: 0,
- why: { en: 'The question used are, so the answer is am.', ar: 'السؤال بـ are، فالإجابة am.' } },
- { id: 'q4', q: 'Which answer is the one this session wants?', o: ['Yes, I am. I read a lot of history books.', 'Yes.', 'No.', 'Yes, I do.'], a: 0,
- why: { en: 'this session asks you to say more than yes or no.', ar: 'النص بيطلب منك تقول أكتر من أيوه أو لأ.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"هواية\"?",
+   "o": [
+    "photography",
+    "be good at",
+    "be into",
+    "hobby"
+   ],
+   "a": 3,
+   "why": {
+    "en": "hobby means هواية.",
+    "ar": "hobby معناها هواية."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"التصوير\"?",
+   "o": [
+    "be into",
+    "photography",
+    "hobby",
+    "be good at"
+   ],
+   "a": 1,
+   "why": {
+    "en": "photography means التصوير.",
+    "ar": "photography معناها التصوير."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"مهتم بـ\"?",
+   "o": [
+    "be good at",
+    "be into",
+    "hobby",
+    "photography"
+   ],
+   "a": 1,
+   "why": {
+    "en": "be into means مهتم بـ.",
+    "ar": "be into معناها مهتم بـ."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"شاطر في\"?",
+   "o": [
+    "be into",
+    "photography",
+    "be good at",
+    "hobby"
+   ],
+   "a": 2,
+   "why": {
+    "en": "be good at means شاطر في.",
+    "ar": "be good at معناها شاطر في."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: what do Sara and Greg like doing?', ar: 'اسمع تاني: سارة وجريج بيحبوا يعملوا إيه؟' },
- dialogue: [
- { who: 'A', text: 'You look really nice today. That\'s a beautiful jacket.', ar: 'شكلك حلو النهاردة. الجاكيت ده جميل.' },
- { who: 'B', text: 'Thank you! I got it last week.', ar: 'شكراً! جبته الأسبوع اللي فات.' },
- { who: 'A', text: 'Are you into photography? You always have your camera.', ar: 'إنت مهتم بالتصوير؟ دايمًا معاك كاميرتك.' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 3",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 3"
+ },
+ "dialogue": [
+  {
+   "who": "Tarek",
+   "text": "Morning. Are you into running, or is the treadmill just a good place to think?",
+   "ar": "صباح الخير. إنت بتحبي الجري ولا المشاية مجرد مكان حلو للتفكير؟",
+   "audio": "l4s3-s01-slow.wav"
+  },
+  {
+   "who": "Hana",
+   "text": "Both, actually. I run three times a week, but I am not really into races.",
+   "ar": "الاتنين في الحقيقة. بجري تلات مرات في الأسبوع، بس مش بحب السباقات أوي.",
+   "audio": "l4s3-s02-slow.wav"
+  },
+  {
+   "who": "Tarek",
+   "text": "Me neither. I am more of a bike person. Do you live in this building?",
+   "ar": "وأنا كمان لأ. أنا بحب العجلة أكتر. إنتي ساكنة في العمارة دي؟",
+   "audio": "l4s3-s03-slow.wav"
+  },
+  {
+   "who": "Hana",
+   "text": "I do. Third floor. Are you good at anything else, or only bikes?",
+   "ar": "أيوه. الدور التالت. إنت شاطر في حاجة تانية ولا العجل بس؟",
+   "audio": "l4s3-s04-slow.wav"
+  },
+  {
+   "who": "Tarek",
+   "text": "I am good at fixing things, actually. Bikes, doors, phones. Anything with screws.",
+   "ar": "أنا شاطر في التصليح في الحقيقة. عجل، أبواب، موبايلات. أي حاجة فيها مسامير.",
+   "audio": "l4s3-s05-slow.wav"
+  }
  ],
- readQ: { q: '"Do you like to play board games?" Which answer is the short one?',
- o: ['Yes, I do.', 'Yes, I am.', 'Yes, I like.', 'Yes, I play.'], a: 0,
- why: { en: 'The question used do, so the short answer is I do.', ar: 'السؤال بـ do، فالإجابة القصيرة I do.' } },
- marks: ['hobbies', 'photography', 'be into', 'be good at', 'martial arts', 'board games', 'fix things', 'interested in'],
- videoQs: []
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Tarek, Hana.",
+   "ar": "2 أشخاص بيتكلموا: Tarek، Hana."
+  }
+ },
+ "marks": [
+  "hobbies",
+  "photography",
+  "be into",
+  "be good at",
+  "martial arts",
+  "board games",
+  "fix things",
+  "interested in"
+ ],
+ "videoQs": [],
+ "title": {
+  "en": "Words to memorise before Session 3",
+  "ar": "كلمات تحفظها قبل الجلسة 3"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "videoNote": {
+  "en": "The video for Session 3 is not available yet. The words and the conversation above are from that session.",
+  "ar": "فيديو الجلسة 3 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
+ }
 };

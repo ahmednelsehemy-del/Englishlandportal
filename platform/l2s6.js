@@ -607,50 +607,247 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 7 ---------- */
 window.PREP = {
- next: 7,
- vocab: [
- { en: 'How much is this?', ar: 'بكم هذا؟', pct: 100, ex: 'How much is this bag?', src: 'session-t' },
- { en: 'How much are these?', ar: 'بكم هذه؟', pct: 85, ex: 'How much are these shoes?', src: 'session-t' },
- { en: 'I am looking for a jacket.', ar: 'أبحث عن جاكيت.', pct: 70, ex: 'I am looking for a jacket for the winter.', src: 'auth' },
- { en: 'What are you doing now?', ar: 'ماذا تفعل الآن؟', pct: 55, ex: 'What are you doing now? Are you busy?', src: 'session' },
- { en: 'It is rainy.', ar: 'الجو ممطر.', pct: 40, ex: 'Take an umbrella, it is rainy.', src: 'session' }
+ "next": 7,
+ "vocab": [
+  {
+   "en": "How much is this?",
+   "ar": "بكم هذا؟",
+   "pct": 100,
+   "ex": "How much is this bag?",
+   "src": "session-t"
+  },
+  {
+   "en": "How much are these?",
+   "ar": "بكم هذه؟",
+   "pct": 85,
+   "ex": "How much are these shoes?",
+   "src": "session-t"
+  },
+  {
+   "en": "I am looking for a jacket.",
+   "ar": "أبحث عن جاكيت.",
+   "pct": 70,
+   "ex": "I am looking for a jacket for the winter.",
+   "src": "auth"
+  },
+  {
+   "en": "What are you doing now?",
+   "ar": "ماذا تفعل الآن؟",
+   "pct": 55,
+   "ex": "What are you doing now? Are you busy?",
+   "src": "session"
+  },
+  {
+   "en": "It is rainy.",
+   "ar": "الجو ممطر.",
+   "pct": 40,
+   "ex": "Take an umbrella, it is rainy.",
+   "src": "session"
+  }
  ],
- errorNote: { en: 'Session 7 goes shopping: how much is this, how much are these, and the clothes you wear. It also revises the present continuous against the simple present. One thing now: I am shopping. Every week: I shop.', ar: 'الجلسة 7 عن التسوق: how much is this وhow much are these والملابس التي نلبسها، وتراجع المضارع المستمر مقابل البسيط. شيء الآن: I am shopping، وكل أسبوع: I shop.' },
- quiz: [
- { id: 'q1', q: '___ much is that hat?', o: ['How', 'What', 'Which', 'Who'], a: 0,
- why: { en: 'We ask How much is it? for a price.', ar: 'نسأل How much is it? عن السعر.' } },
- { id: 'q2', q: 'How much ___ these shoes?', o: ['are', 'is', 'do', 'be'], a: 0,
- why: { en: 'Shoes is plural, so How much are these shoes?', ar: 'shoes جمع، فالسؤال How much are these shoes?' } },
- { id: 'q3', q: 'Look! She ___ a new dress.', o: ['is buying', 'buys', 'buy', 'is buy'], a: 0,
- why: { en: 'Happening now: she is buying.', ar: 'يحدث الآن: she is buying.' } },
- { id: 'q4', q: 'I ___ shopping every Saturday.', o: ['go', 'am going', 'going', 'goes'], a: 0,
- why: { en: 'Every Saturday is a habit, so the simple present: I go.', ar: 'كل سبت عادة، فالمضارع البسيط: I go.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"بكم هذا؟\"?",
+   "o": [
+    "How much are these?",
+    "What are you doing now?",
+    "I am looking for a jacket.",
+    "How much is this?"
+   ],
+   "a": 3,
+   "why": {
+    "en": "How much is this? means بكم هذا؟.",
+    "ar": "How much is this? معناها بكم هذا؟."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"بكم هذه؟\"?",
+   "o": [
+    "I am looking for a jacket.",
+    "How much are these?",
+    "How much is this?",
+    "What are you doing now?"
+   ],
+   "a": 1,
+   "why": {
+    "en": "How much are these? means بكم هذه؟.",
+    "ar": "How much are these? معناها بكم هذه؟."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"أبحث عن جاكيت.\"?",
+   "o": [
+    "What are you doing now?",
+    "I am looking for a jacket.",
+    "How much is this?",
+    "How much are these?"
+   ],
+   "a": 1,
+   "why": {
+    "en": "I am looking for a jacket. means أبحث عن جاكيت..",
+    "ar": "I am looking for a jacket. معناها أبحث عن جاكيت.."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"ماذا تفعل الآن؟\"?",
+   "o": [
+    "I am looking for a jacket.",
+    "How much are these?",
+    "What are you doing now?",
+    "How much is this?"
+   ],
+   "a": 2,
+   "why": {
+    "en": "What are you doing now? means ماذا تفعل الآن؟.",
+    "ar": "What are you doing now? معناها ماذا تفعل الآن؟."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: Carl and his father', ar: 'اسمع مرة أخرى: كارل ووالده' },
- dialogue: [
- { who: 'Carl and his father', text: 'Listen again to the call. Notice how the simple present (I am working very hard this semester) and the present continuous (right now I am watching a baseball game) live in the same short conversation.', audio: 'au-s6-media2.mp3' },
- { who: 'Yoko, Bill and Nathan', text: 'Listen again to the voicemails and hear the weather in three places.', audio: 'au-s6-media1.mp3' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 7",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 7"
+ },
+ "dialogue": [
+  {
+   "who": "Kyoko",
+   "text": "Well, we do not have to wear uniforms at our school, so I like to wear pants, a T-shirt, and sneakers. So yeah, I am lucky. My friend has to wear a uniform, and she hates it.",
+   "ar": "",
+   "audio": "l2s7-s01-slow.wav"
+  },
+  {
+   "who": "Emre",
+   "text": "I have to wear a suit and tie to work. After work, I just want to go home and put on jeans and an old sweater. You know, something comfortable.",
+   "ar": "",
+   "audio": "l2s7-s02-slow.wav"
+  },
+  {
+   "who": "Bethany",
+   "text": "Well, my boss likes to wear designer clothes, so I need to look good, too. I usually wear a nice skirt or dressy pants with a silk blouse and a jacket. Oh, and high heels.",
+   "ar": "",
+   "audio": "l2s7-s03-slow.wav"
+  }
  ],
- marks: ['What are you doing', 'right now', 'is working', 'are playing', 'how much'],
- readQ: { q: 'What is Carl doing right now?', o: ['Watching a baseball game', 'Studying for his exams', 'Working very hard'], a: 0,
- why: { en: 'He says he is working hard this semester, but right now he is watching the Yankees and the Red Sox.', ar: 'يقول إنه يعمل بجد هذا الفصل، لكنه الآن يشاهد اليانكيز وريد سوكس.' } },
- videoQs: [
- { id: 'v1', q: 'How much ___ these shoes?', o: ['are', 'is', 'do', 'am'], a: 0,
- why: { en: 'Shoes is plural, so how much are these shoes?', ar: 'shoes جمع، فالسؤال how much are these shoes?' } },
- { id: 'v2', q: '___ bag here is twenty pounds.', o: ['This', 'These', 'Those', 'That'], a: 0,
- why: { en: 'Near you and one thing: this bag.', ar: 'قريب منك وشيء واحد: this bag.' } },
- { id: 'v3', q: 'In fast speech, "wanna" means ___.', o: ['want to', 'have to', 'going to', 'need to'], a: 0,
- why: { en: 'Wanna is want to in speech. Hafta is have to.', ar: 'wanna هي want to في الكلام، وhafta هي have to.' } }
+ "marks": [
+  "What are you doing",
+  "right now",
+  "is working",
+  "are playing",
+  "how much"
  ],
- video: {
- title: { en: 'Watch before Session 7: clothes, prices and how much', ar: 'شاهد قبل الجلسة 7: الملابس والأسعار وhow much' },
- file: 'final-prep-s7.mp4',
- minutes: 3.35,
- covers: [
- { en: 'The ten things to buy, and the colour before the noun: a black belt, white socks', ar: 'الأشياء العشرة للشراء، واللون قبل الاسم: a black belt وwhite socks' },
- { en: 'How much is it and how much are they, with this, these, that and those', ar: 'how much is it وhow much are they مع this وthese وthat وthose' },
- { en: 'have to and wanna, and the five sentences to repeat aloud', ar: 'have to وwanna، والجمل الخمس التي تكررها بصوت عالٍ' }
- ]
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 1,
+  "why": {
+   "en": "3 people speak: Kyoko, Emre, Bethany.",
+   "ar": "3 أشخاص بيتكلموا: Kyoko، Emre، Bethany."
+  }
+ },
+ "videoQs": [
+  {
+   "id": "v1",
+   "q": "Which sentence is correct?",
+   "o": [
+    "She has to wear a uniform.",
+    "She have to wear a uniform.",
+    "She haves to wear a uniform.",
+    "She is have to wear a uniform."
+   ],
+   "a": 0,
+   "why": {
+    "en": "She takes has to.",
+    "ar": "مع she بنقول has to."
+   }
+  },
+  {
+   "id": "v2",
+   "q": "How much ___ those shoes?",
+   "o": [
+    "are",
+    "is",
+    "do",
+    "am"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Shoes is plural, so are.",
+    "ar": "shoes جمع، فبنقول are."
+   }
+  },
+  {
+   "id": "v3",
+   "q": "How many questions are in the Level 2 exam?",
+   "o": [
+    "24",
+    "20",
+    "25",
+    "60"
+   ],
+   "a": 0,
+   "why": {
+    "en": "24 questions in 25 minutes.",
+    "ar": "24 سؤال في 25 دقيقة."
+   }
+  },
+  {
+   "id": "v4",
+   "q": "What does a bargain mean?",
+   "o": [
+    "a very good price",
+    "a big shop",
+    "a cheap colour",
+    "a long queue"
+   ],
+   "a": 0,
+   "why": {
+    "en": "A bargain is something at a very good price.",
+    "ar": "a bargain حاجة بسعر كويس جداً."
+   }
+  }
+ ],
+ "video": {
+  "title": {
+   "en": "Watch before the Level 2 exam: shopping, and what the exam covers",
+   "ar": "شاهد قبل اختبار المستوى 2: التسوق، وإيه اللي في الاختبار"
+  },
+  "file": "final-prep-s7.mp4",
+  "minutes": 2.7,
+  "covers": [
+   {
+    "en": "have to and has to, and the negative does not have to",
+    "ar": "have to و has to، والنفي does not have to"
+   },
+   {
+    "en": "How much is it? and How much are they? with the ten things to buy",
+    "ar": "How much is it؟ و How much are they؟ مع العشرة حاجات"
+   },
+   {
+    "en": "The exam: 24 questions, 25 minutes, 60 percent to pass",
+    "ar": "الاختبار: 24 سؤال، 25 دقيقة، و60 في المية للنجاح"
+   }
+  ]
+ },
+ "title": {
+  "en": "Words to memorise before Session 7",
+  "ar": "كلمات تحفظها قبل الجلسة 7"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  }
 };

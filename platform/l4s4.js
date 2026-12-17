@@ -364,4 +364,183 @@ window.SPEAKING = {"minSeconds": 30, "fastSeconds": 20, "tips": [{"en": "Answer 
 
 window.SHADOW = {"minTakes":1,"audio":"l4s4-listen.mp3","lines":[{"id":"s01","slow":"l4s4-s01-slow.wav","who":"Interviewer","text":"So exactly what did you do in your work there?","ar":"طب بالظبط عملت إيه في شغلك هناك؟","tip":{"en":"The question rises at the end; exactly carries the stress.","ar":"السؤال بيرتفع في الآخر، و exactly عليها النبر."},"start":35.41,"end":38.71},{"id":"s02","slow":"l4s4-s02-slow.wav","who":"Applicant","text":"Well, I taught English and culinary arts.","ar":"طيب، درّست إنجليزي وفنون طبخ.","tip":{"en":"taught is one beat; culinary arts runs together.","ar":"taught ضربة واحدة، و culinary arts بتتصلوا."},"start":39.07,"end":42.14},{"id":"s03","slow":"l4s4-s03-slow.wav","who":"Interviewer","text":"You've got quite a background, but why don't you tell me three reasons why you would be the best person for this job?","ar":"عندك خلفية قوية، بس ما تقولّيش تلات أسباب تخليك أفضل واحد للوظيفة دي؟","tip":{"en":"The question is long: keep going and rise only at the end.","ar":"السؤال طويل: كمّل لحد الآخر وارفع صوتك في النهاية بس."},"start":152.7,"end":158.41},{"id":"s04","slow":"l4s4-s04-slow.wav","who":"Applicant","text":"First of all, I understand that different students have different learning styles.","ar":"أول حاجة، أنا فاهم إن الطلاب مختلفين في طريقة تعلمهم.","tip":{"en":"First of all is a signpost: say it clearly, then pause.","ar":"First of all علامة: قولها بوضوح وبعدين وقفة قصيرة."},"start":161.85,"end":166.21},{"id":"s05","slow":"l4s4-s05-slow.wav","who":"Applicant","text":"For that reason, I've used iPads, video, music, cooking, drama, role plays, and games to reach every student.","ar":"وعشان كده استخدمت آيباد وفيديو وموسيقى وطبخ ودراما ولعب أدوار وألعاب عشان أوصل لكل طالب.","tip":{"en":"A list: keep each item short and flat, then land on every student.","ar":"دي لستة: خلي كل عنصر قصير ومستوي، وبعدين انزل على every student."},"start":166.78,"end":175.56},{"id":"s06","slow":"l4s4-s06-slow.wav","who":"Applicant","text":"And finally, I speak four different languages.","ar":"وأخيراً، أنا بتكلم أربع لغات مختلفة.","tip":{"en":"And finally signals the last reason; four is stressed.","ar":"And finally بتعلن آخر سبب، و four عليها النبر."},"start":201.25,"end":204.29}],"src":{"en":"These are the lines from the interview that carry this unit's own language: asking about work, and giving reasons. The slow version is a separate clip; the natural version is that line's own place in the interview.","ar":"دي السطور من المقابلة اللي فيها لغة الوحدة: السؤال عن الشغل، وإعطاء الأسباب. النسخة البطيئة تسجيل لوحده، والطبيعية هي مكان السطر في المقابلة."}};
 
-window.PREP = {"next":5,"vocab":[{"en":"health","ar":"صحة","pct":100,"ex":"Healthy living is a habit.","src":"unit"},{"en":"habit","ar":"عادة","pct":100,"ex":"It is a bad habit.","src":"unit"},{"en":"advice","ar":"نصيحة","pct":100,"ex":"My advice is to sleep more.","src":"unit"},{"en":"weight","ar":"وزن","pct":100,"ex":"He is trying to lose weight.","src":"unit"},{"en":"energy","ar":"طاقة","pct":100,"ex":"I have no energy in the morning.","src":"unit"}],"errorNote":{"en":"Last week's mistakes: the -ing adjective and the -ed adjective. A job is interesting; I am interested.","ar":"غلطات الأسبوع اللي فات: الصفة بـ ing والصفة بـ ed. الشغل interesting، وأنا interested."},"quiz":[{"id":"q1","q":"\"___ you doing anything to stay healthy?\"","o":["Do","Are","Does","Is"],"a":1,"why":{"en":"doing is the -ing form, so the question takes be.","ar":"doing فعل بـ ing، فالسؤال بياخد be."}},{"id":"q2","q":"I generally ___ a lot of junk food.","o":["am not eating","not eat","don't eat"],"a":2,"why":{"en":"generally makes it a habit, so the present simple.","ar":"generally بتخليها عادة، فالمضارع البسيط."}},{"id":"q3","q":"She ___ to the gym every other day.","o":["goes","is going","go"],"a":0,"why":{"en":"every other day is a habit: goes.","ar":"every other day عادة: goes."}}],"pass":0.66,"readingTitle":{"en":"Next session: healthy living","ar":"الجلسة الجاية: حياة صحية"},"dialogue":[{"who":"The course","text":"Next session is Level 4 Session 5, Healthy living and unhealthy habits. The listening is a conversation between Dina and Sherif about the habits they are trying to change: what he eats, how often he exercises, and how much coffee he drinks."}],"readQ":{"q":"What is Sherif trying to change?","o":["His eating and his coffee","His job","His flat"],"a":0,"why":{"en":"He is eating salad every day and wants to cut down on coffee.","ar":"بياكل سلطة كل يوم وعايز يقلل القهوة."}},"marks":["health","habit","advice","weight","energy","every other day","once in a while"],"videoQs":[]};
+window.PREP = {
+ "next": 5,
+ "vocab": [
+  {
+   "en": "health",
+   "ar": "صحة",
+   "pct": 100,
+   "ex": "Healthy living is a habit.",
+   "src": "unit"
+  },
+  {
+   "en": "habit",
+   "ar": "عادة",
+   "pct": 100,
+   "ex": "It is a bad habit.",
+   "src": "unit"
+  },
+  {
+   "en": "advice",
+   "ar": "نصيحة",
+   "pct": 100,
+   "ex": "My advice is to sleep more.",
+   "src": "unit"
+  },
+  {
+   "en": "weight",
+   "ar": "وزن",
+   "pct": 100,
+   "ex": "He is trying to lose weight.",
+   "src": "unit"
+  },
+  {
+   "en": "energy",
+   "ar": "طاقة",
+   "pct": 100,
+   "ex": "I have no energy in the morning.",
+   "src": "unit"
+  }
+ ],
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"صحة\"?",
+   "o": [
+    "habit",
+    "weight",
+    "advice",
+    "health"
+   ],
+   "a": 3,
+   "why": {
+    "en": "health means صحة.",
+    "ar": "health معناها صحة."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"عادة\"?",
+   "o": [
+    "advice",
+    "habit",
+    "health",
+    "weight"
+   ],
+   "a": 1,
+   "why": {
+    "en": "habit means عادة.",
+    "ar": "habit معناها عادة."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"نصيحة\"?",
+   "o": [
+    "weight",
+    "advice",
+    "health",
+    "habit"
+   ],
+   "a": 1,
+   "why": {
+    "en": "advice means نصيحة.",
+    "ar": "advice معناها نصيحة."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"وزن\"?",
+   "o": [
+    "advice",
+    "habit",
+    "weight",
+    "health"
+   ],
+   "a": 2,
+   "why": {
+    "en": "weight means وزن.",
+    "ar": "weight معناها وزن."
+   }
+  }
+ ],
+ "pass": 0.66,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 5",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 5"
+ },
+ "dialogue": [
+  {
+   "who": "Dina",
+   "text": "Is that all you are eating? That is a very small lunch.",
+   "ar": "ده كل اللي بتاكله؟ ده غدا صغير قوي.",
+   "audio": "l4s5-s01-slow.wav"
+  },
+  {
+   "who": "Sherif",
+   "text": "I am trying to lose weight before my sister's wedding, so I am eating salad every day.",
+   "ar": "بحاول أخس قبل فرح أختي، فباكل سلطة كل يوم.",
+   "audio": "l4s5-s02-slow.wav"
+  },
+  {
+   "who": "Dina",
+   "text": "Good for you. Do you exercise too, or only salad?",
+   "ar": "برافو عليك. بتتمرن كمان ولا سلطة بس؟",
+   "audio": "l4s5-s03-slow.wav"
+  },
+  {
+   "who": "Sherif",
+   "text": "I go to the gym every other day, and I walk to work. What about you?",
+   "ar": "بروح الجيم يوم ويوم، وبمشي للشغل. وإنتي؟",
+   "audio": "l4s5-s04-slow.wav"
+  },
+  {
+   "who": "Dina",
+   "text": "I hardly ever go to the gym. I play basketball once in a while, that is all.",
+   "ar": "أنا تقريباً ما بروحش الجيم. بلعب باسكت من وقت للتاني، وده كل حاجة.",
+   "audio": "l4s5-s05-slow.wav"
+  }
+ ],
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Dina, Sherif.",
+   "ar": "2 أشخاص بيتكلموا: Dina، Sherif."
+  }
+ },
+ "marks": [
+  "health",
+  "habit",
+  "advice",
+  "weight",
+  "energy",
+  "every other day",
+  "once in a while"
+ ],
+ "videoQs": [],
+ "title": {
+  "en": "Words to memorise before Session 5",
+  "ar": "كلمات تحفظها قبل الجلسة 5"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "videoNote": {
+  "en": "The video for Session 5 is not available yet. The words and the conversation above are from that session.",
+  "ar": "فيديو الجلسة 5 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
+ }
+};

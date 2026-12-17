@@ -912,36 +912,188 @@ window.SHADOW = {
  nationalities, be in the affirmative and negative, questions and short answers, question words,
  possessive adjectives, and the writing task on. */
 window.PREP = {
- next: 4,
- vocab: [
- { en: 'maths', ar: 'رياضيات', pct: 100, ex: 'My favourite subject is maths.', src: 'session' },
- { en: 'science', ar: 'علوم', pct: 90, ex: 'We have science on Monday.', src: 'session' },
- { en: 'history', ar: 'تاريخ', pct: 80, ex: 'History is interesting.', src: 'session' },
- { en: 'art', ar: 'فنون', pct: 70, ex: 'I like art, but I cannot draw.', src: 'session' },
- { en: 'friendly', ar: 'ودود', pct: 60, ex: 'My cousin is very friendly.', src: 'session' },
- { en: 'funny', ar: 'مضحك', pct: 50, ex: 'My brother is funny.', src: 'session' },
- { en: 'quiet', ar: 'هادي', pct: 40, ex: 'She is quiet in class.', src: 'session' },
- { en: 'Egyptian', ar: 'مصري', pct: 30, ex: 'My father is Egyptian.', src: 'session' }
+ "next": 4,
+ "vocab": [
+  {
+   "en": "an island",
+   "ar": "جزيرة",
+   "pct": 100,
+   "ex": "In South Korea, visit an island.",
+   "src": "next"
+  },
+  {
+   "en": "a ferry",
+   "ar": "معدية",
+   "pct": 90,
+   "ex": "In New York, take pictures from a ferry.",
+   "src": "next"
+  },
+  {
+   "en": "a castle",
+   "ar": "قلعة",
+   "pct": 80,
+   "ex": "In Germany, visit an old castle.",
+   "src": "next"
+  },
+  {
+   "en": "a statue",
+   "ar": "تمثال",
+   "pct": 70,
+   "ex": "See a statue of a famous writer in Paris.",
+   "src": "next"
+  },
+  {
+   "en": "a beach",
+   "ar": "شاطئ",
+   "pct": 60,
+   "ex": "In Rio de Janeiro, spend a day at the beach.",
+   "src": "next"
+  },
+  {
+   "en": "the pyramids",
+   "ar": "الأهرامات",
+   "pct": 50,
+   "ex": "In Egypt, walk around the pyramids.",
+   "src": "next"
+  }
  ],
- errorNote: { en: 'A question with be puts the verb first: Is she your sister? Are they your parents? Not "She is your sister?" And the short answer repeats the subject and be: Yes, she is. / No, they are not.', ar: 'السؤال بـ be بيبدأ بالفعل: Is she your sister? و Are they your parents? ومتقولش She is your sister? والإجابة القصيرة بتعيد الفاعل و be: Yes, she is. / No, they are not.' },
- quiz: [
- { id: 'q1', q: 'Which is the correct question?', o: ['Is she your sister?', 'She is your sister?', 'Is your sister she?', 'Your sister is?'], a: 0,
- why: { en: 'A be question puts is first.', ar: 'سؤال be بيبدأ بـ is.' } },
- { id: 'q2', q: '"Are they your parents?" "No, ___."', o: ['they are not', 'they not', 'they isn\'t', 'not they'], a: 0,
- why: { en: 'The short answer repeats they and are.', ar: 'الإجابة القصيرة بتعيد they و are.' } },
- { id: 'q3', q: '___ is your favourite subject?', o: ['What', 'Who', 'Where', 'Whose'], a: 0,
- why: { en: 'A subject is a thing, so What.', ar: 'المادة حاجة، فبنقول What.' } },
- { id: 'q4', q: 'Which word describes a person?', o: ['friendly', 'maths', 'history', 'science'], a: 0,
- why: { en: 'Friendly describes a person; the others are school subjects.', ar: 'friendly بتوصف شخص، والباقي مواد.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"جزيرة\"?",
+   "o": [
+    "a ferry",
+    "a statue",
+    "a castle",
+    "an island"
+   ],
+   "a": 3,
+   "why": {
+    "en": "an island means جزيرة.",
+    "ar": "an island معناها جزيرة."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"معدية\"?",
+   "o": [
+    "a castle",
+    "a ferry",
+    "an island",
+    "a statue"
+   ],
+   "a": 1,
+   "why": {
+    "en": "a ferry means معدية.",
+    "ar": "a ferry معناها معدية."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"قلعة\"?",
+   "o": [
+    "a statue",
+    "a castle",
+    "an island",
+    "a ferry"
+   ],
+   "a": 1,
+   "why": {
+    "en": "a castle means قلعة.",
+    "ar": "a castle معناها قلعة."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"تمثال\"?",
+   "o": [
+    "a castle",
+    "a ferry",
+    "a statue",
+    "an island"
+   ],
+   "a": 2,
+   "why": {
+    "en": "a statue means تمثال.",
+    "ar": "a statue معناها تمثال."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Read again: the family description', ar: 'اقرأ تاني: وصف العيلة' },
- dialogue: [
- { who: 'Camila', text: 'In Session 4 you read a description of a family and write your own. Before the class, read the model on of the reading and underline every his, her, their and every \'s you find.' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 4",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 4"
+ },
+ "dialogue": [
+  {
+   "who": "Dina",
+   "text": "Good morning. You look tired. What did you do last night?",
+   "ar": "صباح الخير. شكلك تعبان. عملت إيه امبارح بالليل؟",
+   "audio": "l3s4-s01-slow.wav"
+  },
+  {
+   "who": "Bassem",
+   "text": "I didn't sleep much. I studied for the test and then cleaned the flat.",
+   "ar": "ما نمتش كتير. ذاكرت للامتحان وبعدين نضفت الشقة.",
+   "audio": "l3s4-s02-slow.wav"
+  },
+  {
+   "who": "Dina",
+   "text": "You cleaned the flat at midnight?",
+   "ar": "نضفت الشقة نص الليل؟",
+   "audio": "l3s4-s03-slow.wav"
+  },
+  {
+   "who": "Bassem",
+   "text": "Yes, I did. And I listened to music while I cooked.",
+   "ar": "أيوه عملت. وسمعت موسيقى وأنا بطخ.",
+   "audio": "l3s4-s04-slow.wav"
+  },
+  {
+   "who": "Dina",
+   "text": "What did you cook?",
+   "ar": "طبخت إيه؟",
+   "audio": "l3s4-s05-slow.wav"
+  }
  ],
- readQ: { q: 'In a description of a family, which sentence is correct?',
- o: ['My mother\'s name is Mona.', 'My mother name is Mona.', 'The name of my mother is Mona\'s.', 'My mothers name is Mona.'], a: 0,
- why: { en: 'The owner takes \'s: my mother\'s name.', ar: 'صاحب الحاجة بياخد علامة الملكية: my mother\'s name.' } },
- marks: ['maths', 'science', 'history', 'art', 'friendly', 'funny', 'quiet', 'Egyptian'],
- videoQs: []
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Dina, Bassem.",
+   "ar": "2 أشخاص بيتكلموا: Dina، Bassem."
+  }
+ },
+ "marks": [
+  "an island",
+  "a ferry",
+  "a castle",
+  "a statue",
+  "a beach",
+  "the pyramids"
+ ],
+ "videoQs": [],
+ "title": {
+  "en": "Words to memorise before Session 4",
+  "ar": "كلمات تحفظها قبل الجلسة 4"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "videoNote": {
+  "en": "The video for Session 4 is not available yet. The words and the conversation above are from that session.",
+  "ar": "فيديو الجلسة 4 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
+ }
 };

@@ -802,50 +802,189 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 3 ---------- */
 window.PREP = {
- next: 3,
- vocab: [
- { en: 'always', ar: 'دائماً', pct: 100, ex: 'I always watch the news at nine.', src: 'session-t' },
- { en: 'usually', ar: 'عادةً', pct: 82, ex: 'I usually watch in the evening.', src: 'session-t' },
- { en: 'sometimes', ar: 'أحياناً', pct: 35, ex: 'Sometimes I watch the morning shows.', src: 'session-t' },
- { en: 'hardly ever', ar: 'نادراً جداً', pct: 10, ex: 'I hardly ever watch documentaries.', src: 'session-t' },
- { en: 'never', ar: 'أبداً', pct: 0, ex: 'I never watch TV at work.', src: 'session-t' }
+ "next": 3,
+ "vocab": [
+  {
+   "en": "go straight home",
+   "ar": "يعود مباشرة إلى البيت",
+   "pct": 100,
+   "ex": "After class I usually go straight home.",
+   "src": "next"
+  },
+  {
+   "en": "meet a friend for dinner",
+   "ar": "يقابل صديقاً على العشاء",
+   "pct": 90,
+   "ex": "Sometimes I meet a friend for dinner near the school.",
+   "src": "next"
+  },
+  {
+   "en": "hang out with friends",
+   "ar": "يتسكع مع الأصدقاء",
+   "pct": 80,
+   "ex": "On Thursday I hang out with friends from work.",
+   "src": "next"
+  },
+  {
+   "en": "go to the gym",
+   "ar": "يذهب إلى الجيم",
+   "pct": 70,
+   "ex": "He goes to the gym in the morning before class.",
+   "src": "next"
+  },
+  {
+   "en": "go shopping",
+   "ar": "يذهب للتسوق",
+   "pct": 60,
+   "ex": "We sometimes go shopping at the weekend.",
+   "src": "next"
+  },
+  {
+   "en": "take a short break",
+   "ar": "يأخذ راحة قصيرة",
+   "pct": 50,
+   "ex": "I take a short break after work, then I study.",
+   "src": "next"
+  }
  ],
- errorNote: { en: 'Do not put always, hardly ever or never before the subject. Say "I always watch the news", not "Always I watch the news".', ar: 'لا تضع always أو hardly ever أو never قبل الفاعل. قل I always watch the news وليس Always I watch the news.' },
- quiz: [
- { id: 'q1', q: 'Which word means "not at any time"?', o: ['always', 'never', 'sometimes', 'usually'], a: 1,
- why: { en: 'Never is 0 percent: it does not happen at any time.', ar: 'never تعني صفر بالمئة: لا تحدث أبداً.' } },
- { id: 'q2', q: '"I ___ watch TV. Maybe two times a year." Which word fits best?', o: ['always', 'usually', 'hardly ever', 'sometimes'], a: 2,
- why: { en: 'Two times a year is almost never, so hardly ever.', ar: 'مرتان في السنة تعني تقريباً أبداً، أي hardly ever.' } },
- { id: 'q3', q: 'Which sentence is correct?', o: ['Always I watch the news.', 'I always watch the news.', 'I watch always the news.', 'I am always watch the news.'], a: 1,
- why: { en: 'The frequency word goes after the subject and before the main verb.', ar: 'ظرف التكرار يأتي بعد الفاعل وقبل الفعل الرئيسي.' } },
- { id: 'q4', q: 'Put the words from the most to the least often.', o: ['sometimes, usually, always, never, hardly ever', 'always, usually, sometimes, hardly ever, never', 'never, hardly ever, sometimes, usually, always', 'usually, always, never, sometimes, hardly ever'], a: 1,
- why: { en: 'The ladder: always, usually, sometimes, hardly ever, never.', ar: 'السلم: always ثم usually ثم sometimes ثم hardly ever ثم never.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"يعود مباشرة إلى البيت\"?",
+   "o": [
+    "meet a friend for dinner",
+    "go to the gym",
+    "hang out with friends",
+    "go straight home"
+   ],
+   "a": 3,
+   "why": {
+    "en": "go straight home means يعود مباشرة إلى البيت.",
+    "ar": "go straight home معناها يعود مباشرة إلى البيت."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"يقابل صديقاً على العشاء\"?",
+   "o": [
+    "hang out with friends",
+    "meet a friend for dinner",
+    "go straight home",
+    "go to the gym"
+   ],
+   "a": 1,
+   "why": {
+    "en": "meet a friend for dinner means يقابل صديقاً على العشاء.",
+    "ar": "meet a friend for dinner معناها يقابل صديقاً على العشاء."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"يتسكع مع الأصدقاء\"?",
+   "o": [
+    "go to the gym",
+    "hang out with friends",
+    "go straight home",
+    "meet a friend for dinner"
+   ],
+   "a": 1,
+   "why": {
+    "en": "hang out with friends means يتسكع مع الأصدقاء.",
+    "ar": "hang out with friends معناها يتسكع مع الأصدقاء."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"يذهب إلى الجيم\"?",
+   "o": [
+    "hang out with friends",
+    "meet a friend for dinner",
+    "go to the gym",
+    "go straight home"
+   ],
+   "a": 2,
+   "why": {
+    "en": "go to the gym means يذهب إلى الجيم.",
+    "ar": "go to the gym معناها يذهب إلى الجيم."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: Mandy and Eric', ar: 'اسمع مرة أخرى: ماندى وإريك' },
- dialogue: [
- { who: 'Mandy and Eric', text: 'Listen again to the conversation before the next class. You do not need to read every word. Listen for the frequency words: always, usually, sometimes, hardly ever and never.', audio: 'au-s2-media4.mp3' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 3",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 3"
+ },
+ "dialogue": [
+  {
+   "who": "Interviewer",
+   "text": "So, what do you do after class?",
+   "ar": "",
+   "audio": "l2s3-s01-slow.wav"
+  },
+  {
+   "who": "Interviewer",
+   "text": "Do you go straight home?",
+   "ar": "",
+   "audio": "l2s3-s02-slow.wav"
+  },
+  {
+   "who": "Gabby",
+   "text": "Well, usually. Sometimes I meet a friend for dinner.",
+   "ar": "",
+   "audio": "l2s3-s03-slow.wav"
+  },
+  {
+   "who": "Interviewer",
+   "text": "Oh, where do you go? I mean, do you go somewhere nice?",
+   "ar": "",
+   "audio": "l2s3-s04-slow.wav"
+  },
+  {
+   "who": "Interviewer",
+   "text": "Do you know Fabio's?",
+   "ar": "",
+   "audio": "l2s3-s05-slow.wav"
+  }
  ],
- marks: ['always', 'usually', 'sometimes', 'hardly ever', 'never'],
- readQ: { q: 'In the conversation, which word tells you something does not happen at any time?', o: ['always', 'never', 'sometimes', 'usually'], a: 1,
- why: { en: 'Never means 0 percent, so it does not happen at any time.', ar: 'never تعني صفر بالمئة، أي لا تحدث أبداً.' } },
- videoQs: [
- { id: 'v1', q: 'Where does the frequency word go in the sentence?', o: ['Before the main verb, after the subject', 'At the end of the sentence', 'Before the subject', 'Nowhere, it is optional'], a: 0,
- why: { en: 'I always watch the news. The word sits before the verb, after the subject.', ar: 'I always watch the news. الكلمة تأتي قبل الفعل وبعد الفاعل.' } },
- { id: 'v2', q: 'Which word is more often: usually or sometimes?', o: ['usually', 'sometimes', 'They are the same', 'It depends on the verb'], a: 0,
- why: { en: 'usually is about 80 percent, sometimes about 30.', ar: 'usually نحو 80 بالمئة، وsometimes نحو 30.' } },
- { id: 'v3', q: 'Which question asks about frequency?', o: ['Do you watch TV?', 'How often do you watch TV?', 'Where do you watch TV?', 'Who watches TV?'], a: 1,
- why: { en: 'How often asks about frequency. "Do you watch TV?" only asks yes or no.', ar: 'How often تسأل عن التكرار، أما Do you watch TV? فإجابتها نعم أو لا.' } }
+ "marks": [
+  "go straight home",
+  "meet a friend for dinner",
+  "hang out with friends",
+  "go to the gym",
+  "go shopping",
+  "take a short break"
  ],
- video: {
- title: { en: 'Watch again: frequency adverbs', ar: 'شاهد مرة أخرى: ظروف التكرار' },
- file: 'final-prep-s2.mp4',
- minutes: 2.7,
- covers: [
- { en: 'The five words from always to never on one scale', ar: 'الكلمات الخمس من always إلى never على مقياس واحد' },
- { en: 'Where the word goes in the sentence, and how to ask with How often', ar: 'مكان الكلمة في الجملة، وكيف تسأل بـ How often' },
- { en: 'Four things to do before the next lecture', ar: 'أربع أشياء تعملها قبل المحاضرة القادمة' }
- ]
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Interviewer, Gabby.",
+   "ar": "2 أشخاص بيتكلموا: Interviewer، Gabby."
+  }
+ },
+ "videoQs": [],
+ "title": {
+  "en": "Words to memorise before Session 3",
+  "ar": "كلمات تحفظها قبل الجلسة 3"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "videoNote": {
+  "en": "The video for Session 3 is not available yet. The words and the conversation above are from that session.",
+  "ar": "فيديو الجلسة 3 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
  }
 };
 

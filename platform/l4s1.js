@@ -715,36 +715,204 @@ window.SHADOW = {
 /* Session 2 of Level 4 stays in: the contractions of be, do and does questions, and the responses
  with too and either, then the listening about Eve and Chris. Read from the Level 4 Session 2 session. */
 window.PREP = {
- next: 2,
- vocab: [
- { en: 'major', ar: 'التخصص', pct: 100, ex: 'We are English majors.', src: 'session' },
- { en: 'only child', ar: 'وحيد', pct: 90, ex: 'I am an only child.', src: 'session' },
- { en: 'full-time job', ar: 'شغل كامل', pct: 80, ex: 'Do you have a full-time job?', src: 'session' },
- { en: 'for a living', ar: 'كشغل', pct: 70, ex: 'What does your neighbour do for a living?', src: 'session' },
- { en: 'nearby', ar: 'قريب', pct: 60, ex: 'Does your best friend live nearby?', src: 'session' },
- { en: 'live alone', ar: 'ساكن لوحدك', pct: 50, ex: 'Do you live alone?', src: 'session' },
- { en: 'weekends', ar: 'الويك إند', pct: 40, ex: 'What do you do on weekends?', src: 'session' },
- { en: 'in common', ar: 'مشترك', pct: 30, ex: 'What do these friends have in common?', src: 'session' }
+ "next": 2,
+ "vocab": [
+  {
+   "en": "major",
+   "ar": "التخصص",
+   "pct": 100,
+   "ex": "We are English majors.",
+   "src": "session"
+  },
+  {
+   "en": "only child",
+   "ar": "وحيد",
+   "pct": 90,
+   "ex": "I am an only child.",
+   "src": "session"
+  },
+  {
+   "en": "full-time job",
+   "ar": "شغل كامل",
+   "pct": 80,
+   "ex": "Do you have a full-time job?",
+   "src": "session"
+  },
+  {
+   "en": "for a living",
+   "ar": "كشغل",
+   "pct": 70,
+   "ex": "What does your neighbour do for a living?",
+   "src": "session"
+  },
+  {
+   "en": "nearby",
+   "ar": "قريب",
+   "pct": 60,
+   "ex": "Does your best friend live nearby?",
+   "src": "session"
+  },
+  {
+   "en": "live alone",
+   "ar": "ساكن لوحدك",
+   "pct": 50,
+   "ex": "Do you live alone?",
+   "src": "session"
+  },
+  {
+   "en": "weekends",
+   "ar": "الويك إند",
+   "pct": 40,
+   "ex": "What do you do on weekends?",
+   "src": "session"
+  },
+  {
+   "en": "in common",
+   "ar": "مشترك",
+   "pct": 30,
+   "ex": "What do these friends have in common?",
+   "src": "session"
+  }
  ],
- errorNote: { en: 'The mistake to watch is the verb in the short answer. A question with be takes be: Are you a student? Yes, I am. A question with do or does takes do or does: Do you work? Yes, I do. And when you agree with a negative, the word is either, not too: I can\'t either, never I can\'t too.', ar: 'الغلطة اللي خد بالك منها هي الفعل في الإجابة القصيرة. السؤال بـ be بياخد be: Are you a student؟ Yes, I am. والسؤال بـ do أو does بياخد do أو does: Do you work؟ Yes, I do. ولما توافق على نفي، الكلمة either مش too: I can\'t either، مش I can\'t too.' },
- quiz: [
- { id: 'q1', q: '"___ your sister live nearby?" "No, she doesn\'t."', o: ['Does', 'Do', 'Is', 'Are'], a: 0,
- why: { en: 'she takes does, and the answer is doesn\'t.', ar: 'she بتاخد does، والإجابة doesn\'t.' } },
- { id: 'q2', q: '"Are you from here?" "No, I ___."', o: ["'m not", "don't", "doesn't", 'not'], a: 0,
- why: { en: 'The question used are, so the answer is I\'m not.', ar: 'السؤال بـ are، فالإجابة I\'m not.' } },
- { id: 'q3', q: '"I don\'t have a car." "___"', o: ["I don't either.", 'I don\'t too.', 'Me too.', 'So do I.'], a: 0,
- why: { en: 'A negative takes either.', ar: 'النفي بياخد either.' } },
- { id: 'q4', q: '"I can sing well." "___"', o: ['I can too.', 'I can either.', "I don't either.", "I'm not either."], a: 0,
- why: { en: 'A positive takes too.', ar: 'المثبت بياخد too.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"التخصص\"?",
+   "o": [
+    "only child",
+    "for a living",
+    "full-time job",
+    "major"
+   ],
+   "a": 3,
+   "why": {
+    "en": "major means التخصص.",
+    "ar": "major معناها التخصص."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"وحيد\"?",
+   "o": [
+    "full-time job",
+    "only child",
+    "major",
+    "for a living"
+   ],
+   "a": 1,
+   "why": {
+    "en": "only child means وحيد.",
+    "ar": "only child معناها وحيد."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"شغل كامل\"?",
+   "o": [
+    "for a living",
+    "full-time job",
+    "major",
+    "only child"
+   ],
+   "a": 1,
+   "why": {
+    "en": "full-time job means شغل كامل.",
+    "ar": "full-time job معناها شغل كامل."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"كشغل\"?",
+   "o": [
+    "full-time job",
+    "only child",
+    "for a living",
+    "major"
+   ],
+   "a": 2,
+   "why": {
+    "en": "for a living means كشغل.",
+    "ar": "for a living معناها كشغل."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: what do they have in common?', ar: 'اسمع تاني: إيه اللي بينهم من شبه؟' },
- dialogue: [
- { who: 'this session', text: 'In Session 2 the class checks the homework and works on the contractions of be: I am becomes I\'m, you are becomes you\'re, it is becomes it\'s. Then questions with do and does, and the responses with too and either: I do too, I don\'t either, I\'m not either, I can too. After that you listen to a conversation about Eve and Chris and answer three questions: what is the weather like, is Eve a hip-hop fan, is Chris a hip-hop fan. Before the class, say these out loud: Do you have a full-time job? and Does your best friend live nearby?' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 2",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 2"
+ },
+ "dialogue": [
+  {
+   "who": "Nour",
+   "text": "It's cold tonight, isn't it? Are you waiting for this session signing too?",
+   "ar": "الليلة برد، صح؟ إنت مستني حفل توقيع النص كمان؟",
+   "audio": "l4s2-s01-slow.wav"
+  },
+  {
+   "who": "Karim",
+   "text": "Yeah, I am. I've been here for an hour. My name's Karim.",
+   "ar": "أيوه. أنا هنا من ساعة. اسمي كريم.",
+   "audio": "l4s2-s02-slow.wav"
+  },
+  {
+   "who": "Nour",
+   "text": "I'm Nour. Do you read a lot, or is this your first one?",
+   "ar": "أنا نور. بتقرأ كتير ولا ده أول واحد؟",
+   "audio": "l4s2-s03-slow.wav"
+  },
+  {
+   "who": "Karim",
+   "text": "I do actually. I read on the metro every morning. What about you?",
+   "ar": "بقرأ في الحقيقة. بقرأ في المترو كل صباح. وإنتي؟",
+   "audio": "l4s2-s04-slow.wav"
+  },
+  {
+   "who": "Nour",
+   "text": "Me too. But I don't read on the metro. It gets really crowded.",
+   "ar": "وأنا كمان. بس ما بقراش في المترو. بيتزحم قوي.",
+   "audio": "l4s2-s05-slow.wav"
+  }
  ],
- readQ: { q: '"I\'m not a morning person." Which answer agrees?',
- o: ['Neither am I.', 'So am I.', 'I do too.', 'Me too.'], a: 0,
- why: { en: 'A negative with be takes neither am I, or I\'m not either.', ar: 'النفي بـ be بياخد neither am I أو I\'m not either.' } },
- marks: ['major', 'only child', 'full-time job', 'for a living', 'nearby', 'live alone', 'weekends', 'in common'],
- videoQs: []
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Nour, Karim.",
+   "ar": "2 أشخاص بيتكلموا: Nour، Karim."
+  }
+ },
+ "marks": [
+  "major",
+  "only child",
+  "full-time job",
+  "for a living",
+  "nearby",
+  "live alone",
+  "weekends",
+  "in common"
+ ],
+ "videoQs": [],
+ "title": {
+  "en": "Words to memorise before Session 2",
+  "ar": "كلمات تحفظها قبل الجلسة 2"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "videoNote": {
+  "en": "The video for Session 2 is not available yet. The words and the conversation above are from that session.",
+  "ar": "فيديو الجلسة 2 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
+ }
 };

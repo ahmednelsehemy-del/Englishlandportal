@@ -784,38 +784,211 @@ window.SHADOW = {
 
 /* ---------- 6. PREPARATION FOR SESSION 3 ---------- */
 window.PREP = {
- next: 3,
- vocab: [
- {"id":"l1","slow":"fu4s2-l1-slow.wav","who":"Yara","text":"Hello! My name's Yara. What's your name?","start":0.35,"end":3.91},
- {"id":"l2","slow":"fu4s2-l2-slow.wav","who":"Karim","text":"Hi, Yara. I'm Karim.","start":4.26,"end":6.98},
- {"id":"l3","slow":"fu4s2-l3-slow.wav","who":"Yara","text":"How old are you, Karim?","start":7.33,"end":9.13},
- {"id":"l4","slow":"fu4s2-l4-slow.wav","who":"Karim","text":"I'm ten. And you?","start":9.48,"end":11.24},
- {"id":"l5","slow":"fu4s2-l5-slow.wav","who":"Yara","text":"I'm nine. This is my friend. Her name's Lina.","start":11.59,"end":15.47},
- {"id":"l6","slow":"fu4s2-l6-slow.wav","who":"Karim","text":"Hello, Lina. How are you?","start":15.82,"end":18.26},
- {"id":"l7","slow":"fu4s2-l7-slow.wav","who":"Lina","text":"I'm fine, thank you. Welcome to our class!","start":18.61,"end":22.49},
- {"id":"l8","slow":"fu4s2-l8-slow.wav","who":"Karim","text":"Thank you! I've got a new bag. It's blue.","start":22.84,"end":26.12}
+ "next": 3,
+ "vocab": [
+  {
+   "id": "l1",
+   "slow": "fu4s2-l1-slow.wav",
+   "who": "Yara",
+   "text": "Hello! My name's Yara. What's your name?",
+   "start": 0.35,
+   "end": 3.91
+  },
+  {
+   "id": "l2",
+   "slow": "fu4s2-l2-slow.wav",
+   "who": "Karim",
+   "text": "Hi, Yara. I'm Karim.",
+   "start": 4.26,
+   "end": 6.98
+  },
+  {
+   "id": "l3",
+   "slow": "fu4s2-l3-slow.wav",
+   "who": "Yara",
+   "text": "How old are you, Karim?",
+   "start": 7.33,
+   "end": 9.13
+  },
+  {
+   "id": "l4",
+   "slow": "fu4s2-l4-slow.wav",
+   "who": "Karim",
+   "text": "I'm ten. And you?",
+   "start": 9.48,
+   "end": 11.24
+  },
+  {
+   "id": "l5",
+   "slow": "fu4s2-l5-slow.wav",
+   "who": "Yara",
+   "text": "I'm nine. This is my friend. Her name's Lina.",
+   "start": 11.59,
+   "end": 15.47
+  },
+  {
+   "id": "l6",
+   "slow": "fu4s2-l6-slow.wav",
+   "who": "Karim",
+   "text": "Hello, Lina. How are you?",
+   "start": 15.82,
+   "end": 18.26
+  },
+  {
+   "id": "l7",
+   "slow": "fu4s2-l7-slow.wav",
+   "who": "Lina",
+   "text": "I'm fine, thank you. Welcome to our class!",
+   "start": 18.61,
+   "end": 22.49
+  },
+  {
+   "id": "l8",
+   "slow": "fu4s2-l8-slow.wav",
+   "who": "Karim",
+   "text": "Thank you! I've got a new bag. It's blue.",
+   "start": 22.84,
+   "end": 26.12
+  }
  ],
- errorNote: { en: 'Do not say "How many car is there?". Say "How many cars are there?"', ar: 'لا تقل "How many car is there?". قل "How many cars are there?"' },
- quiz: [
- { id: 'q1', q: 'Which is correct?', o: ['How many cars are there?', 'How many car are there?', 'How much cars are there?', 'How many cars is there?'], a: 0,
- why: { en: 'A countable thing after How many takes the plural and are.', ar: 'بعد How many نستخدم الجمع مع are.' } },
- { id: 'q2', q: 'Which word is a day?', o: ['Thursday', 'teddy', 'purple', 'train'], a: 0,
- why: { en: 'Thursday is a day of the week.', ar: 'Thursday يوم من أيام الأسبوع.' } },
- { id: 'q3', q: 'Which word is a colour?', o: ['grey', 'bike', 'doll', 'Sunday'], a: 0,
- why: { en: 'Grey is a colour.', ar: 'grey لون.' } },
- { id: 'q4', q: 'She ___ ten.', o: ['is', 'am', 'are', 'be'], a: 0,
- why: { en: 'She takes is: "She is ten."', ar: 'مع she نستخدم is.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"undefined\"?",
+   "o": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "a": 0,
+   "why": {
+    "en": "undefined means undefined.",
+    "ar": "undefined معناها undefined."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"undefined\"?",
+   "o": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "a": 0,
+   "why": {
+    "en": "undefined means undefined.",
+    "ar": "undefined معناها undefined."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"undefined\"?",
+   "o": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "a": 0,
+   "why": {
+    "en": "undefined means undefined.",
+    "ar": "undefined معناها undefined."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"undefined\"?",
+   "o": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "a": 0,
+   "why": {
+    "en": "undefined means undefined.",
+    "ar": "undefined معناها undefined."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen and say: at the shop', ar: 'استمع وقل: في الدكان' },
- marks: ['ball', 'car', 'train', 'doll', 'teddy', 'puzzle', 'bike'],
- readQ: { q: 'How many cars are there?', o: ['There are twelve cars.', 'There is twelve cars.', 'There are twelve car.', 'There is twelve car.'], a: 0,
- why: { en: 'More than one thing takes "There are".', ar: 'أكثر من شيء واحد يأخذ "There are".' } },
- dialogue: [
- { who: 'Teacher', text: 'ball. car. train. doll.' },
- { who: 'Teacher', text: 'teddy. puzzle. bike.' },
- { who: 'Teacher', text: 'How many cars are there?' },
- { who: 'Child', text: 'There are twelve cars.' },
- { who: 'Child', text: 'What colour is the bike? It\'s red.' }
- ]
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 3",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 3"
+ },
+ "marks": [
+  "ball",
+  "car",
+  "train",
+  "doll",
+  "teddy",
+  "puzzle",
+  "bike"
+ ],
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Tarek, Hana.",
+   "ar": "2 أشخاص بيتكلموا: Tarek، Hana."
+  }
+ },
+ "dialogue": [
+  {
+   "who": "Tarek",
+   "text": "Morning. Are you into running, or is the treadmill just a good place to think?",
+   "ar": "صباح الخير. إنت بتحبي الجري ولا المشاية مجرد مكان حلو للتفكير؟",
+   "audio": "l4s3-s01-slow.wav"
+  },
+  {
+   "who": "Hana",
+   "text": "Both, actually. I run three times a week, but I am not really into races.",
+   "ar": "الاتنين في الحقيقة. بجري تلات مرات في الأسبوع، بس مش بحب السباقات أوي.",
+   "audio": "l4s3-s02-slow.wav"
+  },
+  {
+   "who": "Tarek",
+   "text": "Me neither. I am more of a bike person. Do you live in this building?",
+   "ar": "وأنا كمان لأ. أنا بحب العجلة أكتر. إنتي ساكنة في العمارة دي؟",
+   "audio": "l4s3-s03-slow.wav"
+  },
+  {
+   "who": "Hana",
+   "text": "I do. Third floor. Are you good at anything else, or only bikes?",
+   "ar": "أيوه. الدور التالت. إنت شاطر في حاجة تانية ولا العجل بس؟",
+   "audio": "l4s3-s04-slow.wav"
+  },
+  {
+   "who": "Tarek",
+   "text": "I am good at fixing things, actually. Bikes, doors, phones. Anything with screws.",
+   "ar": "أنا شاطر في التصليح في الحقيقة. عجل، أبواب، موبايلات. أي حاجة فيها مسامير.",
+   "audio": "l4s3-s05-slow.wav"
+  }
+ ],
+ "title": {
+  "en": "Words to memorise before Session 3",
+  "ar": "كلمات تحفظها قبل الجلسة 3"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "videoQs": [],
+ "videoNote": {
+  "en": "The video for Session 3 is not available yet. The words and the conversation above are from that session.",
+  "ar": "فيديو الجلسة 3 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
+ }
 };

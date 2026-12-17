@@ -1024,58 +1024,252 @@ window.SHADOW = {
 
 /* ---------- 7. PREPARATION FOR SESSION 2 (from Level2 - Session2.file) ---------- */
 window.PREP = {
- next: 2,
- vocab: [
- { en: 'always', ar: 'دائماً', pct: 100, ex: 'You always have dinner in front of the TV.', src: 'session-t' },
- { en: 'usually', ar: 'عادةً', pct: 82, ex: 'I usually watch the late movie.', src: 'session-t' },
- { en: 'sometimes', ar: 'أحياناً', pct: 35, ex: 'Sometimes I watch the morning shows.', src: 'session-t' },
- { en: 'hardly ever', ar: 'نادراً جداً', pct: 10, ex: 'Oh, I hardly ever watch TV.', src: 'session-t' },
- { en: 'never', ar: 'أبداً', pct: 0, ex: 'You never talk to me.', src: 'session-t' }
+ "next": 2,
+ "vocab": [
+  {
+   "en": "a cartoon",
+   "ar": "كرتون",
+   "pct": 100,
+   "ex": "My little brother watches cartoons every morning.",
+   "src": "next"
+  },
+  {
+   "en": "a soap opera",
+   "ar": "مسلسل درامي طويل",
+   "pct": 90,
+   "ex": "My mother never misses her soap opera.",
+   "src": "next"
+  },
+  {
+   "en": "a talk show",
+   "ar": "برنامج حواري",
+   "pct": 80,
+   "ex": "I sometimes watch a talk show at night.",
+   "src": "next"
+  },
+  {
+   "en": "a game show",
+   "ar": "برنامج مسابقات",
+   "pct": 70,
+   "ex": "We usually watch a game show on Friday.",
+   "src": "next"
+  },
+  {
+   "en": "a documentary",
+   "ar": "فيلم وثائقي",
+   "pct": 60,
+   "ex": "I hardly ever watch documentaries. They are long.",
+   "src": "next"
+  },
+  {
+   "en": "a reality show",
+   "ar": "برنامج واقعي",
+   "pct": 50,
+   "ex": "She always watches a reality show after dinner.",
+   "src": "next"
+  }
  ],
- errorNote: { en: 'Do not put always, hardly ever or never before the subject. Say "I always watch the news", not "Always I watch the news".', ar: 'لا تضع always أو hardly ever أو never قبل الفاعل. قل "I always watch the news" وليس "Always I watch the news".' },
- quiz: [
- { id: 'q1', q: 'Which word means "not at any time"?', o: ['always', 'never', 'sometimes', 'usually'], a: 1, why: { en: 'Never is 0 percent: it does not happen.', ar: 'never تعني 0 بالمئة: لا يحدث أبداً.' } },
- { id: 'q2', q: '"I ___ watch TV. Maybe two times a year." Which word fits best?', o: ['always', 'usually', 'hardly ever', 'sometimes'], a: 2, why: { en: 'Two times a year is very rare, so hardly ever.', ar: 'مرتان في السنة نادر جداً، لذلك hardly ever.' } },
- { id: 'q3', q: 'Which sentence is correct?', o: ['Always I watch the news.', 'I always watch the news.', 'I watch always the news.', 'I am always watch the news.'], a: 1, why: { en: 'Always goes before the main verb, not before "I".', ar: 'always تأتي قبل الفعل الرئيسي وليس قبل "I".' } },
- { id: 'q4', q: 'Put the words from the most to the least often.', o: ['sometimes, usually, always, never', 'always, usually, sometimes, never', 'never, sometimes, usually, always', 'usually, always, never, sometimes'], a: 1, why: { en: 'always, usually, sometimes, hardly ever, never.', ar: 'always ثم usually ثم sometimes ثم hardly ever ثم never.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"كرتون\"?",
+   "o": [
+    "a soap opera",
+    "a game show",
+    "a talk show",
+    "a cartoon"
+   ],
+   "a": 3,
+   "why": {
+    "en": "a cartoon means كرتون.",
+    "ar": "a cartoon معناها كرتون."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"مسلسل درامي طويل\"?",
+   "o": [
+    "a talk show",
+    "a soap opera",
+    "a cartoon",
+    "a game show"
+   ],
+   "a": 1,
+   "why": {
+    "en": "a soap opera means مسلسل درامي طويل.",
+    "ar": "a soap opera معناها مسلسل درامي طويل."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"برنامج حواري\"?",
+   "o": [
+    "a game show",
+    "a talk show",
+    "a cartoon",
+    "a soap opera"
+   ],
+   "a": 1,
+   "why": {
+    "en": "a talk show means برنامج حواري.",
+    "ar": "a talk show معناها برنامج حواري."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"برنامج مسابقات\"?",
+   "o": [
+    "a talk show",
+    "a soap opera",
+    "a game show",
+    "a cartoon"
+   ],
+   "a": 2,
+   "why": {
+    "en": "a game show means برنامج مسابقات.",
+    "ar": "a game show معناها برنامج مسابقات."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Read: Karim and Dina at the bus stop', ar: 'اقرأ: كريم ودينا في موقف الأتوبيس' },
- dialogue: [
- { who: 'Karim', text: "You're early today.", audio: 'dg-p01.mp3' },
- { who: 'Dina', text: 'I usually take the seven o\'clock bus. Today I missed it.', audio: 'dg-p02.mp3' },
- { who: 'Karim', text: 'I hardly ever see you here. Do you always start this early?', audio: 'dg-p03.mp3' },
- { who: 'Dina', text: 'Not always. Sometimes I start at ten. But I never finish before six.', audio: 'dg-p04.mp3' },
- { who: 'Karim', text: 'And the bus? Is it usually late?', audio: 'dg-p05.mp3' },
- { who: 'Dina', text: 'Always. It\'s always late. Last week I waited half an hour.', audio: 'dg-p06.mp3' },
- { who: 'Karim', text: 'So you sometimes walk to work?', audio: 'dg-p07.mp3' },
- { who: 'Dina', text: 'I hardly ever walk. I\'m too slow in the morning.', audio: 'dg-p08.mp3' },
- { who: 'Karim', text: 'I always walk. It takes twenty minutes.', audio: 'dg-p09.mp3' },
- { who: 'Dina', text: 'Twenty minutes? Then you\'re never late.', audio: 'dg-p10.mp3' },
- { who: 'Karim', text: 'Never. But I\'m always tired.', audio: 'dg-p11.mp3' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 2",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 2"
+ },
+ "dialogue": [
+  {
+   "who": "Eric",
+   "text": "This soup is delicious. What is in it? Mandy? Mandy?",
+   "ar": "",
+   "audio": "l2s2-s01-slow.wav"
+  },
+  {
+   "who": "Mandy",
+   "text": "I am sorry. What?",
+   "ar": "",
+   "audio": "l2s2-s02-slow.wav"
+  },
+  {
+   "who": "Eric",
+   "text": "You know, sometimes I think you watch too much TV.",
+   "ar": "",
+   "audio": "l2s2-s03-slow.wav"
+  },
+  {
+   "who": "Mandy",
+   "text": "Oh, I hardly ever watch TV.",
+   "ar": "",
+   "audio": "l2s2-s04-slow.wav"
+  },
+  {
+   "who": "Eric",
+   "text": "Are you serious?",
+   "ar": "",
+   "audio": "l2s2-s05-slow.wav"
+  }
  ],
- marks: ['sometimes', 'hardly ever', 'usually', 'always', 'never'],
- readQ: { q: 'How often does Dina walk to work?', o: ['Always', 'Usually', 'Sometimes', 'Hardly ever'], a: 3,
- why: { en: 'Dina says "I hardly ever walk. I am too slow in the morning." Karim is the one who always walks.', ar: 'تقول دينا "I hardly ever walk. I am too slow in the morning". أما كريم فهو الذي يمشي دائماً.' } },
- videoQs: [
- { id: 'v1', q: 'In the video, where does the frequency word go?', o: ['Before the main verb', 'At the end of the sentence', 'Before the subject', 'Nowhere, it is optional'], a: 0,
- why: { en: 'I always watch the news. The word sits before the verb, after the subject.', ar: 'I always watch the news. الكلمة تأتي قبل الفعل وبعد الفاعل.' } },
- { id: 'v2', q: 'Which word is more often: usually or sometimes?', o: ['usually', 'sometimes', 'They are the same', 'It depends on the verb'], a: 0,
- why: { en: 'usually is about 80 percent, sometimes about 30.', ar: 'usually نحو 80 بالمئة، وsometimes نحو 30.' } },
- { id: 'v3', q: 'The video says one of these asks about frequency. Which one?', o: ['Do you watch TV?', 'How often do you watch TV?', 'Where do you watch TV?', 'Who do you watch TV with?'], a: 1,
- why: { en: 'How often asks about frequency. "Do you watch TV?" only asks yes or no.', ar: 'How often تسأل عن التكرار. أما "Do you watch TV?" فإجابتها نعم أو لا.' } },
- { id: 'v4', q: 'Which sentence is correct?', o: ['I never watch TV in the morning.', 'Never I watch TV in the morning.', 'I watch never TV in the morning.', 'I am never watch TV in the morning.'], a: 0,
- why: { en: 'never goes after the subject and before the verb.', ar: 'never تأتي بعد الفاعل وقبل الفعل.' } }
+ "marks": [
+  "a cartoon",
+  "a soap opera",
+  "a talk show",
+  "a game show",
+  "a documentary",
+  "a reality show"
  ],
- video: {
- title: { en: 'Preparation video: frequency adverbs', ar: 'فيديو التحضير: ظروف التكرار' },
- file: 'final-prep-s1.mp4',
- minutes: 2.7,
- covers: [
- { en: 'The five words from always to never on one scale', ar: 'الكلمات الخمس من always إلى never على مقياس واحد' },
- { en: 'Where the word goes in the sentence, and how to ask with How often', ar: 'مكان الكلمة في الجملة، وإزاي تسأل بـ How often' },
- { en: 'What eats class time, and how to come ready', ar: 'اللي بياكل وقت الحصة، وإزاي تيجي محضّر' },
- { en: 'Four things to do before the next lecture', ar: 'أربع حاجات تعملها قبل المحاضرة الجاية' }
- ]
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Eric, Mandy.",
+   "ar": "2 أشخاص بيتكلموا: Eric، Mandy."
+  }
+ },
+ "videoQs": [
+  {
+   "id": "v1",
+   "q": "Where does the frequency word go in the sentence?",
+   "o": [
+    "Before the main verb, after the subject",
+    "At the end of the sentence",
+    "Before the subject",
+    "Nowhere, it is optional"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I always watch the news. The word sits before the verb, after the subject.",
+    "ar": "I always watch the news. الكلمة تأتي قبل الفعل وبعد الفاعل."
+   }
+  },
+  {
+   "id": "v2",
+   "q": "Which word is more often: usually or sometimes?",
+   "o": [
+    "usually",
+    "sometimes",
+    "They are the same",
+    "It depends on the verb"
+   ],
+   "a": 0,
+   "why": {
+    "en": "usually is about 80 percent, sometimes about 30.",
+    "ar": "usually نحو 80 بالمئة، وsometimes نحو 30."
+   }
+  },
+  {
+   "id": "v3",
+   "q": "Which question asks about frequency?",
+   "o": [
+    "Do you watch TV?",
+    "How often do you watch TV?",
+    "Where do you watch TV?",
+    "Who watches TV?"
+   ],
+   "a": 1,
+   "why": {
+    "en": "How often asks about frequency. \"Do you watch TV?\" only asks yes or no.",
+    "ar": "How often تسأل عن التكرار، أما Do you watch TV? فإجابتها نعم أو لا."
+   }
+  }
+ ],
+ "video": {
+  "title": {
+   "en": "Watch again: frequency adverbs",
+   "ar": "شاهد مرة أخرى: ظروف التكرار"
+  },
+  "file": "final-prep-s2.mp4",
+  "minutes": 2.7,
+  "covers": [
+   {
+    "en": "The five words from always to never on one scale",
+    "ar": "الكلمات الخمس من always إلى never على مقياس واحد"
+   },
+   {
+    "en": "Where the word goes in the sentence, and how to ask with How often",
+    "ar": "مكان الكلمة في الجملة، وكيف تسأل بـ How often"
+   },
+   {
+    "en": "Four things to do before the next lecture",
+    "ar": "أربع أشياء تعملها قبل المحاضرة القادمة"
+   }
+  ]
+ },
+ "title": {
+  "en": "Words to memorise before Session 2",
+  "ar": "كلمات تحفظها قبل الجلسة 2"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  }
 };

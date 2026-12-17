@@ -748,36 +748,252 @@ window.SHADOW = {
 /* Session 2 of EB2 is pronouns with am, is and are, the days of the week, and the time.
  The words and the grammar here are from the EB2 Session2 session. No video exists for it yet. */
 window.PREP = {
- next: 2,
- vocab: [
- { en: 'Monday', ar: 'الاتنين', pct: 100, ex: 'Monday is the first day of the week.', src: 'session' },
- { en: 'Tuesday', ar: 'التلات', pct: 88, ex: 'We have English on Tuesday.', src: 'session' },
- { en: 'Wednesday', ar: 'الأربع', pct: 76, ex: 'Wednesday is the middle of the week.', src: 'session' },
- { en: 'Thursday', ar: 'الخميس', pct: 64, ex: 'I study on Thursday evening.', src: 'session' },
- { en: 'Friday', ar: 'الجمعة', pct: 52, ex: 'Friday is the weekend here.', src: 'session' },
- { en: 'Saturday', ar: 'السبت', pct: 40, ex: 'On Saturday I visit my family.', src: 'session' },
- { en: 'Sunday', ar: 'الحد', pct: 28, ex: 'Sunday is the last day of the week.', src: 'session' },
- { en: 'What time is it?', ar: 'الساعة كام؟', pct: 16, ex: 'What time is it? It is nine o\'clock.', src: 'session' }
+ "next": 2,
+ "vocab": [
+  {
+   "en": "a cartoon",
+   "ar": "كرتون",
+   "pct": 100,
+   "ex": "My little brother watches cartoons every morning.",
+   "src": "next"
+  },
+  {
+   "en": "a soap opera",
+   "ar": "مسلسل درامي طويل",
+   "pct": 90,
+   "ex": "My mother never misses her soap opera.",
+   "src": "next"
+  },
+  {
+   "en": "a talk show",
+   "ar": "برنامج حواري",
+   "pct": 80,
+   "ex": "I sometimes watch a talk show at night.",
+   "src": "next"
+  },
+  {
+   "en": "a game show",
+   "ar": "برنامج مسابقات",
+   "pct": 70,
+   "ex": "We usually watch a game show on Friday.",
+   "src": "next"
+  },
+  {
+   "en": "a documentary",
+   "ar": "فيلم وثائقي",
+   "pct": 60,
+   "ex": "I hardly ever watch documentaries. They are long.",
+   "src": "next"
+  },
+  {
+   "en": "a reality show",
+   "ar": "برنامج واقعي",
+   "pct": 50,
+   "ex": "She always watches a reality show after dinner.",
+   "src": "next"
+  }
  ],
- errorNote: { en: 'The verb to be changes with the person: I am, you are, he is, she is, it is, we are, they are. Do not say "He are" or "They is".', ar: 'فعل be بيتغير مع الشخص: I am و you are و he is و she is و it is و we are و they are. ومتقولش He are ولا They is.' },
- quiz: [
- { id: 'q1', q: 'He ___ thirteen.', o: ['is', 'are', 'am', 'be'], a: 0,
- why: { en: 'He takes is.', ar: 'he بتاخد is.' } },
- { id: 'q2', q: 'They ___ my friends.', o: ['are', 'is', 'am', 'be'], a: 0,
- why: { en: 'They takes are.', ar: 'they بتاخد are.' } },
- { id: 'q3', q: 'Which is a day of the week?', o: ['Thursday', 'November', 'thirty', 'third'], a: 0,
- why: { en: 'Thursday is a day; November is a month.', ar: 'Thursday يوم، و November شهر.' } },
- { id: 'q4', q: '"Nine o\'clock" means ___.', o: ['9:00', '9:30', '8:50', '19:00'], a: 0,
- why: { en: 'o\'clock means exactly the hour: nine o\'clock is 9:00.', ar: 'o\'clock يعني الساعة بالظبط: nine o\'clock هي 9:00.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"كرتون\"?",
+   "o": [
+    "a soap opera",
+    "a game show",
+    "a talk show",
+    "a cartoon"
+   ],
+   "a": 3,
+   "why": {
+    "en": "a cartoon means كرتون.",
+    "ar": "a cartoon معناها كرتون."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"مسلسل درامي طويل\"?",
+   "o": [
+    "a talk show",
+    "a soap opera",
+    "a cartoon",
+    "a game show"
+   ],
+   "a": 1,
+   "why": {
+    "en": "a soap opera means مسلسل درامي طويل.",
+    "ar": "a soap opera معناها مسلسل درامي طويل."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"برنامج حواري\"?",
+   "o": [
+    "a game show",
+    "a talk show",
+    "a cartoon",
+    "a soap opera"
+   ],
+   "a": 1,
+   "why": {
+    "en": "a talk show means برنامج حواري.",
+    "ar": "a talk show معناها برنامج حواري."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"برنامج مسابقات\"?",
+   "o": [
+    "a talk show",
+    "a soap opera",
+    "a game show",
+    "a cartoon"
+   ],
+   "a": 2,
+   "why": {
+    "en": "a game show means برنامج مسابقات.",
+    "ar": "a game show معناها برنامج مسابقات."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: the days and the time', ar: 'اسمع تاني: الأيام والوقت' },
- dialogue: [
- { who: 'this session', text: 'In Session 2 you hear the days of the week in order, and then the times: seven twenty, eight ten, eight thirty, nine o\'clock, twelve fifteen, three forty, nine fifty. Before the class, listen once and write every day and every time you hear.' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 2",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 2"
+ },
+ "dialogue": [
+  {
+   "who": "Eric",
+   "text": "This soup is delicious. What is in it? Mandy? Mandy?",
+   "ar": "",
+   "audio": "l2s2-s01-slow.wav"
+  },
+  {
+   "who": "Mandy",
+   "text": "I am sorry. What?",
+   "ar": "",
+   "audio": "l2s2-s02-slow.wav"
+  },
+  {
+   "who": "Eric",
+   "text": "You know, sometimes I think you watch too much TV.",
+   "ar": "",
+   "audio": "l2s2-s03-slow.wav"
+  },
+  {
+   "who": "Mandy",
+   "text": "Oh, I hardly ever watch TV.",
+   "ar": "",
+   "audio": "l2s2-s04-slow.wav"
+  },
+  {
+   "who": "Eric",
+   "text": "Are you serious?",
+   "ar": "",
+   "audio": "l2s2-s05-slow.wav"
+  }
  ],
- readQ: { q: 'Which time is "nine o\'clock"?',
- o: ['9:00', '9:15', '9:50', '8:30'], a: 0,
- why: { en: 'o\'clock means exactly nine, so 9:00.', ar: 'o\'clock يعني تسعة بالظبط، يعني 9:00.' } },
- marks: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday', 'What time is it?'],
- videoQs: []
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Eric, Mandy.",
+   "ar": "2 أشخاص بيتكلموا: Eric، Mandy."
+  }
+ },
+ "marks": [
+  "a cartoon",
+  "a soap opera",
+  "a talk show",
+  "a game show",
+  "a documentary",
+  "a reality show"
+ ],
+ "videoQs": [
+  {
+   "id": "v1",
+   "q": "Where does the frequency word go in the sentence?",
+   "o": [
+    "Before the main verb, after the subject",
+    "At the end of the sentence",
+    "Before the subject",
+    "Nowhere, it is optional"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I always watch the news. The word sits before the verb, after the subject.",
+    "ar": "I always watch the news. الكلمة تأتي قبل الفعل وبعد الفاعل."
+   }
+  },
+  {
+   "id": "v2",
+   "q": "Which word is more often: usually or sometimes?",
+   "o": [
+    "usually",
+    "sometimes",
+    "They are the same",
+    "It depends on the verb"
+   ],
+   "a": 0,
+   "why": {
+    "en": "usually is about 80 percent, sometimes about 30.",
+    "ar": "usually نحو 80 بالمئة، وsometimes نحو 30."
+   }
+  },
+  {
+   "id": "v3",
+   "q": "Which question asks about frequency?",
+   "o": [
+    "Do you watch TV?",
+    "How often do you watch TV?",
+    "Where do you watch TV?",
+    "Who watches TV?"
+   ],
+   "a": 1,
+   "why": {
+    "en": "How often asks about frequency. \"Do you watch TV?\" only asks yes or no.",
+    "ar": "How often تسأل عن التكرار، أما Do you watch TV? فإجابتها نعم أو لا."
+   }
+  }
+ ],
+ "title": {
+  "en": "Words to memorise before Session 2",
+  "ar": "كلمات تحفظها قبل الجلسة 2"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "video": {
+  "title": {
+   "en": "Watch again: frequency adverbs",
+   "ar": "شاهد مرة أخرى: ظروف التكرار"
+  },
+  "file": "final-prep-s2.mp4",
+  "minutes": 2.7,
+  "covers": [
+   {
+    "en": "The five words from always to never on one scale",
+    "ar": "الكلمات الخمس من always إلى never على مقياس واحد"
+   },
+   {
+    "en": "Where the word goes in the sentence, and how to ask with How often",
+    "ar": "مكان الكلمة في الجملة، وكيف تسأل بـ How often"
+   },
+   {
+    "en": "Four things to do before the next lecture",
+    "ar": "أربع أشياء تعملها قبل المحاضرة القادمة"
+   }
+  ]
+ }
 };

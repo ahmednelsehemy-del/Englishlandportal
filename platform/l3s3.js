@@ -952,36 +952,188 @@ window.SHADOW = {
  The words and the grammar here are from the Session 4 session. The video for Session 4 is not built yet,
  so there are no video questions and no video step in this preparation. */
 window.PREP = {
- next: 4,
- vocab: [
- { en: 'a ferry', ar: 'معدية', pct: 100, ex: 'We took a ferry to the island.', src: 'session' },
- { en: 'a castle', ar: 'قلعة', pct: 88, ex: 'The castle is on the hill.', src: 'session' },
- { en: 'a statue', ar: 'تمثال', pct: 76, ex: 'There is a big statue in the square.', src: 'session' },
- { en: 'a beach', ar: 'شاطئ', pct: 64, ex: 'We went to the beach in Alex.', src: 'session' },
- { en: 'the pyramids', ar: 'الأهرامات', pct: 52, ex: 'The pyramids are near Cairo.', src: 'session' },
- { en: 'a bridge', ar: 'كوبري', pct: 40, ex: 'We walked across the bridge.', src: 'session' },
- { en: 'a tower', ar: 'برج', pct: 28, ex: 'The tower is very old.', src: 'session' },
- { en: 'a tour', ar: 'جولة', pct: 16, ex: 'We took a tour of the city.', src: 'session' }
+ "next": 4,
+ "vocab": [
+  {
+   "en": "an island",
+   "ar": "جزيرة",
+   "pct": 100,
+   "ex": "In South Korea, visit an island.",
+   "src": "next"
+  },
+  {
+   "en": "a ferry",
+   "ar": "معدية",
+   "pct": 90,
+   "ex": "In New York, take pictures from a ferry.",
+   "src": "next"
+  },
+  {
+   "en": "a castle",
+   "ar": "قلعة",
+   "pct": 80,
+   "ex": "In Germany, visit an old castle.",
+   "src": "next"
+  },
+  {
+   "en": "a statue",
+   "ar": "تمثال",
+   "pct": 70,
+   "ex": "See a statue of a famous writer in Paris.",
+   "src": "next"
+  },
+  {
+   "en": "a beach",
+   "ar": "شاطئ",
+   "pct": 60,
+   "ex": "In Rio de Janeiro, spend a day at the beach.",
+   "src": "next"
+  },
+  {
+   "en": "the pyramids",
+   "ar": "الأهرامات",
+   "pct": 50,
+   "ex": "In Egypt, walk around the pyramids.",
+   "src": "next"
+  }
  ],
- errorNote: { en: 'The simple past of most verbs adds -ed: watch, watched. Some verbs change: go, went; see, saw; have, had. After did not the verb has no ending: I did not watch, not I did not watched.', ar: 'الماضي البسيط لأغلب الأفعال بياخد ed: watch و watched. وفيه أفعال بتتغير: go و went، see و saw، have و had. وبعد did not الفعل من غير نهاية: I did not watch وليس I did not watched.' },
- quiz: [
- { id: 'q1', q: 'Which is the past of "watch"?', o: ['watched', 'watchd', 'watching', 'watch'], a: 0,
- why: { en: 'Watch takes -ed: watched.', ar: 'watch بتاخد ed: watched.' } },
- { id: 'q2', q: '"I ___ go out last night."', o: ['didn\'t', 'don\'t', 'doesn\'t', 'not'], a: 0,
- why: { en: 'Last night is the past, so didn\'t.', ar: 'last night ماضي، فبنقول didn\'t.' } },
- { id: 'q3', q: 'Which is correct?', o: ['She didn\'t cook.', 'She didn\'t cooked.', 'She not cooked.', 'She doesn\'t cooked.'], a: 0,
- why: { en: 'After didn\'t the verb has no ending.', ar: 'بعد didn\'t الفعل من غير نهاية.' } },
- { id: 'q4', q: 'What is the past of "see"?', o: ['saw', 'seed', 'seen', 'sawed'], a: 0,
- why: { en: 'See is irregular: see, saw.', ar: 'see فعل شاذ: see و saw.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"جزيرة\"?",
+   "o": [
+    "a ferry",
+    "a statue",
+    "a castle",
+    "an island"
+   ],
+   "a": 3,
+   "why": {
+    "en": "an island means جزيرة.",
+    "ar": "an island معناها جزيرة."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"معدية\"?",
+   "o": [
+    "a castle",
+    "a ferry",
+    "an island",
+    "a statue"
+   ],
+   "a": 1,
+   "why": {
+    "en": "a ferry means معدية.",
+    "ar": "a ferry معناها معدية."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"قلعة\"?",
+   "o": [
+    "a statue",
+    "a castle",
+    "an island",
+    "a ferry"
+   ],
+   "a": 1,
+   "why": {
+    "en": "a castle means قلعة.",
+    "ar": "a castle معناها قلعة."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"تمثال\"?",
+   "o": [
+    "a castle",
+    "a ferry",
+    "a statue",
+    "an island"
+   ],
+   "a": 2,
+   "why": {
+    "en": "a statue means تمثال.",
+    "ar": "a statue معناها تمثال."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: six people about last night', ar: 'اسمع تاني: ستة أشخاص عن امبارح بالليل' },
- dialogue: [
- { who: 'Six people', text: 'In Session 4 you hear six people talking about last night. Before the class, listen to the recording once and write down every past verb you hear: watched, cooked, worked, stayed, tried, chatted, invited.' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 4",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 4"
+ },
+ "dialogue": [
+  {
+   "who": "Dina",
+   "text": "Good morning. You look tired. What did you do last night?",
+   "ar": "صباح الخير. شكلك تعبان. عملت إيه امبارح بالليل؟",
+   "audio": "l3s4-s01-slow.wav"
+  },
+  {
+   "who": "Bassem",
+   "text": "I didn't sleep much. I studied for the test and then cleaned the flat.",
+   "ar": "ما نمتش كتير. ذاكرت للامتحان وبعدين نضفت الشقة.",
+   "audio": "l3s4-s02-slow.wav"
+  },
+  {
+   "who": "Dina",
+   "text": "You cleaned the flat at midnight?",
+   "ar": "نضفت الشقة نص الليل؟",
+   "audio": "l3s4-s03-slow.wav"
+  },
+  {
+   "who": "Bassem",
+   "text": "Yes, I did. And I listened to music while I cooked.",
+   "ar": "أيوه عملت. وسمعت موسيقى وأنا بطخ.",
+   "audio": "l3s4-s04-slow.wav"
+  },
+  {
+   "who": "Dina",
+   "text": "What did you cook?",
+   "ar": "طبخت إيه؟",
+   "audio": "l3s4-s05-slow.wav"
+  }
  ],
- readQ: { q: 'In the six-people recording, what did the first speaker do last night?',
- o: ['Watched TV at home', 'Went to a restaurant', 'Played football', 'Visited a museum'], a: 0,
- why: { en: 'Check your answer against the recording in class: the first speaker stayed at home and watched TV.', ar: 'راجع إجابتك مع التسجيل في الحصة: المتحدث الأول قعد في البيت واتفرج على التلفاز.' } },
- marks: ['a ferry', 'a castle', 'a statue', 'a beach', 'the pyramids', 'a bridge', 'a tower', 'a tour'],
- videoQs: []
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Dina, Bassem.",
+   "ar": "2 أشخاص بيتكلموا: Dina، Bassem."
+  }
+ },
+ "marks": [
+  "an island",
+  "a ferry",
+  "a castle",
+  "a statue",
+  "a beach",
+  "the pyramids"
+ ],
+ "videoQs": [],
+ "title": {
+  "en": "Words to memorise before Session 4",
+  "ar": "كلمات تحفظها قبل الجلسة 4"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "videoNote": {
+  "en": "The video for Session 4 is not available yet. The words and the conversation above are from that session.",
+  "ar": "فيديو الجلسة 4 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
+ }
 };

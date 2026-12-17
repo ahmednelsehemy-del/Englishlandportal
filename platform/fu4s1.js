@@ -758,38 +758,199 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 2 ---------- */
 window.PREP = {
- next: 2,
- vocab: [
- { en: 'long', ar: 'طويل', pct: 80, ex: 'She\'s got long hair.', src: 'book' },
- { en: 'short', ar: 'قصير', pct: 85, ex: 'He\'s got short hair.', src: 'book' },
- { en: 'curly', ar: 'مجعد', pct: 60, ex: 'Billy\'s got curly hair.', src: 'book' },
- { en: 'straight', ar: 'مستقيم (مفرود)', pct: 55, ex: 'Her hair is straight.', src: 'book' },
- { en: 'brown', ar: 'بني', pct: 90, ex: 'Rosy\'s got brown hair.', src: 'book' },
- { en: 'black', ar: 'أسود', pct: 85, ex: 'My hair is black.', src: 'book' },
- { en: 'white', ar: 'أبيض', pct: 75, ex: 'Grandma\'s got white hair.', src: 'book' }
+ "next": 2,
+ "vocab": [
+  {
+   "en": "long",
+   "ar": "طويل",
+   "pct": 80,
+   "ex": "She's got long hair.",
+   "src": "book"
+  },
+  {
+   "en": "short",
+   "ar": "قصير",
+   "pct": 85,
+   "ex": "He's got short hair.",
+   "src": "book"
+  },
+  {
+   "en": "curly",
+   "ar": "مجعد",
+   "pct": 60,
+   "ex": "Billy's got curly hair.",
+   "src": "book"
+  },
+  {
+   "en": "straight",
+   "ar": "مستقيم (مفرود)",
+   "pct": 55,
+   "ex": "Her hair is straight.",
+   "src": "book"
+  },
+  {
+   "en": "brown",
+   "ar": "بني",
+   "pct": 90,
+   "ex": "Rosy's got brown hair.",
+   "src": "book"
+  },
+  {
+   "en": "black",
+   "ar": "أسود",
+   "pct": 85,
+   "ex": "My hair is black.",
+   "src": "book"
+  },
+  {
+   "en": "white",
+   "ar": "أبيض",
+   "pct": 75,
+   "ex": "Grandma's got white hair.",
+   "src": "book"
+  }
  ],
- errorNote: { en: 'Do not say "He have got". Say "He\'s got".', ar: 'لا تقل "He have got". قل "He\'s got".' },
- quiz: [
- { id: 'q1', q: 'Which is correct?', o: ['She\'s got long hair.', 'She have got long hair.', 'She got long hair.', 'She\'s have long hair.'], a: 0,
- why: { en: 'She is she, so it is She\'s got.', ar: 'she تأخذ She\'s got.' } },
- { id: 'q2', q: 'Which word is the opposite of straight?', o: ['curly', 'long', 'brown', 'short'], a: 0,
- why: { en: 'Straight hair and curly hair are opposites.', ar: 'straight وcurly متضادتان.' } },
- { id: 'q3', q: 'Which word describes a colour?', o: ['brown', 'curly', 'long', 'short'], a: 0,
- why: { en: 'Brown is a colour. The others describe shape or length.', ar: 'brown لون، والباقي شكل أو طول.' } },
- { id: 'q4', q: 'Grandma has got ___ hair.', o: ['white', 'green', 'long', 'eyes'], a: 0,
- why: { en: 'this session says Grandma has got white hair.', ar: 'النص يقول إن الجدة عندها شعر أبيض.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"طويل\"?",
+   "o": [
+    "short",
+    "straight",
+    "curly",
+    "long"
+   ],
+   "a": 3,
+   "why": {
+    "en": "long means طويل.",
+    "ar": "long معناها طويل."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"قصير\"?",
+   "o": [
+    "curly",
+    "short",
+    "long",
+    "straight"
+   ],
+   "a": 1,
+   "why": {
+    "en": "short means قصير.",
+    "ar": "short معناها قصير."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"مجعد\"?",
+   "o": [
+    "straight",
+    "curly",
+    "long",
+    "short"
+   ],
+   "a": 1,
+   "why": {
+    "en": "curly means مجعد.",
+    "ar": "curly معناها مجعد."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"مستقيم (مفرود)\"?",
+   "o": [
+    "curly",
+    "short",
+    "straight",
+    "long"
+   ],
+   "a": 2,
+   "why": {
+    "en": "straight means مستقيم (مفرود).",
+    "ar": "straight معناها مستقيم (مفرود)."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen and say: Rosy\'s family', ar: '\u0627\u0633\u062a\u0645\u0639 \u0648\u0642\u0644: \u0639\u0627\u0626\u0644\u0629 \u0631\u0648\u0632\u064a' },
- marks: ['long', 'short', 'curly', 'straight', 'brown', 'black', 'white'],
- extraAudio: { file: 'fu4s1-track03.mp3' },
- readQ: { q: 'What does Rosy\'s mum look like?', o: ['She\'s got curly hair.', 'She\'s got straight hair.', 'She\'s got short hair.', 'She\'s got black hair.'], a: 0,
- why: { en: 'The recording says "This is Rosy\'s mum. She\'s got curly hair."', ar: '\u0627\u0644\u062a\u0633\u062c\u064a\u0644 \u064a\u0642\u0648\u0644 "This is Rosy\'s mum. She\'s got curly hair."' } },
- dialogue: [
- { who: 'Teacher', text: 'Long hair. Short hair.', audio: 'fu4s1-p01.mp3' },
- { who: 'Teacher', text: 'Curly hair. Straight hair.', audio: 'fu4s1-p02.mp3' },
- { who: 'Teacher', text: 'Brown hair. Black hair. White hair.', audio: 'fu4s1-p03.mp3' },
- { who: 'Rosy', text: 'This is Rosy\'s mum. She\'s got curly hair.', audio: 'fu4s1-p04.mp3' },
- { who: 'Rosy', text: 'This is Rosy\'s dad. He\'s got short hair.', audio: 'fu4s1-p05.mp3' }
- ]
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 2",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 2"
+ },
+ "marks": [
+  "long",
+  "short",
+  "curly",
+  "straight",
+  "brown",
+  "black",
+  "white"
+ ],
+ "extraAudio": {
+  "file": "fu4s1-track03.mp3"
+ },
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Nour, Karim.",
+   "ar": "2 أشخاص بيتكلموا: Nour، Karim."
+  }
+ },
+ "dialogue": [
+  {
+   "who": "Nour",
+   "text": "It's cold tonight, isn't it? Are you waiting for this session signing too?",
+   "ar": "الليلة برد، صح؟ إنت مستني حفل توقيع النص كمان؟",
+   "audio": "l4s2-s01-slow.wav"
+  },
+  {
+   "who": "Karim",
+   "text": "Yeah, I am. I've been here for an hour. My name's Karim.",
+   "ar": "أيوه. أنا هنا من ساعة. اسمي كريم.",
+   "audio": "l4s2-s02-slow.wav"
+  },
+  {
+   "who": "Nour",
+   "text": "I'm Nour. Do you read a lot, or is this your first one?",
+   "ar": "أنا نور. بتقرأ كتير ولا ده أول واحد؟",
+   "audio": "l4s2-s03-slow.wav"
+  },
+  {
+   "who": "Karim",
+   "text": "I do actually. I read on the metro every morning. What about you?",
+   "ar": "بقرأ في الحقيقة. بقرأ في المترو كل صباح. وإنتي؟",
+   "audio": "l4s2-s04-slow.wav"
+  },
+  {
+   "who": "Nour",
+   "text": "Me too. But I don't read on the metro. It gets really crowded.",
+   "ar": "وأنا كمان. بس ما بقراش في المترو. بيتزحم قوي.",
+   "audio": "l4s2-s05-slow.wav"
+  }
+ ],
+ "title": {
+  "en": "Words to memorise before Session 2",
+  "ar": "كلمات تحفظها قبل الجلسة 2"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "videoQs": [],
+ "videoNote": {
+  "en": "The video for Session 2 is not available yet. The words and the conversation above are from that session.",
+  "ar": "فيديو الجلسة 2 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
+ }
 };

@@ -671,40 +671,190 @@ window.SHADOW = {
 
 /* ---------- PREPARATION ---------- */
 window.PREP = {
- next: 4,
- vocab: [
- { en: 'classroom', ar: 'فصل', pct: 90, ex: 'This is my classroom.', src: 'book' },
- { en: 'board', ar: 'سبورة', pct: 85, ex: 'That is the board.', src: 'book' },
- { en: 'peg', ar: 'علاقة', pct: 80, ex: 'Those are your new pegs.', src: 'book' },
- { en: 'pencil case', ar: 'مقلمة', pct: 85, ex: 'This is my new pencil case.', src: 'book' },
- { en: 'cupboard', ar: 'خزانة', pct: 70, ex: 'Drawers and a cupboard for you and for me.', src: 'book' },
- { en: 'upstairs', ar: 'في الطابق العلوي', pct: 70, ex: 'Our classroom is upstairs.', src: 'book' }
+ "next": 4,
+ "vocab": [
+  {
+   "en": "do a job-share",
+   "ar": "تقاسم الوظيفة بين شخصين",
+   "pct": 100,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "one of the perks",
+   "ar": "من مميزات الشغل",
+   "pct": 90,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "nine-to-five",
+   "ar": "شغل من 9 لـ 5",
+   "pct": 80,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "self-employed",
+   "ar": "شغال لنفسك",
+   "pct": 70,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "stuck in a rut",
+   "ar": "واقف مكانك من غير تغيير",
+   "pct": 60,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "a dead-end job",
+   "ar": "شغل ملهوش مستقبل",
+   "pct": 50,
+   "ex": "",
+   "src": "next"
+  }
  ],
- errorNote: { en: 'Do not say "This are tables." Say "These are tables."', ar: 'لا تقل "This are tables." قل "These are tables."' },
- quiz: [
- { id: 'q1', q: 'Which is correct?', o: ['These are new tables.', 'This are new tables.', 'These is new tables.', 'Those is new tables.'], a: 0,
- why: { en: 'Many things take These and are.', ar: 'الأشياء الكثيرة تأخذ These وare.' } },
- { id: 'q2', q: 'Which word is something you write on?', o: ['board', 'peg', 'door', 'window'], a: 0,
- why: { en: 'The teacher writes on the board.', ar: 'المعلمة تكتب على السبورة.' } },
- { id: 'q3', q: 'Which is correct?', o: ['That is a new board.', 'Those is a new board.', 'That are a new board.', 'This are a new board.'], a: 0,
- why: { en: 'One thing far away takes That and is.', ar: 'الشيء الواحد البعيد يأخذ That وis.' } },
- { id: 'q4', q: 'Which sound starts the word goat?', o: ['g', 'd', 'l', 'p'], a: 0,
- why: { en: 'Goat starts with the sound g.', ar: 'كلمة goat تبدأ بصوت g.' } },
- { id: 'q5', q: 'Which sentence starts with a capital letter in the right place?', o: ['My name is Peter.', 'my name is Peter.', 'my name is peter.', 'My name is peter.'], a: 0,
- why: { en: 'The sentence and the name both start with a capital letter.', ar: 'الجملة والاسم كلاهما يبدأ بحرف كبير.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"تقاسم الوظيفة بين شخصين\"?",
+   "o": [
+    "one of the perks",
+    "self-employed",
+    "nine-to-five",
+    "do a job-share"
+   ],
+   "a": 3,
+   "why": {
+    "en": "do a job-share means تقاسم الوظيفة بين شخصين.",
+    "ar": "do a job-share معناها تقاسم الوظيفة بين شخصين."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"من مميزات الشغل\"?",
+   "o": [
+    "nine-to-five",
+    "one of the perks",
+    "do a job-share",
+    "self-employed"
+   ],
+   "a": 1,
+   "why": {
+    "en": "one of the perks means من مميزات الشغل.",
+    "ar": "one of the perks معناها من مميزات الشغل."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"شغل من 9 لـ 5\"?",
+   "o": [
+    "self-employed",
+    "nine-to-five",
+    "do a job-share",
+    "one of the perks"
+   ],
+   "a": 1,
+   "why": {
+    "en": "nine-to-five means شغل من 9 لـ 5.",
+    "ar": "nine-to-five معناها شغل من 9 لـ 5."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"شغال لنفسك\"?",
+   "o": [
+    "nine-to-five",
+    "one of the perks",
+    "self-employed",
+    "do a job-share"
+   ],
+   "a": 2,
+   "why": {
+    "en": "self-employed means شغال لنفسك.",
+    "ar": "self-employed معناها شغال لنفسك."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen and say: things in our classroom', ar: 'استمع وقل: أشياء في فصلنا' },
- marks: ['classroom', 'table', 'computer', 'board', 'peg', 'pencil case', 'cupboard', 'CD player'],
- readQ: { q: 'How many windows are there in the picture?', o: ['There are two windows.', 'There is two windows.', 'There are two window.', 'There is two window.'], a: 0,
- why: { en: 'More than one thing takes "There are".', ar: 'أكثر من شيء واحد يأخذ "There are".' } },
- dialogue: [
- { who: 'Teacher', text: 'classroom. table. computer. board.' },
- { who: 'Teacher', text: 'peg. pencil case. cupboard. CD player.' },
- { who: 'Teacher', text: 'What\'s in the classroom?' },
- { who: 'Child', text: 'Posters and pictures, and work in a book.' },
- { who: 'Child', text: 'This is my pencil case. Those are the pegs.' }
- ]
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 4",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 4"
+ },
+ "marks": [
+  "do a job-share",
+  "one of the perks",
+  "nine-to-five",
+  "self-employed",
+  "stuck in a rut",
+  "a dead-end job"
+ ],
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Interviewer, Applicant.",
+   "ar": "2 أشخاص بيتكلموا: Interviewer، Applicant."
+  }
+ },
+ "dialogue": [
+  {
+   "who": "Interviewer",
+   "text": "Thanks for coming to the interview today. It's nice to meet you. To begin with, why don't you tell us a little bit about yourself?",
+   "ar": "شكراً لمجيئك للمقابلة النهاردة. سعيد بلقائك. في البداية، ما تحكيش لنا شوية عن نفسك؟",
+   "audio": "l4s4-s01-slow.wav"
+  },
+  {
+   "who": "Applicant",
+   "text": "Well, I've always been interested in teaching in a language program like this, and I graduated with a degree in English and Psychology eight years ago. Then I landed my first job overseas in Japan.",
+   "ar": "بص، أنا دايماً كنت مهتم إني أدرّس في برنامج لغات زي ده، واتخرجت في إنجليزي وعلم نفس من تمان سنين. وبعدها لقيت أول شغل ليا برة في اليابان.",
+   "audio": "l4s4-s02-slow.wav"
+  },
+  {
+   "who": "Applicant",
+   "text": "I worked full-time for a private language school in Tokyo for the first two years, and then I found a job at a community college.",
+   "ar": "اشتغلت فُل تايم في مدرسة لغات خاصة في طوكيو أول سنتين، وبعدها لقيت شغل في كلية مجتمع.",
+   "audio": "l4s4-s03-slow.wav"
+  },
+  {
+   "who": "Interviewer",
+   "text": "So exactly what did you do in your work there?",
+   "ar": "طب بالظبط عملت إيه في شغلك هناك؟",
+   "audio": "l4s4-s04-slow.wav"
+  },
+  {
+   "who": "Applicant",
+   "text": "Well, I taught English and culinary arts.",
+   "ar": "طيب، درّست إنجليزي وفنون طبخ.",
+   "audio": "l4s4-s05-slow.wav"
+  }
+ ],
+ "title": {
+  "en": "Words to memorise before Session 4",
+  "ar": "كلمات تحفظها قبل الجلسة 4"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "videoQs": [],
+ "videoNote": {
+  "en": "The video for Session 4 is not available yet. The words and the conversation above are from that session.",
+  "ar": "فيديو الجلسة 4 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
+ }
 };
 
 /* ---------- THE STORY: the part ----------

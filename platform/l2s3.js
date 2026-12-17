@@ -773,49 +773,259 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 4 ---------- */
 window.PREP = {
- next: 4,
- vocab: [
- { en: 'I mean, …', ar: 'أعني، …', pct: 100, ex: 'Do you go to the gym? I mean, do you exercise before class?', src: 'session-t' },
- { en: 'for a living', ar: 'لكسب العيش', pct: 90, ex: 'What do you do for a living?', src: 'session-t' },
- { en: 'hang out with', ar: 'يتسكع مع', pct: 80, ex: 'I hang out with friends from work.', src: 'session-t' },
- { en: 'straight home', ar: 'مباشرة إلى البيت', pct: 70, ex: 'I go straight home after class.', src: 'session-t' },
- { en: 'take a break', ar: 'يأخذ راحة', pct: 60, ex: 'I take a short break, then I study.', src: 'session-t' }
+ "next": 4,
+ "vocab": [
+  {
+   "en": "I mean, …",
+   "ar": "أعني، …",
+   "pct": 100,
+   "ex": "Do you go to the gym? I mean, do you exercise before class?",
+   "src": "session-t"
+  },
+  {
+   "en": "for a living",
+   "ar": "لكسب العيش",
+   "pct": 90,
+   "ex": "What do you do for a living?",
+   "src": "session-t"
+  },
+  {
+   "en": "hang out with",
+   "ar": "يتسكع مع",
+   "pct": 80,
+   "ex": "I hang out with friends from work.",
+   "src": "session-t"
+  },
+  {
+   "en": "straight home",
+   "ar": "مباشرة إلى البيت",
+   "pct": 70,
+   "ex": "I go straight home after class.",
+   "src": "session-t"
+  },
+  {
+   "en": "take a break",
+   "ar": "يأخذ راحة",
+   "pct": 60,
+   "ex": "I take a short break, then I study.",
+   "src": "session-t"
+  }
  ],
- errorNote: { en: 'After do or does the verb has no ending: "Do you exercise?", not "Do you exercises?". And keep the question word order: "Where do you go?", not "Where you go?".', ar: 'بعد do أو does لا نهاية للفعل: Do you exercise? وليس Do you exercises?. واحفظ ترتيب السؤال: Where do you go? وليس Where you go?.' },
- quiz: [
- { id: 'q1', q: 'Which is the softer second question?', o: ['I mean, do you go somewhere nice?', 'Where you go?', 'You go somewhere nice?', 'Do you go nice?'], a: 0,
- why: { en: 'The softer question starts with "I mean," and keeps the question word order.', ar: 'السؤال الألطف يبدأ بـ I mean ويحافظ على ترتيب السؤال.' } },
- { id: 'q2', q: 'Where ___ she work?', o: ['does', 'do', 'is', 'are'], a: 0,
- why: { en: 'She is one person, so we use does.', ar: 'she شخص واحد، فنستخدم does.' } },
- { id: 'q3', q: 'What do you do ___ a living?', o: ['for', 'to', 'at', 'with'], a: 0,
- why: { en: 'The fixed phrase is "for a living".', ar: 'التعبير الثابت هو for a living.' } },
- { id: 'q4', q: 'Which question is clear but not too direct?', o: ['Do you have a job in the evening?', 'How much money do you make?', 'Why are you so tired?', 'Are you poor?'], a: 0,
- why: { en: 'A yes or no question about the evening is clear and leaves room for the other person.', ar: 'سؤال نعم أو لا عن المساء واضح ويترك مساحة للشخص.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"أعني، …\"?",
+   "o": [
+    "for a living",
+    "straight home",
+    "hang out with",
+    "I mean, …"
+   ],
+   "a": 3,
+   "why": {
+    "en": "I mean, … means أعني، ….",
+    "ar": "I mean, … معناها أعني، …."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"لكسب العيش\"?",
+   "o": [
+    "hang out with",
+    "for a living",
+    "I mean, …",
+    "straight home"
+   ],
+   "a": 1,
+   "why": {
+    "en": "for a living means لكسب العيش.",
+    "ar": "for a living معناها لكسب العيش."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"يتسكع مع\"?",
+   "o": [
+    "straight home",
+    "hang out with",
+    "I mean, …",
+    "for a living"
+   ],
+   "a": 1,
+   "why": {
+    "en": "hang out with means يتسكع مع.",
+    "ar": "hang out with معناها يتسكع مع."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"مباشرة إلى البيت\"?",
+   "o": [
+    "hang out with",
+    "for a living",
+    "straight home",
+    "I mean, …"
+   ],
+   "a": 2,
+   "why": {
+    "en": "straight home means مباشرة إلى البيت.",
+    "ar": "straight home معناها مباشرة إلى البيت."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: Gabby and Stan', ar: 'اسمع مرة أخرى: جابي وستان' },
- dialogue: [
- { who: 'Stan and Gabby', text: 'Listen again to the conversation before the next class. Listen for the two ways of asking: the clear question, then the softer one with "I mean,".', audio: 'au-s3-media1.mp3' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 4",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 4"
+ },
+ "dialogue": [
+  {
+   "who": "Amy",
+   "text": "Well, Parkview is convenient.",
+   "ar": "",
+   "audio": "l2s4-s01-slow.wav"
+  },
+  {
+   "who": "Amy",
+   "text": "There's a big supermarket and some nice stores.",
+   "ar": "",
+   "audio": "l2s4-s02-slow.wav"
+  },
+  {
+   "who": "Amy",
+   "text": "But there's no mall.",
+   "ar": "",
+   "audio": "l2s4-s03-slow.wav"
+  },
+  {
+   "who": "Paul",
+   "text": "Um, it's nice.",
+   "ar": "",
+   "audio": "l2s4-s04-slow.wav"
+  },
+  {
+   "who": "Paul",
+   "text": "There are two nice outdoor cafés and a couple of movie theaters.",
+   "ar": "",
+   "audio": "l2s4-s05-slow.wav"
+  }
  ],
- marks: ['I mean, …', 'for a living', 'hang out with', 'straight home', 'take a break'],
- readQ: { q: 'In the conversation, which words introduce Stan\'s second question?', o: ['I mean,', 'By the way,', 'For example,', 'In fact,'], a: 0,
- why: { en: 'He says "I mean, do you go somewhere nice?".', ar: 'يقول I mean, do you go somewhere nice?.' } },
- videoQs: [
- { id: 'v1', q: 'Which sentence about your neighborhood is correct?', o: ['There is a small park near my house.', 'There are a small park near my house.', 'There have a small park near my house.', 'It is a small park near my house.'], a: 0,
- why: { en: 'One park takes there is: there is a small park.', ar: 'الحديقة الواحدة تأخذ there is: there is a small park.' } },
- { id: 'v2', q: 'How do you say "two or three" with there are?', o: ['There are a couple of cafes.', 'There are a lot of cafes.', 'There is a couple of cafes.', 'There are no cafes.'], a: 0,
- why: { en: 'A couple of means two or three.', ar: 'a couple of تعني اثنين أو ثلاثة.' } },
- { id: 'v3', q: 'Where does the adjective go?', o: ['There is a big supermarket.', 'There is a supermarket big.', 'There is big a supermarket.', 'There are a big supermarket.'], a: 0,
- why: { en: 'The adjective comes before the noun: a big supermarket.', ar: 'الصفة قبل الاسم: a big supermarket.' } }
+ "marks": [
+  "I mean, …",
+  "for a living",
+  "hang out with",
+  "straight home",
+  "take a break"
  ],
- video: {
- title: { en: 'Watch before Session 4: there is, there are, and the places in a neighborhood', ar: 'شاهد قبل الجلسة 4: there is وthere are وأماكن الحي' },
- file: 'final-prep-s4.mp4',
- minutes: 3.5,
- covers: [
- { en: 'The places in a neighborhood, from the mall to the swimming pool', ar: 'أماكن الحي، من المول إلى المسبح' },
- { en: 'There is and there are, with a, some, a couple of, a lot of and no', ar: 'there is وthere are مع a وsome وa couple of وa lot of وno' },
- { en: 'Where the adjective goes, and three questions to check yourself', ar: 'مكان الصفة، وثلاثة أسئلة تختبر بها نفسك' }
- ]
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Amy, Paul.",
+   "ar": "2 أشخاص بيتكلموا: Amy، Paul."
+  }
+ },
+ "videoQs": [
+  {
+   "id": "v1",
+   "q": "What time does the concert start?",
+   "o": [
+    "At 7:45",
+    "At 5:30",
+    "At 10:00",
+    "At 4:15"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The video says: It starts at 7:45.",
+    "ar": "الفيديو بيقول: It starts at 7:45."
+   }
+  },
+  {
+   "id": "v2",
+   "q": "How do you say 4:15 the other way?",
+   "o": [
+    "a quarter after four",
+    "a quarter to four",
+    "four to fifteen",
+    "half past four"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Four-fifteen is also a quarter after four.",
+    "ar": "four-fifteen هي نفسها a quarter after four."
+   }
+  },
+  {
+   "id": "v3",
+   "q": "Which one comes after a negative sentence?",
+   "o": [
+    "Me neither",
+    "Me too",
+    "Me also",
+    "So do I"
+   ],
+   "a": 0,
+   "why": {
+    "en": "After a negative sentence we say me neither.",
+    "ar": "بعد الجملة المنفية بنقول me neither."
+   }
+  },
+  {
+   "id": "v4",
+   "q": "What is missing in \"What time the concert starts?\"",
+   "o": [
+    "does",
+    "is",
+    "a subject",
+    "nothing"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The question needs does: What time does the concert start?",
+    "ar": "السؤال محتاج does: What time does the concert start؟"
+   }
+  }
+ ],
+ "video": {
+  "title": {
+   "en": "Watch before Session 5: the time, and me too / me neither",
+   "ar": "شاهد قبل الجلسة 5: الساعة، و me too و me neither"
+  },
+  "file": "final-prep-s4.mp4",
+  "minutes": 2.3,
+  "covers": [
+   {
+    "en": "The time two ways: four-fifteen and a quarter after four",
+    "ar": "الساعة بطريقتين: four-fifteen و a quarter after four"
+   },
+   {
+    "en": "What time does it start? and the answer with at",
+    "ar": "What time does it start؟ والجواب بـ at"
+   },
+   {
+    "en": "Me too after a positive sentence, me neither after a negative",
+    "ar": "Me too بعد الجملة المثبتة، و me neither بعد المنفية"
+   }
+  ]
+ },
+ "title": {
+  "en": "Words to memorise before Session 4",
+  "ar": "كلمات تحفظها قبل الجلسة 4"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  }
 };

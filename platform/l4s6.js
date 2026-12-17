@@ -891,38 +891,204 @@ window.SHADOW = {
 /* Session 7 of Level 4 continues from the Level 4 Session 7 session. The vocabulary and the
  questions here review Session 6's own pages, 26 to 32. */
 window.PREP = {
- next: 7,
- vocab: [
- { en: 'stay up', ar: 'يسهر', pct: 100, ex: 'I often stay up until 2:00 or 3:00 a.m.', src: 'session' },
- { en: 'take a nap', ar: 'ياخد قيلولة', pct: 90, ex: 'I often take a nap during my lunch break.', src: 'session' },
- { en: 'fall asleep', ar: 'ينام من غير ما يحس', pct: 80, ex: 'I sometimes fall asleep in lectures.', src: 'session' },
- { en: 'wake up', ar: 'يصحى', pct: 70, ex: 'Do you wake up early, too?', src: 'session' },
- { en: 'How come?', ar: 'إزاي كده؟ ليه؟', pct: 60, ex: 'Really? How come?', src: 'audio' },
- { en: 'cope with', ar: 'يتعامل مع', pct: 50, ex: 'Coping with stress.', src: 'session' },
- { en: 'vivid dream', ar: 'حلم واضح قوي', pct: 40, ex: 'Do you ever have vivid dreams?', src: 'session' },
- { en: 'junk food', ar: 'أكل سريع غير صحي', pct: 30, ex: 'Don\'t snack on junk food.', src: 'session' }
+ "next": 7,
+ "vocab": [
+  {
+   "en": "stay up",
+   "ar": "يسهر",
+   "pct": 100,
+   "ex": "I often stay up until 2:00 or 3:00 a.m.",
+   "src": "session"
+  },
+  {
+   "en": "take a nap",
+   "ar": "ياخد قيلولة",
+   "pct": 90,
+   "ex": "I often take a nap during my lunch break.",
+   "src": "session"
+  },
+  {
+   "en": "fall asleep",
+   "ar": "ينام من غير ما يحس",
+   "pct": 80,
+   "ex": "I sometimes fall asleep in lectures.",
+   "src": "session"
+  },
+  {
+   "en": "wake up",
+   "ar": "يصحى",
+   "pct": 70,
+   "ex": "Do you wake up early, too?",
+   "src": "session"
+  },
+  {
+   "en": "How come?",
+   "ar": "إزاي كده؟ ليه؟",
+   "pct": 60,
+   "ex": "Really? How come?",
+   "src": "audio"
+  },
+  {
+   "en": "cope with",
+   "ar": "يتعامل مع",
+   "pct": 50,
+   "ex": "Coping with stress.",
+   "src": "session"
+  },
+  {
+   "en": "vivid dream",
+   "ar": "حلم واضح قوي",
+   "pct": 40,
+   "ex": "Do you ever have vivid dreams?",
+   "src": "session"
+  },
+  {
+   "en": "junk food",
+   "ar": "أكل سريع غير صحي",
+   "pct": 30,
+   "ex": "Don't snack on junk food.",
+   "src": "session"
+  }
  ],
- errorNote: { en: 'The mistake to watch is the comma. If the if or when clause comes first, the comma is there: If you feel stressed, take a break. If it comes second, there is no comma: Take a break if you feel stressed. The second mistake is the follow-up question: it asks about the detail the person just gave you, not about a new topic.', ar: 'الغلطة اللي خد بالك منها هي الفاصلة. لو جملة if أو when جت الأول، الفاصلة موجودة: If you feel stressed, take a break. ولو جت في الآخر، مفيش فاصلة: Take a break if you feel stressed. والغلطة التانية هي السؤال التابع: بيسأل عن التفصيلة اللي قالها الشخص حالاً، مش عن موضوع جديد.' },
- quiz: [
- { id: 'q1', q: '"___ you feel stressed, take a break."', o: ['If', 'If,', 'When,'], a: 0,
- why: { en: 'The comma comes after the clause, not after the word if.', ar: 'الفاصلة بعد الجملة، مش بعد كلمة if.' } },
- { id: 'q2', q: '"A: I\'m so tired. B: Really? ___?"', o: ['How come', 'How comes', 'Why come'], a: 0,
- why: { en: 'How come is fixed; it never takes an s.', ar: 'How come ثابتة؛ ما بتاخدش s.' } },
- { id: 'q3', q: '"A: I go to bed at two. B: ___ you get up early too?"', o: ['Do', 'Are', 'Does'], a: 0,
- why: { en: 'get up is a plain verb, so the question takes do.', ar: 'get up فعل عادي، فالسؤال بياخد do.' } },
- { id: 'q4', q: 'Which sentence needs no comma?', o: ['Go to the gym when you feel stressed.', 'When you feel stressed, go to the gym.', 'Go to the gym, when you feel stressed.'], a: 0,
- why: { en: 'The when clause is second here, so no comma.', ar: 'جملة when في الآخر هنا، فمفيش فاصلة.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"يسهر\"?",
+   "o": [
+    "take a nap",
+    "wake up",
+    "fall asleep",
+    "stay up"
+   ],
+   "a": 3,
+   "why": {
+    "en": "stay up means يسهر.",
+    "ar": "stay up معناها يسهر."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"ياخد قيلولة\"?",
+   "o": [
+    "fall asleep",
+    "take a nap",
+    "stay up",
+    "wake up"
+   ],
+   "a": 1,
+   "why": {
+    "en": "take a nap means ياخد قيلولة.",
+    "ar": "take a nap معناها ياخد قيلولة."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"ينام من غير ما يحس\"?",
+   "o": [
+    "wake up",
+    "fall asleep",
+    "stay up",
+    "take a nap"
+   ],
+   "a": 1,
+   "why": {
+    "en": "fall asleep means ينام من غير ما يحس.",
+    "ar": "fall asleep معناها ينام من غير ما يحس."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"يصحى\"?",
+   "o": [
+    "fall asleep",
+    "take a nap",
+    "wake up",
+    "stay up"
+   ],
+   "a": 2,
+   "why": {
+    "en": "wake up means يصحى.",
+    "ar": "wake up معناها يصحى."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: why is Stan tired?', ar: 'اسمع تاني: ستان تعبان ليه؟' },
- dialogue: [
- { who: 'A', text: 'You look exhausted. Are you sleeping at all?', ar: 'شكلك تعبان قوي. إنت بتنام أصلاً؟' },
- { who: 'B', text: 'Not much. I am working two jobs, so I get up at five. I go to bed at about two.', ar: 'مش كتير. شغال شغلانتين، فبصحى خمسة. وبنام حوالي اتنين.' },
- { who: 'A', text: 'Gosh. That is not much. What are you doing about it?', ar: 'يا إلهي. ده مش كتير. بتعمل إيه في الموضوع؟' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 7",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 7"
+ },
+ "dialogue": [
+  {
+   "who": "Alicia",
+   "text": "It's mom's birthday on the first, remember? She's going to be 50.",
+   "ar": "عيد ميلاد ماما في الأول، فاكرة؟ هتبقى خمسين.",
+   "audio": "l4s7-s01-slow.wav"
+  },
+  {
+   "who": "Dave",
+   "text": "Oh, that's right. What are you going to get her?",
+   "ar": "أوه، صح. هتجيبلها إيه؟",
+   "audio": "l4s7-s02-slow.wav"
+  },
+  {
+   "who": "Alicia",
+   "text": "I'm going to buy her something special, like a necklace. Then it's mom and dad's anniversary on the tenth.",
+   "ar": "هشتري لها حاجة مميزة، زي قلادة. وبعدها عيد جواز ماما وبابا في العاشر.",
+   "audio": "l4s7-s03-slow.wav"
+  },
+  {
+   "who": "Dave",
+   "text": "Right. We usually give them something.",
+   "ar": "صح. إحنا عادةً بنديهم حاجة.",
+   "audio": "l4s7-s04-slow.wav"
+  },
+  {
+   "who": "Alicia",
+   "text": "We? You mean I do. Let's, um, send them some flowers.",
+   "ar": "إحنا؟ يعني أنا اللي بدي. تعالى، أمم، نبعتلهم شوية ورد.",
+   "audio": "l4s7-s05-slow.wav"
+  }
  ],
- readQ: { q: '"___ I feel stressed, I take a break." Which word, and is there a comma?',
- o: ['If, and yes, after the clause', 'If, and no comma', 'When, and a comma after When'], a: 0,
- why: { en: 'The if clause is first, so a comma follows the whole clause.', ar: 'جملة if في الأول، فالفاصلة بعد الجملة كلها.' } },
- marks: ['stay up', 'take a nap', 'fall asleep', 'wake up', 'How come?', 'cope with', 'vivid dream', 'junk food'],
- videoQs: []
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Alicia, Dave.",
+   "ar": "2 أشخاص بيتكلموا: Alicia، Dave."
+  }
+ },
+ "marks": [
+  "stay up",
+  "take a nap",
+  "fall asleep",
+  "wake up",
+  "How come?",
+  "cope with",
+  "vivid dream",
+  "junk food"
+ ],
+ "videoQs": [],
+ "title": {
+  "en": "Words to memorise before Session 7",
+  "ar": "كلمات تحفظها قبل الجلسة 7"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "videoNote": {
+  "en": "The video for Session 7 is not available yet. The words and the conversation above are from that session.",
+  "ar": "فيديو الجلسة 7 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
+ }
 };

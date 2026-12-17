@@ -542,7 +542,8 @@
     if (s === 'words') inner = `<p class="eyebrow">${stageOf('prep')} · ${k + 1}/${steps.length}</p><h1>${t('prVocab')}</h1>${EL.tutor('greeting', 'prep', null, { size: 66, cls: 'mini' })}<p class="lead">${t('prVocabHint', { n: P.vocab.length })}</p>
       <ul class="flips">${P.vocab.map((v, i) => { const on = st.flipped.includes(i);
         return `<li><button type="button" class="flip-c ${on ? 'open' : ''}" data-flip="${i}" aria-expanded="${on}"><span class="fw">${en(esc(v.en))}<span class="scale"><i style="width:${v.pct}%"></i></span></span>${on ? `<span class="fb"><span class="ar-gloss" lang="ar" dir="rtl">${esc(v.ar)}</span>${en('<small>' + esc(v.ex) + '</small>', 'ex')}</span>` : `<span class="muted sm">${t('tapEnlarge')}</span>`}</button></li>`; }).join('')}</ul>
-      <p class="callout"><b>${t('prError')}.</b> ${esc(EL.S.lang === 'ar' && P.errorNote.ar ? P.errorNote.ar : P.errorNote.en)}</p>`;
+      <p class="callout"><b>${t('prError')}.</b> ${esc(EL.S.lang === 'ar' && P.errorNote.ar ? P.errorNote.ar : P.errorNote.en)}</p>
+      ${P.videoNote ? `<p class="callout">${esc(LP(P.videoNote))}</p>` : ''}`;
     if (s === 'quiz') {
       const q = st.quizAns || {};
       inner = `<p class="eyebrow">${stageOf('prep')} · ${k + 1}/${steps.length}</p><h1>${t('prQuiz')}</h1><p class="muted sm">${t('storyQDone', { a: quizAnswered, b: P.quiz.length })}</p>${P.quiz.map((x, qi) => `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + x.q))}</p><div class="opts">${EL.order('pq-' + x.id, x.o.length).map((i) => { const o = x.o[i]; const sel = q[x.id]; const cls = sel == null ? '' : i === x.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-pq="${x.id}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === x.a ? icon('check') : ''}</button>`; }).join('')}</div>${q[x.id] != null ? `<p class="why ${q[x.id] === x.a ? 'ok' : 'no'}"><b>${q[x.id] === x.a ? t('correct') : t('wrong')}.</b> ${esc(LP(x.why))}</p>${EL.tutor(q[x.id] === x.a ? 'celebrating' : 'correcting', q[x.id] === x.a ? 'rightL' : 'wrongL', null, { size: 52, cls: 'mini', seed: x.id })}` : ''}</div>`).join('')}
@@ -565,7 +566,7 @@
         ${vd.minutes ? `<p class="muted sm">${t('prMin', { n: vd.minutes })}</p>` : ''}
         <h2 class="h3">${t('prCovers')}</h2><ul class="notes">${vd.covers.map((c) => `<li>${esc(LP(c))}</li>`).join('')}</ul>
         <p class="muted sm">${t('prVideoHint')}</p>
-        <button class="btn ${st.videoDone ? 'ghost' : 'primary'} block" type="button" data-act="prep-video" ${st.videoDone ? 'disabled' : ''}>${st.videoDone ? icon('check') : ''}${t('prWatched')}</button>
+        ${st.videoDone ? `<p class="chip on">${icon('check')}${t('prWatched')}</p>` : `<p class="muted sm">${t('prWatchFirst')} ${st.vidPct ? `(${st.vidPct}%)` : ''}</p>`}
         <h2 class="h3 sec">${t('prVideoQs')}</h2>${st.videoDone ? '' : `<p class="muted sm">${t('prWatchFirst')}</p>`}
         ${P.videoQs.map((x, qi) => `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + x.q))}</p><div class="opts">${EL.order('vq-' + x.id, x.o.length).map((i) => { const o = x.o[i];
           const sel = st.vq[x.id]; const cls = sel == null ? '' : i === x.a ? 'right' : i === sel ? 'wrong' : 'dim';
@@ -674,7 +675,19 @@
       }
     });
   };
-  EL.prepVidTick = (v) => { if (v && v.duration && v.currentTime >= v.duration - 0.6) EL.prepVidEnded(); };
+  /* the questions open on a real watch, not on a button: the part of the video the student has
+     actually played is added up, and skipping to the end does not count as watching */
+  EL.prepVidTick = (v) => {
+    if (!v || !v.duration || !isFinite(v.duration)) return;
+    const st = EL.S.stages.prep;
+    if (st.videoDone) return;
+    const t = v.currentTime || 0;
+    if (v._last != null && !v.paused) { const d = t - v._last; if (d > 0 && d < 1.5) v._seen = (v._seen || 0) + d; }
+    v._last = t;
+    const pct = Math.min(100, Math.round(((v._seen || 0) / v.duration) * 100));
+    if (pct !== st.vidPct) { st.vidPct = pct; EL.save(); }
+    if (pct >= 90 || (v.ended && pct >= 60)) EL.prepVidEnded();
+  };
   EL.prepVidEnded = () => { const st = EL.S.stages.prep; if (!st.videoDone) { st.videoDone = true; EL.save(); EL.render(); } };
   EL.ffDone = (s) => {
     const x = EL.S.stages;

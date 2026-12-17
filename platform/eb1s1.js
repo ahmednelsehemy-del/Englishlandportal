@@ -689,55 +689,273 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 2 ---------- */
 window.PREP = {
- next: 2,
- title: { en: 'Words to memorise before Session 2', ar: 'كلمات تحفظها قبل الجلسة 2' },
- lead: { en: 'Five words and one sentence. Say each one out loud three times.', ar: 'خمس كلمات وجملة واحدة. قُل كل واحدة بصوت عالٍ ثلاث مرات.' },
- vocab: [
- { en: 'Good afternoon.', ar: 'مساء الخير. (بعد الظهر)', pct: 100, ex: 'Good afternoon, Mrs Hana.', src: 'session' },
- { en: 'Good evening.', ar: 'مساء الخير. (بعد المغرب)', pct: 100, ex: 'Good evening, sir.', src: 'session' },
- { en: 'See you tomorrow.', ar: 'أراك غداً.', pct: 100, ex: 'Bye! See you tomorrow.', src: 'session' },
- { en: 'Have a good evening.', ar: 'أتمنى لك مساءً سعيداً.', pct: 100, ex: 'Goodbye. Have a good evening.', src: 'session' },
- { en: 'Nice to meet you.', ar: 'تشرّفت بمعرفتك.', pct: 100, ex: 'Nice to meet you, Sandra.', src: 'session' }
- ],
- video: {
- file: 'eb1s1-presession-v2.mp4',
- title: { en: 'Before Session 1: the course, and how to introduce yourself', ar: 'قبل الجلسة 1: الكورس، وإزاي تعرّف نفسك' },
- minutes: 2.7,
- covers: [
- { en: 'The course, and the four units of the first month', ar: 'الكورس، ووحدات أول شهر الأربع' },
- { en: 'The verb to be, and the five sentences that introduce you', ar: 'فعل to be، والجمل الخمس التي تعرّفك' },
- { en: 'How the platform works, and what to do before the first class', ar: 'كيف تعمل المنصة، وما تفعله قبل أول حصة' }
- ]
+ "next": 2,
+ "title": {
+  "en": "Words to memorise before Session 2",
+  "ar": "كلمات تحفظها قبل الجلسة 2"
  },
- videoQs: [
- { id: 'vq1', q: 'How many units are there in the first month?', o: ['Four', 'Two', 'Six', 'Eight'], a: 0,
- why: { en: 'The video names four: All about you, In class, Favorite people, Everyday life.', ar: 'الفيديو يذكر أربع وحدات: All about you و In class و Favorite people و Everyday life.' } },
- { id: 'vq2', q: 'Which one is correct?', o: ['I am from Egypt.', 'I from Egypt.', 'Me from Egypt.', 'Am from Egypt.'], a: 0,
- why: { en: 'The video says English needs the verb: I am from Egypt.', ar: 'الفيديو يقول إن الإنجليزي محتاج الفعل: I am from Egypt.' } },
- { id: 'vq3', q: 'The video says one thing is a mistake. Which one?', o: ['I am twelve years.', 'I am twelve.', 'I am from Tanta.', 'My name is Omar.'], a: 0,
- why: { en: 'The age comes without years: I am twelve.', ar: 'السن من غير years: I am twelve.' } },
- { id: 'vq4', q: 'How many sentences does the video ask you to write before the first class?', o: ['Five', 'Three', 'Ten', 'One'], a: 0,
- why: { en: 'Five sentences about yourself, said out loud.', ar: 'خمس جمل عن نفسك، تُقال بصوت عالٍ.' } }
+ "lead": {
+  "en": "Five words and one sentence. Say each one out loud three times.",
+  "ar": "خمس كلمات وجملة واحدة. قُل كل واحدة بصوت عالٍ ثلاث مرات."
+ },
+ "vocab": [
+  {
+   "en": "A car",
+   "ar": "سيارة",
+   "pct": 100,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "a bus",
+   "ar": "أتوبيس",
+   "pct": 90,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "a bike",
+   "ar": "دراجة",
+   "pct": 80,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "a train",
+   "ar": "قطار",
+   "pct": 70,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "a plane",
+   "ar": "طائرة",
+   "pct": 60,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "A dog",
+   "ar": "كلب",
+   "pct": 50,
+   "ex": "",
+   "src": "next"
+  }
  ],
- errorNote: { en: 'The mistake we hear most: "I from Egypt", with no am. English needs the verb: I am from Egypt.', ar: 'الغلطة الأشهر: I from Egypt من غير am. الإنجليزي محتاج الفعل: I am from Egypt.' },
- /* the score line compares against this; a stage still completes on all answered, not on this */
- pass: 0.7,
- quiz: [
- { id: 'pq1', q: 'Which one is correct?', o: ['I am from Egypt.', 'I from Egypt.', 'Me from Egypt.', 'Am from Egypt.'], a: 0,
- why: { en: 'English needs the verb: I am from Egypt.', ar: 'الإنجليزي محتاج الفعل: I am from Egypt.' } },
- { id: 'pq2', q: 'How old are you? — which answer is right?', o: ['I am eleven.', 'I am eleven years.', 'I have eleven.', 'I eleven.'], a: 0,
- why: { en: 'The age comes without years.', ar: 'السن من غير years.' } },
- { id: 'pq3', q: 'Someone says Nice to meet you. What do you answer?', o: ['Nice to meet you too.', 'Me too.', 'Thank you.', 'Yes, I am.'], a: 0,
- why: { en: 'The full answer is Nice to meet you too.', ar: 'الرد الكامل Nice to meet you too.' } }
+ "video": {
+  "file": "eb1s2-presession.mp4",
+  "title": {
+   "en": "Before Session 2: greetings and the language you need in class",
+   "ar": "قبل الجلسة 2: التحيات ولغة الفصل"
+  },
+  "minutes": 3.1,
+  "covers": [
+   {
+    "en": "The greetings, and which one belongs to which time of day",
+    "ar": "التحيات، وكل تحية لأي وقت في اليوم"
+   },
+   {
+    "en": "How are you, and the answer with And you?",
+    "ar": "How are you، والرد مع And you"
+   },
+   {
+    "en": "The classroom language, and the six sentences you will say",
+    "ar": "لغة الفصل، والجمل الست التي ستقولها"
+   }
+  ]
+ },
+ "videoQs": [
+  {
+   "id": "vq1",
+   "q": "In the video, what do you say at nine in the morning?",
+   "o": [
+    "Good morning.",
+    "Good night.",
+    "See you tomorrow.",
+    "Sorry, I am late."
+   ],
+   "a": 0,
+   "why": {
+    "en": "Before twelve it is Good morning.",
+    "ar": "قبل الثانية عشرة نقول Good morning."
+   }
+  },
+  {
+   "id": "vq2",
+   "q": "Someone says Nice to meet you. What do you answer?",
+   "o": [
+    "Nice to meet you too.",
+    "Me too.",
+    "Thank you.",
+    "Yes, I am."
+   ],
+   "a": 0,
+   "why": {
+    "en": "The video names this as the mistake to avoid: the answer is Nice to meet you too.",
+    "ar": "الفيديو يذكر هذه الغلطة: الرد Nice to meet you too."
+   }
+  },
+  {
+   "id": "vq3",
+   "q": "Your teacher speaks too fast. What do you say?",
+   "o": [
+    "Can you repeat that, please?",
+    "I am fine, thanks.",
+    "Nice to meet you.",
+    "Goodbye."
+   ],
+   "a": 0,
+   "why": {
+    "en": "Can you repeat that, please? asks for the same words again.",
+    "ar": "Can you repeat that, please؟ تطلب إعادة الكلام."
+   }
+  },
+  {
+   "id": "vq4",
+   "q": "How many sentences does the video ask you to learn?",
+   "o": [
+    "Six",
+    "Four",
+    "Eight",
+    "Ten"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The video says six sentences, and names them one by one.",
+    "ar": "الفيديو يقول ست جمل، ويذكرها واحدة واحدة."
+   }
+  }
  ],
- readingTitle: { en: 'Listen, then answer: after the first class', ar: 'استمع ثم أجب: بعد أول حصة' },
- marks: [],
- dialogue: [
- { who: 'Salma and Karim', text: 'Hi! Are you in the new English class? Yes, I am. My name is Karim. I am Salma. Where are you from? I am from Tanta. I live in Cairo now. Me too! What is your favourite subject? English. I like reading short stories. Great. See you on Thursday! See you!', audio: 'eb1s1-talk.mp3' }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "pass": 0.7,
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"سيارة\"?",
+   "o": [
+    "a bus",
+    "a train",
+    "a bike",
+    "A car"
+   ],
+   "a": 3,
+   "why": {
+    "en": "A car means سيارة.",
+    "ar": "A car معناها سيارة."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"أتوبيس\"?",
+   "o": [
+    "a bike",
+    "a bus",
+    "A car",
+    "a train"
+   ],
+   "a": 1,
+   "why": {
+    "en": "a bus means أتوبيس.",
+    "ar": "a bus معناها أتوبيس."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"دراجة\"?",
+   "o": [
+    "a train",
+    "a bike",
+    "A car",
+    "a bus"
+   ],
+   "a": 1,
+   "why": {
+    "en": "a bike means دراجة.",
+    "ar": "a bike معناها دراجة."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"قطار\"?",
+   "o": [
+    "a bike",
+    "a bus",
+    "a train",
+    "A car"
+   ],
+   "a": 2,
+   "why": {
+    "en": "a train means قطار.",
+    "ar": "a train معناها قطار."
+   }
+  }
  ],
- readQ: { q: 'Where is Karim from?', o: ['Tanta', 'Cairo', 'Alexandria', 'Giza'], a: 0,
- why: { en: 'He says "I am from Tanta."', ar: 'يقول "I am from Tanta."' } },
- task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة.' }
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 2",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 2"
+ },
+ "marks": [
+  "A car",
+  "a bus",
+  "a bike",
+  "a train",
+  "a plane",
+  "A dog"
+ ],
+ "dialogue": [
+  {
+   "who": "Hoda",
+   "text": "Good morning! Are you new here?",
+   "ar": "صباح الخير! هل أنت جديد هنا؟",
+   "audio": "eb1s2-newtalk.mp3"
+  },
+  {
+   "who": "Youssef",
+   "text": "Yes, I am. My name is Youssef.",
+   "ar": "نعم. اسمي يوسف.",
+   "audio": "eb1s2-newtalk.mp3"
+  },
+  {
+   "who": "Hoda",
+   "text": "Nice to meet you, Youssef. I am Hoda.",
+   "ar": "تشرّفت بمعرفتك يا يوسف. أنا هدى.",
+   "audio": "eb1s2-newtalk.mp3"
+  },
+  {
+   "who": "Youssef",
+   "text": "Nice to meet you too. Sorry, how do you say this word in English?",
+   "ar": "وأنا أيضاً تشرّفت. آسف، كيف تقول هذه الكلمة بالإنجليزية؟",
+   "audio": "eb1s2-newtalk.mp3"
+  },
+  {
+   "who": "Hoda",
+   "text": "Notebook. Can you repeat that?",
+   "ar": "دفتر. هل يمكنك إعادة ذلك؟",
+   "audio": "eb1s2-newtalk.mp3"
+  }
+ ],
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Hoda, Youssef.",
+   "ar": "2 أشخاص بيتكلموا: Hoda، Youssef."
+  }
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ }
 };
 
 /* ---------- 9. STORY: part one of the seven, one part for this session ---------- */

@@ -661,38 +661,188 @@ window.SHADOW = {
  words here are the free-time words this unit has used so far, and the check is the language of the
  last two sessions. To be replaced from the Session 4 session once its material is found. */
 window.PREP = {
- next: 4,
- vocab: [
- { en: 'hobby', ar: 'هواية', pct: 100, ex: 'Do you have any hobbies?', src: 'session' },
- { en: 'be into', ar: 'مهتم بـ', pct: 90, ex: 'I am not really into it.', src: 'session' },
- { en: 'be good at', ar: 'شاطر في', pct: 80, ex: 'I am good at fixing things.', src: 'session' },
- { en: 'be interested in', ar: 'مهتم بـ', pct: 70, ex: 'Are you interested in learning new things?', src: 'session' },
- { en: 'free time', ar: 'وقت الفراغ', pct: 60, ex: 'What do you do in your free time?', src: 'session' },
- { en: 'give up', ar: 'يبطل', pct: 50, ex: 'I tried the guitar and gave up.', src: 'audio' },
- { en: 'memorabilia', ar: 'تذكارات', pct: 40, ex: 'collecting baseball memorabilia', src: 'session' },
- { en: 'would rather', ar: 'أفضل', pct: 30, ex: 'I would rather not say.', src: 'session' }
+ "next": 4,
+ "vocab": [
+  {
+   "en": "do a job-share",
+   "ar": "تقاسم الوظيفة بين شخصين",
+   "pct": 100,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "one of the perks",
+   "ar": "من مميزات الشغل",
+   "pct": 90,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "nine-to-five",
+   "ar": "شغل من 9 لـ 5",
+   "pct": 80,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "self-employed",
+   "ar": "شغال لنفسك",
+   "pct": 70,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "stuck in a rut",
+   "ar": "واقف مكانك من غير تغيير",
+   "pct": 60,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "a dead-end job",
+   "ar": "شغل ملهوش مستقبل",
+   "pct": 50,
+   "ex": "",
+   "src": "next"
+  }
  ],
- errorNote: { en: 'The mistake to watch is the question word in front of a hobby. A hobby that is a noun takes be: Are you into photography? A hobby that is a verb takes do: Do you read a lot? An ability takes can: Can you play the piano? And the answer is never just yes or no: Not really, I cook every day, but I am not really into it.', ar: 'الغلطة اللي خد بالك منها هي كلمة السؤال قبل الهواية. الهواية اللي اسم بتاخد be: Are you into photography؟ واللي فعل بتاخد do: Do you read a lot؟ والقدرة بتاخد can: Can you play the piano؟ والإجابة عمرها ما تبقى أيوه أو لأ بس: Not really, I cook every day, but I am not really into it.' },
- quiz: [
- { id: 'q1', q: '"___ you play a musical instrument?"', o: ['Can', 'Are', 'Do', 'Is'], a: 0,
- why: { en: 'Playing an instrument is an ability, so can.', ar: 'العزف قدرة، فبنستخدم can.' } },
- { id: 'q2', q: '"___ you interested in sports?"', o: ['Are', 'Do', 'Can', 'Does'], a: 0,
- why: { en: 'interested in is an adjective, so be.', ar: 'interested in صفة، فبنستخدم be.' } },
- { id: 'q3', q: '"I am not into cooking." "___"', o: ['Me neither.', 'Me too.', 'I am too.', 'So am I.'], a: 0,
- why: { en: 'A negative takes neither.', ar: 'النفي بياخد neither.' } },
- { id: 'q4', q: 'Which answer is the soft no?', o: ['Not really, I cook every day, but I am not into it.', 'No.', 'I hate cooking.', 'Cooking is not good.'], a: 0,
- why: { en: 'not really, then a reason, then the truth.', ar: 'not really، وبعدها سبب، وبعدها الحقيقة.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"تقاسم الوظيفة بين شخصين\"?",
+   "o": [
+    "one of the perks",
+    "self-employed",
+    "nine-to-five",
+    "do a job-share"
+   ],
+   "a": 3,
+   "why": {
+    "en": "do a job-share means تقاسم الوظيفة بين شخصين.",
+    "ar": "do a job-share معناها تقاسم الوظيفة بين شخصين."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"من مميزات الشغل\"?",
+   "o": [
+    "nine-to-five",
+    "one of the perks",
+    "do a job-share",
+    "self-employed"
+   ],
+   "a": 1,
+   "why": {
+    "en": "one of the perks means من مميزات الشغل.",
+    "ar": "one of the perks معناها من مميزات الشغل."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"شغل من 9 لـ 5\"?",
+   "o": [
+    "self-employed",
+    "nine-to-five",
+    "do a job-share",
+    "one of the perks"
+   ],
+   "a": 1,
+   "why": {
+    "en": "nine-to-five means شغل من 9 لـ 5.",
+    "ar": "nine-to-five معناها شغل من 9 لـ 5."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"شغال لنفسك\"?",
+   "o": [
+    "nine-to-five",
+    "one of the perks",
+    "self-employed",
+    "do a job-share"
+   ],
+   "a": 2,
+   "why": {
+    "en": "self-employed means شغال لنفسك.",
+    "ar": "self-employed معناها شغال لنفسك."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: what is Sara into, and what is she not into?', ar: 'اسمع تاني: سارة بتحب إيه ومش بتحب إيه؟' },
- dialogue: [
- { who: 'A', text: 'Are you into photography?', ar: 'إنت مهتم بالتصوير؟' },
- { who: 'B', text: 'Not really. I mean, I take photos on my phone, but I am not really into it.', ar: 'مش أوي. يعني بصور بالموبايل، بس مش متحمس له.' },
- { who: 'A', text: 'What do you do in your free time, then?', ar: 'طب بتعمل إيه في وقت فراغك؟' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 4",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 4"
+ },
+ "dialogue": [
+  {
+   "who": "Interviewer",
+   "text": "Thanks for coming to the interview today. It's nice to meet you. To begin with, why don't you tell us a little bit about yourself?",
+   "ar": "شكراً لمجيئك للمقابلة النهاردة. سعيد بلقائك. في البداية، ما تحكيش لنا شوية عن نفسك؟",
+   "audio": "l4s4-s01-slow.wav"
+  },
+  {
+   "who": "Applicant",
+   "text": "Well, I've always been interested in teaching in a language program like this, and I graduated with a degree in English and Psychology eight years ago. Then I landed my first job overseas in Japan.",
+   "ar": "بص، أنا دايماً كنت مهتم إني أدرّس في برنامج لغات زي ده، واتخرجت في إنجليزي وعلم نفس من تمان سنين. وبعدها لقيت أول شغل ليا برة في اليابان.",
+   "audio": "l4s4-s02-slow.wav"
+  },
+  {
+   "who": "Applicant",
+   "text": "I worked full-time for a private language school in Tokyo for the first two years, and then I found a job at a community college.",
+   "ar": "اشتغلت فُل تايم في مدرسة لغات خاصة في طوكيو أول سنتين، وبعدها لقيت شغل في كلية مجتمع.",
+   "audio": "l4s4-s03-slow.wav"
+  },
+  {
+   "who": "Interviewer",
+   "text": "So exactly what did you do in your work there?",
+   "ar": "طب بالظبط عملت إيه في شغلك هناك؟",
+   "audio": "l4s4-s04-slow.wav"
+  },
+  {
+   "who": "Applicant",
+   "text": "Well, I taught English and culinary arts.",
+   "ar": "طيب، درّست إنجليزي وفنون طبخ.",
+   "audio": "l4s4-s05-slow.wav"
+  }
  ],
- readQ: { q: '"I am good ___ fixing things."',
- o: ['at', 'in', 'on', 'for'], a: 0,
- why: { en: 'good at + noun or -ing.', ar: 'good at + اسم أو فعل بـ ing.' } },
- marks: ['hobby', 'be into', 'be good at', 'interested in', 'free time', 'give up', 'memorabilia', 'would rather'],
- videoQs: []
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Interviewer, Applicant.",
+   "ar": "2 أشخاص بيتكلموا: Interviewer، Applicant."
+  }
+ },
+ "marks": [
+  "do a job-share",
+  "one of the perks",
+  "nine-to-five",
+  "self-employed",
+  "stuck in a rut",
+  "a dead-end job"
+ ],
+ "videoQs": [],
+ "title": {
+  "en": "Words to memorise before Session 4",
+  "ar": "كلمات تحفظها قبل الجلسة 4"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "videoNote": {
+  "en": "The video for Session 4 is not available yet. The words and the conversation above are from that session.",
+  "ar": "فيديو الجلسة 4 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
+ }
 };

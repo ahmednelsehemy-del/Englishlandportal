@@ -598,50 +598,188 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 5 ---------- */
 window.PREP = {
- next: 5,
- vocab: [
- { en: 'There\'s a …', ar: 'يوجد …', pct: 100, ex: 'There\'s a big supermarket.', src: 'session-t' },
- { en: 'There are some …', ar: 'يوجد بعض …', pct: 85, ex: 'There are some outdoor cafes.', src: 'session-t' },
- { en: 'a couple of', ar: 'اثنان أو ثلاثة', pct: 70, ex: 'There are a couple of movie theaters.', src: 'session-t' },
- { en: 'a lot of', ar: 'كثير من', pct: 55, ex: 'There are a lot of restaurants.', src: 'session-t' },
- { en: 'There\'s no …', ar: 'لا يوجد …', pct: 40, ex: 'There\'s no mall.', src: 'session-t' }
+ "next": 5,
+ "vocab": [
+  {
+   "en": "It is eleven (o clock).",
+   "ar": "إنها الحادية عشرة تماماً.",
+   "pct": 100,
+   "ex": "The play starts at eleven o clock.",
+   "src": "next"
+  },
+  {
+   "en": "It is ten-thirty.",
+   "ar": "إنها العاشرة والنصف.",
+   "pct": 90,
+   "ex": "I finish work at ten-thirty.",
+   "src": "next"
+  },
+  {
+   "en": "It is eight-fifty. / It is ten to nine.",
+   "ar": "إنها الثامنة وخمسون، أي التاسعة إلا عشر دقائق.",
+   "pct": 80,
+   "ex": "It is ten to nine. We must go now.",
+   "src": "next"
+  },
+  {
+   "en": "It is twelve a.m. / It is midnight.",
+   "ar": "إنها الثانية عشرة ليلاً، أي منتصف الليل.",
+   "pct": 70,
+   "ex": "The club closes at midnight.",
+   "src": "next"
+  },
+  {
+   "en": "It is twelve p.m. / It is noon.",
+   "ar": "إنها الثانية عشرة ظهراً، أي الظهر.",
+   "pct": 60,
+   "ex": "The exhibit opens at noon.",
+   "src": "next"
+  },
+  {
+   "en": "I am starving. / Me too.",
+   "ar": "أنا جائع جداً. / وأنا أيضاً.",
+   "pct": 50,
+   "ex": "Positive sentence, so me too.",
+   "src": "next"
+  }
  ],
- errorNote: { en: 'One thing takes there\'s, more than one takes there are. Say "there\'s a park", not "there are a park", and "there are no clubs", not "there\'s no clubs".', ar: 'الشيء الواحد يأخذ there\'s، وأكثر من واحد يأخذ there are. قل there\'s a park وليس there are a park، وthere are no clubs وليس there\'s no clubs.' },
- quiz: [
- { id: 'q1', q: '___ two nice cafes in my street.', o: ['There are', 'There\'s', 'There is', 'It is'], a: 0,
- why: { en: 'Two cafes is plural, so there are.', ar: 'مقهيان جمع، فنقول there are.' } },
- { id: 'q2', q: 'There\'s ___ mall in Parkview.', o: ['no', 'not', 'any', 'none'], a: 0,
- why: { en: 'The negative is there\'s no + noun.', ar: 'النفي هو there\'s no + اسم.' } },
- { id: 'q3', q: 'There are a ___ of movie theaters.', o: ['couple', 'lot', 'some', 'much'], a: 0,
- why: { en: 'A couple of means two or three.', ar: 'a couple of تعني اثنين أو ثلاثة.' } },
- { id: 'q4', q: 'Which sentence is correct?', o: ['There is a new swimming pool.', 'There is a swimming new pool.', 'There are a new swimming pool.', 'There have a new swimming pool.'], a: 0,
- why: { en: 'Adjectives go before the noun, and one pool takes there is.', ar: 'الصفة قبل الاسم، والمسبح الواحد يأخذ there is.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"إنها الحادية عشرة تماماً.\"?",
+   "o": [
+    "It is ten-thirty.",
+    "It is twelve a.m. / It is midnight.",
+    "It is eight-fifty. / It is ten to nine.",
+    "It is eleven (o clock)."
+   ],
+   "a": 3,
+   "why": {
+    "en": "It is eleven (o clock). means إنها الحادية عشرة تماماً..",
+    "ar": "It is eleven (o clock). معناها إنها الحادية عشرة تماماً.."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"إنها العاشرة والنصف.\"?",
+   "o": [
+    "It is eight-fifty. / It is ten to nine.",
+    "It is ten-thirty.",
+    "It is eleven (o clock).",
+    "It is twelve a.m. / It is midnight."
+   ],
+   "a": 1,
+   "why": {
+    "en": "It is ten-thirty. means إنها العاشرة والنصف..",
+    "ar": "It is ten-thirty. معناها إنها العاشرة والنصف.."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"إنها الثامنة وخمسون، أي التاسعة إلا عشر دقائق.\"?",
+   "o": [
+    "It is twelve a.m. / It is midnight.",
+    "It is eight-fifty. / It is ten to nine.",
+    "It is eleven (o clock).",
+    "It is ten-thirty."
+   ],
+   "a": 1,
+   "why": {
+    "en": "It is eight-fifty. / It is ten to nine. means إنها الثامنة وخمسون، أي التاسعة إلا عشر دقائق..",
+    "ar": "It is eight-fifty. / It is ten to nine. معناها إنها الثامنة وخمسون، أي التاسعة إلا عشر دقائق.."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"إنها الثانية عشرة ليلاً، أي منتصف الليل.\"?",
+   "o": [
+    "It is eight-fifty. / It is ten to nine.",
+    "It is ten-thirty.",
+    "It is twelve a.m. / It is midnight.",
+    "It is eleven (o clock)."
+   ],
+   "a": 2,
+   "why": {
+    "en": "It is twelve a.m. / It is midnight. means إنها الثانية عشرة ليلاً، أي منتصف الليل..",
+    "ar": "It is twelve a.m. / It is midnight. معناها إنها الثانية عشرة ليلاً، أي منتصف الليل.."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: Amy, Paul and Stacy', ar: 'اسمع مرة أخرى: إيمي وبول وستايسي' },
- dialogue: [
- { who: 'Amy, Paul and Stacy', text: 'Listen again to the recording before the next class. Listen for there is and there are, and for the words convenient, nice and boring.', audio: 'au-s4-media1.mp3' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 5",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 5"
+ },
+ "dialogue": [
+  {
+   "who": "Ross",
+   "text": "Hi everybody. You are listening to KYMZ on 98.6. My name is Ross Williams. So, what is on this weekend?",
+   "ar": "",
+   "audio": "l2s5-s01-slow.wav"
+  },
+  {
+   "who": "Ross",
+   "text": "Okay, now on Saturday night there is a children concert at the park. There is music, dancing, and games. Sounds like a lot of fun. The concert starts at 5:30 p.m. So, that is 5:30 p.m. tomorrow at the park.",
+   "ar": "",
+   "audio": "l2s5-s02-slow.wav"
+  },
+  {
+   "who": "Ross",
+   "text": "On Sunday, there is an art exhibit at the museum all afternoon. The exhibit is called Computer Crazy. There is work from local artists, so go down to the museum on Sunday. Um, it starts at 12:00 noon. That is 12:00 on Sunday.",
+   "ar": "",
+   "audio": "l2s5-s03-slow.wav"
+  },
+  {
+   "who": "Ross",
+   "text": "Okay, soccer fans, listen up. The 3:00 match on Saturday at the stadium is now at 3:30. That is 3:30 there at the stadium.",
+   "ar": "",
+   "audio": "l2s5-s04-slow.wav"
+  },
+  {
+   "who": "Ross",
+   "text": "Finally, if you like theater, go and see the play Are You Okay? It is on Saturday night at the city theater. They say it is very funny. It starts at 7:45.",
+   "ar": "",
+   "audio": "l2s5-s05-slow.wav"
+  }
  ],
- marks: ['convenient', 'boring', 'mall', 'park', 'supermarket'],
- readQ: { q: 'Which word tells you that Parkview has everything near it?', o: ['convenient', 'boring', 'expensive', 'quiet'], a: 0,
- why: { en: 'Amy says Parkview is convenient: the supermarket and the stores are near.', ar: 'تقول إيمي إن باركفيو convenient: السوق والمتاجر قريبة.' } },
- videoQs: [
- { id: 'v1', q: 'What time does the concert start?', o: ['At 7:45', 'At 5:30', 'At 10:00', 'At 4:15'], a: 0,
- why: { en: 'The video says: It starts at 7:45.', ar: 'الفيديو بيقول: It starts at 7:45.' } },
- { id: 'v2', q: 'How do you say 4:15 the other way?', o: ['a quarter after four', 'a quarter to four', 'four to fifteen', 'half past four'], a: 0,
- why: { en: 'Four-fifteen is also a quarter after four.', ar: 'four-fifteen هي نفسها a quarter after four.' } },
- { id: 'v3', q: 'Which one comes after a negative sentence?', o: ['Me neither', 'Me too', 'Me also', 'So do I'], a: 0,
- why: { en: 'After a negative sentence we say me neither.', ar: 'بعد الجملة المنفية بنقول me neither.' } },
- { id: 'v4', q: 'What is missing in "What time the concert starts?"', o: ['does', 'is', 'a subject', 'nothing'], a: 0,
- why: { en: 'The question needs does: What time does the concert start?', ar: 'السؤال محتاج does: What time does the concert start؟' } }
+ "marks": [
+  "It is eleven (o clock).",
+  "It is ten-thirty.",
+  "It is eight-fifty. / It is ten to nine.",
+  "It is twelve a.m. / It is midnight.",
+  "It is twelve p.m. / It is noon.",
+  "I am starving. / Me too."
  ],
- video: {
- title: { en: 'Watch before Session 5: the time, and me too / me neither', ar: 'شاهد قبل الجلسة 5: الساعة، و me too و me neither' },
- file: 'final-prep-s4.mp4',
- minutes: 2.3,
- covers: [
- { en: 'The time two ways: four-fifteen and a quarter after four', ar: 'الساعة بطريقتين: four-fifteen و a quarter after four' },
- { en: 'What time does it start? and the answer with at', ar: 'What time does it start؟ والجواب بـ at' },
- { en: 'Me too after a positive sentence, me neither after a negative', ar: 'Me too بعد الجملة المثبتة، و me neither بعد المنفية' }
- ] }
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "1 people speak: Ross.",
+   "ar": "1 أشخاص بيتكلموا: Ross."
+  }
+ },
+ "videoQs": [],
+ "title": {
+  "en": "Words to memorise before Session 5",
+  "ar": "كلمات تحفظها قبل الجلسة 5"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "videoNote": {
+  "en": "The video for Session 5 is not available yet. The words and the conversation above are from that session.",
+  "ar": "فيديو الجلسة 5 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
+ }
 };

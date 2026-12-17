@@ -675,50 +675,246 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 6 ---------- */
 window.PREP = {
- next: 6,
- vocab: [
- { en: 'What are you doing?', ar: 'ماذا تفعل الآن؟', pct: 100, ex: 'What are you doing right now?', src: 'session' },
- { en: 'I am watching TV.', ar: 'أشاهد التلفاز الآن.', pct: 85, ex: 'I am watching TV, so I cannot come.', src: 'auth' },
- { en: 'He is working these days.', ar: 'هو يعمل هذه الأيام.', pct: 70, ex: 'My brother is working these days.', src: 'session' },
- { en: 'twenty to eleven', ar: 'العاشرة إلا عشرين دقيقة (10:40)', pct: 55, ex: 'It is twenty to eleven.', src: 'session-t' },
- { en: 'ten to ten', ar: 'العاشرة إلا عشر دقائق (9:50)', pct: 40, ex: 'It is ten to ten.', src: 'session-t' }
+ "next": 6,
+ "vocab": [
+  {
+   "en": "apartment buildings",
+   "ar": "عمارات سكنية",
+   "pct": 100,
+   "ex": "some apartment buildings",
+   "src": "next"
+  },
+  {
+   "en": "fast-food places",
+   "ar": "مطاعم وجبات سريعة",
+   "pct": 90,
+   "ex": "some fast-food places",
+   "src": "next"
+  },
+  {
+   "en": "a museum",
+   "ar": "متحف",
+   "pct": 80,
+   "ex": "a museum",
+   "src": "next"
+  },
+  {
+   "en": "a park",
+   "ar": "حديقة",
+   "pct": 70,
+   "ex": "a park",
+   "src": "next"
+  },
+  {
+   "en": "restaurants",
+   "ar": "مطاعم",
+   "pct": 60,
+   "ex": "some restaurants",
+   "src": "next"
+  },
+  {
+   "en": "a supermarket",
+   "ar": "سوق كبير",
+   "pct": 50,
+   "ex": "a supermarket",
+   "src": "next"
+  }
  ],
- errorNote: { en: 'Session 6 starts the present continuous: be + verb-ing. Say "I am watching", not "I watching", and "she is working", not "she working". For the time, the hour comes after to and after past.', ar: 'الجلسة 6 تبدأ المضارع المستمر: be + الفعل مع ing. قل I am watching وليس I watching، وshe is working وليس she working. وفي الوقت، الساعة تأتي بعد to وبعد past.' },
- quiz: [
- { id: 'q1', q: 'Look! She ___ TV.', o: ['is watching', 'watches', 'watching', 'is watch'], a: 0,
- why: { en: 'Present continuous: she is watching. We use it for something happening now.', ar: 'المضارع المستمر: she is watching، ونستخدمه لشيء يحدث الآن.' } },
- { id: 'q2', q: 'What ___ you doing now?', o: ['are', 'do', 'is', 'be'], a: 0,
- why: { en: 'You takes are: What are you doing?', ar: 'you تأخذ are: What are you doing?' } },
- { id: 'q3', q: '10:40 is ___.', o: ['twenty to eleven', 'twenty after ten', 'ten to eleven', 'forty to ten'], a: 0,
- why: { en: 'Twenty minutes before eleven: twenty to eleven.', ar: 'عشرون دقيقة قبل الحادية عشرة: twenty to eleven.' } },
- { id: 'q4', q: 'It is 8:45. It is a quarter ___ nine.', o: ['to', 'after', 'past', 'at'], a: 0,
- why: { en: 'A quarter before the hour takes to: a quarter to nine.', ar: 'الربع قبل الساعة يأخذ to: a quarter to nine.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"عمارات سكنية\"?",
+   "o": [
+    "fast-food places",
+    "a park",
+    "a museum",
+    "apartment buildings"
+   ],
+   "a": 3,
+   "why": {
+    "en": "apartment buildings means عمارات سكنية.",
+    "ar": "apartment buildings معناها عمارات سكنية."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"مطاعم وجبات سريعة\"?",
+   "o": [
+    "a museum",
+    "fast-food places",
+    "apartment buildings",
+    "a park"
+   ],
+   "a": 1,
+   "why": {
+    "en": "fast-food places means مطاعم وجبات سريعة.",
+    "ar": "fast-food places معناها مطاعم وجبات سريعة."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"متحف\"?",
+   "o": [
+    "a park",
+    "a museum",
+    "apartment buildings",
+    "fast-food places"
+   ],
+   "a": 1,
+   "why": {
+    "en": "a museum means متحف.",
+    "ar": "a museum معناها متحف."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"حديقة\"?",
+   "o": [
+    "a museum",
+    "fast-food places",
+    "a park",
+    "apartment buildings"
+   ],
+   "a": 2,
+   "why": {
+    "en": "a park means حديقة.",
+    "ar": "a park معناها حديقة."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: a concert at the park', ar: 'اسمع مرة أخرى: حفل في الحديقة' },
- dialogue: [
- { who: 'Kyle and Erin', text: 'Listen again to the plan for the concert, and hear how the time moves from 7:00 to 6:45.', audio: 'au-s5-media2.mp3' },
- { who: 'Omar and Carly', text: 'Listen again to the cafe. Notice me too and me neither, and then the answer It is on me today.', audio: 'au-s5-media3.mp3' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 6",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 6"
+ },
+ "dialogue": [
+  {
+   "who": "Narrator",
+   "text": "It is 2:30 p.m. on Saturday, and Anita is at work in San Francisco. She usually relaxes on Saturdays, but she is working this weekend. Right now, she is taking a break and listening to her voicemail. All her friends are having fun.",
+   "ar": "",
+   "audio": "l2s6-s01-slow.wav"
+  },
+  {
+   "who": "Yoko",
+   "text": "Saturday, 8:45 a.m. Hi Anita, this is Yoko. I am calling from a ski resort in Lake Tahoe. Lisa and I are skiing today. It is so beautiful here, and there is lots of snow. It is snowing right now. I am sorry you are working. What is the weather like in San Francisco? Give me a call. Bye.",
+   "ar": "",
+   "audio": "l2s6-s02-slow.wav"
+  },
+  {
+   "who": "Bill",
+   "text": "Saturday, 10:20 a.m. Hi, it is Bill. Listen, Marcos and I are at the beach in Santa Cruz. Come and join us. Do not worry, we are not swimming. It is too cold and cloudy. See you.",
+   "ar": "",
+   "audio": "l2s6-s03-slow.wav"
+  },
+  {
+   "who": "Nathan",
+   "text": "Saturday, 11:15 a.m. Hey Anita, this is Nathan. I am in San Jose with Katie and Rob. They are playing tennis, and I am watching. It is nice and sunny. I hope it is not raining there. Call me. Bye.",
+   "ar": "",
+   "audio": "l2s6-s04-slow.wav"
+  }
  ],
- marks: ['What time', 'starts', 'finish', 'meet', 'early'],
- readQ: { q: 'What time do Kyle and Erin agree to meet?', o: ['6:45', '7:00', '7:30', '5:30'], a: 0,
- why: { en: 'They first say 7:00, then change it to 6:45 because there are not usually many seats.', ar: 'يقولان 7:00 أولاً، ثم يغيرانه إلى 6:45 لأن المقاعد لا تكون كثيرة عادة.' } },
- videoQs: [
- { id: 'v1', q: 'Which spelling is correct?', o: ['swimming', 'swiming', 'swim', 'swims'], a: 0,
- why: { en: 'Swim ends in one vowel and one consonant, so the consonant doubles: swimming.', ar: 'swim تنتهي بحرف متحرك وحرف ساكن، فيتضاعف الساكن: swimming.' } },
- { id: 'v2', q: 'A: Are you working today? B: ___', o: ['No, I am not.', 'No, I am.', 'No, I do not.', 'No, I not.'], a: 0,
- why: { en: 'The short answer to a question with are is No, I am not, or No, I am not working.', ar: 'الجواب القصير لسؤال بـ are هو No, I am not.' } },
- { id: 'v3', q: 'Which sentence is about right now?', o: ['It is raining now.', 'It rains every winter.', 'It snows in winter.', 'It is cold in winter.'], a: 0,
- why: { en: 'Now means the present continuous: it is raining.', ar: 'now تعني المضارع المستمر: it is raining.' } }
+ "marks": [
+  "apartment buildings",
+  "fast-food places",
+  "a museum",
+  "a park",
+  "restaurants",
+  "a supermarket"
  ],
- video: {
- title: { en: 'Watch before Session 6: what are you doing, and what is the weather like?', ar: 'شاهد قبل الجلسة 6: ماذا تفعل، وكيف الطقس؟' },
- file: 'final-prep-s6.mp4',
- minutes: 3.3,
- covers: [
- { en: 'The present continuous: am, is, are plus the verb with -ing, and the three spelling rules', ar: 'المضارع المستمر: am وis وare مع الفعل وing، وقواعد الإضافة الثلاث' },
- { en: 'The negative and the short answers, and the two mistakes to avoid', ar: 'النفي والأجوبة القصيرة، والخطأان الشائعان' },
- { en: 'The seasons and the weather, and the five sentences to repeat aloud', ar: 'الفصول والطقس، والجمل الخمس التي تكررها بصوت عالٍ' }
- ]
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 2,
+  "why": {
+   "en": "4 people speak: Narrator, Yoko, Bill, Nathan.",
+   "ar": "4 أشخاص بيتكلموا: Narrator، Yoko، Bill، Nathan."
+  }
+ },
+ "videoQs": [
+  {
+   "id": "v1",
+   "q": "Which spelling is correct?",
+   "o": [
+    "swimming",
+    "swiming",
+    "swim",
+    "swims"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Swim ends in one vowel and one consonant, so the consonant doubles: swimming.",
+    "ar": "swim تنتهي بحرف متحرك وحرف ساكن، فيتضاعف الساكن: swimming."
+   }
+  },
+  {
+   "id": "v2",
+   "q": "A: Are you working today? B: ___",
+   "o": [
+    "No, I am not.",
+    "No, I am.",
+    "No, I do not.",
+    "No, I not."
+   ],
+   "a": 0,
+   "why": {
+    "en": "The short answer to a question with are is No, I am not, or No, I am not working.",
+    "ar": "الجواب القصير لسؤال بـ are هو No, I am not."
+   }
+  },
+  {
+   "id": "v3",
+   "q": "Which sentence is about right now?",
+   "o": [
+    "It is raining now.",
+    "It rains every winter.",
+    "It snows in winter.",
+    "It is cold in winter."
+   ],
+   "a": 0,
+   "why": {
+    "en": "Now means the present continuous: it is raining.",
+    "ar": "now تعني المضارع المستمر: it is raining."
+   }
+  }
+ ],
+ "video": {
+  "title": {
+   "en": "Watch before Session 6: what are you doing, and what is the weather like?",
+   "ar": "شاهد قبل الجلسة 6: ماذا تفعل، وكيف الطقس؟"
+  },
+  "file": "final-prep-s6.mp4",
+  "minutes": 3.3,
+  "covers": [
+   {
+    "en": "The present continuous: am, is, are plus the verb with -ing, and the three spelling rules",
+    "ar": "المضارع المستمر: am وis وare مع الفعل وing، وقواعد الإضافة الثلاث"
+   },
+   {
+    "en": "The negative and the short answers, and the two mistakes to avoid",
+    "ar": "النفي والأجوبة القصيرة، والخطأان الشائعان"
+   },
+   {
+    "en": "The seasons and the weather, and the five sentences to repeat aloud",
+    "ar": "الفصول والطقس، والجمل الخمس التي تكررها بصوت عالٍ"
+   }
+  ]
+ },
+ "title": {
+  "en": "Words to memorise before Session 6",
+  "ar": "كلمات تحفظها قبل الجلسة 6"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  }
 };

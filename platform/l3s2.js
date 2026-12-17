@@ -910,36 +910,188 @@ window.SHADOW = {
 /* Session 3 is already live: what language is it from, with a kind of and kind of like. This preparation
  is written from that session's own material, so the two fit together. */
 window.PREP = {
- next: 3,
- vocab: [
- { en: 'a kind of', ar: 'نوع من', pct: 100, ex: 'Kimbap is a kind of snack.', src: 'session' },
- { en: 'kind of like', ar: 'شبه', pct: 90, ex: 'A crepe is kind of like a pancake.', src: 'session' },
- { en: 'a snack', ar: 'سناك', pct: 80, ex: 'Kimbap is a kind of snack.', src: 'session' },
- { en: 'a dessert', ar: 'حلو', pct: 70, ex: 'A crepe is a kind of dessert.', src: 'session' },
- { en: 'a soup', ar: 'شوربة', pct: 60, ex: 'Gazpacho is a kind of soup.', src: 'session' },
- { en: 'a drink', ar: 'مشروب', pct: 50, ex: 'Lassi is a kind of drink.', src: 'session' },
- { en: 'bread', ar: 'عيش', pct: 40, ex: 'A tortilla is a kind of bread.', src: 'session' },
- { en: 'a musical instrument', ar: 'آلة موسيقية', pct: 30, ex: 'A balalaika is a kind of musical instrument.', src: 'session' }
+ "next": 3,
+ "vocab": [
+  {
+   "en": "a snack",
+   "ar": "سناك، أكلة خفيفة",
+   "pct": 100,
+   "ex": "Kimbap is a kind of snack.",
+   "src": "next"
+  },
+  {
+   "en": "a dessert",
+   "ar": "حلو",
+   "pct": 90,
+   "ex": "A crêpe is a kind of dessert.",
+   "src": "next"
+  },
+  {
+   "en": "a soup",
+   "ar": "شوربة",
+   "pct": 80,
+   "ex": "Gazpacho is a kind of soup.",
+   "src": "next"
+  },
+  {
+   "en": "a drink",
+   "ar": "مشروب",
+   "pct": 70,
+   "ex": "Lassi is a kind of drink.",
+   "src": "next"
+  },
+  {
+   "en": "bread",
+   "ar": "عيش",
+   "pct": 60,
+   "ex": "A tortilla is a kind of bread.",
+   "src": "next"
+  },
+  {
+   "en": "a sandwich",
+   "ar": "ساندوتش",
+   "pct": 50,
+   "ex": "Hamburger is a kind of sandwich.",
+   "src": "next"
+  }
  ],
- errorNote: { en: 'After a kind of the group word takes no article: a kind of snack, not a kind of a snack. After kind of like it does take one: kind of like a pancake.', ar: 'بعد a kind of كلمة المجموعة من غير أداة، وبعد kind of like لازم الأداة.' },
- quiz: [
- { id: 'q1', q: 'Kimbap is a kind of ___.', o: ['snack', 'a snack', 'snacks', 'the snack'], a: 0,
- why: { en: 'No article after a kind of.', ar: 'بدون أداة بعد a kind of.' } },
- { id: 'q2', q: 'A crepe is kind of ___ a pancake.', o: ['like', 'as', 'of', 'to'], a: 0,
- why: { en: 'The phrase is kind of like.', ar: 'العبارة هي kind of like.' } },
- { id: 'q3', q: 'The word hamburger is ___.', o: ['German', 'Germany', 'Germanic', 'german'], a: 0,
- why: { en: 'The language is German; Germany is the country.', ar: 'اللغة German، و Germany البلد.' } },
- { id: 'q4', q: 'Which sentence explains a word?', o: ['It is a kind of dessert.', 'I do not like dessert.', 'Where is the dessert?', 'Two desserts, please.'], a: 0,
- why: { en: 'Only the first says what the thing is.', ar: 'الأولى بس بتقول الحاجة إيه.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"سناك، أكلة خفيفة\"?",
+   "o": [
+    "a dessert",
+    "a drink",
+    "a soup",
+    "a snack"
+   ],
+   "a": 3,
+   "why": {
+    "en": "a snack means سناك، أكلة خفيفة.",
+    "ar": "a snack معناها سناك، أكلة خفيفة."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"حلو\"?",
+   "o": [
+    "a soup",
+    "a dessert",
+    "a snack",
+    "a drink"
+   ],
+   "a": 1,
+   "why": {
+    "en": "a dessert means حلو.",
+    "ar": "a dessert معناها حلو."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"شوربة\"?",
+   "o": [
+    "a drink",
+    "a soup",
+    "a snack",
+    "a dessert"
+   ],
+   "a": 1,
+   "why": {
+    "en": "a soup means شوربة.",
+    "ar": "a soup معناها شوربة."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"مشروب\"?",
+   "o": [
+    "a soup",
+    "a dessert",
+    "a drink",
+    "a snack"
+   ],
+   "a": 2,
+   "why": {
+    "en": "a drink means مشروب.",
+    "ar": "a drink معناها مشروب."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: the cafe on', ar: 'اسمع تاني: القهوة' },
- dialogue: [
- { who: 'Yuki and Stan', text: 'In Session 3 you hear Yuki and Stan at a cafe, and Stan explains the word sprinkles with a kind of and kind of like. Before the class, listen to the recording once and write every word you do not know.' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 3",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 3"
+ },
+ "dialogue": [
+  {
+   "who": "Youssef",
+   "text": "What is that? It looks like a kind of bread.",
+   "ar": "ده إيه؟ شكله نوع من العيش.",
+   "audio": "l3s3-s01-slow.wav"
+  },
+  {
+   "who": "Hana",
+   "text": "That is a baladi loaf. It is a kind of bread, and it is kind of like a big pancake.",
+   "ar": "ده رغيف بلدي. هو نوع من العيش، وشبه البان كيك الكبير.",
+   "audio": "l3s3-s02-slow.wav"
+  },
+  {
+   "who": "Youssef",
+   "text": "And this yellow one?",
+   "ar": "والصفرا دي؟",
+   "audio": "l3s3-s03-slow.wav"
+  },
+  {
+   "who": "Hana",
+   "text": "That is karkadeh. It is a kind of drink. It is kind of like tea, but it is cold and it is red.",
+   "ar": "ده كركديه. هو نوع من المشروبات، وشبه الشاي، بس بارد وأحمر.",
+   "audio": "l3s3-s04-slow.wav"
+  },
+  {
+   "who": "Youssef",
+   "text": "I know tea. So you can drink it hot too?",
+   "ar": "أنا أعرف الشاي. يعني ممكن تشربها سخنة كمان؟",
+   "audio": "l3s3-s05-slow.wav"
+  }
  ],
- readQ: { q: 'What are sprinkles?',
- o: ['A kind of candy', 'A kind of soup', 'A kind of bread'], a: 0,
- why: { en: 'Stan says: They are a kind of candy.', ar: 'ستان بيقول: They are a kind of candy.' } },
- marks: ['a kind of', 'kind of like', 'a snack', 'a dessert', 'a soup', 'a drink', 'bread', 'a musical instrument'],
- videoQs: []
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Youssef, Hana.",
+   "ar": "2 أشخاص بيتكلموا: Youssef، Hana."
+  }
+ },
+ "marks": [
+  "a snack",
+  "a dessert",
+  "a soup",
+  "a drink",
+  "bread",
+  "a sandwich"
+ ],
+ "videoQs": [],
+ "title": {
+  "en": "Words to memorise before Session 3",
+  "ar": "كلمات تحفظها قبل الجلسة 3"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "videoNote": {
+  "en": "The video for Session 3 is not available yet. The words and the conversation above are from that session.",
+  "ar": "فيديو الجلسة 3 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
+ }
 };

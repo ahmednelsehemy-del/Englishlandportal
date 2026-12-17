@@ -691,56 +691,146 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR THE NEXT LEVEL ---------- */
 window.PREP = {
- next: 7,
- title: { en: 'The words to memorise before Session 7', ar: 'الكلمات اللي تحفظها قبل الجلسة 7' },
- lead: { en: 'Six words from the pre-session page, and the seven sentences that use them. Say each one out loud three times.', ar: 'ست كلمات من جزء التحضير، والسبع جمل اللي تستخدمها. قُل كل واحدة بصوت عالٍ تلات مرات.' },
- vocab: [
- { en: 'celebrity', ar: 'مشهور / مشهورة', pct: 100, ex: 'Who is your favorite celebrity?', src: 'session' },
- { en: 'football player', ar: 'لاعب كورة', pct: 100, ex: 'He is a football player.', src: 'session' },
- { en: 'matches', ar: 'مباريات', pct: 100, ex: 'His matches are exciting.', src: 'session' },
- { en: 'exciting', ar: 'حماسي / مثير', pct: 100, ex: 'His matches are exciting.', src: 'session' },
- { en: 'singer', ar: 'مغنّي / مغنّية', pct: 100, ex: 'She is a popular singer.', src: 'session' },
- { en: 'voice', ar: 'صوت', pct: 100, ex: 'Her voice is awesome.', src: 'session' }
- ],
- video: {
- file: 'eb1s6-presession.mp4',
- title: { en: 'Before Session 6: your favorite celebrity and your family', ar: 'قبل الجلسة 6: مشهورك المفضل وعيلتك' },
- minutes: 1.8,
- covers: [
- { en: 'Who is your favorite celebrity, and what does he or she do', ar: 'مين مشهورك المفضل، وبيعمل إيه' },
- { en: 'his, her and their, and when each one is used', ar: 'his و her و their، وكل واحدة بتتقال امتى' },
- { en: 'The seven sentences you will say in Session 6', ar: 'السبع جمل اللي هتقولها في الجلسة 6' }
- ]
+ "next": "exam",
+ "title": {
+  "en": "Before the exam",
+  "ar": "قبل الامتحان"
  },
- videoQs: [
- { id: 'vq1', q: 'In the video, which word do we use for a woman\'s voice?', o: ['Her', 'His', 'Their', 'Our'], a: 0,
- why: { en: 'For a woman we say her voice.', ar: 'للست بنقول her voice.' } },
- { id: 'vq2', q: 'Adele is a singer. ______ voice is awesome.', o: ['Her', 'His', 'Their', 'Its'], a: 0,
- why: { en: 'Adele is a woman, so her.', ar: 'أديل ست، فنقول her.' } },
- { id: 'vq3', q: 'They are tennis players. ______ matches are exciting.', o: ['Their', 'His', 'Her', 'Our'], a: 0,
- why: { en: 'Two people take their.', ar: 'اتنين يأخذون their.' } },
- { id: 'vq4', q: 'How many sentences does the video ask you to learn?', o: ['Seven', 'Six', 'Five', 'Eight'], a: 0,
- why: { en: 'The video says seven sentences, and says each one twice.', ar: 'الفيديو يقول سبع جمل، ويقول كل واحدة مرتين.' } }
+ "lead": {
+  "en": "Six words from the pre-session page, and the seven sentences that use them. Say each one out loud three times.",
+  "ar": "ست كلمات من جزء التحضير، والسبع جمل اللي تستخدمها. قُل كل واحدة بصوت عالٍ تلات مرات."
+ },
+ "vocab": [
+  {
+   "en": "celebrity",
+   "ar": "مشهور / مشهورة",
+   "pct": 100,
+   "ex": "Who is your favorite celebrity?",
+   "src": "session"
+  },
+  {
+   "en": "football player",
+   "ar": "لاعب كورة",
+   "pct": 100,
+   "ex": "He is a football player.",
+   "src": "session"
+  },
+  {
+   "en": "matches",
+   "ar": "مباريات",
+   "pct": 100,
+   "ex": "His matches are exciting.",
+   "src": "session"
+  },
+  {
+   "en": "exciting",
+   "ar": "حماسي / مثير",
+   "pct": 100,
+   "ex": "His matches are exciting.",
+   "src": "session"
+  },
+  {
+   "en": "singer",
+   "ar": "مغنّي / مغنّية",
+   "pct": 100,
+   "ex": "She is a popular singer.",
+   "src": "session"
+  },
+  {
+   "en": "voice",
+   "ar": "صوت",
+   "pct": 100,
+   "ex": "Her voice is awesome.",
+   "src": "session"
+  }
  ],
- errorNote: { en: 'The mistake we hear most: "Her is a singer" for a man, or "his" for a woman. Look at the person first, then choose his or her.', ar: 'الغلطة الأشهر: تقول her لراجل أو his لست. بص على الشخص الأول، وبعدين اختار his أو her.' },
- /* the score line compares against this; a stage still completes on all answered, not on this */
- pass: 0.7,
- quiz: [
- { id: 'pq1', q: 'My favorite ______ is Mohamed Salah.', o: ['celebrity', 'teacher', 'singer', 'room'], a: 0,
- why: { en: 'A famous person is a celebrity.', ar: 'الشخص المشهور هو celebrity.' } },
- { id: 'pq2', q: '______ matches are exciting.', o: ['His', 'Her', 'Their', 'Our'], a: 0,
- why: { en: 'For one man we say his matches.', ar: 'لراجل واحد بنقول his matches.' } },
- { id: 'pq3', q: 'Her ______ is awesome.', o: ['voice', 'match', 'team', 'player'], a: 0,
- why: { en: 'A singer has a voice.', ar: 'المغنية عندها صوت.' } }
+ "videoQs": [],
+ "errorNote": {
+  "en": "The mistake we hear most: \"Her is a singer\" for a man, or \"his\" for a woman. Look at the person first, then choose his or her.",
+  "ar": "الغلطة الأشهر: تقول her لراجل أو his لست. بص على الشخص الأول، وبعدين اختار his أو her."
+ },
+ "pass": 0.7,
+ "quiz": [
+  {
+   "id": "pq1",
+   "q": "My favorite ______ is Mohamed Salah.",
+   "o": [
+    "celebrity",
+    "teacher",
+    "singer",
+    "room"
+   ],
+   "a": 0,
+   "why": {
+    "en": "A famous person is a celebrity.",
+    "ar": "الشخص المشهور هو celebrity."
+   }
+  },
+  {
+   "id": "pq2",
+   "q": "______ matches are exciting.",
+   "o": [
+    "His",
+    "Her",
+    "Their",
+    "Our"
+   ],
+   "a": 0,
+   "why": {
+    "en": "For one man we say his matches.",
+    "ar": "لراجل واحد بنقول his matches."
+   }
+  },
+  {
+   "id": "pq3",
+   "q": "Her ______ is awesome.",
+   "o": [
+    "voice",
+    "match",
+    "team",
+    "player"
+   ],
+   "a": 0,
+   "why": {
+    "en": "A singer has a voice.",
+    "ar": "المغنية عندها صوت."
+   }
+  }
  ],
- readingTitle: { en: 'Listen, then answer: at the family party', ar: 'استمع ثم أجب: في الحفلة العائلية' },
- marks: [],
- dialogue: [
- { who: 'Yasmin and Omar', text: 'Who is that woman near the door? That is my aunt Layla. She is a singer. Is her voice good? Yes, it is. Her voice is awesome. And who is the tall man with the children? He is my cousin Hany. He is a football player, and his matches are exciting. Their children are very quiet. Yes, they are shy. But they are happy today.', audio: 'eb1s6-talk.mp3' }
+ "readingTitle": {
+  "en": "Listen, then answer: at the family party",
+  "ar": "استمع ثم أجب: في الحفلة العائلية"
+ },
+ "marks": [],
+ "dialogue": [
+  {
+   "who": "Yasmin and Omar",
+   "text": "Who is that woman near the door? That is my aunt Layla. She is a singer. Is her voice good? Yes, it is. Her voice is awesome. And who is the tall man with the children? He is my cousin Hany. He is a football player, and his matches are exciting. Their children are very quiet. Yes, they are shy. But they are happy today.",
+   "audio": "eb1s6-talk.mp3"
+  }
  ],
- readQ: { q: 'What is Layla\'s job?', o: ['A singer', 'A teacher', 'A football player', 'A nurse'], a: 0,
- why: { en: 'Omar says "She is a singer."', ar: 'عمر يقول "She is a singer."' } },
- task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة.' }
+ "readQ": {
+  "q": "What is Layla's job?",
+  "o": [
+   "A singer",
+   "A teacher",
+   "A football player",
+   "A nurse"
+  ],
+  "a": 0,
+  "why": {
+   "en": "Omar says \"She is a singer.\"",
+   "ar": "عمر يقول \"She is a singer.\""
+  }
+ },
+ "task": {
+  "en": "Write your five sentences again from memory, then check them against your writing part.",
+  "ar": "اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة."
+ },
+ "videoNote": {
+  "en": "There is no next session in this level, so this part prepares you for the exam with the words you have just learned.",
+  "ar": "مفيش جلسة جاية في المستوى ده، فالجزء ده بيجهزك للامتحان بكلمات الجلسة اللي خلصتها."
+ }
 };
 
 /* ---------- 9. THE STORY, PART SIX ---------- */

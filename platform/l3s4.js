@@ -911,36 +911,204 @@ window.SHADOW = {
 /* Session 5 of Level 3 stays in and goes further: the -ed endings again, with the three sounds,
  and then the news conversations, good news and bad news. Read from the Level 3 Session 5 session. */
 window.PREP = {
- next: 5,
- vocab: [
- { en: 'fixed', ar: 'صلّح', pct: 100, ex: 'He fixed the car on Saturday.', src: 'session' },
- { en: 'prepared', ar: 'حضّر', pct: 90, ex: 'She prepared dinner for six people.', src: 'session' },
- { en: 'uploaded', ar: 'رفع على النت', pct: 80, ex: 'I uploaded the photos last night.', src: 'session' },
- { en: 'wanted', ar: 'أراد', pct: 70, ex: 'They wanted to go out, but it rained.', src: 'session' },
- { en: 'washed', ar: 'غسل', pct: 60, ex: 'I washed the dishes after dinner.', src: 'session' },
- { en: 'laughed', ar: 'ضحك', pct: 50, ex: 'We laughed at his story.', src: 'session' },
- { en: 'phoned', ar: 'اتصل', pct: 40, ex: 'She phoned her mother in the evening.', src: 'session' },
- { en: 'demanded', ar: 'طالب بإصرار', pct: 30, ex: 'He demanded an answer.', src: 'session' }
+ "next": 5,
+ "vocab": [
+  {
+   "en": "fixed",
+   "ar": "صلّح",
+   "pct": 100,
+   "ex": "He fixed the car on Saturday.",
+   "src": "session"
+  },
+  {
+   "en": "prepared",
+   "ar": "حضّر",
+   "pct": 90,
+   "ex": "She prepared dinner for six people.",
+   "src": "session"
+  },
+  {
+   "en": "uploaded",
+   "ar": "رفع على النت",
+   "pct": 80,
+   "ex": "I uploaded the photos last night.",
+   "src": "session"
+  },
+  {
+   "en": "wanted",
+   "ar": "أراد",
+   "pct": 70,
+   "ex": "They wanted to go out, but it rained.",
+   "src": "session"
+  },
+  {
+   "en": "washed",
+   "ar": "غسل",
+   "pct": 60,
+   "ex": "I washed the dishes after dinner.",
+   "src": "session"
+  },
+  {
+   "en": "laughed",
+   "ar": "ضحك",
+   "pct": 50,
+   "ex": "We laughed at his story.",
+   "src": "session"
+  },
+  {
+   "en": "phoned",
+   "ar": "اتصل",
+   "pct": 40,
+   "ex": "She phoned her mother in the evening.",
+   "src": "session"
+  },
+  {
+   "en": "demanded",
+   "ar": "طالب بإصرار",
+   "pct": 30,
+   "ex": "He demanded an answer.",
+   "src": "session"
+  }
  ],
- errorNote: { en: 'The -ed ending has three sounds and only one of them adds a syllable. wanted and demanded end in /ɪd/ and take an extra beat: wan-ted, de-man-ded. watched and washed end in /t/. played and cleaned end in /d/. If you say every -ed as /ɪd/, the sentence sounds wrong.', ar: 'نهاية ed ليها تلات أصوات وواحد بس فيهم بيزود مقطع. wanted و demanded بينتهوا بـ /ɪd/ وبياخدوا نبضة زيادة: wan-ted و de-man-ded. و watched و washed بينتهوا بـ /t/. و played و cleaned بينتهوا بـ /d/. لو قلت كل ed بـ /ɪd/ الجملة تبقى غلط.' },
- quiz: [
- { id: 'q1', q: 'Which word has an extra syllable?', o: ['wanted', 'watched', 'washed', 'phoned'], a: 0,
- why: { en: 'wanted ends in /ɪd/: wan-ted.', ar: 'wanted بتنتهي بـ /ɪd/: wan-ted.' } },
- { id: 'q2', q: 'Which sentence is correct?', o: ['I didn\'t watch TV.', 'I didn\'t watched TV.', 'I not watched TV.', 'I don\'t watched TV.'], a: 0,
- why: { en: 'After didn\'t the verb has no -ed.', ar: 'بعد didn\'t الفعل من غير ed.' } },
- { id: 'q3', q: '"___ you phone your mother?" "Yes, I did."', o: ['Did', 'Do', 'Are', 'Was'], a: 0,
- why: { en: 'A past question starts with Did.', ar: 'سؤال الماضي بيبدأ بـ Did.' } },
- { id: 'q4', q: 'Which word ends in the /t/ sound?', o: ['watched', 'played', 'cleaned', 'invited'], a: 0,
- why: { en: 'After a voiceless sound the ending is /t/: watched.', ar: 'بعد الصوت المهموس النهاية /t/: watched.' } }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"صلّح\"?",
+   "o": [
+    "prepared",
+    "wanted",
+    "uploaded",
+    "fixed"
+   ],
+   "a": 3,
+   "why": {
+    "en": "fixed means صلّح.",
+    "ar": "fixed معناها صلّح."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"حضّر\"?",
+   "o": [
+    "uploaded",
+    "prepared",
+    "fixed",
+    "wanted"
+   ],
+   "a": 1,
+   "why": {
+    "en": "prepared means حضّر.",
+    "ar": "prepared معناها حضّر."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"رفع على النت\"?",
+   "o": [
+    "wanted",
+    "uploaded",
+    "fixed",
+    "prepared"
+   ],
+   "a": 1,
+   "why": {
+    "en": "uploaded means رفع على النت.",
+    "ar": "uploaded معناها رفع على النت."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"أراد\"?",
+   "o": [
+    "uploaded",
+    "prepared",
+    "wanted",
+    "fixed"
+   ],
+   "a": 2,
+   "why": {
+    "en": "wanted means أراد.",
+    "ar": "wanted معناها أراد."
+   }
+  }
  ],
- pass: 0.75,
- readingTitle: { en: 'Listen again: good news and bad news', ar: 'اسمع تاني: أخبار حلوة وأخبار وحشة' },
- dialogue: [
- { who: 'this session', text: 'In Session 5 the class revises the simple past and works on the three sounds of -ed: demanded, fixed, prepared, watched, uploaded, wanted, washed, tried, laughed, phoned. Then you listen to people giving news, good news and bad news, and you answer with Good for you or That is too bad. Before the class, say these three sentences out loud: I worked on Saturday. We played a game. I chatted online.' }
+ "pass": 0.75,
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 5",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 5"
+ },
+ "dialogue": [
+  {
+   "who": "Hala",
+   "text": "Sherif! I didn't see you last week. How did it go?",
+   "ar": "شريف! ما شفتكش الأسبوع اللي فات. الدنيا مشيت إزاي؟",
+   "audio": "l3s5-s01-slow.wav"
+  },
+  {
+   "who": "Sherif",
+   "text": "Not great, actually. I had to work all weekend, so I missed my sister's wedding.",
+   "ar": "مش حلو بصراحة. كان لازم أشتغل الويك إند كله، ففاتتني فرح أختي.",
+   "audio": "l3s5-s02-slow.wav"
+  },
+  {
+   "who": "Hala",
+   "text": "You did? I'm sorry to hear that.",
+   "ar": "بجد؟ أنا آسفة أسمع كده.",
+   "audio": "l3s5-s03-slow.wav"
+  },
+  {
+   "who": "Sherif",
+   "text": "Yeah. My boss had to finish a project, and I had to stay with him.",
+   "ar": "أيوه. مديري كان لازم يخلص مشروع، وأنا كان لازم أستنى معاه.",
+   "audio": "l3s5-s04-slow.wav"
+  },
+  {
+   "who": "Hala",
+   "text": "That's too bad. But listen, I have news too. I passed my driving test.",
+   "ar": "ده وحش. بس اسمع، أنا عندي خبر كمان. نجحت في اختبار السواقة.",
+   "audio": "l3s5-s05-slow.wav"
+  }
  ],
- readQ: { q: 'Which sentence has the extra syllable in the -ed ending?',
- o: ['I chatted online.', 'I worked on Saturday.', 'We played a game.', 'They phoned me.'], a: 0,
- why: { en: 'chatted is chat-ted: the /ɪd/ adds a syllable.', ar: 'chatted بتتقال chat-ted: الـ /ɪd/ بتزود مقطع.' } },
- marks: ['fixed', 'prepared', 'uploaded', 'wanted', 'washed', 'laughed', 'phoned', 'demanded'],
- videoQs: []
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Hala, Sherif.",
+   "ar": "2 أشخاص بيتكلموا: Hala، Sherif."
+  }
+ },
+ "marks": [
+  "fixed",
+  "prepared",
+  "uploaded",
+  "wanted",
+  "washed",
+  "laughed",
+  "phoned",
+  "demanded"
+ ],
+ "videoQs": [],
+ "title": {
+  "en": "Words to memorise before Session 5",
+  "ar": "كلمات تحفظها قبل الجلسة 5"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
+ "videoNote": {
+  "en": "The video for Session 5 is not available yet. The words and the conversation above are from that session.",
+  "ar": "فيديو الجلسة 5 مش متاح لسه. الكلمات والمحادثة اللي فوق من الجلسة دي."
+ }
 };

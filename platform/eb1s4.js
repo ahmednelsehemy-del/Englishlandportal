@@ -706,56 +706,273 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 5 ---------- */
 window.PREP = {
- next: 5,
- title: { en: 'The words to memorise before Session 5', ar: 'الكلمات اللي تحفظها قبل الجلسة 5' },
- lead: { en: 'Six words from the pre-session page, and the seven sentences that use them. Say each one out loud three times.', ar: 'ست كلمات من جزء التحضير، والسبع جمل اللي تستخدمها. قُل كل واحدة بصوت عالٍ تلات مرات.' },
- vocab: [
- { en: 'phone number', ar: 'رقم التليفون', pct: 100, ex: 'What is your phone number?', src: 'session' },
- { en: 'email address', ar: 'البريد الإلكتروني', pct: 100, ex: 'What is your email address?', src: 'session' },
- { en: 'breakfast', ar: 'الفطار', pct: 100, ex: 'I have bread and cheese for breakfast.', src: 'session' },
- { en: 'lunch', ar: 'الغدا', pct: 100, ex: 'I have rice and chicken for lunch.', src: 'session' },
- { en: 'cheese', ar: 'جبنة', pct: 100, ex: 'I have bread and cheese for breakfast.', src: 'session' },
- { en: 'chicken', ar: 'فراخ', pct: 100, ex: 'I have rice and chicken for lunch.', src: 'session' }
- ],
- video: {
- file: 'eb1s4-presession.mp4',
- title: { en: 'Before Session 4: your number, your email and your food', ar: 'قبل الجلسة 4: رقمك وإيميلك وأكلك' },
- minutes: 1.9,
- covers: [
- { en: 'Your phone number and your email address, and how to say them out loud', ar: 'رقم تليفونك وإيميلك، وإزاي تقولهم بصوت عالٍ' },
- { en: 'Breakfast and lunch: bread and cheese, rice and chicken', ar: 'الفطار والغدا: عيش وجبنة، ورز وفراخ' },
- { en: 'How do you go to school? By bus.', ar: 'How do you go to school؟ By bus.' }
- ]
+ "next": 5,
+ "title": {
+  "en": "Words to memorise before Session 5",
+  "ar": "كلمات تحفظها قبل الجلسة 5"
  },
- videoQs: [
- { id: 'vq1', q: 'In the video, how do you ask for a phone number?', o: ['What is your phone number?', 'What is your name?', 'How are you?', 'Where are you from?'], a: 0,
- why: { en: 'The video gives the question and the answer: What is your phone number? It is …', ar: 'الفيديو يعطي السؤال والجواب: What is your phone number؟ It is …' } },
- { id: 'vq2', q: 'In a phone number, how is the digit 0 said?', o: ['Oh', 'Zero only', 'Nothing', 'One'], a: 0,
- why: { en: 'The video says 0 is "oh" inside a number.', ar: 'الفيديو يقول إن الصفر بنقوله "oh" داخل الرقم.' } },
- { id: 'vq3', q: 'Which meal is in the morning?', o: ['Breakfast', 'Lunch', 'Dinner', 'A snack'], a: 0,
- why: { en: 'Breakfast is the first meal of the day.', ar: 'الفطار أول وجبة في اليوم.' } },
- { id: 'vq4', q: 'How many sentences does the video ask you to learn?', o: ['Seven', 'Six', 'Five', 'Eight'], a: 0,
- why: { en: 'The video says seven sentences, and says each one twice.', ar: 'الفيديو يقول سبع جمل، ويقول كل واحدة مرتين.' } }
+ "lead": {
+  "en": "Six words from the pre-session page, and the seven sentences that use them. Say each one out loud three times.",
+  "ar": "ست كلمات من جزء التحضير، والسبع جمل اللي تستخدمها. قُل كل واحدة بصوت عالٍ تلات مرات."
+ },
+ "vocab": [
+  {
+   "en": "What's your phone number?",
+   "ar": "رقم تليفونك إيه؟",
+   "pct": 100,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "What's your email address?",
+   "ar": "إيميلك إيه؟",
+   "pct": 90,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "What's your teacher's name?",
+   "ar": "اسم مدرّسك إيه؟",
+   "pct": 80,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "What's your middle initial?",
+   "ar": "أول حرف من اسمك الأوسط إيه؟",
+   "pct": 70,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "Are you a member of the club?",
+   "ar": "أنت عضو في النادي؟",
+   "pct": 60,
+   "ex": "",
+   "src": "next"
+  },
+  {
+   "en": "Are you an English student?",
+   "ar": "أنت طالب إنجليزي؟",
+   "pct": 50,
+   "ex": "",
+   "src": "next"
+  }
  ],
- errorNote: { en: 'The mistake we hear most: saying the email with "and" instead of "at". In English the address is said "name at mail dot com".', ar: 'الغلطة الأشهر: تقول الإيميل بـ and بدل at. في الإنجليزي الإيميل بيتقال "name at mail dot com".' },
- /* the score line compares against this; a stage still completes on all answered, not on this */
- pass: 0.7,
- quiz: [
- { id: 'pq1', q: 'What is your ______ number?', o: ['phone', 'email', 'school', 'name'], a: 0,
- why: { en: 'The fixed question is What is your phone number?', ar: 'السؤال الثابت هو What is your phone number؟' } },
- { id: 'pq2', q: 'I have bread and ______ for breakfast.', o: ['cheese', 'rice', 'chicken', 'bus'], a: 0,
- why: { en: 'The pre-session sentence is bread and cheese for breakfast.', ar: 'جملة ما قبل الجلسة: bread and cheese for breakfast.' } },
- { id: 'pq3', q: 'I go to school ______ bus.', o: ['by', 'in', 'on', 'with'], a: 0,
- why: { en: 'by bus, by car — by for transport.', ar: 'by bus و by car — بنستخدم by مع المواصلات.' } }
+ "video": {
+  "file": "eb1s5-presession.mp4",
+  "title": {
+   "en": "Before Session 5: where you are, and what is in your bag",
+   "ar": "قبل الجلسة 5: أنت فين، وإيه اللي في شنطتك"
+  },
+  "minutes": 1.7,
+  "covers": [
+   {
+    "en": "Where are you now? I am in class now.",
+    "ar": "Where are you now؟ و I am in class now."
+   },
+   {
+    "en": "Where is your brother? He is at home now.",
+    "ar": "Where is your brother؟ و He is at home now."
+   },
+   {
+    "en": "a pen, an umbrella, and why the little word changes",
+    "ar": "a pen و an umbrella، وليه الكلمة الصغيرة بتتغير"
+   }
+  ]
+ },
+ "videoQs": [
+  {
+   "id": "vq1",
+   "q": "In the video, which question asks about a place?",
+   "o": [
+    "Where are you now?",
+    "What is your name?",
+    "How are you?",
+    "Are you a student?"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Where asks about a place.",
+    "ar": "Where تسأل عن المكان."
+   }
+  },
+  {
+   "id": "vq2",
+   "q": "Two friends are at home. Which sentence is right?",
+   "o": [
+    "They are at home.",
+    "They is at home.",
+    "They am at home.",
+    "They be at home."
+   ],
+   "a": 0,
+   "why": {
+    "en": "Two people take are.",
+    "ar": "اتنين يأخذون are."
+   }
+  },
+  {
+   "id": "vq3",
+   "q": "Which one is right?",
+   "o": [
+    "It is an umbrella.",
+    "It is an umbrella.",
+    "It is a pen.",
+    "It is an eraser."
+   ],
+   "a": 0,
+   "why": {
+    "en": "an before a vowel sound: an umbrella, an eraser. a before a consonant sound: a pen.",
+    "ar": "an قبل الصوت المتحرك، و a قبل الصوت الساكن."
+   }
+  },
+  {
+   "id": "vq4",
+   "q": "How many sentences does the video ask you to learn?",
+   "o": [
+    "Seven",
+    "Six",
+    "Five",
+    "Eight"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The video says seven sentences, and says each one twice.",
+    "ar": "الفيديو يقول سبع جمل، ويقول كل واحدة مرتين."
+   }
+  }
  ],
- readingTitle: { en: 'Listen, then answer: at the clinic desk', ar: 'استمع ثم أجب: عند مكتب العيادة' },
- marks: [],
- dialogue: [
- { who: 'Salma and Tarek', text: 'Good afternoon. Can I have your name, please? Yes. My name is Tarek Fouad. Thank you, Mr. Fouad. What\'s your phone number? It\'s 0100-555-2231. And your email address? It\'s tarek.fouad@mail.com. Thank you. Your appointment is on Tuesday at four. Tuesday at four. Thank you very much!', audio: 'eb1s4-talk.mp3' }
+ "errorNote": {
+  "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
+  "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."
+ },
+ "pass": 0.7,
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "Which word means \"رقم تليفونك إيه؟\"?",
+   "o": [
+    "What's your email address?",
+    "What's your middle initial?",
+    "What's your teacher's name?",
+    "What's your phone number?"
+   ],
+   "a": 3,
+   "why": {
+    "en": "What's your phone number? means رقم تليفونك إيه؟.",
+    "ar": "What's your phone number? معناها رقم تليفونك إيه؟."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which word means \"إيميلك إيه؟\"?",
+   "o": [
+    "What's your teacher's name?",
+    "What's your email address?",
+    "What's your phone number?",
+    "What's your middle initial?"
+   ],
+   "a": 1,
+   "why": {
+    "en": "What's your email address? means إيميلك إيه؟.",
+    "ar": "What's your email address? معناها إيميلك إيه؟."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Which word means \"اسم مدرّسك إيه؟\"?",
+   "o": [
+    "What's your middle initial?",
+    "What's your teacher's name?",
+    "What's your phone number?",
+    "What's your email address?"
+   ],
+   "a": 1,
+   "why": {
+    "en": "What's your teacher's name? means اسم مدرّسك إيه؟.",
+    "ar": "What's your teacher's name? معناها اسم مدرّسك إيه؟."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which word means \"أول حرف من اسمك الأوسط إيه؟\"?",
+   "o": [
+    "What's your teacher's name?",
+    "What's your email address?",
+    "What's your middle initial?",
+    "What's your phone number?"
+   ],
+   "a": 2,
+   "why": {
+    "en": "What's your middle initial? means أول حرف من اسمك الأوسط إيه؟.",
+    "ar": "What's your middle initial? معناها أول حرف من اسمك الأوسط إيه؟."
+   }
+  }
  ],
- readQ: { q: 'When is Tarek\'s appointment?', o: ['Tuesday at four', 'Tuesday at five', 'Thursday at four', 'Monday at four'], a: 0,
- why: { en: 'Salma says "Your appointment is on Tuesday at four."', ar: 'سلمى تقول "Your appointment is on Tuesday at four."' } },
- task: { en: 'Write your five sentences again from memory, then check them against your writing part.', ar: 'اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة.' }
+ "readingTitle": {
+  "en": "The conversation you will hear in Session 5",
+  "ar": "المحادثة اللي هتسمعها في الجلسة 5"
+ },
+ "marks": [
+  "What's your phone number?",
+  "What's your email address?",
+  "What's your teacher's name?",
+  "What's your middle initial?",
+  "Are you a member of the club?",
+  "Are you an English student?"
+ ],
+ "dialogue": [
+  {
+   "who": "Hany",
+   "text": "Good morning. I lost my bag.",
+   "ar": "صباح الخير. أنا ضيّعت شنطتي.",
+   "audio": "eb1s5-talk.mp3"
+  },
+  {
+   "who": "Dina",
+   "text": "What colour is it?",
+   "ar": "لونها إيه؟",
+   "audio": "eb1s5-talk.mp3"
+  },
+  {
+   "who": "Hany",
+   "text": "It is black, and it is very old.",
+   "ar": "لونها أسود، وهي قديمة جداً.",
+   "audio": "eb1s5-talk.mp3"
+  },
+  {
+   "who": "Dina",
+   "text": "Is there a name inside?",
+   "ar": "في اسم جواها؟",
+   "audio": "eb1s5-talk.mp3"
+  },
+  {
+   "who": "Hany",
+   "text": "Yes. There is a pen and a book, and my ID card.",
+   "ar": "أيوه. في قلم وكتاب، وكارت هويتي.",
+   "audio": "eb1s5-talk.mp3"
+  }
+ ],
+ "readQ": {
+  "id": "read1",
+  "q": "How many people speak in this conversation?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "why": {
+   "en": "2 people speak: Hany, Dina.",
+   "ar": "2 أشخاص بيتكلموا: Hany، Dina."
+  }
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ }
 };
 
 /* ---------- 9. THE STORY, PART FOUR ---------- */
