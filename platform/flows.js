@@ -205,7 +205,7 @@
     /* the count shown must be the count the stage really serves: the bank draws min(draw, this stage's own pool) */
     const bankN = Math.min(P.draw, idsOf(P, id).length);
     return EL.shell(id, `<p class="eyebrow">${t('stageOf', { n, t: STAGES.length })}</p><h1>${esc(intro)}</h1>${EL.tutor('greeting', id, null, { size: 72, cls: 'mini' })}<p class="lead">${esc(body)}</p>
-      <ul class="facts-l"><li><b>${bankN}</b> ${t('question')}</li><li><b>${Math.round(P.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')} · ${st.attempts.length} ${t('attempts')}</li>` : ''}</ul>${gameCard}${st.last ? `<a class="btn ghost" href="#/session/${EL.SKEY}/${id}/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
+      <ul class="facts-l"><li><b>${bankN}</b> ${pl(bankN, 'question')}</li><li><b>${Math.round(P.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')} · ${st.attempts.length} ${t('attempts')}</li>` : ''}</ul>${gameCard}${st.last ? `<a class="btn ghost" href="#/session/${EL.SKEY}/${id}/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
       `<span></span><button class="btn primary" type="button" data-bstart="${id}"><span>${st.attempts.length ? t('retry') : t('start')}</span>${icon('right', 'flip')}</button>`);
   };
 
@@ -243,11 +243,13 @@
         pass ? `<a class="btn ghost" href="#/session/${EL.SKEY}/reading">${t('retry')}</a><a class="btn primary" href="#/session/${EL.SKEY}">${t('continue')}</a>` : `<a class="btn ghost" href="#/session/${EL.SKEY}">${t('backToSession')}</a><button class="btn primary" type="button" data-rstart="1">${icon('retry')}<span>${t('retry')}</span></button>`);
     }
     const best = st.attempts.length ? Math.max(...st.attempts.map((a) => a.pct)) : null;
-    return EL.shell('reading', `<p class="eyebrow">${EL.stageOf('reading')}</p><h1>${t('rIntro')}</h1>${EL.pic(R.pic)}${EL.tutor('greeting', 'reading', null, { size: 72, cls: 'mini' })}<p class="lead">${t('rIntroBody')}</p>${textHtml}<ul class="facts-l"><li><b>${R.qs.length}</b> ${t('question')} + 1 ${t('rPersonal')}</li><li><b>${Math.round(R.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')}</li>` : ''}</ul>${st.last ? `<a class="btn ghost" href="#/session/${EL.SKEY}/reading/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
+    return EL.shell('reading', `<p class="eyebrow">${EL.stageOf('reading')}</p><h1>${t('rIntro')}</h1>${EL.pic(R.pic)}${EL.tutor('greeting', 'reading', null, { size: 72, cls: 'mini' })}<p class="lead">${t('rIntroBody')}</p>${textHtml}<ul class="facts-l"><li><b>${R.qs.length}</b> ${pl(R.qs.length, 'question')} + 1 ${t('rPersonal')}</li><li><b>${Math.round(R.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')}</li>` : ''}</ul>${st.last ? `<a class="btn ghost" href="#/session/${EL.SKEY}/reading/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
       `<span></span><button class="btn primary" type="button" data-rstart="1"><span>${st.attempts.length ? t('retry') : t('toQuestions')}</span>${icon('right', 'flip')}</button>`);
   };
 
   /* ================= WRITING ================= */
+  /* a count in front of a word: one question, six questions */
+  function pl(n, word) { return n === 1 ? word : word + 's'; }
   function analyse(text) {
     const W = window.WRITING;
     const sents = (text.match(/[^.!?]+[.!?]*/g) || []).map((s) => s.trim()).filter((s) => s.split(/\s+/).length >= 2);
