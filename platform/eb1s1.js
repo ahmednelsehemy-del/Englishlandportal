@@ -910,25 +910,25 @@ window.PREP = {
    "who": "Sami",
    "text": "No bus today. I go by train.",
    "ar": "مفيش أتوبيس النهاردة. أنا بروح بالقطر.",
-   "audio": "prep-eb1s1-s01.wav"
+   "audio": "prep-eb1s1-s01.mp3"
   },
   {
    "who": "Layla",
    "text": "My car is at my sister's. I walk with my dog.",
    "ar": "عربيتي عند أختي. أنا بمشي مع كلبي.",
-   "audio": "prep-eb1s1-s02.wav"
+   "audio": "prep-eb1s1-s02.mp3"
   },
   {
    "who": "Sami",
    "text": "A bike is faster than a bus.",
    "ar": "العجلة أسرع من الأتوبيس.",
-   "audio": "prep-eb1s1-s03.wav"
+   "audio": "prep-eb1s1-s03.mp3"
   },
   {
    "who": "Layla",
    "text": "Then buy a plane! Ha!",
    "ar": "يبقى اشتري طيارة! ها!",
-   "audio": "prep-eb1s1-s04.wav"
+   "audio": "prep-eb1s1-s04.mp3"
   }
  ],
  "readQ": {

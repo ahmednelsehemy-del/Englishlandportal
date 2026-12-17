@@ -729,25 +729,25 @@ window.PREP = {
    "who": "Nader",
    "text": "How much is it?",
    "ar": "ده بكام؟",
-   "audio": "prep-l2s7-s01.wav"
+   "audio": "prep-l2s7-s01.mp3"
   },
   {
    "who": "Hala",
    "text": "It is a bargain. How much are they?",
    "ar": "ده رخيص. ودول بكام؟",
-   "audio": "prep-l2s7-s02.wav"
+   "audio": "prep-l2s7-s02.mp3"
   },
   {
    "who": "Nader",
    "text": "I have to wear a shirt to work.",
    "ar": "لازم ألبس قميص للشغل.",
-   "audio": "prep-l2s7-s03.wav"
+   "audio": "prep-l2s7-s03.mp3"
   },
   {
    "who": "Hala",
    "text": "I would like to try this on.",
    "ar": "عايزة أقيس ده.",
-   "audio": "prep-l2s7-s04.wav"
+   "audio": "prep-l2s7-s04.mp3"
   }
  ],
  "marks": [

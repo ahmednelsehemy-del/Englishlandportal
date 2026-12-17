@@ -927,25 +927,25 @@ window.PREP = {
    "who": "Sam",
    "text": "Are you a member of the club?",
    "ar": "إنت عضو في النادي؟",
-   "audio": "prep-eb1s4-s01.wav"
+   "audio": "prep-eb1s4-s01.mp3"
   },
   {
    "who": "Hoda",
    "text": "Yes, I am. My middle initial is M.",
    "ar": "أيوه. الحرف الأول من اسمي الأوسط M.",
-   "audio": "prep-eb1s4-s02.wav"
+   "audio": "prep-eb1s4-s02.mp3"
   },
   {
    "who": "Sam",
    "text": "What's your teacher's name?",
    "ar": "اسم مدرسك إيه؟",
-   "audio": "prep-eb1s4-s03.wav"
+   "audio": "prep-eb1s4-s03.mp3"
   },
   {
    "who": "Hoda",
    "text": "Mr Kamal. I am an English student here.",
    "ar": "أستاذ كمال. أنا طالبة إنجليزي هنا.",
-   "audio": "prep-eb1s4-s04.wav"
+   "audio": "prep-eb1s4-s04.mp3"
   }
  ],
  "readQ": {

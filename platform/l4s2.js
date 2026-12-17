@@ -973,25 +973,25 @@ window.PREP = {
    "who": "Hazem",
    "text": "Are you into photography?",
    "ar": "إنت بتحب التصوير؟",
-   "audio": "prep-l4s2-s01.wav"
+   "audio": "prep-l4s2-s01.mp3"
   },
   {
    "who": "Mona",
    "text": "Not really. Board games are my hobby.",
    "ar": "مش قوي. ألعاب الطاولة هي هوايتي.",
-   "audio": "prep-l4s2-s02.wav"
+   "audio": "prep-l4s2-s02.mp3"
   },
   {
    "who": "Hazem",
    "text": "I am good at fixing things, and interested in martial arts.",
    "ar": "أنا شاطر في التصليح، ومهتم بالفنون القتالية.",
-   "audio": "prep-l4s2-s03.wav"
+   "audio": "prep-l4s2-s03.mp3"
   },
   {
    "who": "Mona",
    "text": "Then we have something in common.",
    "ar": "يبقى بينا حاجة مشتركة.",
-   "audio": "prep-l4s2-s04.wav"
+   "audio": "prep-l4s2-s04.mp3"
   }
  ],
  "readQ": {

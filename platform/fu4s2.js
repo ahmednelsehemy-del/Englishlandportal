@@ -951,25 +951,25 @@ window.PREP = {
    "who": "Sara",
    "text": "My favourite colour is purple.",
    "ar": "لوني المفضل بنفسجي.",
-   "audio": "prep-fu4s2-s01.wav"
+   "audio": "prep-fu4s2-s01.mp3"
   },
   {
    "who": "Ali",
    "text": "I have a red car and a blue bike.",
    "ar": "عندي عربية حمرا وعجلة زرقا.",
-   "audio": "prep-fu4s2-s02.wav"
+   "audio": "prep-fu4s2-s02.mp3"
   },
   {
    "who": "Sara",
    "text": "On Monday I play with my teddy.",
    "ar": "يوم الاتنين بلعب بالدبدوب.",
-   "audio": "prep-fu4s2-s03.wav"
+   "audio": "prep-fu4s2-s03.mp3"
   },
   {
    "who": "Ali",
    "text": "On Friday I ride my bike.",
    "ar": "يوم الجمعة بركب عجلتي.",
-   "audio": "prep-fu4s2-s04.wav"
+   "audio": "prep-fu4s2-s04.mp3"
   }
  ],
  "title": {

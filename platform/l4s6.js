@@ -1026,25 +1026,25 @@ window.PREP = {
    "who": "Lamia",
    "text": "How come you stay up so late?",
    "ar": "إزاي بتسهر لحد متأخر كده؟",
-   "audio": "prep-l4s6-s01.wav"
+   "audio": "prep-l4s6-s01.mp3"
   },
   {
    "who": "Adel",
    "text": "I take a nap, then I fall asleep late.",
    "ar": "باخد قيلولة، وبعدين بنام متأخر.",
-   "audio": "prep-l4s6-s02.wav"
+   "audio": "prep-l4s6-s02.mp3"
   },
   {
    "who": "Lamia",
    "text": "Junk food makes it worse, you know.",
    "ar": "الأكل الجاهز بيوحّش الموضوع.",
-   "audio": "prep-l4s6-s03.wav"
+   "audio": "prep-l4s6-s03.mp3"
   },
   {
    "who": "Adel",
    "text": "I know. I can't cope with it some nights.",
    "ar": "عارف. مش قادر أتعامل معاه بعض الليالي.",
-   "audio": "prep-l4s6-s04.wav"
+   "audio": "prep-l4s6-s04.mp3"
   }
  ],
  "readQ": {

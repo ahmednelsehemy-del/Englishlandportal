@@ -1031,25 +1031,25 @@ window.PREP = {
    "who": "Rana",
    "text": "Is there a soup today?",
    "ar": "في شوربة النهاردة؟",
-   "audio": "prep-l3s2-s01.wav"
+   "audio": "prep-l3s2-s01.mp3"
   },
   {
    "who": "Omar",
    "text": "Yes, and bread with a sandwich.",
    "ar": "أيوه، وعيش مع ساندويتش.",
-   "audio": "prep-l3s2-s02.wav"
+   "audio": "prep-l3s2-s02.mp3"
   },
   {
    "who": "Rana",
    "text": "I want a snack, not a dessert.",
    "ar": "عايزة سناك مش حلو.",
-   "audio": "prep-l3s2-s03.wav"
+   "audio": "prep-l3s2-s03.mp3"
   },
   {
    "who": "Omar",
    "text": "Take a drink too.",
    "ar": "خد مشروب كمان.",
-   "audio": "prep-l3s2-s04.wav"
+   "audio": "prep-l3s2-s04.mp3"
   }
  ],
  "readQ": {

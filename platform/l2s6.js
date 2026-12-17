@@ -721,25 +721,25 @@ window.PREP = {
    "who": "Walid",
    "text": "I am looking for a jacket.",
    "ar": "أنا بدور على جاكيت.",
-   "audio": "prep-l2s6-s01.wav"
+   "audio": "prep-l2s6-s01.mp3"
   },
   {
    "who": "Amira",
    "text": "How much is this one?",
    "ar": "ده بكام؟",
-   "audio": "prep-l2s6-s02.wav"
+   "audio": "prep-l2s6-s02.mp3"
   },
   {
    "who": "Walid",
    "text": "And how much are these shoes?",
    "ar": "والجزمة دي بكام؟",
-   "audio": "prep-l2s6-s03.wav"
+   "audio": "prep-l2s6-s03.mp3"
   },
   {
    "who": "Amira",
    "text": "It is rainy today, so take the coat too.",
    "ar": "النهاردة مطرة، خد البالطو كمان.",
-   "audio": "prep-l2s6-s04.wav"
+   "audio": "prep-l2s6-s04.mp3"
   }
  ],
  "marks": [

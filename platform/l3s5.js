@@ -963,25 +963,25 @@ window.PREP = {
    "who": "Fady",
    "text": "Congratulations! I heard about the job.",
    "ar": "مبروك! سمعت عن الشغل.",
-   "audio": "prep-l3s5-s01.wav"
+   "audio": "prep-l3s5-s01.mp3"
   },
   {
    "who": "Rania",
    "text": "Thank goodness! I have an appointment at four.",
    "ar": "الحمد لله! عندي ميعاد الساعة أربعة.",
-   "audio": "prep-l3s5-s02.wav"
+   "audio": "prep-l3s5-s02.mp3"
   },
   {
    "who": "Fady",
    "text": "Good luck with the dentist.",
    "ar": "بالتوفيق مع الدكتور.",
-   "audio": "prep-l3s5-s03.wav"
+   "audio": "prep-l3s5-s03.mp3"
   },
   {
    "who": "Rania",
    "text": "I'm sorry to hear that you waited an hour.",
    "ar": "آسفة إنك استنيت ساعة.",
-   "audio": "prep-l3s5-s04.wav"
+   "audio": "prep-l3s5-s04.mp3"
   }
  ],
  "readQ": {

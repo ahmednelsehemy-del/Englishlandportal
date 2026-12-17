@@ -479,25 +479,25 @@ window.PREP = {
    "who": "Dr Nabil",
    "text": "How is your health this month?",
    "ar": "صحتك إيه الشهر ده؟",
-   "audio": "prep-l4s4-s01.wav"
+   "audio": "prep-l4s4-s01.mp3"
   },
   {
    "who": "Heba",
    "text": "My energy is low and my weight is up.",
    "ar": "طاقتي واطية ووزني زاد.",
-   "audio": "prep-l4s4-s02.wav"
+   "audio": "prep-l4s4-s02.mp3"
   },
   {
    "who": "Dr Nabil",
    "text": "One habit and one piece of advice: walk every day.",
    "ar": "عادة ونصيحة: امشي كل يوم.",
-   "audio": "prep-l4s4-s03.wav"
+   "audio": "prep-l4s4-s03.mp3"
   },
   {
    "who": "Heba",
    "text": "I will try that.",
    "ar": "هجرب.",
-   "audio": "prep-l4s4-s04.wav"
+   "audio": "prep-l4s4-s04.mp3"
   }
  ],
  "readQ": {

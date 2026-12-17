@@ -1073,25 +1073,25 @@ window.PREP = {
    "who": "Amir",
    "text": "Look, a castle on the island.",
    "ar": "بص، قلعة على الجزيرة.",
-   "audio": "prep-l3s3-s01.wav"
+   "audio": "prep-l3s3-s01.mp3"
   },
   {
    "who": "Hoda",
    "text": "We can take a ferry and see the statue.",
    "ar": "نقدر ناخد معدية ونشوف التمثال.",
-   "audio": "prep-l3s3-s02.wav"
+   "audio": "prep-l3s3-s02.mp3"
   },
   {
    "who": "Amir",
    "text": "The beach is near the pyramids.",
    "ar": "الشط قريب من الأهرامات.",
-   "audio": "prep-l3s3-s03.wav"
+   "audio": "prep-l3s3-s03.mp3"
   },
   {
    "who": "Hoda",
    "text": "Let's go tomorrow.",
    "ar": "يلا نروح بكرة.",
-   "audio": "prep-l3s3-s04.wav"
+   "audio": "prep-l3s3-s04.mp3"
   }
  ],
  "readQ": {

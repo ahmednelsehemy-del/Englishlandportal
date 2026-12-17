@@ -1046,25 +1046,25 @@ window.PREP = {
    "who": "Nabil",
    "text": "I fixed the printer and phoned the company.",
    "ar": "صلّحت الطابعة واتصلت بالشركة.",
-   "audio": "prep-l3s4-s01.wav"
+   "audio": "prep-l3s4-s01.mp3"
   },
   {
    "who": "Soha",
    "text": "I prepared the report and uploaded it.",
    "ar": "حضّرت التقرير ورفعته.",
-   "audio": "prep-l3s4-s02.wav"
+   "audio": "prep-l3s4-s02.mp3"
   },
   {
    "who": "Nabil",
    "text": "We laughed at the old photos.",
    "ar": "ضحكنا على الصور القديمة.",
-   "audio": "prep-l3s4-s03.wav"
+   "audio": "prep-l3s4-s03.mp3"
   },
   {
    "who": "Soha",
    "text": "I washed the cups and wanted to go home.",
    "ar": "غسلت المجات وعايزة أروح البيت.",
-   "audio": "prep-l3s4-s04.wav"
+   "audio": "prep-l3s4-s04.mp3"
   }
  ],
  "readQ": {

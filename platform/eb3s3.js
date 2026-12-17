@@ -1033,25 +1033,25 @@ window.PREP = {
    "who": "Sami",
    "text": "Is there a ferry to the island?",
    "ar": "في معدية للجزيرة؟",
-   "audio": "prep-eb3s3-s01.wav"
+   "audio": "prep-eb3s3-s01.mp3"
   },
   {
    "who": "Dina",
    "text": "Yes, and a castle near the beach.",
    "ar": "أيوه، وقلعة جنب الشط.",
-   "audio": "prep-eb3s3-s02.wav"
+   "audio": "prep-eb3s3-s02.mp3"
   },
   {
    "who": "Sami",
    "text": "I want to see the pyramids, not a statue.",
    "ar": "أنا عايز أشوف الأهرامات مش تمثال.",
-   "audio": "prep-eb3s3-s03.wav"
+   "audio": "prep-eb3s3-s03.mp3"
   },
   {
    "who": "Dina",
    "text": "Then take the train south.",
    "ar": "يبقى خد القطر لجنوب.",
-   "audio": "prep-eb3s3-s04.wav"
+   "audio": "prep-eb3s3-s04.mp3"
   }
  ],
  "readQ": {

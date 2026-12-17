@@ -869,25 +869,25 @@ window.PREP = {
    "who": "Hany",
    "text": "Do you watch the game show at eight?",
    "ar": "بتتفرج على برنامج المسابقات الساعة تمانية؟",
-   "audio": "prep-eb2s1-s01.wav"
+   "audio": "prep-eb2s1-s01.mp3"
   },
   {
    "who": "Sara",
    "text": "No. I watch a documentary about Egypt.",
    "ar": "لأ. أنا بتفرج على فيلم وثائقي عن مصر.",
-   "audio": "prep-eb2s1-s02.wav"
+   "audio": "prep-eb2s1-s02.mp3"
   },
   {
    "who": "Hany",
    "text": "My sister watches a soap opera every night.",
    "ar": "أختي بتتفرج على مسلسل كل ليلة.",
-   "audio": "prep-eb2s1-s03.wav"
+   "audio": "prep-eb2s1-s03.mp3"
   },
   {
    "who": "Sara",
    "text": "I prefer a cartoon with my son.",
    "ar": "أنا بفضل كرتون مع ابني.",
-   "audio": "prep-eb2s1-s04.wav"
+   "audio": "prep-eb2s1-s04.mp3"
   }
  ],
  "readQ": {

@@ -913,25 +913,25 @@ window.PREP = {
    "who": "Lina",
    "text": "My sister has long curly hair.",
    "ar": "أختي شعرها طويل ومموج.",
-   "audio": "prep-fu4s1-s01.wav"
+   "audio": "prep-fu4s1-s01.mp3"
   },
   {
    "who": "Adam",
    "text": "My hair is short and straight.",
    "ar": "شعري قصير ومفرود.",
-   "audio": "prep-fu4s1-s02.wav"
+   "audio": "prep-fu4s1-s02.mp3"
   },
   {
    "who": "Lina",
    "text": "Is your bag black or brown?",
    "ar": "شنطتك سودا ولا بني؟",
-   "audio": "prep-fu4s1-s03.wav"
+   "audio": "prep-fu4s1-s03.mp3"
   },
   {
    "who": "Adam",
    "text": "White. My shoes are black.",
    "ar": "بيضا. وجزمتي سودا.",
-   "audio": "prep-fu4s1-s04.wav"
+   "audio": "prep-fu4s1-s04.mp3"
   }
  ],
  "title": {

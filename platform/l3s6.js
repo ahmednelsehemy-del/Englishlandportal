@@ -997,25 +997,25 @@ window.PREP = {
    "who": "Tamer",
    "text": "I got home late and went to bed.",
    "ar": "وصلت البيت متأخر ونمت.",
-   "audio": "prep-l3s6-s01.wav"
+   "audio": "prep-l3s6-s01.mp3"
   },
   {
    "who": "Nada",
    "text": "I went hiking and got sick after.",
    "ar": "طلعت جبل واتعبت بعدها.",
-   "audio": "prep-l3s6-s02.wav"
+   "audio": "prep-l3s6-s02.mp3"
   },
   {
    "who": "Tamer",
    "text": "My sister got a gift from her boss.",
    "ar": "أختي خدت هدية من مديرها.",
-   "audio": "prep-l3s6-s03.wav"
+   "audio": "prep-l3s6-s03.mp3"
   },
   {
    "who": "Nada",
    "text": "We went biking on Friday.",
    "ar": "إحنا رحنا بالعجلة يوم الجمعة.",
-   "audio": "prep-l3s6-s04.wav"
+   "audio": "prep-l3s6-s04.mp3"
   }
  ],
  "readQ": {

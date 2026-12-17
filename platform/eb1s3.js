@@ -944,25 +944,25 @@ window.PREP = {
    "who": "Dina",
    "text": "What's your last name?",
    "ar": "اسمك الأخير إيه؟",
-   "audio": "prep-eb1s3-s01.wav"
+   "audio": "prep-eb1s3-s01.mp3"
   },
   {
    "who": "Rami",
    "text": "It's Fahmy. My phone number is 0100 555 7788.",
    "ar": "فحمي. رقم تليفوني 0100 555 7788.",
-   "audio": "prep-eb1s3-s02.wav"
+   "audio": "prep-eb1s3-s02.mp3"
   },
   {
    "who": "Dina",
    "text": "And your email address?",
    "ar": "وعنوان إيميلك؟",
-   "audio": "prep-eb1s3-s03.wav"
+   "audio": "prep-eb1s3-s03.mp3"
   },
   {
    "who": "Rami",
    "text": "It's rami.fahmy@mail.com.",
    "ar": "rami.fahmy@mail.com.",
-   "audio": "prep-eb1s3-s04.wav"
+   "audio": "prep-eb1s3-s04.mp3"
   }
  ],
  "readQ": {

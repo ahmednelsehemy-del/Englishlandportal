@@ -840,25 +840,25 @@ window.PREP = {
    "who": "Nour",
    "text": "What is your prediction for 2050?",
    "ar": "توقعك إيه لـ2050؟",
-   "audio": "prep-l8s1-s01.wav"
+   "audio": "prep-l8s1-s01.mp3"
   },
   {
    "who": "Karim",
    "text": "Self-driving cars, and artificial intelligence in every job.",
    "ar": "عربيات بتسوق نفسها، وذكاء اصطناعي في كل شغل.",
-   "audio": "prep-l8s1-s02.wav"
+   "audio": "prep-l8s1-s02.mp3"
   },
   {
    "who": "Nour",
    "text": "In the next few decades the job market will change.",
    "ar": "في العقود الجاية سوق الشغل هيتغير.",
-   "audio": "prep-l8s1-s03.wav"
+   "audio": "prep-l8s1-s03.mp3"
   },
   {
    "who": "Karim",
    "text": "I doubt that a career change will be easy.",
    "ar": "أشك إن تغيير المهنة هيبقى سهل.",
-   "audio": "prep-l8s1-s04.wav"
+   "audio": "prep-l8s1-s04.mp3"
   }
  ],
  "readQ": {

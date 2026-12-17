@@ -777,25 +777,25 @@ window.PREP = {
    "who": "Ghada",
    "text": "Oh! You look tired.",
    "ar": "أوه! شكلك تعبان.",
-   "audio": "prep-l4s5-s01.wav"
+   "audio": "prep-l4s5-s01.mp3"
   },
   {
    "who": "Maged",
    "text": "Gosh! I slept four hours.",
    "ar": "يا خبر! نمت أربع ساعات.",
-   "audio": "prep-l4s5-s02.wav"
+   "audio": "prep-l4s5-s02.mp3"
   },
   {
    "who": "Ghada",
    "text": "Really? You're kidding!",
    "ar": "بجد؟ بتهزر!",
-   "audio": "prep-l4s5-s03.wav"
+   "audio": "prep-l4s5-s03.mp3"
   },
   {
    "who": "Maged",
    "text": "Wow! I need a holiday.",
    "ar": "واو! محتاج أجازة.",
-   "audio": "prep-l4s5-s04.wav"
+   "audio": "prep-l4s5-s04.mp3"
   }
  ],
  "readQ": {

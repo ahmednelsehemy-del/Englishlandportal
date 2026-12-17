@@ -796,25 +796,25 @@ window.PREP = {
    "who": "Tarek",
    "text": "Are there fast-food places near here?",
    "ar": "في مطاعم فاست فود قريبة؟",
-   "audio": "prep-l2s5-s01.wav"
+   "audio": "prep-l2s5-s01.mp3"
   },
   {
    "who": "Salma",
    "text": "Yes, and a supermarket next to the park.",
    "ar": "أيوه، وسوبر ماركت جنب الجنينة.",
-   "audio": "prep-l2s5-s02.wav"
+   "audio": "prep-l2s5-s02.mp3"
   },
   {
    "who": "Tarek",
    "text": "I like the museum, but there are no restaurants.",
    "ar": "بحب المتحف، بس مفيش مطاعم.",
-   "audio": "prep-l2s5-s03.wav"
+   "audio": "prep-l2s5-s03.mp3"
   },
   {
    "who": "Salma",
    "text": "There are apartment buildings and one small park.",
    "ar": "في عمارات وجنينة صغيرة واحدة.",
-   "audio": "prep-l2s5-s04.wav"
+   "audio": "prep-l2s5-s04.mp3"
   }
  ],
  "marks": [

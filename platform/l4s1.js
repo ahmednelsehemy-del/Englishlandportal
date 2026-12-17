@@ -850,25 +850,25 @@ window.PREP = {
    "who": "Rami",
    "text": "What do you do for a living?",
    "ar": "بتشتغل إيه؟",
-   "audio": "prep-l4s1-s01.wav"
+   "audio": "prep-l4s1-s01.mp3"
   },
   {
    "who": "Yasmin",
    "text": "I have a full-time job nearby. I live alone.",
    "ar": "عندي شغل فُل تايم قريب. ساكنة لوحدي.",
-   "audio": "prep-l4s1-s02.wav"
+   "audio": "prep-l4s1-s02.mp3"
   },
   {
    "who": "Rami",
    "text": "I am an only child. On weekends I rest.",
    "ar": "أنا وحيد. في الويكند برتاح.",
-   "audio": "prep-l4s1-s03.wav"
+   "audio": "prep-l4s1-s03.mp3"
   },
   {
    "who": "Yasmin",
    "text": "We have that in common.",
    "ar": "إحنا مشتركين في ده.",
-   "audio": "prep-l4s1-s04.wav"
+   "audio": "prep-l4s1-s04.mp3"
   }
  ],
  "readQ": {

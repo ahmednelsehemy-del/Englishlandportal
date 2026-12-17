@@ -1055,25 +1055,25 @@ window.PREP = {
    "who": "Mona",
    "text": "Who is your favourite actor?",
    "ar": "مين ممثلك المفضل؟",
-   "audio": "prep-eb1s5-s01.wav"
+   "audio": "prep-eb1s5-s01.mp3"
   },
   {
    "who": "Tarek",
    "text": "He is Idris Elba. He is an actor from London.",
    "ar": "هو إدريس إلبا. ممثل من لندن.",
-   "audio": "prep-eb1s5-s02.wav"
+   "audio": "prep-eb1s5-s02.mp3"
   },
   {
    "who": "Mona",
    "text": "Her name is Adele. She is a popular singer.",
    "ar": "اسمها أديل. مغنية مشهورة.",
-   "audio": "prep-eb1s5-s03.wav"
+   "audio": "prep-eb1s5-s03.mp3"
   },
   {
    "who": "Tarek",
    "text": "Her songs are great.",
    "ar": "أغانيها حلوة.",
-   "audio": "prep-eb1s5-s04.wav"
+   "audio": "prep-eb1s5-s04.mp3"
   }
  ],
  "readQ": {

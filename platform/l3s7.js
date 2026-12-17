@@ -1040,25 +1040,25 @@ window.PREP = {
    "who": "Youssef",
    "text": "We went snorkeling, but I didn't like the boat.",
    "ar": "رُحنا سنوركل، بس معجبنيش المركب.",
-   "audio": "prep-l3s7-s01.wav"
+   "audio": "prep-l3s7-s01.mp3"
   },
   {
    "who": "Mariam",
    "text": "I got lost in the old town and had to ask.",
    "ar": "تهت في البلد القديمة واضطريت أسأل.",
-   "audio": "prep-l3s7-s02.wav"
+   "audio": "prep-l3s7-s02.mp3"
   },
   {
    "who": "Youssef",
    "text": "My teacher was strict, but I got the job.",
    "ar": "مدرسي كان متشدد، بس أخدت الشغل.",
-   "audio": "prep-l3s7-s03.wav"
+   "audio": "prep-l3s7-s03.mp3"
   },
   {
    "who": "Mariam",
    "text": "The weather was perfect.",
    "ar": "الجو كان جميل.",
-   "audio": "prep-l3s7-s04.wav"
+   "audio": "prep-l3s7-s04.mp3"
   }
  ],
  "readQ": {

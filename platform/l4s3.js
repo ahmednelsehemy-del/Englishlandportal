@@ -782,25 +782,25 @@ window.PREP = {
    "who": "Faten",
    "text": "I do a job-share, so I am not nine-to-five.",
    "ar": "أنا بشتغل بالمشاركة، مش من 9 لـ5.",
-   "audio": "prep-l4s3-s01.wav"
+   "audio": "prep-l4s3-s01.mp3"
   },
   {
    "who": "Ashraf",
    "text": "One of the perks is working from home.",
    "ar": "من المميزات الشغل من البيت.",
-   "audio": "prep-l4s3-s02.wav"
+   "audio": "prep-l4s3-s02.mp3"
   },
   {
    "who": "Faten",
    "text": "I was self-employed for years.",
    "ar": "كنت بشتغل لحسابي سنين.",
-   "audio": "prep-l4s3-s03.wav"
+   "audio": "prep-l4s3-s03.mp3"
   },
   {
    "who": "Ashraf",
    "text": "I am stuck in a rut, but it is not a dead-end job.",
    "ar": "أنا واقف في مكاني، بس مش شغل مسدود.",
-   "audio": "prep-l4s3-s04.wav"
+   "audio": "prep-l4s3-s04.mp3"
   }
  ],
  "readQ": {

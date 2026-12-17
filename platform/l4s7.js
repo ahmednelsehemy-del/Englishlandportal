@@ -822,25 +822,25 @@ window.PREP = {
    "who": "Tarek",
    "text": "It is my mother's birthday on the twenty-third.",
    "ar": "عيد ميلاد أمي يوم 23.",
-   "audio": "prep-l4s7-s01.wav"
+   "audio": "prep-l4s7-s01.mp3"
   },
   {
    "who": "Salma",
    "text": "What present are you going to buy?",
    "ar": "هتشتري هدية إيه؟",
-   "audio": "prep-l4s7-s02.wav"
+   "audio": "prep-l4s7-s02.mp3"
   },
   {
    "who": "Tarek",
    "text": "Flowers and a card. We are going to celebrate at home.",
    "ar": "ورد وكارت. هنتحتفل في البيت.",
-   "audio": "prep-l4s7-s03.wav"
+   "audio": "prep-l4s7-s03.mp3"
   },
   {
    "who": "Salma",
    "text": "And your anniversary is the same week.",
    "ar": "وعيد جوازكم نفس الأسبوع.",
-   "audio": "prep-l4s7-s04.wav"
+   "audio": "prep-l4s7-s04.mp3"
   }
  ],
  "readQ": {

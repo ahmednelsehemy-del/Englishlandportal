@@ -807,25 +807,25 @@ window.PREP = {
    "who": "Adel",
    "text": "Who is your favourite celebrity?",
    "ar": "مين المشهور المفضل عندك؟",
-   "audio": "prep-eb1s6-s01.wav"
+   "audio": "prep-eb1s6-s01.mp3"
   },
   {
    "who": "Rami",
    "text": "A football player. His matches are exciting.",
    "ar": "لاعب كورة. ماتشاته مشوقة.",
-   "audio": "prep-eb1s6-s02.wav"
+   "audio": "prep-eb1s6-s02.mp3"
   },
   {
    "who": "Adel",
    "text": "My favourite is a singer with a strong voice.",
    "ar": "المفضل عندي مغنية صوتها قوي.",
-   "audio": "prep-eb1s6-s03.wav"
+   "audio": "prep-eb1s6-s03.mp3"
   },
   {
    "who": "Rami",
    "text": "Good choice.",
    "ar": "اختيار حلو.",
-   "audio": "prep-eb1s6-s04.wav"
+   "audio": "prep-eb1s6-s04.mp3"
   }
  ],
  "readQ": {

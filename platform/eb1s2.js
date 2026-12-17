@@ -1128,25 +1128,25 @@ window.PREP = {
    "who": "Mr Adel",
    "text": "What is your full name, please?",
    "ar": "إيه اسمك الكامل لو سمحت؟",
-   "audio": "prep-eb1s2-s01.wav"
+   "audio": "prep-eb1s2-s01.mp3"
   },
   {
    "who": "Nadia",
    "text": "Nadia Samir Hassan. Nadia is my first name.",
    "ar": "نادية سمير حسن. نادية اسمي الأول.",
-   "audio": "prep-eb1s2-s02.wav"
+   "audio": "prep-eb1s2-s02.mp3"
   },
   {
    "who": "Mr Adel",
    "text": "And your middle name?",
    "ar": "واسمك الأوسط؟",
-   "audio": "prep-eb1s2-s03.wav"
+   "audio": "prep-eb1s2-s03.mp3"
   },
   {
    "who": "Nadia",
    "text": "Samir. Everyone calls me Nana.",
    "ar": "سمير. كل الناس بتناديني نانا.",
-   "audio": "prep-eb1s2-s04.wav"
+   "audio": "prep-eb1s2-s04.mp3"
   }
  ],
  "readQ": {

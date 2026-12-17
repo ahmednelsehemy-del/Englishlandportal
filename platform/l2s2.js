@@ -923,25 +923,25 @@ window.PREP = {
    "who": "Yara",
    "text": "Do you go straight home after class?",
    "ar": "بتروح البيت على طول بعد الحصة؟",
-   "audio": "prep-l2s2-s01.wav"
+   "audio": "prep-l2s2-s01.mp3"
   },
   {
    "who": "Karim",
    "text": "No, I go to the gym, then I meet a friend for dinner.",
    "ar": "لأ، بروح الجيم وبعدين أقابل صاحبي على العشا.",
-   "audio": "prep-l2s2-s02.wav"
+   "audio": "prep-l2s2-s02.mp3"
   },
   {
    "who": "Yara",
    "text": "On Friday I hang out with friends.",
    "ar": "يوم الجمعة بخرج مع أصحابي.",
-   "audio": "prep-l2s2-s03.wav"
+   "audio": "prep-l2s2-s03.mp3"
   },
   {
    "who": "Karim",
    "text": "I go shopping, then take a short break.",
    "ar": "بروح أتسوق وبعدين آخد بريك قصير.",
-   "audio": "prep-l2s2-s04.wav"
+   "audio": "prep-l2s2-s04.mp3"
   }
  ],
  "marks": [

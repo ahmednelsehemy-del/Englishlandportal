@@ -815,25 +815,25 @@ window.PREP = {
    "who": "Teacher",
    "text": "Do a job-share with me this term.",
    "ar": "خد شغل بالمشاركة معايا الترم ده.",
-   "audio": "prep-fu4s3-s01.wav"
+   "audio": "prep-fu4s3-s01.mp3"
   },
   {
    "who": "Nour",
    "text": "One of the perks is a shorter day.",
    "ar": "من مميزاتها يوم أقصر.",
-   "audio": "prep-fu4s3-s02.wav"
+   "audio": "prep-fu4s3-s02.mp3"
   },
   {
    "who": "Teacher",
    "text": "I am self-employed, not nine-to-five.",
    "ar": "أنا بشتغل لحسابي مش من 9 لـ5.",
-   "audio": "prep-fu4s3-s03.wav"
+   "audio": "prep-fu4s3-s03.mp3"
   },
   {
    "who": "Nour",
    "text": "I am stuck in a rut, not in a dead-end job.",
    "ar": "أنا واقف في مكاني، بس مش شغل مسدود.",
-   "audio": "prep-fu4s3-s04.wav"
+   "audio": "prep-fu4s3-s04.mp3"
   }
  ],
  "title": {

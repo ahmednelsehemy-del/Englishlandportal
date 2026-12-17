@@ -1055,25 +1055,25 @@ window.PREP = {
    "who": "Emma",
    "text": "Can we take a ferry to the island?",
    "ar": "نقدر ناخد معدية للجزيرة؟",
-   "audio": "prep-l3s1-s01.wav"
+   "audio": "prep-l3s1-s01.mp3"
   },
   {
    "who": "Khaled",
    "text": "You can, but you can't go up the tower today.",
    "ar": "تقدروا، بس مش تقدروا تطلعوا البرج النهاردة.",
-   "audio": "prep-l3s1-s02.wav"
+   "audio": "prep-l3s1-s02.mp3"
   },
   {
    "who": "Emma",
    "text": "Can we spend a day at the beach?",
    "ar": "نقدر نقضي يوم على الشط؟",
-   "audio": "prep-l3s1-s03.wav"
+   "audio": "prep-l3s1-s03.mp3"
   },
   {
    "who": "Khaled",
    "text": "You can sit at outdoor cafes at night.",
    "ar": "تقدروا تقعدوا في كافيهات برة بالليل.",
-   "audio": "prep-l3s1-s04.wav"
+   "audio": "prep-l3s1-s04.mp3"
   }
  ],
  "readQ": {
