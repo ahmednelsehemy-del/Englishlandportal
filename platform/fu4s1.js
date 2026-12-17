@@ -560,7 +560,7 @@ window.LISTEN = {
  points: [
  { head: { en: 'Before you listen', ar: '\u0642\u0628\u0644 \u0623\u0646 \u062a\u0633\u062a\u0645\u0639' },
  body: { en: 'Two children meet at the school gate. Hana has got a new bag. Listen for the colour, and for where everybody is.', ar: '\u0637\u0641\u0644\u0627\u0646 \u064a\u0644\u062a\u0642\u064a\u0627\u0646 \u0639\u0646\u062f \u0628\u0627\u0628 \u0627\u0644\u0645\u062f\u0631\u0633\u0629. \u0647\u0646\u0627 \u0645\u0639\u0647\u0627 \u0634\u0646\u0637\u0629 \u062c\u062f\u064a\u062f\u0629. \u0627\u0633\u062a\u0645\u0639 \u0644\u0644\u0648\u0646\u060c \u0648\u0644\u0645\u0643\u0627\u0646 \u0643\u0644 \u0648\u0627\u062d\u062f.' },
- phrase: 'I\'ve got a new bag. Where\'s your sister? She\'s under the tree.',
+ phrase: 'No, she isn\'t. She\'s under the tree. She\'s got a small red bag.', line: 'l6',
  careful: { label: { en: 'One line, slowly', ar: '\u0633\u0637\u0631 \u0648\u0627\u062d\u062f\u060c \u0628\u0628\u0637\u0621' } },
  natural: { label: { en: 'The whole conversation', ar: '\u0627\u0644\u0645\u062d\u0627\u062f\u062b\u0629 \u0643\u0644\u0647\u0627' } },
  where: { en: 'Say each line out loud after you hear it. Nobody is listening but you.', ar: '\u0642\u0644 \u0643\u0644 \u0633\u0637\u0631 \u0628\u0635\u0648\u062a \u0639\u0627\u0644\u064d \u0628\u0639\u062f \u0623\u0646 \u062a\u0633\u0645\u0639\u0647. \u0644\u0627 \u0623\u062d\u062f \u064a\u0633\u0645\u0639\u0643 \u063a\u064a\u0631\u0643.' } }

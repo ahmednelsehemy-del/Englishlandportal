@@ -589,7 +589,7 @@ window.LISTEN = {
  { id: 'p1',
  head: { en: 'Two words can sound like one', ar: 'كلمتان قد تبدوان كلمة واحدة' },
  body: { en: 'In real speech the words do not stop. When a word ends with a consonant and the next word starts with a vowel, they join. Say pick, it, up on their own, then listen to the same three words at real speed.', ar: 'في الكلام الطبيعي لا تتوقف الكلمات. إذا انتهت كلمة بحرف ساكن وبدأت التالية بحرف متحرك فإنهما تتصلان. قل pick وit وup منفصلة، ثم استمع إلى الكلمات الثلاث نفسها بسرعة طبيعية.' },
- phrase: 'pick it up',
+ phrase: 'Yes, please. Can you pick it up?', line: 'l06',
  line: 'l06',
  careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'dlg-d1a.mp3' },
  natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'dlg-d1b.mp3' },

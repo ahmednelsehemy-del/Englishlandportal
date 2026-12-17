@@ -263,7 +263,7 @@ window.LISTEN = {
  { id: 'p3',
  head: { en: 'Listen to a father who knows', ar: 'اسمع أباً يعرف الحقيقة' },
  body: { en: 'Carl says he is working very hard this semester, and that is true. But right now he is watching baseball, and his father hears it. Listen for the two tenses in one short call.', ar: 'كارل يقول إنه يعمل بجد هذا الفصل، وهذا صحيح. لكنه الآن يشاهد البيسبول، ووالده يسمع ذلك. اسمع الزمنين في مكالمة قصيرة.' },
- phrase: 'What are you doing right now?',
+ phrase: 'It is 2:30 p.m. on Saturday, and Anita is at work in San Francisco. She usually relaxes on Saturdays, but she is working this weekend. Right now, she is taking a break and listening to her voicemail. All her friends are having fun.', line: 'l01',
  careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s6-media2.mp3' },
  natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s6-media2.mp3' },
  where: { en: 'The conversation is in the reading.', ar: 'المحادثة مطبوعة في النص.' } }

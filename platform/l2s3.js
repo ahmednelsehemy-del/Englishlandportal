@@ -415,7 +415,7 @@ window.LISTEN = {
  { id: 'p1',
  head: { en: 'Listen for the situation first', ar: 'اسمع الموقف أولاً' },
  body: { en: 'You do not need every word. First answer: who is talking, and what are they talking about? Then read the conversation in the reading and check.', ar: 'لا تحتاج كل كلمة. أجب أولاً: من يتحدث، وعن ماذا؟ ثم اقرأ المحادثة في النص وتحقق.' },
- phrase: 'two people, after class, about the evening',
+ phrase: 'So, what do you do after class?', line: 'l01',
  careful: { label: { en: 'Word by word', ar: 'كلمة كلمة' }, audio: 'au-s3-media1.mp3' },
  natural: { label: { en: 'Real speech', ar: 'كلام طبيعي' }, audio: 'au-s3-media1.mp3' },
  where: { en: 'Listen to the whole conversation here, then read it in the reading on.', ar: 'اسمع المحادثة كلها هنا، ثم اقرأها في النص.' } },

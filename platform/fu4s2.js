@@ -570,7 +570,7 @@ window.LISTEN = {
  points: [
  { head: { en: 'Before you listen', ar: 'قبل أن تستمع' },
  body: { en: 'It is the first day. Three children say their names and their ages. Listen for the names, the ages and the colour of one bag.', ar: 'إنه اليوم الأول. ثلاثة أطفال يقولون أسماءهم وأعمارهم. استمع للأسماء والأعمار ولون شنطة واحدة.' },
- phrase: 'What\'s your name? How old are you? I\'m ten.',
+ phrase: 'Hello! My name\'s Yara. What\'s your name?', line: 'l1',
  careful: { label: { en: 'One line, slowly', ar: 'سطر واحد، ببطء' } },
  natural: { label: { en: 'The whole conversation', ar: 'المحادثة كلها' } },
  where: { en: 'Say each line out loud after you hear it. Nobody is listening but you.', ar: 'قل كل سطر بصوت عالٍ بعد أن تسمعه. لا أحد يسمعك غيرك.' } }
