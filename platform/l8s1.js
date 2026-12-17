@@ -272,29 +272,20 @@ window.LISTEN = {
       where: { en: 'Then answer the questions, and say which join did the most work in this conversation, and why.', ar: 'وبعدها جاوب الأسئلة، وقول أنهي أداة ربط عملت أكتر شغل في المحادثة دي، وليه.' } }
   ],
   dlg: {
+      audio: 'l8s1-listen.mp3',
     tts: true,
     note: { en: 'Salma and Karim are in the same class. Ten lines.', ar: 'سلمى وكريم في نفس الفصل. عشر سطر.' },
     lines: [
-      { id: 'l01', who: 'Salma', text: 'So what did you write for the 2050 homework? I wrote about the metro. It will probably reach the airport by then.', ar: 'فكتبت إيه في واجب 2050؟ أنا كتبت عن المترو. على الأغلب هيوصل المطار بحلول الوقت ده.',
-        tip: { en: 'will probably: sure, but not certain.', ar: 'will probably: متأكد، بس مش قوي.' } },
-      { id: 'l02', who: 'Karim', text: 'I did not do it. I have bigger news. I am going to leave in September.', ar: 'أنا ما عملتهوش. عندي خبر أكبر. أنا هسافر في سبتمبر.',
-        tip: { en: 'going to: it is planned and paid for.', ar: 'going to: متخططة ومدفوع فيها.' } },
-      { id: 'l03', who: 'Salma', text: 'Leave? Why? You only started in January.', ar: 'تسافر؟ ليه؟ إنت بدأت في يناير بس.',
-        tip: { en: 'The short question asks for the reason.', ar: 'السؤال القصير بيسأل عن السبب.' } },
-      { id: 'l04', who: 'Karim', text: 'I got a place on a course in Berlin, so I am going to leave in September, because the course is two years.', ar: 'جالي مكان في كورس في برلين، فهسافر في سبتمبر، لأن الكورس سنتين.',
-        tip: { en: 'so gives the result, because gives the reason.', ar: 'so بتدي النتيجة، و because بتدي السبب.' } },
-      { id: 'l05', who: 'Salma', text: 'If you pass the exam, you will start in September? That is four weeks away.', ar: 'لو نجحت في الامتحان هتبدأ في سبتمبر؟ ده أربع أسابيع بعيد.',
-        tip: { en: 'If plus the present, then will: no will after if.', ar: 'if مع المضارع، وبعدها will: مفيش will بعد if.' } },
-      { id: 'l06', who: 'Karim', text: 'If I pass, I will start in September. And I might not come back at Christmas, because the flights are expensive.', ar: 'لو نجحت، هبدأ في سبتمبر. وممكن ما أرجعش في الكريسماس، لأن الطيران غالي.',
-        tip: { en: 'might not: possible, but you are not sure.', ar: 'might not: ممكن، بس إنت مش متأكد.' } },
-      { id: 'l07', who: 'Salma', text: 'So you will come back after two years?', ar: 'فهرجع بعد سنتين؟',
-        tip: { en: 'So here is a conclusion, not a result.', ar: 'so هنا استنتاج، مش نتيجة.' } },
-      { id: 'l08', who: 'Karim', text: 'I will come back, but maybe not to live. I am saving money so that I can pay the first month of rent in Berlin.', ar: 'هرجع، بس يمكن مش أعيش هنا. بجمع فلوس عشان أقدر أدفع أول شهر إيجار في برلين.',
-        tip: { en: 'so that plus can gives the purpose.', ar: 'so that مع can بتدي الهدف.' } },
-      { id: 'l09', who: 'Salma', text: 'The course is two years, which means you will be away for a long time. I doubt that you will come back at all.', ar: 'الكورس سنتين، وده معناه إنك هتبقى بعيد فترة طويلة. أنا أشك إنك هترجع أصلاً.',
-        tip: { en: 'which means explains the fact before it; I doubt that plus will.', ar: 'which means بتفسر الحقيقة اللي قبلها؛ و I doubt that مع will.' } },
-      { id: 'l10', who: 'Karim', text: 'The more I think about it, the more I want to try. Write your metro prediction, and I will send you a photo of Berlin in September.', ar: 'كل ما أفكر فيها، كل ما أحب أجرب. اكتبي توقعك عن المترو، وأنا هبعتلك صورة لبرلين في سبتمبر.',
-        tip: { en: 'The more ..., the more ...: two changes that move together.', ar: 'the more ... the more ...: تغييرين بيتحركوا مع بعض.' } }
+      {"id":"l01","who":"Salma","text":"So what did you write for the 2050 homework? I wrote about the metro. It will probably reach the airport by then.","ar":"فكتبت إيه في واجب 2050؟ أنا كتبت عن المترو. على الأغلب هيوصل المطار بحلول الوقت ده.","tip":{"en":"will probably: sure, but not certain.","ar":"will probably: متأكد، بس مش قوي."},"start":0.35,"end":8.11},
+      {"id":"l02","who":"Karim","text":"I did not do it. I have bigger news. I am going to leave in September.","ar":"أنا ما عملتهوش. عندي خبر أكبر. أنا هسافر في سبتمبر.","tip":{"en":"going to: it is planned and paid for.","ar":"going to: متخططة ومدفوع فيها."},"start":8.46,"end":13.82},
+      {"id":"l03","who":"Salma","text":"Leave? Why? You only started in January.","ar":"تسافر؟ ليه؟ إنت بدأت في يناير بس.","tip":{"en":"The short question asks for the reason.","ar":"السؤال القصير بيسأل عن السبب."},"start":14.17,"end":18.49},
+      {"id":"l04","who":"Karim","text":"I got a place on a course in Berlin, so I am going to leave in September, because the course is two years.","ar":"جالي مكان في كورس في برلين، فهسافر في سبتمبر، لأن الكورس سنتين.","tip":{"en":"so gives the result, because gives the reason.","ar":"so بتدي النتيجة، و because بتدي السبب."},"start":18.84,"end":26.72},
+      {"id":"l05","who":"Salma","text":"If you pass the exam, you will start in September? That is four weeks away.","ar":"لو نجحت في الامتحان هتبدأ في سبتمبر؟ ده أربع أسابيع بعيد.","tip":{"en":"If plus the present, then will: no will after if.","ar":"if مع المضارع، وبعدها will: مفيش will بعد if."},"start":27.07,"end":33.43},
+      {"id":"l06","who":"Karim","text":"If I pass, I will start in September. And I might not come back at Christmas, because the flights are expensive.","ar":"لو نجحت، هبدأ في سبتمبر. وممكن ما أرجعش في الكريسماس، لأن الطيران غالي.","tip":{"en":"might not: possible, but you are not sure.","ar":"might not: ممكن، بس إنت مش متأكد."},"start":33.78,"end":42.06},
+      {"id":"l07","who":"Salma","text":"So you will come back after two years?","ar":"فهرجع بعد سنتين؟","tip":{"en":"So here is a conclusion, not a result.","ar":"so هنا استنتاج، مش نتيجة."},"start":42.41,"end":45.53},
+      {"id":"l08","who":"Karim","text":"I will come back, but maybe not to live. I am saving money so that I can pay the first month of rent in Berlin.","ar":"هرجع، بس يمكن مش أعيش هنا. بجمع فلوس عشان أقدر أدفع أول شهر إيجار في برلين.","tip":{"en":"so that plus can gives the purpose.","ar":"so that مع can بتدي الهدف."},"start":45.88,"end":52.44},
+      {"id":"l09","who":"Salma","text":"The course is two years, which means you will be away for a long time. I doubt that you will come back at all.","ar":"الكورس سنتين، وده معناه إنك هتبقى بعيد فترة طويلة. أنا أشك إنك هترجع أصلاً.","tip":{"en":"which means explains the fact before it; I doubt that plus will.","ar":"which means بتفسر الحقيقة اللي قبلها؛ و I doubt that مع will."},"start":52.79,"end":60.27},
+      {"id":"l10","who":"Karim","text":"The more I think about it, the more I want to try. Write your metro prediction, and I will send you a photo of Berlin in September.","ar":"كل ما أفكر فيها، كل ما أحب أجرب. اكتبي توقعك عن المترو، وأنا هبعتلك صورة لبرلين في سبتمبر.","tip":{"en":"The more ..., the more ...: two changes that move together.","ar":"the more ... the more ...: تغييرين بيتحركوا مع بعض."},"start":60.62,"end":68.66}
     ]
   },
   qs: [
@@ -425,25 +416,20 @@ window.SPEAKING = {
 };
 /* ---------- 7. SHADOWING ---------- */
 window.SHADOW = {
+  audio: 'l8s1-listen.mp3',
   minTakes: 1,
   lines: [
-    { id: 's01', who: 'Video', text: 'I was curious about what the next 30 years would look like.', ar: 'كنت عايز أعرف التلاتين سنة الجايين هيبقوا شكلهم إيه.',
-      tip: { en: 'CURIOUS is the strong word, and look at rises at the end.', ar: 'CURIOUS هي الكلمة القوية، و look at بتطلع في الآخر.' } },
-    { id: 's02', who: 'Video', text: 'Life might look like this in 2050.', ar: 'الحياة ممكن تبقى بالشكل ده في 2050.',
-      tip: { en: 'MIGHT is soft and quick; twenty-fifty is said as one word.', ar: 'MIGHT خفيفة وسريعة؛ و twenty-fifty بتتقال كلمة واحدة.' } },
-    { id: 's03', who: 'Video', text: 'Nanobots will be fitted into our brains.', ar: 'النانوبوتس هتتركب في مخنا.',
-      tip: { en: 'Brains falls at the end of the sentence.', ar: 'brains بتنزل في آخر الجملة.' } },
-    { id: 's04', who: 'Video', text: 'In the future, we will be able to print more tools.', ar: 'في المستقبل هنقدر نطبع أدوات أكتر.',
-      tip: { en: 'will be able to runs together: will-be-able-ta.', ar: 'will be able to بتتقال متصلة: will-be-able-ta.' } },
-    { id: 's05', who: 'Video', text: 'By 2050, space tourism will also be a reality.', ar: 'بحلول 2050، السياحة في الفضاء هيبقى ليها وجود حقيقي.',
-      tip: { en: 'The pause after By 2050 is part of the sentence.', ar: 'الوقفة بعد By 2050 جزء من الجملة.' } },
-    { id: 's06', who: 'Video', text: 'Artificial intelligence will surpass the processing power of living brains.', ar: 'الذكاء الاصطناعي هيتخطى قوة معالجة المخ البشري.',
-      tip: { en: 'artificial has the stress on the third part: ar-ti-FI-cial.', ar: 'artificial النبر على الجزء التالت: ar-ti-FI-cial.' } },
-    { id: 's07', who: 'Video', text: 'Cash will most likely no longer be used in 2050.', ar: 'الفلوس الكاش على الأغلب مش هتستخدم في 2050.',
-      tip: { en: 'most likely is fast; no longer is the stressed part.', ar: 'most likely سريعة؛ و no longer هي الجزء المشدد.' } },
-    { id: 's08', who: 'Video', text: 'The more we get connected, the more we stay apart.', ar: 'كل ما نتوصل أكتر، كل ما نبعد عن بعض أكتر.',
-      tip: { en: 'Two halves, same rhythm: the MORE ... the MORE ...', ar: 'نصين بنفس الإيقاع: the MORE … the MORE …' } }
-  ],
+      {"id":"s01","who":"Salma","text":"So what did you write for the 2050 homework? I wrote about the metro. It will probably reach the airport by then.","ar":"فكتبت إيه في واجب 2050؟ أنا كتبت عن المترو. على الأغلب هيوصل المطار بحلول الوقت ده.","tip":{"en":"will probably: sure, but not certain.","ar":"will probably: متأكد، بس مش قوي."},"start":0.35,"end":8.11},
+      {"id":"s02","who":"Karim","text":"I did not do it. I have bigger news. I am going to leave in September.","ar":"أنا ما عملتهوش. عندي خبر أكبر. أنا هسافر في سبتمبر.","tip":{"en":"going to: it is planned and paid for.","ar":"going to: متخططة ومدفوع فيها."},"start":8.46,"end":13.82},
+      {"id":"s03","who":"Salma","text":"Leave? Why? You only started in January.","ar":"تسافر؟ ليه؟ إنت بدأت في يناير بس.","tip":{"en":"The short question asks for the reason.","ar":"السؤال القصير بيسأل عن السبب."},"start":14.17,"end":18.49},
+      {"id":"s04","who":"Karim","text":"I got a place on a course in Berlin, so I am going to leave in September, because the course is two years.","ar":"جالي مكان في كورس في برلين، فهسافر في سبتمبر، لأن الكورس سنتين.","tip":{"en":"so gives the result, because gives the reason.","ar":"so بتدي النتيجة، و because بتدي السبب."},"start":18.84,"end":26.72},
+      {"id":"s05","who":"Salma","text":"If you pass the exam, you will start in September? That is four weeks away.","ar":"لو نجحت في الامتحان هتبدأ في سبتمبر؟ ده أربع أسابيع بعيد.","tip":{"en":"If plus the present, then will: no will after if.","ar":"if مع المضارع، وبعدها will: مفيش will بعد if."},"start":27.07,"end":33.43},
+      {"id":"s06","who":"Karim","text":"If I pass, I will start in September. And I might not come back at Christmas, because the flights are expensive.","ar":"لو نجحت، هبدأ في سبتمبر. وممكن ما أرجعش في الكريسماس، لأن الطيران غالي.","tip":{"en":"might not: possible, but you are not sure.","ar":"might not: ممكن، بس إنت مش متأكد."},"start":33.78,"end":42.06},
+      {"id":"s07","who":"Salma","text":"So you will come back after two years?","ar":"فهرجع بعد سنتين؟","tip":{"en":"So here is a conclusion, not a result.","ar":"so هنا استنتاج، مش نتيجة."},"start":42.41,"end":45.53},
+      {"id":"s08","who":"Karim","text":"I will come back, but maybe not to live. I am saving money so that I can pay the first month of rent in Berlin.","ar":"هرجع، بس يمكن مش أعيش هنا. بجمع فلوس عشان أقدر أدفع أول شهر إيجار في برلين.","tip":{"en":"so that plus can gives the purpose.","ar":"so that مع can بتدي الهدف."},"start":45.88,"end":52.44},
+      {"id":"s09","who":"Salma","text":"The course is two years, which means you will be away for a long time. I doubt that you will come back at all.","ar":"الكورس سنتين، وده معناه إنك هتبقى بعيد فترة طويلة. أنا أشك إنك هترجع أصلاً.","tip":{"en":"which means explains the fact before it; I doubt that plus will.","ar":"which means بتفسر الحقيقة اللي قبلها؛ و I doubt that مع will."},"start":52.79,"end":60.27},
+      {"id":"s10","who":"Karim","text":"The more I think about it, the more I want to try. Write your metro prediction, and I will send you a photo of Berlin in September.","ar":"كل ما أفكر فيها، كل ما أحب أجرب. اكتبي توقعك عن المترو، وأنا هبعتلك صورة لبرلين في سبتمبر.","tip":{"en":"The more ..., the more ...: two changes that move together.","ar":"the more ... the more ...: تغييرين بيتحركوا مع بعض."},"start":60.62,"end":68.66}
+    ],
   src: { en: 'Eight lines from the video you watched in the lecture, in the order they are spoken, cut down to their first half where the sentence was long. That video is the only recording this session has. It has no pauses for shadowing, so the model for each line is the device voice; the video itself plays at the top of the lecture, and you can stop it on any of these lines and say the line with it.', ar: 'تمانية سطور من الفيديو اللي اتفرجت عليه في المحاضرة، بالترتيب اللي بيتقالوا بيه، ومقصوصة على نصها الأول لو الجملة كانت طويلة. الفيديو ده هو التسجيل الوحيد في الجلسة. مفيش فيه وقفات للترديد، فالموديل لكل سطر بصوت الجهاز؛ والفيديو نفسه بيتشغل فوق في المحاضرة، وتقدر توقفه على أي سطر من دول وتقوله معاه.' }
 };
 
