@@ -350,7 +350,7 @@ window.SHADOW = {
       tip: { en: 'swimming pool is one word, with the stress on new.', ar: 'swimming pool كلمة واحدة، والنبرة على new.' } },
     { id: 's06', slow: 'l2s4-s06-slow.wav', start: 20.9, end: 23.46, who: 'Paul', text: 'We have a beautiful little park.',
       tip: { en: 'Say the three adjectives in one rhythm, without stopping.', ar: 'قل الصفات الثلاث بإيقاع واحد دون توقف.' } },
-    { id: 's07', start: 24.67, end: 30.56, who: 'Stacy', text: 'Parkview is boring. There\'s no place to go.', ar: 'باركفيو مملة. مفيش مكان تروحه.',
+    { id: 's07', slow: 'l2s4-s07-slow.wav', start: 24.67, end: 30.56, who: 'Stacy', text: 'Parkview is boring. There\'s no place to go.', ar: 'باركفيو مملة. مفيش مكان تروحه.',
       tip: { en: 'Two sentences. A short pause between them, and fall on boring.', ar: 'جملتان. توقف قصير بينهما وانزل على boring.' } },
     { id: 's08', slow: 'l2s4-s08-slow.wav', start: 30.81, end: 37.77, who: 'Stacy', text: 'There\'s no mall, no fast food places, just a lot of expensive restaurants.',
       tip: { en: 'Keep the same rhythm, and lift a little on expensive.', ar: 'نفس الإيقاع، وارفع قليلاً على expensive.' } }
