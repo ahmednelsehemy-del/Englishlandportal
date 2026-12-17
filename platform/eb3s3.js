@@ -83,6 +83,152 @@ window.STUDY = [
     ask: ['What is your mother\'s name?', 'Who is your father?', 'How old is your mother?', 'How old is your brother?', 'Who is your favourite person in your family?'],
     tell: ['Tell the class one thing about your partner\'s family.', 'Whose family is the biggest in the class?'] },
 
+  {
+    "id": "familygame",
+    "type": "game",
+    "src": "deck",
+    "title": {
+      "en": "Game: who is in the family?",
+      "ar": "لعبة: مين في العيلة؟"
+    },
+    "lead": {
+      "en": "The deck's family words, played here: nine people from the recording, and you choose the word that fits.",
+      "ar": "كلمات العيلة من العرض، بتتلعب هنا: تسع أشخاص من التسجيل، وانت تختار الكلمة المناسبة."
+    },
+    "rules": {
+      "en": "Choose the word, then check. One point for each right answer.",
+      "ar": "اختار الكلمة، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
+    },
+    "qs": [
+    {
+      "q": "My mother's mother is my ___.",
+      "o": [
+        "grandmother",
+        "aunt",
+        "sister",
+        "cousin"
+      ],
+      "a": 0,
+      "why": {
+        "en": "Your mother's mother is your grandmother, or grandma.",
+        "ar": "أم أمك هي grandmother أو grandma."
+      }
+    },
+    {
+      "q": "My father's father is my ___.",
+      "o": [
+        "uncle",
+        "grandfather",
+        "brother",
+        "cousin"
+      ],
+      "a": 1,
+      "why": {
+        "en": "Your father's father is your grandfather, or grandpa.",
+        "ar": "أب أبوك هو grandfather أو grandpa."
+      }
+    },
+    {
+      "q": "My father's sister is my ___.",
+      "o": [
+        "sister",
+        "mother",
+        "aunt",
+        "cousin"
+      ],
+      "a": 2,
+      "why": {
+        "en": "Your father's sister is your aunt.",
+        "ar": "أخت أبوك هي aunt."
+      }
+    },
+    {
+      "q": "My mother's brother is my ___.",
+      "o": [
+        "brother",
+        "father",
+        "cousin",
+        "uncle"
+      ],
+      "a": 3,
+      "why": {
+        "en": "Your mother's brother is your uncle.",
+        "ar": "أخ أمك هو uncle."
+      }
+    },
+    {
+      "q": "My mother's son is my ___.",
+      "o": [
+        "brother",
+        "uncle",
+        "cousin",
+        "grandfather"
+      ],
+      "a": 0,
+      "why": {
+        "en": "A son of your mother is your brother.",
+        "ar": "ابن أمك هو أخوك."
+      }
+    },
+    {
+      "q": "My father's daughter is my ___.",
+      "o": [
+        "aunt",
+        "sister",
+        "cousin",
+        "grandmother"
+      ],
+      "a": 1,
+      "why": {
+        "en": "A daughter of your father is your sister.",
+        "ar": "بنت أبوك هي أختك."
+      }
+    },
+    {
+      "q": "My uncle's son is my ___.",
+      "o": [
+        "brother",
+        "uncle",
+        "cousin",
+        "grandfather"
+      ],
+      "a": 2,
+      "why": {
+        "en": "Your uncle's son is your cousin.",
+        "ar": "ابن عمك أو خالك هو cousin."
+      }
+    },
+    {
+      "q": "Which one is your mother, in a short word?",
+      "o": [
+        "dad",
+        "aunt",
+        "sister",
+        "mom"
+      ],
+      "a": 3,
+      "why": {
+        "en": "Mom is the short word for mother.",
+        "ar": "mom كلمة قصيرة لـ mother."
+      }
+    },
+    {
+      "q": "Which one is your father, in a short word?",
+      "o": [
+        "dad",
+        "mom",
+        "uncle",
+        "brother"
+      ],
+      "a": 0,
+      "why": {
+        "en": "Dad is the short word for father.",
+        "ar": "dad كلمة قصيرة لـ father."
+      }
+    }
+  ]
+  },
+
   { id: 'home', type: 'home', src: 'deck',
     title: { en: 'Tasks at home', ar: 'مهام المنزل' },
     days: [

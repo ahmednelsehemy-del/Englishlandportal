@@ -249,6 +249,144 @@ window.STUDY = [
       'A day for learning, a day for play!'
     ],
     note: { en: 'Family and Friends 2, Class Book page 4, track 01, the book\'s own recording.', ar: '\u0641\u0627\u0645\u064a\u0644\u064a \u0623\u0646\u062f \u0641\u0631\u064a\u0646\u062f\u0632 2\u060c \u0635\u0641\u062d\u0629 4\u060c \u0627\u0644\u062a\u0633\u062c\u064a\u0644 01.' }
+  },
+  {
+    "id": "wheregame",
+    "type": "game",
+    "src": "deck",
+    "title": {
+      "en": "Game: where is Billy?",
+      "ar": "لعبة: بيلي فين؟"
+    },
+    "lead": {
+      "en": "The deck's own question and answer game, played here: where is Billy, and the short answers Yes, he is and No, he isn't.",
+      "ar": "لعبة السؤال والجواب من العرض، بتتلعب هنا: بيلي فين، والإجابات القصيرة Yes, he is و No, he isn't."
+    },
+    "rules": {
+      "en": "Choose the answer, then check. One point for each right answer.",
+      "ar": "اختار الإجابة، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
+    },
+    "qs": [
+    {
+      "q": "Billy is under the bed. Is he under the bed?",
+      "o": [
+        "Yes, he is.",
+        "No, he isn't."
+      ],
+      "a": 0,
+      "why": {
+        "en": "He is under the bed, so yes.",
+        "ar": "هو تحت السرير، فالإجابة yes."
+      }
+    },
+    {
+      "q": "Billy is on the chair. Is he under the bed?",
+      "o": [
+        "Yes, he is.",
+        "No, he isn't."
+      ],
+      "a": 1,
+      "why": {
+        "en": "He is on the chair, not under the bed.",
+        "ar": "هو على الكرسي، مش تحت السرير."
+      }
+    },
+    {
+      "q": "You sleep in it. What is it?",
+      "o": [
+        "table",
+        "chair",
+        "bed",
+        "bag"
+      ],
+      "a": 2,
+      "why": {
+        "en": "You sleep in a bed.",
+        "ar": "بتنام في السرير."
+      }
+    },
+    {
+      "q": "You eat on it. What is it?",
+      "o": [
+        "bag",
+        "bed",
+        "chair",
+        "table"
+      ],
+      "a": 3,
+      "why": {
+        "en": "You eat at a table.",
+        "ar": "بتاكل على الترابيزة."
+      }
+    },
+    {
+      "q": "You sit on it. What is it?",
+      "o": [
+        "chair",
+        "bed",
+        "bag",
+        "table"
+      ],
+      "a": 0,
+      "why": {
+        "en": "You sit on a chair.",
+        "ar": "بتقعد على الكرسي."
+      }
+    },
+    {
+      "q": "You carry your books in it. What is it?",
+      "o": [
+        "table",
+        "bag",
+        "bed",
+        "chair"
+      ],
+      "a": 1,
+      "why": {
+        "en": "You carry books in a bag.",
+        "ar": "بتشيل كتبك في الشنطة."
+      }
+    },
+    {
+      "q": "\"___ Billy?\" He is under the bed.",
+      "o": [
+        "Where's",
+        "Who's",
+        "What's"
+      ],
+      "a": 0,
+      "why": {
+        "en": "Where asks about a place.",
+        "ar": "where بتسأل عن المكان."
+      }
+    },
+    {
+      "q": "Rosy says: I've got brown hair. What colour is her hair?",
+      "o": [
+        "green",
+        "brown",
+        "red"
+      ],
+      "a": 1,
+      "why": {
+        "en": "The deck says brown hair.",
+        "ar": "العرض بيقول brown hair."
+      }
+    },
+    {
+      "q": "Tim is Rosy's ___.",
+      "o": [
+        "brother",
+        "dad",
+        "cousin"
+      ],
+      "a": 2,
+      "why": {
+        "en": "The deck says: This is my cousin, Tim.",
+        "ar": "العرض بيقول: This is my cousin, Tim."
+      }
+    }
+  ]
   }
 ];
 

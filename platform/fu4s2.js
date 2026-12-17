@@ -258,6 +258,150 @@ window.STUDY = [
       { en: 'orange', img: 'fu4s2-vocab-orange.png', ar: 'برتقالي' },
       { en: 'grey', img: 'fu4s2-vocab-grey.png', ar: 'رمادي' }
     ]
+  },
+  {
+    "id": "wordsgame2",
+    "type": "game",
+    "src": "deck",
+    "title": {
+      "en": "Game: my toys, my colours, my days",
+      "ar": "لعبة: ألعابي وألواني وأيامي"
+    },
+    "lead": {
+      "en": "The deck's own words for toys, colours and the days of the week, played here.",
+      "ar": "كلمات العرض عن الألعاب والألوان وأيام الأسبوع، بتتلعب هنا."
+    },
+    "rules": {
+      "en": "Choose the word, then check. One point for each right answer.",
+      "ar": "اختار الكلمة، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
+    },
+    "qs": [
+    {
+      "q": "You can kick it and throw it. What is it?",
+      "o": [
+        "ball",
+        "doll",
+        "puzzle",
+        "train"
+      ],
+      "a": 0,
+      "why": {
+        "en": "A ball is for kicking and throwing.",
+        "ar": "الكورة للشوت والرمي."
+      }
+    },
+    {
+      "q": "It goes on tracks and says choo choo. What is it?",
+      "o": [
+        "car",
+        "train",
+        "bike",
+        "teddy"
+      ],
+      "a": 1,
+      "why": {
+        "en": "A train goes on tracks.",
+        "ar": "القطر بيمشي على قضبان."
+      }
+    },
+    {
+      "q": "You can hug it and it is soft. What is it?",
+      "o": [
+        "puzzle",
+        "car",
+        "teddy",
+        "ball"
+      ],
+      "a": 2,
+      "why": {
+        "en": "A teddy is soft and you hug it.",
+        "ar": "الدبدوب طري وبتعانقه."
+      }
+    },
+    {
+      "q": "You put the pieces together. What is it?",
+      "o": [
+        "doll",
+        "train",
+        "ball",
+        "puzzle"
+      ],
+      "a": 3,
+      "why": {
+        "en": "A puzzle is the pieces you put together.",
+        "ar": "البازل قطع بتجمعها."
+      }
+    },
+    {
+      "q": "Which colour is the colour of the sun?",
+      "o": [
+        "yellow",
+        "red",
+        "purple",
+        "grey"
+      ],
+      "a": 0,
+      "why": {
+        "en": "The sun is yellow.",
+        "ar": "الشمس صفراء."
+      }
+    },
+    {
+      "q": "Which colour do you get when you mix red and blue?",
+      "o": [
+        "pink",
+        "purple",
+        "yellow",
+        "grey"
+      ],
+      "a": 1,
+      "why": {
+        "en": "Red and blue make purple.",
+        "ar": "أحمر وأزرق بيعملوا بنفسجي."
+      }
+    },
+    {
+      "q": "Which day comes after Monday?",
+      "o": [
+        "Sunday",
+        "Friday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "a": 2,
+      "why": {
+        "en": "Monday, Tuesday.",
+        "ar": "الاثنين ثم الثلاثاء."
+      }
+    },
+    {
+      "q": "Which day comes before Sunday?",
+      "o": [
+        "Monday",
+        "Thursday",
+        "Tuesday",
+        "Saturday"
+      ],
+      "a": 3,
+      "why": {
+        "en": "Saturday, Sunday.",
+        "ar": "السبت ثم الأحد."
+      }
+    },
+    {
+      "q": "Kim says: I'm nine. How old is she?",
+      "o": [
+        "ten",
+        "eleven",
+        "nine"
+      ],
+      "a": 2,
+      "why": {
+        "en": "I'm nine means nine years old.",
+        "ar": "I'm nine معناها عمرها تسع سنين."
+      }
+    }
+  ]
   }
 ];
 

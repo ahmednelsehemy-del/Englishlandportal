@@ -131,7 +131,176 @@ window.STUDY = [
       { en: 'Say every English sentence out loud, even the short ones.', ar: 'قُل كل جملة إنجليزية بصوت عالٍ، حتى القصيرة.' },
       { en: 'If an answer is wrong, read the reason, then try the next one.', ar: 'إذا كانت الإجابة خطأ، اقرأ السبب، ثم تابع.' },
       { en: 'The story is the last part. It waits for you.', ar: 'القصة هي الجزء الأخير. إنها تنتظرك.' }
-    ] }
+    ] },
+  {
+    "id": "classroomgame",
+    "type": "game",
+    "src": "deck",
+    "title": {
+      "en": "Game: what is in the classroom?",
+      "ar": "لعبة: إيه اللي في الفصل؟"
+    },
+    "lead": {
+      "en": "The deck's own classroom words and its this, that, these, those rule, played here.",
+      "ar": "كلمات الفصل من العرض وقاعدة this و that و these و those، بتتلعب هنا."
+    },
+    "rules": {
+      "en": "Choose the word, then check. One point for each right answer.",
+      "ar": "اختار الكلمة، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
+    },
+    "qs": [
+    {
+      "q": "You write on it with a pen. What is it?",
+      "o": [
+        "board",
+        "window",
+        "door",
+        "cupboard"
+      ],
+      "a": 0,
+      "why": {
+        "en": "You write on the board.",
+        "ar": "بتكتب على السبورة."
+      }
+    },
+    {
+      "q": "You look through it to see outside. What is it?",
+      "o": [
+        "door",
+        "window",
+        "drawer",
+        "peg"
+      ],
+      "a": 1,
+      "why": {
+        "en": "You look through the window.",
+        "ar": "بتطل من الشباك."
+      }
+    },
+    {
+      "q": "You open it to go out of the room. What is it?",
+      "o": [
+        "peg",
+        "cupboard",
+        "door",
+        "board"
+      ],
+      "a": 2,
+      "why": {
+        "en": "You go out through the door.",
+        "ar": "بتخرج من الباب."
+      }
+    },
+    {
+      "q": "You put your clothes and books inside it. What is it?",
+      "o": [
+        "window",
+        "board",
+        "picture",
+        "cupboard"
+      ],
+      "a": 3,
+      "why": {
+        "en": "A cupboard holds things.",
+        "ar": "الدولاب بيشيل الحاجات."
+      }
+    },
+    {
+      "q": "You hang your coat on it. What is it?",
+      "o": [
+        "peg",
+        "drawer",
+        "picture",
+        "poster"
+      ],
+      "a": 0,
+      "why": {
+        "en": "You hang a coat on a peg.",
+        "ar": "بتعلق المعطف على المشجب."
+      }
+    },
+    {
+      "q": "___ is one thing, near me.",
+      "o": [
+        "These",
+        "Those",
+        "This"
+      ],
+      "a": 2,
+      "why": {
+        "en": "One thing near you is this.",
+        "ar": "شيء واحد قريب منك هو this."
+      }
+    },
+    {
+      "q": "___ are many things, near me.",
+      "o": [
+        "These",
+        "This",
+        "That"
+      ],
+      "a": 0,
+      "why": {
+        "en": "Many things near you are these.",
+        "ar": "حاجات كتير قريبة منك هي these."
+      }
+    },
+    {
+      "q": "___ is one thing, far from me.",
+      "o": [
+        "These",
+        "That",
+        "This"
+      ],
+      "a": 1,
+      "why": {
+        "en": "One thing far from you is that.",
+        "ar": "شيء واحد بعيد هو that."
+      }
+    },
+    {
+      "q": "___ are many things, far from me.",
+      "o": [
+        "These",
+        "That",
+        "Those"
+      ],
+      "a": 2,
+      "why": {
+        "en": "Many things far from you are those.",
+        "ar": "حاجات كتير بعيدة هي those."
+      }
+    },
+    {
+      "q": "The sound at the start of \"dog\" is ___.",
+      "o": [
+        "g",
+        "d",
+        "p",
+        "s"
+      ],
+      "a": 1,
+      "why": {
+        "en": "Dog starts with d, like the letter d.",
+        "ar": "dog بتبدأ بحرف d."
+      }
+    },
+    {
+      "q": "The sound at the start of \"apple\" is ___.",
+      "o": [
+        "p",
+        "l",
+        "a",
+        "s"
+      ],
+      "a": 2,
+      "why": {
+        "en": "Apple starts with a.",
+        "ar": "apple بتبدأ بحرف a."
+      }
+    }
+  ]
+  }
 ];
 
 /* ---------- PRACTICE: eight grammar questions and eight word questions ---------- */
