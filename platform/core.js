@@ -424,14 +424,18 @@
   /* one ticker for every player on the page: the bar and the time follow the audio even when a
      timeupdate is late or a re-render has just swapped the controls, and a seek moves them at once */
   EL.syncPlayers = () => {
+    let stale = false;
     audios.forEach((a) => {
       const u = a._ui;
-      if (!u || !u.p || !u.p.isConnected) return;
+      if (!u || !u.p || !u.p.isConnected) { if (u && !a.paused) stale = true; return; }
       const d = isFinite(a.duration) && a.duration > 0 ? a.duration : 0;
       if (d) { u.rg.value = Math.round((a.currentTime / d) * 1000); u.dur.textContent = fmt(d); }
       u.cur.textContent = fmt(a.currentTime || 0);
       if (!a.paused) { u.btn.innerHTML = icon('pause'); u.p.classList.add('on'); }
     });
+    /* a re-render can replace the controls while the sound plays: the new ones are pointed at the
+       recording again here, so the bar never sits still next to a playing voice */
+    if (stale) { try { EL.bindPlayers(document); } catch (e) {} }
   };
   if (!EL._syncTimer) EL._syncTimer = setInterval(() => { try { EL.syncPlayers(); } catch (e) {} }, 250);
   EL.stopAudio = () => { audios.forEach((a) => { try { a.pause(); } catch (e) {} }); };
