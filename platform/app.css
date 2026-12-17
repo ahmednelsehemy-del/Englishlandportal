@@ -647,3 +647,5 @@ button,.btn,.opt,.chip,.srow{touch-action:manipulation}
 .rp-tick .box{flex:0 0 18px;height:18px;border:1.5px solid var(--line);border-radius:5px;display:grid;place-items:center}
 .rp-tick.on{color:var(--ink)} .rp-tick.on .box{background:var(--brand);border-color:var(--brand);color:#fff}
 .rp-ph{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+
+.rp-p{display:inline-block;padding:4px 10px;border-radius:999px;background:#f2ede0;color:var(--ink2);font-size:13px;line-height:1.6}
