@@ -432,17 +432,18 @@ window.LISTEN = {
       where: { en: 'Say each line out loud after you hear it. Nobody is listening but you.', ar: 'قل كل سطر بصوت عالٍ بعد أن تسمعه. لا أحد يسمعك غيرك.' } }
   ],
   dlg: {
+      audio: 'fu4s2-listen.mp3',
     tts: true,
     note: { en: 'Yara, Karim and Lina meet on the first day. Play it twice before the questions.', ar: 'يارا وكريم ولينا يتقابلون في اليوم الأول. شغّلها مرتين قبل الأسئلة.' },
     lines: [
-      { id: 'l1', who: 'Yara', text: 'Hello! My name\'s Yara. What\'s your name?' },
-      { id: 'l2', who: 'Karim', text: 'Hi, Yara. I\'m Karim.' },
-      { id: 'l3', who: 'Yara', text: 'How old are you, Karim?' },
-      { id: 'l4', who: 'Karim', text: 'I\'m ten. And you?' },
-      { id: 'l5', who: 'Yara', text: 'I\'m nine. This is my friend. Her name\'s Lina.' },
-      { id: 'l6', who: 'Karim', text: 'Hello, Lina. How are you?' },
-      { id: 'l7', who: 'Lina', text: 'I\'m fine, thank you. Welcome to our class!' },
-      { id: 'l8', who: 'Karim', text: 'Thank you! I\'ve got a new bag. It\'s blue.' }
+      {"id":"l1","slow":"fu4s2-l1-slow.wav","who":"Yara","text":"Hello! My name's Yara. What's your name?","start":0.35,"end":3.91},
+      {"id":"l2","slow":"fu4s2-l2-slow.wav","who":"Karim","text":"Hi, Yara. I'm Karim.","start":4.26,"end":6.98},
+      {"id":"l3","slow":"fu4s2-l3-slow.wav","who":"Yara","text":"How old are you, Karim?","start":7.33,"end":9.13},
+      {"id":"l4","slow":"fu4s2-l4-slow.wav","who":"Karim","text":"I'm ten. And you?","start":9.48,"end":11.24},
+      {"id":"l5","slow":"fu4s2-l5-slow.wav","who":"Yara","text":"I'm nine. This is my friend. Her name's Lina.","start":11.59,"end":15.47},
+      {"id":"l6","slow":"fu4s2-l6-slow.wav","who":"Karim","text":"Hello, Lina. How are you?","start":15.82,"end":18.26},
+      {"id":"l7","slow":"fu4s2-l7-slow.wav","who":"Lina","text":"I'm fine, thank you. Welcome to our class!","start":18.61,"end":22.49},
+      {"id":"l8","slow":"fu4s2-l8-slow.wav","who":"Karim","text":"Thank you! I've got a new bag. It's blue.","start":22.84,"end":26.12}
     ]
   },
   qs: [
@@ -460,6 +461,7 @@ window.LISTEN = {
 };
 
 window.SHADOW = {
+  audio: 'fu4s2-listen.mp3',
   minTakes: 1,
   lines: window.LISTEN.dlg.lines,
   src: { en: 'Say each line after the model, in your own voice. One take of each line is enough to finish.', ar: 'قل كل سطر بعد النموذج بصوتك. تسجيل واحد لكل سطر يكفي لإنهاء المرحلة.' }
@@ -469,14 +471,15 @@ window.SHADOW = {
 window.PREP = {
   next: 3,
   vocab: [
-    { en: 'Monday', ar: 'الاثنين', pct: 70, ex: 'On Monday we have English.', src: 'book' },
-    { en: 'Friday', ar: 'الجمعة', pct: 70, ex: 'On Friday I play football.', src: 'book' },
-    { en: 'Sunday', ar: 'الأحد', pct: 65, ex: 'On Sunday we visit grandma.', src: 'book' },
-    { en: 'ball', ar: 'كرة', pct: 90, ex: 'I\'ve got a red ball.', src: 'book' },
-    { en: 'teddy', ar: 'دبدوب', pct: 85, ex: 'My teddy is brown.', src: 'book' },
-    { en: 'bike', ar: 'دراجة', pct: 80, ex: 'I ride my bike to school.', src: 'book' },
-    { en: 'grey', ar: 'رمادي', pct: 55, ex: 'The cat is grey.', src: 'book' }
-  ],
+      {"id":"l1","slow":"fu4s2-l1-slow.wav","who":"Yara","text":"Hello! My name's Yara. What's your name?","start":0.35,"end":3.91},
+      {"id":"l2","slow":"fu4s2-l2-slow.wav","who":"Karim","text":"Hi, Yara. I'm Karim.","start":4.26,"end":6.98},
+      {"id":"l3","slow":"fu4s2-l3-slow.wav","who":"Yara","text":"How old are you, Karim?","start":7.33,"end":9.13},
+      {"id":"l4","slow":"fu4s2-l4-slow.wav","who":"Karim","text":"I'm ten. And you?","start":9.48,"end":11.24},
+      {"id":"l5","slow":"fu4s2-l5-slow.wav","who":"Yara","text":"I'm nine. This is my friend. Her name's Lina.","start":11.59,"end":15.47},
+      {"id":"l6","slow":"fu4s2-l6-slow.wav","who":"Karim","text":"Hello, Lina. How are you?","start":15.82,"end":18.26},
+      {"id":"l7","slow":"fu4s2-l7-slow.wav","who":"Lina","text":"I'm fine, thank you. Welcome to our class!","start":18.61,"end":22.49},
+      {"id":"l8","slow":"fu4s2-l8-slow.wav","who":"Karim","text":"Thank you! I've got a new bag. It's blue.","start":22.84,"end":26.12}
+    ],
   errorNote: { en: 'Do not say "How many car is there?". Say "How many cars are there?"', ar: 'لا تقل "How many car is there?". قل "How many cars are there?"' },
   quiz: [
     { id: 'q1', q: 'Which is correct?', o: ['How many cars are there?', 'How many car are there?', 'How much cars are there?', 'How many cars is there?'], a: 0,
