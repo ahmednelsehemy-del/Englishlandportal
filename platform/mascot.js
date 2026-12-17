@@ -115,7 +115,7 @@
     tipPrep: [['on مع الأيام (on weekends)، و with مع الناس. حفّظهم كده.', 'On with days, with with people. Remember them like that.']],
     tipGen: [['كل غلطة هنا ليها سبب مكتوب. اقراه، ده اللي بيفرق.', 'Every mistake has a written reason. Read it, that is what counts.']],
     cleanSheet: [['من غير غلطة واحدة! أنا هتوه من الفخر.', 'Not one mistake. I am proud.']],
-    writingDone: [['خمس جمل كاملة! الأستاذ هيقراها، وأنا هفتخر بيك.', 'Five full sentences. Your teacher will read them and I will be proud.']],
+    writingDone: [['خلصت الكتابة! الأستاذ هيقراها، وأنا هفتخر بيك.', 'You finished your writing. Your teacher will read it and I will be proud.']],
     speakingDone: [['ست دقايق كلام! لسانك اتفتح.', 'Six minutes of talking. Your tongue is warm.']],
     shMore: [['المرة التانية دايماً أحسن. جرّب تقلّد النغمة مش الكلمات بس.', 'The second time is always better. Copy the music, not only the words.']],
     shGood: [['ممتاز. لسانك بقى أقرب للأصل.', 'Excellent. You sound closer to the original.']],
