@@ -253,167 +253,167 @@ window.STUDY = [
       "ar": "عشر صور. اختار الكلمة لكل صورة، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
     },
     "qs": [
-      {
-        "q": "What is this?",
-        "img": "eb1s1-game-car.jpg",
-        "o": [
-          "a car",
-          "a bus",
-          "a bike",
-          "a train",
-          "a plane"
-        ],
-        "a": 0,
-        "why": {
-          "en": "The picture shows a car.",
-          "ar": "الصورة فيها سيارة."
-        }
-      },
-      {
-        "q": "What is this?",
-        "img": "eb1s1-game-dog.jpg",
-        "o": [
-          "a dog",
-          "a cat",
-          "a bird",
-          "a cow",
-          "a horse"
-        ],
-        "a": 0,
-        "why": {
-          "en": "The picture shows a dog.",
-          "ar": "الصورة فيها كلب."
-        }
-      },
-      {
-        "q": "What is this?",
-        "img": "eb1s1-game-snake.jpg",
-        "o": [
-          "a snake",
-          "a fish",
-          "a frog",
-          "a mouse",
-          "a bird"
-        ],
-        "a": 0,
-        "why": {
-          "en": "The picture shows a snake.",
-          "ar": "الصورة فيها ثعبان."
-        }
-      },
-      {
-        "q": "What is this?",
-        "img": "eb1s1-game-oldman.jpg",
-        "o": [
-          "an old man",
-          "a boy",
-          "a girl",
-          "a baby",
-          "a young man"
-        ],
-        "a": 0,
-        "why": {
-          "en": "The picture shows an old man.",
-          "ar": "الصورة فيها رجل عجوز."
-        }
-      },
-      {
-        "q": "What is this?",
-        "img": "eb1s1-game-hospital.jpg",
-        "o": [
-          "a hospital",
-          "a school",
-          "a shop",
-          "a house",
-          "a hotel"
-        ],
-        "a": 0,
-        "why": {
-          "en": "The picture shows a hospital.",
-          "ar": "الصورة فيها مستشفى."
-        }
-      },
-      {
-        "q": "What is this?",
-        "img": "eb1s1-game-food.jpg",
-        "o": [
-          "pasta",
-          "bread",
-          "rice",
-          "milk",
-          "an egg"
-        ],
-        "a": 0,
-        "why": {
-          "en": "The picture shows pasta.",
-          "ar": "الصورة فيها مكرونة."
-        }
-      },
-      {
-        "q": "What is this?",
-        "img": "eb1s1-game-sheep.jpg",
-        "o": [
-          "sheep",
-          "a goat",
-          "a horse",
-          "a duck",
-          "a cow"
-        ],
-        "a": 0,
-        "why": {
-          "en": "The picture shows sheep.",
-          "ar": "الصورة فيها خراف."
-        }
-      },
-      {
-        "q": "What is this?",
-        "img": "eb1s1-game-children.jpg",
-        "o": [
-          "children",
-          "a man",
-          "women",
-          "babies",
-          "teachers"
-        ],
-        "a": 0,
-        "why": {
-          "en": "The picture shows children.",
-          "ar": "الصورة فيها أطفال."
-        }
-      },
-      {
-        "q": "What is this?",
-        "img": "eb1s1-game-player.jpg",
-        "o": [
-          "a football player",
-          "a teacher",
-          "a doctor",
-          "a driver",
-          "a farmer"
-        ],
-        "a": 0,
-        "why": {
-          "en": "The picture shows a football player.",
-          "ar": "الصورة فيها لاعب كرة قدم."
-        }
-      },
-      {
-        "q": "What is this?",
-        "img": "eb1s1-game-man.jpg",
-        "o": [
-          "a man",
-          "a woman",
-          "a boy",
-          "a girl",
-          "a baby"
-        ],
-        "a": 0,
-        "why": {
-          "en": "The picture shows a man.",
-          "ar": "الصورة فيها رجل."
-        }
+    {
+      "q": "What is this?",
+      "img": "eb1s1-game-car.jpg",
+      "o": [
+        "a car",
+        "a bus",
+        "a bike",
+        "a train",
+        "a plane"
+      ],
+      "a": 0,
+      "why": {
+        "en": "The picture shows a car.",
+        "ar": "الصورة فيها سيارة."
       }
-    ]
+    },
+    {
+      "q": "What is this?",
+      "img": "eb1s1-game-dog.jpg",
+      "o": [
+        "a cat",
+        "a dog",
+        "a bird",
+        "a cow",
+        "a horse"
+      ],
+      "a": 1,
+      "why": {
+        "en": "The picture shows a dog.",
+        "ar": "الصورة فيها كلب."
+      }
+    },
+    {
+      "q": "What is this?",
+      "img": "eb1s1-game-snake.jpg",
+      "o": [
+        "a fish",
+        "a frog",
+        "a snake",
+        "a mouse",
+        "a bird"
+      ],
+      "a": 2,
+      "why": {
+        "en": "The picture shows a snake.",
+        "ar": "الصورة فيها ثعبان."
+      }
+    },
+    {
+      "q": "What is this?",
+      "img": "eb1s1-game-oldman.jpg",
+      "o": [
+        "a boy",
+        "a girl",
+        "a baby",
+        "an old man",
+        "a young man"
+      ],
+      "a": 3,
+      "why": {
+        "en": "The picture shows an old man.",
+        "ar": "الصورة فيها رجل عجوز."
+      }
+    },
+    {
+      "q": "What is this?",
+      "img": "eb1s1-game-hospital.jpg",
+      "o": [
+        "a school",
+        "a shop",
+        "a house",
+        "a hotel",
+        "a hospital"
+      ],
+      "a": 4,
+      "why": {
+        "en": "The picture shows a hospital.",
+        "ar": "الصورة فيها مستشفى."
+      }
+    },
+    {
+      "q": "What is this?",
+      "img": "eb1s1-game-food.jpg",
+      "o": [
+        "pasta",
+        "bread",
+        "rice",
+        "milk",
+        "an egg"
+      ],
+      "a": 0,
+      "why": {
+        "en": "The picture shows pasta.",
+        "ar": "الصورة فيها مكرونة."
+      }
+    },
+    {
+      "q": "What is this?",
+      "img": "eb1s1-game-sheep.jpg",
+      "o": [
+        "a goat",
+        "sheep",
+        "a horse",
+        "a duck",
+        "a cow"
+      ],
+      "a": 1,
+      "why": {
+        "en": "The picture shows sheep.",
+        "ar": "الصورة فيها خراف."
+      }
+    },
+    {
+      "q": "What is this?",
+      "img": "eb1s1-game-children.jpg",
+      "o": [
+        "a man",
+        "women",
+        "children",
+        "babies",
+        "teachers"
+      ],
+      "a": 2,
+      "why": {
+        "en": "The picture shows children.",
+        "ar": "الصورة فيها أطفال."
+      }
+    },
+    {
+      "q": "What is this?",
+      "img": "eb1s1-game-player.jpg",
+      "o": [
+        "a teacher",
+        "a doctor",
+        "a driver",
+        "a football player",
+        "a farmer"
+      ],
+      "a": 3,
+      "why": {
+        "en": "The picture shows a football player.",
+        "ar": "الصورة فيها لاعب كرة قدم."
+      }
+    },
+    {
+      "q": "What is this?",
+      "img": "eb1s1-game-man.jpg",
+      "o": [
+        "a woman",
+        "a boy",
+        "a girl",
+        "a baby",
+        "a man"
+      ],
+      "a": 4,
+      "why": {
+        "en": "The picture shows a man.",
+        "ar": "الصورة فيها رجل."
+      }
+    }
+  ]
   },
   {
     "id": "greetrp",
