@@ -54,7 +54,10 @@
     const navBtn = run.idx > 0 ? `<button class="btn ghost" type="button" data-qnav="-1">${icon('left', 'flip')}<span>${t('prev')}</span></button>` : '<span></span>';
     const checkBtn = `<button class="btn primary" type="button" data-qcheck="1">${t('checkNow')}</button>`;
     const nextBtn = last ? `<button class="btn primary" type="button" data-qsubmit="${stage}" ${answeredN < total ? `data-act="locked" data-msg="${esc(t('answerAll'))}"` : ''}>${t('submitAll')}</button>` : `<button class="btn primary" type="button" data-qnav="1"><span>${t('next')}</span>${icon('right', 'flip')}</button>`;
-    const foot = `${navBtn}${revealed ? nextBtn : checkBtn}`;
+    /* one model everywhere: a choice is answered and corrected on the tap itself, so the footer
+       offers the next question; a typed answer needs its Check. */
+    const needsCheck = getKind() !== 'mc' && !revealed;
+    const foot = `${navBtn}${needsCheck ? checkBtn : nextBtn}`;
     return EL.shell(stage, `<p class="eyebrow">${t('question')} ${run.idx + 1} ${t('ofN')} ${total}${it.ctx ? ` · <span class="ctx">${esc(L(it.ctx))}</span>` : ''}</p>
       ${cueTxt ? `<p class="q-cue" dir="rtl" lang="ar">${esc(cueTxt)}</p>` : ''}
       ${picSrc ? `<figure class="q-pic"><img src="${esc(picSrc)}" alt="" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>` : ''}
@@ -345,6 +348,10 @@
     const b = e.target.closest('button, [data-filter]');
     if (!b) return;
     const d = b.dataset, st = STG();
+    /* grammar and vocabulary keep their own run, and the stage in the URL says which one a tap
+       belongs to. Taking whichever run happened to exist sent every vocabulary tap into a
+       grammar run that was still open, so the vocabulary page never saw the answer. */
+    const runOf = () => { const p = EL.route() || []; const id = (p[2] === 'vocab' || p[2] === 'grammar') ? p[2] : null; return id ? st[id].run : null; };
     if (b.dataset.act === 'locked' && !d.qsubmit) return;
     if (d.la) { const LQ = window.LISTEN.qs.find((q) => q.id === d.la); STG().listen.ans[d.la] = +d.i; EL.sfx(LQ && +d.i === LQ.a ? 'correct' : 'wrong'); EL.save(); keep(EL.render); return; }
     if (d.login) { location.hash = '#/home'; EL.render(); return; }
@@ -371,11 +378,11 @@
     }
     if (d.lagain) { const lec = STG().lecture; lec.checks = {}; lec.graded = false; EL.save(); keep(EL.render); return; }
     if (d.bstart) { startBank(d.bstart); EL.render(); }
-    else if (d.qans != null) { const run = st.grammar.run || st.vocab.run; if (!run) return; const it = bankOf(window.PRACTICE).find((x) => x.id === run.ids[run.idx]); run.ans[it.id] = it.o[+d.qans]; run.rev = run.rev || {}; run.rev[it.id] = true; EL.sfx(isRight(it, run.ans[it.id]) ? 'correct' : 'wrong'); EL.save(); keep(EL.render); }
-    else if (d.qcheck) { const run = st.grammar.run || st.vocab.run; if (!run) return; saveFill(); const it = bankOf(window.PRACTICE).find((x) => x.id === run.ids[run.idx]); const a = run.ans[it.id]; if (a == null || String(a).trim() === '') { EL.toast(t('answerAll')); return; } run.rev = run.rev || {}; run.rev[it.id] = true; EL.sfx(isRight(it, a) ? 'correct' : 'wrong'); EL.save(); keep(EL.render); }
-    else if (d.qnav) { const run = st.grammar.run || st.vocab.run; saveFill(); run.idx = Math.max(0, Math.min(run.ids.length - 1, run.idx + +d.qnav)); EL.save(); EL.render(); }
+    else if (d.qans != null) { const run = runOf(); if (!run) return; const it = bankOf(window.PRACTICE).find((x) => x.id === run.ids[run.idx]); run.ans[it.id] = it.o[+d.qans]; run.rev = run.rev || {}; run.rev[it.id] = true; EL.sfx(isRight(it, run.ans[it.id]) ? 'correct' : 'wrong'); EL.save(); keep(EL.render); }
+    else if (d.qcheck) { const run = runOf(); if (!run) return; saveFill(); const it = bankOf(window.PRACTICE).find((x) => x.id === run.ids[run.idx]); const a = run.ans[it.id]; if (a == null || String(a).trim() === '') { EL.toast(t('answerAll')); return; } run.rev = run.rev || {}; run.rev[it.id] = true; EL.sfx(isRight(it, a) ? 'correct' : 'wrong'); EL.save(); keep(EL.render); }
+    else if (d.qnav) { const run = runOf(); if (!run) return; saveFill(); run.idx = Math.max(0, Math.min(run.ids.length - 1, run.idx + +d.qnav)); EL.save(); EL.render(); }
     else if (d.qsubmit) {
-      saveFill(); const run = st.grammar.run || st.vocab.run, P = window.PRACTICE, sid = run.stage;
+      saveFill(); const run = runOf(); if (!run) return; const P = window.PRACTICE, sid = (run && run.stage) || (EL.route() || [])[2];
       const missing = run.ids.filter((id) => { const v = run.ans[id]; return v == null || String(v).trim() === ''; });
       if (missing.length) { EL.toast(t('answerAll')); return; }
       const items = run.ids.map((id) => bankOf(P).find((x) => x.id === id));
