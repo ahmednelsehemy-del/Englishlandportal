@@ -1076,8 +1076,8 @@ window.RETRIEVAL = {
   "ar": "الاسترجاع المتباعد"
  },
  "intro": {
-  "en": "Language from earlier sessions, in situations it has never been in. Answer from memory first: the reasons come after you answer.",
-  "ar": "لغة من جلسات سابقة في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
+  "en": "Language from earlier sessions and earlier levels, in situations it has never been in. Answer from memory first: the reasons come after you answer.",
+  "ar": "لغة من جلسات ومستويات فاتت، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
  },
  "pools": {
   "d1": {
@@ -1154,8 +1154,8 @@ window.RETRIEVAL = {
   },
   "d3": {
    "from": {
-    "en": "the level before this one",
-    "ar": "المستوى اللي قبل ده"
+    "en": "earlier levels",
+    "ar": "مستويات فاتت"
    },
    "items": [
     {
@@ -1220,6 +1220,46 @@ window.RETRIEVAL = {
      "why": {
       "en": "The short answer to \"Are you...?\" is \"No, I am not.\"",
       "ar": "الرد القصير على \"Are you...?\" هو \"No, I am not.\""
+     }
+    }
+   ]
+  },
+  "d6": {
+   "from": {
+    "en": "earlier levels, earlier sessions",
+    "ar": "مستويات فاتت، جلسات أقدم"
+   },
+   "items": [
+    {
+     "id": "d6a",
+     "type": "gap",
+     "q": "A neighbour knocks: \"___ are you today?\"  \"Much better, thank you.\"",
+     "o": [
+      "How",
+      "What",
+      "Who",
+      "Where"
+     ],
+     "a": 0,
+     "why": {
+      "en": "How are you asks about the person, and the answer describes the state.",
+      "ar": "How are you بتسأل عن الحال، والرد بيوصفه."
+     }
+    },
+    {
+     "id": "d6b",
+     "type": "choose",
+     "q": "At the door: \"Good evening. ___ name is Adham.\"",
+     "o": [
+      "My",
+      "I",
+      "Me",
+      "Mine"
+     ],
+     "a": 0,
+     "why": {
+      "en": "Before a name you need My.",
+      "ar": "قبل الاسم بتحتاج My."
      }
     }
    ]

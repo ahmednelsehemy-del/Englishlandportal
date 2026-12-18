@@ -1262,14 +1262,14 @@ window.RETRIEVAL = {
   "ar": "الاسترجاع المتباعد"
  },
  "intro": {
-  "en": "Language from the level before this one, in situations it has never been in. Answer from memory first: the reasons come after you answer.",
-  "ar": "لغة من المستوى اللي قبل ده، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
+  "en": "Language from earlier sessions and earlier levels, in situations it has never been in. Answer from memory first: the reasons come after you answer.",
+  "ar": "لغة من جلسات ومستويات فاتت، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
  },
  "pools": {
   "d1": {
    "from": {
-    "en": "the end of the level before this one",
-    "ar": "آخر المستوى اللي قبل ده"
+    "en": "earlier levels",
+    "ar": "مستويات فاتت"
    },
    "items": [
     {
@@ -1340,8 +1340,8 @@ window.RETRIEVAL = {
   },
   "d3": {
    "from": {
-    "en": "the earlier sessions of the level before this one",
-    "ar": "الجلسات الأقدم من المستوى اللي قبل ده"
+    "en": "earlier levels, earlier sessions",
+    "ar": "مستويات فاتت، جلسات أقدم"
    },
    "items": [
     {
@@ -1406,6 +1406,46 @@ window.RETRIEVAL = {
      "why": {
       "en": "Three and two make five.",
       "ar": "تلاتة واتنين يساووا خمسة."
+     }
+    }
+   ]
+  },
+  "d6": {
+   "from": {
+    "en": "earlier levels, the start of the course",
+    "ar": "مستويات فاتت، أول الدورة"
+   },
+   "items": [
+    {
+     "id": "d6a",
+     "type": "gap",
+     "q": "At a friend's door: \"___ morning. Is Maged at home?\"",
+     "o": [
+      "Good",
+      "Well",
+      "Fine",
+      "Nice"
+     ],
+     "a": 0,
+     "why": {
+      "en": "The morning greeting is Good morning.",
+      "ar": "تحية الصبح هي Good morning."
+     }
+    },
+    {
+     "id": "d6b",
+     "type": "choose",
+     "q": "The porter writes a number on the parcel. \"My ___ number is 0100 774 2210.\"",
+     "o": [
+      "phone",
+      "letter",
+      "name",
+      "member"
+     ],
+     "a": 0,
+     "why": {
+      "en": "A string of digits is a phone number.",
+      "ar": "مجموعة أرقام دي رقم تليفون."
      }
     }
    ]
