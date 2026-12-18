@@ -659,7 +659,7 @@ window.SHADOW = {
  tip: { en: 'The name is flat and quick, then the question rises at the end.', ar: 'الاسم بلا نبر وبسرعة، ثم يرتفع السؤال في النهاية.' } },
  { id: 's03', slow: 'l2s5-s03-slow.wav', who: 'Ross Williams', text: 'On Saturday night there is a children concert at the park.',
  tip: { en: 'Stress Saturday NIGHT and PARK; children concert stays light in the middle.', ar: 'شدّد على Saturday NIGHT و PARK، و children concert تبقى خفيفة في الوسط.' } },
- { id: 's04', slow: 'l2s5-s04-slow.wav', who: 'Ross Williams', text: 'There is music, dancing, and games.',
+ { id: 's04', slow: 'l2s5-s04-slow.wav', who: 'Ross Williams', text: 'There is music, games, and a small market.',
  tip: { en: 'Three things in a row, one beat each, and the voice lifts a little on the last one.', ar: 'ثلاثة أشياء متتابعة، نبضة لكل واحدة، وارفع صوتك قليلاً في الأخيرة.' } },
  { id: 's05', slow: 'l2s5-s05-slow.wav', who: 'Ross Williams', text: 'The concert starts at 5:30 p.m.',
  tip: { en: 'The time is the point: FIVE THIRTY, both words stressed, and p.m. soft.', ar: 'الوقت هو المهم: FIVE THIRTY، والنبر على الكلمتين، و p.m. بهدوء.' } },

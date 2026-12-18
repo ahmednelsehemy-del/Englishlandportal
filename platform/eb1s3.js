@@ -702,7 +702,7 @@ window.SHADOW = {
  lines: [
  { id: 'l01', slow: 'eb1s3-l01-slow.wav', start: 0, end: 0.95, who: 'Rania', text: 'Good morning!', ar: 'صباح الخير!',
  tip: { en: 'Flat and warm; the stress is on MORN.', ar: 'بلا نبر وبدفء، والنبر على MORN.' } },
- { id: 'l02', slow: 'eb1s3-l02-slow.wav', start: 1.2, end: 2.8, who: 'Rania', text: 'Are you here for the reading club?', ar: 'أنت هنا عشان نادي القراءة؟',
+ { id: 'l02', slow: 'eb1s3-l02-slow.wav', start: 1.2, end: 2.8, who: 'Rania', text: 'Are you here for the reading group?', ar: 'أنت هنا عشان نادي القراءة؟',
  tip: { en: 'The voice rises at the end.', ar: 'الصوت يرتفع في النهاية.' } },
  { id: 'l03', slow: 'eb1s3-l03-slow.wav', start: 3.05, end: 4.15, who: 'Amr', text: 'Yes, I am.', ar: 'أيوه.',
  tip: { en: 'Two short words, then stop.', ar: 'كلمتان قصيرتان ثم توقف.' } },
