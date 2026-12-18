@@ -795,14 +795,14 @@
       const qi = +b.dataset.home, H = window.HOME;
       st.home.ans[qi] = +b.dataset.i;
       EL.sfx(st.home.ans[qi] === H.quiz[qi].a ? 'correct' : 'wrong');
-      if (H.quiz.every((q, i) => st.home.ans[i] != null)) EL.award('home', 10);
+      if (H.quiz.every((q, i) => st.home.ans[i] != null)) EL.complete('home');
       EL.save(); const y = window.scrollY; EL.render(); window.scrollTo(0, y);
     } else if (b.dataset.homeRetry) {
       st.home.ans = {}; st.home.done = false; EL.save();
       const y = window.scrollY; EL.render(); window.scrollTo(0, y);
     } else if (b.dataset.homeSave) {
       const ta = document.querySelector('[data-home-text]');
-      st.home.text = ta ? ta.value : ''; EL.award('home', 10); EL.save();
+      st.home.text = ta ? ta.value : ''; EL.save(); EL.complete('home');
       EL.toast(EL.S.lang === 'ar' ? 'تم الحفظ' : 'Saved'); const y = window.scrollY; EL.render(); window.scrollTo(0, y);
     } else if (b.dataset.say != null) { EL.say(b.dataset.say, b); }
     else if (b.dataset.lq) {
