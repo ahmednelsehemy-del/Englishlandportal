@@ -10,7 +10,7 @@ window.SESSION_LEVEL = 1;
 window.SESSION_N = 3;
 window.COURSE = 'EB1';
 
-window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep', 'story'];
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep', 'story'];
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
 
 /* ---------- 1. THE LECTURE ---------- */
@@ -981,4 +981,216 @@ window.STORY = {
  ]
  }
  ]
+};
+
+/* Spaced retrieval: old language, new situations, two distances for this session. */
+window.RETRIEVAL = {
+ "title": {
+  "en": "Spaced retrieval",
+  "ar": "الاسترجاع المتباعد"
+ },
+ "intro": {
+  "en": "Language from earlier sessions, in situations it has never been in. Answer from memory first: the reasons come after you answer.",
+  "ar": "لغة من جلسات سابقة في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
+ },
+ "pools": {
+  "d1": {
+   "from": {
+    "en": "the last session",
+    "ar": "الجلسة اللي فاتت"
+   },
+   "items": [
+    {
+     "id": "d1a",
+     "type": "gap",
+     "q": "At the library desk: \"What is your ___ name?\"  \"It is Ragab.\"",
+     "o": [
+      "full",
+      "family",
+      "middle",
+      "last"
+     ],
+     "a": 0,
+     "why": {
+      "en": "The whole name, first and last, is the full name.",
+      "ar": "الاسم كله، الأول والأخير، هو الاسم الكامل."
+     }
+    },
+    {
+     "id": "d1b",
+     "type": "choose",
+     "q": "The librarian asks for the letter in the middle of the name. \"My middle ___ is M.\"",
+     "o": [
+      "name",
+      "letter",
+      "initial",
+      "word"
+     ],
+     "a": 2,
+     "why": {
+      "en": "A single letter taken from a name is an initial.",
+      "ar": "حرف واحد من الاسم اسمه initial."
+     }
+    },
+    {
+     "id": "d1c",
+     "type": "correct",
+     "q": "Which line asks about the teacher?",
+     "o": [
+      "Who is your teacher?",
+      "Who your teacher is?",
+      "What is your teacher name?",
+      "Where your teacher?"
+     ],
+     "a": 0,
+     "why": {
+      "en": "\"Who is your teacher?\" is the question form.",
+      "ar": "\"Who is your teacher?\" هي صيغة السؤال."
+     }
+    },
+    {
+     "id": "d1d",
+     "type": "gap",
+     "q": "\"Are you a member of this library?\"  \"No, I ___ not.\"",
+     "o": [
+      "am",
+      "is",
+      "are",
+      "be"
+     ],
+     "a": 0,
+     "why": {
+      "en": "The short answer to \"Are you...?\" is \"No, I am not.\"",
+      "ar": "الرد القصير على \"Are you...?\" هو \"No, I am not.\""
+     }
+    }
+   ]
+  },
+  "d3": {
+   "from": {
+    "en": "three sessions back",
+    "ar": "تلات جلسات لورا"
+   },
+   "items": [
+    {
+     "id": "d3a",
+     "type": "gap",
+     "q": "In the waiting room: \"___ old is your son?\"  \"He is seven.\"",
+     "o": [
+      "How",
+      "What",
+      "Who",
+      "Where"
+     ],
+     "a": 0,
+     "why": {
+      "en": "Age is asked with \"How old\".",
+      "ar": "العمر بيتسأل بـ \"How old\"."
+     }
+    },
+    {
+     "id": "d3b",
+     "type": "choose",
+     "q": "A nurse greets a family at the door. \"Good evening. ___ name is Nawal.\"",
+     "o": [
+      "My",
+      "I",
+      "Me",
+      "Mine"
+     ],
+     "a": 0,
+     "why": {
+      "en": "Before a name you need \"My\".",
+      "ar": "قبل الاسم بتحتاج \"My\"."
+     }
+    },
+    {
+     "id": "d3c",
+     "type": "correct",
+     "q": "Which line asks how someone is?",
+     "o": [
+      "How old are you?",
+      "How are you today?",
+      "What is your name?",
+      "Where are you from?"
+     ],
+     "a": 1,
+     "why": {
+      "en": "\"How are you today?\" asks about the person, not about age or name.",
+      "ar": "\"How are you today?\" بتسأل عن الحال مش عن العمر أو الاسم."
+     }
+    },
+    {
+     "id": "d3d",
+     "type": "gap",
+     "q": "Two children wait, and four more come in. There are ___ children now.",
+     "o": [
+      "five",
+      "six",
+      "seven",
+      "eight"
+     ],
+     "a": 1,
+     "why": {
+      "en": "Two and four make six.",
+      "ar": "اتنين وأربعة يساووا ستة."
+     }
+    }
+   ]
+  }
+ },
+ "reading": {
+  "from": {
+   "en": "the last session and three sessions back",
+   "ar": "الجلسة اللي فاتت وتلات جلسات لورا"
+  },
+  "text": [
+   "At the dentist's waiting room, a father writes on the form for his daughter. He puts her full name, her middle initial and his mobile number, then gives the form to the nurse at the desk.",
+   "His daughter is seven. She counts the chairs along the wall while they wait: six green ones and three yellow ones. When the nurse calls her name, the father says \"Here she is\", and the girl answers \"Thank you. Goodbye.\""
+  ],
+  "qs": [
+   {
+    "q": "What does the father write on the form?",
+    "o": [
+     "His own name only",
+     "Her full name, middle initial and his mobile number",
+     "Her teacher's name",
+     "The time of the next visit"
+    ],
+    "a": 1,
+    "why": {
+     "en": "The passage lists exactly those three things.",
+     "ar": "النص بيذكر التلاتة دول بالنص."
+    }
+   },
+   {
+    "q": "How many chairs are along the wall?",
+    "o": [
+     "Three",
+     "Six",
+     "Nine",
+     "Seven"
+    ],
+    "a": 2,
+    "why": {
+     "en": "Six green ones and three yellow ones make nine.",
+     "ar": "ستة خضرا وتلاتة صفرا يساووا تسعة."
+    }
+   },
+   {
+    "q": "How old is the girl?",
+    "o": [
+     "Seven",
+     "Six",
+     "Nine",
+     "Ten"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The passage says his daughter is seven.",
+     "ar": "النص بيقول إن بنته عندها سبع سنين."
+    }
+   }
+  ]
+ }
 };
