@@ -314,6 +314,7 @@ html[lang=ar] .eyebrow{letter-spacing:0;text-transform:none;font-size:14px}
 .substeps span.off{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font:600 14px var(--fb);background:#f2eee3;color:#b3ab97;border:1px dashed #d8cfba}
 .flips{display:grid;gap:10px;margin-bottom:16px}
 .flips li{display:flex;align-items:center;gap:8px} .flips li>.flip-c{flex:1;min-width:0}
+@media (max-width:520px){.flips li{flex-wrap:wrap} .flips li>.w-aud{width:100%}}
 .w-aud{flex:0 0 auto} .w-aud .player{background:transparent;padding:0;margin:0;gap:0}
 .flip-c{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:68px;padding:14px 16px;border-radius:var(--r);border:1.5px solid var(--line);background:#fff;text-align:start;flex-wrap:wrap}
 .flip-c.open{border-color:var(--gold);background:#fffdf3}
