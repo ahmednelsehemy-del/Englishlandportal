@@ -663,11 +663,11 @@ window.SHADOW = {
  tip: { en: 'Three things in a row, one beat each, and the voice lifts a little on the last one.', ar: 'ثلاثة أشياء متتابعة، نبضة لكل واحدة، وارفع صوتك قليلاً في الأخيرة.' } },
  { id: 's05', slow: 'l2s5-s05-slow.wav', who: 'Ross Williams', text: 'The concert starts at 5:30 p.m.',
  tip: { en: 'The time is the point: FIVE THIRTY, both words stressed, and p.m. soft.', ar: 'الوقت هو المهم: FIVE THIRTY، والنبر على الكلمتين، و p.m. بهدوء.' } },
- { id: 's06', slow: 'l2s5-s06-slow.wav', start: 23.58, end: 27.97, who: 'Ross Williams', text: 'On Sunday, there is an art exhibit at the museum all afternoon.',
+ { id: 's06', slow: 'l2s5-s06-slow.wav', start: 17.42, end: 21.81, who: 'Ross Williams', text: 'On Sunday, there is an art exhibit at the museum all afternoon.',
  tip: { en: 'Sunday first, then the long phrase runs to the end without stopping.', ar: 'Sunday أولاً، ثم العبارة الطويلة تمشي إلى النهاية بلا توقف.' } },
- { id: 's07', slow: 'l2s5-s07-slow.wav', start: 41.69, end: 46.1, who: 'Ross Williams', text: 'The 3:00 match on Saturday at the stadium is now at 3:30.',
+ { id: 's07', slow: 'l2s5-s07-slow.wav', start: 35.53, end: 39.94, who: 'Ross Williams', text: 'The 3:00 match on Saturday at the stadium is now at 3:30.',
  tip: { en: 'Two times, and NOW tells you which one is true, so lean on the second 3:30.', ar: 'وقتان، و NOW تحدد الصحيح، فشدّد على 3:30 الثانية.' } },
- { id: 's08', slow: 'l2s5-s08-slow.wav', start: 49.32, end: 60.76, who: 'Ross Williams', text: 'Finally, if you like theater, go and see the play Are You Okay? It is on Saturday night at the city theater. They say it is very funny. It starts at 7:45.', ar: 'أخيراً، لو بتحب المسرح، روح شوف المسرحية Are You Okay؟ بتتعرض السبت بالليل في مسرح المدينة. بيقولوا إنها مضحكة جداً. بتبدأ الساعة سبعة وخمسة وأربعين.',
+ { id: 's08', slow: 'l2s5-s08-slow.wav', start: 43.16, end: 54.60, who: 'Ross Williams', text: 'Finally, if you like theater, go and see the play Are You Okay? It is on Saturday night at the city theater. They say it is very funny. It starts at 7:45.', ar: 'أخيراً، لو بتحب المسرح، روح شوف المسرحية Are You Okay؟ بتتعرض السبت بالليل في مسرح المدينة. بيقولوا إنها مضحكة جداً. بتبدأ الساعة سبعة وخمسة وأربعين.',
  tip: { en: 'The title goes up like a question, then 7:45 comes down flat and clear.', ar: 'العنوان يرتفع كسؤال، ثم 7:45 تنزل مسطحة وواضحة.' } }
  ],
  src: { en: 'The recording is the same one you heard in Listening.', ar: 'التسجيل هو نفسه الذي سمعته في الاستماع، من الجلسة.' }
