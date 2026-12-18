@@ -16,6 +16,7 @@
   /* ---------- the nine stages, in order, with the name the sheet uses for each ---------- */
   const STAGES = [
     { key: 'lecture', sheet: 'lecture', icon: 'book' },
+    { key: 'home', sheet: 'home', icon: 'pen' },
     { key: 'grammar', sheet: 'grammar', icon: 'list' },
     { key: 'vocab', sheet: 'vocabulary', icon: 'spark' },
     { key: 'listen', sheet: 'listening', icon: 'ear' },
