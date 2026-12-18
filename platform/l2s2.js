@@ -1318,5 +1318,9 @@ window.RETRIEVAL = {
     }
    }
   ]
+ },
+ "sourceLine": {
+  "en": "the last session and earlier levels",
+  "ar": "الجلسة اللي فاتت ومستويات فاتت"
  }
 };

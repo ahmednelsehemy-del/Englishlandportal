@@ -1302,5 +1302,9 @@ window.RETRIEVAL = {
     }
    }
   ]
+ },
+ "sourceLine": {
+  "en": "the last session and earlier sessions of this level",
+  "ar": "الجلسة اللي فاتت وجلسات أقدم من نفس المستوى"
  }
 };

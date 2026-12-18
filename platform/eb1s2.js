@@ -1320,5 +1320,9 @@ window.RETRIEVAL = {
     }
    }
   ]
+ },
+ "sourceLine": {
+  "en": "the session before this one",
+  "ar": "الجلسة اللي قبل دي"
  }
 };
