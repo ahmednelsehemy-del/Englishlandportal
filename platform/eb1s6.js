@@ -8,7 +8,7 @@ window.SESSION_LEVEL = 1;
 window.SESSION_N = 6;
 window.COURSE = 'EB1';
 
-window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep', 'story'];
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep', 'story'];
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
 
 window.STUDY = [
@@ -926,4 +926,216 @@ window.STORY = {
  ]
  }
  ]
+};
+
+/* Spaced retrieval: old language, new situations. */
+window.RETRIEVAL = {
+ "title": {
+  "en": "Spaced retrieval",
+  "ar": "الاسترجاع المتباعد"
+ },
+ "intro": {
+  "en": "Language from earlier sessions, in situations it has never been in. Answer from memory first: the reasons come after you answer.",
+  "ar": "لغة من جلسات سابقة في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
+ },
+ "pools": {
+  "d1": {
+   "from": {
+    "en": "the last session",
+    "ar": "الجلسة اللي فاتت"
+   },
+   "items": [
+    {
+     "id": "d1a",
+     "type": "gap",
+     "q": "In the queue for tickets: \"Who is your favourite ___?\"  \"A goalkeeper from Brazil.\"",
+     "o": [
+      "football player",
+      "singer",
+      "letter",
+      "member"
+     ],
+     "a": 0,
+     "why": {
+      "en": "A goalkeeper plays football, so the person is a football player.",
+      "ar": "حارس المرمى بيلعب كورة، يبقى هو football player."
+     }
+    },
+    {
+     "id": "d1b",
+     "type": "choose",
+     "q": "\"She is my favourite ___.\"  \"I love her songs.\"",
+     "o": [
+      "football player",
+      "singer",
+      "teacher",
+      "actor"
+     ],
+     "a": 1,
+     "why": {
+      "en": "Someone with songs is a singer.",
+      "ar": "اللي عندها أغاني دي مغنية."
+     }
+    },
+    {
+     "id": "d1c",
+     "type": "correct",
+     "q": "Which line names the person correctly?",
+     "o": [
+      "He is a famous actor.",
+      "He are a famous actor.",
+      "He am a famous actor.",
+      "He be a famous actor."
+     ],
+     "a": 0,
+     "why": {
+      "en": "With \"he\" the verb is \"is\".",
+      "ar": "مع \"he\" الفعل بيبقى \"is\"."
+     }
+    },
+    {
+     "id": "d1d",
+     "type": "gap",
+     "q": "\"Do you watch his ___?\"  \"Yes, every Saturday.\"",
+     "o": [
+      "matches",
+      "songs",
+      "letters",
+      "members"
+     ],
+     "a": 0,
+     "why": {
+      "en": "A football player plays in matches.",
+      "ar": "لاعب الكورة بيلعب ماتشات."
+     }
+    }
+   ]
+  },
+  "d3": {
+   "from": {
+    "en": "three sessions back",
+    "ar": "تلات جلسات لورا"
+   },
+   "items": [
+    {
+     "id": "d3a",
+     "type": "gap",
+     "q": "At the ticket desk: \"What is your ___ name?\"  \"It is Shaheen.\"",
+     "o": [
+      "last",
+      "first",
+      "full",
+      "middle"
+     ],
+     "a": 0,
+     "why": {
+      "en": "\"Shaheen\" is the family name, so the question asks for the last name.",
+      "ar": "\"Shaheen\" اسم العائلة، فالسؤال بيطلب الاسم الأخير."
+     }
+    },
+    {
+     "id": "d3b",
+     "type": "choose",
+     "q": "The form asks how to reach the buyer. \"My ___ number is 0111 903 4420.\"",
+     "o": [
+      "phone",
+      "letter",
+      "match",
+      "member"
+     ],
+     "a": 0,
+     "why": {
+      "en": "A number with eleven digits is a phone number.",
+      "ar": "رقم من حداشر رقم هو رقم تليفون."
+     }
+    },
+    {
+     "id": "d3c",
+     "type": "correct",
+     "q": "Which line asks for the email correctly?",
+     "o": [
+      "Whats your email address?",
+      "Whatre your email address?",
+      "Whos your email address?",
+      "Wheres your email address?"
+     ],
+     "a": 0,
+     "why": {
+      "en": "The question needs \"is\" and the words \"email address\".",
+      "ar": "السؤال محتاج \"is\" وكلمة \"email address\"."
+     }
+    },
+    {
+     "id": "d3d",
+     "type": "gap",
+     "q": "Four friends buy tickets in the morning and five in the evening. That is ___ tickets.",
+     "o": [
+      "eight",
+      "nine",
+      "ten",
+      "seven"
+     ],
+     "a": 1,
+     "why": {
+      "en": "Four and five make nine.",
+      "ar": "أربعة وخمسة يساووا تسعة."
+     }
+    }
+   ]
+  }
+ },
+ "reading": {
+  "from": {
+   "en": "the last session and three sessions back",
+   "ar": "الجلسة اللي فاتت وتلات جلسات لورا"
+  },
+  "text": [
+   "Outside the stadium, Sabah sells programmes before the match. Each buyer writes a last name and a phone number on a small form, so she can call them about the next game.",
+   "Her favourite player is a goalkeeper from Brazil, and she keeps his photograph behind the counter. Four people buy a programme in the morning and five in the evening. She watches the second half from the top of the stand."
+  ],
+  "qs": [
+   {
+    "q": "What does each buyer write on the form?",
+    "o": [
+     "A last name and a phone number",
+     "An email address only",
+     "The name of the goalkeeper",
+     "The price of a ticket"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The passage says each buyer writes a last name and a phone number.",
+     "ar": "النص بيقول كل مشتري بيكتب اسم عائلة ورقم تليفون."
+    }
+   },
+   {
+    "q": "Who is Sabah's favourite player?",
+    "o": [
+     "A singer from Brazil",
+     "A goalkeeper from Brazil",
+     "A teacher at the school",
+     "Her brother"
+    ],
+    "a": 1,
+    "why": {
+     "en": "The passage says her favourite player is a goalkeeper from Brazil.",
+     "ar": "النص بيقول لاعبها المفضل حارس مرمى من البرازيل."
+    }
+   },
+   {
+    "q": "How many programmes does she sell that day?",
+    "o": [
+     "Four",
+     "Five",
+     "Nine",
+     "Two"
+    ],
+    "a": 2,
+    "why": {
+     "en": "Four in the morning and five in the evening make nine.",
+     "ar": "أربعة الصبح وخمسة بالليل يساووا تسعة."
+    }
+   }
+  ]
+ }
 };
