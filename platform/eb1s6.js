@@ -1052,17 +1052,17 @@ window.RETRIEVAL = {
     {
      "id": "d3c",
      "type": "correct",
-     "q": "Which line asks for the email correctly?",
+     "q": "Which question asks for the email correctly?",
      "o": [
-      "Whats your email address?",
-      "Whatre your email address?",
-      "Whos your email address?",
-      "Wheres your email address?"
+      "What is your email?",
+      "What are your email?",
+      "Who is your email?",
+      "Where is your email?"
      ],
      "a": 0,
      "why": {
-      "en": "The question needs \"is\" and the words \"email address\".",
-      "ar": "السؤال محتاج \"is\" وكلمة \"email address\"."
+      "en": "The question needs is before your email.",
+      "ar": "السؤال محتاج is قبل your email."
      }
     },
     {
