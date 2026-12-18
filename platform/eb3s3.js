@@ -1077,7 +1077,38 @@ window.PREP = {
   "a beach",
   "the pyramids"
  ],
- "videoQs": [],
+ "videoQs": [
+  {
+   "id": "vq1",
+   "q": "Who speaks first?",
+   "o": [
+    "Sami",
+    "Dina",
+    "The teacher",
+    "A third person"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Sami speaks first.",
+    "ar": "Sami هو أول من يتكلم."
+   }
+  },
+  {
+   "id": "vq2",
+   "q": "How many people speak in the conversation?",
+   "o": [
+    "Two",
+    "Three",
+    "Four",
+    "One"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Two people speak: Sami and Dina.",
+    "ar": "شخصان يتكلمان: Sami وDina."
+   }
+  }
+ ],
  "title": {
   "en": "Before the exam",
   "ar": "قبل الامتحان"
@@ -1086,10 +1117,28 @@ window.PREP = {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
- "videoNote": {
-  "en": "There is no next session in this track, so this part prepares you for the exam with the words you have just learned.",
-  "ar": "مفيش جلسة جاية في المسار ده، فالجزء ده بيجهزك للامتحان بالكلمات اللي خلصتها."
- },
  "dialoguePending": false,
- "wordsAudio": true
+ "wordsAudio": true,
+ "video": {
+  "title": {
+   "en": "Before the exam",
+   "ar": "قبل الامتحان"
+  },
+  "file": "eb3s3-prep-v2.mp4",
+  "minutes": 1,
+  "covers": [
+   {
+    "en": "The words you have just learned",
+    "ar": "كلمات الجلسة التي أنهيتها"
+   },
+   {
+    "en": "A new conversation, written for this part",
+    "ar": "محادثة جديدة كتبت لهذا الجزء"
+   },
+   {
+    "en": "A quick check and a reading question",
+    "ar": "سؤال سريع وسؤال قراءة"
+   }
+  ]
+ }
 };

@@ -760,86 +760,56 @@ window.PREP = {
   }
  ],
  "video": {
-  "file": "eb1s5-presession.mp4",
   "title": {
-   "en": "Before Session 5: where you are, and what is in your bag",
-   "ar": "قبل الجلسة 5: أنت فين، وإيه اللي في شنطتك"
+   "en": "Before the next session",
+   "ar": "قبل الجلسة القادمة"
   },
-  "minutes": 1.7,
+  "file": "eb1s4-prep-v2.mp4",
+  "minutes": 1,
   "covers": [
    {
-    "en": "Where are you now? I am in class now.",
-    "ar": "Where are you now؟ و I am in class now."
+    "en": "The words of the next session",
+    "ar": "كلمات الجلسة القادمة"
    },
    {
-    "en": "Where is your brother? He is at home now.",
-    "ar": "Where is your brother؟ و He is at home now."
+    "en": "A new conversation, written for this part",
+    "ar": "محادثة جديدة كتبت لهذا الجزء"
    },
    {
-    "en": "a pen, an umbrella, and why the little word changes",
-    "ar": "a pen و an umbrella، وليه الكلمة الصغيرة بتتغير"
+    "en": "A quick check and a reading question",
+    "ar": "سؤال سريع وسؤال قراءة"
    }
   ]
  },
  "videoQs": [
   {
    "id": "vq1",
-   "q": "In the video, which question asks about a place?",
+   "q": "Who speaks first?",
    "o": [
-    "Where are you now?",
-    "What is your name?",
-    "How are you?",
-    "Are you a student?"
+    "Sam",
+    "Hoda",
+    "The teacher",
+    "A third person"
    ],
    "a": 0,
    "why": {
-    "en": "Where asks about a place.",
-    "ar": "Where تسأل عن المكان."
+    "en": "Sam speaks first.",
+    "ar": "Sam هو أول من يتكلم."
    }
   },
   {
    "id": "vq2",
-   "q": "Two friends are at home. Which sentence is right?",
+   "q": "How many people speak in the conversation?",
    "o": [
-    "They are at home.",
-    "They is at home.",
-    "They am at home.",
-    "They be at home."
+    "Two",
+    "Three",
+    "Four",
+    "One"
    ],
    "a": 0,
    "why": {
-    "en": "Two people take are.",
-    "ar": "اتنين يأخذون are."
-   }
-  },
-  {
-   "id": "vq3",
-   "q": "Which one is right?",
-   "o": [
-    "It is an umbrella.",
-    "It is an umbrella.",
-    "It is a pen.",
-    "It is an eraser."
-   ],
-   "a": 0,
-   "why": {
-    "en": "an before a vowel sound: an umbrella, an eraser. a before a consonant sound: a pen.",
-    "ar": "an قبل الصوت المتحرك، و a قبل الصوت الساكن."
-   }
-  },
-  {
-   "id": "vq4",
-   "q": "How many sentences does the video ask you to learn?",
-   "o": [
-    "Seven",
-    "Six",
-    "Five",
-    "Eight"
-   ],
-   "a": 0,
-   "why": {
-    "en": "The video says seven sentences, and says each one twice.",
-    "ar": "الفيديو يقول سبع جمل، ويقول كل واحدة مرتين."
+    "en": "Two people speak: Sam and Hoda.",
+    "ar": "شخصان يتكلمان: Sam وHoda."
    }
   }
  ],

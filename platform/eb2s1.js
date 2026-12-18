@@ -913,7 +913,38 @@ window.PREP = {
   "a documentary",
   "a reality show"
  ],
- "videoQs": [],
+ "videoQs": [
+  {
+   "id": "vq1",
+   "q": "Who speaks first?",
+   "o": [
+    "Hany",
+    "Sara",
+    "The teacher",
+    "A third person"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Hany speaks first.",
+    "ar": "Hany هو أول من يتكلم."
+   }
+  },
+  {
+   "id": "vq2",
+   "q": "How many people speak in the conversation?",
+   "o": [
+    "Two",
+    "Three",
+    "Four",
+    "One"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Two people speak: Hany and Sara.",
+    "ar": "شخصان يتكلمان: Hany وSara."
+   }
+  }
+ ],
  "title": {
   "en": "Before the exam",
   "ar": "قبل الامتحان"
@@ -923,9 +954,27 @@ window.PREP = {
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
  "dialoguePending": false,
- "videoNote": {
-  "en": "There is no next session in this track, so this part prepares you for the exam with the words you have just learned.",
-  "ar": "مفيش جلسة جاية في المسار ده، فالجزء ده بيجهزك للامتحان بالكلمات اللي خلصتها."
- },
- "wordsAudio": true
+ "wordsAudio": true,
+ "video": {
+  "title": {
+   "en": "Before the exam",
+   "ar": "قبل الامتحان"
+  },
+  "file": "eb2s1-prep-v2.mp4",
+  "minutes": 1,
+  "covers": [
+   {
+    "en": "The words you have just learned",
+    "ar": "كلمات الجلسة التي أنهيتها"
+   },
+   {
+    "en": "A new conversation, written for this part",
+    "ar": "محادثة جديدة كتبت لهذا الجزء"
+   },
+   {
+    "en": "A quick check and a reading question",
+    "ar": "سؤال سريع وسؤال قراءة"
+   }
+  ]
+ }
 };

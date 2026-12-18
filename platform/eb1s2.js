@@ -961,86 +961,56 @@ window.PREP = {
   }
  ],
  "video": {
-  "file": "eb1s3-presession.mp4",
   "title": {
-   "en": "Before Session 3: your name, and how to say it",
-   "ar": "قبل الجلسة 3: اسمك، وإزاي تقوله"
+   "en": "Before the next session",
+   "ar": "قبل الجلسة القادمة"
   },
-  "minutes": 2.1,
+  "file": "eb1s2-prep-v2.mp4",
+  "minutes": 1,
   "covers": [
    {
-    "en": "The three parts of a name: first, middle, last",
-    "ar": "أجزاء الاسم التلاتة: الأول والأوسط والعائلة"
+    "en": "The words of the next session",
+    "ar": "كلمات الجلسة القادمة"
    },
    {
-    "en": "The three questions: What is your first name? What is your last name? How do you spell it?",
-    "ar": "الأسئلة التلاتة: What is your first name؟ و What is your last name؟ و How do you spell it؟"
+    "en": "A new conversation, written for this part",
+    "ar": "محادثة جديدة كتبت لهذا الجزء"
    },
    {
-    "en": "The seven sentences you will say in Session 3",
-    "ar": "السبع جمل اللي هتقولها في الجلسة 3"
+    "en": "A quick check and a reading question",
+    "ar": "سؤال سريع وسؤال قراءة"
    }
   ]
  },
  "videoQs": [
   {
    "id": "vq1",
-   "q": "In the video, which name comes first on a form?",
+   "q": "Who speaks first?",
    "o": [
-    "The first name",
-    "The last name",
-    "The middle name",
-    "The nickname"
+    "Mr Adel",
+    "Nadia",
+    "The teacher",
+    "A third person"
    ],
    "a": 0,
    "why": {
-    "en": "A form starts with the first name, then the middle name, then the last name.",
-    "ar": "الاستمارة تبدأ بالاسم الأول، ثم الأوسط، ثم اسم العائلة."
+    "en": "Mr Adel speaks first.",
+    "ar": "Mr Adel هو أول من يتكلم."
    }
   },
   {
    "id": "vq2",
-   "q": "How do you ask for the letters of a name?",
+   "q": "How many people speak in the conversation?",
    "o": [
-    "How do you spell it?",
-    "What is your name?",
-    "How are you?",
-    "Are you here?"
+    "Two",
+    "Three",
+    "Four",
+    "One"
    ],
    "a": 0,
    "why": {
-    "en": "How do you spell it? asks for the letters one by one.",
-    "ar": "How do you spell it؟ تطلب الحروف واحداً واحداً."
-   }
-  },
-  {
-   "id": "vq3",
-   "q": "A teacher asks: Are you here for an English class? What is the short answer?",
-   "o": [
-    "Yes, I am.",
-    "Yes, I do.",
-    "Yes, I are.",
-    "Yes, you are."
-   ],
-   "a": 0,
-   "why": {
-    "en": "The short answer repeats the verb of the question: Are you …? Yes, I am.",
-    "ar": "الإجابة القصيرة تعيد فعل السؤال: Are you …؟ Yes, I am."
-   }
-  },
-  {
-   "id": "vq4",
-   "q": "How many sentences does the video ask you to learn?",
-   "o": [
-    "Seven",
-    "Six",
-    "Five",
-    "Eight"
-   ],
-   "a": 0,
-   "why": {
-    "en": "The video says seven sentences, and says each one twice.",
-    "ar": "الفيديو يقول سبع جمل، ويقول كل واحدة مرتين."
+    "en": "Two people speak: Mr Adel and Nadia.",
+    "ar": "شخصان يتكلمان: Mr Adel وNadia."
    }
   }
  ],

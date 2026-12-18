@@ -888,86 +888,56 @@ window.PREP = {
   }
  ],
  "video": {
-  "file": "eb1s6-presession.mp4",
   "title": {
-   "en": "Before Session 6: your favorite celebrity and your family",
-   "ar": "قبل الجلسة 6: مشهورك المفضل وعيلتك"
+   "en": "Before the next session",
+   "ar": "قبل الجلسة القادمة"
   },
-  "minutes": 1.8,
+  "file": "eb1s5-prep-v2.mp4",
+  "minutes": 1,
   "covers": [
    {
-    "en": "Who is your favorite celebrity, and what does he or she do",
-    "ar": "مين مشهورك المفضل، وبيعمل إيه"
+    "en": "The words of the next session",
+    "ar": "كلمات الجلسة القادمة"
    },
    {
-    "en": "his, her and their, and when each one is used",
-    "ar": "his و her و their، وكل واحدة بتتقال امتى"
+    "en": "A new conversation, written for this part",
+    "ar": "محادثة جديدة كتبت لهذا الجزء"
    },
    {
-    "en": "The seven sentences you will say in Session 6",
-    "ar": "السبع جمل اللي هتقولها في الجلسة 6"
+    "en": "A quick check and a reading question",
+    "ar": "سؤال سريع وسؤال قراءة"
    }
   ]
  },
  "videoQs": [
   {
    "id": "vq1",
-   "q": "In the video, which word do we use for a woman's voice?",
+   "q": "Who speaks first?",
    "o": [
-    "Her",
-    "His",
-    "Their",
-    "Our"
+    "Mona",
+    "Tarek",
+    "The teacher",
+    "A third person"
    ],
    "a": 0,
    "why": {
-    "en": "For a woman we say her voice.",
-    "ar": "للست بنقول her voice."
+    "en": "Mona speaks first.",
+    "ar": "Mona هو أول من يتكلم."
    }
   },
   {
    "id": "vq2",
-   "q": "Adele is a singer. ______ voice is awesome.",
+   "q": "How many people speak in the conversation?",
    "o": [
-    "Her",
-    "His",
-    "Their",
-    "Its"
+    "Two",
+    "Three",
+    "Four",
+    "One"
    ],
    "a": 0,
    "why": {
-    "en": "Adele is a woman, so her.",
-    "ar": "أديل ست، فنقول her."
-   }
-  },
-  {
-   "id": "vq3",
-   "q": "They are tennis players. ______ matches are exciting.",
-   "o": [
-    "Their",
-    "His",
-    "Her",
-    "Our"
-   ],
-   "a": 0,
-   "why": {
-    "en": "Two people take their.",
-    "ar": "اتنين يأخذون their."
-   }
-  },
-  {
-   "id": "vq4",
-   "q": "How many sentences does the video ask you to learn?",
-   "o": [
-    "Seven",
-    "Six",
-    "Five",
-    "Eight"
-   ],
-   "a": 0,
-   "why": {
-    "en": "The video says seven sentences, and says each one twice.",
-    "ar": "الفيديو يقول سبع جمل، ويقول كل واحدة مرتين."
+    "en": "Two people speak: Mona and Tarek.",
+    "ar": "شخصان يتكلمان: Mona وTarek."
    }
   }
  ],

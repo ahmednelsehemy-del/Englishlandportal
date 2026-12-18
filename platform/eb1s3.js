@@ -777,86 +777,56 @@ window.PREP = {
   }
  ],
  "video": {
-  "file": "eb1s4-presession.mp4",
   "title": {
-   "en": "Before Session 4: your number, your email and your food",
-   "ar": "قبل الجلسة 4: رقمك وإيميلك وأكلك"
+   "en": "Before the next session",
+   "ar": "قبل الجلسة القادمة"
   },
-  "minutes": 1.9,
+  "file": "eb1s3-prep-v2.mp4",
+  "minutes": 1,
   "covers": [
    {
-    "en": "Your phone number and your email address, and how to say them out loud",
-    "ar": "رقم تليفونك وإيميلك، وإزاي تقولهم بصوت عالٍ"
+    "en": "The words of the next session",
+    "ar": "كلمات الجلسة القادمة"
    },
    {
-    "en": "Breakfast and lunch: bread and cheese, rice and chicken",
-    "ar": "الفطار والغدا: عيش وجبنة، ورز وفراخ"
+    "en": "A new conversation, written for this part",
+    "ar": "محادثة جديدة كتبت لهذا الجزء"
    },
    {
-    "en": "How do you go to school? By bus.",
-    "ar": "How do you go to school؟ By bus."
+    "en": "A quick check and a reading question",
+    "ar": "سؤال سريع وسؤال قراءة"
    }
   ]
  },
  "videoQs": [
   {
    "id": "vq1",
-   "q": "In the video, how do you ask for a phone number?",
+   "q": "Who speaks first?",
    "o": [
-    "What is your phone number?",
-    "What is your name?",
-    "How are you?",
-    "Where are you from?"
+    "Dina",
+    "Rami",
+    "The teacher",
+    "A third person"
    ],
    "a": 0,
    "why": {
-    "en": "The video gives the question and the answer: What is your phone number? It is …",
-    "ar": "الفيديو يعطي السؤال والجواب: What is your phone number؟ It is …"
+    "en": "Dina speaks first.",
+    "ar": "Dina هو أول من يتكلم."
    }
   },
   {
    "id": "vq2",
-   "q": "In a phone number, how is the digit 0 said?",
+   "q": "How many people speak in the conversation?",
    "o": [
-    "Oh",
-    "Zero only",
-    "Nothing",
+    "Two",
+    "Three",
+    "Four",
     "One"
    ],
    "a": 0,
    "why": {
-    "en": "The video says 0 is \"oh\" inside a number.",
-    "ar": "الفيديو يقول إن الصفر بنقوله \"oh\" داخل الرقم."
-   }
-  },
-  {
-   "id": "vq3",
-   "q": "Which meal is in the morning?",
-   "o": [
-    "Breakfast",
-    "Lunch",
-    "Dinner",
-    "A snack"
-   ],
-   "a": 0,
-   "why": {
-    "en": "Breakfast is the first meal of the day.",
-    "ar": "الفطار أول وجبة في اليوم."
-   }
-  },
-  {
-   "id": "vq4",
-   "q": "How many sentences does the video ask you to learn?",
-   "o": [
-    "Seven",
-    "Six",
-    "Five",
-    "Eight"
-   ],
-   "a": 0,
-   "why": {
-    "en": "The video says seven sentences, and says each one twice.",
-    "ar": "الفيديو يقول سبع جمل، ويقول كل واحدة مرتين."
+    "en": "Two people speak: Dina and Rami.",
+    "ar": "شخصان يتكلمان: Dina وRami."
    }
   }
  ],

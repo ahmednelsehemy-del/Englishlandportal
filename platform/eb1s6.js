@@ -744,7 +744,38 @@ window.PREP = {
    "src": "session"
   }
  ],
- "videoQs": [],
+ "videoQs": [
+  {
+   "id": "vq1",
+   "q": "Who speaks first?",
+   "o": [
+    "Adel",
+    "Rami",
+    "The teacher",
+    "A third person"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Adel speaks first.",
+    "ar": "Adel هو أول من يتكلم."
+   }
+  },
+  {
+   "id": "vq2",
+   "q": "How many people speak in the conversation?",
+   "o": [
+    "Two",
+    "Three",
+    "Four",
+    "One"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Two people speak: Adel and Rami.",
+    "ar": "شخصان يتكلمان: Adel وRami."
+   }
+  }
+ ],
  "errorNote": {
   "en": "The mistake we hear most: \"Her is a singer\" for a man, or \"his\" for a woman. Look at the person first, then choose his or her.",
   "ar": "الغلطة الأشهر: تقول her لراجل أو his لست. بص على الشخص الأول، وبعدين اختار his أو her."
@@ -847,12 +878,30 @@ window.PREP = {
   "en": "Write your five sentences again from memory, then check them against your writing part.",
   "ar": "اكتب جملك الخمس من الذاكرة، ثم قارنها بما كتبته في جزء الكتابة."
  },
- "videoNote": {
-  "en": "There is no next session in this track, so this part prepares you for the exam with the words you have just learned.",
-  "ar": "مفيش جلسة جاية في المسار ده، فالجزء ده بيجهزك للامتحان بالكلمات اللي خلصتها."
- },
  "dialoguePending": false,
- "wordsAudio": true
+ "wordsAudio": true,
+ "video": {
+  "title": {
+   "en": "Before the exam",
+   "ar": "قبل الامتحان"
+  },
+  "file": "eb1s6-prep-v2.mp4",
+  "minutes": 1,
+  "covers": [
+   {
+    "en": "The words you have just learned",
+    "ar": "كلمات الجلسة التي أنهيتها"
+   },
+   {
+    "en": "A new conversation, written for this part",
+    "ar": "محادثة جديدة كتبت لهذا الجزء"
+   },
+   {
+    "en": "A quick check and a reading question",
+    "ar": "سؤال سريع وسؤال قراءة"
+   }
+  ]
+ }
 };
 
 /* ---------- 9. THE STORY, PART SIX ---------- */

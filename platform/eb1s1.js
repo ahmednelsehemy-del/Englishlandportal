@@ -743,86 +743,56 @@ window.PREP = {
   }
  ],
  "video": {
-  "file": "eb1s2-presession.mp4",
   "title": {
-   "en": "Before Session 2: greetings and the language you need in class",
-   "ar": "قبل الجلسة 2: التحيات ولغة الفصل"
+   "en": "Before the next session",
+   "ar": "قبل الجلسة القادمة"
   },
-  "minutes": 3.1,
+  "file": "eb1s1-prep-v2.mp4",
+  "minutes": 1,
   "covers": [
    {
-    "en": "The greetings, and which one belongs to which time of day",
-    "ar": "التحيات، وكل تحية لأي وقت في اليوم"
+    "en": "The words of the next session",
+    "ar": "كلمات الجلسة القادمة"
    },
    {
-    "en": "How are you, and the answer with And you?",
-    "ar": "How are you، والرد مع And you"
+    "en": "A new conversation, written for this part",
+    "ar": "محادثة جديدة كتبت لهذا الجزء"
    },
    {
-    "en": "The classroom language, and the six sentences you will say",
-    "ar": "لغة الفصل، والجمل الست التي ستقولها"
+    "en": "A quick check and a reading question",
+    "ar": "سؤال سريع وسؤال قراءة"
    }
   ]
  },
  "videoQs": [
   {
    "id": "vq1",
-   "q": "In the video, what do you say at nine in the morning?",
+   "q": "Who speaks first?",
    "o": [
-    "Good morning.",
-    "Good night.",
-    "See you tomorrow.",
-    "Sorry, I am late."
+    "Sami",
+    "Layla",
+    "The teacher",
+    "A third person"
    ],
    "a": 0,
    "why": {
-    "en": "Before twelve it is Good morning.",
-    "ar": "قبل الثانية عشرة نقول Good morning."
+    "en": "Sami speaks first.",
+    "ar": "Sami هو أول من يتكلم."
    }
   },
   {
    "id": "vq2",
-   "q": "Someone says Nice to meet you. What do you answer?",
+   "q": "How many people speak in the conversation?",
    "o": [
-    "Nice to meet you too.",
-    "Me too.",
-    "Thank you.",
-    "Yes, I am."
-   ],
-   "a": 0,
-   "why": {
-    "en": "The video names this as the mistake to avoid: the answer is Nice to meet you too.",
-    "ar": "الفيديو يذكر هذه الغلطة: الرد Nice to meet you too."
-   }
-  },
-  {
-   "id": "vq3",
-   "q": "Your teacher speaks too fast. What do you say?",
-   "o": [
-    "Can you repeat that, please?",
-    "I am fine, thanks.",
-    "Nice to meet you.",
-    "Goodbye."
-   ],
-   "a": 0,
-   "why": {
-    "en": "Can you repeat that, please? asks for the same words again.",
-    "ar": "Can you repeat that, please؟ تطلب إعادة الكلام."
-   }
-  },
-  {
-   "id": "vq4",
-   "q": "How many sentences does the video ask you to learn?",
-   "o": [
-    "Six",
+    "Two",
+    "Three",
     "Four",
-    "Eight",
-    "Ten"
+    "One"
    ],
    "a": 0,
    "why": {
-    "en": "The video says six sentences, and names them one by one.",
-    "ar": "الفيديو يقول ست جمل، ويذكرها واحدة واحدة."
+    "en": "Two people speak: Sami and Layla.",
+    "ar": "شخصان يتكلمان: Sami وLayla."
    }
   }
  ],
