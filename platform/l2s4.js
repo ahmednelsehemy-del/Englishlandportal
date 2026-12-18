@@ -80,12 +80,12 @@ window.STUDY = [
  { q: 'There are a lot of restaurants.', a: 'Many restaurants. Plural with a lot of.' },
  { q: 'There are some outdoor cafes.', a: 'A few, not many. Plural with some.' },
  { q: 'There are a couple of movie theaters.', a: 'Two or three. Plural with a couple of.' },
- { q: 'There are no clubs.', a: 'Zero clubs. No, not not any, after there are.' },
+ { q: 'There are no sports clubs.', a: 'Zero sports clubs. No, not not any, after there are.' },
  { q: 'There is a small park.', a: 'The adjective small goes before the noun park.' }
  ],
  rules: [
  { en: 'Singular: there is, or the short form there\'s. Plural: there are.', ar: 'المفرد: there is أو there\'s. الجمع: there are.' },
- { en: 'Negative: there\'s no mall, there are no clubs. Do not say "there isn\'t a mall" in this exercise.', ar: 'النفي: there\'s no mall وthere are no clubs. لا تقل there isn\'t a mall في هذا التمرين.' },
+ { en: 'Negative: there\'s no mall, there are no sports clubs. Do not say "there isn\'t a mall" in this exercise.', ar: 'النفي: there\'s no mall وthere are no sports clubs. لا تقل there isn\'t a mall في هذا التمرين.' },
  { en: 'The adjective comes before the noun: a small gym, an expensive restaurant, a big supermarket.', ar: 'الصفة قبل الاسم: a small gym، an expensive restaurant، a big supermarket.' }
  ], },
 
@@ -146,7 +146,7 @@ window.PRACTICE = {
  mc('g3', 'Negatives', 'There\'s ___ mall in Parkview.', ['no', 'not', 'any', 'none'], 0,
  'The negative form is there\'s no + noun.', 'صيغة النفي هي there\'s no + اسم.'),
  mc('g4', 'Negatives', 'There are ___ clubs in my neighborhood.', ['no', 'not', 'a', 'some'], 0,
- 'Plural negative: there are no clubs.', 'النفي مع الجمع: there are no clubs.'),
+ 'Plural negative: there are no sports clubs.', 'النفي مع الجمع: there are no clubs.'),
  mc('g5', 'Quantifiers', 'There are ___ movie theaters. Maybe two or three.', ['a couple of', 'a lot of', 'no', 'a'], 0,
  'A couple of means two or three.', 'a couple of تعني اثنين أو ثلاثة.'),
  mc('g6', 'Quantifiers', 'There are ___ restaurants. Too many to count.', ['a lot of', 'a couple of', 'no', 'an'], 0,
@@ -162,7 +162,7 @@ window.PRACTICE = {
  mc('g11', 'Questions', '___ a mall near your house?', ['Is there', 'There is', 'Are there', 'Has there'], 0,
  'In a question the verb comes first: Is there a mall?', 'في السؤال يأتي الفعل أولاً: Is there a mall?'),
  mc('g12', 'Questions', '___ any clubs in your neighborhood?', ['Are there', 'Is there', 'There are', 'Have there'], 0,
- 'Clubs is plural, so the question is Are there any clubs?', 'clubs جمع، فالسؤال Are there any clubs?'),
+ 'Clubs is plural, so the question is Are there any clubs?', 'sports clubs جمع، فالسؤال Are there any sports clubs?'),
  mc('v1', 'Places', 'You buy food and many other things here. It is big.', ['a supermarket', 'a stadium', 'a museum', 'a club'], 0,
  'A supermarket sells food and household things.', 'supermarket يبيع الطعام وأشياء المنزل.'),
  mc('v2', 'Places', 'A very big building for sports, with thousands of seats.', ['a stadium', 'a mall', 'a cafe', 'a pool'], 0,

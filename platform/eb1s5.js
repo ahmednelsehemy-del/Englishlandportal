@@ -32,7 +32,7 @@ window.STUDY = [
  title: { en: 'The application form and the ID card', ar: 'استمارة العضوية وكارت الهوية' },
  lead: { en: 'Mark joins a club and the man at the desk asks him question after question. Read each pair out loud twice.', ar: 'مارك ينضم لنادي والموظف يسأله سؤال ورا سؤال. اقرأ كل زوج بصوت عالٍ مرتين.' },
  rows: [
- { q: 'Are you a member of the club?', a: 'No, I\'m not.' },
+ { q: 'Are you a member of the library?', a: 'No, I\'m not.' },
  { q: 'What\'s your last name?', a: 'It\'s Brokaw. / My last name\'s Brokaw.' },
  { q: 'What\'s your first name?', a: 'It\'s Mark.' },
  { q: 'What\'s your middle initial?', a: 'My middle initial is A.' },
@@ -55,7 +55,7 @@ window.STUDY = [
  { en: 'What\'s your email address?', ar: 'إيميلك إيه؟' },
  { en: 'What\'s your teacher\'s name?', ar: 'اسم مدرّسك إيه؟' },
  { en: 'What\'s your middle initial?', ar: 'أول حرف من اسمك الأوسط إيه؟' },
- { en: 'Are you a member of the club?', ar: 'أنت عضو في النادي؟' },
+ { en: 'Are you a member of the library?', ar: 'أنت عضو في المكتبة؟' },
  { en: 'Are you an English student?', ar: 'أنت طالب إنجليزي؟' }
  ] },
 
@@ -452,8 +452,8 @@ window.PRACTICE = {
  why: { en: 'You write with a pen.', ar: 'بتكتب بقلم.' } },
  { id: 'v5', kind: 'mc', ctx: { en: 'When it rains', ar: 'لما تمطر' }, q: 'When it rains, I open my ______.', o: ['umbrella', 'pen', 'book', 'ID card'], a: 0,
  why: { en: 'An umbrella keeps the rain off you.', ar: 'الشمسية بتحميك من المطر.' } },
- { id: 'v6', kind: 'mc', ctx: { en: 'At the club', ar: 'في النادي' }, q: 'A person who pays to join a club is a ______.', o: ['member', 'teacher', 'student', 'card'], a: 0,
- why: { en: 'The man asks "Are you a member of the club?"', ar: 'الموظف يسأل "Are you a member of the club؟"' } },
+ { id: 'v6', kind: 'mc', ctx: { en: 'At the library', ar: 'في المكتبة' }, q: 'A person who pays to join a library is a ______.', o: ['member', 'teacher', 'student', 'card'], a: 0,
+ why: { en: 'The man asks "Are you a member of the library?"', ar: 'الموظف يسأل "Are you a member of the club؟"' } },
  { id: 'v7', kind: 'mc', ctx: { en: 'On a form', ar: 'في استمارة' }, q: 'Mark\'s middle ______ is A.', o: ['initial', 'name', 'number', 'address'], a: 0,
  why: { en: 'A middle initial is one letter.', ar: 'الـ middle initial حرف واحد.' } },
  { id: 'v8', kind: 'mc', ctx: { en: 'A greeting', ar: 'تحية' }, q: 'How are you doing? — ______', o: ['Pretty good, thanks.', 'It\'s a pen.', 'At home.', 'Yes, I am.'], a: 0,

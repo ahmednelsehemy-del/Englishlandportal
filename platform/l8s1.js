@@ -33,8 +33,8 @@ window.COURSE = {
  ]
 };
 
-window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
-window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep'];
+window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', retrieval: 'bank', prep: 'prep' };
 
 /* ---------- 1. THE LECTURE ---------- */
 window.STUDY = [
@@ -943,6 +943,262 @@ window.PREP = {
    {
     "en": "A quick check and a reading question",
     "ar": "سؤال سريع وسؤال قراءة"
+   }
+  ]
+ }
+};
+
+/* Spaced retrieval: earlier levels, three organised distances. */
+window.RETRIEVAL = {
+ "title": {
+  "en": "Spaced retrieval",
+  "ar": "الاسترجاع المتباعد"
+ },
+ "intro": {
+  "en": "Language from earlier sessions and earlier levels, in situations it has never been in. Answer from memory first: the reasons come after you answer.",
+  "ar": "لغة من جلسات ومستويات فاتت، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
+ },
+ "sourceLine": {
+  "en": "earlier levels",
+  "ar": "مستويات فاتت"
+ },
+ "pools": {
+  "d1": {
+   "from": {
+    "en": "the level before this one",
+    "ar": "المستوى اللي قبل ده"
+   },
+   "items": [
+    {
+     "id": "d1a",
+     "type": "gap",
+     "q": "At a family lunch: \"What are you ___ do next year?\"  \"I am going to study again.\"",
+     "o": [
+      "going to",
+      "go to",
+      "went to",
+      "go"
+     ],
+     "a": 0,
+     "why": {
+      "en": "Plans use \"going to\" plus the verb.",
+      "ar": "الخطط بتستخدم \"going to\" والفعل."
+     }
+    },
+    {
+     "id": "d1b",
+     "type": "choose",
+     "q": "\"I ___ work at nine every day, so I sleep early.\"",
+     "o": [
+      "have to",
+      "has to",
+      "having to",
+      "had to"
+     ],
+     "a": 0,
+     "why": {
+      "en": "With \"I\" the form is \"have to\".",
+      "ar": "مع \"I\" الشكل هو \"have to\"."
+     }
+    },
+    {
+     "id": "d1c",
+     "type": "correct",
+     "q": "Which sentence is about a habit that is bad for you?",
+     "o": [
+      "I walk to work every day.",
+      "I eat sweets every night.",
+      "I sleep eight hours.",
+      "I drink water."
+     ],
+     "a": 1,
+     "why": {
+      "en": "Sweets every night is the unhealthy habit.",
+      "ar": "حلويات كل ليلة هي العادة غير الصحية."
+     }
+    },
+    {
+     "id": "d1d",
+     "type": "gap",
+     "q": "At an interview: \"Why do you want this ___?\"  \"Because I like working with people.\"",
+     "o": [
+      "job",
+      "jobs",
+      "working",
+      "employ"
+     ],
+     "a": 0,
+     "why": {
+      "en": "One position is \"this job\".",
+      "ar": "وظيفة واحدة بتبقى \"this job\"."
+     }
+    }
+   ]
+  },
+  "d3": {
+   "from": {
+    "en": "three levels back",
+    "ar": "تلات مستويات لورا"
+   },
+   "items": [
+    {
+     "id": "d3a",
+     "type": "gap",
+     "q": "On Monday morning: \"Where ___ you go last night?\"  \"To my cousin's house.\"",
+     "o": [
+      "did",
+      "do",
+      "are",
+      "was"
+     ],
+     "a": 0,
+     "why": {
+      "en": "A finished past action uses \"did\" in the question.",
+      "ar": "حدث خلص في الماضي بياخد \"did\" في السؤال."
+     }
+    },
+    {
+     "id": "d3b",
+     "type": "choose",
+     "q": "\"We ___ a film about the sea last week.\"",
+     "o": [
+      "watch",
+      "watched",
+      "watching",
+      "watches"
+     ],
+     "a": 1,
+     "why": {
+      "en": "\"Last week\" is finished, so the verb takes -ed.",
+      "ar": "\"Last week\" خلص، فالفعل بياخد ed."
+     }
+    },
+    {
+     "id": "d3c",
+     "type": "correct",
+     "q": "Which line says where someone went on vacation?",
+     "o": [
+      "I go to Alexandria every year.",
+      "I went to Alexandria last summer.",
+      "I am going to Alexandria.",
+      "I will go to Alexandria."
+     ],
+     "a": 1,
+     "why": {
+      "en": "\"Last summer\" is finished, so the past form is used.",
+      "ar": "\"Last summer\" خلص، فبيتستخدم الماضي."
+     }
+    },
+    {
+     "id": "d3d",
+     "type": "gap",
+     "q": "A dish from another country arrived at the table. \"Where is this ___ from?\"",
+     "o": [
+      "dish",
+      "dishes",
+      "foods",
+      "plates"
+     ],
+     "a": 0,
+     "why": {
+      "en": "One plate of food is a dish.",
+      "ar": "طبق واحد اسمه dish."
+     }
+    }
+   ]
+  },
+  "d6": {
+   "from": {
+    "en": "six levels back",
+    "ar": "ست مستويات لورا"
+   },
+   "items": [
+    {
+     "id": "d6a",
+     "type": "gap",
+     "q": "At the door: \"___ is your name?\"  \"It is Abeer.\"",
+     "o": [
+      "What",
+      "Who",
+      "How",
+      "Where"
+     ],
+     "a": 0,
+     "why": {
+      "en": "A name is asked for with \"What is your name?\".",
+      "ar": "الاسم بيتسأل عنه بـ \"What is your name?\"."
+     }
+    },
+    {
+     "id": "d6b",
+     "type": "choose",
+     "q": "\"___ a small shop near my house.\"",
+     "o": [
+      "There is",
+      "There are",
+      "It is",
+      "They are"
+     ],
+     "a": 0,
+     "why": {
+      "en": "One shop takes \"There is\".",
+      "ar": "محل واحد بياخد \"There is\"."
+     }
+    }
+   ]
+  }
+ },
+ "reading": {
+  "from": {
+   "en": "earlier levels",
+   "ar": "مستويات فاتت"
+  },
+  "text": [
+   "Last summer Hosny went to the sea with two friends. They stayed in a small hotel, ate fish every evening and swam before breakfast. He did not take many photographs, because he lost his phone on the second day.",
+   "Next summer he is going to go again, but this time he has to work in July, so the trip is going to be in August. Abeer, his sister, is going to come too. She wants to see the same hotel and the same small restaurant near the beach."
+  ],
+  "qs": [
+   {
+    "q": "Where did Hosny go last summer?",
+    "o": [
+     "To the sea",
+     "To the mountains",
+     "To his cousin's house",
+     "To the office"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The passage says he went to the sea with two friends.",
+     "ar": "النص بيقول إنه راح البحر مع صاحبين."
+    }
+   },
+   {
+    "q": "Why did he not take many photographs?",
+    "o": [
+     "He did not like the sea",
+     "He lost his phone",
+     "He forgot the camera at home",
+     "The hotel had no photographs"
+    ],
+    "a": 1,
+    "why": {
+     "en": "The passage says he lost his phone on the second day.",
+     "ar": "النص بيقول إنه ضيّع تليفونه في اليوم التاني."
+    }
+   },
+   {
+    "q": "When is the next trip going to be?",
+    "o": [
+     "In July",
+     "In August",
+     "Next week",
+     "In the winter"
+    ],
+    "a": 1,
+    "why": {
+     "en": "He has to work in July, so the trip is going to be in August.",
+     "ar": "لازم يشتغل في يوليو، فالرحلة هتبقى في أغسطس."
+    }
    }
   ]
  }

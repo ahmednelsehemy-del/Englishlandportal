@@ -70,7 +70,7 @@ window.STUDY = [
 
  { id: 'kayo', type: 'pics', src: 'session-t',
  title: { en: 'Kayo\'s day: write the times', ar: 'يوم كايو: اكتب الأوقات' },
- lead: { en: 'Exercise B. Read about Kayo\'s day and write each time in numbers. The answers: her bus comes at 7:55, she gets home at 9:15, she gets up at 6:25, she goes for lunch at 12:00, she starts work at 8:45, she meets her boyfriend at 5:35, she eats breakfast at 7:20, she leaves work at 5:10, and she goes to bed at 10:30.', ar: 'التمرين B. اقرأ عن يوم كايو واكتب كل وقت بالأرقام. الإجابات من الكلمات في النص: الباص 7:55، تعود للبيت 9:15، تستيقظ 6:25، الغداء 12:00، تبدأ العمل 8:45، تقابل صديقها 5:35، الفطور 7:20، تترك العمل 5:10، وتنام 10:30.' },
+ lead: { en: 'Exercise B. Read about Kayo\'s day and write each time in numbers. The answers: her bus comes at 7:55, she gets home at 9:15, she gets up at 6:25, she goes for lunch at 12:00, she starts work at 8:45, she meets her brother at 5:35, she eats breakfast at 7:20, she leaves work at 5:10, and she goes to bed at 10:30.', ar: 'التمرين B. اقرأ عن يوم كايو واكتب كل وقت بالأرقام. الإجابات من الكلمات في النص: الباص 7:55، تعود للبيت 9:15، تستيقظ 6:25، الغداء 12:00، تبدأ العمل 8:45، تقابل أخوها 5:35، الفطور 7:20، تترك العمل 5:10، وتنام 10:30.' },
  figs: [
  { img: 'img-s6-image7.jpg',
  cap: { en: 'Exercise B: nine sentences with the time in words.', ar: 'التمرين B: تسع جمل والوقت مكتوب بالكلمات.' } }
