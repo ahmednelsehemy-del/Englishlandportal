@@ -1086,15 +1086,64 @@ window.PREP = {
   "went snorkeling",
   "the weather was"
  ],
- "videoQs": [],
+ "videoQs": [
+  {
+   "id": "vq1",
+   "q": "Who speaks first?",
+   "o": [
+    "Youssef",
+    "Mariam",
+    "The teacher",
+    "A third person"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Youssef speaks first.",
+    "ar": "Youssef هو أول من يتكلم."
+   }
+  },
+  {
+   "id": "vq2",
+   "q": "How many people speak in the conversation?",
+   "o": [
+    "Two",
+    "Three",
+    "Four",
+    "One"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Two people speak: Youssef and Mariam.",
+    "ar": "شخصان يتكلمان: Youssef وMariam."
+   }
+  }
+ ],
  "title": {
   "en": "Before the exam",
   "ar": "قبل الامتحان"
  },
- "videoNote": {
-  "en": "There is no next session in this track, so this part prepares you for the exam with the words you have just learned.",
-  "ar": "مفيش جلسة جاية في المسار ده، فالجزء ده بيجهزك للامتحان بالكلمات اللي خلصتها."
- },
  "dialoguePending": false,
- "wordsAudio": true
+ "wordsAudio": true,
+ "video": {
+  "title": {
+   "en": "Before the exam",
+   "ar": "قبل الامتحان"
+  },
+  "file": "l3s7-prep-v2.mp4",
+  "minutes": 2,
+  "covers": [
+   {
+    "en": "The words you have just learned",
+    "ar": "كلمات الجلسة التي أنهيتها"
+   },
+   {
+    "en": "A new conversation, written for this part",
+    "ar": "محادثة جديدة كتبت لهذا الجزء"
+   },
+   {
+    "en": "A quick check and a reading question",
+    "ar": "سؤال سريع وسؤال قراءة"
+   }
+  ]
+ }
 };

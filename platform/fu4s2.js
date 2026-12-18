@@ -958,11 +958,60 @@ window.PREP = {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
- "videoQs": [],
- "videoNote": {
-  "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
-  "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
- },
+ "videoQs": [
+  {
+   "id": "vq1",
+   "q": "Who speaks first?",
+   "o": [
+    "Sara",
+    "Ali",
+    "The teacher",
+    "A third person"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Sara speaks first.",
+    "ar": "Sara هو أول من يتكلم."
+   }
+  },
+  {
+   "id": "vq2",
+   "q": "How many people speak in the conversation?",
+   "o": [
+    "Two",
+    "Three",
+    "Four",
+    "One"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Two people speak: Sara and Ali.",
+    "ar": "شخصان يتكلمان: Sara وAli."
+   }
+  }
+ ],
  "dialoguePending": false,
- "wordsAudio": true
+ "wordsAudio": true,
+ "video": {
+  "title": {
+   "en": "Before the next session",
+   "ar": "قبل الجلسة القادمة"
+  },
+  "file": "fu4s2-prep-v2.mp4",
+  "minutes": 1,
+  "covers": [
+   {
+    "en": "The words of the next session",
+    "ar": "كلمات الجلسة القادمة"
+   },
+   {
+    "en": "A new conversation, written for this part",
+    "ar": "محادثة جديدة كتبت لهذا الجزء"
+   },
+   {
+    "en": "A quick check and a reading question",
+    "ar": "سؤال سريع وسؤال قراءة"
+   }
+  ]
+ }
 };
