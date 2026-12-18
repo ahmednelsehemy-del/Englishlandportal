@@ -46,12 +46,7 @@
   API.auth = () => read(AK, null);
   /* the release rows belong to the student who was signed in, so they go with the sign-out: on a shared
      family phone the next child must not inherit the first child's open lectures. */
-  API.signOut = () => { try {
-    localStorage.removeItem(AK); localStorage.removeItem(RK);
-    /* a shared phone must not keep anyone's password behind after a sign-out */
-    Object.keys(localStorage).filter((k) => k.indexOf('el-p-') === 0).forEach((k) => localStorage.removeItem(k));
-    Object.keys(sessionStorage).filter((k) => k.indexOf('el-p-') === 0).forEach((k) => sessionStorage.removeItem(k));
-  } catch (e) {} changed(); };
+  API.signOut = () => { try { localStorage.removeItem(AK); localStorage.removeItem(RK); } catch (e) {} changed(); };
   /* Sign-in goes by POST once the new script is live (the closed version adds it). The version running
      today answers login on GET only, so a POST that comes back "unknown action" is retried as a GET
      instead of showing the student an error. Nothing else changes at deploy time. */
@@ -90,13 +85,8 @@
 
   /* the password never leaves the device in clear text and is never written to memory files;
      it is kept in sessionStorage so a refresh inside the same tab does not ask again */
-  /* The password has to live as long as the sign-in does, not as long as one tab. It used to sit in
-     sessionStorage alone, so a student who closed the tab and came back was still signed in but every
-     save was refused with "wrong password", and the part stayed unsaved for ever. Same device, same
-     sign-in, so the same lifetime as the login itself. */
-  API.rememberPass = (id, pass) => { try { sessionStorage.setItem('el-p-' + id, pass); localStorage.setItem('el-p-' + id, pass); } catch (e) {} };
-  API.passFor = (id) => { try { return sessionStorage.getItem('el-p-' + id) || localStorage.getItem('el-p-' + id) || ''; } catch (e) { return ''; } };
-  API.forgetPass = (id) => { try { sessionStorage.removeItem('el-p-' + id); localStorage.removeItem('el-p-' + id); } catch (e) {} };
+  API.rememberPass = (id, pass) => { try { sessionStorage.setItem('el-p-' + id, pass); } catch (e) {} };
+  API.passFor = (id) => { try { return sessionStorage.getItem('el-p-' + id) || ''; } catch (e) { return ''; } };
 
   /* ---------- tasks ---------- */
   API.tasks = (id) => { const c = read(TK, null); return c && c.id === id ? c.tasks : []; };
