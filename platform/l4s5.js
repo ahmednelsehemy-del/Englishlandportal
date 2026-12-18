@@ -835,5 +835,5 @@ window.PREP = {
   "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
  },
  "dialoguePending": false,
- "wordsAudio": false
+ "wordsAudio": true
 };

@@ -878,5 +878,5 @@ window.PREP = {
   "ar": "مفيش جلسة جاية في المسار ده، فالجزء ده بيجهزك للامتحان بالكلمات اللي خلصتها."
  },
  "dialoguePending": false,
- "wordsAudio": false
+ "wordsAudio": true
 };
