@@ -10,7 +10,7 @@ window.SESSION_LEVEL = 1;
 window.SESSION_N = 2;
 window.COURSE = 'EB1';
 
-window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep', 'story'];
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep', 'story'];
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
 
 /* ---------- 1. THE LECTURE ---------- */
@@ -1165,4 +1165,160 @@ window.STORY = {
  ]
  }
  ]
+};
+
+/* Spaced retrieval: the one distance that exists this early, drawn from the session before. */
+window.RETRIEVAL = {
+ "title": {
+  "en": "Spaced retrieval",
+  "ar": "الاسترجاع المتباعد"
+ },
+ "intro": {
+  "en": "Language from the session before this one, in situations it has never been in. Answer from memory first: the reasons come after you answer.",
+  "ar": "لغة من الجلسة اللي قبل دي، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
+ },
+ "pools": {
+  "d1": {
+   "from": {
+    "en": "the session before this one",
+    "ar": "الجلسة اللي قبل دي"
+   },
+   "items": [
+    {
+     "id": "d1a",
+     "type": "gap",
+     "q": "At the bus stop a man turns to you: \"Hello. ___ is your name?\"  \"My name is Nader.\"",
+     "o": [
+      "What",
+      "Who",
+      "How",
+      "Where"
+     ],
+     "a": 0,
+     "why": {
+      "en": "A name is asked for with \"What is your name?\".",
+      "ar": "الاسم بيتسأل عنه بـ \"What is your name?\"."
+     }
+    },
+    {
+     "id": "d1b",
+     "type": "choose",
+     "q": "A woman greets her neighbour in the morning: \"___ morning, Fouad.\"",
+     "o": [
+      "Good",
+      "Well",
+      "Fine",
+      "Nice"
+     ],
+     "a": 0,
+     "why": {
+      "en": "The morning greeting is \"Good morning\".",
+      "ar": "تحية الصبح هي \"Good morning\"."
+     }
+    },
+    {
+     "id": "d1c",
+     "type": "correct",
+     "q": "Which answer fits \"How are you?\"",
+     "o": [
+      "My name is Hana.",
+      "Fine, thanks a lot.",
+      "Goodbye.",
+      "What is your name?"
+     ],
+     "a": 1,
+     "why": {
+      "en": "\"How are you?\" is answered with how you feel.",
+      "ar": "\"How are you?\" بتترد عليها بحالك."
+     }
+    },
+    {
+     "id": "d1d",
+     "type": "gap",
+     "q": "Four chairs stand by the window and three by the door. There are ___ chairs.",
+     "o": [
+      "six",
+      "seven",
+      "eight",
+      "nine"
+     ],
+     "a": 1,
+     "why": {
+      "en": "Four and three make seven.",
+      "ar": "أربعة وتلاتة يساووا سبعة."
+     }
+    },
+    {
+     "id": "d1e",
+     "type": "match",
+     "q": "A boy leaves the shop and says one word. Which one?",
+     "o": [
+      "Hello",
+      "Goodbye",
+      "Please",
+      "Thanks"
+     ],
+     "a": 1,
+     "why": {
+      "en": "\"Goodbye\" is what you say when you leave.",
+      "ar": "\"Goodbye\" هي اللي بتقولها لما تمشي."
+     }
+    }
+   ]
+  }
+ },
+ "reading": {
+  "from": {
+   "en": "the session before this one",
+   "ar": "الجلسة اللي قبل دي"
+  },
+  "text": [
+   "At the bus stop, Nader waits with his sister Sawsan. A woman asks Sawsan her name, and Sawsan answers: \"My name is Sawsan.\" The woman smiles and says: \"Good morning. How are you?\" Sawsan says she is fine, thank you.",
+   "The bus comes. Four people get on at the front and three at the back. Nader says goodbye to his sister and goes to work."
+  ],
+  "qs": [
+   {
+    "q": "Who asks Sawsan her name?",
+    "o": [
+     "Her brother",
+     "A woman at the bus stop",
+     "The bus driver",
+     "Her teacher"
+    ],
+    "a": 1,
+    "why": {
+     "en": "The passage says a woman asks Sawsan her name.",
+     "ar": "النص بيقول إن ست سألت هالة عن اسمها."
+    }
+   },
+   {
+    "q": "How many people get on the bus?",
+    "o": [
+     "Three",
+     "Four",
+     "Seven",
+     "Eight"
+    ],
+    "a": 2,
+    "why": {
+     "en": "Four at the front and three at the back make seven.",
+     "ar": "أربعة من قدام وتلاتة من ورا يساووا سبعة."
+    }
+   },
+   {
+    "q": "What does Nader do at the end?",
+    "o": [
+     "He gets on the bus with Hana",
+     "He says goodbye and goes to work",
+     "He asks the woman her name",
+     "He waits for another bus"
+    ],
+    "a": 1,
+    "why": {
+     "en": "He says goodbye to his sister and goes to work.",
+     "ar": "بيقول سلام لأخته ويروح الشغل."
+    }
+   }
+  ]
+ }
 };
