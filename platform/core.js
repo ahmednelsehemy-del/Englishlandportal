@@ -45,6 +45,9 @@
   let S;
   try { S = JSON.parse(localStorage.getItem(KEY)); } catch (e) { S = null; }
   if (!S || !S.stages) S = freshState();
+  /* a saved state made before a part existed has no key for it, and the router and the page both
+     ask for that key: fill in every part the session declares, once, on load */
+  if (S && S.stages) (window.STAGES || []).forEach((id) => { if (!S.stages[id]) S.stages[id] = { done: false }; });
   { const F = freshState(); /* keep older saved state working after new fields were added */
     if (!Array.isArray(S.seals)) S.seals = F.seals;
     if (typeof S.points !== 'number') S.points = 0;
