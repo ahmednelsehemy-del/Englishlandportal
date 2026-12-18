@@ -236,6 +236,59 @@
       <button class="btn ghost" type="button" data-home-save="1">${esc(L(H.task.save))}</button>`;
     return EL.shell('home', body, '', answered ? right / H.quiz.length : 0);
   };
+  /* Spaced retrieval: language from earlier sessions, in situations it has not been in before.
+     Three distances; the student answers from memory and only then sees the reason. A wrong answer
+     comes back at the front of the next set. */
+  const RET_SHOW = 9;
+  const shuffle = (arr, seed) => {
+    const a = arr.slice(); let x = seed || 1;
+    const rnd = () => { x = (x * 1103515245 + 12345) & 0x7fffffff; return x / 0x7fffffff; };
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  };
+  const retDraw = (R, st) => {
+    if (st.set && st.set.items && st.set.items.length) return st.set;
+    const pools = ['d1', 'd3', 'd6'].filter((k) => R.pools[k] && R.pools[k].items.length);
+    const want = { d1: 3, d3: 3, d6: 2 };
+    const picked = [];
+    /* a wrong answer from last time goes to the front of its own pool */
+    pools.forEach((k) => {
+      const pool = R.pools[k].items;
+      const back = (st.wrong || []).filter((id) => pool.some((x) => x.id === id)).map((id) => pool.find((x) => x.id === id));
+      const rest = shuffle(pool.filter((x) => back.indexOf(x) < 0), Date.now() + k.length);
+      picked.push.apply(picked, back.concat(rest).slice(0, want[k] || 2));
+    });
+    const items = shuffle(picked, Date.now()).slice(0, RET_SHOW);
+    st.set = { items: items.map((x) => x.id), from: pools, at: Date.now() };
+    return st.set;
+  };
+  const retAll = (R) => [].concat(R.pools.d1.items, R.pools.d3.items, R.pools.d6.items);
+  V.retrieval = (sub) => {
+    const R = window.RETRIEVAL;
+    if (!R) return EL.shell('retrieval', `<p class="eyebrow">${EL.stageOf('retrieval')}</p><h1>${t('st_retrieval')}</h1><p class="lead">${esc(EL.S.lang === 'ar' ? 'الجزء ده لسه بيتحضّر للجلسة دي.' : 'This part is still being prepared for this session.')}</p>`);
+    const st = STG().retrieval || (STG().retrieval = { ans: {}, set: null, wrong: [], done: false });
+    if (!st.ans) st.ans = {};
+    if (!st.wrong) st.wrong = [];
+    const set = retDraw(R, st);
+    const all = retAll(R);
+    const items = set.items.map((id) => all.find((x) => x.id === id)).filter(Boolean);
+    const answered = items.filter((x) => st.ans[x.id] != null).length;
+    const right = items.filter((x) => st.ans[x.id] === x.a).length;
+    const where = set.from.map((k) => L(R.pools[k].from)).join(EL.S.lang === 'ar' ? ' و' : ' and ');
+    const q = (x) => `<div class="lq"><p class="qn">${en(esc(x.q))}</p><div class="opts">${EL.order('ret-' + x.id, x.o.length).map((i) => { const sel = st.ans[x.id]; const cls = sel == null ? '' : i === x.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-ret="${esc(x.id)}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(x.o[i]))}${sel != null && i === x.a ? icon('check') : ''}</button>`; }).join('')}</div>${st.ans[x.id] != null ? `<p class="why ${st.ans[x.id] === x.a ? 'ok' : 'no'}"><b>${st.ans[x.id] === x.a ? t('correct') : t('wrong')}.</b> ${esc(L(x.why))}</p>` : ''}</div>`;
+    const RD = R.reading;
+    const rd = RD ? `<div class="lq"><h2 class="h3">${esc(EL.S.lang === 'ar' ? 'اقرأ ثم أجب' : 'Read, then answer')}</h2><div class="passage" dir="ltr" lang="en">${RD.text.map((p) => `<div class="pgh">${esc(p)}</div>`).join('')}</div>${RD.qs.map((x, qi) => `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + x.q))}</p><div class="opts">${EL.order('retr-' + qi, x.o.length).map((i) => { const sel = st.ans['r' + qi]; const cls = sel == null ? '' : i === x.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-retr="${qi}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(x.o[i]))}${sel != null && i === x.a ? icon('check') : ''}</button>`; }).join('')}</div>${st.ans['r' + qi] != null ? `<p class="why ${st.ans['r' + qi] === x.a ? 'ok' : 'no'}"><b>${st.ans['r' + qi] === x.a ? t('correct') : t('wrong')}.</b> ${esc(L(x.why))}</p>` : ''}</div>`).join('')}</div>` : '';
+    const total = items.length + (RD ? RD.qs.length : 0);
+    const got = right + (RD ? RD.qs.filter((x, qi) => st.ans['r' + qi] === x.a).length : 0);
+    const body = `<p class="eyebrow">${EL.stageOf('retrieval')}</p><h1>${esc(L(R.title))}</h1>
+      <p class="lead">${esc(L(R.intro))}</p>
+      <p class="callout">${esc(EL.S.lang === 'ar' ? 'الأسئلة دي جاية من ' + where + '.' : 'These questions come from ' + where + '.')}</p>
+      ${items.map(q).join('')}
+      ${rd}
+      <p class="muted sm">${got}/${total}</p>
+      ${answered ? `<button class="btn ghost" type="button" data-ret-new="1">${esc(EL.S.lang === 'ar' ? 'جرّب مجموعة جديدة' : 'Try a new set')}</button>` : ''}`;
+    return EL.shell('retrieval', body, '', answered ? got / total : 0);
+  };
   V.reading = (sub) => {
     const R = window.READING, st = STG().reading;
     /* each paragraph is a div, not a p: the meaning disclosure is a block, and a block inside a p

@@ -10,7 +10,7 @@ window.SESSION_LEVEL = 1;
 window.SESSION_N = 4;
 window.COURSE = 'EB1';
 
-window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep', 'story'];
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep', 'story'];
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
 
 /* ---------- 1. THE LECTURE ---------- */
@@ -963,4 +963,256 @@ window.STORY = {
  ]
  }
  ]
+};
+
+/* Spaced retrieval: old language, new situations, three distances. */
+window.RETRIEVAL = {
+ "title": {
+  "en": "Spaced retrieval",
+  "ar": "الاسترجاع المتباعد"
+ },
+ "intro": {
+  "en": "Language from earlier sessions, in new situations. Answer from memory first: the reasons come after you answer.",
+  "ar": "لغة من جلسات سابقة في مواقف جديدة. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
+ },
+ "pools": {
+  "d1": {
+   "from": {
+    "en": "the last session",
+    "ar": "الجلسة اللي فاتت"
+   },
+   "items": [
+    {
+     "id": "d1a",
+     "type": "gap",
+     "q": "A: ___ your last name?  B: It is Hassan.",
+     "o": [
+      "What is",
+      "What are",
+      "Who is",
+      "Where is"
+     ],
+     "a": 0,
+     "why": {
+      "en": "A last name is one thing, so the question is \"What is your last name?\".",
+      "ar": "اسم العائلة حاجة واحدة، فالسؤال \"What is your last name?\"."
+     }
+    },
+    {
+     "id": "d1b",
+     "type": "choose",
+     "q": "My phone number ___ 0100 555 7788.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "a": 1,
+     "why": {
+      "en": "A phone number is one thing, so it takes \"is\".",
+      "ar": "رقم التليفون حاجة واحدة، فياخد \"is\"."
+     }
+    },
+    {
+     "id": "d1c",
+     "type": "correct",
+     "q": "Which sentence is right?",
+     "o": [
+      "What your email?",
+      "What is your email?",
+      "What are your email?",
+      "Who your email?"
+     ],
+     "a": 1,
+     "why": {
+      "en": "The question needs \"is\" before \"your email\".",
+      "ar": "السؤال محتاج \"is\" قبل \"your email\"."
+     }
+    },
+    {
+     "id": "d1d",
+     "type": "gap",
+     "q": "A: Are you a member of the club?  B: Yes, I ___.",
+     "o": [
+      "am",
+      "is",
+      "are",
+      "be"
+     ],
+     "a": 0,
+     "why": {
+      "en": "The answer to \"Are you...?\" is \"Yes, I am.\"",
+      "ar": "الرد على \"Are you...?\" هو \"Yes, I am.\""
+     }
+    }
+   ]
+  },
+  "d3": {
+   "from": {
+    "en": "three sessions back",
+    "ar": "تلات جلسات لورا"
+   },
+   "items": [
+    {
+     "id": "d3a",
+     "type": "gap",
+     "q": "A: ___ are you?  B: I am fine, thank you.",
+     "o": [
+      "How",
+      "What",
+      "Who",
+      "Where"
+     ],
+     "a": 0,
+     "why": {
+      "en": "\"How are you?\" asks about the person, and the answer is \"I am fine\".",
+      "ar": "\"How are you?\" بتسأل عن الحال، والرد \"I am fine\"."
+     }
+    },
+    {
+     "id": "d3b",
+     "type": "choose",
+     "q": "Good morning. ___ name is Adel.",
+     "o": [
+      "My",
+      "I",
+      "Me",
+      "Mine"
+     ],
+     "a": 0,
+     "why": {
+      "en": "Before a name you need \"My\", not \"I\".",
+      "ar": "قبل الاسم بتحتاج \"My\" مش \"I\"."
+     }
+    },
+    {
+     "id": "d3c",
+     "type": "correct",
+     "q": "Which sentence says goodbye?",
+     "o": [
+      "Good morning.",
+      "See you tomorrow.",
+      "How are you?",
+      "Nice to meet you."
+     ],
+     "a": 1,
+     "why": {
+      "en": "\"See you tomorrow\" is a way of saying goodbye.",
+      "ar": "\"See you tomorrow\" طريقة للوداع."
+     }
+    },
+    {
+     "id": "d3d",
+     "type": "gap",
+     "q": "Two plus three is ___.",
+     "o": [
+      "four",
+      "five",
+      "six",
+      "seven"
+     ],
+     "a": 1,
+     "why": {
+      "en": "Two and three make five.",
+      "ar": "اتنين وتلاتة يساووا خمسة."
+     }
+    }
+   ]
+  },
+  "d6": {
+   "from": {
+    "en": "the start of this level",
+    "ar": "أول المستوى"
+   },
+   "items": [
+    {
+     "id": "d6a",
+     "type": "match",
+     "q": "Which word goes with \"goodbye\"?",
+     "o": [
+      "Hello",
+      "See you",
+      "Thank you",
+      "Please"
+     ],
+     "a": 1,
+     "why": {
+      "en": "\"See you\" is the same family as \"goodbye\".",
+      "ar": "\"See you\" من نفس عيلة \"goodbye\"."
+     }
+    },
+    {
+     "id": "d6b",
+     "type": "gap",
+     "q": "A: Thank you.  B: You ___ welcome.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "a": 0,
+     "why": {
+      "en": "The fixed answer is \"You are welcome\".",
+      "ar": "الرد الثابت \"You are welcome\"."
+     }
+    }
+   ]
+  }
+ },
+ "reading": {
+  "from": {
+   "en": "the last session and three sessions back",
+   "ar": "الجلسة اللي فاتت وتلات جلسات لورا"
+  },
+  "text": [
+   "Nadia is at the school office on the first day. The man at the desk asks for her last name and her phone number. She writes both on the form. Then she asks: \"What is your email?\" He writes it for her.",
+   "Her friend Rami is at the door. \"How are you?\" she asks. \"I am fine, thank you,\" he says. They say goodbye and go to class."
+  ],
+  "qs": [
+   {
+    "q": "What does the man at the desk ask for?",
+    "o": [
+     "Her email and her age",
+     "Her last name and her phone number",
+     "Her address",
+     "Her teacher"
+    ],
+    "a": 1,
+    "why": {
+     "en": "The text says he asks for her last name and her phone number.",
+     "ar": "النص بيقول إنه بيطلب اسمها الأخير ورقم تليفونها."
+    }
+   },
+   {
+    "q": "Who asks \"How are you?\"",
+    "o": [
+     "Rami",
+     "The man at the desk",
+     "Nadia",
+     "The teacher"
+    ],
+    "a": 2,
+    "why": {
+     "en": "Nadia asks Rami: \"How are you?\"",
+     "ar": "نادية اللي بتسأل رامي: \"How are you?\""
+    }
+   },
+   {
+    "q": "What do they do at the end?",
+    "o": [
+     "They write a form",
+     "They go to class",
+     "They call the office",
+     "They go home"
+    ],
+    "a": 1,
+    "why": {
+     "en": "They say goodbye and go to class.",
+     "ar": "بيقولوا سلام ويروحوا الفصل."
+    }
+   }
+  ]
+ }
 };

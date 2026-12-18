@@ -791,7 +791,28 @@
     const b = e.target.closest('button, [data-lq], [data-flip]');
     if (!b) return;
     const st = S().stages;
-    if (b.dataset.home != null) {
+    if (b.dataset.ret != null) {
+      const R = window.RETRIEVAL, rs = st.retrieval;
+      const id = b.dataset.ret, it = [].concat(R.pools.d1.items, R.pools.d3.items, R.pools.d6.items).find((x) => x.id === id);
+      rs.ans[id] = +b.dataset.i;
+      if (it && +b.dataset.i !== it.a && rs.wrong.indexOf(id) < 0) rs.wrong.push(id);
+      EL.sfx(it && +b.dataset.i === it.a ? 'correct' : 'wrong');
+      const drawn = (rs.set && rs.set.items) || [];
+      const rq = (R.reading && R.reading.qs) || [];
+      if (drawn.every((x) => rs.ans[x] != null) && rq.every((x, i) => rs.ans['r' + i] != null)) EL.complete('retrieval');
+      EL.save(); const y = window.scrollY; EL.render(); window.scrollTo(0, y);
+    } else if (b.dataset.retr != null) {
+      const R = window.RETRIEVAL, rs = st.retrieval, qi = +b.dataset.retr;
+      rs.ans['r' + qi] = +b.dataset.i;
+      if (+b.dataset.i !== R.reading.qs[qi].a && rs.wrong.indexOf('r' + qi) < 0) rs.wrong.push('r' + qi);
+      EL.sfx(+b.dataset.i === R.reading.qs[qi].a ? 'correct' : 'wrong');
+      const drawn = (rs.set && rs.set.items) || [];
+      if (drawn.every((x) => rs.ans[x] != null) && R.reading.qs.every((x, i) => rs.ans['r' + i] != null)) EL.complete('retrieval');
+      EL.save(); const y = window.scrollY; EL.render(); window.scrollTo(0, y);
+    } else if (b.dataset.retNew) {
+      st.retrieval.set = null; st.retrieval.ans = {}; st.retrieval.done = false;
+      EL.save(); const y = window.scrollY; EL.render(); window.scrollTo(0, y);
+    } else if (b.dataset.home != null) {
       const qi = +b.dataset.home, H = window.HOME;
       st.home.ans[qi] = +b.dataset.i;
       EL.sfx(st.home.ans[qi] === H.quiz[qi].a ? 'correct' : 'wrong');

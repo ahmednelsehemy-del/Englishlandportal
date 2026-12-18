@@ -24,6 +24,7 @@
     { key: 'writing', sheet: 'writing', icon: 'pen' },
     { key: 'speaking', sheet: 'speaking', icon: 'mic' },
     { key: 'shadowing', sheet: 'shadowing', icon: 'wave' },
+    { key: 'retrieval', sheet: 'retrieval', icon: 'repeat' },
     { key: 'prep', sheet: 'prep', icon: 'video' },
     { key: 'story', sheet: 'story', icon: 'flag' }
   ];
