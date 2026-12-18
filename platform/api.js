@@ -87,6 +87,9 @@
      it is kept in sessionStorage so a refresh inside the same tab does not ask again */
   API.rememberPass = (id, pass) => { try { sessionStorage.setItem('el-p-' + id, pass); } catch (e) {} };
   API.passFor = (id) => { try { return sessionStorage.getItem('el-p-' + id) || ''; } catch (e) { return ''; } };
+  /* the password is kept for the tab only, on purpose: a shared phone must not remember it. When the
+     tab loses it, the sign-in goes with it and the student is asked again, with the queue untouched. */
+  API.authLost = () => { try { localStorage.removeItem(AK); localStorage.removeItem(RK); } catch (e) {} changed(); try { if (String(location.hash).indexOf('#/login') < 0) location.hash = '#/login'; } catch (e) {} };
 
   /* ---------- tasks ---------- */
   API.tasks = (id) => { const c = read(TK, null); return c && c.id === id ? c.tasks : []; };
@@ -185,6 +188,9 @@
           saveAck(item.key);
         } else if (/pass|مرور|ID/.test(err)) {
           item.tries = MAX_TRIES; item.error = err; /* the student has to sign in again */
+          /* the sign-in outlived the password: rather than leave a student signed in while nothing
+             can be saved, drop the sign-in and ask for it again. The queued work stays on the device. */
+          if (!API.passFor(item.body.studentId)) API.authLost();
         } else if (/غير معروفة|unknown stage/i.test(err)) {
           item.tries = MAX_TRIES; item.error = err;
         } else {

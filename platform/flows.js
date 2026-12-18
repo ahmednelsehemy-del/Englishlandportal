@@ -304,6 +304,15 @@
         const openRead = RD ? RD.qs.map((x, qi) => qi).filter((qi) => st.ans['r' + qi] == null) : [];
         const left = openItems.length + openRead.length;
         if (!left) {
+          /* answered is not the same as saved: the sheet may not have taken the part yet, and telling a
+             student it is finished when it never reached the teacher is the worst thing this screen can do */
+          const saved = (window.SHELL && SHELL.saveState ? SHELL.saveState('retrieval') : 'saved') === 'saved';
+          if (!saved) {
+            return `<div class="callout bad" role="status"><b>${esc(ar ? 'جاوبت كل الأسئلة، بس الجزء ده لسه ما وصلش للمدرس' : 'Every question is answered, but this part has not reached your teacher yet')}</b>
+              <p class="muted sm">${esc(ar ? 'إجاباتك محفوظة على الجهاز. جرّب تاني، ولو فضل كده اعمل خروج ودخول تاني.' : 'Your answers are kept on this device. Try again, and if it stays like this, sign out and sign in again.')}</p>
+              <button class="btn primary" type="button" data-act="queue-retry">${esc(ar ? 'جرّب تاني' : 'Try again')}</button></div>
+              <a class="btn ghost" href="#/session/${EL.SKEY}"><span>${esc(ar ? 'ارجع للجلسة' : 'Back to the session')}</span>${icon('right', 'flip')}</a>`;
+          }
           return `<div class="callout ok" role="status"><b>${esc(ar ? 'خلصت الجزء ده' : 'You have finished this part')}</b>
             <p class="muted sm">${esc(ar ? 'كل الأسئلة اتجاوبت. ارجع للجلسة وكمّل اللي بعدها.' : 'Every question is answered. Go back to the session and carry on with the next part.')}</p>
             <a class="btn primary" href="#/session/${EL.SKEY}"><span>${esc(ar ? 'ارجع للجلسة' : 'Back to the session')}</span>${icon('right', 'flip')}</a></div>
