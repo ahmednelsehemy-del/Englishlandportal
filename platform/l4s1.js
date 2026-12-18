@@ -119,7 +119,7 @@ window.STUDY = [
  { en: 'Do you ever go out on weeknights? Not really. Sometimes after work I go out for dinner with a friend, but usually I just go straight home.', ar: 'بتخرج في أيام الأسبوع؟ مش كتير. ساعات بعد الشغل بخرج أتعشى مع صاحب، بس عادةً بروح البيت على طول.' },
  { en: 'Do you have any pets? Well, I live in an apartment and we can\'t have them there. But I love animals, so I\'d like a cat. My apartment\'s pretty small, so I have a goldfish.', ar: 'عندك حيوانات؟ ساكنة في شقة وما ينفعش نربيهم. بس بحب الحيوانات، فنفسي في قطة. الشقة صغيرة، فعندي سمكة.' },
  { en: 'How much time do you spend with your family? Actually, these days not much. My parents live about an hour from here by car, so I usually only see them on holidays. I call my mom every Sunday, though.', ar: 'بتقضي وقت قد إيه مع عيلتك؟ الأيام دي مش كتير. أهلي ساكنين على بعد ساعة بالعربية، فبشوفهم في المناسبات بس. بس بكلّم أمي كل حد.' },
- { en: 'What do you usually do on the weekends? Oh, I don\'t really do anything special. I usually meet up with a friend or two and we go out for coffee and chat. Sometimes on Friday or Saturday night we go to a club and dance.', ar: 'بتعمل إيه عادةً في الويك إند؟ ما بعملش حاجة مميزة. عادةً بتقابل مع صاحب أو اتنين ونخرج نشرب قهوة ونتكلم. ساعات ليلة الجمعة أو السبت نروح كلوب ونرقص.' }
+ { en: 'What do you usually do on the weekends? Oh, I don\'t really do anything special. I usually meet up with a friend or two and we go out for coffee and chat. ', ar: 'بتعمل إيه عادةً في الويك إند؟ ما بعملش حاجة مميزة. عادةً بتقابل مع صاحب أو اتنين ونخرج نشرب قهوة ونتكلم. ساعات ليلة الجمعة أو السبت نروح كلوب ونرقص.' }
  ] },
 
  { id: 'clip3', type: 'clip', src: 'audio',
