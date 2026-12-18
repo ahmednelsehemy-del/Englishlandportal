@@ -809,6 +809,11 @@
       const drawn = (rs.set && rs.set.items) || [];
       if (drawn.every((x) => rs.ans[x] != null) && R.reading.qs.every((x, i) => rs.ans['r' + i] != null)) EL.complete('retrieval');
       EL.save(); const y = window.scrollY; EL.render(); window.scrollTo(0, y);
+    } else if (b.dataset.retJump) {
+      /* the screen is long, and the part only counts when every question is answered: take the
+         student to the first one still open instead of leaving them to hunt for it */
+      const el = document.getElementById(b.dataset.retJump);
+      if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.classList.add('lq-jump'); setTimeout(() => el.classList.remove('lq-jump'), 1600); }
     } else if (b.dataset.retNew) {
       st.retrieval.set = null; st.retrieval.ans = {}; st.retrieval.done = false;
       EL.save(); const y = window.scrollY; EL.render(); window.scrollTo(0, y);

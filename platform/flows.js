@@ -284,9 +284,9 @@
     const answered = items.filter((x) => st.ans[x.id] != null).length;
     const right = items.filter((x) => st.ans[x.id] === x.a).length;
     const where = R.sourceLine ? L(R.sourceLine) : set.from.map((k) => L(R.pools[k].from)).join(EL.S.lang === 'ar' ? ' و' : ' and ');
-    const q = (x) => `<div class="lq"><p class="qn">${en(esc(x.q))}</p><div class="opts">${EL.order('ret-' + x.id, x.o.length).map((i) => { const sel = st.ans[x.id]; const cls = sel == null ? '' : i === x.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-ret="${esc(x.id)}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(x.o[i]))}${sel != null && i === x.a ? icon('check') : ''}</button>`; }).join('')}</div>${st.ans[x.id] != null ? `<p class="why ${st.ans[x.id] === x.a ? 'ok' : 'no'}"><b>${st.ans[x.id] === x.a ? t('correct') : t('wrong')}.</b> ${esc(L(x.why))}</p>` : ''}</div>`;
+    const q = (x) => `<div class="lq" id="ret-q-${esc(x.id)}"><p class="qn">${en(esc(x.q))}</p><div class="opts">${EL.order('ret-' + x.id, x.o.length).map((i) => { const sel = st.ans[x.id]; const cls = sel == null ? '' : i === x.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-ret="${esc(x.id)}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(x.o[i]))}${sel != null && i === x.a ? icon('check') : ''}</button>`; }).join('')}</div>${st.ans[x.id] != null ? `<p class="why ${st.ans[x.id] === x.a ? 'ok' : 'no'}"><b>${st.ans[x.id] === x.a ? t('correct') : t('wrong')}.</b> ${esc(L(x.why))}</p>` : ''}</div>`;
     const RD = R.reading;
-    const rd = RD ? `<div class="lq"><h2 class="h3">${esc(EL.S.lang === 'ar' ? 'اقرأ ثم أجب' : 'Read, then answer')}</h2><div class="passage" dir="ltr" lang="en">${RD.text.map((p) => `<div class="pgh">${esc(p)}</div>`).join('')}</div>${RD.qs.map((x, qi) => `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + x.q))}</p><div class="opts">${EL.order('retr-' + qi, x.o.length).map((i) => { const sel = st.ans['r' + qi]; const cls = sel == null ? '' : i === x.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-retr="${qi}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(x.o[i]))}${sel != null && i === x.a ? icon('check') : ''}</button>`; }).join('')}</div>${st.ans['r' + qi] != null ? `<p class="why ${st.ans['r' + qi] === x.a ? 'ok' : 'no'}"><b>${st.ans['r' + qi] === x.a ? t('correct') : t('wrong')}.</b> ${esc(L(x.why))}</p>` : ''}</div>`).join('')}</div>` : '';
+    const rd = RD ? `<div class="lq"><h2 class="h3">${esc(EL.S.lang === 'ar' ? 'اقرأ ثم أجب' : 'Read, then answer')}</h2><div class="passage" dir="ltr" lang="en">${RD.text.map((p) => `<div class="pgh">${esc(p)}</div>`).join('')}</div>${RD.qs.map((x, qi) => `<div class="lq" id="ret-q-r${qi}"><p class="qn">${en(esc((qi + 1) + '. ' + x.q))}</p><div class="opts">${EL.order('retr-' + qi, x.o.length).map((i) => { const sel = st.ans['r' + qi]; const cls = sel == null ? '' : i === x.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-retr="${qi}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(x.o[i]))}${sel != null && i === x.a ? icon('check') : ''}</button>`; }).join('')}</div>${st.ans['r' + qi] != null ? `<p class="why ${st.ans['r' + qi] === x.a ? 'ok' : 'no'}"><b>${st.ans['r' + qi] === x.a ? t('correct') : t('wrong')}.</b> ${esc(L(x.why))}</p>` : ''}</div>`).join('')}</div>` : '';
     const total = items.length + (RD ? RD.qs.length : 0);
     const got = right + (RD ? RD.qs.filter((x, qi) => st.ans['r' + qi] === x.a).length : 0);
     const body = `<p class="eyebrow">${EL.stageOf('retrieval')}</p><h1>${esc(L(R.title))}</h1>
@@ -295,7 +295,26 @@
       ${items.map(q).join('')}
       ${rd}
       <p class="muted sm">${got}/${total}</p>
-      ${answered ? `<button class="btn ghost" type="button" data-ret-new="1">${esc(EL.S.lang === 'ar' ? 'جرّب مجموعة جديدة' : 'Try a new set')}</button>` : ''}`;
+      ${(() => {
+        /* the last answer used to complete the part in silence: the screen stayed exactly as it was,
+           with no way forward and no sign that anything had happened, so a student who had answered
+           everything kept pressing the only button there was and it started the set again. */
+        const ar = EL.S.lang === 'ar';
+        const openItems = items.filter((x) => st.ans[x.id] == null);
+        const openRead = RD ? RD.qs.map((x, qi) => qi).filter((qi) => st.ans['r' + qi] == null) : [];
+        const left = openItems.length + openRead.length;
+        if (!left) {
+          return `<div class="callout ok" role="status"><b>${esc(ar ? 'خلصت الجزء ده' : 'You have finished this part')}</b>
+            <p class="muted sm">${esc(ar ? 'كل الأسئلة اتجاوبت. ارجع للجلسة وكمّل اللي بعدها.' : 'Every question is answered. Go back to the session and carry on with the next part.')}</p>
+            <a class="btn primary" href="#/session/${EL.SKEY}"><span>${esc(ar ? 'ارجع للجلسة' : 'Back to the session')}</span>${icon('right', 'flip')}</a></div>
+            <button class="btn ghost" type="button" data-ret-new="1">${esc(ar ? 'جرّب مجموعة جديدة' : 'Try a new set')}</button>`;
+        }
+        const target = openItems.length ? 'ret-q-' + openItems[0].id : 'ret-q-r' + openRead[0];
+        return `<div class="callout" role="status"><b>${esc(ar ? 'فاضل ' + left + ' سؤال' : left + (left === 1 ? ' question left' : ' questions left'))}</b>
+          <p class="muted sm">${esc(ar ? 'الجزء بيتحسب خلص لما كل سؤال يتجاوب.' : 'The part counts as finished only when every question is answered.')}</p>
+          <button class="btn primary" type="button" data-ret-jump="${esc(target)}"><span>${esc(ar ? 'روح للسؤال اللي بعده' : 'Go to the next unanswered question')}</span>${icon('right', 'flip')}</button></div>
+          ${answered ? `<button class="btn ghost" type="button" data-ret-new="1">${esc(ar ? 'جرّب مجموعة جديدة' : 'Try a new set')}</button>` : ''}`;
+      })()}`;
     return EL.shell('retrieval', body, '', answered ? got / total : 0);
   };
   V.reading = (sub) => {

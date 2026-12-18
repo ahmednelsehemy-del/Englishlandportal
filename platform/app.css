@@ -664,3 +664,5 @@ button,.btn,.opt,.chip,.srow{touch-action:manipulation}
 .rp-solo .rp-tick{font-size:15px;padding:8px 0}
 /* a picture's caption is read one sentence at a time */
 .cap-line{display:block;text-align:left;width:100%}
+
+.lq-jump{outline:3px solid #E0A100;outline-offset:6px;border-radius:14px;transition:outline-color .3s}
