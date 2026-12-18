@@ -8,7 +8,7 @@ window.SESSION_LEVEL = 1;
 window.SESSION_N = 5;
 window.COURSE = 'EB1';
 
-window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep', 'story'];
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep', 'story'];
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
 
 window.STUDY = [
@@ -1091,4 +1091,216 @@ window.STORY = {
  ]
  }
  ]
+};
+
+/* Spaced retrieval: old language, new situations. */
+window.RETRIEVAL = {
+ "title": {
+  "en": "Spaced retrieval",
+  "ar": "الاسترجاع المتباعد"
+ },
+ "intro": {
+  "en": "Language from earlier sessions, in situations it has never been in. Answer from memory first: the reasons come after you answer.",
+  "ar": "لغة من جلسات سابقة في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
+ },
+ "pools": {
+  "d1": {
+   "from": {
+    "en": "the last session",
+    "ar": "الجلسة اللي فاتت"
+   },
+   "items": [
+    {
+     "id": "d1a",
+     "type": "gap",
+     "q": "At the photography club: \"Is she a ___ of this club?\"  \"Yes, she is.\"",
+     "o": [
+      "member",
+      "letter",
+      "initial",
+      "teacher"
+     ],
+     "a": 0,
+     "why": {
+      "en": "Someone who belongs to a club is a member.",
+      "ar": "اللي بينتمي لنادي اسمه member."
+     }
+    },
+    {
+     "id": "d1b",
+     "type": "choose",
+     "q": "The form asks for one letter from the middle name. \"My middle ___ is N.\"",
+     "o": [
+      "name",
+      "initial",
+      "number",
+      "member"
+     ],
+     "a": 1,
+     "why": {
+      "en": "A single letter from a name is an initial.",
+      "ar": "حرف واحد من الاسم اسمه initial."
+     }
+    },
+    {
+     "id": "d1c",
+     "type": "correct",
+     "q": "Which line asks about the teacher correctly?",
+     "o": [
+      "Who your teacher is?",
+      "Who is your teacher?",
+      "What your teacher?",
+      "Where is your teacher name?"
+     ],
+     "a": 1,
+     "why": {
+      "en": "\"Who is your teacher?\" is the question form.",
+      "ar": "\"Who is your teacher?\" هي صيغة السؤال."
+     }
+    },
+    {
+     "id": "d1d",
+     "type": "gap",
+     "q": "\"Are you a student here?\"  \"No, I ___ not.\"",
+     "o": [
+      "am",
+      "is",
+      "are",
+      "be"
+     ],
+     "a": 0,
+     "why": {
+      "en": "The short answer to \"Are you...?\" is \"No, I am not.\"",
+      "ar": "الرد القصير على \"Are you...?\" هو \"No, I am not.\""
+     }
+    }
+   ]
+  },
+  "d3": {
+   "from": {
+    "en": "three sessions back",
+    "ar": "تلات جلسات لورا"
+   },
+   "items": [
+    {
+     "id": "d3a",
+     "type": "gap",
+     "q": "The club form has three boxes: first name, middle name and ___ name.",
+     "o": [
+      "full",
+      "last",
+      "letter",
+      "initial"
+     ],
+     "a": 1,
+     "why": {
+      "en": "After the first and middle names comes the last name.",
+      "ar": "بعد الاسم الأول والأوسط بيجي الاسم الأخير."
+     }
+    },
+    {
+     "id": "d3b",
+     "type": "choose",
+     "q": "\"What is your ___ name?\"  \"It is Zaki.\"",
+     "o": [
+      "full",
+      "middle",
+      "last",
+      "first"
+     ],
+     "a": 2,
+     "why": {
+      "en": "The answer \"Zaki\" is the family name, so the question asks for the last name.",
+      "ar": "الإجابة \"Zaki\" اسم العائلة، فالسؤال بيطلب الاسم الأخير."
+     }
+    },
+    {
+     "id": "d3c",
+     "type": "correct",
+     "q": "Which line gives a whole name?",
+     "o": [
+      "Rasha Sobhy Zaki",
+      "Rasha",
+      "Zaki",
+      "Sobhy"
+     ],
+     "a": 0,
+     "why": {
+      "en": "A full name has the first, middle and last name together.",
+      "ar": "الاسم الكامل فيه الأول والأوسط والأخير مع بعض."
+     }
+    },
+    {
+     "id": "d3d",
+     "type": "gap",
+     "q": "Two members join in the morning and three in the evening. That is ___ members.",
+     "o": [
+      "four",
+      "five",
+      "six",
+      "seven"
+     ],
+     "a": 1,
+     "why": {
+      "en": "Two and three make five.",
+      "ar": "اتنين وتلاتة يساووا خمسة."
+     }
+    }
+   ]
+  }
+ },
+ "reading": {
+  "from": {
+   "en": "the last session and three sessions back",
+   "ar": "الجلسة اللي فاتت وتلات جلسات لورا"
+  },
+  "text": [
+   "At the photography club, the secretary opens a new page for each member. She writes the full name, the middle initial and the teacher who invited them, then asks: \"Are you a student at the school too?\"",
+   "Rasha Sobhy Zaki answers no, she is not. Her friend joins in the evening with two cousins, so three new members sign that day. The secretary writes their last name in the same box every time."
+  ],
+  "qs": [
+   {
+    "q": "What does the secretary write for each member?",
+    "o": [
+     "Only the first name",
+     "The full name, the middle initial and the teacher who invited them",
+     "The address and the phone number",
+     "The name of the club"
+    ],
+    "a": 1,
+    "why": {
+     "en": "The passage lists those three things.",
+     "ar": "النص بيذكر التلاتة دول."
+    }
+   },
+   {
+    "q": "How many new members sign that day?",
+    "o": [
+     "Two",
+     "Three",
+     "Five",
+     "Six"
+    ],
+    "a": 1,
+    "why": {
+     "en": "Rasha plus two cousins makes three.",
+     "ar": "هالة واتنين من أولاد عمها يساووا تلاتة."
+    }
+   },
+   {
+    "q": "Is Rasha a student at the school?",
+    "o": [
+     "Yes, she is",
+     "No, she is not",
+     "She does not say",
+     "She is a teacher"
+    ],
+    "a": 1,
+    "why": {
+     "en": "She answers no, she is not.",
+     "ar": "هي بترد لأ، مش طالبة."
+    }
+   }
+  ]
+ }
 };
