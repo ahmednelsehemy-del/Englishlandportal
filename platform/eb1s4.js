@@ -972,8 +972,8 @@ window.RETRIEVAL = {
   "ar": "الاسترجاع المتباعد"
  },
  "intro": {
-  "en": "Language from earlier sessions, in new situations. Answer from memory first: the reasons come after you answer.",
-  "ar": "لغة من جلسات سابقة في مواقف جديدة. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
+  "en": "Language from earlier sessions, in situations it has never been in. Answer from memory first: the reasons come after you answer.",
+  "ar": "لغة من جلسات سابقة في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
  },
  "pools": {
   "d1": {
@@ -985,7 +985,7 @@ window.RETRIEVAL = {
     {
      "id": "d1a",
      "type": "gap",
-     "q": "A: ___ your last name?  B: It is Hassan.",
+     "q": "At the repair counter: \"___ your surname, please?\"  \"It is Shawky.\"",
      "o": [
       "What is",
       "What are",
@@ -994,14 +994,14 @@ window.RETRIEVAL = {
      ],
      "a": 0,
      "why": {
-      "en": "A last name is one thing, so the question is \"What is your last name?\".",
-      "ar": "اسم العائلة حاجة واحدة، فالسؤال \"What is your last name?\"."
+      "en": "A surname is one thing, so the question is \"What is your surname?\".",
+      "ar": "اسم العائلة حاجة واحدة، فالسؤال \"What is your surname?\"."
      }
     },
     {
      "id": "d1b",
      "type": "choose",
-     "q": "My phone number ___ 0100 555 7788.",
+     "q": "Mariam writes her mobile number on the ticket. \"My mobile number ___ 0122 447 9031.\"",
      "o": [
       "are",
       "is",
@@ -1010,30 +1010,30 @@ window.RETRIEVAL = {
      ],
      "a": 1,
      "why": {
-      "en": "A phone number is one thing, so it takes \"is\".",
-      "ar": "رقم التليفون حاجة واحدة، فياخد \"is\"."
+      "en": "One number takes \"is\".",
+      "ar": "رقم واحد بياخد \"is\"."
      }
     },
     {
      "id": "d1c",
      "type": "correct",
-     "q": "Which sentence is right?",
+     "q": "Which question is written correctly at the counter?",
      "o": [
-      "What your email?",
-      "What is your email?",
-      "What are your email?",
-      "Who your email?"
+      "What your email address?",
+      "What is your email address?",
+      "What are your email address?",
+      "Who your email address?"
      ],
      "a": 1,
      "why": {
-      "en": "The question needs \"is\" before \"your email\".",
-      "ar": "السؤال محتاج \"is\" قبل \"your email\"."
+      "en": "The question needs \"is\" before \"your email address\".",
+      "ar": "السؤال محتاج \"is\" قبل \"your email address\"."
      }
     },
     {
      "id": "d1d",
      "type": "gap",
-     "q": "A: Are you a member of the club?  B: Yes, I ___.",
+     "q": "\"Are you a customer here?\"  \"Yes, I ___.\"",
      "o": [
       "am",
       "is",
@@ -1057,7 +1057,7 @@ window.RETRIEVAL = {
     {
      "id": "d3a",
      "type": "gap",
-     "q": "A: ___ are you?  B: I am fine, thank you.",
+     "q": "On the balcony: \"___ is your sister today?\"  \"She is much better, thank you.\"",
      "o": [
       "How",
       "What",
@@ -1066,14 +1066,14 @@ window.RETRIEVAL = {
      ],
      "a": 0,
      "why": {
-      "en": "\"How are you?\" asks about the person, and the answer is \"I am fine\".",
-      "ar": "\"How are you?\" بتسأل عن الحال، والرد \"I am fine\"."
+      "en": "\"How is she?\" asks about someone's state, and the answer describes it.",
+      "ar": "\"How is she?\" بتسأل عن الحال، والرد بيوصفه."
      }
     },
     {
      "id": "d3b",
      "type": "choose",
-     "q": "Good morning. ___ name is Adel.",
+     "q": "Aya meets the new neighbour. \"Hello. ___ name is Aya.\"",
      "o": [
       "My",
       "I",
@@ -1089,33 +1089,33 @@ window.RETRIEVAL = {
     {
      "id": "d3c",
      "type": "correct",
-     "q": "Which sentence says goodbye?",
+     "q": "Which line closes the short chat on the balcony?",
      "o": [
-      "Good morning.",
-      "See you tomorrow.",
-      "How are you?",
-      "Nice to meet you."
+      "How are you today?",
+      "Catch you later.",
+      "What is your number?",
+      "This is my sister."
      ],
      "a": 1,
      "why": {
-      "en": "\"See you tomorrow\" is a way of saying goodbye.",
-      "ar": "\"See you tomorrow\" طريقة للوداع."
+      "en": "\"Catch you later\" is how you take your leave.",
+      "ar": "\"Catch you later\" طريقة تمشي بيها."
      }
     },
     {
      "id": "d3d",
      "type": "gap",
-     "q": "Two plus three is ___.",
+     "q": "Fady counts the chairs on the balcony: six and three are ___.",
      "o": [
-      "four",
-      "five",
-      "six",
+      "eight",
+      "nine",
+      "ten",
       "seven"
      ],
      "a": 1,
      "why": {
-      "en": "Two and three make five.",
-      "ar": "اتنين وتلاتة يساووا خمسة."
+      "en": "Six and three make nine.",
+      "ar": "ستة وتلاتة يساووا تسعة."
      }
     }
    ]
@@ -1129,7 +1129,7 @@ window.RETRIEVAL = {
     {
      "id": "d6a",
      "type": "match",
-     "q": "Which word goes with \"goodbye\"?",
+     "q": "At the bus station, which word belongs with \"goodbye\"?",
      "o": [
       "Hello",
       "See you",
@@ -1138,24 +1138,24 @@ window.RETRIEVAL = {
      ],
      "a": 1,
      "why": {
-      "en": "\"See you\" is the same family as \"goodbye\".",
+      "en": "\"See you\" belongs to the same family as \"goodbye\".",
       "ar": "\"See you\" من نفس عيلة \"goodbye\"."
      }
     },
     {
      "id": "d6b",
      "type": "gap",
-     "q": "A: Thank you.  B: You ___ welcome.",
+     "q": "The driver hands over the ticket. \"Here you are.\"  \"___ you.\"",
      "o": [
-      "are",
-      "is",
-      "am",
-      "be"
+      "Thank",
+      "Please",
+      "Sorry",
+      "Hello"
      ],
      "a": 0,
      "why": {
-      "en": "The fixed answer is \"You are welcome\".",
-      "ar": "الرد الثابت \"You are welcome\"."
+      "en": "\"Thank you\" is the answer when someone hands you something.",
+      "ar": "\"Thank you\" هي الرد لما حد يناوله حاجة."
      }
     }
    ]
@@ -1167,50 +1167,50 @@ window.RETRIEVAL = {
    "ar": "الجلسة اللي فاتت وتلات جلسات لورا"
   },
   "text": [
-   "Nadia is at the school office on the first day. The man at the desk asks for her last name and her phone number. She writes both on the form. Then she asks: \"What is your email?\" He writes it for her.",
-   "Her friend Rami is at the door. \"How are you?\" she asks. \"I am fine, thank you,\" he says. They say goodbye and go to class."
+   "Bassem works at a bicycle shop near the river. A girl comes in with a flat tyre and gives her first name, Aya, and her mobile number. He writes both on a small card and puts it on the handlebar.",
+   "While he works, her brother waits outside and counts the bicycles in the window: eight blue ones and two red ones. When the tyre is fixed, Bassem says \"Here you are\", and Aya answers \"Thank you. See you on Saturday.\""
   ],
   "qs": [
    {
-    "q": "What does the man at the desk ask for?",
+    "q": "What does Bassem write on the card?",
     "o": [
-     "Her email and her age",
-     "Her last name and her phone number",
-     "Her address",
-     "Her teacher"
+     "Her address and her age",
+     "Her first name and her mobile number",
+     "Her teacher's name",
+     "The price of a new bicycle"
     ],
     "a": 1,
     "why": {
-     "en": "The text says he asks for her last name and her phone number.",
-     "ar": "النص بيقول إنه بيطلب اسمها الأخير ورقم تليفونها."
+     "en": "The passage says he writes her first name and her mobile number.",
+     "ar": "النص بيقول إنه بيكتب اسمها الأول ورقم موبايلها."
     }
    },
    {
-    "q": "Who asks \"How are you?\"",
+    "q": "How many bicycles are in the window?",
     "o": [
-     "Rami",
-     "The man at the desk",
-     "Nadia",
-     "The teacher"
+     "Two",
+     "Eight",
+     "Ten",
+     "Six"
     ],
     "a": 2,
     "why": {
-     "en": "Nadia asks Rami: \"How are you?\"",
-     "ar": "نادية اللي بتسأل رامي: \"How are you?\""
+     "en": "Eight blue ones and two red ones make ten.",
+     "ar": "تمانية زرقا واتنين حمرا يساووا عشرة."
     }
    },
    {
-    "q": "What do they do at the end?",
+    "q": "When will Aya come back?",
     "o": [
-     "They write a form",
-     "They go to class",
-     "They call the office",
-     "They go home"
+     "On Saturday",
+     "Tomorrow morning",
+     "Next month",
+     "She will not come back"
     ],
-    "a": 1,
+    "a": 0,
     "why": {
-     "en": "They say goodbye and go to class.",
-     "ar": "بيقولوا سلام ويروحوا الفصل."
+     "en": "She says \"See you on Saturday.\"",
+     "ar": "هي بتقول \"See you on Saturday.\""
     }
    }
   ]
