@@ -33,7 +33,7 @@ window.COURSE = {
  ]
 };
 
-window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep'];
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
 
 /* ---------- 1. STUDY ---------- */
@@ -1250,6 +1250,218 @@ window.PREP = {
    {
     "en": "A quick check and a reading question",
     "ar": "سؤال سريع وسؤال قراءة"
+   }
+  ]
+ }
+};
+
+/* Spaced retrieval: the level before this one supplies both distances. */
+window.RETRIEVAL = {
+ "title": {
+  "en": "Spaced retrieval",
+  "ar": "الاسترجاع المتباعد"
+ },
+ "intro": {
+  "en": "Language from the level before this one, in situations it has never been in. Answer from memory first: the reasons come after you answer.",
+  "ar": "لغة من المستوى اللي قبل ده، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
+ },
+ "pools": {
+  "d1": {
+   "from": {
+    "en": "the level before this one",
+    "ar": "المستوى اللي قبل ده"
+   },
+   "items": [
+    {
+     "id": "d1a",
+     "type": "gap",
+     "q": "At the airport desk: \"What is your favourite ___?\"  \"A singer from Alexandria.\"",
+     "o": [
+      "singer",
+      "member",
+      "letter",
+      "number"
+     ],
+     "a": 0,
+     "why": {
+      "en": "Someone with songs is a singer.",
+      "ar": "اللي عندها أغاني دي مغنية."
+     }
+    },
+    {
+     "id": "d1b",
+     "type": "choose",
+     "q": "The clerk fills a card. \"My mobile ___ is 0128 664 5510.\"",
+     "o": [
+      "number",
+      "letter",
+      "name",
+      "member"
+     ],
+     "a": 0,
+     "why": {
+      "en": "A string of digits is a number.",
+      "ar": "مجموعة أرقام دي number."
+     }
+    },
+    {
+     "id": "d1c",
+     "type": "correct",
+     "q": "Which question asks for the family name correctly?",
+     "o": [
+      "What is your family name?",
+      "What are your family name?",
+      "Who is your family name?",
+      "Where your family name?"
+     ],
+     "a": 0,
+     "why": {
+      "en": "One name takes is, and the family name is the last name.",
+      "ar": "اسم واحد بياخد is، واسم العائلة هو الاسم الأخير."
+     }
+    },
+    {
+     "id": "d1d",
+     "type": "gap",
+     "q": "\"Are you a member of this club?\"  \"Yes, I ___.\"",
+     "o": [
+      "am",
+      "is",
+      "are",
+      "be"
+     ],
+     "a": 0,
+     "why": {
+      "en": "The answer to \"Are you...?\" is \"Yes, I am.\"",
+      "ar": "الرد على \"Are you...?\" هو \"Yes, I am.\""
+     }
+    }
+   ]
+  },
+  "d3": {
+   "from": {
+    "en": "the level before this one, earlier sessions",
+    "ar": "المستوى اللي قبل ده، جلسات أقدم"
+   },
+   "items": [
+    {
+     "id": "d3a",
+     "type": "gap",
+     "q": "A neighbour opens the door: \"___ are you this morning?\"  \"Very well, thank you.\"",
+     "o": [
+      "How",
+      "What",
+      "Who",
+      "Where"
+     ],
+     "a": 0,
+     "why": {
+      "en": "\"How are you?\" asks about the person, and the answer describes the state.",
+      "ar": "\"How are you?\" بتسأل عن الحال، والرد بيوصفه."
+     }
+    },
+    {
+     "id": "d3b",
+     "type": "choose",
+     "q": "At the door: \"Good morning. ___ name is Fawzy.\"",
+     "o": [
+      "My",
+      "I",
+      "Me",
+      "Mine"
+     ],
+     "a": 0,
+     "why": {
+      "en": "Before a name you need \"My\".",
+      "ar": "قبل الاسم بتحتاج \"My\"."
+     }
+    },
+    {
+     "id": "d3c",
+     "type": "correct",
+     "q": "Which line takes your leave?",
+     "o": [
+      "How are you?",
+      "See you next week.",
+      "What is your name?",
+      "This is my brother."
+     ],
+     "a": 1,
+     "why": {
+      "en": "\"See you next week\" is how you leave.",
+      "ar": "\"See you next week\" طريقة تمشي بيها."
+     }
+    },
+    {
+     "id": "d3d",
+     "type": "gap",
+     "q": "Three suitcases stand by the door and two more by the stairs. There are ___ suitcases.",
+     "o": [
+      "four",
+      "five",
+      "six",
+      "seven"
+     ],
+     "a": 1,
+     "why": {
+      "en": "Three and two make five.",
+      "ar": "تلاتة واتنين يساووا خمسة."
+     }
+    }
+   ]
+  }
+ },
+ "reading": {
+  "from": {
+   "en": "the level before this one",
+   "ar": "المستوى اللي قبل ده"
+  },
+  "text": [
+   "At the airport, an assistant writes a name card for each passenger. She asks for the last name and the mobile number, and writes them in two boxes. Then she asks who the passenger is waiting for.",
+   "Fawzy is waiting for his sister. She is a singer, and he has a photograph of her in his wallet. Five passengers come to the desk before noon, and three after it."
+  ],
+  "qs": [
+   {
+    "q": "What does the assistant write on the card?",
+    "o": [
+     "The last name and the mobile number",
+     "The address and the age",
+     "The name of the airline",
+     "The time of the flight"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The passage says she writes the last name and the mobile number.",
+     "ar": "النص بيقول إنها بتكتب الاسم الأخير ورقم الموبايل."
+    }
+   },
+   {
+    "q": "Who is Fawzy waiting for?",
+    "o": [
+     "His teacher",
+     "His sister",
+     "A singer he does not know",
+     "The assistant"
+    ],
+    "a": 1,
+    "why": {
+     "en": "The passage says he is waiting for his sister.",
+     "ar": "النص بيقول إنه مستني أخته."
+    }
+   },
+   {
+    "q": "How many passengers come to the desk that day?",
+    "o": [
+     "Three",
+     "Five",
+     "Eight",
+     "Two"
+    ],
+    "a": 2,
+    "why": {
+     "en": "Five before noon and three after make eight.",
+     "ar": "خمسة قبل الضهر وتلاتة بعده يساووا تمانية."
+    }
    }
   ]
  }
