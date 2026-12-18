@@ -230,6 +230,7 @@
       ${H.pendingAudio ? `<p class="callout">${esc(L({ en: 'Read the conversation aloud with a partner. The two recordings of it are not in yet.', ar: 'اقرا المحادثة بصوت عالي مع حد. التسجيلين بتوعها لسه مش موجودين.' }))}</p>` : ''}
       ${H.quiz.map((q, qi) => `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + q.q))}</p><div class="opts">${q.o.map((o, i) => { const sel = st.ans[qi]; const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-home="${qi}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`; }).join('')}</div>${st.ans[qi] != null ? `<p class="why ${st.ans[qi] === q.a ? 'ok' : 'no'}"><b>${st.ans[qi] === q.a ? t('correct') : t('wrong')}.</b> ${esc(L(q.why))}</p>` : ''}</div>`).join('')}
       <p class="muted sm">${right}/${H.quiz.length}</p>
+      ${answered ? `<button class="btn ghost" type="button" data-home-retry="1">${esc(EL.S.lang === 'ar' ? 'جرّب تاني' : 'Try again')}</button>` : ''}
       <h2 class="h3 sec">${esc(L(H.task.title))}</h2><p>${esc(L(H.task.body))}</p>
       <textarea class="ta" data-home-text rows="4" placeholder="${esc(L(H.task.ph))}">${esc(st.text || '')}</textarea>
       <button class="btn ghost" type="button" data-home-save="1">${esc(L(H.task.save))}</button>`;

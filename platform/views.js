@@ -797,6 +797,9 @@
       EL.sfx(st.home.ans[qi] === H.quiz[qi].a ? 'correct' : 'wrong');
       if (H.quiz.every((q, i) => st.home.ans[i] != null)) st.home.done = true;
       EL.save(); const y = window.scrollY; EL.render(); window.scrollTo(0, y);
+    } else if (b.dataset.homeRetry) {
+      st.home.ans = {}; st.home.done = false; EL.save();
+      const y = window.scrollY; EL.render(); window.scrollTo(0, y);
     } else if (b.dataset.homeSave) {
       const ta = document.querySelector('[data-home-text]');
       st.home.text = ta ? ta.value : ''; st.home.done = true; EL.save();
