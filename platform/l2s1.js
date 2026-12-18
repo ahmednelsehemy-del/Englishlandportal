@@ -1268,8 +1268,8 @@ window.RETRIEVAL = {
  "pools": {
   "d1": {
    "from": {
-    "en": "the level before this one",
-    "ar": "المستوى اللي قبل ده"
+    "en": "the end of the level before this one",
+    "ar": "آخر المستوى اللي قبل ده"
    },
    "items": [
     {
@@ -1340,8 +1340,8 @@ window.RETRIEVAL = {
   },
   "d3": {
    "from": {
-    "en": "the level before this one, earlier sessions",
-    "ar": "المستوى اللي قبل ده، جلسات أقدم"
+    "en": "the earlier sessions of the level before this one",
+    "ar": "الجلسات الأقدم من المستوى اللي قبل ده"
    },
    "items": [
     {
