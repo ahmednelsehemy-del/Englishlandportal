@@ -169,6 +169,14 @@
             item.body.detail = JSON.stringify(det);
           } catch (e) {}
         }
+        /* the password is stored after sign-in, and an item can be queued before it is: the body is
+           rebuilt at send time so a queued write never carries an empty password forever */
+        try {
+          if (!item.body.pass) {
+            const fresh = bodyFor({ course: item.body.course, lecture: item.body.lecture, stage: item.body.stage, status: item.body.status, score: item.body.score, max: item.body.max, detail: item.body.detail });
+            if (fresh && fresh.pass) item.body = fresh;
+          }
+        } catch (e) {}
         let out = null, thrown = false;
         try { out = await API.post(item.body); } catch (e) { thrown = true; }
         const err = out && out.error ? String(out.error) : '';
