@@ -1,6 +1,14 @@
 /* English Land prototype: core (state, i18n, router, shared widgets) */
 (function () {
   const EL = (window.EL = { views: {}, binders: [] });
+  /* The list of parts belongs to the session file, which loads after this script. Reading it through
+     this proxy means a part added by a session file is seen at once, instead of a copy taken at load. */
+  EL.liveStages = () => new Proxy([], {
+    get(t, k) { const a = window.STAGES || []; const v = a[k]; return typeof v === 'function' ? v.bind(a) : v; },
+    has(t, k) { return k in (window.STAGES || []); },
+    ownKeys() { return Object.keys(window.STAGES || []); },
+    getOwnPropertyDescriptor(t, k) { const a = window.STAGES || []; return Object.getOwnPropertyDescriptor(a, k) || { configurable: true, enumerable: true, value: a[k] }; }
+  });
 
   const KEY = 'el-' + (window.SESSION_KEY || 'l2s1') + '-v1';
 
@@ -183,7 +191,7 @@
   EL.SP = '#/session/' + EL.SKEY;
 
   /* ---------- gating ---------- */
-  const STAGES = window.STAGES;
+  const STAGES = EL.liveStages();
   const stageDone = (id) => !!(EL.S.stages[id] && EL.S.stages[id].done) || approvalStatus(id) === 'approved' || !!(window.SHELL && SHELL.sheetDone && SHELL.sheetDone(id));
   const approvalStatus = (id) => { const a = (EL.S.approvals || []).filter((x) => x.stage === id).pop(); return a ? a.status : null; };
   EL.stageDone = stageDone; EL.approvalStatus = approvalStatus;

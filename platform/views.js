@@ -1,7 +1,7 @@
 /* English Land prototype: map, session, study, prep, teacher, tools */
 (function () {
   const EL = window.EL, { t, L, esc, en, icon } = EL;
-  const C = window.COURSE, STAGES = window.STAGES;
+  const C = window.COURSE, STAGES = EL.liveStages();
   /* the part number comes from where the part sits in this session, never from a typed number */
   const stageOf = (key) => t('stageOf', { n: (STAGES.indexOf(key) + 1) || 1, t: STAGES.length });
   EL.stageOf = stageOf;
