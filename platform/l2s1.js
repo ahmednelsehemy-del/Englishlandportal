@@ -1203,5 +1203,5 @@ window.PREP = {
   "en": "The video for the next session is not available yet, and this part will not replay the lecture you are about to have. The words and the conversation above are new ones.",
   "ar": "فيديو الجلسة الجاية مش متاح لسه، والجزء ده مش هيعيد المحاضرة اللي جاية. الكلمات والمحادثة اللي فوق جداد."
  },
- "wordsAudio": false
+ "wordsAudio": true
 };
