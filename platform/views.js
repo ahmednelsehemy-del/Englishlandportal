@@ -793,7 +793,7 @@
     const st = S().stages;
     if (b.dataset.ret != null) {
       const R = window.RETRIEVAL, rs = st.retrieval;
-      const id = b.dataset.ret, it = [].concat(R.pools.d1.items, R.pools.d3.items, R.pools.d6.items).find((x) => x.id === id);
+      const id = b.dataset.ret, it = [].concat((R.pools.d1 && R.pools.d1.items) || [], (R.pools.d3 && R.pools.d3.items) || [], (R.pools.d6 && R.pools.d6.items) || []).find((x) => x.id === id);
       rs.ans[id] = +b.dataset.i;
       if (it && +b.dataset.i !== it.a && rs.wrong.indexOf(id) < 0) rs.wrong.push(id);
       EL.sfx(it && +b.dataset.i === it.a ? 'correct' : 'wrong');

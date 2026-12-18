@@ -262,7 +262,8 @@
     st.set = { items: items.map((x) => x.id), from: pools, at: Date.now() };
     return st.set;
   };
-  const retAll = (R) => [].concat(R.pools.d1.items, R.pools.d3.items, R.pools.d6.items);
+  const retPool = (R, k) => (R.pools[k] && R.pools[k].items) || [];
+  const retAll = (R) => [].concat(retPool(R, 'd1'), retPool(R, 'd3'), retPool(R, 'd6'));
   V.retrieval = (sub) => {
     const R = window.RETRIEVAL;
     if (!R) return EL.shell('retrieval', `<p class="eyebrow">${EL.stageOf('retrieval')}</p><h1>${t('st_retrieval')}</h1><p class="lead">${esc(EL.S.lang === 'ar' ? 'الجزء ده لسه بيتحضّر للجلسة دي.' : 'This part is still being prepared for this session.')}</p>`);
