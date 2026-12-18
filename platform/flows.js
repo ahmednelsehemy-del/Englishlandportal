@@ -258,6 +258,14 @@
       const rest = shuffle(pool.filter((x) => back.indexOf(x) < 0), Date.now() + k.length);
       picked.push.apply(picked, back.concat(rest).slice(0, want[k] || 2));
     });
+    /* a student early in the course has few distances, so a thin set is topped up from the pools that do
+       exist rather than leaving him with three questions */
+    if (picked.length < 8) {
+      const have = picked.map((x) => x.id);
+      pools.forEach((k) => {
+        R.pools[k].items.forEach((x) => { if (picked.length < 8 && have.indexOf(x.id) < 0) { picked.push(x); have.push(x.id); } });
+      });
+    }
     const items = shuffle(picked, Date.now()).slice(0, RET_SHOW);
     st.set = { items: items.map((x) => x.id), from: pools, at: Date.now() };
     return st.set;
