@@ -58,7 +58,7 @@ window.STUDY = [
 
  { id: 'clip1', type: 'clip', src: 'audio',
  title: { en: 'The recording: Eve and Chris', ar: 'التسجيل: إيف وكريس' },
- lead: { en: 'The recording. Eve and Chris stand outside a club on a cold night and neither of them knows the other. Listen to how they start: the weather, the crowd, then a question about the band, and then names.', ar: 'التسجيل نفسه، الدرس C. إيف وكريس واقفين برة كلوب في ليلة باردة وكل واحد ما يعرفش التاني. اسمع بدأوا إزاي: الجو، والزحمة، وبعدها سؤال عن الباند، وبعدها الأسماء.' },
+ lead: { en: 'The recording. Eve and Chris are in a queue with other people and neither of them knows the other. Listen to how they start: the weather, the crowd, then a question about the music, and then names.', ar: 'التسجيل نفسه، الدرس C. إيف وكريس واقفين في طابور مع ناس تانيين وكل واحد ما يعرفش التاني. اسمع بدأوا إزاي: الجو، والزحمة، وبعدها سؤال عن الموسيقى، وبعدها الأسماء.' },
  audio: 'l4s2-a1.mp3',
  lines: [
  { en: 'Ooh, it\'s cold tonight.', ar: 'الليلة برد.' },

@@ -356,7 +356,7 @@ window.LISTEN = {
   "ar": "محادثة جديدة، ثم خمسة أسئلة."
  },
  "lead": {
-  "en": "A boy joins a reading club at the library and gives his name at the desk. It is not the conversation from the lecture: new people, new place, the same English.",
+  "en": "A boy joins a reading group at the library and gives his name at the desk. It is not the conversation from the lecture: new people, new place, the same English.",
   "ar": "ولد ينضم لنادي قراءة في المكتبة ويعطي اسمه عند المكتب. هذه ليست محادثة الشرح: أشخاص جدد ومكان جديد، ونفس الإنجليزية."
  },
  "src": {
@@ -526,7 +526,7 @@ window.LISTEN = {
    ],
    "a": 0,
    "why": {
-    "en": "The situation: the reading club, at the library desk.",
+    "en": "The situation: the reading group, at the library desk.",
     "ar": "الموقف: نادي القراءة عند مكتب المكتبة."
    }
   },
