@@ -32,7 +32,7 @@ window.COURSE = {
  ]
 };
 
-window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep'];
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
 
 /* ---------- 1. STUDY (the lecture) ---------- */
@@ -1067,4 +1067,216 @@ window.GAME_HO = {
  o: ['How often', 'How many', 'How long', 'How much'], a: 0,
  why: { en: 'How often asks about frequency, and every evening answers it.', ar: 'How often تسأل عن التكرار، وevery evening هي الجواب.' } }
  ]
+};
+
+/* Spaced retrieval: the last session and the level before this one. */
+window.RETRIEVAL = {
+ "title": {
+  "en": "Spaced retrieval",
+  "ar": "الاسترجاع المتباعد"
+ },
+ "intro": {
+  "en": "Language from earlier sessions, in situations it has never been in. Answer from memory first: the reasons come after you answer.",
+  "ar": "لغة من جلسات سابقة في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
+ },
+ "pools": {
+  "d1": {
+   "from": {
+    "en": "the last session",
+    "ar": "الجلسة اللي فاتت"
+   },
+   "items": [
+    {
+     "id": "d1a",
+     "type": "gap",
+     "q": "At the cinema queue: \"What ___ you do at the weekend?\"  \"I usually go bowling.\"",
+     "o": [
+      "do",
+      "does",
+      "are",
+      "is"
+     ],
+     "a": 0,
+     "why": {
+      "en": "With \"you\" the question uses \"do\".",
+      "ar": "مع \"you\" السؤال بياخد \"do\"."
+     }
+    },
+    {
+     "id": "d1b",
+     "type": "choose",
+     "q": "\"Does your brother ___ out on Fridays?\"  \"No, he stays at home.\"",
+     "o": [
+      "goes",
+      "go",
+      "going",
+      "went"
+     ],
+     "a": 1,
+     "why": {
+      "en": "After \"does\" the verb stays in its plain form.",
+      "ar": "بعد \"does\" الفعل بيفضل في شكله الأساسي."
+     }
+    },
+    {
+     "id": "d1c",
+     "type": "correct",
+     "q": "Which line says what someone enjoys?",
+     "o": [
+      "She like going out.",
+      "She likes going out.",
+      "She liking going out.",
+      "She is like going out."
+     ],
+     "a": 1,
+     "why": {
+      "en": "With \"she\" the verb takes an s: she likes.",
+      "ar": "مع \"she\" الفعل بياخد s: she likes."
+     }
+    },
+    {
+     "id": "d1d",
+     "type": "gap",
+     "q": "The bowling alley has three lanes upstairs and four downstairs. There are ___ lanes.",
+     "o": [
+      "six",
+      "seven",
+      "eight",
+      "nine"
+     ],
+     "a": 1,
+     "why": {
+      "en": "Three and four make seven.",
+      "ar": "تلاتة وأربعة يساووا سبعة."
+     }
+    }
+   ]
+  },
+  "d3": {
+   "from": {
+    "en": "the level before this one",
+    "ar": "المستوى اللي قبل ده"
+   },
+   "items": [
+    {
+     "id": "d3a",
+     "type": "gap",
+     "q": "At the ticket window: \"What is your ___ name?\"  \"It is Ghoneim.\"",
+     "o": [
+      "last",
+      "first",
+      "middle",
+      "full"
+     ],
+     "a": 0,
+     "why": {
+      "en": "\"Ghoneim\" is the family name, so the question asks for the last name.",
+      "ar": "\"Ghoneim\" اسم العائلة، فالسؤال بيطلب الاسم الأخير."
+     }
+    },
+    {
+     "id": "d3b",
+     "type": "choose",
+     "q": "The cinema calls to confirm. \"My mobile ___ is 0127 553 8814.\"",
+     "o": [
+      "number",
+      "name",
+      "letter",
+      "member"
+     ],
+     "a": 0,
+     "why": {
+      "en": "A string of digits is a number.",
+      "ar": "مجموعة أرقام دي number."
+     }
+    },
+    {
+     "id": "d3c",
+     "type": "correct",
+     "q": "Which line asks about the actor someone likes best?",
+     "o": [
+      "Who is your best actor?",
+      "Who your best actor is?",
+      "What is your best actor name?",
+      "Where is your best actor?"
+     ],
+     "a": 0,
+     "why": {
+      "en": "The question form needs who is.",
+      "ar": "صيغة السؤال محتاجة who is."
+     }
+    },
+    {
+     "id": "d3d",
+     "type": "gap",
+     "q": "\"Are you a member of the film club?\"  \"No, I ___ not.\"",
+     "o": [
+      "am",
+      "is",
+      "are",
+      "be"
+     ],
+     "a": 0,
+     "why": {
+      "en": "The short answer to \"Are you...?\" is \"No, I am not.\"",
+      "ar": "الرد القصير على \"Are you...?\" هو \"No, I am not.\""
+     }
+    }
+   ]
+  }
+ },
+ "reading": {
+  "from": {
+   "en": "the last session and the level before this one",
+   "ar": "الجلسة اللي فاتت والمستوى اللي قبل ده"
+  },
+  "text": [
+   "Maha books tickets for the cinema on Thursday. The man at the window asks for her last name and her mobile number, and writes them on the envelope. Then he asks: \"Do you go out often?\" She says she goes out at the weekend, usually to a film or to a bowling alley.",
+   "Her brother does not go out much. He stays at home and watches a series. There are three lanes upstairs in the bowling alley and four downstairs, so seven in all."
+  ],
+  "qs": [
+   {
+    "q": "What does the man at the window write down?",
+    "o": [
+     "Her first name only",
+     "Her last name and her mobile number",
+     "The name of the film",
+     "The price of two tickets"
+    ],
+    "a": 1,
+    "why": {
+     "en": "The passage says he writes her last name and her mobile number.",
+     "ar": "النص بيقول إنه بيكتب اسمها الأخير ورقم موبايلها."
+    }
+   },
+   {
+    "q": "When does Maha go out?",
+    "o": [
+     "Every day",
+     "At the weekend",
+     "On Thursday mornings",
+     "She does not go out"
+    ],
+    "a": 1,
+    "why": {
+     "en": "She says she goes out at the weekend.",
+     "ar": "هي بتقول إنها بتخرج في الويك إند."
+    }
+   },
+   {
+    "q": "How many bowling lanes are there?",
+    "o": [
+     "Four",
+     "Three",
+     "Seven",
+     "Eight"
+    ],
+    "a": 2,
+    "why": {
+     "en": "Three upstairs and four downstairs make seven.",
+     "ar": "تلاتة فوق وأربعة تحت يساووا سبعة."
+    }
+   }
+  ]
+ }
 };
