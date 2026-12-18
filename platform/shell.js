@@ -272,12 +272,15 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
+  const BUILD = '20261218a';
   const injected = {};
   const inject = (src) => {
     if (injected[src]) return injected[src];
     injected[src] = new Promise((res, rej) => {
       const s = document.createElement('script');
-      s.src = src; s.async = false;
+      /* a file cached from a build before this one would run the old code on a phone that never
+         reloads, so every injected file carries the build it belongs to */
+      s.src = src + '?v=' + BUILD; s.async = false;
       /* a file that never answers is a screen that never paints, so a load gets a limit of its own */
       const timer = setTimeout(() => { delete injected[src]; rej(new Error('slow ' + src)); }, 15000);
       s.onload = () => { clearTimeout(timer); res(true); };
