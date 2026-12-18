@@ -211,6 +211,26 @@
 
   /* ================= READING ================= */
   function startReading() { const R = window.READING; const order = {}; R.qs.forEach((q) => (order[q.id] = EL.shuffle(q.o.map((_, i) => i)))); STG().reading.run = { ids: R.qs.map((q) => q.id), order, ans: {}, idx: 0, personal: false }; EL.save(); }
+  /* Home study: the lecture's language again, in a context of its own, with a conversation the
+     student has not heard anywhere else. Questions give a reason, the score is visible, and the
+     writing line is saved with the student's own words. */
+  V.home = (sub) => {
+    const H = window.HOME, st = STG().home;
+    if (!H) return EL.shell('home', `<p class="eyebrow">${EL.stageOf('home')}</p><h1>${t('st_home')}</h1><p class="lead">${esc(EL.S.lang === 'ar' ? 'الجزء ده لسه بيتحضّر للجلسة دي.' : 'This part is still being prepared for this session.')}</p>`);
+    const answered = H.quiz.filter((q, i) => st.ans[i] != null).length;
+    const right = H.quiz.filter((q, i) => st.ans[i] === q.a).length;
+    const body = `<p class="eyebrow">${EL.stageOf('home')}</p><h1>${esc(L(H.title))}</h1>
+      <p class="lead">${esc(L(H.intro))}</p>
+      <div class="dlg" dir="ltr" lang="en">${H.dialogue.map((l, i) => `<div class="dl-line"><b>${esc(l.who)}</b><span>${esc(l.text)}</span>${H.pendingAudio ? '' : `<span class="l-aud">${EL.player(l.audio, { compact: true, label: l.who + ' ' + (i + 1) })}</span>`}</div>`).join('')}</div>
+      <p class="muted sm">${esc(L(H.note))}</p>
+      ${H.pendingAudio ? `<p class="callout">${esc(L({ en: 'Read the conversation aloud with a partner. The two recordings of it are not in yet.', ar: 'اقرا المحادثة بصوت عالي مع حد. التسجيلين بتوعها لسه مش موجودين.' }))}</p>` : ''}
+      ${H.quiz.map((q, qi) => `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + q.q))}</p><div class="opts">${q.o.map((o, i) => { const sel = st.ans[qi]; const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-home="${qi}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`; }).join('')}</div>${st.ans[qi] != null ? `<p class="why ${st.ans[qi] === q.a ? 'ok' : 'no'}"><b>${st.ans[qi] === q.a ? t('correct') : t('wrong')}.</b> ${esc(L(q.why))}</p>` : ''}</div>`).join('')}
+      <p class="muted sm">${right}/${H.quiz.length}</p>
+      <h2 class="h3 sec">${esc(L(H.task.title))}</h2><p>${esc(L(H.task.body))}</p>
+      <textarea class="ta" data-home-text rows="4" placeholder="${esc(L(H.task.ph))}">${esc(st.text || '')}</textarea>
+      <button class="btn ghost" type="button" data-home-save="1">${esc(L(H.task.save))}</button>`;
+    return EL.shell('home', body, '', answered ? right / H.quiz.length : 0);
+  };
   V.reading = (sub) => {
     const R = window.READING, st = STG().reading;
     /* each paragraph is a div, not a p: the meaning disclosure is a block, and a block inside a p
