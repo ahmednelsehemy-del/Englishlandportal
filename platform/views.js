@@ -560,6 +560,21 @@
         ${extra}<div class="dlg" dir="ltr" lang="en">${P.dialogue.map((l, i) => `<div class="dl-line"><b>${esc(l.who)}</b><span>${mark(l.text)}</span>${P.dialoguePending ? '' : `<span class="l-aud">${EL.player(l.audio, { compact: true, label: l.who + ' line ' + (i + 1) })}</span>`}</div>`).join('')}</div>
         <div class="lq"><p class="qn">${en(esc(q.q))}</p><div class="opts">${EL.order('pr-' + (q.id || 'read'), q.o.length).map((i) => { const o = q.o[i]; const sel = st.readAns; const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-pr="1" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`; }).join('')}</div>${st.readAns != null ? `<p class="why ${st.readAns === q.a ? 'ok' : 'no'}"><b>${st.readAns === q.a ? t('correct') : t('wrong')}.</b> ${esc(LP(q.why))}</p>` : ''}</div>`;
     }
+    if (s === 'home') {
+      const H = window.HOME, hst = st;
+      const got = H.quiz.filter((q, i) => hst.ans[i] != null).length;
+      const right = H.quiz.filter((q, i) => hst.ans[i] === q.a).length;
+      inner = `<p class="eyebrow">${stageOf('home')}</p><h1>${esc(L(H.title))}</h1>
+        <p class="lead">${esc(L(H.intro))}</p>
+        <div class="dlg" dir="ltr" lang="en">${H.dialogue.map((l, i) => `<div class="dl-line"><b>${esc(l.who)}</b><span>${esc(l.text)}</span>${H.pendingAudio ? '' : `<span class="l-aud">${EL.player(l.audio, { compact: true, label: l.who + ' ' + (i + 1) })}</span>`}</div>`).join('')}</div>
+        <p class="muted sm">${esc(L(H.note))}</p>
+        ${H.pendingAudio ? `<p class="callout">${esc(L({ en: 'Read the conversation aloud with a partner. The two recordings of it are not in yet.', ar: 'اقرا المحادثة بصوت عالي مع حد. التسجيلين بتوعها لسه مش موجودين.' }))}</p>` : ''}
+        ${H.quiz.map((q, qi) => `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + q.q))}</p><div class="opts">${q.o.map((o, i) => { const sel = hst.ans[qi]; const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim'; return `<button type="button" class="opt ${cls}" data-home="${qi}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`; }).join('')}</div>${hst.ans[qi] != null ? `<p class="why ${hst.ans[qi] === q.a ? 'ok' : 'no'}"><b>${hst.ans[qi] === q.a ? t('correct') : t('wrong')}.</b> ${esc(L(q.why))}</p>` : ''}</div>`).join('')}
+        <p class="muted sm">${right}/${H.quiz.length}</p>
+        <h2 class="h3 sec">${esc(L(H.task.title))}</h2><p>${esc(L(H.task.body))}</p>
+        <textarea class="ta" data-home-text rows="4" placeholder="${esc(L(H.task.ph))}">${esc(hst.text || '')}</textarea>
+        <button class="btn ghost" type="button" data-home-save="1">${esc(L(H.task.save))}</button>`;
+    }
     if (s === 'video') {
       const vd = P.video, answered = P.videoQs.filter((x) => st.vq[x.id] != null).length;
       inner = `<p class="eyebrow">${stageOf('prep')} · ${k + 1}/${steps.length}</p><h1>${esc(LP(vd.title))}</h1>
@@ -776,7 +791,17 @@
     const b = e.target.closest('button, [data-lq], [data-flip]');
     if (!b) return;
     const st = S().stages;
-    if (b.dataset.say != null) { EL.say(b.dataset.say, b); }
+    if (b.dataset.home != null) {
+      const qi = +b.dataset.home, H = window.HOME;
+      st.home.ans[qi] = +b.dataset.i;
+      EL.sfx(st.home.ans[qi] === H.quiz[qi].a ? 'correct' : 'wrong');
+      if (H.quiz.every((q, i) => st.home.ans[i] != null)) st.home.done = true;
+      EL.save(); const y = window.scrollY; EL.render(); window.scrollTo(0, y);
+    } else if (b.dataset.homeSave) {
+      const ta = document.querySelector('[data-home-text]');
+      st.home.text = ta ? ta.value : ''; st.home.done = true; EL.save();
+      EL.toast(EL.S.lang === 'ar' ? 'تم الحفظ' : 'Saved'); const y = window.scrollY; EL.render(); window.scrollTo(0, y);
+    } else if (b.dataset.say != null) { EL.say(b.dataset.say, b); }
     else if (b.dataset.lq) {
       st.study.listen[b.dataset.lq] = +b.dataset.i; EL.save();
       const y = window.scrollY; EL.render(); window.scrollTo(0, y);

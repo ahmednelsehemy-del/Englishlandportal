@@ -10,7 +10,7 @@ window.SESSION_LEVEL = 1;
 window.SESSION_N = 1;
 window.COURSE = 'EB1';
 
-window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep', 'story'];
+window.STAGES = ['lecture', 'home', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep', 'story'];
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
 
 /* ---------- 1. STUDY ---------- */
@@ -946,4 +946,33 @@ window.STORY = {
  ]
  }
  ]
+};
+
+/* Home study: the same language as the lecture, in a context of its own, with a new conversation
+   the student has never heard. Nothing here repeats the lecture or the preparation. */
+window.HOME = {
+  title: { en: 'Home study', ar: 'مذاكرة البيت' },
+  intro: { en: 'The same words and the same patterns as the lecture, in a place the lecture never goes: the school gate on the first morning.', ar: 'نفس الكلمات ونفس التراكيب اللي في المحاضرة، بس في مكان المحاضرة ماوصلتلوش: بوابة المدرسة أول الصبح.' },
+  pendingAudio: true,
+  note: { en: 'Listen once without reading, then listen again and read. Two parents meet at the school gate.', ar: 'اسمع مرة من غير قراءة، وبعدين اسمع واقرأ. أب وأم بيتقابلوا على بوابة المدرسة.' },
+  dialogue: [
+    { who: 'Hoda', text: "Good morning. My name's Hoda. My son is number seven.", audio: 'home-eb1s1-h01.mp3' },
+    { who: 'Sameh', text: "Good morning, Hoda. I'm Sameh. My daughter is number ten.", audio: 'home-eb1s1-h02.mp3' },
+    { who: 'Hoda', text: 'How are you today?', audio: 'home-eb1s1-h03.mp3' },
+    { who: 'Sameh', text: "I'm fine, thank you. Goodbye, and see you tomorrow.", audio: 'home-eb1s1-h04.mp3' }
+  ],
+  quiz: [
+    { q: 'Who speaks first?', o: ['Hoda', 'Sameh', 'The teacher', 'A child'], a: 0,
+      why: { en: 'Hoda speaks first: good morning, my name is Hoda.', ar: 'هدى أول من يتكلم: صباح الخير، اسمي هدى.' } },
+    { q: 'Where are they?', o: ['At the school gate', 'At the airport', 'In a shop', 'At the doctor'], a: 0,
+      why: { en: 'They talk about their children and the school list, so they are at the school gate.', ar: 'بيتكلموا عن أولادهم وعن قائمة المدرسة، يبقى هم على بوابة المدرسة.' } },
+    { q: 'What number is Sameh\'s daughter?', o: ['Ten', 'Seven', 'Two', 'One'], a: 0,
+      why: { en: 'Sameh says: my daughter is number ten.', ar: 'سامح بيقول: بنتي رقم عشرة.' } }
+  ],
+  task: {
+    title: { en: 'Write two lines', ar: 'اكتب سطرين' },
+    body: { en: 'Write a short greeting between two people you know: hello, your name, how are you, goodbye. Two lines only.', ar: 'اكتب تحية قصيرة بين شخصين تعرفهم: أهلاً، اسمك، إزيك، سلام. سطرين بس.' },
+    ph: { en: 'Hello. My name is ...', ar: 'أهلاً. اسمي ...' },
+    save: { en: 'Save my two lines', ar: 'احفظ السطرين' }
+  }
 };
