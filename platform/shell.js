@@ -274,7 +274,7 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '20261218b';
+  const BUILD = '20261218c';
   const injected = {};
   const inject = (src) => {
     if (injected[src]) return injected[src];
@@ -413,7 +413,10 @@
     }
     if (stageRoute(p) && window.EL && window.EL.paint) {
       /* the engine paints: it has to keep recordings and audio alive across its own re-renders */
-      if (!EL.S.stages || !EL.S.stages[stageBy(p[2]) ? p[2] : '']) { SH.go('#/session/' + p[1]); return; }
+      /* the part must be one this session declares; its state key is made here if the session file
+         arrived after the state was loaded, rather than sending the student back to the list */
+      if (!stageBy(p[2]) || !EL.S.stages) { SH.go('#/session/' + p[1]); return; }
+      if (!EL.S.stages[p[2]]) EL.S.stages[p[2]] = { done: false };
       if (EL.stageStatus(p[2]) === 'locked') {
         const before = STAGES[STAGES.findIndex((s) => !EL.stageDone(s.key))];
         SH.toast(t('sesStageLocked', { s: before ? before.key : '' }));
