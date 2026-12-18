@@ -217,7 +217,9 @@
   V.home = (sub) => {
     const H = window.HOME;
     /* a state saved before this part existed has no key for it: make one rather than break the page */
-    const st = STG().home || (STG().home = { ans: {}, text: '', done: false });
+    const st = STG().home || (STG().home = {});
+    if (!st.ans) st.ans = {};
+    if (st.text == null) st.text = '';
     if (!H) return EL.shell('home', `<p class="eyebrow">${EL.stageOf('home')}</p><h1>${t('st_home')}</h1><p class="lead">${esc(EL.S.lang === 'ar' ? 'الجزء ده لسه بيتحضّر للجلسة دي.' : 'This part is still being prepared for this session.')}</p>`);
     const answered = H.quiz.filter((q, i) => st.ans[i] != null).length;
     const right = H.quiz.filter((q, i) => st.ans[i] === q.a).length;
