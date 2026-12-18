@@ -1168,7 +1168,8 @@ window.PREP = {
   "en": "Write one sentence with each new word and bring them to the class.",
   "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
  },
- "dialoguePending": false
+ "dialoguePending": false,
+ "wordsAudio": true
 };
 
 

@@ -541,7 +541,7 @@
     let inner = '';
     if (s === 'words') inner = `<p class="eyebrow">${stageOf('prep')} · ${k + 1}/${steps.length}</p><h1>${t('prVocab')}</h1>${EL.tutor('greeting', 'prep', null, { size: 66, cls: 'mini' })}<p class="lead">${t('prVocabHint', { n: P.vocab.length })}</p>
       <ul class="flips">${P.vocab.map((v, i) => { const on = st.flipped.includes(i);
-        return `<li><button type="button" class="flip-c ${on ? 'open' : ''}" data-flip="${i}" aria-expanded="${on}"><span class="fw">${en(esc(v.en))}<span class="scale"><i style="width:${v.pct}%"></i></span></span>${on ? `<span class="fb"><span class="ar-gloss" lang="ar" dir="rtl">${esc(v.ar)}</span>${en('<small>' + esc(v.ex) + '</small>', 'ex')}</span>` : `<span class="muted sm">${t('tapEnlarge')}</span>`}</button></li>`; }).join('')}</ul>
+        return `<li><button type="button" class="flip-c ${on ? 'open' : ''}" data-flip="${i}" aria-expanded="${on}"><span class="fw">${en(esc(v.en))}<span class="scale"><i style="width:${v.pct}%"></i></span></span>${on ? `<span class="fb"><span class="ar-gloss" lang="ar" dir="rtl">${esc(v.ar)}</span>${en('<small>' + esc(v.ex) + '</small>', 'ex')}</span>` : `<span class="muted sm">${t('tapEnlarge')}</span>`}</button>${P.wordsAudio ? `<span class="w-aud">${EL.player('prep-' + EL.SKEY + '-w' + String(i + 1).padStart(2, '0') + '.mp3', { compact: true, label: v.en })}</span>` : ''}</li>`; }).join('')}</ul>
       <p class="callout"><b>${t('prError')}.</b> ${esc(EL.S.lang === 'ar' && P.errorNote.ar ? P.errorNote.ar : P.errorNote.en)}</p>
       ${P.dialoguePending ? `<p class="callout">${esc(LP({ en: 'Read the conversation aloud with a partner. The two recordings of this conversation are not in yet.', ar: 'اقرا المحادثة بصوت عالي مع حد. التسجيلين بتوع المحادثة دي لسه مش موجودين.' }))}</p>` : ''}
       ${P.videoNote ? `<p class="callout">${esc(LP(P.videoNote))}</p>` : ''}`;
@@ -772,6 +772,7 @@
 
   /* ---------- actions for views.js ---------- */
   document.addEventListener('click', (e) => {
+    if (e.target.closest && e.target.closest('.player')) return;
     const b = e.target.closest('button, [data-lq], [data-flip]');
     if (!b) return;
     const st = S().stages;
