@@ -1115,82 +1115,98 @@ window.LISTEN = {
   }
  ],
  "dlg": {
-  "audio": "eb3s1-listen.mp3",
-  "lines": [
-   {
-    "id": "l01",
-    "who": "Book",
-    "text": "Listening. Two conversations about two singers.",
-    "tip": {
-     "en": "the instruction, before the conversations start.",
-     "ar": "التعليمات قبل ما المحادثات تبدأ."
-    }
+ "audio": "eb3s1-listen.mp3",
+ "lines": [
+  {
+   "id": "l01",
+   "who": "Book",
+   "text": "Listening. Two conversations about two singers.",
+   "tip": {
+    "en": "the instruction, before the conversations start.",
+    "ar": "التعليمات قبل ما المحادثات تبدأ."
    },
-   {
-    "id": "l02",
-    "who": "Nour",
-    "text": "Look, that is Demi Lovato.",
-    "tip": {
-     "en": "Pointing at the page, quick.",
-     "ar": "بيشاور على الصفحة، بسرعة."
-    }
+   "start": 2.0,
+   "end": 6.82
+  },
+  {
+   "id": "l02",
+   "who": "Nour",
+   "text": "Look, that is Demi Lovato.",
+   "tip": {
+    "en": "Pointing at the page, quick.",
+    "ar": "بيشاور على الصفحة، بسرعة."
    },
-   {
-    "id": "l03",
-    "who": "Hana",
-    "text": "Is she British?",
-    "tip": {
-     "en": "A yes or no question: voice up at the end.",
-     "ar": "سؤال نعم أو لا: الصوت بيطلع في الآخر."
-    }
+   "start": 7.32,
+   "end": 10.16
+  },
+  {
+   "id": "l03",
+   "who": "Hana",
+   "text": "Is she British?",
+   "tip": {
+    "en": "A yes or no question: voice up at the end.",
+    "ar": "سؤال نعم أو لا: الصوت بيطلع في الآخر."
    },
-   {
-    "id": "l04",
-    "who": "Nour",
-    "text": "No, she isn't. She is American.",
-    "tip": {
-     "en": "Short answer first, then the country.",
-     "ar": "إجابة قصيرة الأول، وبعدها البلد."
-    }
+   "start": 10.66,
+   "end": 12.23
+  },
+  {
+   "id": "l04",
+   "who": "Nour",
+   "text": "No, she isn't. She is American.",
+   "tip": {
+    "en": "Short answer first, then the country.",
+    "ar": "إجابة قصيرة الأول، وبعدها البلد."
    },
-   {
-    "id": "l05",
-    "who": "Hana",
-    "text": "And Emma Watson?",
-    "tip": {
-     "en": "A short follow-up question.",
-     "ar": "سؤال متابعة قصير."
-    }
+   "start": 12.73,
+   "end": 16.31
+  },
+  {
+   "id": "l05",
+   "who": "Hana",
+   "text": "And Emma Watson?",
+   "tip": {
+    "en": "A short follow-up question.",
+    "ar": "سؤال متابعة قصير."
    },
-   {
-    "id": "l06",
-    "who": "Nour",
-    "text": "She is British. She is from Oxford, in the U.K.",
-    "tip": {
-     "en": "Two sentences: nationality, then the city and the country.",
-     "ar": "جملتين: الجنسية، وبعدها المدينة والبلد."
-    }
+   "start": 17.31,
+   "end": 19.23
+  },
+  {
+   "id": "l06",
+   "who": "Nour",
+   "text": "She is British. She is from Oxford, in the U.K.",
+   "tip": {
+    "en": "Two sentences: nationality, then the city and the country.",
+    "ar": "جملتين: الجنسية، وبعدها المدينة والبلد."
    },
-   {
-    "id": "l07",
-    "who": "Hana",
-    "text": "Is Demi Lovato from London?",
-    "tip": {
-     "en": "Checking, with is at the front.",
-     "ar": "بيتأكد، و is في الأول."
-    }
+   "start": 19.73,
+   "end": 23.93
+  },
+  {
+   "id": "l07",
+   "who": "Hana",
+   "text": "Is Demi Lovato from London?",
+   "tip": {
+    "en": "Checking, with is at the front.",
+    "ar": "بيتأكد، و is في الأول."
    },
-   {
-    "id": "l08",
-    "who": "Nour",
-    "text": "No, she isn't. She is from Texas, in the U.S.",
-    "tip": {
-     "en": "The negative short answer, then where she is from.",
-     "ar": "إجابة النفي القصيرة، وبعدها منين."
-    }
-   }
-  ]
- },
+   "start": 24.93,
+   "end": 27.33
+  },
+  {
+   "id": "l08",
+   "who": "Nour",
+   "text": "No, she isn't. She is from Texas, in the U.S.",
+   "tip": {
+    "en": "The negative short answer, then where she is from.",
+    "ar": "إجابة النفي القصيرة، وبعدها منين."
+   },
+   "start": 27.83,
+   "end": 32.95
+  }
+ ]
+},
  "qs": [
   {
    "id": "q1",
@@ -1541,67 +1557,79 @@ window.SHADOW = {
   "ar": "ست سطور من الاستماع، بالترتيب اللي اتقالوا بيه."
  },
  "lines": [
-  {
-   "id": "s01",
-   "who": "Hana",
-   "text": "Is she British?",
-   "ar": "هي بريطانية؟",
-   "tip": {
-    "en": "A yes or no question: voice up at the end.",
-    "ar": "سؤال نعم أو لا: الصوت بيطلع في الآخر."
-   }
+ {
+  "id": "s01",
+  "who": "Hana",
+  "text": "Is she British?",
+  "ar": "هي بريطانية؟",
+  "tip": {
+   "en": "A yes or no question: voice up at the end.",
+   "ar": "سؤال نعم أو لا: الصوت بيطلع في الآخر."
   },
-  {
-   "id": "s02",
-   "who": "Nour",
-   "text": "No, she isn't. She is American.",
-   "ar": "لأ. هي أمريكية.",
-   "tip": {
-    "en": "Short answer, then a full sentence.",
-    "ar": "إجابة قصيرة وبعدها جملة كاملة."
-   }
+  "start": 34.95,
+  "end": 36.52
+ },
+ {
+  "id": "s02",
+  "who": "Nour",
+  "text": "No, she isn't. She is American.",
+  "ar": "لأ. هي أمريكية.",
+  "tip": {
+   "en": "Short answer, then a full sentence.",
+   "ar": "إجابة قصيرة وبعدها جملة كاملة."
   },
-  {
-   "id": "s03",
-   "who": "Hana",
-   "text": "And Emma Watson?",
-   "ar": "وإيما واتسون؟",
-   "tip": {
-    "en": "Quick, with the stress on Emma.",
-    "ar": "بسرعة، والنبرة على Emma."
-   }
+  "start": 37.02,
+  "end": 40.6
+ },
+ {
+  "id": "s03",
+  "who": "Hana",
+  "text": "And Emma Watson?",
+  "ar": "وإيما واتسون؟",
+  "tip": {
+   "en": "Quick, with the stress on Emma.",
+   "ar": "بسرعة، والنبرة على Emma."
   },
-  {
-   "id": "s04",
-   "who": "Nour",
-   "text": "She is British. She is from Oxford, in the U.K.",
-   "ar": "هي بريطانية. هي من أكسفورد في بريطانيا.",
-   "tip": {
-    "en": "Two sentences, one breath each.",
-    "ar": "جملتين، كل واحدة بنفس."
-   }
+  "start": 41.6,
+  "end": 43.52
+ },
+ {
+  "id": "s04",
+  "who": "Nour",
+  "text": "She is British. She is from Oxford, in the U.K.",
+  "ar": "هي بريطانية. هي من أكسفورد في بريطانيا.",
+  "tip": {
+   "en": "Two sentences, one breath each.",
+   "ar": "جملتين، كل واحدة بنفس."
   },
-  {
-   "id": "s05",
-   "who": "Hana",
-   "text": "Is Demi Lovato from London?",
-   "ar": "ديمي لوفاتو من لندن؟",
-   "tip": {
-    "en": "The question word order: Is at the front.",
-    "ar": "ترتيب السؤال: Is في الأول."
-   }
+  "start": 44.02,
+  "end": 48.22
+ },
+ {
+  "id": "s05",
+  "who": "Hana",
+  "text": "Is Demi Lovato from London?",
+  "ar": "ديمي لوفاتو من لندن؟",
+  "tip": {
+   "en": "The question word order: Is at the front.",
+   "ar": "ترتيب السؤال: Is في الأول."
   },
-  {
-   "id": "s06",
-   "who": "Nour",
-   "text": "No, she isn't. She is from Texas, in the U.S.",
-   "ar": "لأ. هي من تكساس في أمريكا.",
-   "tip": {
-    "en": "The negative answer is quick; the place is slower.",
-    "ar": "النفي سريع، والمكان أبطأ."
-   }
-  }
- ]
+  "start": 49.22,
+  "end": 51.62
+ },
+ {
+  "id": "s06",
+  "who": "Nour",
+  "text": "No, she isn't. She is from Texas, in the U.S.",
+  "ar": "لأ. هي من تكساس في أمريكا.",
+  "tip": {
+   "en": "The negative answer is quick; the place is slower.",
+   "ar": "النفي سريع، والمكان أبطأ."
+  },
+  "start": 52.12,
+  "end": 57.25
+ }
+]
 };
 window.PREP = {
  "next": "eb3s2",
@@ -1793,7 +1821,7 @@ window.PREP = {
    }
   }
  ],
- "dialoguePending": true,
+ "dialoguePending": false,
  "wordsAudio": false,
  "video": {
   "title": {
@@ -1801,6 +1829,7 @@ window.PREP = {
    "ar": "فيديو الجلسة 2"
   },
   "file": "eb3s1-prep-s2.mp4",
+   "poster": "eb3s1-prep-s2-poster.jpg",
   "minutes": 1,
   "covers": [
    {
