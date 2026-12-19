@@ -673,5 +673,10 @@ button,.btn,.opt,.chip,.srow{touch-action:manipulation}
 .wb-in.ok{border-color:#2e7d32;background:#eef7ee}
 .wb-in.no{border-color:#b3261e;background:#fdeeed}
 .wb-a{color:#2e7d32;border-bottom:2px solid #2e7d32;padding:0 4px}
+.wb-a.ex{color:#6b5a34;border-bottom:1px dashed #b7a17a}
+.wb-in.blank{border-color:#e0b24a;background:#fff9ea}
+.wb-mark.blank{color:#8a7a55;font-size:12px;margin-left:6px}
+.wb-row.ex{opacity:.9}
+.wb-row.blank{background:#fffdf3;border-radius:8px}
 .wb-mark.ok{color:#2e7d32}.wb-mark.no{color:#b3261e}
 .wb-foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px}

@@ -378,21 +378,32 @@
     const all = S().stages.lecture.workbook || (S().stages.lecture.workbook = {});
     const st = all[fid] || (all[fid] = { ans: {}, checked: false, show: false });
     const ans = st.ans || {}, checked = !!st.checked, show = !!st.show;
-    const rows = (f.items || []).map((it, i) => {
+    const items = f.items || [];
+    const scored = items.filter((it) => !it.ex);
+    const state = items.map((it, i) => {
+      const val = ans[i] == null ? '' : String(ans[i]).trim();
+      const ok = val !== '' && (Array.isArray(it.a) ? it.a : [it.a]).some((x) => wbNorm(val) === wbNorm(x));
+      return { it, i, val, ok, blank: val === '', ex: !!it.ex };
+    });
+    const rows = state.map(({ it, i, val, ok, blank, ex }) => {
       const parts = String(it.q || '').split('___');
-      const val = ans[i] == null ? '' : ans[i];
-      const ok = (Array.isArray(it.a) ? it.a : [it.a]).some((x) => wbNorm(val) === wbNorm(x));
-      const cls = !checked ? '' : ok ? 'ok' : 'no';
-      const field = show
-        ? `<b class="wb-a" dir="ltr" lang="en">${esc(Array.isArray(it.a) ? it.a[0] : it.a)}</b>`
+      /* an example the book prints is shown filled and is never scored; an empty box is not a
+         wrong answer, so it stays neutral and is counted as still empty instead of red */
+      const cls = ex ? 'ex' : !checked ? '' : blank ? 'blank' : ok ? 'ok' : 'no';
+      const shown = Array.isArray(it.a) ? it.a[0] : it.a;
+      const field = ex || show
+        ? `<b class="wb-a ${ex ? 'ex' : ''}" dir="ltr" lang="en">${esc(shown)}</b>`
         : `<input class="wb-in ${cls}" type="text" dir="ltr" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false" data-wb-in="${esc(fid)}:${i}" value="${esc(val)}" aria-label="${esc(t('wbBlank'))} ${i + 1}">`;
-      return `<li class="wb-row ${cls}">${en(esc(parts[0] || ''))}${field}${en(esc(parts.slice(1).join(' ')))}${checked && !show ? (ok ? `<span class="wb-mark ok">${icon('check')}</span>` : `<span class="wb-mark no">${icon('x')}</span>`) : ''}</li>`;
+      const mark = (checked && !show && !ex) ? (blank ? `<span class="wb-mark blank">${esc(t('wbEmpty'))}</span>` : ok ? `<span class="wb-mark ok">${icon('check')}</span>` : `<span class="wb-mark no">${icon('x')}</span>`) : '';
+      return `<li class="wb-row ${cls}">${en(esc(parts[0] || ''))}${field}${en(esc(parts.slice(1).join(' ')))}${mark}</li>`;
     }).join('');
-    const right = (f.items || []).filter((it, i) => (Array.isArray(it.a) ? it.a : [it.a]).some((x) => wbNorm(ans[i]) === wbNorm(x))).length;
+    const right = state.filter((x) => !x.ex && x.ok).length;
+    const wrong = state.filter((x) => !x.ex && !x.blank && !x.ok).length;
+    const left = state.filter((x) => !x.ex && x.blank).length;
     const foot = `<div class="wb-foot">
       <button class="btn primary small" type="button" data-wb-check="${esc(fid)}">${esc(t('wbCheck'))}</button>
       ${checked ? `<button class="btn ghost small" type="button" data-wb-show="${esc(fid)}" ${show ? 'disabled' : ''}>${esc(t('wbShow'))}</button>` : `<span class="muted sm">${esc(t('wbAfterTry'))}</span>`}
-      ${checked ? `<span class="muted sm">${right}/${(f.items || []).length}</span>` : ''}</div>`;
+      ${checked ? `<span class="muted sm">${right}/${scored.length}${wrong ? ' · ' + wrong + ' ' + esc(t('wbWrong')) : ''}${left ? ' · ' + left + ' ' + esc(t('wbEmpty')) : ''}</span>` : ''}</div>`;
     return `<figcaption><p class="muted sm">${esc(L(f.cap))}</p><ol class="wb" dir="ltr" lang="en">${rows}</ol>${foot}</figcaption>`;
   }
 

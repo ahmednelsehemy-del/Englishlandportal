@@ -45,7 +45,7 @@ window.STUDY = [
  { img: 'img-l4s2-youandme.png',
  cap: { en: 'Complete the conversation with the verb be, using contractions where possible. Type each answer in the box, then press Check. The answers appear only after you have tried.', ar: 'كمل المحادثة بفعل be، وبالاختصارات لو ينفع. اكتب كل إجابة في الخانة، وبعدها اضغط تحقق. الإجابات بتظهر بعد ما تحاول بس.' },
  items: [
-   {"q": "Koji: Hi. ___ Koji.", "a": ["I'm"]},
+   {"q": "Koji: Hi. ___ Koji.", "a": ["I'm"], "ex": true},
    {"q": "Isabel: Hi. I ___ Isabel.", "a": ["'m", "am"]},
    {"q": "Where ___ you from, Koji?", "a": ["are"]},
    {"q": "Koji: I ___ from Japan. How about you?", "a": ["'m", "am"]},
