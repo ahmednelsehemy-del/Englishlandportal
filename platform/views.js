@@ -632,7 +632,7 @@
     if (s === 'video') {
       const vd = P.video, answered = P.videoQs.filter((x) => st.vq[x.id] != null).length;
       inner = `<p class="eyebrow">${stageOf('prep')} · ${k + 1}/${steps.length}</p><h1>${esc(LP(vd.title))}</h1>
-        <div class="vid"><video class="vid-el" controls playsinline preload="metadata" poster="vid-poster.jpg" onended="EL.prepVidEnded()" ontimeupdate="EL.prepVidTick(this)"><source src="${vd.file || 'prep-video.mp4'}" type="video/mp4"></video></div>
+        <div class="vid"><video class="vid-el" controls playsinline preload="metadata" poster="${esc(vd.poster || 'vid-poster.jpg')}" onended="EL.prepVidEnded()" ontimeupdate="EL.prepVidTick(this)"><source src="${vd.file || 'prep-video.mp4'}" type="video/mp4"></video></div>
         ${vd.length ? `<p class="muted sm">${esc(L(vd.length))}</p>` : vd.minutes ? `<p class="muted sm">${vd.minutes === 1 ? (EL.S.lang === 'ar' ? 'حوالي دقيقة' : 'About a minute') : t('prMin', { n: vd.minutes })}</p>` : ''}
         <h2 class="h3">${t('prCovers')}</h2><ul class="notes">${vd.covers.map((c) => `<li>${esc(LP(c))}</li>`).join('')}</ul>
         <p class="muted sm">${t('prVideoHint')}</p>
