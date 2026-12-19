@@ -106,7 +106,7 @@ window.PRACTICE = {
   gIntro: { en: 'Review of the grammar from the last session: dynamic verbs describe an action in progress and take -ing, stative verbs describe a feeling, a thought or a fact and rarely take -ing. Every item here is that grammar, in new money situations. This is review, not a new grammar point.', ar: 'مراجعة قواعد الجلسة اللي فاتت: أفعال الحركة بتوصف فعل بيحصل دلوقتي وبتاخد ing، وأفعال الحالة بتوصف إحساس أو فكرة أو حقيقة ونادرًا بتاخد ing. كل سؤال هنا بالقاعدة دي، في مواقف فلوس جديدة. ده مراجعة مش قاعدة جديدة.' },
   gBody: { en: 'Eight questions, each one a money situation: a salary on rent day, a debt on a card, a budget at the kitchen table, a fund in a bank. Watch the verb in each one. If the sentence describes an action happening now, it takes -ing. If it reports a feeling, a thought or a fact, it does not.', ar: 'تمانية أسئلة، كل واحد موقف فلوس: مرتب يوم الإيجار، دين على كارت، ميزانية على ترابيزة المطبخ، صندوق في بنك. خد بالك من الفعل في كل جملة. لو الجملة بتوصف فعل بيحصل دلوقتي، بياخد ing. ولو بتنقل إحساس أو فكرة أو حقيقة، ما بياخدش.' },
   vBody: { en: 'Eight questions on the words themselves: budget, income, expense, save, splurge, debt, and the two business words from Adam\'s story, asset and cash flow. Each sentence is new; none of them is copied from the lecture or from the reading.', ar: 'تمانية أسئلة على الكلمات نفسها: budget و income و expense و save و splurge و debt، وكلمتين من حكاية آدم: asset و cash flow. كل جملة جديدة، ومفيش واحدة منهم منقولة من المحاضرة ولا من القراءة.' },
-  vIntro: { en: 'The eight money words of the session and the seven business words from Adam\'s story, in new sentences.', ar: 'كلمات الفلوس التمانية وكلمات الشغل السبعة من حكاية آدم، في جمل جديدة.' },
+  vIntro: { en: 'The money words of the session and the business words from Adam\'s story, in new sentences.', ar: 'كلمات الفلوس بتاعة الجلسة وكلمات الشغل من حكاية آدم، في جمل جديدة.' },
   bank: [
     { id: 'g1', kind: 'mc', ctx: 'At home', q: 'He ___ money for a new laptop this month.', o: ['saves always', 'save', 'is saving', 'saving'], a: 2, why: { en: 'This month, in progress: is saving.', ar: 'الشهر ده وشغال دلوقتي: is saving.' } },
     { id: 'g2', kind: 'mc', ctx: 'At the ticket office', q: 'I ___ how much the ticket costs.', o: ['am knowing', 'knows', 'knowing', 'know'], a: 3, why: { en: 'Know is stative: it does not take -ing.', ar: 'know فعل حالة، ما بياخدش ing.' } },
@@ -215,7 +215,21 @@ window.LISTEN = {
  src: { en: 'Recorded for this session: 15 turns, three voices, one continuous file of 1 minute 29 seconds. Hana and Sherif are teachers, and Amira is a third colleague marking papers at the next table.', ar: 'متسجلة للجلسة دي: 15 سطر، تلات أصوات، ملف واحد متواصل مدته دقيقة و29 ثانية. هناء وشريف مدرسين، وأميرة زميلة تالتة بتصحح أوراق على الترابيزة اللي جنبهم.' },
  people: { Hana: { en: 'Hana, a teacher at the school', ar: 'هناء، مدرسة في المدرسة' }, Sherif: { en: 'Sherif, a teacher at the school', ar: 'شريف، مدرس في المدرسة' }, Amira: { en: 'Amira, a third colleague', ar: 'أميرة، زميلة تالتة' } },
  audio: 'l8s3-listen.mp3',
- dlg: { audio: 'l8s3-listen.mp3', lines: [
+ points: [
+  { id: 'p1', head: { en: 'The money words in this conversation', ar: 'كلمات الفلوس في المحادثة دي' },
+    body: { en: 'Sherif says he splurged on a new phone and now he has a debt on his card. Before you listen, say out loud what splurged means and what a debt is, then say the whole line in your own words.', ar: 'شريف بيقول إنه صرف كتير على تليفون جديد وعليه دين على الكارت. قبل ما تسمع، قول بصوت عالي splurged معناها إيه و debt إيه، وبعدين قول السطر كله بكلامك.' },
+    phrase: "I splurged on a new phone, and now I've got a debt on my card.", say: true,
+    where: { en: 'You hear this line early, when Hana asks what the problem is.', ar: 'هتسمع السطر ده بدري، لما هناء تسأل المشكلة إيه.' } },
+  { id: 'p2', head: { en: 'Two words against each other', ar: 'كلمتين ضد بعض' },
+    body: { en: 'Sherif puts two words against each other: what comes in and what goes out. Say the pair before you listen, then listen for which one he says is worse.', ar: 'شريف بيحط كلمتين ضد بعض: اللي بيدخل واللي بيطلع. قول الاتنين قبل ما تسمع، وبعدين اسمع هو بيقول إن أنهي واحد أوحش.' },
+    phrase: "My income isn't bad, but my expenses are worse.", say: true,
+    where: { en: 'He answers this when Hana asks how much he owes.', ar: 'بيجاوب كده لما هناء تسأله عليك كام.' } },
+  { id: 'p3', head: { en: 'The advice you hear near the end', ar: 'النصيحة اللي هتسمعها قرب الآخر' },
+    body: { en: 'A third colleague joins near the end. She does not say one choice is safer than another; she says what the choice depends on. Say her line before you listen, then check whether you heard it the same way.', ar: 'زميلة تالتة بتنضم قرب الآخر. هي مش بتقول إن اختيار أأمن من التاني؛ بتقول الاختيار بيعتمد على إيه. قول سطرها قبل ما تسمع، وبعدين شوف سمعته بنفس الشكل ولا لأ.' },
+    phrase: 'Different funds carry different levels of risk.', say: true,
+    where: { en: 'Amira says it, after Sherif mentions his cousin\'s advice.', ar: 'أميرة بتقولها، بعد ما شريف يذكر نصيحة ابن عمه.' } }
+ ],
+ dlg: { audio: 'l8s3-listen.mp3', note: { en: 'Three colleagues in the staff room after the last class: Hana, Sherif, and Amira at the next table. One continuous recording, one minute twenty-nine.', ar: 'تلات زمايل في غرفة المدرسين بعد آخر حصة: هناء وشريف وأميرة على الترابيزة اللي جنبهم. تسجيل واحد متواصل، دقيقة و29 ثانية.' }, lines: [
   { id: 'l01', who: 'Hana', start: 0.0, end: 4.32, en: 'You look tired. Was the last class difficult?', ar: 'شكلك تعبان. الحصة اللي فاتت كانت صعبة؟' },
   { id: 'l02', who: 'Sherif', start: 4.77, end: 9.45, en: 'No, the class was fine. I\'m thinking about my bank account, that\'s all.', ar: 'لأ، الحصة كانت تمام. أنا بس بفكر في حسابي في البنك.' },
   { id: 'l03', who: 'Hana', start: 9.9, end: 11.26, en: 'What\'s the problem?', ar: 'المشكلة إيه؟' },
