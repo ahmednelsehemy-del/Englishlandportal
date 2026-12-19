@@ -95,6 +95,8 @@ window.STUDY = [
 window.PRACTICE = {
  "pass": 0.7,
  "draw": 15,
+ gBody: { en: 'Every item here tests the same grammar: dynamic verbs with -ing, stative verbs without it, and the short answers that go with both. They are set in a staff room, a bank, a job fair and a payslip, never in the same sentences as the lecture.', ar: 'كل سؤال هنا بيختبر نفس القاعدة: أفعال الحركة بـ ing، وأفعال الحالة من غيرها، والإجابات القصيرة اللي بتمشي مع الاتنين. المواقف في غرفة المدرسين وبنك ومعرض وظايف وكشف راتب، مش نفس جمل المحاضرة.' },
+ vBody: { en: 'Every item here tests the session\'s own words: the five expressions of accomplishment and the three business phrases from the article, in new sentences about work.', ar: 'كل سؤال هنا بيختبر كلمات الجلسة: تعبيرات الإنجاز الخمسة والتلات تعبيرات المهنية من المقال، في جمل جديدة عن الشغل.' },
  gIntro: { en: 'Dynamic verbs describe an action in progress and take -ing. Stative verbs describe a feeling, a thought or a fact, and rarely take -ing.', ar: 'أفعال الحركة بتوصف فعل بيحصل دلوقتي وبتاخد ing. أفعال الحالة بتوصف إحساس أو فكرة أو حقيقة، ونادرًا بتاخد ing.' },
  vIntro: { en: 'The five expressions of accomplishment from the session, and the three business phrases from the article.', ar: 'تعبيرات الإنجاز الخمسة من الجلسة، والتلات تعبيرات المهنية من المقال.' },
  bank: [
