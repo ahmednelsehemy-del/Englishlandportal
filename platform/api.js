@@ -145,6 +145,7 @@
     const q = queue().filter((x) => x.key !== keyOf(t));
     /* one entry per lecture+stage: a retry replaces the entry instead of piling up, and the sheet
        keys its own row the same way, so one attempt can only ever produce one row */
+    try { const m = read(ACK, {}); delete m[keyOf(t)]; write(ACK, m); } catch (e) {}
     q.push({ key: keyOf(t), body: body, tries: 0, at: Date.now(), savedAt: 0, error: '' });
     setQueue(q);
     API.flush();
@@ -156,7 +157,9 @@
   API.saveStateFor = (lecture, stage) => {
     const q = queue(), k = [lecture, stage].join('|');
     const e = q.find((x) => x.key === k);
-    if (!e) return 'none';
+    /* a write that has landed leaves the queue at once, so the page asks the acknowledgement map
+       next: a saved result must not read as merely kept on the device */
+    if (!e) { try { const m = read(ACK, {}); return m[k] ? 'saved' : 'none'; } catch (err) { return 'none'; } }
     if (e.savedAt) return 'saved';
     if (e.error) return 'failed';
     return 'pending';
