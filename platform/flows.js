@@ -70,6 +70,16 @@
   const correctText = (it) => (it.kind === 'fill' ? it.acc[0] : it.o[it.a]);
   const isRight = (it, a) => (it.kind === 'fill' ? it.acc.map(EL.norm).includes(EL.norm(a)) : a === it.o[it.a]);
   let showOnly = 'all';
+  /* an item that carries a reason for every wrong option shows them here, so a student learns why the
+     option he chose fails rather than only which one was right. An item with no such reasons shows none. */
+  function whyEach(it, r) {
+    const w = it && it.w;
+    if (!Array.isArray(w) || !w.length) return '';
+    const picked = r && typeof r.pick === 'number' ? r.pick : null;
+    const rows = w.map((x, i) => (x ? { i, x } : null)).filter(Boolean).filter((o) => o.i !== it.a && o.i !== picked);
+    if (!rows.length) return '';
+    return `<details class="alt"><summary>${EL.S.lang === 'ar' ? 'ليه كل اختيار تاني غلط' : 'Why each other option is wrong'}</summary><ul class="why-each">${rows.map((o) => `<li><b dir="ltr" lang="en">${esc(it.o[o.i])}</b> ${esc(o.x)}</li>`).join('')}</ul></details>`;
+  }
   function review(items, att, stage) {
     const list = items.map((it) => ({ it, r: att.items.find((x) => x.id === it.id) })).filter((x) => x.r);
     const wrong = list.filter((x) => !x.r.ok);
@@ -83,7 +93,8 @@
         <p class="rv-q" dir="ltr" lang="en">${blank(it.q)}</p>
         <dl class="rv-a"><div><dt>${t('yourAnswer')}</dt><dd class="${r.ok ? 'ok' : 'no'}" dir="ltr" lang="en">${r.ans ? esc(r.ans) : '<i class="muted">' + t('unanswered') + '</i>'}</dd></div>${r.ok ? '' : `<div><dt>${t('correctAnswer')}</dt><dd class="ok" dir="ltr" lang="en">${esc(correctText(it))}</dd></div>`}</dl>
         <p class="rv-why"><b>${t('why')}.</b> <span ${EL.S.lang === 'en' ? 'dir="ltr" lang="en"' : ''}>${esc(primary)}</span></p>
-        ${other ? `<details class="alt"><summary>${otherLabel}</summary><p ${EL.S.lang === 'ar' ? 'dir="ltr" lang="en"' : 'dir="rtl" lang="ar"'}>${esc(other)}</p></details>` : ''}</li>`;
+        ${other ? `<details class="alt"><summary>${otherLabel}</summary><p ${EL.S.lang === 'ar' ? 'dir="ltr" lang="en"' : 'dir="rtl" lang="ar"'}>${esc(other)}</p></details>` : ''}
+        ${whyEach(it, r)}</li>`;
     }).join('')}</ol>`;
   }
   const wrongTip = (items, att) => {
