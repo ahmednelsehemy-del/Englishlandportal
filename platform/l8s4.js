@@ -14,6 +14,7 @@ window.STAGES = [
  "reading",
  "writing",
  "speaking",
+ "shadowing",
  "retrieval"
 ];
 window.COURSE = {
@@ -1180,4 +1181,355 @@ window.RETRIEVAL = {
    }
   ]
  }
+};
+
+window.SHADOW = {
+ "audio": "l8s4-listen.mp3",
+ "minTakes": 2,
+ "lines": [
+  {
+   "id": "s01",
+   "who": "Tarek",
+   "text": "I used to play football every week, but I stopped when I started this job.",
+   "ar": "كنت بلعب كورة كل أسبوع، بس وقفت لما بدأت الشغل ده.",
+   "tip": {
+    "en": "Keep \"used to\" joined: /juːstə/, one beat, not two words. The stress falls on football and week.",
+    "ar": "خلي \"used to\" موصولة: /juːstə/ ضربة واحدة مش كلمتين. والنبرة على football و week."
+   },
+   "nat": "l8s4-sh-s01.mp3",
+   "slow": "l8s4-sh-s01-slow.mp3"
+  },
+  {
+   "id": "s02",
+   "who": "Tarek",
+   "text": "My stamina is not what it was, and I get tired on the stairs.",
+   "ar": "تحملي مش زي الأول، وبتعب على السلالم.",
+   "tip": {
+    "en": "Link \"not what it was\": the t in \"what\" joins the vowel in \"it\". Slow down on stamina, the new word.",
+    "ar": "اربط \"not what it was\": حرف t في \"what\" بيتوصل بحركة \"it\". اهدى على stamina، الكلمة الجديدة."
+   },
+   "nat": "l8s4-sh-s02.mp3",
+   "slow": "l8s4-sh-s02-slow.mp3"
+  },
+  {
+   "id": "s03",
+   "who": "Rania",
+   "text": "The membership is 400 pounds a month, and that covers every workout.",
+   "ar": "العضوية ٤٠٠ جنيه في الشهر، وبتغطي كل التمارين.",
+   "tip": {
+    "en": "\"400 pounds\" is said as four hundred pounds, with the stress on hundred. \"A month\" is quick and weak.",
+    "ar": "\"400 pounds\" بتتقال four hundred pounds، والنبرة على hundred. و\"a month\" سريعة وضعيفة."
+   },
+   "nat": "l8s4-sh-s03.mp3",
+   "slow": "l8s4-sh-s03-slow.mp3"
+  },
+  {
+   "id": "s04",
+   "who": "Tarek",
+   "text": "I had an injury in my knee two years ago, so I need to be careful.",
+   "ar": "عندي إصابة في ركبتي من سنتين، فلازم أكون حريص.",
+   "tip": {
+    "en": "Injury has three syllables: IN-juh-ree. Do not say in-JUR-y. \"two years ago\" falls at the end.",
+    "ar": "injury تلات مقاطع: IN-juh-ree، مش in-JUR-y. و\"two years ago\" نغمة نازلة في الآخر."
+   },
+   "nat": "l8s4-sh-s04.mp3",
+   "slow": "l8s4-sh-s04-slow.mp3"
+  },
+  {
+   "id": "s05",
+   "who": "Rania",
+   "text": "Start small, and give your body time to recover between workouts.",
+   "ar": "ابدأ صغير، وادّي جسمك وقت يتعافى بين التمارين.",
+   "tip": {
+    "en": "Two clear halves at the comma. Recover is re-CUH-ver, stress on the middle syllable.",
+    "ar": "نصين واضحين عند الفاصلة. و recover بتتنطق re-CUH-ver، النبرة على المقطع الأوسط."
+   },
+   "nat": "l8s4-sh-s05.mp3",
+   "slow": "l8s4-sh-s05-slow.mp3"
+  },
+  {
+   "id": "s06",
+   "who": "Rania",
+   "text": "Three short sessions are better than one long one.",
+   "ar": "تلات تمارين قصيرة أحسن من تمرين طويل واحد.",
+   "tip": {
+    "en": "\"better than\" joins as bettathan, and \"one long one\" keeps the same vowel three times.",
+    "ar": "\"better than\" بتتوصل bettathan، و\"one long one\" نفس الحركة تلات مرات."
+   },
+   "nat": "l8s4-sh-s06.mp3",
+   "slow": "l8s4-sh-s06-slow.mp3"
+  }
+ ],
+ "src": {
+  "en": "Six lines from this session's listening conversation, in the same three voices. Each line has a natural take and a slow take that splits it into breath groups. Play the slow take, say the line with it twice, then play the natural take and match its rhythm.",
+  "ar": "ستة سطور من محادثة الاستماع بتاعة الجلسة دي، بنفس التلات أصوات. كل سطر ليه تسجيل طبيعي وتسجيل بطيء بيقسمه لمجموعات نفس. شغّل البطيء وقول السطر معاه مرتين، وبعدين شغّل الطبيعي وطابق إيقاعه."
+ }
+};
+
+window.PREP = {
+ "title": {
+  "en": "Before Session 5: food and culture",
+  "ar": "قبل الجلسة 5: الأكل والثقافة"
+ },
+ "next": "session",
+ "pass": 0.75,
+ "marks": [
+  "cuisine",
+  "ingredient",
+  "recipe",
+  "flavour",
+  "street food",
+  "season",
+  "craving",
+  "taste",
+  "portion",
+  "menu"
+ ],
+ "errorNote": {
+  "en": "Two things to watch. First, flavour is the taste of the food and taste is the verb you do with a spoon: taste it to check the flavour. Second, season is the verb for adding salt and spices, and it is not the noun for the four parts of the year in this lesson.",
+  "ar": "خد بالك من حاجتين. الأول، flavour هو الطعم نفسه، و taste هو الفعل اللي بتعمله بالملعقة: taste it عشان تعرف الflavour. والتاني، season هنا فعل معناه تضيف ملح وتوابل، مش اسم فصول السنة."
+ },
+ "vocab": [
+  {
+   "en": "cuisine",
+   "ar": "مطبخ: طريقة الطبخ المميزة لبلد",
+   "pct": 100,
+   "ex": "Egyptian cuisine uses a lot of cumin and garlic.",
+   "def": "The style of cooking typical of a country or region.",
+   "src": "session"
+  },
+  {
+   "en": "ingredient",
+   "ar": "مكوّن: حاجة من اللي بتتعمل بيها الأكلة",
+   "pct": 92,
+   "ex": "The stall had no fresh coriander, so I changed the ingredients.",
+   "def": "One of the foods used to make a dish.",
+   "src": "session"
+  },
+  {
+   "en": "recipe",
+   "ar": "وصفة: خطوات عمل الأكلة",
+   "pct": 84,
+   "ex": "My mother's recipe for lentil soup is not written down.",
+   "def": "A set of instructions for preparing a dish.",
+   "src": "session"
+  },
+  {
+   "en": "flavour",
+   "ar": "طعم",
+   "pct": 76,
+   "ex": "The flavour is better when the spices go in last.",
+   "def": "The taste of a particular food.",
+   "src": "session"
+  },
+  {
+   "en": "street food",
+   "ar": "أكل الشارع",
+   "pct": 68,
+   "ex": "The koshari cart outside the station is street food.",
+   "def": "Food sold and eaten in public places.",
+   "src": "session"
+  },
+  {
+   "en": "season",
+   "ar": "يتبّل: تضيف ملح وتوابل",
+   "pct": 60,
+   "ex": "Season the soup at the end, not at the start.",
+   "def": "To add salt, spices or herbs to food.",
+   "src": "session"
+  },
+  {
+   "en": "craving",
+   "ar": "رغبة شديدة في أكل معين",
+   "pct": 52,
+   "ex": "I have a craving for something hot today.",
+   "def": "A strong desire to eat a particular food.",
+   "src": "session"
+  },
+  {
+   "en": "taste",
+   "ar": "يتذوق",
+   "pct": 44,
+   "ex": "Taste it first, then tell me if it needs salt.",
+   "def": "To try a small amount to check the flavour.",
+   "src": "session"
+  },
+  {
+   "en": "portion",
+   "ar": "حصة: كمية الأكل للشخص",
+   "pct": 36,
+   "ex": "The portion in each bowl gets a little smaller.",
+   "def": "The amount of food served to one person.",
+   "src": "session"
+  },
+  {
+   "en": "menu",
+   "ar": "قائمة الطعام",
+   "pct": 28,
+   "ex": "The menu is short, and every dish is good.",
+   "def": "A list of dishes available to order.",
+   "src": "session"
+  }
+ ],
+ "readingTitle": {
+  "en": "A new conversation with the words for Session 5",
+  "ar": "محادثة جديدة بكلمات الجلسة 5"
+ },
+ "readQ": {
+  "id": "read1",
+  "q": "Where does this conversation happen?",
+  "o": [
+   "In the courtyard of an apartment building",
+   "In a restaurant",
+   "At a market stall",
+   "In a school kitchen"
+  ],
+  "a": 0,
+  "why": {
+   "en": "Salma and her brother Hany live in the building, and Youssef has come back from the market to the courtyard.",
+   "ar": "سلمى وأخوها هاني ساكنين في العمارة، ويوسف رجع من السوق للحوش."
+  }
+ },
+ "dialoguePending": false,
+ "dialogue": [
+  {
+   "who": "Salma",
+   "audio": "l8s4-prep-3a-01.mp3",
+   "text": "You are back from the market early. Did you find everything for the recipe?",
+   "ar": "راجع من السوق بدري. لقيت كل حاجة للوصفة؟",
+   "start": 0.0,
+   "end": 4.46
+  },
+  {
+   "who": "Youssef",
+   "audio": "l8s4-prep-3a-02.mp3",
+   "text": "Almost. The stall had no fresh coriander, so I changed the ingredients.",
+   "ar": "تقريباً. البسطة مفيش عندها كزبرة طازة، فغيّرت المكونات.",
+   "start": 4.61,
+   "end": 10.01
+  },
+  {
+   "who": "Salma",
+   "audio": "l8s4-prep-3a-03.mp3",
+   "text": "Which cuisine are you cooking tonight?",
+   "ar": "بتطبخ أنهي مطبخ الليلة؟",
+   "start": 10.16,
+   "end": 11.79
+  },
+  {
+   "who": "Youssef",
+   "audio": "l8s4-prep-3a-04.mp3",
+   "text": "Egyptian, but a simple one. My mother's recipe for lentil soup.",
+   "ar": "مصري، بس بسيط. وصفة أمي لشوربة العدس.",
+   "start": 11.94,
+   "end": 16.7
+  },
+  {
+   "who": "Hany",
+   "audio": "l8s4-prep-3a-05.mp3",
+   "text": "Add a little cumin at the end. That is how she seasons it.",
+   "ar": "حط شوية كمون في الآخر. دي طريقة تبّيلها.",
+   "start": 16.85,
+   "end": 21.09
+  },
+  {
+   "who": "Salma",
+   "audio": "l8s4-prep-3a-06.mp3",
+   "text": "Hany is right. The flavour is better when the spices go in last.",
+   "ar": "هاني صح. الطعم أحلى لما البهارات تتحط في الآخر.",
+   "start": 21.24,
+   "end": 25.57
+  },
+  {
+   "who": "Youssef",
+   "audio": "l8s4-prep-3a-07.mp3",
+   "text": "I have a craving for street food too, honestly. The koshari cart outside the station.",
+   "ar": "عندي رغبة شديدة في أكل الشارع كمان، بصراحة. عربية الكشري برة المحطة.",
+   "start": 25.72,
+   "end": 31.5
+  },
+  {
+   "who": "Salma",
+   "audio": "l8s4-prep-3a-08.mp3",
+   "text": "Then taste this soup first. If it is good, you will not need the cart.",
+   "ar": "يبقى دوق الشوربة دي الأول. لو حلوة، مش هتحتاج العربية.",
+   "start": 31.65,
+   "end": 36.49
+  },
+  {
+   "who": "Hany",
+   "audio": "l8s4-prep-3a-09.mp3",
+   "text": "And invite us. Cooking for one person is never as good.",
+   "ar": "واعزمنا. الأكل لشخص واحد مش حلو أبداً.",
+   "start": 36.64,
+   "end": 39.65
+  },
+  {
+   "who": "Youssef",
+   "audio": "l8s4-prep-3a-10.mp3",
+   "text": "Agreed. Come at eight, and bring bread.",
+   "ar": "اتفقنا. تعالى الساعة تمانية، وهات عيش.",
+   "start": 39.8,
+   "end": 43.19
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "q": "\"The stall had no fresh coriander, so I changed the ___ .\"",
+   "o": [
+    "ingredients",
+    "cuisine",
+    "portion"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The things you put in a dish are its ingredients.",
+    "ar": "الحاجات اللي بتحطها في الأكلة هي ingredients."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "\"Add the cumin at the end and ___ the soup just before serving.\"",
+   "o": [
+    "taste",
+    "season",
+    "crave"
+   ],
+   "a": 1,
+   "why": {
+    "en": "Season means to add salt or spices.",
+    "ar": "season معناها تضيف ملح أو توابل."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "\"Egyptian ___ uses a lot of garlic and cumin.\"",
+   "o": [
+    "recipe",
+    "cuisine",
+    "menu"
+   ],
+   "a": 1,
+   "why": {
+    "en": "Cuisine is the cooking style of a country.",
+    "ar": "cuisine هي طريقة طبخ البلد."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "\"I have a ___ for koshari today; I can think of nothing else.\"",
+   "o": [
+    "craving",
+    "portion",
+    "flavour"
+   ],
+   "a": 0,
+   "why": {
+    "en": "A strong desire for one food is a craving.",
+    "ar": "الرغبة الشديدة في أكلة معينة هي craving."
+   }
+  }
+ ],
+ "wordsAudio": true
 };
