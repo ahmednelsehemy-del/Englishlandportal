@@ -142,6 +142,11 @@
   SH.S = { lang: (function () { try { return localStorage.getItem('el-plat-lang') || 'en'; } catch (e) { return 'en'; } })() };
   const saveLang = () => { try { localStorage.setItem('el-plat-lang', SH.S.lang); } catch (e) {} };
   const auth = () => API.auth();
+  /* the signed-in student's own id, the one thing progress is keyed by */
+  SH.studentId = () => {
+    const a = auth();
+    return (a && a.role === 'student' && a.student) ? String(a.student.id || '').trim() : '';
+  };
   const isStudent = () => { const a = auth(); return !!(a && a.role === 'student'); };
   const isTeacher = () => { const a = auth(); return !!(a && a.role && a.role !== 'student'); };
   SH.auth = auth;
@@ -277,7 +282,7 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '20261220r';
+  const BUILD = '20261220s';
   const injected = {};
   const inject = (src) => {
     if (injected[src]) return injected[src];
@@ -836,9 +841,11 @@
   /* ---------- a student's take goes up to the site ---------- */
   /* One address per student per part, so a re-record replaces the old take instead of piling up.
      The address and its length ride along in the task row, which is what the teacher's list reads. */
-  const TK2 = 'el-plat-takes-v1';
-  SH.takes = () => { try { return JSON.parse(localStorage.getItem(TK2) || '{}') || {}; } catch (e) { return {}; } };
-  SH.setTake = (key, rec) => { const all = SH.takes(); all[key] = rec; try { localStorage.setItem(TK2, JSON.stringify(all)); } catch (e) {} };
+  /* the kept takes belong to the student who recorded them, for the same reason the progress does:
+     one device, several students, and a take must never appear under somebody else's name */
+  const TK2 = () => 'el-plat-takes-' + (SH.studentId ? SH.studentId() : '') + '-v1';
+  SH.takes = () => { try { return JSON.parse(localStorage.getItem(TK2()) || '{}') || {}; } catch (e) { return {}; } };
+  SH.setTake = (key, rec) => { const all = SH.takes(); all[key] = rec; try { localStorage.setItem(TK2(), JSON.stringify(all)); } catch (e) {} };
   SH.uploadTake = async (key, blob, dur) => {
     const a = auth();
     if (!a || a.role !== 'student' || !blob) return;

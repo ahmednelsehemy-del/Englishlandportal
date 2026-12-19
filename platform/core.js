@@ -10,7 +10,21 @@
     getOwnPropertyDescriptor(t, k) { const a = window.STAGES || []; return Object.getOwnPropertyDescriptor(a, k) || { configurable: true, enumerable: true, value: a[k] }; }
   });
 
-  const KEY = 'el-' + (window.SESSION_KEY || 'l2s1') + '-v1';
+  /* Progress belongs to the student who made it, not to the browser. The key carries the signed-in
+     student id, so a second student on the same device starts from nothing instead of inheriting the
+     first one's parts. The old key had no student in it: it cannot be attributed to anybody, so it is
+     removed rather than guessed at. */
+  const LEGACY_KEY = 'el-' + (window.SESSION_KEY || 'l2s1') + '-v1';
+  const sid = () => {
+    try {
+      const a = window.API && API.auth && API.auth();
+      const id = a && a.role === 'student' && a.student ? String(a.student.id || '').trim() : '';
+      if (id) return id.replace(/[^A-Za-z0-9_-]/g, '');
+    } catch (e) {}
+    try { return String(sessionStorage.getItem('el-plat-tid') || '').replace(/[^A-Za-z0-9_-]/g, ''); } catch (e) { return ''; }
+  };
+  const KEY = () => 'el-' + (window.SESSION_KEY || 'l2s1') + (sid() ? '-' + sid() : '') + '-v1';
+  try { if (sid()) localStorage.removeItem(LEGACY_KEY); } catch (e) {}
 
   /* ---------- state ---------- */
   const freshState = () => ({
@@ -44,7 +58,7 @@
     awarded: {}
   });
   let S;
-  try { S = JSON.parse(localStorage.getItem(KEY)); } catch (e) { S = null; }
+  try { S = JSON.parse(localStorage.getItem(KEY())); } catch (e) { S = null; }
   if (!S || !S.stages) S = freshState();
   /* a saved state made before a part existed has no key for it, and the router and the page both
      ask for that key: fill in every part the session declares, once, on load */
@@ -56,7 +70,7 @@
     if (typeof S.streakLast === 'undefined') S.streakLast = null; }
   EL.S = S;
   EL.fresh = freshState;
-  EL.save = () => { try { localStorage.setItem(KEY, JSON.stringify(EL.S)); } catch (e) {} };
+  EL.save = () => { try { localStorage.setItem(KEY(), JSON.stringify(EL.S)); } catch (e) {} };
   EL.reset = () => { EL.S = freshState(); EL.save(); EL.blobs.clear(); idbClear(); };
 
   /* ---------- i18n ---------- */
