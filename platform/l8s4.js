@@ -15,7 +15,8 @@ window.STAGES = [
  "writing",
  "speaking",
  "shadowing",
- "retrieval"
+ "retrieval",
+ "prep"
 ];
 window.COURSE = {
  "levelNow": 8,
@@ -1531,5 +1532,88 @@ window.PREP = {
    }
   }
  ],
- "wordsAudio": true
+ "wordsAudio": true,
+ "video": {
+  "title": {
+   "en": "Before Session 5: food and culture",
+   "ar": "قبل الجلسة 5: الأكل والثقافة"
+  },
+  "file": "l8s4-prep-s5.mp4",
+  "length": {
+   "en": "52 seconds",
+   "ar": "52 ثانية"
+  },
+  "covers": [
+   {
+    "en": "A family recipe that lives in the hands, not on paper",
+    "ar": "وصفة عيلة عايشة في الإيدين مش على ورق"
+   },
+   {
+    "en": "The words you need before Session 5",
+    "ar": "الكلمات اللي هتحتاجها قبل الجلسة 5"
+   }
+  ]
+ },
+ "videoQs": [
+  {
+   "id": "vq1",
+   "q": "What dish is the family's own?",
+   "o": [
+    "A lentil soup",
+    "A plate of koshari",
+    "A chicken stew",
+    "A bread pudding"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The narration says it is a lentil soup, and the recipe lives in her mother's hands.",
+    "ar": "التعليق بيقول إنها شوربة عدس، والوصفة في إيدين أمها."
+   }
+  },
+  {
+   "id": "vq2",
+   "q": "What are the ingredients named in the video?",
+   "o": [
+    "Rice, tomato and onion",
+    "Lentils, onion, garlic and cumin",
+    "Beans, carrot and parsley",
+    "Lentils, milk and sugar"
+   ],
+   "a": 1,
+   "why": {
+    "en": "Lentils, onion, garlic, and a little cumin.",
+    "ar": "عدس وبصل وتوم وشوية كمون."
+   }
+  },
+  {
+   "id": "vq3",
+   "q": "Where does the flavour come from, according to the narration?",
+   "o": [
+    "From how much you add",
+    "From when you season it",
+    "From how long you cook it",
+    "From the pot you use"
+   ],
+   "a": 1,
+   "why": {
+    "en": "The flavour comes from when you season it, not from how much you add.",
+    "ar": "الطعم بييجي من وقت التتبيل، مش من الكمية."
+   }
+  },
+  {
+   "id": "vq4",
+   "q": "Why is the dish still in the family?",
+   "o": [
+    "Because nobody outside likes it",
+    "Because the recipe is written on a piece of paper",
+    "Because the restaurant keeps it secret",
+    "Because it is only cooked at Ramadan"
+   ],
+   "a": 1,
+   "why": {
+    "en": "Nobody leaves without the recipe, written on a piece of paper by the door.",
+    "ar": "محدش بيمشي من غير الوصفة، مكتوبة على ورقة عند الباب."
+   }
+  }
+ ]
 };
