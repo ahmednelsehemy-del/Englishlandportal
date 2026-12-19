@@ -277,7 +277,7 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '20261220q';
+  const BUILD = '20261220r';
   const injected = {};
   const inject = (src) => {
     if (injected[src]) return injected[src];
@@ -772,7 +772,9 @@
       const r = await fetch(LEVELS.key(lvl, n, trk) + '.js?v=' + BUILD, { cache: 'no-store' });
       if (!r.ok) return 0;
       const m = /window\.STAGES\s*=\s*\[([\s\S]*?)\]/.exec(await r.text());
-      return m ? (m[1].match(/["']([a-z]+)["']/g) || []).map((x) => x.replace(/["']/g, '')) : [];
+      /* split on commas rather than scanning for quoted pairs: a quoted-pair scan silently skipped one
+         entry of this session's list, which made the home card read 0 of 9 over a ten-part session */
+      return m ? m[1].split(',').map((x) => x.trim().replace(/^["']|["']$/g, '').trim()).filter((x) => /^[a-z]+$/.test(x)) : [];
     } catch (e) { return []; }
   };
   SH.trkHtml = () => {    const a = auth();
