@@ -538,7 +538,7 @@ window.PREP = {
    "ar": "قبل الجلسة 3: الفلوس الذكية"
   },
   "file": "l8s2-prep-s3.mp4",
-  "minutes": 2,
+  "length": {"en": "1 minute 20", "ar": "دقيقة و20 ثانية"},
   "covers": [
    {
     "en": "The eight money words",
