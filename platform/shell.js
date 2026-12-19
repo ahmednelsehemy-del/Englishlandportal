@@ -277,7 +277,7 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '20261220k';
+  const BUILD = '20261220l';
   const injected = {};
   const inject = (src) => {
     if (injected[src]) return injected[src];
@@ -710,7 +710,9 @@
     SH.trk.busy = true; SH.trk.note = t('tTrkWaiting'); SH.render();
     let out = null;
     try { out = await API.classProgress(apiCourse, lecture); } catch (e) { out = { error: 'network' }; }
-    SH.trk.total = (await SH.partsOf(apiCourse, lecture)) || PARTS().length;
+    const declared = await SH.partsOf(apiCourse, lecture);
+    SH.trk.parts = declared.length ? declared : PARTS().map((p) => p.key);
+    SH.trk.total = SH.trk.parts.length;
     SH.trk.busy = false;
     if (!out || out.error) { SH.trk.rows = null; SH.trk.note = t('tTrkBad') + ' ' + ((out && out.error) || ''); SH.render(); return; }
     const by = {};
@@ -747,12 +749,12 @@
       const lvl = LEVELS.levelOf(apiCourse), trk = LEVELS.trackOf(apiCourse);
       const n = +String(lecture || '').replace(/[^0-9]/g, '');
       const s = LEVELS.session(lvl, n, trk);
-      if (!s || s.state !== 'built') return 0;
+      if (!s || s.state !== 'built') return [];
       const r = await fetch(LEVELS.key(lvl, n, trk) + '.js?v=' + BUILD, { cache: 'no-store' });
       if (!r.ok) return 0;
       const m = /window\.STAGES\s*=\s*\[([\s\S]*?)\]/.exec(await r.text());
-      return m ? (m[1].match(/["'][a-z]+["']/g) || []).length : 0;
-    } catch (e) { return 0; }
+      return m ? (m[1].match(/["']([a-z]+)["']/g) || []).map((x) => x.replace(/["']/g, '')) : [];
+    } catch (e) { return []; }
   };
   SH.trkHtml = () => {    const a = auth();
     const course = SH.rel.course, lecture = SH.rel.lecture;
@@ -763,7 +765,7 @@
     else {
       const started = people.filter((x) => SH.trk.rows[String(x.id || x['Student ID'] || '').trim()]);
       /* the total is the parts this session actually declares, not a number written into the label */
-      const parts = PARTS();
+      const parts = (SH.trk.parts && SH.trk.parts.length ? SH.trk.parts : PARTS().map((p) => p.key)).map((k) => stageBy(k)).filter(Boolean);
       const total = SH.trk.total || parts.length || 1;
       list = started.length
         ? '<ul class="sh-people">' + started.map((x) => {
