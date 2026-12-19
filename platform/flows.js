@@ -330,7 +330,8 @@
     const R = window.READING, st = STG().reading;
     /* each paragraph is a div, not a p: the meaning disclosure is a block, and a block inside a p
        makes the browser close the paragraph and drop the disclosure out of it */
-    const textHtml = `<h1>${esc(L(R.title))}</h1><div class="passage" dir="ltr" lang="en">${R.text.map((p, pi) => `<div class="pgh">${esc(p)}${EL.mean((R.textAr || [])[pi])}</div>`).join('')}</div>`;
+    const RPARAS = R.text || R.passage || [];
+    const textHtml = `<h1>${esc(L(R.title))}</h1><div class="passage" dir="ltr" lang="en">${RPARAS.map((p, pi) => `<div class="pgh">${esc(p)}${EL.mean((R.textAr || [])[pi])}</div>`).join('')}</div>`;
     if (st.run && st.run.personal) {
       const n = wc(st.personal), minW = R.personal.minWords || 10;
       /* the personal question is either its own object or the text itself, and the word minimum is
@@ -345,7 +346,7 @@
       return EL.shell('reading', `<p class="eyebrow">${t('question')} ${run.idx + 1} ${t('ofN')} ${items.length}</p><h1 class="q" dir="ltr" lang="en">${esc(it.q)}</h1>
         <div class="opts" role="radiogroup">${run.order[it.id].map((oi) => { const picked = ans === it.o[oi], rev = !!(run.rev && run.rev[it.id]); const cls = rev ? (oi === it.a ? 'ok' : picked ? 'no' : 'dim') : (picked ? 'sel' : ''); return `<button type="button" role="radio" aria-checked="${picked}" class="opt ${cls}" data-rans="${oi}" ${rev ? 'disabled' : ''}>${en(esc(it.o[oi]))}${rev && oi === it.a ? icon('check') : rev && picked ? icon('x') : ''}</button>`; }).join('')}</div>
         ${(run.rev && run.rev[it.id]) ? `<div class="qfb ${ans === it.o[it.a] ? 'ok' : 'no'}" role="status">${EL.tutor(ans === it.o[it.a] ? 'celebrating' : 'correcting', ans === it.o[it.a] ? 'rightL' : 'wrongL', null, { size: 56, cls: 'mini', seed: it.id })}<p class="qfb-h">${ans === it.o[it.a] ? t('correct') : t('wrong')}</p>${ans === it.o[it.a] ? '' : `<p class="qfb-a">${t('correctAnswer')}: <b dir="ltr" lang="en">${esc(it.o[it.a])}</b></p>`}<p class="qfb-w"><b>${t('why')}.</b> ${esc(L(it.why))}</p></div>` : ''}
-        <details class="tr"><summary>${t('rTextBack')}</summary><div class="tr-b passage" dir="ltr" lang="en">${R.text.map((p) => `<p>${esc(p)}</p>`).join('')}</div></details>
+        <details class="tr"><summary>${t('rTextBack')}</summary><div class="tr-b passage" dir="ltr" lang="en">${(R.text || R.passage || []).map((p) => `<p>${esc(p)}</p>`).join('')}</div></details>
         <div class="dots">${items.map((x, i) => `<i class="${run.ans[x.id] != null ? 'on' : ''} ${i === run.idx ? 'cur' : ''}"></i>`).join('')}</div>`,
         `${run.idx > 0 ? `<button class="btn ghost" type="button" data-rnav="-1">${icon('left', 'flip')}<span>${t('prev')}</span></button>` : '<span></span>'}
          ${last ? `<button class="btn primary" type="button" data-rnav="1" ${Object.keys(run.ans).length < items.length ? `data-act="locked" data-msg="${esc(t('answerAll'))}"` : ''}><span>${t('rPersonal')}</span>${icon('right', 'flip')}</button>` : `<button class="btn primary" type="button" data-rnav="1"><span>${t('next')}</span>${icon('right', 'flip')}</button>`}`, (run.idx + 1) / (items.length + 1));

@@ -509,6 +509,7 @@
   /* ---------- LISTENING ---------- */
   V.listen = (sub) => {
     const D = window.LISTEN, st = S().stages.listen, r = EL.route(), step = sub || 'home';
+    if (!D.points) D.points = [];
     const answered = D.qs.filter((q) => st.ans[q.id] != null).length, all = answered === D.qs.length;
     const steps = [
       { k: 'pre', href: EL.SP + '/listen/pre/1', title: t('lsPreTitle'), sub: t('lsPreSub', { n: D.points.length }), done: !!st.pre },
