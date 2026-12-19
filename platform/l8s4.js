@@ -339,8 +339,8 @@ window.PRACTICE = {
   "ar": "قواعد الجلسة دي، في مكان جديد"
  },
  "gBody": {
-  "en": "Eight questions on the session's own grammar: used to for a habit in the past that has stopped, and the past simple for what happened once. The people and the place are new, a swimmer in Alexandria, so nothing here is a memory test of the lecture.",
-  "ar": "تمانية أسئلة على قواعد الجلسة نفسها: used to لعادة في الماضي بطلت، والماضي البسيط للحاجة اللي حصلت مرة. الناس والمكان جداد، سباح في الإسكندرية، فمفيش سؤال بيختبر حفظ المحاضرة."
+  "en": "Eight questions on the grammar the lecture itself uses: used to for a habit that has stopped, and the present and past simple for facts and finished actions. The people and the place are new, a swimmer in Alexandria, so nothing here is a memory test of the lecture. Review of earlier sessions' grammar is not here; it has its own labelled part at the end of the session.",
+  "ar": "تمانية أسئلة على القواعد اللي المحاضرة نفسها بتستخدمها: used to لعادة بطلت، والمضارع والماضي البسيط للحقائق والأحداث اللي خلصت. الناس والمكان جداد، سباح في الإسكندرية، فمفيش سؤال بيختبر حفظ المحاضرة. مراجعة قواعد الجلسات اللي فاتت مش هنا؛ ليها جزء لوحده في آخر الجلسة."
  },
  "vIntro": {
   "en": "The words of the session, in new sentences",
@@ -357,12 +357,12 @@ window.PRACTICE = {
    "ctx": "At the pool",
    "q": "Sami ___ swim every morning, but he stopped two years ago.",
    "o": [
-    "use to",
-    "uses to",
     "used to",
-    "is used to"
+    "is used to",
+    "uses to",
+    "use to"
    ],
-   "a": 2,
+   "a": 0,
    "why": {
     "en": "A habit in the past that has stopped takes used to plus the base verb.",
     "ar": "عادة في الماضي بطلت بتاخد used to وبعدها الفعل الأساسي."
@@ -374,12 +374,12 @@ window.PRACTICE = {
    "ctx": "Last Tuesday",
    "q": "He ___ his shoulder at training last Tuesday.",
    "o": [
-    "hurt",
     "is hurting",
+    "hurt",
     "has hurt",
     "hurts"
    ],
-   "a": 0,
+   "a": 1,
    "why": {
     "en": "Last Tuesday is a finished time, so the past simple: hurt.",
     "ar": "الثلاثاء اللي فات وقت خلص، فالماضي البسيط: hurt."
@@ -388,18 +388,18 @@ window.PRACTICE = {
   {
    "id": "g3",
    "kind": "mc",
-   "ctx": "At the club",
-   "q": "She ___ a personal trainer for six months, and she still has one.",
+   "ctx": "After the first week",
+   "q": "He ___ too much in his first week, so he needed a week to recover.",
    "o": [
-    "have",
-    "having",
-    "had",
-    "has had"
+    "has done",
+    "does",
+    "did",
+    "is doing"
    ],
-   "a": 3,
+   "a": 2,
    "why": {
-    "en": "It started six months ago and is still true, so the present perfect: has had.",
-    "ar": "بدأت من ست شهور ولسه مستمرة، فالمضارع التام: has had."
+    "en": "The whole sentence is finished time, so the past simple: did.",
+    "ar": "الجملة كلها وقت خلص، فالماضي البسيط: did."
    }
   },
   {
@@ -408,12 +408,12 @@ window.PRACTICE = {
    "ctx": "Every week",
    "q": "He ___ at the pool three times a week now.",
    "o": [
+    "is training always",
     "train",
-    "trains",
     "training",
-    "is training always"
+    "trains"
    ],
-   "a": 1,
+   "a": 3,
    "why": {
     "en": "A regular fact now takes the simple present, and he needs the -s.",
     "ar": "حقيقة منتظمة دلوقتي بتاخد المضارع البسيط، ومع he بنزود s."
@@ -422,69 +422,69 @@ window.PRACTICE = {
   {
    "id": "g5",
    "kind": "mc",
-   "ctx": "At the doctor",
-   "q": "The doctor told him he ___ rest for a week.",
+   "ctx": "At the club",
+   "q": "He did not ___ to stretch before training, and now he always does.",
    "o": [
-    "must to",
-    "should to",
-    "has to",
-    "have to"
+    "use",
+    "used",
+    "uses",
+    "using"
    ],
-   "a": 2,
+   "a": 0,
    "why": {
-    "en": "He takes has to: must and should never take to, and have to needs has with he.",
-    "ar": "مع he بنقول has to؛ و must و should مش بياخدوا to."
+    "en": "After did not the base form: did not use to.",
+    "ar": "بعد did not بنستخدم الشكل الأساسي: did not use to."
    }
   },
   {
    "id": "g6",
    "kind": "mc",
-   "ctx": "After the injury",
-   "q": "He ___ recover from the injury before he swam again.",
-   "o": [
-    "must",
-    "has to",
-    "needs",
-    "had to"
-   ],
-   "a": 3,
-   "why": {
-    "en": "The whole sentence is in the past, so had to.",
-    "ar": "الجملة كلها في الماضي، فبنقول had to."
-   }
-  },
-  {
-   "id": "g7",
-   "kind": "mc",
    "ctx": "On the phone",
    "q": "___ you use to play football when you were at school?",
    "o": [
-    "Did",
-    "Were",
     "Do",
-    "Does"
+    "Does",
+    "Were",
+    "Did"
    ],
-   "a": 0,
+   "a": 3,
    "why": {
     "en": "Used to in a question takes did, and used becomes use.",
     "ar": "used to في السؤال بتاخد did، و used بتبقى use."
    }
   },
   {
-   "id": "g8",
+   "id": "g7",
    "kind": "mc",
-   "ctx": "At the club",
-   "q": "He did not ___ to stretch before training, and now he always does.",
+   "ctx": "Two years ago",
+   "q": "She ___ a small school of her own two years ago.",
    "o": [
-    "used",
-    "use",
-    "uses",
-    "using"
+    "opens",
+    "opened",
+    "has opened",
+    "is opening"
    ],
    "a": 1,
    "why": {
-    "en": "After did not the base form: did not use to.",
-    "ar": "بعد did not بنستخدم الشكل الأساسي: did not use to."
+    "en": "Two years ago is finished time, so the past simple: opened.",
+    "ar": "من سنتين وقت خلص، فالماضي البسيط: opened."
+   }
+  },
+  {
+   "id": "g8",
+   "kind": "mc",
+   "ctx": "Every child",
+   "q": "She ___ one realistic goal with each child.",
+   "o": [
+    "set",
+    "setting",
+    "sets",
+    "is set"
+   ],
+   "a": 2,
+   "why": {
+    "en": "A regular habit with she takes the simple present and the -s: sets.",
+    "ar": "عادة منتظمة مع she بتاخد المضارع البسيط و s: sets."
    }
   },
   {

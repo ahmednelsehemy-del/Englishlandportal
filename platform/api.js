@@ -46,7 +46,12 @@
   API.auth = () => read(AK, null);
   /* the release rows belong to the student who was signed in, so they go with the sign-out: on a shared
      family phone the next child must not inherit the first child's open lectures. */
-  API.signOut = () => { try { localStorage.removeItem(AK); localStorage.removeItem(RK); } catch (e) {} changed(); };
+  API.signOut = () => { try {
+    localStorage.removeItem(AK); localStorage.removeItem(RK);
+    /* a shared phone must not keep anyone's password behind after a sign-out, even for the rest of the tab */
+    Object.keys(sessionStorage).filter((k) => k.indexOf('el-p-') === 0).forEach((k) => sessionStorage.removeItem(k));
+    Object.keys(localStorage).filter((k) => k.indexOf('el-p-') === 0).forEach((k) => localStorage.removeItem(k));
+  } catch (e) {} changed(); };
   /* Sign-in goes by POST once the new script is live (the closed version adds it). The version running
      today answers login on GET only, so a POST that comes back "unknown action" is retried as a GET
      instead of showing the student an error. Nothing else changes at deploy time. */
@@ -89,7 +94,7 @@
   API.passFor = (id) => { try { return sessionStorage.getItem('el-p-' + id) || ''; } catch (e) { return ''; } };
   /* the password is kept for the tab only, on purpose: a shared phone must not remember it. When the
      tab loses it, the sign-in goes with it and the student is asked again, with the queue untouched. */
-  API.authLost = () => { try { localStorage.removeItem(AK); localStorage.removeItem(RK); } catch (e) {} changed(); try { if (String(location.hash).indexOf('#/login') < 0) location.hash = '#/login'; } catch (e) {} };
+  API.authLost = () => { try { localStorage.removeItem(AK); localStorage.removeItem(RK); Object.keys(sessionStorage).filter((k) => k.indexOf('el-p-') === 0).forEach((k) => sessionStorage.removeItem(k)); } catch (e) {} changed(); try { if (String(location.hash).indexOf('#/login') < 0) location.hash = '#/login'; } catch (e) {} };
 
   /* ---------- tasks ---------- */
   API.tasks = (id) => { const c = read(TK, null); return c && c.id === id ? c.tasks : []; };
