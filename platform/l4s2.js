@@ -68,7 +68,15 @@ window.STUDY = [
  lead: { en: 'The other page. Six questions with their words in the wrong order, and one is done: name / What\'s / first / your becomes What\'s your first name? Put the other five in order, then answer every question about yourself.', ar: 'النص التانية ست أسئلة كلماتها مبعوترة، وواحدة معمولة: name / What\'s / first / your تبقى What\'s your first name؟ رتّب الخمسة التانية، وبعدين جاوب كل سؤال عن نفسك.' },
  figs: [
  { img: 'img-l4s2-aboutyou.png',
- cap: { en: 'unscramble the questions, then answer them with your own information. 1 What\'s your first name? 2 Do you have a full-time job? 3 Does your best friend live nearby? 4 What do you do on weekends? 5 What does your neighbour do for a living? 6 Do you live alone?', ar: 'رتّب الأسئلة، وبعدين جاوبها بمعلوماتك. 1 What\'s your first name؟ 2 Do you have a full-time job؟ 3 Does your best friend live nearby؟ 4 What do you do on weekends؟ 5 What does your neighbour do for a living؟ 6 Do you live alone؟' } }
+ cap: { en: 'Unscramble each question, type it in the box, then press Check. The first one is the example. When the six are right, answer each question out loud about yourself.', ar: 'رتّب كل سؤال، اكتبه في الخانة، وبعدها اضغط تحقق. الأول مثال. لما الستة يبقوا صح، جاوب كل سؤال بصوت عالي عن نفسك.' },
+ items: [
+   {"q": "name / What's / first / your ?", "a": ["What's your first name?", "What is your first name?", "Whats your first name?"], "ex": true},
+   {"q": "full-time / a / Do / have / you / job ?", "a": ["Do you have a full-time job?", "Do you have a full time job?"]},
+   {"q": "live / best friend / Does / your / nearby ?", "a": ["Does your best friend live nearby?"]},
+   {"q": "weekends / What / do / on / you / do ?", "a": ["What do you do on weekends?", "What do you do at weekends?"]},
+   {"q": "does / your neighbor / What / for a living / do ?", "a": ["What does your neighbor do for a living?", "What does your neighbour do for a living?"]},
+   {"q": "live / Do / alone / you ?", "a": ["Do you live alone?"]}
+ ] }
  ],
  },
 
