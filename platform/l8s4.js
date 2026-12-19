@@ -1552,7 +1552,8 @@ window.PREP = {
     "en": "The words you need before Session 5",
     "ar": "الكلمات اللي هتحتاجها قبل الجلسة 5"
    }
-  ]
+  ],
+  "poster": "l8s4-prep-poster.jpg"
  },
  "videoQs": [
   {
