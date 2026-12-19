@@ -51,6 +51,7 @@
       tRelSending: 'Sending to the sheet…', tRelSaved: 'Saved to the sheet:', tRelFailed: 'The sheet did not accept it. Try again.',
       tRelNoPass: 'Sign in again so your password is at hand for the sheet.', tRelGroup: 'Group', tRelLecture: 'Lecture',
       tTrk: 'Progress for this group', tTrkLoad: 'Show progress', tTrkParts: '{n} of {t} parts', tTrkBest: 'best {n}', tTrkBestOf: 'best {n} of {m}',
+      tTrkPartNames: { lecture: 'the lecture', grammar: 'grammar', vocab: 'vocabulary', listen: 'listening', reading: 'reading', writing: 'writing', speaking: 'speaking', shadowing: 'shadowing', retrieval: 'spaced retrieval', prep: 'preparation for the next session', story: 'the story' },
       tTrkMiss: 'not done: {s}', tTrkWOpen: 'Open the writing', tTrkWNone: 'The paragraph was not sent with this result.', tTrkFeedback: 'Your feedback', tTrkScore: '{n} of {m}',
       tGroupEmpty: 'No students in this group yet.', tGroupIn: 'In this group ({n})',
       tTrkNone: 'Nobody in this group has started this lecture yet.', tTrkWaiting: 'Loading from the sheet…', tTrkBad: 'The sheet did not answer.',
@@ -71,6 +72,7 @@
       tRelSending: 'جارٍ الإرسال للشيت…', tRelSaved: 'تم الحفظ في الشيت:', tRelFailed: 'الشيت لم يقبل الطلب. جرّب تاني.',
       tRelNoPass: 'سجّل الدخول تاني عشان كلمة السر تكون متاحة للشيت.', tRelGroup: 'المجموعة', tRelLecture: 'المحاضرة',
       tTrk: 'تقدم المجموعة', tTrkLoad: 'اعرض التقدم', tTrkParts: '{n} من {t} أجزاء', tTrkBest: 'أفضل {n}', tTrkBestOf: 'أفضل {n} من {m}',
+      tTrkPartNames: { lecture: 'المحاضرة', grammar: 'القواعد', vocab: 'المفردات', listen: 'الاستماع', reading: 'القراءة', writing: 'الكتابة', speaking: 'التحدث', shadowing: 'التقليد الصوتي', retrieval: 'الاسترجاع المتباعد', prep: 'التحضير للجلسة القادمة', story: 'القصة' },
       tTrkMiss: 'لم يُنجز: {s}', tTrkWOpen: 'افتح الكتابة', tTrkWNone: 'الفقرة لم تُرسل مع هذه النتيجة.', tTrkFeedback: 'ملاحظاتك', tTrkScore: '{n} من {m}',
       tGroupEmpty: 'مفيش طلاب في المجموعة دي لسه.', tGroupIn: 'في المجموعة ({n})',
       tTrkNone: 'محدش في المجموعة بدأ المحاضرة دي لسه.', tTrkWaiting: 'جارٍ القراءة من الشيت…', tTrkBad: 'الشيت لم يجب.',
@@ -275,7 +277,7 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '20261220j';
+  const BUILD = '20261220k';
   const injected = {};
   const inject = (src) => {
     if (injected[src]) return injected[src];
@@ -771,7 +773,7 @@
             const ln = rec.audio && rec.audio.seconds ? ' · ' + esc(rec.audio.seconds + 's') : '';
             const best = rec.best ? (rec.best.max ? t('tTrkBestOf', { n: rec.best.score, m: rec.best.max }) : t('tTrkBest', { n: rec.best.score })) : '';
             /* a part he has not done is named, so the teacher can see which one is missing, not just a smaller number */
-            const miss = parts.filter((p) => !rec.stages[p.sheet]).map((p) => { const s = t('st_' + p.key); return s && s !== 'st_' + p.key ? s : p.key; });
+            const names = t('tTrkPartNames') || {}; const miss = parts.filter((p) => !rec.stages[p.sheet]).map((p) => names[p.key] || p.key);
             const ml = miss.length && miss.length < total ? '<span class="muted xs">' + esc(t('tTrkMiss', { s: miss.join(' · ') })) + '</span>' : '';
             let w = '';
             if (rec.writing) {
