@@ -41,7 +41,7 @@
       wlH1: 'English, in the order your class actually runs.', wlLead: 'Sixteen levels, A1 to B2. A lecture opens after the live class, so nobody works ahead.',
       wlSignin: 'Sign in', savingNow: 'Saving…', notSaved: 'Not saved yet', queueTitle: 'Not saved yet.', queueNote: '{n} part(s) are finished here but have not reached your teacher yet. Keep this page open, or come back to it later, and they will go by themselves.', retrySave: 'Try again', queueSaved: 'Saved to your teacher.', susTitle: 'Your account is on hold', susBody: 'The office has paused your lessons until the payment is recorded. Nothing you finished is lost.', susWhat: 'Talk to the office at the academy, or ask your parent to call them. When it is settled, sign in again and your work is here.', wlFoot: 'Your teacher gives you your login.',
       lgH1: 'Sign in', lgSub: 'Use the ID and password your teacher gave you.', lgId: 'Your ID', lgPass: 'Password', lgGo: 'Sign in', lgErr: 'That ID and password did not match. Check them and try again.', lgNeed: 'Write your ID and password.',
-      hbHi: 'Welcome back', hbNext: 'Next', hbGo: 'Continue', hbClass: 'Your class', hbCourse: 'Course', hbGroup: 'Group', hbSchedule: 'Class time', hbTeacher: 'Teacher', hbProgress: '{n} of {t} parts done', hbPay: 'Payment', hbSync: 'Saved here, sending…', hbOffline: 'Saved here. It will send when you are back online.', hbAll: 'You finished this session.', hbPath: 'Your path', hbTeacher2: 'Teacher screen', hbNone: 'Nothing to open yet', hbNoneBody: 'Your level does not have a lecture on the platform yet. The lecture built so far is Level 2, Session 1.', hbPreview: 'Open Level 2, Session 1', hbPreviewOn: 'Preview: Level {l}, Session {n}. Your own level is not built yet.',
+      hbHi: 'Welcome back', hbNext: 'Next', hbGo: 'Continue', hbClass: 'Your class', hbCourse: 'Course', hbGroup: 'Group', hbSchedule: 'Class time', hbTeacher: 'Teacher', hbProgress: '{n} of {t} parts done', hbProgressN: '{n} parts done', hbPay: 'Payment', hbSync: 'Saved here, sending…', hbOffline: 'Saved here. It will send when you are back online.', hbAll: 'You finished this session.', hbPath: 'Your path', hbTeacher2: 'Teacher screen', hbNone: 'Nothing to open yet', hbNoneBody: 'Your level does not have a lecture on the platform yet. The lecture built so far is Level 2, Session 1.', hbPreview: 'Open Level 2, Session 1', hbPreviewOn: 'Preview: Level {l}, Session {n}. Your own level is not built yet.',
       pthTitle: 'Your path to B2', pthSub: 'Sixteen levels. Four in each band.', pthNow: 'You are here', lvl: 'Level', sess: 'Session',
       stOpen: 'Open', stLocked: 'Locked', stDone: 'Done', stDeck: 'Not built yet', stNone: 'No material yet', stWhy: 'Opens after the session before it',
       sesTitle: 'Session', sesBack: 'Path', sesNotOpen: 'Your teacher has not opened this lecture yet.', sesLocked: 'This session has no material on the platform yet.', sesStageLocked: 'Finish "{s}" first.', sesParts: '{n} of {t} parts done', sesOpening: 'Opening the session', sesSlow: 'It is taking longer than usual. If nothing happens, try again.',
@@ -62,7 +62,7 @@
       wlH1: 'إنجليزي بترتيب حصتك.', wlLead: 'ستة عشر مستوى من A1 إلى B2. تُفتح المحاضرة بعد الحصة المباشرة حتى لا يتقدم أحد.',
       wlSignin: 'تسجيل الدخول', savingNow: 'جارٍ الحفظ…', notSaved: 'لسه متحفظش', queueTitle: 'لسه متحفظش.', queueNote: '{n} جزء خلصته هنا ولسه موصلش لمعلمك. سيب الصفحة مفتوحة أو ارجع لها بعدين، وهيروحوا لوحدهم.', retrySave: 'جرّب تاني', queueSaved: 'اتحفظ لمعلمك.', susTitle: 'حسابك موقوف مؤقتاً', susBody: 'المكتب وقّف الدروس لحد ما الدفع يتسجل. أي حاجة خلصتها محفوظة.', susWhat: 'كلّم المكتب في الأكاديمية، أو خلّي والدك أو والدتك يتصلوا بيهم. أول ما الموضوع يتحل، سجّل الدخول تاني وشغلك موجود.', wlFoot: 'معلمك هو من يعطيك بيانات الدخول.',
       lgH1: 'تسجيل الدخول', lgSub: 'استخدم الـ ID وكلمة المرور من معلمك.', lgId: 'الـ ID', lgPass: 'كلمة المرور', lgGo: 'دخول', lgErr: 'الـ ID أو كلمة المرور غير صحيحة. راجعها وحاول مرة أخرى.', lgNeed: 'اكتب الـ ID وكلمة المرور.',
-      hbHi: 'أهلاً بعودتك', hbNext: 'التالي', hbGo: 'متابعة', hbClass: 'فصلك', hbCourse: 'الكورس', hbGroup: 'المجموعة', hbSchedule: 'موعد الحصة', hbTeacher: 'المعلم', hbProgress: 'أُنجز {n} من {t} أجزاء', hbPay: 'الدفع', hbSync: 'محفوظ هنا، جارٍ الإرسال…', hbOffline: 'محفوظ هنا. سيُرسل عند عودة الاتصال.', hbAll: 'أنهيت هذه الجلسة.', hbPath: 'المسار', hbTeacher2: 'شاشة المعلم', hbNone: 'لا يوجد ما يُفتح بعد', hbNoneBody: 'مستواك ليس له محاضرة على المنصة بعد. المحاضرة المبنية حتى الآن هي المستوى 2، الجلسة 1.', hbPreview: 'افتح المستوى 2، الجلسة 1', hbPreviewOn: 'معاينة: المستوى {l}، الجلسة {n}. مستواك لم يُبنَ بعد.',
+      hbHi: 'أهلاً بعودتك', hbNext: 'التالي', hbGo: 'متابعة', hbClass: 'فصلك', hbCourse: 'الكورس', hbGroup: 'المجموعة', hbSchedule: 'موعد الحصة', hbTeacher: 'المعلم', hbProgress: 'أُنجز {n} من {t} أجزاء', hbProgressN: 'أُنجز {n} جزءاً', hbPay: 'الدفع', hbSync: 'محفوظ هنا، جارٍ الإرسال…', hbOffline: 'محفوظ هنا. سيُرسل عند عودة الاتصال.', hbAll: 'أنهيت هذه الجلسة.', hbPath: 'المسار', hbTeacher2: 'شاشة المعلم', hbNone: 'لا يوجد ما يُفتح بعد', hbNoneBody: 'مستواك ليس له محاضرة على المنصة بعد. المحاضرة المبنية حتى الآن هي المستوى 2، الجلسة 1.', hbPreview: 'افتح المستوى 2، الجلسة 1', hbPreviewOn: 'معاينة: المستوى {l}، الجلسة {n}. مستواك لم يُبنَ بعد.',
       pthTitle: 'طريقك إلى B2', pthSub: 'ستة عشر مستوى، أربعة في كل نطاق.', pthNow: 'أنت هنا', lvl: 'المستوى', sess: 'الجلسة',
       stOpen: 'مفتوحة', stLocked: 'مغلقة', stDone: 'تم', stDeck: 'لم تُبنَ بعد', stNone: 'لا يوجد محتوى بعد', stWhy: 'تفتح بعد الجلسة التي قبلها',
       sesTitle: 'الجلسة', sesBack: 'المسار', sesNotOpen: 'معلمك لم يفتح هذه المحاضرة بعد.', sesLocked: 'هذه الجلسة ليس لها محتوى على المنصة بعد.', sesStageLocked: 'أنهِ "{s}" أولاً.', sesParts: 'أُنجز {n} من {t} أجزاء', sesOpening: 'بنجهّز الجلسة', sesSlow: 'التحميل بياخد وقت أكتر من العادي. لو مفيش حاجة بتحصل، جرّب تاني.',
@@ -277,7 +277,7 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '20261220p';
+  const BUILD = '20261220q';
   const injected = {};
   const inject = (src) => {
     if (injected[src]) return injected[src];
@@ -481,6 +481,8 @@
     const done = SH.doneCount();
     const pend = API.pending();
     const sessionTitle = (LEVELS.session(SH.level(), n, SH.track()).title || {});
+    /* the meter and the total both come from the session's declared parts, so the two never disagree */
+    SH.fillHomeTotal(LEVELS.course(SH.level()), SH.lectureKey(n));
     return bar({ title: '<span>' + esc(t('hbHi')) + '</span>', end: '<button class="icon-btn" type="button" data-act="signout" aria-label="' + esc(t('signOut')) + '">' + icon('user') + '</button>' }) +
       '<main class="page">' +
       '<h1 class="el-hi">' + esc(s.name || '') + '</h1>' +
@@ -488,8 +490,8 @@
       (pend ? '<p class="sh-sync">' + icon('cloud') + '<span>' + (navigator.onLine ? t('hbSync') : t('hbOffline')) + '</span></p>' : '') +
       ((next || SH.preview() || LEVELS.firstBuilt(SH.ownLevel(), SH.ownTrack())) ? '<section class="card pad el-level"><div class="el-level-top"><span class="el-badge">' + LEVELS.bandOf(SH.level(), SH.track()) + '</span>' +
       '<div><b>' + esc(t('sesTitle')) + ' ' + n + (sessionTitle[L()] ? ' · ' + esc(sessionTitle[L()]) : '') + '</b>' +
-      '<small class="muted">' + esc(t('hbProgress', { n: done, t: PARTS().length })) + '</small></div></div>' +
-      '<div class="el-meter"><i style="width:' + Math.round(done / PARTS().length * 100) + '%"></i></div></section>' : '') +
+      '<small class="muted">' + esc(SH.homeTotal ? t('hbProgress', { n: done, t: SH.homeTotal }) : t('hbProgressN', { n: done })) + '</small></div></div>' +
+      '<div class="el-meter"><i style="width:' + Math.round(done / Math.max(SH.homeTotal || PARTS().length, 1) * 100) + '%"></i></div></section>' : '') +
       (next
         ? '<section class="card pad el-next"><p class="eyebrow">' + t('hbNext') + '</p><h2 class="h3">' + icon(next.icon) + ' ' + esc(SH.stageName(next.key)) + '</h2>' +
           '<a class="btn primary" href="#/session/' + n + '/' + next.key + '"><span>' + t('hbGo') + '</span>' + icon('right', 'flip') + '</a></section>'
@@ -744,6 +746,23 @@
   };
   /* how many parts this session really has: read from the session's own content file, the same list the
      student's session shows, without running it here or touching the globals a student page is using */
+  /* the home card counts the parts the session really declares. The declared list lives in the
+     session's own content file, which the home screen has not loaded, so the total is fetched once
+     and remembered; until it is known the card says how many are done and claims no total, which is
+     better than a number that contradicts the session page. */
+  SH.homeTotal = 0;
+  SH.homeTotalKey = '';
+  SH.fillHomeTotal = (course, lecture) => {
+    const key = String(course || '') + '|' + String(lecture || '');
+    if (SH.homeTotalKey === key && SH.homeTotal) return;
+    SH.homeTotalKey = key;
+    SH.partsOf(course, lecture).then((list) => {
+      const n = (list || []).length;
+      if (!n || SH.homeTotalKey !== key) return;
+      SH.homeTotal = n;
+      try { SH.render(); } catch (e) {}
+    });
+  };
   SH.partsOf = async (apiCourse, lecture) => {
     try {
       const lvl = LEVELS.levelOf(apiCourse), trk = LEVELS.trackOf(apiCourse);
