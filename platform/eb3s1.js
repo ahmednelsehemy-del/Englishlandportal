@@ -283,55 +283,77 @@ window.STUDY = [
   ]
  },
  {
-  "id": "grammar",
-  "type": "grammar",
-  "src": "session grammar, from the unit's be lesson",
-  "title": {
-   "en": "Grammar: is and are, and the questions with be",
-   "ar": "القواعد: is و are والأسئلة بفعل be"
-  },
-  "lead": {
-   "en": "One person takes is, two or more take are. To ask, put is or are first: Is she British? To ask about the country, start with Where: Where is she from? To say no, use isn't or aren't.",
-   "ar": "شخص واحد بياخد is، واتنين أو أكتر بياخدوا are. للسؤال، قدّم is أو are: Is she British? ولو بتسأل عن البلد، ابدأ بـ Where: Where is she from? وللنفي استخدم isn't أو aren't."
-  },
-  "rows": [
-   {
-    "q": "Adele is British.",
-    "a": {
-     "en": "One person takes is.",
-     "ar": "شخص واحد بياخد is."
-    }
-   },
-   {
-    "q": "Adele and Ed Sheeran are British.",
-    "a": {
-     "en": "Two people take are.",
-     "ar": "شخصين بياخدوا are."
-    }
-   },
-   {
-    "q": "Is she American? — No, she isn't.",
-    "a": {
-     "en": "The question puts is first; the short answer repeats it.",
-     "ar": "السؤال بيقدّم is، والإجابة القصيرة بتعيدها."
-    }
-   },
-   {
-    "q": "Where is she from? — She is from London.",
-    "a": {
-     "en": "Where asks about the country or the city.",
-     "ar": "Where بتسأل عن البلد أو المدينة."
-    }
-   },
-   {
-    "q": "They are not Mexican. — They aren't Mexican.",
-    "a": {
-     "en": "Two people take aren't.",
-     "ar": "اتنين بياخدوا aren't."
-    }
-   }
-  ]
+ "id": "grammar",
+ "type": "grammar",
+ "src": "session grammar, from the unit's be lesson",
+ "title": {
+  "en": "Grammar: is and are, and the questions with be",
+  "ar": "القواعد: is و are والأسئلة بفعل be"
  },
+ "lead": {
+  "en": "One person takes is, two or more take are. To ask, put is or are first: Is she British? To ask about the country, start with Where: Where is she from? To say no, use isn't or aren't.",
+  "ar": "شخص واحد بياخد is، واتنين أو أكتر بياخدوا are. للسؤال، قدّم is أو are: Is she British? ولو بتسأل عن البلد، ابدأ بـ Where: Where is she from? وللنفي استخدم isn't أو aren't."
+ },
+ "rows": [
+  {
+   "q": "Adele is British.",
+   "a": {
+    "en": "One person takes is.",
+    "ar": "شخص واحد بياخد is."
+   }
+  },
+  {
+   "q": "Adele and Ed Sheeran are British.",
+   "a": {
+    "en": "Two people take are.",
+    "ar": "شخصين بياخدوا are."
+   }
+  },
+  {
+   "q": "Is she American? — No, she isn't.",
+   "a": {
+    "en": "The question puts is first; the short answer repeats it.",
+    "ar": "السؤال بيقدّم is، والإجابة القصيرة بتعيدها."
+   }
+  },
+  {
+   "q": "Where is she from? — She is from London.",
+   "a": {
+    "en": "Where asks about the country or the city.",
+    "ar": "Where بتسأل عن البلد أو المدينة."
+   }
+  },
+  {
+   "q": "They are not Mexican. — They aren't Mexican.",
+   "a": {
+    "en": "Two people take aren't.",
+    "ar": "اتنين بياخدوا aren't."
+   }
+  }
+ ],
+ "rules": [
+  {
+   "en": "One person takes is: Adele is British.",
+   "ar": "شخص واحد بياخد is: Adele is British."
+  },
+  {
+   "en": "Two or more take are: Adele and Ed are British.",
+   "ar": "اتنين أو أكتر بياخدوا are: Adele and Ed are British."
+  },
+  {
+   "en": "A question puts is or are first: Is she American?",
+   "ar": "السؤال بيقدّم is أو are: Is she American?"
+  },
+  {
+   "en": "A negative adds not: she isn't, they aren't.",
+   "ar": "النفي بيضيف not: she isn't و they aren't."
+  },
+  {
+   "en": "Where asks about the country or the city: Where is she from?",
+   "ar": "Where بتسأل عن البلد أو المدينة: Where is she from?"
+  }
+ ]
+},
  {
   "id": "stars",
   "type": "phrases",
