@@ -371,13 +371,13 @@
      try does Show answers appear. The completed lines must never sit under the picture: that hands
      the answers over before the student has done anything. */
   /* a scan that prints the answers must not hand them over before the attempt: the cleaned
-     version is shown first, the real page only after Check */
+     version stays until the student asks for the answers, so Check alone does not reveal them */
   function wbImg(cardId, f) {
     if (!f.imgClean) return f.img;
     const fid = f.id || (cardId + '-' + String(f.img || 'fig').replace(/[^a-z0-9]+/gi, ''));
     const lec = (S().stages && S().stages.lecture) || {};
     const st = (lec.workbook || {})[fid] || {};
-    return st.checked ? f.img : f.imgClean;
+    return st.show ? f.img : f.imgClean;
   }
   const wbNorm = (x) => String(x == null ? '' : x).toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[^a-z0-9']+/g, ' ').trim();
   function wbFig(cardId, f) {
