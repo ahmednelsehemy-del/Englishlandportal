@@ -273,7 +273,7 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '20261219h';
+  const BUILD = '20261219i';
   const injected = {};
   const inject = (src) => {
     if (injected[src]) return injected[src];
@@ -830,10 +830,14 @@
       Object.keys(all).forEach((k) => { const t = all[k]; if (k.indexOf(pre) === 0 && t && t.url && (!best || String(t.at) > String(best.at))) best = t; });
       if (best) audio = { url: best.url, seconds: best.seconds };
     }
+    /* the session on screen, not the student's default: a student in Session 2 must not have that work
+       written against Session 1 in the teacher's sheet */
+    const ms = /#\/session\/(\d+)/.exec(location.hash || '');
+    const sessN = ms ? +ms[1] : SH.sessionNow();
     API.saveTask({
-      course: a.student.course || '', lecture: SH.lectureKey(SH.sessionNow()),
+      course: a.student.course || '', lecture: SH.lectureKey(sessN),
       stage: st.sheet, status: 'done', score: score, max: max,
-      detail: JSON.stringify(Object.assign({ level: SH.level(), session: SH.sessionNow(), at: new Date().toISOString() }, (audio ? { audio: audio.url, seconds: audio.seconds } : {})))
+      detail: JSON.stringify(Object.assign({ level: SH.level(), session: sessN, at: new Date().toISOString() }, (audio ? { audio: audio.url, seconds: audio.seconds } : {})))
     });
   };
 
