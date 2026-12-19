@@ -367,13 +367,39 @@
     });
   }
   function studyCard(c) { const x = studyCard0(c); const tt = STUTOR[c.type]; return x.replace(/<\/h1>/, '</h1>' + (tt ? EL.tutor(tt[0], tt[1], null, { size: 66, cls: 'mini' }) : '')); }
+  /* a review exercise from the book: the student fills the blanks, presses Check, and only after a
+     try does Show answers appear. The completed lines must never sit under the picture: that hands
+     the answers over before the student has done anything. */
+  const wbNorm = (x) => String(x == null ? '' : x).toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[^a-z0-9']+/g, ' ').trim();
+  function wbFig(cardId, f) {
+    const all = S().stages.lecture.workbook || (S().stages.lecture.workbook = {});
+    const st = all[f.id] || (all[f.id] = { ans: {}, checked: false, show: false });
+    const ans = st.ans || {}, checked = !!st.checked, show = !!st.show;
+    const rows = (f.items || []).map((it, i) => {
+      const parts = String(it.q || '').split('___');
+      const val = ans[i] == null ? '' : ans[i];
+      const ok = (Array.isArray(it.a) ? it.a : [it.a]).some((x) => wbNorm(val) === wbNorm(x));
+      const cls = !checked ? '' : ok ? 'ok' : 'no';
+      const field = show
+        ? `<b class="wb-a" dir="ltr" lang="en">${esc(Array.isArray(it.a) ? it.a[0] : it.a)}</b>`
+        : `<input class="wb-in ${cls}" type="text" dir="ltr" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false" data-wb-in="${esc(f.id)}:${i}" value="${esc(val)}" aria-label="${esc(t('wbBlank'))} ${i + 1}">`;
+      return `<li class="wb-row ${cls}">${en(esc(parts[0] || ''))}${field}${en(esc(parts.slice(1).join(' ')))}${checked && !show ? (ok ? `<span class="wb-mark ok">${icon('check')}</span>` : `<span class="wb-mark no">${icon('x')}</span>`) : ''}</li>`;
+    }).join('');
+    const right = (f.items || []).filter((it, i) => (Array.isArray(it.a) ? it.a : [it.a]).some((x) => wbNorm(ans[i]) === wbNorm(x))).length;
+    const foot = `<div class="wb-foot">
+      <button class="btn primary small" type="button" data-wb-check="${esc(f.id)}">${esc(t('wbCheck'))}</button>
+      ${checked ? `<button class="btn ghost small" type="button" data-wb-show="${esc(f.id)}" ${show ? 'disabled' : ''}>${esc(t('wbShow'))}</button>` : `<span class="muted sm">${esc(t('wbAfterTry'))}</span>`}
+      ${checked ? `<span class="muted sm">${right}/${(f.items || []).length}</span>` : ''}</div>`;
+    return `<figcaption><p class="muted sm">${esc(L(f.cap))}</p><ol class="wb" dir="ltr" lang="en">${rows}</ol>${foot}</figcaption>`;
+  }
+
   function studyCard0(c) {
     if (c.type === 'how') return `<h1>${esc(L(c.title))}</h1><dl class="facts">${c.facts.map((f) => `<div><dt>${esc(L(f.k))}</dt><dd>${esc(L(f.v))}</dd></div>`).join('')}</dl>
       <h2 class="h3 sec">${esc(L(c.rulesTitle))}</h2>${tickList(c, c.rules, 'Tick each one as you do it')}${c.qs ? qsBlock(c) : ''}`;
     if (c.type === 'vocab') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}<div class="vgrid">${c.items.map((v) => `<figure class="vcard"><img src="${v.img}" alt="" loading="lazy"><figcaption>${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}${en('<small>' + esc(v.ex) + '</small>', 'ex')}</figcaption></figure>`).join('')}</div>${vfBlock(c)}`;
     if (c.type === 'pics') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}
       ${c.audio ? `<div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Listening' })}</div>` : ''}
-      <div class="pics">${(c.figs || []).map((f) => `<figure class="pic"><img src="${f.img}" alt="" loading="lazy" onerror="this.parentNode.style.display='none'"><figcaption>${String(L(f.cap) || '').split(/(?<=[.!?])\s+/).map((x) => x.trim()).filter(Boolean).map((x) => `<button class="say-line bare cap-line" type="button" data-say="${esc(x)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(x)}</span>${icon('ear')}</button>`).join('')}</figcaption>${(f.words && f.words.length) ? `<ul class="pic-words">${f.words.map((w) => `<li class="${w.ok ? 'ok' : ''}"><button class="say-line bare" type="button" data-say="${esc(w.en)}" aria-label="${esc(t('sayIt'))}"><span class="say-t"><b dir="ltr" lang="en">${esc(w.en)}</b><span class="pron" dir="rtl" lang="ar">${esc(w.pron)}</span><span class="war" dir="rtl" lang="ar">${esc(w.ar)}</span></span>${icon('ear')}</button></li>`).join('')}</ul>` : ''}</figure>`).join('')}</div>`;
+      <div class="pics">${(c.figs || []).map((f) => `<figure class="pic"><img src="${f.img}" alt="" loading="lazy" onerror="this.parentNode.style.display='none'">${(f.items && f.items.length) ? wbFig(c.id, f) : `<figcaption>${String(L(f.cap) || '').split(/(?<=[.!?])\s+/).map((x) => x.trim()).filter(Boolean).map((x) => `<button class="say-line bare cap-line" type="button" data-say="${esc(x)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(x)}</span>${icon('ear')}</button>`).join('')}</figcaption>`}${(f.words && f.words.length) ? `<ul class="pic-words">${f.words.map((w) => `<li class="${w.ok ? 'ok' : ''}"><button class="say-line bare" type="button" data-say="${esc(w.en)}" aria-label="${esc(t('sayIt'))}"><span class="say-t"><b dir="ltr" lang="en">${esc(w.en)}</b><span class="pron" dir="rtl" lang="ar">${esc(w.pron)}</span><span class="war" dir="rtl" lang="ar">${esc(w.ar)}</span></span>${icon('ear')}</button></li>`).join('')}</ul>` : ''}</figure>`).join('')}</div>`;
     /* a word the child can hear: the whole row is the tap target, with the ear as the sign of it */
     if (c.type === 'phrases') return `<h1>${esc(L(c.title))}</h1>${c.pic ? EL.pic(c.pic) : ''}${leadLines(c)}<ul class="phr phr-say">${c.items.map((v) => `<li><button class="say-line" type="button" data-say="${esc(v.en)}" aria-label="${esc(t('sayIt'))}">${v.img ? `<img class="thumb" src="${esc(v.img)}" alt="" loading="lazy" onerror="this.style.display='none'">` : ''}<span class="say-t">${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}</span>${icon('ear')}</button></li>`).join('')}</ul>`;
     if (c.type === 'survey') {

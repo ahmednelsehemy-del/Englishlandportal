@@ -43,7 +43,23 @@ window.STUDY = [
  lead: { en: 'The page. Koji and Isabel meet before class and the conversation is all be: I am, you are, they are, it is. In speech almost every one of them becomes a contraction: I\'m, you\'re, they\'re, it\'s, isn\'t, aren\'t.', ar: ' كوجي وإيزابيل بيتقابلوا قبل الكلاس والمحادثة كلها be: I am و you are و they are و it is. وفي الكلام تقريباً كلهم بيبقوا اختصارات: I\'m و you\'re و they\'re و it\'s و isn\'t و aren\'t.' },
  figs: [
  { img: 'img-l4s2-youandme.png',
- cap: { en: 'complete the conversation with the verb be, using contractions where possible. Koji and Isabel meet before class: I\'m Koji. I\'m Isabel. Where are you from, Koji? I\'m from Japan. My friends Manuel and Rosa are from Mexico too. Are they here now? No, they aren\'t. Is the teacher here? Yes, she is. What is her name? I think it\'s Ms. Barnes.', ar: 'كمل المحادثة بفعل be، وبالاختصارات لو ينفع. كوجي وإيزابيل بيتقابلوا قبل الكلاس: I\'m Koji و I\'m Isabel و Where are you from, Koji؟ و I\'m from Japan. وصحابي مانويل وروزا من المكسيك كمان. Are they here now؟ No, they aren\'t. Is the teacher here؟ Yes, she is. What is her name؟ I think it\'s Ms. Barnes.' } }
+ cap: { en: 'Complete the conversation with the verb be, using contractions where possible. Type each answer in the box, then press Check. The answers appear only after you have tried.', ar: 'كمل المحادثة بفعل be، وبالاختصارات لو ينفع. اكتب كل إجابة في الخانة، وبعدها اضغط تحقق. الإجابات بتظهر بعد ما تحاول بس.' },
+ items: [
+   {"q": "Koji: Hi. ___ Koji.", "a": ["I'm"]},
+   {"q": "Isabel: Hi. I ___ Isabel.", "a": ["'m", "am"]},
+   {"q": "Where ___ you from, Koji?", "a": ["are"]},
+   {"q": "Koji: I ___ from Japan. How about you?", "a": ["'m", "am"]},
+   {"q": "Isabel: I ___ from Mexico.", "a": ["'m", "am"]},
+   {"q": "Koji: Oh, my friends Manuel and Rosa ___ from Mexico, too.", "a": ["are"]},
+   {"q": "Isabel: Really? ___ they here now?", "a": ["Are"]},
+   {"q": "Koji: No, they ___ not.", "a": ["are", "aren't"]},
+   {"q": "Uh, I guess they ___ late.", "a": ["are"]},
+   {"q": "Isabel: ___ the teacher here?", "a": ["Is"]},
+   {"q": "Koji: Yes, she ___.", "a": ["is"]},
+   {"q": "She ___ over there.", "a": ["'s", "is"]},
+   {"q": "Isabel: She looks nice. What ___ her name?", "a": ["'s", "is"]},
+   {"q": "Koji: I think it ___ Ms. Barnes.", "a": ["'s", "is"]}
+ ] }
  ],
  },
 

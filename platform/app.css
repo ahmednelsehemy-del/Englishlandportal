@@ -666,3 +666,12 @@ button,.btn,.opt,.chip,.srow{touch-action:manipulation}
 .cap-line{display:block;text-align:left;width:100%}
 
 .lq-jump{outline:3px solid #E0A100;outline-offset:6px;border-radius:14px;transition:outline-color .3s}
+
+.wb{list-style:none;margin:10px 0 6px;padding:0}
+.wb-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0;line-height:1.9}
+.wb-in{min-width:110px;max-width:150px;padding:6px 8px;border:1.5px solid #d9c9a8;border-radius:8px;background:#fffdf7;font:inherit}
+.wb-in.ok{border-color:#2e7d32;background:#eef7ee}
+.wb-in.no{border-color:#b3261e;background:#fdeeed}
+.wb-a{color:#2e7d32;border-bottom:2px solid #2e7d32;padding:0 4px}
+.wb-mark.ok{color:#2e7d32}.wb-mark.no{color:#b3261e}
+.wb-foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px}
