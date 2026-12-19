@@ -75,7 +75,7 @@ window.LISTEN = {
    "phrase": "Why don't you tell us a little bit about yourself?",
    "line": "l01",
    "say": {
-    "start": 5.02,
+    "start": 5.45,
     "end": 7.71
    },
    "where": {
