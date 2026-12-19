@@ -10,6 +10,7 @@ window.STAGES = [
  "lecture",
  "grammar",
  "vocab",
+ "listen",
  "reading",
  "writing",
  "speaking",
@@ -711,84 +712,85 @@ window.LISTEN = {
    {
     "id": "l01",
     "who": "Rania",
-    "start": 0,
-    "end": 4,
+    "start": 0.0,
+    "end": 3.34,
     "en": "Good morning. Is this your first time at our club?",
     "ar": "صباح الخير. ده أول مرة في النادي بتاعنا؟"
    },
    {
     "id": "l02",
     "who": "Tarek",
-    "start": 4,
-    "end": 10,
+    "start": 3.49,
+    "end": 9.78,
     "en": "It is. I used to play football every week, but I stopped when I started this job.",
     "ar": "أيوه. كنت بلعب كورة كل أسبوع، بس وقفت لما بدأت الشغل ده."
    },
    {
     "id": "l03",
     "who": "Rania",
-    "start": 10,
-    "end": 15,
+    "start": 9.93,
+    "end": 14.38,
     "en": "That happens to a lot of people. What are you looking for now?",
     "ar": "ده بيحصل مع ناس كتير. بتدور على إيه دلوقتي؟"
    },
    {
     "id": "l04",
     "who": "Tarek",
-    "start": 15,
-    "end": 22,
+    "start": 14.53,
+    "end": 23.36,
     "en": "Something I can do before work. My stamina is not what it was, and I get tired on the stairs.",
     "ar": "حاجة أقدر أعملها قبل الشغل. تحملي مش زي الأول، وبتعب على السلالم."
    },
    {
     "id": "l05",
     "who": "Rania",
-    "start": 22,
-    "end": 28,
+    "start": 23.51,
+    "end": 30.85,
     "en": "Then the morning workouts are good for you. The membership is 400 pounds a month, and that covers every workout.",
     "ar": "يبقى تمارين الصبح مناسبة ليك. العضوية ٤٠٠ جنيه في الشهر، وبتغطي كل التمارين."
    },
    {
     "id": "l06",
     "who": "Tarek",
-    "start": 28,
-    "end": 34,
+    "start": 31.0,
+    "end": 36.62,
     "en": "And a trainer? I had an injury in my knee two years ago, so I need to be careful.",
     "ar": "والمدرب؟ عندي إصابة في ركبتي من سنتين، فلازم أكون حريص."
    },
    {
     "id": "l07",
     "who": "Rania",
-    "start": 34,
-    "end": 41,
+    "start": 36.77,
+    "end": 45.14,
     "en": "One session with a personal trainer is included. He will show you how to stretch before you start, and how to build the habit slowly.",
     "ar": "جلسة واحدة مع مدرب شخصي مشمولة. هيوريك تتمدّد إزاي قبل ما تبدأ، وتبني العادة بالراحة إزاي."
    },
    {
     "id": "l08",
     "who": "Tarek",
-    "start": 41,
-    "end": 46,
+    "start": 45.29,
+    "end": 51.11,
     "en": "That is what I need. Last time I did too much in the first week and I burned out.",
     "ar": "ده اللي محتاجه. المرة اللي فاتت عملت كتير أوي في أول أسبوع وانهارت طاقتي."
    },
    {
     "id": "l09",
     "who": "Rania",
-    "start": 46,
-    "end": 53,
+    "start": 51.26,
+    "end": 58.37,
     "en": "Start small, and give your body time to recover between workouts. Three short sessions are better than one long one.",
     "ar": "ابدأ صغير، وادّي جسمك وقت يتعافى بين التمارين. تلات تمارين قصيرة أحسن من تمرين طويل واحد."
    },
    {
     "id": "l10",
     "who": "Tarek",
-    "start": 53,
-    "end": 58,
+    "start": 58.52,
+    "end": 64.36,
     "en": "All right. I will start on Sunday morning, and I will not change my diet in the same week.",
     "ar": "ماشي. هبدأ صباح الأحد، ومش هغيّر أكلي في نفس الأسبوع."
    }
-  ]
+  ],
+  "audio": "l8s4-listen.mp3"
  },
  "qs": [
   {
