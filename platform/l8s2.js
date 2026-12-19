@@ -93,6 +93,8 @@ window.STUDY = [
 
 /* ---------- 2. GRAMMAR AND VOCABULARY ---------- */
 window.PRACTICE = {
+ "pass": 0.75,
+ "draw": 8,
  gIntro: { en: 'Dynamic verbs describe an action in progress and take -ing. Stative verbs describe a feeling, a thought or a fact, and rarely take -ing.', ar: 'أفعال الحركة بتوصف فعل بيحصل دلوقتي وبتاخد ing. أفعال الحالة بتوصف إحساس أو فكرة أو حقيقة، ونادرًا بتاخد ing.' },
  vIntro: { en: 'The five expressions of accomplishment from the session, and the three business phrases from the article.', ar: 'تعبيرات الإنجاز الخمسة من الجلسة، والتلات تعبيرات المهنية من المقال.' },
  bank: [
