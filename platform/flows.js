@@ -368,10 +368,18 @@
   function pl(n, word) { return n === 1 ? word : word + 's'; }
   /* what the page may say about the teacher's copy. A preview walk never leaves the device, and a
      result that has not reached the school must never read as if it had. */
+  /* the session on screen, from the address: the same rule the shell uses when it saves, so the page
+     asks about the row that was actually written */
+  function sessOnScreen() {
+    const m = /#\/session\/(\d+)/.exec(location.hash || '');
+    if (m) return +m[1];
+    const S = window.SHELL;
+    return (S && S.sessionNow) ? S.sessionNow() : 1;
+  }
   function saveLine(stage) {
     const S = window.SHELL, ar = EL.S.lang === 'ar';
     if (S && S.preview && S.preview()) return ar ? 'نتيجة معاينة. مفيش حاجة اتبعتت لأي أستاذ.' : 'Preview result. Nothing was sent to a teacher.';
-    const state = (window.API && API.saveStateFor && S && S.lectureKey) ? API.saveStateFor(S.lectureKey(S.sessionNow ? S.sessionNow() : 1), stage) : 'none';
+    const state = (window.API && API.saveStateFor && S && S.lectureKey) ? API.saveStateFor(S.lectureKey(sessOnScreen()), stage) : 'none';
     if (state === 'saved') return ar ? 'اتبعتت للأستاذ.' : 'Sent to your teacher.';
     if (state === 'pending') return ar ? 'بتبعت للأستاذ دلوقتي…' : 'Sending to your teacher…';
     if (state === 'failed') return ar ? 'لسه ما اتبعتتش. شغلك محفوظ على الجهاز، وهتتبعت لما النت يرجع.' : 'Not sent yet. Your work is saved on this device, and it will send when the connection is back.';
@@ -381,7 +389,7 @@
   /* the heading makes a claim about delivery, so it follows the same rule as the line under it */
   function saveHead(stage, sentText) {
     const S = window.SHELL, ar = EL.S.lang === 'ar';
-    const state = (S && S.preview && S.preview()) ? 'preview' : ((window.API && API.saveStateFor && S && S.lectureKey) ? API.saveStateFor(S.lectureKey(S.sessionNow ? S.sessionNow() : 1), stage) : 'none');
+    const state = (S && S.preview && S.preview()) ? 'preview' : ((window.API && API.saveStateFor && S && S.lectureKey) ? API.saveStateFor(S.lectureKey(sessOnScreen()), stage) : 'none');
     if (state === 'saved') return sentText;
     return ar ? 'شغلك اتشيك' : 'Your work is checked';
   }
