@@ -53,7 +53,7 @@
       tTrk: 'Progress for this group', tTrkLoad: 'Show progress', tTrkParts: '{n} of 9 parts', tTrkBest: 'best {n}',
       tGroupEmpty: 'No students in this group yet.', tGroupIn: 'In this group ({n})',
       tTrkNone: 'Nobody in this group has started this lecture yet.', tTrkWaiting: 'Loading from the sheet…', tTrkBad: 'The sheet did not answer.',
-      signOut: 'Sign out', back: 'Back', soon: 'Coming', retry: 'Try again', none: 'Nothing yet', netErr: 'No connection to the school server right now.'
+      signOut: 'Sign out', back: 'Back', soon: 'Coming', retry: 'Try again', none: 'Nothing yet', netErr: 'No connection to the school server right now.', partFailed: 'This part could not open', partFailedBody: 'The part did not load, and it is not your connection. Your work in the other parts is safe. Go back to the session and try again.'
     },
     ar: {
       appName: 'إنجلش لاند', wlEyebrow: 'أكاديمية إنجلش لاند',
@@ -72,7 +72,7 @@
       tTrk: 'تقدم المجموعة', tTrkLoad: 'اعرض التقدم', tTrkParts: '{n} من 9 أجزاء', tTrkBest: 'أفضل {n}',
       tGroupEmpty: 'مفيش طلاب في المجموعة دي لسه.', tGroupIn: 'في المجموعة ({n})',
       tTrkNone: 'محدش في المجموعة بدأ المحاضرة دي لسه.', tTrkWaiting: 'جارٍ القراءة من الشيت…', tTrkBad: 'الشيت لم يجب.',
-      signOut: 'خروج', back: 'رجوع', soon: 'قريباً', retry: 'حاول مرة أخرى', none: 'لا شيء بعد', netErr: 'لا اتصال بخادم المدرسة الآن.'
+      signOut: 'خروج', back: 'رجوع', soon: 'قريباً', retry: 'حاول مرة أخرى', none: 'لا شيء بعد', netErr: 'لا اتصال بخادم المدرسة الآن.', partFailed: 'الجزء ده مش عارف يفتح', partFailedBody: 'الجزء مش اتحمل، وده مش بسبب النت. شغلك في باقي الأجزاء زي ما هو. ارجع للجلسة وجرب تاني.'
     }
   };
   const L = () => SH.S.lang;
@@ -273,7 +273,7 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '20261219q';
+  const BUILD = '20261219r';
   const injected = {};
   const inject = (src) => {
     if (injected[src]) return injected[src];
@@ -421,8 +421,15 @@
         SH.toast(t('sesStageLocked', { s: before ? before.key : '' }));
         SH.go('#/session/' + p[1]); return;
       }
-      /* the stage views bring their own top bar and their own back link, so the shell adds nothing here */
-      EL.paint(EL.stageHtml(p[2], p[3]));
+      /* the stage views bring their own top bar and their own back link, so the shell adds nothing here.
+         A part that throws while it paints is a fault in this page, not a lost connection: say so, keep
+         the student on the session, and put the reason in the console for whoever is building it. */
+      try {
+        EL.paint(EL.stageHtml(p[2], p[3]));
+      } catch (e) {
+        try { console.error('[stage]', p[2], e); } catch (_) {}
+        root.innerHTML = `<main class="el-wrap"><h1>${esc(t('partFailed'))}</h1><p class="lead">${esc(t('partFailedBody'))}</p><p><a class="btn ghost" href="#/session/${p[1]}">${esc(t('backToSession'))}</a></p></main>`;
+      }
       return;
     }
     root.innerHTML = SH.html();

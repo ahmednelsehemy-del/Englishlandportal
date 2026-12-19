@@ -366,21 +366,37 @@
   /* ================= WRITING ================= */
   /* a count in front of a word: one question, six questions */
   function pl(n, word) { return n === 1 ? word : word + 's'; }
-  function analyse(text) {
+  /* A session may describe its writing task the way the deck does: a lead, a word range, a list of
+     things it must contain, a rubric and a model. The view needs a prompt, hints, sentence and phrase
+     targets and a phrase list to count against. Neither shape is wrong, so fill the view's needs from
+     the session's own words instead of making every session speak the view's language. Nothing is
+     invented: a target the session does not set is not enforced. */
+  function wNorm() {
     const W = window.WRITING;
+    if (!W.help) W.help = (W.must || []).slice();
+    if (!W.starters) W.starters = [];
+    if (!W.phrases) W.phrases = [];
+    if (W.prompt == null) W.prompt = W.lead || W.title;
+    if (W.minWords == null) W.minWords = W.min || 0;
+    if (W.needPhrases == null) W.needPhrases = 0;
+    if (W.sentences == null) W.sentences = 0;
+    return W;
+  }
+  function analyse(text) {
+    const W = wNorm();
     const sents = (text.match(/[^.!?]+[.!?]*/g) || []).map((s) => s.trim()).filter((s) => s.split(/\s+/).length >= 2);
     const words = wc(text), low = text.toLowerCase();
     const used = W.phrases.filter((p) => low.includes(String(p).toLowerCase().replace(/[\u2018\u2019]/g, "'")));
     const caps = sents.filter((s) => !/^[A-Z]/.test(s)).length, dots = sents.filter((s) => !/[.!?]$/.test(s)).length, lowI = /(^|[^A-Za-z'])i([^A-Za-z']|$)/.test(text);
     const issues = [];
-    if (sents.length < W.sentences) issues.push(t('wNeedSent', { n: W.sentences, c: sents.length }));
-    if (words < W.minWords) issues.push(t('wNeedWords', { n: W.minWords, c: words }));
-    if (used.length < W.needPhrases) issues.push(t('wNeedPhr', { n: W.needPhrases, c: used.length }));
+    if (W.sentences && sents.length < W.sentences) issues.push(t('wNeedSent', { n: W.sentences, c: sents.length }));
+    if (W.minWords && words < W.minWords) issues.push(t('wNeedWords', { n: W.minWords, c: words }));
+    if (W.needPhrases && used.length < W.needPhrases) issues.push(t('wNeedPhr', { n: W.needPhrases, c: used.length }));
     if (caps) issues.push(t('wCap')); if (dots) issues.push(t('wDot')); if (lowI) issues.push(t('wI'));
     return { sents, words, used, issues, ok: !issues.length };
   }
   V.writing = (sub) => {
-    const W = window.WRITING, st = STG().writing;
+    const W = wNorm(), st = STG().writing;
     /* a model paragraph may be written as one piece of text or as a list of sentences; both are the
        same thing to the student, and neither may break the results page */
     const modelSents = Array.isArray(W.model) ? W.model : (String(W.model || '').match(/[^.!?]+[.!?]+/g) || []).map((x) => x.trim()).filter(Boolean);
@@ -407,15 +423,30 @@
 
   /* ================= SPEAKING ================= */
   const RS = { mode: 'idle', err: false, dur: 0, q: null };
-  const need = () => (S().demoShort ? window.SPEAKING.fastSeconds : window.SPEAKING.minSeconds);
+  /* A session may list its speaking prompts as plain questions with a time to fill. The view needs an
+     id per prompt, a model answer and a list of things to use. Fill those from the prompt itself, and
+     leave the model empty rather than inventing words the session never set. */
+  function spNorm() {
+    const Sp = window.SPEAKING;
+    if (!Sp.qs) Sp.qs = (Sp.prompts || []).map((q, i) => ({ id: 's' + (i + 1), q: typeof q === 'string' ? q : L(q), use: [], model: '', modelAr: '' }));
+    if (!Sp.tips) Sp.tips = [
+      { en: 'Speak for the whole time. A pause is better than a stop.', ar: 'اتكلم الوقت كله. الوقفة أحسن من إنك تقف.' },
+      { en: 'Use the words of this session, not new ones.', ar: 'استخدم كلمات الجلسة دي، مش كلمات جديدة.' },
+      { en: 'Say it once slowly, then again at your normal speed.', ar: 'قولها مرة بالراحة، وبعدين مرة بسرعتك العادية.' }
+    ];
+    if (Sp.minSeconds == null) Sp.minSeconds = Sp.need || 90;
+    if (Sp.fastSeconds == null) Sp.fastSeconds = 10;
+    return Sp;
+  }
+  const need = () => (S().demoShort ? spNorm().fastSeconds : spNorm().minSeconds);
   V.speaking = (sub) => {
-    const Sp = window.SPEAKING, st = STG().speaking, qs = Sp.qs;
+    const Sp = spNorm(), st = STG().speaking, qs = Sp.qs;
     const answered = qs.filter((q) => st.answers[q.id]).length;
     if (sub === 'feedback') {
       return EL.shell('speaking', `<p class="eyebrow">${EL.stageOf('speaking')}</p><h1>${t('spSentTeacher')}</h1>${EL.tutor('pleased', 'speakingDone', null, { size: 72, cls: 'mini' })}<p class="muted sm">${t('toTeacherNote')}</p>
         <ol class="review sp">${qs.map((q, i) => `<li class="rv ok"><p class="rv-q" dir="ltr" lang="en">${i + 1}. ${esc(q.q)}</p>
           <p class="muted sm">${t('spYourRec')} · ${Math.round(st.answers[q.id].dur)} ${t('spSeconds')}</p>${EL.player('rec:sp-' + q.id, { compact: true, dur: st.answers[q.id].dur })}
-          <details class="alt" open><summary>${t('spModel')}</summary><p dir="ltr" lang="en">${esc(q.model)}</p>${EL.mean(q.modelAr)}</details></li>`).join('')}</ol>`,
+          ${q.model ? `<details class="alt" open><summary>${t('spModel')}</summary><p dir="ltr" lang="en">${esc(q.model)}</p>${EL.mean(q.modelAr)}</details>` : ''}</li>`).join('')}</ol>`,
         `<span></span><a class="btn primary" href="#/session/${EL.SKEY}">${t('continue')}</a>`);
     }
     if (sub && /^s\d$/.test(sub)) {
@@ -429,7 +460,7 @@
       } else if (a) rec = `<div class="recbox"><p class="ok"><b>${icon('check')} ${Math.round(a.dur)} ${t('spSeconds')}</b> · ${t('spAnswered')}</p>${EL.player('rec:sp-' + q.id, { compact: true, dur: a.dur })}<button class="btn ghost" type="button" data-rec="start">${icon('mic')}<span>${t('spAgain')}</span></button></div>`;
       else rec = `<div class="recbox">${RS.err ? `<p class="callout bad">${t('spMic')}</p>` : ''}<button class="btn rec lg" type="button" data-rec="start">${icon('mic')}<span>${RS.err ? t('tryMic') : t('spRec')}</span></button><p class="muted sm">${t('spMin', { s: n })}</p>${upBox('spUp', 'sp:' + q.id, n)}</div>`;
       return EL.shell('speaking', `<p class="eyebrow">${t('question')} ${i + 1} ${t('ofN')} ${qs.length}</p><h1 class="q" dir="ltr" lang="en">${esc(q.q)}</h1>${EL.mean(q.qAr)}
-        <div class="say"><b>${t('spSay')}</b><ul dir="ltr" lang="en">${q.use.map((u) => `<li>${esc(u)}</li>`).join('')}</ul></div>${rec}
+        <div class="say"><b>${t('spSay')}</b><ul dir="ltr" lang="en">${(q.use || []).map((u) => `<li>${esc(u)}</li>`).join('')}</ul></div>${rec}
         <p class="muted sm">${t('spTips')}: ${esc(L(Sp.tips[i % 3]))}</p>`,
         `<a class="btn ghost" href="#/session/${EL.SKEY}/speaking">${icon('left', 'flip')}<span>${t('back')}</span></a>${i < qs.length - 1 && a ? `<a class="btn primary" href="#/session/${EL.SKEY}/speaking/s${i + 2}"><span>${t('nextQ')}</span>${icon('right', 'flip')}</a>` : a ? `<a class="btn primary" href="#/session/${EL.SKEY}/speaking">${t('continue')}</a>` : '<span></span>'}`);
     }
