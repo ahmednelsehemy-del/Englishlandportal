@@ -50,7 +50,8 @@
       tRelOpen: 'Open for students', tRelClose: 'Close it', tRelIsOpen: 'open now', tRelIsClosed: 'closed now',
       tRelSending: 'Sending to the sheet…', tRelSaved: 'Saved to the sheet:', tRelFailed: 'The sheet did not accept it. Try again.',
       tRelNoPass: 'Sign in again so your password is at hand for the sheet.', tRelGroup: 'Group', tRelLecture: 'Lecture',
-      tTrk: 'Progress for this group', tTrkLoad: 'Show progress', tTrkParts: '{n} of 9 parts', tTrkBest: 'best {n}',
+      tTrk: 'Progress for this group', tTrkLoad: 'Show progress', tTrkParts: '{n} of {t} parts', tTrkBest: 'best {n}', tTrkBestOf: 'best {n} of {m}',
+      tTrkMiss: 'not done: {s}', tTrkWOpen: 'Open the writing', tTrkWNone: 'The paragraph was not sent with this result.', tTrkFeedback: 'Your feedback', tTrkScore: '{n} of {m}',
       tGroupEmpty: 'No students in this group yet.', tGroupIn: 'In this group ({n})',
       tTrkNone: 'Nobody in this group has started this lecture yet.', tTrkWaiting: 'Loading from the sheet…', tTrkBad: 'The sheet did not answer.',
       signOut: 'Sign out', back: 'Back', soon: 'Coming', retry: 'Try again', none: 'Nothing yet', netErr: 'No connection to the school server right now.', wRubric: 'How your teacher marks it', partFailed: 'This part could not open', partFailedBody: 'The part did not load, and it is not your connection. Your work in the other parts is safe. Go back to the session and try again.'
@@ -69,7 +70,8 @@
       tRelOpen: 'افتح للطلاب', tRelClose: 'أغلقها', tRelIsOpen: 'مفتوحة الآن', tRelIsClosed: 'مغلقة الآن',
       tRelSending: 'جارٍ الإرسال للشيت…', tRelSaved: 'تم الحفظ في الشيت:', tRelFailed: 'الشيت لم يقبل الطلب. جرّب تاني.',
       tRelNoPass: 'سجّل الدخول تاني عشان كلمة السر تكون متاحة للشيت.', tRelGroup: 'المجموعة', tRelLecture: 'المحاضرة',
-      tTrk: 'تقدم المجموعة', tTrkLoad: 'اعرض التقدم', tTrkParts: '{n} من 9 أجزاء', tTrkBest: 'أفضل {n}',
+      tTrk: 'تقدم المجموعة', tTrkLoad: 'اعرض التقدم', tTrkParts: '{n} من {t} أجزاء', tTrkBest: 'أفضل {n}', tTrkBestOf: 'أفضل {n} من {m}',
+      tTrkMiss: 'لم يُنجز: {s}', tTrkWOpen: 'افتح الكتابة', tTrkWNone: 'الفقرة لم تُرسل مع هذه النتيجة.', tTrkFeedback: 'ملاحظاتك', tTrkScore: '{n} من {m}',
       tGroupEmpty: 'مفيش طلاب في المجموعة دي لسه.', tGroupIn: 'في المجموعة ({n})',
       tTrkNone: 'محدش في المجموعة بدأ المحاضرة دي لسه.', tTrkWaiting: 'جارٍ القراءة من الشيت…', tTrkBad: 'الشيت لم يجب.',
       signOut: 'خروج', back: 'رجوع', soon: 'قريباً', retry: 'حاول مرة أخرى', none: 'لا شيء بعد', netErr: 'لا اتصال بخادم المدرسة الآن.', wRubric: 'الأستاذ بيصحح إزاي', partFailed: 'الجزء ده مش عارف يفتح', partFailedBody: 'الجزء مش اتحمل، وده مش بسبب النت. شغلك في باقي الأجزاء زي ما هو. ارجع للجلسة وجرب تاني.'
@@ -273,7 +275,7 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '20261220h';
+  const BUILD = '20261220i';
   const injected = {};
   const inject = (src) => {
     if (injected[src]) return injected[src];
@@ -713,17 +715,29 @@
       const id = String(r.ID || r.id || '').trim(); if (!id) return;
       const st = String(r.Stage || r.stage || '').trim().toLowerCase();
       const done = String(r.Status || r.status || '').trim().toLowerCase() === 'done';
-      const rec = by[id] || (by[id] = { stages: {}, best: null, audio: null });
+      const rec = by[id] || (by[id] = { stages: {}, best: null, audio: null, writing: null });
       let det = null; try { det = JSON.parse(String(r.Detail || r.detail || '{}')); } catch (e) {}
       if (det && det.audio) rec.audio = { url: String(det.audio), seconds: Number(det.seconds) || 0 };
       if (done && st) rec.stages[st] = true;
       const sc = Number(r.Score);
-      if (!isNaN(sc) && sc > 0) rec.best = Math.max(rec.best || 0, sc);
+      const mx = Number(r.Max);
+      /* the best score keeps the maximum it was out of: "3" alone cannot tell 3 of 10 from 3 of 100 */
+      if (!isNaN(sc) && sc > 0 && (!rec.best || sc > rec.best.score)) rec.best = { score: sc, max: (isNaN(mx) ? 0 : mx) };
+      if (st === 'writing') rec.writing = { text: String((det && det.text) || ''), score: (isNaN(sc) ? null : sc), max: (isNaN(mx) ? null : mx) };
     });
     SH.trk.rows = by; SH.trk.key = course + '|' + lecture; SH.trk.note = ''; SH.render();
   };
-  SH.trkHtml = () => {
-    const a = auth();
+  /* the teacher's own written feedback for this lecture, when the sheet holds one */
+  SH.trkFeedback = (person, lecture) => {
+    try {
+      const raw = person && person.homework && person.homework.hwFeedback;
+      if (!raw) return '';
+      const m = JSON.parse(String(raw));
+      const v = m[lecture] || m[String(lecture).toUpperCase()] || '';
+      return String(v || '').trim();
+    } catch (e) { return ''; }
+  };
+  SH.trkHtml = () => {    const a = auth();
     const course = SH.rel.course, lecture = SH.rel.lecture;
     const people = SH.groupPeople(course);
     const loaded = SH.trk.rows && SH.trk.key === course + '|' + lecture;
@@ -731,13 +745,28 @@
     if (!loaded) list = '<button class="btn ghost block" type="button" data-act="track"' + (SH.trk.busy ? ' disabled' : '') + '>' + t('tTrkLoad') + '</button>';
     else {
       const started = people.filter((x) => SH.trk.rows[String(x.id || x['Student ID'] || '').trim()]);
+      /* the total is the parts this session actually declares, not a number written into the label */
+      const parts = PARTS();
+      const total = parts.length || 1;
       list = started.length
         ? '<ul class="sh-people">' + started.map((x) => {
             const rec = SH.trk.rows[String(x.id || x['Student ID'] || '').trim()];
             const n = Object.keys(rec.stages).length;
             const pl = rec.audio ? '<audio controls preload="none" src="/api/audio?url=' + encodeURIComponent(rec.audio.url) + '"></audio>' : '';
             const ln = rec.audio && rec.audio.seconds ? ' · ' + esc(rec.audio.seconds + 's') : '';
-            return '<li><b>' + esc(x.name || x.Name || '') + '</b><span class="muted xs">' + en(x.id || x['Student ID'] || '') + ' · ' + esc(t('tTrkParts', { n: n })) + (rec.best ? ' · ' + esc(t('tTrkBest', { n: rec.best })) : '') + ln + '</span>' + pl + '</li>';
+            const best = rec.best ? (rec.best.max ? t('tTrkBestOf', { n: rec.best.score, m: rec.best.max }) : t('tTrkBest', { n: rec.best.score })) : '';
+            /* a part he has not done is named, so the teacher can see which one is missing, not just a smaller number */
+            const miss = parts.filter((p) => !rec.stages[p.sheet]).map((p) => { const s = t('st_' + p.key); return s && s !== 'st_' + p.key ? s : p.key; });
+            const ml = miss.length && miss.length < total ? '<span class="muted xs">' + esc(t('tTrkMiss', { s: miss.join(' · ') })) + '</span>' : '';
+            let w = '';
+            if (rec.writing) {
+              const ws = (rec.writing.score != null && rec.writing.max != null) ? t('tTrkScore', { n: rec.writing.score, m: rec.writing.max }) : '';
+              const fb = SH.trkFeedback(x, lecture);
+              const body = rec.writing.text ? '<p class="sh-wtext">' + esc(rec.writing.text) + '</p>' : '<p class="muted sm">' + t('tTrkWNone') + '</p>';
+              w = '<details class="sh-w"><summary>' + t('tTrkWOpen') + (ws ? ' · ' + esc(ws) : '') + '</summary>' + body +
+                (fb ? '<p class="muted xs"><b>' + esc(t('tTrkFeedback')) + ':</b> ' + esc(fb) + '</p>' : '') + '</details>';
+            }
+            return '<li><b>' + esc(x.name || x.Name || '') + '</b><span class="muted xs">' + en(x.id || x['Student ID'] || '') + ' · ' + esc(t('tTrkParts', { n: n, t: total })) + (best ? ' · ' + esc(best) : '') + ln + '</span>' + pl + ml + w + '</li>';
           }).join('') + '</ul>'
         : '<p class="muted sm">' + t('tTrkNone') + '</p>';
     }
@@ -841,10 +870,20 @@
        written against Session 1 in the teacher's sheet */
     const ms = /#\/session\/(\d+)/.exec(location.hash || '');
     const sessN = ms ? +ms[1] : SH.sessionNow();
+    /* the paragraph itself rides along in the task row: the tracker is where the teacher reads it, and a
+       score without the writing under it tells him nothing about the work */
+    let paragraph = null;
+    if (st.sheet === 'writing') {
+      try {
+        const w = (window.EL && EL.S && EL.S.stages && EL.S.stages.writing) ? EL.S.stages.writing : null;
+        const txt = String((w && w.text) || '').trim();
+        if (txt) paragraph = txt.slice(0, 3000);
+      } catch (e) {}
+    }
     API.saveTask({
       course: a.student.course || '', lecture: SH.lectureKey(sessN),
       stage: st.sheet, status: 'done', score: score, max: max,
-      detail: JSON.stringify(Object.assign({ level: SH.level(), session: sessN, at: new Date().toISOString() }, (audio ? { audio: audio.url, seconds: audio.seconds } : {})))
+      detail: JSON.stringify(Object.assign({ level: SH.level(), session: sessN, at: new Date().toISOString() }, (audio ? { audio: audio.url, seconds: audio.seconds } : {}), (paragraph ? { text: paragraph } : {})))
     });
   };
 
