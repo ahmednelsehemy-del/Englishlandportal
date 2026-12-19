@@ -114,6 +114,7 @@
     'adult:8-1': { state: 'built', key: 'l8s1', title: { en: 'Life in 2050: what will the future look like?', ar: 'الحياة في 2050: المستقبل هيبقى شكله إيه؟' } },
     'adult:8-2': { state: 'built', key: 'l8s2', title: { en: 'The job interview: is it a one-way street?', ar: 'مقابلة العمل: طريق في اتجاه واحد؟' } },
     'adult:8-3': { state: 'built', key: 'l8s3', title: { en: 'Smart money: spending, saving, and the choices in between', ar: 'الفلوس الذكية: الصرف والتوفير والاختيارات بينهم' } },
+    'adult:8-4': { state: 'built', key: 'l8s4', title: { en: 'Health and fitness: building habits that last', ar: 'الصحة واللياقة: عادات بتكمل' } },
     /* EB2 has its own material, not Level 2's: its first session is built from the EB2 Session1 deck. */
     'prep:2-1': { state: 'built', key: 'eb2s1', title: { en: 'Welcome: you, your class and your numbers', ar: 'أهلاً بيك: أنت وفصلك والأرقام' } },
     'prep:3-3': { state: 'built', key: 'eb3s3', title: { en: 'Family and possessives: who is who?', ar: 'العيلة والملكية: مين ده؟' } },
