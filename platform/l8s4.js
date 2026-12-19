@@ -10,7 +10,6 @@ window.STAGES = [
  "lecture",
  "grammar",
  "vocab",
- "listen",
  "reading",
  "writing",
  "speaking",
