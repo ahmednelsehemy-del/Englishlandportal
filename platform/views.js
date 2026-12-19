@@ -372,8 +372,11 @@
      the answers over before the student has done anything. */
   const wbNorm = (x) => String(x == null ? '' : x).toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[^a-z0-9']+/g, ' ').trim();
   function wbFig(cardId, f) {
+    /* a figure without its own id still needs a stable key: without one every exercise on the page
+       shared the empty key, and Check wrote to a different place from the one the inputs read */
+    const fid = f.id || (cardId + '-' + String(f.img || 'fig').replace(/[^a-z0-9]+/gi, ''));
     const all = S().stages.lecture.workbook || (S().stages.lecture.workbook = {});
-    const st = all[f.id] || (all[f.id] = { ans: {}, checked: false, show: false });
+    const st = all[fid] || (all[fid] = { ans: {}, checked: false, show: false });
     const ans = st.ans || {}, checked = !!st.checked, show = !!st.show;
     const rows = (f.items || []).map((it, i) => {
       const parts = String(it.q || '').split('___');
@@ -382,13 +385,13 @@
       const cls = !checked ? '' : ok ? 'ok' : 'no';
       const field = show
         ? `<b class="wb-a" dir="ltr" lang="en">${esc(Array.isArray(it.a) ? it.a[0] : it.a)}</b>`
-        : `<input class="wb-in ${cls}" type="text" dir="ltr" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false" data-wb-in="${esc(f.id)}:${i}" value="${esc(val)}" aria-label="${esc(t('wbBlank'))} ${i + 1}">`;
+        : `<input class="wb-in ${cls}" type="text" dir="ltr" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false" data-wb-in="${esc(fid)}:${i}" value="${esc(val)}" aria-label="${esc(t('wbBlank'))} ${i + 1}">`;
       return `<li class="wb-row ${cls}">${en(esc(parts[0] || ''))}${field}${en(esc(parts.slice(1).join(' ')))}${checked && !show ? (ok ? `<span class="wb-mark ok">${icon('check')}</span>` : `<span class="wb-mark no">${icon('x')}</span>`) : ''}</li>`;
     }).join('');
     const right = (f.items || []).filter((it, i) => (Array.isArray(it.a) ? it.a : [it.a]).some((x) => wbNorm(ans[i]) === wbNorm(x))).length;
     const foot = `<div class="wb-foot">
-      <button class="btn primary small" type="button" data-wb-check="${esc(f.id)}">${esc(t('wbCheck'))}</button>
-      ${checked ? `<button class="btn ghost small" type="button" data-wb-show="${esc(f.id)}" ${show ? 'disabled' : ''}>${esc(t('wbShow'))}</button>` : `<span class="muted sm">${esc(t('wbAfterTry'))}</span>`}
+      <button class="btn primary small" type="button" data-wb-check="${esc(fid)}">${esc(t('wbCheck'))}</button>
+      ${checked ? `<button class="btn ghost small" type="button" data-wb-show="${esc(fid)}" ${show ? 'disabled' : ''}>${esc(t('wbShow'))}</button>` : `<span class="muted sm">${esc(t('wbAfterTry'))}</span>`}
       ${checked ? `<span class="muted sm">${right}/${(f.items || []).length}</span>` : ''}</div>`;
     return `<figcaption><p class="muted sm">${esc(L(f.cap))}</p><ol class="wb" dir="ltr" lang="en">${rows}</ol>${foot}</figcaption>`;
   }
