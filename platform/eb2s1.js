@@ -62,7 +62,7 @@ window.STUDY = [
  lead: { en: 'Two short conversations. One student asks what a thing is, the other asks how to spell a word. Listen to them in the Listening stage.', ar: 'محادثتين قصيرتين من النص. طالب بيسأل الحاجة دي إيه بالإنجليزي، والتاني بيسأل الكلمة بتتكتب إزاي. هتسمعهم في مرحلة الاستماع، ودي النص بتاعتهم.' },
  figs: [
  { img: 'img-eb2s1-classroom.png',
- cap: { en: 'Exercise 5: "What\'s this in English?" "An orange pencil." and "How do you spell book?" "B-O-O-K."', ar: 'التمرين 5 من النص، What\'s this in English? و An orange pencil، و How do you spell book? و B-O-O-K.' } }
+ cap: { en: 'Exercise 5 is a listening pair. Play the recording and follow the two pictures: in the first, one student asks what an object is in English and the other answers; in the second, one student asks how to spell a word and the other spells it out letter by letter. Then do both conversations yourselves, first with the pencil and the book, then with three things on your desk.', ar: 'التمرين 5 حوارين استماع. شغّل التسجيل وتابع الصورتين: في الأولى طالب بيسأل عن حاجة بالإنجليزي والتاني بيجاوب، وفي التانية طالب بيسأل عن تهجية كلمة والتاني بيتهجى حرف حرف. وبعدها اعملوا الحوارين بنفسكم، الأول بالقلم والكتاب، وبعدين بتلات حاجات على المكتب.' } }
  ],
  },
 
