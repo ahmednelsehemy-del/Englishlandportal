@@ -370,6 +370,15 @@
   /* a review exercise from the book: the student fills the blanks, presses Check, and only after a
      try does Show answers appear. The completed lines must never sit under the picture: that hands
      the answers over before the student has done anything. */
+  /* a scan that prints the answers must not hand them over before the attempt: the cleaned
+     version is shown first, the real page only after Check */
+  function wbImg(cardId, f) {
+    if (!f.imgClean) return f.img;
+    const fid = f.id || (cardId + '-' + String(f.img || 'fig').replace(/[^a-z0-9]+/gi, ''));
+    const lec = (S().stages && S().stages.lecture) || {};
+    const st = (lec.workbook || {})[fid] || {};
+    return st.checked ? f.img : f.imgClean;
+  }
   const wbNorm = (x) => String(x == null ? '' : x).toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[^a-z0-9']+/g, ' ').trim();
   function wbFig(cardId, f) {
     /* a figure without its own id still needs a stable key: without one every exercise on the page
@@ -413,7 +422,7 @@
     if (c.type === 'vocab') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}<div class="vgrid">${c.items.map((v) => `<figure class="vcard"><img src="${v.img}" alt="" loading="lazy"><figcaption>${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}${en('<small>' + esc(v.ex) + '</small>', 'ex')}</figcaption></figure>`).join('')}</div>${vfBlock(c)}`;
     if (c.type === 'pics') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}
       ${c.audio ? `<div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Listening' })}</div>` : ''}
-      <div class="pics">${(c.figs || []).map((f) => `<figure class="pic"><img src="${f.img}" alt="" loading="lazy" onerror="this.parentNode.style.display='none'">${(f.items && f.items.length) ? wbFig(c.id, f) : `<figcaption>${String(L(f.cap) || '').split(/(?<=[.!?])\s+/).map((x) => x.trim()).filter(Boolean).map((x) => `<button class="say-line bare cap-line" type="button" data-say="${esc(x)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(x)}</span>${icon('ear')}</button>`).join('')}</figcaption>`}${(f.words && f.words.length) ? `<ul class="pic-words">${f.words.map((w) => `<li class="${w.ok ? 'ok' : ''}"><button class="say-line bare" type="button" data-say="${esc(w.en)}" aria-label="${esc(t('sayIt'))}"><span class="say-t"><b dir="ltr" lang="en">${esc(w.en)}</b><span class="pron" dir="rtl" lang="ar">${esc(w.pron)}</span><span class="war" dir="rtl" lang="ar">${esc(w.ar)}</span></span>${icon('ear')}</button></li>`).join('')}</ul>` : ''}</figure>`).join('')}</div>`;
+      <div class="pics">${(c.figs || []).map((f) => `<figure class="pic"><img src="${wbImg(c.id, f)}" alt="" loading="lazy" onerror="this.parentNode.style.display='none'">${(f.items && f.items.length) ? wbFig(c.id, f) : `<figcaption>${String(L(f.cap) || '').split(/(?<=[.!?])\s+/).map((x) => x.trim()).filter(Boolean).map((x) => `<button class="say-line bare cap-line" type="button" data-say="${esc(x)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(x)}</span>${icon('ear')}</button>`).join('')}</figcaption>`}${(f.words && f.words.length) ? `<ul class="pic-words">${f.words.map((w) => `<li class="${w.ok ? 'ok' : ''}"><button class="say-line bare" type="button" data-say="${esc(w.en)}" aria-label="${esc(t('sayIt'))}"><span class="say-t"><b dir="ltr" lang="en">${esc(w.en)}</b><span class="pron" dir="rtl" lang="ar">${esc(w.pron)}</span><span class="war" dir="rtl" lang="ar">${esc(w.ar)}</span></span>${icon('ear')}</button></li>`).join('')}</ul>` : ''}</figure>`).join('')}</div>`;
     /* a word the child can hear: the whole row is the tap target, with the ear as the sign of it */
     if (c.type === 'phrases') return `<h1>${esc(L(c.title))}</h1>${c.pic ? EL.pic(c.pic) : ''}${leadLines(c)}<ul class="phr phr-say">${c.items.map((v) => `<li><button class="say-line" type="button" data-say="${esc(v.en)}" aria-label="${esc(t('sayIt'))}">${v.img ? `<img class="thumb" src="${esc(v.img)}" alt="" loading="lazy" onerror="this.style.display='none'">` : ''}<span class="say-t">${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}</span>${icon('ear')}</button></li>`).join('')}</ul>`;
     if (c.type === 'survey') {

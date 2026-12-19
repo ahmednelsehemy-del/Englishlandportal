@@ -44,7 +44,18 @@ window.STUDY = [
  lead: { en: 'This session starts with the homework. Nine sentences about nine places, and one word is missing in each. Read the sentence and say the missing word before you look at the picture below it.', ar: 'الجلسة بيبدأ بالواجب. تسع جمل عن تسع أماكن، وفي كل جملة كلمة ناقصة. اقرا الجملة وقول الكلمة الناقصة قبل ما تبص على الصورة تحتها.' },
  figs: [
  { img: 'img-l3s4-vocab.png',
- cap: { en: 'Vocabulary A: complete these suggestions for tourists. The nine answers are filled in red on the page.', ar: 'التمرين A كمل الاقتراحات دي للسياح. التسع إجابات مكتوبة بالأحمر في المهمة.' } }
+ cap: { en: 'Vocabulary A: complete these suggestions for tourists. One word is missing in each sentence, and the first one is the example. Type your word, then press Check. The answers appear only after you have tried.', ar: 'التمرين A كمل الاقتراحات دي للسياح. في كل جملة كلمة ناقصة، والأولى مثال. اكتب الكلمة وبعدها اضغط تحقق. الإجابات بتظهر بعد ما تحاول بس.' },
+ items: [
+   {"q": "In South Korea, visit ___.", "a": ["an island"], "ex": true},
+   {"q": "In New York, take pictures from a ___.", "a": ["ferry"]},
+   {"q": "In Germany, visit an old ___.", "a": ["castle"]},
+   {"q": "See a ___ of a famous writer in Paris.", "a": ["statue"]},
+   {"q": "In Rio de Janeiro, spend a day at the ___.", "a": ["beach"]},
+   {"q": "In Egypt, walk around the ___.", "a": ["pyramids", "pyramid"]},
+   {"q": "In London, see a famous ___.", "a": ["bridge"]},
+   {"q": "Go up a ___ and get a good view of Tokyo.", "a": ["tower"]},
+   {"q": "Take a ___ of the city in Sydney.", "a": ["tour"]}
+ ] }
  ],
  },
 
