@@ -767,7 +767,7 @@
     if ((s === 'grammar' || s === 'vocab') && !x[s].attempts.length) { x[s].attempts.push({ pct: 87, correct: 13, total: 15, at: Date.now(), items: [] }); EL.pushScore('S1 ' + s, 87); }
     if (s === 'listen') { window.LISTEN.qs.forEach((c) => (x.listen.ans[c.id] = c.a)); x.listen.pre = true; x.listen.heard = true; }
     if (s === 'reading' && !x.reading.attempts.length) { x.reading.attempts.push({ pct: 83, correct: 5, total: 6, at: Date.now(), items: [] }); x.reading.personal = x.reading.personal || 'My busy days are Sunday to Tuesday because I work. On Fridays I relax with my family and I go on the Internet.'; EL.pushScore('S1 Reading', 83); }
-    if (s === 'writing' && !x.writing.result) { x.writing.text = window.WRITING.model.join(' '); x.writing.result = { score: 85, sent: 10, words: 105, phrases: 6 }; }
+    if (s === 'writing' && !x.writing.result) { const M = window.WRITING.model; x.writing.text = Array.isArray(M) ? M.join(' ') : String(M || ''); x.writing.result = { score: 85, sent: 10, words: 105, phrases: 6 }; }
     if (s === 'speaking') { x.speaking.submitted = true; }
     if (s === 'shadowing') { window.SHADOW.lines.forEach((l) => (x.shadowing.takes[l.id] = 2)); }
     if (s === 'prep') { x.prep.flipped = window.PREP.vocab.map((v, i) => i); x.prep.quiz = { correct: 4, pass: true }; x.prep.readAns = window.PREP.readQ.a; x.prep.videoDone = true; window.PREP.videoQs.forEach((q) => (x.prep.vq[q.id] = q.a)); }
