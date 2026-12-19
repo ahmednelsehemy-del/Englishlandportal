@@ -49,7 +49,15 @@ window.STUDY = [
  lead: { en: 'The vocabulary page. Six adjectives, six sentences, and one is already done: my friends had a party for me and I was very happy. Complete the other five, then say each sentence with was or were.', ar: 'كلمات الجلسة ست صفات وست جمل، وواحدة معمولة: صحابي عملوا حفلة وأنا كنت مبسوط جداً. كمل الخمسة التانيين، وبعدين قول كل جملة بـ was أو were.' },
  figs: [
  { img: 'img-l3s7-vocab.png',
- cap: { en: 'Complete the sentences with busy, happy, nervous, nice, quiet and scared. 1 is done: I was very happy. The rest: my town is really quiet, I was really nervous of my new boss, I was pretty busy, they are very nice, I was really scared.', ar: 'كلمات الجلسة: كمل الجمل بـ busy و happy و nervous و nice و quiet و scared. الأولى معمولة: I was very happy. والباقي: my town is really quiet و I was really nervous of my new boss و I was pretty busy و they are very nice و I was really scared.' } }
+ cap: { en: 'Vocabulary: complete the sentences with the words in the box: busy, happy, nervous, nice, quiet and scared. The first one is the example. Type your word, then press Check. The answers appear only after you have tried.', ar: 'المفردات: كمل الجمل بكلمات الصندوق: busy و happy و nervous و nice و quiet و scared. الأولى مثال. اكتب الكلمة وبعدها اضغط تحقق. الإجابات بتظهر بعد ما تحاول بس.' },
+ items: [
+   {"q": "Yesterday was my birthday. My friends had a party for me, and I got a lot of presents. I was very ___.", "a": ["happy"], "ex": true},
+   {"q": "My family and I live in a very small town. There are no clubs or movie theaters. My town is really ___ - especially at night.", "a": ["quiet"]},
+   {"q": "I started a new job yesterday. I was really ___ of my new boss.", "a": ["nervous"]},
+   {"q": "I had a lot of things to do yesterday. I was pretty ___.", "a": ["busy"]},
+   {"q": "My best friend's parents are friendly. They're very ___.", "a": ["nice"]},
+   {"q": "We had a French test last week. I was really ___, but I passed.", "a": ["scared"]}
+ ] }
  ],
  },
 
@@ -58,7 +66,17 @@ window.STUDY = [
  lead: { en: 'The conversation page. Sun-Hee asks Carla about her first college English class, and every gap is was, were, wasn\'t or weren\'t. This is the past of be in a real conversation.', ar: 'محادثة الجلسة صن-هي بتسأل كارلا عن أول فصل إنجليزي في الكلية، وكل فراغ فيه was أو were أو wasn\'t أو weren\'t. ده ماضي be في محادثة حقيقية.' },
  figs: [
  { img: 'img-l3s7-firstclass.png',
- cap: { en: 'Sun-Hee and Carla, the first college English class. The gaps are the past of be: it was last year, I was not very good at English, my partner\'s English was not very good, was he smart, yes he was, no it was not, it was awful.', ar: 'صن-هي وكارلا، أول فصل إنجليزي في الكلية. الفراغات ماضي be: it was last year و I was not very good at English و my partner\'s English was not very good و was he smart و yes he was و no it was not و it was awful.' } }
+ cap: { en: 'The dialogue: Sun-Hee and Carla talk about their first college English class. Every gap is the past of be. Type your word, then press Check. The answers appear only after you have tried.', ar: 'الحوار: صن-هي وكارلا بيتكلموا عن أول كلاس إنجليزي في الكلية. كل فراغ فيه past of be. اكتب الكلمة وبعدها اضغط تحقق. الإجابات بتظهر بعد ما تحاول بس.' },
+ items: [
+   {"q": "Sun-Hee: Do you remember your first college English class? Carla: Yes, it ___ last year.", "a": ["was"]},
+   {"q": "I ___ very good at English, and I made a lot of mistakes.", "a": ["was not", "wasn't"]},
+   {"q": "My partner's English ___ very good,", "a": ["was not", "wasn't"]},
+   {"q": "so he ___ very happy with me!", "a": ["was not", "wasn't"]},
+   {"q": "Sun-Hee: ___ he smart? I mean, intelligent?", "a": ["was"]},
+   {"q": "Carla: Yes, he ___.", "a": ["was"]},
+   {"q": "Sun-Hee: So, was your first class fun? Carla: No, it ___.", "a": ["was not", "wasn't"]},
+   {"q": "In fact, it ___ awful.", "a": ["was"]}
+ ] }
  ],
  },
 
