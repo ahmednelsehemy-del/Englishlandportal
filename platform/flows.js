@@ -366,6 +366,25 @@
   /* ================= WRITING ================= */
   /* a count in front of a word: one question, six questions */
   function pl(n, word) { return n === 1 ? word : word + 's'; }
+  /* what the page may say about the teacher's copy. A preview walk never leaves the device, and a
+     result that has not reached the school must never read as if it had. */
+  function saveLine(stage) {
+    const S = window.SHELL, ar = EL.S.lang === 'ar';
+    if (S && S.preview && S.preview()) return ar ? 'نتيجة معاينة. مفيش حاجة اتبعتت لأي أستاذ.' : 'Preview result. Nothing was sent to a teacher.';
+    const state = (window.API && API.saveStateFor && S && S.lectureKey) ? API.saveStateFor(S.lectureKey(S.sessionNow ? S.sessionNow() : 1), stage) : 'none';
+    if (state === 'saved') return ar ? 'اتبعتت للأستاذ.' : 'Sent to your teacher.';
+    if (state === 'pending') return ar ? 'بتبعت للأستاذ دلوقتي…' : 'Sending to your teacher…';
+    if (state === 'failed') return ar ? 'لسه ما اتبعتتش. شغلك محفوظ على الجهاز، وهتتبعت لما النت يرجع.' : 'Not sent yet. Your work is saved on this device, and it will send when the connection is back.';
+    return ar ? 'شغلك محفوظ على الجهاز.' : 'Your work is saved on this device.';
+  }
+  const SAVE_MSG = 'id="saveMsg"';
+  /* the heading makes a claim about delivery, so it follows the same rule as the line under it */
+  function saveHead(stage, sentText) {
+    const S = window.SHELL, ar = EL.S.lang === 'ar';
+    const state = (S && S.preview && S.preview()) ? 'preview' : ((window.API && API.saveStateFor && S && S.lectureKey) ? API.saveStateFor(S.lectureKey(S.sessionNow ? S.sessionNow() : 1), stage) : 'none');
+    if (state === 'saved') return sentText;
+    return ar ? 'شغلك اتشيك' : 'Your work is checked';
+  }
   /* A session may describe its writing task the way the deck does: a lead, a word range, a list of
      things it must contain, a rubric and a model. The view needs a prompt, hints, sentence and phrase
      targets and a phrase list to count against. Neither shape is wrong, so fill the view's needs from
@@ -402,7 +421,7 @@
     const modelSents = Array.isArray(W.model) ? W.model : (String(W.model || '').match(/[^.!?]+[.!?]+/g) || []).map((x) => x.trim()).filter(Boolean);
     if (sub === 'feedback' && st.result) {
       const a = analyse(st.text);
-      return EL.shell('writing', `<p class="eyebrow">${EL.stageOf('writing')}</p><h1>${t('wSent')}</h1>${EL.tutor('pleased', 'writingDone', null, { size: 72, cls: 'mini' })}<p class="muted sm">${t('wAuto')}</p>
+      return EL.shell('writing', `<p class="eyebrow">${EL.stageOf('writing')}</p><h1>${esc(saveHead('writing', t('wSent')))}</h1><p class="muted sm" ${SAVE_MSG}>${esc(saveLine('writing'))}</p>${EL.tutor('pleased', 'writingDone', null, { size: 72, cls: 'mini' })}<p class="muted sm">${t('wAuto')}</p>
         <ul class="checks"><li class="ok">${icon('check')}${t('wCount')}: <b>${a.sents.length}</b>${W.sentences ? ' / ' + W.sentences : ''}</li><li class="ok">${icon('check')}${t('wWords')}: <b>${a.words}</b>${W.minWords ? ' / ' + W.minWords : ''}</li>${W.needPhrases ? `<li class="ok">${icon('check')}${t('wPhrases')}: <b>${a.used.length}</b> / ${W.needPhrases}<small dir="ltr" lang="en"> ${a.used.slice(0, 6).map(esc).join(' · ')}</small></li>` : ''}</ul>
         <h2 class="h3 sec">${t('wYours')}</h2><ol class="sent" dir="ltr" lang="en">${a.sents.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
         <h2 class="h3 sec">${t('wModel')}</h2><ol class="sent model" dir="ltr" lang="en">${modelSents.map((s, si) => `<li>${esc(s)}${EL.mean((W.modelAr || [])[si])}</li>`).join('')}</ol>
@@ -444,7 +463,7 @@
     const Sp = spNorm(), st = STG().speaking, qs = Sp.qs;
     const answered = qs.filter((q) => st.answers[q.id]).length;
     if (sub === 'feedback') {
-      return EL.shell('speaking', `<p class="eyebrow">${EL.stageOf('speaking')}</p><h1>${t('spSentTeacher')}</h1>${EL.tutor('pleased', 'speakingDone', null, { size: 72, cls: 'mini' })}<p class="muted sm">${t('toTeacherNote')}</p>
+      return EL.shell('speaking', `<p class="eyebrow">${EL.stageOf('speaking')}</p><h1>${esc(saveHead('speaking', t('spSentTeacher')))}</h1><p class="muted sm" ${SAVE_MSG}>${esc(saveLine('speaking'))}</p>${EL.tutor('pleased', 'speakingDone', null, { size: 72, cls: 'mini' })}<p class="muted sm">${t('toTeacherNote')}</p>
         <ol class="review sp">${qs.map((q, i) => `<li class="rv ok"><p class="rv-q" dir="ltr" lang="en">${i + 1}. ${esc(q.q)}</p>
           <p class="muted sm">${t('spYourRec')} · ${Math.round(st.answers[q.id].dur)} ${t('spSeconds')}</p>${EL.player('rec:sp-' + q.id, { compact: true, dur: st.answers[q.id].dur })}
           ${q.model ? `<details class="alt" open><summary>${t('spModel')}</summary><p dir="ltr" lang="en">${esc(q.model)}</p>${EL.mean(q.modelAr)}</details>` : ''}</li>`).join('')}</ol>`,

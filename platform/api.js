@@ -151,6 +151,17 @@
     return true;
   };
 
+  /* what happened to one stage's result, for the page that shows it: the queue is the record, so a
+     page never has to guess whether the teacher's copy exists. */
+  API.saveStateFor = (lecture, stage) => {
+    const q = queue(), k = [lecture, stage].join('|');
+    const e = q.find((x) => x.key === k);
+    if (!e) return 'none';
+    if (e.savedAt) return 'saved';
+    if (e.error) return 'failed';
+    return 'pending';
+  };
+
   /* the lock is a timestamp, not a flag: a flush that dies half way can never leave the queue stuck */
   let flushingSince = 0;
   const saveAck = (key) => { try { const m = read(ACK, {}); m[key] = Date.now(); write(ACK, m); } catch (e) {} };
