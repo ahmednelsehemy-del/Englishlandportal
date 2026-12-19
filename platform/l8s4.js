@@ -358,10 +358,10 @@ window.PRACTICE = {
    "ctx": "At the pool",
    "q": "Sami ___ swim every morning, but he stopped two years ago.",
    "o": [
-    "used to",
-    "is used to",
     "use to",
-    "uses to"
+    "uses to",
+    "used to",
+    "is used to"
    ],
    "a": 2,
    "why": {
@@ -375,10 +375,10 @@ window.PRACTICE = {
    "ctx": "Last Tuesday",
    "q": "He ___ his shoulder at training last Tuesday.",
    "o": [
-    "has hurt",
-    "hurts",
     "hurt",
-    "is hurting"
+    "is hurting",
+    "has hurt",
+    "hurts"
    ],
    "a": 0,
    "why": {
@@ -409,10 +409,10 @@ window.PRACTICE = {
    "ctx": "Every week",
    "q": "He ___ at the pool three times a week now.",
    "o": [
-    "training",
-    "is training always",
     "train",
-    "trains"
+    "trains",
+    "training",
+    "is training always"
    ],
    "a": 1,
    "why": {
@@ -443,10 +443,10 @@ window.PRACTICE = {
    "ctx": "After the injury",
    "q": "He ___ recover from the injury before he swam again.",
    "o": [
-    "needs",
-    "had to",
     "must",
-    "has to"
+    "has to",
+    "needs",
+    "had to"
    ],
    "a": 3,
    "why": {
@@ -579,10 +579,10 @@ window.PRACTICE = {
    "ctx": "Health words",
    "q": "Something you do regularly, often without thinking about it, is a ___.",
    "o": [
-    "injury",
-    "goal",
     "habit",
-    "workout"
+    "workout",
+    "injury",
+    "goal"
    ],
    "a": 0,
    "why": {
@@ -596,10 +596,10 @@ window.PRACTICE = {
    "ctx": "Health words",
    "q": "To become extremely tired from too much effort is to ___.",
    "o": [
-    "recover",
-    "stretch",
     "motivate",
-    "burn out"
+    "burn out",
+    "recover",
+    "stretch"
    ],
    "a": 1,
    "why": {
@@ -613,10 +613,10 @@ window.PRACTICE = {
    "ctx": "Health words",
    "q": "To give someone a reason to do something is to ___ them.",
    "o": [
-    "motivate",
-    "stretch",
     "injure",
-    "recover"
+    "recover",
+    "motivate",
+    "stretch"
    ],
    "a": 2,
    "why": {
