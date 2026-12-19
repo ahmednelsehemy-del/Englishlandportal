@@ -282,7 +282,7 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '20261220s';
+  const BUILD = '20261220t';
   const injected = {};
   const inject = (src) => {
     if (injected[src]) return injected[src];
