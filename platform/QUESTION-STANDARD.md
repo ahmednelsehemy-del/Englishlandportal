@@ -60,8 +60,41 @@ the options that are not the answer, so a student learns why his own choice fail
 - [ ] No tag or label announces the answer type.
 - [ ] Every vocabulary item is in a sentence that is not from the lecture or the reading.
 - [ ] Vocabulary distractors are the same type of word and plausible.
+- [ ] No option uses a word the session did not teach.
 - [ ] No item has two defensible answers.
+- [ ] Both ambiguity questions asked and answered honestly: is it measuring the rule or the story, and is another answer also right?
 - [ ] The reasons for the wrong options are stored with the item.
+
+## The rest of his wording, added 19 December 2026
+
+Two more rules came with the examples below, and they gate delivery.
+
+**No untaught words in the options.** Every option has to be a word the session itself taught. His
+review of the old EB3 Session 3 found "mother" demanded as an answer when only "mom" had been taught,
+and options built from words the session never taught: nephew, grandpa, family tree. An option a
+student cannot have learned is not a distractor, it is a trap.
+
+**The ambiguity gate, asked twice before any item ships.**
+1. Does this measure the rule or the word itself, or does it measure the story?
+2. Is there another answer that is also right?
+
+If either answer is uncomfortable, the item is rewritten, not patched.
+
+### His own examples, verbatim
+
+Grammar:
+- "This bag is ___." (mine / my / I / me) — mine
+- "The ___ toys are on the floor." with a picture of two children (children / childrens / children's / child's) — children's
+- "___ coming to class today?" (Who's / Whose / Who / Whom) — Who's
+- "Sara and ___ brother are here." (her / hers / she / her's) — her
+
+Vocabulary:
+- "My father's sister is my ___." (aunt / cousin / grandmother / sister) — aunt
+- "I put my books in my ___ and go to school." (bag / photo / family / band) — bag
+- "We take a ___ of our family at the park." (photo / cousin / uncle / sister) — photo
+
+Forbidden in a vocabulary item: recall-of-fact questions such as who Liz is or how old she is. Those
+belong in Listening and Reading, where the point is understanding what was heard or read.
 
 ## Status
 
