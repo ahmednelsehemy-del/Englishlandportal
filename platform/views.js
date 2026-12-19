@@ -526,6 +526,7 @@
         <h1>${esc(L(p.head))}</h1>${EL.tutor('pointing', 'cListen', null, { size: 66, cls: 'mini' })}
         <p class="lead">${esc(L(p.body))}</p>
         <p class="phrase-big" dir="ltr" lang="en">${esc(p.phrase)}</p>
+        ${(p.say && D.dlg && D.dlg.audio && !EL.dlgBroken) ? `<button class="btn ghost block" type="button" data-act="dlg-say" data-p="${esc(p.id)}" aria-label="${esc(t('sayIt'))}">${icon('ear')} ${esc(t('sayIt'))}</button>` : ''}
         ${(p.careful || p.natural) ? `<div class="cmp">${p.careful ? `<div class="cmp-r"><span class="cmp-l">${esc(L(p.careful.label))}</span>${p.careful.audio ? EL.player(p.careful.audio, { compact: true, label: 'careful' }) : (p.line && D.dlg.audio && !EL.dlgBroken && EL.dlgLine(p.line)) ? `<button class="btn ghost block" type="button" data-act="dlg-line" data-p="${esc(p.line)}" aria-label="${esc(t('sayIt'))}">${icon('ear')} ${esc(t('sayIt'))}</button>` : `<button class="btn ghost block" type="button" data-act="dlg-play">${icon('play')} ${esc(t('playAll'))}</button>`}</div>` : ''}${p.natural ? `<div class="cmp-r"><span class="cmp-l">${esc(L(p.natural.label))}</span>${p.natural.audio ? EL.player(p.natural.audio, { compact: true, label: 'natural' }) : `<button class="btn primary block" type="button" data-act="dlg-play">${icon('play')} ${esc(t('playAll'))}</button>`}</div>` : ''}</div>` : ''}
         <p class="tip">${esc(L(p.where))}</p>`,
         `<a class="btn ghost" href="#/session/${EL.SKEY}/listen">${icon('left', 'flip')}<span>${t('back')}</span></a>${right}`, st.pre ? 1 / 3 : 0);

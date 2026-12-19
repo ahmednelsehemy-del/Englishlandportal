@@ -74,6 +74,10 @@ window.LISTEN = {
    },
    "phrase": "Why don't you tell us a little bit about yourself?",
    "line": "l01",
+   "say": {
+    "start": 5.02,
+    "end": 7.71
+   },
    "where": {
     "en": "\"why don't you\" runs together as /waɪ dəʊntʃə/, and the question falls at the end.",
     "ar": "«why don't you» بتتقال /waɪ dəʊntʃə/، والسؤال بينزل في آخره."

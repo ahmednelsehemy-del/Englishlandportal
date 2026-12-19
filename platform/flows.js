@@ -613,6 +613,17 @@
       if (dg && dg.audio) { EL.dlgPlay(0, dg, null, nextLine); return; }
       nextLine();
     }
+    /* the example sentence on the Before you listen screen: its own slice of the same recording,
+       so the student hears that one sentence without starting the whole conversation */
+    else if (d.act === 'dlg-say') {
+      const D = window.LISTEN, dg = D && D.dlg;
+      const pt = ((D && D.points) || []).find((x) => x.id === d.p);
+      if (!pt) return;
+      const line = (dg && (dg.lines || []).find((l) => l.id === pt.line)) || {};
+      const say = () => EL.say(pt.phrase || line.text, null, null, { who: EL.whoIndex(line.who, (dg && dg.lines) || []) });
+      if (dg && dg.audio && pt.say && pt.say.start != null) { EL.dlgPlay(pt.say.start, dg, pt.say.end, say); return; }
+      say();
+    }
     /* one line of the recording: seek to its own start, stop at its own end */
     else if (d.act === 'dlg-line') {
       const hit = EL.dlgLine(d.p);
