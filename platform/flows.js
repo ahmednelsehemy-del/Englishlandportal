@@ -403,9 +403,10 @@
     if (sub === 'feedback' && st.result) {
       const a = analyse(st.text);
       return EL.shell('writing', `<p class="eyebrow">${EL.stageOf('writing')}</p><h1>${t('wSent')}</h1>${EL.tutor('pleased', 'writingDone', null, { size: 72, cls: 'mini' })}<p class="muted sm">${t('wAuto')}</p>
-        <ul class="checks"><li class="ok">${icon('check')}${t('wCount')}: <b>${a.sents.length}</b> / ${W.sentences}</li><li class="ok">${icon('check')}${t('wWords')}: <b>${a.words}</b></li><li class="ok">${icon('check')}${t('wPhrases')}: <b>${a.used.length}</b><small dir="ltr" lang="en"> ${a.used.slice(0, 6).map(esc).join(' · ')}</small></li></ul>
+        <ul class="checks"><li class="ok">${icon('check')}${t('wCount')}: <b>${a.sents.length}</b>${W.sentences ? ' / ' + W.sentences : ''}</li><li class="ok">${icon('check')}${t('wWords')}: <b>${a.words}</b>${W.minWords ? ' / ' + W.minWords : ''}</li>${W.needPhrases ? `<li class="ok">${icon('check')}${t('wPhrases')}: <b>${a.used.length}</b> / ${W.needPhrases}<small dir="ltr" lang="en"> ${a.used.slice(0, 6).map(esc).join(' · ')}</small></li>` : ''}</ul>
         <h2 class="h3 sec">${t('wYours')}</h2><ol class="sent" dir="ltr" lang="en">${a.sents.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
         <h2 class="h3 sec">${t('wModel')}</h2><ol class="sent model" dir="ltr" lang="en">${modelSents.map((s, si) => `<li>${esc(s)}${EL.mean((W.modelAr || [])[si])}</li>`).join('')}</ol>
+        ${(W.rubric && W.rubric.length) ? `<h2 class="h3 sec">${t('wRubric')}</h2><ul class="notes">${W.rubric.map((r) => `<li><b>${r.mark}</b> · ${esc(L(r))}</li>`).join('')}</ul>` : ''}
         <h2 class="h3">${t('wModelWhy')}</h2><ul class="notes"><li>${t('wWhy1')}</li><li>${t('wWhy2')}</li><li>${t('wWhy3')}</li><li>${t('wWhy4')}</li></ul>
         <p class="callout tip" id="wEnd">${t('wPressContinue')}</p>`,
         `<a class="btn ghost" href="#/session/${EL.SKEY}/writing">${t('wYours')}</a><a class="btn primary pulse" data-wdone="1" href="#/session/${EL.SKEY}">${t('continue')}</a>`);
