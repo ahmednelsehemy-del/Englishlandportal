@@ -36,7 +36,512 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 
 window.STUDY = [{"id": "talk", "type": "class", "src": "unit plan", "title": {"en": "Warm-up: what springs to mind?", "ar": "التحضير: إيه اللي ييجي في دماغك؟"}, "lead": {"en": "The unit plan opens with pair discussion, before anything is read. Talk about these with a partner, in English, and give a reason for each answer.", "ar": "الجلسة بتبدأ بمناقشة ثنائية قبل أي قراءة. اتكلم في دول مع زميل بالإنجليزي، واذكر سبب لكل إجابة."}, "ask": ["What is your dream job?", "Have you had an embarrassing interview before?", "What do you think of stepping-stone jobs? Have you had any?", "Do you like to be your own boss?"], "tell": ["My dream job is. because.", "I have had. interviews.", "A stepping-stone job is.", "I would like to be my own boss because."]}, {"id": "words", "type": "phrases", "src": "unit plan glossary", "title": {"en": "The nine words the unit teaches", "ar": "تسع كلمات الوحدة"}, "lead": {"en": "The unit plan's glossary, word for word. Tap any line to hear it.", "ar": "قاموس الجلسة، كلمة بكلمة. اضغط أي سطر تسمعه."}, "items": [{"en": "do a job-share", "ar": "تقاسم الوظيفة بين شخصين"}, {"en": "one of the perks", "ar": "من مميزات الشغل"}, {"en": "nine-to-five", "ar": "شغل من 9 لـ 5"}, {"en": "self-employed", "ar": "شغال لنفسك"}, {"en": "stuck in a rut", "ar": "واقف مكانك من غير تغيير"}, {"en": "a dead-end job", "ar": "شغل ملهوش مستقبل"}, {"en": "high-powered", "ar": "قوي/رفيع المستوى"}, {"en": "holiday entitlement", "ar": "رصيد الإجازات"}, {"en": "sick leave", "ar": "إجازة مرضية"}]}, {"id": "askjob", "type": "grammar", "src": "unit plan, for further knowledge", "title": {"en": "Asking about work, and describing a job", "ar": "السؤال عن الشغل ووصف الوظيفة"}, "lead": {"en": "The unit plan's own page of interview language. Read each question, then the answers under it.", "ar": "لغة المقابلات. اقرا كل سؤال، وبعده الإجابات."}, "rows": [{"q": "Where do you work?", "a": "I work for a language school in Cairo."}, {"q": "What do you do?", "a": "I teach English to adults."}, {"q": "What do you do for a living?", "a": "I am a teacher."}, {"q": "What sort of work do you do?", "a": "I teach, and I plan lessons."}, {"q": "What line of work are you in?", "a": "Education. I am in teaching."}, {"q": "Do you like your job?", "a": "My job is interesting, but the work is quite tiring."}], "rules": [{"en": "Employment status: I have got a full-time job, I have got a part-time job, I am unemployed, I am looking for a job.", "ar": "حالة العمل: عندي شغل فُل تايم، عندي شغل بارت تايم، أنا عاطل، بدور على شغل."}, {"en": "Describing your job: it is interesting or exciting, it is challenging, it is tough or tiring, or it is dull and repetitive.", "ar": "وصف الشغل: interesting أو exciting، أو challenging، أو tough أو tiring، أو dull و repetitive."}, {"en": "For a job you love: this is more than a job, it is a vocation, and the work is rewarding and fast-paced.", "ar": "لو بتحب شغلك: ده أكتر من وظيفة، ده رسالة، والشغل rewarding و fast-paced."}]}, {"id": "gaps", "type": "game", "title": {"en": "Game: the unit's own fill the gaps", "ar": "لعبة: أكمل الفراغات من الوحدة"}, "lead": {"en": "The unit plan's fill-the-gaps exercise, with its own word bank of nine terms. Type the word that fits, then check.", "ar": "تمرين أكمل الفراغات ، بنفس بنك الكلمات التسعة. اكتب الكلمة المناسبة وبعدين اعمل تحقق."}, "rules": {"en": "Nine gaps, one word each, from this bank: nine to five, dead-end job, maternity leave, sick leave, holiday entitlement, high-powered, stuck in a rut, self-employed, one of the perks.", "ar": "تسع فراغات، كلمة لكل واحد، من البنك ده: nine to five و dead-end job و maternity leave و sick leave و holiday entitlement و high-powered و stuck in a rut و self-employed و one of the perks."}, "qs": [{"q": "He works from nine in the morning to five in the evening. He works ___.", "a": "nine to five", "why": {"en": "Nine to five is the name for those hours.", "ar": "nine to five اسم المواعيد دي."}}, {"q": "There is no chance of promotion here. It is a ___.", "a": "dead-end job", "why": {"en": "A job with no future is a dead-end job.", "ar": "شغل ملهوش مستقبل هو dead-end job."}}, {"q": "She is having a baby, so she is on ___.", "a": "maternity leave", "why": {"en": "Leave for a mother having a baby is maternity leave.", "ar": "إجازة الأم اللي بتولد هي maternity leave."}}, {"q": "He is ill this week, so he is on ___.", "a": "sick leave", "why": {"en": "Permitted absence because of illness is sick leave.", "ar": "الغياب بسبب المرض هو sick leave."}}, {"q": "She has twenty-five days of paid holiday a year. That is her ___.", "a": "holiday entitlement", "why": {"en": "The paid days you are entitled to are your holiday entitlement.", "ar": "أيام الإجازة المدفوعة هي holiday entitlement."}}, {"q": "He is a manager in a big company. It is a ___ job.", "a": "high-powered", "why": {"en": "A powerful, senior job is high-powered.", "ar": "الوظيفة الكبيرة القوية هي high-powered."}}, {"q": "He has done the same thing for fifteen years and he wants a change. He is ___ in a ___.", "a": "stuck in a rut", "why": {"en": "Too fixed in one job is stuck in a rut.", "ar": "إنك تبقى واقف مكانك هو stuck in a rut."}}, {"q": "She does not work for an employer. She is ___.", "a": "self-employed", "why": {"en": "Working for yourself is being self-employed.", "ar": "إنك تشتغل لنفسك هو self-employed."}}, {"q": "The free meals are ___ the job.", "a": "one of the perks", "why": {"en": "Something extra you get from a job is one of the perks.", "ar": "أي حاجة زيادة بتاخدها من الشغل هي one of the perks."}}]}, {"id": "video", "type": "video", "src": "video", "file": "l4s4-video.mp4", "title": {"en": "The video: seven body language tips", "ar": "الفيديو: سبع نصايح للغة الجسد"}, "lead": {"en": "Four minutes and six seconds, the video from the unit folder, used whole. He gives seven tips for the body language of an interview: open your posture, stop fidgeting, slow your breathing, keep hand gestures steady, mirror the interviewer, keep eye contact, and smile at the right moment. Watch it once without stopping.", "ar": "أربع دقايق وست ثواني، الفيديو من فولدر الوحدة، مستخدم كامل. بيدي سبع نصايح للغة الجسد في المقابلة: افتح وقفتك، بطل حركة كتير، هدّي نفسك، خلي إيديك ثابتة، قلد المحاور، حافظ على التواصل بالعين، وابتسم في الوقت المناسب. اتفرج عليه مرة من غير توقف."}, "lines": ["Only 7% of communication is the actual words you say.", "38% is vocal, like intonation, and 55% is non-verbal.", "Open your body: do not cross your legs or fold your arms.", "Do not fidget with a button, a ring or other objects.", "Slow your breathing down and keep your hand gestures steady.", "Mirroring the interviewer works if you do it subtly.", "Looking at the interviewer's eyes shows confidence."]}, {"id": "interview", "type": "roleplay", "title": {"en": "Role-play: the interview", "ar": "تمثيل: المقابلة"}, "lead": {"en": "The unit plan's discussion page as the interview it describes. One of you is the interviewer, one is the candidate, then swap. Use the language from the grammar card and the three reasons from the listening.", "ar": "المناقشة ، بتتعمل هنا كمقابلة. واحد محاور وواحد متقدم، وبعدين اتبادلوا. استخدم لغة كارت القواعد والتلات أسباب من الاستماع."}, "rules": {"en": "English only. The interviewer asks every question in the list; the candidate answers in full sentences. Tick each one as you do it.", "ar": "إنجليزي بس. المحاور يسأل كل الأسئلة، والمتقدم يجاوب بجمل كاملة. علّم على كل واحد بعد ما تعمله."}, "done": {"en": "Both roles done", "ar": "الدورين خلصوا"}, "hint": {"en": "Tick each step as you do it", "ar": "علّم على كل خطوة بعد ما تعملها"}, "roles": [{"role": "A: the interviewer", "brief": "Ask about work, then the three reasons.", "tasks": ["Ask: what do you do for a living?", "Ask: what sort of work do you do?", "Ask: do you like your job, and why?", "Ask: why should we choose you? Give me three reasons.", "Ask: what do you want to know about the job?"], "phrases": ["What do you do for a living?", "What line of work are you in?", "Why should we choose you?"]}, {"role": "B: the candidate", "brief": "Answer in full sentences, with reasons.", "tasks": ["Say what you do for a living.", "Describe your job in one sentence.", "Say if you like it, and why.", "Give three reasons you are the best person.", "Ask one question about the job."], "phrases": ["I work for.", "My job is.", "First of all.", "And finally."]}]}, {"id": "home", "type": "home", "src": "unit plan", "title": {"en": "Tasks at home", "ar": "مهام المنزل"}, "days": [{"d": {"en": "Day 1", "ar": "اليوم الأول"}, "t": [{"en": "Vocabulary: the nine words of the unit, with the example sentence from the glossary, out loud.", "ar": "المفردات: تسع كلمات الوحدة، مع جملة المثال من القاموس، بصوت عالي."}, {"en": "Shadowing: every line in the Shadowing stage, slow first and then natural, until all of them are done.", "ar": "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم."}]}, {"d": {"en": "Day 2", "ar": "اليوم الثاني"}, "t": [{"en": "Write the three reasons you would be the best person for a job you want, in full sentences.", "ar": "اكتب تلات أسباب تخليك أفضل واحد لوظيفة نفسك فيها، بجمل كاملة."}, {"en": "Listen to the interview again and answer the five questions without reading the transcript.", "ar": "اسمع المقابلة تاني وجاوب الخمس أسئلة من غير ما تقرا النص."}]}]}];
 
-window.PRACTICE = {"pass":0.75,"draw":6,"gIntro":{"en":"Grammar: the language of work and interviews","ar":"قواعد: لغة الشغل والمقابلات"},"gBody":{"en":"Six questions on the questions and sentences from the unit plan's interview language page.","ar":"ست أسئلة على الأسئلة والجمل من لغة المقابلات."},"vIntro":{"en":"Vocabulary: the unit's nine words","ar":"المفردات: تسع كلمات الوحدة"},"vBody":{"en":"Five questions on the words the unit plan's glossary teaches.","ar":"خمس أسئلة على الكلمات اللي قاموس الجلسة بيعلمها."},"grammarIds":["g1","g2","g3","g4","g5","g6"],"vocabIds":["v1","v2","v3","v4","v5"],"bank":[{"id":"g1","kind":"mc","ctx":"asking about work","q":"___ do you do for a living?","o":["Who","What","Where"],"a":1,"why":"What do you do for a living asks about the job.","ar":"What do you do for a living بيسأل عن الوظيفة."},{"id":"g2","kind":"mc","ctx":"asking about work","q":"What line of work ___ you in?","o":["do","is","are"],"a":2,"why":"The phrase is what line of work are you in.","ar":"التعبير هو what line of work are you in."},{"id":"g3","kind":"mc","ctx":"describing a job","q":"My job is ___, but the work is quite tiring.","o":["interesting","interest","interested"],"a":0,"why":"A job is interesting: the -ing adjective describes the job.","ar":"الشغل interesting: الصفة بـ ing بتوصف الشغل."},{"id":"g4","kind":"mc","ctx":"describing a job","q":"The work is rather ___ and repetitive.","o":["dully","dull","dullness"],"a":1,"why":"Dull is the adjective that describes the work.","ar":"dull هي الصفة اللي بتوصف الشغل."},{"id":"g5","kind":"mc","ctx":"employment status","q":"I have got a ___ job: I work five days a week.","o":["fully-time","full-time","full time job"],"a":1,"why":"Full-time is written with a hyphen.","ar":"full-time بتتكتب بشرطة."},{"id":"g6","kind":"mc","ctx":"employment status","q":"She does not work for an employer. She is ___.","o":["self-employing","employed self","self-employed"],"a":2,"why":"Working for yourself is being self-employed.","ar":"اللي بيشتغل لنفسه هو self-employed."},{"id":"v1","kind":"mc","ctx":"unit vocabulary","q":"Extra things you get from a job, like meals or a car, are ___.","o":["one of the perks","a dead-end job","sick leave"],"a":0,"why":"Perks are the extra benefits.","ar":"الperks هي المميزات الزيادة."},{"id":"v2","kind":"mc","ctx":"unit vocabulary","q":"A job with no chance of promotion is ___.","o":["a job-share","a dead-end job","holiday entitlement"],"a":1,"why":"A dead-end job has no future.","ar":"dead-end job ملهوش مستقبل."},{"id":"v3","kind":"mc","ctx":"unit vocabulary","q":"The paid days off you are entitled to are your ___.","o":["sick leave","maternity leave","holiday entitlement"],"a":2,"why":"Holiday entitlement is the paid holiday.","ar":"holiday entitlement هي الإجازة المدفوعة."},{"id":"v4","kind":"mc","ctx":"unit vocabulary","q":"Being too fixed in one job for years is being ___.","o":["stuck in a rut","nine-to-five","high-powered"],"a":0,"why":"Stuck in a rut means too fixed.","ar":"stuck in a rut يعني واقف مكانك."},{"id":"v5","kind":"mc","ctx":"unit vocabulary","q":"Time off work because you are ill is ___.","o":["holiday entitlement","sick leave","a perk"],"a":1,"why":"Sick leave is the leave for illness.","ar":"sick leave هي الإجازة المرضية."}]};
+window.PRACTICE = {"pass":0.75,"draw":6,"gIntro":{"en":"Grammar: the language of work and interviews","ar":"قواعد: لغة الشغل والمقابلات"},"gBody":{"en":"Six questions on the questions and sentences from the unit plan's interview language page.","ar":"ست أسئلة على الأسئلة والجمل من لغة المقابلات."},"vIntro":{"en":"Vocabulary: the unit's nine words","ar":"المفردات: تسع كلمات الوحدة"},"vBody":{"en":"Five questions on the words the unit plan's glossary teaches.","ar":"خمس أسئلة على الكلمات اللي قاموس الجلسة بيعلمها."},"grammarIds":["g1","g2","g3","g4","g5","g6"],"vocabIds":["v1","v2","v3","v4","v5"],"bank":[
+ {
+  "id": "g1",
+  "kind": "mc",
+  "ctx": "asking about work",
+  "q": "___ do you do for a living?",
+  "o": [
+   "What",
+   "Who",
+   "Where",
+   "Which"
+  ],
+  "a": 0,
+  "why": "What asks about the thing, and the thing here is your job.",
+  "ar": "What بتسأل عن الحاجة، والحاجة هنا هي الشغل.",
+  "w": [
+   "",
+   "Who asks about a person, and the answer here is a job.",
+   "Where asks about a place.",
+   "Which asks you to choose from a set that was already named."
+  ]
+ },
+ {
+  "id": "g2",
+  "kind": "mc",
+  "ctx": "asking about work",
+  "q": "What line of work ___ you in?",
+  "o": [
+   "are",
+   "do",
+   "is",
+   "be"
+  ],
+  "a": 0,
+  "why": "The phrase is what line of work are you in: you takes are.",
+  "ar": "العبارة هي what line of work are you in، و you بتاخد are.",
+  "w": [
+   "",
+   "Do needs a main verb, and in is a preposition here.",
+   "Is goes with he, she and it, not with you.",
+   "Be is the base form and cannot follow you on its own."
+  ]
+ },
+ {
+  "id": "g3",
+  "kind": "mc",
+  "ctx": "describing a job",
+  "q": "My job is ___, but the work is quite tiring.",
+  "o": [
+   "interesting",
+   "interest",
+   "interested",
+   "interests"
+  ],
+  "a": 0,
+  "why": "The -ing adjective describes the job itself: an interesting job.",
+  "ar": "الصفة اللي بآخرها -ing بتوصف الشغل نفسه: an interesting job.",
+  "w": [
+   "",
+   "Interest is a noun or a verb, not an adjective.",
+   "Interested describes how a person feels, not the job.",
+   "Interests is a noun or a verb form, and it cannot follow is as an adjective."
+  ]
+ },
+ {
+  "id": "g4",
+  "kind": "mc",
+  "ctx": "describing a job",
+  "q": "The work is rather ___ and repetitive.",
+  "o": [
+   "dull",
+   "dully",
+   "dullness",
+   "dulling"
+  ],
+  "a": 0,
+  "why": "An adjective describes the work: the work is dull.",
+  "ar": "الصفة بتوصف الشغل: the work is dull.",
+  "w": [
+   "",
+   "Dully is an adverb, and it would describe a verb.",
+   "Dullness is a noun.",
+   "Dulling is a verb form, and it does not describe the work here."
+  ]
+ },
+ {
+  "id": "g5",
+  "kind": "mc",
+  "ctx": "employment status",
+  "q": "I have got a ___ job: I work five days a week.",
+  "o": [
+   "full-time",
+   "fully-time",
+   "full time job",
+   "fulltime"
+  ],
+  "a": 0,
+  "why": "Full-time is one word with a hyphen, and it comes before the noun.",
+  "ar": "full-time كلمة واحدة بشرطة، وبتيجي قبل الاسم.",
+  "w": [
+   "",
+   "Fully is an adverb meaning completely, and it is not used here.",
+   "Full time job repeats the noun job twice in the same phrase.",
+   "Fulltime is written without the hyphen, which is not the spelling this unit teaches."
+  ]
+ },
+ {
+  "id": "g6",
+  "kind": "mc",
+  "ctx": "employment status",
+  "q": "She does not work for an employer. She is ___.",
+  "o": [
+   "self-employed",
+   "self-employing",
+   "employed self",
+   "self-employee"
+  ],
+  "a": 0,
+  "why": "Working for yourself is being self-employed.",
+  "ar": "إنك تشتغل لنفسك هو self-employed.",
+  "w": [
+   "",
+   "Self-employing is not the form English uses.",
+   "Employed self puts the words in the wrong order.",
+   "Self-employee is not the phrase; the adjective is self-employed."
+  ]
+ },
+ {
+  "id": "v1",
+  "kind": "mc",
+  "ctx": "unit vocabulary",
+  "q": "Extra things you get from a job, like meals or a car, are ___.",
+  "o": [
+   "one of the perks",
+   "a dead-end job",
+   "sick leave",
+   "holiday entitlement"
+  ],
+  "a": 0,
+  "why": "The extras that come with a job are the perks.",
+  "ar": "المزايا الإضافية اللي بتيجي مع الشغل هي perks.",
+  "w": [
+   "",
+   "A dead-end job has no chance of promotion, and this sentence is about extras.",
+   "Sick leave is time off when you are ill.",
+   "Holiday entitlement is the paid days off you are allowed."
+  ]
+ },
+ {
+  "id": "v2",
+  "kind": "mc",
+  "ctx": "unit vocabulary",
+  "q": "There is no chance of promotion where he works. He has ___.",
+  "o": [
+   "a dead-end job",
+   "a job-share",
+   "holiday entitlement",
+   "a perk"
+  ],
+  "a": 0,
+  "why": "A job with no chance of promotion is a dead-end job.",
+  "ar": "الشغل اللي مفيش فيه ترقية هو dead-end job.",
+  "w": [
+   "",
+   "A job-share is one job done by two people.",
+   "Holiday entitlement is about paid days off.",
+   "A perk is an extra benefit, not the lack of promotion."
+  ]
+ },
+ {
+  "id": "v3",
+  "kind": "mc",
+  "ctx": "unit vocabulary",
+  "q": "She gets twenty-five paid days off a year. That is her ___.",
+  "o": [
+   "holiday entitlement",
+   "sick leave",
+   "maternity leave",
+   "a perk"
+  ],
+  "a": 0,
+  "why": "The paid days off you are allowed are your holiday entitlement.",
+  "ar": "أيام الإجازة المدفوعة المسموح لك بيها هي holiday entitlement.",
+  "w": [
+   "",
+   "Sick leave is time off because you are ill.",
+   "Maternity leave is time off around the birth of a baby.",
+   "A perk is an extra benefit such as a car or meals."
+  ]
+ },
+ {
+  "id": "v4",
+  "kind": "mc",
+  "ctx": "unit vocabulary",
+  "q": "He has done the same job for fifteen years and never changed anything. He is ___.",
+  "o": [
+   "stuck in a rut",
+   "nine-to-five",
+   "high-powered",
+   "self-employed"
+  ],
+  "a": 0,
+  "why": "Stuck in a rut means too fixed in the same routine.",
+  "ar": "stuck in a rut معناها إنه واقف في نفس الروتين ومش قادر يتغير.",
+  "w": [
+   "",
+   "Nine-to-five only describes the hours.",
+   "High-powered describes a job with a lot of responsibility.",
+   "Self-employed describes who the employer is."
+  ]
+ },
+ {
+  "id": "v5",
+  "kind": "mc",
+  "ctx": "unit vocabulary",
+  "q": "He was away from work for two weeks because he was ill. He took ___.",
+  "o": [
+   "sick leave",
+   "holiday entitlement",
+   "maternity leave",
+   "a job-share"
+  ],
+  "a": 0,
+  "why": "Time off because of illness is sick leave.",
+  "ar": "الإجازة بسبب المرض هي sick leave.",
+  "w": [
+   "",
+   "Holiday entitlement is the paid holiday you are allowed, not illness.",
+   "Maternity leave is time off around the birth of a baby.",
+   "A job-share is one job done by two people."
+  ]
+ },
+ {
+  "id": "v6",
+  "kind": "mc",
+  "ctx": "unit vocabulary",
+  "q": "He starts at nine in the morning and finishes at five in the evening. He works ___.",
+  "o": [
+   "nine-to-five",
+   "a job-share",
+   "sick leave",
+   "a perk"
+  ],
+  "a": 0,
+  "why": "The regular day from nine to five is called nine-to-five.",
+  "ar": "اليوم العادي من تسعة لخمسة اسمه nine-to-five.",
+  "w": [
+   "",
+   "A job-share is one job done by two people.",
+   "Sick leave is time off because you are ill.",
+   "A perk is an extra benefit from the job."
+  ]
+ },
+ {
+  "id": "v7",
+  "kind": "mc",
+  "ctx": "unit vocabulary",
+  "q": "She is a senior manager with a lot of responsibility in a big company. She has a ___ job.",
+  "o": [
+   "high-powered",
+   "dead-end",
+   "part-time",
+   "nine-to-five"
+  ],
+  "a": 0,
+  "why": "A job with power and responsibility is high-powered.",
+  "ar": "الشغل اللي فيه سلطة ومسؤولية كبيرة هو high-powered.",
+  "w": [
+   "",
+   "Dead-end means the opposite: no chance of promotion.",
+   "Part-time is about hours, not responsibility.",
+   "Nine-to-five is about hours, not responsibility."
+  ]
+ },
+ {
+  "id": "v8",
+  "kind": "mc",
+  "ctx": "unit vocabulary",
+  "q": "Two people do one full-time job between them. They do a ___.",
+  "o": [
+   "job-share",
+   "sick leave",
+   "a perk",
+   "a dead-end job"
+  ],
+  "a": 0,
+  "why": "One job shared by two people is a job-share.",
+  "ar": "شغل واحد بيتقاسمه شخصين هو job-share.",
+  "w": [
+   "",
+   "Sick leave is time off because you are ill.",
+   "A perk is an extra benefit from the job.",
+   "A dead-end job has no chance of promotion."
+  ]
+ },
+ {
+  "id": "v9",
+  "kind": "mc",
+  "ctx": "unit vocabulary",
+  "q": "She is away from work for six months after her baby is born. She is on ___.",
+  "o": [
+   "maternity leave",
+   "sick leave",
+   "holiday entitlement",
+   "a job-share"
+  ],
+  "a": 0,
+  "why": "Time off around the birth of a baby is maternity leave.",
+  "ar": "الإجازة حول ولادة الطفل هي maternity leave.",
+  "w": [
+   "",
+   "Sick leave is for illness.",
+   "Holiday entitlement is the paid holiday you are allowed.",
+   "A job-share is one job done by two people."
+  ]
+ },
+ {
+  "id": "v10",
+  "kind": "mc",
+  "ctx": "unit vocabulary",
+  "q": "He only works three days a week, so he has a ___ job.",
+  "o": [
+   "part-time",
+   "full-time",
+   "nine-to-five",
+   "high-powered"
+  ],
+  "a": 0,
+  "why": "Working fewer than the full week is part-time.",
+  "ar": "الشغل أقل من الأسبوع الكامل هو part-time.",
+  "w": [
+   "",
+   "Full-time is the whole week.",
+   "Nine-to-five is about the hours in a day, not the number of days.",
+   "High-powered is about responsibility, not hours."
+  ]
+ },
+ {
+  "id": "v11",
+  "kind": "mc",
+  "ctx": "asking about work",
+  "q": "\"___ do you work?\" \"At a bank in the city centre.\"",
+  "o": [
+   "Where",
+   "What",
+   "Who",
+   "Which"
+  ],
+  "a": 0,
+  "why": "The answer names a place, so the question is where.",
+  "ar": "الإجابة فيها مكان، فالسؤال بـ where.",
+  "w": [
+   "",
+   "What asks about the thing, and the answer here is a place.",
+   "Who asks about a person.",
+   "Which asks you to choose from a set that was already named."
+  ]
+ },
+ {
+  "id": "v12",
+  "kind": "mc",
+  "ctx": "asking about work",
+  "q": "\"What sort of work ___ you do?\" \"I am a nurse.\"",
+  "o": [
+   "do",
+   "are",
+   "is",
+   "does"
+  ],
+  "a": 0,
+  "why": "Do is the main verb, so the question takes do: what sort of work do you do.",
+  "ar": "do فعل أساسي، فالسؤال بياخد do: what sort of work do you do.",
+  "w": [
+   "",
+   "Are needs a noun or an adjective, and do is a verb.",
+   "Is goes with he, she and it, not with you.",
+   "Does goes with he, she and it, not with you."
+  ]
+ },
+ {
+  "id": "g7",
+  "kind": "mc",
+  "ctx": "asking about work",
+  "q": "\"___ you like your job?\" \"Yes, I do.\"",
+  "o": [
+   "Do",
+   "Are",
+   "Can",
+   "Is"
+  ],
+  "a": 0,
+  "why": "The answer uses do, so the question is do you like: like is a main verb.",
+  "ar": "الإجابة فيها do، فالسؤال do you like، لأن like فعل أساسي.",
+  "w": [
+   "",
+   "Are would be answered with I am.",
+   "Can would be answered with I can.",
+   "Is goes with he, she and it, not with you."
+  ]
+ },
+ {
+  "id": "g8",
+  "kind": "mc",
+  "ctx": "describing a job",
+  "q": "\"Is your job interesting?\" \"Yes, it ___.\"",
+  "o": [
+   "is",
+   "does",
+   "do",
+   "are"
+  ],
+  "a": 0,
+  "why": "The question used is, so the short answer repeats is.",
+  "ar": "السؤال كان بـ is، فالإجابة القصيرة بتعيد is.",
+  "w": [
+   "",
+   "Does answers a question with a main verb.",
+   "Do goes with I, you, we and they.",
+   "Are goes with you, we and they, not with it."
+  ]
+ },
+ {
+  "id": "g9",
+  "kind": "mc",
+  "ctx": "describing a job",
+  "q": "I work ___ nine and five, with an hour for lunch.",
+  "o": [
+   "between",
+   "from",
+   "at",
+   "in"
+  ],
+  "a": 0,
+  "why": "Two times with and between them take between: between nine and five.",
+  "ar": "وقتين بينهم and بياخدوا between: between nine and five.",
+  "w": [
+   "",
+   "From goes with to, not with and: from nine to five.",
+   "At marks one time, not a range.",
+   "In is used with months and years, not with a range of hours."
+  ]
+ },
+ {
+  "id": "g10",
+  "kind": "mc",
+  "ctx": "describing a job",
+  "q": "My job is quite ___ — I am on my feet all day.",
+  "o": [
+   "tiring",
+   "tired",
+   "tire",
+   "tiredness"
+  ],
+  "a": 0,
+  "why": "The -ing adjective describes the job: a tiring job.",
+  "ar": "الصفة اللي بآخرها -ing بتوصف الشغل: a tiring job.",
+  "w": [
+   "",
+   "Tired describes how a person feels, not the job.",
+   "Tire is a verb, and it cannot follow is here.",
+   "Tiredness is a noun."
+  ]
+ },
+ {
+  "id": "g11",
+  "kind": "mc",
+  "ctx": "describing a job",
+  "q": "The work is ___ — I do the same thing every day.",
+  "o": [
+   "repetitive",
+   "repeat",
+   "repetition",
+   "repeating"
+  ],
+  "a": 0,
+  "why": "Repetitive is the adjective for work you do over and over.",
+  "ar": "repetitive هي الصفة للشغل اللي بتعمله مراراً وتكراراً.",
+  "w": [
+   "",
+   "Repeat is a verb, and it cannot follow is.",
+   "Repetition is a noun.",
+   "Repeating is a verb form, and it does not describe the work here."
+  ]
+ },
+ {
+  "id": "g12",
+  "kind": "mc",
+  "ctx": "employment status",
+  "q": "He has been in this job ___ three years.",
+  "o": [
+   "for",
+   "since",
+   "during",
+   "from"
+  ],
+  "a": 0,
+  "why": "A length of time takes for: for three years.",
+  "ar": "المدة الزمنية بتاخد for: for three years.",
+  "w": [
+   "",
+   "Since goes with the point it started: since 2023.",
+   "During goes with a period such as the summer, not with three years in this sense.",
+   "From marks the start of a range, as in from Monday."
+  ]
+ }
+]};
 
 window.LISTEN = {
  "title": {

@@ -173,56 +173,511 @@ window.PRACTICE = {
  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
  bank: [
- mc('g1', 'hobby questions', '___ you into photography?', ['Are', 'Do', 'Does', 'Can'], 0,
- 'into is followed by a noun, so the question takes be.', 'into بعدها اسم، فالسؤال بياخد be.'),
- mc('g2', 'hobby questions', '___ you do any martial arts?', ['Do', 'Are', 'Does', 'Is'], 0,
- 'do is a verb, so the question takes do.', 'do فعل، فالسؤال بياخد do.'),
- mc('g3', 'hobby questions', '___ you play a musical instrument?', ['Can', 'Are', 'Do', 'Is'], 0,
- 'Playing an instrument is an ability, so can.', 'العزف قدرة، فبنستخدم can.'),
- mc('g4', 'hobby questions', '___ you good at fixing things?', ['Are', 'Do', 'Can', 'Does'], 0,
- 'good at is an adjective phrase, so be.', 'good at صفة، فبنستخدم be.'),
- mc('g5', 'short answers', '"Do you enjoy cooking?" "No, I ___."', ["don't", "am not", "can't", "not"], 0,
- 'do in the question, do in the answer.', 'do في السؤال و do في الإجابة.'),
- mc('g6', 'short answers', '"Are you interested in sports?" "Yes, I ___."', ['am', 'do', 'can', 'is'], 0,
- 'are takes am.', 'are بتاخد am.'),
- mc('g7', 'short answers', '"Can you swim?" "Yes, I ___."', ['can', 'do', 'am', 'could'], 0,
- 'can in the question, can in the answer.', 'can في السؤال و can في الإجابة.'),
- mc('g8', '', 'Where does actually correct what the other person expects?', ['At the front: Actually, no, but I work near here.', 'At the end only', 'It never corrects'], 0,
- 'At the front it corrects; at the end it softens.', 'في الأول بتصحح، وفي الآخر بتلطف.'),
- mc('g9', '', 'Where does actually soften a disagreement?', ['At the end: I feel OK today, actually.', 'At the front only', 'Nowhere'], 0,
- 'At the end it makes the disagreement gentler.', 'في الآخر بتخلي الاختلاف أهدى.'),
- mc('g10', 'soft no', 'Which is the soft no in three steps?', ["Um, no, not really. I cook every day, but I'm not really into it.", 'No.', "I don't like cooking.", 'Cooking is boring.'], 0,
- 'not really, then a reason, then the truth.', 'not really، وبعدها سبب، وبعدها الحقيقة.'),
- mc('g11', 'soft no', 'You do not want to answer a personal question. What do you say?', ["I'd rather not say.", 'Why do you ask?', 'That is a bad question.', 'Nothing, and you walk away.'], 0,
- 'This session gives this sentence for exactly this.', 'الجلسة بيقدم الجملة دي للحالة دي بالظبط.'),
- mc('g12', 'compliments', '"You look really nice today." Which answer fits?', ['Thanks. Actually, it\'s from China.', 'No, it isn\'t.', 'Yes, I do.', 'You look nice too, actually not.'], 0,
- 'Thank first, then add a fact with actually.', 'اشكر الأول وبعدها زود حقيقة بـ actually.'),
-
- mc('v1', 'Hobbies', 'You take photos and put them on a blog. You do a little ___.', ['photography', 'cooking', 'hiking'], 0,
- 'I do a little photography.', 'بعمل تصوير شوية.'),
- mc('v2', 'Hobbies', 'You like to make ___ dishes: spaghetti, lasagna, macaroni.', ['pasta', 'board', 'baseball'], 0,
- 'I like to make pasta dishes.', 'بحب أعمل أطباق مكرونة.'),
- mc('v3', 'Hobbies', 'You walk a long way in the mountains for a day. You go ___.', ['hiking', 'editing', 'fixing'], 0,
- 'hiking is the picture with the two walkers.', 'hiking هي صورة الاتنين اللي بيمشوا.'),
- mc('v4', 'Hobbies', 'You cut and arrange video clips on a computer. You are ___ videos.', ['editing', 'hiking', 'collecting'], 0,
- 'editing videos is one of the four hobbies.', 'editing videos واحدة من الأربع هوايات.'),
- mc('v5', 'Hobbies', 'You repair old motorbikes in your garage. You are ___ motorcycles.', ['fixing up', 'editing', 'taking up'], 0,
- 'fixing up motorcycles.', 'تصليح الموتوسيكلات.'),
- mc('v6', 'Hobbies', 'You keep old baseball cards and a shirt from your team. You are ___ baseball memorabilia.', ['collecting', 'editing', 'hiking'], 0,
- 'collecting baseball memorabilia.', 'تجميع تذكارات البيسبول.'),
- mc('v7', 'Free time', 'You like something a lot. You are ___ it.', ['into', 'on', 'at'], 0,
- 'I\'m really into it, or I\'m not really into it.', 'بتحبه قوي، أو مش متحمس ليه.'),
- mc('v8', 'Free time', 'You can do something well. You are good ___ it.', ['at', 'in', 'on'], 0,
- 'Are you good at sports?', 'إنت شاطر في الرياضة؟'),
- mc('v9', 'Free time', 'You want to know more about something. You are interested ___ it.', ['in', 'at', 'on'], 0,
- 'Are you interested in learning new things?', 'مهتم تتعلم حاجات جديدة؟'),
- mc('v10', 'Soft no', 'A word that makes a no gentler, and comes first: ___, no, not really.', ['Um', 'Yes', 'So'], 0,
- 'Um, no, not really.', 'لأ، مش أوي.'),
- mc('v11', 'Soft no', 'I cook every day, but I\'m not really ___ it.', ['into', 'good', 'interested'], 0,
- 'not really into it.', 'مش متحمس ليه.'),
- mc('v12', 'Conversation', 'A ___ is a nice thing you say about someone: You look really nice today.', ['compliment', 'question', 'reason'], 0,
- 'A compliment is one of the starters.', 'المجاملة واحدة من البدايات في الجلسة.')
- ]
+ {
+  "id": "g1",
+  "kind": "mc",
+  "ctx": "hobby questions",
+  "q": "___ you into photography?",
+  "o": [
+   "Are",
+   "Do",
+   "Does",
+   "Can"
+  ],
+  "a": 0,
+  "why": "Into is a preposition, so a question about an interest uses be: are you into photography.",
+  "ar": "into حرف جر، فالسؤال عن الاهتمام بياخد be: are you into photography.",
+  "w": [
+   "",
+   "Do needs a main verb after it, and into is not a verb.",
+   "Does goes with he, she and it, not with you.",
+   "Can asks about ability, not about what someone is interested in."
+  ]
+ },
+ {
+  "id": "g2",
+  "kind": "mc",
+  "ctx": "hobby questions",
+  "q": "___ you take any martial arts classes?",
+  "o": [
+   "Do",
+   "Are",
+   "Does",
+   "Is"
+  ],
+  "a": 0,
+  "why": "Take is a main verb, so the question about it uses do: do you take any classes.",
+  "ar": "take فعل أساسي، فالسؤال عنه بياخد do: do you take any classes.",
+  "w": [
+   "",
+   "Are needs a noun or an adjective, and take is a verb.",
+   "Does goes with he, she and it, not with you.",
+   "Is cannot stand before the verb do."
+  ]
+ },
+ {
+  "id": "g3",
+  "kind": "mc",
+  "ctx": "hobby questions",
+  "q": "\"___ you swim?\" \"No, I can't at all.\"",
+  "o": [
+   "Can",
+   "Are",
+   "Do",
+   "Is"
+  ],
+  "a": 0,
+  "why": "The answer uses can't, so the question asks about ability with can.",
+  "ar": "الإجابة فيها can't، فالسؤال عن القدرة بياخد can.",
+  "w": [
+   "",
+   "Are would be answered with I'm not.",
+   "Do would be answered with I don't.",
+   "Is goes with he, she and it, not with you."
+  ]
+ },
+ {
+  "id": "g4",
+  "kind": "mc",
+  "ctx": "hobby questions",
+  "q": "___ you good at fixing things?",
+  "o": [
+   "Are",
+   "Do",
+   "Can",
+   "Does"
+  ],
+  "a": 0,
+  "why": "Good at is an adjective phrase, so the question uses be: are you good at.",
+  "ar": "good at عبارة وصفية، فالسؤال بياخد be: are you good at.",
+  "w": [
+   "",
+   "Do needs a main verb, and good at is not a verb.",
+   "Can would ask about ability, and the sentence already says good at.",
+   "Does goes with he, she and it, not with you."
+  ]
+ },
+ {
+  "id": "g5",
+  "kind": "mc",
+  "ctx": "short answers",
+  "q": "\"Do you enjoy cooking?\" \"No, I ___.\"",
+  "o": [
+   "don't",
+   "am not",
+   "can't",
+   "not"
+  ],
+  "a": 0,
+  "why": "The question used do, so the short answer repeats do: no, I don't.",
+  "ar": "السؤال كان بـ do، فالإجابة القصيرة بتعيد do: no, I don't.",
+  "w": [
+   "",
+   "Am not answers a question with be.",
+   "Can't answers a question with can.",
+   "Not cannot stand alone; the verb has to come with it."
+  ]
+ },
+ {
+  "id": "g6",
+  "kind": "mc",
+  "ctx": "short answers",
+  "q": "\"Are you interested in sports?\" \"Yes, I ___.\"",
+  "o": [
+   "am",
+   "do",
+   "can",
+   "is"
+  ],
+  "a": 0,
+  "why": "The question used are, so the answer about I takes am.",
+  "ar": "السؤال كان بـ are، فالإجابة عن I بتاخد am.",
+  "w": [
+   "",
+   "Do answers a question with a main verb.",
+   "Can answers a question with can.",
+   "Is goes with he, she and it, not with I."
+  ]
+ },
+ {
+  "id": "g7",
+  "kind": "mc",
+  "ctx": "short answers",
+  "q": "\"Can you swim?\" \"Yes, I ___.\"",
+  "o": [
+   "can",
+   "do",
+   "am",
+   "could"
+  ],
+  "a": 0,
+  "why": "The question used can, so the short answer repeats can.",
+  "ar": "السؤال كان بـ can، فالإجابة القصيرة بتعيد can.",
+  "w": [
+   "",
+   "Do answers a question with a main verb.",
+   "Am answers a question with be.",
+   "Could is the past, and the question is about now."
+  ]
+ },
+ {
+  "id": "g8",
+  "kind": "mc",
+  "ctx": "actually",
+  "q": "\"You're a doctor, right?\" \"___, I'm a nurse.\"",
+  "o": [
+   "Actually",
+   "By the way",
+   "Really",
+   "Kind of"
+  ],
+  "a": 0,
+  "why": "At the front, actually corrects what the other person expects.",
+  "ar": "في الأول، actually بتصحح اللي الشخص التاني متوقعه.",
+  "w": [
+   "",
+   "By the way adds new information; it does not correct.",
+   "Really shows surprise, not a correction.",
+   "Kind of makes something less exact; it does not correct a fact."
+  ]
+ },
+ {
+  "id": "g9",
+  "kind": "mc",
+  "ctx": "actually",
+  "q": "\"You must be exhausted after the flight.\" \"I'm fine, ___.\"",
+  "o": [
+   "actually",
+   "too",
+   "either",
+   "by the way"
+  ],
+  "a": 0,
+  "why": "At the end, actually softens what you say, so the answer sounds gentler.",
+  "ar": "في الآخر، actually بتلطّف الكلام، فالإجابة تبان أهدى.",
+  "w": [
+   "",
+   "Too agrees with a positive sentence; it does not soften.",
+   "Either agrees with a negative sentence.",
+   "By the way adds a new topic; it does not soften the answer."
+  ]
+ },
+ {
+  "id": "g10",
+  "kind": "mc",
+  "ctx": "soft no",
+  "q": "Which is the soft no in three steps?",
+  "o": [
+   "Um, no, not really. I cook every day, but I'm not really into it.",
+   "No.",
+   "I don't like cooking.",
+   "Cooking is boring."
+  ],
+  "a": 0,
+  "why": "A soft no starts with a hesitation, gives a reason, and only then says the truth.",
+  "ar": "الرفض اللطيف بيبدأ بتردد، وبعدين سبب، وبعد كده الحقيقة.",
+  "w": [
+   "",
+   "No on its own is the hard no this lesson replaces.",
+   "This says the truth with no reason and no softening.",
+   "This judges the other person's interest instead of answering gently."
+  ]
+ },
+ {
+  "id": "g11",
+  "kind": "mc",
+  "ctx": "soft no",
+  "q": "You do not want to answer a personal question. What do you say?",
+  "o": [
+   "I'd rather not say.",
+   "Why do you ask?",
+   "That is a bad question.",
+   "Nothing, and you walk away."
+  ],
+  "a": 0,
+  "why": "I'd rather not say refuses the question politely, and the lesson gives it for exactly this.",
+  "ar": "I'd rather not say بترفض السؤال بأدب، والدرس بيديها للحالة دي بالظبط.",
+  "w": [
+   "",
+   "Why do you ask turns the question back on the person and can sound rude.",
+   "Calling the question bad is rude.",
+   "Walking away says nothing at all, and the lesson asks for words."
+  ]
+ },
+ {
+  "id": "g12",
+  "kind": "mc",
+  "ctx": "compliments",
+  "q": "\"You look really nice today.\" Which answer fits?",
+  "o": [
+   "Thanks. Actually, it's from China.",
+   "No, it isn't.",
+   "Yes, I do.",
+   "You look nice too, actually not."
+  ],
+  "a": 0,
+  "why": "Thank first, then add a small fact with actually.",
+  "ar": "اشكر الأول، وبعدين ضيف معلومة صغيرة بـ actually.",
+  "w": [
+   "",
+   "No, it isn't refuses the compliment, which the lesson says not to do.",
+   "Yes, I do answers a question, and this was a compliment.",
+   "Actually not is not English in this position."
+  ]
+ },
+ {
+  "id": "v1",
+  "kind": "mc",
+  "ctx": "Hobbies",
+  "q": "She takes photos every weekend and puts them on a blog. She does a little ___.",
+  "o": [
+   "photography",
+   "cooking",
+   "hiking",
+   "editing"
+  ],
+  "a": 0,
+  "why": "Taking photos is photography.",
+  "ar": "التصوير اسمه photography.",
+  "w": [
+   "",
+   "Cooking is making food.",
+   "Hiking is walking a long way in the mountains.",
+   "Editing is cutting and arranging video or text."
+  ]
+ },
+ {
+  "id": "v2",
+  "kind": "mc",
+  "ctx": "Hobbies",
+  "q": "For dinner he made spaghetti and lasagna. He likes to make ___ dishes.",
+  "o": [
+   "pasta",
+   "board",
+   "baseball",
+   "editing"
+  ],
+  "a": 0,
+  "why": "Spaghetti and lasagna are pasta dishes.",
+  "ar": "السباجيتي واللازانيا أطباق pasta.",
+  "w": [
+   "",
+   "A board is a flat piece of wood.",
+   "Baseball is a sport.",
+   "Editing is work on video or text, not food."
+  ]
+ },
+ {
+  "id": "v3",
+  "kind": "mc",
+  "ctx": "Hobbies",
+  "q": "They walked in the mountains all day on Saturday. They went ___.",
+  "o": [
+   "hiking",
+   "editing",
+   "fixing",
+   "collecting"
+  ],
+  "a": 0,
+  "why": "A long walk in the mountains is hiking.",
+  "ar": "المشي الطويل في الجبال هو hiking.",
+  "w": [
+   "",
+   "Editing is work on a computer, not a walk.",
+   "Fixing is repairing something.",
+   "Collecting is keeping a set of things."
+  ]
+ },
+ {
+  "id": "v4",
+  "kind": "mc",
+  "ctx": "Hobbies",
+  "q": "He cuts and arranges video clips on his computer. He is ___ videos.",
+  "o": [
+   "editing",
+   "hiking",
+   "collecting",
+   "fixing up"
+  ],
+  "a": 0,
+  "why": "Cutting and arranging video is editing.",
+  "ar": "تقطيع وترتيب الفيديو هو editing.",
+  "w": [
+   "",
+   "Hiking is walking in the mountains.",
+   "Collecting is keeping things, not changing them.",
+   "Fixing up is repairing something old."
+  ]
+ },
+ {
+  "id": "v5",
+  "kind": "mc",
+  "ctx": "Hobbies",
+  "q": "She repairs old motorbikes in her garage. She is ___ motorcycles.",
+  "o": [
+   "fixing up",
+   "editing",
+   "collecting",
+   "taking up"
+  ],
+  "a": 0,
+  "why": "Repairing something old is fixing it up.",
+  "ar": "إصلاح حاجة قديمة هو fixing up.",
+  "w": [
+   "",
+   "Editing is work on video or text.",
+   "Collecting is keeping things; it does not repair them.",
+   "Taking up means starting a new hobby, not repairing."
+  ]
+ },
+ {
+  "id": "v6",
+  "kind": "mc",
+  "ctx": "Hobbies",
+  "q": "He keeps old baseball cards and a shirt from his team. He is ___ baseball memorabilia.",
+  "o": [
+   "collecting",
+   "editing",
+   "hiking",
+   "fixing up"
+  ],
+  "a": 0,
+  "why": "Keeping a set of things like cards and shirts is collecting.",
+  "ar": "إنك تحتفظ بمجموعة زي الكروت والتيشيرتات هو collecting.",
+  "w": [
+   "",
+   "Editing is work on video or text.",
+   "Hiking is walking in the mountains.",
+   "Fixing up is repairing, not keeping."
+  ]
+ },
+ {
+  "id": "v7",
+  "kind": "mc",
+  "ctx": "Free time",
+  "q": "He loves photography and spends every weekend on it. He is really ___ photography.",
+  "o": [
+   "into",
+   "on",
+   "at",
+   "in"
+  ],
+  "a": 0,
+  "why": "To be into something is to like it a lot.",
+  "ar": "be into something معناها إنك بتحبها جداً.",
+  "w": [
+   "",
+   "On follows interested, not the idea of liking something.",
+   "At follows good, not liking.",
+   "In follows interested, not liking."
+  ]
+ },
+ {
+  "id": "v8",
+  "kind": "mc",
+  "ctx": "Free time",
+  "q": "She can fix anything in the house. She is good ___ fixing things.",
+  "o": [
+   "at",
+   "in",
+   "on",
+   "into"
+  ],
+  "a": 0,
+  "why": "Good at comes before a skill or an activity.",
+  "ar": "good at بتيجي قبل المهارة أو النشاط.",
+  "w": [
+   "",
+   "In is not used after good for a skill.",
+   "On is not used after good for a skill.",
+   "Into is about interest, not skill."
+  ]
+ },
+ {
+  "id": "v9",
+  "kind": "mc",
+  "ctx": "Free time",
+  "q": "He wants to learn more about photography. He is interested ___ learning new things.",
+  "o": [
+   "in",
+   "at",
+   "on",
+   "into"
+  ],
+  "a": 0,
+  "why": "Interested in is the fixed phrase.",
+  "ar": "interested in هي العبارة الثابتة.",
+  "w": [
+   "",
+   "At follows good, not interested.",
+   "On is not used after interested.",
+   "Into follows be, as in be into something."
+  ]
+ },
+ {
+  "id": "v10",
+  "kind": "mc",
+  "ctx": "Soft no",
+  "q": "\"___, no, not really.\" Which word makes the no gentler and comes first?",
+  "o": [
+   "Um",
+   "Yes",
+   "So",
+   "Too"
+  ],
+  "a": 0,
+  "why": "Um is the hesitation that softens the no before it comes.",
+  "ar": "Um هي التردد اللي بيلطّف الرفض قبل ما ترفض.",
+  "w": [
+   "",
+   "Yes agrees; it cannot start a no.",
+   "So starts a result, not a hesitation.",
+   "Too agrees with a positive sentence."
+  ]
+ },
+ {
+  "id": "v11",
+  "kind": "mc",
+  "ctx": "Soft no",
+  "q": "I cook every day, but I am not really ___ it.",
+  "o": [
+   "into",
+   "on",
+   "at",
+   "about"
+  ],
+  "a": 0,
+  "why": "Not really into it means you do not like it much.",
+  "ar": "not really into it معناها إنك مش بتحبها أوي.",
+  "w": [
+   "",
+   "On does not follow this phrase.",
+   "At follows good, not this phrase.",
+   "About is not used with this phrase."
+  ]
+ },
+ {
+  "id": "v12",
+  "kind": "mc",
+  "ctx": "Conversation",
+  "q": "A ___ is a nice thing you say about someone, like \"You look really nice today.\"",
+  "o": [
+   "compliment",
+   "question",
+   "reason",
+   "hobby"
+  ],
+  "a": 0,
+  "why": "A nice thing you say about someone is a compliment.",
+  "ar": "الكلام الحلو اللي بتقوله لحد هو compliment.",
+  "w": [
+   "",
+   "A question asks for information.",
+   "A reason explains why something happened.",
+   "A hobby is something you do in your free time."
+  ]
+ }
+]
 };
 
 /* ---------- 3. LISTENING: a new conversation, same target language ---------- */
