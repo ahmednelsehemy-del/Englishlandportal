@@ -374,56 +374,511 @@ window.PRACTICE = {
  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
  bank: [
- mc('g1', '-ed', 'I ___ a video game last night.', ['played', 'play', 'plays', 'playing'], 0,
- 'Regular past: play + -ed.', 'الماضي المنتظم: play + ed.'),
- mc('g2', '-ed', 'She ___ a movie with her husband.', ['watched', 'watch', 'watchs', 'watching'], 0,
- 'watch + -ed is watched.', 'watch + ed تبقى watched.'),
- mc('g3', '-ed', 'They ___ online for an hour.', ['chatted', 'chated', 'chat', 'chatting'], 0,
- 'chat doubles the t: chatted.', 'chat بتضاعف التاء: chatted.'),
- mc('g4', '-ed', 'You ___ math all evening.', ['studied', 'studyed', 'studed', 'study'], 0,
- 'A consonant + y becomes -ied: studied.', 'ساكن + y بتتحول لـ ied: studied.'),
- mc('g5', '-ed', 'He ___ to study, but his roommate practiced the flute.', ['tried', 'tryed', 'try', 'tries'], 0,
- 'try → tried, the same y rule.', 'try تبقى tried بنفس قاعدة الـ y.'),
- mc('g6', '', 'I ___ want to go out, so I stayed home.', ["didn't", "don't", "wasn't", "not"], 0,
- "The past negative is didn't + the verb.", "نفي الماضي هو didn't + الفعل."),
- mc('g7', "didn't", 'We ___ cook dinner. We ordered food.', ["didn't", "don't", "didn't cooked", "not cook"], 0,
- "didn't cook, never didn't cooked.", "didn't cook، مش didn't cooked."),
- mc('g8', "didn't", 'Which sentence is correct?', ["She didn't like the movie.", "She didn't liked the movie.", "She not liked the movie.", "She don't like the movie."], 0,
- "After didn't the verb has no -ed.", "بعد didn't الفعل من غير ed."),
- mc('g9', 'questions', '___ you walk here today?', ['Did', 'Do', 'Are', 'Was'], 0,
- 'A past question starts with Did + the verb.', 'سؤال الماضي بيبدأ بـ Did + الفعل.'),
- mc('g10', 'questions', '"Did you like it?" "Yes, I ___."', ['did', 'liked', 'do', 'was'], 0,
- 'A short answer repeats did.', 'الإجابة القصيرة بتعيد did.'),
- mc('g11', 'questions', 'What ___ you do last night?', ['did', 'do', 'was', 'are'], 0,
- 'did + you + the verb in the base form.', 'did + you + الفعل في صيغته الأساسية.'),
- mc('g12', 'meaning', 'Which sentence is about last night, not now?', ['I worked late.', 'I work late.', 'I am working late.', 'I work late every night.'], 0,
- 'Only the past form tells you it was last night.', 'صيغة الماضي بس هي اللي بتقول إنها كانت امبارح بالليل.'),
-
- mc('v1', 'Last night', 'You watch it at home on a screen.', ['a movie', 'a flute', 'an exam', 'a house'], 0,
- 'Peter rented a movie and they watched it.', 'بيتر أجّر فيلم واتفرجوا عليه.'),
- mc('v2', 'Last night', 'You do it with a console or a phone.', ['play a video game', 'cook dinner', 'clean the house', 'chat online'], 0,
- 'Josh played a video game with some friends.', 'جوش لعب لعبة فيديو مع أصحابه.'),
- mc('v3', 'Last night', 'You do it when the house is dirty.', ['clean the house', 'rent a movie', 'practice the flute', 'invite friends'], 0,
- 'Rachel cleaned the house after work.', 'راشيل نضفت البيت بعد الشغل.'),
- mc('v4', 'Last night', 'You do it before an exam.', ['study', 'cook', 'chat', 'rent'], 0,
- 'Mari tried to study for a math exam.', 'ماري حاولت تذاكر لامتحان رياضة.'),
- mc('v5', 'Last night', 'Mari\'s roommate did this while Mari studied.', ['practiced the flute', 'watched a movie', 'cleaned the house', 'cooked dinner'], 0,
- 'Her roommate practiced her flute.', 'زميلها في الأوضة تدرب على الفلوت.'),
- mc('v6', 'Last night', 'You do it on a computer with a friend far away.', ['chat online', 'cook dinner', 'work late', 'stay home'], 0,
- 'Stephen chatted online with his friend in Italy.', 'ستيفن اتكلم أونلاين مع صاحبه في إيطاليا.'),
- mc('v7', 'Last night', 'Melissa ___ a couple of friends.', ['invited', 'rented', 'practiced', 'watched'], 0,
- 'She invited a couple of friends over.', 'هي عزمت صاحبين عندها.'),
- mc('v8', 'Last night', 'Rachel ___ late.', ['worked', 'played', 'chatted', 'studied'], 0,
- 'I just worked late, she says.', 'هي بتقول: I just worked late.'),
- mc('v9', 'Last night', 'Melissa and her friends ___ dinner.', ['cooked', 'watched', 'rented', 'practiced'], 0,
- 'We cooked dinner, she says.', 'هي بتقول: we cooked dinner.'),
- mc('v10', 'The -ed sound', 'Which verb ends with the /ɪd/ sound?', ['chatted', 'worked', 'played'], 0,
- '/ɪd/ adds a syllable: chat-ted.', '/ɪd/ بتضيف مقطع: chat-ted.'),
- mc('v11', 'The -ed sound', 'Which verb ends with the /t/ sound?', ['worked', 'played', 'chatted'], 0,
- 'After a voiceless sound the ending is /t/: worked.', 'بعد صوت مهموس النهاية /t/: worked.'),
- mc('v12', 'The -ed sound', 'Which verb ends with the /d/ sound?', ['played', 'watched', 'wanted'], 0,
- 'After a voiced sound the ending is /d/: played.', 'بعد صوت مجهور النهاية /d/: played.')
- ]
+ {
+  "id": "g1",
+  "kind": "mc",
+  "ctx": "-ed",
+  "q": "I ___ a video game last night.",
+  "o": [
+   "played",
+   "play",
+   "plays",
+   "playing"
+  ],
+  "a": 0,
+  "why": "Last night is the past, and play is regular: play + -ed.",
+  "ar": "last night ماضي، و play فعل منتظم: play + -ed.",
+  "w": [
+   "",
+   "Play is the present, and last night is the past.",
+   "Plays goes with he, she and it, and it is present.",
+   "Playing needs be before it, as in was playing."
+  ]
+ },
+ {
+  "id": "g2",
+  "kind": "mc",
+  "ctx": "-ed",
+  "q": "She ___ a movie with her husband.",
+  "o": [
+   "watched",
+   "watch",
+   "watchs",
+   "watching"
+  ],
+  "a": 0,
+  "why": "Watch is regular: watch + -ed is watched.",
+  "ar": "watch منتظم: watch + -ed = watched.",
+  "w": [
+   "",
+   "Watch is the present, and the sentence is about the past.",
+   "Watchs is not a word: verbs ending in -ch take -es in the present, and this is past anyway.",
+   "Watching needs be before it."
+  ]
+ },
+ {
+  "id": "g3",
+  "kind": "mc",
+  "ctx": "-ed",
+  "q": "They ___ online for an hour.",
+  "o": [
+   "chatted",
+   "chated",
+   "chat",
+   "chatting"
+  ],
+  "a": 0,
+  "why": "Chat doubles the final t before -ed: chatted.",
+  "ar": "chat بتضاعف الـ t قبل -ed: chatted.",
+  "w": [
+   "",
+   "Chated has one t; after a short vowel the consonant doubles.",
+   "Chat is the present, and the sentence is past.",
+   "Chatting needs be before it."
+  ]
+ },
+ {
+  "id": "g4",
+  "kind": "mc",
+  "ctx": "-ed",
+  "q": "You ___ math all evening.",
+  "o": [
+   "studied",
+   "studyed",
+   "studed",
+   "study"
+  ],
+  "a": 0,
+  "why": "A consonant plus y becomes -ied: study → studied.",
+  "ar": "ساكن + y بيبقى -ied: study → studied.",
+  "w": [
+   "",
+   "Studyed keeps the y, and after a consonant the y changes to i.",
+   "Studed drops the y completely; the ending is -ied.",
+   "Study is the present, and the sentence is past."
+  ]
+ },
+ {
+  "id": "g5",
+  "kind": "mc",
+  "ctx": "-ed",
+  "q": "He ___ to study, but his roommate practiced the flute.",
+  "o": [
+   "tried",
+   "tryed",
+   "try",
+   "tries"
+  ],
+  "a": 0,
+  "why": "Try follows the same rule: y becomes -ied, so tried.",
+  "ar": "try بنفس القاعدة: y بتبقى -ied، يعني tried.",
+  "w": [
+   "",
+   "Tryed keeps the y, and after a consonant it changes to i.",
+   "Try is the present, and the sentence is past.",
+   "Tries is the present with he."
+  ]
+ },
+ {
+  "id": "g6",
+  "kind": "mc",
+  "ctx": "didn't",
+  "q": "I ___ want to go out, so I stayed home.",
+  "o": [
+   "didn't",
+   "don't",
+   "wasn't",
+   "not"
+  ],
+  "a": 0,
+  "why": "The past negative is didn't plus the plain verb: didn't want.",
+  "ar": "النفي في الماضي هو didn't + الفعل: didn't want.",
+  "w": [
+   "",
+   "Don't is the present, and the sentence is about the past.",
+   "Wasn't cannot be followed by want.",
+   "Not cannot stand before the verb on its own."
+  ]
+ },
+ {
+  "id": "g7",
+  "kind": "mc",
+  "ctx": "didn't",
+  "q": "We ___ cook dinner. We ordered food.",
+  "o": [
+   "didn't",
+   "don't",
+   "didn't cooked",
+   "not cook"
+  ],
+  "a": 0,
+  "why": "After didn't the verb stays plain: didn't cook.",
+  "ar": "بعد didn't الفعل بيفضل زي ما هو: didn't cook.",
+  "w": [
+   "",
+   "Don't is the present, and the sentence is past.",
+   "Didn't cooked puts the past twice; the verb stays plain.",
+   "Not cook has no auxiliary."
+  ]
+ },
+ {
+  "id": "g8",
+  "kind": "mc",
+  "ctx": "didn't",
+  "q": "Which sentence is correct?",
+  "o": [
+   "She didn't like the movie.",
+   "She didn't liked the movie.",
+   "She not liked the movie.",
+   "She don't like the movie."
+  ],
+  "a": 0,
+  "why": "After didn't the verb has no -ed: she didn't like.",
+  "ar": "بعد didn't الفعل من غير -ed: she didn't like.",
+  "w": [
+   "",
+   "Didn't liked puts the past twice.",
+   "Not liked has no auxiliary.",
+   "Don't goes with I, you, we and they, not with she."
+  ]
+ },
+ {
+  "id": "g9",
+  "kind": "mc",
+  "ctx": "questions",
+  "q": "___ you walk here today?",
+  "o": [
+   "Did",
+   "Do",
+   "Are",
+   "Was"
+  ],
+  "a": 0,
+  "why": "A past question starts with Did plus the plain verb: did you walk.",
+  "ar": "سؤال الماضي بيبدأ بـ Did + الفعل: did you walk.",
+  "w": [
+   "",
+   "Do is the present, and today here means earlier today, in the past.",
+   "Are would need an -ing form.",
+   "Was goes with I, he, she and it, not with you."
+  ]
+ },
+ {
+  "id": "g10",
+  "kind": "mc",
+  "ctx": "questions",
+  "q": "\"Did you like it?\" \"Yes, I ___.\"",
+  "o": [
+   "did",
+   "liked",
+   "do",
+   "was"
+  ],
+  "a": 0,
+  "why": "A short answer repeats the auxiliary: yes, I did.",
+  "ar": "الإجابة القصيرة بتعيد الفعل المساعد: yes, I did.",
+  "w": [
+   "",
+   "Liked repeats the whole verb; the short answer repeats only the auxiliary.",
+   "Do is the present, and the question was past.",
+   "Was goes with I, he, she and it, but the question used did."
+  ]
+ },
+ {
+  "id": "g11",
+  "kind": "mc",
+  "ctx": "questions",
+  "q": "What ___ you do last night?",
+  "o": [
+   "did",
+   "do",
+   "was",
+   "are"
+  ],
+  "a": 0,
+  "why": "Last night is the past, so the question takes did plus the plain verb.",
+  "ar": "last night ماضي، فالسؤال بياخد did + الفعل.",
+  "w": [
+   "",
+   "Do is the present, and last night is the past.",
+   "Was cannot be followed by do.",
+   "Are is the present and cannot be followed by do."
+  ]
+ },
+ {
+  "id": "g12",
+  "kind": "mc",
+  "ctx": "-ed",
+  "q": "I ___ late last night.",
+  "o": [
+   "worked",
+   "work",
+   "am working",
+   "works"
+  ],
+  "a": 0,
+  "why": "Last night is the past, so the verb takes -ed: worked.",
+  "ar": "last night ماضي، فالفعل بياخد -ed: worked.",
+  "w": [
+   "",
+   "Work is the present.",
+   "Am working is now, not last night.",
+   "Works goes with he, she and it, and it is present."
+  ]
+ },
+ {
+  "id": "v1",
+  "kind": "mc",
+  "ctx": "Last night",
+  "q": "You watch it at home on a screen.",
+  "o": [
+   "a movie",
+   "a flute",
+   "an exam",
+   "a house"
+  ],
+  "a": 0,
+  "why": "A movie is what you watch on a screen.",
+  "ar": "الفيلم هو اللي بتتفرج عليه على الشاشة.",
+  "w": [
+   "",
+   "A flute is a musical instrument.",
+   "An exam is a test at school.",
+   "A house is the building you live in."
+  ]
+ },
+ {
+  "id": "v2",
+  "kind": "mc",
+  "ctx": "Last night",
+  "q": "You do it with a console and a controller in your hands.",
+  "o": [
+   "play a video game",
+   "cook dinner",
+   "clean the house",
+   "rent a movie"
+  ],
+  "a": 0,
+  "why": "A console and a controller are for playing a video game.",
+  "ar": "الكونسول والدراع بتوع playing a video game.",
+  "w": [
+   "",
+   "Cooking dinner is done in the kitchen.",
+   "Cleaning the house is done with a cloth and a broom.",
+   "Renting a movie is done at a shop or online, not with a controller."
+  ]
+ },
+ {
+  "id": "v3",
+  "kind": "mc",
+  "ctx": "Last night",
+  "q": "The house is dirty, so you ___.",
+  "o": [
+   "clean the house",
+   "rent a movie",
+   "practise the flute",
+   "invite friends"
+  ],
+  "a": 0,
+  "why": "A dirty house needs cleaning.",
+  "ar": "البيت الوسخ محتاج تنظيف.",
+  "w": [
+   "",
+   "Renting a movie does not make the house clean.",
+   "Practising the flute does not make the house clean.",
+   "Inviting friends does not make the house clean."
+  ]
+ },
+ {
+  "id": "v4",
+  "kind": "mc",
+  "ctx": "Last night",
+  "q": "You read your notes the night before an exam. You ___.",
+  "o": [
+   "study",
+   "cook",
+   "chat",
+   "rent"
+  ],
+  "a": 0,
+  "why": "Reading your notes before an exam is studying.",
+  "ar": "إنك تقرا ملاحظاتك قبل الامتحان هو study.",
+  "w": [
+   "",
+   "Cooking is making food.",
+   "Chatting is writing messages to someone.",
+   "Renting is paying to use something for a time."
+  ]
+ },
+ {
+  "id": "v5",
+  "kind": "mc",
+  "ctx": "Last night",
+  "q": "She plays her flute for an hour every evening. She ___.",
+  "o": [
+   "practises the flute",
+   "watches a movie",
+   "cleans the house",
+   "cooks dinner"
+  ],
+  "a": 0,
+  "why": "Playing an instrument to get better is practising.",
+  "ar": "إنك تعزف عشان تتحسن هو practise.",
+  "w": [
+   "",
+   "Watching a movie is not playing the flute.",
+   "Cleaning the house is not playing the flute.",
+   "Cooking dinner is not playing the flute."
+  ]
+ },
+ {
+  "id": "v6",
+  "kind": "mc",
+  "ctx": "Last night",
+  "q": "You write messages to a friend in another country on your computer. You ___.",
+  "o": [
+   "chat online",
+   "cook dinner",
+   "work late",
+   "stay home"
+  ],
+  "a": 0,
+  "why": "Writing messages on a computer is chatting online.",
+  "ar": "إنك تكتب رسايل على الكمبيوتر هو chat online.",
+  "w": [
+   "",
+   "Cooking dinner happens in the kitchen.",
+   "Working late is about your job.",
+   "Staying home only says where you are."
+  ]
+ },
+ {
+  "id": "v7",
+  "kind": "mc",
+  "ctx": "Last night",
+  "q": "You ask your friends to come to your house on Saturday. You ___ them.",
+  "o": [
+   "invite",
+   "rent",
+   "practise",
+   "watch"
+  ],
+  "a": 0,
+  "why": "Asking people to come is inviting them.",
+  "ar": "إنك تطلب من الناس تيجي هو invite.",
+  "w": [
+   "",
+   "Rent is paying to use something.",
+   "Practise is doing something again to get better.",
+   "Watch is looking at a screen."
+  ]
+ },
+ {
+  "id": "v8",
+  "kind": "mc",
+  "ctx": "Last night",
+  "q": "You finish work at ten in the evening instead of six. You ___.",
+  "o": [
+   "work late",
+   "play",
+   "chat",
+   "study"
+  ],
+  "a": 0,
+  "why": "Finishing later than usual is working late.",
+  "ar": "إنك تخلص متأخر عن المعتاد هو work late.",
+  "w": [
+   "",
+   "Play is doing something for fun.",
+   "Chat is writing or talking to someone.",
+   "Study is learning for school."
+  ]
+ },
+ {
+  "id": "v9",
+  "kind": "mc",
+  "ctx": "Last night",
+  "q": "You make food for the family in the evening. You ___.",
+  "o": [
+   "cook dinner",
+   "watch",
+   "rent",
+   "practise"
+  ],
+  "a": 0,
+  "why": "Making the evening meal is cooking dinner.",
+  "ar": "إنك تعمل أكل العشاء هو cook dinner.",
+  "w": [
+   "",
+   "Watch is looking at a screen.",
+   "Rent is paying to use something.",
+   "Practise is doing something again to get better."
+  ]
+ },
+ {
+  "id": "v10",
+  "kind": "mc",
+  "ctx": "The -ed sound",
+  "q": "Which verb ends with the /ɪd/ sound?",
+  "o": [
+   "chatted",
+   "worked",
+   "played",
+   "watched"
+  ],
+  "a": 0,
+  "why": "After t or d the ending adds a syllable: chat-ted, with /ɪd/.",
+  "ar": "بعد t أو d النهاية بتضيف مقطع: chat-ted بـ /ɪd/.",
+  "w": [
+   "",
+   "Worked ends with /t/, with no extra syllable.",
+   "Played ends with /d/.",
+   "Watched ends with /t/."
+  ]
+ },
+ {
+  "id": "v11",
+  "kind": "mc",
+  "ctx": "The -ed sound",
+  "q": "Which verb ends with the /t/ sound?",
+  "o": [
+   "worked",
+   "played",
+   "chatted",
+   "wanted"
+  ],
+  "a": 0,
+  "why": "After a voiceless sound the ending is /t/: worked.",
+  "ar": "بعد صوت مهموس النهاية /t/: worked.",
+  "w": [
+   "",
+   "Played ends with /d/ because the sound before it is voiced.",
+   "Chatted ends with /ɪd/ and adds a syllable.",
+   "Wanted ends with /ɪd/ and adds a syllable."
+  ]
+ },
+ {
+  "id": "v12",
+  "kind": "mc",
+  "ctx": "The -ed sound",
+  "q": "Which verb ends with the /d/ sound?",
+  "o": [
+   "played",
+   "watched",
+   "wanted",
+   "chatted"
+  ],
+  "a": 0,
+  "why": "After a voiced sound the ending is /d/: played.",
+  "ar": "بعد صوت مجهور النهاية /d/: played.",
+  "w": [
+   "",
+   "Watched ends with /t/.",
+   "Wanted ends with /ɪd/ and adds a syllable.",
+   "Chatted ends with /ɪd/ and adds a syllable."
+  ]
+ }
+]
 };
 
 /* ---------- 3. LISTENING ---------- */

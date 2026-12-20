@@ -314,69 +314,638 @@ window.PRACTICE = {
  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12','g13','g14','g15'],
  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12','v13','v14','v15','v16'],
  bank: [
- mc('g1', 'Explaining a word', 'Kimbap is a kind of ___.', ['snack', 'a snack', 'snacks', 'the snack'], 0,
- 'After a kind of the group word takes no article: a kind of snack.', 'بعد a kind of كلمة المجموعة بدون أداة: a kind of snack.'),
- mc('g2', 'Explaining a word', 'A crêpe is a kind of ___.', ['dessert', 'a dessert', 'desserts', 'the dessert'], 0,
- 'No article after a kind of.', 'بدون أداة بعد a kind of.'),
- mc('g3', 'Comparing', 'A crêpe is kind of ___ a pancake.', ['like', 'as', 'of', 'from'], 0,
- 'The fixed phrase is kind of like.', 'العبارة الثابتة هي kind of like.'),
- mc('g4', 'Comparing', 'Gazpacho is kind of like tomato ___.', ['juice', 'a juice', 'juices', 'the juice'], 0,
- 'The recording says: It is kind of like tomato juice.', 'التسجيل بيقول: It is kind of like tomato juice.'),
- mc('g5', 'Comparing', 'A balalaika is kind of ___ a guitar.', ['like', 'as', 'than', 'to'], 0,
- 'Kind of like + the thing you compare to.', 'kind of like + الحاجة اللي بنقارن بيها.'),
- mc('g6', 'is / are', 'Lassi ___ a kind of drink.', ['is', 'are', 'be', 'am'], 0,
- 'One dish takes is.', 'طبق واحد ياخد is.'),
- mc('g7', 'is / are', 'They ___ a kind of candy.', ['are', 'is', 'am', 'be'], 0,
- 'They is more than one, so the verb is are.', 'they أكتر من واحد، فالفعل are.'),
- mc('g8', 'Asking', '___ are sprinkles? "They are a kind of candy."', ['What', 'Where', 'Who', 'When'], 0,
- 'The answer says what they are, so the question word is What.', 'الإجابة بتقول هي إيه، فكلمة السؤال What.'),
- mc('g9', 'Asking', '___ is lassi from? "India."', ['Where', 'What', 'Who', 'Why'], 0,
- 'The answer is a country, so the question word is Where.', 'الإجابة بلد، فكلمة السؤال Where.'),
- mc('g10', 'Asking', '___ language is the word hamburger from? "German."', ['What', 'Which of', 'Who', 'Where'], 0,
- 'We ask What language … from? for the language.', 'بنسأل What language … from؟ عن اللغة.'),
- mc('g11', 'Word origin', 'The word hamburger comes ___ the city of Hamburg.', ['from', 'of', 'in', 'at'], 0,
- 'Comes from + place.', 'comes from + المكان.'),
- mc('g12', 'Word origin', 'The word tortilla is ___.', ['Spanish', 'Spain', 'Spaniard', 'spaining'], 0,
- 'The language is Spanish; Spain is the country.', 'اللغة هي Spanish، و Spain هي البلد.'),
- mc('g13', 'Meaning', '"They are a kind of candy." This tells us ___.', ['what sprinkles are', 'where sprinkles are', 'how many sprinkles', 'when to eat sprinkles'], 0,
- 'A kind of gives the group, so it tells you what the thing is.', 'a kind of بتدي المجموعة، يعني بتقول الحاجة إيه.'),
- mc('g14', 'Meaning', '"It is kind of like a pancake." This ___.', ['compares a tortilla to something you know', 'says a tortilla is a pancake', 'asks a question about a tortilla', 'says a tortilla is sweet'], 0,
- 'Kind of like compares, it does not say the two things are the same.', 'kind of like بتقارن، مش بتقول إن الاتنين نفس الحاجة.'),
- mc('g15', 'Strategy', 'Which answer explains a word to someone who does not know it?', ['It is a kind of dessert.', 'I do not like dessert.', 'Where is the dessert?', 'Two desserts, please.'], 0,
- 'Only the first one says what the thing is.', 'الأولى بس هي اللي بتقول الحاجة إيه.'),
-
- mc('v1', 'Food words', 'Kimbap is a kind of ___. People eat it between meals.', ['snack', 'drink', 'soup', 'instrument'], 0,
- 'A snack is a small thing you eat between meals.', 'snack حاجة صغيرة بتتاكل بين الوجبات.'),
- mc('v2', 'Food words', 'A crêpe is a kind of ___. People eat it after dinner.', ['dessert', 'soup', 'snack', 'bread'], 0,
- 'A dessert comes at the end of the meal.', 'dessert بتيجي في آخر الوجبة.'),
- mc('v3', 'Food words', 'Gazpacho is a kind of ___. People eat it with a spoon.', ['soup', 'drink', 'sandwich', 'dessert'], 0,
- 'Soup is eaten with a spoon.', 'الشوربة بتتاكل بالملعقة.'),
- mc('v4', 'Food words', 'Lassi is a kind of ___. You drink it.', ['drink', 'soup', 'bread', 'dessert'], 0,
- 'A drink is something you drink.', 'drink هي حاجة بتشربها.'),
- mc('v5', 'Food words', 'A tortilla is a kind of ___. You can make a sandwich with it.', ['bread', 'drink', 'dessert', 'instrument'], 0,
- 'The recording says: It is a kind of bread.', 'التسجيل بيقول: It is a kind of bread.'),
- mc('v6', 'Food words', 'A hamburger is a kind of ___.', ['sandwich', 'soup', 'dessert', 'drink'], 0,
- 'The recording says: It is a kind of sandwich.', 'التسجيل بيقول: It is a kind of sandwich.'),
- mc('v7', 'Music words', 'A balalaika is a kind of musical ___.', ['instrument', 'machine', 'game', 'song'], 0,
- 'A balalaika is a musical instrument, kind of like a guitar.', 'البلالايكا آلة موسيقية شبه الجيتار.'),
- mc('v8', 'Food words', 'Sprinkles are a kind of ___. You put them on ice cream.', ['candy', 'soup', 'bread', 'drink'], 0,
- 'The recording says: They are a kind of candy.', 'التسجيل بيقول: They are a kind of candy.'),
- mc('v9', 'Countries', 'Kimbap is from ___.', ['South Korea', 'Spain', 'France', 'India'], 0,
- 'Kimbap is from South Korea.', 'الكيم باب من كوريا الجنوبية.'),
- mc('v10', 'Countries', 'They eat crêpes in ___.', ['France', 'India', 'Turkey', 'Russia'], 0,
- 'Crêpes are from France.', 'الكريب من فرنسا.'),
- mc('v11', 'Countries', 'People eat tortillas all over Mexico and ___.', ['Central America', 'Central Asia', 'South Korea', 'Germany'], 0,
- 'The recording says: all over Mexico and Central America.', 'التسجيل بيقول: all over Mexico and Central America.'),
- mc('v12', 'Countries', 'Baklava is popular in both Greece and ___.', ['Turkey', 'Russia', 'Spain', 'France'], 0,
- 'The recording says: popular in both Greece and Turkey.', 'التسجيل بيقول: popular in both Greece and Turkey.'),
- mc('v13', 'Word origin', 'The word tortilla is ___.', ['Spanish', 'Mexico', 'Mexican', 'Spain'], 0,
- 'The word is Spanish; the food is eaten in Mexico and Central America.', 'الكلمة إسبانية، والأكل بيتاكل في المكسيك وأمريكا الوسطى.'),
- mc('v14', 'Word origin', 'The word balalaika is ___.', ['Russian', 'Russia', 'German', 'Turkish'], 0,
- 'The word is Russian; Russia is the country.', 'الكلمة روسية، و Russia هي البلد.'),
-
- fl('v15', 'Food words', 'Sprinkles are a kind of c___.', ['candy'], 'They are a kind of candy.', 'They are a kind of candy.'),
- fl('v16', 'Comparing', 'They are kind of l___ sugar.', ['like'], 'They are kind of like sugar.', 'They are kind of like sugar.')
- ]
+ {
+  "id": "g1",
+  "kind": "mc",
+  "ctx": "Explaining a word",
+  "q": "Kimbap is a kind of ___.",
+  "o": [
+   "snack",
+   "a snack",
+   "snacks",
+   "the snack"
+  ],
+  "a": 0,
+  "why": "After a kind of the group word takes no article: a kind of snack.",
+  "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack.",
+  "w": [
+   "",
+   "No article after a kind of: a kind of snack.",
+   "The group word is singular after a kind of, so snacks is wrong here.",
+   "The is for a particular thing, and this is a general group."
+  ]
+ },
+ {
+  "id": "g2",
+  "kind": "mc",
+  "ctx": "Explaining a word",
+  "q": "A crêpe is a kind of ___.",
+  "o": [
+   "dessert",
+   "a dessert",
+   "desserts",
+   "the dessert"
+  ],
+  "a": 0,
+  "why": "No article after a kind of.",
+  "ar": "بدون أداة بعد a kind of.",
+  "w": [
+   "",
+   "No article after a kind of: a kind of dessert.",
+   "The group word is singular after a kind of, so desserts is wrong here.",
+   "The is for a particular dessert, and this is a general group."
+  ]
+ },
+ {
+  "id": "g3",
+  "kind": "mc",
+  "ctx": "Comparing",
+  "q": "A crêpe is kind of ___ a pancake.",
+  "o": [
+   "like",
+   "as",
+   "of",
+   "from"
+  ],
+  "a": 0,
+  "why": "The fixed phrase is kind of like.",
+  "ar": "العبارة الثابتة هي kind of like.",
+  "w": [
+   "",
+   "As compares in the pattern as ... as, not after kind of.",
+   "Of is already in kind of; the phrase is kind of like.",
+   "From is for origin, not for a comparison."
+  ]
+ },
+ {
+  "id": "g4",
+  "kind": "mc",
+  "ctx": "Comparing",
+  "q": "Gazpacho is kind of like tomato ___.",
+  "o": [
+   "juice",
+   "a juice",
+   "juices",
+   "the juice"
+  ],
+  "a": 0,
+  "why": "The recording says: It is kind of like tomato juice.",
+  "ar": "التسجيل بيقول: It is kind of like tomato juice.",
+  "w": [
+   "",
+   "Juice here is uncountable, so it takes no article.",
+   "Uncountable juice has no plural.",
+   "The is for a particular juice, and this is a general comparison."
+  ]
+ },
+ {
+  "id": "g5",
+  "kind": "mc",
+  "ctx": "Comparing",
+  "q": "A balalaika is kind of ___ a guitar.",
+  "o": [
+   "like",
+   "as",
+   "than",
+   "to"
+  ],
+  "a": 0,
+  "why": "Kind of like + the thing you compare to.",
+  "ar": "kind of like + الحاجة اللي بنقارن بيها.",
+  "w": [
+   "",
+   "As needs the as ... as pattern.",
+   "Than follows a comparative such as bigger, and kind of like is not a comparative.",
+   "To is used after similar, not after kind of."
+  ]
+ },
+ {
+  "id": "g6",
+  "kind": "mc",
+  "ctx": "is / are",
+  "q": "Lassi ___ a kind of drink.",
+  "o": [
+   "is",
+   "are",
+   "be",
+   "am"
+  ],
+  "a": 0,
+  "why": "One dish takes is.",
+  "ar": "طبق واحد ياخد is.",
+  "w": [
+   "",
+   "Lassi is one dish, so it takes is.",
+   "Be is the base form and cannot stand alone as the verb.",
+   "Am goes with I only."
+  ]
+ },
+ {
+  "id": "g7",
+  "kind": "mc",
+  "ctx": "is / are",
+  "q": "They ___ a kind of candy.",
+  "o": [
+   "are",
+   "is",
+   "am",
+   "be"
+  ],
+  "a": 0,
+  "why": "They is more than one, so the verb is are.",
+  "ar": "they أكتر من واحد، فالفعل are.",
+  "w": [
+   "",
+   "They is more than one, so the verb is are.",
+   "Am goes with I only.",
+   "Be is the base form and cannot stand alone as the verb."
+  ]
+ },
+ {
+  "id": "g8",
+  "kind": "mc",
+  "ctx": "Asking",
+  "q": "___ are sprinkles? \"They are a kind of candy.\"",
+  "o": [
+   "What",
+   "Where",
+   "Who",
+   "When"
+  ],
+  "a": 0,
+  "why": "The answer says what they are, so the question word is What.",
+  "ar": "الإجابة بتقول هي إيه، فكلمة السؤال What.",
+  "w": [
+   "",
+   "Where asks about a place, and the answer says what they are.",
+   "Who asks about a person.",
+   "When asks about a time."
+  ]
+ },
+ {
+  "id": "g9",
+  "kind": "mc",
+  "ctx": "Asking",
+  "q": "___ is lassi from? \"India.\"",
+  "o": [
+   "Where",
+   "What",
+   "Who",
+   "Why"
+  ],
+  "a": 0,
+  "why": "The answer is a country, so the question word is Where.",
+  "ar": "الإجابة بلد، فكلمة السؤال Where.",
+  "w": [
+   "",
+   "What asks about a thing, and the answer is a country.",
+   "Who asks about a person.",
+   "Why asks for a reason."
+  ]
+ },
+ {
+  "id": "g10",
+  "kind": "mc",
+  "ctx": "Asking",
+  "q": "___ language is the word hamburger from? \"German.\"",
+  "o": [
+   "What",
+   "Which of",
+   "Who",
+   "Where"
+  ],
+  "a": 0,
+  "why": "We ask What language … from? for the language.",
+  "ar": "بنسأل What language … from؟ عن اللغة.",
+  "w": [
+   "",
+   "Which of needs a set after it, as in which of these languages.",
+   "Who asks about a person, not a language.",
+   "Where asks about a place, not a language."
+  ]
+ },
+ {
+  "id": "g11",
+  "kind": "mc",
+  "ctx": "Word origin",
+  "q": "The word hamburger comes ___ the city of Hamburg.",
+  "o": [
+   "from",
+   "of",
+   "in",
+   "at"
+  ],
+  "a": 0,
+  "why": "Comes from + place.",
+  "ar": "comes from + المكان.",
+  "w": [
+   "",
+   "Of shows belonging, not origin.",
+   "In would say the word is inside the city.",
+   "At is used for a point in space or time."
+  ]
+ },
+ {
+  "id": "g12",
+  "kind": "mc",
+  "ctx": "Word origin",
+  "q": "The word tortilla is ___.",
+  "o": [
+   "Spanish",
+   "Spain",
+   "Spaniard",
+   "spaining"
+  ],
+  "a": 0,
+  "why": "The language is Spanish; Spain is the country.",
+  "ar": "اللغة هي Spanish، و Spain هي البلد.",
+  "w": [
+   "",
+   "Spain is the country, not the language.",
+   "Spaniard is a person from Spain.",
+   "Spaining is not a word."
+  ]
+ },
+ {
+  "id": "g13",
+  "kind": "mc",
+  "ctx": "Meaning",
+  "q": "\"They are a kind of candy.\" This tells us ___.",
+  "o": [
+   "what sprinkles are",
+   "where sprinkles are",
+   "how many sprinkles",
+   "when to eat sprinkles"
+  ],
+  "a": 0,
+  "why": "A kind of gives the group, so it tells you what the thing is.",
+  "ar": "a kind of بتدي المجموعة، يعني بتقول الحاجة إيه.",
+  "w": [
+   "",
+   "Where asks about a place, and the sentence names a group.",
+   "How many asks about a number.",
+   "When asks about a time."
+  ]
+ },
+ {
+  "id": "g14",
+  "kind": "mc",
+  "ctx": "Meaning",
+  "q": "\"It is kind of like a pancake.\" This ___.",
+  "o": [
+   "compares a tortilla to something you know",
+   "says a tortilla is a pancake",
+   "asks a question about a tortilla",
+   "says a tortilla is sweet"
+  ],
+  "a": 0,
+  "why": "Kind of like compares, it does not say the two things are the same.",
+  "ar": "kind of like بتقارن، مش بتقول إن الاتنين نفس الحاجة.",
+  "w": [
+   "",
+   "Kind of like compares; it does not say the two things are the same.",
+   "The sentence is a statement, not a question.",
+   "Nothing in it is about sweetness."
+  ]
+ },
+ {
+  "id": "g15",
+  "kind": "mc",
+  "ctx": "Strategy",
+  "q": "Which answer explains a word to someone who does not know it?",
+  "o": [
+   "It is a kind of dessert.",
+   "I do not like dessert.",
+   "Where is the dessert?",
+   "Two desserts, please."
+  ],
+  "a": 0,
+  "why": "Only the first one says what the thing is.",
+  "ar": "الأولى بس هي اللي بتقول الحاجة إيه.",
+  "w": [
+   "",
+   "This gives an opinion about dessert, not an explanation of the word.",
+   "This asks a question about a place.",
+   "This orders food."
+  ]
+ },
+ {
+  "id": "v1",
+  "kind": "mc",
+  "ctx": "Food words",
+  "q": "Kimbap is a kind of ___. People eat it between meals.",
+  "o": [
+   "snack",
+   "drink",
+   "soup",
+   "instrument"
+  ],
+  "a": 0,
+  "why": "A snack is a small thing you eat between meals.",
+  "ar": "snack حاجة صغيرة بتتاكل بين الوجبات.",
+  "w": [
+   "",
+   "You drink a drink; kimbap is eaten.",
+   "Soup is eaten with a spoon, and kimbap is eaten between meals.",
+   "An instrument is for music."
+  ]
+ },
+ {
+  "id": "v2",
+  "kind": "mc",
+  "ctx": "Food words",
+  "q": "A crêpe is a kind of ___. People eat it after dinner.",
+  "o": [
+   "dessert",
+   "soup",
+   "snack",
+   "bread"
+  ],
+  "a": 0,
+  "why": "A dessert comes at the end of the meal.",
+  "ar": "dessert بتيجي في آخر الوجبة.",
+  "w": [
+   "",
+   "Soup comes before dessert, not after dinner.",
+   "A snack is eaten between meals, and this is after dinner.",
+   "Bread is served with the meal, not after it."
+  ]
+ },
+ {
+  "id": "v3",
+  "kind": "mc",
+  "ctx": "Food words",
+  "q": "Gazpacho is a kind of ___. People eat it with a spoon.",
+  "o": [
+   "soup",
+   "drink",
+   "sandwich",
+   "dessert"
+  ],
+  "a": 0,
+  "why": "Soup is eaten with a spoon.",
+  "ar": "الشوربة بتتاكل بالملعقة.",
+  "w": [
+   "",
+   "You drink a drink, and gazpacho is eaten with a spoon.",
+   "A sandwich is held in the hand.",
+   "Dessert comes at the end of the meal."
+  ]
+ },
+ {
+  "id": "v4",
+  "kind": "mc",
+  "ctx": "Food words",
+  "q": "Lassi is a kind of ___. You have it cold in a glass.",
+  "o": [
+   "drink",
+   "soup",
+   "bread",
+   "dessert"
+  ],
+  "a": 0,
+  "why": "A lassi is a drink: it comes in a glass and you drink it.",
+  "ar": "اللاسي مشروب: بييجي في كوب وبتشربه.",
+  "w": [
+   "",
+   "Soup is eaten with a spoon.",
+   "Bread is eaten, not drunk.",
+   "Dessert is eaten at the end of a meal."
+  ]
+ },
+ {
+  "id": "v5",
+  "kind": "mc",
+  "ctx": "Food words",
+  "q": "A tortilla is a kind of ___. You can make a sandwich with it.",
+  "o": [
+   "bread",
+   "drink",
+   "dessert",
+   "instrument"
+  ],
+  "a": 0,
+  "why": "The recording says: It is a kind of bread.",
+  "ar": "التسجيل بيقول: It is a kind of bread.",
+  "w": [
+   "",
+   "You drink a drink.",
+   "Dessert comes at the end of the meal.",
+   "An instrument is for music."
+  ]
+ },
+ {
+  "id": "v6",
+  "kind": "mc",
+  "ctx": "Food words",
+  "q": "A hamburger is a kind of ___.",
+  "o": [
+   "sandwich",
+   "soup",
+   "dessert",
+   "drink"
+  ],
+  "a": 0,
+  "why": "The recording says: It is a kind of sandwich.",
+  "ar": "التسجيل بيقول: It is a kind of sandwich.",
+  "w": [
+   "",
+   "Soup is eaten with a spoon.",
+   "Dessert comes at the end of the meal.",
+   "You drink a drink."
+  ]
+ },
+ {
+  "id": "v7",
+  "kind": "mc",
+  "ctx": "Music words",
+  "q": "A balalaika is a kind of musical ___.",
+  "o": [
+   "instrument",
+   "machine",
+   "game",
+   "song"
+  ],
+  "a": 0,
+  "why": "A balalaika is a musical instrument, kind of like a guitar.",
+  "ar": "البلالايكا آلة موسيقية شبه الجيتار.",
+  "w": [
+   "",
+   "A machine does work, and a balalaika makes music.",
+   "A game has rules and players.",
+   "A song is the music itself, not the thing you play."
+  ]
+ },
+ {
+  "id": "v8",
+  "kind": "mc",
+  "ctx": "Food words",
+  "q": "Sprinkles are a kind of ___. You put them on ice cream.",
+  "o": [
+   "candy",
+   "soup",
+   "bread",
+   "drink"
+  ],
+  "a": 0,
+  "why": "The recording says: They are a kind of candy.",
+  "ar": "التسجيل بيقول: They are a kind of candy.",
+  "w": [
+   "",
+   "Soup is eaten with a spoon.",
+   "Bread is baked and eaten with a meal.",
+   "You drink a drink."
+  ]
+ },
+ {
+  "id": "v9",
+  "kind": "mc",
+  "ctx": "Countries",
+  "q": "Kimbap is from ___.",
+  "o": [
+   "South Korea",
+   "Spain",
+   "France",
+   "India"
+  ],
+  "a": 0,
+  "why": "Kimbap is from South Korea.",
+  "ar": "الكيم باب من كوريا الجنوبية.",
+  "w": [
+   "",
+   "Spain is where gazpacho comes from.",
+   "France is where crêpes come from.",
+   "India is where lassi comes from."
+  ]
+ },
+ {
+  "id": "v10",
+  "kind": "mc",
+  "ctx": "Countries",
+  "q": "They eat crêpes in ___.",
+  "o": [
+   "France",
+   "India",
+   "Turkey",
+   "Russia"
+  ],
+  "a": 0,
+  "why": "Crêpes are from France.",
+  "ar": "الكريب من فرنسا.",
+  "w": [
+   "",
+   "India is where lassi comes from.",
+   "Turkey is where baklava is popular.",
+   "Russia is where the balalaika comes from."
+  ]
+ },
+ {
+  "id": "v11",
+  "kind": "mc",
+  "ctx": "Countries",
+  "q": "People eat tortillas all over Mexico and ___.",
+  "o": [
+   "Central America",
+   "Central Asia",
+   "South Korea",
+   "Germany"
+  ],
+  "a": 0,
+  "why": "The recording says: all over Mexico and Central America.",
+  "ar": "التسجيل بيقول: all over Mexico and Central America.",
+  "w": [
+   "",
+   "Central Asia is far from Mexico.",
+   "South Korea is where kimbap comes from.",
+   "Germany is where the word hamburger comes from."
+  ]
+ },
+ {
+  "id": "v12",
+  "kind": "mc",
+  "ctx": "Countries",
+  "q": "Baklava is popular in both Greece and ___.",
+  "o": [
+   "Turkey",
+   "Russia",
+   "Spain",
+   "France"
+  ],
+  "a": 0,
+  "why": "The recording says: popular in both Greece and Turkey.",
+  "ar": "التسجيل بيقول: popular in both Greece and Turkey.",
+  "w": [
+   "",
+   "Russia is where the balalaika comes from.",
+   "Spain is where gazpacho comes from.",
+   "France is where crêpes come from."
+  ]
+ },
+ {
+  "id": "v13",
+  "kind": "mc",
+  "ctx": "Word origin",
+  "q": "The word tortilla is ___.",
+  "o": [
+   "Spanish",
+   "Mexico",
+   "Mexican",
+   "Spain"
+  ],
+  "a": 0,
+  "why": "The word is Spanish; the food is eaten in Mexico and Central America.",
+  "ar": "الكلمة إسبانية، والأكل بيتاكل في المكسيك وأمريكا الوسطى.",
+  "w": [
+   "",
+   "Mexico is the country where the food is eaten, not the language.",
+   "Mexican describes the food or the people, not the word.",
+   "Spain is the country; the language is Spanish."
+  ]
+ },
+ {
+  "id": "v14",
+  "kind": "mc",
+  "ctx": "Word origin",
+  "q": "The word balalaika is ___.",
+  "o": [
+   "Russian",
+   "Russia",
+   "German",
+   "Turkish"
+  ],
+  "a": 0,
+  "why": "The word is Russian; Russia is the country.",
+  "ar": "الكلمة روسية، و Russia هي البلد.",
+  "w": [
+   "",
+   "Russia is the country, not the language.",
+   "German is the language of Germany.",
+   "Turkish is the language of Turkey."
+  ]
+ },
+ {
+  "id": "v15",
+  "kind": "fill",
+  "ctx": "Food words",
+  "q": "Sprinkles are a kind of c___.",
+  "acc": [
+   "candy"
+  ],
+  "why": "They are a kind of candy.",
+  "ar": "هي نوع من الحلويات: candy."
+ },
+ {
+  "id": "v16",
+  "kind": "fill",
+  "ctx": "Comparing",
+  "q": "They are kind of l___ sugar.",
+  "acc": [
+   "like"
+  ],
+  "why": "They are kind of like sugar.",
+  "ar": "هي شبه السكر: kind of like sugar."
+ }
+]
 };
 
 /* ---------- 3. LISTENING ---------- */
