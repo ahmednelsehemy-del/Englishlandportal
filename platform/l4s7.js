@@ -30,8 +30,8 @@ window.COURSE = {
  ]
 };
 
-window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
-window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep'];
+window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', retrieval: 'bank', prep: 'prep' };
 
 /* ---------- 1. THE LECTURE ---------- */
 window.STUDY = [
@@ -927,5 +927,207 @@ window.PREP = {
     "ar": "سؤال سريع وسؤال قراءة"
    }
   ]
+ }
+};
+
+
+/* Spaced retrieval: drawn item by item from the earlier sessions of this track, with the same answers
+   and the same reasons those sessions use. */
+window.RETRIEVAL = {
+ "title": {
+  "en": "Spaced retrieval",
+  "ar": "الاسترجاع المتباعد"
+ },
+ "intro": {
+  "en": "Language from earlier sessions and earlier levels, in situations it has never been in. Answer from memory first: the reasons come after you answer.",
+  "ar": "لغة من جلسات ومستويات فاتت، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
+ },
+ "pools": {
+  "d1": {
+   "from": {
+    "en": "L4S6, L4S5",
+    "ar": "جلسات فاتت"
+   },
+   "items": [
+    {
+     "id": "l4s6-g1",
+     "q": "Which sentence has the comma in the right place?",
+     "o": [
+      "If you feel stressed, take a break.",
+      "If you feel stressed take a break.",
+      "If, you feel stressed take a break."
+     ],
+     "a": 0,
+     "why": {
+      "en": "The if clause comes first, so a comma follows it.",
+      "ar": "جملة if جت الأول، فبعدها فاصلة."
+     }
+    },
+    {
+     "id": "l4s6-g2",
+     "q": "Which sentence needs no comma?",
+     "o": [
+      "Take a break if you feel stressed.",
+      "Take a break, if you feel stressed.",
+      "Take a break if, you feel stressed."
+     ],
+     "a": 0,
+     "why": {
+      "en": "The if clause comes second, so no comma.",
+      "ar": "جملة if جت في الآخر، فمفيش فاصلة."
+     }
+    },
+    {
+     "id": "l4s6-g3",
+     "q": "When you feel stressed ___ go to the gym.",
+     "o": [
+      ", ",
+      " and ",
+      " but "
+     ],
+     "a": 0,
+     "why": {
+      "en": "The when clause comes first, so a comma follows it.",
+      "ar": "جملة when جت الأول، فبعدها فاصلة."
+     }
+    },
+    {
+     "id": "l4s5-l4s4-l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
+     "q": "Kimbap is a kind of ___.",
+     "o": [
+      "snack",
+      "a snack",
+      "snacks",
+      "the snack"
+     ],
+     "a": 0,
+     "why": {
+      "en": "After a kind of the group word takes no article: a kind of snack.",
+      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
+     }
+    }
+   ]
+  },
+  "d3": {
+   "from": {
+    "en": "L4S4, L4S3",
+    "ar": "جلسات أقدم"
+   },
+   "items": [
+    {
+     "id": "l4s4-l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
+     "q": "Kimbap is a kind of ___.",
+     "o": [
+      "snack",
+      "a snack",
+      "snacks",
+      "the snack"
+     ],
+     "a": 0,
+     "why": {
+      "en": "After a kind of the group word takes no article: a kind of snack.",
+      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
+     }
+    },
+    {
+     "id": "l4s4-l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g2",
+     "q": "A crêpe is a kind of ___.",
+     "o": [
+      "dessert",
+      "a dessert",
+      "desserts",
+      "the dessert"
+     ],
+     "a": 0,
+     "why": {
+      "en": "No article after a kind of.",
+      "ar": "بدون أداة بعد a kind of."
+     }
+    },
+    {
+     "id": "l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
+     "q": "Kimbap is a kind of ___.",
+     "o": [
+      "snack",
+      "a snack",
+      "snacks",
+      "the snack"
+     ],
+     "a": 0,
+     "why": {
+      "en": "After a kind of the group word takes no article: a kind of snack.",
+      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
+     }
+    },
+    {
+     "id": "l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g2",
+     "q": "A crêpe is a kind of ___.",
+     "o": [
+      "dessert",
+      "a dessert",
+      "desserts",
+      "the dessert"
+     ],
+     "a": 0,
+     "why": {
+      "en": "No article after a kind of.",
+      "ar": "بدون أداة بعد a kind of."
+     }
+    }
+   ]
+  },
+  "d6": {
+   "from": {
+    "en": "L4S2, L4S1",
+    "ar": "مستويات أقدم"
+   },
+   "items": [
+    {
+     "id": "l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
+     "q": "Kimbap is a kind of ___.",
+     "o": [
+      "snack",
+      "a snack",
+      "snacks",
+      "the snack"
+     ],
+     "a": 0,
+     "why": {
+      "en": "After a kind of the group word takes no article: a kind of snack.",
+      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
+     }
+    },
+    {
+     "id": "l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g2",
+     "q": "A crêpe is a kind of ___.",
+     "o": [
+      "dessert",
+      "a dessert",
+      "desserts",
+      "the dessert"
+     ],
+     "a": 0,
+     "why": {
+      "en": "No article after a kind of.",
+      "ar": "بدون أداة بعد a kind of."
+     }
+    },
+    {
+     "id": "l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
+     "q": "Kimbap is a kind of ___.",
+     "o": [
+      "snack",
+      "a snack",
+      "snacks",
+      "the snack"
+     ],
+     "a": 0,
+     "why": {
+      "en": "After a kind of the group word takes no article: a kind of snack.",
+      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
+     }
+    }
+   ]
+  }
  }
 };

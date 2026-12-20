@@ -28,8 +28,8 @@ window.COURSE = {
  ]
 };
 
-window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
-window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep'];
+window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', retrieval: 'bank', prep: 'prep' };
 
 /* ---------- 1. THE LECTURE ---------- */
 window.STUDY = [
@@ -1115,5 +1115,210 @@ window.PREP = {
     "ar": "سؤال سريع وسؤال قراءة"
    }
   ]
+ }
+};
+
+
+/* Spaced retrieval: drawn item by item from the earlier sessions of this track, with the same answers
+   and the same reasons those sessions use. */
+window.RETRIEVAL = {
+ "title": {
+  "en": "Spaced retrieval",
+  "ar": "الاسترجاع المتباعد"
+ },
+ "intro": {
+  "en": "Language from earlier sessions and earlier levels, in situations it has never been in. Answer from memory first: the reasons come after you answer.",
+  "ar": "لغة من جلسات ومستويات فاتت، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
+ },
+ "pools": {
+  "d1": {
+   "from": {
+    "en": "EB2S1, EB1S6",
+    "ar": "جلسات فاتت"
+   },
+   "items": [
+    {
+     "id": "eb2s1-eb1s6-d1a",
+     "q": "In the queue for tickets: \"Who is your favourite ___?\"  \"A goalkeeper from Brazil.\"",
+     "o": [
+      "football player",
+      "singer",
+      "letter",
+      "member"
+     ],
+     "a": 0,
+     "why": {
+      "en": "A goalkeeper plays football, so the person is a football player.",
+      "ar": "حارس المرمى بيلعب كورة، يبقى هو football player."
+     }
+    },
+    {
+     "id": "eb2s1-eb1s6-d1b",
+     "q": "\"She is my favourite ___.\"  \"I love her songs.\"",
+     "o": [
+      "football player",
+      "singer",
+      "teacher",
+      "actor"
+     ],
+     "a": 1,
+     "why": {
+      "en": "Someone with songs is a singer.",
+      "ar": "اللي عندها أغاني دي مغنية."
+     }
+    },
+    {
+     "id": "eb2s1-eb1s6-d1c",
+     "q": "Which line names the person correctly?",
+     "o": [
+      "He is a famous actor.",
+      "He are a famous actor.",
+      "He am a famous actor.",
+      "He be a famous actor."
+     ],
+     "a": 0,
+     "why": {
+      "en": "With \"he\" the verb is \"is\".",
+      "ar": "مع \"he\" الفعل بيبقى \"is\"."
+     }
+    },
+    {
+     "id": "eb1s6-d1a",
+     "q": "In the queue for tickets: \"Who is your favourite ___?\"  \"A goalkeeper from Brazil.\"",
+     "o": [
+      "football player",
+      "singer",
+      "letter",
+      "member"
+     ],
+     "a": 0,
+     "why": {
+      "en": "A goalkeeper plays football, so the person is a football player.",
+      "ar": "حارس المرمى بيلعب كورة، يبقى هو football player."
+     }
+    }
+   ]
+  },
+  "d3": {
+   "from": {
+    "en": "EB1S5, EB1S4",
+    "ar": "جلسات أقدم"
+   },
+   "items": [
+    {
+     "id": "eb1s5-d1a",
+     "q": "At the photography club: \"Is she a ___ of this club?\"  \"Yes, she is.\"",
+     "o": [
+      "member",
+      "letter",
+      "initial",
+      "teacher"
+     ],
+     "a": 0,
+     "why": {
+      "en": "Someone who belongs to a club is a member.",
+      "ar": "اللي بينتمي لنادي اسمه member."
+     }
+    },
+    {
+     "id": "eb1s5-d1b",
+     "q": "The form asks for one letter from the middle name. \"My middle ___ is N.\"",
+     "o": [
+      "name",
+      "initial",
+      "number",
+      "member"
+     ],
+     "a": 1,
+     "why": {
+      "en": "A single letter from a name is an initial.",
+      "ar": "حرف واحد من الاسم اسمه initial."
+     }
+    },
+    {
+     "id": "eb1s4-d1a",
+     "q": "At the repair counter: \"___ your surname, please?\"  \"It is Shawky.\"",
+     "o": [
+      "What is",
+      "What are",
+      "Who is",
+      "Where is"
+     ],
+     "a": 0,
+     "why": {
+      "en": "A surname is one thing, so the question is \"What is your surname?\".",
+      "ar": "اسم العائلة حاجة واحدة، فالسؤال \"What is your surname?\"."
+     }
+    },
+    {
+     "id": "eb1s4-d1b",
+     "q": "Mariam writes her mobile number on the ticket. \"My mobile number ___ 0122 447 9031.\"",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "a": 1,
+     "why": {
+      "en": "One number takes \"is\".",
+      "ar": "رقم واحد بياخد \"is\"."
+     }
+    }
+   ]
+  },
+  "d6": {
+   "from": {
+    "en": "EB1S3, EB1S2",
+    "ar": "مستويات أقدم"
+   },
+   "items": [
+    {
+     "id": "eb1s3-d1a",
+     "q": "At the library desk: \"What is your ___ name?\"  \"It is Ragab.\"",
+     "o": [
+      "full",
+      "family",
+      "middle",
+      "last"
+     ],
+     "a": 0,
+     "why": {
+      "en": "The whole name, first and last, is the full name.",
+      "ar": "الاسم كله، الأول والأخير، هو الاسم الكامل."
+     }
+    },
+    {
+     "id": "eb1s3-d1b",
+     "q": "The librarian asks for the letter in the middle of the name. \"My middle ___ is M.\"",
+     "o": [
+      "name",
+      "letter",
+      "initial",
+      "word"
+     ],
+     "a": 2,
+     "why": {
+      "en": "A single letter taken from a name is an initial.",
+      "ar": "حرف واحد من الاسم اسمه initial."
+     }
+    },
+    {
+     "id": "eb1s2-d1a",
+     "q": "At the bus stop a man turns to you: \"Hello. ___ is your name?\"  \"My name is Nader.\"",
+     "o": [
+      "What",
+      "Who",
+      "How",
+      "Where"
+     ],
+     "a": 0,
+     "why": {
+      "en": "A name is asked for with \"What is your name?\".",
+      "ar": "الاسم بيتسأل عنه بـ \"What is your name?\"."
+     }
+    }
+   ]
+  }
  }
 };

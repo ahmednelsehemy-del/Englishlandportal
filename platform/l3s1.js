@@ -28,8 +28,8 @@ window.COURSE = {
  ]
 };
 
-window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
-window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep'];
+window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', retrieval: 'bank', prep: 'prep' };
 
 /* ---------- 1. THE LECTURE ---------- */
 window.STUDY = [
@@ -1162,5 +1162,210 @@ window.PREP = {
     "ar": "سؤال سريع وسؤال قراءة"
    }
   ]
+ }
+};
+
+
+/* Spaced retrieval: drawn item by item from the earlier sessions of this track, with the same answers
+   and the same reasons those sessions use. */
+window.RETRIEVAL = {
+ "title": {
+  "en": "Spaced retrieval",
+  "ar": "الاسترجاع المتباعد"
+ },
+ "intro": {
+  "en": "Language from earlier sessions and earlier levels, in situations it has never been in. Answer from memory first: the reasons come after you answer.",
+  "ar": "لغة من جلسات ومستويات فاتت، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
+ },
+ "pools": {
+  "d1": {
+   "from": {
+    "en": "L2S7, L2S6",
+    "ar": "جلسات فاتت"
+   },
+   "items": [
+    {
+     "id": "l2s7-g1",
+     "q": "I ___ wear a suit to work. It is the rule.",
+     "o": [
+      "have to",
+      "has to",
+      "having to",
+      "am have to"
+     ],
+     "a": 0,
+     "why": {
+      "en": "I takes have to: I have to wear a suit.",
+      "ar": "I تأخذ have to: I have to wear a suit."
+     }
+    },
+    {
+     "id": "l2s7-g2",
+     "q": "She ___ wear a uniform at her school.",
+     "o": [
+      "has to",
+      "have to",
+      "haves to",
+      "is have to"
+     ],
+     "a": 0,
+     "why": {
+      "en": "She takes has to.",
+      "ar": "she تأخذ has to."
+     }
+    },
+    {
+     "id": "l2s7-g3",
+     "q": "We ___ wear a uniform. We are lucky.",
+     "o": [
+      "do not have to",
+      "does not have to",
+      "are not have to",
+      "not have to"
+     ],
+     "a": 0,
+     "why": {
+      "en": "The negative of have to is do not have to, or do not hafta in fast speech.",
+      "ar": "نفي have to هو do not have to، أو do not hafta في الكلام السريع."
+     }
+    },
+    {
+     "id": "l2s6-g1",
+     "q": "Look! She ___ TV.",
+     "o": [
+      "is watching",
+      "watches",
+      "watching",
+      "is watch"
+     ],
+     "a": 0,
+     "why": {
+      "en": "Something happening now: she is watching.",
+      "ar": "شيء يحدث الآن: she is watching."
+     }
+    }
+   ]
+  },
+  "d3": {
+   "from": {
+    "en": "L2S5, L2S4",
+    "ar": "جلسات أقدم"
+   },
+   "items": [
+    {
+     "id": "l2s5-g1",
+     "q": "___ time does the concert start?",
+     "o": [
+      "What",
+      "Which",
+      "How",
+      "Who"
+     ],
+     "a": 0,
+     "why": {
+      "en": "We ask What time. ? for the clock time.",
+      "ar": "نسأل What time. ? عن الساعة."
+     }
+    },
+    {
+     "id": "l2s5-g2",
+     "q": "The concert starts ___ 7:30.",
+     "o": [
+      "at",
+      "in",
+      "on",
+      "to"
+     ],
+     "a": 0,
+     "why": {
+      "en": "A clock time takes at: at 7:30, at noon, at midnight.",
+      "ar": "الساعة تأخذ at: at 7:30، at noon، at midnight."
+     }
+    },
+    {
+     "id": "l2s4-g1",
+     "q": "___ a big supermarket in Parkview.",
+     "o": [
+      "There's",
+      "There are",
+      "It has",
+      "They have"
+     ],
+     "a": 0,
+     "why": {
+      "en": "One supermarket, so we use the singular: There's a big supermarket.",
+      "ar": "سوق واحد كبير، لذلك نستخدم المفرد: There's a big supermarket."
+     }
+    },
+    {
+     "id": "l2s4-g2",
+     "q": "___ two nice outdoor cafes.",
+     "o": [
+      "There are",
+      "There's",
+      "There is",
+      "It is"
+     ],
+     "a": 0,
+     "why": {
+      "en": "Two cafes is plural, so we use There are.",
+      "ar": "مقهيان اثنان جمع، فنستخدم There are."
+     }
+    }
+   ]
+  },
+  "d6": {
+   "from": {
+    "en": "L2S3, L2S2",
+    "ar": "مستويات أقدم"
+   },
+   "items": [
+    {
+     "id": "l2s3-g1",
+     "q": "___ do you do after class? \"I usually go home.\"",
+     "o": [
+      "What",
+      "Where",
+      "When",
+      "Who"
+     ],
+     "a": 0,
+     "why": {
+      "en": "The answer describes an activity, so the question word is What.",
+      "ar": "الإجابة تصف نشاطاً، فكلمة السؤال هي What."
+     }
+    },
+    {
+     "id": "l2s3-g2",
+     "q": "Which is the softer second question?",
+     "o": [
+      "I mean, do you go somewhere nice?",
+      "Where you go?",
+      "You go somewhere nice?",
+      "Do you go somewhere nice you?"
+     ],
+     "a": 0,
+     "why": {
+      "en": "The second question starts with \"I mean,\" and keeps the question word order.",
+      "ar": "السؤال الثاني يبدأ بـ I mean ويحافظ على ترتيب السؤال."
+     }
+    },
+    {
+     "id": "l2s2-v1",
+     "q": "Which show tells you what happened in the world today?",
+     "o": [
+      "the news",
+      "a sitcom",
+      "a cartoon",
+      "a game show"
+     ],
+     "a": 0,
+     "why": {
+      "en": "The news reports what happened. A sitcom is a funny story with the same people every week.",
+      "ar": "النشرة الإخبارية تنقل ما حدث. أما sitcom فهي قصة كوميدية بنفس الأشخاص كل أسبوع."
+     }
+    }
+   ]
+  }
  }
 };
