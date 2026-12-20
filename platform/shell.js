@@ -899,6 +899,14 @@
     /* a preview walk is a review, not classwork: it stays on this device and never reaches his sheet */
     if (SH.preview()) return;
     const st = stageBy(key); if (!st) return;
+    /* What carries a mark into the sheet, and what must not.
+       grammar, vocabulary and reading record an attempt (right out of a fixed total), so their best
+       attempt goes in as the score. The spaced retrieval part records an attempt the same way.
+       Writing does NOT: its automatic mark (70 plus five per lesson phrase) is a quality hint about
+       length and phrase use, and it belongs on the student's own page as feedback. Putting it in
+       Score would mix a hint into the student's averages and misreport him, so writing lands as done
+       with Score and Max empty and the paragraph itself in the detail for the teacher to judge.
+       Do not "fix" the empty writing score by pushing that automatic mark in here. */
     let score = null, max = null;
     try {
       const rec = (window.EL && EL.S && EL.S.stages) ? EL.S.stages[key] : null;
