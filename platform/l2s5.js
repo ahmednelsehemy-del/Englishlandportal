@@ -170,67 +170,638 @@ window.PRACTICE = {
  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
  bank: [
- mc('g1', 'Telling the time', '___ time does the concert start?', ['What', 'Which', 'How', 'Who'], 0,
- 'We ask What time. ? for the clock time.', 'نسأل What time. ? عن الساعة.'),
- mc('g2', 'Prepositions of time', 'The concert starts ___ 7:30.', ['at', 'in', 'on', 'to'], 0,
- 'A clock time takes at: at 7:30, at noon, at midnight.', 'الساعة تأخذ at: at 7:30، at noon، at midnight.'),
- mc('g3', 'Prepositions of time', 'The match is ___ Saturday.', ['on', 'in', 'at', 'to'], 0,
- 'A day takes on: on Saturday, on Friday night.', 'اليوم يأخذ on: on Saturday، on Friday night.'),
- mc('g4', 'Prepositions of time', 'The exhibit is open ___ the afternoon.', ['in', 'on', 'at', 'to'], 0,
- 'A part of the day takes in: in the morning, in the afternoon, in the evening. But at night.', 'جزء اليوم يأخذ in: in the morning، in the afternoon، in the evening، لكن at night.'),
- mc('g5', 'Telling the time', 'It is 6:45. It is a quarter ___ seven.', ['to', 'after', 'past', 'at'], 0,
- 'Before the hour we say to: a quarter to seven is 6:45.', 'قبل الساعة نقول to: a quarter to seven هي 6:45.'),
- mc('g6', 'Telling the time', 'It is 4:15. It is a quarter ___ four.', ['after', 'to', 'before', 'at'], 0,
- 'After the hour we say after: a quarter after four. Past is also correct.', 'بعد الساعة نقول after كما في الجلسة: a quarter after four، وpast صحيحة أيضاً.'),
- mc('g7', 'Me too / me neither', 'A: I am really hungry. B: ___', ['Me too.', 'Me neither.', 'Me not.', 'Not me.'], 0,
- 'The sentence is positive, so we answer Me too.', 'الجملة مثبتة، لذلك نجيب Me too.'),
- mc('g8', 'Me too / me neither', 'A: I do not have a lot of money with me. B: ___', ['Me neither.', 'Me too.', 'So do I.', 'Me no.'], 0,
- 'The sentence is negative, so we answer Me neither.', 'الجملة منفية، لذلك نجيب Me neither.'),
- mc('g9', 'Me too / me neither', 'A: I never eat fast food. B: No, ___', ['me neither.', 'me too.', 'I do.', 'me either.'], 0,
- 'Never makes the sentence negative, so No, me neither.', 'never تجعل الجملة منفية، فنقول No, me neither.'),
- mc('g10', 'Telling the time', 'It is 12:00 at night. It is ___.', ['midnight', 'noon', 'the afternoon', 'the morning'], 0,
- 'Twelve at night is twelve a.m., or midnight.', 'الثانية عشرة ليلاً هي twelve a.m. أو midnight.'),
- mc('g11', 'Telling the time', 'It is 12:00 in the day. It is ___.', ['noon', 'midnight', 'the evening', 'night'], 0,
- 'Twelve in the day is twelve p.m., or noon.', 'الثانية عشرة نهاراً هي twelve p.m. أو noon.'),
- mc('g12', 'Questions', 'What time ___ they meet?', ['do', 'does', 'is', 'are'], 0,
- 'They takes do: What time do they meet?', 'they تأخذ do: What time do they meet?'),
- mc('g13', 'Prepositions of time', 'She finishes work ___ 6:00.', ['at', 'on', 'in', 'of'], 0,
- 'A clock time takes at: at 6:00.', 'الساعة تأخذ at: at 6:00.'),
- mc('g14', 'Telling the time', '8:50 is ten ___ nine.', ['to', 'after', 'past', 'of'], 0,
- 'Ten minutes before the hour: ten to nine.', 'عشر دقائق قبل الساعة: ten to nine.'),
- mc('g15', 'Me too / me neither', 'A: I love rock music. B: ___', ['Me too.', 'Me neither.', 'Me not.', 'No, me neither.'], 0,
- 'I love is positive, so Me too.', 'I love مثبتة، فنقول Me too.'),
- mc('v1', 'Events', 'You listen to music here. It is an event.', ['a concert', 'an exhibit', 'a match', 'a play'], 0,
- 'A concert is a music event.', 'concert فعالية موسيقية.'),
- mc('v2', 'Events', 'A show of art or objects in a museum is an ___.', ['exhibit', 'concert', 'match', 'seat'], 0,
- 'An exhibit shows art or objects.', 'exhibit معرض يعرض الفن أو الأشياء.'),
- mc('v3', 'Events', 'A football game is a ___.', ['match', 'play', 'band', 'club'], 0,
- 'A match is a sports game.', 'match هي المباراة.'),
- mc('v4', 'Events', 'You watch actors on a stage. It is a ___.', ['play', 'match', 'concert', 'exhibit'], 0,
- 'A play is a story acted on a stage.', 'play مسرحية يُمثلها الممثلون على المسرح.'),
- mc('v5', 'Places', 'You watch a play at the city ___.', ['theatre', 'stadium', 'museum', 'mall'], 0,
- 'A theatre is the building for plays.', 'theatre هو مبنى المسرحيات.'),
- mc('v6', 'Places', 'You sit on a ___ at the concert.', ['seat', 'ticket', 'stage', 'band'], 0,
- 'A seat is the chair you sit on.', 'seat هو المقعد.'),
- mc('v7', 'Music', 'Three people play music together. They are a ___.', ['band', 'seat', 'play', 'club'], 0,
- 'A band is a group of musicians.', 'band هي الفرقة الموسيقية.'),
- mc('v8', 'Music', 'A kind of music with a lot of freedom and feeling. Jen is not a fan of it.', ['jazz', 'a seat', 'a ticket', 'a match'], 0,
- 'This session says Jen is not a fan of jazz.', 'يقول الجلسة إن جين لا تحب الجاز.'),
- mc('v9', 'Places', 'People go there at night to dance or hear music.', ['a club', 'a museum', 'a stadium', 'a theatre'], 0,
- 'A club is a place for music and dancing at night.', 'club مكان للموسيقى والرقص ليلاً.'),
- mc('v10', 'Useful words', 'You are very, very hungry. You say: I am ___.', ['starving', 'full', 'sleepy', 'thirsty'], 0,
- 'Starving means very hungry, as in the cafe conversation.', 'starving تعني جائع جداً، كما في محادثة المقهى.'),
- mc('v11', 'Useful words', 'You arrive at 7:00 for a concert that starts at 7:00. You arrive ___.', ['on time', 'late', 'early', 'at midnight'], 0,
- 'On time means exactly at the right time.', 'on time تعني في الوقت المحدد تماماً.'),
- mc('v12', 'Useful words', 'You sleep too long and wake up late. You ___.', ['oversleep', 'sleep in', 'wake up', 'stay up'], 0,
- 'Oversleep means you sleep longer than you wanted.', 'oversleep تعني أن تنام أكثر مما أردت.'),
- mc('v13', 'Useful words', 'Do not worry, it is ___ me today.', ['on', 'at', 'in', 'to'], 0,
- 'It is on me today: I pay.', 'It is on me today: أنا أدفع.'),
- mc('v14', 'Events', 'You pay for a concert with a ___.', ['ticket', 'seat', 'band', 'stage'], 0,
- 'You buy a ticket to enter.', 'تشتري ticket للدخول.'),
- fl('v15', 'Useful words', 'Ten minutes before nine is ten ___ nine.', ['to'], 'Ten to nine is 8:50.', 'ten to nine هي 8:50.'),
- fl('v16', 'Events', 'A music event in the park is a c___.', ['concert'], 'Concert.', 'concert.')
- ]
+ {
+  "id": "g1",
+  "kind": "mc",
+  "ctx": "Telling the time",
+  "q": "___ time does the concert start?",
+  "o": [
+   "What",
+   "Which",
+   "How",
+   "Who"
+  ],
+  "a": 0,
+  "why": "We ask What time. ? for the clock time.",
+  "ar": "نسأل What time. ? عن الساعة.",
+  "w": [
+   "",
+   "Which time is not used to ask the clock time.",
+   "How asks about a way or a state, not about the clock.",
+   "Who asks about a person."
+  ]
+ },
+ {
+  "id": "g2",
+  "kind": "mc",
+  "ctx": "Prepositions of time",
+  "q": "The concert starts ___ 7:30.",
+  "o": [
+   "at",
+   "in",
+   "on",
+   "to"
+  ],
+  "a": 0,
+  "why": "A clock time takes at: at 7:30, at noon, at midnight.",
+  "ar": "الساعة تأخذ at: at 7:30، at noon، at midnight.",
+  "w": [
+   "",
+   "In is used with parts of the day and with months.",
+   "On is used with days and dates.",
+   "To is not used before a clock time."
+  ]
+ },
+ {
+  "id": "g3",
+  "kind": "mc",
+  "ctx": "Prepositions of time",
+  "q": "The match is ___ Saturday.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "a": 0,
+  "why": "A day takes on: on Saturday, on Friday night.",
+  "ar": "اليوم يأخذ on: on Saturday، on Friday night.",
+  "w": [
+   "",
+   "In is used with months and parts of the day.",
+   "At is used with a clock time.",
+   "To is not used with days."
+  ]
+ },
+ {
+  "id": "g4",
+  "kind": "mc",
+  "ctx": "Prepositions of time",
+  "q": "The exhibit is open ___ the afternoon.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "a": 0,
+  "why": "A part of the day takes in: in the morning, in the afternoon, in the evening. But at night.",
+  "ar": "جزء اليوم يأخذ in: in the morning، in the afternoon، in the evening، لكن at night.",
+  "w": [
+   "",
+   "On is used with days and dates.",
+   "At is used with a clock time, and at night is the exception.",
+   "To is not used with parts of the day."
+  ]
+ },
+ {
+  "id": "g5",
+  "kind": "mc",
+  "ctx": "Telling the time",
+  "q": "It is 6:45. It is a quarter ___ seven.",
+  "o": [
+   "to",
+   "after",
+   "past",
+   "at"
+  ],
+  "a": 0,
+  "why": "Before the hour we say to: a quarter to seven is 6:45.",
+  "ar": "قبل الساعة نقول to: a quarter to seven هي 6:45.",
+  "w": [
+   "",
+   "After would mean 6:45 is after seven, and it is before.",
+   "Past is used after the hour, as in a quarter past six.",
+   "At is not used in this phrase."
+  ]
+ },
+ {
+  "id": "g6",
+  "kind": "mc",
+  "ctx": "Telling the time",
+  "q": "It is 4:15. It is a quarter ___ four.",
+  "o": [
+   "after",
+   "to",
+   "before",
+   "at"
+  ],
+  "a": 0,
+  "why": "After the hour we say after: a quarter after four. Past is also correct.",
+  "ar": "بعد الساعة نقول after كما في الجلسة: a quarter after four، وpast صحيحة أيضاً.",
+  "w": [
+   "",
+   "To is used before the hour, as in a quarter to five.",
+   "Before is not used in this phrase.",
+   "At is not used in this phrase."
+  ]
+ },
+ {
+  "id": "g7",
+  "kind": "mc",
+  "ctx": "Me too / me neither",
+  "q": "A: I am really hungry. B: ___",
+  "o": [
+   "Me too.",
+   "Me neither.",
+   "Me not.",
+   "Not me."
+  ],
+  "a": 0,
+  "why": "The sentence is positive, so we answer Me too.",
+  "ar": "الجملة مثبتة، لذلك نجيب Me too.",
+  "w": [
+   "",
+   "Me neither answers a negative sentence.",
+   "Me not is not English.",
+   "Not me is not used to agree."
+  ]
+ },
+ {
+  "id": "g8",
+  "kind": "mc",
+  "ctx": "Me too / me neither",
+  "q": "A: I do not have a lot of money with me. B: ___",
+  "o": [
+   "Me neither.",
+   "Me too.",
+   "So do I.",
+   "Me no."
+  ],
+  "a": 0,
+  "why": "The sentence is negative, so we answer Me neither.",
+  "ar": "الجملة منفية، لذلك نجيب Me neither.",
+  "w": [
+   "",
+   "Me too answers a positive sentence.",
+   "So do I agrees with a positive sentence with do.",
+   "Me no is not English."
+  ]
+ },
+ {
+  "id": "g9",
+  "kind": "mc",
+  "ctx": "Me too / me neither",
+  "q": "A: I never eat fast food. B: No, ___",
+  "o": [
+   "me neither.",
+   "me too.",
+   "I do.",
+   "me either."
+  ],
+  "a": 0,
+  "why": "Never makes the sentence negative, so No, me neither.",
+  "ar": "never تجعل الجملة منفية، فنقول No, me neither.",
+  "w": [
+   "",
+   "Me too answers a positive sentence, and never makes this one negative.",
+   "I do is positive.",
+   "Me either is not the phrase; the phrase is me neither."
+  ]
+ },
+ {
+  "id": "g10",
+  "kind": "mc",
+  "ctx": "Telling the time",
+  "q": "It is 12:00 at night. It is ___.",
+  "o": [
+   "midnight",
+   "noon",
+   "the afternoon",
+   "the morning"
+  ],
+  "a": 0,
+  "why": "Twelve at night is twelve a.m., or midnight.",
+  "ar": "الثانية عشرة ليلاً هي twelve a.m. أو midnight.",
+  "w": [
+   "",
+   "Noon is twelve in the day.",
+   "The afternoon is after noon.",
+   "The morning is before noon."
+  ]
+ },
+ {
+  "id": "g11",
+  "kind": "mc",
+  "ctx": "Telling the time",
+  "q": "It is 12:00 in the day. It is ___.",
+  "o": [
+   "noon",
+   "midnight",
+   "the evening",
+   "night"
+  ],
+  "a": 0,
+  "why": "Twelve in the day is twelve p.m., or noon.",
+  "ar": "الثانية عشرة نهاراً هي twelve p.m. أو noon.",
+  "w": [
+   "",
+   "Midnight is twelve at night.",
+   "The evening is before midnight.",
+   "Night is when it is dark, not the exact hour."
+  ]
+ },
+ {
+  "id": "g12",
+  "kind": "mc",
+  "ctx": "Questions",
+  "q": "What time ___ they meet?",
+  "o": [
+   "do",
+   "does",
+   "is",
+   "are"
+  ],
+  "a": 0,
+  "why": "They takes do: What time do they meet?",
+  "ar": "they تأخذ do: What time do they meet?",
+  "w": [
+   "",
+   "Does goes with he, she and it.",
+   "Is would need an -ing form or an adjective.",
+   "Are would need an -ing form."
+  ]
+ },
+ {
+  "id": "g13",
+  "kind": "mc",
+  "ctx": "Prepositions of time",
+  "q": "She finishes work ___ 6:00.",
+  "o": [
+   "at",
+   "on",
+   "in",
+   "of"
+  ],
+  "a": 0,
+  "why": "A clock time takes at: at 6:00.",
+  "ar": "الساعة تأخذ at: at 6:00.",
+  "w": [
+   "",
+   "On is used with days, not with a clock time.",
+   "In is used with parts of the day.",
+   "Of is not used before a clock time."
+  ]
+ },
+ {
+  "id": "g14",
+  "kind": "mc",
+  "ctx": "Telling the time",
+  "q": "8:50 is ten ___ nine.",
+  "o": [
+   "to",
+   "after",
+   "past",
+   "of"
+  ],
+  "a": 0,
+  "why": "Ten minutes before the hour: ten to nine.",
+  "ar": "عشر دقائق قبل الساعة: ten to nine.",
+  "w": [
+   "",
+   "After would mean 8:50 is after nine.",
+   "Past is used after the hour.",
+   "Of is not used in this phrase."
+  ]
+ },
+ {
+  "id": "g15",
+  "kind": "mc",
+  "ctx": "Me too / me neither",
+  "q": "A: I love rock music. B: ___",
+  "o": [
+   "Me too.",
+   "Me neither.",
+   "Me not.",
+   "No, me neither."
+  ],
+  "a": 0,
+  "why": "I love is positive, so Me too.",
+  "ar": "I love مثبتة، فنقول Me too.",
+  "w": [
+   "",
+   "Me neither answers a negative sentence.",
+   "Me not is not English.",
+   "No, me neither answers a negative sentence."
+  ]
+ },
+ {
+  "id": "v1",
+  "kind": "mc",
+  "ctx": "Events",
+  "q": "You listen to music here. It is an event.",
+  "o": [
+   "a concert",
+   "an exhibit",
+   "a match",
+   "a play"
+  ],
+  "a": 0,
+  "why": "A concert is a music event.",
+  "ar": "concert فعالية موسيقية.",
+  "w": [
+   "",
+   "An exhibit shows art or objects.",
+   "A match is a sports game.",
+   "A play is acted on a stage."
+  ]
+ },
+ {
+  "id": "v2",
+  "kind": "mc",
+  "ctx": "Events",
+  "q": "A show of art or objects in a museum is an ___.",
+  "o": [
+   "exhibit",
+   "concert",
+   "match",
+   "seat"
+  ],
+  "a": 0,
+  "why": "An exhibit shows art or objects.",
+  "ar": "exhibit معرض يعرض الفن أو الأشياء.",
+  "w": [
+   "",
+   "A concert is a music event.",
+   "A match is a sports game.",
+   "A seat is the chair you sit on."
+  ]
+ },
+ {
+  "id": "v3",
+  "kind": "mc",
+  "ctx": "Events",
+  "q": "A football game is a ___.",
+  "o": [
+   "match",
+   "play",
+   "band",
+   "club"
+  ],
+  "a": 0,
+  "why": "A match is a sports game.",
+  "ar": "match هي المباراة.",
+  "w": [
+   "",
+   "A play is acted on a stage.",
+   "A band is a group of musicians.",
+   "A club is a place people go at night."
+  ]
+ },
+ {
+  "id": "v4",
+  "kind": "mc",
+  "ctx": "Events",
+  "q": "You watch actors on a stage. It is a ___.",
+  "o": [
+   "play",
+   "match",
+   "concert",
+   "exhibit"
+  ],
+  "a": 0,
+  "why": "A play is a story acted on a stage.",
+  "ar": "play مسرحية يُمثلها الممثلون على المسرح.",
+  "w": [
+   "",
+   "A match is a sports game.",
+   "A concert is a music event.",
+   "An exhibit shows art or objects."
+  ]
+ },
+ {
+  "id": "v5",
+  "kind": "mc",
+  "ctx": "Places",
+  "q": "You watch a play at the city ___.",
+  "o": [
+   "theatre",
+   "stadium",
+   "museum",
+   "mall"
+  ],
+  "a": 0,
+  "why": "A theatre is the building for plays.",
+  "ar": "theatre هو مبنى المسرحيات.",
+  "w": [
+   "",
+   "A stadium is for sports.",
+   "A museum shows art or objects.",
+   "A mall is a building with shops."
+  ]
+ },
+ {
+  "id": "v6",
+  "kind": "mc",
+  "ctx": "Places",
+  "q": "You sit on a ___ at the concert.",
+  "o": [
+   "seat",
+   "ticket",
+   "stage",
+   "band"
+  ],
+  "a": 0,
+  "why": "A seat is the chair you sit on.",
+  "ar": "seat هو المقعد.",
+  "w": [
+   "",
+   "A ticket is what you buy to enter.",
+   "A stage is where the actors stand.",
+   "A band is a group of musicians."
+  ]
+ },
+ {
+  "id": "v7",
+  "kind": "mc",
+  "ctx": "Music",
+  "q": "Three people play music together. They are a ___.",
+  "o": [
+   "band",
+   "seat",
+   "play",
+   "club"
+  ],
+  "a": 0,
+  "why": "A band is a group of musicians.",
+  "ar": "band هي الفرقة الموسيقية.",
+  "w": [
+   "",
+   "A seat is the chair you sit on.",
+   "A play is a story acted on a stage.",
+   "A club is a place people go at night."
+  ]
+ },
+ {
+  "id": "v8",
+  "kind": "mc",
+  "ctx": "Music",
+  "q": "A kind of music with a lot of freedom and feeling. Jen is not a fan of it.",
+  "o": [
+   "jazz",
+   "a seat",
+   "a ticket",
+   "a match"
+  ],
+  "a": 0,
+  "why": "This session says Jen is not a fan of jazz.",
+  "ar": "يقول الجلسة إن جين لا تحب الجاز.",
+  "w": [
+   "",
+   "A seat is the chair you sit on.",
+   "A ticket is what you buy to enter.",
+   "A match is a sports game."
+  ]
+ },
+ {
+  "id": "v9",
+  "kind": "mc",
+  "ctx": "Places",
+  "q": "People go there at night to dance or hear music.",
+  "o": [
+   "a club",
+   "a museum",
+   "a stadium",
+   "a theatre"
+  ],
+  "a": 0,
+  "why": "A club is a place for music and dancing at night.",
+  "ar": "club مكان للموسيقى والرقص ليلاً.",
+  "w": [
+   "",
+   "A museum shows art or objects.",
+   "A stadium is for sports.",
+   "A theatre is for plays."
+  ]
+ },
+ {
+  "id": "v10",
+  "kind": "mc",
+  "ctx": "Useful words",
+  "q": "You are very, very hungry. You say: I am ___.",
+  "o": [
+   "starving",
+   "full",
+   "sleepy",
+   "thirsty"
+  ],
+  "a": 0,
+  "why": "Starving means very hungry, as in the cafe conversation.",
+  "ar": "starving تعني جائع جداً، كما في محادثة المقهى.",
+  "w": [
+   "",
+   "Full means you have eaten enough.",
+   "Sleepy means you want to sleep.",
+   "Thirsty means you want to drink."
+  ]
+ },
+ {
+  "id": "v11",
+  "kind": "mc",
+  "ctx": "Useful words",
+  "q": "You arrive at 7:00 for a concert that starts at 7:00. You arrive ___.",
+  "o": [
+   "on time",
+   "late",
+   "early",
+   "at midnight"
+  ],
+  "a": 0,
+  "why": "On time means exactly at the right time.",
+  "ar": "on time تعني في الوقت المحدد تماماً.",
+  "w": [
+   "",
+   "Late means after the right time.",
+   "Early means before the right time.",
+   "At midnight is a clock time, not a comment on when you arrived."
+  ]
+ },
+ {
+  "id": "v12",
+  "kind": "mc",
+  "ctx": "Useful words",
+  "q": "You sleep too long and wake up late. You ___.",
+  "o": [
+   "oversleep",
+   "sleep in",
+   "wake up",
+   "stay up"
+  ],
+  "a": 0,
+  "why": "Oversleep means you sleep longer than you wanted.",
+  "ar": "oversleep تعني أن تنام أكثر مما أردت.",
+  "w": [
+   "",
+   "Sleep in means to sleep late on purpose, and this is not on purpose.",
+   "Wake up means to stop sleeping, not to sleep too long.",
+   "Stay up means to go to bed late."
+  ]
+ },
+ {
+  "id": "v13",
+  "kind": "mc",
+  "ctx": "Useful words",
+  "q": "Do not worry, it is ___ me today.",
+  "o": [
+   "on",
+   "at",
+   "in",
+   "to"
+  ],
+  "a": 0,
+  "why": "It is on me today: I pay.",
+  "ar": "It is on me today: أنا أدفع.",
+  "w": [
+   "",
+   "At is used with a clock time.",
+   "In is used with parts of the day.",
+   "To is not used in this phrase."
+  ]
+ },
+ {
+  "id": "v14",
+  "kind": "mc",
+  "ctx": "Events",
+  "q": "You pay for a concert with a ___.",
+  "o": [
+   "ticket",
+   "seat",
+   "band",
+   "stage"
+  ],
+  "a": 0,
+  "why": "You buy a ticket to enter.",
+  "ar": "تشتري ticket للدخول.",
+  "w": [
+   "",
+   "A seat is the chair you sit on.",
+   "A band is a group of musicians.",
+   "A stage is where the actors stand."
+  ]
+ },
+ {
+  "id": "v15",
+  "kind": "fill",
+  "ctx": "Useful words",
+  "q": "Ten minutes before nine is ten ___ nine.",
+  "acc": [
+   "to"
+  ],
+  "why": "Ten to nine is 8:50.",
+  "ar": "ten to nine هي 8:50."
+ },
+ {
+  "id": "v16",
+  "kind": "fill",
+  "ctx": "Events",
+  "q": "A music event in the park is a c___.",
+  "acc": [
+   "concert"
+  ],
+  "why": "Concert.",
+  "ar": "concert."
+ }
+]
 };
 
 /* ---------- 3. LISTENING ---------- */

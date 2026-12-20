@@ -170,63 +170,596 @@ window.PRACTICE = {
  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
  bank: [
- mc('g1', 'Have to', 'I ___ wear a suit to work. It is the rule.', ['have to', 'has to', 'having to', 'am have to'], 0,
- 'I takes have to: I have to wear a suit.', 'I تأخذ have to: I have to wear a suit.'),
- mc('g2', 'Have to', 'She ___ wear a uniform at her school.', ['has to', 'have to', 'haves to', 'is have to'], 0,
- 'She takes has to.', 'she تأخذ has to.'),
- mc('g3', 'Have to', 'We ___ wear a uniform. We are lucky.', ['do not have to', 'does not have to', 'are not have to', 'not have to'], 0,
- 'The negative of have to is do not have to, or do not hafta in fast speech.', 'نفي have to هو do not have to، أو do not hafta في الكلام السريع.'),
- mc('g4', 'Wanna and hafta', 'What do you ___ buy?', ['wanna', 'want', 'wants', 'wanting'], 0,
- 'Wanna is want to in fast speech: what do you wanna buy?', 'wanna هي want to في الكلام السريع: what do you wanna buy?'),
- mc('g5', 'Wanna and hafta', 'I ___ go shopping this week. There is no food in the house.', ['hafta', 'hasta', 'have', 'having'], 0,
- 'Hafta is have to in fast speech.', 'hafta هي have to في الكلام السريع.'),
- mc('g6', 'How much', 'How much ___ this scarf?', ['is', 'are', 'do', 'does'], 0,
- 'One scarf takes is: how much is this scarf?', 'وشاح واحد يأخذ is: how much is this scarf?'),
- mc('g7', 'How much', 'How much ___ these gloves?', ['are', 'is', 'do', 'am'], 0,
- 'Gloves is plural, so how much are these gloves?', 'gloves جمع، فالسؤال how much are these gloves?'),
- mc('g8', 'This, these, those', '___ shoes over there are very expensive.', ['Those', 'These', 'This', 'That'], 0,
- 'Far and plural: those shoes.', 'بعيد وجمع: those shoes.'),
- mc('g9', 'This, these, those', '___ bag here is only $20.', ['This', 'These', 'Those', 'That'], 0,
- 'Near and singular: this bag.', 'قريب ومفرد: this bag.'),
- mc('g10', 'Prices', 'How do you say $125?', ['A hundred and twenty-five dollars', 'One hundred twenty five dollar', 'A hundred and twenty-five dollar', 'Hundred twenty-five dollars'], 0,
- 'A hundred and twenty-five dollars: the noun is plural.', 'A hundred and twenty-five dollars: الاسم جمع.'),
- mc('g11', 'Simple or continuous', 'He usually ___ jeans, but today he ___ a suit.', ['wears / is wearing', 'is wearing / wears', 'wear / wearing', 'wears / wears'], 0,
- 'Usually is the simple present, today is the continuous: wears / is wearing.', 'usually مع البسيط، وtoday مع المستمر: wears / is wearing.'),
- mc('g12', 'Have to', '___ you have to work on Saturday?', ['Do', 'Does', 'Are', 'Is'], 0,
- 'The question uses do: do you have to work?', 'السؤال يستخدم do: do you have to work?'),
- mc('g13', 'Have to', 'He ___ wear a tie. His office is very casual.', ['does not have to', 'do not have to', 'is not have to', 'not has to'], 0,
- 'He takes does not have to.', 'he تأخذ does not have to.'),
- mc('g14', 'How much', 'Which question is correct?', ['How much are those earrings?', 'How much is those earrings?', 'How much those earrings are?', 'How many are those earrings?'], 0,
- 'Earrings is plural and the verb comes before the subject: how much are those earrings?', 'earrings جمع والفعل قبل الفاعل: how much are those earrings?'),
- mc('v1', 'Clothes', 'You wear it on your head.', ['a baseball cap', 'a belt', 'a purse', 'a ring'], 0,
- 'A baseball cap goes on your head.', 'baseball cap تُلبس على الرأس.'),
- mc('v2', 'Clothes', 'It holds your pants up.', ['a belt', 'a scarf', 'a briefcase', 'a necklace'], 0,
- 'A belt holds your pants up.', 'belt يمسك البنطال.'),
- mc('v3', 'Clothes', 'You carry books and clothes in it on your back.', ['a backpack', 'a briefcase', 'a purse', 'a bracelet'], 0,
- 'A backpack goes on your back.', 'backpack يُحمل على الظهر.'),
- mc('v4', 'Clothes', 'You carry work papers in it. It is flat and hard.', ['a briefcase', 'a backpack', 'a purse', 'a cap'], 0,
- 'A briefcase is for work papers.', 'briefcase لحمل أوراق العمل.'),
- mc('v5', 'Clothes', 'A small bag for money and keys, usually for a woman.', ['a purse', 'a briefcase', 'a backpack', 'a belt'], 0,
- 'A purse is a small bag.', 'purse حقيبة صغيرة.'),
- mc('v6', 'Clothes', 'You wear them on your feet, under your shoes.', ['socks', 'gloves', 'earrings', 'boots'], 0,
- 'Socks go on your feet, under your shoes.', 'socks على القدمين تحت الحذاء.'),
- mc('v7', 'Clothes', 'You wear it around your neck when it is cold.', ['a scarf', 'a belt', 'a ring', 'a purse'], 0,
- 'A scarf goes around your neck.', 'scarf حول الرقبة.'),
- mc('v8', 'Clothes', 'You wear them on your hands when it is cold.', ['gloves', 'socks', 'boots', 'earrings'], 0,
- 'Gloves go on your hands.', 'gloves على اليدين.'),
- mc('v9', 'Clothes', 'Jewellery for your ears.', ['earrings', 'a bracelet', 'a necklace', 'a ring'], 0,
- 'Earrings are for your ears.', 'earrings للأذنين.'),
- mc('v10', 'Clothes', 'Jewellery for your neck.', ['a necklace', 'a bracelet', 'earrings', 'a ring'], 0,
- 'A necklace goes around your neck.', 'necklace حول الرقبة.'),
- mc('v11', 'Shopping', 'You try clothes on in a ___ before you buy them.', ['changing room', 'briefcase', 'bargain', 'window'], 0,
- 'A changing room is where you try clothes on.', 'changing room مكان تجربة الملابس.'),
- mc('v12', 'Shopping', 'A very good price is a ___.', ['bargain', 'briefcase', 'changing room', 'receipt'], 0,
- 'A bargain is something cheap for what it is.', 'bargain شيء رخيص مقابل قيمته.'),
- mc('v13', 'Shopping', 'You pay at the ___.', ['cash desk', 'changing room', 'window', 'belt'], 0,
- 'You pay at the cash desk, or the checkout.', 'تدفع في cash desk أو checkout.'),
- fl('v14', 'Clothes', 'You wear them on your feet: s___.', ['shoes'], 'Shoes.', 'shoes.'),
- fl('v15', 'Clothes', 'A jacket and pants together, for work: a s___.', ['suit'], 'A suit.', 'suit.')
- ]
+ {
+  "id": "g1",
+  "kind": "mc",
+  "ctx": "Have to",
+  "q": "I ___ wear a suit to work. It is the rule.",
+  "o": [
+   "have to",
+   "has to",
+   "having to",
+   "am have to"
+  ],
+  "a": 0,
+  "why": "I takes have to: I have to wear a suit.",
+  "ar": "I تأخذ have to: I have to wear a suit.",
+  "w": [
+   "",
+   "Has to goes with he, she and it.",
+   "Having to cannot follow I as the main verb here.",
+   "Am have to puts two verbs together."
+  ]
+ },
+ {
+  "id": "g2",
+  "kind": "mc",
+  "ctx": "Have to",
+  "q": "She ___ wear a uniform at her school.",
+  "o": [
+   "has to",
+   "have to",
+   "haves to",
+   "is have to"
+  ],
+  "a": 0,
+  "why": "She takes has to.",
+  "ar": "she تأخذ has to.",
+  "w": [
+   "",
+   "Have to goes with I, you, we and they.",
+   "Haves to is not a word.",
+   "Is have to puts two verbs together."
+  ]
+ },
+ {
+  "id": "g3",
+  "kind": "mc",
+  "ctx": "Have to",
+  "q": "We ___ wear a uniform. We are lucky.",
+  "o": [
+   "do not have to",
+   "does not have to",
+   "are not have to",
+   "not have to"
+  ],
+  "a": 0,
+  "why": "The negative of have to is do not have to, or do not hafta in fast speech.",
+  "ar": "نفي have to هو do not have to، أو do not hafta في الكلام السريع.",
+  "w": [
+   "",
+   "Does not have to goes with he, she and it.",
+   "Are not have to puts two verbs together.",
+   "Not have to has no auxiliary."
+  ]
+ },
+ {
+  "id": "g4",
+  "kind": "mc",
+  "ctx": "Wanna and hafta",
+  "q": "What do you ___ buy?",
+  "o": [
+   "wanna",
+   "want",
+   "wants",
+   "wanting"
+  ],
+  "a": 0,
+  "why": "Wanna is want to in fast speech: what do you wanna buy?",
+  "ar": "wanna هي want to في الكلام السريع: what do you wanna buy?",
+  "w": [
+   "",
+   "Want needs to after it, as in want to buy.",
+   "Wants goes with he, she and it, and do is already there.",
+   "Wanting is the -ing form and needs be before it."
+  ]
+ },
+ {
+  "id": "g5",
+  "kind": "mc",
+  "ctx": "Wanna and hafta",
+  "q": "I ___ go shopping this week. There is no food in the house.",
+  "o": [
+   "hafta",
+   "hasta",
+   "have",
+   "having"
+  ],
+  "a": 0,
+  "why": "Hafta is have to in fast speech.",
+  "ar": "hafta هي have to في الكلام السريع.",
+  "w": [
+   "",
+   "Hasta is not the fast form of have to.",
+   "Have on its own needs to before the verb.",
+   "Having is the -ing form and needs be before it."
+  ]
+ },
+ {
+  "id": "g6",
+  "kind": "mc",
+  "ctx": "How much",
+  "q": "How much ___ this scarf?",
+  "o": [
+   "is",
+   "are",
+   "do",
+   "does"
+  ],
+  "a": 0,
+  "why": "One scarf takes is: how much is this scarf?",
+  "ar": "وشاح واحد يأخذ is: how much is this scarf?",
+  "w": [
+   "",
+   "Are is for two or more things, and this is one scarf.",
+   "Do needs a main verb.",
+   "Does needs a main verb."
+  ]
+ },
+ {
+  "id": "g7",
+  "kind": "mc",
+  "ctx": "How much",
+  "q": "How much ___ these gloves?",
+  "o": [
+   "are",
+   "is",
+   "do",
+   "am"
+  ],
+  "a": 0,
+  "why": "Gloves is plural, so how much are these gloves?",
+  "ar": "gloves جمع، فالسؤال how much are these gloves?",
+  "w": [
+   "",
+   "Is is for one thing, and gloves is plural.",
+   "Do needs a main verb.",
+   "Am goes with I only."
+  ]
+ },
+ {
+  "id": "g8",
+  "kind": "mc",
+  "ctx": "This, these, those",
+  "q": "___ shoes over there are very expensive.",
+  "o": [
+   "Those",
+   "These",
+   "This",
+   "That"
+  ],
+  "a": 0,
+  "why": "Far and plural: those shoes.",
+  "ar": "بعيد وجمع: those shoes.",
+  "w": [
+   "",
+   "These is for things near you.",
+   "This is singular.",
+   "That is singular and far."
+  ]
+ },
+ {
+  "id": "g9",
+  "kind": "mc",
+  "ctx": "This, these, those",
+  "q": "___ bag here is only $20.",
+  "o": [
+   "This",
+   "These",
+   "Those",
+   "That"
+  ],
+  "a": 0,
+  "why": "Near and singular: this bag.",
+  "ar": "قريب ومفرد: this bag.",
+  "w": [
+   "",
+   "These is plural.",
+   "Those is far and plural.",
+   "That is far and singular."
+  ]
+ },
+ {
+  "id": "g10",
+  "kind": "mc",
+  "ctx": "Prices",
+  "q": "How do you say $125?",
+  "o": [
+   "A hundred and twenty-five dollars",
+   "One hundred twenty five dollar",
+   "A hundred and twenty-five dollar",
+   "Hundred twenty-five dollars"
+  ],
+  "a": 0,
+  "why": "A hundred and twenty-five dollars: the noun is plural.",
+  "ar": "A hundred and twenty-five dollars: الاسم جمع.",
+  "w": [
+   "",
+   "Dollar stays singular only after one, and this is a hundred and twenty-five.",
+   "The noun is plural after a number above one.",
+   "The article a is needed at the start."
+  ]
+ },
+ {
+  "id": "g11",
+  "kind": "mc",
+  "ctx": "Simple or continuous",
+  "q": "He usually ___ jeans, but today he ___ a suit.",
+  "o": [
+   "wears / is wearing",
+   "is wearing / wears",
+   "wear / wearing",
+   "wears / wears"
+  ],
+  "a": 0,
+  "why": "Usually is the simple present, today is the continuous: wears / is wearing.",
+  "ar": "usually مع البسيط، وtoday مع المستمر: wears / is wearing.",
+  "w": [
+   "",
+   "Usually is the simple present, today is the continuous.",
+   "Wear is the plain form and needs a subject form here.",
+   "Wears twice would make both halves habits."
+  ]
+ },
+ {
+  "id": "g12",
+  "kind": "mc",
+  "ctx": "Have to",
+  "q": "___ you have to work on Saturday?",
+  "o": [
+   "Do",
+   "Does",
+   "Are",
+   "Is"
+  ],
+  "a": 0,
+  "why": "The question uses do: do you have to work?",
+  "ar": "السؤال يستخدم do: do you have to work?",
+  "w": [
+   "",
+   "Does goes with he, she and it.",
+   "Are would need an -ing form.",
+   "Is would need an -ing form."
+  ]
+ },
+ {
+  "id": "g13",
+  "kind": "mc",
+  "ctx": "Have to",
+  "q": "He ___ wear a tie. His office is very casual.",
+  "o": [
+   "does not have to",
+   "do not have to",
+   "is not have to",
+   "not has to"
+  ],
+  "a": 0,
+  "why": "He takes does not have to.",
+  "ar": "he تأخذ does not have to.",
+  "w": [
+   "",
+   "Do not have to goes with I, you, we and they.",
+   "Is not have to puts two verbs together.",
+   "Not has to has no auxiliary."
+  ]
+ },
+ {
+  "id": "g14",
+  "kind": "mc",
+  "ctx": "How much",
+  "q": "Which question is correct?",
+  "o": [
+   "How much are those earrings?",
+   "How much is those earrings?",
+   "How much those earrings are?",
+   "How many are those earrings?"
+  ],
+  "a": 0,
+  "why": "Earrings is plural and the verb comes before the subject: how much are those earrings?",
+  "ar": "earrings جمع والفعل قبل الفاعل: how much are those earrings?",
+  "w": [
+   "",
+   "Is goes with one thing, and earrings is plural.",
+   "The verb comes before the subject in a question.",
+   "How many asks about a number you can count, and the question is about price."
+  ]
+ },
+ {
+  "id": "v1",
+  "kind": "mc",
+  "ctx": "Clothes",
+  "q": "You wear it on your head.",
+  "o": [
+   "a baseball cap",
+   "a belt",
+   "a purse",
+   "a ring"
+  ],
+  "a": 0,
+  "why": "A baseball cap goes on your head.",
+  "ar": "baseball cap تُلبس على الرأس.",
+  "w": [
+   "",
+   "A belt goes around your waist.",
+   "A purse is a small bag.",
+   "A ring goes on your finger."
+  ]
+ },
+ {
+  "id": "v2",
+  "kind": "mc",
+  "ctx": "Clothes",
+  "q": "It holds your pants up.",
+  "o": [
+   "a belt",
+   "a scarf",
+   "a briefcase",
+   "a necklace"
+  ],
+  "a": 0,
+  "why": "A belt holds your pants up.",
+  "ar": "belt يمسك البنطال.",
+  "w": [
+   "",
+   "A scarf goes around your neck.",
+   "A briefcase holds papers.",
+   "A necklace is jewellery for the neck."
+  ]
+ },
+ {
+  "id": "v3",
+  "kind": "mc",
+  "ctx": "Clothes",
+  "q": "You carry books and clothes in it on your back.",
+  "o": [
+   "a backpack",
+   "a briefcase",
+   "a purse",
+   "a bracelet"
+  ],
+  "a": 0,
+  "why": "A backpack goes on your back.",
+  "ar": "backpack يُحمل على الظهر.",
+  "w": [
+   "",
+   "A briefcase is flat and holds papers.",
+   "A purse is a small bag for money.",
+   "A bracelet is jewellery for the wrist."
+  ]
+ },
+ {
+  "id": "v4",
+  "kind": "mc",
+  "ctx": "Clothes",
+  "q": "You carry work papers in it. It is flat and hard.",
+  "o": [
+   "a briefcase",
+   "a backpack",
+   "a purse",
+   "a cap"
+  ],
+  "a": 0,
+  "why": "A briefcase is for work papers.",
+  "ar": "briefcase لحمل أوراق العمل.",
+  "w": [
+   "",
+   "A backpack goes on your back.",
+   "A purse is a small bag for money.",
+   "A cap goes on your head."
+  ]
+ },
+ {
+  "id": "v5",
+  "kind": "mc",
+  "ctx": "Clothes",
+  "q": "A small bag for money and keys, usually for a woman.",
+  "o": [
+   "a purse",
+   "a briefcase",
+   "a backpack",
+   "a belt"
+  ],
+  "a": 0,
+  "why": "A purse is a small bag.",
+  "ar": "purse حقيبة صغيرة.",
+  "w": [
+   "",
+   "A briefcase holds papers.",
+   "A backpack goes on your back.",
+   "A belt holds your pants up."
+  ]
+ },
+ {
+  "id": "v6",
+  "kind": "mc",
+  "ctx": "Clothes",
+  "q": "You wear them on your feet, under your shoes.",
+  "o": [
+   "socks",
+   "gloves",
+   "earrings",
+   "boots"
+  ],
+  "a": 0,
+  "why": "Socks go on your feet, under your shoes.",
+  "ar": "socks على القدمين تحت الحذاء.",
+  "w": [
+   "",
+   "Gloves go on your hands.",
+   "Earrings are jewellery for your ears.",
+   "Boots are worn instead of shoes, not under them."
+  ]
+ },
+ {
+  "id": "v7",
+  "kind": "mc",
+  "ctx": "Clothes",
+  "q": "You wear it around your neck when it is cold.",
+  "o": [
+   "a scarf",
+   "a belt",
+   "a ring",
+   "a purse"
+  ],
+  "a": 0,
+  "why": "A scarf goes around your neck.",
+  "ar": "scarf حول الرقبة.",
+  "w": [
+   "",
+   "A belt goes around your waist.",
+   "A ring goes on your finger.",
+   "A purse is a small bag."
+  ]
+ },
+ {
+  "id": "v8",
+  "kind": "mc",
+  "ctx": "Clothes",
+  "q": "You wear them on your hands when it is cold.",
+  "o": [
+   "gloves",
+   "socks",
+   "boots",
+   "earrings"
+  ],
+  "a": 0,
+  "why": "Gloves go on your hands.",
+  "ar": "gloves على اليدين.",
+  "w": [
+   "",
+   "Socks go on your feet.",
+   "Boots are footwear.",
+   "Earrings are jewellery for your ears."
+  ]
+ },
+ {
+  "id": "v9",
+  "kind": "mc",
+  "ctx": "Clothes",
+  "q": "Jewellery for your ears.",
+  "o": [
+   "earrings",
+   "a bracelet",
+   "a necklace",
+   "a ring"
+  ],
+  "a": 0,
+  "why": "Earrings are for your ears.",
+  "ar": "earrings للأذنين.",
+  "w": [
+   "",
+   "A bracelet is for your wrist.",
+   "A necklace is for your neck.",
+   "A ring is for your finger."
+  ]
+ },
+ {
+  "id": "v10",
+  "kind": "mc",
+  "ctx": "Clothes",
+  "q": "Jewellery for your neck.",
+  "o": [
+   "a necklace",
+   "a bracelet",
+   "earrings",
+   "a ring"
+  ],
+  "a": 0,
+  "why": "A necklace goes around your neck.",
+  "ar": "necklace حول الرقبة.",
+  "w": [
+   "",
+   "A bracelet is for your wrist.",
+   "Earrings are for your ears.",
+   "A ring is for your finger."
+  ]
+ },
+ {
+  "id": "v11",
+  "kind": "mc",
+  "ctx": "Shopping",
+  "q": "You try clothes on in a ___ before you buy them.",
+  "o": [
+   "changing room",
+   "briefcase",
+   "bargain",
+   "window"
+  ],
+  "a": 0,
+  "why": "A changing room is where you try clothes on.",
+  "ar": "changing room مكان تجربة الملابس.",
+  "w": [
+   "",
+   "A briefcase holds papers.",
+   "A bargain is a good price.",
+   "A window is glass in a wall."
+  ]
+ },
+ {
+  "id": "v12",
+  "kind": "mc",
+  "ctx": "Shopping",
+  "q": "A very good price is a ___.",
+  "o": [
+   "bargain",
+   "briefcase",
+   "changing room",
+   "receipt"
+  ],
+  "a": 0,
+  "why": "A bargain is something cheap for what it is.",
+  "ar": "bargain شيء رخيص مقابل قيمته.",
+  "w": [
+   "",
+   "A briefcase holds papers.",
+   "A changing room is where you try clothes on.",
+   "A receipt is the paper you get after paying."
+  ]
+ },
+ {
+  "id": "v13",
+  "kind": "mc",
+  "ctx": "Shopping",
+  "q": "You pay at the ___.",
+  "o": [
+   "cash desk",
+   "changing room",
+   "window",
+   "belt"
+  ],
+  "a": 0,
+  "why": "You pay at the cash desk, or the checkout.",
+  "ar": "تدفع في cash desk أو checkout.",
+  "w": [
+   "",
+   "A changing room is where you try clothes on.",
+   "A window is glass in a wall.",
+   "A belt holds your pants up."
+  ]
+ },
+ {
+  "id": "v14",
+  "kind": "fill",
+  "ctx": "Clothes",
+  "q": "You wear them on your feet: s___.",
+  "acc": [
+   "shoes"
+  ],
+  "why": "Shoes.",
+  "ar": "shoes."
+ },
+ {
+  "id": "v15",
+  "kind": "fill",
+  "ctx": "Clothes",
+  "q": "A jacket and pants together, for work: a s___.",
+  "acc": [
+   "suit"
+  ],
+  "why": "A suit.",
+  "ar": "suit."
+ }
+]
 };
 
 /* ---------- 3. LISTENING ---------- */

@@ -178,63 +178,596 @@ window.PRACTICE = {
  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
  bank: [
- mc('g1', 'Present continuous', 'Look! She ___ TV.', ['is watching', 'watches', 'watching', 'is watch'], 0,
- 'Something happening now: she is watching.', 'شيء يحدث الآن: she is watching.'),
- mc('g2', 'Present continuous', 'What ___ you doing now?', ['are', 'do', 'is', 'be'], 0,
- 'You takes are: What are you doing now?', 'you تأخذ are: What are you doing now?'),
- mc('g3', 'Negatives', 'They ___ swimming today. It is too cold.', ['are not', 'is not', 'do not', 'not'], 0,
- 'They takes are, and the negative is are not, or aren\'t.', 'they تأخذ are، والنفي are not أو aren\'t.'),
- mc('g4', 'Weather', 'It ___ right now. Take an umbrella.', ['is raining', 'rains', 'raining', 'is rain'], 0,
- 'Weather happening now: it is raining.', 'الطقس الآن: it is raining.'),
- mc('g5', 'Negatives', 'I ___ working today. It is a holiday.', ['am not', 'is not', 'are not', 'do not'], 0,
- 'I takes am, so the negative is I am not working.', 'I تأخذ am، فالنفي I am not working.'),
- mc('g6', 'Spelling', 'She is ___ lunch with a friend.', ['having', 'haveing', 'have', 'haves'], 0,
- 'Have drops the e before -ing: having.', 'have تحذف الـ e قبل ing: having.'),
- mc('g7', 'Spelling', 'They are ___ in the ocean.', ['swimming', 'swiming', 'swim', 'swims'], 0,
- 'Swim doubles the m: swimming.', 'swim تضاعف الحرف m: swimming.'),
- mc('g8', 'Questions', '___ they playing tennis?', ['Are', 'Is', 'Do', 'Does'], 0,
- 'They takes are: Are they playing tennis?', 'they تأخذ are: Are they playing tennis?'),
- mc('g9', 'Simple or continuous', 'Anita usually relaxes on Saturdays, but today she ___.', ['is working', 'works', 'work', 'is work'], 0,
- 'Usually is the simple present, but today is happening now: she is working.', 'usually مع المضارع البسيط، لكن today يحدث الآن: she is working.'),
- mc('g10', 'Negatives', 'We ___ not swimming. It is too cold.', ['are', 'is', 'do', 'am'], 0,
- 'We takes are: we are not swimming.', 'we تأخذ are: we are not swimming.'),
- mc('g11', 'Present continuous', 'Which sentence is correct?', ['She is working this weekend.', 'She working this weekend.', 'She is work this weekend.', 'She are working this weekend.'], 0,
- 'The present continuous needs be + verb-ing: she is working.', 'المضارع المستمر يحتاج be + الفعل مع ing: she is working.'),
- mc('g12', 'Present continuous', 'Right now I ___ a break.', ['am taking', 'take', 'taking', 'is taking'], 0,
- 'I takes am: I am taking a break.', 'I تأخذ am: I am taking a break.'),
- mc('g13', 'Negatives', 'He ___ working today. He is on holiday.', ['is not', 'are not', 'do not', 'not'], 0,
- 'He takes is, so the negative is is not, or isn\'t.', 'he تأخذ is، فالنفي is not أو isn\'t.'),
- mc('g14', 'Simple or continuous', 'Which sentence is about right now?', ['It is snowing in Lake Tahoe.', 'It usually snows in winter.', 'It snows every year.', 'It never snows here.'], 0,
- 'Only the first is happening now: it is snowing.', 'الأولى وحدها عن الآن: it is snowing.'),
- mc('v1', 'Weather', 'Water is falling from the sky all day. It is ___.', ['rainy', 'snowy', 'icy', 'sunny'], 0,
- 'Rainy means it rains a lot.', 'rainy تعني أن المطر ينزل كثيراً.'),
- mc('v2', 'Weather', 'White flakes are falling. It is ___.', ['snowy', 'rainy', 'humid', 'warm'], 0,
- 'Snowy means it snows.', 'snowy تعني أن الثلج ينزل.'),
- mc('v3', 'Weather', 'The air is wet and heavy. It is hot and ___.', ['humid', 'icy', 'cool', 'dry'], 0,
- 'Humid means the air has a lot of water in it.', 'humid تعني أن الهواء فيه رطوبة كثيرة.'),
- mc('v4', 'Weather', 'It is not hot and not cold. It is ___.', ['warm', 'icy', 'freezing', 'snowy'], 0,
- 'Warm is between cool and hot.', 'warm بين البارد والحار.'),
- mc('v5', 'Weather', 'There is ice on the road. It is ___.', ['icy', 'humid', 'sunny', 'warm'], 0,
- 'Icy means covered with ice.', 'icy تعني مغطى بالجليد.'),
- mc('v6', 'Weather', 'You cannot see the sun. It is ___.', ['cloudy', 'sunny', 'dry', 'warm'], 0,
- 'Cloudy means there are many clouds.', 'cloudy تعني أن الغيوم كثيرة.'),
- mc('v7', 'Weekend', 'Yoko is skiing at a ___ in Lake Tahoe.', ['ski resort', 'beach', 'mall', 'post office'], 0,
- 'A ski resort is a place for skiing.', 'ski resort مكان للتزلج.'),
- mc('v8', 'Weekend', 'Bill and Marcos are at the ___, next to the sea.', ['beach', 'museum', 'club', 'stadium'], 0,
- 'The beach is the sand next to the sea.', 'beach هو الرمل بجانب البحر.'),
- mc('v9', 'Phones', 'Anita is listening to her ___.', ['voicemail', 'mailbox', 'radio', 'alarm'], 0,
- 'A voicemail is a message you leave on a phone.', 'voicemail رسالة تتركها على الهاتف.'),
- mc('v10', 'Sports', 'They are doing ___: jumping and stretching to music.', ['aerobics', 'karate', 'bowling', 'biking'], 0,
- 'Aerobics is exercise to music.', 'aerobics تمارين على الموسيقى.'),
- mc('v11', 'Sports', 'They are doing ___: a Japanese fighting sport.', ['karate', 'aerobics', 'running', 'weight training'], 0,
- 'Karate is a fighting sport from Japan.', 'karate رياضة قتالية من اليابان.'),
- mc('v12', 'Sports', 'They are doing ___: lifting heavy weights.', ['weight training', 'bowling', 'volleyball', 'biking'], 0,
- 'Weight training uses heavy weights.', 'weight training يستخدم الأثقال.'),
- mc('v13', 'Sports', 'They are ___: rolling a heavy ball at pins.', ['bowling', 'running', 'swimming', 'skiing'], 0,
- 'Bowling: a heavy ball and ten pins.', 'bowling: كرة ثقيلة وعشر قوارير.'),
- fl('v14', 'Weather', 'It is not hot and not cold. It is w___.', ['warm'], 'Warm.', 'warm.'),
- fl('v15', 'Present continuous', 'They are ___ (play) tennis in the sun.', ['playing'], 'Play becomes playing.', 'play تصبح playing.')
- ]
+ {
+  "id": "g1",
+  "kind": "mc",
+  "ctx": "Present continuous",
+  "q": "Look! She ___ TV.",
+  "o": [
+   "is watching",
+   "watches",
+   "watching",
+   "is watch"
+  ],
+  "a": 0,
+  "why": "Something happening now: she is watching.",
+  "ar": "شيء يحدث الآن: she is watching.",
+  "w": [
+   "",
+   "Watches is the simple present, and Look! shows it is happening now.",
+   "Watching has no be before it.",
+   "Is watch needs the -ing form."
+  ]
+ },
+ {
+  "id": "g2",
+  "kind": "mc",
+  "ctx": "Present continuous",
+  "q": "What ___ you doing now?",
+  "o": [
+   "are",
+   "do",
+   "is",
+   "be"
+  ],
+  "a": 0,
+  "why": "You takes are: What are you doing now?",
+  "ar": "you تأخذ are: What are you doing now?",
+  "w": [
+   "",
+   "Do needs a plain verb, and doing is the -ing form.",
+   "Is goes with he, she and it, not with you.",
+   "Be cannot start this question on its own."
+  ]
+ },
+ {
+  "id": "g3",
+  "kind": "mc",
+  "ctx": "Negatives",
+  "q": "They ___ swimming today. It is too cold.",
+  "o": [
+   "are not",
+   "is not",
+   "do not",
+   "not"
+  ],
+  "a": 0,
+  "why": "They takes are, and the negative is are not, or aren't.",
+  "ar": "they تأخذ are، والنفي are not أو aren't.",
+  "w": [
+   "",
+   "Is not goes with he, she and it.",
+   "Do not needs a plain verb, and swimming is the -ing form.",
+   "Not cannot stand alone before the verb."
+  ]
+ },
+ {
+  "id": "g4",
+  "kind": "mc",
+  "ctx": "Weather",
+  "q": "It ___ right now. Take an umbrella.",
+  "o": [
+   "is raining",
+   "rains",
+   "raining",
+   "is rain"
+  ],
+  "a": 0,
+  "why": "Weather happening now: it is raining.",
+  "ar": "الطقس الآن: it is raining.",
+  "w": [
+   "",
+   "Rains is the simple present, and right now means it is happening now.",
+   "Raining has no be before it.",
+   "Is rain needs the -ing form."
+  ]
+ },
+ {
+  "id": "g5",
+  "kind": "mc",
+  "ctx": "Negatives",
+  "q": "I ___ working today. It is a holiday.",
+  "o": [
+   "am not",
+   "is not",
+   "are not",
+   "do not"
+  ],
+  "a": 0,
+  "why": "I takes am, so the negative is I am not working.",
+  "ar": "I تأخذ am، فالنفي I am not working.",
+  "w": [
+   "",
+   "Is not goes with he, she and it.",
+   "Are not goes with you, we and they.",
+   "Do not needs a plain verb."
+  ]
+ },
+ {
+  "id": "g6",
+  "kind": "mc",
+  "ctx": "Spelling",
+  "q": "She is ___ lunch with a friend.",
+  "o": [
+   "having",
+   "haveing",
+   "have",
+   "haves"
+  ],
+  "a": 0,
+  "why": "Have drops the e before -ing: having.",
+  "ar": "have تحذف الـ e قبل ing: having.",
+  "w": [
+   "",
+   "Haveing keeps the e, and have drops it before -ing.",
+   "Have is the plain verb and needs be before it here.",
+   "Haves is not a word."
+  ]
+ },
+ {
+  "id": "g7",
+  "kind": "mc",
+  "ctx": "Spelling",
+  "q": "They are ___ in the ocean.",
+  "o": [
+   "swimming",
+   "swiming",
+   "swim",
+   "swims"
+  ],
+  "a": 0,
+  "why": "Swim doubles the m: swimming.",
+  "ar": "swim تضاعف الحرف m: swimming.",
+  "w": [
+   "",
+   "Swiming has one m, and swim doubles it.",
+   "Swim is the plain verb and needs be before it here.",
+   "Swims goes with he, she and it in the simple present."
+  ]
+ },
+ {
+  "id": "g8",
+  "kind": "mc",
+  "ctx": "Questions",
+  "q": "___ they playing tennis?",
+  "o": [
+   "Are",
+   "Is",
+   "Do",
+   "Does"
+  ],
+  "a": 0,
+  "why": "They takes are: Are they playing tennis?",
+  "ar": "they تأخذ are: Are they playing tennis?",
+  "w": [
+   "",
+   "Is goes with he, she and it, not with they.",
+   "Do needs a plain verb, and playing is the -ing form.",
+   "Does goes with he, she and it."
+  ]
+ },
+ {
+  "id": "g9",
+  "kind": "mc",
+  "ctx": "Simple or continuous",
+  "q": "Anita usually relaxes on Saturdays, but today she ___.",
+  "o": [
+   "is working",
+   "works",
+   "work",
+   "is work"
+  ],
+  "a": 0,
+  "why": "Usually is the simple present, but today is happening now: she is working.",
+  "ar": "usually مع المضارع البسيط، لكن today يحدث الآن: she is working.",
+  "w": [
+   "",
+   "Works is the simple present, and today contrasts with usually.",
+   "Work is the plain form and needs be before it here.",
+   "Is work needs the -ing form."
+  ]
+ },
+ {
+  "id": "g10",
+  "kind": "mc",
+  "ctx": "Negatives",
+  "q": "We ___ not swimming. It is too cold.",
+  "o": [
+   "are",
+   "is",
+   "do",
+   "am"
+  ],
+  "a": 0,
+  "why": "We takes are: we are not swimming.",
+  "ar": "we تأخذ are: we are not swimming.",
+  "w": [
+   "",
+   "Is goes with he, she and it, not with we.",
+   "Do needs a plain verb, and swimming is the -ing form.",
+   "Am goes with I only."
+  ]
+ },
+ {
+  "id": "g11",
+  "kind": "mc",
+  "ctx": "Present continuous",
+  "q": "Which sentence is correct?",
+  "o": [
+   "She is working this weekend.",
+   "She working this weekend.",
+   "She is work this weekend.",
+   "She are working this weekend."
+  ],
+  "a": 0,
+  "why": "The present continuous needs be + verb-ing: she is working.",
+  "ar": "المضارع المستمر يحتاج be + الفعل مع ing: she is working.",
+  "w": [
+   "",
+   "She working has no be.",
+   "She is work needs the -ing form after is.",
+   "She are puts are with she."
+  ]
+ },
+ {
+  "id": "g12",
+  "kind": "mc",
+  "ctx": "Present continuous",
+  "q": "Right now I ___ a break.",
+  "o": [
+   "am taking",
+   "take",
+   "taking",
+   "is taking"
+  ],
+  "a": 0,
+  "why": "I takes am: I am taking a break.",
+  "ar": "I تأخذ am: I am taking a break.",
+  "w": [
+   "",
+   "Take is the simple present, and right now means it is happening now.",
+   "Taking has no be before it.",
+   "Is taking goes with he, she and it, not with I."
+  ]
+ },
+ {
+  "id": "g13",
+  "kind": "mc",
+  "ctx": "Negatives",
+  "q": "He ___ working today. He is on holiday.",
+  "o": [
+   "is not",
+   "are not",
+   "do not",
+   "not"
+  ],
+  "a": 0,
+  "why": "He takes is, so the negative is is not, or isn't.",
+  "ar": "he تأخذ is، فالنفي is not أو isn't.",
+  "w": [
+   "",
+   "Are not goes with you, we and they.",
+   "Do not needs a plain verb, and working is the -ing form.",
+   "Not cannot stand alone before the verb."
+  ]
+ },
+ {
+  "id": "g14",
+  "kind": "mc",
+  "ctx": "Simple or continuous",
+  "q": "Which sentence is about right now?",
+  "o": [
+   "It is snowing in Lake Tahoe.",
+   "It usually snows in winter.",
+   "It snows every year.",
+   "It never snows here."
+  ],
+  "a": 0,
+  "why": "Only the first is happening now: it is snowing.",
+  "ar": "الأولى وحدها عن الآن: it is snowing.",
+  "w": [
+   "",
+   "Usually snows is a habit, not something happening now.",
+   "Every year is a habit.",
+   "Never snows is also a habit."
+  ]
+ },
+ {
+  "id": "v1",
+  "kind": "mc",
+  "ctx": "Weather",
+  "q": "Water is falling from the sky all day. It is ___.",
+  "o": [
+   "rainy",
+   "snowy",
+   "icy",
+   "sunny"
+  ],
+  "a": 0,
+  "why": "Rainy means it rains a lot.",
+  "ar": "rainy تعني أن المطر ينزل كثيراً.",
+  "w": [
+   "",
+   "Snowy means it snows.",
+   "Icy means covered with ice.",
+   "Sunny means the sun is shining."
+  ]
+ },
+ {
+  "id": "v2",
+  "kind": "mc",
+  "ctx": "Weather",
+  "q": "White flakes are falling. It is ___.",
+  "o": [
+   "snowy",
+   "rainy",
+   "humid",
+   "warm"
+  ],
+  "a": 0,
+  "why": "Snowy means it snows.",
+  "ar": "snowy تعني أن الثلج ينزل.",
+  "w": [
+   "",
+   "Rainy means it rains.",
+   "Humid means the air is wet.",
+   "Warm means it is not cold."
+  ]
+ },
+ {
+  "id": "v3",
+  "kind": "mc",
+  "ctx": "Weather",
+  "q": "The air is wet and heavy. It is hot and ___.",
+  "o": [
+   "humid",
+   "icy",
+   "cool",
+   "dry"
+  ],
+  "a": 0,
+  "why": "Humid means the air has a lot of water in it.",
+  "ar": "humid تعني أن الهواء فيه رطوبة كثيرة.",
+  "w": [
+   "",
+   "Icy means covered with ice.",
+   "Cool means a little cold.",
+   "Dry means there is no water in the air."
+  ]
+ },
+ {
+  "id": "v4",
+  "kind": "mc",
+  "ctx": "Weather",
+  "q": "It is not hot and not cold. It is ___.",
+  "o": [
+   "warm",
+   "icy",
+   "freezing",
+   "snowy"
+  ],
+  "a": 0,
+  "why": "Warm is between cool and hot.",
+  "ar": "warm بين البارد والحار.",
+  "w": [
+   "",
+   "Icy means covered with ice.",
+   "Freezing means very cold.",
+   "Snowy means it snows."
+  ]
+ },
+ {
+  "id": "v5",
+  "kind": "mc",
+  "ctx": "Weather",
+  "q": "There is ice on the road. It is ___.",
+  "o": [
+   "icy",
+   "humid",
+   "sunny",
+   "warm"
+  ],
+  "a": 0,
+  "why": "Icy means covered with ice.",
+  "ar": "icy تعني مغطى بالجليد.",
+  "w": [
+   "",
+   "Humid means the air is wet.",
+   "Sunny means the sun is shining.",
+   "Warm means it is not cold."
+  ]
+ },
+ {
+  "id": "v6",
+  "kind": "mc",
+  "ctx": "Weather",
+  "q": "You cannot see the sun. It is ___.",
+  "o": [
+   "cloudy",
+   "sunny",
+   "dry",
+   "warm"
+  ],
+  "a": 0,
+  "why": "Cloudy means there are many clouds.",
+  "ar": "cloudy تعني أن الغيوم كثيرة.",
+  "w": [
+   "",
+   "Sunny means there is no cloud.",
+   "Dry means there is no rain.",
+   "Warm is about heat, not about the sun."
+  ]
+ },
+ {
+  "id": "v7",
+  "kind": "mc",
+  "ctx": "Weekend",
+  "q": "Yoko is skiing at a ___ in Lake Tahoe.",
+  "o": [
+   "ski resort",
+   "beach",
+   "mall",
+   "post office"
+  ],
+  "a": 0,
+  "why": "A ski resort is a place for skiing.",
+  "ar": "ski resort مكان للتزلج.",
+  "w": [
+   "",
+   "The beach is sand by the sea, with no snow.",
+   "A mall is a building with shops.",
+   "A post office sends letters."
+  ]
+ },
+ {
+  "id": "v8",
+  "kind": "mc",
+  "ctx": "Weekend",
+  "q": "Bill and Marcos are at the ___, next to the sea.",
+  "o": [
+   "beach",
+   "museum",
+   "club",
+   "stadium"
+  ],
+  "a": 0,
+  "why": "The beach is the sand next to the sea.",
+  "ar": "beach هو الرمل بجانب البحر.",
+  "w": [
+   "",
+   "A museum shows art or objects.",
+   "A club is a place people go at night.",
+   "A stadium is for sports."
+  ]
+ },
+ {
+  "id": "v9",
+  "kind": "mc",
+  "ctx": "Phones",
+  "q": "Anita is listening to her ___.",
+  "o": [
+   "voicemail",
+   "mailbox",
+   "radio",
+   "alarm"
+  ],
+  "a": 0,
+  "why": "A voicemail is a message you leave on a phone.",
+  "ar": "voicemail رسالة تتركها على الهاتف.",
+  "w": [
+   "",
+   "A mailbox is where letters arrive.",
+   "A radio plays music and news.",
+   "An alarm wakes you at a set time."
+  ]
+ },
+ {
+  "id": "v10",
+  "kind": "mc",
+  "ctx": "Sports",
+  "q": "They are doing ___: jumping and stretching to music.",
+  "o": [
+   "aerobics",
+   "karate",
+   "bowling",
+   "biking"
+  ],
+  "a": 0,
+  "why": "Aerobics is exercise to music.",
+  "ar": "aerobics تمارين على الموسيقى.",
+  "w": [
+   "",
+   "Karate is a fighting sport.",
+   "Bowling is rolling a ball at pins.",
+   "Biking is riding a bicycle."
+  ]
+ },
+ {
+  "id": "v11",
+  "kind": "mc",
+  "ctx": "Sports",
+  "q": "They are doing ___: a Japanese fighting sport.",
+  "o": [
+   "karate",
+   "aerobics",
+   "running",
+   "weight training"
+  ],
+  "a": 0,
+  "why": "Karate is a fighting sport from Japan.",
+  "ar": "karate رياضة قتالية من اليابان.",
+  "w": [
+   "",
+   "Aerobics is exercise to music.",
+   "Running is moving fast on your feet.",
+   "Weight training uses heavy weights."
+  ]
+ },
+ {
+  "id": "v12",
+  "kind": "mc",
+  "ctx": "Sports",
+  "q": "They are doing ___: lifting heavy weights.",
+  "o": [
+   "weight training",
+   "bowling",
+   "volleyball",
+   "biking"
+  ],
+  "a": 0,
+  "why": "Weight training uses heavy weights.",
+  "ar": "weight training يستخدم الأثقال.",
+  "w": [
+   "",
+   "Bowling is rolling a ball at pins.",
+   "Volleyball is a game with a ball over a net.",
+   "Biking is riding a bicycle."
+  ]
+ },
+ {
+  "id": "v13",
+  "kind": "mc",
+  "ctx": "Sports",
+  "q": "They are ___: rolling a heavy ball at pins.",
+  "o": [
+   "bowling",
+   "running",
+   "swimming",
+   "skiing"
+  ],
+  "a": 0,
+  "why": "Bowling: a heavy ball and ten pins.",
+  "ar": "bowling: كرة ثقيلة وعشر قوارير.",
+  "w": [
+   "",
+   "Running is moving fast on your feet.",
+   "Swimming is in the water.",
+   "Skiing is on snow."
+  ]
+ },
+ {
+  "id": "v14",
+  "kind": "fill",
+  "ctx": "Weather",
+  "q": "It is not hot and not cold. It is w___.",
+  "acc": [
+   "warm"
+  ],
+  "why": "Warm.",
+  "ar": "warm."
+ },
+ {
+  "id": "v15",
+  "kind": "fill",
+  "ctx": "Present continuous",
+  "q": "They are ___ (play) tennis in the sun.",
+  "acc": [
+   "playing"
+  ],
+  "why": "Play becomes playing.",
+  "ar": "play تصبح playing."
+ }
+]
 };
 
 /* ---------- 3. LISTENING ---------- */
