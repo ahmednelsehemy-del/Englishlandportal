@@ -35,7 +35,7 @@
 
   /* ---------- skills & learned ---------- */
   const BASE = { speaking: 44, writing: 40, reading: 52, listening: 50 };
-  const best = (st) => (S().stages[st].attempts.length ? Math.max(...S().stages[st].attempts.map((a) => a.pct)) : null);
+  const best = (st) => (((S().stages[st] && S().stages[st].attempts) || []).length ? Math.max(...S().stages[st].attempts.map((a) => a.pct)) : null);
   EL.skills = () => {
     const st = S().stages, ls = window.LISTEN.qs;
     const ans = Object.keys(st.listen.ans).length;
@@ -378,6 +378,31 @@
     const lec = (S().stages && S().stages.lecture) || {};
     const st = (lec.workbook || {})[fid] || {};
     return st.show ? f.img : f.imgClean;
+  }
+  /* the spaced retrieval part scores the way a bank does: one attempt per finished set, so the row
+     the teacher reads carries a mark and not only the word done. The drawn set is a list of ids, so
+     the answer for each one is looked up in the pools it was drawn from. */
+  function retrItem(R, id) {
+    const pools = R.pools || {};
+    let found = null;
+    ['d1', 'd3', 'd6'].forEach((k) => { if (!found && pools[k] && pools[k].items) found = pools[k].items.find((x) => x.id === id) || null; });
+    return found;
+  }
+  function retrRecord(st, R, rs) {
+    const drawn = (rs.set && rs.set.items) || [];
+    const rq = (R.reading && R.reading.qs) || [];
+    const total = drawn.length + rq.length;
+    if (!total) return;
+    const key = drawn.join(',') + '|' + rq.length;
+    rs.attempts = rs.attempts || [];
+    if (rs.last && rs.last.key === key) return;
+    let correct = 0;
+    drawn.forEach((id) => { const it = retrItem(R, id); if (it && rs.ans[id] === it.a) correct++; });
+    rq.forEach((q, i) => { if (rs.ans['r' + i] === q.a) correct++; });
+    const pct = Math.round((correct / total) * 100);
+    const att = { pct: pct, correct: correct, total: total, at: Date.now(), key: key, items: [] };
+    rs.attempts.push(att); rs.last = att;
+    EL.pushScore('S1 retrieval', pct);
   }
   const wbNorm = (x) => String(x == null ? '' : x).toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[^a-z0-9']+/g, ' ').trim();
   function wbFig(cardId, f) {
@@ -855,7 +880,7 @@
       EL.sfx(it && +b.dataset.i === it.a ? 'correct' : 'wrong');
       const drawn = (rs.set && rs.set.items) || [];
       const rq = (R.reading && R.reading.qs) || [];
-      if (drawn.every((x) => rs.ans[x] != null) && rq.every((x, i) => rs.ans['r' + i] != null)) EL.complete('retrieval');
+      if (drawn.every((x) => rs.ans[x] != null) && rq.every((x, i) => rs.ans['r' + i] != null)) { retrRecord(st, R, rs); EL.complete('retrieval'); }
       EL.save(); const y = window.scrollY; EL.render(); window.scrollTo(0, y);
     } else if (b.dataset.retr != null) {
       const R = window.RETRIEVAL, rs = st.retrieval, qi = +b.dataset.retr;
@@ -863,7 +888,7 @@
       if (+b.dataset.i !== R.reading.qs[qi].a && rs.wrong.indexOf('r' + qi) < 0) rs.wrong.push('r' + qi);
       EL.sfx(+b.dataset.i === R.reading.qs[qi].a ? 'correct' : 'wrong');
       const drawn = (rs.set && rs.set.items) || [];
-      if (drawn.every((x) => rs.ans[x] != null) && R.reading.qs.every((x, i) => rs.ans['r' + i] != null)) EL.complete('retrieval');
+      if (drawn.every((x) => rs.ans[x] != null) && R.reading.qs.every((x, i) => rs.ans['r' + i] != null)) { retrRecord(st, R, rs); EL.complete('retrieval'); }
       EL.save(); const y = window.scrollY; EL.render(); window.scrollTo(0, y);
     } else if (b.dataset.retJump) {
       /* the screen is long, and the part only counts when every question is answered: take the

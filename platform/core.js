@@ -49,7 +49,7 @@
       speaking: { answers: {}, submitted: false, done: false },
       shadowing: { takes: {}, done: false },
       home: { ans: {}, text: '', done: false },
-      retrieval: { ans: {}, set: null, wrong: [], done: false },
+      retrieval: { ans: {}, set: null, wrong: [], attempts: [], last: null, done: false },
       prep: { flipped: [], quiz: null, readAns: null, videoDone: false, vq: {}, done: false },
       story: { watched: [], ans: {}, done: false }
     },
