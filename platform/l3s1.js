@@ -347,56 +347,511 @@ window.PRACTICE = {
  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
  bank: [
- mc('g1', 'can', 'We ___ take a ferry to the Statue of Liberty.', ['can', 'can to', 'cans', 'are can'], 0,
- 'can + the verb with no to.', 'can + الفعل من غير to.'),
- mc('g2', 'can', 'She ___ speak three languages.', ['can', 'cans', 'can to', 'is can'], 0,
- 'can never takes -s.', 'can مبتاخدش s أبداً.'),
- mc('g3', 'can\'t', 'You ___ see anything in the rain.', ['can\'t', 'don\'t can', 'not can', 'can\'t to'], 0,
- 'The negative of can is can\'t.', 'نفي can هو can\'t.'),
- mc('g4', 'questions', '___ we buy an umbrella?', ['Can', 'Do can', 'Are', 'Is'], 0,
- 'A question with can starts with Can.', 'السؤال بـ can بيبدأ بـ Can.'),
- mc('g5', 'questions', '___ you read the news in English?', ['Can', 'Are', 'Do', 'Is'], 0,
- 'Can + person + verb.', 'Can + الشخص + الفعل.'),
- mc('g6', 'suggestions', '___ go to a Broadway show.', ['Let\'s', 'Let', 'We let', 'Let us to'], 0,
- 'Let\'s + the verb makes a suggestion.', 'Let\'s + الفعل بيعمل اقتراح.'),
- mc('g7', 'suggestions', '"Let\'s go to a show." "Okay, ___."', ['it\'s a deal', 'it is deal', 'a deal is', 'deal it'], 0,
- 'It\'s a deal says yes to the suggestion.', 'It\'s a deal موافقة على الاقتراح.'),
- mc('g8', 'meaning', 'We use can in "We can go to the top" to express ___.', ['possibility', 'the past', 'a question about time', 'a price'], 0,
- 'This session says: can expresses possibility.', 'الجلسة بيقول إن can للتعبير عن الإمكانية.'),
- mc('g9', 'can / can\'t', 'It is raining and you have no umbrella. You ___ go out now.', ['can\'t', 'can', 'don\'t', 'aren\'t'], 0,
- 'No umbrella and rain: it is not possible, so can\'t.', 'مطر ومن غير شمسية: مش ممكن، فبنقول can\'t.'),
- mc('g10', 'can / can\'t', 'There is a store over there, so we ___ buy an umbrella.', ['can', 'can\'t', 'aren\'t', 'don\'t'], 0,
- 'The store is there, so it is possible: can.', 'الدكان موجود، فممكن: can.'),
- mc('g11', 'can / can\'t', 'Which sentence is correct?', ['He can\'t come today.', 'He can\'t to come today.', 'He not can come today.', 'He doesn\'t can come today.'], 0,
- 'can\'t + the verb, with nothing between them.', 'can\'t + الفعل من غير حاجة بينهم.'),
- mc('g12', 'can / can\'t', 'Which question asks about ability?', ['Can you swim?', 'Are you swimming?', 'Do you swim now?', 'Is swim you?'], 0,
- 'Can you swim? asks what you are able to do.', 'Can you swim? بتسأل عن القدرة.'),
-
- mc('v1', 'Sightseeing', 'You cross the water on it.', ['a ferry', 'a store', 'an umbrella', 'a show'], 0,
- 'A ferry carries people across the water.', 'المعدية بتنقل الناس عبر المية.'),
- mc('v2', 'Sightseeing', 'It is a very tall building in New York.', ['the Empire State Building', 'the Statue of Liberty', 'a Broadway show', 'a ferry'], 0,
- 'The recording says: the top of the Empire State Building.', 'التسجيل بيقول: the top of the Empire State Building.'),
- mc('v3', 'Sightseeing', 'It is a very big statue in New York harbour.', ['the Statue of Liberty', 'the Empire State Building', 'a store', 'a ferry'], 0,
- 'You take a ferry to the Statue of Liberty.', 'بتروح بالمعدية لتمثال الحرية.'),
- mc('v4', 'Sightseeing', 'You watch actors and music there in the evening.', ['a Broadway show', 'a store', 'a ferry', 'the weather'], 0,
- 'A Broadway show is a theatre show.', 'عرض برودواي عرض مسرحي.'),
- mc('v5', 'Weather', 'You open it when it rains.', ['an umbrella', 'a ferry', 'a show', 'a store'], 0,
- 'An umbrella keeps the rain off you.', 'الشمسية بتحميك من المطر.'),
- mc('v6', 'Weather', 'What is the weather like in the recording?', ['It is raining', 'It is sunny', 'It is snowing'], 0,
- 'Emma says: Oh no, it\'s raining.', 'إيما بتقول: Oh no, it\'s raining.'),
- mc('v7', 'Places', 'You buy things in it.', ['a store', 'a ferry', 'a show', 'the weather'], 0,
- 'A store sells things.', 'الدكان بيبيع حاجات.'),
- mc('v8', 'Places', 'The highest part of a building is its ___.', ['top', 'store', 'ferry', 'deal'], 0,
- 'The top of the Empire State Building.', 'أعلى المبنى هو الـ top.'),
- mc('v9', 'Phrases', '"It\'s a deal" means ___.', ['I agree', 'I do not agree', 'I do not know', 'It is expensive'], 0,
- 'It\'s a deal closes a suggestion.', 'It\'s a deal بتقفل الاقتراح بموافقة.'),
- mc('v10', 'Phrases', '"A ferry in this weather?" shows the person ___.', ['does not like the idea', 'loves the idea', 'is asking the price'], 0,
- 'The question repeats the idea because the weather is bad.', 'السؤال بيعيد الفكرة لأن الجو وحش.'),
- mc('v11', 'Places', 'Broadway shows are on ___ afternoons, in the recording.', ['Wednesday', 'Monday', 'Sunday'], 0,
- 'Emma says: There are shows on Wednesday afternoons.', 'إيما بتقول: There are shows on Wednesday afternoons.'),
- mc('v12', 'Sightseeing', 'Which three things do they talk about doing?', ['A ferry, the Empire State Building and a show', 'A museum, a park and a beach', 'A store, a ferry and a train'], 0,
- 'The suggestions are the ferry, the building and the show.', 'الاقتراحات: المعدية والمبنى والجلسة.')
- ]
+ {
+  "id": "g1",
+  "kind": "mc",
+  "ctx": "can",
+  "q": "We ___ take a ferry to the Statue of Liberty.",
+  "o": [
+   "can",
+   "can to",
+   "cans",
+   "are can"
+  ],
+  "a": 0,
+  "why": "Can is followed by the verb with no to: can take.",
+  "ar": "بعد can الفعل بييجي بدون to: can take.",
+  "w": [
+   "",
+   "To never comes after can: can take, not can to take.",
+   "Can never takes -s, even with he, she or it.",
+   "Are can puts two verbs together; can is enough."
+  ]
+ },
+ {
+  "id": "g2",
+  "kind": "mc",
+  "ctx": "can",
+  "q": "She ___ speak three languages.",
+  "o": [
+   "can",
+   "cans",
+   "can to",
+   "is can"
+  ],
+  "a": 0,
+  "why": "Can never takes -s, even with she: she can speak.",
+  "ar": "can مبتاخدش -s حتى مع she: she can speak.",
+  "w": [
+   "",
+   "Can never takes -s, even with he, she or it.",
+   "To never comes after can.",
+   "Is can puts two verbs together; can is enough."
+  ]
+ },
+ {
+  "id": "g3",
+  "kind": "mc",
+  "ctx": "can't",
+  "q": "You ___ see anything in the rain.",
+  "o": [
+   "can't",
+   "don't can",
+   "not can",
+   "can't to"
+  ],
+  "a": 0,
+  "why": "The negative of can is can't: you can't see.",
+  "ar": "نفي can هو can't: you can't see.",
+  "w": [
+   "",
+   "Don't cannot be followed by can; the negative of can is can't.",
+   "Not cannot stand before can on its own.",
+   "To never comes after can or can't."
+  ]
+ },
+ {
+  "id": "g4",
+  "kind": "mc",
+  "ctx": "questions",
+  "q": "___ we buy an umbrella?",
+  "o": [
+   "Can",
+   "Do can",
+   "Are",
+   "Is"
+  ],
+  "a": 0,
+  "why": "A question with can starts with Can: can we buy.",
+  "ar": "السؤال بـ can بيبدأ بـ Can: can we buy.",
+  "w": [
+   "",
+   "Do cannot be followed by can; one auxiliary is enough.",
+   "Are would need an -ing form, and buy is a plain verb.",
+   "Is goes with he, she and it, not with we."
+  ]
+ },
+ {
+  "id": "g5",
+  "kind": "mc",
+  "ctx": "questions",
+  "q": "You need help with a letter. \"___ you read this for me?\" \"Yes, of course.\"",
+  "o": [
+   "Can",
+   "Are",
+   "Do",
+   "Is"
+  ],
+  "a": 0,
+  "why": "Can asks here what the other person is able to do for you.",
+  "ar": "can هنا بتسأل عن قدرة الشخص إنه يساعدك.",
+  "w": [
+   "",
+   "Are would need an -ing form or an adjective after it.",
+   "Do would ask about a habit, not ask for help now.",
+   "Is goes with he, she and it, not with you."
+  ]
+ },
+ {
+  "id": "g6",
+  "kind": "mc",
+  "ctx": "suggestions",
+  "q": "___ go to a Broadway show.",
+  "o": [
+   "Let's",
+   "Let",
+   "We let",
+   "Let us to"
+  ],
+  "a": 0,
+  "why": "Let's plus the verb makes a suggestion.",
+  "ar": "Let's وبعدها الفعل بتعمل اقتراح.",
+  "w": [
+   "",
+   "Let on its own needs an object, as in let us, and this sentence has none.",
+   "We let means we allow someone, which is not a suggestion.",
+   "To never comes after let's."
+  ]
+ },
+ {
+  "id": "g7",
+  "kind": "mc",
+  "ctx": "suggestions",
+  "q": "\"Let's go to a show.\" \"Okay, ___.\"",
+  "o": [
+   "it's a deal",
+   "it is deal",
+   "a deal is",
+   "deal it"
+  ],
+  "a": 0,
+  "why": "It's a deal says yes to the suggestion.",
+  "ar": "it's a deal معناها موافق على الاقتراح.",
+  "w": [
+   "",
+   "It is deal is missing the article.",
+   "A deal is needs something after it.",
+   "Deal it puts the words in the wrong order."
+  ]
+ },
+ {
+  "id": "g8",
+  "kind": "mc",
+  "ctx": "can",
+  "q": "You have a ticket, so you ___ go in.",
+  "o": [
+   "can",
+   "can't",
+   "aren't",
+   "don't"
+  ],
+  "a": 0,
+  "why": "The ticket makes it possible, so can.",
+  "ar": "التذكرة بتخلي الدخول ممكن، فبنقول can.",
+  "w": [
+   "",
+   "Can't would mean it is impossible, and the ticket says it is possible.",
+   "Aren't needs an -ing form or an adjective.",
+   "Don't needs a main verb, and go already has can."
+  ]
+ },
+ {
+  "id": "g9",
+  "kind": "mc",
+  "ctx": "can / can't",
+  "q": "It is raining and you have no umbrella. You ___ go out now.",
+  "o": [
+   "can't",
+   "can",
+   "don't",
+   "aren't"
+  ],
+  "a": 0,
+  "why": "No umbrella in the rain makes it impossible, so can't.",
+  "ar": "مفيش شمسية والمطر بينزل، فمش ممكن، يعني can't.",
+  "w": [
+   "",
+   "Can would say it is possible, and the rain says it is not.",
+   "Don't needs a main verb, and go already has its own.",
+   "Aren't needs an -ing form or an adjective."
+  ]
+ },
+ {
+  "id": "g10",
+  "kind": "mc",
+  "ctx": "can / can't",
+  "q": "There is a store over there, so we ___ buy an umbrella.",
+  "o": [
+   "can",
+   "can't",
+   "aren't",
+   "don't"
+  ],
+  "a": 0,
+  "why": "The store is there, so buying is possible: can.",
+  "ar": "المحل موجود، فالشراء ممكن: can.",
+  "w": [
+   "",
+   "Can't would mean it is impossible, and the store is right there.",
+   "Aren't needs an -ing form or an adjective.",
+   "Don't needs a main verb, and buy already has can."
+  ]
+ },
+ {
+  "id": "g11",
+  "kind": "mc",
+  "ctx": "can / can't",
+  "q": "Which sentence is correct?",
+  "o": [
+   "He can't come today.",
+   "He can't to come today.",
+   "He not can come today.",
+   "He doesn't can come today."
+  ],
+  "a": 0,
+  "why": "Can't is followed by the verb with nothing between them.",
+  "ar": "بعد can't الفعل بييجي على طول من غير حاجة بينهم.",
+  "w": [
+   "",
+   "To never comes after can't.",
+   "Not comes after can, not before it.",
+   "Doesn't cannot be followed by can."
+  ]
+ },
+ {
+  "id": "g12",
+  "kind": "mc",
+  "ctx": "can / can't",
+  "q": "Which question asks about ability?",
+  "o": [
+   "Can you swim?",
+   "Are you swimming?",
+   "Do you swim now?",
+   "Is swim you?"
+  ],
+  "a": 0,
+  "why": "Can you swim asks what you are able to do.",
+  "ar": "can you swim بتسأل انت قادر تعمل إيه.",
+  "w": [
+   "",
+   "Are you swimming asks what you are doing now.",
+   "Do you swim now asks about a habit at this time.",
+   "Is swim you puts the words in the wrong order and has no subject."
+  ]
+ },
+ {
+  "id": "v1",
+  "kind": "mc",
+  "ctx": "Sightseeing",
+  "q": "You cross the water on it.",
+  "o": [
+   "a ferry",
+   "a store",
+   "an umbrella",
+   "a show"
+  ],
+  "a": 0,
+  "why": "A ferry carries people across the water.",
+  "ar": "الـ ferry بينقل الناس عبر المية.",
+  "w": [
+   "",
+   "A store is a shop on land.",
+   "An umbrella keeps the rain off you.",
+   "A show is something you watch."
+  ]
+ },
+ {
+  "id": "v2",
+  "kind": "mc",
+  "ctx": "Sightseeing",
+  "q": "It is a very tall building in New York.",
+  "o": [
+   "the Empire State Building",
+   "the Statue of Liberty",
+   "a Broadway show",
+   "a ferry"
+  ],
+  "a": 0,
+  "why": "The Empire State Building is the very tall building in New York.",
+  "ar": "الإمباير ستيت هو العمارة العالية في نيويورك.",
+  "w": [
+   "",
+   "The Statue of Liberty is a statue in the harbour, not a building.",
+   "A Broadway show is a theatre show.",
+   "A ferry is a boat."
+  ]
+ },
+ {
+  "id": "v3",
+  "kind": "mc",
+  "ctx": "Sightseeing",
+  "q": "It is a very big statue in New York harbour.",
+  "o": [
+   "the Statue of Liberty",
+   "the Empire State Building",
+   "a store",
+   "a ferry"
+  ],
+  "a": 0,
+  "why": "The Statue of Liberty is the big statue in the harbour.",
+  "ar": "تمثال الحرية هو التمثال الكبير في المينا.",
+  "w": [
+   "",
+   "The Empire State Building is a tall building, not a statue.",
+   "A store is a shop.",
+   "A ferry is a boat."
+  ]
+ },
+ {
+  "id": "v4",
+  "kind": "mc",
+  "ctx": "Sightseeing",
+  "q": "You watch actors and music there in the evening.",
+  "o": [
+   "a Broadway show",
+   "a store",
+   "a ferry",
+   "the weather"
+  ],
+  "a": 0,
+  "why": "A Broadway show is a theatre show with actors and music.",
+  "ar": "الـ Broadway show عرض مسرحي فيه ممثلين ومزيكا.",
+  "w": [
+   "",
+   "A store is a shop.",
+   "A ferry is a boat.",
+   "The weather is the rain or the sun, not a place."
+  ]
+ },
+ {
+  "id": "v5",
+  "kind": "mc",
+  "ctx": "Weather",
+  "q": "You open it when it rains.",
+  "o": [
+   "an umbrella",
+   "a ferry",
+   "a show",
+   "a store"
+  ],
+  "a": 0,
+  "why": "An umbrella keeps the rain off you.",
+  "ar": "الشمسية بتحميك من المطر.",
+  "w": [
+   "",
+   "A ferry is a boat.",
+   "A show is something you watch.",
+   "A store is a shop."
+  ]
+ },
+ {
+  "id": "v6",
+  "kind": "mc",
+  "ctx": "Weather",
+  "q": "Water is falling from the sky. It is ___.",
+  "o": [
+   "raining",
+   "sunny",
+   "snowing",
+   "windy"
+  ],
+  "a": 0,
+  "why": "Water falling from the sky is rain, so it is raining.",
+  "ar": "لما المية تنزل من السما، يبقى بتنطر.",
+  "w": [
+   "",
+   "Sunny means the sun is shining.",
+   "Snowing means snow is falling, and snow is not water.",
+   "Windy means the wind is strong, not that water is falling."
+  ]
+ },
+ {
+  "id": "v7",
+  "kind": "mc",
+  "ctx": "Places",
+  "q": "You buy things in it.",
+  "o": [
+   "a store",
+   "a ferry",
+   "a show",
+   "the weather"
+  ],
+  "a": 0,
+  "why": "A store sells things.",
+  "ar": "المحل بيبيع حاجات.",
+  "w": [
+   "",
+   "A ferry is a boat.",
+   "A show is something you watch.",
+   "The weather is the rain or the sun."
+  ]
+ },
+ {
+  "id": "v8",
+  "kind": "mc",
+  "ctx": "Places",
+  "q": "The highest part of a building is its ___.",
+  "o": [
+   "top",
+   "store",
+   "ferry",
+   "deal"
+  ],
+  "a": 0,
+  "why": "The highest part of a building is the top.",
+  "ar": "أعلى حتة في العمارة هي القمة: the top.",
+  "w": [
+   "",
+   "A store is a shop inside the building.",
+   "A ferry is a boat.",
+   "A deal is an agreement."
+  ]
+ },
+ {
+  "id": "v9",
+  "kind": "mc",
+  "ctx": "Phrases",
+  "q": "\"It's a deal\" means ___.",
+  "o": [
+   "I agree",
+   "I do not agree",
+   "I do not know",
+   "It is expensive"
+  ],
+  "a": 0,
+  "why": "It's a deal closes a suggestion, so it means I agree.",
+  "ar": "it's a deal بتقفل الاقتراح، يعني موافق.",
+  "w": [
+   "",
+   "It's a deal says yes, not no.",
+   "It says nothing about knowing or not knowing.",
+   "It says nothing about the price."
+  ]
+ },
+ {
+  "id": "v10",
+  "kind": "mc",
+  "ctx": "Phrases",
+  "q": "\"A ferry in this weather?\" shows the person ___.",
+  "o": [
+   "does not like the idea",
+   "loves the idea",
+   "is asking the price",
+   "is offering to pay"
+  ],
+  "a": 0,
+  "why": "Repeating the idea as a question in bad weather shows the person does not like it.",
+  "ar": "تكرار الفكرة كسؤال في جو وحش بيوري إنه مش حابب الفكرة.",
+  "w": [
+   "",
+   "Loving the idea would sound positive, and the weather makes it a bad plan.",
+   "The sentence asks nothing about the price.",
+   "The sentence offers no money."
+  ]
+ },
+ {
+  "id": "v11",
+  "kind": "mc",
+  "ctx": "Sightseeing",
+  "q": "You go there to see famous places and take photographs. You go ___.",
+  "o": [
+   "sightseeing",
+   "shopping",
+   "swimming",
+   "working"
+  ],
+  "a": 0,
+  "why": "Going to see famous places is going sightseeing.",
+  "ar": "إنك تروح تشوف أماكن مشهورة هو sightseeing.",
+  "w": [
+   "",
+   "Shopping is buying things.",
+   "Swimming is in the water.",
+   "Working is your job."
+  ]
+ },
+ {
+  "id": "v12",
+  "kind": "mc",
+  "ctx": "Phrases",
+  "q": "The opposite of \"It's a deal\" is ___.",
+  "o": [
+   "No, thanks",
+   "I agree",
+   "Okay",
+   "Sure"
+  ],
+  "a": 0,
+  "why": "It's a deal means yes, so its opposite is a refusal.",
+  "ar": "it's a deal معناها موافق، فعكسها رفض.",
+  "w": [
+   "",
+   "I agree means the same as it's a deal.",
+   "Okay means the same as it's a deal.",
+   "Sure means the same as it's a deal."
+  ]
+ }
+]
 };
 
 /* ---------- 3. LISTENING ---------- */

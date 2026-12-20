@@ -348,56 +348,511 @@ window.PRACTICE = {
  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
  bank: [
- mc('g1', 'can', 'What fun things ___ you do in your city?', ['can', 'cans', 'are', 'do'], 0,
- 'The question is what can you do.', 'السؤال: what can you do.'),
- mc('g2', 'can', 'You ___ go to the zoo on Mondays. It is closed.', ['can\'t', 'can', 'don\'t', 'aren\'t'], 0,
- 'Closed means it is not possible: can\'t.', 'مقفول يعني مش ممكن: can\'t.'),
- mc('g3', 'can', 'She ___ speak three languages.', ['can', 'cans', 'can to', 'is can'], 0,
- 'can never takes -s.', 'can مبتاخدش s.'),
- mc('g4', 'questions', '___ we try somewhere new?', ['Can', 'Do can', 'Are', 'Is'], 0,
- 'A question with can starts with Can.', 'السؤال بـ can بيبدأ بـ Can.'),
- mc('g5', 'questions', 'Where ___ we go tonight?', ['can', 'cans', 'are go', 'do can'], 0,
- 'Question word, then can: where can we go.', 'كلمة سؤال ثم can: where can we go.'),
- mc('g6', 'can\'t', 'I ___ eat spicy food.', ['can\'t', 'don\'t can', 'not can', 'can\'t to'], 0,
- 'The negative of can is can\'t.', 'نفي can هو can\'t.'),
- mc('g7', 'plans', '"We can go to that new place." This is ___.', ['a suggestion', 'a question about the past', 'a price'], 0,
- 'can is used to suggest a plan.', 'can بتستخدم لاقتراح خطة.'),
- mc('g8', 'sound', 'In a sentence, which word is weak and short?', ['can', 'can\'t', 'both', 'neither'], 0,
- 'can is weak; can\'t is strong and long.', 'can ضعيفة، و can\'t قوية وطويلة.'),
- mc('g9', 'meaning', '"I\'m not really in the mood for it" means ___.', ['I do not want it now', 'I love it', 'I cannot eat it'], 0,
- 'Not in the mood means you do not feel like it now.', 'not in the mood يعني مش نفسك فيه دلوقتي.'),
- mc('g10', 'meaning', '"I eat there a lot" means ___.', ['often', 'never', 'once a year'], 0,
- 'A lot means often.', 'a lot يعني كتير.'),
- mc('g11', 'can', 'Which sentence is correct?', ['He can\'t come today.', 'He can\'t to come today.', 'He not can come today.', 'He doesn\'t can come today.'], 0,
- 'can\'t + the verb, nothing between them.', 'can\'t + الفعل، مفيش حاجة بينهم.'),
- mc('g12', '', 'Which question asks about possibility?', ['Can you eat Indian food?', 'Are you eating now?', 'Did you eat?', 'Is food ready?'], 0,
- 'Can asks what is possible for you.', 'Can بتسأل عن الممكن ليك.'),
-
- mc('v1', 'Countries', 'Which country is in Africa?', ['Egypt', 'Italy', 'Japan', 'Brazil'], 0,
- 'The recording puts Egypt in Africa.', 'التسجيل بيحط مصر في أفريقيا.'),
- mc('v2', 'Countries', 'Which country is in Asia?', ['South Korea', 'Spain', 'Kenya', 'Canada'], 0,
- 'South Korea is in Asia.', 'كوريا الجنوبية في آسيا.'),
- mc('v3', 'Countries', 'Which two countries are in Oceania?', ['Australia and New Zealand', 'Canada and Mexico', 'Turkey and India'], 0,
- 'The recording names Australia and New Zealand.', 'التسجيل بيسمي أستراليا ونيوزيلندا.'),
- mc('v4', 'Countries', 'Which continent is Brazil in?', ['South America', 'Europe', 'Africa'], 0,
- 'Brazil is in South America.', 'البرازيل في أمريكا الجنوبية.'),
- mc('v5', 'Food words', 'Food from Mexico is ___.', ['Mexican', 'Italy', 'Japanese', 'Indian'], 0,
- 'The country is Mexico and the food is Mexican.', 'البلد المكسيك، والأكل mexican.'),
- mc('v6', 'Food words', 'Food from Italy is ___.', ['Italian', 'Italic', 'Italy food'], 0,
- 'Italian food, from Italy.', 'أكل إيطالي من إيطاليا.'),
- mc('v7', 'Food words', 'Food from Japan is ___.', ['Japanese', 'Japan food', 'Japany'], 0,
- 'Japanese food.', 'أكل ياباني.'),
- mc('v8', 'Food words', 'Food from Thailand is ___.', ['Thai', 'Thailand food', 'Thaish'], 0,
- 'Thai food, from Thailand.', 'أكل تايلاندي من تايلاند.'),
- mc('v9', 'Restaurants', 'A ___ is a meal where you serve yourself and take what you want.', ['buffet', 'menu', 'bill', 'tip'], 0,
- 'The recording says: you can eat all you want at their new buffet.', 'التسجيل بيقول: you can eat all you want at their new buffet.'),
- mc('v10', 'Restaurants', 'Hot food with a lot of pepper is ___.', ['spicy', 'sweet', 'salty', 'boring'], 0,
- 'Spicy food is hot.', 'الأكل الحار هو spicy.'),
- mc('v11', 'Plans', '"Let\'s go out for dinner tonight." This is ___.', ['an invitation', 'a question about yesterday', 'a price'], 0,
- 'Let\'s + verb makes an invitation.', 'Let\'s + الفعل بيعمل دعوة.'),
- mc('v12', 'Plans', '"Can we check out some restaurants online?" "Oh, good idea." The second person ___.', ['agrees', 'refuses', 'asks the price'], 0,
- 'Good idea means she agrees.', 'Good idea يعني موافقة.')
- ]
+ {
+  "id": "g1",
+  "kind": "mc",
+  "ctx": "can",
+  "q": "What fun things ___ you do in your city?",
+  "o": [
+   "can",
+   "cans",
+   "are",
+   "do"
+  ],
+  "a": 0,
+  "why": "The question asks what is possible, so it takes can: what can you do.",
+  "ar": "السؤال عن اللي ممكن تعمله، فبياخد can: what can you do.",
+  "w": [
+   "",
+   "Can never takes -s.",
+   "Are would need an -ing form, and do is a plain verb.",
+   "Do would already be the main verb, and the sentence has do later."
+  ]
+ },
+ {
+  "id": "g2",
+  "kind": "mc",
+  "ctx": "can",
+  "q": "You ___ go to the zoo on Mondays. It is closed.",
+  "o": [
+   "can't",
+   "can",
+   "don't",
+   "aren't"
+  ],
+  "a": 0,
+  "why": "A closed zoo makes it impossible, so can't.",
+  "ar": "الجنة مقفولة يوم الاتنين، فمش ممكن، يعني can't.",
+  "w": [
+   "",
+   "Can would say it is possible, and the zoo is closed.",
+   "Don't needs a main verb, and go already has its own.",
+   "Aren't needs an -ing form or an adjective."
+  ]
+ },
+ {
+  "id": "g3",
+  "kind": "mc",
+  "ctx": "can",
+  "q": "She ___ speak three languages.",
+  "o": [
+   "can",
+   "cans",
+   "can to",
+   "is can"
+  ],
+  "a": 0,
+  "why": "Can never takes -s, even with she.",
+  "ar": "can مبتاخدش -s حتى مع she.",
+  "w": [
+   "",
+   "Can never takes -s, even with he, she or it.",
+   "To never comes after can.",
+   "Is can puts two verbs together."
+  ]
+ },
+ {
+  "id": "g4",
+  "kind": "mc",
+  "ctx": "questions",
+  "q": "___ we try somewhere new?",
+  "o": [
+   "Can",
+   "Do can",
+   "Are",
+   "Is"
+  ],
+  "a": 0,
+  "why": "A question with can starts with Can.",
+  "ar": "السؤال بـ can بيبدأ بـ Can.",
+  "w": [
+   "",
+   "Do cannot be followed by can.",
+   "Are would need an -ing form, and try is a plain verb.",
+   "Is goes with he, she and it, not with we."
+  ]
+ },
+ {
+  "id": "g5",
+  "kind": "mc",
+  "ctx": "questions",
+  "q": "Where ___ we go tonight?",
+  "o": [
+   "can",
+   "cans",
+   "are go",
+   "do can"
+  ],
+  "a": 0,
+  "why": "The question word comes first, then can: where can we go.",
+  "ar": "كلمة السؤال بتيجي الأول، وبعدها can: where can we go.",
+  "w": [
+   "",
+   "Can never takes -s.",
+   "Are go puts two verbs together with no -ing form.",
+   "Do cannot be followed by can."
+  ]
+ },
+ {
+  "id": "g6",
+  "kind": "mc",
+  "ctx": "can't",
+  "q": "I ___ eat spicy food.",
+  "o": [
+   "can't",
+   "don't can",
+   "not can",
+   "can't to"
+  ],
+  "a": 0,
+  "why": "The negative of can is can't: I can't eat.",
+  "ar": "نفي can هو can't: I can't eat.",
+  "w": [
+   "",
+   "Don't cannot be followed by can.",
+   "Not cannot stand before can on its own.",
+   "To never comes after can't."
+  ]
+ },
+ {
+  "id": "g7",
+  "kind": "mc",
+  "ctx": "plans",
+  "q": "\"We can go to that new place.\" This is ___.",
+  "o": [
+   "a suggestion",
+   "a question about the past",
+   "a price",
+   "a command"
+  ],
+  "a": 0,
+  "why": "Can here offers a plan, so it is a suggestion.",
+  "ar": "can هنا بتقترح خطة، فهي اقتراح.",
+  "w": [
+   "",
+   "There is no question about the past in it.",
+   "No money is mentioned.",
+   "A command tells someone what to do; this offers a plan."
+  ]
+ },
+ {
+  "id": "g8",
+  "kind": "mc",
+  "ctx": "sound",
+  "q": "In a sentence, which word is weak and short?",
+  "o": [
+   "can",
+   "can't",
+   "both",
+   "neither"
+  ],
+  "a": 0,
+  "why": "Can is weak and short in a sentence; can't is strong and long.",
+  "ar": "can بتبقى ضعيفة وقصيرة في الجملة، و can't قوية وطويلة.",
+  "w": [
+   "",
+   "Can't is the strong, long one.",
+   "Only one of the two is weak.",
+   "One of them is weak, so neither is wrong."
+  ]
+ },
+ {
+  "id": "g9",
+  "kind": "mc",
+  "ctx": "meaning",
+  "q": "\"I'm not really in the mood for it\" means ___.",
+  "o": [
+   "I do not want it now",
+   "I love it",
+   "I cannot eat it",
+   "I am not hungry"
+  ],
+  "a": 0,
+  "why": "Not in the mood means you do not feel like it now.",
+  "ar": "not in the mood معناها مش حاسس إنك عايزها دلوقتي.",
+  "w": [
+   "",
+   "Loving it is the opposite.",
+   "It says nothing about being able to eat.",
+   "It is about wanting, not about hunger."
+  ]
+ },
+ {
+  "id": "g10",
+  "kind": "mc",
+  "ctx": "meaning",
+  "q": "\"I eat there a lot\" means ___.",
+  "o": [
+   "often",
+   "never",
+   "once a year",
+   "not much"
+  ],
+  "a": 0,
+  "why": "A lot means often.",
+  "ar": "a lot معناها كتير، يعني على طول.",
+  "w": [
+   "",
+   "Never is the opposite.",
+   "Once a year is rare, not a lot.",
+   "Not much is the opposite."
+  ]
+ },
+ {
+  "id": "g11",
+  "kind": "mc",
+  "ctx": "can",
+  "q": "Which sentence is correct?",
+  "o": [
+   "He can't come today.",
+   "He can't to come today.",
+   "He not can come today.",
+   "He doesn't can come today."
+  ],
+  "a": 0,
+  "why": "Can't is followed by the verb with nothing between them.",
+  "ar": "بعد can't الفعل بييجي على طول.",
+  "w": [
+   "",
+   "To never comes after can't.",
+   "Not comes after can, not before it.",
+   "Doesn't cannot be followed by can."
+  ]
+ },
+ {
+  "id": "g12",
+  "kind": "mc",
+  "ctx": "can",
+  "q": "Which question asks about possibility?",
+  "o": [
+   "Can you eat Indian food?",
+   "Are you eating now?",
+   "Did you eat?",
+   "Is food ready?"
+  ],
+  "a": 0,
+  "why": "Can asks what is possible for you.",
+  "ar": "can بتسأل عن اللي ممكن تعمله.",
+  "w": [
+   "",
+   "Are you eating now asks what you are doing at this moment.",
+   "Did you eat asks about the past.",
+   "Is food ready asks about the food, not about you."
+  ]
+ },
+ {
+  "id": "v1",
+  "kind": "mc",
+  "ctx": "Countries",
+  "q": "Which country is in Africa?",
+  "o": [
+   "Egypt",
+   "Italy",
+   "Japan",
+   "Brazil"
+  ],
+  "a": 0,
+  "why": "Egypt is in Africa.",
+  "ar": "مصر في أفريقيا.",
+  "w": [
+   "",
+   "Italy is in Europe.",
+   "Japan is in Asia.",
+   "Brazil is in South America."
+  ]
+ },
+ {
+  "id": "v2",
+  "kind": "mc",
+  "ctx": "Countries",
+  "q": "Which country is in Asia?",
+  "o": [
+   "South Korea",
+   "Spain",
+   "Kenya",
+   "Canada"
+  ],
+  "a": 0,
+  "why": "South Korea is in Asia.",
+  "ar": "كوريا الجنوبية في آسيا.",
+  "w": [
+   "",
+   "Spain is in Europe.",
+   "Kenya is in Africa.",
+   "Canada is in North America."
+  ]
+ },
+ {
+  "id": "v3",
+  "kind": "mc",
+  "ctx": "Countries",
+  "q": "Which two countries are in Oceania?",
+  "o": [
+   "Australia and New Zealand",
+   "Canada and Mexico",
+   "Turkey and India",
+   "Egypt and Kenya"
+  ],
+  "a": 0,
+  "why": "Australia and New Zealand are in Oceania.",
+  "ar": "أستراليا ونيوزيلندا في أوقيانوسيا.",
+  "w": [
+   "",
+   "Canada and Mexico are in North America.",
+   "Turkey is in Europe and Asia, and India is in Asia.",
+   "Egypt and Kenya are in Africa."
+  ]
+ },
+ {
+  "id": "v4",
+  "kind": "mc",
+  "ctx": "Countries",
+  "q": "Which continent is Brazil in?",
+  "o": [
+   "South America",
+   "Europe",
+   "Africa",
+   "Asia"
+  ],
+  "a": 0,
+  "why": "Brazil is in South America.",
+  "ar": "البرازيل في أمريكا الجنوبية.",
+  "w": [
+   "",
+   "Europe is on the other side of the Atlantic.",
+   "Africa is across the Atlantic from Brazil.",
+   "Asia is far to the east."
+  ]
+ },
+ {
+  "id": "v5",
+  "kind": "mc",
+  "ctx": "Food words",
+  "q": "Food from Mexico is ___.",
+  "o": [
+   "Mexican",
+   "Italy",
+   "Japanese",
+   "Indian"
+  ],
+  "a": 0,
+  "why": "The country is Mexico, so the food is Mexican.",
+  "ar": "البلد المكسيك، فالاكل مكسيكي: Mexican.",
+  "w": [
+   "",
+   "Italy is a country, not the word for the food of Mexico.",
+   "Japanese is the word for the food of Japan.",
+   "Indian is the word for the food of India."
+  ]
+ },
+ {
+  "id": "v6",
+  "kind": "mc",
+  "ctx": "Food words",
+  "q": "Food from Italy is ___.",
+  "o": [
+   "Italian",
+   "Italic",
+   "Italy food",
+   "Italianish"
+  ],
+  "a": 0,
+  "why": "Italian food comes from Italy.",
+  "ar": "الأكل الإيطالي هو Italian food.",
+  "w": [
+   "",
+   "Italic is about writing, not food.",
+   "Italy food is not English; the word is Italian.",
+   "Italianish is not a word."
+  ]
+ },
+ {
+  "id": "v7",
+  "kind": "mc",
+  "ctx": "Food words",
+  "q": "Food from Japan is ___.",
+  "o": [
+   "Japanese",
+   "Japan food",
+   "Japany",
+   "Japanish"
+  ],
+  "a": 0,
+  "why": "Japanese food comes from Japan.",
+  "ar": "الأكل الياباني هو Japanese food.",
+  "w": [
+   "",
+   "Japan food is not English; the word is Japanese.",
+   "Japany is not a word.",
+   "Japanish is not a word."
+  ]
+ },
+ {
+  "id": "v8",
+  "kind": "mc",
+  "ctx": "Food words",
+  "q": "Food from Thailand is ___.",
+  "o": [
+   "Thai",
+   "Thailand food",
+   "Thaish",
+   "Thailish"
+  ],
+  "a": 0,
+  "why": "Thai food comes from Thailand.",
+  "ar": "الأكل التايلاندي هو Thai food.",
+  "w": [
+   "",
+   "Thailand food is not English; the word is Thai.",
+   "Thaish is not a word.",
+   "Thailish is not a word."
+  ]
+ },
+ {
+  "id": "v9",
+  "kind": "mc",
+  "ctx": "Restaurants",
+  "q": "A ___ is a meal where you serve yourself and take what you want.",
+  "o": [
+   "buffet",
+   "menu",
+   "bill",
+   "tip"
+  ],
+  "a": 0,
+  "why": "A meal where you serve yourself is a buffet.",
+  "ar": "الأكلة اللي بتاخد منها بنفسك هي buffet.",
+  "w": [
+   "",
+   "A menu is the list of food you choose from.",
+   "A bill is the paper you pay.",
+   "A tip is extra money for the waiter."
+  ]
+ },
+ {
+  "id": "v10",
+  "kind": "mc",
+  "ctx": "Restaurants",
+  "q": "Hot food with a lot of pepper is ___.",
+  "o": [
+   "spicy",
+   "sweet",
+   "salty",
+   "boring"
+  ],
+  "a": 0,
+  "why": "Hot food with pepper is spicy.",
+  "ar": "الأكل الحار بالفلفل هو spicy.",
+  "w": [
+   "",
+   "Sweet is the taste of sugar.",
+   "Salty is the taste of salt.",
+   "Boring describes something with no interest."
+  ]
+ },
+ {
+  "id": "v11",
+  "kind": "mc",
+  "ctx": "Plans",
+  "q": "\"Let's go out for dinner tonight.\" This is ___.",
+  "o": [
+   "an invitation",
+   "a question about yesterday",
+   "a price",
+   "a command"
+  ],
+  "a": 0,
+  "why": "Let's plus the verb makes an invitation.",
+  "ar": "let's وبعدها الفعل بتعمل دعوة.",
+  "w": [
+   "",
+   "There is no question about yesterday in it.",
+   "No money is mentioned.",
+   "A command tells someone what to do; this invites them."
+  ]
+ },
+ {
+  "id": "v12",
+  "kind": "mc",
+  "ctx": "Plans",
+  "q": "\"Can we check out some restaurants online?\" \"Oh, good idea.\" The second person ___.",
+  "o": [
+   "agrees",
+   "refuses",
+   "asks the price",
+   "changes the subject"
+  ],
+  "a": 0,
+  "why": "Good idea shows agreement.",
+  "ar": "good idea بتوري الموافقة.",
+  "w": [
+   "",
+   "Refusing would say no.",
+   "There is no question about money.",
+   "Changing the subject would move to something else."
+  ]
+ }
+]
 };
 
 /* ---------- 3. LISTENING ---------- */
