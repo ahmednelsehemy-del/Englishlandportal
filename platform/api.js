@@ -205,11 +205,18 @@
         if (!thrown && !err) {
           item.savedAt = Date.now(); item.tries = 0; item.error = '';
           saveAck(item.key);
-        } else if (/pass|مرور|ID/.test(err)) {
-          item.tries = MAX_TRIES; item.error = err; /* the student has to sign in again */
+        } else if (/pass|مرور|ID/.test(err) && !API.passFor(item.body.studentId)) {
+          item.tries = MAX_TRIES; item.error = err; /* the sign-in is gone: this student signs in again */
           /* the sign-in outlived the password: rather than leave a student signed in while nothing
              can be saved, drop the sign-in and ask for it again. The queued work stays on the device. */
-          if (!API.passFor(item.body.studentId)) API.authLost();
+          API.authLost();
+        } else if (/pass|مرور|ID/.test(err)) {
+          /* the password is on this device, so the sign-in has not gone away: a student the office
+             added a minute ago is not in the sheet's roster yet, and the save is worth keeping. The
+             item stays pending and the slow beat keeps trying; only a long run of refusals gives up. */
+          item.soft = (item.soft || 0) + 1;
+          item.error = err;
+          if (item.soft >= 20) item.tries = MAX_TRIES;
         } else if (/غير معروفة|unknown stage/i.test(err)) {
           item.tries = MAX_TRIES; item.error = err;
         } else {
