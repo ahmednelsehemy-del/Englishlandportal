@@ -139,62 +139,586 @@ window.PRACTICE = {
  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
  bank: [
- mc('g1', 'Parkview', '___ a big supermarket in Parkview.', ['There\'s', 'There are', 'It has', 'They have'], 0,
- 'One supermarket, so we use the singular: There\'s a big supermarket.', 'سوق واحد كبير، لذلك نستخدم المفرد: There\'s a big supermarket.'),
- mc('g2', 'Parkview', '___ two nice outdoor cafes.', ['There are', 'There\'s', 'There is', 'It is'], 0,
- 'Two cafes is plural, so we use There are.', 'مقهيان اثنان جمع، فنستخدم There are.'),
- mc('g3', 'Negatives', 'There\'s ___ mall in Parkview.', ['no', 'not', 'any', 'none'], 0,
- 'The negative form is there\'s no + noun.', 'صيغة النفي هي there\'s no + اسم.'),
- mc('g4', 'Negatives', 'There are ___ clubs in my neighborhood.', ['no', 'not', 'a', 'some'], 0,
- 'Plural negative: there are no sports clubs.', 'النفي مع الجمع: there are no clubs.'),
- mc('g5', 'Quantifiers', 'There are ___ movie theaters. Maybe two or three.', ['a couple of', 'a lot of', 'no', 'a'], 0,
- 'A couple of means two or three.', 'a couple of تعني اثنين أو ثلاثة.'),
- mc('g6', 'Quantifiers', 'There are ___ restaurants. Too many to count.', ['a lot of', 'a couple of', 'no', 'an'], 0,
- 'A lot of means many.', 'a lot of تعني كثيراً.'),
- mc('g7', 'Articles', 'There\'s ___ outdoor cafe near the park.', ['an', 'a', 'some', 'any'], 0,
- 'Outdoor starts with a vowel sound, so we use an.', 'outdoor تبدأ بصوت متحرك، فنستخدم an.'),
- mc('g8', 'Adjective order', 'There\'s a ___ in the park.', ['new swimming pool', 'swimming new pool', 'pool new swimming', 'pool swimming new'], 0,
- 'The adjective goes before the noun: a new swimming pool.', 'الصفة قبل الاسم: a new swimming pool.'),
- mc('g9', 'Adjective order', 'There are some ___ stores.', ['expensive', 'expensively', 'expense', 'expensives'], 0,
- 'The adjective expensive comes before the noun stores, and adjectives do not take -s.', 'الصفة expensive قبل الاسم stores، والصفة لا تأخذ s.'),
- mc('g10', 'There is or it is', 'Parkview is convenient. ___ a big supermarket.', ['There\'s', 'It\'s', 'There are', 'They are'], 0,
- 'We are naming a thing that exists, so There\'s a big supermarket. It\'s would describe Parkview itself.', 'نذكر شيئاً موجوداً، فنقول There\'s a big supermarket، أما It\'s فتصف باركفيو نفسه.'),
- mc('g11', 'Questions', '___ a mall near your house?', ['Is there', 'There is', 'Are there', 'Has there'], 0,
- 'In a question the verb comes first: Is there a mall?', 'في السؤال يأتي الفعل أولاً: Is there a mall?'),
- mc('g12', 'Questions', '___ any clubs in your neighborhood?', ['Are there', 'Is there', 'There are', 'Have there'], 0,
- 'Clubs is plural, so the question is Are there any clubs?', 'sports clubs جمع، فالسؤال Are there any sports clubs?'),
- mc('v1', 'Places', 'You buy food and many other things here. It is big.', ['a supermarket', 'a stadium', 'a museum', 'a club'], 0,
- 'A supermarket sells food and household things.', 'supermarket يبيع الطعام وأشياء المنزل.'),
- mc('v2', 'Places', 'A very big building for sports, with thousands of seats.', ['a stadium', 'a mall', 'a cafe', 'a pool'], 0,
- 'A stadium is for sports and big crowds.', 'stadium مكان للرياضة والجماهير.'),
- mc('v3', 'Places', 'You look at art or history here.', ['a museum', 'a mall', 'a pool', 'a cafe'], 0,
- 'A museum shows art, history or science.', 'museum يعرض الفن أو التاريخ أو العلوم.'),
- mc('v4', 'Places', 'A big building with many shops inside.', ['a mall', 'a park', 'a museum', 'a stadium'], 0,
- 'A mall is a shopping centre with many stores.', 'mall مركز تسوق فيه متاجر كثيرة.'),
- mc('v5', 'Places', 'You can sit outside, drink coffee and talk.', ['an outdoor cafe', 'a swimming pool', 'a museum', 'a stadium'], 0,
- 'An outdoor cafe is outside, with tables and coffee.', 'outdoor cafe في الخارج بطاولات وقهوة.'),
- mc('v6', 'Places', 'You watch a film here.', ['a movie theater', 'a mall', 'a park', 'a club'], 0,
- 'A movie theater shows films.', 'movie theater يعرض الأفلام.'),
- mc('v7', 'Places', 'You swim here.', ['a swimming pool', 'a stadium', 'a museum', 'a mall'], 0,
- 'A swimming pool is for swimming.', 'swimming pool مكان السباحة.'),
- mc('v8', 'Places', 'Green place with trees and grass, for walking.', ['a park', 'a mall', 'a stadium', 'a pool'], 0,
- 'A park has trees, grass and paths.', 'park فيه أشجار وعشب وممرات.'),
- mc('v9', 'Vocabulary', 'Parkview is ___: everything is near, and the metro is there.', ['convenient', 'boring', 'expensive', 'noisy'], 0,
- 'Convenient means easy and near, with no trouble.', 'convenient تعني سهل وقريب بلا مشقة.'),
- mc('v10', 'Vocabulary', 'There is no place to go. It is ___.', ['boring', 'convenient', 'beautiful', 'cheap'], 0,
- 'Boring means there is nothing interesting to do.', 'boring تعني لا يوجد ما هو ممتع.'),
- mc('v11', 'Vocabulary', 'A ___ is a person who lives near you.', ['neighbor', 'stranger', 'visitor', 'teacher'], 0,
- 'A neighbor lives in the same area.', 'neighbor هو من يسكن في نفس المنطقة.'),
- mc('v12', 'Vocabulary', 'There is a lot of fast food. The restaurants are not ___.', ['expensive', 'cheap', 'small', 'quiet'], 0,
- 'If there is a lot of cheap fast food, the restaurants are not expensive.', 'إذا كان هناك طعام سريع رخيص كثير، فالمطاعم ليست غالية.'),
- fl('v13', 'Vocabulary', 'A big building with many shops inside is a m___.', ['mall'], 'Mall: a shopping centre.', 'mall: مركز تسوق.'),
- fl('v14', 'Vocabulary', 'You swim here: a swimming p___.', ['pool'], 'Swimming pool.', 'swimming pool.'),
- fl('v15', 'Vocabulary', 'Parkview is c___: the supermarket and the stores are near.', ['convenient'], 'Convenient: near and easy.', 'convenient: قريب وسهل.'),
- mc('g13', 'There is / there are', 'Which sentence is correct?', ['There are some nice stores.', 'There is some nice stores.', 'There are a nice stores.', 'There have some nice stores.'], 0,
- 'Stores is plural: there are some nice stores.', 'stores جمع: there are some nice stores.'),
- mc('g14', 'Meaning', 'There are a couple of movie theaters. How many?', ['Two or three', 'Ten or more', 'None', 'One'], 0,
- 'A couple of means two or three.', 'a couple of تعني اثنين أو ثلاثة.')
- ]
+ {
+  "id": "g1",
+  "kind": "mc",
+  "ctx": "Parkview",
+  "q": "___ a big supermarket in Parkview.",
+  "o": [
+   "There's",
+   "There are",
+   "It has",
+   "They have"
+  ],
+  "a": 0,
+  "why": "One supermarket, so we use the singular: There's a big supermarket.",
+  "ar": "سوق واحد كبير، لذلك نستخدم المفرد: There's a big supermarket.",
+  "w": [
+   "",
+   "There are is for two or more, and this is one supermarket.",
+   "It has needs a subject before it, and the sentence starts with the place.",
+   "They have needs a plural subject, and there is only one supermarket."
+  ]
+ },
+ {
+  "id": "g2",
+  "kind": "mc",
+  "ctx": "Parkview",
+  "q": "___ two nice outdoor cafes.",
+  "o": [
+   "There are",
+   "There's",
+   "There is",
+   "It is"
+  ],
+  "a": 0,
+  "why": "Two cafes is plural, so we use There are.",
+  "ar": "مقهيان اثنان جمع، فنستخدم There are.",
+  "w": [
+   "",
+   "There's is for one thing, and this is two cafes.",
+   "There is is also for one thing.",
+   "It is would describe one thing, not two cafes that exist."
+  ]
+ },
+ {
+  "id": "g3",
+  "kind": "mc",
+  "ctx": "Negatives",
+  "q": "There's ___ mall in Parkview.",
+  "o": [
+   "no",
+   "not",
+   "any",
+   "none"
+  ],
+  "a": 0,
+  "why": "The negative form is there's no + noun.",
+  "ar": "صيغة النفي هي there's no + اسم.",
+  "w": [
+   "",
+   "Not needs a verb after it, and there is none here.",
+   "Any is used in questions and negatives with not, not with there's on its own.",
+   "None stands alone and cannot come before a noun."
+  ]
+ },
+ {
+  "id": "g4",
+  "kind": "mc",
+  "ctx": "Negatives",
+  "q": "There are ___ clubs in my neighborhood.",
+  "o": [
+   "no",
+   "not",
+   "a",
+   "some"
+  ],
+  "a": 0,
+  "why": "Plural negative: there are no sports clubs.",
+  "ar": "النفي مع الجمع: there are no clubs.",
+  "w": [
+   "",
+   "Not needs a verb after it.",
+   "A is singular, and clubs is plural.",
+   "Some would make the sentence positive, and the sentence says there are none."
+  ]
+ },
+ {
+  "id": "g5",
+  "kind": "mc",
+  "ctx": "Quantifiers",
+  "q": "There are ___ movie theaters. Maybe two or three.",
+  "o": [
+   "a couple of",
+   "a lot of",
+   "no",
+   "a"
+  ],
+  "a": 0,
+  "why": "A couple of means two or three.",
+  "ar": "a couple of تعني اثنين أو ثلاثة.",
+  "w": [
+   "",
+   "A lot of means many, and the sentence says two or three.",
+   "No means none, and the sentence names two or three.",
+   "A is singular, and movie theaters is plural."
+  ]
+ },
+ {
+  "id": "g6",
+  "kind": "mc",
+  "ctx": "Quantifiers",
+  "q": "There are ___ restaurants. Too many to count.",
+  "o": [
+   "a lot of",
+   "a couple of",
+   "no",
+   "an"
+  ],
+  "a": 0,
+  "why": "A lot of means many.",
+  "ar": "a lot of تعني كثيراً.",
+  "w": [
+   "",
+   "A couple of means two or three, not too many to count.",
+   "No means none.",
+   "An is singular, and restaurants is plural."
+  ]
+ },
+ {
+  "id": "g7",
+  "kind": "mc",
+  "ctx": "Articles",
+  "q": "There's ___ outdoor cafe near the park.",
+  "o": [
+   "an",
+   "a",
+   "some",
+   "any"
+  ],
+  "a": 0,
+  "why": "Outdoor starts with a vowel sound, so we use an.",
+  "ar": "outdoor تبدأ بصوت متحرك، فنستخدم an.",
+  "w": [
+   "",
+   "A comes before a consonant sound, and outdoor starts with a vowel sound.",
+   "Some is not used with a singular countable noun.",
+   "Any is used in questions and negatives."
+  ]
+ },
+ {
+  "id": "g8",
+  "kind": "mc",
+  "ctx": "Adjective order",
+  "q": "There's a ___ in the park.",
+  "o": [
+   "new swimming pool",
+   "swimming new pool",
+   "pool new swimming",
+   "pool swimming new"
+  ],
+  "a": 0,
+  "why": "The adjective goes before the noun: a new swimming pool.",
+  "ar": "الصفة قبل الاسم: a new swimming pool.",
+  "w": [
+   "",
+   "The adjective comes before the noun, and new describes the pool.",
+   "Pool is the noun, so it cannot come before swimming.",
+   "This order puts the noun first and the adjectives after it."
+  ]
+ },
+ {
+  "id": "g9",
+  "kind": "mc",
+  "ctx": "Adjective order",
+  "q": "There are some ___ stores.",
+  "o": [
+   "expensive",
+   "expensively",
+   "expense",
+   "expensives"
+  ],
+  "a": 0,
+  "why": "The adjective expensive comes before the noun stores, and adjectives do not take -s.",
+  "ar": "الصفة expensive قبل الاسم stores، والصفة لا تأخذ s.",
+  "w": [
+   "",
+   "Expensively is an adverb, and it describes a verb, not a noun.",
+   "Expense is a noun, and it cannot describe stores.",
+   "Adjectives never take -s in English."
+  ]
+ },
+ {
+  "id": "g10",
+  "kind": "mc",
+  "ctx": "There is or it is",
+  "q": "Parkview is convenient. ___ a big supermarket.",
+  "o": [
+   "There's",
+   "It's",
+   "There are",
+   "They are"
+  ],
+  "a": 0,
+  "why": "We are naming a thing that exists, so There's a big supermarket. It's would describe Parkview itself.",
+  "ar": "نذكر شيئاً موجوداً، فنقول There's a big supermarket، أما It's فتصف باركفيو نفسه.",
+  "w": [
+   "",
+   "It's would describe Parkview itself, and the sentence names a supermarket.",
+   "There are is for two or more things.",
+   "They are needs a plural subject that was already named."
+  ]
+ },
+ {
+  "id": "g11",
+  "kind": "mc",
+  "ctx": "Questions",
+  "q": "___ a mall near your house?",
+  "o": [
+   "Is there",
+   "There is",
+   "Are there",
+   "Has there"
+  ],
+  "a": 0,
+  "why": "In a question the verb comes first: Is there a mall?",
+  "ar": "في السؤال يأتي الفعل أولاً: Is there a mall?",
+  "w": [
+   "",
+   "There is is a statement, and this sentence is a question.",
+   "Are there is for two or more things, and this is one mall.",
+   "Has there is not used to ask if something exists."
+  ]
+ },
+ {
+  "id": "g12",
+  "kind": "mc",
+  "ctx": "Questions",
+  "q": "___ any clubs in your neighborhood?",
+  "o": [
+   "Are there",
+   "Is there",
+   "There are",
+   "Have there"
+  ],
+  "a": 0,
+  "why": "Clubs is plural, so the question is Are there any clubs?",
+  "ar": "sports clubs جمع، فالسؤال Are there any sports clubs?",
+  "w": [
+   "",
+   "Is there is for one thing, and clubs is plural.",
+   "There are is a statement, not a question.",
+   "Have there is not used to ask if something exists."
+  ]
+ },
+ {
+  "id": "v1",
+  "kind": "mc",
+  "ctx": "Places",
+  "q": "You buy food and many other things here. It is big.",
+  "o": [
+   "a supermarket",
+   "a stadium",
+   "a museum",
+   "a club"
+  ],
+  "a": 0,
+  "why": "A supermarket sells food and household things.",
+  "ar": "supermarket يبيع الطعام وأشياء المنزل.",
+  "w": [
+   "",
+   "A stadium is for sports.",
+   "A museum shows art or history.",
+   "A club is a group people join, or a place people go at night."
+  ]
+ },
+ {
+  "id": "v2",
+  "kind": "mc",
+  "ctx": "Places",
+  "q": "A very big building for sports, with thousands of seats.",
+  "o": [
+   "a stadium",
+   "a mall",
+   "a cafe",
+   "a pool"
+  ],
+  "a": 0,
+  "why": "A stadium is for sports and big crowds.",
+  "ar": "stadium مكان للرياضة والجماهير.",
+  "w": [
+   "",
+   "A mall is a building with shops.",
+   "A cafe is a small place for coffee.",
+   "A pool is for swimming."
+  ]
+ },
+ {
+  "id": "v3",
+  "kind": "mc",
+  "ctx": "Places",
+  "q": "You look at art or history here.",
+  "o": [
+   "a museum",
+   "a mall",
+   "a pool",
+   "a cafe"
+  ],
+  "a": 0,
+  "why": "A museum shows art, history or science.",
+  "ar": "museum يعرض الفن أو التاريخ أو العلوم.",
+  "w": [
+   "",
+   "A mall is for shopping.",
+   "A pool is for swimming.",
+   "A cafe is for coffee and food."
+  ]
+ },
+ {
+  "id": "v4",
+  "kind": "mc",
+  "ctx": "Places",
+  "q": "A big building with many shops inside.",
+  "o": [
+   "a mall",
+   "a park",
+   "a museum",
+   "a stadium"
+  ],
+  "a": 0,
+  "why": "A mall is a shopping centre with many stores.",
+  "ar": "mall مركز تسوق فيه متاجر كثيرة.",
+  "w": [
+   "",
+   "A park is open ground with trees.",
+   "A museum shows art or history.",
+   "A stadium is for sports."
+  ]
+ },
+ {
+  "id": "v5",
+  "kind": "mc",
+  "ctx": "Places",
+  "q": "You can sit outside, drink coffee and talk.",
+  "o": [
+   "an outdoor cafe",
+   "a swimming pool",
+   "a museum",
+   "a stadium"
+  ],
+  "a": 0,
+  "why": "An outdoor cafe is outside, with tables and coffee.",
+  "ar": "outdoor cafe في الخارج بطاولات وقهوة.",
+  "w": [
+   "",
+   "A swimming pool is for swimming.",
+   "A museum shows art or history.",
+   "A stadium is for sports."
+  ]
+ },
+ {
+  "id": "v6",
+  "kind": "mc",
+  "ctx": "Places",
+  "q": "You watch a film here.",
+  "o": [
+   "a movie theater",
+   "a mall",
+   "a park",
+   "a club"
+  ],
+  "a": 0,
+  "why": "A movie theater shows films.",
+  "ar": "movie theater يعرض الأفلام.",
+  "w": [
+   "",
+   "A mall is for shopping.",
+   "A park is open ground with trees.",
+   "A club is a group people join."
+  ]
+ },
+ {
+  "id": "v7",
+  "kind": "mc",
+  "ctx": "Places",
+  "q": "You swim here.",
+  "o": [
+   "a swimming pool",
+   "a stadium",
+   "a museum",
+   "a mall"
+  ],
+  "a": 0,
+  "why": "A swimming pool is for swimming.",
+  "ar": "swimming pool مكان السباحة.",
+  "w": [
+   "",
+   "A stadium is for sports.",
+   "A museum shows art or history.",
+   "A mall is for shopping."
+  ]
+ },
+ {
+  "id": "v8",
+  "kind": "mc",
+  "ctx": "Places",
+  "q": "Green place with trees and grass, for walking.",
+  "o": [
+   "a park",
+   "a mall",
+   "a stadium",
+   "a pool"
+  ],
+  "a": 0,
+  "why": "A park has trees, grass and paths.",
+  "ar": "park فيه أشجار وعشب وممرات.",
+  "w": [
+   "",
+   "A mall is a building with shops.",
+   "A stadium is for sports.",
+   "A pool is for swimming."
+  ]
+ },
+ {
+  "id": "v9",
+  "kind": "mc",
+  "ctx": "Vocabulary",
+  "q": "Parkview is ___: everything is near, and the metro is there.",
+  "o": [
+   "convenient",
+   "boring",
+   "expensive",
+   "noisy"
+  ],
+  "a": 0,
+  "why": "Convenient means easy and near, with no trouble.",
+  "ar": "convenient تعني سهل وقريب بلا مشقة.",
+  "w": [
+   "",
+   "Boring means there is nothing interesting to do.",
+   "Expensive means it costs a lot.",
+   "Noisy means full of sound."
+  ]
+ },
+ {
+  "id": "v10",
+  "kind": "mc",
+  "ctx": "Vocabulary",
+  "q": "There is no place to go. It is ___.",
+  "o": [
+   "boring",
+   "convenient",
+   "beautiful",
+   "cheap"
+  ],
+  "a": 0,
+  "why": "Boring means there is nothing interesting to do.",
+  "ar": "boring تعني لا يوجد ما هو ممتع.",
+  "w": [
+   "",
+   "Convenient means easy and near.",
+   "Beautiful means pleasant to look at.",
+   "Cheap means it does not cost much."
+  ]
+ },
+ {
+  "id": "v11",
+  "kind": "mc",
+  "ctx": "Vocabulary",
+  "q": "A ___ is a person who lives near you.",
+  "o": [
+   "neighbor",
+   "stranger",
+   "visitor",
+   "teacher"
+  ],
+  "a": 0,
+  "why": "A neighbor lives in the same area.",
+  "ar": "neighbor هو من يسكن في نفس المنطقة.",
+  "w": [
+   "",
+   "A stranger is someone you do not know.",
+   "A visitor comes to see you for a time.",
+   "A teacher works at a school."
+  ]
+ },
+ {
+  "id": "v12",
+  "kind": "mc",
+  "ctx": "Vocabulary",
+  "q": "There is a lot of fast food. The restaurants are not ___.",
+  "o": [
+   "expensive",
+   "cheap",
+   "small",
+   "quiet"
+  ],
+  "a": 0,
+  "why": "If there is a lot of cheap fast food, the restaurants are not expensive.",
+  "ar": "إذا كان هناك طعام سريع رخيص كثير، فالمطاعم ليست غالية.",
+  "w": [
+   "",
+   "Cheap is the opposite: it says the food costs little, so not expensive fits.",
+   "Small is about size, not price.",
+   "Quiet is about sound, not price."
+  ]
+ },
+ {
+  "id": "v13",
+  "kind": "fill",
+  "ctx": "Vocabulary",
+  "q": "A big building with many shops inside is a m___.",
+  "acc": [
+   "mall"
+  ],
+  "why": "Mall: a shopping centre.",
+  "ar": "mall: مركز تسوق."
+ },
+ {
+  "id": "v14",
+  "kind": "fill",
+  "ctx": "Vocabulary",
+  "q": "You swim here: a swimming p___.",
+  "acc": [
+   "pool"
+  ],
+  "why": "Swimming pool.",
+  "ar": "swimming pool."
+ },
+ {
+  "id": "v15",
+  "kind": "fill",
+  "ctx": "Vocabulary",
+  "q": "Parkview is c___: the supermarket and the stores are near.",
+  "acc": [
+   "convenient"
+  ],
+  "why": "Convenient: near and easy.",
+  "ar": "convenient: قريب وسهل."
+ },
+ {
+  "id": "g13",
+  "kind": "mc",
+  "ctx": "There is / there are",
+  "q": "Which sentence is correct?",
+  "o": [
+   "There are some nice stores.",
+   "There is some nice stores.",
+   "There are a nice stores.",
+   "There have some nice stores."
+  ],
+  "a": 0,
+  "why": "Stores is plural: there are some nice stores.",
+  "ar": "stores جمع: there are some nice stores.",
+  "w": [
+   "",
+   "There is is for one thing, and stores is plural.",
+   "A is singular and cannot come before plural stores.",
+   "There have is not used to say something exists."
+  ]
+ },
+ {
+  "id": "g14",
+  "kind": "mc",
+  "ctx": "Meaning",
+  "q": "There are a couple of movie theaters. How many?",
+  "o": [
+   "Two or three",
+   "Ten or more",
+   "None",
+   "One"
+  ],
+  "a": 0,
+  "why": "A couple of means two or three.",
+  "ar": "a couple of تعني اثنين أو ثلاثة.",
+  "w": [
+   "",
+   "Ten or more is a lot of, not a couple of.",
+   "None means no theaters at all.",
+   "One is a single theater, and a couple of means two or three."
+  ]
+ }
+]
 };
 
 /* ---------- 3. LISTENING ---------- */
