@@ -169,56 +169,511 @@ window.PRACTICE = {
  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
  bank: [
- mc('g1', 'be or do', '___ you from a big family?', ['Are', 'Do', 'Does', 'Is'], 0,
- 'The question is about who you are, so be: are you.', 'السؤال عن الشخص نفسه، فبنستخدم be: are you.'),
- mc('g2', 'be or do', '___ you have any brothers and sisters?', ['Do', 'Are', 'Does', 'Is'], 0,
- 'The question is about what you have, so do.', 'السؤال عن اللي عندك، فبنستخدم do.'),
- mc('g3', 'be or do', '___ he go to college?', ['Does', 'Do', 'Is', 'Are'], 0,
- 'he takes does, and go loses its -s.', 'he بتاخد does، والفعل بيفقد الـ s.'),
- mc('g4', 'be or do', '"Are you a full-time student?" "Yes, I ___."', ['am', 'do', 'is', 'are'], 0,
- 'The short answer repeats the verb of the question: am.', 'الإجابة القصيرة بتعيد فعل السؤال: am.'),
- mc('g5', 'be or do', '"Do you and your friends get together a lot?" "Yes, we ___."', ['do', 'are', 'does', 'did'], 0,
- 'The question used do, so the answer repeats do.', 'السؤال بـ do، فالإجابة بتعيد do.'),
- mc('g6', 'be or do', '"Does your sister live nearby?" "No, she ___."', ["doesn't", "isn't", "don't", "aren't"], 0,
- 'The negative short answer for she is doesn\'t.', 'الإجابة المنفية لـ she هي doesn\'t.'),
- mc('g7', 'too / either', '"I love shopping." "I ___."', ['do too', 'am too', 'don\'t either', 'can too'], 0,
- 'The verb is love, so the answer uses do: I do too.', 'الفعل love، فالإجابة بـ do: I do too.'),
- mc('g8', 'too / either', '"I\'m not an animal lover." "___"', ["I'm not either.", "I'm not too.", 'I don\'t either.', 'I am too.'], 0,
- 'A negative with be takes I\'m not either, or neither am I.', 'النفي بـ be بياخد I\'m not either أو neither am I.'),
- mc('g9', 'too / either', '"I can\'t afford anything new." "___"', ["I can't either.", 'I can\'t too.', 'I don\'t either.', "I'm not either."], 0,
- 'can\'t takes either, never too.', 'can\'t بتاخد either، مش too.'),
- mc('g10', 'too / either', '"I don\'t watch much television." "___"', ["I don't either.", 'I don\'t too.', 'I do too.', "I'm not either."], 0,
- 'A negative with do takes I don\'t either.', 'النفي بـ do بياخد I don\'t either.'),
- mc('g11', 'too / either', 'Which sentence says the same as "Me neither"?', ['Neither am I.', 'So am I.', 'I am too.', 'Me too.'], 0,
- 'Me neither and neither am I both agree with a negative.', 'Me neither و neither am I الاتنين موافقة على نفي.'),
- mc('g12', 'questions', 'Which question is written correctly?', ['Where does your mom work?', 'Where does you mom work?', 'Where do your mom works?', 'Where your mom works?'], 0,
- 'does + your mom + the plain verb.', 'does + your mom + الفعل الأساسي.'),
-
- mc('v1', 'Family', 'You have no brothers and sisters. You are an ___.', ['only child', 'old child', 'alone child'], 0,
- 'I\'m an only child, the recording says.', 'التسجيل بيقول: I\'m an only child.'),
- mc('v2', 'Family', 'Your parents live about an hour away, so you only see them on ___.', ['holidays', 'weeknights', 'errands'], 0,
- 'I usually only see them on holidays.', 'بشوفهم في المناسبات بس.'),
- mc('v3', 'Study', 'You study all week and you do not work. You are a ___ student.', ['full-time', 'part-time', 'only'], 0,
- 'Are you and your friends full-time students?', 'Are you and your friends full-time students؟'),
- mc('v4', 'Study', 'You study and work, so you are a ___ student.', ['part-time', 'full-time', 'middle'], 0,
- 'We\'re part-time students, the recording says.', 'التسجيل بيقول: We\'re part-time students.'),
- mc('v5', 'Study', 'Your main subject at university is your ___.', ['major', 'season', 'band'], 0,
- 'We\'re English majors.', 'احنا في قسم إنجليزي.'),
- mc('v6', 'Free time', 'You meet your friends and go out together. You ___ a lot.', ['get together', 'get up', 'get home'], 0,
- 'Do you and your friends get together a lot?', 'Do you and your friends get together a lot؟'),
- mc('v7', 'Free time', 'You call your mother and tell her your news. You ___.', ['catch up', 'catch a bus', 'catch a cold'], 0,
- 'I call my mom every Sunday and we catch up.', 'بكلّم أمي كل حد ونتكلم عن أخبارنا.'),
- mc('v8', 'Free time', 'A small fish in a bowl at home is a ___.', ['goldfish', 'season', 'club'], 0,
- 'I have a goldfish, Miranda says.', 'ميراندا بتقول: I have a goldfish.'),
- mc('v9', 'Free time', 'Spring, summer, autumn and winter are the four ___.', ['seasons', 'bands', 'holidays'], 0,
- 'What\'s your favourite season?', 'What\'s your favourite season؟'),
- mc('v10', 'Things in common', 'Dogs make you sneeze and your eyes water. You are ___ to them.', ['allergic', 'broke', 'noisy'], 0,
- 'I\'m allergic to dogs and cats.', 'عندي حساسية من الكلاب والقطط.'),
- mc('v11', 'Things in common', 'You have no money at all. You are ___.', ['broke', 'allergic', 'noisy'], 0,
- 'I can\'t afford anything new. I\'m broke.', 'ما أقدرش أشتري حاجة جديدة. أنا مفلس.'),
- mc('v12', 'Things in common', 'A dog barks all day and knocks things over. It is ___.', ['noisy', 'broke', 'strict'], 0,
- 'Dogs are so noisy, the conversation says.', 'المحادثة بتقول: Dogs are so noisy.')
- ]
+ {
+  "id": "g1",
+  "kind": "mc",
+  "ctx": "be or do",
+  "q": "___ you from a big family?",
+  "o": [
+   "Are",
+   "Do",
+   "Does",
+   "Is"
+  ],
+  "a": 0,
+  "why": "Who someone is, or where they are from, uses be: are you.",
+  "ar": "السؤال عن الشخص نفسه أو مصدره بياخد be: are you.",
+  "w": [
+   "",
+   "Do asks about an action or a habit, and there is no main verb here: you cannot say \"Do you from a big family?\".",
+   "Does goes with he, she and it, not with you.",
+   "Is goes with he, she and it. With you the form is are."
+  ]
+ },
+ {
+  "id": "g2",
+  "kind": "mc",
+  "ctx": "be or do",
+  "q": "___ you have any brothers and sisters?",
+  "o": [
+   "Do",
+   "Are",
+   "Does",
+   "Is"
+  ],
+  "a": 0,
+  "why": "What someone has is a verb of its own, so the question uses do: do you have.",
+  "ar": "اللي حد عنده ده فعل لوحده، فالسؤال بياخد do: do you have.",
+  "w": [
+   "",
+   "Are would need a noun or an adjective after it, not the verb have.",
+   "Does goes with he, she and it, not with you.",
+   "Is goes with he, she and it, and it cannot stand before have."
+  ]
+ },
+ {
+  "id": "g3",
+  "kind": "mc",
+  "ctx": "be or do",
+  "q": "___ he go to college?",
+  "o": [
+   "Does",
+   "Do",
+   "Is",
+   "Are"
+  ],
+  "a": 0,
+  "why": "He takes does, and the main verb goes back to its plain form: does he go.",
+  "ar": "مع he بنستخدم does، والفعل الأساسي يرجع لصيغته الأصلية: does he go.",
+  "w": [
+   "",
+   "Do goes with I, you, we and they. With he the form is does.",
+   "Is cannot stand before a main verb such as go.",
+   "Are goes with you, we and they, and it cannot stand before go either."
+  ]
+ },
+ {
+  "id": "g4",
+  "kind": "mc",
+  "ctx": "be or do",
+  "q": "\"Are you a full-time student?\" \"Yes, I ___.\"",
+  "o": [
+   "am",
+   "do",
+   "is",
+   "are"
+  ],
+  "a": 0,
+  "why": "The short answer repeats the verb of the question, and the question used are: yes, I am.",
+  "ar": "الإجابة القصيرة بتعيد فعل السؤال، والسؤال كان بـ are: yes, I am.",
+  "w": [
+   "",
+   "Do answers a question that used do, not one that used be.",
+   "Is goes with he, she and it, not with I.",
+   "Are becomes am when the answer is about I."
+  ]
+ },
+ {
+  "id": "g5",
+  "kind": "mc",
+  "ctx": "be or do",
+  "q": "\"Do you and your friends get together a lot?\" \"Yes, we ___.\"",
+  "o": [
+   "do",
+   "are",
+   "does",
+   "did"
+  ],
+  "a": 0,
+  "why": "The question used do, so the short answer repeats do: yes, we do.",
+  "ar": "السؤال كان بـ do، فالإجابة القصيرة بتعيد do: yes, we do.",
+  "w": [
+   "",
+   "Are would answer a question with be, and this question has a main verb.",
+   "Does goes with he, she and it, not with we.",
+   "Did is the past, and the question is about now."
+  ]
+ },
+ {
+  "id": "g6",
+  "kind": "mc",
+  "ctx": "be or do",
+  "q": "\"Does your sister live nearby?\" \"No, she ___.\"",
+  "o": [
+   "doesn't",
+   "isn't",
+   "don't",
+   "aren't"
+  ],
+  "a": 0,
+  "why": "The question used does, so the negative short answer is doesn't.",
+  "ar": "السؤال كان بـ does، فالنفي القصير بيبقى doesn't.",
+  "w": [
+   "",
+   "Isn't answers a question with be, and this one has the main verb live.",
+   "Don't goes with I, you, we and they, not with she.",
+   "Aren't goes with you, we and they, not with she."
+  ]
+ },
+ {
+  "id": "g7",
+  "kind": "mc",
+  "ctx": "too / either",
+  "q": "\"I love shopping.\" \"I ___.\"",
+  "o": [
+   "do too",
+   "am too",
+   "don't either",
+   "can too"
+  ],
+  "a": 0,
+  "why": "Love is a main verb, so the agreement uses do: I do too.",
+  "ar": "love فعل أساسي، فالموافقة بتاخد do: I do too.",
+  "w": [
+   "",
+   "Am too answers a sentence with be, and this sentence has the verb love.",
+   "Don't either agrees with a negative sentence, and this one is positive.",
+   "Can too answers a sentence with can, and this one has no can."
+  ]
+ },
+ {
+  "id": "g8",
+  "kind": "mc",
+  "ctx": "too / either",
+  "q": "\"I'm not an animal lover.\" \"___\"",
+  "o": [
+   "I'm not either.",
+   "I'm not too.",
+   "I don't either.",
+   "I am too."
+  ],
+  "a": 0,
+  "why": "A negative sentence with be takes I'm not either, or the more formal neither am I.",
+  "ar": "جملة منفية بـ be بتاخد I'm not either، أو الأكثر رسمية neither am I.",
+  "w": [
+   "",
+   "Too never follows a negative. After not the word is either.",
+   "Don't either answers a negative with a main verb, and this sentence used be.",
+   "I am too contradicts the speaker instead of agreeing with them."
+  ]
+ },
+ {
+  "id": "g9",
+  "kind": "mc",
+  "ctx": "too / either",
+  "q": "\"I can't afford anything new.\" \"___\"",
+  "o": [
+   "I can't either.",
+   "I can't too.",
+   "I don't either.",
+   "I'm not either."
+  ],
+  "a": 0,
+  "why": "The sentence is negative and uses can, so the agreement is I can't either.",
+  "ar": "الجملة منفية وبها can، فالموافقة I can't either.",
+  "w": [
+   "",
+   "Too cannot follow a negative. After not the word is either.",
+   "Don't either answers a negative with a main verb, and this one used can.",
+   "I'm not either answers a negative with be, and this one used can."
+  ]
+ },
+ {
+  "id": "g10",
+  "kind": "mc",
+  "ctx": "too / either",
+  "q": "\"I don't watch much television.\" \"___\"",
+  "o": [
+   "I don't either.",
+   "I don't too.",
+   "I do too.",
+   "I'm not either."
+  ],
+  "a": 0,
+  "why": "A negative with do takes I don't either, or neither do I.",
+  "ar": "النفي بـ do بياخد I don't either، أو neither do I.",
+  "w": [
+   "",
+   "Too cannot follow a negative. After not the word is either.",
+   "I do too agrees with a positive sentence, and this one is negative.",
+   "I'm not either answers a negative with be, and this one used do."
+  ]
+ },
+ {
+  "id": "g11",
+  "kind": "mc",
+  "ctx": "too / either",
+  "q": "Which sentence means the same as \"Me neither\"?",
+  "o": [
+   "Neither am I.",
+   "So am I.",
+   "I am too.",
+   "Me too."
+  ],
+  "a": 0,
+  "why": "Me neither agrees with a negative, and so does neither am I.",
+  "ar": "Me neither بتوافق على جملة منفية، وكذلك neither am I.",
+  "w": [
+   "",
+   "So am I agrees with a positive sentence.",
+   "I am too agrees with a positive sentence.",
+   "Me too agrees with a positive sentence."
+  ]
+ },
+ {
+  "id": "g12",
+  "kind": "mc",
+  "ctx": "questions",
+  "q": "Where ___ your mom work?",
+  "o": [
+   "does",
+   "do",
+   "is",
+   "are"
+  ],
+  "a": 0,
+  "why": "Your mom is one person, so the question takes does and work stays plain.",
+  "ar": "مامتك شخص واحد، فالسؤال بياخد does و work تفضل زي ما هي.",
+  "w": [
+   "",
+   "Do goes with I, you, we and they. Your mom is she.",
+   "Is cannot stand before the main verb work.",
+   "Are goes with you, we and they, and it cannot stand before work."
+  ]
+ },
+ {
+  "id": "v1",
+  "kind": "mc",
+  "ctx": "Family",
+  "q": "My cousin has no brothers and sisters at all. She is an ___.",
+  "o": [
+   "only child",
+   "old child",
+   "only student",
+   "alone child"
+  ],
+  "a": 0,
+  "why": "A child with no brothers or sisters is an only child. The article is an because only starts with a vowel sound.",
+  "ar": "الطفل اللي مفيش له إخوات هو an only child. وبنستخدم an لأن only بتبدأ بصوت متحرك.",
+  "w": [
+   "",
+   "Old describes age, not how many children there are in the family.",
+   "Student is about school. Here the sentence describes her place in the family.",
+   "Alone is not used before child in English. The fixed phrase is only child."
+  ]
+ },
+ {
+  "id": "v2",
+  "kind": "mc",
+  "ctx": "Family",
+  "q": "We have no school in July and August. Those two months are the summer ___.",
+  "o": [
+   "holidays",
+   "weeknights",
+   "errands",
+   "seasons"
+  ],
+  "a": 0,
+  "why": "The long break from school in summer is the summer holidays.",
+  "ar": "الإجازة الطويلة من المدرسة في الصيف هي summer holidays.",
+  "w": [
+   "",
+   "Weeknights are the evenings from Monday to Thursday, not two whole months.",
+   "Errands are small jobs such as going to the bank or the shop.",
+   "Summer is one of the seasons, but the break itself is the holiday."
+  ]
+ },
+ {
+  "id": "v3",
+  "kind": "mc",
+  "ctx": "Study",
+  "q": "She has classes from nine to five every day and no job at all. She is a ___ student.",
+  "o": [
+   "full-time",
+   "part-time",
+   "only",
+   "free-time"
+  ],
+  "a": 0,
+  "why": "A student who studies all day and does not work is a full-time student.",
+  "ar": "الطالب اللي بيدرس طول اليوم ومبيشتغلش هو full-time student.",
+  "w": [
+   "",
+   "Part-time is the opposite: a few hours of study, often around a job.",
+   "Only is about one thing and nothing else. It does not describe how many hours you study.",
+   "Free-time is about the hours you are not working, not about a way of studying."
+  ]
+ },
+ {
+  "id": "v4",
+  "kind": "mc",
+  "ctx": "Study",
+  "q": "He works in a shop in the morning and takes classes at night. He is a ___ student.",
+  "o": [
+   "part-time",
+   "full-time",
+   "weeknight",
+   "holiday"
+  ],
+  "a": 0,
+  "why": "Study that fits around a job is part-time study.",
+  "ar": "الدراسة اللي بتتماشى مع شغل هي دراسة part-time.",
+  "w": [
+   "",
+   "Full-time would mean classes all day and no job.",
+   "Weeknight is a time of day, not a way of studying.",
+   "Holiday is a break from study, not a way of studying."
+  ]
+ },
+ {
+  "id": "v5",
+  "kind": "mc",
+  "ctx": "Study",
+  "q": "She studies English at university. English is her ___.",
+  "o": [
+   "major",
+   "season",
+   "band",
+   "holiday"
+  ],
+  "a": 0,
+  "why": "The main subject you study at university is your major.",
+  "ar": "التخصص الأساسي اللي بتدرسه في الجامعة هو الـ major.",
+  "w": [
+   "",
+   "A season is part of the year: spring, summer, autumn or winter.",
+   "A band is a group of people who play music.",
+   "A holiday is a day or a period when you do not work or study."
+  ]
+ },
+ {
+  "id": "v6",
+  "kind": "mc",
+  "ctx": "Free time",
+  "q": "On Fridays my friends and I ___ at a café near the school.",
+  "o": [
+   "get together",
+   "get up",
+   "get home",
+   "get on"
+  ],
+  "a": 0,
+  "why": "To meet people and spend time with them is to get together.",
+  "ar": "إنك تقابل ناس وتقضي وقت معاهم هو get together.",
+  "w": [
+   "",
+   "Get up means to leave your bed in the morning.",
+   "Get home means to arrive at your house.",
+   "Get on is used with a bus or a train, or about a good relationship, not about meeting at a café."
+  ]
+ },
+ {
+  "id": "v7",
+  "kind": "mc",
+  "ctx": "Free time",
+  "q": "I call my mother every Sunday and we ___ for an hour.",
+  "o": [
+   "catch up",
+   "catch a bus",
+   "catch a cold",
+   "get up"
+  ],
+  "a": 0,
+  "why": "To catch up is to talk to someone after a time apart and hear their news.",
+  "ar": "catch up معناه تتكلم مع حد بعد فترة وتحكيله أخبارك.",
+  "w": [
+   "",
+   "Catch a bus means to take a bus. You cannot do that on the phone.",
+   "Catch a cold means to become ill with a cold.",
+   "Get up is about leaving your bed, not about a phone call."
+  ]
+ },
+ {
+  "id": "v8",
+  "kind": "mc",
+  "ctx": "Free time",
+  "q": "There is a small orange fish in a bowl in her room. It is a ___.",
+  "o": [
+   "goldfish",
+   "season",
+   "club",
+   "holiday"
+  ],
+  "a": 0,
+  "why": "A small orange fish kept in a bowl is a goldfish.",
+  "ar": "السمكة الصغيرة البرتقالية اللي بتتحط في طاسة هي goldfish.",
+  "w": [
+   "",
+   "A season is one of the four parts of the year.",
+   "A club is a group of people who meet to do something together.",
+   "A holiday is a day or a period when you do not work or study."
+  ]
+ },
+ {
+  "id": "v9",
+  "kind": "mc",
+  "ctx": "Free time",
+  "q": "Spring, summer, autumn and winter are the four ___ of the year.",
+  "o": [
+   "seasons",
+   "holidays",
+   "weeknights",
+   "bands"
+  ],
+  "a": 0,
+  "why": "The four parts of the year are the seasons.",
+  "ar": "الأربع أجزاء بتاعة السنة هي seasons.",
+  "w": [
+   "",
+   "Holidays are days off. Spring and winter are not days off.",
+   "Weeknights are evenings in the working week.",
+   "Bands are groups of musicians."
+  ]
+ },
+ {
+  "id": "v10",
+  "kind": "mc",
+  "ctx": "Things in common",
+  "q": "Every time a cat comes near me, I sneeze and my eyes water. I am ___ to cats.",
+  "o": [
+   "allergic",
+   "broke",
+   "noisy",
+   "strict"
+  ],
+  "a": 0,
+  "why": "When something makes you sneeze or makes your eyes water, you are allergic to it.",
+  "ar": "لما حاجة بتخليك تعطس أو عينك تدمع، تبقى allergic ليها.",
+  "w": [
+   "",
+   "Broke means you have no money.",
+   "Noisy describes a place or a thing that makes a lot of sound. It is not used with to.",
+   "Strict describes a person who insists on the rules."
+  ]
+ },
+ {
+  "id": "v11",
+  "kind": "mc",
+  "ctx": "Things in common",
+  "q": "I cannot come to the café this week. I have no money at all. I am completely ___.",
+  "o": [
+   "broke",
+   "allergic",
+   "noisy",
+   "strict"
+  ],
+  "a": 0,
+  "why": "To be broke is to have no money at all.",
+  "ar": "تكون broke يعني مفيش معاك فلوس خالص.",
+  "w": [
+   "",
+   "Allergic is about a bad reaction to something, not about money.",
+   "Noisy is about sound.",
+   "Strict is about a person and the rules they insist on."
+  ]
+ },
+ {
+  "id": "v12",
+  "kind": "mc",
+  "ctx": "Things in common",
+  "q": "The dog next door barks from morning to night. It is very ___.",
+  "o": [
+   "noisy",
+   "broke",
+   "allergic",
+   "strict"
+  ],
+  "a": 0,
+  "why": "A thing that makes a lot of sound is noisy.",
+  "ar": "الحاجة اللي بتعمل صوت كتير هي noisy.",
+  "w": [
+   "",
+   "Broke is about having no money.",
+   "Allergic is about a bad reaction to something.",
+   "Strict describes a person who insists on the rules, not a dog that barks."
+  ]
+ }
+]
 };
 
 /* ---------- 3. LISTENING ---------- */

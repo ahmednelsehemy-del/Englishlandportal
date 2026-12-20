@@ -375,56 +375,511 @@ window.PRACTICE = {
  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
  bank: [
- mc('g1', 'be or do', '___ you come here a lot?', ['Do', 'Are', 'Does', 'Is'], 0,
- 'come is a verb, so the question takes do.', 'come فعل، فالسؤال بياخد do.'),
- mc('g2', 'be or do', '___ you a big hip-hop fan?', ['Are', 'Do', 'Does', 'Is'], 0,
- 'a fan is a noun, so the question takes be: are you.', 'a fan اسم، فالسؤال بياخد be: are you.'),
- mc('g3', 'be or do', '___ your sister live nearby?', ['Does', 'Do', 'Is', 'Are'], 0,
- 'your sister is she, so does, and live stays plain.', 'أختك = she، فبنستخدم does، و live بتفضل زي ما هي.'),
- mc('g4', 'short answers', '"Do you like jazz?" "Yes, I ___."', ['do', 'am', 'is', 'does'], 0,
- 'The short answer repeats the verb of the question: do.', 'الإجابة القصيرة بتعيد فعل السؤال: do.'),
- mc('g5', 'short answers', '"Are you a student here?" "No, I ___."', ["'m not", "don't", "doesn't", 'not'], 0,
- 'are takes I\'m not.', 'are بتاخد I\'m not.'),
- mc('g6', 'short answers', '"Does Tom cook?" "Yes, he ___."', ['does', 'do', 'is', 'cooks'], 0,
- 'does in the question, does in the answer, and cook loses its -s in the question.', 'does في السؤال و does في الإجابة، والفعل بيفقد الـ s في السؤال.'),
- mc('g7', 'short answers', '"It\'s cold tonight." "Yeah, it ___."', ['is', 'does', 'do', 'are'], 0,
- 'The opener is be, so the answer repeats is.', 'البداية بـ be، فالإجابة بتعيد is.'),
- mc('g8', 'contractions', 'Which is the contraction of "I am"?', ["I'm", 'Im', "I'am", "I is"], 0,
- 'I am becomes I\'m, with the apostrophe where the a was.', 'I am بتبقى I\'m، والأبوستروف في مكان الـ a.'),
- mc('g9', 'contractions', 'Which is the contraction of "they are not"?', ["They aren't", 'They arent', "They're not aren't", "They don't"], 0,
- 'are not becomes aren\'t. They\'re not is also correct.', 'are not بتبقى aren\'t. و They\'re not صح كمان.'),
- mc('g10', 'word order', 'Put the question in order: here / a lot / do / come / you', ['Do you come here a lot?', 'Do you here come a lot?', 'You do come here a lot?', 'Come you here a lot do?'], 0,
- 'do + you + verb + the rest.', 'do + you + الفعل + الباقي.'),
- mc('g11', 'small words', '"___, my name\'s Chris." Which word introduces new information?', ['By the way', 'Actually', 'Really', 'Either'], 0,
- 'by the way adds a new, small piece of information.', 'by the way بتضيف معلومة جديدة صغيرة.'),
- mc('g12', 'small words', '"I kind of like cold weather." "You do? ___" Which word shows surprise?', ['Really?', 'Actually?', 'Either?', 'Too?'], 0,
- 'Really? shows surprise, and you repeat the verb first: you do?', 'Really? بتوضح الاستغراب، وبتعيد الفعل الأول: you do؟'),
-
- mc('v1', 'Party words', 'There are too many people in the room. It is ___.', ['crowded', 'gorgeous', 'allergic'], 0,
- 'It gets pretty crowded on weekends.', 'بيتزحم في الويك إند.'),
- mc('v2', 'Party words', 'You love hip-hop and you know every artist. You are a big hip-hop ___.', ['fan', 'band', 'club'], 0,
- 'Are you a big hip-hop fan?', 'إنت من عشاق الهيب هوب؟'),
- mc('v3', 'Party words', 'A group of people who play music together is a ___.', ['band', 'fan', 'gym'], 0,
- 'My brother\'s in the band tonight.', 'أخويا في الباند الليلة.'),
- mc('v4', 'Food', 'A sweet cake made with soft cheese is a ___.', ['cheesecake', 'peanut', 'marathon'], 0,
- 'This cheesecake is really good.', 'التشيز كيك ده حلو قوي.'),
- mc('v5', 'Food', 'Peanuts make you ill, so you are ___ to them.', ['allergic', 'crowded', 'gorgeous'], 0,
- 'Tom\'s allergic to peanuts.', 'توم عنده حساسية من الفول السوداني.'),
- mc('v6', 'Food', 'A small nut that many people cannot eat is a ___.', ['peanut', 'cheesecake', 'band'], 0,
- 'It has peanut butter in it.', 'فيه زبدة فول سوداني.'),
- mc('v7', 'Sport', 'A race of about forty-two kilometres is a ___.', ['marathon', 'gym', 'club'], 0,
- 'Tom\'s training to run a marathon this year.', 'توم بيتدرب يجري ماراثون السنة دي.'),
- mc('v8', 'Sport', 'A place where people go to exercise is a ___.', ['gym', 'band', 'season'], 0,
- 'I just know Tom from the gym.', 'أنا أعرف توم من الجيم.'),
- mc('v9', 'Describing', 'The photographs are beautiful. They are ___.', ['gorgeous', 'crowded', 'allergic'], 0,
- 'They\'re gorgeous, the conversation says.', 'المحادثة بتقول: They\'re gorgeous.'),
- mc('v10', 'Time', 'He has a party about twelve times a year. He has one ___.', ['once a month', 'once a week', 'once a year'], 0,
- 'He has a party like once a month.', 'بيعمل حفلة تقريباً كل شهر.'),
- mc('v11', 'Small words', '"___, I\'m his sister." The word corrects what you would expect.', ['Actually', 'By the way', 'Really'], 0,
- 'actually adds a fact, often a surprising one.', 'actually بتضيف حقيقة، وغالباً مفاجئة.'),
- mc('v12', 'Small words', '"I kind of like cold weather." Which word makes it softer, not stronger?', ['kind of', 'really', 'very'], 0,
- 'kind of makes it softer: a little.', 'kind of بتلطف المعنى: شوية.')
- ]
+ {
+  "id": "g1",
+  "kind": "mc",
+  "ctx": "be or do",
+  "q": "___ you come here a lot?",
+  "o": [
+   "Do",
+   "Are",
+   "Does",
+   "Is"
+  ],
+  "a": 0,
+  "why": "Come is a main verb, so the question takes do: do you come.",
+  "ar": "come فعل أساسي، فالسؤال بياخد do: do you come.",
+  "w": [
+   "",
+   "Are needs a noun or an adjective after it, not the verb come.",
+   "Does goes with he, she and it, not with you.",
+   "Is goes with he, she and it, and it cannot stand before come."
+  ]
+ },
+ {
+  "id": "g2",
+  "kind": "mc",
+  "ctx": "be or do",
+  "q": "___ you a big hip-hop fan?",
+  "o": [
+   "Are",
+   "Do",
+   "Does",
+   "Is"
+  ],
+  "a": 0,
+  "why": "A fan is a noun, so the question uses be: are you a fan.",
+  "ar": "fan اسم، فالسؤال بياخد be: are you a fan.",
+  "w": [
+   "",
+   "Do needs a main verb, and there is none in this sentence.",
+   "Does goes with he, she and it, not with you.",
+   "Is goes with he, she and it. With you the form is are."
+  ]
+ },
+ {
+  "id": "g3",
+  "kind": "mc",
+  "ctx": "be or do",
+  "q": "___ your sister live nearby?",
+  "o": [
+   "Does",
+   "Do",
+   "Is",
+   "Are"
+  ],
+  "a": 0,
+  "why": "Your sister is she, so the question takes does and live stays plain.",
+  "ar": "أختك = she، فالسؤال بياخد does و live تفضل زي ما هي.",
+  "w": [
+   "",
+   "Do goes with I, you, we and they. Your sister is she.",
+   "Is cannot stand before the main verb live.",
+   "Are goes with you, we and they, and it cannot stand before live."
+  ]
+ },
+ {
+  "id": "g4",
+  "kind": "mc",
+  "ctx": "short answers",
+  "q": "\"Do you like jazz?\" \"Yes, I ___.\"",
+  "o": [
+   "do",
+   "am",
+   "is",
+   "does"
+  ],
+  "a": 0,
+  "why": "The question used do, so the short answer repeats do.",
+  "ar": "السؤال كان بـ do، فالإجابة القصيرة بتعيد do.",
+  "w": [
+   "",
+   "Am answers a question with be, and this one used do.",
+   "Is goes with he, she and it, and it answers a question with be.",
+   "Does goes with he, she and it, not with I."
+  ]
+ },
+ {
+  "id": "g5",
+  "kind": "mc",
+  "ctx": "short answers",
+  "q": "\"Are you a student here?\" \"No, I ___.\"",
+  "o": [
+   "'m not",
+   "don't",
+   "doesn't",
+   "not"
+  ],
+  "a": 0,
+  "why": "The question used are, so the negative short answer is I'm not.",
+  "ar": "السؤال كان بـ are، فالنفي القصير I'm not.",
+  "w": [
+   "",
+   "Don't answers a question with a main verb, and this one used be.",
+   "Doesn't goes with he, she and it, and it answers a question with a main verb.",
+   "Not cannot stand alone as an answer. English needs the verb with it."
+  ]
+ },
+ {
+  "id": "g6",
+  "kind": "mc",
+  "ctx": "short answers",
+  "q": "\"Does Tom cook?\" \"Yes, he ___.\"",
+  "o": [
+   "does",
+   "do",
+   "is",
+   "cooks"
+  ],
+  "a": 0,
+  "why": "The question used does, so the answer repeats does. Cook stays plain.",
+  "ar": "السؤال كان بـ does، فالإجابة بتعيد does. و cook تفضل زي ما هي.",
+  "w": [
+   "",
+   "Do goes with I, you, we and they, not with he.",
+   "Is answers a question with be, and this one has the main verb cook.",
+   "Cooks repeats the whole verb. A short answer repeats only the auxiliary."
+  ]
+ },
+ {
+  "id": "g7",
+  "kind": "mc",
+  "ctx": "short answers",
+  "q": "\"It's cold tonight.\" \"Yeah, it ___.\"",
+  "o": [
+   "is",
+   "does",
+   "do",
+   "are"
+  ],
+  "a": 0,
+  "why": "The sentence used be, so the answer repeats is.",
+  "ar": "الجملة كان فيها be، فالإجابة بتعيد is.",
+  "w": [
+   "",
+   "Does answers a sentence with a main verb, and this one has be.",
+   "Do goes with I, you, we and they, not with it.",
+   "Are goes with you, we and they, not with it."
+  ]
+ },
+ {
+  "id": "g8",
+  "kind": "mc",
+  "ctx": "contractions",
+  "q": "___ a student here, and my sister is too.",
+  "o": [
+   "I'm",
+   "Im",
+   "I'am",
+   "I is"
+  ],
+  "a": 0,
+  "why": "I am becomes I'm, with the apostrophe where the a was.",
+  "ar": "I am بتبقى I'm، والفاصلة بتاخد مكان الـ a.",
+  "w": [
+   "",
+   "Im has no apostrophe. A contraction always keeps one.",
+   "I'am puts the apostrophe in the wrong place. It replaces the a, not the space.",
+   "I is is wrong: I takes am."
+  ]
+ },
+ {
+  "id": "g9",
+  "kind": "mc",
+  "ctx": "contractions",
+  "q": "They ___ coming to the party tonight.",
+  "o": [
+   "aren't",
+   "are'nt",
+   "arent",
+   "don't"
+  ],
+  "a": 0,
+  "why": "Are not becomes aren't, with the apostrophe where the o was.",
+  "ar": "are not بتبقى aren't، والفاصلة بتاخد مكان الـ o.",
+  "w": [
+   "",
+   "Are'nt puts the apostrophe in the wrong place.",
+   "Arent has no apostrophe. A contraction always keeps one.",
+   "Don't would need a main verb after it, and coming already has be."
+  ]
+ },
+ {
+  "id": "g10",
+  "kind": "mc",
+  "ctx": "word order",
+  "q": "Put the question in order: here / a lot / do / come / you",
+  "o": [
+   "Do you come here a lot?",
+   "Do you here come a lot?",
+   "You do come here a lot?",
+   "Come you here a lot do?"
+  ],
+  "a": 0,
+  "why": "A question with do is do + the person + the verb + the rest: do you come here a lot.",
+  "ar": "السؤال بـ do بيبقى do + الشخص + الفعل + الباقي: do you come here a lot.",
+  "w": [
+   "",
+   "Here cannot come before the verb. The verb follows the person.",
+   "A question with do needs do at the front, before the person.",
+   "Do goes at the front of the question, never at the end."
+  ]
+ },
+ {
+  "id": "g11",
+  "kind": "mc",
+  "ctx": "small words",
+  "q": "You have just met someone, and you add one more thing about yourself: \"___, my name's Chris.\"",
+  "o": [
+   "By the way",
+   "Actually",
+   "Really",
+   "Either"
+  ],
+  "a": 0,
+  "why": "By the way adds a small new piece of information.",
+  "ar": "By the way بتضيف معلومة صغيرة جديدة.",
+  "w": [
+   "",
+   "Actually corrects something, and here nothing is being corrected.",
+   "Really shows surprise, not a new piece of information.",
+   "Either agrees with a negative sentence, and this sentence is not negative."
+  ]
+ },
+ {
+  "id": "g12",
+  "kind": "mc",
+  "ctx": "small words",
+  "q": "\"I kind of like cold weather.\" \"You do? ___\"",
+  "o": [
+   "Really?",
+   "Actually?",
+   "Either?",
+   "Too?"
+  ],
+  "a": 0,
+  "why": "Really? shows surprise at what the other person said.",
+  "ar": "Really? بتوري الاستغراب من كلام الشخص التاني.",
+  "w": [
+   "",
+   "Actually? is not used to show surprise. Actually corrects or adds a fact.",
+   "Either is not a question on its own. It agrees with a negative.",
+   "Too is not a question. It agrees with a positive sentence."
+  ]
+ },
+ {
+  "id": "v1",
+  "kind": "mc",
+  "ctx": "Party words",
+  "q": "There were two hundred people in one small room and we could not move. It was very ___.",
+  "o": [
+   "crowded",
+   "gorgeous",
+   "allergic",
+   "noisy"
+  ],
+  "a": 0,
+  "why": "A place with too many people in it is crowded.",
+  "ar": "المكان اللي فيه ناس كتير أوي بيبقى crowded.",
+  "w": [
+   "",
+   "Gorgeous means very beautiful. It describes how something looks.",
+   "Allergic is about a bad reaction to something, and it takes to.",
+   "Noisy is about sound. The sentence is about the number of people."
+  ]
+ },
+ {
+  "id": "v2",
+  "kind": "mc",
+  "ctx": "Party words",
+  "q": "She goes to every concert and knows all the songs. She is a big ___.",
+  "o": [
+   "fan",
+   "band",
+   "club",
+   "gym"
+  ],
+  "a": 0,
+  "why": "A person who loves a kind of music and follows it is a fan.",
+  "ar": "الشخص اللي بيحب نوع موسيقى وبيتابعه هو fan.",
+  "w": [
+   "",
+   "A band is the group that plays the music, not the person listening.",
+   "A club is a group people join, or a place people go at night.",
+   "A gym is a place where people exercise."
+  ]
+ },
+ {
+  "id": "v3",
+  "kind": "mc",
+  "ctx": "Party words",
+  "q": "Four people are playing music together at the party. They are a ___.",
+  "o": [
+   "band",
+   "fan",
+   "gym",
+   "club"
+  ],
+  "a": 0,
+  "why": "A group of people who play music together is a band.",
+  "ar": "مجموعة الناس اللي بيعزفوا مع بعض هي band.",
+  "w": [
+   "",
+   "A fan is one person who loves the music.",
+   "A gym is a place where people exercise.",
+   "A club is a group people join, or a place people go at night."
+  ]
+ },
+ {
+  "id": "v4",
+  "kind": "mc",
+  "ctx": "Food",
+  "q": "For dessert we had a sweet cake made with soft cheese. It was a ___.",
+  "o": [
+   "cheesecake",
+   "peanut",
+   "marathon",
+   "gym"
+  ],
+  "a": 0,
+  "why": "A sweet cake made with soft cheese is a cheesecake.",
+  "ar": "الكيكة الحلوة اللي بتتعمل بجبنة طرية هي cheesecake.",
+  "w": [
+   "",
+   "A peanut is a small nut, not a cake.",
+   "A marathon is a race of about forty-two kilometres.",
+   "A gym is a place where people exercise."
+  ]
+ },
+ {
+  "id": "v5",
+  "kind": "mc",
+  "ctx": "Food",
+  "q": "Every time he eats peanuts he becomes ill. He is ___ to them.",
+  "o": [
+   "allergic",
+   "crowded",
+   "gorgeous",
+   "broke"
+  ],
+  "a": 0,
+  "why": "When a food makes you ill, you are allergic to it.",
+  "ar": "لما أكل بيخليك تعبان، تبقى allergic ليه.",
+  "w": [
+   "",
+   "Crowded describes a place with too many people in it.",
+   "Gorgeous means very beautiful.",
+   "Broke means having no money."
+  ]
+ },
+ {
+  "id": "v6",
+  "kind": "mc",
+  "ctx": "Food",
+  "q": "It is a small nut, and some people cannot eat it at all. It is a ___.",
+  "o": [
+   "peanut",
+   "cheesecake",
+   "band",
+   "gym"
+  ],
+  "a": 0,
+  "why": "The small nut that many people cannot eat is a peanut.",
+  "ar": "البندقة الصغيرة اللي ناس كتير مش بتقدر تاكلها هي peanut.",
+  "w": [
+   "",
+   "A cheesecake is a sweet cake, not a nut.",
+   "A band is a group of people who play music.",
+   "A gym is a place where people exercise."
+  ]
+ },
+ {
+  "id": "v7",
+  "kind": "mc",
+  "ctx": "Sport",
+  "q": "She ran forty-two kilometres on Sunday. She ran a ___.",
+  "o": [
+   "marathon",
+   "gym",
+   "club",
+   "season"
+  ],
+  "a": 0,
+  "why": "A race of about forty-two kilometres is a marathon.",
+  "ar": "سباق حوالي ٤٢ كيلومتر هو marathon.",
+  "w": [
+   "",
+   "A gym is a place, not a race.",
+   "A club is a group people join.",
+   "A season is one of the four parts of the year."
+  ]
+ },
+ {
+  "id": "v8",
+  "kind": "mc",
+  "ctx": "Sport",
+  "q": "He goes there every morning to exercise. It is a ___.",
+  "o": [
+   "gym",
+   "band",
+   "club",
+   "marathon"
+  ],
+  "a": 0,
+  "why": "A place where people go to exercise is a gym.",
+  "ar": "المكان اللي الناس بتروحه عشان تتمرن هو gym.",
+  "w": [
+   "",
+   "A band is a group of people who play music.",
+   "A club is a group people join, or a place people go at night.",
+   "A marathon is a race, not a place."
+  ]
+ },
+ {
+  "id": "v9",
+  "kind": "mc",
+  "ctx": "Describing",
+  "q": "The photographs of the party are beautiful. They are ___.",
+  "o": [
+   "gorgeous",
+   "crowded",
+   "allergic",
+   "broke"
+  ],
+  "a": 0,
+  "why": "Gorgeous means very beautiful.",
+  "ar": "gorgeous معناها جميل جداً.",
+  "w": [
+   "",
+   "Crowded describes a place with too many people, not how a photograph looks.",
+   "Allergic is about a bad reaction to something.",
+   "Broke means having no money."
+  ]
+ },
+ {
+  "id": "v10",
+  "kind": "mc",
+  "ctx": "Time",
+  "q": "He has a party about twelve times a year. He has one ___.",
+  "o": [
+   "once a month",
+   "once a week",
+   "once a year",
+   "every day"
+  ],
+  "a": 0,
+  "why": "Twelve times a year is once a month.",
+  "ar": "١٢ مرة في السنة يعني مرة كل شهر.",
+  "w": [
+   "",
+   "Once a week would be about fifty-two times a year.",
+   "Once a year would be one party, not twelve.",
+   "Every day would be about three hundred and sixty-five."
+  ]
+ },
+ {
+  "id": "v11",
+  "kind": "mc",
+  "ctx": "Small words",
+  "q": "Someone thinks you are a student, and you correct them: \"___, I'm the teacher.\"",
+  "o": [
+   "Actually",
+   "By the way",
+   "Really",
+   "Either"
+  ],
+  "a": 0,
+  "why": "Actually corrects what someone believes, often gently.",
+  "ar": "Actually بتصحح اللي حد فاكره، وبتخفف التصحيح.",
+  "w": [
+   "",
+   "By the way adds a new piece of information; it does not correct.",
+   "Really shows surprise. It does not correct anyone.",
+   "Either agrees with a negative sentence."
+  ]
+ },
+ {
+  "id": "v12",
+  "kind": "mc",
+  "ctx": "Small words",
+  "q": "I ___ like cold weather, but only a little.",
+  "o": [
+   "kind of",
+   "really",
+   "very",
+   "too"
+  ],
+  "a": 0,
+  "why": "Kind of makes the sentence softer: a little, not very much.",
+  "ar": "kind of بتلطّف الجملة: شوية، مش أوي.",
+  "w": [
+   "",
+   "Really makes it stronger, and the sentence says only a little.",
+   "Very makes it stronger too.",
+   "Too before like would mean also, and the sentence does not mean also."
+  ]
+ }
+]
 };
 
 /* ---------- 3. LISTENING: a new conversation, same target language ---------- */
