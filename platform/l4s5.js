@@ -169,56 +169,511 @@ window.PRACTICE = {
  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
  bank: [
- mc('g1', 'simple or continuous', 'I generally ___ a lot of junk food.', ["don't eat", "am not eating", "not eat"], 0,
- 'generally makes it a habit, so the simple present.', 'generally بتخليها عادة، فمضارع بسيط.'),
- mc('g2', 'simple or continuous', 'Right now I ___ karate.', ['am doing', 'do', 'doing'], 0,
- 'right now means around this time, so the continuous.', 'right now يعني دلوقتي، فمستمر.'),
- mc('g3', 'simple or continuous', 'I ___ for exams this month, so I am eating a lot of snacks.', ['am studying', 'study', 'studies'], 0,
- 'this month is temporary, so the continuous.', 'this month فترة مؤقتة، فمستمر.'),
- mc('g4', 'simple or continuous', 'She ___ everywhere because she does not have a car.', ['walks', 'is walking', 'walk'], 0,
- 'A general fact about her, so the simple present with -s.', 'حقيقة عامة عنها، فمضارع بسيط بـ s.'),
- mc('g5', 'simple or continuous', 'We ___ swimming every other day.', ['go', 'are going', 'goes'], 0,
- 'every other day is a habit, so the simple present.', 'every other day عادة، فمضارع بسيط.'),
- mc('g6', 'simple or continuous', 'I ___ any exercise at all right now.', ["'m not getting", "don't get", "not getting"], 0,
- 'right now, and the negative of the continuous.', 'دلوقتي، ونفي المستمر.'),
- mc('g7', 'frequency', 'We go swimming ___: Monday, Wednesday, Friday.', ['every other day', 'once in a while', 'hardly ever'], 0,
- 'every other day is one day yes, one day no.', 'every other day يعني يوم ويوم.'),
- mc('g8', 'frequency', '___ we go hiking, maybe twice a year.', ['Once in a while', 'Always', 'Every day'], 0,
- 'once in a while means sometimes, not often.', 'once in a while يعني من وقت للتاني.'),
- mc('g9', 'frequency', 'I ___ get headaches. Almost never.', ['hardly ever', 'always', 'often'], 0,
- 'hardly ever means almost never.', 'hardly ever يعني تقريباً أبداً.'),
- mc('g10', 'habits', 'You eat less fast food than before, but you still eat some. You ___ it.', ['cut down on', 'give up', 'take up'], 0,
- 'cut down on = do less of it.', 'cut down on يعني أقلل منه.'),
- mc('g11', 'habits', 'You stop coffee completely. You ___ it.', ['give up', 'cut down on', 'get over'], 0,
- 'give up = stop completely.', 'give up يعني أبطل خالص.'),
- mc('g12', 'if / when', '___ I get a bad cold, I drink hot vinegar with honey.', ['If', 'Because of', 'During'], 0,
- 'if introduces the situation.', 'if بتقدم الحالة.'),
-
- mc('v1', 'Health', 'Food like burgers and chips, quick and not healthy, is ___.', ['junk food', 'a checkup', 'a snack'], 0,
- 'I generally don\'t eat a lot of junk food.', 'عموماً ما باكلش أكل سريع كتير.'),
- mc('v2', 'Health', 'You exercise and your body looks good. You are ___.', ['in shape', 'in stress', 'in a fever'], 0,
- 'It\'s getting me in shape quick.', 'بيدخلني في الفورمة بسرعة.'),
- mc('v3', 'Health', 'You want to be thinner, so you try to ___ weight.', ['lose', 'cut', 'give'], 0,
- 'I\'m trying to lose weight.', 'بحاول أخس.'),
- mc('v4', 'Health', 'A doctor looks at you once a year. You get a ___.', ['checkup', 'cough', 'snack'], 0,
- 'Get a checkup once a year.', 'كشف مرة في السنة.'),
- mc('v5', 'Health', 'You have a lot of work and worry. You are under ___.', ['stress', 'shape', 'weight'], 0,
- 'Take regular breaks to cope with stress.', 'خد فترات راحة عشان تتعامل مع الضغط.'),
- mc('v6', 'Aches', 'Your head hurts. You have a ___.', ['headache', 'stomachache', 'toothache'], 0,
- 'I hardly ever get headaches.', 'تقريباً ما بصدعش.'),
- mc('v7', 'Aches', 'Your throat hurts and you cannot speak well. You have a sore ___.', ['throat', 'cough', 'fever'], 0,
- 'I have a cold and a sore throat.', 'عندي برد وزور وجعني.'),
- mc('v8', 'Aches', 'Your body is hot and you think you are getting the flu. You have a ___.', ['fever', 'cough', 'cold'], 0,
- 'I have a fever. I think I\'m getting the flu.', 'عندي سخونية. أظن جالي أنفلونزا.'),
- mc('v9', 'Aches', 'Air comes out of your chest with a loud sound. You have a ___.', ['cough', 'fever', 'checkup'], 0,
- 'I have a bad cough.', 'عندي كحة وحشة.'),
- mc('v10', 'Aches', 'Flowers make you sneeze and your eyes itch. You have ___.', ['allergies', 'a cold', 'a fever'], 0,
- 'I have allergies.', 'عندي حساسية.'),
- mc('v11', 'Aches', 'You eat shellfish and you feel sick. Shellfish does not ___ you.', ['agree with', 'cut down on', 'work out'], 0,
- 'Food that makes you ill does not agree with you.', 'الأكل اللي بيتعبك مش موافق لك.'),
- mc('v12', 'Habits', 'You play video games all night. That is an ___ habit.', ['unhealthy', 'unlucky', 'unhappy'], 0,
- 'This session asks about unhealthy habits.', 'الجلسة بيسأل عن العادات المش صحية.')
- ]
+ {
+  "id": "g1",
+  "kind": "mc",
+  "ctx": "simple or continuous",
+  "q": "I generally ___ a lot of junk food.",
+  "o": [
+   "don't eat",
+   "am not eating",
+   "not eat",
+   "doesn't eat"
+  ],
+  "a": 0,
+  "why": "Generally marks a habit, so the simple present with don't.",
+  "ar": "generally بتدل على عادة، فالـ simple present بـ don't.",
+  "w": [
+   "",
+   "Generally is a habit, not something happening now, so the continuous does not fit.",
+   "Not eat has no auxiliary. English needs do not.",
+   "Doesn't goes with he, she and it, not with I."
+  ]
+ },
+ {
+  "id": "g2",
+  "kind": "mc",
+  "ctx": "simple or continuous",
+  "q": "Right now I ___ karate.",
+  "o": [
+   "am doing",
+   "do",
+   "doing",
+   "does"
+  ],
+  "a": 0,
+  "why": "Right now means these days, so the present continuous: am doing.",
+  "ar": "right now معناها الأيام دي، فالـ present continuous: am doing.",
+  "w": [
+   "",
+   "Right now is temporary, so the simple present does not fit.",
+   "Doing has no auxiliary. English needs am.",
+   "Does goes with he, she and it, not with I."
+  ]
+ },
+ {
+  "id": "g3",
+  "kind": "mc",
+  "ctx": "simple or continuous",
+  "q": "I ___ for exams this month, so I am eating a lot of snacks.",
+  "o": [
+   "am studying",
+   "study",
+   "studies",
+   "studied"
+  ],
+  "a": 0,
+  "why": "This month is a temporary period, so the continuous: am studying.",
+  "ar": "this month فترة مؤقتة، فالـ continuous: am studying.",
+  "w": [
+   "",
+   "This month is temporary, so the simple present does not fit here.",
+   "Studies goes with he, she and it, not with I.",
+   "Studied is the past, and the sentence is about this month."
+  ]
+ },
+ {
+  "id": "g4",
+  "kind": "mc",
+  "ctx": "simple or continuous",
+  "q": "She ___ everywhere because she does not have a car.",
+  "o": [
+   "walks",
+   "is walking",
+   "walk",
+   "walking"
+  ],
+  "a": 0,
+  "why": "A general fact about her takes the simple present, and she adds -s: walks.",
+  "ar": "حقيقة عامة عنها بتاخد simple present، و she بتزود -s: walks.",
+  "w": [
+   "",
+   "A general fact is not something happening now, so the continuous does not fit.",
+   "Walk goes with I, you, we and they. She needs -s.",
+   "Walking has no auxiliary."
+  ]
+ },
+ {
+  "id": "g5",
+  "kind": "mc",
+  "ctx": "simple or continuous",
+  "q": "We ___ swimming every other day.",
+  "o": [
+   "go",
+   "are going",
+   "goes",
+   "going"
+  ],
+  "a": 0,
+  "why": "Every other day is a habit, so the simple present: go.",
+  "ar": "every other day عادة، فالـ simple present: go.",
+  "w": [
+   "",
+   "Every other day is a habit, so the continuous does not fit.",
+   "Goes goes with he, she and it, not with we.",
+   "Going has no auxiliary."
+  ]
+ },
+ {
+  "id": "g6",
+  "kind": "mc",
+  "ctx": "simple or continuous",
+  "q": "I ___ any exercise at all right now.",
+  "o": [
+   "'m not getting",
+   "don't get",
+   "not getting",
+   "isn't getting"
+  ],
+  "a": 0,
+  "why": "Right now is temporary, and the negative continuous is I'm not getting.",
+  "ar": "right now مؤقت، والنفي المستمر هو I'm not getting.",
+  "w": [
+   "",
+   "Right now is temporary, so the simple present does not fit.",
+   "Not getting has no auxiliary.",
+   "Isn't goes with he, she and it, not with I."
+  ]
+ },
+ {
+  "id": "g7",
+  "kind": "mc",
+  "ctx": "frequency",
+  "q": "We go swimming ___: Monday, Wednesday, Friday.",
+  "o": [
+   "every other day",
+   "once in a while",
+   "hardly ever",
+   "always"
+  ],
+  "a": 0,
+  "why": "Every other day is one day on, one day off: Monday, Wednesday, Friday.",
+  "ar": "every other day يعني يوم ويوم: الاثنين والأربع والجمعة.",
+  "w": [
+   "",
+   "Once in a while means sometimes, and these are three fixed days a week.",
+   "Hardly ever means almost never, and this is three times a week.",
+   "Always would mean every day."
+  ]
+ },
+ {
+  "id": "g8",
+  "kind": "mc",
+  "ctx": "frequency",
+  "q": "___ we go hiking, maybe twice a year.",
+  "o": [
+   "Once in a while",
+   "Always",
+   "Every day",
+   "Every other day"
+  ],
+  "a": 0,
+  "why": "Twice a year is occasionally, which is once in a while.",
+  "ar": "مرتين في السنة يعني من وقت للتاني، وده once in a while.",
+  "w": [
+   "",
+   "Always contradicts twice a year.",
+   "Every day contradicts twice a year.",
+   "Every other day would be about a hundred and eighty times a year."
+  ]
+ },
+ {
+  "id": "g9",
+  "kind": "mc",
+  "ctx": "frequency",
+  "q": "I ___ get headaches. Almost never.",
+  "o": [
+   "hardly ever",
+   "always",
+   "often",
+   "every other day"
+  ],
+  "a": 0,
+  "why": "Hardly ever means almost never.",
+  "ar": "hardly ever معناها تقريباً أبداً.",
+  "w": [
+   "",
+   "Always contradicts almost never.",
+   "Often contradicts almost never.",
+   "Every other day contradicts almost never."
+  ]
+ },
+ {
+  "id": "g10",
+  "kind": "mc",
+  "ctx": "habits",
+  "q": "You eat less fast food than before, but you still eat some. You ___.",
+  "o": [
+   "cut down on it",
+   "give it up",
+   "take it up",
+   "get over it"
+  ],
+  "a": 0,
+  "why": "Cut down on means do less of it, which is what the sentence describes.",
+  "ar": "cut down on معناها تقلل منه، وده اللي الجملة بتقوله.",
+  "w": [
+   "",
+   "Give up means stop completely, and you still eat some.",
+   "Take up means start doing it, and you are eating less, not more.",
+   "Get over means recover from an illness."
+  ]
+ },
+ {
+  "id": "g11",
+  "kind": "mc",
+  "ctx": "habits",
+  "q": "You stop coffee completely. You ___.",
+  "o": [
+   "give it up",
+   "cut down on it",
+   "get over it",
+   "take it up"
+  ],
+  "a": 0,
+  "why": "Give up means stop completely.",
+  "ar": "give up معناها تبطل خالص.",
+  "w": [
+   "",
+   "Cut down on means do less, not stop completely.",
+   "Get over means recover from an illness.",
+   "Take up means start doing something."
+  ]
+ },
+ {
+  "id": "g12",
+  "kind": "mc",
+  "ctx": "if / when",
+  "q": "___ I get a bad cold, I drink hot vinegar with honey.",
+  "o": [
+   "If",
+   "Because of",
+   "During",
+   "Until"
+  ],
+  "a": 0,
+  "why": "If introduces the situation that brings the result.",
+  "ar": "if بتقدم الموقف اللي بيجيب النتيجة.",
+  "w": [
+   "",
+   "Because of comes before a noun, not before a whole sentence.",
+   "During comes before a noun such as the winter, not before a sentence.",
+   "Until would mean you keep drinking it up to the cold, not when it happens."
+  ]
+ },
+ {
+  "id": "v1",
+  "kind": "mc",
+  "ctx": "Health",
+  "q": "Burgers and chips are quick to buy and bad for you. They are ___.",
+  "o": [
+   "junk food",
+   "a checkup",
+   "a snack",
+   "a fever"
+  ],
+  "a": 0,
+  "why": "Food that is quick and unhealthy is junk food.",
+  "ar": "الأكل السريع وغير الصحي هو junk food.",
+  "w": [
+   "",
+   "A checkup is an examination by a doctor.",
+   "A snack is a small amount of food between meals; it is not about being unhealthy.",
+   "A fever is a high body temperature."
+  ]
+ },
+ {
+  "id": "v2",
+  "kind": "mc",
+  "ctx": "Health",
+  "q": "She exercises every day and her body looks strong and good. She is ___.",
+  "o": [
+   "in shape",
+   "in stress",
+   "in a fever",
+   "in a cough"
+  ],
+  "a": 0,
+  "why": "To be in shape is to be fit and strong.",
+  "ar": "تكون in shape يعني ليقاقتك حلوة وقويتك كويسة.",
+  "w": [
+   "",
+   "In stress is not the phrase; the phrase is under stress.",
+   "In a fever is not English; you have a fever.",
+   "In a cough is not English; you have a cough."
+  ]
+ },
+ {
+  "id": "v3",
+  "kind": "mc",
+  "ctx": "Health",
+  "q": "He wants to be thinner, so he is trying to ___ weight.",
+  "o": [
+   "lose",
+   "cut",
+   "give",
+   "take"
+  ],
+  "a": 0,
+  "why": "Lose weight is the phrase for becoming thinner.",
+  "ar": "lose weight هي العبارة اللي معناها تخس.",
+  "w": [
+   "",
+   "Cut is used with down on for habits, not with weight.",
+   "Give is used with up for stopping something.",
+   "Take is used with up for starting something."
+  ]
+ },
+ {
+  "id": "v4",
+  "kind": "mc",
+  "ctx": "Health",
+  "q": "Once a year a doctor examines you to see that all is well. You get a ___.",
+  "o": [
+   "checkup",
+   "cough",
+   "snack",
+   "fever"
+  ],
+  "a": 0,
+  "why": "A yearly examination by a doctor is a checkup.",
+  "ar": "الفحص السنوي عند الدكتور هو checkup.",
+  "w": [
+   "",
+   "A cough is a health problem, not an examination.",
+   "A snack is a small amount of food.",
+   "A fever is a high body temperature."
+  ]
+ },
+ {
+  "id": "v5",
+  "kind": "mc",
+  "ctx": "Health",
+  "q": "She has too much work and too much worry. She is under ___.",
+  "o": [
+   "stress",
+   "shape",
+   "weight",
+   "a checkup"
+  ],
+  "a": 0,
+  "why": "Too much work and worry puts you under stress.",
+  "ar": "شغل كتير وقلق كتير بيحطك تحت stress.",
+  "w": [
+   "",
+   "In shape is about being fit, and the phrase is in shape, not under shape.",
+   "Weight is about how heavy you are.",
+   "A checkup is an examination by a doctor."
+  ]
+ },
+ {
+  "id": "v6",
+  "kind": "mc",
+  "ctx": "Aches",
+  "q": "My head hurts. I have a ___.",
+  "o": [
+   "headache",
+   "stomachache",
+   "toothache",
+   "sore throat"
+  ],
+  "a": 0,
+  "why": "Pain in the head is a headache.",
+  "ar": "وجع الراس هو headache.",
+  "w": [
+   "",
+   "A stomachache is pain in the stomach.",
+   "A toothache is pain in a tooth.",
+   "A sore throat is pain in the throat."
+  ]
+ },
+ {
+  "id": "v7",
+  "kind": "mc",
+  "ctx": "Aches",
+  "q": "My throat hurts and it is hard to speak. I have a ___.",
+  "o": [
+   "sore throat",
+   "cough",
+   "fever",
+   "headache"
+  ],
+  "a": 0,
+  "why": "A throat that hurts is a sore throat.",
+  "ar": "الزور اللي بيوجع هو sore throat.",
+  "w": [
+   "",
+   "A cough is air coming out of the chest with a loud sound.",
+   "A fever is a high body temperature.",
+   "A headache is pain in the head."
+  ]
+ },
+ {
+  "id": "v8",
+  "kind": "mc",
+  "ctx": "Aches",
+  "q": "My body is very hot and I think I am getting the flu. I have a ___.",
+  "o": [
+   "fever",
+   "cough",
+   "cold",
+   "headache"
+  ],
+  "a": 0,
+  "why": "A body that is too hot with the flu is a fever.",
+  "ar": "الجسم السخن أوي مع الإنفلونزا معناه fever.",
+  "w": [
+   "",
+   "A cough is air coming out of the chest with a loud sound.",
+   "A cold gives you a runny nose, but the sentence is about heat.",
+   "A headache is pain in the head, not heat."
+  ]
+ },
+ {
+  "id": "v9",
+  "kind": "mc",
+  "ctx": "Aches",
+  "q": "Air comes out of my chest with a loud sound. I have a bad ___.",
+  "o": [
+   "cough",
+   "fever",
+   "checkup",
+   "cold"
+  ],
+  "a": 0,
+  "why": "Air coming out with a loud sound is a cough.",
+  "ar": "الهوا اللي بيطلع بصوت عالي هو cough.",
+  "w": [
+   "",
+   "A fever is a high body temperature.",
+   "A checkup is an examination by a doctor.",
+   "A cold is an illness with a runny nose, not a sound."
+  ]
+ },
+ {
+  "id": "v10",
+  "kind": "mc",
+  "ctx": "Aches",
+  "q": "Flowers make me sneeze and my eyes itch. I have ___.",
+  "o": [
+   "allergies",
+   "a cold",
+   "a fever",
+   "a cough"
+  ],
+  "a": 0,
+  "why": "Sneezing and itching eyes from flowers are allergies.",
+  "ar": "العطس وحكة العين من الزهور هي allergies.",
+  "w": [
+   "",
+   "A cold is an illness you catch from someone, not a reaction to flowers.",
+   "A fever is a high body temperature.",
+   "A cough is air coming out with a loud sound."
+  ]
+ },
+ {
+  "id": "v11",
+  "kind": "mc",
+  "ctx": "Aches",
+  "q": "Shellfish makes me ill. Shellfish does not ___ me.",
+  "o": [
+   "agree with",
+   "cut down on",
+   "work out",
+   "get over"
+  ],
+  "a": 0,
+  "why": "Food that makes you ill does not agree with you.",
+  "ar": "الأكل اللي بيعيّشك مش بيتفق معاك: does not agree with you.",
+  "w": [
+   "",
+   "Cut down on is about doing less of something.",
+   "Work out means exercise, or to end well.",
+   "Get over means recover from an illness."
+  ]
+ },
+ {
+  "id": "v12",
+  "kind": "mc",
+  "ctx": "Habits",
+  "q": "He plays video games all night and sleeps three hours. That is an ___ habit.",
+  "o": [
+   "unhealthy",
+   "unlucky",
+   "unhappy",
+   "unkind"
+  ],
+  "a": 0,
+  "why": "A habit that is bad for your health is unhealthy.",
+  "ar": "العادة اللي بتضر صحتك هي unhealthy.",
+  "w": [
+   "",
+   "Unlucky is about luck, not health.",
+   "Unhappy is about feelings.",
+   "Unkind is about how you treat people."
+  ]
+ }
+]
 };
 
 /* ---------- 3. LISTENING: a new conversation, same target language ---------- */

@@ -324,102 +324,511 @@ window.PRACTICE = {
  grammarIds: ['g1', 'g2', 'g3', 'g4', 'g5', 'g6', 'g7', 'g8', 'g9', 'g10', 'g11', 'g12'],
  vocabIds: ['v1', 'v2', 'v3', 'v4', 'v5', 'v6', 'v7', 'v8', 'v9', 'v10', 'v11', 'v12'],
  bank: [
- { id: 'g1', kind: 'mc', ctx: 'if / when',
- q: 'Which sentence has the comma in the right place?',
- o: ['If you feel stressed, take a break.', 'If you feel stressed take a break.', 'If, you feel stressed take a break.'],
- a: 0, why: 'The if clause comes first, so a comma follows it.', ar: 'جملة if جت الأول، فبعدها فاصلة.' },
- { id: 'g2', kind: 'mc', ctx: 'if / when',
- q: 'Which sentence needs no comma?',
- o: ['Take a break if you feel stressed.', 'Take a break, if you feel stressed.', 'Take a break if, you feel stressed.'],
- a: 0, why: 'The if clause comes second, so no comma.', ar: 'جملة if جت في الآخر، فمفيش فاصلة.' },
- { id: 'g3', kind: 'mc', ctx: 'if / when',
- q: 'When you feel stressed ___ go to the gym.',
- o: [', ', ' and ', ' but '],
- a: 0, why: 'The when clause comes first, so a comma follows it.', ar: 'جملة when جت الأول، فبعدها فاصلة.' },
- { id: 'g4', kind: 'mc', ctx: 'follow-up questions',
- q: 'A: I\'m so tired. B: Really? ___?',
- o: ['How come', 'How comes', 'Why come'],
- a: 0, why: 'How come is the fixed phrase that asks for the reason.', ar: 'How come عبارة ثابتة بتسأل عن السبب.' },
- { id: 'g5', kind: 'mc', ctx: 'follow-up questions',
- q: 'A: I go to bed at about two. B: ___ you get up early, too?',
- o: ['Do', 'Are', 'Does'],
- a: 0, why: 'get up is a plain verb, so the question takes do with you.', ar: 'get up فعل عادي، فالسؤال بياخد do مع you.' },
- { id: 'g6', kind: 'mc', ctx: 'follow-up questions',
- q: 'A: I\'m so tired. B: ___ you sleeping at all?',
- o: ['Are', 'Do', 'Does'],
- a: 0, why: 'sleeping is the -ing form, so the question takes be.', ar: 'sleeping فعل بـ ing، فالسؤال بياخد be.' },
- { id: 'g7', kind: 'mc', ctx: 'follow-up questions',
- q: 'A: I never hear my alarm clock. B: So how ___ you wake up?',
- o: ['do', 'are', 'does'],
- a: 0, why: 'wake up is a plain verb, so the question takes do.', ar: 'wake up فعل عادي، فالسؤال بياخد do.' },
- { id: 'g8', kind: 'mc', ctx: 'showing surprise',
- q: 'A: I have the same dream every night. B: Every ___ night?',
- o: ['single', 'only', 'one'],
- a: 0, why: 'Every single night is the strong form this session uses.', ar: 'Every single night هي الصيغة القوية اللي بيستخدمها النص.' },
- { id: 'g9', kind: 'mc', ctx: 'showing surprise',
- q: 'A: I often fall asleep on the subway. B: ___! Do you ever miss your stop?',
- o: ['Really', 'Please', 'Sorry'],
- a: 0, why: 'Really shows surprise, and then the follow-up question comes.', ar: 'Really بتوري المفاجأة، وبعدها السؤال التابع.' },
- { id: 'g10', kind: 'mc', ctx: 'follow-up questions',
- q: 'A: I can\'t fall asleep without music. B: No way! What ___ you listen to?',
- o: ['do', 'are', 'does'],
- a: 0, why: 'listen is a plain verb, so the question takes do.', ar: 'listen فعل عادي، فالسؤال بياخد do.' },
- { id: 'g11', kind: 'mc', ctx: 'follow-up questions',
- q: 'A: I sleep for 12 or 13 hours. B: ___ that only on weekends?',
- o: ['Is', 'Does', 'Are'],
- a: 0, why: 'that is singular, so the question takes is.', ar: 'that مفرد، فالسؤال بياخد is.' },
- { id: 'g12', kind: 'mc', ctx: 'follow-up questions',
- q: 'Which one is a follow-up question, not a comment?',
- o: ['What time do you go to bed?', 'That\'s not much.', 'Gosh.'],
- a: 0, why: 'A question asks about what the person said; the other two only comment.', ar: 'السؤال بيسأل عن اللي قاله الشخص؛ والاتنين التانيين تعليق بس.' },{ id: 'v1', kind: 'mc', ctx: '',
- q: 'To go to bed later than usual, and stay awake, is to ___.',
- o: ['stay up', 'get up', 'wake up'],
- a: 0, why: 'I often stay up until 2:00 or 3:00 a.m.', ar: 'بسهر لحد 2 أو 3 الفجر.' },
- { id: 'v2', kind: 'mc', ctx: 'Sleep',
- q: 'To sleep longer in the morning than you usually do is to ___.',
- o: ['sleep late', 'sleep early', 'fall asleep'],
- a: 0, why: 'I love sleeping late on weekends.', ar: 'بحب أنام لوقت متأخر في الويك إند.' },
- { id: 'v3', kind: 'mc', ctx: 'Sleep',
- q: 'A short sleep in the middle of the day is ___.',
- o: ['a nap', 'a dream', 'an alarm'],
- a: 0, why: 'I often take a nap during my lunch break.', ar: 'كتير باخد قيلولة في بريك الغدا.' },
- { id: 'v4', kind: 'mc', ctx: '',
- q: 'If you ___ in a lecture, you are asleep in class.',
- o: ['fall asleep', 'wake up', 'stay up'],
- a: 0, why: 'I sometimes fall asleep in lectures.', ar: 'ساعات بنام في المحاضرات.' },
- { id: 'v5', kind: 'mc', ctx: 'Sleep',
- q: 'Your alarm rings at 6:00. At 6:05 you ___.',
- o: ['wake up', 'fall asleep', 'take a nap'],
- a: 0, why: 'Do you wake up early, too?', ar: 'بتصحى بدري كمان؟' },
- { id: 'v6', kind: 'mc', ctx: 'Sleep',
- q: 'You are asleep on the train and you do not hear your station. You ___ your stop.',
- o: ['miss', 'catch', 'lose'],
- a: 0, why: 'Do you ever miss your stop?', ar: 'بيحصل إنك تعدي محطتك؟' },
- { id: 'v7', kind: 'mc', ctx: 'Sleep',
- q: 'A dream that is very clear and strong is a ___ dream.',
- o: ['vivid', 'quiet', 'light'],
- a: 0, why: 'Do you ever have vivid dreams or nightmares?', ar: 'بيحصل إنك تحلم أحلام واضحة قوي أو كوابيس؟' },
- { id: 'v8', kind: 'mc', ctx: 'Sleep',
- q: 'A bad dream that frightens you is a ___.',
- o: ['nightmare', 'nap', 'snore'],
- a: 0, why: 'Do you ever have nightmares?', ar: 'بيحصل إنك تحلم كوابيس؟' },
- { id: 'v9', kind: 'mc', ctx: 'Sleep',
- q: 'To breathe noisily through your nose while you sleep is to ___.',
- o: ['snore', 'sigh', 'yawn'],
- a: 0, why: 'Do you snore or talk in your sleep?', ar: 'بتشخر أو بتتكلم وإنت نايم؟' },
- { id: 'v10', kind: 'mc', ctx: 'Stress',
- q: 'To deal with a difficult situation and not break down is to ___ it.',
- o: ['cope with', 'give up', 'cut down on'],
- a: 0, why: 'The title: Coping with stress.', ar: 'عنوان في الجلسة: Coping with stress.' },
- { id: 'v11', kind: 'mc', ctx: 'Stress',
- q: 'When work is stressing you out, this session says to take a few deep ___.',
- o: ['breaths', 'breaks', 'walks'],
- a: 0, why: 'Take a few deep breaths in between tasks.', ar: 'خد كام نفس عميق بين المهام.' },
- { id: 'v12', kind: 'mc', ctx: 'Health',
- q: 'Food like crisps, sweets and burgers, quick and not healthy, is ___.',
- o: ['junk food', 'a snack', 'a side dish'],
- a: 0, why: 'Don\'t snack on junk food.', ar: 'ما تتسناكش على أكل سريع.' }
- ]
+ {
+  "id": "g1",
+  "kind": "mc",
+  "ctx": "if / when",
+  "q": "Which sentence has the comma in the right place?",
+  "o": [
+   "If you feel stressed, take a break.",
+   "If you feel stressed take a break.",
+   "If, you feel stressed take a break.",
+   "If you feel stressed; take a break."
+  ],
+  "a": 0,
+  "why": "The if clause comes first, so a comma follows it.",
+  "ar": "جملة if بتيجي الأول، فبعدها فاصلة.",
+  "w": [
+   "",
+   "The if clause comes first, so a comma must follow it.",
+   "The comma cannot go between if and its subject.",
+   "A semicolon joins two full sentences, and take a break is an order."
+  ]
+ },
+ {
+  "id": "g2",
+  "kind": "mc",
+  "ctx": "if / when",
+  "q": "Which sentence needs no comma?",
+  "o": [
+   "Take a break if you feel stressed.",
+   "Take a break, if you feel stressed.",
+   "Take a break if, you feel stressed.",
+   "Take a break; if you feel stressed."
+  ],
+  "a": 0,
+  "why": "The if clause comes second, so there is no comma before it.",
+  "ar": "جملة if بتيجي في الآخر، فمفيش فاصلة قبلها.",
+  "w": [
+   "",
+   "The if clause comes second, so there is no comma before it.",
+   "The comma cannot go between if and its subject.",
+   "A semicolon before an if clause is not the rule this lesson teaches."
+  ]
+ },
+ {
+  "id": "g3",
+  "kind": "mc",
+  "ctx": "if / when",
+  "q": "When you feel stressed ___ go to the gym.",
+  "o": [
+   ", ",
+   " and ",
+   " but ",
+   "; "
+  ],
+  "a": 0,
+  "why": "The when clause comes first, so a comma follows it.",
+  "ar": "جملة when بتيجي الأول، فبعدها فاصلة.",
+  "w": [
+   "",
+   "And would join two clauses, and go to the gym has no subject of its own.",
+   "But would contrast two clauses, and there is nothing to contrast here.",
+   "A semicolon joins two full sentences, and this is one sentence."
+  ]
+ },
+ {
+  "id": "g4",
+  "kind": "mc",
+  "ctx": "follow-up questions",
+  "q": "A: I'm so tired. B: Really? ___?",
+  "o": [
+   "How come",
+   "How comes",
+   "Why come",
+   "How coming"
+  ],
+  "a": 0,
+  "why": "How come is the fixed phrase that asks for the reason.",
+  "ar": "how come هي العبارة الثابتة اللي بتسأل عن السبب.",
+  "w": [
+   "",
+   "How comes is not English.",
+   "Why come is not the phrase; the phrase is how come.",
+   "How coming is not English."
+  ]
+ },
+ {
+  "id": "g5",
+  "kind": "mc",
+  "ctx": "follow-up questions",
+  "q": "A: I go to bed at about two. B: ___ you get up early, too?",
+  "o": [
+   "Do",
+   "Are",
+   "Does",
+   "Is"
+  ],
+  "a": 0,
+  "why": "Get up is a plain verb, so the question takes do with you.",
+  "ar": "get up فعل عادي، فالسؤال بياخد do مع you.",
+  "w": [
+   "",
+   "Are needs an -ing form or a noun, and get up is a plain verb.",
+   "Does goes with he, she and it, not with you.",
+   "Is cannot stand before a plain verb."
+  ]
+ },
+ {
+  "id": "g6",
+  "kind": "mc",
+  "ctx": "follow-up questions",
+  "q": "A: I'm so tired. B: ___ you sleeping at all?",
+  "o": [
+   "Are",
+   "Do",
+   "Does",
+   "Is"
+  ],
+  "a": 0,
+  "why": "Sleeping is the -ing form, so the question takes be: are you sleeping.",
+  "ar": "sleeping بصيغة -ing، فالسؤال بياخد be: are you sleeping.",
+  "w": [
+   "",
+   "Do needs a plain verb, and sleeping is the -ing form.",
+   "Does goes with he, she and it, not with you.",
+   "Is goes with he, she and it, not with you."
+  ]
+ },
+ {
+  "id": "g7",
+  "kind": "mc",
+  "ctx": "follow-up questions",
+  "q": "A: I never hear my alarm clock. B: So how ___ you wake up?",
+  "o": [
+   "do",
+   "are",
+   "does",
+   "is"
+  ],
+  "a": 0,
+  "why": "Wake up is a plain verb, so the question takes do.",
+  "ar": "wake up فعل عادي، فالسؤال بياخد do.",
+  "w": [
+   "",
+   "Are needs the -ing form, and wake up is a plain verb.",
+   "Does goes with he, she and it, not with you.",
+   "Is cannot stand before a plain verb."
+  ]
+ },
+ {
+  "id": "g8",
+  "kind": "mc",
+  "ctx": "showing surprise",
+  "q": "A: I have the same dream every night. B: Every ___ night?",
+  "o": [
+   "single",
+   "only",
+   "one",
+   "each"
+  ],
+  "a": 0,
+  "why": "Every single night is the strong form that shows surprise.",
+  "ar": "every single night هي الصيغة القوية اللي بتوري الاستغراب.",
+  "w": [
+   "",
+   "Only is not used in this phrase.",
+   "One night would mean a single night, not every night.",
+   "Every each is not English."
+  ]
+ },
+ {
+  "id": "g9",
+  "kind": "mc",
+  "ctx": "showing surprise",
+  "q": "A: I often fall asleep on the subway. B: ___! Do you ever miss your stop?",
+  "o": [
+   "Really",
+   "Please",
+   "Sorry",
+   "Thank you"
+  ],
+  "a": 0,
+  "why": "Really shows surprise, and then the follow-up question comes.",
+  "ar": "really بتوري الاستغراب، وبعدها بييجي سؤال المتابعة.",
+  "w": [
+   "",
+   "Please is a request, not surprise.",
+   "Sorry is an apology.",
+   "Thank you is thanks, not surprise."
+  ]
+ },
+ {
+  "id": "g10",
+  "kind": "mc",
+  "ctx": "follow-up questions",
+  "q": "A: I can't fall asleep without music. B: No way! What ___ you listen to?",
+  "o": [
+   "do",
+   "are",
+   "does",
+   "is"
+  ],
+  "a": 0,
+  "why": "Listen is a plain verb, so the question takes do.",
+  "ar": "listen فعل عادي، فالسؤال بياخد do.",
+  "w": [
+   "",
+   "Are needs the -ing form, and listen is a plain verb.",
+   "Does goes with he, she and it, not with you.",
+   "Is cannot stand before a plain verb."
+  ]
+ },
+ {
+  "id": "g11",
+  "kind": "mc",
+  "ctx": "follow-up questions",
+  "q": "A: I sleep for 12 or 13 hours. B: ___ that only on weekends?",
+  "o": [
+   "Is",
+   "Does",
+   "Are",
+   "Do"
+  ],
+  "a": 0,
+  "why": "That is singular, so the question takes is: is that only on weekends?",
+  "ar": "that مفرد، فالسؤال بياخد is: is that only on weekends?",
+  "w": [
+   "",
+   "Does needs a main verb, and there is none here.",
+   "Are goes with you, we and they, not with that.",
+   "Do goes with I, you, we and they, not with that."
+  ]
+ },
+ {
+  "id": "g12",
+  "kind": "mc",
+  "ctx": "follow-up questions",
+  "q": "Which one is a follow-up question, not a comment?",
+  "o": [
+   "What time do you go to bed?",
+   "That's not much.",
+   "Gosh.",
+   "Wow, really?"
+  ],
+  "a": 0,
+  "why": "A follow-up question asks about what the person said; the others only comment.",
+  "ar": "سؤال المتابعة بيسأل عن اللي الشخص قاله، والباقي تعليق بس.",
+  "w": [
+   "",
+   "That's not much comments; it asks nothing.",
+   "Gosh shows surprise and asks nothing.",
+   "Wow, really? shows surprise, but it asks nothing about what the person said."
+  ]
+ },
+ {
+  "id": "v1",
+  "kind": "mc",
+  "ctx": "Sleep",
+  "q": "You go to bed later than usual and stay awake. You ___.",
+  "o": [
+   "stay up",
+   "get up",
+   "wake up",
+   "fall asleep"
+  ],
+  "a": 0,
+  "why": "To stay up is to go to bed later than usual.",
+  "ar": "stay up معناها تسهر وتنام متأخر.",
+  "w": [
+   "",
+   "Get up is to leave your bed in the morning.",
+   "Wake up is to stop sleeping.",
+   "Fall asleep is to start sleeping."
+  ]
+ },
+ {
+  "id": "v2",
+  "kind": "mc",
+  "ctx": "Sleep",
+  "q": "On Saturday you sleep until eleven, later than usual. You ___.",
+  "o": [
+   "sleep late",
+   "sleep early",
+   "fall asleep",
+   "stay up"
+  ],
+  "a": 0,
+  "why": "Sleeping later than usual in the morning is sleeping late.",
+  "ar": "إنك تنام لوقت متأخر الصبح هو sleep late.",
+  "w": [
+   "",
+   "Sleep early is the opposite.",
+   "Fall asleep is to start sleeping.",
+   "Stay up is about going to bed late, not getting up late."
+  ]
+ },
+ {
+  "id": "v3",
+  "kind": "mc",
+  "ctx": "Sleep",
+  "q": "You sleep for twenty minutes after lunch. You take ___.",
+  "o": [
+   "a nap",
+   "a dream",
+   "an alarm",
+   "a nightmare"
+  ],
+  "a": 0,
+  "why": "A short sleep in the day is a nap.",
+  "ar": "النومة القصيرة في النهار هي nap.",
+  "w": [
+   "",
+   "A dream is what you see when you sleep.",
+   "An alarm is what wakes you at a set time.",
+   "A nightmare is a frightening dream."
+  ]
+ },
+ {
+  "id": "v4",
+  "kind": "mc",
+  "ctx": "Sleep",
+  "q": "The lecture is boring and your eyes close. You ___ in the lecture.",
+  "o": [
+   "fall asleep",
+   "wake up",
+   "stay up",
+   "get up"
+  ],
+  "a": 0,
+  "why": "To fall asleep is to start sleeping without deciding to.",
+  "ar": "fall asleep معناها تبدأ تنام من غير ما تقصد.",
+  "w": [
+   "",
+   "Wake up is to stop sleeping.",
+   "Stay up is to go to bed late on purpose.",
+   "Get up is to leave your bed."
+  ]
+ },
+ {
+  "id": "v5",
+  "kind": "mc",
+  "ctx": "Sleep",
+  "q": "Your alarm rings at six and you open your eyes. You ___.",
+  "o": [
+   "wake up",
+   "fall asleep",
+   "take a nap",
+   "stay up"
+  ],
+  "a": 0,
+  "why": "To wake up is to stop sleeping.",
+  "ar": "wake up معناها تصحى.",
+  "w": [
+   "",
+   "Fall asleep is to start sleeping.",
+   "Take a nap is to sleep for a short time in the day.",
+   "Stay up is to go to bed late."
+  ]
+ },
+ {
+  "id": "v6",
+  "kind": "mc",
+  "ctx": "Sleep",
+  "q": "You are asleep on the train and you do not hear your station. You ___ your stop.",
+  "o": [
+   "miss",
+   "catch",
+   "lose",
+   "leave"
+  ],
+  "a": 0,
+  "why": "To miss your stop is not to get off at the right one.",
+  "ar": "miss your stop معناها متعرفش تنزل في المحطة الصح.",
+  "w": [
+   "",
+   "Catch a train is to be in time for it.",
+   "Lose is used for things you cannot find.",
+   "Leave is to go away from a place."
+  ]
+ },
+ {
+  "id": "v7",
+  "kind": "mc",
+  "ctx": "Sleep",
+  "q": "Your dream was so clear that you remembered every colour. It was a ___ dream.",
+  "o": [
+   "vivid",
+   "quiet",
+   "light",
+   "deep"
+  ],
+  "a": 0,
+  "why": "A dream that is very clear and strong is vivid.",
+  "ar": "الحلم الواضح القوي هو vivid dream.",
+  "w": [
+   "",
+   "Quiet describes sound, not how clear a dream is.",
+   "Light sleep is sleep you wake from easily, not a clear dream.",
+   "Deep sleep is a kind of sleep, not a kind of dream."
+  ]
+ },
+ {
+  "id": "v8",
+  "kind": "mc",
+  "ctx": "Sleep",
+  "q": "You wake up frightened by a bad dream. It was a ___.",
+  "o": [
+   "nightmare",
+   "nap",
+   "snore",
+   "yawn"
+  ],
+  "a": 0,
+  "why": "A frightening dream is a nightmare.",
+  "ar": "الحلم المخيف هو nightmare.",
+  "w": [
+   "",
+   "A nap is a short sleep in the day.",
+   "A snore is a noise you make while sleeping.",
+   "A yawn is what you do when you are tired."
+  ]
+ },
+ {
+  "id": "v9",
+  "kind": "mc",
+  "ctx": "Sleep",
+  "q": "You breathe noisily through your nose while you sleep. You ___.",
+  "o": [
+   "snore",
+   "sigh",
+   "yawn",
+   "nap"
+  ],
+  "a": 0,
+  "why": "Noisy breathing in your sleep is snoring.",
+  "ar": "التنفس بصوت عالي وأنت نايم هو snore.",
+  "w": [
+   "",
+   "Sigh is to breathe out slowly because you are tired or sad, awake.",
+   "Yawn is to open your mouth wide when you are tired, awake.",
+   "Nap is to sleep for a short time."
+  ]
+ },
+ {
+  "id": "v10",
+  "kind": "mc",
+  "ctx": "Stress",
+  "q": "There is a lot of work, but she stays calm and deals with it. She ___ it.",
+  "o": [
+   "copes with",
+   "gives up",
+   "cuts down on",
+   "gets over"
+  ],
+  "a": 0,
+  "why": "To cope with something is to deal with it and not break down.",
+  "ar": "cope with معناها تتعامل مع الحاجة من غير ما تنهار.",
+  "w": [
+   "",
+   "Give up means stop trying.",
+   "Cut down on means do less of something.",
+   "Get over means recover from an illness or a shock."
+  ]
+ },
+ {
+  "id": "v11",
+  "kind": "mc",
+  "ctx": "Stress",
+  "q": "When you feel stressed, take a few deep ___.",
+  "o": [
+   "breaths",
+   "breaks",
+   "walks",
+   "sleeps"
+  ],
+  "a": 0,
+  "why": "Take a few deep breaths is the phrase for calming down.",
+  "ar": "خد نفس عميق كام مرة: take a few deep breaths.",
+  "w": [
+   "",
+   "Take a break is correct on its own, but a few deep breaks is not English.",
+   "Take a walk is correct, but a few deep walks is not English.",
+   "Sleeps is not used in this phrase."
+  ]
+ },
+ {
+  "id": "v12",
+  "kind": "mc",
+  "ctx": "Health",
+  "q": "Crisps, sweets and burgers are quick and bad for you. They are ___.",
+  "o": [
+   "junk food",
+   "a snack",
+   "a side dish",
+   "a checkup"
+  ],
+  "a": 0,
+  "why": "Quick, unhealthy food is junk food.",
+  "ar": "الأكل السريع وغير الصحي هو junk food.",
+  "w": [
+   "",
+   "A snack is a small amount of food between meals; it can be healthy.",
+   "A side dish is a small dish served with a main one.",
+   "A checkup is an examination by a doctor."
+  ]
+ }
+]
 };
 
 /* ---------- 3. LISTENING ---------- */
