@@ -280,56 +280,511 @@ window.PRACTICE = {
  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
  bank: [
- mc('g1', '', '___ you have a busy week?', ['Did', 'Do', 'Are', 'Was'], 0,
- 'A past question starts with Did.', 'سؤال الماضي بيبدأ بـ Did.'),
- mc('g2', 'did', 'Did you ___ any reports?', ['write', 'wrote', 'written', 'writing'], 0,
- 'After did the verb is plain: write.', 'بعد did الفعل يبقى أساسي: write.'),
- mc('g3', 'short answers', '"Did you get a lot of emails?" "Yes, I ___."', ['did', 'got', 'do', 'was'], 0,
- 'The short answer repeats did.', 'الإجابة القصيرة بتعيد did.'),
- mc('g4', 'short answers', '"Did you go to any meetings?" "No, I ___."', ["didn't", "don't", "wasn't", "not"], 0,
- "The negative short answer is No, I didn't.", "الإجابة المنفية No, I didn't."),
- mc('g5', '', 'I ___ work late every night last week.', ['had to', 'have to', 'must', 'had'], 0,
- 'had to + the plain verb for what was necessary in the past.', 'had to + الفعل الأساسي للضروري في الماضي.'),
- mc('g6', '', 'She ___ finish the report on Thursday.', ['had to', 'has to', 'had', 'must to'], 0,
- 'had to does not change with he or she.', 'had to مبتتغيرش مع he أو she.'),
- mc('g7', 'irregular past', 'I ___ a lot of phone calls last week.', ['made', 'maked', 'make', 'making'], 0,
- 'make → made.', 'make تبقى made.'),
- mc('g8', 'irregular past', 'She ___ the job at the hospital.', ['got', 'getted', 'get', 'gotten'], 0,
- 'get → got.', 'get تبقى got.'),
- mc('g9', 'irregular past', 'We ___ to a party on Saturday.', ['went', 'goed', 'go', 'gone'], 0,
- 'go → went.', 'go تبقى went.'),
- mc('g10', 'news', '"I got the job." "___"', ['Congratulations.', 'I am sorry to hear that.', 'That is too bad.', 'Good luck with the test.'], 0,
- 'A new job is good news: congratulations.', 'الشغل الجديد خبر حلو: مبروك.'),
- mc('g11', 'news', '"I failed my driver\'s test." "___"', ["I'm sorry to hear that.", 'Congratulations.', 'Good for you.', 'Thank goodness.'], 0,
- 'Bad news takes I am sorry to hear that.', 'الخبر الوحش بياخد I am sorry to hear that.'),
- mc('g12', 'news', '"I had a cold all week." "You did? ___"', ["I'm sorry to hear that.", 'Congratulations.', 'That is great.', 'Good for you.'], 0,
- 'A cold is bad news, so the answer is sympathy.', 'الزكام خبر وحش، فالرد تعاطف.'),
-
- mc('v1', 'Busy week', 'You are very tired after a long week. You are ___.', ['exhausted', 'excited', 'expensive', 'exact'], 0,
- 'Exhausted means very tired.', 'exhausted يعني مهدود جداً.'),
- mc('v2', 'Busy week', 'You write it at work and your boss reads it.', ['a report', 'a survey', 'an exhibit', 'a bill'], 0,
- 'Laura had to write a big report.', 'لورا كان لازم تكتب تقرير كبير.'),
- mc('v3', 'Busy week', 'You meet someone at a fixed time and place.', ['an appointment', 'an exhibit', 'a survey', 'a cold'], 0,
- 'May Lay had a lot of appointments.', 'ماي لاي كان عندها مواعيد كتير.'),
- mc('v4', 'Busy week', 'You answer questions about yourself online.', ['a survey', 'a report', 'a bill', 'an exhibit'], 0,
- 'May Lay is taking a survey online.', 'ماي لاي بتاخد استبيان أونلاين.'),
- mc('v5', 'News', 'Your friend tells you about her new job. You say ___.', ['Congratulations', 'I am sorry to hear that', 'That is too bad', 'Good luck'], 0,
- 'A new job is good news.', 'الشغل الجديد خبر حلو.'),
- mc('v6', 'News', 'Your friend tells you he lost his job. You say ___.', ['I am sorry to hear that', 'Congratulations', 'Good for you', 'How exciting'], 0,
- 'Losing a job is bad news.', 'خسارة الشغل خبر وحش.'),
- mc('v7', 'News', 'Tyler sold a painting. His friend says ___.', ['That is amazing', 'I am sorry to hear that', 'That is too bad', 'Thank goodness it is Friday'], 0,
- 'Selling a painting for $1,000 is good news.', 'بيع لوحة بألف دولار خبر حلو.'),
- mc('v8', 'News', 'A shop closes and everybody loses their job ___.', ['overnight', 'on time', 'for lunch', 'at night'], 0,
- 'Lewis says: we all lost our jobs overnight.', 'لويس بيقول: we all lost our jobs overnight.'),
- mc('v9', 'The -ed sound', 'Which word ends in /ɪd/?', ['wanted', 'watched', 'played'], 0,
- 'After t or d the ending is /ɪd/: wanted.', 'بعد t أو d النهاية /ɪd/: wanted.'),
- mc('v10', 'The -ed sound', 'Which word ends in /t/?', ['washed', 'cleaned', 'enjoyed'], 0,
- 'After a voiceless sound the ending is /t/: washed.', 'بعد الصوت المهموس النهاية /t/: washed.'),
- mc('v11', 'The -ed sound', 'Which word ends in /d/?', ['enjoyed', 'visited', 'laughed'], 0,
- 'After a voiced sound the ending is /d/: enjoyed.', 'بعد الصوت المجهور النهاية /d/: enjoyed.'),
- mc('v12', 'Last week', 'I ___ an exam and got an A.', ['took', 'taked', 'take', 'taken'], 0,
- 'take → took.', 'take تبقى took.')
- ]
+ {
+  "id": "g1",
+  "kind": "mc",
+  "ctx": "past questions",
+  "q": "___ you have a busy week?",
+  "o": [
+   "Did",
+   "Do",
+   "Are",
+   "Was"
+  ],
+  "a": 0,
+  "why": "The week is over, so the past question takes Did.",
+  "ar": "الأسبوع خلص، فسؤال الماضي بياخد Did.",
+  "w": [
+   "",
+   "Do is the present, and the sentence is about last week.",
+   "Are would need an -ing form, and have is a plain verb.",
+   "Was cannot stand before the verb have."
+  ]
+ },
+ {
+  "id": "g2",
+  "kind": "mc",
+  "ctx": "did",
+  "q": "Did you ___ any reports?",
+  "o": [
+   "write",
+   "wrote",
+   "written",
+   "writing"
+  ],
+  "a": 0,
+  "why": "After did the verb stays plain: did you write.",
+  "ar": "بعد did الفعل بيفضل زي ما هو: did you write.",
+  "w": [
+   "",
+   "Wrote is the past, and did already carries the past.",
+   "Written is the past participle and needs have before it.",
+   "Writing needs be before it."
+  ]
+ },
+ {
+  "id": "g3",
+  "kind": "mc",
+  "ctx": "short answers",
+  "q": "\"Did you get a lot of emails?\" \"Yes, I ___.\"",
+  "o": [
+   "did",
+   "got",
+   "do",
+   "was"
+  ],
+  "a": 0,
+  "why": "The short answer repeats the auxiliary: yes, I did.",
+  "ar": "الإجابة القصيرة بتعيد الفعل المساعد: yes, I did.",
+  "w": [
+   "",
+   "Got repeats the whole verb; the short answer repeats only the auxiliary.",
+   "Do is the present, and the question was past.",
+   "Was goes with I, but the question used did."
+  ]
+ },
+ {
+  "id": "g4",
+  "kind": "mc",
+  "ctx": "short answers",
+  "q": "\"Did you go to any meetings?\" \"No, I ___.\"",
+  "o": [
+   "didn't",
+   "don't",
+   "wasn't",
+   "not"
+  ],
+  "a": 0,
+  "why": "The negative short answer is no, I didn't.",
+  "ar": "النفي القصير هو no, I didn't.",
+  "w": [
+   "",
+   "Don't is the present, and the question was past.",
+   "Wasn't answers a question with was.",
+   "Not cannot stand alone as an answer."
+  ]
+ },
+ {
+  "id": "g5",
+  "kind": "mc",
+  "ctx": "had to",
+  "q": "I ___ work late every night last week.",
+  "o": [
+   "had to",
+   "have to",
+   "must",
+   "had"
+  ],
+  "a": 0,
+  "why": "What was necessary in the past is had to plus the plain verb.",
+  "ar": "اللي كان لازم في الماضي هو had to + الفعل.",
+  "w": [
+   "",
+   "Have to is the present, and the sentence is about last week.",
+   "Must has no past form, and the sentence is past.",
+   "Had needs to before the verb."
+  ]
+ },
+ {
+  "id": "g6",
+  "kind": "mc",
+  "ctx": "had to",
+  "q": "She ___ finish the report on Thursday.",
+  "o": [
+   "had to",
+   "has to",
+   "had",
+   "must to"
+  ],
+  "a": 0,
+  "why": "Had to does not change with he or she.",
+  "ar": "had to مبتتغيرش مع he أو she.",
+  "w": [
+   "",
+   "Has to is the present, and Thursday has passed.",
+   "Had needs to before the verb.",
+   "Must never takes to."
+  ]
+ },
+ {
+  "id": "g7",
+  "kind": "mc",
+  "ctx": "irregular past",
+  "q": "I ___ a lot of phone calls last week.",
+  "o": [
+   "made",
+   "maked",
+   "make",
+   "making"
+  ],
+  "a": 0,
+  "why": "Make is irregular: make → made.",
+  "ar": "make فعل شاذ: make → made.",
+  "w": [
+   "",
+   "Maked adds -ed to an irregular verb.",
+   "Make is the present, and the sentence is past.",
+   "Making needs be before it."
+  ]
+ },
+ {
+  "id": "g8",
+  "kind": "mc",
+  "ctx": "irregular past",
+  "q": "She ___ the job at the hospital.",
+  "o": [
+   "got",
+   "getted",
+   "get",
+   "gotten"
+  ],
+  "a": 0,
+  "why": "Get is irregular: get → got.",
+  "ar": "get فعل شاذ: get → got.",
+  "w": [
+   "",
+   "Getted adds -ed to an irregular verb.",
+   "Get is the present, and the sentence is past.",
+   "Gotten is the past participle and needs have before it."
+  ]
+ },
+ {
+  "id": "g9",
+  "kind": "mc",
+  "ctx": "irregular past",
+  "q": "We ___ to a party on Saturday.",
+  "o": [
+   "went",
+   "goed",
+   "go",
+   "gone"
+  ],
+  "a": 0,
+  "why": "Go is irregular: go → went.",
+  "ar": "go فعل شاذ: go → went.",
+  "w": [
+   "",
+   "Goed adds -ed to an irregular verb.",
+   "Go is the present, and Saturday has passed.",
+   "Gone is the past participle and needs have before it."
+  ]
+ },
+ {
+  "id": "g10",
+  "kind": "mc",
+  "ctx": "news",
+  "q": "\"I got the job.\" \"___\"",
+  "o": [
+   "Congratulations.",
+   "I am sorry to hear that.",
+   "That is too bad.",
+   "Good luck with the test."
+  ],
+  "a": 0,
+  "why": "A new job is good news, so congratulations.",
+  "ar": "شغل جديد خبر حلو، فبنقول congratulations.",
+  "w": [
+   "",
+   "I am sorry to hear that answers bad news.",
+   "That is too bad answers bad news.",
+   "Good luck with the test is for an exam, not a new job."
+  ]
+ },
+ {
+  "id": "g11",
+  "kind": "mc",
+  "ctx": "news",
+  "q": "\"I failed my driver's test.\" \"___\"",
+  "o": [
+   "I'm sorry to hear that.",
+   "Congratulations.",
+   "Good for you.",
+   "Thank goodness."
+  ],
+  "a": 0,
+  "why": "Bad news takes I am sorry to hear that.",
+  "ar": "الخبر الوحش بياخد I'm sorry to hear that.",
+  "w": [
+   "",
+   "Congratulations answers good news.",
+   "Good for you answers good news.",
+   "Thank goodness answers good news."
+  ]
+ },
+ {
+  "id": "g12",
+  "kind": "mc",
+  "ctx": "news",
+  "q": "\"I had a cold all week.\" \"You did? ___\"",
+  "o": [
+   "I'm sorry to hear that.",
+   "Congratulations.",
+   "That is great.",
+   "Good for you."
+  ],
+  "a": 0,
+  "why": "A cold is bad news, so the answer is sympathy.",
+  "ar": "البرد خبر وحش، فالإجابة بتعاطف.",
+  "w": [
+   "",
+   "Congratulations answers good news.",
+   "That is great answers good news.",
+   "Good for you answers good news."
+  ]
+ },
+ {
+  "id": "v1",
+  "kind": "mc",
+  "ctx": "Busy week",
+  "q": "You are very tired after a long week. You are ___.",
+  "o": [
+   "exhausted",
+   "excited",
+   "expensive",
+   "exact"
+  ],
+  "a": 0,
+  "why": "Very tired is exhausted.",
+  "ar": "التعب الشديد هو exhausted.",
+  "w": [
+   "",
+   "Excited means happy about something that is coming.",
+   "Expensive means it costs a lot of money.",
+   "Exact means precise, with nothing extra."
+  ]
+ },
+ {
+  "id": "v2",
+  "kind": "mc",
+  "ctx": "Busy week",
+  "q": "You write it at work and your boss reads it.",
+  "o": [
+   "a report",
+   "a survey",
+   "an exhibit",
+   "a bill"
+  ],
+  "a": 0,
+  "why": "A report is written at work for your boss.",
+  "ar": "الـ report بيتكتب في الشغل ومديرك بيقراه.",
+  "w": [
+   "",
+   "A survey is a set of questions people answer.",
+   "An exhibit is a display in a museum.",
+   "A bill is the paper you pay for something."
+  ]
+ },
+ {
+  "id": "v3",
+  "kind": "mc",
+  "ctx": "Busy week",
+  "q": "You meet someone at a fixed time and place.",
+  "o": [
+   "an appointment",
+   "an exhibit",
+   "a survey",
+   "a cold"
+  ],
+  "a": 0,
+  "why": "A meeting at a fixed time is an appointment.",
+  "ar": "الميعاد في وقت ومكان محدد هو appointment.",
+  "w": [
+   "",
+   "An exhibit is a display in a museum.",
+   "A survey is a set of questions.",
+   "A cold is an illness."
+  ]
+ },
+ {
+  "id": "v4",
+  "kind": "mc",
+  "ctx": "Busy week",
+  "q": "You answer questions about yourself online.",
+  "o": [
+   "a survey",
+   "a report",
+   "a bill",
+   "an exhibit"
+  ],
+  "a": 0,
+  "why": "A set of questions you answer is a survey.",
+  "ar": "مجموعة أسئلة بتجاوب عليها هي survey.",
+  "w": [
+   "",
+   "A report is written for your boss.",
+   "A bill is the paper you pay.",
+   "An exhibit is a display in a museum."
+  ]
+ },
+ {
+  "id": "v5",
+  "kind": "mc",
+  "ctx": "News",
+  "q": "Your friend tells you about her new job. You say ___.",
+  "o": [
+   "Congratulations",
+   "I am sorry to hear that",
+   "That is too bad",
+   "Good luck"
+  ],
+  "a": 0,
+  "why": "A new job is good news, so you say congratulations.",
+  "ar": "شغل جديد خبر حلو، فبتقول congratulations.",
+  "w": [
+   "",
+   "I am sorry to hear that answers bad news.",
+   "That is too bad answers bad news.",
+   "Good luck is for something that has not happened yet."
+  ]
+ },
+ {
+  "id": "v6",
+  "kind": "mc",
+  "ctx": "News",
+  "q": "Your friend tells you he lost his job. You say ___.",
+  "o": [
+   "I am sorry to hear that",
+   "Congratulations",
+   "Good for you",
+   "How exciting"
+  ],
+  "a": 0,
+  "why": "Losing a job is bad news, so you say I am sorry to hear that.",
+  "ar": "فقدان الشغل خبر وحش، فبتقول I'm sorry to hear that.",
+  "w": [
+   "",
+   "Congratulations answers good news.",
+   "Good for you answers good news.",
+   "How exciting answers good news."
+  ]
+ },
+ {
+  "id": "v7",
+  "kind": "mc",
+  "ctx": "News",
+  "q": "Tyler sold a painting. His friend says ___.",
+  "o": [
+   "That is amazing",
+   "I am sorry to hear that",
+   "That is too bad",
+   "Thank goodness it is Friday"
+  ],
+  "a": 0,
+  "why": "Selling a painting is good news, so that is amazing fits.",
+  "ar": "بيع لوحة خبر حلو، فـ that is amazing بتليق.",
+  "w": [
+   "",
+   "I am sorry to hear that answers bad news.",
+   "That is too bad answers bad news.",
+   "Thank goodness it is Friday is about the end of the week, not about the painting."
+  ]
+ },
+ {
+  "id": "v8",
+  "kind": "mc",
+  "ctx": "News",
+  "q": "A shop closes and everybody loses their job ___.",
+  "o": [
+   "overnight",
+   "on time",
+   "for lunch",
+   "at night"
+  ],
+  "a": 0,
+  "why": "Losing your job suddenly, in one night, is losing it overnight.",
+  "ar": "إنك تخسر شغلك فجأة في ليلة واحدة هو overnight.",
+  "w": [
+   "",
+   "On time means not late.",
+   "For lunch means during the lunch break.",
+   "At night only says the time of day; overnight means suddenly, in one night."
+  ]
+ },
+ {
+  "id": "v9",
+  "kind": "mc",
+  "ctx": "The -ed sound",
+  "q": "Which word ends in /ɪd/?",
+  "o": [
+   "wanted",
+   "watched",
+   "played",
+   "laughed"
+  ],
+  "a": 0,
+  "why": "After t or d the ending adds a syllable: wanted, with /ɪd/.",
+  "ar": "بعد t أو d النهاية بتضيف مقطع: wanted بـ /ɪd/.",
+  "w": [
+   "",
+   "Watched ends with /t/.",
+   "Played ends with /d/.",
+   "Laughed ends with /t/."
+  ]
+ },
+ {
+  "id": "v10",
+  "kind": "mc",
+  "ctx": "The -ed sound",
+  "q": "Which word ends in /t/?",
+  "o": [
+   "washed",
+   "cleaned",
+   "enjoyed",
+   "visited"
+  ],
+  "a": 0,
+  "why": "After a voiceless sound the ending is /t/: washed.",
+  "ar": "بعد صوت مهموس النهاية /t/: washed.",
+  "w": [
+   "",
+   "Cleaned ends with /d/.",
+   "Enjoyed ends with /d/.",
+   "Visited ends with /ɪd/ and adds a syllable."
+  ]
+ },
+ {
+  "id": "v11",
+  "kind": "mc",
+  "ctx": "The -ed sound",
+  "q": "Which word ends in /d/?",
+  "o": [
+   "enjoyed",
+   "visited",
+   "laughed",
+   "washed"
+  ],
+  "a": 0,
+  "why": "After a voiced sound the ending is /d/: enjoyed.",
+  "ar": "بعد صوت مجهور النهاية /d/: enjoyed.",
+  "w": [
+   "",
+   "Visited ends with /ɪd/ and adds a syllable.",
+   "Laughed ends with /t/.",
+   "Washed ends with /t/."
+  ]
+ },
+ {
+  "id": "v12",
+  "kind": "mc",
+  "ctx": "Last week",
+  "q": "I ___ an exam and got an A.",
+  "o": [
+   "took",
+   "taked",
+   "take",
+   "taken"
+  ],
+  "a": 0,
+  "why": "Take is irregular: take → took.",
+  "ar": "take فعل شاذ: take → took.",
+  "w": [
+   "",
+   "Taked adds -ed to an irregular verb.",
+   "Take is the present, and the exam is over.",
+   "Taken is the past participle and needs have before it."
+  ]
+ }
+]
 };
 
 /* ---------- 3. LISTENING ---------- */

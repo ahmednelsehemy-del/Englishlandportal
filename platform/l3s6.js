@@ -329,56 +329,511 @@ window.PRACTICE = {
  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
  bank: [
- mc('g1', 'was / were', 'I ___ only five years old that year.', ['was', 'were', 'am', 'did'], 0,
- 'I takes was.', 'I بتاخد was.'),
- mc('g2', 'was / were', 'We ___ all very quiet in her class.', ['were', 'was', 'are', 'did'], 0,
- 'We takes were.', 'we بتاخد were.'),
- mc('g3', 'was / were', 'She ___ very strict.', ['was', 'were', 'is', 'did'], 0,
- 'She takes was.', 'she بتاخد was.'),
- mc('g4', 'was / were', 'The other kids ___ too happy.', ["weren't", "wasn't", "aren't", "don't"], 0,
- 'The negative of were is weren\'t.', 'نفي were هو weren\'t.'),
- mc('g5', 'was / were', 'My boss ___ too pleased with my mistakes.', ["wasn't", "weren't", "isn't", "didn't"], 0,
- 'The negative of was is wasn\'t.', 'نفي was هو wasn\'t.'),
- mc('g6', 'was / were', '___ they nice? Yes, they ___.', ['Were / were', 'Was / was', 'Were / was', 'Did / did'], 0,
- 'they takes were in the question and in the short answer.', 'they بتاخد were في السؤال والإجابة.'),
- mc('g7', 'was / were', 'Where ___ you go exactly?', ['did', 'was', 'were', 'do'], 0,
- 'A past question with an action verb uses did.', 'سؤال الماضي مع فعل حركة بياخد did.'),
- mc('g8', 'was / were', 'What ___ the weather like?', ['was', 'were', 'did', 'is'], 0,
- 'The weather is one thing, so was.', 'الجو حاجة واحدة، فـ was.'),
- mc('g9', 'was / were', 'How long ___ you there?', ['were', 'was', 'did', 'are'], 0,
- 'you takes were.', 'you بتاخد were.'),
- mc('g10', 'past questions', 'What ___ you do on your vacation?', ['did', 'was', 'were', 'do'], 0,
- 'did + the plain verb: what did you do.', 'did + الفعل الأساسي: what did you do.'),
- mc('g11', 'past questions', '"Did you get back last night?" "Yes, I ___."', ['did', 'was', 'were', 'got'], 0,
- 'The short answer repeats did.', 'الإجابة القصيرة بتعيد did.'),
- mc('g12', 'meaning', 'Which sentence describes how the trip was?', ['It was wonderful.', 'We went to Hawaii.', 'We went to the beach.'], 0,
- 'It was wonderful describes it; the others say what they did.', 'It was wonderful بتوصف، والباقي بيقول عملوا إيه.'),
-
- mc('v1', 'Firsts', 'Your first teacher was very ___: she gave a lot of homework and nobody talked.', ['strict', 'nervous', 'exhausted', 'wonderful'], 0,
- 'Strict means she made and enforced rules.', 'strict يعني متشدد في القواعد.'),
- mc('v2', 'Firsts', 'Before an exam you feel ___.', ['nervous', 'strict', 'quiet', 'awful'], 0,
- 'Melissa was very nervous on her first day.', 'ميليسا كانت متوترة جداً في أول يوم.'),
- mc('v3', 'Firsts', 'You work a few hours a day, not all week. It is a ___ job.', ['part-time', 'full-time', 'first-time'], 0,
- 'She had a part-time job in a restaurant.', 'كان عندها شغل بارت تايم في مطعم.'),
- mc('v4', 'Firsts', 'In a restaurant, the person who brings the food is a ___.', ['server', 'customer', 'boss'], 0,
- 'I was a server, she says.', 'هي بتقول: I was a server.'),
- mc('v5', 'Trips', 'You walk a long way in the mountains. You go ___.', ['hiking', 'snorkeling', 'parasailing'], 0,
- 'I went hiking with a friend in Peru.', 'رحت هايكنج مع صاحب في بيرو.'),
- mc('v6', 'Trips', 'You cannot find the way. You get ___.', ['lost', 'sick', 'married'], 0,
- 'We got lost in Peru.', 'ضعنا في بيرو.'),
- mc('v7', 'Trips', 'You swim with a mask and look under the water. It is ___.', ['snorkeling', 'hiking', 'camping'], 0,
- 'I went snorkeling in Thailand.', 'رحت سنوركلينج في تايلاند.'),
- mc('v8', 'Trips', 'The sun burns your skin. You get a bad ___.', ['sunburn', 'autograph', 'vacation'], 0,
- 'I got a bad sunburn.', 'اتحرقت من الشمس جامد.'),
- mc('v9', 'Trips', 'A famous singer writes his name for you. You get his ___.', ['autograph', 'sunburn', 'picture'], 0,
- 'I got his autograph.', 'خدت توقيعه.'),
- mc('v10', 'Trips', 'You and your friend are happy together. You ___.', ['get along', 'get lost', 'get sick'], 0,
- 'They didn\'t get along, so the trip was awful.', 'ما اتفقوش، فالرحلة كانت فظيعة.'),
- mc('v11', 'Trips', 'You fly through the air over the sea behind a boat. It is ___.', ['parasailing', 'snorkeling', 'hiking'], 0,
- 'I went parasailing, Jason says.', 'جيسون بيقول: I went parasailing.'),
- mc('v12', 'Trips', 'A holiday trip is a ___.', ['vacation', 'server', 'sunburn'], 0,
- 'How was your vacation?', 'How was your vacation؟')
- ]
+ {
+  "id": "g1",
+  "kind": "mc",
+  "ctx": "was / were",
+  "q": "I ___ only five years old that year.",
+  "o": [
+   "was",
+   "were",
+   "am",
+   "did"
+  ],
+  "a": 0,
+  "why": "I takes was in the past.",
+  "ar": "I بتاخد was في الماضي.",
+  "w": [
+   "",
+   "Were goes with you, we and they.",
+   "Am is the present, and that year is past.",
+   "Did needs a main verb after it."
+  ]
+ },
+ {
+  "id": "g2",
+  "kind": "mc",
+  "ctx": "was / were",
+  "q": "We ___ all very quiet in her class.",
+  "o": [
+   "were",
+   "was",
+   "are",
+   "did"
+  ],
+  "a": 0,
+  "why": "We takes were.",
+  "ar": "we بتاخد were.",
+  "w": [
+   "",
+   "Was goes with I, he, she and it, not with we.",
+   "Are is the present, and the class was in the past.",
+   "Did needs a main verb after it."
+  ]
+ },
+ {
+  "id": "g3",
+  "kind": "mc",
+  "ctx": "was / were",
+  "q": "She ___ very strict.",
+  "o": [
+   "was",
+   "were",
+   "is",
+   "did"
+  ],
+  "a": 0,
+  "why": "She takes was.",
+  "ar": "she بتاخد was.",
+  "w": [
+   "",
+   "Were goes with you, we and they.",
+   "Is is the present, and the sentence is about the past.",
+   "Did needs a main verb after it."
+  ]
+ },
+ {
+  "id": "g4",
+  "kind": "mc",
+  "ctx": "was / were",
+  "q": "The other kids ___ too happy.",
+  "o": [
+   "weren't",
+   "wasn't",
+   "aren't",
+   "don't"
+  ],
+  "a": 0,
+  "why": "The negative of were is weren't, and kids is plural.",
+  "ar": "نفي were هو weren't، و kids جمع.",
+  "w": [
+   "",
+   "Wasn't goes with one person or thing.",
+   "Aren't is the present.",
+   "Don't needs a main verb."
+  ]
+ },
+ {
+  "id": "g5",
+  "kind": "mc",
+  "ctx": "was / were",
+  "q": "My boss ___ too pleased with my mistakes.",
+  "o": [
+   "wasn't",
+   "weren't",
+   "isn't",
+   "didn't"
+  ],
+  "a": 0,
+  "why": "My boss is one person, so the negative is wasn't.",
+  "ar": "مديرك شخص واحد، فالنفي wasn't.",
+  "w": [
+   "",
+   "Weren't goes with two or more.",
+   "Isn't is the present.",
+   "Didn't needs a main verb, and pleased is an adjective here."
+  ]
+ },
+ {
+  "id": "g6",
+  "kind": "mc",
+  "ctx": "was / were",
+  "q": "\"___ they nice?\" \"Yes, they ___.\"",
+  "o": [
+   "Were / were",
+   "Was / was",
+   "Were / was",
+   "Did / did"
+  ],
+  "a": 0,
+  "why": "They takes were in the question and in the short answer.",
+  "ar": "they بتاخد were في السؤال وفي الإجابة القصيرة.",
+  "w": [
+   "",
+   "Was goes with one person or thing, not with they.",
+   "The short answer must match the question: were with they.",
+   "Did would need a main verb, and nice is an adjective."
+  ]
+ },
+ {
+  "id": "g7",
+  "kind": "mc",
+  "ctx": "was / were",
+  "q": "Where ___ you go exactly?",
+  "o": [
+   "did",
+   "was",
+   "were",
+   "do"
+  ],
+  "a": 0,
+  "why": "Go is a main verb, so the past question takes did.",
+  "ar": "go فعل أساسي، فسؤال الماضي بياخد did.",
+  "w": [
+   "",
+   "Was cannot stand before a main verb.",
+   "Were cannot stand before a main verb either.",
+   "Do is the present, and the trip is over."
+  ]
+ },
+ {
+  "id": "g8",
+  "kind": "mc",
+  "ctx": "was / were",
+  "q": "What ___ the weather like?",
+  "o": [
+   "was",
+   "were",
+   "did",
+   "is"
+  ],
+  "a": 0,
+  "why": "The weather is one thing, so it takes was.",
+  "ar": "الطقس حاجة واحدة، فبياخد was.",
+  "w": [
+   "",
+   "Were goes with two or more things.",
+   "Did needs a main verb, and the sentence has like, not a verb.",
+   "Is is the present, and the trip is over."
+  ]
+ },
+ {
+  "id": "g9",
+  "kind": "mc",
+  "ctx": "was / were",
+  "q": "How long ___ you there?",
+  "o": [
+   "were",
+   "was",
+   "did",
+   "are"
+  ],
+  "a": 0,
+  "why": "You takes were.",
+  "ar": "you بتاخد were.",
+  "w": [
+   "",
+   "Was goes with I, he, she and it.",
+   "Did needs a main verb, and there is none here.",
+   "Are is the present."
+  ]
+ },
+ {
+  "id": "g10",
+  "kind": "mc",
+  "ctx": "past questions",
+  "q": "What ___ you do on your vacation?",
+  "o": [
+   "did",
+   "was",
+   "were",
+   "do"
+  ],
+  "a": 0,
+  "why": "Do is a main verb, so the past question takes did.",
+  "ar": "do فعل أساسي، فسؤال الماضي بياخد did.",
+  "w": [
+   "",
+   "Was cannot stand before a main verb.",
+   "Were cannot stand before a main verb.",
+   "Do is the present, and the vacation is over."
+  ]
+ },
+ {
+  "id": "g11",
+  "kind": "mc",
+  "ctx": "past questions",
+  "q": "\"Did you get back last night?\" \"Yes, I ___.\"",
+  "o": [
+   "did",
+   "was",
+   "were",
+   "got"
+  ],
+  "a": 0,
+  "why": "The short answer repeats the auxiliary: yes, I did.",
+  "ar": "الإجابة القصيرة بتعيد الفعل المساعد: yes, I did.",
+  "w": [
+   "",
+   "Was answers a question with was.",
+   "Were answers a question with were.",
+   "Got repeats the whole verb; the short answer repeats only the auxiliary."
+  ]
+ },
+ {
+  "id": "g12",
+  "kind": "mc",
+  "ctx": "was / were",
+  "q": "Last year we went to Hawaii. The trip ___ wonderful.",
+  "o": [
+   "was",
+   "were",
+   "did",
+   "is"
+  ],
+  "a": 0,
+  "why": "The trip is one thing, so it takes was.",
+  "ar": "الرحلة حاجة واحدة، فبتاخد was.",
+  "w": [
+   "",
+   "Were goes with two or more things.",
+   "Did needs a main verb, and wonderful is an adjective.",
+   "Is is the present, and the trip was last year."
+  ]
+ },
+ {
+  "id": "v1",
+  "kind": "mc",
+  "ctx": "Firsts",
+  "q": "Your first teacher was very ___: she gave a lot of homework and nobody talked.",
+  "o": [
+   "strict",
+   "nervous",
+   "exhausted",
+   "wonderful"
+  ],
+  "a": 0,
+  "why": "A teacher who makes and enforces rules is strict.",
+  "ar": "المعلمة اللي بتعمل قواعد وبتطبقها هي strict.",
+  "w": [
+   "",
+   "Nervous means worried, and it describes how you feel, not the rules.",
+   "Exhausted means very tired.",
+   "Wonderful means very good, and the sentence describes rules."
+  ]
+ },
+ {
+  "id": "v2",
+  "kind": "mc",
+  "ctx": "Firsts",
+  "q": "Before an exam you feel ___.",
+  "o": [
+   "nervous",
+   "strict",
+   "quiet",
+   "awful"
+  ],
+  "a": 0,
+  "why": "Worried before an exam is nervous.",
+  "ar": "القلق قبل الامتحان هو nervous.",
+  "w": [
+   "",
+   "Strict describes a person who enforces rules.",
+   "Quiet means making no noise.",
+   "Awful means very bad, and the sentence is about a feeling."
+  ]
+ },
+ {
+  "id": "v3",
+  "kind": "mc",
+  "ctx": "Firsts",
+  "q": "You work a few hours a day, not all week. It is a ___ job.",
+  "o": [
+   "part-time",
+   "full-time",
+   "first-time",
+   "one-time"
+  ],
+  "a": 0,
+  "why": "A job of a few hours a day is part-time.",
+  "ar": "الشغل اللي ساعات قليلة في اليوم هو part-time.",
+  "w": [
+   "",
+   "Full-time is the whole week.",
+   "First-time describes the first occasion, not the hours.",
+   "One-time describes something that happened once, not a job of a few hours."
+  ]
+ },
+ {
+  "id": "v4",
+  "kind": "mc",
+  "ctx": "Firsts",
+  "q": "In a restaurant, the person who brings the food is a ___.",
+  "o": [
+   "server",
+   "customer",
+   "boss",
+   "chef"
+  ],
+  "a": 0,
+  "why": "The person who brings the food is the server.",
+  "ar": "اللي بيجيب الأكل هو server.",
+  "w": [
+   "",
+   "A customer is the person who eats.",
+   "A boss is the manager.",
+   "A chef cooks the food, but does not bring it to the table."
+  ]
+ },
+ {
+  "id": "v5",
+  "kind": "mc",
+  "ctx": "Trips",
+  "q": "You walk a long way in the mountains. You go ___.",
+  "o": [
+   "hiking",
+   "snorkeling",
+   "parasailing",
+   "camping"
+  ],
+  "a": 0,
+  "why": "A long walk in the mountains is hiking.",
+  "ar": "المشي الطويل في الجبال هو hiking.",
+  "w": [
+   "",
+   "Snorkeling is swimming with a mask and looking under the water.",
+   "Parasailing is flying behind a boat.",
+   "Camping is sleeping in a tent."
+  ]
+ },
+ {
+  "id": "v6",
+  "kind": "mc",
+  "ctx": "Trips",
+  "q": "You cannot find the way. You get ___.",
+  "o": [
+   "lost",
+   "sick",
+   "married",
+   "tired"
+  ],
+  "a": 0,
+  "why": "When you cannot find the way, you get lost.",
+  "ar": "لما متعرفش الطريق، تبقى got lost.",
+  "w": [
+   "",
+   "Sick means ill.",
+   "Married means having a husband or wife.",
+   "Tired means needing sleep."
+  ]
+ },
+ {
+  "id": "v7",
+  "kind": "mc",
+  "ctx": "Trips",
+  "q": "You swim with a mask and look under the water. It is ___.",
+  "o": [
+   "snorkeling",
+   "hiking",
+   "camping",
+   "parasailing"
+  ],
+  "a": 0,
+  "why": "Swimming with a mask to look under the water is snorkeling.",
+  "ar": "العوم بقناع والنظر تحت المية هو snorkeling.",
+  "w": [
+   "",
+   "Hiking is walking in the mountains.",
+   "Camping is sleeping in a tent.",
+   "Parasailing is flying behind a boat, above the water."
+  ]
+ },
+ {
+  "id": "v8",
+  "kind": "mc",
+  "ctx": "Trips",
+  "q": "The sun burns your skin. You get a bad ___.",
+  "o": [
+   "sunburn",
+   "autograph",
+   "vacation",
+   "souvenir"
+  ],
+  "a": 0,
+  "why": "Skin burned by the sun is sunburn.",
+  "ar": "الجلد اللي بيتحرق من الشمس هو sunburn.",
+  "w": [
+   "",
+   "An autograph is a famous person's signature.",
+   "A vacation is the trip itself.",
+   "A souvenir is something you buy to remember the trip."
+  ]
+ },
+ {
+  "id": "v9",
+  "kind": "mc",
+  "ctx": "Trips",
+  "q": "A famous singer writes his name for you. You get his ___.",
+  "o": [
+   "autograph",
+   "sunburn",
+   "picture",
+   "souvenir"
+  ],
+  "a": 0,
+  "why": "A famous person's signature is an autograph.",
+  "ar": "توقيع المشهور هو autograph.",
+  "w": [
+   "",
+   "Sunburn is burned skin.",
+   "A picture is a photograph or a drawing.",
+   "A souvenir is something you buy to remember a trip."
+  ]
+ },
+ {
+  "id": "v10",
+  "kind": "mc",
+  "ctx": "Trips",
+  "q": "You and your friend are happy together. You ___.",
+  "o": [
+   "get along",
+   "get lost",
+   "get sick",
+   "get married"
+  ],
+  "a": 0,
+  "why": "Being happy together is getting along.",
+  "ar": "إنكم مبسوطين مع بعض يعني get along.",
+  "w": [
+   "",
+   "Get lost means you cannot find the way.",
+   "Get sick means you become ill.",
+   "Get married means you have a wedding."
+  ]
+ },
+ {
+  "id": "v11",
+  "kind": "mc",
+  "ctx": "Trips",
+  "q": "You fly through the air over the sea behind a boat. It is ___.",
+  "o": [
+   "parasailing",
+   "snorkeling",
+   "hiking",
+   "camping"
+  ],
+  "a": 0,
+  "why": "Flying behind a boat over the sea is parasailing.",
+  "ar": "الطيران ورا مركب فوق البحر هو parasailing.",
+  "w": [
+   "",
+   "Snorkeling is under the water, not in the air.",
+   "Hiking is walking in the mountains.",
+   "Camping is sleeping in a tent."
+  ]
+ },
+ {
+  "id": "v12",
+  "kind": "mc",
+  "ctx": "Trips",
+  "q": "A holiday trip is a ___.",
+  "o": [
+   "vacation",
+   "server",
+   "sunburn",
+   "customer"
+  ],
+  "a": 0,
+  "why": "A holiday trip is a vacation.",
+  "ar": "رحلة الإجازة هي vacation.",
+  "w": [
+   "",
+   "A server is the person who brings food.",
+   "Sunburn is burned skin.",
+   "A customer is the person who buys."
+  ]
+ }
+]
 };
 
 /* ---------- 3. LISTENING ---------- */
