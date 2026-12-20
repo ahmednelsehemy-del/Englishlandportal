@@ -157,104 +157,511 @@ window.PRACTICE = {
  grammarIds: ['g1', 'g2', 'g3', 'g4', 'g5', 'g6', 'g7', 'g8', 'g9', 'g10', 'g11', 'g12'],
  vocabIds: ['v1', 'v2', 'v3', 'v4', 'v5', 'v6', 'v7', 'v8', 'v9', 'v10', 'v11', 'v12'],
  bank: [
- { id: 'g1', kind: 'mc', ctx: 'be going to',
- q: 'She ___ be 50 on the first.',
- o: ['is going to', 'are going to', 'going to'],
- a: 0, why: 'She takes is: she is going to be.', ar: 'مع she بنستخدم is: she is going to be.' },
- { id: 'g2', kind: 'mc', ctx: 'be going to',
- q: 'They ___ have a party on the tenth.',
- o: ['are going to', 'is going to', 'am going to'],
- a: 0, why: 'They takes are.', ar: 'مع they بنستخدم are.' },
- { id: 'g3', kind: 'mc', ctx: 'be going to',
- q: '___ you going to buy her something?',
- o: ['Are', 'Do', 'Is'],
- a: 0, why: 'The question moves the be to the front: are you going to.', ar: 'السؤال بيقدم be: are you going to.' },
- { id: 'g4', kind: 'mc', ctx: 'be going to',
- q: 'A: Are you going to have a party? B: No, we ___.',
- o: ['aren\'t', 'don\'t', 'not'],
- a: 0, why: 'The short answer repeats the be: no, we are not, so aren\'t.', ar: 'الجواب القصير بيكرر be: no, we are not، يعني aren\'t.' },
- { id: 'g5', kind: 'mc', ctx: 'be going to',
- q: 'I ___ do anything special this year.',
- o: ['am not going to', 'not going to', 'don\'t going to'],
- a: 0, why: 'The negative puts not after be: I am not going to.', ar: 'النفي بيحط not بعد be: I am not going to.' },
- { id: 'g6', kind: 'mc', ctx: 'be going to',
- q: 'Which sentence is about the future?',
- o: ['We are going to send them some flowers.', 'We send them some flowers every year.', 'We sent them some flowers.'], a: 0,
- why: 'Going to is the future; the second is a habit and the third is the past.', ar: 'going to للمستقبل؛ التانية عادة والتالتة ماضي.' },
- { id: 'g7', kind: 'mc', ctx: 'indirect object',
- q: 'Choose the right order.',
- o: ['I\'m going to buy my mother something special.', 'I\'m going to buy something special my mother.', 'I\'m going to buy to my mother something special.'],
- a: 0, why: 'The person comes first, then the thing: buy my mother something.', ar: 'الشخص الأول وبعده الحاجة: buy my mother something.' },
- { id: 'g8', kind: 'mc', ctx: 'indirect object',
- q: 'Let\'s send ___ some flowers.',
- o: ['them', 'they', 'their'],
- a: 0, why: 'After send the person is an object pronoun: them.', ar: 'بعد send الشخص بيبقى ضمير مفعول: them.' },
- { id: 'g9', kind: 'mc', ctx: 'indirect object',
- q: 'Alicia isn\'t going to give Dave anything. Dave is a ___.',
- o: ['person, so it comes before the thing', 'thing, so it comes after the thing', 'place'], a: 0,
- why: 'Dave is the person receiving, so he comes before anything.', ar: 'ديف هو الشخص اللي بياخد، فبييجي قبل anything.' },
- { id: 'g10', kind: 'mc', ctx: 'indirect object pronouns',
- q: 'I\'m going to buy my sister a card. I\'m going to buy ___ a card.',
- o: ['her', 'she', 'hers'],
- a: 0, why: 'My sister becomes her.', ar: 'my sister بتبقى her.' },
- { id: 'g11', kind: 'mc', ctx: 'indirect object pronouns',
- q: 'Let\'s send mom and dad some flowers. Let\'s send ___ some flowers.',
- o: ['them', 'us', 'him'],
- a: 0, why: 'Two people become them.', ar: 'اتنين بيكوّنوا them.' },
- { id: 'g12', kind: 'mc', ctx: 'dates',
- q: 'Which is right?',
- o: ['My birthday is on the twenty-first of May.', 'My birthday is on the twenty-one of May.', 'My birthday is on twenty-first May the.'], a: 0,
- why: 'The day of the month is an ordinal: twenty-first.', ar: 'يوم الشهر بيتقال بالترتيب: twenty-first.' },
-
- { id: 'v1', kind: 'mc', ctx: 'birthday',
- q: 'A birthday is ___.',
- o: ['the day you were born, celebrated every year', 'the day you were married', 'the first day of the year'],
- a: 0, why: 'Your birthday comes back every year on the same date.', ar: 'عيد ميلادك بيرجع كل سنة في نفس التاريخ.' },
- { id: 'v2', kind: 'mc', ctx: 'anniversary',
- q: 'An anniversary is ___.',
- o: ['the same date as an important event, every year after it', 'a birthday for children only', 'a public holiday'],
- a: 0, why: 'A wedding anniversary repeats the wedding date every year.', ar: 'عيد جواز بيرجع تاريخ الجواز كل سنة.' },
- { id: 'v3', kind: 'mc', ctx: 'present / gift',
- q: 'A present is ___.',
- o: ['something you give someone', 'something you buy for yourself', 'a kind of card'],
- a: 0, why: 'Present and gift mean the same: something you give.', ar: 'present و gift نفس المعنى: حاجة بتديها لحد.' },
- { id: 'v4', kind: 'mc', ctx: 'celebrate',
- q: 'To celebrate is ___.',
- o: ['to do something special for a good day', 'to write the date down', 'to invite people to work'],
- a: 0, why: 'You celebrate a birthday, a wedding or a win.', ar: 'إنت بتحتفل بعيد ميلاد أو جواز أو فوز.' },
- { id: 'v5', kind: 'mc', ctx: 'invite',
- q: 'If you invite people, you ___.',
- o: ['ask them to come', 'buy them a present', 'send them home'],
- a: 0, why: 'Inviting is asking someone to come to your party or home.', ar: 'الدعوة معناها إنك بتطلب منهم ييجوا.' },
- { id: 'v6', kind: 'mc', ctx: 'necklace',
- q: 'A necklace is ___.',
- o: ['jewellery you wear around your neck', 'something you wear on your finger', 'a kind of flower'],
- a: 0, why: 'A necklace goes around the neck.', ar: 'القلادة بتتلبس في الرقبة.' },
- { id: 'v7', kind: 'mc', ctx: 'flowers',
- q: 'People usually send flowers ___.',
- o: ['on an anniversary or a birthday', 'when they want to borrow money', 'to pay a bill'],
- a: 0, why: 'Flowers are a common present for a celebration.', ar: 'الورد هدية شائعة في المناسبات.' },
- { id: 'v8', kind: 'mc', ctx: 'card',
- q: 'A birthday card is ___.',
- o: ['a folded piece of paper with a message on it', 'a box for a present', 'a kind of cake'],
- a: 0, why: 'You write a message in a card and give it with the present.', ar: 'بتكتب رسالة في الكارت وبتديه مع الهدية.' },
- { id: 'v9', kind: 'mc', ctx: 'dates',
- q: 'The 23rd of May is ___.',
- o: ['the twenty-third', 'the twenty-three', 'the twenty and third'],
- a: 0, why: '23rd is the twenty-third.', ar: '23rd هي the twenty-third.' },
- { id: 'v10', kind: 'mc', ctx: 'dates',
- q: 'Which month comes after August?',
- o: ['September', 'October', 'July'],
- a: 0, why: 'The order is August, September, October.', ar: 'الترتيب: أغسطس، سبتمبر، أكتوبر.' },
- { id: 'v11', kind: 'mc', ctx: 'dates',
- q: 'The first day of the month is ___.',
- o: ['the 1st', 'the 1th', 'the 1nd'],
- a: 0, why: 'First is written 1st.', ar: 'first بتتكتب 1st.' },
- { id: 'v12', kind: 'mc', ctx: 'party',
- q: 'To have a party, you need ___.',
- o: ['people, food and a place', 'a present and a card', 'a calendar and a pen'],
- a: 0, why: 'A party is people together, usually with food, in a place.', ar: 'الحفلة ناس مع بعض، وعادةً أكل، في مكان.' }
- ]
+ {
+  "id": "g1",
+  "kind": "mc",
+  "ctx": "be going to",
+  "q": "She ___ be 50 on the first.",
+  "o": [
+   "is going to",
+   "are going to",
+   "going to",
+   "is go to"
+  ],
+  "a": 0,
+  "why": "She takes is, and going follows it: she is going to be.",
+  "ar": "she بتاخد is، وبعدها going: she is going to be.",
+  "w": [
+   "",
+   "Are goes with they, we and you, not with she.",
+   "Going to needs the verb be before it.",
+   "Is go to is not English: the form after be is going."
+  ]
+ },
+ {
+  "id": "g2",
+  "kind": "mc",
+  "ctx": "be going to",
+  "q": "They ___ have a party on the tenth.",
+  "o": [
+   "are going to",
+   "is going to",
+   "am going to",
+   "going to"
+  ],
+  "a": 0,
+  "why": "They takes are: they are going to have a party.",
+  "ar": "they بتاخد are: they are going to have a party.",
+  "w": [
+   "",
+   "Is goes with he, she and it, not with they.",
+   "Am goes with I only.",
+   "Going to needs be before it."
+  ]
+ },
+ {
+  "id": "g3",
+  "kind": "mc",
+  "ctx": "be going to",
+  "q": "___ you going to buy her something?",
+  "o": [
+   "Are",
+   "Do",
+   "Is",
+   "Have"
+  ],
+  "a": 0,
+  "why": "The question moves be to the front: are you going to buy.",
+  "ar": "السؤال بيقدم be في الأول: are you going to buy.",
+  "w": [
+   "",
+   "Do needs a plain verb, and going is the -ing form.",
+   "Is goes with he, she and it, not with you.",
+   "Have is not used to make this question."
+  ]
+ },
+ {
+  "id": "g4",
+  "kind": "mc",
+  "ctx": "be going to",
+  "q": "\"Are you going to have a party?\" \"No, we ___.\"",
+  "o": [
+   "aren't",
+   "don't",
+   "not",
+   "isn't"
+  ],
+  "a": 0,
+  "why": "The short answer repeats be: no, we are not, so aren't.",
+  "ar": "الإجابة القصيرة بتعيد be: no, we are not، يعني aren't.",
+  "w": [
+   "",
+   "Don't answers a question with a main verb.",
+   "Not cannot stand alone as an answer.",
+   "Isn't goes with he, she and it, not with we."
+  ]
+ },
+ {
+  "id": "g5",
+  "kind": "mc",
+  "ctx": "be going to",
+  "q": "I ___ do anything special this year.",
+  "o": [
+   "am not going to",
+   "not going to",
+   "don't going to",
+   "amn't going to"
+  ],
+  "a": 0,
+  "why": "The negative puts not after be: I am not going to.",
+  "ar": "النفي بيحط not بعد be: I am not going to.",
+  "w": [
+   "",
+   "Not going to has no verb be.",
+   "Don't cannot be followed by going to.",
+   "Amn't is not used in standard English."
+  ]
+ },
+ {
+  "id": "g6",
+  "kind": "mc",
+  "ctx": "be going to",
+  "q": "We ___ them some flowers next week.",
+  "o": [
+   "are going to send",
+   "send",
+   "sent",
+   "sends"
+  ],
+  "a": 0,
+  "why": "Next week is the future, so the sentence takes are going to send.",
+  "ar": "next week مستقبل، فالجملة بتاخد are going to send.",
+  "w": [
+   "",
+   "The simple present states a habit; next week needs going to.",
+   "Sent is the past.",
+   "Sends goes with he, she and it, not with we."
+  ]
+ },
+ {
+  "id": "g7",
+  "kind": "mc",
+  "ctx": "indirect object",
+  "q": "I'm going to buy ___.",
+  "o": [
+   "my mother something special",
+   "something special my mother",
+   "to my mother something special",
+   "my mother to something special"
+  ],
+  "a": 0,
+  "why": "The person comes first, then the thing: buy my mother something special.",
+  "ar": "الشخص بييجي الأول وبعده الحاجة: buy my mother something special.",
+  "w": [
+   "",
+   "The person comes before the thing.",
+   "To is not used when the person comes first.",
+   "The thing comes last, and to is not used here."
+  ]
+ },
+ {
+  "id": "g8",
+  "kind": "mc",
+  "ctx": "indirect object",
+  "q": "Let's send ___ some flowers.",
+  "o": [
+   "them",
+   "they",
+   "their",
+   "theirs"
+  ],
+  "a": 0,
+  "why": "After send the person is an object pronoun: them.",
+  "ar": "بعد send الشخص بيبقى ضمير مفعول: them.",
+  "w": [
+   "",
+   "They is a subject pronoun.",
+   "Their is possessive and needs a noun after it.",
+   "Theirs is possessive and stands alone."
+  ]
+ },
+ {
+  "id": "g9",
+  "kind": "mc",
+  "ctx": "indirect object",
+  "q": "Alicia isn't going to give Dave anything. She isn't going to give ___ anything.",
+  "o": [
+   "him",
+   "he",
+   "his",
+   "himself"
+  ],
+  "a": 0,
+  "why": "Dave is the person receiving, so the object pronoun is him.",
+  "ar": "Dave هو الشخص اللي بياخد، فضمير المفعول him.",
+  "w": [
+   "",
+   "He is a subject pronoun.",
+   "His is possessive.",
+   "Himself is reflexive, and it would mean Dave gives to Dave."
+  ]
+ },
+ {
+  "id": "g10",
+  "kind": "mc",
+  "ctx": "indirect object pronouns",
+  "q": "I'm going to buy my sister a card. I'm going to buy ___ a card.",
+  "o": [
+   "her",
+   "she",
+   "hers",
+   "herself"
+  ],
+  "a": 0,
+  "why": "My sister becomes her.",
+  "ar": "my sister بتبقى her.",
+  "w": [
+   "",
+   "She is a subject pronoun.",
+   "Hers is possessive and stands alone.",
+   "Herself is reflexive."
+  ]
+ },
+ {
+  "id": "g11",
+  "kind": "mc",
+  "ctx": "indirect object pronouns",
+  "q": "Let's send mom and dad some flowers. Let's send ___ some flowers.",
+  "o": [
+   "them",
+   "us",
+   "him",
+   "they"
+  ],
+  "a": 0,
+  "why": "Two people become them.",
+  "ar": "شخصين بيبقوا them.",
+  "w": [
+   "",
+   "Us would mean the speaker and others, not mom and dad.",
+   "Him is one male person.",
+   "They is a subject pronoun."
+  ]
+ },
+ {
+  "id": "g12",
+  "kind": "mc",
+  "ctx": "dates",
+  "q": "My birthday is on the ___ of May.",
+  "o": [
+   "twenty-first",
+   "twenty-one",
+   "twenty-oneth",
+   "twentieth-first"
+  ],
+  "a": 0,
+  "why": "A day of the month takes an ordinal: the twenty-first of May.",
+  "ar": "يوم الشهر بياخد رقم ترتيبي: the twenty-first of May.",
+  "w": [
+   "",
+   "A day of the month takes an ordinal, not a cardinal number.",
+   "Twenty-oneth is not a word.",
+   "The ordinal of twenty-one is twenty-first, not twentieth-first."
+  ]
+ },
+ {
+  "id": "v1",
+  "kind": "mc",
+  "ctx": "birthday",
+  "q": "We sing and give presents on the day she was born. It is her ___.",
+  "o": [
+   "birthday",
+   "anniversary",
+   "holiday",
+   "card"
+  ],
+  "a": 0,
+  "why": "The day you were born, celebrated every year, is your birthday.",
+  "ar": "اليوم اللي اتولدت فيه وبيتحتفل بيه كل سنة هو birthday.",
+  "w": [
+   "",
+   "An anniversary repeats the date of an event such as a wedding.",
+   "A holiday is a day off work or school.",
+   "A card is the folded paper you write in."
+  ]
+ },
+ {
+  "id": "v2",
+  "kind": "mc",
+  "ctx": "anniversary",
+  "q": "They married on 3 June, and every 3 June they celebrate the same date. It is their ___.",
+  "o": [
+   "anniversary",
+   "birthday",
+   "present",
+   "party"
+  ],
+  "a": 0,
+  "why": "The same date as an important event, every year after it, is an anniversary.",
+  "ar": "نفس تاريخ مناسبة مهمة كل سنة بعديها هو anniversary.",
+  "w": [
+   "",
+   "A birthday is the day a person was born.",
+   "A present is something you give.",
+   "A party is the celebration itself, not the date."
+  ]
+ },
+ {
+  "id": "v3",
+  "kind": "mc",
+  "ctx": "present",
+  "q": "You give it to someone in a box with paper around it. It is a ___.",
+  "o": [
+   "present",
+   "card",
+   "necklace",
+   "calendar"
+  ],
+  "a": 0,
+  "why": "Something you give someone is a present.",
+  "ar": "الحاجة اللي بتديها لحد هي present.",
+  "w": [
+   "",
+   "A card is folded paper with a message, not a box.",
+   "A necklace is jewellery you wear.",
+   "A calendar shows the days and months."
+  ]
+ },
+ {
+  "id": "v4",
+  "kind": "mc",
+  "ctx": "celebrate",
+  "q": "You have a party and a cake for a good day. You ___ it.",
+  "o": [
+   "celebrate",
+   "invite",
+   "send",
+   "write"
+  ],
+  "a": 0,
+  "why": "To celebrate is to do something special for a good day.",
+  "ar": "celebrate معناها تعمل حاجة مميزة ليوم حلو.",
+  "w": [
+   "",
+   "Invite means ask people to come.",
+   "Send means post or give something.",
+   "Write means put words on paper."
+  ]
+ },
+ {
+  "id": "v5",
+  "kind": "mc",
+  "ctx": "invite",
+  "q": "You ask twenty people to come to your party. You ___ them.",
+  "o": [
+   "invite",
+   "celebrate",
+   "give",
+   "buy"
+  ],
+  "a": 0,
+  "why": "To invite is to ask someone to come.",
+  "ar": "invite معناها تطلب من حد يجي.",
+  "w": [
+   "",
+   "Celebrate is what you do at the party, not the asking.",
+   "Give is what you do with a present.",
+   "Buy is what you do in a shop."
+  ]
+ },
+ {
+  "id": "v6",
+  "kind": "mc",
+  "ctx": "necklace",
+  "q": "She wears it around her neck. It is a ___.",
+  "o": [
+   "necklace",
+   "card",
+   "present",
+   "flower"
+  ],
+  "a": 0,
+  "why": "Jewellery you wear around your neck is a necklace.",
+  "ar": "الحلي اللي بتتلبس في الرقبة هي necklace.",
+  "w": [
+   "",
+   "A card is folded paper with a message.",
+   "A present is any gift.",
+   "A flower is a plant, not jewellery."
+  ]
+ },
+ {
+  "id": "v7",
+  "kind": "mc",
+  "ctx": "flowers",
+  "q": "It is her birthday, so we send her ___: red roses.",
+  "o": [
+   "flowers",
+   "a necklace",
+   "a calendar",
+   "an anniversary"
+  ],
+  "a": 0,
+  "why": "Roses are flowers, and flowers are a common present.",
+  "ar": "الورد هو flowers، والورد هدية شائعة.",
+  "w": [
+   "",
+   "A necklace is jewellery, and roses are not jewellery.",
+   "A calendar shows the days and months.",
+   "An anniversary is a date, not something you send."
+  ]
+ },
+ {
+  "id": "v8",
+  "kind": "mc",
+  "ctx": "card",
+  "q": "You write a message in it and give it with the present. It is a ___.",
+  "o": [
+   "card",
+   "necklace",
+   "flower",
+   "cake"
+  ],
+  "a": 0,
+  "why": "Folded paper with a message inside is a card.",
+  "ar": "الورقة المطوية اللي فيها رسالة هي card.",
+  "w": [
+   "",
+   "A necklace is jewellery you wear.",
+   "A flower is a plant.",
+   "A cake is food."
+  ]
+ },
+ {
+  "id": "v9",
+  "kind": "mc",
+  "ctx": "dates",
+  "q": "The 23rd of May is ___.",
+  "o": [
+   "the twenty-third",
+   "the twenty-three",
+   "the twenty and third",
+   "the twenty-threeth"
+  ],
+  "a": 0,
+  "why": "23rd is the twenty-third.",
+  "ar": "23rd هي the twenty-third.",
+  "w": [
+   "",
+   "A day of the month takes an ordinal, not a cardinal number.",
+   "And is not used inside the ordinal.",
+   "Twenty-threeth is not a word; three becomes third."
+  ]
+ },
+ {
+  "id": "v10",
+  "kind": "mc",
+  "ctx": "dates",
+  "q": "Which month comes after August?",
+  "o": [
+   "September",
+   "October",
+   "July",
+   "June"
+  ],
+  "a": 0,
+  "why": "The order is August, September, October.",
+  "ar": "الترتيب: أغسطس، سبتمبر، أكتوبر.",
+  "w": [
+   "",
+   "October comes after September, not straight after August.",
+   "July comes before August.",
+   "June comes before July."
+  ]
+ },
+ {
+  "id": "v11",
+  "kind": "mc",
+  "ctx": "dates",
+  "q": "The first day of the month is ___.",
+  "o": [
+   "the 1st",
+   "the 1th",
+   "the 1nd",
+   "the 1rd"
+  ],
+  "a": 0,
+  "why": "First is written 1st.",
+  "ar": "أول يوم بيتكتب 1st.",
+  "w": [
+   "",
+   "1th is not the ending for first.",
+   "1nd is not the ending for first.",
+   "1rd is not the ending for first."
+  ]
+ },
+ {
+  "id": "v12",
+  "kind": "mc",
+  "ctx": "party",
+  "q": "To have a party you need people, food and ___.",
+  "o": [
+   "a place",
+   "a present",
+   "a card",
+   "a calendar"
+  ],
+  "a": 0,
+  "why": "A party is people together, usually with food, in a place.",
+  "ar": "الحفلة ناس مع بعض، وغالباً أكل، في مكان.",
+  "w": [
+   "",
+   "A present is a gift, and a party does not need one to happen.",
+   "A card is a message on paper.",
+   "A calendar shows the dates."
+  ]
+ }
+]
 };
 /* ---------- 3. LISTENING ---------- */
 window.LISTEN = {

@@ -134,56 +134,511 @@ window.PRACTICE = {
  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
  bank: [
- mc('g1', 'In my class', '___ a teacher, a clock and a computer in my class.', ['There is', 'There are', 'There have', 'It is'], 0,
- 'One teacher, one clock, one computer: the sentence starts with one thing, so there is.', 'المدرسة والساعة والكمبيوتر: الجملة بتبدأ بحاجة واحدة، فبنقول there is.'),
- mc('g2', 'In my class', '___ five desks and five students in my class.', ['There are', 'There is', 'There have', 'It is'], 0,
- 'Five desks and five students is more than one, so there are.', 'خمس ديسكات وخمس طلاب أكتر من واحد، فبنقول there are.'),
- mc('g3', 'a / an', 'It is ___ orange pencil.', ['an', 'a', 'the', 'some'], 0,
- 'Orange starts with a vowel sound, so an.', 'orange بتبدأ بصوت متحرك، فبنقول an.'),
- mc('g4', 'a / an', 'It is ___ eraser.', ['an', 'a', 'the', 'two'], 0,
- 'Eraser starts with a vowel sound, so an eraser.', 'eraser بتبدأ بصوت متحرك، فبنقول an eraser.'),
- mc('g5', 'a / an', 'It is ___ book.', ['a', 'an', 'the', 'some'], 0,
- 'Book starts with a consonant sound, so a book.', 'book بتبدأ بصوت ساكن، فبنقول a book.'),
- mc('g6', 'Classroom question', '___ this in English? "An orange pencil."', ['What\'s', 'Who\'s', 'Where\'s', 'How\'s'], 0,
- 'We ask What is this in English? for the name of a thing.', 'بنسأل What is this in English? عن اسم الحاجة.'),
- mc('g7', 'Classroom question', 'How do you ___ book? B-O-O-K.', ['spell', 'say', 'write', 'read'], 0,
- 'Spell asks for the letters, one by one.', 'spell بتسأل عن الحروف واحدة واحدة.'),
- mc('g8', 'Dates', 'My birthday is ___ November 4th.', ['on', 'in', 'at', 'of'], 0,
- 'A date takes on: on November 4th.', 'التاريخ بياخد on: on November 4th.'),
- mc('g9', 'Dates', 'My birthday is ___ November.', ['in', 'on', 'at', 'to'], 0,
- 'A month alone takes in: in November.', 'الشهر لوحده بياخد in: in November.'),
- mc('g10', 'Ordinals', 'November is the ___ month of the year.', ['eleventh', 'eleven', 'eleventh of', 'eleven th'], 0,
- 'The position of a month uses an ordinal: the eleventh month.', 'ترتيب الشهر بياخد رقم ترتيبي: the eleventh month.'),
- mc('g11', 'Ordinals', 'What is the ordinal of twenty-one?', ['twenty-first', 'twenty-one th', 'twenty-oneth', 'twenty-one'], 0,
- 'Twenty-one becomes twenty-first.', 'twenty-one بتبقى twenty-first.'),
- mc('g12', 'Numbers', 'Which number is thirty-one?', ['31', '13', '30', '21'], 0,
- 'Thirty-one is 31; thirteen is 13.', 'thirty-one هي 31، و thirteen هي 13.'),
-
- mc('v1', 'Classroom words', 'You write in it. It has pages.', ['a notebook', 'a chair', 'an eraser', 'a clock'], 0,
- 'A notebook has pages you write on.', 'notebook فيه صفحات بتكتب عليها.'),
- mc('v2', 'Classroom words', 'You sit on it.', ['a chair', 'a desk', 'a pen', 'a book'], 0,
- 'You sit on a chair; you work at a desk.', 'بتقعد على chair، وبتشتغل على desk.'),
- mc('v3', 'Classroom words', 'You keep your pens and pencils in it.', ['a pencil case', 'a backpack', 'a notebook', 'a desk'], 0,
- 'A pencil case holds pens and pencils.', 'pencil case بيتحط فيه الأقلام والرصاص.'),
- mc('v4', 'Classroom words', 'You carry the readings to school in it.', ['a backpack', 'a pencil case', 'an eraser', 'a chair'], 0,
- 'A backpack is the bag on your back.', 'backpack هي الشنطة على ضهرك.'),
- mc('v5', 'Classroom words', 'You rub out a mistake with it.', ['an eraser', 'a pen', 'a ruler', 'a book'], 0,
- 'An eraser rubs out pencil.', 'eraser بيمسح الرصاص.'),
- mc('v6', 'Classroom words', 'You write with it, in ink.', ['a pen', 'a pencil', 'an eraser', 'a desk'], 0,
- 'A pen writes in ink; a pencil writes in graphite.', 'pen بيكتب بحبر، و pencil بالرصاص.'),
- mc('v7', 'Months', 'Which month comes after March?', ['April', 'May', 'February', 'June'], 0,
- 'The order is March, April, May.', 'الترتيب: March ثم April ثم May.'),
- mc('v8', 'Months', 'Which is the last month of the year?', ['December', 'November', 'January', 'October'], 0,
- 'December is the twelfth month.', 'December هو الشهر الاتناشر.'),
- mc('v9', 'Numbers', 'Which number is thirteen?', ['13', '30', '31', '3'], 0,
- 'Thirteen is 13; thirty is 30.', 'thirteen هي 13، و thirty هي 30.'),
- mc('v10', 'Numbers', 'What comes after twenty-nine?', ['thirty', 'twenty-ten', 'thirty-one', 'twenty'], 0,
- 'Twenty-nine, then thirty, then thirty-one.', 'twenty-nine ثم thirty ثم thirty-one.'),
- mc('v11', 'Family', 'My father\'s father is my ___.', ['grandfather', 'uncle', 'brother', 'son'], 0,
- 'Your father\'s father is your grandfather.', 'أبوك أبوه جدك.'),
- mc('v12', 'Introducing yourself', 'Which sentence introduces you correctly?', ['I am from Egypt.', 'I from Egypt am.', 'I am Egypt from.', 'Egypt I am from.'], 0,
- 'Subject, then am, then from and the country.', 'الفاعل ثم am ثم from والبلد.')
- ]
+ {
+  "id": "g1",
+  "kind": "mc",
+  "ctx": "In my class",
+  "q": "___ a teacher, a clock and a computer in my class.",
+  "o": [
+   "There is",
+   "There are",
+   "There have",
+   "It is"
+  ],
+  "a": 0,
+  "why": "The list starts with one thing, so there is.",
+  "ar": "القائمة بتبدأ بحاجة واحدة، فبنقول there is.",
+  "w": [
+   "",
+   "There are is for more than one thing, and this list starts with one teacher.",
+   "There have is not English. English says there is or there are.",
+   "It is would need a noun that it refers to."
+  ]
+ },
+ {
+  "id": "g2",
+  "kind": "mc",
+  "ctx": "In my class",
+  "q": "___ five desks and five students in my class.",
+  "o": [
+   "There are",
+   "There is",
+   "There have",
+   "It is"
+  ],
+  "a": 0,
+  "why": "Five desks is more than one, so there are.",
+  "ar": "خمس ديسكات أكتر من واحد، فبنقول there are.",
+  "w": [
+   "",
+   "There is is for one thing.",
+   "There have is not English.",
+   "It is would need a noun that it refers to."
+  ]
+ },
+ {
+  "id": "g3",
+  "kind": "mc",
+  "ctx": "a / an",
+  "q": "It is ___ orange pencil.",
+  "o": [
+   "an",
+   "a",
+   "the",
+   "some"
+  ],
+  "a": 0,
+  "why": "Orange starts with a vowel sound, so an.",
+  "ar": "orange بتبدأ بصوت متحرك، فبنقول an.",
+  "w": [
+   "",
+   "A comes before a consonant sound, and orange starts with a vowel sound.",
+   "The is for something already named, and this is the first mention.",
+   "Some is not used with a singular countable noun."
+  ]
+ },
+ {
+  "id": "g4",
+  "kind": "mc",
+  "ctx": "a / an",
+  "q": "It is ___ eraser.",
+  "o": [
+   "an",
+   "a",
+   "the",
+   "two"
+  ],
+  "a": 0,
+  "why": "Eraser starts with a vowel sound, so an eraser.",
+  "ar": "eraser بتبدأ بصوت متحرك، فبنقول an eraser.",
+  "w": [
+   "",
+   "A comes before a consonant sound.",
+   "The is for something already named.",
+   "Two would mean two erasers, and the noun is singular."
+  ]
+ },
+ {
+  "id": "g5",
+  "kind": "mc",
+  "ctx": "a / an",
+  "q": "It is ___ book.",
+  "o": [
+   "a",
+   "an",
+   "the",
+   "some"
+  ],
+  "a": 0,
+  "why": "Book starts with a consonant sound, so a book.",
+  "ar": "book بتبدأ بصوت ساكن، فبنقول a book.",
+  "w": [
+   "",
+   "An comes before a vowel sound, and book starts with a consonant sound.",
+   "The is for something already named.",
+   "Some is not used with a singular countable noun."
+  ]
+ },
+ {
+  "id": "g6",
+  "kind": "mc",
+  "ctx": "Classroom question",
+  "q": "___ this in English? \"An orange pencil.\"",
+  "o": [
+   "What's",
+   "Who's",
+   "Where's",
+   "How's"
+  ],
+  "a": 0,
+  "why": "We ask what is this in English to get the name of a thing.",
+  "ar": "بنسأل what is this in English عشان نعرف اسم الحاجة.",
+  "w": [
+   "",
+   "Who's asks about a person.",
+   "Where's asks about a place.",
+   "How's asks about how someone is."
+  ]
+ },
+ {
+  "id": "g7",
+  "kind": "mc",
+  "ctx": "Classroom question",
+  "q": "How do you ___ book? B-O-O-K.",
+  "o": [
+   "spell",
+   "say",
+   "write",
+   "read"
+  ],
+  "a": 0,
+  "why": "Spell asks for the letters, one by one.",
+  "ar": "spell بتسأل عن الحروف واحدة واحدة.",
+  "w": [
+   "",
+   "Say asks for the word itself, not the letters.",
+   "Write is about putting words on paper.",
+   "Read is about understanding written words."
+  ]
+ },
+ {
+  "id": "g8",
+  "kind": "mc",
+  "ctx": "Dates",
+  "q": "My birthday is ___ November 4th.",
+  "o": [
+   "on",
+   "in",
+   "at",
+   "of"
+  ],
+  "a": 0,
+  "why": "A full date takes on: on November 4th.",
+  "ar": "التاريخ الكامل بياخد on: on November 4th.",
+  "w": [
+   "",
+   "In is used with a month alone, not with a date.",
+   "At is used with a clock time.",
+   "Of is not used before a date."
+  ]
+ },
+ {
+  "id": "g9",
+  "kind": "mc",
+  "ctx": "Dates",
+  "q": "My birthday is ___ November.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "a": 0,
+  "why": "A month alone takes in: in November.",
+  "ar": "الشهر لوحده بياخد in: in November.",
+  "w": [
+   "",
+   "On is used with a full date, not with a month alone.",
+   "At is used with a clock time.",
+   "To is not used for months."
+  ]
+ },
+ {
+  "id": "g10",
+  "kind": "mc",
+  "ctx": "Ordinals",
+  "q": "November is the ___ month of the year.",
+  "o": [
+   "eleventh",
+   "eleven",
+   "eleventh of",
+   "eleven th"
+  ],
+  "a": 0,
+  "why": "The position of a month uses an ordinal: the eleventh month.",
+  "ar": "ترتيب الشهر بياخد رقم ترتيبي: the eleventh month.",
+  "w": [
+   "",
+   "Eleven is a number, not a position.",
+   "Eleventh of is not used in this phrase.",
+   "Eleven th is not a word; the ending is written onto the word."
+  ]
+ },
+ {
+  "id": "g11",
+  "kind": "mc",
+  "ctx": "Ordinals",
+  "q": "What is the ordinal of twenty-one?",
+  "o": [
+   "twenty-first",
+   "twenty-one th",
+   "twenty-oneth",
+   "twenty-one"
+  ],
+  "a": 0,
+  "why": "Twenty-one becomes twenty-first.",
+  "ar": "twenty-one بتبقى twenty-first.",
+  "w": [
+   "",
+   "Twenty-one th is not a word.",
+   "Twenty-oneth is not a word.",
+   "Twenty-one is the number, not the position."
+  ]
+ },
+ {
+  "id": "g12",
+  "kind": "mc",
+  "ctx": "Numbers",
+  "q": "Which number is thirty-one?",
+  "o": [
+   "31",
+   "13",
+   "30",
+   "21"
+  ],
+  "a": 0,
+  "why": "Thirty-one is 31.",
+  "ar": "thirty-one هي 31.",
+  "w": [
+   "",
+   "13 is thirteen.",
+   "30 is thirty.",
+   "21 is twenty-one."
+  ]
+ },
+ {
+  "id": "v1",
+  "kind": "mc",
+  "ctx": "Classroom words",
+  "q": "You write in it. It has pages.",
+  "o": [
+   "a notebook",
+   "a chair",
+   "an eraser",
+   "a clock"
+  ],
+  "a": 0,
+  "why": "A notebook has pages you write on.",
+  "ar": "الـ notebook فيه ورق بتكتب عليه.",
+  "w": [
+   "",
+   "You sit on a chair.",
+   "You rub out with an eraser.",
+   "A clock shows the time."
+  ]
+ },
+ {
+  "id": "v2",
+  "kind": "mc",
+  "ctx": "Classroom words",
+  "q": "You sit on it.",
+  "o": [
+   "a chair",
+   "a desk",
+   "a pen",
+   "a book"
+  ],
+  "a": 0,
+  "why": "You sit on a chair.",
+  "ar": "انت بتقعد على chair.",
+  "w": [
+   "",
+   "You work at a desk; you do not sit on it.",
+   "You write with a pen.",
+   "You read a book."
+  ]
+ },
+ {
+  "id": "v3",
+  "kind": "mc",
+  "ctx": "Classroom words",
+  "q": "You keep your pens and pencils in it.",
+  "o": [
+   "a pencil case",
+   "a backpack",
+   "a notebook",
+   "a desk"
+  ],
+  "a": 0,
+  "why": "A pencil case holds pens and pencils.",
+  "ar": "الـ pencil case بتشيل الأقلام والرصاص.",
+  "w": [
+   "",
+   "A backpack is for books and everything else, not just pens.",
+   "A notebook is for writing in.",
+   "A desk is the table you work at."
+  ]
+ },
+ {
+  "id": "v4",
+  "kind": "mc",
+  "ctx": "Classroom words",
+  "q": "You carry the readings to school in it.",
+  "o": [
+   "a backpack",
+   "a pencil case",
+   "an eraser",
+   "a chair"
+  ],
+  "a": 0,
+  "why": "A backpack is the bag you carry on your back.",
+  "ar": "الـ backpack هي الشنطة اللي بتشيلها على ضهرك.",
+  "w": [
+   "",
+   "A pencil case is only for pens and pencils.",
+   "An eraser rubs out pencil.",
+   "A chair is something you sit on."
+  ]
+ },
+ {
+  "id": "v5",
+  "kind": "mc",
+  "ctx": "Classroom words",
+  "q": "You rub out a mistake with it.",
+  "o": [
+   "an eraser",
+   "a pen",
+   "a ruler",
+   "a book"
+  ],
+  "a": 0,
+  "why": "An eraser rubs out pencil.",
+  "ar": "الـ eraser بتمسح الرصاص.",
+  "w": [
+   "",
+   "A pen writes in ink and cannot be rubbed out.",
+   "A ruler is for drawing straight lines.",
+   "A book is for reading."
+  ]
+ },
+ {
+  "id": "v6",
+  "kind": "mc",
+  "ctx": "Classroom words",
+  "q": "You write with it, in ink.",
+  "o": [
+   "a pen",
+   "a pencil",
+   "an eraser",
+   "a desk"
+  ],
+  "a": 0,
+  "why": "A pen writes in ink.",
+  "ar": "الـ pen بيكتب بحبر.",
+  "w": [
+   "",
+   "A pencil writes in graphite, not ink.",
+   "An eraser rubs out; it does not write.",
+   "A desk is the table you work at."
+  ]
+ },
+ {
+  "id": "v7",
+  "kind": "mc",
+  "ctx": "Months",
+  "q": "Which month comes after March?",
+  "o": [
+   "April",
+   "May",
+   "February",
+   "June"
+  ],
+  "a": 0,
+  "why": "The order is March, April, May.",
+  "ar": "الترتيب: مارس، أبريل، مايو.",
+  "w": [
+   "",
+   "May comes after April.",
+   "February comes before March.",
+   "June comes after May."
+  ]
+ },
+ {
+  "id": "v8",
+  "kind": "mc",
+  "ctx": "Months",
+  "q": "Which is the last month of the year?",
+  "o": [
+   "December",
+   "November",
+   "January",
+   "October"
+  ],
+  "a": 0,
+  "why": "December is the twelfth month.",
+  "ar": "ديسمبر هو الشهر الاتناشر.",
+  "w": [
+   "",
+   "November is the month before December.",
+   "January is the first month.",
+   "October comes before November."
+  ]
+ },
+ {
+  "id": "v9",
+  "kind": "mc",
+  "ctx": "Numbers",
+  "q": "Which number is thirteen?",
+  "o": [
+   "13",
+   "30",
+   "31",
+   "3"
+  ],
+  "a": 0,
+  "why": "Thirteen is 13.",
+  "ar": "thirteen هي 13.",
+  "w": [
+   "",
+   "30 is thirty.",
+   "31 is thirty-one.",
+   "3 is three."
+  ]
+ },
+ {
+  "id": "v10",
+  "kind": "mc",
+  "ctx": "Numbers",
+  "q": "What comes after twenty-nine?",
+  "o": [
+   "thirty",
+   "twenty-ten",
+   "thirty-one",
+   "twenty"
+  ],
+  "a": 0,
+  "why": "Twenty-nine, then thirty, then thirty-one.",
+  "ar": "تسعة وعشرين، وبعدها تلاتين، وبعدها واحد وتلاتين.",
+  "w": [
+   "",
+   "Twenty-ten is not a number in English.",
+   "Thirty-one comes after thirty, not straight after twenty-nine.",
+   "Twenty comes before twenty-nine."
+  ]
+ },
+ {
+  "id": "v11",
+  "kind": "mc",
+  "ctx": "Family",
+  "q": "My father's father is my ___.",
+  "o": [
+   "grandfather",
+   "uncle",
+   "brother",
+   "son"
+  ],
+  "a": 0,
+  "why": "Your father's father is your grandfather.",
+  "ar": "أبو أبوك هو جدك: grandfather.",
+  "w": [
+   "",
+   "An uncle is your parent's brother.",
+   "A brother is your parents' son.",
+   "A son is your child."
+  ]
+ },
+ {
+  "id": "v12",
+  "kind": "mc",
+  "ctx": "Introducing yourself",
+  "q": "Which sentence introduces you correctly?",
+  "o": [
+   "I am from Egypt.",
+   "I from Egypt am.",
+   "I am Egypt from.",
+   "Egypt I am from."
+  ],
+  "a": 0,
+  "why": "Subject, then am, then from and the country.",
+  "ar": "الفاعل، وبعده am، وبعده from والبلد.",
+  "w": [
+   "",
+   "The words are in the wrong order.",
+   "From and the country come after am, not before it.",
+   "The subject comes first in English."
+  ]
+ }
+]
 };
 
 /* ---------- 3. LISTENING ---------- */
