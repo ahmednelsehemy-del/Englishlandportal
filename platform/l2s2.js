@@ -80,10 +80,11 @@ window.STUDY = [
 
  { id: 'freq', type: 'grammar', src: 'session-t',
  title: { en: 'Grammar: how often?', ar: 'القواعد: كم مرة؟' },
- lead: { en: 'Five words answer the question "How often?". Read them from the top of the ladder to the bottom.', ar: 'خمس كلمات تجيب عن سؤال How often. اقرأها من أعلى السلم إلى أسفله.' },
+ lead: { en: 'Six words answer the question "How often?". Read them from the top of the ladder to the bottom.', ar: 'ست كلمات تجيب عن سؤال How often. اقرأها من أعلى السلم إلى أسفله.' },
  rows: [
  { q: 'always', a: '100%: every time. I always watch the news.' },
  { q: 'usually', a: 'about 80%: most times. I usually watch in the evening.' },
+ { q: 'often', a: 'about 60%: more than sometimes, less than usually. I often watch the news at breakfast.' },
  { q: 'sometimes', a: 'about 30%: not every time. Sometimes I watch in the morning.' },
  { q: 'hardly ever', a: 'about 10%: almost never. I hardly ever watch in the afternoon.' },
  { q: 'never', a: '0%: not at any time. I never watch TV at work.' }
