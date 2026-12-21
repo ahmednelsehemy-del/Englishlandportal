@@ -600,6 +600,22 @@ window.LISTEN = {
    }
   },
   {
+   "id": "q6",
+   "item": "place",
+   "q": {"en": "Where are they?", "ar": "أين هم؟"},
+   "o": ["At Fabio's, a restaurant", "At a gym", "At a school"],
+   "a": 0,
+   "why": {"en": "The conversation is at Fabio's: Gabby says the food is good and the service is terrible, and the interviewer says he works there as a server.", "ar": "المحادثة في Fabio's: جابي بتقول الأكل حلو والخدمة سيئة، والمذيع بيقول إنه شغال هناك كجرسون."}
+  },
+  {
+   "id": "q7",
+   "item": "relationship",
+   "q": {"en": "What is the relationship between the two people?", "ar": "إيه علاقة الشخصين ببعض؟"},
+   "o": ["An interviewer and a student", "Two colleagues", "A teacher and a student"],
+   "a": 0,
+   "why": {"en": "One asks the questions about life after class and the other answers them: an interviewer and a student.", "ar": "واحد بيسأل عن الحياة بعد الحصة والتاني بيجاوب: مذيع وطالبة."}
+  },
+  {
    "id": "q2",
    "item": "usually",
    "q": {
@@ -671,6 +687,7 @@ window.LISTEN = {
     "ar": "يقول Well, actually, I work there. I'm a server."
    }
   }
+
  ]
 };
 

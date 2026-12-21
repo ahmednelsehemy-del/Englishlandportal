@@ -35,3 +35,11 @@ every session already built for a benefit nobody has tested.
 ## Writing's automatic mark never reaches the sheet's Score column
 
 See SCORING.md.
+
+## Level 2, Session 4: the game is on there is and there are, not the deck's present simple quiz
+
+The deck links to a Present Simple quiz for a lesson that teaches there is and there are. The session
+first reproduced that quiz faithfully, which reproduced the deck's mistake: a pupil practised a grammar
+point the lesson had not taught. The game is now that game's shape (type the missing words, check, one
+point each) with seven sentences on there is, there are, is there, are there and the negatives, all of
+them built from the session's own places.
