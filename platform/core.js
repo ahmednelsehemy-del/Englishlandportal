@@ -659,7 +659,6 @@
     else if (p[0] === 'login') html = EL.views.login();
     else if (p[0] === 'home') html = EL.views.home();
     else if (p[0] === 'map') html = EL.views.map(p[1]);
-    else if (p[0] === 'teacher' && p[1] === 'games') html = EL.views.games(p[2]);
     else if (p[0] === 'teacher') html = EL.views.teacher();
     else if (p[0] === 'session') {
       const n = +p[1] || 1;

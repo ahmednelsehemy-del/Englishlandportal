@@ -365,6 +365,8 @@
     if (p[0] === 'login') return SH.login();
     if (p[0] === 'home') return SH.home();
     if (p[0] === 'path') return SH.path();
+    /* the shell owns the routes, so the games page is wired here; the view itself lives in views.js */
+    if (p[0] === 'teacher' && p[1] === 'games') return (EL.views.games ? EL.views.games(p[2]) : SH.teacher());
     if (p[0] === 'teacher') return SH.teacher();
     if (p[0] === 'session') return SH.session(p[1]);
     if (p[0] === 'exam') return SH.exam(p[1]);
