@@ -67,7 +67,7 @@ window.STUDY = [
  { q: 'Who do you go with?', a: 'With my sister.' },
  { q: 'How often does he text you?', a: 'Every night.' },
  { q: 'When does she go?', a: 'On Fridays.' },
- { q: 'Where do they go?', a: 'To the sports club.' },
+ { q: 'Where do they go?', a: 'To the gym.' },
  { q: 'What do you do in it?', a: 'We watch films.' },
  { q: 'What does she play?', a: 'She plays tennis.' },
  { q: 'How often do you watch TV?', a: 'Every day.' }
@@ -400,7 +400,7 @@ window.PRACTICE = {
  'Sometimes can start the sentence, and the verb stays watch.', 'يمكن أن تبدأ sometimes الجملة، والفعل يبقى watch.'),
  mc('g8', 'Short answer', 'Do you watch the news? Choose the correct short answer.', ['Yes, I do.', 'Yes, I does.', 'Yes, I am.', 'Yes, I watch do.'], 0,
  'The question uses do, so the short answer uses do.', 'السؤال يستخدم do، فالإجابة القصيرة تستخدم do.'),
- mc('g9', 'Question words', '___ does she go to the sports club? "On Fridays."', ['When', 'Where', 'Who', 'What'], 0,
+ mc('g9', 'Question words', '___ does she go to the gym? "On Fridays."', ['When', 'Where', 'Who', 'What'], 0,
  'A day answer needs When.', 'الإجابة بيوم تحتاج إلى When.'),
  mc('g10', 'Question words', '___ do you go to the movies with? "With my cousins."', ['Who', 'Where', 'When', 'How often'], 0,
  'Who asks about a person. "With" stays at the end.', 'Who يسأل عن شخص، وwith تبقى في آخر السؤال.'),
