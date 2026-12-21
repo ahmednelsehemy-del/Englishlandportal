@@ -123,6 +123,7 @@
     'prep:3-4': { state: 'built', key: 'eb3s4', title: { en: 'Review A and writing a family description', ar: 'مراجعة A وكتابة وصف عيلة' } },
     'prep:3-5': { state: 'built', key: 'eb3s5', title: { en: 'My hangouts: places in the city', ar: 'أماكني المفضلة: أماكن في المدينة' } },
     'prep:3-6': { state: 'built', key: 'eb3s6', title: { en: 'My bedroom: there is and there are', ar: 'أوضتي: there is و there are' } },
+    'prep:3-7': { state: 'built', key: 'eb3s7', title: { en: 'Review and consolidation: my dream hangout', ar: 'مراجعة وتثبيت: مكاني المفضل المتخيل' } },
     'adult:6-1': { state: 'deck', title: { en: 'Level 6, Session 1', ar: 'المستوى 6، الجلسة 1' } },
     'adult:6-3': { state: 'deck', title: { en: 'Level 6, Session 3', ar: 'المستوى 6، الجلسة 3' } },
     /* the kids track: FU4 is the fourth children's level, and its first session is built */
