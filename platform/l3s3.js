@@ -954,12 +954,12 @@ window.PRACTICE = {
  words join comes before the conversation so the student knows what to listen for. */
 window.LISTEN = {
  "title": {
-  "en": "Listening: at the Friday market",
-  "ar": "الاستماع: في سوق الجمعة"
+  "en": "Listening: Yuki and Stan, and the market",
+  "ar": "الاستماع: يوكي وستان، والسوق"
  },
  "lead": {
-  "en": "A new conversation: two friends at a food market, and one of them explains three words the other does not know. It uses the same language as the lecture, a kind of and kind of like, and it is not this session's recording: that one is in the lecture.",
-  "ar": "محادثة جديدة مكتوبة للجلسة دي: صاحبان في سوق أكل، وواحد فيهم بيشرح تلات كلمات التاني ما يعرفهمش. بتستخدم نفس لغة المحاضرة: a kind of و kind of like، وهي مش التسجيل: التسجيل في المحاضرة."
+  "en": "Two conversations. The deck's own comes first: Yuki and Stan order lunch, and Stan explains sprinkles, which is the model the writing part asks you to copy. Then the market conversation, with the same language in a new place.",
+  "ar": "محادثتين. الأولى بتاعة الديك: يوكي وستان بيطلبوا غدا، وستان بيشرح الـ sprinkles، وده النموذج اللي جزء الكتابة بيطلب منك تقلده. وبعدين محادثة السوق، بنفس اللغة في مكان جديد."
  },
  "src": {
   "en": "Written for this session, using a kind of, kind of like and the food words from the lecture.",
@@ -973,9 +973,33 @@ window.LISTEN = {
   "Youssef": {
    "en": "Youssef",
    "ar": "يوسف"
+  },
+  "Yuki": {
+   "en": "Yuki",
+   "ar": "يوكي"
+  },
+  "Stan": {
+   "en": "Stan",
+   "ar": "ستان"
   }
  },
  "points": [
+  {
+   "id": "p0",
+   "head": {
+    "en": "First: Yuki and Stan order lunch",
+    "ar": "الأول: يوكي وستان بيطلبوا غدا"
+   },
+   "body": {
+    "en": "This is the deck's own conversation, and the writing part asks you to explain a dish the same way. Listen for two things: what each of them orders, and how Stan explains sprinkles. He does it in two steps: what kind of thing it is, and what you put it on.",
+    "ar": "دي محادثة الديك نفسها، وجزء الكتابة بيطلب منك تشرح طبق بنفس الطريقة. اسمع حاجتين: كل واحد طلب إيه، وستان شرح الـ sprinkles إزاي. بيعملها على خطوتين: نوع إيه من الحاجات، وبتتحط على إيه."
+   },
+   "phrase": "They are a kind of candy, very small, and you put them on ice cream.",
+   "where": {
+    "en": "In the first recording, lines 6 and 7.",
+    "ar": "في التسجيل الأول، السطرين 6 و7."
+   }
+  },
   {
    "id": "p1",
    "head": {
@@ -1056,8 +1080,8 @@ window.LISTEN = {
   "audio": "l3s3-listen.mp3",
   "tts": true,
   "note": {
-   "en": "Hana and Youssef at a Friday market. Hana knows the food; Youssef does not. Ten lines.",
-   "ar": "هنا ويوسف في سوق الجمعة. هنا تعرف الأكل ويوسف لأ. عشر سطور."
+   "en": "Two conversations. First the deck's own: Yuki and Stan order lunch, and Stan explains sprinkles. Then the market: Hana and Youssef at a Friday market, and Hana explains three words Youssef does not know.",
+   "ar": "محادثتين. الأولى بتاعة الديك: يوكي وستان بيطلبوا غدا، وستان بيشرح الـ sprinkles. والتانية السوق: هنا ويوسف في سوق الجمعة، وهنا بتشرح تلات كلمات يوسف ما يعرفهمش."
   },
   "lines": [
    {
@@ -1176,9 +1200,319 @@ window.LISTEN = {
      "ar": "خطوتين نازلتين: قاعدة الدرس."
     }
    }
+  ],
+  "tracks": [
+   {
+    "id": "deck",
+    "label": {
+     "en": "The deck's conversation: Yuki and Stan order lunch",
+     "ar": "محادثة الديك: يوكي وستان بيطلبوا غدا"
+    },
+    "audio": "l3s3-yukistan.mp3",
+    "lines": [
+     {
+      "id": "y01",
+      "who": "Yuki",
+      "text": "This place is new. What are you having?",
+      "ar": "المكان ده جديد. هتاخد إيه؟",
+      "start": 2.0,
+      "end": 4.82
+     },
+     {
+      "id": "y02",
+      "who": "Stan",
+      "text": "I don't know yet. What did you order?",
+      "ar": "لسه مش عارف. انت طلبت إيه؟",
+      "start": 5.32,
+      "end": 7.39
+     },
+     {
+      "id": "y03",
+      "who": "Yuki",
+      "text": "The soup and a kimbap. The kimbap is a kind of rice roll, and it is kind of like a sandwich.",
+      "ar": "الشوربة وكيمباب. الكيمباب نوع من الرولز بالأرز، وشبه الساندويتش.",
+      "start": 7.89,
+      "end": 14.66
+     },
+     {
+      "id": "y04",
+      "who": "Stan",
+      "text": "I want the dessert. It is a crêpe with ice cream and sprinkles.",
+      "ar": "أنا عايز الحلو. كريب بالآيس كريم والـ sprinkles.",
+      "start": 15.16,
+      "end": 19.67
+     },
+     {
+      "id": "y05",
+      "who": "Yuki",
+      "text": "Sprinkles? What are those?",
+      "ar": "sprinkles؟ إيه دي؟",
+      "start": 20.17,
+      "end": 23.04
+     },
+     {
+      "id": "y06",
+      "who": "Stan",
+      "text": "They are a kind of candy, very small, and you put them on ice cream.",
+      "ar": "دي نوع من البونبون، صغيرة جداً، وبتتحط على الآيس كريم.",
+      "start": 23.54,
+      "end": 27.58
+     },
+     {
+      "id": "y07",
+      "who": "Yuki",
+      "text": "So they are kind of like sugar, but in colours.",
+      "ar": "يعني شبه السكر، بس بألوان.",
+      "start": 28.08,
+      "end": 31.64
+     },
+     {
+      "id": "y08",
+      "who": "Stan",
+      "text": "Exactly. Do you want to try it?",
+      "ar": "بالظبط. عايز تجربها؟",
+      "start": 32.14,
+      "end": 34.4
+     }
+    ]
+   },
+   {
+    "id": "market",
+    "label": {
+     "en": "The market conversation: Hana and Youssef",
+     "ar": "محادثة السوق: هنا ويوسف"
+    },
+    "audio": "l3s3-listen.mp3",
+    "lines": [
+     {
+      "id": "l01",
+      "who": "Youssef",
+      "text": "What is that? It looks like a kind of bread.",
+      "ar": "ده إيه؟ شكله نوع من العيش.",
+      "tip": {
+       "en": "Two short sentences: the question rises, the second falls.",
+       "ar": "جملتين قصيرتين: السؤال يرتفع والتانية تنزل."
+      },
+      "start": 0.35,
+      "end": 4.47
+     },
+     {
+      "id": "l02",
+      "who": "Hana",
+      "text": "That is a baladi loaf. It is a kind of bread, and it is kind of like a big pancake.",
+      "ar": "ده رغيف بلدي. هو نوع من العيش، وشبه البان كيك الكبير.",
+      "tip": {
+       "en": "a kind of as one word; kind of like as one word.",
+       "ar": "a kind of كلمة واحدة، و kind of like كلمة واحدة."
+      },
+      "start": 4.82,
+      "end": 10.98
+     },
+     {
+      "id": "l03",
+      "who": "Youssef",
+      "text": "And this yellow one?",
+      "ar": "والصفرا دي؟",
+      "tip": {
+       "en": "Short, rising.",
+       "ar": "قصير، ويرتفع."
+      },
+      "start": 11.33,
+      "end": 12.97
+     },
+     {
+      "id": "l04",
+      "who": "Hana",
+      "text": "That is karkadeh. It is a kind of drink. It is kind of like tea, but it is cold and it is red.",
+      "ar": "ده كركديه. هو نوع من المشروبات، وشبه الشاي، بس بارد وأحمر.",
+      "tip": {
+       "en": "Three short sentences: kind of, then like, then two more facts.",
+       "ar": "تلات جمل: kind of ثم like ثم معلومتين."
+      },
+      "start": 13.32,
+      "end": 21.88
+     },
+     {
+      "id": "l05",
+      "who": "Youssef",
+      "text": "I know tea. So you can drink it hot too?",
+      "ar": "أنا أعرف الشاي. يعني ممكن تشربها سخنة كمان؟",
+      "tip": {
+       "en": "can is weak here.",
+       "ar": "can ضعيفة هنا."
+      },
+      "start": 22.23,
+      "end": 25.59
+     },
+     {
+      "id": "l06",
+      "who": "Hana",
+      "text": "Yes, you can. And this is basbousa. It is a kind of dessert, and it is kind of like a cake with syrup.",
+      "ar": "أيوه تقدر. ودي بسبوسة. هي نوع من الحلو، وشبه الكيك بالشربات.",
+      "tip": {
+       "en": "The two phrases again, same shape as before.",
+       "ar": "العبارتين تاني بنفس الشكل."
+      },
+      "start": 25.94,
+      "end": 34.62
+     },
+     {
+      "id": "l07",
+      "who": "Youssef",
+      "text": "A cake with syrup? What is syrup?",
+      "ar": "كيك بالشربات؟ والشربات إيه؟",
+      "tip": {
+       "en": "The question repeats the new word, then asks about it.",
+       "ar": "السؤال بيعيد الكلمة الجديدة وبعدها بيسأل عنها."
+      },
+      "start": 34.97,
+      "end": 38.13
+     },
+     {
+      "id": "l08",
+      "who": "Hana",
+      "text": "It is a kind of sweet sauce. It is kind of like honey, but it is thinner.",
+      "ar": "هو نوع من الصوص الحلو، وشبه العسل، بس أخف.",
+      "tip": {
+       "en": "thinner is the important word at the end.",
+       "ar": "thinner هي الكلمة المهمة في الآخر."
+      },
+      "start": 38.48,
+      "end": 44.68
+     },
+     {
+      "id": "l09",
+      "who": "Youssef",
+      "text": "Okay, I understand now. So if I say \"it is a kind of\", people know what I mean?",
+      "ar": "تمام، فهمت. يعني لو قلت it is a kind of، الناس تفهم قصدي؟",
+      "tip": {
+       "en": "One long question: voice up at the very end.",
+       "ar": "سؤال طويل: ارفع صوتك في الآخر خالص."
+      }
+     },
+     {
+      "id": "l10",
+      "who": "Hana",
+      "text": "Yes. Say what kind of thing it is, then say what it is like, and anyone can understand you.",
+      "ar": "أيوه. قول الحاجة نوع إيه، وبعدين شبه إيه، وأي حد يفهمك.",
+      "tip": {
+       "en": "Two steps, both falling: the rule of the lesson.",
+       "ar": "خطوتين نازلتين: قاعدة الدرس."
+      }
+     }
+    ]
+   }
   ]
  },
  "qs": [
+  {
+   "id": "d1",
+   "track": "deck",
+   "q": {
+    "en": "How many people are there?",
+    "ar": "فيه كام واحد؟"
+   },
+   "o": [
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Two people speak: Yuki and Stan.",
+    "ar": "اتنين بيتكلموا: يوكي وستان."
+   }
+  },
+  {
+   "id": "d2",
+   "track": "deck",
+   "q": {
+    "en": "Where are they?",
+    "ar": "هما فين؟"
+   },
+   "o": [
+    "At a restaurant",
+    "At a food market",
+    "At school"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Yuki says this place is new and they are ordering food, so they are at a restaurant.",
+    "ar": "يوكي بتقول المكان جديد وهما بيطلبوا أكل، يعني في مطعم."
+   }
+  },
+  {
+   "id": "d3",
+   "track": "deck",
+   "q": {
+    "en": "What are they doing?",
+    "ar": "بيعملوا إيه؟"
+   },
+   "o": [
+    "Ordering food",
+    "Cooking dinner",
+    "Buying clothes"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Yuki asks what Stan is having and Stan asks what Yuki ordered: they are ordering food.",
+    "ar": "يوكي بتسأل ستان هتاخد إيه وستان بيسأل يوكي طلبت إيه: هما بيطلبوا أكل."
+   }
+  },
+  {
+   "id": "d4",
+   "track": "deck",
+   "q": {
+    "en": "What did Yuki order?",
+    "ar": "يوكي طلبت إيه؟"
+   },
+   "o": [
+    "The soup and a kimbap",
+    "The crêpe with ice cream",
+    "Only a drink"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Yuki says: The soup and a kimbap.",
+    "ar": "يوكي بتقول: الشوربة وكيمباب."
+   }
+  },
+  {
+   "id": "d5",
+   "track": "deck",
+   "q": {
+    "en": "What did Stan order?",
+    "ar": "ستان طلب إيه؟"
+   },
+   "o": [
+    "A crêpe with ice cream and sprinkles",
+    "The soup and a kimbap",
+    "A sandwich"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Stan says: I want the dessert. It is a crêpe with ice cream and sprinkles.",
+    "ar": "ستان بيقول: أنا عايز الحلو. كريب بالآيس كريم والـ sprinkles."
+   }
+  },
+  {
+   "id": "d6",
+   "track": "deck",
+   "q": {
+    "en": "What are sprinkles?",
+    "ar": "إيه هي الـ sprinkles؟"
+   },
+   "o": [
+    "A kind of candy you put on ice cream",
+    "A kind of soup",
+    "A kind of drink"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Stan says they are a kind of candy, very small, and you put them on ice cream.",
+    "ar": "ستان بيقول دي نوع من البونبون، صغيرة جداً، وبتتحط على الآيس كريم."
+   }
+  },
   {
    "id": "q1",
    "item": "place",
@@ -1195,7 +1529,8 @@ window.LISTEN = {
    "why": {
     "en": "They are at a Friday market, looking at food.",
     "ar": "هم في سوق الجمعة بيبصوا على أكل."
-   }
+   },
+   "track": "market"
   },
   {
    "id": "q2",
@@ -1213,7 +1548,8 @@ window.LISTEN = {
    "why": {
     "en": "Hana says: It is a kind of bread.",
     "ar": "هنا بتقول: It is a kind of bread."
-   }
+   },
+   "track": "market"
   },
   {
    "id": "q3",
@@ -1231,7 +1567,8 @@ window.LISTEN = {
    "why": {
     "en": "She says: It is a kind of drink.",
     "ar": "بتقول: It is a kind of drink."
-   }
+   },
+   "track": "market"
   },
   {
    "id": "q4",
@@ -1249,7 +1586,8 @@ window.LISTEN = {
    "why": {
     "en": "She says: it is kind of like a cake with syrup.",
     "ar": "بتقول: it is kind of like a cake with syrup."
-   }
+   },
+   "track": "market"
   },
   {
    "id": "q5",
@@ -1267,7 +1605,8 @@ window.LISTEN = {
    "why": {
     "en": "She says: It is a kind of sweet sauce.",
     "ar": "بتقول: It is a kind of sweet sauce."
-   }
+   },
+   "track": "market"
   },
   {
    "id": "q6",
@@ -1285,7 +1624,8 @@ window.LISTEN = {
    "why": {
     "en": "She says: It is kind of like honey, but it is thinner.",
     "ar": "بتقول: It is kind of like honey, but it is thinner."
-   }
+   },
+   "track": "market"
   },
   {
    "id": "q7",
@@ -1303,7 +1643,8 @@ window.LISTEN = {
    "why": {
     "en": "She explains the loaf, the drink and the dessert; syrup is the fourth word, asked by Youssef.",
     "ar": "شرحت الرغيف والمشروب والحلو، والشربات كلمة رابعة سأل عنها يوسف."
-   }
+   },
+   "track": "market"
   },
   {
    "id": "q8",
@@ -1321,7 +1662,8 @@ window.LISTEN = {
    "why": {
     "en": "Hana says it at the end: say what kind of thing it is, then say what it is like.",
     "ar": "هنا بتقولها في الآخر: قول نوعها إيه، وبعدين شبه إيه."
-   }
+   },
+   "track": "market"
   },
   {
    "id": "q9",
@@ -1339,7 +1681,8 @@ window.LISTEN = {
    "why": {
     "en": "The a disappears into kind: almost /əˈkaɪndə/.",
     "ar": "الألف بتدوب في kind."
-   }
+   },
+   "track": "market"
   },
   {
    "id": "q10",
@@ -1357,7 +1700,8 @@ window.LISTEN = {
    "why": {
     "en": "The f is not said: /ˈkaɪndə laɪk/.",
     "ar": "الـ f مش بيتقال."
-   }
+   },
+   "track": "market"
   },
   {
    "id": "q11",
@@ -1375,7 +1719,8 @@ window.LISTEN = {
    "why": {
     "en": "Youssef asks and Hana answers: Yes, you can.",
     "ar": "يوسف بيسأل وهنا بترد: Yes, you can."
-   }
+   },
+   "track": "market"
   },
   {
    "id": "q12",
@@ -1393,12 +1738,11 @@ window.LISTEN = {
    "why": {
     "en": "He asks: so if I say \"it is a kind of\", people know what I mean?",
     "ar": "بيسأل: يعني لو قلت it is a kind of، الناس تفهم قصدي؟"
-   }
+   },
+   "track": "market"
   }
  ]
 };
-
-/* ---------- 4. READING (written for this session, from the recordings) ---------- */
 window.READING = {
  pass: 0.6,
  title: { en: 'Words that travelled', ar: 'كلمات سافرت' },
@@ -1441,7 +1785,7 @@ window.READING = {
 /* ---------- 5. WRITING ---------- */
 window.WRITING = {
  sentences: 8, minWords: 60, needPhrases: 3,
- prompt: { en: 'Write a paragraph of eight sentences about a dish from your country, for a tourist who has never seen it. Explain it the way Stan explains sprinkles.', ar: 'اكتب فقرة من تماني جمل عن طبق من بلدك، لسائح عمره ما شافه. اشرحه زي ما ستان شرح الـ sprinkles.' },
+ prompt: { en: 'Write a paragraph of eight sentences about a dish from your country, for a tourist who has never seen it. Explain it the way Stan explains sprinkles in the listening part: first say what kind of food it is, then say what you put it on.', ar: 'اكتب فقرة من تماني جمل عن طبق من بلدك، لسائح عمره ما شافه. اشرحه زي ما ستان شرح الـ sprinkles في جزء الاستماع: الأول قول هو نوع إيه من الأكل، وبعدين قول بيتحط على إيه.' },
  help: [
  { en: 'Say what kind of food it is first: It is a kind of.', ar: 'قول هو نوع من إيه الأول: It is a kind of.' },
  { en: 'Then say what it is like: It is kind of like.', ar: 'وبعدها قول شبه إيه: It is kind of like.' },

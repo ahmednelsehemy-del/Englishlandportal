@@ -65,3 +65,15 @@ what you can't do in each place, so the exercise is checked inside the platform 
 
 The deck's homework slide sends students to a video about New York. No session in this platform sends a
 student to an outside link, so that task is dropped; the workbook pages and the shadowing task stay.
+
+## Level 3, Session 3: the deck's own listening, recorded, and the writing model it supplies
+
+The deck's listening is a conversation in which Yuki and Stan order lunch and Stan explains sprinkles, with six
+questions of its own (how many people, where, what they are doing, what Yuki ordered, what Stan ordered, what
+sprinkles are). The session had replaced it with a written market conversation, so the deck's six questions were
+never asked, and the writing part asked students to "explain it the way Stan explains sprinkles" with no such
+explanation anywhere in the session. The deck's conversation is now recorded (`l3s3-yukistan.mp3`, 146,061 bytes,
+36.40 s) and is the first of the listening stage's two tracks; its six questions are asked word for word, in the
+deck's order. The market conversation stays as the second track with its own twelve questions. The writing prompt
+now points at the listening card that carries the model. The market conversation's two speakers are neighbours,
+not friends, as the culture rule asks.
