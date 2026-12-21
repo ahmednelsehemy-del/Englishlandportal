@@ -841,6 +841,25 @@
     if (!rows) return '';
     return `<h3 class="h4">${t('st_vocab')} · ${esc(C.student.name)}</h3><div class="works">${rows}</div>`;
   };
+  /* ---------- teacher games ----------
+     The number board is a small React app of its own, built to static files under
+     games/number-board/. It runs inside a frame so its generic class names (.app, .tile,
+     .btn) cannot reach the platform's own styles, and so a crash in it cannot take the
+     session shell down with it. No sheet, no student account: it is a class-time board. */
+  V.games = (sub) => {
+    const ar = EL.S.lang === 'ar';
+    if (sub !== 'number-board') {
+      return `${EL.bar({ back: '#/teacher', title: `<span>${ar ? 'الألعاب' : 'Games'}</span>` })}
+      <main class="page"><section class="s-head"><p class="eyebrow">${ar ? 'المعلم' : 'Teacher'}</p><h1>${ar ? 'الألعاب' : 'Games'}</h1></section>
+        <div class="stack"><a class="card pad game-link" href="#/teacher/games/number-board">
+          <b>${ar ? 'لعبة لوحة الأرقام · FU4' : 'Number board · FU4'}</b>
+          <span class="muted sm">${ar ? 'لعبة فرق للفصل: ١٤٠ سؤال من جلسات FU4 التلاتة.' : 'A class-time team board: 140 questions from the three built FU4 sessions.'}</span>
+        </a></div></main>`;
+    }
+    return `${EL.bar({ back: '#/teacher/games', title: `<span>${ar ? 'لعبة لوحة الأرقام' : 'Number board'}</span>` })}
+      <main class="page wide"><div class="game-frame"><iframe src="games/number-board/index.html" title="${ar ? 'لعبة لوحة الأرقام' : 'Number board'}" loading="eager" allow="fullscreen"></iframe></div></main>`;
+  };
+
   V.teacher = () => {
     const tr = teacherTracker();
     const rel = [1, 2].map((n) => {
@@ -863,6 +882,7 @@
       <h2 class="h3 sec">${t('release')}</h2><p class="muted sm">${t('releaseSub')}</p>${rel}<p class="muted xs">${t('sampleRoster')}</p>
       <h2 class="h3 sec">${t('tracker')} · ${esc(C.student.name)}</h2><section class="card pad"><ul class="trk">${tr.rows}</ul></section>
       <h2 class="h3 sec">${t('submitted')}</h2><section class="card pad works">${tr.work}</section>
+      <h2 class="h3 sec">${EL.S.lang === 'ar' ? 'الألعاب' : 'Games'}</h2><section class="card pad"><a class="game-link" href="#/teacher/games/number-board"><b>${EL.S.lang === 'ar' ? 'لعبة لوحة الأرقام · FU4' : 'Number board · FU4'}</b><span class="muted sm">${EL.S.lang === 'ar' ? 'لعبة فرق للفصل' : 'A class-time team board'}</span></a></section>
       </div></main>`;
   };
 
