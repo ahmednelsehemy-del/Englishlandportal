@@ -66,8 +66,8 @@ window.STUDY = [
  { img: 'img-go-movies.jpg', en: 'go to the movies', ar: 'الذهاب إلى السينما', ex: 'I go to the movies once a month.' },
  { img: 'img-eat-out.jpg', en: 'eat out', ar: 'تناول الطعام خارج المنزل', ex: 'We eat out on special occasions.' },
  { img: 'img-relax-tv.jpg', en: 'relax in front of the TV', ar: 'أسترخي أمام التلفزيون', ex: 'On weeknights I relax in front of the TV.' },
- { en: 'rent movies', ar: 'أستأجر أفلاماً', ex: 'Sometimes we rent movies.' },
- { img: 'img-go-gym.jpg', en: 'go to the gym', ar: 'أذهب إلى الجيم', ex: 'I go to the gym with my brother.' },
+ { img: 'img-rent-movies.jpg', alt: 'renting movies', en: 'rent movies', ar: 'أستأجر أفلاماً', ex: 'Sometimes we rent movies.' },
+ { img: 'img-go-gym.jpg', alt: 'a gym', en: 'go to the gym', ar: 'أذهب إلى الجيم', ex: 'I go to the gym with my brother.' },
  { img: 'img-go-internet.jpg', en: 'go on the Internet', ar: 'تصفّح الإنترنت', ex: 'I go on the Internet every night.' }
  ],
  },
