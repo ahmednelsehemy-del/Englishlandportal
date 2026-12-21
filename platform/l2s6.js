@@ -948,6 +948,27 @@ window.LISTEN = {
  },
  "qs": [
   {
+   "id": "g1", "item": "people",
+   "q": {"en": "How many speakers are there?", "ar": "كم متحدثاً هناك؟"},
+   "o": ["Four", "Three", "Two"],
+   "a": 0,
+   "why": {"en": "The narrator, then Yoko, Bill and Nathan: four speakers.", "ar": "الراوي، وبعده يوكو وبيل وناثان: أربعة متحدثين."}
+  },
+  {
+   "id": "g2", "item": "relationship",
+   "q": {"en": "What is the relationship between them?", "ar": "إيه علاقة المتحدثين ببعض؟"},
+   "o": ["Friends", "A teacher and her students", "Colleagues at work"],
+   "a": 0,
+   "why": {"en": "They are friends: they invite Anita to join them and ask about her weekend.", "ar": "أصحاب: بيعزموا أنيتا تنضم ليهم وبيعرفوا عن ويك إندها."}
+  },
+  {
+   "id": "g3", "item": "channel",
+   "q": {"en": "Are they talking face to face or on the phone?", "ar": "بيتكلموا وش لوش ولا على التليفون؟"},
+   "o": ["On the phone", "Face to face", "On the radio"],
+   "a": 0,
+   "why": {"en": "They are voicemail messages, so on the phone, not face to face.", "ar": "رسايل فويس ميل، يعني على التليفون مش وش لوش."}
+  },
+  {
    "id": "q1",
    "item": "count",
    "q": {
