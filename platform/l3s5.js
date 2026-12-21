@@ -58,6 +58,103 @@ window.STUDY = [
  ],
  },
 
+ { id: 'edgame', type: 'game', src: 'auth',
+ title: { en: 'Game: T, D or ID?', ar: 'لعبة: T ولا D ولا ID؟' },
+ lead: { en: 'The deck\'s own pronunciation game, played here instead of on an outside site: the ten -ed words from the deck\'s list, and the ending sound each one takes.', ar: 'لعبة النطق بتاعة الديك، بتتلعب هنا بدل موقع برة: العشر كلمات اللي آخرها -ed من لستة الديك، وصوت النهاية لكل واحدة.' },
+ rules: { en: 'Choose the ending sound, then check. One point for each right answer, and you can play again.', ar: 'اختار صوت النهاية، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني.' },
+ qs: [
+ {
+  "q": "tried: which ending sound?",
+  "o": ["/t/", "/d/", "/ɪd/"],
+  "a": 1,
+  "why": {
+   "en": "Try ends in a vowel sound, and after a vowel the ending is /d/.",
+   "ar": "tried آخرها صوت متحرك، وبعد المتحرك النهاية /d/."
+  }
+ },
+ {
+  "q": "demanded: which ending sound?",
+  "o": ["/t/", "/d/", "/ɪd/"],
+  "a": 2,
+  "why": {
+   "en": "Demand ends in /d/, and after t or d the ending is its own syllable: /ɪd/.",
+   "ar": "demanded آخرها /d/، وبعد الـ t أو الـ d النهاية بتاخد مقطع لوحدها: /ɪd/."
+  }
+ },
+ {
+  "q": "fixed: which ending sound?",
+  "o": ["/t/", "/d/", "/ɪd/"],
+  "a": 0,
+  "why": {
+   "en": "Fix ends in /ks/, a voiceless sound, so the ending is /t/.",
+   "ar": "fixed آخرها /ks/ صوت مهموس، فالنهاية /t/."
+  }
+ },
+ {
+  "q": "watched: which ending sound?",
+  "o": ["/t/", "/d/", "/ɪd/"],
+  "a": 0,
+  "why": {
+   "en": "Watch ends in /tʃ/, a voiceless sound, so the ending is /t/.",
+   "ar": "watched آخرها /tʃ/ صوت مهموس، فالنهاية /t/."
+  }
+ },
+ {
+  "q": "prepared: which ending sound?",
+  "o": ["/t/", "/d/", "/ɪd/"],
+  "a": 1,
+  "why": {
+   "en": "Prepare ends in /r/, a voiced sound, so the ending is /d/.",
+   "ar": "prepared آخرها /r/ صوت مجهور، فالنهاية /d/."
+  }
+ },
+ {
+  "q": "washed: which ending sound?",
+  "o": ["/t/", "/d/", "/ɪd/"],
+  "a": 0,
+  "why": {
+   "en": "Wash ends in /ʃ/, a voiceless sound, so the ending is /t/.",
+   "ar": "washed آخرها /ʃ/ صوت مهموس، فالنهاية /t/."
+  }
+ },
+ {
+  "q": "laughed: which ending sound?",
+  "o": ["/t/", "/d/", "/ɪd/"],
+  "a": 0,
+  "why": {
+   "en": "Laugh ends in /f/, a voiceless sound, so the ending is /t/.",
+   "ar": "laughed آخرها /f/ صوت مهموس، فالنهاية /t/."
+  }
+ },
+ {
+  "q": "phoned: which ending sound?",
+  "o": ["/t/", "/d/", "/ɪd/"],
+  "a": 1,
+  "why": {
+   "en": "Phone ends in /n/, a voiced sound, so the ending is /d/.",
+   "ar": "phoned آخرها /n/ صوت مجهور، فالنهاية /d/."
+  }
+ },
+ {
+  "q": "uploaded: which ending sound?",
+  "o": ["/t/", "/d/", "/ɪd/"],
+  "a": 2,
+  "why": {
+   "en": "Upload ends in /d/, and after t or d the ending is its own syllable: /ɪd/.",
+   "ar": "uploaded آخرها /d/، وبعد الـ t أو الـ d النهاية بتاخد مقطع لوحدها: /ɪd/."
+  }
+ },
+ {
+  "q": "wanted: which ending sound?",
+  "o": ["/t/", "/d/", "/ɪd/"],
+  "a": 2,
+  "why": {
+   "en": "Want ends in /t/, and after t or d the ending is its own syllable: /ɪd/.",
+   "ar": "wanted آخرها /t/، وبعد الـ t أو الـ d النهاية بتاخد مقطع لوحدها: /ɪd/."
+  }
+ }
+ ] },
+
  { id: 'clip1', type: 'clip', src: 'audio',
  title: { en: 'The recording: listen and repeat the -ed verbs', ar: 'التسجيل: اسمع وكرر أفعال ed' },
  lead: { en: 'The recording. Six verbs, six sentences. Three of them end in /t/ or /d/ and three have the extra syllable /ɪd/. Listen first, then say each line with the recording.', ar: 'التسجيل نفسه تمرين B. ست أفعال وست جمل. تلاتة منهم بينتهوا بـ /t/ أو /d/ وتلاتة فيهم المقطع الزيادة /ɪd/. اسمع الأول، وبعدين قول كل سطر مع التسجيل.' },
@@ -791,12 +888,12 @@ window.PRACTICE = {
 /* A conversation written for the platform. The recording. */
 window.LISTEN = {
  "title": {
-  "en": "Listening: two pieces of news",
-  "ar": "الاستماع: خبرين"
+  "en": "Listening: good news and bad, and Hala's week",
+  "ar": "الاستماع: أخبار حلوة ووحشة، وأسبوع هالة"
  },
  "lead": {
-  "en": "A new conversation: two friends meet after a week, one of them had a bad week and the other one has good news.",
-  "ar": "محادثة جديدة مكتوبة للجلسة دي: صاحبين بيتقابلوا بعد أسبوع، واحد منهم أسبوعه كان وحش والتاني عنده خبر حلو. وهي مش التسجيل؛ التسجيلات في المحاضرة."
+  "en": "Two recordings. The deck's own first: four short conversations, two good news and two bad, and a different answer to each. Then a new conversation on the same language.",
+  "ar": "تسجيلين. الأول بتاع الديك: أربع محادثات قصيرة، اتنين أخبار حلوة واتنين وحشة، ورد مختلف لكل واحدة. وبعدين محادثة جديدة على نفس اللغة."
  },
  "src": {
   "en": "Written for this session, using past questions with did, short answers, had to and the answers to news from the lecture.",
@@ -810,6 +907,14 @@ window.LISTEN = {
   "Sherif": {
    "en": "Sherif",
    "ar": "شريف"
+  },
+  "Tyler": {
+   "en": "Tyler",
+   "ar": "تايلر"
+  },
+  "May": {
+   "en": "May",
+   "ar": "مي"
   }
  },
  "points": [
@@ -893,8 +998,8 @@ window.LISTEN = {
   "audio": "l3s5-listen.mp3",
   "tts": true,
   "note": {
-   "en": "Hala and Sherif are friends. They did not meet last week. Ten lines.",
-   "ar": "هالة وشريف أصحاب. ما اتقابلوش الأسبوع اللي فات. عشر سطور."
+   "en": "Two recordings. First the deck's own: four short conversations, two good news and two bad. Then a new conversation on the same language.",
+   "ar": "تسجيلين. الأول بتاع الديك: أربع محادثات قصيرة، اتنين أخبار حلوة واتنين وحشة. وبعدين محادثة جديدة على نفس اللغة."
   },
   "lines": [
    {
@@ -1017,9 +1122,286 @@ window.LISTEN = {
     "start": 46.98,
     "end": 50.46
    }
+  ],
+  "tracks": [
+   {
+    "id": "news",
+    "label": {
+     "en": "The deck's recording: good news, bad news",
+     "ar": "تسجيل الديك: أخبار حلوة وأخبار وحشة"
+    },
+    "audio": "l3s5-a3.mp3",
+    "lines": [
+     {
+      "en": "The recording: good news, bad news",
+      "ar": "التسجيل: أخبار حلوة وأخبار وحشة"
+     },
+     {
+      "en": "The recording. Four short conversations. Two of them are good news and two are bad news, and the answer is different each time: Thank goodness, Congratulations, I'm sorry to hear that.",
+      "ar": "التسجيل نفسه. أربع محادثات قصيرة. اتنين منهم أخبار حلوة واتنين وحشة، والرد بيختلف في كل مرة: Thank goodness و Congratulations و I\\'m sorry to hear that."
+     },
+     {
+      "en": "Thank goodness it's Friday. Yeah, I'm exhausted.",
+      "ar": "الحمد لله إن النهاردة الجمعة. أيوه، أنا مهدود."
+     },
+     {
+      "en": "Me too. I had a cold all week. You did? I'm sorry to hear that.",
+      "ar": "وأنا كمان. كنت مزكوم الأسبوع كله. بجد؟ أنا آسف أسمع كده."
+     },
+     {
+      "en": "So, how did your interview at the hospital go? Great. I got the job.",
+      "ar": "إيه أخبار المقابلة في المستشفى؟ تمام. خدت الشغل."
+     },
+     {
+      "en": "You did? Thank goodness. I know you really wanted it.",
+      "ar": "بجد؟ الحمد لله. أنا عارف إنك كنت عايزها قوي."
+     },
+     {
+      "en": "Yeah, I start on Monday. That's great. Congratulations.",
+      "ar": "أيوه، ببدأ الاتنين. ده عظيم. مبروك."
+     },
+     {
+      "en": "Hey, happy birthday. Did you have a nice day? Yeah, thanks. I went out for lunch with some friends.",
+      "ar": "كل سنة وانت طيب. كان يوم حلو؟ أيوه شكراً. خرجت أتغدى مع أصحابي."
+     },
+     {
+      "en": "You did? Nice.",
+      "ar": "بجد؟ حلو."
+     },
+     {
+      "en": "Did you take your driver's test yesterday? Yeah, I failed.",
+      "ar": "خدت اختبار السواقة امبارح؟ أيوه، سقطت."
+     },
+     {
+      "en": "Oh, you did? I'm sorry to hear that. I can take it again next month, though. Yeah? Well, good luck.",
+      "ar": "بجد؟ أنا آسف أسمع كده. بس أقدر أخده تاني الشهر الجاي. بجد؟ طيب، حظ سعيد."
+     }
+    ]
+   },
+   {
+    "id": "hala",
+    "label": {
+     "en": "The new conversation: Hala and Sherif",
+     "ar": "المحادثة الجديدة: هالة وشريف"
+    },
+    "audio": "l3s5-listen.mp3",
+    "lines": [
+     {
+      "id": "l01",
+      "who": "Hala",
+      "text": "Sherif! I didn't see you last week. How did it go?",
+      "ar": "شريف! ما شفتكش الأسبوع اللي فات. الدنيا مشيت إزاي؟",
+      "tip": {
+       "en": "How did it joins: /haʊdɪdɪt/.",
+       "ar": "How did it بتتصل: /haʊdɪdɪt/."
+      },
+      "start": 0.35,
+      "end": 4.47
+     },
+     {
+      "id": "l02",
+      "who": "Sherif",
+      "text": "Not great, actually. I had to work all weekend, so I missed my sister's wedding.",
+      "ar": "مش حلو بصراحة. كان لازم أشتغل الويك إند كله، ففاتتني فرح أختي.",
+      "tip": {
+       "en": "had to is weak: /hætə/. The voice falls: bad news.",
+       "ar": "had to ضعيفة: /hætə/. والصوت ينزل: خبر وحش."
+      },
+      "start": 4.82,
+      "end": 11.3
+     },
+     {
+      "id": "l03",
+      "who": "Hala",
+      "text": "You did? I'm sorry to hear that.",
+      "ar": "بجد؟ أنا آسفة أسمع كده.",
+      "tip": {
+       "en": "You did? rises; the answer falls.",
+       "ar": "You did? بترتفع، والرد بينزل."
+      },
+      "start": 11.65,
+      "end": 14.37
+     },
+     {
+      "id": "l04",
+      "who": "Sherif",
+      "text": "Yeah. My boss had to finish a project, and I had to stay with him.",
+      "ar": "أيوه. مديري كان لازم يخلص مشروع، وأنا كان لازم أستنى معاه.",
+      "tip": {
+       "en": "Two had to in one line: keep them weak.",
+       "ar": "اتنين had to في سطر: خليهم ضعاف."
+      },
+      "start": 14.72,
+      "end": 19.48
+     },
+     {
+      "id": "l05",
+      "who": "Hala",
+      "text": "That's too bad. But listen, I have news too. I passed my driving test.",
+      "ar": "ده وحش. بس اسمع، أنا عندي خبر كمان. نجحت في اختبار السواقة.",
+      "tip": {
+       "en": "The voice rises on passed: good news.",
+       "ar": "الصوت بيرتفع على passed: خبر حلو."
+      },
+      "start": 19.83,
+      "end": 27.67
+     },
+     {
+      "id": "l06",
+      "who": "Sherif",
+      "text": "You did? That's great. Congratulations!",
+      "ar": "بجد؟ ده عظيم. مبروك!",
+      "tip": {
+       "en": "Congratulations is long: keep every syllable.",
+       "ar": "Congratulations طويلة: طلع كل مقطع."
+      },
+      "start": 28.02,
+      "end": 32.22
+     },
+     {
+      "id": "l07",
+      "who": "Hala",
+      "text": "Thanks. I failed it twice before, so this time I practiced every day.",
+      "ar": "شكراً. سقطت فيها مرتين قبل كده، فالمرة دي اتدربت كل يوم.",
+      "tip": {
+       "en": "failed and practiced both end in /t/.",
+       "ar": "failed و practiced الاتنين بينتهوا بـ /t/."
+      },
+      "start": 32.57,
+      "end": 38.09
+     },
+     {
+      "id": "l08",
+      "who": "Sherif",
+      "text": "Good for you. Did you drive here today?",
+      "ar": "برافو عليكي. سوّقتي لحد هنا النهاردة؟",
+      "tip": {
+       "en": "Did you joins: /dɪdʒə/.",
+       "ar": "Did you بتتصل: /dɪdʒə/."
+      },
+      "start": 38.44,
+      "end": 41.32
+     },
+     {
+      "id": "l09",
+      "who": "Hala",
+      "text": "No, I didn't. I don't have a car yet. But I drove my father's car on Sunday.",
+      "ar": "لأ. لسه ما عنديش عربية. بس سوّقت عربية بابا يوم الحد.",
+      "tip": {
+       "en": "drove is irregular; didn't takes the plain verb.",
+       "ar": "drove شاذة، و didn't بياخد الفعل الأساسي."
+      },
+      "start": 41.67,
+      "end": 46.63
+     },
+     {
+      "id": "l10",
+      "who": "Sherif",
+      "text": "Nice. So next week you can drive me to work.",
+      "ar": "حلو. يعني الأسبوع الجاي تقدر تسوقني للشغل.",
+      "tip": {
+       "en": "A joke at the end: the voice stays light and rises.",
+       "ar": "نكتة في الآخر: الصوت يفضل خفيف ويرتفع."
+      },
+      "start": 46.98,
+      "end": 50.46
+     }
+    ]
+   }
   ]
  },
  "qs": [
+  {
+   "id": "n1",
+   "track": "news",
+   "q": {
+    "en": "Which two conversations are good news?",
+    "ar": "أنهي محادثتين أخبارهم حلوة؟"
+   },
+   "o": [
+    "The job and the birthday",
+    "The cold and the driver's test",
+    "The birthday and the cold",
+    "The job and the driver's test"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Getting a job and a birthday lunch are good news; the cold and failing the test are bad news.",
+    "ar": "خد الشغل وعيد الميلاد أخبار حلوة، والزكام والرسوب في الاختبار أخبار وحشة."
+   }
+  },
+  {
+   "id": "n2",
+   "track": "news",
+   "q": {
+    "en": "What is the news in the first conversation?",
+    "ar": "إيه الخبر في المحادثة الأولى؟"
+   },
+   "o": [
+    "Someone had a cold all week",
+    "Someone got a new job",
+    "Someone failed a test"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The speaker says: I had a cold all week.",
+    "ar": "المتحدث بيقول: كنت مزكوم الأسبوع كله."
+   }
+  },
+  {
+   "id": "n3",
+   "track": "news",
+   "q": {
+    "en": "What is the news in the second conversation?",
+    "ar": "إيه الخبر في المحادثة التانية؟"
+   },
+   "o": [
+    "Someone got a job at a hospital",
+    "Someone had a birthday",
+    "Someone failed a test"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The interview at the hospital went well: I got the job.",
+    "ar": "المقابلة في المستشفى كانت كويسة: خدت الشغل."
+   }
+  },
+  {
+   "id": "n4",
+   "track": "news",
+   "q": {
+    "en": "What is the news in the third conversation?",
+    "ar": "إيه الخبر في المحادثة التالتة؟"
+   },
+   "o": [
+    "Someone had a birthday lunch with friends",
+    "Someone got a job",
+    "Someone had a cold"
+   ],
+   "a": 0,
+   "why": {
+    "en": "It was a birthday, and the speaker went out for lunch with some friends.",
+    "ar": "كان عيد ميلاد، والمتحدث خرج غدا مع صحابه."
+   }
+  },
+  {
+   "id": "n5",
+   "track": "news",
+   "q": {
+    "en": "What is the news in the fourth conversation?",
+    "ar": "إيه الخبر في المحادثة الرابعة؟"
+   },
+   "o": [
+    "Someone failed the driver's test",
+    "Someone passed the driver's test",
+    "Someone started a new job"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The speaker says: I failed, and can take it again next month.",
+    "ar": "المتحدث بيقول: رسبت، وتقدر يعيدها الشهر الجاي."
+   }
+  },
   {
    "id": "q1",
    "q": "When did Hala and Sherif last meet?",
@@ -1032,7 +1414,8 @@ window.LISTEN = {
    "why": {
     "en": "Hala says: I didn't see you last week.",
     "ar": "هالة بتقول: I didn't see you last week."
-   }
+   },
+   "track": "hala"
   },
   {
    "id": "q2",
@@ -1046,7 +1429,8 @@ window.LISTEN = {
    "why": {
     "en": "He says: I had to work all weekend.",
     "ar": "بيقول: I had to work all weekend."
-   }
+   },
+   "track": "hala"
   },
   {
    "id": "q3",
@@ -1060,7 +1444,8 @@ window.LISTEN = {
    "why": {
     "en": "So I missed my sister's wedding.",
     "ar": "فاتتني فرح أختي."
-   }
+   },
+   "track": "hala"
   },
   {
    "id": "q4",
@@ -1074,7 +1459,8 @@ window.LISTEN = {
    "why": {
     "en": "My boss had to finish a project, and I had to stay with him.",
     "ar": "مديري كان لازم يخلص مشروع، وأنا كان لازم أستنى معاه."
-   }
+   },
+   "track": "hala"
   },
   {
    "id": "q5",
@@ -1088,7 +1474,8 @@ window.LISTEN = {
    "why": {
     "en": "I passed my driving test, she says.",
     "ar": "بتقول: I passed my driving test."
-   }
+   },
+   "track": "hala"
   },
   {
    "id": "q6",
@@ -1102,7 +1489,8 @@ window.LISTEN = {
    "why": {
     "en": "I failed it twice before.",
     "ar": "سقطت فيها مرتين قبل كده."
-   }
+   },
+   "track": "hala"
   },
   {
    "id": "q7",
@@ -1116,7 +1504,8 @@ window.LISTEN = {
    "why": {
     "en": "No, I didn't. I don't have a car yet.",
     "ar": "لأ. لسه ما عنديش عربية."
-   }
+   },
+   "track": "hala"
   },
   {
    "id": "q8",
@@ -1130,7 +1519,8 @@ window.LISTEN = {
    "why": {
     "en": "I drove my father's car on Sunday.",
     "ar": "سوّقت عربية بابا يوم الحد."
-   }
+   },
+   "track": "hala"
   },
   {
    "id": "q9",
@@ -1144,7 +1534,8 @@ window.LISTEN = {
    "why": {
     "en": "Good news takes congratulations.",
     "ar": "الخبر الحلو بياخد مبروك."
-   }
+   },
+   "track": "hala"
   },
   {
    "id": "q10",
@@ -1158,13 +1549,11 @@ window.LISTEN = {
    "why": {
     "en": "The to is weak, so had to sounds like hatto.",
     "ar": "الـ to ضعيفة، فـ had to بتتقال زي hatto."
-   }
+   },
+   "track": "hala"
   }
  ]
 };
-
-/* ---------- 4. READING ---------- */
-/* The text retells the three conversations from The recording. No new events. */
 window.READING = {
  pass: 0.6,
  title: { en: 'Three weeks, three stories', ar: 'تلات أسابيع، تلات حكايات' },

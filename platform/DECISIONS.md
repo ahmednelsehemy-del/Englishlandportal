@@ -97,3 +97,13 @@ recording, but their answers were never asked anywhere. The recording is now the
 the second track with its own questions. The deck's "who had a good night" is not asked as a scored question: two
 of the six answers could defensibly be called a bad night, so it stays a class question on the lecture card and
 not a mark.
+
+## Level 3, Session 5: the deck's opening game, and its listening questions
+
+The deck opens with a revision game hosted on baamboozle, and no session in this platform may depend on an outside
+site. The game is now played inside the session as `edgame`, built from the deck's own word list (tried, demanded,
+fixed, watched, prepared, washed, laughed, phoned, uploaded, wanted) and the three ending sounds it teaches, with a
+written reason on every answer. The deck's listening questions were the other gap: its four short conversations
+about good and bad news are in the session as the lecture's recording, but nothing asked what each person's news
+was. That recording is now the listening stage's first track (`l3s5-a3.mp3`) with five questions in the deck's
+order, and the new Hala and Sherif conversation stays as the second track with its own ten.
