@@ -80,12 +80,12 @@ window.STUDY = [
  { q: 'There are a lot of restaurants.', a: 'Many restaurants. Plural with a lot of.' },
  { q: 'There are some outdoor cafes.', a: 'A few, not many. Plural with some.' },
  { q: 'There are a couple of movie theaters.', a: 'Two or three. Plural with a couple of.' },
- { q: 'There are no sports clubs.', a: 'Zero sports clubs. No, not not any, after there are.' },
+ { q: 'There are no gyms.', a: 'Zero gyms. No, not not any, after there are.' },
  { q: 'There is a small park.', a: 'The adjective small goes before the noun park.' }
  ],
  rules: [
  { en: 'Singular: there is, or the short form there\'s. Plural: there are.', ar: 'المفرد: there is أو there\'s. الجمع: there are.' },
- { en: 'Negative: there\'s no mall, there are no sports clubs. Do not say "there isn\'t a mall" in this exercise.', ar: 'النفي: there\'s no mall وthere are no sports clubs. لا تقل there isn\'t a mall في هذا التمرين.' },
+ { en: 'Negative: there\'s no mall, there are no gyms. Do not say "there isn\'t a mall" in this exercise.', ar: 'النفي: there\'s no mall وthere are no sports clubs. لا تقل there isn\'t a mall في هذا التمرين.' },
  { en: 'The adjective comes before the noun: a small gym, an expensive restaurant, a big supermarket.', ar: 'الصفة قبل الاسم: a small gym، an expensive restaurant، a big supermarket.' }
  ], },
 
@@ -214,7 +214,7 @@ window.PRACTICE = {
    "some"
   ],
   "a": 0,
-  "why": "Plural negative: there are no sports clubs.",
+  "why": "Plural negative: there are no gyms.",
   "ar": "النفي مع الجمع: there are no clubs.",
   "w": [
    "",
@@ -383,7 +383,7 @@ window.PRACTICE = {
   ],
   "a": 0,
   "why": "Clubs is plural, so the question is Are there any clubs?",
-  "ar": "sports clubs جمع، فالسؤال Are there any sports clubs?",
+  "ar": "gyms جمع، فالسؤال Are there any gyms?",
   "w": [
    "",
    "Is there is for one thing, and clubs is plural.",
