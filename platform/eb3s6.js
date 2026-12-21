@@ -496,17 +496,17 @@ window.LISTEN = {
  "dlg": {
   "audio": "eb3s6-listen.mp3",
   "lines": [
-   {"id":"l01","who":"Book","text":"Listening. My bedroom and my things.","tip":{"en":"the instruction, before the conversation starts.","ar":"التعليمات قبل ما المحادثة تبدأ."},"start":2.00,"end":5.20},
-   {"id":"l02","who":"Lucy","text":"Is there a desk in your bedroom?","tip":{"en":"A yes or no question about one thing.","ar":"سؤال نعم أو لا عن حاجة واحدة."},"start":5.70,"end":8.10},
-   {"id":"l03","who":"Omar","text":"Yes, there is. It's under the window.","tip":{"en":"Short answer, then where it is.","ar":"إجابة قصيرة، وبعدها مكانها."},"start":8.60,"end":11.60},
-   {"id":"l04","who":"Lucy","text":"Are there any speakers in your room?","tip":{"en":"Are there any for two or more.","ar":"Are there any لأكتر من واحد."},"start":12.10,"end":14.70},
-   {"id":"l05","who":"Omar","text":"No, there aren't. But there are two lamps.","tip":{"en":"No, there aren't, then what there is.","ar":"No, there aren't وبعدها اللي موجود."},"start":15.20,"end":18.90},
-   {"id":"l06","who":"Lucy","text":"Where are your sneakers?","tip":{"en":"Where asks about a place.","ar":"Where بتسأل عن مكان."},"start":19.40,"end":21.20},
-   {"id":"l07","who":"Omar","text":"They're under the bed.","tip":{"en":"under with the stress.","ar":"النبر على under."},"start":21.70,"end":23.60},
-   {"id":"l08","who":"Lucy","text":"And what's this?","tip":{"en":"this for something near her.","ar":"this لحاجة قريبة منها."},"start":24.10,"end":25.60},
-   {"id":"l09","who":"Omar","text":"That's my tablet. These are my jeans.","tip":{"en":"that for one thing far, these for two near.","ar":"that لحاجة بعيدة، و these لاتنين قريبين."},"start":26.10,"end":29.60},
-   {"id":"l10","who":"Lucy","text":"Your bedroom is nice!","tip":{"en":"nice with the stress.","ar":"النبر على nice."},"start":30.10,"end":32.00},
-   {"id":"l11","who":"Omar","text":"Thanks. There's a guitar next to the closet, too.","tip":{"en":"next to at the end.","ar":"next to في الآخر."},"start":32.50,"end":36.00}
+   {"id":"l01","who":"Book","text":"Listening. My bedroom and my things.","tip":{"en":"the instruction, before the conversation starts.","ar":"التعليمات قبل ما المحادثة تبدأ."},"start": 2.0, "end": 5.91},
+   {"id":"l02","who":"Lucy","text":"Is there a desk in your bedroom?","tip":{"en":"A yes or no question about one thing.","ar":"سؤال نعم أو لا عن حاجة واحدة."},"start": 6.41, "end": 7.99},
+   {"id":"l03","who":"Omar","text":"Yes, there is. It's under the window.","tip":{"en":"Short answer, then where it is.","ar":"إجابة قصيرة، وبعدها مكانها."},"start": 8.49, "end": 11.03},
+   {"id":"l04","who":"Lucy","text":"Are there any speakers in your room?","tip":{"en":"Are there any for two or more.","ar":"Are there any لأكتر من واحد."},"start": 11.53, "end": 13.31},
+   {"id":"l05","who":"Omar","text":"No, there aren't. But there are two lamps.","tip":{"en":"No, there aren't, then what there is.","ar":"No, there aren't وبعدها اللي موجود."},"start": 13.81, "end": 16.03},
+   {"id":"l06","who":"Lucy","text":"Where are your sneakers?","tip":{"en":"Where asks about a place.","ar":"Where بتسأل عن مكان."},"start": 16.53, "end": 18.25},
+   {"id":"l07","who":"Omar","text":"They're under the bed.","tip":{"en":"under with the stress.","ar":"النبر على under."},"start": 18.75, "end": 20.06},
+   {"id":"l08","who":"Lucy","text":"And what's this?","tip":{"en":"this for something near her.","ar":"this لحاجة قريبة منها."},"start": 20.56, "end": 22.32},
+   {"id":"l09","who":"Omar","text":"That's my tablet. These are my jeans.","tip":{"en":"that for one thing far, these for two near.","ar":"that لحاجة بعيدة، و these لاتنين قريبين."},"start": 22.82, "end": 25.8},
+   {"id":"l10","who":"Lucy","text":"Your bedroom is nice!","tip":{"en":"nice with the stress.","ar":"النبر على nice."},"start": 26.3, "end": 28.01},
+   {"id":"l11","who":"Omar","text":"Thanks. There's a guitar next to the closet, too.","tip":{"en":"next to at the end.","ar":"next to في الآخر."},"start": 28.51, "end": 30.9}
   ]
  },
  "qs": [
@@ -606,12 +606,12 @@ window.SHADOW = {
  "audio": "eb3s6-listen.mp3",
  "src": {"en": "Six lines from the listening, in the order they are spoken.", "ar": "ست سطور من الاستماع، بالترتيب اللي اتقالوا بيه."},
  "lines": [
-  {"id":"s01","who":"Lucy","text":"Is there a desk in your bedroom?","ar":"في مكتب في أوضتك؟","tip":{"en":"A yes or no question about one thing.","ar":"سؤال نعم أو لا عن حاجة واحدة."},"start":5.70,"end":8.10},
-  {"id":"s02","who":"Omar","text":"Yes, there is. It's under the window.","ar":"أيوه. تحت الشباك.","tip":{"en":"Short answer, then the place.","ar":"إجابة قصيرة، وبعدها المكان."},"start":8.60,"end":11.60},
-  {"id":"s03","who":"Lucy","text":"Are there any speakers in your room?","ar":"في سماعات في أوضتك؟","tip":{"en":"Are there any for two or more.","ar":"Are there any لأكتر من واحد."},"start":12.10,"end":14.70},
-  {"id":"s04","who":"Omar","text":"No, there aren't. But there are two lamps.","ar":"لأ. بس في لمبتين.","tip":{"en":"No, there aren't, then what there is.","ar":"No, there aren't وبعدها اللي موجود."},"start":15.20,"end":18.90},
-  {"id":"s05","who":"Omar","text":"They're under the bed.","ar":"تحت السرير.","tip":{"en":"under with the stress.","ar":"النبر على under."},"start":21.70,"end":23.60},
-  {"id":"s06","who":"Omar","text":"That's my tablet. These are my jeans.","ar":"ده تابلتي. وده جينزي.","tip":{"en":"that for one thing far, these for two near.","ar":"that للبعيد و these للقريب."},"start":26.10,"end":29.60}
+  {"id":"s01","who":"Lucy","text":"Is there a desk in your bedroom?","ar":"في مكتب في أوضتك؟","tip":{"en":"A yes or no question about one thing.","ar":"سؤال نعم أو لا عن حاجة واحدة."},"start": 6.41, "end": 7.99},
+  {"id":"s02","who":"Omar","text":"Yes, there is. It's under the window.","ar":"أيوه. تحت الشباك.","tip":{"en":"Short answer, then the place.","ar":"إجابة قصيرة، وبعدها المكان."},"start": 8.49, "end": 11.03},
+  {"id":"s03","who":"Lucy","text":"Are there any speakers in your room?","ar":"في سماعات في أوضتك؟","tip":{"en":"Are there any for two or more.","ar":"Are there any لأكتر من واحد."},"start": 11.53, "end": 13.31},
+  {"id":"s04","who":"Omar","text":"No, there aren't. But there are two lamps.","ar":"لأ. بس في لمبتين.","tip":{"en":"No, there aren't, then what there is.","ar":"No, there aren't وبعدها اللي موجود."},"start": 13.81, "end": 16.03},
+  {"id":"s05","who":"Omar","text":"They're under the bed.","ar":"تحت السرير.","tip":{"en":"under with the stress.","ar":"النبر على under."},"start": 18.75, "end": 20.06},
+  {"id":"s06","who":"Omar","text":"That's my tablet. These are my jeans.","ar":"ده تابلتي. وده جينزي.","tip":{"en":"that for one thing far, these for two near.","ar":"that للبعيد و these للقريب."},"start": 22.82, "end": 25.8}
  ]
 };
 window.PREP = {
