@@ -175,23 +175,23 @@ window.PRACTICE = {
  "id": "g2",
  "kind": "mc",
  "ctx": "A short answer",
- "q": "Is your father a teacher? — Yes, he ___.",
+ "q": "Is your father a teacher? — No, he ___. He works in a bank.",
  "o": [
-  "is",
-  "are",
-  "am",
-  "be"
+  "isn't",
+  "aren't",
+  "am not",
+  "not"
  ],
  "a": 0,
  "why": {
-  "en": "He takes is in the short answer.",
-  "ar": "he بتاخد is."
+  "en": "He takes is, so the negative short answer is isn't.",
+  "ar": "he بتاخد is، فالنفي isn't."
  },
  "w": [
   "",
-  "Are goes with they.",
-  "Am is only used with I.",
-  "Be cannot stand alone."
+  "Aren't goes with they.",
+  "Am not is only used with I.",
+  "Not cannot stand alone: the answer needs is."
  ]
 },
 {
