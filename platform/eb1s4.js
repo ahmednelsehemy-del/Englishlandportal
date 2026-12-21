@@ -10,7 +10,7 @@ window.SESSION_LEVEL = 1;
 window.SESSION_N = 4;
 window.COURSE = 'EB1';
 
-window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep', 'story'];
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep'];
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
 
 /* ---------- 1. THE LECTURE ---------- */
@@ -22,7 +22,7 @@ window.STUDY = [
  { k: { en: 'This session', ar: 'هذه الجلسة' }, v: { en: 'Your personal information: name, phone number, email address', ar: 'بياناتك: الاسم، ورقم التليفون، والإيميل' } },
  { k: { en: 'The words', ar: 'الكلمات' }, v: { en: 'Phone number, email address, breakfast, lunch, cheese, chicken', ar: 'رقم التليفون، الإيميل، الفطار، الغدا، جبنة، فراخ' } },
  { k: { en: 'To finish', ar: 'لتنهي' }, v: { en: 'Do every part in order. Say every English sentence out loud.', ar: 'أنجز كل جزء بالترتيب. قُل كل جملة إنجليزية بصوت عالٍ.' } },
- { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, preparation, then the story', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم الكتابة، ثم التحدث، ثم التقليد، ثم التحضير، ثم القصة' } }
+ { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, preparation', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم الكتابة، ثم التحدث، ثم التقليد، ثم التحضير' } }
  ],
  rulesTitle: { en: 'Three things to remember', ar: 'ثلاثة أشياء تذكّرها' },
  rules: [
@@ -278,13 +278,12 @@ window.STUDY = [
  { k: { en: 'First', ar: 'أولاً' }, v: { en: 'Read the numbers, the questions about you, the gym conversation and the form.', ar: 'اقرأ الأرقام، والأسئلة عنك، ومحادثة الجيم، والاستمارة.' } },
  { k: { en: 'Then', ar: 'ثم' }, v: { en: 'Eight grammar questions and eight word questions, with the reason after each answer.', ar: 'تمانية أسئلة قواعد وتمانية أسئلة كلمات، مع السبب بعد كل إجابة.' } },
  { k: { en: 'After that', ar: 'بعد ذلك' }, v: { en: 'A new conversation at a clinic desk, then a short text about a phone number.', ar: 'محادثة جديدة عند مكتب عيادة، ثم نص قصير عن رقم تليفون.' } },
- { k: { en: 'To finish', ar: 'لتنهي' }, v: { en: 'Five sentences of writing, five spoken answers, eight shadowing lines, the preparation, then the story.', ar: 'خمس جمل كتابة، وخمس إجابات منطوقة، وتمانية أسطر تقليد، ثم التحضير، ثم القصة.' } }
+ { k: { en: 'To finish', ar: 'لتنهي' }, v: { en: 'Five sentences of writing, five spoken answers, eight shadowing lines, the preparation.', ar: 'خمس جمل كتابة، وخمس إجابات منطوقة، وتمانية أسطر تقليد، ثم التحضير.' } }
  ],
  rulesTitle: { en: 'Before you start', ar: 'قبل أن تبدأ' },
  rules: [
  { en: 'Read the Arabic first, then the English.', ar: 'اقرأ العربية أولاً، ثم الإنجليزية.' },
- { en: 'If an answer is wrong, read the reason, then try the next one.', ar: 'إذا كانت الإجابة خطأ، اقرأ السبب، ثم تابع.' },
- { en: 'The story is the last part. It waits for you.', ar: 'القصة هي الجزء الأخير. إنها تنتظرك.' }
+ { en: 'If an answer is wrong, read the reason, then try the next one.', ar: 'إذا كانت الإجابة خطأ، اقرأ السبب، ثم تابع.' }
  ] }
 ];
 

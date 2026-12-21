@@ -10,7 +10,7 @@ window.SESSION_LEVEL = 1;
 window.SESSION_N = 1;
 window.COURSE = 'EB1';
 
-window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep', 'story'];
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'prep'];
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
 
 /* ---------- 1. STUDY ---------- */
@@ -22,7 +22,7 @@ window.STUDY = [
  { k: { en: 'This session', ar: 'هذه الجلسة' }, v: { en: 'The course, the first month, and how to introduce yourself', ar: 'الكورس، وأول شهر، وكيف تعرّف بنفسك' } },
  { k: { en: 'The words', ar: 'الكلمات' }, v: { en: 'The verb to be, the numbers one to ten, and the words you use to talk about yourself', ar: 'فعل to be، والأرقام من واحد إلى عشرة، والكلمات التي تستخدمها عن نفسك' } },
  { k: { en: 'To finish', ar: 'لتنهي' }, v: { en: 'Do every part in order. Say every English sentence out loud.', ar: 'أنجز كل جزء بالترتيب. قُل كل جملة إنجليزية بصوت عالٍ.' } },
- { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, preparation, then the story', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم الكتابة، ثم التحدث، ثم التقليد، ثم التحضير، ثم القصة' } }
+ { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, preparation', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم الكتابة، ثم التحدث، ثم التقليد، ثم التحضير' } }
  ],
  rulesTitle: { en: 'Three things to remember', ar: 'ثلاثة أشياء تذكّرها' },
  rules: [
@@ -247,13 +247,12 @@ window.STUDY = [
  { k: { en: '3', ar: '3' }, v: { en: 'Listening: two short conversations from the recording', ar: 'الاستماع: محادثتان قصيرتان من التسجيل نفسه' } },
  { k: { en: '4 and 5', ar: '4 و5' }, v: { en: 'Reading and writing: a girl introduces herself, then you write your ten sentences about yourself', ar: 'القراءة والكتابة: بنت تعرّف بنفسها، ثم تكتب جملك العشر عن نفسك' } },
  { k: { en: '6 and 7', ar: '6 و7' }, v: { en: 'Speaking and shadowing: say your own sentences, then copy the recording', ar: 'التحدث والتقليد: قل جملك، ثم قلّد التسجيل' } },
- { k: { en: '8', ar: '8' }, v: { en: 'Preparation, then the story', ar: 'التحضير، ثم القصة' } }
+ { k: { en: '8', ar: '8' }, v: { en: 'Preparation', ar: 'التحضير' } }
  ],
  rulesTitle: { en: 'Before you start', ar: 'قبل أن تبدأ' },
  rules: [
  { en: 'Read the Arabic first, then the English.', ar: 'اقرأ العربية أولاً، ثم الإنجليزية.' },
- { en: 'If an answer is wrong, read the reason, then try the next one.', ar: 'إذا كانت الإجابة خطأ، اقرأ السبب، ثم تابع.' },
- { en: 'The story is the last part. It waits for you.', ar: 'القصة هي الجزء الأخير. إنها تنتظرك.' }
+ { en: 'If an answer is wrong, read the reason, then try the next one.', ar: 'إذا كانت الإجابة خطأ، اقرأ السبب، ثم تابع.' }
  ] }
 ];
 

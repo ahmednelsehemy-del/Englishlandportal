@@ -706,6 +706,9 @@
   /* ---------- STORY ---------- */
   /* the story is its own part: one painted video at a time, in order, in the same shell as the rest */
   V.story = (sub) => {
+    /* a session whose parts do not include the story has no story page: a typed address goes back to
+       the session itself instead of showing a part the session does not have */
+    if ((window.STAGES || []).indexOf('story') < 0) { location.hash = '#/session/' + EL.SKEY; return ''; }
     const S2 = window.STORY, st = S().stages.story;
     if (!S2 || !S2.parts || !S2.parts.length) {
       return EL.shell('story', `<p class="eyebrow">${stageOf('story')}</p><h1>${t('st_story')}</h1><p class="lead">${t('storySoon')}</p>`, '');
