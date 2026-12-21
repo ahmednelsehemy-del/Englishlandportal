@@ -840,12 +840,12 @@ window.PRACTICE = {
 /* A conversation written for the platform. The recording. */
 window.LISTEN = {
  "title": {
-  "en": "Listening: my first day",
-  "ar": "الاستماع: أول يوم ليا"
+  "en": "Listening: two firsts, and Nada and Amir's first day",
+  "ar": "الاستماع: أول مرتين، وأول يوم لنضى وأمير"
  },
  "lead": {
-  "en": "A new conversation: two friends talk about their first day at a new job, one of them ten years ago and one of them last week.",
-  "ar": "محادثة جديدة مكتوبة للجلسة دي: صاحبين بيتكلموا عن أول يوم في شغل جديد، واحد منهم من عشر سنين وواحد الأسبوع اللي فات. وهي مش التسجيل؛ التسجيلات في المحاضرة."
+  "en": "Two recordings. The deck's own first: Ryan on his first teacher, Melissa on her first job, with was and were throughout. Then a new conversation on the same language.",
+  "ar": "تسجيلين. الأول بتاع الديك: رايان عن أول مدرّسة، وميليسا عن أول شغل، وكله بـ was و were. وبعدين محادثة جديدة على نفس اللغة."
  },
  "src": {
   "en": "Written for this session, using was and were, past questions with did, and the first-job words from the lecture.",
@@ -859,6 +859,14 @@ window.LISTEN = {
   "Amir": {
    "en": "Amir",
    "ar": "أمير"
+  },
+  "Ryan": {
+   "en": "Ryan",
+   "ar": "رايان"
+  },
+  "Melissa": {
+   "en": "Melissa",
+   "ar": "ميليسا"
   }
  },
  "points": [
@@ -942,8 +950,8 @@ window.LISTEN = {
   "audio": "l3s6-listen.mp3",
   "tts": true,
   "note": {
-   "en": "Nada and Amir work in the same office now. Nada started last week; Amir started his first job ten years ago. Ten lines.",
-   "ar": "ندى وأمير في نفس المكتب دلوقتي. ندى بدأت الأسبوع اللي فات، وأمير بدأ أول شغل ليه عشر سنين. عشر سطور."
+   "en": "Two recordings. First the deck's own: Ryan remembers his first teacher and Melissa her first job. Then a new conversation on the same language.",
+   "ar": "تسجيلين. الأول بتاع الديك: رايان بيفتكر أول مدرّسة ليه وميليسا أول شغل ليها. وبعدين محادثة جديدة على نفس اللغة."
   },
   "lines": [
    {
@@ -1066,9 +1074,263 @@ window.LISTEN = {
     "start": 41.3,
     "end": 45.1
    }
+  ],
+  "tracks": [
+   {
+    "id": "firsts",
+    "label": {
+     "en": "The deck's recording: Ryan's first teacher and Melissa's first job",
+     "ar": "تسجيل الديك: أول مدرّسة لرايان وأول شغل لميليسا"
+    },
+    "audio": "l3s6-a1.mp3",
+    "lines": [
+     {
+      "en": "The recording: do you remember your first teacher?",
+      "ar": "التسجيل: فاكر أول مدرس ليك؟"
+     },
+     {
+      "en": "The recording. Two students talk about firsts: Ryan's first teacher and Melissa's first job. Listen for was and were: she was strict, we were all quiet, I was only sixteen.",
+      "ar": "التسجيل نفسه. طالبين بيتكلموا عن أول مرة: أول مدرس لريان وأول شغل لميليسا. اسمع was و were: she was strict و we were all quiet و I was only sixteen."
+     },
+     {
+      "en": "We interviewed two students about some firsts in their lives. Do you remember your first teacher?",
+      "ar": "قابلنا طالبين وسألناهم عن أول مرة في حياتهم. فاكر أول مدرس ليك؟"
+     },
+     {
+      "en": "Kind of. I remember her name was Ms. Johnson and that we were all scared of her.",
+      "ar": "تقريباً. فاكر إن اسمها كان مس جونسون وإن كلنا كنا خايفين منها."
+     },
+     {
+      "en": "Was she strict? Yeah, she was very strict. It was awful. I was so unhappy that year. I was only five.",
+      "ar": "كانت متشددة؟ أيوه، كانت متشددة جداً. كان فظيع. كنت تعبان قوي السنة دي. كان عندي خمس سنين بس."
+     },
+     {
+      "en": "The other kids weren't too happy either. We were all very quiet in her class.",
+      "ar": "والأطفال التانيين ما كانوش مبسوطين كمان. كلنا كنا ساكتين جداً في فصلها."
+     },
+     {
+      "en": "Do you remember your first job? Yeah. I had a part-time job in a restaurant. I was a server. I was young, only 16.",
+      "ar": "فاكر أول شغل ليك؟ أيوه. كان عندي شغل بارت تايم في مطعم. كنت ويتر. كنت صغير، ستاشر سنة بس."
+     },
+     {
+      "en": "I remember that on my first day things were really busy and I was very nervous.",
+      "ar": "فاكرة إن في أول يوم كان الشغل مليان قوي وكنت متوترة جداً."
+     },
+     {
+      "en": "I made a lot of embarrassing mistakes and my boss wasn't too pleased.",
+      "ar": "عملت أخطاء محرجة كتير ومديري ما كانش مبسوط."
+     },
+     {
+      "en": "What about the customers? Were they nice? Yes, they were. I guess because I was new.",
+      "ar": "والزباين؟ كانوا لطفاء؟ أيوه كانوا. أظن لأني كنت جديد."
+     }
+    ]
+   },
+   {
+    "id": "nada",
+    "label": {
+     "en": "The new conversation: Nada and Amir's first day",
+     "ar": "المحادثة الجديدة: أول يوم لنضى وأمير"
+    },
+    "audio": "l3s6-listen.mp3",
+    "lines": [
+     {
+      "id": "l01",
+      "who": "Amir",
+      "text": "So, how was your first week?",
+      "ar": "إيه أخبار أول أسبوع ليكي؟",
+      "tip": {
+       "en": "was is weak: /wəz/.",
+       "ar": "was ضعيفة: /wəz/."
+      },
+      "start": 0.35,
+      "end": 2.79
+     },
+     {
+      "id": "l02",
+      "who": "Nada",
+      "text": "Hard, honestly. The first day was awful. I was so nervous that I forgot everybody's name.",
+      "ar": "صعب بصراحة. أول يوم كان فظيع. كنت متوترة لدرجة إني نسيت أسماء كل الناس.",
+      "tip": {
+       "en": "The stress falls on AWFUL and NERVOUS.",
+       "ar": "النبر على AWFUL و NERVOUS."
+      },
+      "start": 3.14,
+      "end": 9.1
+     },
+     {
+      "id": "l03",
+      "who": "Amir",
+      "text": "Were the people nice to you?",
+      "ar": "كانوا الناس لطفاء معاكي؟",
+      "tip": {
+       "en": "Were at the start of the question, voice up.",
+       "ar": "Were في أول السؤال، والصوت يرتفع."
+      },
+      "start": 9.45,
+      "end": 11.21
+     },
+     {
+      "id": "l04",
+      "who": "Nada",
+      "text": "Yes, they were. A woman called Salma showed me everything and she was very patient.",
+      "ar": "أيوه كانوا. ست اسمها سلمى وراتني كل حاجة وكانت صبورة جداً.",
+      "tip": {
+       "en": "Yes, they were: the short answer repeats were.",
+       "ar": "Yes, they were: الإجابة القصيرة بتعيد were."
+      },
+      "start": 11.56,
+      "end": 17.96
+     },
+     {
+      "id": "l05",
+      "who": "Amir",
+      "text": "My first day was bad too. I was sixteen and I worked as a server in a restaurant.",
+      "ar": "أول يوم ليا كان وحش كمان. كان عندي ستاشر سنة واشتغلت ويتر في مطعم.",
+      "tip": {
+       "en": "was bad, was sixteen, worked: three past forms.",
+       "ar": "was bad و was sixteen و worked: تلات صيغ ماضي."
+      },
+      "start": 18.31,
+      "end": 23.75
+     },
+     {
+      "id": "l06",
+      "who": "Nada",
+      "text": "Did you make mistakes?",
+      "ar": "عملت أخطاء؟",
+      "tip": {
+       "en": "Did you joins: /dɪdʒə/.",
+       "ar": "Did you بتتصل: /dɪdʒə/."
+      },
+      "start": 24.1,
+      "end": 25.46
+     },
+     {
+      "id": "l07",
+      "who": "Amir",
+      "text": "A lot. I dropped a plate in front of the whole restaurant and my boss wasn't happy at all.",
+      "ar": "كتير. وقعت طبق قدام المطعم كله ومديري ما كانش مبسوط خالص.",
+      "tip": {
+       "en": "wasn't happy: the negative of was.",
+       "ar": "wasn't happy: نفي was."
+      },
+      "start": 25.81,
+      "end": 31.69
+     },
+     {
+      "id": "l08",
+      "who": "Nada",
+      "text": "What did you do then?",
+      "ar": "عملت إيه ساعتها؟",
+      "tip": {
+       "en": "What did you joins: /wɒdʒə/.",
+       "ar": "What did you بتتصل: /wɒdʒə/."
+      },
+      "start": 32.04,
+      "end": 33.48
+     },
+     {
+      "id": "l09",
+      "who": "Amir",
+      "text": "I said sorry and I cleaned it up. Then an old waiter helped me and we got along well after that.",
+      "ar": "اتأسفت ونضفت. وبعدين ويتر كبير ساعدني واتفقنا كويس بعد كده.",
+      "tip": {
+       "en": "got along: get becomes got in the past.",
+       "ar": "got along: get بتبقى got في الماضي."
+      },
+      "start": 33.83,
+      "end": 40.95
+     },
+     {
+      "id": "l10",
+      "who": "Nada",
+      "text": "So a bad first day is normal. Good. I feel better now.",
+      "ar": "يعني أول يوم وحش حاجة عادية. كويس. أنا حاسة أحسن دلوقتي.",
+      "tip": {
+       "en": "Light voice at the end: she is joking.",
+       "ar": "صوت خفيف في الآخر: هي بتهزر."
+      },
+      "start": 41.3,
+      "end": 45.1
+     }
+    ]
+   }
   ]
  },
  "qs": [
+  {
+   "id": "f1",
+   "track": "firsts",
+   "q": {
+    "en": "What does Ryan remember about his first teacher?",
+    "ar": "رايان بيفتكر إيه عن أول مدرّسة ليه؟"
+   },
+   "o": [
+    "Her name was Ms. Johnson and she was very strict",
+    "She was kind and made the class laugh",
+    "She gave the class a present"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Ryan remembers her name was Ms. Johnson and that she was very strict: they were all scared of her.",
+    "ar": "رايان بيفتكر إن اسمها مس جونسون وإنها كانت صارمة جداً: كلهم كانوا خايفين منها."
+   }
+  },
+  {
+   "id": "f2",
+   "track": "firsts",
+   "q": {
+    "en": "What does Melissa remember about her first job?",
+    "ar": "ميليسا بتفتكر إيه عن أول شغل ليها؟"
+   },
+   "o": [
+    "She was a server in a restaurant and made embarrassing mistakes",
+    "She worked in a shop and liked it",
+    "She was a cook in a big hotel"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Melissa had a part-time job in a restaurant, she was a server, and on her first day she made a lot of embarrassing mistakes.",
+    "ar": "ميليسا كان عندها شغل بارت تايم في مطعم، وكانت ويتر، وأول يوم عملت غلطات محرجة كتير."
+   }
+  },
+  {
+   "id": "f3",
+   "track": "firsts",
+   "q": {
+    "en": "How old was Ryan in his first teacher's class?",
+    "ar": "كان عند رايان كام سنة في فصل أول مدرّسة؟"
+   },
+   "o": [
+    "Five",
+    "Six",
+    "Ten"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Ryan says: I was only five.",
+    "ar": "رايان بيقول: كان عندي خمس سنين بس."
+   }
+  },
+  {
+   "id": "f4",
+   "track": "firsts",
+   "q": {
+    "en": "How old was Melissa in her first job?",
+    "ar": "كان عند ميليسا كام سنة في أول شغل؟"
+   },
+   "o": [
+    "Sixteen",
+    "Eighteen",
+    "Twenty"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Melissa says: I was young, only 16.",
+    "ar": "ميليسا بتقول: كنت صغيرة، ستاشر سنة بس."
+   }
+  },
   {
    "id": "q1",
    "q": "When did Nada start her job?",
@@ -1081,7 +1343,8 @@ window.LISTEN = {
    "why": {
     "en": "Amir asks about her first week, and she started last week.",
     "ar": "أمير بيسأل عن أول أسبوع، وهي بدأت الأسبوع اللي فات."
-   }
+   },
+   "track": "nada"
   },
   {
    "id": "q2",
@@ -1095,7 +1358,8 @@ window.LISTEN = {
    "why": {
     "en": "She says: the first day was awful.",
     "ar": "بتقول: the first day was awful."
-   }
+   },
+   "track": "nada"
   },
   {
    "id": "q3",
@@ -1109,7 +1373,8 @@ window.LISTEN = {
    "why": {
     "en": "I forgot everybody's name, she says.",
     "ar": "بتقول: I forgot everybody's name."
-   }
+   },
+   "track": "nada"
   },
   {
    "id": "q4",
@@ -1123,7 +1388,8 @@ window.LISTEN = {
    "why": {
     "en": "A woman called Salma showed me everything.",
     "ar": "ست اسمها سلمى وراتني كل حاجة."
-   }
+   },
+   "track": "nada"
   },
   {
    "id": "q5",
@@ -1137,7 +1403,8 @@ window.LISTEN = {
    "why": {
     "en": "I was sixteen, he says.",
     "ar": "بيقول: I was sixteen."
-   }
+   },
+   "track": "nada"
   },
   {
    "id": "q6",
@@ -1151,7 +1418,8 @@ window.LISTEN = {
    "why": {
     "en": "I worked as a server in a restaurant.",
     "ar": "اشتغلت ويتر في مطعم."
-   }
+   },
+   "track": "nada"
   },
   {
    "id": "q7",
@@ -1165,7 +1433,8 @@ window.LISTEN = {
    "why": {
     "en": "I dropped a plate in front of the whole restaurant.",
     "ar": "وقعت طبق قدام المطعم كله."
-   }
+   },
+   "track": "nada"
   },
   {
    "id": "q8",
@@ -1179,7 +1448,8 @@ window.LISTEN = {
    "why": {
     "en": "My boss wasn't happy at all.",
     "ar": "مديري ما كانش مبسوط خالص."
-   }
+   },
+   "track": "nada"
   },
   {
    "id": "q9",
@@ -1193,7 +1463,8 @@ window.LISTEN = {
    "why": {
     "en": "Then an old waiter helped me.",
     "ar": "ويتر كبير ساعدني."
-   }
+   },
+   "track": "nada"
   },
   {
    "id": "q10",
@@ -1207,13 +1478,11 @@ window.LISTEN = {
    "why": {
     "en": "was is weak inside a sentence; the stress is on awful.",
     "ar": "was ضعيفة جوة الجملة، والنبر على awful."
-   }
+   },
+   "track": "nada"
   }
  ]
 };
-
-/* ---------- 4. READING ---------- */
-/* The text retells the two interviews from The recording. No new events. */
 window.READING = {
  pass: 0.6,
  title: { en: 'Two students, two firsts', ar: 'طالبين، أول مرتين' },

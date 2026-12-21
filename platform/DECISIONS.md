@@ -107,3 +107,11 @@ written reason on every answer. The deck's listening questions were the other ga
 about good and bad news are in the session as the lecture's recording, but nothing asked what each person's news
 was. That recording is now the listening stage's first track (`l3s5-a3.mp3`) with five questions in the deck's
 order, and the new Hala and Sherif conversation stays as the second track with its own ten.
+
+## Level 3, Session 6: the deck's two listening questions are asked
+
+The deck's listening asks two questions, what Ryan remembers about his first teacher and what Melissa remembers
+about her first job. Both stories were in the session as the lecture's recording, and neither question was asked
+anywhere. That recording is now the listening stage's first track (`l3s6-a1.mp3`) with four questions in the
+deck's order, the deck's two word for word and two more on the same answers, and the new Nada and Amir conversation
+stays as the second track with its own ten.
