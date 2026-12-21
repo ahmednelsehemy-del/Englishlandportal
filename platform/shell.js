@@ -282,7 +282,7 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '20261221c';
+  const BUILD = '20261221d';
   const injected = {};
   const inject = (src) => {
     if (injected[src]) return injected[src];
@@ -366,7 +366,7 @@
     if (p[0] === 'home') return SH.home();
     if (p[0] === 'path') return SH.path();
     /* the shell owns the routes, so the games page is wired here; the view itself lives in views.js */
-    if (p[0] === 'teacher' && p[1] === 'games') return (EL.views.games ? EL.views.games(p[2]) : SH.teacher());
+    if (p[0] === 'teacher' && p[1] === 'games') return SH.games(p[2]);
     if (p[0] === 'teacher') return SH.teacher();
     if (p[0] === 'session') return SH.session(p[1]);
     if (p[0] === 'exam') return SH.exam(p[1]);
@@ -873,6 +873,26 @@
   };
 
   /* ---------- the teacher ---------- */
+  /* ---------- teacher games ----------
+     The engine is loaded only for a session, so a teacher route must not reach for EL: this view is
+     built from the shell's own helpers. The board is a small app of its own, served as static files
+     under games/number-board/ and shown in a frame, which keeps its generic class names (.app, .tile,
+     .btn) away from the platform's styles and keeps a fault in it away from the shell. */
+  SH.games = (sub) => {
+    const ar = L() === 'ar';
+    if (sub !== 'number-board') {
+      return bar({ back: '#/teacher', title: '<span>' + (ar ? 'الألعاب' : 'Games') + '</span>' }) +
+        '<main class="page"><section class="s-head"><p class="eyebrow">' + (ar ? 'المعلم' : 'Teacher') + '</p><h1>' + (ar ? 'الألعاب' : 'Games') + '</h1></section>' +
+        '<div class="stack"><a class="card pad game-link" href="#/teacher/games/number-board"><b>' +
+        (ar ? 'لعبة لوحة الأرقام · FU4' : 'Number board · FU4') + '</b><span class="muted sm">' +
+        (ar ? 'لعبة فرق للفصل: ١٤٠ سؤال من جلسات FU4 التلاتة.' : 'A class-time team board: 140 questions from the three built FU4 sessions.') +
+        '</span></a></div></main>';
+    }
+    return bar({ back: '#/teacher/games', title: '<span>' + (ar ? 'لعبة لوحة الأرقام' : 'Number board') + '</span>' }) +
+      '<main class="page wide"><div class="game-frame"><iframe src="games/number-board/index.html" title="' +
+      (ar ? 'لعبة لوحة الأرقام' : 'Number board') + '" loading="eager" allow="fullscreen"></iframe></div></main>';
+  };
+
   SH.teacher = () => {
     const a = auth();
     if (!a) { SH.go('#/welcome'); return ''; }
