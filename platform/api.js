@@ -145,6 +145,11 @@
   /* a stage result: written to the queue, then sent. Same lecture+stage replaces the earlier entry,
      so tapping a stage twice does not build a pile of retries. */
   API.saveTask = (t) => {
+    /* A free-pass walk is a preview, not a student's work: nothing is owed to the teacher, so nothing
+       is queued and no refused save can sign the previewer out in the middle of a lesson. The free-pass
+       account has no password, so every save would be refused and every stage would end at the sign-in
+       page. */
+    if (window.SHELL && SHELL.freePass && SHELL.freePass()) return true;
     const body = bodyFor(t);
     if (!body) return false;
     const q = queue().filter((x) => x.key !== keyOf(t));
