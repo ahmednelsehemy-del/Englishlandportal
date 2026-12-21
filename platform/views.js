@@ -534,6 +534,14 @@
   /* ---------- LISTENING ---------- */
   V.listen = (sub) => {
     const D = window.LISTEN, st = S().stages.listen, r = EL.route(), step = sub || 'home';
+
+    /* a session may ship its listening as one recording or as several. The single file is the
+       default and is untouched; several files is the addition: each question names the track it
+       comes from, so a pupil replays the one conversation it belongs to instead of hunting along
+       a long file. */
+    const TR = (D.dlg && Array.isArray(D.dlg.tracks) && D.dlg.tracks.length) ? D.dlg.tracks : null;
+    const trackOf = (id) => (TR ? (TR.find((x) => x.id === id) || TR[0]) : null);
+    const trackLabel = (t) => (t && t.label ? L(t.label) : '');
     if (!D.points) D.points = [];
     const answered = D.qs.filter((q) => st.ans[q.id] != null).length, all = answered === D.qs.length;
     const steps = [
@@ -559,14 +567,14 @@
     }
 
     if (step === 'audio') {
-      const lines = D.dlg.lines;
+      const lines = TR ? [].concat.apply([], TR.map((x) => x.lines)) : D.dlg.lines;
       /* the recording, when the file is there; otherwise the device voice, exactly as before */
       const rec = D.dlg.audio && !EL.dlgBroken;
       return EL.shell('listen', `<p class="eyebrow">${t('lsStep', { a: 2, b: 3 })} · ${t('lsHear')}</p>
         <h1>${esc(L(D.title))}</h1>
         <p class="lead">${esc(L(D.dlg.note))}</p>
         ${EL.pic(D.pic)}
-        ${rec ? `<div class="stick-audio">${EL.player(D.dlg.audio, { speed: true, label: 'Dialogue' })}</div>` : `<button class="btn primary block" type="button" data-act="dlg-play">${icon('play')} ${esc(t('playAll'))}</button>`}
+        ${TR ? TR.map((tr) => `<div class="stick-audio"><p class="muted sm">${esc(trackLabel(tr))}</p>${EL.player(tr.audio, { speed: true, label: trackLabel(tr) })}</div>`).join('') : (rec ? `<div class="stick-audio">${EL.player(D.dlg.audio, { speed: true, label: 'Dialogue' })}</div>` : `<button class="btn primary block" type="button" data-act="dlg-play">${icon('play')} ${esc(t('playAll'))}</button>`)}
         <p class="tip">${t('lsDlgNote')} ${t('lsTwice')}</p>
         ${st.heard ? '' : `<p class="muted sm">${t('lsTrLocked')}</p>`}
         <details class="tr"${st.heard ? ' open' : ''}><summary>${t('showTranscript')}</summary><div class="tr-b">${lines.map((l) => `<div class="tr-line" dir="ltr" lang="en"><b>${esc(L(D.people[l.who]))}:</b> ${(rec || D.dlg.tts) ? `<button class="say-line bare" type="button" data-act="dlg-line" data-p="${esc(l.id)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(l.text)}</span>${icon('ear')}</button>` : esc(l.text)}${EL.mean(l.ar)}</div>`).join('')}</div></details>
@@ -577,9 +585,18 @@
     if (step === 'q') {
       return EL.shell('listen', `<p class="eyebrow">${t('lsStep', { a: 3, b: 3 })} · ${t('lsQTitle', { n: D.qs.length })}</p>
         <h1>${esc(L(D.title))}</h1>${EL.tutor('greeting', 'listening', null, { size: 62, cls: 'mini' })}
-        <div class="stick-audio">${(D.dlg.audio && !EL.dlgBroken) ? EL.player(D.dlg.audio, { compact: true, speed: true, label: 'Dialogue' }) : `<button class="btn ghost block" type="button" data-act="dlg-play">${icon('play')} ${esc(t('playAll'))}</button>`}</div>
+        <div class="stick-audio" id="lsNow">${(() => {
+          if (TR) {
+            /* the recording of the first question still waiting for an answer: answer one and the
+               next one's recording is what the player holds, without a press */
+            const open = D.qs.filter((q) => st.ans[q.id] == null);
+            const tr = trackOf((open[0] || D.qs[0]).track);
+            return `<p class="muted sm">${esc(trackLabel(tr))}</p>${EL.player(tr.audio, { compact: true, speed: true, label: trackLabel(tr) })}`;
+          }
+          return (D.dlg.audio && !EL.dlgBroken) ? EL.player(D.dlg.audio, { compact: true, speed: true, label: 'Dialogue' }) : `<button class="btn ghost block" type="button" data-act="dlg-play">${icon('play')} ${esc(t('playAll'))}</button>`;
+        })()}</div>
         <p class="muted sm">${t('lsTryFirst')}</p>
-        ${D.qs.map((q, qi) => `<div class="lq"><p class="qn">${qi + 1}. ${esc(L(q.q))}</p><div class="opts">${EL.order('li-' + q.id, q.o.length).map((i) => { const o = q.o[i];
+        ${D.qs.map((q, qi) => `<div class="lq"><p class="qn">${qi + 1}. ${esc(L(q.q))}</p>${TR ? `<div class="stick-audio">${EL.player(trackOf(q.track).audio, { compact: true, label: trackLabel(trackOf(q.track)) })}</div>` : ''}<div class="opts">${EL.order('li-' + q.id, q.o.length).map((i) => { const o = q.o[i];
           const sel = st.ans[q.id]; const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim';
           return `<button type="button" class="opt ${cls}" data-la="${q.id}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`;
         }).join('')}</div>${st.ans[q.id] != null ? `<p class="why ${st.ans[q.id] === q.a ? 'ok' : 'no'}"><b>${st.ans[q.id] === q.a ? t('correct') : t('wrong')}.</b> ${esc(L(q.why))}</p>${EL.tutor(st.ans[q.id] === q.a ? 'celebrating' : 'correcting', st.ans[q.id] === q.a ? 'rightL' : 'wrongL', null, { size: 56, cls: 'mini', seed: q.id })}` : ''}</div>`).join('')}

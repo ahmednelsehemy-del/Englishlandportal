@@ -551,7 +551,17 @@
        grammar run that was still open, so the vocabulary page never saw the answer. */
     const runOf = bankRun;
     if (b.dataset.act === 'locked' && !d.qsubmit) return;
-    if (d.la) { const LQ = window.LISTEN.qs.find((q) => q.id === d.la); STG().listen.ans[d.la] = +d.i; EL.sfx(LQ && +d.i === LQ.a ? 'correct' : 'wrong'); EL.save(); keep(EL.render); return; }
+    if (d.la) {
+      const LQ = window.LISTEN.qs.find((q) => q.id === d.la);
+      STG().listen.ans[d.la] = +d.i;
+      EL.sfx(LQ && +d.i === LQ.a ? 'correct' : 'wrong');
+      EL.save();
+      keep(EL.render);
+      /* several recordings: the player above the questions now holds the next question's track.
+         The tap that answered is the gesture that lets it start without a second press. */
+      try { const a = document.querySelector('#lsNow audio'); if (a) { a.play().catch(() => {}); } } catch (e) {}
+      return;
+    }
     if (d.login) { location.hash = '#/home'; EL.render(); return; }
     if (d.predone) { STG().listen.pre = true; EL.save(); location.hash = EL.SP + '/listen/audio'; EL.render(); return; }
     if (d.heard) { STG().listen.heard = true; EL.save(); location.hash = EL.SP + '/listen/q'; EL.render(); return; }
