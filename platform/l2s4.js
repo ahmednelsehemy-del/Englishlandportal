@@ -85,7 +85,7 @@ window.STUDY = [
  ],
  rules: [
  { en: 'Singular: there is, or the short form there\'s. Plural: there are.', ar: 'المفرد: there is أو there\'s. الجمع: there are.' },
- { en: 'Negative: there\'s no mall, there are no gyms. Do not say "there isn\'t a mall" in this exercise.', ar: 'النفي: there\'s no mall وthere are no sports clubs. لا تقل there isn\'t a mall في هذا التمرين.' },
+ { en: 'Negative: there\'s no mall, there are no gyms. Do not say "there isn\'t a mall" in this exercise.', ar: 'النفي: there\'s no mall وthere are no gyms. لا تقل there isn\'t a mall في هذا التمرين.' },
  { en: 'The adjective comes before the noun: a small gym, an expensive restaurant, a big supermarket.', ar: 'الصفة قبل الاسم: a small gym، an expensive restaurant، a big supermarket.' }
  ], },
 
