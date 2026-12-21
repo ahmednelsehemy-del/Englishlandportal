@@ -885,12 +885,12 @@ window.PRACTICE = {
 /* A conversation written for the platform. The recording. */
 window.LISTEN = {
  "title": {
-  "en": "Listening: a very long night",
-  "ar": "الاستماع: ليلة طويلة قوي"
+  "en": "Listening: six people, and Bassem's evening",
+  "ar": "الاستماع: ست أشخاص، وليلة باسم"
  },
  "lead": {
-  "en": "A new conversation: two colleagues at work in the morning, one of them did too much last night and the other one did nothing.",
-  "ar": "محادثة جديدة مكتوبة للجلسة دي: زميلين في الشغل الصبح، واحد عمل حاجات كتير قوي امبارح بالليل والتاني ما عملش حاجة. وهي مش التسجيل؛ التسجيل في المحاضرة."
+  "en": "Two recordings. The deck's own first: six people answer one question, what did you do last night, and each answer is in the simple past. Then a new conversation on the same language.",
+  "ar": "تسجيلين. الأول بتاع الديك: ست أشخاص بيجاوبوا على سؤال واحد، عملت إيه امبارح بالليل، وكل إجابة في الماضي البسيط. وبعدين محادثة جديدة على نفس اللغة."
  },
  "src": {
   "en": "Written for this session, using the simple past, didn't and the -ed endings from the lecture.",
@@ -904,6 +904,30 @@ window.LISTEN = {
   "Bassem": {
    "en": "Bassem",
    "ar": "باسم"
+  },
+  "Peter": {
+   "en": "Peter",
+   "ar": "بيتر"
+  },
+  "Josh": {
+   "en": "Josh",
+   "ar": "جوش"
+  },
+  "Mari": {
+   "en": "Mari",
+   "ar": "ماري"
+  },
+  "Stephen": {
+   "en": "Stephen",
+   "ar": "ستيفن"
+  },
+  "Rachel": {
+   "en": "Rachel",
+   "ar": "ريتشل"
+  },
+  "Melissa": {
+   "en": "Melissa",
+   "ar": "ميليسا"
   }
  },
  "points": [
@@ -987,8 +1011,8 @@ window.LISTEN = {
   "audio": "l3s4-listen.mp3",
   "tts": true,
   "note": {
-   "en": "Dina and Bassem work in the same office. Bassem had a very long night. Ten lines.",
-   "ar": "دينا وباسم في نفس المكتب. باسم كانت ليلته طويلة قوي. عشر سطور."
+   "en": "Two recordings. First the deck's own: six people answer one question, what did you do last night. Then a new conversation on the same language.",
+   "ar": "تسجيلين. الأول بتاع الديك: ست أشخاص بيجاوبوا على سؤال واحد، عملت إيه امبارح بالليل. وبعدين محادثة جديدة على نفس اللغة."
   },
   "lines": [
    {
@@ -1111,9 +1135,295 @@ window.LISTEN = {
     "start": 40.5,
     "end": 44.5
    }
+  ],
+  "tracks": [
+   {
+    "id": "six",
+    "label": {
+     "en": "The deck's recording: six people, one question",
+     "ar": "تسجيل الديك: ست أشخاص وسؤال واحد"
+    },
+    "audio": "l3s4-a1.mp3",
+    "lines": [
+     {
+      "en": "The recording: what did you do last night?",
+      "ar": "التسجيل: عملت إيه امبارح بالليل؟"
+     },
+     {
+      "en": "The recording. Six people answer one question: what did you do last night? Two of them had a good night and one of them did not. Every verb in their answers is in the simple past.",
+      "ar": "التسجيل نفسه ل. ست أشخاص بيجاوبوا على سؤال واحد: عملت إيه امبارح بالليل؟ اتنين منهم كانت ليلتهم حلوة وواحد لأ. كل فعل في إجاباتهم في الماضي البسيط."
+     },
+     {
+      "en": "We asked people: what did you do last night?",
+      "ar": "سألنا ناس: عملتوا إيه امبارح بالليل؟"
+     },
+     {
+      "en": "Peter: Well, my wife rented a movie, so we watched that. But I didn't like it much.",
+      "ar": "بيتر: مراتي أجّرت فيلم، فاتفرجنا عليه. بس ما عجبنيش قوي."
+     },
+     {
+      "en": "Josh: Let me think. I stayed home, played a video game with some friends, and listened to music. That's it.",
+      "ar": "جوش: خليني أفتكر. قعدت في البيت، ولعبت لعبة فيديو مع أصحابي، وسمعت موسيقى. خلاص كده."
+     },
+     {
+      "en": "Mari: I tried to study for a math exam while my roommate practiced her flute.",
+      "ar": "ماري: حاولت أذاكر لامتحان رياضة وزميلي في الأوضة بيتدرب على الفلوت."
+     },
+     {
+      "en": "Stephen: I chatted online with my friend Jay. He's living in Italy.",
+      "ar": "ستيفن: اتكلمت أونلاين مع صاحبي جاي. هو عايش في إيطاليا."
+     },
+     {
+      "en": "Rachel: I just worked late and then cleaned the house. You know, the usual.",
+      "ar": "راشيل: بس اتأخرت في الشغل وبعدين نضفت البيت. عادي يعني."
+     },
+     {
+      "en": "Melissa: I didn't want to go out, so I invited a couple of friends over and we cooked dinner.",
+      "ar": "ميليسا: ما كنتش عايزة أخرج، فعزمت صاحبين عندي وطبخنا العشا."
+     }
+    ]
+   },
+   {
+    "id": "bassem",
+    "label": {
+     "en": "The new conversation: Bassem's evening",
+     "ar": "المحادثة الجديدة: ليلة باسم"
+    },
+    "audio": "l3s4-listen.mp3",
+    "lines": [
+     {
+      "id": "l01",
+      "who": "Dina",
+      "text": "Good morning. You look tired. What did you do last night?",
+      "ar": "صباح الخير. شكلك تعبان. عملت إيه امبارح بالليل؟",
+      "tip": {
+       "en": "What did you runs together: /wɒdʒə/.",
+       "ar": "What did you بتتصل: /wɒdʒə/."
+      },
+      "start": 0.35,
+      "end": 5.51
+     },
+     {
+      "id": "l02",
+      "who": "Bassem",
+      "text": "I didn't sleep much. I studied for the test and then cleaned the flat.",
+      "ar": "ما نمتش كتير. ذاكرت للامتحان وبعدين نضفت الشقة.",
+      "tip": {
+       "en": "didn't sleep, never didn't slept.",
+       "ar": "didn't sleep، مش didn't slept."
+      },
+      "start": 5.86,
+      "end": 10.54
+     },
+     {
+      "id": "l03",
+      "who": "Dina",
+      "text": "You cleaned the flat at midnight?",
+      "ar": "نضفت الشقة نص الليل؟",
+      "tip": {
+       "en": "The question repeats his words: a surprise, voice up.",
+       "ar": "السؤال بيعيد كلامه: استغراب، والصوت يرتفع."
+      },
+      "start": 10.89,
+      "end": 13.17
+     },
+     {
+      "id": "l04",
+      "who": "Bassem",
+      "text": "Yes, I did. And I listened to music while I cooked.",
+      "ar": "أيوه عملت. وسمعت موسيقى وأنا بطخ.",
+      "tip": {
+       "en": "listened and cooked are both /d/.",
+       "ar": "listened و cooked الاتنين /d/."
+      },
+      "start": 13.52,
+      "end": 18.12
+     },
+     {
+      "id": "l05",
+      "who": "Dina",
+      "text": "What did you cook?",
+      "ar": "طبخت إيه؟",
+      "tip": {
+       "en": "cook is /ʊ/, short and round.",
+       "ar": "cook فيها /ʊ/ قصيرة ومستديرة."
+      },
+      "start": 18.47,
+      "end": 19.83
+     },
+     {
+      "id": "l06",
+      "who": "Bassem",
+      "text": "I tried a new pasta recipe. I didn't like it, but my brother loved it.",
+      "ar": "جربت وصفة مكرونة جديدة. ما عجبتنيش، بس أخويا حبها.",
+      "tip": {
+       "en": "tried is /d/; didn't like, not didn't liked.",
+       "ar": "tried فيها /d/، و didn't like مش didn't liked."
+      },
+      "start": 20.18,
+      "end": 25.54
+     },
+     {
+      "id": "l07",
+      "who": "Dina",
+      "text": "Did you invite anyone?",
+      "ar": "عزمت حد؟",
+      "tip": {
+       "en": "Did you runs together: /dɪdʒə/.",
+       "ar": "Did you بتتصل: /dɪdʒə/."
+      },
+      "start": 25.89,
+      "end": 27.89
+     },
+     {
+      "id": "l08",
+      "who": "Bassem",
+      "text": "I invited two friends over, and they stayed until two in the morning.",
+      "ar": "عزمت صاحبين عندي، وقعدوا لحد اتنين الصبح.",
+      "tip": {
+       "en": "invited has the extra syllable /ɪd/.",
+       "ar": "invited فيها المقطع الزيادة /ɪd/."
+      },
+      "start": 28.24,
+      "end": 33.12
+     },
+     {
+      "id": "l09",
+      "who": "Dina",
+      "text": "So you worked, cooked, cleaned and talked until two. No wonder you are tired.",
+      "ar": "يعني اشتغلت وطبخت ونضفت واتكلمت لحد اتنين. مش غريبة إنك تعبان.",
+      "tip": {
+       "en": "Four past verbs in one line: keep the endings clear.",
+       "ar": "أربع أفعال ماضي في سطر واحد: خلّي النهايات واضحة."
+      },
+      "start": 33.47,
+      "end": 40.15
+     },
+     {
+      "id": "l10",
+      "who": "Bassem",
+      "text": "I didn't sleep at all. What did you do? Did you stay home?",
+      "ar": "ما نمتش خالص. أنت عملت إيه؟ قعدت في البيت؟",
+      "tip": {
+       "en": "Two questions, two rises. The second one joins: didja.",
+       "ar": "سؤالين وارتفاعين. والتاني بيتصل: didja."
+      },
+      "start": 40.5,
+      "end": 44.5
+     }
+    ]
+   }
   ]
  },
  "qs": [
+  {
+   "id": "s1",
+   "track": "six",
+   "q": {
+    "en": "What did Peter do last night?",
+    "ar": "بيتر عمل إيه امبارح بالليل؟"
+   },
+   "o": [
+    "He watched a movie with his wife",
+    "He played a video game",
+    "He cleaned the house"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Peter says his wife rented a movie, so they watched it.",
+    "ar": "بيتر بيقول مراته أجّرت فيلم فاتفرجوا عليه."
+   }
+  },
+  {
+   "id": "s2",
+   "track": "six",
+   "q": {
+    "en": "What did Josh do last night?",
+    "ar": "جوش عمل إيه؟"
+   },
+   "o": [
+    "He stayed home, played a video game and listened to music",
+    "He worked late",
+    "He invited friends over"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Josh says he stayed home, played a video game with friends and listened to music.",
+    "ar": "جوش بيقول قعد في البيت ولعب فيديو جيم مع صحابه وسمع موسيقى."
+   }
+  },
+  {
+   "id": "s3",
+   "track": "six",
+   "q": {
+    "en": "What did Mari do last night?",
+    "ar": "ماري عملت إيه؟"
+   },
+   "o": [
+    "She tried to study",
+    "She cooked dinner",
+    "She watched a movie"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Mari says she tried to study for a maths exam while her roommate practiced her flute.",
+    "ar": "ماري بتقول حاولت تذاكر لمتحان رياضة وزميلتها في الأوضة كانت بتتمرن على الفلوت."
+   }
+  },
+  {
+   "id": "s4",
+   "track": "six",
+   "q": {
+    "en": "What did Stephen do last night?",
+    "ar": "ستيفن عمل إيه؟"
+   },
+   "o": [
+    "He chatted online with his friend Jay",
+    "He went to Italy",
+    "He studied with Mari"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Stephen says he chatted online with his friend Jay, who lives in Italy.",
+    "ar": "ستيفن بيقول اتكلم أونلاين مع صاحبه جاي اللي عايش في إيطاليا."
+   }
+  },
+  {
+   "id": "s5",
+   "track": "six",
+   "q": {
+    "en": "What did Rachel do last night?",
+    "ar": "ريتشل عملت إيه؟"
+   },
+   "o": [
+    "She worked late and then cleaned the house",
+    "She rented a movie",
+    "She played a video game"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Rachel says she just worked late and then cleaned the house.",
+    "ar": "ريتشل بتقول اتأخرت في الشغل وبعدين نضفت البيت."
+   }
+  },
+  {
+   "id": "s6",
+   "track": "six",
+   "q": {
+    "en": "What did Melissa do last night?",
+    "ar": "ميليسا عملت إيه؟"
+   },
+   "o": [
+    "She invited friends over and they cooked dinner",
+    "She went out to a restaurant",
+    "She listened to music alone"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Melissa says she did not want to go out, so she invited a couple of friends over and they cooked dinner.",
+    "ar": "ميليسا بتقول ما كانتش عايزة تخرج، فعزمت صاحبين وطبخوا العشا."
+   }
+  },
   {
    "id": "q1",
    "q": "What time of day is the conversation?",
@@ -1126,7 +1436,8 @@ window.LISTEN = {
    "why": {
     "en": "Dina says good morning and they are at work.",
     "ar": "دينا بتقول صباح الخير وهما في الشغل."
-   }
+   },
+   "track": "bassem"
   },
   {
    "id": "q2",
@@ -1140,7 +1451,8 @@ window.LISTEN = {
    "why": {
     "en": "He says: I didn't sleep much.",
     "ar": "هو بيقول: I didn't sleep much."
-   }
+   },
+   "track": "bassem"
   },
   {
    "id": "q3",
@@ -1154,7 +1466,8 @@ window.LISTEN = {
    "why": {
     "en": "He studied, and then he cleaned the flat.",
     "ar": "ذاكر، وبعدين نضف الشقة."
-   }
+   },
+   "track": "bassem"
   },
   {
    "id": "q4",
@@ -1168,7 +1481,8 @@ window.LISTEN = {
    "why": {
     "en": "He says: I listened to music while I cooked.",
     "ar": "هو بيقول: I listened to music while I cooked."
-   }
+   },
+   "track": "bassem"
   },
   {
    "id": "q5",
@@ -1182,7 +1496,8 @@ window.LISTEN = {
    "why": {
     "en": "He says: I didn't like it.",
     "ar": "هو بيقول: I didn't like it."
-   }
+   },
+   "track": "bassem"
   },
   {
    "id": "q6",
@@ -1196,7 +1511,8 @@ window.LISTEN = {
    "why": {
     "en": "But my brother loved it, he says.",
     "ar": "بيقول: my brother loved it."
-   }
+   },
+   "track": "bassem"
   },
   {
    "id": "q7",
@@ -1210,7 +1526,8 @@ window.LISTEN = {
    "why": {
     "en": "He invited two friends over.",
     "ar": "عزم صاحبين عنده."
-   }
+   },
+   "track": "bassem"
   },
   {
    "id": "q8",
@@ -1224,7 +1541,8 @@ window.LISTEN = {
    "why": {
     "en": "They stayed until two in the morning.",
     "ar": "قعدوا لحد اتنين الصبح."
-   }
+   },
+   "track": "bassem"
   },
   {
    "id": "q9",
@@ -1238,7 +1556,8 @@ window.LISTEN = {
    "why": {
     "en": "did you runs together as /dɪdʒə/ in fast speech.",
     "ar": "did you بتتصل /dɪdʒə/ في الكلام السريع."
-   }
+   },
+   "track": "bassem"
   },
   {
    "id": "q10",
@@ -1252,13 +1571,11 @@ window.LISTEN = {
    "why": {
     "en": "invited is /ɪd/: in-vi-ted. worked is /t/ and cleaned is /d/.",
     "ar": "invited فيها /ɪd/، و worked فيها /t/ و cleaned فيها /d/."
-   }
+   },
+   "track": "bassem"
   }
  ]
 };
-
-/* ---------- 4. READING ---------- */
-/* The text retells the six answers from The recording. No new events. */
 window.READING = {
  pass: 0.6,
  title: { en: 'Six people, one question', ar: 'ست أشخاص وسؤال واحد' },

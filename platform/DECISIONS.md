@@ -77,3 +77,23 @@ explanation anywhere in the session. The deck's conversation is now recorded (`l
 deck's order. The market conversation stays as the second track with its own twelve questions. The writing prompt
 now points at the listening card that carries the model. The market conversation's two speakers are neighbours,
 not friends, as the culture rule asks.
+
+## Level 3, Session 4: the deck's warm-up is replaced, and what it asked
+
+The deck opens with a set of personal questions for pairs: about following someone on social media without their
+knowledge, about the worst thing to say at a wedding, about chat-up lines, about going on a date arranged by
+someone else, and about committing a crime if you would not be caught. None of it belongs in a class for this
+audience, whatever the book's intention, so it is replaced rather than translated. The warm-up in its place is in
+pairs, on the same grammar the lesson teaches: what each partner did last night, who they talked to, and what they
+watched, with the class told one interesting thing about the partner. The deck's six speakers, its past verbs to
+underline, its completed sentences and its questions with did are the lesson and all stay.
+
+## Level 3, Session 4: the deck's own listening is asked
+
+The deck's listening is six people answering one question, what did you do last night, and its two questions are
+who had a good night and what each one did. The six speakers were in the session already, as the lecture's
+recording, but their answers were never asked anywhere. The recording is now the listening stage's first track
+(`l3s4-a1.mp3`) with six questions, one per speaker, in the deck's order, and the new Bassem conversation stays as
+the second track with its own questions. The deck's "who had a good night" is not asked as a scored question: two
+of the six answers could defensibly be called a bad night, so it stays a class question on the lecture card and
+not a mark.
