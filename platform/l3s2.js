@@ -45,7 +45,7 @@ window.STUDY = [
 
  { id: 'sentences', type: 'phrases', src: 'audio',
  title: { en: 'Eight sentences with can and can\'t', ar: 'تمانية جمل بـ can و can\'t' },
- lead: { en: 'These are the eight sentences from the, in the order the recording says them. The first two are the questions; the rest are the answers.', ar: 'دي التمانية جمل من في الجلسة، بالترتيب اللي التسجيل بيقولهم بيه. أول جملتين الأسئلة، والباقي الإجابات.' },
+ lead: { en: 'These are the eight sentences from the recording, in the order the recording says them. The first two are the questions; the rest are the answers.', ar: 'دي التمانية جمل من التسجيل، بالترتيب اللي التسجيل بيقولهم بيه. أول جملتين الأسئلة، والباقي الإجابات.' },
  items: [
  { en: 'You can sit at outdoor cafes at night.', ar: 'تقدر تقعد في كافيهات برة بالليل.', ex: 'You can sit at outdoor cafes at night.' },
  { en: 'You can\'t go to a show every night.', ar: 'ما تقدرش تروح عرض كل ليلة.', ex: 'You can\'t go to a show every night.' },
@@ -340,7 +340,7 @@ window.STUDY = [
  ] },
  { id: 'clip', type: 'clip', src: 'book',
  title: { en: 'The recording: restaurant plans', ar: 'التسجيل من النص: خطة المطعم' },
- lead: { en: 'The recording. Play it here in the lecture; the listening stage then gives you a new conversation on the same language.', ar: 'التسجيل نفسه ل، اللي الدرس مبني عليه: ريتشارد وصاحبه بيحاولوا يختاروا مطعم. شغّله هنا في المحاضرة، وبعدها مرحلة الاستماع بتديك محادثة جديدة على نفس اللغة.' },
+ lead: { en: 'The recording: Richard and his friend try to choose a restaurant. Play it here in the lecture; the listening stage then gives you a new conversation on the same language.', ar: 'التسجيل نفسه اللي الدرس مبني عليه: ريتشارد وصاحبه بيحاولوا يختاروا مطعم. شغّله هنا في المحاضرة، وبعدها مرحلة الاستماع بتديك محادثة جديدة على نفس اللغة.' },
  audio: 'l3s2-a4.mp3',
  lines: [
  { en: 'Do you want to go out for dinner tonight?', ar: 'عايز ناكل برة الليلة؟' },
