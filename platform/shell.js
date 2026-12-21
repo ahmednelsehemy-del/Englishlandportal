@@ -282,7 +282,7 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '20261221e';
+  const BUILD = '20261221f';
   const injected = {};
   const inject = (src) => {
     if (injected[src]) return injected[src];
@@ -907,6 +907,9 @@
       '<main class="page"><h1 class="el-hi">' + esc(a.teacher || a.payload.name || '') + '</h1>' +
       '<p class="muted sm">' + t('tNote') + '</p>' +
       SH.relHtml() + SH.trkHtml() +
+      '<section class="card pad"><p class="eyebrow">' + (L() === 'ar' ? 'الألعاب' : 'Games') + '</p>' +
+      '<a class="game-link" href="#/teacher/games/number-board"><b>' + (L() === 'ar' ? 'لعبة لوحة الأرقام · FU4' : 'Number board · FU4') + '</b>' +
+      '<span class="muted sm">' + (L() === 'ar' ? 'لعبة فرق للفصل، المدرس بيقودها' : 'A class-time team board the teacher drives') + '</span></a></section>' +
       '<section class="card pad"><p class="eyebrow">' + t('tStudents') + ' · ' + students.length + '</p>' +
       (students.length ? '<ul class="sh-people">' + students.map((s) => '<li><b>' + esc(s.name || s.Name || '') + '</b>' +
         '<span class="muted xs">' + en(s.id || s['Student ID'] || '') + ' · ' + esc(s.course || s.Course || '') + '</span></li>').join('') + '</ul>'
