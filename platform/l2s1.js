@@ -584,25 +584,25 @@ window.SPEAKING = {
 /* ---------- 5b. LISTENING (written for this lesson) ---------- */
 window.LISTEN = {
  "title": {
-  "en": "Listening: Moving day",
-  "ar": "الاستماع: يوم الانتقال"
+  "en": "Listening: the free-time survey",
+  "ar": "الاستماع: استبيان وقت الفراغ"
  },
  "lead": {
-  "en": "Salma meets Omar outside his building on moving day. First learn how two words join together. Then hear the whole conversation. Then answer seven questions.",
-  "ar": "سلمى تقابل عمر أمام العمارة يوم انتقاله. أولاً تعلّم كيف تتصل كلمتان. ثم اسمع المحادثة كلها. ثم أجب عن سبعة أسئلة."
+  "en": "An interviewer stops Robert Acosta, a student, and asks him the questions of a free-time survey. First learn how two words join. Then hear the whole conversation. Then answer seven questions.",
+  "ar": "مذيع بيقابل روبرت أكوستا، طالب، ويسأله أسئلة استبيان عن وقت الفراغ. الأول اتعلم إزاي كلمتين بيتوصلوا. وبعدها اسمع المحادثة كلها. وبعدها جاوب سبع أسئلة."
  },
  "src": {
-  "en": "Written and recorded for this prototype. Not from the coursebook.",
-  "ar": "كُتبت وسُجلت لهذا النموذج، وليست من كتاب المقرر."
+  "en": "Written and recorded for this session from the deck's own survey. The coursebook recording is not used: in it Robert refuses the gym and renting movies, which this session teaches.",
+  "ar": "مكتوبة ومسجلة للجلسة دي من استبيان الجلسة نفسه. تسجيل الكتاب مش مستخدم: فيه روبرت بيرفض الجيم وتأجير الأفلام، والجلسة دي بتعلمهم."
  },
  "people": {
-  "Salma": {
-   "en": "Salma",
-   "ar": "سلمى"
+  "Interviewer": {
+   "en": "Interviewer",
+   "ar": "المذيع"
   },
-  "Omar": {
-   "en": "Omar",
-   "ar": "عمر"
+  "Robert": {
+   "en": "Robert Acosta",
+   "ar": "روبرت أكوستا"
   }
  },
  "points": [
@@ -613,413 +613,315 @@ window.LISTEN = {
     "ar": "كلمتان قد تبدوان كلمة واحدة"
    },
    "body": {
-    "en": "In real speech the words do not stop. When a word ends with a consonant and the next word starts with a vowel, they join. Say pick, it, up on their own, then listen to the same three words at real speed.",
-    "ar": "في الكلام الطبيعي لا تتوقف الكلمات. إذا انتهت كلمة بحرف ساكن وبدأت التالية بحرف متحرك فإنهما تتصلان. قل pick وit وup منفصلة، ثم استمع إلى الكلمات الثلاث نفسها بسرعة طبيعية."
+    "en": "In real speech the words do not stop. Listen to the answer once slowly, then at the speed Robert says it.",
+    "ar": "في الكلام الطبيعي الكلمات لا تتوقف. اسمع الإجابة مرة ببطء، ومرة بالسرعة اللي بيقولها روبرت."
    },
-   "phrase": "Yes, please. Can you pick it up?",
-   "line": "l06",
+   "phrase": "Once or twice a week, usually.",
+   "line": "l04",
    "careful": {
     "label": {
      "en": "Word by word",
      "ar": "كلمة كلمة"
     },
-    "audio": "dlg-d1a.mp3"
+    "audio": "l2s1-join1-slow.mp3"
    },
    "natural": {
     "label": {
      "en": "Real speech",
      "ar": "كلام طبيعي"
     },
-    "audio": "dlg-d1b.mp3"
-   },
-   "where": {
-    "en": "\"pick it up\" joins into one run, /pɪkɪtʌp/, because each word ends with a consonant and the next begins with a vowel.",
-    "ar": "«pick it up» بتتقال مرة واحدة /pɪkɪtʌp/، لأن كل كلمة بتخلص بحرف ساكن واللي بعدها بيبدأ بحرف متحرك."
+    "audio": "l2s1-join1-nat.mp3"
    }
   },
   {
    "id": "p2",
    "head": {
-    "en": "\"going to\" becomes \"gonna\"",
-    "ar": "\"going to\" تصبح \"gonna\""
+    "en": "The question runs on",
+    "ar": "السؤال بيجري"
    },
    "body": {
-    "en": "When people speak fast, \"going to\" loses two sounds. Listen to the same sentence twice: once slowly, once at real speed.",
-    "ar": "عندما يتكلم الناس بسرعة تفقد going to بعض الأصوات. استمع إلى الجملة نفسها مرتين: مرة ببطء ومرة بسرعة طبيعية."
+    "en": "How often do you becomes one run of sound. Listen to the question slowly, then as the interviewer asks it.",
+    "ar": "How often do you بتبقى كتلة صوت واحدة. اسمع السؤال ببطء، وبعدها زي ما المذيع بيقوله."
    },
-   "phrase": "Are you going to help me tomorrow too?",
-   "line": "l14",
+   "phrase": "How often do you go out?",
+   "line": "l03",
    "careful": {
     "label": {
      "en": "Word by word",
      "ar": "كلمة كلمة"
     },
-    "audio": "dlg-d2a.mp3"
+    "audio": "l2s1-join2-slow.mp3"
    },
    "natural": {
     "label": {
      "en": "Real speech",
      "ar": "كلام طبيعي"
     },
-    "audio": "dlg-d2b.mp3"
-   },
-   "where": {
-    "en": "\"going to\" loses two sounds and becomes /ɡənə/, so it sounds like \"gonna\".",
-    "ar": "«going to» بتفقد صوتين وتبقى /ɡənə/، يعني زي gonna."
+    "audio": "l2s1-join2-nat.mp3"
    }
   }
  ],
  "dlg": {
-  "audio": "dlg-full.mp3",
+  "audio": "eb-l2s1-listen.mp3",
   "note": {
-   "en": "Two speakers. Salma helps Omar carry his boxes to the third floor.",
-   "ar": "متحدثان. سلمى تساعد عمر في حمل صناديقه إلى الطابق الثالث."
+   "en": "Two speakers: an interviewer and Robert Acosta, a student.",
+   "ar": "متحدثان: مذيع وروبرت أكوستا، طالب."
   },
   "lines": [
    {
     "id": "l01",
-    "start": 0,
-    "end": 2.68,
-    "who": "Salma",
-    "text": "Hi Omar! Are you moving today?",
-    "audio": "dlg-l01.mp3",
-    "slow": "l2s1-l01-slow.wav",
-    "tip": {
-     "en": "Say \"Hi Omar\" as one word. Your voice goes up at the end.",
-     "ar": "قل Hi Omar ككلمة واحدة. ارفع صوتك في النهاية."
-    }
+    "who": "Interviewer",
+    "text": "Excuse me, I'm doing a survey about free time. Can I ask you some questions?",
+    "ar": "معلش، أنا بعمل استبيان عن وقت الفراغ. ممكن أسألك كام سؤال؟",
+    "start": 2.0,
+    "end": 6.25
    },
    {
     "id": "l02",
-    "start": 2.93,
-    "end": 6.33,
-    "who": "Omar",
-    "text": "Yes! The new flat is on the third floor.",
-    "audio": "dlg-l02.mp3",
-    "slow": "l2s1-l02-slow.wav",
-    "tip": {
-     "en": "Stress \"third floor\". Do not stop after \"flat\".",
-     "ar": "شدّ على third floor. لا تتوقف بعد flat."
-    }
+    "who": "Robert",
+    "text": "Sure. My name is Robert Acosta, and I'm a student.",
+    "ar": "أكيد. اسمي روبرت أكوستا، وأنا طالب.",
+    "start": 6.75,
+    "end": 10.0
    },
    {
     "id": "l03",
-    "start": 6.58,
-    "end": 9.62,
-    "who": "Salma",
-    "text": "Third floor, and no lift?",
-    "audio": "dlg-l03.mp3",
-    "slow": "l2s1-l03-slow.wav",
-    "tip": {
-     "en": "Your voice goes up on \"floor\", down on \"lift\".",
-     "ar": "صوتك يرتفع عند floor وينخفض عند lift."
-    }
+    "who": "Interviewer",
+    "text": "Thank you, Robert. How often do you go out?",
+    "ar": "شكراً يا روبرت. بتخرج كام مرة؟",
+    "start": 10.5,
+    "end": 13.18
    },
    {
     "id": "l04",
-    "start": 9.87,
-    "end": 12.87,
-    "who": "Omar",
-    "text": "No lift. That's the problem.",
-    "audio": "dlg-l04.mp3",
-    "slow": "l2s1-l04-slow.wav",
-    "tip": {
-     "en": "\"That's the\" runs together: \"thats-thuh\".",
-     "ar": "That's the تُنطق متصلة: thats-thuh."
-    }
+    "who": "Robert",
+    "text": "Once or twice a week, usually.",
+    "ar": "مرة أو مرتين في الأسبوع، عادةً.",
+    "start": 13.68,
+    "end": 15.28
    },
    {
     "id": "l05",
-    "start": 13.12,
-    "end": 14.36,
-    "who": "Salma",
-    "text": "Do you need help?",
-    "audio": "dlg-l05.mp3",
-    "slow": "l2s1-l05-slow.wav",
-    "tip": {
-     "en": "\"Do you\" sounds like \"dya\".",
-     "ar": "Do you تُنطق قريبة من dya."
-    }
+    "who": "Interviewer",
+    "text": "When do you usually go out?",
+    "ar": "بتخرج إمتى عادةً؟",
+    "start": 15.78,
+    "end": 17.39
    },
    {
     "id": "l06",
-    "start": 14.61,
-    "end": 16.93,
-    "who": "Omar",
-    "text": "Yes, please. Can you pick it up?",
-    "audio": "dlg-l06.mp3",
-    "slow": "l2s1-l06-slow.wav",
-    "tip": {
-     "en": "Join \"pick it up\": \"pi-ki-tup\".",
-     "ar": "صِل pick it up لتصبح pi-ki-tup."
-    }
+    "who": "Robert",
+    "text": "On weekends. On weeknights, I stay at home.",
+    "ar": "في عطلة الأسبوع. في ليالي أيام الأسبوع بفضل في البيت.",
+    "start": 17.89,
+    "end": 20.66
    },
    {
     "id": "l07",
-    "start": 17.18,
-    "end": 21.74,
-    "who": "Salma",
-    "text": "Sure. Oh, it's heavy! What's in it?",
-    "audio": "dlg-l07.mp3",
-    "slow": "l2s1-l07-slow.wav",
-    "tip": {
-     "en": "Stress \"heavy\". \"What's in it\" runs together.",
-     "ar": "شدّ على heavy. What's in it تُنطق متصلة."
-    }
+    "who": "Interviewer",
+    "text": "Where do you go?",
+    "ar": "بتروح فين؟",
+    "start": 21.16,
+    "end": 22.24
    },
    {
     "id": "l08",
-    "start": 21.99,
-    "end": 24.39,
-    "who": "Omar",
-    "text": "My books. Sorry.",
-    "audio": "dlg-l08.mp3",
-    "slow": "l2s1-l08-slow.wav",
-    "tip": {
-     "en": "Short and flat. Stress \"books\".",
-     "ar": "قصيرة وهادئة. شدّ على books."
-    }
+    "who": "Robert",
+    "text": "To the movies, or to the gym with my brother.",
+    "ar": "السينما، أو الجيم مع أخويا.",
+    "start": 22.74,
+    "end": 25.23
    },
    {
     "id": "l09",
-    "start": 24.64,
-    "end": 28.52,
-    "who": "Salma",
-    "text": "Put it down. Let's carry the small boxes first.",
-    "audio": "dlg-l09.mp3",
-    "slow": "l2s1-l09-slow.wav",
-    "tip": {
-     "en": "\"Put it down\" sounds like \"pu-i-down\". Stress \"small\".",
-     "ar": "Put it down تُنطق pu-i-down. شدّ على small."
-    }
+    "who": "Interviewer",
+    "text": "Who do you go out with?",
+    "ar": "بتخرج مع مين؟",
+    "start": 25.73,
+    "end": 27.2
    },
    {
     "id": "l10",
-    "start": 28.77,
-    "end": 33.17,
-    "who": "Omar",
-    "text": "Good idea. Can I borrow your car for one hour?",
-    "audio": "dlg-l10.mp3",
-    "slow": "l2s1-l10-slow.wav",
-    "tip": {
-     "en": "Stress \"borrow\" and \"car\". \"for one hour\" sounds like \"fer-wun-our\".",
-     "ar": "شدّ على borrow وcar. for one hour تُنطق fer-wun-our."
-    }
+    "who": "Robert",
+    "text": "With my friends, and sometimes with my family.",
+    "ar": "مع أصحابي، وساعات مع عيلتي.",
+    "start": 27.7,
+    "end": 30.3
    },
    {
     "id": "l11",
-    "start": 33.42,
-    "end": 36.66,
-    "who": "Salma",
-    "text": "Yes, but give me the keys back tonight.",
-    "audio": "dlg-l11.mp3",
-    "slow": "l2s1-l11-slow.wav",
-    "tip": {
-     "en": "\"give me\" sounds like \"gimme\". Stress \"keys\" and \"tonight\".",
-     "ar": "give me تُنطق gimme. شدّ على keys وtonight."
-    }
+    "who": "Interviewer",
+    "text": "How often does your family eat out together?",
+    "ar": "عيلتك بتاكل بره مع بعض كام مرة؟",
+    "start": 30.8,
+    "end": 33.27
    },
    {
     "id": "l12",
-    "start": 36.91,
-    "end": 42.83,
-    "who": "Omar",
-    "text": "Of course. And can you lend me a lamp? The flat is dark.",
-    "audio": "dlg-l12.mp3",
-    "slow": "l2s1-l12-slow.wav",
-    "tip": {
-     "en": "Stress \"lend\" and \"lamp\". \"lend me a\" runs together.",
-     "ar": "شدّ على lend وlamp. lend me a تُنطق متصلة."
-    }
+    "who": "Robert",
+    "text": "Only on special occasions. Two or three times a month, maybe.",
+    "ar": "في المناسبات الخاصة بس. مرتين أو تلاتة في الشهر، يمكن.",
+    "start": 33.77,
+    "end": 38.0
    },
    {
     "id": "l13",
-    "start": 43.08,
-    "end": 45.6,
-    "who": "Salma",
-    "text": "I have two. You can borrow one.",
-    "audio": "dlg-l13.mp3",
-    "slow": "l2s1-l13-slow.wav",
-    "tip": {
-     "en": "Stress \"two\" and \"borrow\".",
-     "ar": "شدّ على two وborrow."
-    }
+    "who": "Interviewer",
+    "text": "And what do you do in your free time at home?",
+    "ar": "و بتعمل إيه في وقت فراغك في البيت؟",
+    "start": 38.5,
+    "end": 40.57
    },
    {
     "id": "l14",
-    "start": 45.85,
-    "end": 49.77,
-    "who": "Omar",
-    "text": "Thank you! Are you going to help me tomorrow too?",
-    "audio": "dlg-l14.mp3",
-    "slow": "l2s1-l14-slow.wav",
-    "tip": {
-     "en": "\"going to\" becomes \"gonna\". Your voice goes up at the end.",
-     "ar": "going to تصبح gonna. ارفع صوتك في النهاية."
-    }
+    "who": "Robert",
+    "text": "I go on the Internet, and I relax in front of the TV. And sometimes we rent movies together.",
+    "ar": "بدخل على الإنترنت، وبستريح قدام التليفزيون. وساعات بنأجر أفلام مع بعض.",
+    "start": 41.07,
+    "end": 46.83
    },
    {
     "id": "l15",
-    "start": 50.02,
-    "end": 54.06,
-    "who": "Salma",
-    "text": "Tomorrow? No! Tomorrow I'm going to sleep.",
-    "audio": "dlg-l15.mp3",
-    "slow": "l2s1-l15-slow.wav",
-    "tip": {
-     "en": "Strong \"No!\". \"I'm going to\" becomes \"I'm gonna\".",
-     "ar": "قل No! بقوة. I'm going to تصبح I'm gonna."
-    }
-   },
-   {
-    "id": "l16",
-    "start": 54.31,
-    "end": 58.39,
-    "who": "Omar",
-    "text": "Ha! Okay. Come up and see the flat when we finish.",
-    "audio": "dlg-l16.mp3",
-    "slow": "l2s1-l16-slow.wav",
-    "tip": {
-     "en": "\"Come up and see\" runs together: \"co-mu-pan-see\".",
-     "ar": "Come up and see تُنطق متصلة: co-mu-pan-see."
-    }
+    "who": "Interviewer",
+    "text": "That's all. Thank you for your help!",
+    "ar": "خلصنا. شكراً على مساعدتك!",
+    "start": 47.33,
+    "end": 49.39
    }
   ]
  },
  "qs": [
   {
    "id": "q1",
-   "item": "flat",
+   "item": "people",
    "q": {
-    "en": "Where is Omar's new flat?",
-    "ar": "أين شقة عمر الجديدة؟"
+    "en": "How many people are there?",
+    "ar": "كم شخصاً هناك؟"
    },
    "o": [
-    "On the first floor",
-    "On the third floor",
-    "In a house"
+    "Two",
+    "Three",
+    "One"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
-    "en": "Salma asks \"Third floor, and no lift?\" and Omar says \"No lift. That's the problem.\"",
-    "ar": "تسأل سلمى: Third floor, and no lift? فيجيب عمر: No lift. That's the problem."
+    "en": "Two: the interviewer and Robert.",
+    "ar": "اتنين: المذيع وروبرت."
    }
   },
   {
    "id": "q2",
-   "item": "heavy",
+   "item": "topic",
    "q": {
-    "en": "What is in the heavy box?",
-    "ar": "ما الذي في الصندوق الثقيل؟"
+    "en": "What are they talking about?",
+    "ar": "بيتكلموا عن إيه؟"
    },
    "o": [
-    "Books",
-    "Clothes",
-    "Plates"
+    "A free-time survey",
+    "A TV show",
+    "A football match"
    ],
    "a": 0,
    "why": {
-    "en": "Salma says \"It's heavy!\" and Omar answers \"My books. Sorry.\"",
-    "ar": "تقول سلمى: It's heavy! فيجيب عمر: My books. Sorry."
+    "en": "The interviewer says he is doing a survey about free time.",
+    "ar": "المذيع بيقول إنه بيعمل استبيان عن وقت الفراغ."
    }
   },
   {
    "id": "q3",
-   "item": "carry",
+   "item": "often",
    "q": {
-    "en": "What does Salma say to carry first?",
-    "ar": "ما الذي تطلب سلمى حمله أولاً؟"
+    "en": "How often does Robert go out?",
+    "ar": "روبرت بيخرج كام مرة؟"
    },
    "o": [
-    "The small boxes",
-    "this sessions",
-    "The lamp"
+    "Once or twice a week",
+    "Every night",
+    "Once a month"
    ],
    "a": 0,
    "why": {
-    "en": "She says \"Put it down. Let's carry the small boxes first.\"",
-    "ar": "تقول: Put it down. Let's carry the small boxes first."
+    "en": "He says once or twice a week, usually.",
+    "ar": "بيقول مرة أو مرتين في الأسبوع عادةً."
    }
   },
   {
    "id": "q4",
-   "item": "borrow",
+   "item": "when",
    "q": {
-    "en": "What does Omar want to borrow?",
-    "ar": "ماذا يريد عمر أن يستعير؟"
+    "en": "When does he go out?",
+    "ar": "بيخرج إمتى؟"
    },
    "o": [
-    "A car",
-    "A lamp",
-    "A box"
+    "On weekends",
+    "On weeknights",
+    "Every morning"
    ],
    "a": 0,
    "why": {
-    "en": "He asks \"Can I borrow your car for one hour?\" Borrow means take something and give it back later.",
-    "ar": "يسأل: Can I borrow your car for one hour? معنى borrow أن تأخذ شيئاً وتعيده بعدين."
+    "en": "On weekends; on weeknights he stays at home.",
+    "ar": "في عطلة الأسبوع؛ وفي ليالي الأسبوع بيفضل في البيت."
    }
   },
   {
    "id": "q5",
-   "item": "give back",
+   "item": "where",
    "q": {
-    "en": "What must Omar give back tonight?",
-    "ar": "ماذا يجب أن يعيد عمر الليلة؟"
+    "en": "Where does he go?",
+    "ar": "بيروح فين؟"
    },
    "o": [
-    "The lamp",
-    "The keys",
-    "The car"
+    "To the movies and to the gym",
+    "To restaurants and to the gym",
+    "Only to the movies"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
-    "en": "Salma says \"give me the keys back tonight\".",
-    "ar": "تقول سلمى: give me the keys back tonight."
+    "en": "To the movies, or to the gym with his brother.",
+    "ar": "السينما، أو الجيم مع أخويا."
    }
   },
   {
    "id": "q6",
-   "item": "lend",
+   "item": "family",
    "q": {
-    "en": "Which word means give something to someone for a short time?",
-    "ar": "أي كلمة تعني أن تعطي شيئاً لشخص لفترة قصيرة؟"
+    "en": "How often does his family eat out together?",
+    "ar": "عيلته بتاكل بره مع بعض كام مرة؟"
    },
    "o": [
-    "borrow",
-    "lend",
-    "carry"
+    "Only on special occasions",
+    "Every week",
+    "Every night"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
-    "en": "Omar asks \"can you lend me a lamp?\" and Salma answers \"I have two. You can borrow one.\" Lend is the person who gives. Borrow is the person who takes.",
-    "ar": "يسأل عمر: can you lend me a lamp? فتجيب سلمى: I have two. You can borrow one. lend لمن يعطي، وborrow لمن يأخذ."
+    "en": "Only on special occasions, two or three times a month.",
+    "ar": "في المناسبات الخاصة بس، مرتين أو تلاتة في الشهر."
    }
   },
   {
    "id": "q7",
-   "item": "going to",
+   "item": "home",
    "q": {
-    "en": "What is Salma going to do tomorrow?",
-    "ar": "ماذا ستفعل سلمى غداً؟"
+    "en": "What does Robert do in his free time at home?",
+    "ar": "روبرت بيعمل إيه في وقت فراغه في البيت؟"
    },
    "o": [
-    "Help Omar again",
-    "Sleep",
-    "Go to work"
+    "He goes on the Internet, relaxes in front of the TV and rents movies",
+    "He goes to the gym and plays tennis",
+    "He reads and goes to bed early"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
-    "en": "She says \"Tomorrow? No! Tomorrow I'm going to sleep.\" In fast speech \"going to\" sounds like \"gonna\".",
-    "ar": "تقول: Tomorrow? No! Tomorrow I'm going to sleep. وفي الكلام السريع تُنطق going to كأنها gonna."
+    "en": "He goes on the Internet, relaxes in front of the TV, and sometimes they rent movies together.",
+    "ar": "بيدخل على الإنترنت، وبستريح قدام التليفزيون، وساعات بيأجروا أفلام مع بعض."
    }
   }
  ]
 };
-
-/* ---------- 6. SHADOWING (same dialogue, line by line) ---------- */
 window.SHADOW = {
  minTakes: 1,
- audio: 'dlg-full.mp3',
+ audio: 'eb-l2s1-listen.mp3',
  lines: window.LISTEN.dlg.lines,
  src: { en: 'The model lines are the same recording you heard in Listening. One take of each line is enough to finish; take two if you want to compare.', ar: 'سطور النموذج هي نفس التسجيل الذي سمعته في الاستماع. تسجيل واحد لكل سطر يكفي لإنهاء المرحلة، وسجّل مرتين إن أردت المقارنة.' }
 };
@@ -1512,3 +1414,15 @@ window.RETRIEVAL = {
   "ar": "مستويات فاتت"
  }
 };
+
+/* The survey card plays the session's own recording, and its transcript, form answers and checks are
+   the ones that recording answers. The coursebook file stays in the repository unused: in it Robert
+   refuses the gym and renting movies, which this session teaches. */
+(function () {
+  const card = window.STUDY.find((c) => c.id === 'listen');
+  if (!card) return;
+  card.audio = 'eb-l2s1-listen.mp3';
+  card.transcript = [["Interviewer", "Excuse me, I'm doing a survey about free time. Can I ask you some questions?"], ["Robert", "Sure. My name is Robert Acosta, and I'm a student."], ["Interviewer", "Thank you, Robert. How often do you go out?"], ["Robert", "Once or twice a week, usually."], ["Interviewer", "When do you usually go out?"], ["Robert", "On weekends. On weeknights, I stay at home."], ["Interviewer", "Where do you go?"], ["Robert", "To the movies, or to the gym with my brother."], ["Interviewer", "Who do you go out with?"], ["Robert", "With my friends, and sometimes with my family."], ["Interviewer", "How often does your family eat out together?"], ["Robert", "Only on special occasions. Two or three times a month, maybe."], ["Interviewer", "And what do you do in your free time at home?"], ["Robert", "I go on the Internet, and I relax in front of the TV. And sometimes we rent movies together."], ["Interviewer", "That's all. Thank you for your help!"]];
+  card.survey = [{"q": "How often do you go out?", "o": ["every night", "once or twice a week", "other"], "a": [1], "why": {"en": "He says \"Once or twice a week, usually.\"", "ar": "بيقول: Once or twice a week, usually."}}, {"q": "When do you usually go out?", "o": ["on weeknights", "on weekends"], "a": [1], "why": {"en": "On weekends; on weeknights he stays at home.", "ar": "في عطلة الأسبوع؛ وفي ليالي الأسبوع بيفضل في البيت."}}, {"q": "Where do you go?", "o": ["to the movies", "to restaurants", "to the gym", "other"], "a": [0, 2], "why": {"en": "He says \"To the movies, or to the gym with my brother.\"", "ar": "بيقول: To the movies, or to the gym with my brother."}}, {"q": "Who do you go out with?", "o": ["my family", "my friends", "other"], "a": [1], "why": {"en": "With my friends, and sometimes with my family.", "ar": "مع أصحابي، وساعات مع عيلتي."}}, {"q": "How often does your family eat out together?", "o": ["once or twice a week", "two or three times a month", "only on special occasions", "other"], "a": [1, 2], "why": {"en": "\"Only on special occasions. Two or three times a month, maybe.\"", "ar": "في المناسبات الخاصة بس، مرتين أو تلاتة في الشهر."}}, {"q": "What do you do in your free time at home?", "o": ["go on the Internet", "relax in front of the TV", "rent movies", "other"], "a": [0, 1, 2], "why": {"en": "\"I go on the Internet, and I relax in front of the TV. And sometimes we rent movies together.\"", "ar": "بدخل على الإنترنت، وبستريح قدام التليفزيون، وساعات بنأجر أفلام مع بعض."}}];
+  card.checks = [{"id": "l1", "src": "session", "q": {"en": "How many people are there?", "ar": "كم شخصاً هناك؟"}, "o": ["One", "Two", "Three", "Four"], "a": 1, "why": {"en": "Two: the interviewer and Robert.", "ar": "اتنين: المذيع وروبرت."}}, {"id": "l2", "src": "session", "q": {"en": "What are they talking about?", "ar": "بيتكلموا عن إيه؟"}, "o": ["A free-time survey", "A TV show", "A football match", "A new job"], "a": 0, "why": {"en": "A survey about free time.", "ar": "استبيان عن وقت الفراغ."}}, {"id": "l3", "src": "session", "q": {"en": "How often does Robert go out?", "ar": "روبرت بيخرج كام مرة؟"}, "o": ["Every night", "Once or twice a week", "Once a month", "Only on special occasions"], "a": 1, "why": {"en": "Once or twice a week, usually.", "ar": "مرة أو مرتين في الأسبوع عادةً."}}, {"id": "l4", "src": "session", "q": {"en": "Where does Robert go?", "ar": "بيروح فين؟"}, "o": ["To the movies and to the gym", "To restaurants and to the gym", "Only to the movies", "To the park and to the gym"], "a": 0, "why": {"en": "To the movies, or to the gym with his brother.", "ar": "السينما، أو الجيم مع أخويا."}}, {"id": "l5", "src": "session", "q": {"en": "Who does Robert go out with?", "ar": "بيخرج مع مين؟"}, "o": ["His family", "His friends", "His brother", "His teacher"], "a": 1, "why": {"en": "With my friends, and sometimes with my family.", "ar": "مع أصحابي، وساعات مع عيلتي."}}];
+})();
