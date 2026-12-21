@@ -649,7 +649,15 @@ window.READING = {
   {"id": "r5", "q": "What are Aiko's favourite Olympic sports?", "o": ["Volleyball and the 100-meter race", "Beach volleyball and soccer", "The 100-meter race and swimming", "Volleyball and tennis"], "a": 0,
    "why": {"en": "She writes: Volleyball and the 100-meter race.", "ar": "هي بتكتب: Volleyball and the 100-meter race."},
    "w": ["", "She likes beach volleyball too, but soccer is not in the blog.", "Swimming is not in the blog.", "Tennis is not in the blog."]}
- ]
+ ],
+ "personal": {
+  "q": {"en": "Now you: which Olympic sport do you like, and who is your favourite player in it?", "ar": "دورك: بتحب أنهي رياضة أولمبية، ومين لاعبك المفضل فيها؟"},
+  "help": [
+   {"en": "My favourite sport is ...", "ar": "رياضتي المفضلة هي ..."},
+   {"en": "My favourite player is ... He is from ... / She is from ...", "ar": "لاعبي المفضل هو ... هو من ... / هي من ..."},
+   {"en": "The Games are every four years.", "ar": "الألعاب بتيجي كل أربع سنين."}
+  ]
+ }
 };
 window.WRITING = {
  "sentences": 5,
@@ -665,6 +673,8 @@ window.WRITING = {
   {"en": "Say your player, the country and the sport: He is from Jamaica. She is a volleyball player.", "ar": "قول لاعبك وبلده ورياضته: He is from Jamaica. She is a volleyball player."}
  ],
  "starters": ["The Olympic Games are very exciting.", "My favourite player is ...", "He is from ... / She is from ..."],
+ "model": ["The Olympic Games are very exciting.", "They are every four years.", "In 2020 they are in Tokyo.", "My favourite player is Dani Lins.", "She is from Brazil and she is a volleyball player."],
+ "modelAr": ["الألعاب الأولمبية مثيرة جدًا.", "بتحصل كل أربع سنين.", "في ٢٠٢٠ في طوكيو.", "لاعبي المفضل داني لينس.", "هي من البرازيل ولاعبة كرة طائرة."],
  "phrases": ["every four years", "favourite player", "is from", "in Tokyo"]
 };
 window.SPEAKING = {
