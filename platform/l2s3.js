@@ -53,13 +53,14 @@ window.STUDY = [
  },
 
  { id: 'leadin', type: 'phrases', src: 'session-t',
- title: { en: 'Six things people do after class', ar: 'ستة أشياء يفعلها الناس بعد الحصة' },
+ title: { en: 'Things people do after class', ar: 'أشياء يفعلها الناس بعد الحصة' },
  lead: { en: 'In pairs, think of six things that people can do after class or after work. Here are six. ', ar: 'في أزواج، فكّروا في ستة أشياء يمكن أن يفعلها الناس بعد الحصة أو بعد العمل. هذه ستة والأمثلة مكتوبة لهذه الجلسة.' },
  items: [
  { en: 'go straight home', ar: 'يعود مباشرة إلى البيت', ex: 'After class I usually go straight home.' },
  { en: 'meet a friend for dinner', ar: 'يقابل صديقاً على العشاء', ex: 'Sometimes I meet a friend for dinner near the school.' },
  { en: 'hang out with friends', ar: 'يتسكع مع الأصدقاء', ex: 'On Thursday I hang out with friends from work.' },
  { en: 'go to the gym', ar: 'يذهب إلى الجيم', ex: 'He goes to the gym in the morning before class.' },
+ { en: 'exercise', ar: 'يتمرن', ex: 'I go to the gym in the mornings to exercise.' },
  { en: 'go shopping', ar: 'يذهب للتسوق', ex: 'We sometimes go shopping at the weekend.' },
  { en: 'take a short break', ar: 'يأخذ راحة قصيرة', ex: 'I take a short break after work, then I study.' }
  ] },
