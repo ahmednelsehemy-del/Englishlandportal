@@ -379,7 +379,10 @@ window.PRACTICE = {
  vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
  vBody: { en: 'Words only: the countries, the languages they speak, and the international dishes from the recording.', ar: 'كلمات بس: البلاد واللغات اللي بيتكلموها والأكل العالمي من التسجيل.' },
  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
- vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12','p1','p2','p3','p4','p5','p6','p7','p8'],
+ vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
+ /* the deck's own eight-place exercise, served to every student in its own draw beside the vocabulary */
+ extraIds: ['p1','p2','p3','p4','p5','p6','p7','p8'],
+ extraDraw: 8,
  bank: [
  {
   "id": "g1",
