@@ -32,7 +32,9 @@
     const whyTxt = L(whyObj);
     let body = '';
     if (getKind() === 'mc') {
-      const order = run.order[it.id];
+      /* a run saved by an older build can be missing its option order (the bank item changed shape);
+       falling back to the plain order keeps the part open instead of failing it on the student */
+    const order = (run.order && run.order[it.id]) || it.o.map((_, i) => i);
       body = `<div class="opts" role="radiogroup" aria-label="${esc(t('chooseOne'))}">${order.map((oi) => {
         const picked = ans === it.o[oi];
         const cls = revealed ? (oi === it.a ? 'ok' : picked ? 'no' : 'dim') : (picked ? 'sel' : '');
