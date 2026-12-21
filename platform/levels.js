@@ -118,6 +118,7 @@
     /* EB2 has its own material, not Level 2's: its first session is built from the EB2 Session1 deck. */
     'prep:2-1': { state: 'built', key: 'eb2s1', title: { en: 'Welcome: you, your class and your numbers', ar: 'أهلاً بيك: أنت وفصلك والأرقام' } },
     'prep:3-1': { state: 'built', key: 'eb3s1', title: { en: 'Nationalities and celebrities', ar: 'الجنسيات والمشاهير' } },
+    'prep:3-2': { state: 'built', key: 'eb3s2', title: { en: 'The Olympic Games and be', ar: 'الألعاب الأولمبية وفعل be' } },
     'prep:3-3': { state: 'built', key: 'eb3s3', title: { en: 'Family and possessives: who is who?', ar: 'العيلة والملكية: مين ده؟' } },
     'adult:6-1': { state: 'deck', title: { en: 'Level 6, Session 1', ar: 'المستوى 6، الجلسة 1' } },
     'adult:6-3': { state: 'deck', title: { en: 'Level 6, Session 3', ar: 'المستوى 6، الجلسة 3' } },
