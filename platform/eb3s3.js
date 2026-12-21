@@ -864,39 +864,34 @@ window.SPEAKING = {
 window.SHADOW = {
  minTakes: 1,
  audio: 'eb3s3-a1.mp3',
+ src: { en: "Eight lines from the listening, in the order they are spoken.", ar: "تمانية سطور من الاستماع، بالترتيب اللي اتقالوا بيه." },
  lines: [
  { id: 's01', who: 'Friend', text: 'Is that your family in that picture?',
  ar: 'دي عيلتك في الصورة دي؟',
- tip: { en: 'A yes or no question: voice up at the end.', ar: 'سؤال نعم أو لا: ارفع صوتك في الآخر.' } },
- { id: 's02', who: 'Brooklyn', text: 'They\'re my brother and sister.',
+ tip: { en: 'A yes or no question: voice up at the end.', ar: 'سؤال نعم أو لا: ارفع صوتك في الآخر.' }, start: 8.13, end: 10.9 },
+ { id: 's02', who: 'Brooklyn', text: "They're my brother and sister.",
  ar: 'دول أخويا وأختي.',
- tip: { en: 'They\'re runs together as one word.', ar: 'they\'re تتكلم كلمة واحدة.' } },
- { id: 's03', who: 'Brooklyn', text: 'My mother isn\'t in the picture.',
+ tip: { en: "They're runs together as one word.", ar: "they're تتكلم كلمة واحدة." }, start: 12.0, end: 14.2 },
+ { id: 's03', who: 'Brooklyn', text: 'My brother is Lucas, and my sister is Mary.',
+ ar: 'أخويا لوكاس، وأختي ماري.',
+ tip: { en: 'Two names carry the two stresses: Lucas, then Mary.', ar: 'النبر على الاسمين: Lucas وبعدها Mary.' }, start: 14.6, end: 17.94 },
+ { id: 's04', who: 'Brooklyn', text: "He's my father, Sam.",
+ ar: 'ده أبويا، سام.',
+ tip: { en: 'Short, with the name at the end.', ar: 'قصير، والاسم في الآخر.' }, start: 18.44, end: 19.98 },
+ { id: 's05', who: 'Friend', text: "Where's your mother in the picture?",
+ ar: 'أمك فين في الصورة؟',
+ tip: { en: 'Where asks about a place: voice down at the end.', ar: 'Where بتسأل عن مكان: الصوت بينزل في الآخر.' }, start: 20.48, end: 23.79 },
+ { id: 's06', who: 'Brooklyn', text: "My mother isn't in the picture.",
  ar: 'أمي مش في الصورة.',
- tip: { en: 'isn\'t carries the stress; picture falls.', ar: 'isn\'t عليها النبر، و picture تنزل.' } },
- { id: 's04', who: 'Brooklyn', text: 'She\'s a singer in a band.',
+ tip: { en: "isn't carries the stress; picture falls.", ar: "isn't عليها النبر، و picture تنزل." }, start: 24.29, end: 27.0 },
+ { id: 's07', who: 'Brooklyn', text: "She's a singer in a band.",
  ar: 'هي مغنية في فرقة.',
- tip: { en: 'singer, then a band: the new information is at the end.', ar: 'singer وبعدها a band: المعلومة الجديدة في الآخر.' } },
- { id: 's05', who: 'Karen', text: 'His phone is black.',
- ar: 'موبايله أسود.',
- tip: { en: 'Flat, with black as the strong word.', ar: 'مسطحة، و black هي الكلمة القوية.' } },
- { id: 's06', who: 'Karen', text: 'Her phone is purple.',
- ar: 'موبايلها بنفسجي.',
- tip: { en: 'The same shape as the line before: her, phone, purple.', ar: 'نفس شكل السطر اللي قبله.' } },
- { id: 's07', who: 'Friend', text: 'Who\'s he?',
- ar: 'مين ده؟',
- tip: { en: 'Two words, voice up. Who\'s is one sound.', ar: 'كلمتين، والصوت يرتفع. who\'s صوت واحد.' } },
- { id: 's08', who: 'Brooklyn', text: 'He\'s my dad.',
- ar: 'ده بابا.',
- tip: { en: 'Short and warm; dad falls.', ar: 'قصيرة ودافية، و dad تنزل.' } }
- ],
- src: { en: 'Lines from the recordings you heard in Listening: and, in the order they are spoken. This session has no pause between some turns, so the model for each line is the device voice until the line has its own time in the file; the whole recording plays at the top of the stage.', ar: 'سطور من التسجيلات اللي سمعتها في الاستماع: تراك 34 و35 و37 و38، بالترتيب. التسجيل مفيهوش وقفة بين بعض الأدوار، فالموديل بصوت الجهاز لحد ما يكون للسطر وقته في التسجيل؛ والتسجيل كله بيتشغل فوق.' }
-};
-
-/* ---------- 8. PREPARATION FOR SESSION 4 ---------- */
-/* EB3 Session 4 is Review A plus writing a description of a family: school subjects, adjectives,
- nationalities, be in the affirmative and negative, questions and short answers, question words,
- possessive adjectives, and the writing task on. */
+ tip: { en: 'singer, then a band: the new information is at the end.', ar: 'singer وبعدها a band: المعلومة الجديدة في الآخر.' }, start: 31.3, end: 33.41 },
+ { id: 's08', who: 'Brooklyn', text: 'My family and I are big fans of her band.',
+ ar: 'عيلتي وأنا من أكبر مشجعي فرقتها.',
+ tip: { en: 'My family and I are: are, not is.', ar: 'My family and I are: بنقول are مش is.' }, start: 34.1, end: 36.72 }
+ ]
+},
 window.PREP = {
  "next": "exam",
  "vocab": [
