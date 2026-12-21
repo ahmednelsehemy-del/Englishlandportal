@@ -448,7 +448,7 @@ window.LISTEN = {
      "en": "the instruction, read aloud, before the conversation starts.",
      "ar": "تعليمات النص بصوت عالي قبل ما المحادثة تبدأ."
     }
-   , "start": 2.0, "end": 4.23
+   , "start": 2.0, "end": 4.94
    },
    {
     "id": "l02",
@@ -458,7 +458,7 @@ window.LISTEN = {
      "en": "Friendly and quick.",
      "ar": "ودودة وسريعة."
     }
-   , "start": 4.73, "end": 5.93
+   , "start": 5.44, "end": 6.36
    },
    {
     "id": "l03",
@@ -468,7 +468,7 @@ window.LISTEN = {
      "en": "Short, warm.",
      "ar": "قصيرة ودافية."
     }
-   , "start": 6.43, "end": 7.63
+   , "start": 6.86, "end": 7.86
    },
    {
     "id": "l04",
@@ -478,7 +478,7 @@ window.LISTEN = {
      "en": "A yes or no question: voice up at the end.",
      "ar": "سؤال نعم أو لا: ارفع صوتك في الآخر."
     }
-   , "start": 8.13, "end": 10.9
+   , "start": 8.36, "end": 10.45
    },
    {
     "id": "l05",
@@ -488,7 +488,7 @@ window.LISTEN = {
      "en": "Two names, both clear. they're runs together.",
      "ar": "اسمين، والاتنين واضحين. they're متصلة."
     }
-   , "start": 11.4, "end": 17.94
+   , "start": 10.95, "end": 16.5
    },
    {
     "id": "l06",
@@ -498,7 +498,7 @@ window.LISTEN = {
      "en": "The name falls at the end.",
      "ar": "الاسم ينزل في الآخر."
     }
-   , "start": 18.44, "end": 19.98
+   , "start": 17.0, "end": 18.71
    },
    {
     "id": "l07",
@@ -508,7 +508,7 @@ window.LISTEN = {
      "en": "where carries the question: voice up.",
      "ar": "where هي السؤال: ارفع صوتك."
     }
-   , "start": 20.48, "end": 23.79
+   , "start": 19.21, "end": 22.74
    },
    {
     "id": "l08",
@@ -518,7 +518,7 @@ window.LISTEN = {
      "en": "isn't is the negative of is; her sister, my aunt Liz is an aside.",
      "ar": "isn't نفي is، و her sister, my aunt Liz جملة اعتراضية."
     }
-   , "start": 24.29, "end": 29.6
+   , "start": 23.24, "end": 28.19
    },
    {
     "id": "l09",
@@ -528,7 +528,7 @@ window.LISTEN = {
      "en": "very cool with the stress on cool.",
      "ar": "very cool والنبر على cool."
     }
-   , "start": 30.1, "end": 33.41
+   , "start": 28.69, "end": 32.33
    },
    {
     "id": "l10",
@@ -538,7 +538,7 @@ window.LISTEN = {
      "en": "My family and I are: are, not is, because there are two subjects.",
      "ar": "My family and I are: بنقول are لأن الفاعل اتنين."
     }
-   , "start": 34.1, "end": 36.72
+   , "start": 32.83, "end": 35.62
    }
   ]
  },
@@ -866,30 +866,30 @@ window.SHADOW = {
  audio: 'eb3s3-a1.mp3',
  src: { en: "Eight lines from the listening, in the order they are spoken.", ar: "تمانية سطور من الاستماع، بالترتيب اللي اتقالوا بيه." },
  lines: [
- { id: 's01', who: 'Friend', text: 'Is that your family in that picture?',
+{ id: 's01', who: 'Friend', text: 'Is that your family in that picture?',
  ar: 'دي عيلتك في الصورة دي؟',
- tip: { en: 'A yes or no question: voice up at the end.', ar: 'سؤال نعم أو لا: ارفع صوتك في الآخر.' }, start: 8.13, end: 10.9 },
- { id: 's02', who: 'Brooklyn', text: "They're my brother and sister.",
+ tip: { en: 'A yes or no question: voice up at the end.', ar: 'سؤال نعم أو لا: ارفع صوتك في الآخر.' }, start: 8.36, end: 10.45 },
+{ id: 's02', who: 'Brooklyn', text: "They're my brother and sister.",
  ar: 'دول أخويا وأختي.',
- tip: { en: "They're runs together as one word.", ar: "they're تتكلم كلمة واحدة." }, start: 12.0, end: 14.2 },
- { id: 's03', who: 'Brooklyn', text: 'My brother is Lucas, and my sister is Mary.',
+ tip: { en: "They're runs together as one word.", ar: "they're تتكلم كلمة واحدة." }, start: 12.11, end: 13.25 },
+{ id: 's03', who: 'Brooklyn', text: 'My brother is Lucas, and my sister is Mary.',
  ar: 'أخويا لوكاس، وأختي ماري.',
- tip: { en: 'Two names carry the two stresses: Lucas, then Mary.', ar: 'النبر على الاسمين: Lucas وبعدها Mary.' }, start: 14.6, end: 17.94 },
- { id: 's04', who: 'Brooklyn', text: "He's my father, Sam.",
+ tip: { en: 'Two names carry the two stresses: Lucas, then Mary.', ar: 'النبر على الاسمين: Lucas وبعدها Mary.' }, start: 14.6, end: 16.5 },
+{ id: 's04', who: 'Brooklyn', text: "He's my father, Sam.",
  ar: 'ده أبويا، سام.',
- tip: { en: 'Short, with the name at the end.', ar: 'قصير، والاسم في الآخر.' }, start: 18.44, end: 19.98 },
- { id: 's05', who: 'Friend', text: "Where's your mother in the picture?",
+ tip: { en: 'Short, with the name at the end.', ar: 'قصير، والاسم في الآخر.' }, start: 17.0, end: 18.71 },
+{ id: 's05', who: 'Friend', text: "Where's your mother in the picture?",
  ar: 'أمك فين في الصورة؟',
- tip: { en: 'Where asks about a place: voice down at the end.', ar: 'Where بتسأل عن مكان: الصوت بينزل في الآخر.' }, start: 20.48, end: 23.79 },
- { id: 's06', who: 'Brooklyn', text: "My mother isn't in the picture.",
+ tip: { en: 'Where asks about a place: voice down at the end.', ar: 'Where بتسأل عن مكان: الصوت بينزل في الآخر.' }, start: 20.2, end: 22.74 },
+{ id: 's06', who: 'Brooklyn', text: "My mother isn't in the picture.",
  ar: 'أمي مش في الصورة.',
- tip: { en: "isn't carries the stress; picture falls.", ar: "isn't عليها النبر، و picture تنزل." }, start: 24.29, end: 27.0 },
- { id: 's07', who: 'Brooklyn', text: "She's a singer in a band.",
+ tip: { en: "isn't carries the stress; picture falls.", ar: "isn't عليها النبر، و picture تنزل." }, start: 23.24, end: 24.96 },
+{ id: 's07', who: 'Brooklyn', text: "She's a singer in a band.",
  ar: 'هي مغنية في فرقة.',
- tip: { en: 'singer, then a band: the new information is at the end.', ar: 'singer وبعدها a band: المعلومة الجديدة في الآخر.' }, start: 31.3, end: 33.41 },
- { id: 's08', who: 'Brooklyn', text: 'My family and I are big fans of her band.',
+ tip: { en: 'singer, then a band: the new information is at the end.', ar: 'singer وبعدها a band: المعلومة الجديدة في الآخر.' }, start: 30.92, end: 32.33 },
+{ id: 's08', who: 'Brooklyn', text: 'My family and I are big fans of her band.',
  ar: 'عيلتي وأنا من أكبر مشجعي فرقتها.',
- tip: { en: 'My family and I are: are, not is.', ar: 'My family and I are: بنقول are مش is.' }, start: 34.1, end: 36.72 }
+ tip: { en: 'My family and I are: are, not is.', ar: 'My family and I are: بنقول are مش is.' }, start: 32.83, end: 35.62 }
  ]
 },
 window.PREP = {
