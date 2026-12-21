@@ -256,44 +256,45 @@ window.PRACTICE = {
  "grammarIds": ["g1","g2","g3","g4","g5","g6","g7","g8","g9","g10","g11","g12"],
  "vocabIds": ["v1","v2","v3","v4","v5","v6","v7","v8","v9","v10","v11","v12"],
  "bank": [
-  {"id":"g1","ctx":"About a runner","q":"___ Usain Bolt Jamaican?","o":["Is","Are","Am","Be"],"a":0,
+  {"id":"g1","kind":"mc","ctx":"About a runner","q":"___ Usain Bolt Jamaican?","o":["Is","Are","Am","Be"],"a":0,
    "why":{"en":"He is one person, so the question starts with Is.","ar":"هو شخص واحد، فالسؤال يبدأ بـ Is."},
    "w":["","Are goes with two or more people, or with you, we and they.","Am is only used with I.","Be is the base form and cannot open a question on its own."]},
-  {"id":"g2","ctx":"About the Games","q":"___ the Olympic Games every four years?","o":["Are","Is","Am","Be"],"a":0,
+  {"id":"g2","kind":"mc","ctx":"About the Games","q":"___ the Olympic Games every four years?","o":["Are","Is","Am","Be"],"a":0,
    "why":{"en":"The Olympic Games is plural, so the question starts with Are.","ar":"الألعاب الأولمبية جمع، فالسؤال يبدأ بـ Are."},
    "w":["","Is goes with one person or thing, but the Games are plural.","Am is only used with I.","Be is the base form and cannot open a question on its own."]},
-  {"id":"g3","ctx":"A short answer","q":"Is she a volleyball player? — No, she ___.","o":["isn't","aren't","am not","not"],"a":0,
+  {"id":"g3","kind":"mc","ctx":"A short answer","q":"Is she a volleyball player? — No, she ___.","o":["isn't","aren't","am not","not"],"a":0,
    "why":{"en":"She takes is, so the negative short answer is isn't.","ar":"she بتاخد is، فالنفي القصير isn't."},
    "w":["","Aren't goes with they, not with she.","Am not is only used with I.","Not cannot stand alone: the short answer needs is."]},
-  {"id":"g4","ctx":"A short answer","q":"Are they runners? — No, they ___.","o":["aren't","isn't","am not","not"],"a":0,
+  {"id":"g4","kind":"mc","ctx":"A short answer","q":"Are they runners? — No, they ___.","o":["aren't","isn't","am not","not"],"a":0,
    "why":{"en":"They takes are, so the negative short answer is aren't.","ar":"they بتاخد are، فالنفي القصير aren't."},
    "w":["","Isn't goes with one person, not with they.","Am not is only used with I.","Not cannot stand alone: the short answer needs are."]},
-  {"id":"g5","ctx":"A name as the answer","q":"___ is your favourite player? — Dani Lins.","o":["Who","Where","When","How"],"a":0,
+  {"id":"g5","kind":"mc","ctx":"A name as the answer","q":"___ is your favourite player? — Dani Lins.","o":["Who","Where","When","How"],"a":0,
    "why":{"en":"The answer is a person, so the question starts with Who.","ar":"الإجابة شخص، فالسؤال يبدأ بـ Who."},
    "w":["","Where asks about a place, but the answer is a person.","When asks about a time.","How asks about the way something happens."]},
-  {"id":"g6","ctx":"A city as the answer","q":"___ are the Games in 2020? — In Tokyo.","o":["Where","Who","What","How old"],"a":0,
+  {"id":"g6","kind":"mc","ctx":"A city as the answer","q":"___ are the Games in 2020? — In Tokyo.","o":["Where","Who","What","How old"],"a":0,
    "why":{"en":"The answer is a place, so the question starts with Where.","ar":"الإجابة مكان، فالسؤال يبدأ بـ Where."},
    "w":["","Who asks about a person.","What asks about a thing, not about a place.","How old asks about age."]},
-  {"id":"g7","ctx":"A number as the answer","q":"___ old is your brother? — He is twelve.","o":["How","What","Who","Where"],"a":0,
+  {"id":"g7","kind":"mc","ctx":"A number as the answer","q":"___ old is your brother? — He is twelve.","o":["How","What","Who","Where"],"a":0,
    "why":{"en":"Age takes How old.","ar":"السن بياخد How old."},
    "w":["","What old is not English: age takes How old.","Who old is not English: age takes How old.","Where old is not English: age takes How old."]},
-  {"id":"g8","ctx":"About a sport","q":"What ___ your favourite sport? — Volleyball.","o":["is","are","am","be"],"a":0,
+  {"id":"g8","kind":"mc","ctx":"About a sport","q":"What ___ your favourite sport? — Volleyball.","o":["is","are","am","be"],"a":0,
    "why":{"en":"One sport takes is.","ar":"رياضة واحدة بتاخد is."},
    "w":["","Are goes with two or more, but sport is one thing.","Am is only used with I.","Be is the base form and cannot follow What on its own."]},
-  {"id":"g9","ctx":"A short answer","q":"Is he from Jamaica? — No, he ___.","o":["isn't","aren't","am not","not"],"a":0,
+  {"id":"g9","kind":"mc","ctx":"A short answer","q":"Is he from Jamaica? — No, he ___.","o":["isn't","aren't","am not","not"],"a":0,
    "why":{"en":"He takes is, so the negative short answer is isn't.","ar":"he بتاخد is، فالنفي القصير isn't."},
    "w":["","Aren't goes with they.","Am not is only used with I.","Not cannot stand alone: the short answer needs is."]},
-  {"id":"g10","ctx":"A short answer","q":"___ you from Egypt? — Yes, I am.","o":["Are","Is","Am","Be"],"a":0,
+  {"id":"g10","kind":"mc","ctx":"A short answer","q":"___ you from Egypt? — Yes, I am.","o":["Are","Is","Am","Be"],"a":0,
    "why":{"en":"You takes Are at the front of the question.","ar":"you بتاخد Are في أول السؤال."},
    "w":["","Is goes with he, she or it.","Am goes with I, not with you.","Be is the base form and cannot open a question on its own."]},
-  {"id":"g11","ctx":"About a nationality","q":"___ is her nationality? — She is Brazilian.","o":["What","Who","Where","How"],"a":0,
+  {"id":"g11","kind":"mc","ctx":"About a nationality","q":"___ is her nationality? — She is Brazilian.","o":["What","Who","Where","How"],"a":0,
    "why":{"en":"A nationality is a thing, so the question starts with What.","ar":"الجنسية حاجة، فالسؤال يبدأ بـ What."},
    "w":["","Who asks about a person, but the answer here is a nationality.","Where asks about a place.","How asks about the way something happens."]},
-  {"id":"g12","ctx":"Two names","q":"What ___ the names of the players? — Dani Lins and Kerri Walsh.","o":["are","is","am","be"],"a":0,
+  {"id":"g12","kind":"mc","ctx":"Two names","q":"What ___ the names of the players? — Dani Lins and Kerri Walsh.","o":["are","is","am","be"],"a":0,
    "why":{"en":"Two names are plural, so the question takes are.","ar":"اسمين جمع، فالسؤال بياخد are."},
    "w":["","Is goes with one name, not with two.","Am is only used with I.","Be is the base form and cannot follow What on its own."]},
 {
  "id": "v1",
+ "kind": "mc",
  "ctx": "A city",
  "q": "Tokyo is a big ___ in Japan.",
  "o": [
@@ -316,6 +317,7 @@ window.PRACTICE = {
 },
 {
  "id": "v2",
+ "kind": "mc",
  "ctx": "A runner",
  "q": "He runs the 100 ___ in ten seconds.",
  "o": [
@@ -338,6 +340,7 @@ window.PRACTICE = {
 },
 {
  "id": "v3",
+ "kind": "mc",
  "ctx": "About Usain Bolt",
  "q": "Usain Bolt is a famous ___ from Jamaica.",
  "o": [
@@ -360,6 +363,7 @@ window.PRACTICE = {
 },
 {
  "id": "v4",
+ "kind": "mc",
  "ctx": "About Brazil",
  "q": "Brazil has a very strong volleyball ___.",
  "o": [
@@ -382,6 +386,7 @@ window.PRACTICE = {
 },
 {
  "id": "v5",
+ "kind": "mc",
  "ctx": "About the 100 meters",
  "q": "The 100-meter ___ is the most exciting.",
  "o": [
@@ -404,6 +409,7 @@ window.PRACTICE = {
 },
 {
  "id": "v6",
+ "kind": "mc",
  "ctx": "About Dani Lins",
  "q": "Dani Lins is my favourite ___ — she plays for Brazil.",
  "o": [
@@ -426,6 +432,7 @@ window.PRACTICE = {
 },
 {
  "id": "v7",
+ "kind": "mc",
  "ctx": "About Aiko",
  "q": "Aiko writes a ___ about sport on the internet.",
  "o": [
@@ -448,6 +455,7 @@ window.PRACTICE = {
 },
 {
  "id": "v8",
+ "kind": "mc",
  "ctx": "About beach volleyball",
  "q": "Beach volleyball is played on ___.",
  "o": [
@@ -470,6 +478,7 @@ window.PRACTICE = {
 },
 {
  "id": "v9",
+ "kind": "mc",
  "ctx": "About the Games",
  "q": "The Olympic Games are so ___! I love them.",
  "o": [
@@ -492,6 +501,7 @@ window.PRACTICE = {
 },
 {
  "id": "v10",
+ "kind": "mc",
  "ctx": "How often",
  "q": "The Olympic Games are ___.",
  "o": [
@@ -514,6 +524,7 @@ window.PRACTICE = {
 },
 {
  "id": "v11",
+ "kind": "mc",
  "ctx": "About Dani Lins",
  "q": "Dani Lins plays ___ for Brazil.",
  "o": [
@@ -536,6 +547,7 @@ window.PRACTICE = {
 },
 {
  "id": "v12",
+ "kind": "mc",
  "ctx": "About Usain Bolt",
  "q": "Usain Bolt runs very ___.",
  "o": [

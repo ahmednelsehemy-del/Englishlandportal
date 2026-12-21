@@ -517,6 +517,7 @@ window.PRACTICE = {
  "bank": [
  {
   "id": "g1",
+  "kind": "mc",
   "ctx": "About a singer",
   "q": "Ed Sheeran ___ British.",
   "o": [
@@ -539,6 +540,7 @@ window.PRACTICE = {
  },
  {
   "id": "g2",
+  "kind": "mc",
   "ctx": "About two singers",
   "q": "Adele and Ed Sheeran ___ from the U.K.",
   "o": [
@@ -561,6 +563,7 @@ window.PRACTICE = {
  },
  {
   "id": "g3",
+  "kind": "mc",
   "ctx": "Asking about a singer",
   "q": "___ she American? \"No, she isn't.\"",
   "o": [
@@ -583,6 +586,7 @@ window.PRACTICE = {
  },
  {
   "id": "g4",
+  "kind": "mc",
   "ctx": "Asking about two stars",
   "q": "___ they from Brazil? \"Yes, they are.\"",
   "o": [
@@ -605,6 +609,7 @@ window.PRACTICE = {
  },
  {
   "id": "g5",
+  "kind": "mc",
   "ctx": "Asking about a country",
   "q": "Where ___ she from? \"She is from London.\"",
   "o": [
@@ -627,6 +632,7 @@ window.PRACTICE = {
  },
  {
   "id": "g6",
+  "kind": "mc",
   "ctx": "Saying where someone is not from",
   "q": "He ___ from the U.S. He is from the U.K.",
   "o": [
@@ -649,6 +655,7 @@ window.PRACTICE = {
  },
  {
   "id": "g7",
+  "kind": "mc",
   "ctx": "A woman from the U.S.",
   "q": "Taylor Swift is American. ___ from the U.S.",
   "o": [
@@ -671,6 +678,7 @@ window.PRACTICE = {
  },
  {
   "id": "g8",
+  "kind": "mc",
   "ctx": "A man from Brazil",
   "q": "Marquinhos is Brazilian. ___ from Brazil.",
   "o": [
@@ -693,6 +701,7 @@ window.PRACTICE = {
  },
  {
   "id": "g9",
+  "kind": "mc",
   "ctx": "About you",
   "q": "Are you from Egypt? \"Yes, ___.\"",
   "o": [
@@ -715,6 +724,7 @@ window.PRACTICE = {
  },
  {
   "id": "g10",
+  "kind": "mc",
   "ctx": "Checking a nationality",
   "q": "Is Lang Lang Chinese? \"Yes, he ___.\"",
   "o": [
@@ -737,6 +747,7 @@ window.PRACTICE = {
  },
  {
   "id": "g11",
+  "kind": "mc",
   "ctx": "Your favourite singer",
   "q": "My favourite singer ___ from Colombia.",
   "o": [
@@ -759,6 +770,7 @@ window.PRACTICE = {
  },
  {
   "id": "g12",
+  "kind": "mc",
   "ctx": "Two singers",
   "q": "The singers ___ from Mexico.",
   "o": [
@@ -781,6 +793,7 @@ window.PRACTICE = {
  },
  {
   "id": "v1",
+  "kind": "mc",
   "ctx": "A singer from London",
   "q": "Adele is from London. She is ___.",
   "o": [
@@ -803,6 +816,7 @@ window.PRACTICE = {
  },
  {
   "id": "v2",
+  "kind": "mc",
   "ctx": "A singer from the U.S.",
   "q": "Taylor Swift is from the U.S. She is ___.",
   "o": [
@@ -825,6 +839,7 @@ window.PRACTICE = {
  },
  {
   "id": "v3",
+  "kind": "mc",
   "ctx": "A player from Brazil",
   "q": "Marquinhos is from Brazil. He is ___.",
   "o": [
@@ -847,6 +862,7 @@ window.PRACTICE = {
  },
  {
   "id": "v4",
+  "kind": "mc",
   "ctx": "A musician from China",
   "q": "Lang Lang is from China. He is ___.",
   "o": [
@@ -869,6 +885,7 @@ window.PRACTICE = {
  },
  {
   "id": "v5",
+  "kind": "mc",
   "ctx": "A player from Colombia",
   "q": "James Rodríguez is from Colombia. He is ___.",
   "o": [
@@ -891,6 +908,7 @@ window.PRACTICE = {
  },
  {
   "id": "v6",
+  "kind": "mc",
   "ctx": "An actor from Australia",
   "q": "Hugh Jackman is from Australia. He is ___.",
   "o": [
@@ -913,6 +931,7 @@ window.PRACTICE = {
  },
  {
   "id": "v7",
+  "kind": "mc",
   "ctx": "What a film star does",
   "q": "Daniel Radcliffe acts in films. He is an ___.",
   "o": [
@@ -935,6 +954,7 @@ window.PRACTICE = {
  },
  {
   "id": "v8",
+  "kind": "mc",
   "ctx": "What a pop star does",
   "q": "Adele sings for thousands of people. She is a ___.",
   "o": [
@@ -957,6 +977,7 @@ window.PRACTICE = {
  },
  {
   "id": "v9",
+  "kind": "mc",
   "ctx": "What a pianist does",
   "q": "Lang Lang plays the piano. He is a ___.",
   "o": [
@@ -979,6 +1000,7 @@ window.PRACTICE = {
  },
  {
   "id": "v10",
+  "kind": "mc",
   "ctx": "What a footballer does",
   "q": "Neymar plays football for his country. He is a ___.",
   "o": [
@@ -1001,6 +1023,7 @@ window.PRACTICE = {
  },
  {
   "id": "v11",
+  "kind": "mc",
   "ctx": "Someone from Jamaica",
   "q": "Usain Bolt is from Jamaica. He is ___.",
   "o": [
@@ -1023,6 +1046,7 @@ window.PRACTICE = {
  },
  {
   "id": "v12",
+  "kind": "mc",
   "ctx": "The word for a country",
   "q": "A person from Japan is ___.",
   "o": [
