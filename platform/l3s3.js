@@ -554,7 +554,7 @@ window.PRACTICE = {
    "Spanish",
    "Spain",
    "Spaniard",
-   "spaining"
+   "Spainish"
   ],
   "a": 0,
   "why": "The language is Spanish; Spain is the country.",
@@ -884,22 +884,22 @@ window.PRACTICE = {
  {
   "id": "v13",
   "kind": "mc",
-  "ctx": "Word origin",
-  "q": "The word tortilla is ___.",
+  "ctx": "Comparing",
+  "q": "A tortilla is kind of like ___.",
   "o": [
-   "Spanish",
-   "Mexico",
-   "Mexican",
-   "Spain"
+   "a pancake",
+   "a drink",
+   "a guitar",
+   "a market"
   ],
   "a": 0,
-  "why": "The word is Spanish; the food is eaten in Mexico and Central America.",
-  "ar": "الكلمة إسبانية، والأكل بيتاكل في المكسيك وأمريكا الوسطى.",
+  "why": "The recording says a tortilla is a kind of bread, and it is kind of like a pancake.",
+  "ar": "التسجيل بيقول إن التورتيا نوع من العيش وشبه البان كيك.",
   "w": [
    "",
-   "Mexico is the country where the food is eaten, not the language.",
-   "Mexican describes the food or the people, not the word.",
-   "Spain is the country; the language is Spanish."
+   "A tortilla is food you put things inside, not a drink.",
+   "A balalaika is the instrument, not a tortilla.",
+   "A market is a place, not a kind of food."
   ]
  },
  {
