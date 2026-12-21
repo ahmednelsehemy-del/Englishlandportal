@@ -589,16 +589,16 @@ window.LISTEN = {
  "dlg": {
   "audio": "eb3s2-listen.mp3",
   "lines": [
-   {"id": "l01", "who": "Book", "text": "Listening. One conversation about the Olympic Games.", "tip": {"en": "the instruction, before the conversation starts.", "ar": "التعليمات قبل ما المحادثة تبدأ."}, "start": 2, "end": 6.4},
-   {"id": "l02", "who": "Youssef", "text": "Look, this is my blog about the Olympic Games.", "tip": {"en": "Showing the page, quick and happy.", "ar": "بيوري الصفحة، بسرعة وبفرحة."}, "start": 6.9, "end": 10.4},
-   {"id": "l03", "who": "Mariam", "text": "Are the Games every four years?", "tip": {"en": "A yes or no question: voice up at the end.", "ar": "سؤال نعم أو لا: الصوت بيطلع في الآخر."}, "start": 10.9, "end": 13.5},
-   {"id": "l04", "who": "Youssef", "text": "Yes, they are. In 2020 they are in Tokyo.", "tip": {"en": "Short answer first, then the city.", "ar": "إجابة قصيرة الأول، وبعدها المدينة."}, "start": 14, "end": 17.8},
-   {"id": "l05", "who": "Mariam", "text": "Is your favourite player Usain Bolt?", "tip": {"en": "The name carries the stress: Usain Bolt.", "ar": "النبرة على الاسم: Usain Bolt."}, "start": 18.3, "end": 21.1},
-   {"id": "l06", "who": "Youssef", "text": "No, he isn't. My favourite player is Dani Lins. She is Brazilian.", "tip": {"en": "A negative short answer, then the name and the nationality.", "ar": "نفي قصير، وبعدها الاسم والجنسية."}, "start": 21.6, "end": 26.9},
-   {"id": "l07", "who": "Mariam", "text": "Is she a runner?", "tip": {"en": "Short and quick.", "ar": "قصير وسريع."}, "start": 27.4, "end": 29.3},
-   {"id": "l08", "who": "Youssef", "text": "No, she isn't. She is a volleyball player.", "tip": {"en": "The correction comes straight after the no.", "ar": "التصحيح بيجي على طول بعد الـ no."}, "start": 29.8, "end": 33.4},
-   {"id": "l09", "who": "Mariam", "text": "Where is she from?", "tip": {"en": "Where asks about a place.", "ar": "Where بتسأل عن مكان."}, "start": 33.9, "end": 35.7},
-   {"id": "l10", "who": "Youssef", "text": "She is from Brazil. And Kerri Walsh is from the U.S.", "tip": {"en": "Two sentences: Brazil, then the U.S.", "ar": "جملتين: البرازيل، وبعدين أمريكا."}, "start": 36.2, "end": 40.6}
+   {"id": "l01", "who": "Book", "text": "Listening. One conversation about the Olympic Games.", "tip": {"en": "the instruction, before the conversation starts.", "ar": "التعليمات قبل ما المحادثة تبدأ."}, "start": 2.0, "end": 5.86},
+   {"id": "l02", "who": "Youssef", "text": "Look, this is my blog about the Olympic Games.", "tip": {"en": "Showing the page, quick and happy.", "ar": "بيوري الصفحة، بسرعة وبفرحة."}, "start": 6.36, "end": 9.61},
+   {"id": "l03", "who": "Mariam", "text": "Are the Games every four years?", "tip": {"en": "A yes or no question: voice up at the end.", "ar": "سؤال نعم أو لا: الصوت بيطلع في الآخر."}, "start": 10.11, "end": 12.63},
+   {"id": "l04", "who": "Youssef", "text": "Yes, they are. In 2020 they are in Tokyo.", "tip": {"en": "Short answer first, then the city.", "ar": "إجابة قصيرة الأول، وبعدها المدينة."}, "start": 13.13, "end": 16.0},
+   {"id": "l05", "who": "Mariam", "text": "Is your favourite player Usain Bolt?", "tip": {"en": "The name carries the stress: Usain Bolt.", "ar": "النبرة على الاسم: Usain Bolt."}, "start": 16.5, "end": 18.73},
+   {"id": "l06", "who": "Youssef", "text": "No, he isn't. My favourite player is Dani Lins. She is Brazilian.", "tip": {"en": "A negative short answer, then the name and the nationality.", "ar": "نفي قصير، وبعدها الاسم والجنسية."}, "start": 19.23, "end": 24.31},
+   {"id": "l07", "who": "Mariam", "text": "Is she a runner?", "tip": {"en": "Short and quick.", "ar": "قصير وسريع."}, "start": 24.81, "end": 26.02},
+   {"id": "l08", "who": "Youssef", "text": "No, she isn't. She is a volleyball player.", "tip": {"en": "The correction comes straight after the no.", "ar": "التصحيح بيجي على طول بعد الـ no."}, "start": 26.52, "end": 29.69},
+   {"id": "l09", "who": "Mariam", "text": "Where is she from?", "tip": {"en": "Where asks about a place.", "ar": "Where بتسأل عن مكان."}, "start": 30.19, "end": 31.46},
+   {"id": "l10", "who": "Youssef", "text": "She is from Brazil. And Kerri Walsh is from the U.S.", "tip": {"en": "Two sentences: Brazil, then the U.S.", "ar": "جملتين: البرازيل، وبعدين أمريكا."}, "start": 31.96, "end": 36.13}
   ]
  },
  "qs": [
@@ -710,17 +710,17 @@ window.SHADOW = {
  "src": {"en": "Six lines from the listening, in the order they are spoken.", "ar": "ست سطور من الاستماع، بالترتيب اللي اتقالوا بيه."},
  "lines": [
   {"id": "s01", "who": "Mariam", "text": "Are the Games every four years?", "ar": "الألعاب كل أربع سنين؟",
-   "tip": {"en": "A yes or no question: voice up at the end.", "ar": "سؤال نعم أو لا: الصوت بيطلع في الآخر."}, "start": 10.9, "end": 13.5},
+   "tip": {"en": "A yes or no question: voice up at the end.", "ar": "سؤال نعم أو لا: الصوت بيطلع في الآخر."}, "start": 38.13, "end": 40.65},
   {"id": "s02", "who": "Youssef", "text": "Yes, they are. In 2020 they are in Tokyo.", "ar": "أيوه. في ٢٠٢٠ في طوكيو.",
-   "tip": {"en": "Short answer, then the city with the stress on Tokyo.", "ar": "إجابة قصيرة، وبعدها المدينة والنبرة على Tokyo."}, "start": 14, "end": 17.8},
+   "tip": {"en": "Short answer, then the city with the stress on Tokyo.", "ar": "إجابة قصيرة، وبعدها المدينة والنبرة على Tokyo."}, "start": 41.15, "end": 44.02},
   {"id": "s03", "who": "Mariam", "text": "Is your favourite player Usain Bolt?", "ar": "لاعبك المفضل أوسين بولت؟",
-   "tip": {"en": "The name carries the stress.", "ar": "النبرة على الاسم."}, "start": 18.3, "end": 21.1},
+   "tip": {"en": "The name carries the stress.", "ar": "النبرة على الاسم."}, "start": 44.52, "end": 46.75},
   {"id": "s04", "who": "Youssef", "text": "No, he isn't. My favourite player is Dani Lins.", "ar": "لأ. لاعبی المفضل داني لينس.",
-   "tip": {"en": "A negative short answer, then the name.", "ar": "نفي قصير، وبعدها الاسم."}, "start": 21.6, "end": 24.7},
+   "tip": {"en": "A negative short answer, then the name.", "ar": "نفي قصير، وبعدها الاسم."}, "start": 47.25, "end": 50.95},
   {"id": "s05", "who": "Mariam", "text": "Where is she from?", "ar": "هي منين؟",
-   "tip": {"en": "Where asks about a place: voice down at the end.", "ar": "Where بتسأل عن مكان: الصوت بينزل في الآخر."}, "start": 33.9, "end": 35.7},
+   "tip": {"en": "Where asks about a place: voice down at the end.", "ar": "Where بتسأل عن مكان: الصوت بينزل في الآخر."}, "start": 51.45, "end": 52.72},
   {"id": "s06", "who": "Youssef", "text": "She is from Brazil. And Kerri Walsh is from the U.S.", "ar": "هي من البرازيل. وكيري والش من أمريكا.",
-   "tip": {"en": "Two sentences, two countries.", "ar": "جملتين وبلدين."}, "start": 36.2, "end": 40.6}
+   "tip": {"en": "Two sentences, two countries.", "ar": "جملتين وبلدين."}, "start": 53.22, "end": 57.39}
  ]
 };
 window.PREP = {
