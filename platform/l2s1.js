@@ -104,7 +104,7 @@ window.STUDY = [
 
  { id: 'listen', type: 'audio', src: 'session',
  title: { en: 'Hear it: Robert does the survey', ar: 'اسمعها: روبرت يجيب عن الاستبيان' },
- lead: { en: 'This is the conversation from the reading. Play it twice. The first time, just listen. The second time, read the transcript under it.', ar: 'هذه المحادثة من النص. شغّلها مرتين. في المرة الأولى استمع فقط، وفي الثانية اقرأ النص أسفلها.' },
+ lead: { en: 'This is the survey conversation of this session. Play it twice. The first time, just listen. The second time, read the transcript under it.', ar: 'دي محادثة الاستبيان بتاعة الجلسة دي. شغّلها مرتين. في المرة الأولى استمع فقط، وفي الثانية اقرأ النص أسفلها.' },
  form: { name: 'Robert Acosta', job: 'Student' },
  survey: [
  { q: 'How often do you go out?', o: ['every night', 'once or twice a week', 'other'], a: [1],
