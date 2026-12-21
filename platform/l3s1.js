@@ -1279,8 +1279,11 @@ window.READING = {
  'Ethan says you can do a million things. We can take a ferry to the Statue of Liberty, he says. Emma does not like the idea: a ferry in this weather? So Ethan suggests the top of the Empire State Building. But you can\'t see anything in the rain, Emma says, and she is right.',
  'Then Ethan has a better idea: let\'s go to a Broadway show. There are shows on Wednesday afternoons, so they can go today. Okay, it\'s a deal, says Emma. But first, can we buy an umbrella? Sure we can, says Ethan. Look, there\'s a store over there.'
  ],
- qs: [
- { id: 'r1', q: 'How long are Emma and Ethan in New York?',
+ "qs": [
+  {"id": "g1", "q": {"en": "Where are Emma and Ethan?", "ar": "إيما وإيثان فين؟"}, "o": ["In New York", "In Cairo", "In London"], "a": 0,
+   "why": {"en": "The first line: they are in New York for a week.", "ar": "أول سطر: هما في نيويورك لمدة أسبوع."}},
+  {"id": "g2", "q": {"en": "What is the weather like?", "ar": "الجو عامل إيه؟"}, "o": ["It is raining", "It is sunny", "It is snowing"], "a": 0,
+   "why": {"en": "On Wednesday it rains all morning, and Emma says: Oh no, it is raining.", "ar": "يوم الأربع يوم الدنيا بتمطر الصبح كله، وإيما بتقول: Oh no, it is raining."}},{ id: 'r1', q: 'How long are Emma and Ethan in New York?',
  o: ['For a week', 'For a day', 'For a month'], a: 0,
  why: { en: 'The text says they are there for a week.', ar: 'النص بيقول إنهم هناك لمدة أسبوع.' } },
  { id: 'r2', q: 'Why can\'t they take the ferry?',
