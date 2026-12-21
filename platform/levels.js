@@ -121,6 +121,7 @@
     'prep:3-2': { state: 'built', key: 'eb3s2', title: { en: 'The Olympic Games and be', ar: 'الألعاب الأولمبية وفعل be' } },
     'prep:3-3': { state: 'built', key: 'eb3s3', title: { en: 'Family and possessives: who is who?', ar: 'العيلة والملكية: مين ده؟' } },
     'prep:3-4': { state: 'built', key: 'eb3s4', title: { en: 'Review A and writing a family description', ar: 'مراجعة A وكتابة وصف عيلة' } },
+    'prep:3-5': { state: 'built', key: 'eb3s5', title: { en: 'My hangouts: places in the city', ar: 'أماكني المفضلة: أماكن في المدينة' } },
     'adult:6-1': { state: 'deck', title: { en: 'Level 6, Session 1', ar: 'المستوى 6، الجلسة 1' } },
     'adult:6-3': { state: 'deck', title: { en: 'Level 6, Session 3', ar: 'المستوى 6، الجلسة 3' } },
     /* the kids track: FU4 is the fourth children's level, and its first session is built */
