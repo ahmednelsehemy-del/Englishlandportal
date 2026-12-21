@@ -256,7 +256,7 @@ window.PRACTICE = {
  {"id": "g5", "kind": "mc", "ctx": "On the phone", "q": "This phone belongs to my uncle. It is ___.", "o": ["my uncle's", "my uncles", "my uncle", "of my uncle"], "a": 0, "why": {"en": "The owner takes 's: my uncle's.", "ar": "المالك بياخد 's: my uncle's."}, "w": ["", "My uncles is a plural noun with no possessive, so it cannot show ownership.", "My uncle is the bare noun; without 's nothing marks the owner.", "Of my uncle is not used in this position in English."]},
  {"id": "g6", "kind": "mc", "ctx": "In the street", "q": "The car belongs to my two brothers. It is ___.", "o": ["my brothers'", "my brother's", "my brothers", "my brothers's"], "a": 0, "why": {"en": "A plural owner ending in s takes the apostrophe alone: my brothers'.", "ar": "المالك جمع منتهي بـ s بياخد الفاصلة بس: my brothers'."}, "w": ["", "My brother's is singular, so it marks one brother, not two.", "My brothers with no apostrophe shows no ownership.", "My brothers's puts an s after the plural ending, which English does not do."]},
  {"id": "g7", "kind": "mc", "ctx": "At the gate", "q": "My aunt has a new house. We are standing at ___ gate.", "o": ["my aunt's", "my aunts", "my aunts'", "my aunt"], "a": 0, "why": {"en": "One aunt owns the gate, so my aunt's.", "ar": "خالة واحدة بتملك البوابة، فـ my aunt's."}, "w": ["", "My aunts is a plural noun with no possessive marker.", "My aunts' marks several aunts, but only one is mentioned.", "My aunt with no 's shows no ownership."]},
- {"id": "g8", "kind": "mc", "ctx": "At home", "q": "___ your mother and father at home? \"No, they are out.\"", "o": ["Are", "Is", "Do", "Am"], "a": 0, "why": {"en": "Two people take Are at the front of a yes or no question.", "ar": "شخصين، فالسؤال يبدأ بـ Are."}, "w": ["", "Is goes with one person only.", "Do needs a main verb after it, and there is none here.", "Am is only used with I."]},
+ {"id": "g8", "kind": "mc", "ctx": "At home", "q": "___ your mother and father at home? \"No, they're out.\"", "o": ["Are", "Is", "Do", "Am"], "a": 0, "why": {"en": "Two people take Are at the front of a yes or no question.", "ar": "شخصين، فالسؤال يبدأ بـ Are."}, "w": ["", "Is goes with one person only.", "Do needs a main verb after it, and there is none here.", "Am is only used with I."]},
  {"id": "g9", "kind": "mc", "ctx": "On the stairs", "q": "___ is this bag? \"It is my cousin's.\"", "o": ["Whose", "Who's", "Who", "What"], "a": 0, "why": {"en": "The answer names an owner, so the question word is Whose.", "ar": "الإجابة بتحدد المالك، فالكلمة هي Whose."}, "w": ["", "Who's means who is, which would ask about a person, not an owner.", "Who needs a verb after it and cannot stand before is.", "What asks about a thing, and the answer here is a person."]},
  {"id": "g10", "kind": "mc", "ctx": "In the kitchen", "q": "___ that man? \"He is my uncle.\"", "o": ["Who is", "Whose is", "Who are", "Whom"], "a": 0, "why": {"en": "One man takes Who is.", "ar": "راجل واحد، فبنقول Who is."}, "w": ["", "Whose is needs a noun after it, as in whose car is that.", "Who are is plural and does not agree with that man.", "Whom is an object form and cannot be the subject of is."]},
  {"id": "g11", "kind": "mc", "ctx": "After the photo", "q": "Are they your grandma and grandpa? \"Yes, ___. \"", "o": ["they are", "they're", "they", "are they"], "a": 0, "why": {"en": "A short answer repeats the subject and the verb in full: they are.", "ar": "الإجابة القصيرة بتعيد الفاعل والفعل: they are."}, "w": ["", "They're cannot end a sentence.", "They alone has no verb.", "Are they is question order, not answer order."]},
@@ -448,6 +448,7 @@ window.LISTEN = {
      "en": "the instruction, read aloud, before the conversation starts.",
      "ar": "تعليمات النص بصوت عالي قبل ما المحادثة تبدأ."
     }
+   , "start": 2.0, "end": 4.23
    },
    {
     "id": "l02",
@@ -457,6 +458,7 @@ window.LISTEN = {
      "en": "Friendly and quick.",
      "ar": "ودودة وسريعة."
     }
+   , "start": 4.73, "end": 5.93
    },
    {
     "id": "l03",
@@ -466,6 +468,7 @@ window.LISTEN = {
      "en": "Short, warm.",
      "ar": "قصيرة ودافية."
     }
+   , "start": 6.43, "end": 7.63
    },
    {
     "id": "l04",
@@ -475,6 +478,7 @@ window.LISTEN = {
      "en": "A yes or no question: voice up at the end.",
      "ar": "سؤال نعم أو لا: ارفع صوتك في الآخر."
     }
+   , "start": 8.13, "end": 10.9
    },
    {
     "id": "l05",
@@ -484,6 +488,7 @@ window.LISTEN = {
      "en": "Two names, both clear. they're runs together.",
      "ar": "اسمين، والاتنين واضحين. they're متصلة."
     }
+   , "start": 11.4, "end": 17.94
    },
    {
     "id": "l06",
@@ -493,6 +498,7 @@ window.LISTEN = {
      "en": "The name falls at the end.",
      "ar": "الاسم ينزل في الآخر."
     }
+   , "start": 18.44, "end": 19.98
    },
    {
     "id": "l07",
@@ -502,6 +508,7 @@ window.LISTEN = {
      "en": "where carries the question: voice up.",
      "ar": "where هي السؤال: ارفع صوتك."
     }
+   , "start": 20.48, "end": 23.79
    },
    {
     "id": "l08",
@@ -511,6 +518,7 @@ window.LISTEN = {
      "en": "isn't is the negative of is; her sister, my aunt Liz is an aside.",
      "ar": "isn't نفي is، و her sister, my aunt Liz جملة اعتراضية."
     }
+   , "start": 24.29, "end": 29.6
    },
    {
     "id": "l09",
@@ -520,6 +528,7 @@ window.LISTEN = {
      "en": "very cool with the stress on cool.",
      "ar": "very cool والنبر على cool."
     }
+   , "start": 30.1, "end": 33.41
    },
    {
     "id": "l10",
@@ -529,6 +538,7 @@ window.LISTEN = {
      "en": "My family and I are: are, not is, because there are two subjects.",
      "ar": "My family and I are: بنقول are لأن الفاعل اتنين."
     }
+   , "start": 34.1, "end": 36.72
    }
   ]
  },
@@ -550,6 +560,7 @@ window.LISTEN = {
     "en": "She asks: Is that your family in that picture?",
     "ar": "بتسأل: Is that your family in that picture?"
    }
+  , "start": 33.91, "end": 37.06
   },
   {
    "id": "q2",
