@@ -716,17 +716,17 @@ window.LISTEN = {
  "dlg": {
   "audio": "eb3s7-listen.mp3",
   "lines": [
-   {"id":"l01","who":"Book","text":"Listening. Three units in one conversation.","tip":{"en":"the instruction, before the conversation starts.","ar":"التعليمات قبل ما المحادثة تبدأ."},"start":2.00,"end":5.40},
-   {"id":"l02","who":"Yara","text":"What's your favourite hangout?","tip":{"en":"A question about a place.","ar":"سؤال عن مكان."},"start":5.90,"end":7.90},
-   {"id":"l03","who":"Adel","text":"My favourite hangout is the mall. It's next to the park.","tip":{"en":"The place, then where it is.","ar":"المكان، وبعدها مكانه."},"start":8.40,"end":12.20},
-   {"id":"l04","who":"Yara","text":"Are there any good stores there?","tip":{"en":"Any in a question.","ar":"any في السؤال."},"start":12.70,"end":15.10},
-   {"id":"l05","who":"Adel","text":"Yes, there are. There are 1,200 stores!","tip":{"en":"Short answer, then the number.","ar":"إجابة قصيرة، وبعدها الرقم."},"start":15.60,"end":19.10},
-   {"id":"l06","who":"Yara","text":"And what's in your bedroom?","tip":{"en":"A question about things in a room.","ar":"سؤال عن حاجات في أوضة."},"start":19.60,"end":21.90},
-   {"id":"l07","who":"Adel","text":"There's a bed, a desk and two lamps. But there aren't any speakers.","tip":{"en":"There's, then the negative with any.","ar":"there's وبعدها النفي بـ any."},"start":22.40,"end":27.60},
-   {"id":"l08","who":"Yara","text":"Is your guitar under the bed?","tip":{"en":"A yes or no question with under.","ar":"سؤال نعم أو لا بـ under."},"start":28.10,"end":30.60},
-   {"id":"l09","who":"Adel","text":"No, it isn't. It's next to the desk.","tip":{"en":"The correction comes after the no.","ar":"التصحيح بعد الـ no."},"start":31.10,"end":34.20},
-   {"id":"l10","who":"Yara","text":"Are you from Dubai?","tip":{"en":"A question about nationality.","ar":"سؤال عن البلد."},"start":34.70,"end":36.60},
-   {"id":"l11","who":"Adel","text":"No, I'm not. I'm from Egypt, but my favourite player is from Brazil.","tip":{"en":"No, then two countries.","ar":"لأ، وبعدها بلدين."},"start":37.10,"end":41.80}
+   {"id":"l01","who":"Book","text":"Listening. Three units in one conversation.","tip":{"en":"the instruction, before the conversation starts.","ar":"التعليمات قبل ما المحادثة تبدأ."},"start": 2.0, "end": 5.71},
+   {"id":"l02","who":"Yara","text":"What's your favourite hangout?","tip":{"en":"A question about a place.","ar":"سؤال عن مكان."},"start": 6.21, "end": 7.7},
+   {"id":"l03","who":"Adel","text":"My favourite hangout is the mall. It's next to the park.","tip":{"en":"The place, then where it is.","ar":"المكان، وبعدها مكانه."},"start": 8.2, "end": 11.45},
+   {"id":"l04","who":"Yara","text":"Are there any good stores there?","tip":{"en":"Any in a question.","ar":"any في السؤال."},"start": 11.95, "end": 13.54},
+   {"id":"l05","who":"Adel","text":"Yes, there are. There are 1,200 stores!","tip":{"en":"Short answer, then the number.","ar":"إجابة قصيرة، وبعدها الرقم."},"start": 14.04, "end": 17.93},
+   {"id":"l06","who":"Yara","text":"And what's in your bedroom?","tip":{"en":"A question about things in a room.","ar":"سؤال عن حاجات في أوضة."},"start": 18.43, "end": 19.94},
+   {"id":"l07","who":"Adel","text":"There's a bed, a desk and two lamps. But there aren't any speakers.","tip":{"en":"There's, then the negative with any.","ar":"there's وبعدها النفي بـ any."},"start": 20.44, "end": 25.36},
+   {"id":"l08","who":"Yara","text":"Is your guitar under the bed?","tip":{"en":"A yes or no question with under.","ar":"سؤال نعم أو لا بـ under."},"start": 25.86, "end": 27.65},
+   {"id":"l09","who":"Adel","text":"No, it isn't. It's next to the desk.","tip":{"en":"The correction comes after the no.","ar":"التصحيح بعد الـ no."},"start": 28.15, "end": 30.44},
+   {"id":"l10","who":"Yara","text":"Are you from Dubai?","tip":{"en":"A question about nationality.","ar":"سؤال عن البلد."},"start": 30.94, "end": 32.23},
+   {"id":"l11","who":"Adel","text":"No, I'm not. I'm from Egypt, but my favourite player is from Brazil.","tip":{"en":"No, then two countries.","ar":"لأ، وبعدها بلدين."},"start": 32.73, "end": 36.84}
   ]
  },
  "qs": [
@@ -826,12 +826,12 @@ window.SHADOW = {
  "audio": "eb3s7-listen.mp3",
  "src": {"en": "Six lines from the listening, in the order they are spoken.", "ar": "ست سطور من الاستماع، بالترتيب اللي اتقالوا بيه."},
  "lines": [
-  {"id":"s01","who":"Yara","text":"What's your favourite hangout?","ar":"مكانك المفضل إيه؟","tip":{"en":"A question about a place.","ar":"سؤال عن مكان."},"start":5.90,"end":7.90},
-  {"id":"s02","who":"Adel","text":"My favourite hangout is the mall. It's next to the park.","ar":"مكاني المفضل المول. جنب الحديقة.","tip":{"en":"The place, then where it is.","ar":"المكان، وبعدها مكانه."},"start":8.40,"end":12.20},
-  {"id":"s03","who":"Yara","text":"Are there any good stores there?","ar":"في محلات كويسة هناك؟","tip":{"en":"Any in a question.","ar":"any في السؤال."},"start":12.70,"end":15.10},
-  {"id":"s04","who":"Adel","text":"Yes, there are. There are 1,200 stores!","ar":"أيوه. في ١٢٠٠ محل!","tip":{"en":"Short answer, then the number.","ar":"إجابة قصيرة، وبعدها الرقم."},"start":15.60,"end":19.10},
-  {"id":"s05","who":"Adel","text":"But there aren't any speakers.","ar":"بس مفيش سماعات.","tip":{"en":"The negative with any.","ar":"النفي بـ any."},"start":24.0,"end":27.60},
-  {"id":"s06","who":"Adel","text":"No, it isn't. It's next to the desk.","ar":"لأ. جنب المكتب.","tip":{"en":"The correction comes after the no.","ar":"التصحيح بعد الـ no."},"start":31.10,"end":34.20}
+  {"id":"s01","who":"Yara","text":"What's your favourite hangout?","ar":"مكانك المفضل إيه؟","tip":{"en":"A question about a place.","ar":"سؤال عن مكان."},"start": 6.21, "end": 7.7},
+  {"id":"s02","who":"Adel","text":"My favourite hangout is the mall. It's next to the park.","ar":"مكاني المفضل المول. جنب الحديقة.","tip":{"en":"The place, then where it is.","ar":"المكان، وبعدها مكانه."},"start": 8.2, "end": 11.45},
+  {"id":"s03","who":"Yara","text":"Are there any good stores there?","ar":"في محلات كويسة هناك؟","tip":{"en":"Any in a question.","ar":"any في السؤال."},"start": 11.95, "end": 13.54},
+  {"id":"s04","who":"Adel","text":"Yes, there are. There are 1,200 stores!","ar":"أيوه. في ١٢٠٠ محل!","tip":{"en":"Short answer, then the number.","ar":"إجابة قصيرة، وبعدها الرقم."},"start": 14.04, "end": 17.93},
+  {"id":"s05","who":"Adel","text":"But there aren't any speakers.","ar":"بس مفيش سماعات.","tip":{"en":"The negative with any.","ar":"النفي بـ any."},"start": 20.44, "end": 25.36},
+  {"id":"s06","who":"Adel","text":"No, it isn't. It's next to the desk.","ar":"لأ. جنب المكتب.","tip":{"en":"The correction comes after the no.","ar":"التصحيح بعد الـ no."},"start": 28.15, "end": 30.44}
  ]
 };
 window.PREP = {
