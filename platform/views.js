@@ -600,7 +600,7 @@
           const sel = st.ans[q.id]; const cls = sel == null ? '' : i === q.a ? 'right' : i === sel ? 'wrong' : 'dim';
           return `<button type="button" class="opt ${cls}" data-la="${q.id}" data-i="${i}" ${sel != null ? 'disabled' : ''}>${en(esc(o))}${sel != null && i === q.a ? icon('check') : ''}</button>`;
         }).join('')}</div>${st.ans[q.id] != null ? `<p class="why ${st.ans[q.id] === q.a ? 'ok' : 'no'}"><b>${st.ans[q.id] === q.a ? t('correct') : t('wrong')}.</b> ${esc(L(q.why))}</p>${EL.tutor(st.ans[q.id] === q.a ? 'celebrating' : 'correcting', st.ans[q.id] === q.a ? 'rightL' : 'wrongL', null, { size: 56, cls: 'mini', seed: q.id })}` : ''}</div>`).join('')}
-        <details class="tr"><summary>${t('showTranscript')}</summary><div class="tr-b">${D.dlg.lines.map((l) => `<div class="tr-line" dir="ltr" lang="en"><b>${esc(L(D.people[l.who]))}:</b> ${esc(l.text)}${EL.mean(l.ar)}</div>`).join('')}</div></details>`,
+        <details class="tr"><summary>${t('showTranscript')}</summary><div class="tr-b">${(TR ? [].concat.apply([], TR.map((x) => x.lines)) : D.dlg.lines).map((l) => `<div class="tr-line" dir="ltr" lang="en"><b>${esc(L(D.people[l.who]))}:</b> ${esc(l.text)}${EL.mean(l.ar)}</div>`).join('')}</div></details>`,
         `<a class="btn ghost" href="#/session/${EL.SKEY}/listen/audio">${icon('left', 'flip')}<span>${t('back')}</span></a><span class="muted sm">${answered}/${D.qs.length}</span><button class="btn primary" type="button" data-act="listen-finish" ${all ? '' : 'disabled'}>${t('finish')}</button>`, 2 / 3);
     }
 
