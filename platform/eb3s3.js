@@ -701,50 +701,22 @@ window.SHADOW = {
  ]
 },
 window.PREP = {
- "next": "exam",
+ "next": "eb3s4",
+ "title": {
+  "en": "Before Session 4",
+  "ar": "قبل الجلسة 4"
+ },
+ "task": {
+  "en": "Write one sentence with each new word and bring them to the class.",
+  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+ },
  "vocab": [
-  {
-   "en": "an island",
-   "ar": "جزيرة",
-   "pct": 100,
-   "ex": "In South Korea, visit an island.",
-   "src": "next"
-  },
-  {
-   "en": "a ferry",
-   "ar": "معدية",
-   "pct": 90,
-   "ex": "In New York, take pictures from a ferry.",
-   "src": "next"
-  },
-  {
-   "en": "a castle",
-   "ar": "قلعة",
-   "pct": 80,
-   "ex": "In Germany, visit an old castle.",
-   "src": "next"
-  },
-  {
-   "en": "a statue",
-   "ar": "تمثال",
-   "pct": 70,
-   "ex": "See a statue of a famous writer in Paris.",
-   "src": "next"
-  },
-  {
-   "en": "a beach",
-   "ar": "شاطئ",
-   "pct": 60,
-   "ex": "In Rio de Janeiro, spend a day at the beach.",
-   "src": "next"
-  },
-  {
-   "en": "the pyramids",
-   "ar": "الأهرامات",
-   "pct": 50,
-   "ex": "In Egypt, walk around the pyramids.",
-   "src": "next"
-  }
+  {"en": "a cousin", "ar": "ابن أو بنت العم أو الخال", "pct": 100, "ex": "My cousin Adam is six.", "src": "next"},
+  {"en": "an aunt", "ar": "خالة أو عمة", "pct": 90, "ex": "My aunt Mona is a teacher.", "src": "next"},
+  {"en": "an uncle", "ar": "عم أو خال", "pct": 80, "ex": "His uncle is old.", "src": "next"},
+  {"en": "easy", "ar": "سهل", "pct": 70, "ex": "My math homework is easy.", "src": "next"},
+  {"en": "hard", "ar": "صعب", "pct": 60, "ex": "Her English test is hard.", "src": "next"},
+  {"en": "new", "ar": "جديد", "pct": 50, "ex": "His bike is new.", "src": "next"}
  ],
  "errorNote": {
   "en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.",
@@ -753,181 +725,91 @@ window.PREP = {
  "quiz": [
   {
    "id": "q1",
-   "q": "Which word means \"جزيرة\"?",
-   "o": [
-    "a ferry",
-    "a statue",
-    "a castle",
-    "an island"
-   ],
-   "a": 3,
-   "why": {
-    "en": "an island means جزيرة.",
-    "ar": "an island معناها جزيرة."
-   }
+   "q": "Which word means \"خالة أو عمة\"?",
+   "o": ["an aunt", "an uncle", "a cousin", "a sister"],
+   "a": 0,
+   "why": {"en": "an aunt is خالة أو عمة. an uncle is a man, عم أو خال. a cousin is ابن أو بنت العم. a sister is أخت.", "ar": "an aunt هي خالة أو عمة. an uncle راجل، عم أو خال. a cousin ابن أو بنت العم. a sister أخت."}
   },
   {
    "id": "q2",
-   "q": "Which word means \"معدية\"?",
-   "o": [
-    "a castle",
-    "a ferry",
-    "an island",
-    "a statue"
-   ],
-   "a": 1,
-   "why": {
-    "en": "a ferry means معدية.",
-    "ar": "a ferry معناها معدية."
-   }
+   "q": "My father's brother is my ___.",
+   "o": ["an uncle", "an aunt", "a cousin", "a grandpa"],
+   "a": 0,
+   "why": {"en": "an uncle is your father's or mother's brother. an aunt is a woman. a cousin is not your father's brother. a grandpa is your father's father.", "ar": "an uncle هو أخو أبوك أو أمك. an aunt ست. a cousin مش أخو أبوك. a grandpa هو أبو أبوك."}
   },
   {
    "id": "q3",
-   "q": "Which word means \"قلعة\"?",
-   "o": [
-    "a statue",
-    "a castle",
-    "an island",
-    "a ferry"
-   ],
-   "a": 1,
-   "why": {
-    "en": "a castle means قلعة.",
-    "ar": "a castle معناها قلعة."
-   }
+   "q": "Her homework is not easy. It is ___.",
+   "o": ["hard", "new", "old", "big"],
+   "a": 0,
+   "why": {"en": "hard is the opposite of easy. new and old are about age, not difficulty. big is about size.", "ar": "hard عكس easy. new وold عن العمر مش عن الصعوبة. big عن الحجم."}
   },
   {
    "id": "q4",
-   "q": "Which word means \"تمثال\"?",
-   "o": [
-    "a castle",
-    "a ferry",
-    "a statue",
-    "an island"
-   ],
-   "a": 2,
-   "why": {
-    "en": "a statue means تمثال.",
-    "ar": "a statue معناها تمثال."
-   }
+   "q": "Is this your sister? No, ___.",
+   "o": ["she isn't", "he isn't", "it isn't", "they aren't"],
+   "a": 0,
+   "why": {"en": "a sister is a woman, so the short answer is she isn't. he is for a man. it is for a thing. they is for more than one person.", "ar": "الـ sister ست، فالإجابة she isn't. he للراجل. it للحاجة. they لأكتر من واحد."}
+  },
+  {
+   "id": "q5",
+   "q": "This is my aunt. ___ name is Mona.",
+   "o": ["Her", "His", "Their", "Your"],
+   "a": 0,
+   "why": {"en": "an aunt is a woman, so it is Her. His is for a man. Their is for more than one. Your is the person you are speaking to.", "ar": "الـ aunt ست، فبتاخد Her. His للراجل. Their لأكتر من واحد. Your للشخص اللي بتكلمه."}
   }
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "A new conversation with the words for the exam",
-  "ar": "محادثة جديدة بكلمات الامتحان"
+  "en": "A new conversation about a photo, and a family",
+  "ar": "محادثة جديدة عن صورة وعيلة"
  },
  "dialogue": [
-  {
-   "who": "Sami",
-   "text": "Is there a ferry to the island?",
-   "ar": "في معدية للجزيرة؟",
-   "audio": "prep-eb3s3-s01.mp3"
-  },
-  {
-   "who": "Dina",
-   "text": "Yes, and a castle near the beach.",
-   "ar": "أيوه، وقلعة جنب الشط.",
-   "audio": "prep-eb3s3-s02.mp3"
-  },
-  {
-   "who": "Sami",
-   "text": "I want to see the pyramids, not a statue.",
-   "ar": "أنا عايز أشوف الأهرامات مش تمثال.",
-   "audio": "prep-eb3s3-s03.mp3"
-  },
-  {
-   "who": "Dina",
-   "text": "Then take the train south.",
-   "ar": "يبقى خد القطر لجنوب.",
-   "audio": "prep-eb3s3-s04.mp3"
-  }
+  {"who": "Dina", "text": "Look at this photo. This is my family.", "ar": "بص على الصورة دي. دي عيلتي.", "audio": "prep-eb3s3-s01.mp3"},
+  {"who": "Sami", "text": "Who's this? Is this your father?", "ar": "مين ده؟ ده باباك؟", "audio": "prep-eb3s3-s02.mp3"},
+  {"who": "Dina", "text": "Yes, he is. His name is Hany. He's a teacher.", "ar": "أيوة. اسمه هاني. هو مدرس.", "audio": "prep-eb3s3-s03.mp3"},
+  {"who": "Sami", "text": "And who's she? Is she your mother?", "ar": "وهي دي مين؟ دي مامتك؟", "audio": "prep-eb3s3-s04.mp3"},
+  {"who": "Dina", "text": "No, she isn't. She's my aunt. Her name is Mona.", "ar": "لأ. دي خالتي. اسمها منى.", "audio": "prep-eb3s3-s05.mp3"},
+  {"who": "Sami", "text": "Is this your grandpa? Is he old?", "ar": "ده جدك؟ هو عجوز؟", "audio": "prep-eb3s3-s06.mp3"},
+  {"who": "Dina", "text": "Yes, he is. He's old, but his bike is new. And this is my cousin Adam. He's six.", "ar": "أيوة. هو عجوز، بس عجليته جديدة. وده ابن خالتي آدم. عنده ست سنين.", "audio": "prep-eb3s3-s07.mp3"}
  ],
  "readQ": {
   "id": "read1",
   "q": "How many people speak in this conversation?",
-  "o": [
-   "2",
-   "3",
-   "4",
-   "5"
-  ],
+  "o": ["2", "3", "4", "5"],
   "a": 0,
-  "why": {
-   "en": "2 people speak: Sami and Dina.",
-   "ar": "2 أشخاص بيتكلموا: Sami و Dina."
-  }
+  "why": {"en": "2 people speak: Dina and Sami.", "ar": "2 أشخاص بيتكلموا: Dina و Sami."}
  },
- "marks": [
-  "an island",
-  "a ferry",
-  "a castle",
-  "a statue",
-  "a beach",
-  "the pyramids"
- ],
+ "marks": ["a cousin", "an aunt", "an uncle", "easy", "hard", "new"],
  "videoQs": [
   {
    "id": "vq1",
-   "q": "Who speaks first?",
-   "o": [
-    "Sami",
-    "Dina",
-    "The teacher",
-    "A third person"
-   ],
+   "q": "In the conversation, who is Mona?",
+   "o": ["Dina's aunt", "Dina's mother", "Dina's sister", "Dina's cousin"],
    "a": 0,
-   "why": {
-    "en": "Sami speaks first.",
-    "ar": "Sami هو أول من يتكلم."
-   }
+   "why": {"en": "Dina says: She's my aunt. Her name is Mona. Her mother is not Mona.", "ar": "دينا بتقول: دي خالتي، اسمها منى. مش مامتها."}
   },
   {
    "id": "vq2",
-   "q": "How many people speak in the conversation?",
-   "o": [
-    "Two",
-    "Three",
-    "Four",
-    "One"
-   ],
+   "q": "How old is Adam?",
+   "o": ["Six", "Seven", "Twelve", "Ten"],
    "a": 0,
-   "why": {
-    "en": "Two people speak: Sami and Dina.",
-    "ar": "شخصان يتكلمان: Sami وDina."
-   }
+   "why": {"en": "Dina says: this is my cousin Adam. He's six.", "ar": "دينا بتقول: ده ابن خالتي آدم. عنده ست سنين."}
   }
  ],
- "title": {
-  "en": "Before the exam",
-  "ar": "قبل الامتحان"
- },
- "task": {
-  "en": "Write one sentence with each new word and bring them to the class.",
-  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
- },
  "dialoguePending": false,
  "wordsAudio": true,
  "video": {
-  "title": {
-   "en": "Before the exam",
-   "ar": "قبل الامتحان"
-  },
+  "title": {"en": "The video for Session 4", "ar": "فيديو الجلسة 4"},
   "file": "eb3s3-prep-v2.mp4",
-  "minutes": 1,
+  "poster": "eb3s3-prep-s4-poster.jpg",
+  "minutes": 2,
   "covers": [
-   {
-    "en": "The words you have just learned",
-    "ar": "كلمات الجلسة التي أنهيتها"
-   },
-   {
-    "en": "A new conversation, written for this part",
-    "ar": "محادثة جديدة كتبت لهذا الجزء"
-   },
-   {
-    "en": "A quick check and a reading question",
-    "ar": "سؤال سريع وسؤال قراءة"
-   }
+   {"en": "A photo, and the words of the family chart", "ar": "صورة، وكلمات شجرة العيلة"},
+   {"en": "Who's this? Is this your father?", "ar": "Who's this؟ وIs this your father؟"},
+   {"en": "The four short answers", "ar": "الإجابات القصيرة الأربعة"},
+   {"en": "His and her, on the same chart", "ar": "His وHer على نفس الجدول"},
+   {"en": "The adjectives of the session", "ar": "صفات الجلسة"}
   ]
  }
 };
@@ -1136,3 +1018,8 @@ window.RETRIEVAL = {
   }
  }
 };
+
+/* The slow model: one clip per shadow line, cut from this session's own recording and slowed with
+   the pitch kept, so the pupil hears the same voice at two speeds. The clip is named after the line. */
+window.SHADOW.lines.forEach((l) => { l.slow = 'eb3s3-shadow-slow-' + String(l.id).slice(1) + '.mp3'; });
+window.SHADOW.lines.find((l) => l.id === 's03').start = 13.55;

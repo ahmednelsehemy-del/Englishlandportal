@@ -826,3 +826,7 @@ window.RETRIEVAL = {
   }
  }
 };
+
+/* The slow model: one clip per shadow line, cut from this session's own recording and slowed with
+   the pitch kept, so the pupil hears the same voice at two speeds. The clip is named after the line. */
+window.SHADOW.lines.forEach((l) => { l.slow = 'eb3s2-shadow-slow-' + String(l.id).slice(1) + '.mp3'; });
