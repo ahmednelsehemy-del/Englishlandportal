@@ -507,17 +507,17 @@ window.LISTEN = {
  "dlg": {
   "audio": "eb3s4-listen.mp3",
   "lines": [
-   {"id":"l01","who":"Book","text":"Listening. A photo and a new school.","tip":{"en":"the instruction, before the conversation starts.","ar":"التعليمات قبل ما المحادثة تبدأ."},"start":2,"end":5.6},
-   {"id":"l02","who":"Mariam","text":"Is this your family?","tip":{"en":"A yes or no question: voice up at the end.","ar":"سؤال نعم أو لا: الصوت بيطلع في الآخر."},"start":6.1,"end":7.9},
-   {"id":"l03","who":"Karim","text":"Yes, it is. This is my father. He's a teacher.","tip":{"en":"Short answer, then the person and the job.","ar":"إجابة قصيرة، وبعدها الشخص والمهنة."},"start":8.4,"end":12.2},
-   {"id":"l04","who":"Mariam","text":"Is he a math teacher?","tip":{"en":"The subject carries the stress.","ar":"النبر على المادة."},"start":12.7,"end":14.6},
-   {"id":"l05","who":"Karim","text":"No, he isn't. He's an English teacher.","tip":{"en":"The correction comes straight after the no.","ar":"التصحيح بيجي على طول بعد الـ no."},"start":15.1,"end":18.4},
-   {"id":"l06","who":"Mariam","text":"And who's she?","tip":{"en":"Short, with the stress on she.","ar":"قصير والنبر على she."},"start":18.9,"end":20.4},
-   {"id":"l07","who":"Karim","text":"She's my sister, Laila. She's twelve.","tip":{"en":"Name, then age.","ar":"الاسم، وبعدها السن."},"start":20.9,"end":24.1},
-   {"id":"l08","who":"Mariam","text":"Is her school big?","tip":{"en":"A yes or no question about the school.","ar":"سؤال نعم أو لا عن المدرسة."},"start":24.6,"end":26.3},
-   {"id":"l09","who":"Karim","text":"Yes, it is. Her favourite subject is science.","tip":{"en":"Short answer, then the subject.","ar":"إجابة قصيرة، وبعدها المادة."},"start":26.8,"end":30.4},
-   {"id":"l10","who":"Mariam","text":"Is science easy?","tip":{"en":"easy with the stress at the end.","ar":"easy والنبر في الآخر."},"start":30.9,"end":32.6},
-   {"id":"l11","who":"Karim","text":"No, it isn't. It's hard, but she loves it.","tip":{"en":"hard is the opposite of easy.","ar":"hard عكس easy."},"start":33.1,"end":36.4}
+   {"id":"l01","who":"Book","text":"Listening. A photo and a new school.","tip":{"en":"the instruction, before the conversation starts.","ar":"التعليمات قبل ما المحادثة تبدأ."},"start": 2.0, "end": 5.2},
+   {"id":"l02","who":"Mariam","text":"Is this your family?","tip":{"en":"A yes or no question: voice up at the end.","ar":"سؤال نعم أو لا: الصوت بيطلع في الآخر."},"start": 5.7, "end": 7.25},
+   {"id":"l03","who":"Karim","text":"Yes, it is. This is my father. He's a teacher.","tip":{"en":"Short answer, then the person and the job.","ar":"إجابة قصيرة، وبعدها الشخص والمهنة."},"start": 7.75, "end": 11.25},
+   {"id":"l04","who":"Mariam","text":"Is he a math teacher?","tip":{"en":"The subject carries the stress.","ar":"النبر على المادة."},"start": 11.75, "end": 13.21},
+   {"id":"l05","who":"Karim","text":"No, he isn't. He's an English teacher.","tip":{"en":"The correction comes straight after the no.","ar":"التصحيح بيجي على طول بعد الـ no."},"start": 13.71, "end": 16.27},
+   {"id":"l06","who":"Mariam","text":"And who's she?","tip":{"en":"Short, with the stress on she.","ar":"قصير والنبر على she."},"start": 16.77, "end": 18.12},
+   {"id":"l07","who":"Karim","text":"She's my sister, Laila. She's twelve.","tip":{"en":"Name, then age.","ar":"الاسم، وبعدها السن."},"start": 18.62, "end": 21.15},
+   {"id":"l08","who":"Mariam","text":"Is her school big?","tip":{"en":"A yes or no question about the school.","ar":"سؤال نعم أو لا عن المدرسة."},"start": 21.65, "end": 23.21},
+   {"id":"l09","who":"Karim","text":"Yes, it is. Her favourite subject is science.","tip":{"en":"Short answer, then the subject.","ar":"إجابة قصيرة، وبعدها المادة."},"start": 23.71, "end": 26.74},
+   {"id":"l10","who":"Mariam","text":"Is science easy?","tip":{"en":"easy with the stress at the end.","ar":"easy والنبر في الآخر."},"start": 27.24, "end": 28.92},
+   {"id":"l11","who":"Karim","text":"No, it isn't. It's hard, but she loves it.","tip":{"en":"hard is the opposite of easy.","ar":"hard عكس easy."},"start": 29.42, "end": 32.52}
   ]
  },
  "qs": [
@@ -622,12 +622,12 @@ window.SHADOW = {
  "audio": "eb3s4-listen.mp3",
  "src": {"en": "Six lines from the listening, in the order they are spoken.", "ar": "ست سطور من الاستماع، بالترتيب اللي اتقالوا بيه."},
  "lines": [
-  {"id":"s01","who":"Mariam","text":"Is this your family?","ar":"دي عيلتك؟","tip":{"en":"A yes or no question: voice up at the end.","ar":"سؤال نعم أو لا: الصوت بيطلع في الآخر."},"start":6.1,"end":7.9},
-  {"id":"s02","who":"Karim","text":"Yes, it is. This is my father. He's a teacher.","ar":"أيوه. ده أبويا. هو مدرس.","tip":{"en":"Short answer, then two short sentences.","ar":"إجابة قصيرة وبعدها جملتين قصيرتين."},"start":8.4,"end":12.2},
-  {"id":"s03","who":"Mariam","text":"Is he a math teacher?","ar":"هو مدرس رياضيات؟","tip":{"en":"The subject carries the stress.","ar":"النبر على المادة."},"start":12.7,"end":14.6},
-  {"id":"s04","who":"Karim","text":"No, he isn't. He's an English teacher.","ar":"لأ. هو مدرس إنجليزي.","tip":{"en":"The correction comes straight after the no.","ar":"التصحيح بيجي على طول بعد الـ no."},"start":15.1,"end":18.4},
-  {"id":"s05","who":"Karim","text":"She's my sister, Laila. She's twelve.","ar":"دي أختي ليلى. عندها اتناشر سنة.","tip":{"en":"Name, then age.","ar":"الاسم، وبعدها السن."},"start":20.9,"end":24.1},
-  {"id":"s06","who":"Karim","text":"No, it isn't. It's hard, but she loves it.","ar":"لأ. صعبة، بس هي بتحبها.","tip":{"en":"hard with the stress, then but she loves it.","ar":"النبر على hard، وبعدها but she loves it."},"start":33.1,"end":36.4}
+  {"id":"s01","who":"Mariam","text":"Is this your family?","ar":"دي عيلتك؟","tip":{"en":"A yes or no question: voice up at the end.","ar":"سؤال نعم أو لا: الصوت بيطلع في الآخر."},"start": 5.7, "end": 7.25},
+  {"id":"s02","who":"Karim","text":"Yes, it is. This is my father. He's a teacher.","ar":"أيوه. ده أبويا. هو مدرس.","tip":{"en":"Short answer, then two short sentences.","ar":"إجابة قصيرة وبعدها جملتين قصيرتين."},"start": 7.75, "end": 11.25},
+  {"id":"s03","who":"Mariam","text":"Is he a math teacher?","ar":"هو مدرس رياضيات؟","tip":{"en":"The subject carries the stress.","ar":"النبر على المادة."},"start": 11.75, "end": 13.21},
+  {"id":"s04","who":"Karim","text":"No, he isn't. He's an English teacher.","ar":"لأ. هو مدرس إنجليزي.","tip":{"en":"The correction comes straight after the no.","ar":"التصحيح بيجي على طول بعد الـ no."},"start": 13.71, "end": 16.27},
+  {"id":"s05","who":"Karim","text":"She's my sister, Laila. She's twelve.","ar":"دي أختي ليلى. عندها اتناشر سنة.","tip":{"en":"Name, then age.","ar":"الاسم، وبعدها السن."},"start": 18.62, "end": 21.15},
+  {"id":"s06","who":"Karim","text":"No, it isn't. It's hard, but she loves it.","ar":"لأ. صعبة، بس هي بتحبها.","tip":{"en":"hard with the stress, then but she loves it.","ar":"النبر على hard، وبعدها but she loves it."},"start": 29.42, "end": 32.52}
  ]
 };
 window.PREP = {
