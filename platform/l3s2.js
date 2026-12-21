@@ -4,7 +4,11 @@ window.SESSION_LEVEL = 3;
 window.SESSION_N = 2;
 /* English Land, Level 3, Session 2.: A wide world,: Countries and international dishes.
  src: "session" = from the Level 3 Session 2 session, "audio" = from the recordings,
- "auth" = written for this session. */
+ "auth" = written for this session,
+ "book" = from the coursebook's unit for this session, not from its slides. The deck for
+ Session 2 carries the can/can't work and the countries, but no restaurant, no dish and no
+ food anywhere in its 32 slides; the restaurant conversation and the reading come from the
+ book's pages. Recorded here so the next person reading this file knows which is which. */
 window.COURSE = {
  student: { name: 'Omar' },
  cefr: ['A1', 'A2', 'B1', 'B2'],
@@ -293,6 +297,35 @@ window.STUDY = [
  ]
  },
 
+ { id: 'places', type: 'phrases', src: 'session',
+ title: { en: "Count three things you can do in each place", ar: "عد تلات حاجات تقدر تعملها في كل مكان" },
+ lead: { en: "The deck\'s own exercise, with its own words. Eight places: for each one you get three things you can do there and one thing you can\'t. Read them, say them after me, then use them in the activity that follows.", ar: "تمرين الديك نفسه، وبكلمات من عنده. تمانية أماكن: كل مكان فيه تلات حاجات تقدر تعملها وحاجة واحدة ما تقدرش. اقراهم، قولهم ورايا، وبعدين استخدمهم في النشاط اللي بعديهم." },
+ items: [
+ { en: "the beach", ar: "الشاطئ", ex: "You can swim, sit on the sand, play with a ball, but you can\'t ski." },
+ { en: "the moon", ar: "القمر", ex: "You can jump very high, see the Earth, walk slowly, but you can\'t live there." },
+ { en: "a jungle", ar: "الغابة", ex: "You can see monkeys, hear birds, walk in the trees, but you can\'t see snow." },
+ { en: "a museum", ar: "المتحف", ex: "You can see old things, read about history, take photos, but you can\'t swim." },
+ { en: "a haunted house", ar: "بيت الأشباح", ex: "You can hear strange sounds, see dark rooms, run out fast, but you can\'t sleep well." },
+ { en: "a desert", ar: "الصحراء", ex: "You can ride a camel, see sand, walk for hours, but you can\'t swim." },
+ { en: "under the sea", ar: "تحت البحر", ex: "You can see fish, swim with fish, take photos, but you can\'t talk to people." },
+ { en: "a castle", ar: "القلعة", ex: "You can see old walls, walk in the garden, take photos, but you can\'t sleep in it every night." }
+ ] },
+
+ { id: 'placesdo', type: 'class', src: 'session',
+ title: { en: "The eight places: three you can, one you can\'t", ar: "التمانية أماكن: تلاتة تقدر وحاجة ما تقدرش" },
+ lead: { en: "The deck asks the class to count three things you can do in each place and then to say what you can\'t do. Do it out loud, with your partner first and then with the whole class. The three things come out as sentences with can, and the one you can\'t as a sentence with can\'t.", ar: "الديك بيطلب من الفصل يعد تلات حاجات تقدر تعملها في كل مكان وبعدين يقول اللي ما يقدرش يعمله. اعملها بصوت عالي، مع زميلك الأول وبعدين مع الفصل كله. التلاتة بيجوا في جمل بـ can، والحاجة اللي ما تقدرش عليها في جملة بـ can\'t." },
+ ask: [
+ "the beach: say three things you can do there, then one thing you can\'t.",
+ "the moon: say three things you can do there, then one thing you can\'t.",
+ "a jungle: say three things you can do there, then one thing you can\'t.",
+ "a museum: say three things you can do there, then one thing you can\'t.",
+ "a haunted house: say three things you can do there, then one thing you can\'t.",
+ "a desert: say three things you can do there, then one thing you can\'t.",
+ "under the sea: say three things you can do there, then one thing you can\'t.",
+ "a castle: say three things you can do there, then one thing you can\'t."
+ ],
+ tell: ["Tell the class the place where you could think of only two things.", "Which place can nobody in the class find three things for?"] },
+
  { id: 'home', type: 'home', src: 'session',
  title: { en: 'Tasks at home', ar: 'مهام المنزل' },
  days: [
@@ -305,7 +338,7 @@ window.STUDY = [
  { en: 'Write five things you can do in your city and three you can\'t.', ar: 'اكتب خمس حاجات تقدر تعملها في مدينتك وتلاتة ما تقدرش.' }
  ] }
  ] },
- { id: 'clip', type: 'clip', src: 'audio',
+ { id: 'clip', type: 'clip', src: 'book',
  title: { en: 'The recording: restaurant plans', ar: 'التسجيل من النص: خطة المطعم' },
  lead: { en: 'The recording. Play it here in the lecture; the listening stage then gives you a new conversation on the same language.', ar: 'التسجيل نفسه ل، اللي الدرس مبني عليه: ريتشارد وصاحبه بيحاولوا يختاروا مطعم. شغّله هنا في المحاضرة، وبعدها مرحلة الاستماع بتديك محادثة جديدة على نفس اللغة.' },
  audio: 'l3s2-a4.mp3',
@@ -346,7 +379,7 @@ window.PRACTICE = {
  vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
  vBody: { en: 'Words only: the countries, the languages they speak, and the international dishes from the recording.', ar: 'كلمات بس: البلاد واللغات اللي بيتكلموها والأكل العالمي من التسجيل.' },
  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
- vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
+ vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12','p1','p2','p3','p4','p5','p6','p7','p8'],
  bank: [
  {
   "id": "g1",
@@ -1244,12 +1277,181 @@ window.LISTEN = {
     "en": "Thai food, from Thailand.",
     "ar": "Thai food من تايلاند."
    }
-  }
+  },
+ {
+  "id": "p1",
+  "kind": "mc",
+  "ctx": "The eight places",
+  "q": "What can't you do at the beach?",
+  "o": [
+   "swim",
+   "sit on the sand",
+   "play with a ball",
+   "ski"
+  ],
+  "a": 3,
+  "why": "You can swim at the beach. There is no snow, so you cannot ski there.",
+  "ar": "تقدر تعوم على الشاطئ. مفيش تلج، فما تقدرش تتزحلق على التلج.",
+  "w": [
+   "You can swim at the beach, so this is not the thing you cannot do.",
+   "You can sit on the sand at the beach, so this is not the thing you cannot do.",
+   "You can play with a ball at the beach, so this is not the thing you cannot do.",
+   ""
+  ]
+ },
+ {
+  "id": "p2",
+  "kind": "mc",
+  "ctx": "The eight places",
+  "q": "What can't you do at the moon?",
+  "o": [
+   "jump very high",
+   "see the Earth",
+   "walk slowly",
+   "live there"
+  ],
+  "a": 3,
+  "why": "On the moon you can jump very high, but you cannot live there.",
+  "ar": "على القمر تقدر تنط عالي جداً، بس ما تقدرش تعيش هناك.",
+  "w": [
+   "You can jump very high at the moon, so this is not the thing you cannot do.",
+   "You can see the Earth at the moon, so this is not the thing you cannot do.",
+   "You can walk slowly at the moon, so this is not the thing you cannot do.",
+   ""
+  ]
+ },
+ {
+  "id": "p3",
+  "kind": "mc",
+  "ctx": "The eight places",
+  "q": "What can't you do at a jungle?",
+  "o": [
+   "see monkeys",
+   "hear birds",
+   "walk in the trees",
+   "see snow"
+  ],
+  "a": 3,
+  "why": "In a jungle you can see monkeys and hear birds, but you cannot see snow.",
+  "ar": "في الغابة تقدر تشوف قرود وتسمع عصافير، بس ما تقدرش تشوف تلج.",
+  "w": [
+   "You can see monkeys at a jungle, so this is not the thing you cannot do.",
+   "You can hear birds at a jungle, so this is not the thing you cannot do.",
+   "You can walk in the trees at a jungle, so this is not the thing you cannot do.",
+   ""
+  ]
+ },
+ {
+  "id": "p4",
+  "kind": "mc",
+  "ctx": "The eight places",
+  "q": "What can't you do at a museum?",
+  "o": [
+   "see old things",
+   "read about history",
+   "take photos",
+   "swim"
+  ],
+  "a": 3,
+  "why": "In a museum you can see old things and take photos, but you cannot swim.",
+  "ar": "في المتحف تقدر تشوف حاجات قديمة وتصوّر، بس ما تقدرش تعوم.",
+  "w": [
+   "You can see old things at a museum, so this is not the thing you cannot do.",
+   "You can read about history at a museum, so this is not the thing you cannot do.",
+   "You can take photos at a museum, so this is not the thing you cannot do.",
+   ""
+  ]
+ },
+ {
+  "id": "p5",
+  "kind": "mc",
+  "ctx": "The eight places",
+  "q": "What can't you do at a haunted house?",
+  "o": [
+   "hear strange sounds",
+   "see dark rooms",
+   "run out fast",
+   "sleep well"
+  ],
+  "a": 3,
+  "why": "In a haunted house you can hear strange sounds, but you cannot sleep well.",
+  "ar": "في بيت الأشباح تقدر تسمع أصوات غريبة، بس ما تقدرش تنام كويس.",
+  "w": [
+   "You can hear strange sounds at a haunted house, so this is not the thing you cannot do.",
+   "You can see dark rooms at a haunted house, so this is not the thing you cannot do.",
+   "You can run out fast at a haunted house, so this is not the thing you cannot do.",
+   ""
+  ]
+ },
+ {
+  "id": "p6",
+  "kind": "mc",
+  "ctx": "The eight places",
+  "q": "What can't you do at a desert?",
+  "o": [
+   "ride a camel",
+   "see sand",
+   "walk for hours",
+   "swim"
+  ],
+  "a": 3,
+  "why": "In a desert you can ride a camel and see sand, but you cannot swim.",
+  "ar": "في الصحراء تقدر تركب جمل وتشوف رمل، بس ما تقدرش تعوم.",
+  "w": [
+   "You can ride a camel at a desert, so this is not the thing you cannot do.",
+   "You can see sand at a desert, so this is not the thing you cannot do.",
+   "You can walk for hours at a desert, so this is not the thing you cannot do.",
+   ""
+  ]
+ },
+ {
+  "id": "p7",
+  "kind": "mc",
+  "ctx": "The eight places",
+  "q": "What can't you do at under the sea?",
+  "o": [
+   "see fish",
+   "swim with fish",
+   "take photos",
+   "talk to people"
+  ],
+  "a": 3,
+  "why": "Under the sea you can swim with fish and take photos, but you cannot talk to people.",
+  "ar": "تحت البحر تقدر تعوم مع السمك وتصوّر، بس ما تقدرش تتكلم مع الناس.",
+  "w": [
+   "You can see fish at under the sea, so this is not the thing you cannot do.",
+   "You can swim with fish at under the sea, so this is not the thing you cannot do.",
+   "You can take photos at under the sea, so this is not the thing you cannot do.",
+   ""
+  ]
+ },
+ {
+  "id": "p8",
+  "kind": "mc",
+  "ctx": "The eight places",
+  "q": "What can't you do at a castle?",
+  "o": [
+   "see old walls",
+   "walk in the garden",
+   "take photos",
+   "sleep in it every night"
+  ],
+  "a": 3,
+  "why": "In a castle you can see old walls and walk in the garden, but you cannot sleep in it every night.",
+  "ar": "في القلعة تقدر تشوف حيطان قديمة وتمشي في الجنينة، بس ما تقدرش تنام فيها كل ليلة.",
+  "w": [
+   "You can see old walls at a castle, so this is not the thing you cannot do.",
+   "You can walk in the garden at a castle, so this is not the thing you cannot do.",
+   "You can take photos at a castle, so this is not the thing you cannot do.",
+   ""
+  ]
+ }
  ]
 };
 
-/* ---------- 4. READING (written for this session, from the recording's own words) ---------- */
+/* ---------- 4. READING (the coursebook's unit: the recording's own words, src 'book') ---------- */
 window.READING = {
+ src: 'book',
  pass: 0.6,
  title: { en: 'Where can we eat?', ar: 'ناكل فين؟' },
  text: [

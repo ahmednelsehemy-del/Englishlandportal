@@ -43,3 +43,25 @@ first reproduced that quiz faithfully, which reproduced the deck's mistake: a pu
 point the lesson had not taught. The game is now that game's shape (type the missing words, check, one
 point each) with seven sentences on there is, there are, is there, are there and the negatives, all of
 them built from the session's own places.
+
+## Level 3, Session 2: what comes from the book and what comes from the deck
+
+The deck for this session (Session2-lvl3.pptx, 32 slides) carries the can/can't work, the eight
+sentences and the countries. It carries no restaurant, no dish and no food anywhere: slides 1-17 are
+the Introduction session again, slide 18 is a grammar exercise ("Circle the correct words"), 19-28 are
+highlighting, pronunciation, the true-for-you sentences, the eight places, and the countries, and
+29-32 are a discussion prompt, the homework and the video poster. The restaurant conversation
+(`clip`) and the reading "Where can we eat?" (`window.READING`) are the coursebook's, so both now
+carry `src: 'book'` and the file's header says what that means. Removing them would empty two parts
+and leave the session teaching can with nothing to use it on, so they stay and are labelled.
+
+## Level 3, Session 2: the deck's eight places are built, and its homework video is not
+
+The deck's own exercise, "Count three things you can do in each place. What things can't you do?", was
+missing from the session. It is now two cards: `places` teaches the eight places with the phrases the
+exercise uses (three you can do in each, one you can't), and `placesdo` is the activity itself, the
+deck's own two questions, done out loud. Eight scored questions (p1-p8 in the vocabulary bank) ask
+what you can't do in each place, so the exercise is checked inside the platform rather than described.
+
+The deck's homework slide sends students to a video about New York. No session in this platform sends a
+student to an outside link, so that task is dropped; the workbook pages and the shadowing task stay.
