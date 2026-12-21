@@ -765,11 +765,11 @@ window.PRACTICE = {
 /* ---------- 3. LISTENING ---------- */
 window.LISTEN = {
  "title": {
-  "en": "Listening: three people, three wardrobes",
-  "ar": "الاستماع: ثلاثة أشخاص وثلاث خزائن"
+  "en": "Listening: three wardrobes, and a shop",
+  "ar": "الاستماع: تلات دواليب ومحل"
  },
  "lead": {
-  "en": "Three people answer the same question: what do you wear to school or to work, and what do you like to wear? Listen once for the five questions, then listen again and read the page in the reading.",
+  "en": "Two recordings. First, three people answer the same question: what do you wear to school or to work, and what do you like to wear? Then a girl buys a scarf and a hat in a shop. Listen once for the questions, then listen again and read the page in the reading.",
   "ar": "ثلاثة أشخاص يجيبون عن السؤال نفسه: ماذا تلبس في المدرسة أو العمل، وماذا تحب أن تلبس؟ اسمع مرة للأسئلة الخمسة، ثم اسمع مرة أخرى واقرأ النص."
  },
  "src": {
