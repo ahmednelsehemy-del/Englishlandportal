@@ -686,7 +686,7 @@ button,.btn,.opt,.chip,.srow{touch-action:manipulation}
    the room: full width, and tall enough for a sixteen-tile board without a second scrollbar. */
 .page.wide { max-width: 1100px; }
 .game-frame { border-radius: 18px; overflow: hidden; border: 1px solid var(--line, #e4ddcf); background: #fff; }
-.game-frame iframe { display: block; width: 100%; height: min(78vh, 760px); border: 0; }
+.game-frame iframe { display: block; width: 100%; height: calc(100vh - 84px); min-height: 620px; border: 0; }
 .game-link { display: block; text-decoration: none; color: inherit; }
 .game-link b { display: block; font-size: 1.02rem; }
 .game-link .muted { display: block; margin-top: 2px; }
