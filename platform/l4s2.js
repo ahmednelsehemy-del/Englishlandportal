@@ -140,7 +140,7 @@ window.STUDY = [
  audio: 'l4s2-a3.mp3',
  lines: [
  { en: 'This is a great party. Yeah, it\'s fun. Tom always has good parties. Actually, he has a party like once a month.', ar: 'الحفلة حلوة. أيوه حلوة. توم دايمًا حفلاته حلوة. في الحقيقة بيعمل حفلة كل شهر تقريباً.' },
- { en: 'And I always meet really interesting people. Actually, I met my girlfriend Angela at one of Tom\'s parties.', ar: 'ودايمًا بقابل ناس مثيرة. في الحقيقة قابلت صاحبتي أنجيلا في حفلة من حفلات توم.' },
+ { en: 'And I always meet really interesting people. Actually, I met a friend of mine, Angela, at one of Tom\'s parties.', ar: 'ودايمًا بقابل ناس مثيرة. في الحقيقة قابلت صاحبتي أنجيلا في حفلة من حفلات توم.' },
  { en: 'Is it me or is it really hot in here? Well, there\'s a lot of people in here. Plus, Tom\'s cooking, so that doesn\'t help either.', ar: 'هو الجو حر هنا ولا أنا؟ في ناس كتير. وكمان توم بيطبخ، فده مش مساعد.' },
  { en: 'Look at all these photographs he has up. They\'re gorgeous. Actually, Tom took these all himself.', ar: 'بص على الصور دي كلها. جميلة. في الحقيقة توم صوّرهم كلهم بنفسه.' },
  { en: 'Hi, I\'m Jeff. Are you a friend of Tom\'s? Well, actually, I\'m his sister. How many sisters does he have? Actually, there are four of us.', ar: 'أهلاً أنا جيف. إنتي صاحبة توم؟ أنا في الحقيقة أخته. عنده كام أخت؟ احنا أربعة.' },

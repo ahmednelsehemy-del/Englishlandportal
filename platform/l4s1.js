@@ -1157,7 +1157,7 @@ window.READING = {
  text: [
  'Miranda lives in an apartment in a cold city, and she answered six questions about herself. Her favourite season is not spring: she likes winter, because it is cold but sunny and the sky is blue every day. She listens to a lot of different music and she likes a band called Toy, who are good but not very well known. She does not really have a favourite band.',
  'She does not often go out on weeknights. Sometimes she goes out for dinner with a friend after work, but usually she goes straight home, gets home at seven or eight, has dinner and watches TV. She cannot have a pet in her apartment, so she has a goldfish, and she would like a cat one day.',
- 'She does not spend much time with her family these days. Her parents live about an hour away by car, so she sees them on holidays, but she calls her mother every Sunday and they catch up. On the weekends she does nothing special: she meets a friend for coffee, and sometimes on Friday or Saturday night they go to a club and dance.'
+ 'She does not spend much time with her family these days. Her parents live about an hour away by car, so she sees them on holidays, but she calls her mother every Sunday and they catch up. On the weekends she does nothing special: she meets a friend for coffee, and sometimes on Friday or Saturday night they have dinner together and talk about their week.'
  ],
  qs: [
  { id: 'r1', q: 'What is Miranda\'s favourite season?',
@@ -1167,7 +1167,7 @@ window.READING = {
  o: ['No, she doesn\'t really have one', 'Yes, Toy', 'Yes, a band from her city'], a: 0,
  why: { en: 'She likes Toy but says she does not have a favourite.', ar: 'بتحب توي بس بتقول مفيش باند مفضل.' } },
  { id: 'r3', q: 'What does she usually do after work?',
- o: ['She goes straight home', 'She goes to a club', 'She visits her parents'], a: 0,
+ o: ['She goes straight home', 'She calls her mother', 'She visits her parents'], a: 0,
  why: { en: 'Usually I just go straight home.', ar: 'عادةً بروح البيت على طول.' } },
  { id: 'r4', q: 'Why does she have a goldfish and not a cat?',
  o: ['Her apartment is small and she cannot have pets', 'She does not like cats', 'A cat is too expensive'], a: 0,
@@ -1176,8 +1176,8 @@ window.READING = {
  o: ['On holidays', 'Every weekend', 'Every Sunday'], a: 0,
  why: { en: 'She sees them on holidays but calls her mother every Sunday.', ar: 'بتشوفهم في المناسبات بس بتكلم أمها كل حد.' } },
  { id: 'r6', q: 'What does she do on Saturday night sometimes?',
- o: ['She goes to a club and dances', 'She studies English', 'She visits her family'], a: 0,
- why: { en: 'Sometimes we go to a club and dance.', ar: 'ساعات نروح كلوب ونرقص.' } }
+ o: ['She has dinner with a friend', 'She studies English', 'She visits her parents'], a: 0,
+ why: { en: 'Sometimes she has dinner with a friend at the weekend.', ar: 'ساعات بتتعشى مع صاحبتها في الويك إند.' } }
  ],
  personal: {
  q: { en: 'Write four sentences about yourself, answering two of Miranda\'s questions: your favourite season, your music, your weeknights, or your weekends.', ar: 'اكتب أربع جمل عن نفسك، بتجاوب على سؤالين من أسئلة ميراندا: فصلك المفضل، أو موسيقاك، أو أيام الأسبوع، أو الويك إند.' },
