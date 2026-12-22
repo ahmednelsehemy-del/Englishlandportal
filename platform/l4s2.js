@@ -1577,194 +1577,209 @@ window.RETRIEVAL = {
   "ar": "لغة من جلسات ومستويات فاتت، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
  },
  "pools": {
-  "d1": {
-   "from": {
-    "en": "L4S1, L3S7",
-    "ar": "جلسات فاتت"
-   },
-   "items": [
-    {
-     "id": "l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
-    },
-    {
-     "id": "l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g3",
-     "q": "A crêpe is kind of ___ a pancake.",
-     "o": [
-      "like",
-      "as",
-      "of",
-      "from"
-     ],
-     "a": 0,
-     "why": {
-      "en": "The fixed phrase is kind of like.",
-      "ar": "العبارة الثابتة هي kind of like."
-     }
-    },
-    {
-     "id": "l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    }
-   ]
+ "d1": {
+  "from": {
+   "en": "L4S1",
+   "ar": "جلسات قريبة"
   },
-  "d3": {
-   "from": {
-    "en": "L3S6, L3S5",
-    "ar": "جلسات أقدم"
-   },
-   "items": [
-    {
-     "id": "l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l3s6-l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
-    },
-    {
-     "id": "l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
+  "items": [
+   {
+    "id": "l4s2-r1",
+    "q": "___ you from a big family?",
+    "o": [
+     "Are",
+     "Do",
+     "Does",
+     "Is"
+    ],
+    "a": 0,
+    "why": {
+     "en": "From a family uses be, and with you it is are.",
+     "ar": "السؤال عن الأصل بـ be، ومع you بنقول are."
     }
-   ]
+   },
+   {
+    "id": "l4s2-r2",
+    "q": "___ she work in a shop?",
+    "o": [
+     "Does",
+     "Do",
+     "Is",
+     "Are"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Work is a main verb and she takes does.",
+     "ar": "work فعل أساسي، ومع she بنقول does."
+    }
+   },
+   {
+    "id": "l4s2-r3",
+    "q": "— I like loud music. — ___",
+    "o": [
+     "I do too",
+     "So am I",
+     "I don't either",
+     "Neither am I"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Agreeing with a positive sentence about a verb takes I do too.",
+     "ar": "الموافقة على كلام مثبت بفعل بتاخد I do too."
+    }
+   },
+   {
+    "id": "l4s2-r4",
+    "q": "— I'm not a full-time student. — ___",
+    "o": [
+     "Neither am I",
+     "So am I",
+     "I do too",
+     "Me too"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Agreeing with a negative sentence with be takes Neither am I.",
+     "ar": "الموافقة على نفي بـ be بتاخد Neither am I."
+    }
+   },
+   {
+    "id": "l4s2-r5",
+    "q": "— She doesn't like loud music. — ___",
+    "o": [
+     "I don't either",
+     "I do too",
+     "So am I",
+     "Me too"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Agreeing with a negative sentence takes I don't either.",
+     "ar": "الموافقة على كلام منفي بتاخد I don't either."
+    }
+   }
+  ]
+ },
+ "d3": {
+  "from": {
+   "en": "L3S7, L3S6",
+   "ar": "جلسات أقدم"
   },
-  "d6": {
-   "from": {
-    "en": "L3S4, L3S3",
-    "ar": "مستويات أقدم"
-   },
-   "items": [
-    {
-     "id": "l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
-    },
-    {
-     "id": "l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
+  "items": [
+   {
+    "id": "l4s2-r6",
+    "q": "___ you tired after the trip?",
+    "o": [
+     "Were",
+     "Was",
+     "Did",
+     "Are"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The past of be with you is were.",
+     "ar": "الماضي بتاع be مع you هو were."
     }
-   ]
-  }
+   },
+   {
+    "id": "l4s2-r7",
+    "q": "Where ___ you go on your vacation?",
+    "o": [
+     "did",
+     "do",
+     "were",
+     "was"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A past question with a main verb takes did, and go stays go.",
+     "ar": "السؤال في الماضي بفعل أساسي بياخد did، وgo تفضل زي ما هي."
+    }
+   },
+   {
+    "id": "l4s2-r8",
+    "q": "She ___ work late yesterday.",
+    "o": [
+     "had to",
+     "have to",
+     "has to",
+     "having to"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Yesterday is past, so it is had to.",
+     "ar": "كلمة yesterday ماضي، فبنقول had to."
+    }
+   }
+  ]
+ },
+ "d6": {
+  "from": {
+   "en": "L3S5, L3S4",
+   "ar": "جلسات أقدم"
+  },
+  "items": [
+   {
+    "id": "l4s2-r9",
+    "q": "Last night we ___ dinner at home.",
+    "o": [
+     "cooked",
+     "cook",
+     "cooking",
+     "cooks"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Last night is past, so the verb takes -ed: cooked.",
+     "ar": "last night ماضي، فالفعل بياخد -ed: cooked."
+    }
+   },
+   {
+    "id": "l4s2-r10",
+    "q": "He ___ watch the movie. He was tired.",
+    "o": [
+     "didn't",
+     "doesn't",
+     "don't",
+     "wasn't"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The negative of a past main verb is didn't.",
+     "ar": "النفي في الماضي بـ didn't."
+    }
+   },
+   {
+    "id": "l4s2-r11",
+    "q": "___ you clean the house yesterday?",
+    "o": [
+     "Did",
+     "Do",
+     "Were",
+     "Are"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Clean is a main verb, so the past question starts with Did.",
+     "ar": "clean فعل أساسي، فالسؤال في الماضي يبدأ بـ Did."
+    }
+   },
+   {
+    "id": "l4s2-r12",
+    "q": "A sandwich is a kind of ___.",
+    "o": [
+     "snack",
+     "drink",
+     "soup",
+     "dessert"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A sandwich is food you eat between meals: a kind of snack.",
+     "ar": "الساندويتش أكل بين الوجبات: a kind of snack."
+    }
+   }
+  ]
  }
+}
 };
