@@ -1634,194 +1634,239 @@ window.RETRIEVAL = {
   "ar": "لغة من جلسات ومستويات فاتت، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
  },
  "pools": {
-  "d1": {
-   "from": {
-    "en": "L3S6, L3S5",
-    "ar": "جلسات فاتت"
-   },
-   "items": [
-    {
-     "id": "l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l3s6-l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
-    },
-    {
-     "id": "l3s6-l3s5-l3s4-l3s3-g3",
-     "q": "A crêpe is kind of ___ a pancake.",
-     "o": [
-      "like",
-      "as",
-      "of",
-      "from"
-     ],
-     "a": 0,
-     "why": {
-      "en": "The fixed phrase is kind of like.",
-      "ar": "العبارة الثابتة هي kind of like."
-     }
-    },
-    {
-     "id": "l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    }
-   ]
+ "d1": {
+  "from": {
+   "en": "L3S6, L3S5",
+   "ar": "جلسات قريبة"
   },
-  "d3": {
-   "from": {
-    "en": "L3S4, L3S3",
-    "ar": "جلسات أقدم"
-   },
-   "items": [
-    {
-     "id": "l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
-    },
-    {
-     "id": "l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
+  "items": [
+   {
+    "id": "l3s7-r1",
+    "q": "___ you tired after the hike?",
+    "o": [
+     "Were",
+     "Was",
+     "Did",
+     "Are"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The past of be with you is were: Were you tired?",
+     "ar": "الماضي بتاع be مع you هو were: Were you tired?"
     }
-   ]
+   },
+   {
+    "id": "l3s7-r2",
+    "q": "We ___ at the hotel at nine last night.",
+    "o": [
+     "were",
+     "was",
+     "did",
+     "are"
+    ],
+    "a": 0,
+    "why": {
+     "en": "We takes were in the past.",
+     "ar": "we بتاخد were في الماضي."
+    }
+   },
+   {
+    "id": "l3s7-r3",
+    "q": "Where ___ you go on your vacation?",
+    "o": [
+     "did",
+     "do",
+     "were",
+     "was"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A past question with a main verb takes did, and the verb stays go.",
+     "ar": "السؤال في الماضي بفعل أساسي بياخد did، والفعل يفضل go."
+    }
+   },
+   {
+    "id": "l3s7-r4",
+    "q": "I ___ work late yesterday. There was a report.",
+    "o": [
+     "had to",
+     "have to",
+     "has to",
+     "having to"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Yesterday is past, so it is had to.",
+     "ar": "كلمة yesterday ماضي، فبنقول had to."
+    }
+   },
+   {
+    "id": "l3s7-r5",
+    "q": "___ you enjoy the trip?",
+    "o": [
+     "Did",
+     "Do",
+     "Were",
+     "Are"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Enjoy is a main verb, so the past question uses did.",
+     "ar": "enjoy فعل أساسي، فالسؤال في الماضي بـ did."
+    }
+   }
+  ]
+ },
+ "d3": {
+  "from": {
+   "en": "L3S4, L3S3",
+   "ar": "جلسات أقدم"
   },
-  "d6": {
-   "from": {
-    "en": "L3S2, L3S1",
-    "ar": "مستويات أقدم"
-   },
-   "items": [
-    {
-     "id": "l3s2-l3s1-l2s7-g1",
-     "q": "I ___ wear a suit to work. It is the rule.",
-     "o": [
-      "have to",
-      "has to",
-      "having to",
-      "am have to"
-     ],
-     "a": 0,
-     "why": {
-      "en": "I takes have to: I have to wear a suit.",
-      "ar": "I تأخذ have to: I have to wear a suit."
-     }
-    },
-    {
-     "id": "l3s2-l3s1-l2s7-g2",
-     "q": "She ___ wear a uniform at her school.",
-     "o": [
-      "has to",
-      "have to",
-      "haves to",
-      "is have to"
-     ],
-     "a": 0,
-     "why": {
-      "en": "She takes has to.",
-      "ar": "she تأخذ has to."
-     }
-    },
-    {
-     "id": "l3s1-l2s7-g1",
-     "q": "I ___ wear a suit to work. It is the rule.",
-     "o": [
-      "have to",
-      "has to",
-      "having to",
-      "am have to"
-     ],
-     "a": 0,
-     "why": {
-      "en": "I takes have to: I have to wear a suit.",
-      "ar": "I تأخذ have to: I have to wear a suit."
-     }
+  "items": [
+   {
+    "id": "l3s7-r6",
+    "q": "Last night I ___ dinner for my family.",
+    "o": [
+     "cooked",
+     "cook",
+     "cooking",
+     "cooks"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Last night is past, so the verb takes -ed: cooked.",
+     "ar": "last night ماضي، فالفعل بياخد -ed: cooked."
     }
-   ]
-  }
+   },
+   {
+    "id": "l3s7-r7",
+    "q": "He ___ watch the movie. He was too tired.",
+    "o": [
+     "didn't",
+     "doesn't",
+     "don't",
+     "wasn't"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The negative of a past main verb is didn't, and watch stays watch.",
+     "ar": "النفي في الماضي بـ didn't، وwatch تفضل زي ما هي."
+    }
+   },
+   {
+    "id": "l3s7-r8",
+    "q": "___ you clean the house yesterday?",
+    "o": [
+     "Did",
+     "Do",
+     "Were",
+     "Are"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Clean is a main verb, so the past question starts with Did.",
+     "ar": "clean فعل أساسي، فالسؤال في الماضي يبدأ بـ Did."
+    }
+   },
+   {
+    "id": "l3s7-r9",
+    "q": "A sandwich is a kind of ___.",
+    "o": [
+     "snack",
+     "drink",
+     "soup",
+     "dessert"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A sandwich is food you eat between meals: a kind of snack.",
+     "ar": "الساندويتش أكل بين الوجبات: a kind of snack."
+    }
+   },
+   {
+    "id": "l3s7-r10",
+    "q": "This soup is kind of ___ a drink. It is very thin.",
+    "o": [
+     "like",
+     "as",
+     "of",
+     "from"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The fixed phrase is kind of like.",
+     "ar": "التعبير الثابت هو kind of like."
+    }
+   }
+  ]
+ },
+ "d6": {
+  "from": {
+   "en": "L3S2, L3S1",
+   "ar": "جلسات أقدم"
+  },
+  "items": [
+   {
+    "id": "l3s7-r11",
+    "q": "In Italy most people speak ___.",
+    "o": [
+     "Italian",
+     "Italy",
+     "an Italian",
+     "Italians"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The language is Italian; Italy is the country.",
+     "ar": "اللغة هي Italian، وItaly هي البلد."
+    }
+   },
+   {
+    "id": "l3s7-r12",
+    "q": "We ___ take a ferry to the island. It is cheap.",
+    "o": [
+     "can",
+     "can to",
+     "cans",
+     "are can"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Can never takes to, and it never takes -s.",
+     "ar": "can مابياخدش to ولا -s."
+    }
+   },
+   {
+    "id": "l3s7-r13",
+    "q": "___ go sightseeing this afternoon.",
+    "o": [
+     "Let's",
+     "Let",
+     "Lets",
+     "We let's"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A suggestion with let us is Let's.",
+     "ar": "الاقتراح بـ Let's."
+    }
+   },
+   {
+    "id": "l3s7-r14",
+    "q": "You ___ swim here. The water is dangerous.",
+    "o": [
+     "can't",
+     "can",
+     "don't can",
+     "not can"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Dangerous water means you are not able: can't.",
+     "ar": "المية خطرة يعني مش قادر: can't."
+    }
+   }
+  ]
  }
+}
 };
