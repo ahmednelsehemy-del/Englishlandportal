@@ -94,3 +94,7 @@ html[dir=rtl] .sh-parts{text-align:right}
 .sh-w summary::marker{color:var(--gold-d)}
 .sh-wtext{margin:6px 0 8px;padding:10px 12px;border-left:3px solid var(--gold);background:#fff;border-radius:10px;font-size:15px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
 .sh-chip[role=button]{cursor:pointer}
+/* the not-saved notice is one line that opens for the detail */
+.qnote summary{list-style:none;cursor:pointer}
+.qnote summary::-webkit-details-marker{display:none}
+.qnote p{margin:8px 0 6px}

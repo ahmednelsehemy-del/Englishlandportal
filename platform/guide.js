@@ -57,7 +57,11 @@
     EL.S.coached = EL.S.coached || {};
     if (p[0] === 'session' && p[2] && G[p[2]] && !EL.S.coached[k] && !(p[2] === 'study' && p[3] && +p[3] > 0)) {
       const main = root.querySelector('main'); if (!main) return;
-      main.insertAdjacentHTML('afterbegin', `<aside class="coach" aria-label="guide"><div class="coach-h">${icon('help')}<b dir="rtl" lang="ar">كيف تعمل هذه الصفحة</b><button type="button" class="coach-x" data-coach="${k}">فهمت</button></div>${steps(k)}</aside>`);
+      /* On a phone the guide used to take the top third of the screen before a student could see the
+         page. It is the same panel, folded to its title line on a narrow screen and open on a wide one,
+         so the steps are one tap away instead of in the way. */
+      const narrow = (window.innerWidth || 0) < 560;
+      main.insertAdjacentHTML('afterbegin', `<details class="coach" aria-label="guide"${narrow ? '' : ' open'}><summary class="coach-h">${icon('help')}<b dir="rtl" lang="ar">كيف تعمل هذه الصفحة</b><span class="coach-x" data-coach="${k}" role="button" tabindex="0">فهمت</span></summary>${steps(k)}</details>`);
     }
   });
   document.addEventListener('click', (e) => {

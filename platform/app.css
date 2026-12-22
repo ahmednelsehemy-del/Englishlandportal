@@ -690,3 +690,8 @@ button,.btn,.opt,.chip,.srow{touch-action:manipulation}
 .game-link { display: block; text-decoration: none; color: inherit; }
 .game-link b { display: block; font-size: 1.02rem; }
 .game-link .muted { display: block; margin-top: 2px; }
+/* the guide folds to its title line on a phone: the steps stay one tap away, not in the way */
+.coach summary{list-style:none;cursor:pointer;margin-bottom:0}
+.coach summary::-webkit-details-marker{display:none}
+.coach[open] summary{margin-bottom:10px}
+.coach-x{cursor:pointer}
