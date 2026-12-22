@@ -1350,191 +1350,209 @@ window.RETRIEVAL = {
   "ar": "لغة من جلسات ومستويات فاتت، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
  },
  "pools": {
-  "d1": {
-   "from": {
-    "en": "L4S6, L4S5",
-    "ar": "جلسات فاتت"
-   },
-   "items": [
-    {
-     "id": "l4s6-g1",
-     "q": "Which sentence has the comma in the right place?",
-     "o": [
-      "If you feel stressed, take a break.",
-      "If you feel stressed take a break.",
-      "If, you feel stressed take a break."
-     ],
-     "a": 0,
-     "why": {
-      "en": "The if clause comes first, so a comma follows it.",
-      "ar": "جملة if جت الأول، فبعدها فاصلة."
-     }
-    },
-    {
-     "id": "l4s6-g2",
-     "q": "Which sentence needs no comma?",
-     "o": [
-      "Take a break if you feel stressed.",
-      "Take a break, if you feel stressed.",
-      "Take a break if, you feel stressed."
-     ],
-     "a": 0,
-     "why": {
-      "en": "The if clause comes second, so no comma.",
-      "ar": "جملة if جت في الآخر، فمفيش فاصلة."
-     }
-    },
-    {
-     "id": "l4s6-g3",
-     "q": "When you feel stressed ___ go to the gym.",
-     "o": [
-      ", ",
-      " and ",
-      " but "
-     ],
-     "a": 0,
-     "why": {
-      "en": "The when clause comes first, so a comma follows it.",
-      "ar": "جملة when جت الأول، فبعدها فاصلة."
-     }
-    },
-    {
-     "id": "l4s5-l4s4-l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    }
-   ]
+ "d1": {
+  "from": {
+   "en": "L4S6",
+   "ar": "جلسات قريبة"
   },
-  "d3": {
-   "from": {
-    "en": "L4S4, L4S3",
-    "ar": "جلسات أقدم"
-   },
-   "items": [
-    {
-     "id": "l4s4-l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l4s4-l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
-    },
-    {
-     "id": "l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
+  "items": [
+   {
+    "id": "l4s7-r1",
+    "q": "— I'm tired. — ___?",
+    "o": [
+     "Why are you tired",
+     "Why you are tired",
+     "Why do you tired",
+     "Why are tired you"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A follow-up question puts are before you.",
+     "ar": "سؤال المتابعة بيحط are قبل you."
     }
-   ]
+   },
+   {
+    "id": "l4s7-r2",
+    "q": "— I live in Cairo. — ___?",
+    "o": [
+     "Where do you live",
+     "Where you live",
+     "Where are you live",
+     "Where do live you"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A follow-up with a main verb uses do before you.",
+     "ar": "سؤال المتابعة بفعل أساسي بياخد do قبل you."
+    }
+   },
+   {
+    "id": "l4s7-r3",
+    "q": "If you get a cold ___ a lot of water.",
+    "o": [
+     "If you get a cold, drink",
+     "If you get a cold drink",
+     "If, you get a cold drink",
+     "If you get cold, drink"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The comma goes after the if-clause, before the main clause.",
+     "ar": "الفاصلة بتيجي بعد جملة if، قبل الجملة الأساسية."
+    }
+   }
+  ]
+ },
+ "d3": {
+  "from": {
+   "en": "L4S5",
+   "ar": "جلسات أقدم"
   },
-  "d6": {
-   "from": {
-    "en": "L4S2, L4S1",
-    "ar": "مستويات أقدم"
-   },
-   "items": [
-    {
-     "id": "l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
-    },
-    {
-     "id": "l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
+  "items": [
+   {
+    "id": "l4s7-r4",
+    "q": "I ___ eight cups of coffee a day.",
+    "o": [
+     "drink",
+     "am drinking",
+     "drinks",
+     "drinking"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A habit that is always true takes the simple present: I drink.",
+     "ar": "العادة الثابتة بتاخد المضارع البسيط: I drink."
     }
-   ]
-  }
+   },
+   {
+    "id": "l4s7-r5",
+    "q": "These days I ___ more water.",
+    "o": [
+     "am drinking",
+     "drink",
+     "drinks",
+     "drank"
+    ],
+    "a": 0,
+    "why": {
+     "en": "These days is a temporary period, so the continuous: am drinking.",
+     "ar": "these days فترة مؤقتة، فبنستخدم المضارع المستمر: am drinking."
+    }
+   },
+   {
+    "id": "l4s7-r6",
+    "q": "I ___ coffee last year. I drink water now.",
+    "o": [
+     "gave up",
+     "give up",
+     "gave in",
+     "give off"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The past of give up is gave up.",
+     "ar": "ماضي give up هو gave up."
+    }
+   }
+  ]
+ },
+ "d6": {
+  "from": {
+   "en": "L4S4, L4S3, L4S2, L4S1",
+   "ar": "جلسات أقدم"
+  },
+  "items": [
+   {
+    "id": "l4s7-r7",
+    "q": "___ do you do for a living?",
+    "o": [
+     "What",
+     "Where",
+     "Who",
+     "Which"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The fixed question about a job is What do you do for a living?",
+     "ar": "السؤال الثابت عن الشغل هو What do you do for a living?"
+    }
+   },
+   {
+    "id": "l4s7-r8",
+    "q": "What line of work ___ you in?",
+    "o": [
+     "are",
+     "do",
+     "is",
+     "be"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The phrase is be in a line of work, so it is are you in.",
+     "ar": "التعبير be in a line of work، فبنقول are you in."
+    }
+   },
+   {
+    "id": "l4s7-r9",
+    "q": "— Can you swim? — ___",
+    "o": [
+     "Yes, I can",
+     "Yes, I do",
+     "Yes, I am",
+     "Yes, can I"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A short answer to a can question repeats can.",
+     "ar": "الرد المختصر على سؤال بـ can بياخد can."
+    }
+   },
+   {
+    "id": "l4s7-r10",
+    "q": "___ she work in a shop?",
+    "o": [
+     "Does",
+     "Do",
+     "Is",
+     "Are"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Work is a main verb and she takes does.",
+     "ar": "work فعل أساسي، ومع she بنقول does."
+    }
+   },
+   {
+    "id": "l4s7-r11",
+    "q": "___ you from a big family?",
+    "o": [
+     "Are",
+     "Do",
+     "Does",
+     "Is"
+    ],
+    "a": 0,
+    "why": {
+     "en": "From a family uses be, and with you it is are.",
+     "ar": "السؤال عن الأصل بـ be، ومع you بنقول are."
+    }
+   },
+   {
+    "id": "l4s7-r12",
+    "q": "— I'm not a full-time student. — ___",
+    "o": [
+     "Neither am I",
+     "So am I",
+     "I do too",
+     "Me too"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Agreeing with a negative sentence with be takes Neither am I.",
+     "ar": "الموافقة على نفي بـ be بتاخد Neither am I."
+    }
+   }
+  ]
  }
+}
 };
