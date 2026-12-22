@@ -885,11 +885,11 @@ window.PRACTICE = {
 /* ---------- 3. LISTENING: a new conversation, same target language ---------- */
 window.LISTEN = {
  "title": {
-  "en": "Listening: a queue at this sessionshop",
+  "en": "Listening: a queue at the bookshop",
   "ar": "الاستماع: طابور في المكتبة"
  },
  "lead": {
-  "en": "A new conversation: two people wait in the same queue and start talking about the queue, this session and the weather.",
+  "en": "A new conversation: two people wait in the same queue and start talking about the queue, the book and the weather.",
   "ar": "محادثة جديدة مكتوبة للجلسة دي: شخصين واقفين في نفس الطابور وبيبدأوا يتكلموا عن الطابور والنص والجو. وهي مش التسجيل؛ التسجيلات في المحاضرة."
  },
  "src": {
@@ -914,10 +914,10 @@ window.LISTEN = {
     "ar": "قبل ما تسمع"
    },
    "body": {
-    "en": "Nour and Karim are in a long queue outside a bookshop on a cold evening. Listen for three things: what they are both waiting for, what Karim says about this session, and the thing they both dislike.",
+    "en": "Nour and Karim are in a long queue outside a bookshop on a cold evening. Listen for three things: what they are both waiting for, what Karim says about the book, and the thing they both dislike.",
     "ar": "نور وكريم في طابور طويل برة مكتبة في ليلة باردة. اسمع تلات حاجات: الاتنين مستنيين إيه، وكريم قال إيه عن النص، والحاجة اللي الاتنين ما بيحبهاش."
    },
-   "phrase": "It's cold tonight, isn't it? Are you waiting for this session signing too?",
+   "phrase": "It's cold today, isn't it? Are you waiting for the book signing too?",
    "line": "l01",
    "careful": {
     "label": {
@@ -996,8 +996,8 @@ window.LISTEN = {
     "start": 0,
     "end": 4.28,
     "who": "Nour",
-    "text": "It's cold tonight, isn't it? Are you waiting for this session signing too?",
-    "ar": "الليلة برد، صح؟ إنت مستني حفل توقيع النص كمان؟",
+    "text": "It's cold today, isn't it? Are you waiting for the book signing too?",
+    "ar": "النهاردة برد، صح؟ إنت مستني حفل توقيع الكتاب كمان؟",
     "tip": {
      "en": "The end rises: isn't it?",
      "ar": "الآخر بيطلع: isn't it؟"
@@ -1301,7 +1301,7 @@ window.SHADOW = {
  minTakes: 1,
  audio: 'l4s2-listen.mp3',
  lines: [
- {"id":"s01","slow":"l4s2-s01-slow.wav","who":"Nour","text":"It's cold tonight, isn't it? Are you waiting for this session signing too?","ar":"الليلة برد، صح؟ إنت مستني حفل توقيع النص كمان؟","tip":{"en":"The end rises: isn't it?","ar":"الآخر بيطلع: isn't it؟"},"start":0,"end":4.28},
+ {"id":"s01","slow":"l4s2-s01-slow.wav","who":"Nour","text":"It's cold today, isn't it? Are you waiting for the book signing too?","ar":"النهاردة برد، صح؟ إنت مستني حفل توقيع الكتاب كمان؟","tip":{"en":"The end rises: isn't it?","ar":"الآخر بيطلع: isn't it؟"},"start":0,"end":4.28},
  {"id":"s02","slow":"l4s2-s02-slow.wav","who":"Karim","text":"Yeah, I am. I've been here for an hour. My name's Karim.","ar":"أيوه. أنا هنا من ساعة. اسمي كريم.","tip":{"en":"Yeah, I am: the short answer.","ar":"Yeah, I am: الإجابة القصيرة."},"start":4.73,"end":8.81},
  {"id":"s03","slow":"l4s2-s03-slow.wav","who":"Nour","text":"I'm Nour. Do you read a lot, or is this your first one?","ar":"أنا نور. بتقرأ كتير ولا ده أول واحد؟","tip":{"en":"Do you joins: /dʒə/.","ar":"Do you بتتصل: /dʒə/."},"start":9.26,"end":13.78},
  {"id":"s04","slow":"l4s2-s04-slow.wav","who":"Karim","text":"I do actually. I read on the metro every morning. What about you?","ar":"بقرأ في الحقيقة. بقرأ في المترو كل صباح. وإنتي؟","tip":{"en":"actually comes after the short answer.","ar":"actually بتيجي بعد الإجابة القصيرة."},"start":14.23,"end":18.75},
@@ -1315,7 +1315,7 @@ window.SHADOW = {
 
 /* ---------- 8. PREPARATION FOR SESSION 3 ---------- */
 /* Session 3 of Level 4 is the next part of: compliments as an opener, saying no in a friendly way,
- the hobbies on, and Sara and Greg talking about theirs. Read from the Level 4 Session 3 session. */
+ the hobbies on, and Sara and Greg talking about theirs. Read from the Level 4 Session 3 book. */
 window.PREP = {
  "next": 3,
  "vocab": [
