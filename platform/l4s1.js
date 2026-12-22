@@ -1527,194 +1527,209 @@ window.RETRIEVAL = {
   "ar": "لغة من جلسات ومستويات فاتت، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
  },
  "pools": {
-  "d1": {
-   "from": {
-    "en": "L3S7, L3S6",
-    "ar": "جلسات فاتت"
-   },
-   "items": [
-    {
-     "id": "l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "drink",
-      "fruit",
-      "season"
-     ],
-     "a": 0,
-     "why": {
-      "en": "Kimbap is rice and vegetables rolled in seaweed: a kind of snack.",
-      "ar": "الكيمباب أكل خفيف: a kind of snack."
-     }
-    },
-    {
-     "id": "l3s7-l3s6-l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "drink",
-      "fruit",
-      "season"
-     ],
-     "a": 0,
-     "why": {
-      "en": "A crêpe is a thin sweet pancake: a kind of dessert.",
-      "ar": "الكريب نوع من الحلويات: a kind of dessert."
-     }
-    },
-    {
-     "id": "l3s7-l3s6-l3s5-l3s4-l3s3-g3",
-     "q": "A crêpe is kind of ___ a pancake.",
-     "o": [
-      "like",
-      "as",
-      "of",
-      "from"
-     ],
-     "a": 0,
-     "why": {
-      "en": "The fixed phrase is kind of like.",
-      "ar": "العبارة الثابتة هي kind of like."
-     }
-    },
-    {
-     "id": "l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "drink",
-      "fruit",
-      "season"
-     ],
-     "a": 0,
-     "why": {
-      "en": "Kimbap is rice and vegetables rolled in seaweed: a kind of snack.",
-      "ar": "الكيمباب أكل خفيف: a kind of snack."
-     }
-    }
-   ]
+ "d1": {
+  "from": {
+   "en": "L3S7, L3S6",
+   "ar": "جلسات قريبة"
   },
-  "d3": {
-   "from": {
-    "en": "L3S5, L3S4",
-    "ar": "جلسات أقدم"
-   },
-   "items": [
-    {
-     "id": "l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "drink",
-      "fruit",
-      "season"
-     ],
-     "a": 0,
-     "why": {
-      "en": "Kimbap is rice and vegetables rolled in seaweed: a kind of snack.",
-      "ar": "الكيمباب أكل خفيف: a kind of snack."
-     }
-    },
-    {
-     "id": "l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "drink",
-      "fruit",
-      "season"
-     ],
-     "a": 0,
-     "why": {
-      "en": "A crêpe is a thin sweet pancake: a kind of dessert.",
-      "ar": "الكريب نوع من الحلويات: a kind of dessert."
-     }
-    },
-    {
-     "id": "l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "drink",
-      "fruit",
-      "season"
-     ],
-     "a": 0,
-     "why": {
-      "en": "Kimbap is rice and vegetables rolled in seaweed: a kind of snack.",
-      "ar": "الكيمباب أكل خفيف: a kind of snack."
-     }
-    },
-    {
-     "id": "l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "drink",
-      "fruit",
-      "season"
-     ],
-     "a": 0,
-     "why": {
-      "en": "A crêpe is a thin sweet pancake: a kind of dessert.",
-      "ar": "الكريب نوع من الحلويات: a kind of dessert."
-     }
+  "items": [
+   {
+    "id": "l4s1-r1",
+    "q": "___ you tired after the hike?",
+    "o": [
+     "Were",
+     "Was",
+     "Did",
+     "Are"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The past of be with you is were.",
+     "ar": "الماضي بتاع be مع you هو were."
     }
-   ]
+   },
+   {
+    "id": "l4s1-r2",
+    "q": "Where ___ you go on your vacation?",
+    "o": [
+     "did",
+     "do",
+     "were",
+     "was"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A past question with a main verb takes did, and go stays go.",
+     "ar": "السؤال في الماضي بفعل أساسي بياخد did، وgo تفضل زي ما هي."
+    }
+   },
+   {
+    "id": "l4s1-r3",
+    "q": "She ___ work late yesterday.",
+    "o": [
+     "had to",
+     "have to",
+     "has to",
+     "having to"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Yesterday is past, so it is had to.",
+     "ar": "كلمة yesterday ماضي، فبنقول had to."
+    }
+   },
+   {
+    "id": "l4s1-r4",
+    "q": "He ___ a taxi to the airport yesterday.",
+    "o": [
+     "took",
+     "takes",
+     "taken",
+     "tooking"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The past of take is took.",
+     "ar": "ماضي take هو took."
+    }
+   }
+  ]
+ },
+ "d3": {
+  "from": {
+   "en": "L3S5, L3S4",
+   "ar": "جلسات أقدم"
   },
-  "d6": {
-   "from": {
-    "en": "L3S3, L3S2",
-    "ar": "مستويات أقدم"
-   },
-   "items": [
-    {
-     "id": "l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "drink",
-      "fruit",
-      "season"
-     ],
-     "a": 0,
-     "why": {
-      "en": "Kimbap is rice and vegetables rolled in seaweed: a kind of snack.",
-      "ar": "الكيمباب أكل خفيف: a kind of snack."
-     }
-    },
-    {
-     "id": "l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "drink",
-      "fruit",
-      "season"
-     ],
-     "a": 0,
-     "why": {
-      "en": "A crêpe is a thin sweet pancake: a kind of dessert.",
-      "ar": "الكريب نوع من الحلويات: a kind of dessert."
-     }
-    },
-    {
-     "id": "l3s2-l3s1-l2s7-g1",
-     "q": "I ___ wear a suit to work. It is the rule.",
-     "o": [
-      "have to",
-      "has to",
-      "having to",
-      "am have to"
-     ],
-     "a": 0,
-     "why": {
-      "en": "I takes have to: I have to wear a suit.",
-      "ar": "I تأخذ have to: I have to wear a suit."
-     }
+  "items": [
+   {
+    "id": "l4s1-r5",
+    "q": "Last night we ___ dinner at home.",
+    "o": [
+     "cooked",
+     "cook",
+     "cooking",
+     "cooks"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Last night is past, so the verb takes -ed: cooked.",
+     "ar": "last night ماضي، فالفعل بياخد -ed: cooked."
     }
-   ]
-  }
+   },
+   {
+    "id": "l4s1-r6",
+    "q": "He ___ watch the movie. He was tired.",
+    "o": [
+     "didn't",
+     "doesn't",
+     "don't",
+     "wasn't"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The negative of a past main verb is didn't.",
+     "ar": "النفي في الماضي بـ didn't."
+    }
+   },
+   {
+    "id": "l4s1-r7",
+    "q": "___ you clean the house yesterday?",
+    "o": [
+     "Did",
+     "Do",
+     "Were",
+     "Are"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Clean is a main verb, so the past question starts with Did.",
+     "ar": "clean فعل أساسي، فالسؤال في الماضي يبدأ بـ Did."
+    }
+   },
+   {
+    "id": "l4s1-r8",
+    "q": "The piano is a kind of ___.",
+    "o": [
+     "instrument",
+     "snack",
+     "drink",
+     "dessert"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A piano is something you play music on: an instrument.",
+     "ar": "البيانو آلة موسيقية: instrument."
+    }
+   }
+  ]
+ },
+ "d6": {
+  "from": {
+   "en": "L3S3, L3S2, L3S1",
+   "ar": "جلسات أقدم"
+  },
+  "items": [
+   {
+    "id": "l4s1-r9",
+    "q": "In Italy most people speak ___.",
+    "o": [
+     "Italian",
+     "Italy",
+     "an Italian",
+     "Italians"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The language is Italian; Italy is the country.",
+     "ar": "اللغة هي Italian، وItaly هي البلد."
+    }
+   },
+   {
+    "id": "l4s1-r10",
+    "q": "We ___ take a ferry to the island. It is cheap.",
+    "o": [
+     "can",
+     "can to",
+     "cans",
+     "are can"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Can never takes to, and it never takes -s.",
+     "ar": "can مابياخدش to ولا -s."
+    }
+   },
+   {
+    "id": "l4s1-r11",
+    "q": "___ take the ferry. It is faster.",
+    "o": [
+     "Let's",
+     "Let",
+     "Lets",
+     "We let's"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A suggestion with let us is Let's.",
+     "ar": "الاقتراح بـ Let's."
+    }
+   },
+   {
+    "id": "l4s1-r12",
+    "q": "It is raining. Take an ___.",
+    "o": [
+     "umbrella",
+     "ferry",
+     "show",
+     "store"
+    ],
+    "a": 0,
+    "why": {
+     "en": "In the rain you take an umbrella.",
+     "ar": "في المطر بتاخد umbrella."
+    }
+   }
+  ]
  }
+}
 };
