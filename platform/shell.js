@@ -43,7 +43,7 @@
       lgH1: 'Sign in', lgSub: 'Use the ID and password your teacher gave you.', lgId: 'Your ID', lgPass: 'Password', lgGo: 'Sign in', lgErr: 'That ID and password did not match. Check them and try again.', lgNeed: 'Write your ID and password.',
       hbHi: 'Welcome back', hbNext: 'Next', hbGo: 'Continue', hbClass: 'Your class', hbCourse: 'Course', hbGroup: 'Group', hbSchedule: 'Class time', hbTeacher: 'Teacher', hbProgress: '{n} of {t} parts done', hbProgressN: '{n} parts done', hbPay: 'Payment', hbSync: 'Saved here, sending…', hbOffline: 'Saved here. It will send when you are back online.', hbAll: 'You finished this session.', hbPath: 'Your path', hbTeacher2: 'Teacher screen', hbNone: 'Nothing to open yet', hbNoneBody: 'Your level does not have a lecture on the platform yet. The lecture built so far is Level 2, Session 1.', hbPreview: 'Open Level 2, Session 1', hbPreviewOn: 'Preview: Level {l}, Session {n}. Your own level is not built yet.',
       pthTitle: 'Your path to B2', pthSub: 'Sixteen levels. Four in each band.', pthNow: 'You are here', lvl: 'Level', sess: 'Session',
-      stOpen: 'Open', stLocked: 'Locked', stDone: 'Done', stDeck: 'Not built yet', stNone: 'No material yet', stWhy: 'Opens after the session before it',
+      stOpen: 'Open', stLocked: 'Locked', stDone: 'Done', stDeck: 'Not built yet', stNone: 'No material yet', stWhy: 'Opens after the session before it', chipLocked: 'Level {l}, Session {n}. You are in Level {m}: this opens when you move up to Level {l}.',
       sesTitle: 'Session', sesBack: 'Path', sesNotOpen: 'Your teacher has not opened this lecture yet.', sesLocked: 'This session has no material on the platform yet.', sesStageLocked: 'Finish "{s}" first.', sesParts: '{n} of {t} parts done', sesOpening: 'Opening the session', sesSlow: 'It is taking longer than usual. If nothing happens, try again.',
       tTitle: 'Teacher', tStudents: 'Your students', tNote: 'Attendance and grades come from the sheet. Part-by-part progress arrives with the new script.',
       tRelease: 'Open a lecture', tReleaseNote: 'Pick a group and a lecture, then open it. Students in that group can work on it right away.',
@@ -64,7 +64,7 @@
       lgH1: 'تسجيل الدخول', lgSub: 'استخدم الـ ID وكلمة المرور من معلمك.', lgId: 'الـ ID', lgPass: 'كلمة المرور', lgGo: 'دخول', lgErr: 'الـ ID أو كلمة المرور غير صحيحة. راجعها وحاول مرة أخرى.', lgNeed: 'اكتب الـ ID وكلمة المرور.',
       hbHi: 'أهلاً بعودتك', hbNext: 'التالي', hbGo: 'متابعة', hbClass: 'فصلك', hbCourse: 'الكورس', hbGroup: 'المجموعة', hbSchedule: 'موعد الحصة', hbTeacher: 'المعلم', hbProgress: 'أُنجز {n} من {t} أجزاء', hbProgressN: 'أُنجز {n} جزءاً', hbPay: 'الدفع', hbSync: 'محفوظ هنا، جارٍ الإرسال…', hbOffline: 'محفوظ هنا. سيُرسل عند عودة الاتصال.', hbAll: 'أنهيت هذه الجلسة.', hbPath: 'المسار', hbTeacher2: 'شاشة المعلم', hbNone: 'لا يوجد ما يُفتح بعد', hbNoneBody: 'مستواك ليس له محاضرة على المنصة بعد. المحاضرة المبنية حتى الآن هي المستوى 2، الجلسة 1.', hbPreview: 'افتح المستوى 2، الجلسة 1', hbPreviewOn: 'معاينة: المستوى {l}، الجلسة {n}. مستواك لم يُبنَ بعد.',
       pthTitle: 'طريقك إلى B2', pthSub: 'ستة عشر مستوى، أربعة في كل نطاق.', pthNow: 'أنت هنا', lvl: 'المستوى', sess: 'الجلسة',
-      stOpen: 'مفتوحة', stLocked: 'مغلقة', stDone: 'تم', stDeck: 'لم تُبنَ بعد', stNone: 'لا يوجد محتوى بعد', stWhy: 'تفتح بعد الجلسة التي قبلها',
+      stOpen: 'مفتوحة', stLocked: 'مغلقة', stDone: 'تم', stDeck: 'لم تُبنَ بعد', stNone: 'لا يوجد محتوى بعد', stWhy: 'تفتح بعد الجلسة التي قبلها', chipLocked: 'المستوى {l}، الجلسة {n}. أنت في المستوى {m}: دي بتفتح لما تنتقل للمستوى {l}.',
       sesTitle: 'الجلسة', sesBack: 'المسار', sesNotOpen: 'معلمك لم يفتح هذه المحاضرة بعد.', sesLocked: 'هذه الجلسة ليس لها محتوى على المنصة بعد.', sesStageLocked: 'أنهِ "{s}" أولاً.', sesParts: 'أُنجز {n} من {t} أجزاء', sesOpening: 'بنجهّز الجلسة', sesSlow: 'التحميل بياخد وقت أكتر من العادي. لو مفيش حاجة بتحصل، جرّب تاني.',
       tTitle: 'المعلم', tStudents: 'طلابك', tNote: 'الحضور والدرجات من الشيت. تقدم المراحل يصل مع السكربت الجديد.',
       tRelease: 'افتح محاضرة', tReleaseNote: 'اختر المجموعة والمحاضرة ثم افتحها. طلاب المجموعة يقدروا يشتغلوا عليها بعد كده.',
@@ -569,8 +569,16 @@
       const cls = s.state === 'open' ? 'on' : s.state === 'done' ? 'done' : 'off';
       const label = s.state === 'done' ? icon('check') : s.state === 'open' ? String(s.n) : icon('lock');
       const title = s.state === 'nomaterial' ? t('stDeck') : s.state === 'none' ? t('stNone') : s.state === 'locked' ? t('stWhy') : t('stOpen');
-      const href = s.state === 'open' ? ' href="#/session/' + s.n + '"' : '';
-      return '<a class="sh-chip ' + cls + '"' + href + ' aria-label="' + esc(t('sess') + ' ' + s.n + ' · ' + title) + '" title="' + esc(title) + '">' + label + '</a>';
+      /* A session the student cannot open yet used to be a link with no address and a hover-only
+         tooltip, which on a phone is a tap that does nothing at all. Every chip now says something when
+         it is tapped: an open one goes there, a finished one opens for a revisit, and a locked or unbuilt
+         one explains itself in words. */
+      const myLevel = SH.level();
+      const msg = s.state === 'locked'
+        ? t('chipLocked', { l: lv, n: s.n, m: myLevel })
+        : title;
+      const href = (s.state === 'open' || s.state === 'done') ? ' href="#/session/' + s.n + '"' : '';
+      return '<a class="sh-chip ' + cls + '"' + href + (href ? '' : ' role="button" tabindex="0" data-act="locked" data-msg="' + esc(msg) + '"') + ' aria-label="' + esc(t('sess') + ' ' + s.n + ' · ' + title) + '" title="' + esc(title) + '">' + label + '</a>';
     };
     const examChip = (lvl) => {
       const e = SH.examOf(lvl);

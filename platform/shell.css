@@ -93,3 +93,4 @@ html[dir=rtl] .sh-parts{text-align:right}
 .sh-w summary{font:600 13px/1.4 var(--fb);color:var(--navy);cursor:pointer;padding:6px 0;min-height:36px}
 .sh-w summary::marker{color:var(--gold-d)}
 .sh-wtext{margin:6px 0 8px;padding:10px 12px;border-left:3px solid var(--gold);background:#fff;border-radius:10px;font-size:15px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+.sh-chip[role=button]{cursor:pointer}
