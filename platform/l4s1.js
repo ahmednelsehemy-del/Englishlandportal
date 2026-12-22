@@ -1292,7 +1292,7 @@ window.PREP = {
   },
   {
    "en": "for a living",
-   "ar": "كشغل",
+   "ar": "كسب العيش",
    "pct": 70,
    "ex": "What does your neighbour do for a living?",
    "src": "session"
@@ -1378,7 +1378,7 @@ window.PREP = {
   },
   {
    "id": "q4",
-   "q": "Which word means \"كشغل\"?",
+   "q": "Which word means \"كسب العيش\"?",
    "o": [
     "full-time job",
     "only child",
@@ -1387,8 +1387,8 @@ window.PREP = {
    ],
    "a": 2,
    "why": {
-    "en": "for a living means كشغل.",
-    "ar": "for a living معناها كشغل."
+    "en": "for a living means the work you do to earn money: What do you do for a living?",
+    "ar": "for a living معناها كسب العيش: يعني بتشتغل إيه عشان تكسب."
    }
   }
  ],

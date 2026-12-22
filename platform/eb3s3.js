@@ -879,20 +879,20 @@ window.RETRIEVAL = {
      }
     },
     {
-     "id": "eb1s6-d1a",
-     "q": "In the queue for tickets: \"Who is your favourite ___?\"  \"A goalkeeper from Brazil.\"",
-     "o": [
-      "football player",
-      "singer",
-      "letter",
-      "member"
-     ],
-     "a": 0,
-     "why": {
-      "en": "A goalkeeper plays football, so the person is a football player.",
-      "ar": "حارس المرمى بيلعب كورة، يبقى هو football player."
-     }
-    }
+ "id": "eb1s6-d1a",
+ "q": "At the ticket office: \"___ your favourite singer?\"  \"Amr Diab.\"",
+ "o": [
+  "Who is",
+  "Who are",
+  "Who am",
+  "Who be"
+ ],
+ "a": 0,
+ "why": {
+  "en": "With one person the verb is is: Who is your favourite singer?",
+  "ar": "مع شخص واحد الفعل is: Who is your favourite singer؟"
+ }
+}
    ]
   },
   "d3": {
