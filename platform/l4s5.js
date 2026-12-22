@@ -1355,194 +1355,209 @@ window.RETRIEVAL = {
   "ar": "لغة من جلسات ومستويات فاتت، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
  },
  "pools": {
-  "d1": {
-   "from": {
-    "en": "L4S4, L4S3",
-    "ar": "جلسات فاتت"
-   },
-   "items": [
-    {
-     "id": "l4s4-l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l4s4-l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
-    },
-    {
-     "id": "l4s4-l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g3",
-     "q": "A crêpe is kind of ___ a pancake.",
-     "o": [
-      "like",
-      "as",
-      "of",
-      "from"
-     ],
-     "a": 0,
-     "why": {
-      "en": "The fixed phrase is kind of like.",
-      "ar": "العبارة الثابتة هي kind of like."
-     }
-    },
-    {
-     "id": "l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    }
-   ]
+ "d1": {
+  "from": {
+   "en": "L4S4",
+   "ar": "جلسات قريبة"
   },
-  "d3": {
-   "from": {
-    "en": "L4S2, L4S1",
-    "ar": "جلسات أقدم"
-   },
-   "items": [
-    {
-     "id": "l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
-    },
-    {
-     "id": "l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
+  "items": [
+   {
+    "id": "l4s5-r1",
+    "q": "___ do you do for a living?",
+    "o": [
+     "What",
+     "Where",
+     "Who",
+     "Which"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The fixed question about a job is What do you do for a living?",
+     "ar": "السؤال الثابت عن الشغل هو What do you do for a living?"
     }
-   ]
+   },
+   {
+    "id": "l4s5-r2",
+    "q": "What line of work ___ you in?",
+    "o": [
+     "are",
+     "do",
+     "is",
+     "be"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The phrase is be in a line of work, so it is are you in.",
+     "ar": "التعبير be in a line of work، فبنقول are you in."
+    }
+   },
+   {
+    "id": "l4s5-r3",
+    "q": "— Do you like your job? — ___",
+    "o": [
+     "Yes, I do",
+     "Yes, I am",
+     "Yes, I like",
+     "Yes, do I"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A short answer to a do question repeats do.",
+     "ar": "الرد المختصر على سؤال بـ do بياخد do."
+    }
+   },
+   {
+    "id": "l4s5-r4",
+    "q": "My job is quite ___ — I am on my feet all day.",
+    "o": [
+     "tiring",
+     "tired",
+     "tire",
+     "tires"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The job makes you tired, so the adjective is tiring.",
+     "ar": "الشغل هو اللي بيتعب، فالصفة tiring."
+    }
+   }
+  ]
+ },
+ "d3": {
+  "from": {
+   "en": "L4S3",
+   "ar": "جلسات أقدم"
   },
-  "d6": {
-   "from": {
-    "en": "L3S7, L3S6",
-    "ar": "مستويات أقدم"
-   },
-   "items": [
-    {
-     "id": "l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l3s7-l3s6-l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
-    },
-    {
-     "id": "l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
+  "items": [
+   {
+    "id": "l4s5-r5",
+    "q": "— Can you swim? — ___",
+    "o": [
+     "Yes, I can",
+     "Yes, I do",
+     "Yes, I am",
+     "Yes, can I"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A short answer to a can question repeats can.",
+     "ar": "الرد المختصر على سؤال بـ can بياخد can."
     }
-   ]
-  }
+   },
+   {
+    "id": "l4s5-r6",
+    "q": "___ you good at football?",
+    "o": [
+     "Are",
+     "Do",
+     "Does",
+     "Is"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Good at is an adjective, so the question uses be: are you.",
+     "ar": "good at صفة، فالسؤال بـ be: are you."
+    }
+   },
+   {
+    "id": "l4s5-r7",
+    "q": "— Do you like jazz? — ___, I prefer rock.",
+    "o": [
+     "Actually",
+     "By the way",
+     "Too",
+     "Either"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Actually corrects what was just said.",
+     "ar": "actually بتصحح الكلام اللي اتقال."
+    }
+   }
+  ]
+ },
+ "d6": {
+  "from": {
+   "en": "L4S2, L4S1",
+   "ar": "جلسات أقدم"
+  },
+  "items": [
+   {
+    "id": "l4s5-r8",
+    "q": "___ she work in a shop?",
+    "o": [
+     "Does",
+     "Do",
+     "Is",
+     "Are"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Work is a main verb and she takes does.",
+     "ar": "work فعل أساسي، ومع she بنقول does."
+    }
+   },
+   {
+    "id": "l4s5-r9",
+    "q": "— I like loud music. — ___",
+    "o": [
+     "I do too",
+     "So am I",
+     "I don't either",
+     "Neither am I"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Agreeing with a positive sentence about a verb takes I do too.",
+     "ar": "الموافقة على كلام مثبت بفعل بتاخد I do too."
+    }
+   },
+   {
+    "id": "l4s5-r10",
+    "q": "___ you from a big family?",
+    "o": [
+     "Are",
+     "Do",
+     "Does",
+     "Is"
+    ],
+    "a": 0,
+    "why": {
+     "en": "From a family uses be, and with you it is are.",
+     "ar": "السؤال عن الأصل بـ be، ومع you بنقول are."
+    }
+   },
+   {
+    "id": "l4s5-r11",
+    "q": "— I'm not a full-time student. — ___",
+    "o": [
+     "Neither am I",
+     "So am I",
+     "I do too",
+     "Me too"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Agreeing with a negative sentence with be takes Neither am I.",
+     "ar": "الموافقة على نفي بـ be بتاخد Neither am I."
+    }
+   },
+   {
+    "id": "l4s5-r12",
+    "q": "Where ___ you go on your vacation?",
+    "o": [
+     "did",
+     "do",
+     "were",
+     "was"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A past question with a main verb takes did, and go stays go.",
+     "ar": "السؤال في الماضي بفعل أساسي بياخد did، وgo تفضل زي ما هي."
+    }
+   }
+  ]
  }
+}
 };
