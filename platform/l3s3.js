@@ -2109,194 +2109,194 @@ window.RETRIEVAL = {
   "ar": "لغة من جلسات ومستويات فاتت، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
  },
  "pools": {
-  "d1": {
-   "from": {
-    "en": "L3S2, L3S1",
-    "ar": "جلسات فاتت"
-   },
-   "items": [
-    {
-     "id": "l3s2-l3s1-l2s7-g1",
-     "q": "I ___ wear a suit to work. It is the rule.",
-     "o": [
-      "have to",
-      "has to",
-      "having to",
-      "am have to"
-     ],
-     "a": 0,
-     "why": {
-      "en": "I takes have to: I have to wear a suit.",
-      "ar": "I تأخذ have to: I have to wear a suit."
-     }
-    },
-    {
-     "id": "l3s2-l3s1-l2s7-g2",
-     "q": "She ___ wear a uniform at her school.",
-     "o": [
-      "has to",
-      "have to",
-      "haves to",
-      "is have to"
-     ],
-     "a": 0,
-     "why": {
-      "en": "She takes has to.",
-      "ar": "she تأخذ has to."
-     }
-    },
-    {
-     "id": "l3s2-l3s1-l2s7-g3",
-     "q": "We ___ wear a uniform. We are lucky.",
-     "o": [
-      "do not have to",
-      "does not have to",
-      "are not have to",
-      "not have to"
-     ],
-     "a": 0,
-     "why": {
-      "en": "The negative of have to is do not have to, or do not hafta in fast speech.",
-      "ar": "نفي have to هو do not have to، أو do not hafta في الكلام السريع."
-     }
-    },
-    {
-     "id": "l3s1-l2s7-g1",
-     "q": "I ___ wear a suit to work. It is the rule.",
-     "o": [
-      "have to",
-      "has to",
-      "having to",
-      "am have to"
-     ],
-     "a": 0,
-     "why": {
-      "en": "I takes have to: I have to wear a suit.",
-      "ar": "I تأخذ have to: I have to wear a suit."
-     }
-    }
-   ]
+ "d1": {
+  "from": {
+   "en": "L3S2",
+   "ar": "جلسات قريبة"
   },
-  "d3": {
-   "from": {
-    "en": "L2S7, L2S6",
-    "ar": "جلسات أقدم"
-   },
-   "items": [
-    {
-     "id": "l2s7-g1",
-     "q": "I ___ wear a suit to work. It is the rule.",
-     "o": [
-      "have to",
-      "has to",
-      "having to",
-      "am have to"
-     ],
-     "a": 0,
-     "why": {
-      "en": "I takes have to: I have to wear a suit.",
-      "ar": "I تأخذ have to: I have to wear a suit."
-     }
-    },
-    {
-     "id": "l2s7-g2",
-     "q": "She ___ wear a uniform at her school.",
-     "o": [
-      "has to",
-      "have to",
-      "haves to",
-      "is have to"
-     ],
-     "a": 0,
-     "why": {
-      "en": "She takes has to.",
-      "ar": "she تأخذ has to."
-     }
-    },
-    {
-     "id": "l2s6-g1",
-     "q": "Look! She ___ TV.",
-     "o": [
-      "is watching",
-      "watches",
-      "watching",
-      "is watch"
-     ],
-     "a": 0,
-     "why": {
-      "en": "Something happening now: she is watching.",
-      "ar": "شيء يحدث الآن: she is watching."
-     }
-    },
-    {
-     "id": "l2s6-g2",
-     "q": "What ___ you doing now?",
-     "o": [
-      "are",
-      "do",
-      "is",
-      "be"
-     ],
-     "a": 0,
-     "why": {
-      "en": "You takes are: What are you doing now?",
-      "ar": "you تأخذ are: What are you doing now?"
-     }
+  "items": [
+   {
+    "id": "l3s3-r1",
+    "q": "In Italy most people speak ___.",
+    "o": [
+     "Italian",
+     "Italy",
+     "an Italian",
+     "Italians"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The language is Italian; Italy is the country.",
+     "ar": "اللغة هي Italian، وItaly هي البلد."
     }
-   ]
+   },
+   {
+    "id": "l3s3-r2",
+    "q": "In Japan most people speak ___.",
+    "o": [
+     "Japanese",
+     "Japan",
+     "a Japanese",
+     "Japans"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The language is Japanese; Japan is the country.",
+     "ar": "اللغة هي Japanese، وJapan هي البلد."
+    }
+   },
+   {
+    "id": "l3s3-r3",
+    "q": "Thai food is often ___.",
+    "o": [
+     "spicy",
+     "spice",
+     "a spice",
+     "spicier"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The adjective is spicy: the food is spicy.",
+     "ar": "الصفة هي spicy: الأكل spicy."
+    }
+   },
+   {
+    "id": "l3s3-r4",
+    "q": "At a buffet we ___ eat a lot of different dishes.",
+    "o": [
+     "can",
+     "can to",
+     "cans",
+     "are can"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Can never takes to, and it never takes -s.",
+     "ar": "can مابياخدش to ولا -s."
+    }
+   }
+  ]
+ },
+ "d3": {
+  "from": {
+   "en": "L3S1",
+   "ar": "جلسات أقدم"
   },
-  "d6": {
-   "from": {
-    "en": "L2S5, L2S4",
-    "ar": "مستويات أقدم"
-   },
-   "items": [
-    {
-     "id": "l2s5-g1",
-     "q": "___ time does the concert start?",
-     "o": [
-      "What",
-      "Which",
-      "How",
-      "Who"
-     ],
-     "a": 0,
-     "why": {
-      "en": "We ask What time. ? for the clock time.",
-      "ar": "نسأل What time. ? عن الساعة."
-     }
-    },
-    {
-     "id": "l2s5-g2",
-     "q": "The concert starts ___ 7:30.",
-     "o": [
-      "at",
-      "in",
-      "on",
-      "to"
-     ],
-     "a": 0,
-     "why": {
-      "en": "A clock time takes at: at 7:30, at noon, at midnight.",
-      "ar": "الساعة تأخذ at: at 7:30، at noon، at midnight."
-     }
-    },
-    {
-     "id": "l2s4-g1",
-     "q": "___ a big supermarket in Parkview.",
-     "o": [
-      "There's",
-      "There are",
-      "It has",
-      "They have"
-     ],
-     "a": 0,
-     "why": {
-      "en": "One supermarket, so we use the singular: There's a big supermarket.",
-      "ar": "سوق واحد كبير، لذلك نستخدم المفرد: There's a big supermarket."
-     }
+  "items": [
+   {
+    "id": "l3s3-r5",
+    "q": "___ take the ferry to the Statue of Liberty.",
+    "o": [
+     "Let's",
+     "Let",
+     "Lets",
+     "We let's"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A suggestion with let us is Let's.",
+     "ar": "الاقتراح بـ Let's."
     }
-   ]
-  }
+   },
+   {
+    "id": "l3s3-r6",
+    "q": "It is raining. Take an ___.",
+    "o": [
+     "umbrella",
+     "ferry",
+     "show",
+     "store"
+    ],
+    "a": 0,
+    "why": {
+     "en": "In the rain you take an umbrella.",
+     "ar": "في المطر بتاخد umbrella."
+    }
+   },
+   {
+    "id": "l3s3-r7",
+    "q": "You ___ go sightseeing today. It is raining.",
+    "o": [
+     "can't",
+     "can",
+     "don't can",
+     "not can"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Rain means you are not able to go: can't.",
+     "ar": "المطر معناه مش قادر تروح: can't."
+    }
+   },
+   {
+    "id": "l3s3-r8",
+    "q": "On Broadway we can see a ___.",
+    "o": [
+     "show",
+     "ferry",
+     "umbrella",
+     "store"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A Broadway show is what you watch in the theatre.",
+     "ar": "عرض برودواي هو show."
+    }
+   }
+  ]
+ },
+ "d6": {
+  "from": {
+   "en": "L3S2, L3S1",
+   "ar": "جلسات أقدم"
+  },
+  "items": [
+   {
+    "id": "l3s3-r9",
+    "q": "You can ___ a ferry to the island.",
+    "o": [
+     "take",
+     "takes",
+     "taking",
+     "took"
+    ],
+    "a": 0,
+    "why": {
+     "en": "After can the verb stays as it is: can take.",
+     "ar": "بعد can الفعل يفضل زي ما هو: can take."
+    }
+   },
+   {
+    "id": "l3s3-r10",
+    "q": "There is a lot of food on one long table. It is a ___.",
+    "o": [
+     "buffet",
+     "store",
+     "show",
+     "ferry"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A buffet is a meal where all the dishes are on one table.",
+     "ar": "البوفيه هو buffet."
+    }
+   },
+   {
+    "id": "l3s3-r11",
+    "q": "It is ___ today, so take an umbrella.",
+    "o": [
+     "raining",
+     "rain",
+     "rains",
+     "rained"
+    ],
+    "a": 0,
+    "why": {
+     "en": "After is we use the -ing form: it is raining.",
+     "ar": "بعد is بنستخدم -ing: it is raining."
+    }
+   }
+  ]
  }
+}
 };
