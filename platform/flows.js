@@ -265,7 +265,18 @@
     return a;
   };
   const retDraw = (R, st) => {
-    if (st.set && st.set.items && st.set.items.length) return st.set;
+    /* a set drawn before the pools changed holds ids that no longer exist. Redraw the missing ones
+       instead of showing an empty set that looks finished. */
+    if (st.set && st.set.items && st.set.items.length) {
+      const live = {};
+      ['d1', 'd3', 'd6'].forEach((k) => { const p = R.pools[k]; if (p && p.items) p.items.forEach((x) => { live[x.id] = 1; }); });
+      const gone = st.set.items.filter((id) => !live[id]);
+      if (!gone.length) return st.set;
+      st.set.items = st.set.items.filter((id) => live[id]);
+      if (st.ans) gone.forEach((id) => { delete st.ans[id]; });
+      if (st.set.items.length) return st.set;
+      st.set = null;
+    }
     const pools = ['d1', 'd3', 'd6'].filter((k) => R.pools[k] && R.pools[k].items.length);
     const want = { d1: 3, d3: 3, d6: 2 };
     const picked = [];
