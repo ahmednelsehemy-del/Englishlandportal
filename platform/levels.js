@@ -160,6 +160,7 @@
         let state = 'locked';
         if (s.state === 'built') state = (doneBySession && doneBySession[n + '-' + i]) ? 'done' : (n === studentLevel ? 'open' : 'locked');
         else if (s.state === 'deck') state = 'nomaterial';
+        else if (s.state === 'none') state = 'none';
         sessions.push({ n: i, state: state, title: s.title || null, material: s.state });
       }
       rows.push({ level: n, name: L.nameOf(t, n, n === studentLevel ? ownName : null), band: band, now: n === studentLevel, sessions: sessions });
