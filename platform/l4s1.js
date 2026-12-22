@@ -170,7 +170,7 @@ window.STUDY = [
  },
  {
   "q": "I have a brother. Which answer agrees?",
-  "o": ["So do I", "So have I", "So am I", "Neither do I"],
+  "o": ["So do I", "So am I", "Neither do I", "So can I"],
   "a": 0,
   "why": {
    "en": "Have here is an ordinary verb in the present simple, so the answer is So do I.",
