@@ -115,3 +115,11 @@ about her first job. Both stories were in the session as the lecture's recording
 anywhere. That recording is now the listening stage's first track (`l3s6-a1.mp3`) with four questions in the
 deck's order, the deck's two word for word and two more on the same answers, and the new Nada and Amir conversation
 stays as the second track with its own ten.
+
+## Level 4, Session 1: the deck's game, played inside the session
+
+The deck's revision game is a quizizz link on be against do and does. No session may depend on an outside site, so
+the game is now played in the session as "Game: be, do or can?", built from the deck's own short answers with too
+and either — so am I, so do I, so can I, neither am I, neither do I, neither can I — ten sentences, one agreeing
+answer each, with a written reason on every option. It sits after the second grammar card, which teaches those
+answers.

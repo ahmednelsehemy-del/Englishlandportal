@@ -109,6 +109,103 @@ window.STUDY = [
  { en: "The same negative: I'm not either, I don't either, I can't either. Neither am I, neither do I.", ar: "نفس المنفي: I'm not either و I don't either و I can't either. و Neither am I و neither do I." }
  ] },
 
+ { id: 'beorgame', type: 'game', src: 'auth',
+ title: { en: 'Game: be, do or can?', ar: 'لعبة: be ولا do ولا can؟' },
+ lead: { en: 'The deck\'s revision game, played here instead of on an outside site: the short answers with too and either, so am I, so do I, neither am I, neither do I.', ar: 'لعبة المراجعة بتاعة الديك، بتتلعب هنا بدل موقع برة: الردود القصيرة بـ too و either، زي so am I و so do I و neither am I و neither do I.' },
+ rules: { en: 'Choose the answer that agrees with the sentence, then check. One point for each right answer, and you can play again.', ar: 'اختار الرد اللي يتفق مع الجملة، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني.' },
+ qs: [
+ {
+  "q": "I am happy. Which answer agrees?",
+  "o": ["So am I", "So do I", "Neither am I", "So can I"],
+  "a": 0,
+  "why": {
+   "en": "The sentence uses be (am), so the agreeing answer uses be: So am I.",
+   "ar": "الجملة فيها be (am)، فالرد المتفق بيستخدم be: So am I."
+  }
+ },
+ {
+  "q": "I love Egypt. Which answer agrees?",
+  "o": ["So do I", "So am I", "Neither do I", "So can I"],
+  "a": 0,
+  "why": {
+   "en": "Love is an ordinary verb, so the answer uses do: So do I.",
+   "ar": "love فعل عادي، فالرد بيستخدم do: So do I."
+  }
+ },
+ {
+  "q": "I can speak English. Which answer agrees?",
+  "o": ["So can I", "So do I", "So am I", "Neither can I"],
+  "a": 0,
+  "why": {
+   "en": "The sentence uses can, so the answer uses can: So can I.",
+   "ar": "الجملة فيها can، فالرد بيستخدم can: So can I."
+  }
+ },
+ {
+  "q": "I am not happy. Which answer agrees?",
+  "o": ["Neither am I", "So am I", "Neither do I", "Me too"],
+  "a": 0,
+  "why": {
+   "en": "The sentence is negative with be, so the agreeing answer is Neither am I.",
+   "ar": "الجملة منفية بـ be، فالرد المتفق Neither am I."
+  }
+ },
+ {
+  "q": "I don't have a car. Which answer agrees?",
+  "o": ["Neither do I", "Neither am I", "So do I", "So have I"],
+  "a": 0,
+  "why": {
+   "en": "The sentence is negative with do, so the answer is Neither do I.",
+   "ar": "الجملة منفية بـ do، فالرد Neither do I."
+  }
+ },
+ {
+  "q": "I can't swim. Which answer agrees?",
+  "o": ["Neither can I", "Neither do I", "So can I", "Neither am I"],
+  "a": 0,
+  "why": {
+   "en": "The sentence is negative with can, so the answer is Neither can I.",
+   "ar": "الجملة منفية بـ can، فالرد Neither can I."
+  }
+ },
+ {
+  "q": "I have a brother. Which answer agrees?",
+  "o": ["So do I", "So have I", "So am I", "Neither do I"],
+  "a": 0,
+  "why": {
+   "en": "Have here is an ordinary verb in the present simple, so the answer is So do I.",
+   "ar": "have هنا فعل عادي في المضارع البسيط، فالرد So do I."
+  }
+ },
+ {
+  "q": "I'm not from Cairo. Which answer agrees?",
+  "o": ["Neither am I", "Neither do I", "So am I", "Me too"],
+  "a": 0,
+  "why": {
+   "en": "The sentence is negative with be, so the answer is Neither am I.",
+   "ar": "الجملة منفية بـ be، فالرد Neither am I."
+  }
+ },
+ {
+  "q": "I like football. Which answer agrees?",
+  "o": ["So do I", "So am I", "Neither do I", "So like I"],
+  "a": 0,
+  "why": {
+   "en": "Like is an ordinary verb, so the answer uses do: So do I.",
+   "ar": "like فعل عادي، فالرد بيستخدم do: So do I."
+  }
+ },
+ {
+  "q": "I don't eat meat. Which answer agrees?",
+  "o": ["Neither do I", "Neither am I", "So do I", "Me too"],
+  "a": 0,
+  "why": {
+   "en": "The sentence is negative with do, so the answer is Neither do I.",
+   "ar": "الجملة منفية بـ do، فالرد Neither do I."
+  }
+ }
+ ] },
+
  { id: 'clip2', type: 'clip', src: 'audio',
  title: { en: 'The recording: Miranda answers six questions', ar: 'التسجيل: ميراندا بتجاوب ست أسئلة' },
  lead: { en: 'The recording. Miranda answers six questions about herself: her favourite season, music, going out on weeknights, pets, her family and her weekends. Listen for the questions she is answering, because the questions themselves are this session\'s next activity.', ar: 'التسجيل نفسه. ميراندا بتجاوب ست أسئلة عن نفسها: الفصل المفضل، والموسيقى، والخروج في أيام الأسبوع، والحيوانات، وعيلتها، والويك إند. اسمع هي بتجاوب على أنهي أسئلة، لأن الأسئلة نفسها هي نشاط الجلسة اللي بعد كده.' },
