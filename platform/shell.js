@@ -101,7 +101,7 @@
   });
   const t = (k, v) => {
     let s = (T[L()] && T[L()][k]) || (T.en[k] || k);
-    if (v) Object.keys(v).forEach((x) => { s = s.replace('{' + x + '}', v[x]); });
+    if (v) Object.keys(v).forEach((x) => { s = s.split('{' + x + '}').join(v[x]); });
     return s;
   };
   SH.t = t;
