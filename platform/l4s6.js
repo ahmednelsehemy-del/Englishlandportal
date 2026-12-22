@@ -1560,194 +1560,209 @@ window.RETRIEVAL = {
   "ar": "لغة من جلسات ومستويات فاتت، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
  },
  "pools": {
-  "d1": {
-   "from": {
-    "en": "L4S5, L4S4",
-    "ar": "جلسات فاتت"
-   },
-   "items": [
-    {
-     "id": "l4s5-l4s4-l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l4s5-l4s4-l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
-    },
-    {
-     "id": "l4s5-l4s4-l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g3",
-     "q": "A crêpe is kind of ___ a pancake.",
-     "o": [
-      "like",
-      "as",
-      "of",
-      "from"
-     ],
-     "a": 0,
-     "why": {
-      "en": "The fixed phrase is kind of like.",
-      "ar": "العبارة الثابتة هي kind of like."
-     }
-    },
-    {
-     "id": "l4s4-l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    }
-   ]
+ "d1": {
+  "from": {
+   "en": "L4S5",
+   "ar": "جلسات قريبة"
   },
-  "d3": {
-   "from": {
-    "en": "L4S3, L4S2",
-    "ar": "جلسات أقدم"
-   },
-   "items": [
-    {
-     "id": "l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l4s3-l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
-    },
-    {
-     "id": "l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
+  "items": [
+   {
+    "id": "l4s6-r1",
+    "q": "I ___ eight cups of coffee a day.",
+    "o": [
+     "drink",
+     "am drinking",
+     "drinks",
+     "drinking"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A habit that is always true takes the simple present: I drink.",
+     "ar": "العادة الثابتة بتاخد المضارع البسيط: I drink."
     }
-   ]
+   },
+   {
+    "id": "l4s6-r2",
+    "q": "These days I ___ more water.",
+    "o": [
+     "am drinking",
+     "drink",
+     "drinks",
+     "drank"
+    ],
+    "a": 0,
+    "why": {
+     "en": "These days is a temporary period, so the continuous: am drinking.",
+     "ar": "these days فترة مؤقتة، فبنستخدم المضارع المستمر: am drinking."
+    }
+   },
+   {
+    "id": "l4s6-r3",
+    "q": "I ___ coffee last year. I drink water now.",
+    "o": [
+     "gave up",
+     "give up",
+     "gave in",
+     "give off"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The past of give up is gave up: I stopped drinking it.",
+     "ar": "ماضي give up هو gave up: بطلت أشربه."
+    }
+   },
+   {
+    "id": "l4s6-r4",
+    "q": "She ___ goes to the gym — maybe once a month.",
+    "o": [
+     "hardly ever",
+     "always",
+     "usually",
+     "often"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Once a month is almost never: hardly ever.",
+     "ar": "مرة في الشهر يعني تقريباً أبداً: hardly ever."
+    }
+   }
+  ]
+ },
+ "d3": {
+  "from": {
+   "en": "L4S4",
+   "ar": "جلسات أقدم"
   },
-  "d6": {
-   "from": {
-    "en": "L4S1, L3S7",
-    "ar": "مستويات أقدم"
-   },
-   "items": [
-    {
-     "id": "l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
-    },
-    {
-     "id": "l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
+  "items": [
+   {
+    "id": "l4s6-r5",
+    "q": "___ do you do for a living?",
+    "o": [
+     "What",
+     "Where",
+     "Who",
+     "Which"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The fixed question about a job is What do you do for a living?",
+     "ar": "السؤال الثابت عن الشغل هو What do you do for a living?"
     }
-   ]
-  }
+   },
+   {
+    "id": "l4s6-r6",
+    "q": "What line of work ___ you in?",
+    "o": [
+     "are",
+     "do",
+     "is",
+     "be"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The phrase is be in a line of work, so it is are you in.",
+     "ar": "التعبير be in a line of work، فبنقول are you in."
+    }
+   },
+   {
+    "id": "l4s6-r7",
+    "q": "He only works three days a week, so he has a ___ job.",
+    "o": [
+     "part-time",
+     "full-time",
+     "nine-to-five",
+     "self-employed"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Three days a week is part-time.",
+     "ar": "تلات أيام في الأسبوع يبقى part-time."
+    }
+   }
+  ]
+ },
+ "d6": {
+  "from": {
+   "en": "L4S3, L4S2, L4S1",
+   "ar": "جلسات أقدم"
+  },
+  "items": [
+   {
+    "id": "l4s6-r8",
+    "q": "— Can you swim? — ___",
+    "o": [
+     "Yes, I can",
+     "Yes, I do",
+     "Yes, I am",
+     "Yes, can I"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A short answer to a can question repeats can.",
+     "ar": "الرد المختصر على سؤال بـ can بياخد can."
+    }
+   },
+   {
+    "id": "l4s6-r9",
+    "q": "___ she work in a shop?",
+    "o": [
+     "Does",
+     "Do",
+     "Is",
+     "Are"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Work is a main verb and she takes does.",
+     "ar": "work فعل أساسي، ومع she بنقول does."
+    }
+   },
+   {
+    "id": "l4s6-r10",
+    "q": "___ you from a big family?",
+    "o": [
+     "Are",
+     "Do",
+     "Does",
+     "Is"
+    ],
+    "a": 0,
+    "why": {
+     "en": "From a family uses be, and with you it is are.",
+     "ar": "السؤال عن الأصل بـ be، ومع you بنقول are."
+    }
+   },
+   {
+    "id": "l4s6-r11",
+    "q": "— I'm not a full-time student. — ___",
+    "o": [
+     "Neither am I",
+     "So am I",
+     "I do too",
+     "Me too"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Agreeing with a negative sentence with be takes Neither am I.",
+     "ar": "الموافقة على نفي بـ be بتاخد Neither am I."
+    }
+   },
+   {
+    "id": "l4s6-r12",
+    "q": "Last night we ___ dinner at home.",
+    "o": [
+     "cooked",
+     "cook",
+     "cooking",
+     "cooks"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Last night is past, so the verb takes -ed: cooked.",
+     "ar": "last night ماضي، فالفعل بياخد -ed: cooked."
+    }
+   }
+  ]
  }
+}
 };
