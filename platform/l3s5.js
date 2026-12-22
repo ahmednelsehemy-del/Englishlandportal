@@ -1932,194 +1932,209 @@ window.RETRIEVAL = {
   "ar": "لغة من جلسات ومستويات فاتت، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
  },
  "pools": {
-  "d1": {
-   "from": {
-    "en": "L3S4, L3S3",
-    "ar": "جلسات فاتت"
-   },
-   "items": [
-    {
-     "id": "l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
-    },
-    {
-     "id": "l3s4-l3s3-g3",
-     "q": "A crêpe is kind of ___ a pancake.",
-     "o": [
-      "like",
-      "as",
-      "of",
-      "from"
-     ],
-     "a": 0,
-     "why": {
-      "en": "The fixed phrase is kind of like.",
-      "ar": "العبارة الثابتة هي kind of like."
-     }
-    },
-    {
-     "id": "l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    }
-   ]
+ "d1": {
+  "from": {
+   "en": "L3S4",
+   "ar": "جلسات قريبة"
   },
-  "d3": {
-   "from": {
-    "en": "L3S2, L3S1",
-    "ar": "جلسات أقدم"
-   },
-   "items": [
-    {
-     "id": "l3s2-l3s1-l2s7-g1",
-     "q": "I ___ wear a suit to work. It is the rule.",
-     "o": [
-      "have to",
-      "has to",
-      "having to",
-      "am have to"
-     ],
-     "a": 0,
-     "why": {
-      "en": "I takes have to: I have to wear a suit.",
-      "ar": "I تأخذ have to: I have to wear a suit."
-     }
-    },
-    {
-     "id": "l3s2-l3s1-l2s7-g2",
-     "q": "She ___ wear a uniform at her school.",
-     "o": [
-      "has to",
-      "have to",
-      "haves to",
-      "is have to"
-     ],
-     "a": 0,
-     "why": {
-      "en": "She takes has to.",
-      "ar": "she تأخذ has to."
-     }
-    },
-    {
-     "id": "l3s1-l2s7-g1",
-     "q": "I ___ wear a suit to work. It is the rule.",
-     "o": [
-      "have to",
-      "has to",
-      "having to",
-      "am have to"
-     ],
-     "a": 0,
-     "why": {
-      "en": "I takes have to: I have to wear a suit.",
-      "ar": "I تأخذ have to: I have to wear a suit."
-     }
-    },
-    {
-     "id": "l3s1-l2s7-g2",
-     "q": "She ___ wear a uniform at her school.",
-     "o": [
-      "has to",
-      "have to",
-      "haves to",
-      "is have to"
-     ],
-     "a": 0,
-     "why": {
-      "en": "She takes has to.",
-      "ar": "she تأخذ has to."
-     }
+  "items": [
+   {
+    "id": "l3s5-r1",
+    "q": "___ she study for the exam yesterday?",
+    "o": [
+     "Did",
+     "Does",
+     "Was",
+     "Is"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Study is a main verb, so the past question starts with Did.",
+     "ar": "study فعل أساسي، فالسؤال في الماضي يبدأ بـ Did."
     }
-   ]
+   },
+   {
+    "id": "l3s5-r2",
+    "q": "We ___ the house last Saturday.",
+    "o": [
+     "cleaned",
+     "clean",
+     "cleaning",
+     "cleans"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Last Saturday is past, so the verb takes -ed: cleaned.",
+     "ar": "last Saturday ماضي، فالفعل بياخد -ed: cleaned."
+    }
+   },
+   {
+    "id": "l3s5-r3",
+    "q": "He ___ practise the flute. He was at work.",
+    "o": [
+     "didn't",
+     "doesn't",
+     "don't",
+     "wasn't"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The negative of a past main verb is didn't, and practise stays practise.",
+     "ar": "النفي في الماضي بـ didn't، وpractise تفضل زي ما هي."
+    }
+   },
+   {
+    "id": "l3s5-r4",
+    "q": "They ___ dinner for ten people last night.",
+    "o": [
+     "cooked",
+     "cook",
+     "cooking",
+     "cooks"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Last night is past, so the verb takes -ed: cooked.",
+     "ar": "last night ماضي، فالفعل بياخد -ed: cooked."
+    }
+   }
+  ]
+ },
+ "d3": {
+  "from": {
+   "en": "L3S3",
+   "ar": "جلسات أقدم"
   },
-  "d6": {
-   "from": {
-    "en": "L2S7, L2S6",
-    "ar": "مستويات أقدم"
-   },
-   "items": [
-    {
-     "id": "l2s7-g1",
-     "q": "I ___ wear a suit to work. It is the rule.",
-     "o": [
-      "have to",
-      "has to",
-      "having to",
-      "am have to"
-     ],
-     "a": 0,
-     "why": {
-      "en": "I takes have to: I have to wear a suit.",
-      "ar": "I تأخذ have to: I have to wear a suit."
-     }
-    },
-    {
-     "id": "l2s7-g2",
-     "q": "She ___ wear a uniform at her school.",
-     "o": [
-      "has to",
-      "have to",
-      "haves to",
-      "is have to"
-     ],
-     "a": 0,
-     "why": {
-      "en": "She takes has to.",
-      "ar": "she تأخذ has to."
-     }
-    },
-    {
-     "id": "l2s6-g1",
-     "q": "Look! She ___ TV.",
-     "o": [
-      "is watching",
-      "watches",
-      "watching",
-      "is watch"
-     ],
-     "a": 0,
-     "why": {
-      "en": "Something happening now: she is watching.",
-      "ar": "شيء يحدث الآن: she is watching."
-     }
+  "items": [
+   {
+    "id": "l3s5-r5",
+    "q": "A sandwich is a kind of ___.",
+    "o": [
+     "snack",
+     "drink",
+     "soup",
+     "dessert"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A sandwich is food you eat between meals: a kind of snack.",
+     "ar": "الساندويتش أكل بين الوجبات: a kind of snack."
     }
-   ]
-  }
+   },
+   {
+    "id": "l3s5-r6",
+    "q": "The guitar is a kind of ___.",
+    "o": [
+     "instrument",
+     "snack",
+     "drink",
+     "dessert"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A guitar is something you play music on: an instrument.",
+     "ar": "الجيتار آلة موسيقية: instrument."
+    }
+   },
+   {
+    "id": "l3s5-r7",
+    "q": "This bread is kind of ___ a cake. It is sweet.",
+    "o": [
+     "like",
+     "as",
+     "of",
+     "from"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The fixed phrase is kind of like.",
+     "ar": "التعبير الثابت هو kind of like."
+    }
+   },
+   {
+    "id": "l3s5-r8",
+    "q": "Bread is a kind of ___.",
+    "o": [
+     "food",
+     "drink",
+     "dessert",
+     "instrument"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Bread is something you eat, so it is food.",
+     "ar": "العيش أكل، فهو food."
+    }
+   }
+  ]
+ },
+ "d6": {
+  "from": {
+   "en": "L3S2, L3S1",
+   "ar": "جلسات أقدم"
+  },
+  "items": [
+   {
+    "id": "l3s5-r9",
+    "q": "In Thailand most people speak ___.",
+    "o": [
+     "Thai",
+     "Thailand",
+     "a Thai",
+     "Thais"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The language is Thai; Thailand is the country.",
+     "ar": "اللغة هي Thai، وThailand هي البلد."
+    }
+   },
+   {
+    "id": "l3s5-r10",
+    "q": "Thai food is often ___.",
+    "o": [
+     "spicy",
+     "spice",
+     "a spice",
+     "spicier"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The adjective is spicy: the food is spicy.",
+     "ar": "الصفة هي spicy: الأكل spicy."
+    }
+   },
+   {
+    "id": "l3s5-r11",
+    "q": "___ take the ferry. It is faster.",
+    "o": [
+     "Let's",
+     "Let",
+     "Lets",
+     "We let's"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A suggestion with let us is Let's.",
+     "ar": "الاقتراح بـ Let's."
+    }
+   },
+   {
+    "id": "l3s5-r12",
+    "q": "It is raining. You ___ go sightseeing without an umbrella.",
+    "o": [
+     "can't",
+     "can",
+     "don't can",
+     "not can"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Without an umbrella you are not able: can't.",
+     "ar": "من غير شمسية مش قادر: can't."
+    }
+   }
+  ]
  }
+}
 };
