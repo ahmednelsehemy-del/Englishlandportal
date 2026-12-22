@@ -269,19 +269,24 @@
     const pools = ['d1', 'd3', 'd6'].filter((k) => R.pools[k] && R.pools[k].items.length);
     const want = { d1: 3, d3: 3, d6: 2 };
     const picked = [];
+    /* one item per question. The pools carry the same sentence under several ids, and a set that asks
+       the same thing five times is not spaced retrieval. Distinct by the question's own words, not its id. */
+    const qkey = (x) => String(x.q || '').replace(/\s+/g, ' ').trim().toLowerCase();
+    const seen = {};
+    const take = (x) => { const qk = qkey(x); if (!qk || seen[qk]) return false; seen[qk] = 1; picked.push(x); return true; };
     /* a wrong answer from last time goes to the front of its own pool */
     pools.forEach((k) => {
       const pool = R.pools[k].items;
       const back = (st.wrong || []).filter((id) => pool.some((x) => x.id === id)).map((id) => pool.find((x) => x.id === id));
       const rest = shuffle(pool.filter((x) => back.indexOf(x) < 0), Date.now() + k.length);
-      picked.push.apply(picked, back.concat(rest).slice(0, want[k] || 2));
+      let n = 0;
+      back.concat(rest).forEach((x) => { if (n < (want[k] || 2) && take(x)) n++; });
     });
     /* a student early in the course has few distances, so a thin set is topped up from the pools that do
-       exist rather than leaving him with three questions */
+       exist. A pool smaller than the set is served once, never repeated. */
     if (picked.length < 8) {
-      const have = picked.map((x) => x.id);
       pools.forEach((k) => {
-        R.pools[k].items.forEach((x) => { if (picked.length < 8 && have.indexOf(x.id) < 0) { picked.push(x); have.push(x.id); } });
+        R.pools[k].items.forEach((x) => { if (picked.length < 8) take(x); });
       });
     }
     const items = shuffle(picked, Date.now()).slice(0, RET_SHOW);

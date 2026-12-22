@@ -1538,14 +1538,14 @@ window.RETRIEVAL = {
      "q": "Kimbap is a kind of ___.",
      "o": [
       "snack",
-      "a snack",
-      "snacks",
-      "the snack"
+      "drink",
+      "fruit",
+      "season"
      ],
      "a": 0,
      "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
+      "en": "Kimbap is rice and vegetables rolled in seaweed: a kind of snack.",
+      "ar": "الكيمباب أكل خفيف: a kind of snack."
      }
     },
     {
@@ -1553,14 +1553,14 @@ window.RETRIEVAL = {
      "q": "A crêpe is a kind of ___.",
      "o": [
       "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
+      "drink",
+      "fruit",
+      "season"
      ],
      "a": 0,
      "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
+      "en": "A crêpe is a thin sweet pancake: a kind of dessert.",
+      "ar": "الكريب نوع من الحلويات: a kind of dessert."
      }
     },
     {
@@ -1583,14 +1583,14 @@ window.RETRIEVAL = {
      "q": "Kimbap is a kind of ___.",
      "o": [
       "snack",
-      "a snack",
-      "snacks",
-      "the snack"
+      "drink",
+      "fruit",
+      "season"
      ],
      "a": 0,
      "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
+      "en": "Kimbap is rice and vegetables rolled in seaweed: a kind of snack.",
+      "ar": "الكيمباب أكل خفيف: a kind of snack."
      }
     }
    ]
@@ -1606,14 +1606,14 @@ window.RETRIEVAL = {
      "q": "Kimbap is a kind of ___.",
      "o": [
       "snack",
-      "a snack",
-      "snacks",
-      "the snack"
+      "drink",
+      "fruit",
+      "season"
      ],
      "a": 0,
      "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
+      "en": "Kimbap is rice and vegetables rolled in seaweed: a kind of snack.",
+      "ar": "الكيمباب أكل خفيف: a kind of snack."
      }
     },
     {
@@ -1621,14 +1621,14 @@ window.RETRIEVAL = {
      "q": "A crêpe is a kind of ___.",
      "o": [
       "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
+      "drink",
+      "fruit",
+      "season"
      ],
      "a": 0,
      "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
+      "en": "A crêpe is a thin sweet pancake: a kind of dessert.",
+      "ar": "الكريب نوع من الحلويات: a kind of dessert."
      }
     },
     {
@@ -1636,14 +1636,14 @@ window.RETRIEVAL = {
      "q": "Kimbap is a kind of ___.",
      "o": [
       "snack",
-      "a snack",
-      "snacks",
-      "the snack"
+      "drink",
+      "fruit",
+      "season"
      ],
      "a": 0,
      "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
+      "en": "Kimbap is rice and vegetables rolled in seaweed: a kind of snack.",
+      "ar": "الكيمباب أكل خفيف: a kind of snack."
      }
     },
     {
@@ -1651,14 +1651,14 @@ window.RETRIEVAL = {
      "q": "A crêpe is a kind of ___.",
      "o": [
       "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
+      "drink",
+      "fruit",
+      "season"
      ],
      "a": 0,
      "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
+      "en": "A crêpe is a thin sweet pancake: a kind of dessert.",
+      "ar": "الكريب نوع من الحلويات: a kind of dessert."
      }
     }
    ]
@@ -1674,14 +1674,14 @@ window.RETRIEVAL = {
      "q": "Kimbap is a kind of ___.",
      "o": [
       "snack",
-      "a snack",
-      "snacks",
-      "the snack"
+      "drink",
+      "fruit",
+      "season"
      ],
      "a": 0,
      "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
+      "en": "Kimbap is rice and vegetables rolled in seaweed: a kind of snack.",
+      "ar": "الكيمباب أكل خفيف: a kind of snack."
      }
     },
     {
@@ -1689,14 +1689,14 @@ window.RETRIEVAL = {
      "q": "A crêpe is a kind of ___.",
      "o": [
       "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
+      "drink",
+      "fruit",
+      "season"
      ],
      "a": 0,
      "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
+      "en": "A crêpe is a thin sweet pancake: a kind of dessert.",
+      "ar": "الكريب نوع من الحلويات: a kind of dessert."
      }
     },
     {
