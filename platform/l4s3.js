@@ -1360,194 +1360,209 @@ window.RETRIEVAL = {
   "ar": "لغة من جلسات ومستويات فاتت، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."
  },
  "pools": {
-  "d1": {
-   "from": {
-    "en": "L4S2, L4S1",
-    "ar": "جلسات فاتت"
-   },
-   "items": [
-    {
-     "id": "l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
-    },
-    {
-     "id": "l4s2-l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g3",
-     "q": "A crêpe is kind of ___ a pancake.",
-     "o": [
-      "like",
-      "as",
-      "of",
-      "from"
-     ],
-     "a": 0,
-     "why": {
-      "en": "The fixed phrase is kind of like.",
-      "ar": "العبارة الثابتة هي kind of like."
-     }
-    },
-    {
-     "id": "l4s1-l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    }
-   ]
+ "d1": {
+  "from": {
+   "en": "L4S2",
+   "ar": "جلسات قريبة"
   },
-  "d3": {
-   "from": {
-    "en": "L3S7, L3S6",
-    "ar": "جلسات أقدم"
-   },
-   "items": [
-    {
-     "id": "l3s7-l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l3s7-l3s6-l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
-    },
-    {
-     "id": "l3s6-l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l3s6-l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
+  "items": [
+   {
+    "id": "l4s3-r1",
+    "q": "— Are you a student? — ___",
+    "o": [
+     "Yes, I am",
+     "Yes, I do",
+     "Yes, I'm",
+     "Yes, I be"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A short answer to a be question repeats am, and it is never shortened.",
+     "ar": "الرد المختصر على سؤال بـ be بياخد am، ومابنختصرهاش."
     }
-   ]
+   },
+   {
+    "id": "l4s3-r2",
+    "q": "— Do you work here? — ___",
+    "o": [
+     "Yes, I do",
+     "Yes, I am",
+     "Yes, I work",
+     "Yes, do I"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A short answer to a do question repeats do.",
+     "ar": "الرد المختصر على سؤال بـ do بياخد do."
+    }
+   },
+   {
+    "id": "l4s3-r3",
+    "q": "— Do you like coffee? — ___, I prefer tea.",
+    "o": [
+     "Actually",
+     "By the way",
+     "Too",
+     "Either"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Actually corrects what was just said.",
+     "ar": "actually بتصحح الكلام اللي اتقال."
+    }
+   },
+   {
+    "id": "l4s3-r4",
+    "q": "___ the way, is this seat free?",
+    "o": [
+     "By",
+     "In",
+     "On",
+     "At"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The fixed phrase is by the way.",
+     "ar": "التعبير الثابت هو by the way."
+    }
+   }
+  ]
+ },
+ "d3": {
+  "from": {
+   "en": "L4S1",
+   "ar": "جلسات أقدم"
   },
-  "d6": {
-   "from": {
-    "en": "L3S5, L3S4",
-    "ar": "مستويات أقدم"
-   },
-   "items": [
-    {
-     "id": "l3s5-l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
-    },
-    {
-     "id": "l3s5-l3s4-l3s3-g2",
-     "q": "A crêpe is a kind of ___.",
-     "o": [
-      "dessert",
-      "a dessert",
-      "desserts",
-      "the dessert"
-     ],
-     "a": 0,
-     "why": {
-      "en": "No article after a kind of.",
-      "ar": "بدون أداة بعد a kind of."
-     }
-    },
-    {
-     "id": "l3s4-l3s3-g1",
-     "q": "Kimbap is a kind of ___.",
-     "o": [
-      "snack",
-      "a snack",
-      "snacks",
-      "the snack"
-     ],
-     "a": 0,
-     "why": {
-      "en": "After a kind of the group word takes no article: a kind of snack.",
-      "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack."
-     }
+  "items": [
+   {
+    "id": "l4s3-r5",
+    "q": "___ she from Egypt?",
+    "o": [
+     "Is",
+     "Does",
+     "Do",
+     "Are"
+    ],
+    "a": 0,
+    "why": {
+     "en": "From a country uses be, and she takes is.",
+     "ar": "السؤال عن البلد بـ be، ومع she بنقول is."
     }
-   ]
-  }
+   },
+   {
+    "id": "l4s3-r6",
+    "q": "— I'm not a student. — ___",
+    "o": [
+     "Neither am I",
+     "So am I",
+     "I do too",
+     "Me too"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Agreeing with a negative sentence with be takes Neither am I.",
+     "ar": "الموافقة على نفي بـ be بتاخد Neither am I."
+    }
+   },
+   {
+    "id": "l4s3-r7",
+    "q": "___ you have any brothers or sisters?",
+    "o": [
+     "Do",
+     "Are",
+     "Does",
+     "Is"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Have is a main verb and you takes do.",
+     "ar": "have فعل أساسي، ومع you بنقول do."
+    }
+   }
+  ]
+ },
+ "d6": {
+  "from": {
+   "en": "L3S7, L3S6",
+   "ar": "جلسات أقدم"
+  },
+  "items": [
+   {
+    "id": "l4s3-r8",
+    "q": "___ you tired after the trip?",
+    "o": [
+     "Were",
+     "Was",
+     "Did",
+     "Are"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The past of be with you is were.",
+     "ar": "الماضي بتاع be مع you هو were."
+    }
+   },
+   {
+    "id": "l4s3-r9",
+    "q": "He ___ watch the movie. He was tired.",
+    "o": [
+     "didn't",
+     "doesn't",
+     "don't",
+     "wasn't"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The negative of a past main verb is didn't.",
+     "ar": "النفي في الماضي بـ didn't."
+    }
+   },
+   {
+    "id": "l4s3-r10",
+    "q": "In Italy most people speak ___.",
+    "o": [
+     "Italian",
+     "Italy",
+     "an Italian",
+     "Italians"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The language is Italian; Italy is the country.",
+     "ar": "اللغة هي Italian، وItaly هي البلد."
+    }
+   },
+   {
+    "id": "l4s3-r11",
+    "q": "The guitar is a kind of ___.",
+    "o": [
+     "instrument",
+     "snack",
+     "drink",
+     "dessert"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A guitar is something you play music on: an instrument.",
+     "ar": "الجيتار آلة موسيقية: instrument."
+    }
+   },
+   {
+    "id": "l4s3-r12",
+    "q": "___ take the ferry. It is faster.",
+    "o": [
+     "Let's",
+     "Let",
+     "Lets",
+     "We let's"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A suggestion with let us is Let's.",
+     "ar": "الاقتراح بـ Let's."
+    }
+   }
+  ]
  }
+}
 };
