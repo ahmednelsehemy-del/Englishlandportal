@@ -1,57 +1,65 @@
 LEVEL 7 SESSION 2 - ALWAYS DOING SOMETHING
-Audio scripts. Nothing below is recorded yet.
+Audio scripts. Recorded: the listening, the six slow clips and the preparation
+video are in platform/ and every window below is measured from the recording.
+This file is final; no re-record is pending.
 
 VOICES
 Voice A - Nour, a woman in her twenties, amused, talks fast.
 Voice B - Hassan, her colleague, calm, asks the questions.
 They are in the office kitchen at lunch, with other colleagues in and out of
 the room; nobody is alone at any point.
-Natural speed for the listening; the slow clips at 75 per cent of that
-speed with the pitch kept, same voices.
 
-The listening answers the deck's own question for its listening page: what
-is the new flatmate like? It uses the session's own structure, always with a
+The listening answers the deck's own question for its listening page: what is
+the new flatmate like? It uses the session's own structure, always with a
 continuous verb for a habit that happens too often, and the session's
 qualities: easygoing, disorganised, generous, funny, unreliable.
 
-The timings are my estimates. Replace them with the measured ones when the
-recording exists and send them to me: the platform plays a single line by
-these numbers, so a wrong window cuts a sentence.
+TWO SETTLED POINTS
+1. Line l08 is written "she is always losing her keys" and the voice says
+   "she's". The learner shadows what they hear, so the displayed text of l08 and
+   of shadow line s03 is "she's", in the listening transcript and on the card.
+   No re-record, and it is not smoothed to "she is".
+2. "organised" keeps the s everywhere. The platform is British throughout.
 
 =====================================================================
 CLIP 1 - the listening recording
-file: l7s2-listen.mp3        (mono, 24 kHz, 64 kbps, about 90 seconds)
+file: l7s2-listen.mp3        (24 kHz mono 64 kbps, 62.42 seconds)
 =====================================================================
-00:00.00 - 00:06.00  B: So how is the new flat working out? You have three people there now.
-00:06.00 - 00:12.50  A: Four, with me. And the new one is a nice surprise, actually.
-00:12.50 - 00:18.00  B: What is she like?
-00:18.00 - 00:24.50  A: Easygoing. She is always laughing at something, and she never complains about the mess.
-00:24.50 - 00:30.00  B: That is better than the last one.
-00:30.00 - 00:36.50  A: Much better. The last one was always leaving her plates in the sink and then saying it was not her.
-00:36.50 - 00:42.00  B: And the new one? Is she organised?
-00:42.00 - 00:48.50  A: Not at all. She is always losing her keys, and she is always asking me what day it is.
-00:48.50 - 00:54.00  B: So she is disorganised, but easygoing.
-00:54.00 - 01:00.50  A: Exactly. And generous: she is always buying things for the flat and never asking for the money.
-01:00.50 - 01:06.00  B: What does she do?
-01:06.00 - 01:12.00  A: She teaches music. That is why she is always singing in the kitchen, even at seven in the morning.
-01:12.00 - 01:17.00  B: I would find that difficult.
-01:17.00 - 01:22.00  A: You would. You are always complaining about noise.
+00:02.00 - 00:06.59  B: So how is the new flat working out? You have three people there now.
+00:07.09 - 00:10.85  A: Four, with me. And the new one is a nice surprise, actually.
+00:11.85 - 00:13.37  B: What is she like?
+00:13.87 - 00:18.75  A: Easygoing. She is always laughing at something, and she never complains about the mess.
+00:19.25 - 00:21.36  B: That is better than the last one.
+00:21.86 - 00:26.63  A: Much better. The last one was always leaving her plates in the sink and then saying it was not her.
+00:27.63 - 00:30.89  B: And the new one? Is she organised?
+00:31.39 - 00:37.21  A: Not at all. She's always losing her keys, and she's always asking me what day it is.
+00:37.71 - 00:41.44  B: So she is disorganised, but easygoing.
+00:41.94 - 00:46.45  A: Exactly. And generous: she is always buying things for the flat and never asking for the money.
+00:47.45 - 00:48.53  B: What does she do?
+00:49.03 - 00:54.91  A: She teaches music. That is why she is always singing in the kitchen, even at seven in the morning.
+00:55.41 - 00:57.25  B: I would find that difficult.
+00:57.75 - 01:00.42  A: You would. You are always complaining about noise.
+
+2 s lead-in, 2 s tail, 0.5 s between turns, and 1.0 s at the three points
+where the topic turns over, after l02, after l06 and after l10.
 
 =====================================================================
 CLIP 2 - shadowing, one slow clip per line
-One line per clip, 75 per cent, pitch kept, same voice as the listening.
-The words must be identical to the listening.
+One line per clip, 1.33 speed, pitch kept, same voice as the listening.
+The words are identical to the listening, including "she's" in s03.
 =====================================================================
-l7s2-s01-slow.wav   A: Easygoing. She is always laughing at something, and she never complains about the mess.
-l7s2-s02-slow.wav   A: Much better. The last one was always leaving her plates in the sink and then saying it was not her.
-l7s2-s03-slow.wav   A: Not at all. She is always losing her keys, and she is always asking me what day it is.
-l7s2-s04-slow.wav   A: Exactly. And generous: she is always buying things for the flat and never asking for the money.
-l7s2-s05-slow.wav   A: She teaches music. That is why she is always singing in the kitchen, even at seven in the morning.
-l7s2-s06-slow.wav   A: You would. You are always complaining about noise.
+l7s2-s01-slow.wav   6.48 s   source l04   A: Easygoing. She is always laughing at something, and she never complains about the mess.
+l7s2-s02-slow.wav   6.29 s   source l06   A: Much better. The last one was always leaving her plates in the sink and then saying it was not her.
+l7s2-s03-slow.wav   7.75 s   source l08   A: Not at all. She's always losing her keys, and she's always asking me what day it is.
+l7s2-s04-slow.wav   5.78 s   source l10   A: Exactly. And generous: she is always buying things for the flat and never asking for the money.
+l7s2-s05-slow.wav   7.83 s   source l12   A: She teaches music. That is why she is always singing in the kitchen, even at seven in the morning.
+l7s2-s06-slow.wav   3.24 s   source l14   A: You would. You are always complaining about noise.
 
 =====================================================================
 CLIP 3 - the preparation video
-file: l7s2-prep.mp4          (about 50 seconds, one voice, with l7s2-prep-poster.jpg)
+file: l7s2-prep.mp4          (49.14 seconds, one voice, with l7s2-prep-poster.jpg)
+Six cards, edges in seconds: 0.0 / 6.0 / 12.5 / 17.67 / 25.0 / 39.5 / 49.17.
+The poster reads قبل الجلسة ٣ and "Before Session 3, habits, and how often".
 Session 3's language: the same always with a continuous verb, now with the
 words for how often, and the difference between a habit you accept and one
 that irritates you.
