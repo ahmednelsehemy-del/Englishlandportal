@@ -1,0 +1,69 @@
+LEVEL 6 SESSION 2 - A PAN ON FIRE
+Audio scripts. Nothing below is recorded yet.
+
+VOICES
+Voice A - Hugo, a man in his thirties, warm, tells a story against himself.
+Voice B - Salma, his sister, quick and amused, asks the questions.
+They are in their parents' kitchen on a Friday, and their mother and
+younger brother are in and out of the room; the two are never alone.
+Natural speed for the listening; the slow clips at 75 per cent of that
+speed with the pitch kept, same voices.
+
+The listening is written to the deck's own questions for its Hugo story:
+where Hugo was, who he was with, what they were doing, what happened, and
+how he solved the problem. The deck's slides carry no recording, so this
+script is the recording: the questions on the platform are written from it.
+
+The timings are my estimates. Replace them with the measured ones when the
+recording exists and send them to me: the platform plays a single line by
+these numbers, so a wrong window cuts a sentence.
+
+=====================================================================
+CLIP 1 - the listening recording
+file: l6s2-listen.mp3        (mono, 24 kHz, 64 kbps, about 95 seconds)
+=====================================================================
+00:00.00 - 00:06.80  B: Hugo. Tell them about the curry. Tell them all of it.
+00:06.80 - 00:14.60  A: Right. Last Friday I was cooking curry for the family, in this kitchen, and I was very pleased with myself.
+00:14.60 - 00:21.40  B: He was not pleased for long.
+00:21.40 - 00:30.00  A: I was not. I was cooking and talking on the phone at the same time. I was telling a friend about the recipe, and I was not watching the pan.
+00:30.00 - 00:37.80  B: And what were you doing while he was talking? We were all in the next room.
+00:37.80 - 00:46.60  A: They were setting the table. Then my mother said she could smell something, and I turned round, and the pan was black.
+00:46.60 - 00:53.20  B: The pan was black, the kitchen was full of smoke, and the curry was gone.
+00:53.20 - 01:01.00  A: The curry was gone. I opened every window in the flat, and my brother stood at the door and waved a towel.
+01:01.00 - 01:09.40  B: And then he solved it, in the way he solves everything.
+01:09.40 - 01:18.20  A: I ordered pizza. Four of them. We ate pizza at the table with the windows open and the smoke still going out.
+01:18.20 - 01:25.00  B: It was hilarious. My mother still tells the story at every family lunch.
+01:25.00 - 01:32.00  A: She tells it better than me. In her version the pan is on fire.
+
+=====================================================================
+CLIP 2 - shadowing, one slow clip per line
+One line per clip, 75 per cent, pitch kept, same voice as the listening.
+The words must be identical to the listening.
+=====================================================================
+l6s2-s01-slow.wav   A: Last Friday I was cooking curry for the family, in this kitchen, and I was very pleased with myself.
+l6s2-s02-slow.wav   A: I was telling a friend about the recipe, and I was not watching the pan.
+l6s2-s03-slow.wav   A: They were setting the table. Then my mother said she could smell something, and I turned round, and the pan was black.
+l6s2-s04-slow.wav   B: The pan was black, the kitchen was full of smoke, and the curry was gone.
+l6s2-s05-slow.wav   A: I opened every window in the flat, and my brother stood at the door and waved a towel.
+l6s2-s06-slow.wav   A: I ordered pizza. Four of them. We ate pizza at the table with the windows open and the smoke still going out.
+
+=====================================================================
+CLIP 3 - the preparation video
+file: l6s2-prep.mp4          (about 55 seconds, one voice, with l6s2-prep-poster.jpg)
+The same two tenses, one more job: telling a story with a problem and a
+solution. Nothing new is introduced, so the video is safe whatever the next
+deck covers.
+=====================================================================
+Voice A: Before next session, one more job for the same two tenses.
+(pause)
+Voice A: The past continuous holds the scene: I was cooking, they were setting
+the table, the windows were open.
+(pause)
+Voice A: The past simple carries the problem and the solution: the pan was
+black, I opened the windows, I ordered pizza.
+(pause)
+Voice A: And the words you will need are the words for food going wrong: to
+burn something, a burnt pan, smoke, hilarious, and to solve a problem.
+(pause)
+Voice A: Bring one story about food that went wrong, with a problem and a
+solution, and be ready to tell it in four sentences.
