@@ -165,7 +165,7 @@ window.PRACTICE = {
  gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
  gBody: { en: 'Grammar only: simple present against present continuous, the frequency words, and cut down on and give up.', ar: 'قواعد بس: المضارع البسيط مقابل المستمر، وكلمات التكرار، و cut down on و give up.' },
  vIntro: { en: 'Vocabulary questions', ar: 'أسئلة المفردات' },
- vBody: { en: 'Words only: health and habits from the recordings, and the aches and pains from.', ar: 'كلمات بس: الصحة والعادات من التسجيلات، والأوجاع من.' },
+ vBody: { en: 'Words only: health and habits from the recordings, and the aches and pains from the listen-and-repeat.', ar: 'كلمات بس: الصحة والعادات من التسجيلات، والأوجاع من.' },
  grammarIds: ['g1','g2','g3','g4','g5','g6','g7','g8','g9','g10','g11','g12'],
  vocabIds: ['v1','v2','v3','v4','v5','v6','v7','v8','v9','v10','v11','v12'],
  bank: [
