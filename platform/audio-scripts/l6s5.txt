@@ -14,43 +14,44 @@ The listening answers the deck's own question for its picture page: which
 one is Hayley? It describes three people so that one of them can be
 picked out, which is the describing skill the session teaches.
 
-The timings are my estimates. Replace them with the measured ones when the
-recording exists and send them to me: the platform plays a single line by
-these numbers, so a wrong window cuts a sentence.
+DELIVERED. The recording is 75.87 seconds and the windows below are measured
+from it. The platform plays a single line by these numbers.
 
 =====================================================================
 CLIP 1 - the listening recording
-file: l6s5-listen.mp3        (mono, 24 kHz, 64 kbps, about 95 seconds)
+file: l6s5-listen.mp3        DELIVERED, 75.87 seconds
 =====================================================================
-00:00.00 - 00:06.00  A: Hany, come and look at this photo. Which one is Hayley?
-00:06.00 - 00:11.00  B: I have only met her twice. Describe her to me.
-00:11.00 - 00:18.00  A: She is the tallest of the three women on the left. Long dark hair, and glasses.
-00:18.00 - 00:24.00  B: The one in the green dress, or the one next to her in blue?
-00:24.00 - 00:31.00  A: The green dress. She is thinner than the other two, and she is the only one laughing.
-00:31.00 - 00:37.00  B: I see her. She looks like our mother in that photo.
-00:37.00 - 00:44.00  A: She does. Same eyes. And she is the shortest of the three men on the right.
-00:44.00 - 00:50.00  B: Wait, now I am lost. Which men?
-00:50.00 - 00:57.00  A: Forget the men. Look at the woman in green again. Is that Hayley?
-00:57.00 - 01:03.00  B: That is Hayley. She is the one with the shortest hair, and she is wearing my jacket.
-01:03.00 - 01:09.00  C: I am here, you two. Stop looking at photos of me and say hello.
-01:09.00 - 01:15.00  A: Hayley! You are taller than I remembered, and your hair is much shorter.
-01:15.00 - 01:21.00  C: I cut it last month. Everybody says the same thing: you look different.
+00:02.00 - 00:06.24  A: Hany, come and look at this photo. Which one is Hayley?
+00:06.74 - 00:09.79  B: I have only met her twice. Describe her to me.
+00:10.79 - 00:17.50  A: She is the tallest of the three women on the left. Long dark hair, and glasses.
+00:18.00 - 00:20.67  B: The one in the green dress, or the one next to her in blue?
+00:21.17 - 00:27.73  A: The green dress. She is thinner than the other two, and she is the only one laughing.
+00:28.23 - 00:31.59  B: I see her. She looks like our mother in that photo.
+00:32.09 - 00:40.24  A: She does. Same eyes. And she is the shortest of the three men on the right.
+00:40.74 - 00:42.81  B: Wait, now I am lost. Which men?
+00:43.81 - 00:48.73  A: Forget the men. Look at the woman in green again. Is that Hayley?
+00:49.23 - 00:54.39  B: That is Hayley. She is the one with the shortest hair, and she is wearing my jacket.
+00:55.39 - 01:00.84  C: I am here, you two. Stop looking at photos of me and say hello.
+01:01.34 - 01:08.35  A: Hayley! You are taller than I remembered, and your hair is much shorter.
+01:08.85 - 01:13.87  C: I cut it last month. Everybody says the same thing: you look different.
 
 =====================================================================
 CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-l6s5-s01-slow.wav   A: She is the tallest of the three women on the left. Long dark hair, and glasses.
-l6s5-s02-slow.wav   A: The green dress. She is thinner than the other two, and she is the only one laughing.
-l6s5-s03-slow.wav   B: That is Hayley. She is the one with the shortest hair, and she is wearing my jacket.
-l6s5-s04-slow.wav   C: I am here, you two. Stop looking at photos of me and say hello.
-l6s5-s05-slow.wav   A: Hayley! You are taller than I remembered, and your hair is much shorter.
-l6s5-s06-slow.wav   C: I cut it last month. Everybody says the same thing: you look different.
+DELIVERED, one file per line. Every clip is a whole turn, so its window is the
+turn itself:
+l6s5-s01-slow.wav   10.79-17.50,  6.71 s  A: She is the tallest of the three women on the left. Long dark hair, and glasses.
+l6s5-s02-slow.wav   21.17-27.73,  6.56 s  A: The green dress. She is thinner than the other two, and she is the only one laughing.
+l6s5-s03-slow.wav   49.23-54.39,  5.16 s  B: That is Hayley. She is the one with the shortest hair, and she is wearing my jacket.
+l6s5-s04-slow.wav   55.39-60.84,  5.45 s  C: I am here, you two. Stop looking at photos of me and say hello.
+l6s5-s05-slow.wav   61.34-68.35,  7.01 s  A: Hayley! You are taller than I remembered, and your hair is much shorter.
+l6s5-s06-slow.wav   68.85-73.87,  5.02 s  C: I cut it last month. Everybody says the same thing: you look different.
 
 =====================================================================
 CLIP 3 - the preparation video
-file: l6s5-prep.mp4          (about 50 seconds, one voice, with l6s5-prep-poster.jpg)
+file: l6s5-prep.mp4          DELIVERED, 47.67 seconds, one voice, titled "Before Session 6", with l6s5-prep-poster.jpg
 Session 6's language: describing people in more detail, with the order of
 adjectives and the words for build, hair and age.
 =====================================================================
