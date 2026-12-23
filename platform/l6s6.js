@@ -6,9 +6,9 @@
    The listening (79.35 s), the six slow clips and the preparation video
    (41.67 s, "Before Session 7") are in this folder, and every window is measured
    from the recording. The preparation words have no clips yet, so wordsAudio is
-   off. The narration of this video says "did not used to" where it should say
-   "did not use to": the session's own quick check teaches the correct form, and
-   a replacement video is coming.
+   off. The narration of this video is final: spoken "did not use to" and "did
+   not used to" sound the same, so the spelling of that phrase lives on the card
+   only and nothing here is waiting on a new recording.
    Author: English Land builder <builder@englishlandacademy.info>
 */
 window.SESSION_KEY = 'l6s6';
