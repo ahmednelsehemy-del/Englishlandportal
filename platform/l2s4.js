@@ -177,7 +177,7 @@ window.PRACTICE = {
   "w": [
    "",
    "There's is for one thing, and this is two cafes.",
-   "There is is also for one thing.",
+   "There is'is also for one thing.",
    "It is would describe one thing, not two cafes that exist."
   ]
  },
@@ -365,7 +365,7 @@ window.PRACTICE = {
   "ar": "في السؤال يأتي الفعل أولاً: Is there a mall?",
   "w": [
    "",
-   "There is is a statement, and this sentence is a question.",
+   "There is'is a statement, and this sentence is a question.",
    "Are there is for two or more things, and this is one mall.",
    "Has there is not used to ask if something exists."
   ]
@@ -387,7 +387,7 @@ window.PRACTICE = {
   "w": [
    "",
    "Is there is for one thing, and clubs is plural.",
-   "There are is a statement, not a question.",
+   "There are'is a statement, not a question.",
    "Have there is not used to ask if something exists."
   ]
  },
@@ -692,7 +692,7 @@ window.PRACTICE = {
   "ar": "stores جمع: there are some nice stores.",
   "w": [
    "",
-   "There is is for one thing, and stores is plural.",
+   "There is'is for one thing, and stores is plural.",
    "A is singular and cannot come before plural stores.",
    "There have is not used to say something exists."
   ]

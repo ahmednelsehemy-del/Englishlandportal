@@ -540,7 +540,7 @@ window.PRACTICE = {
    "",
    "Im has no apostrophe. A contraction always keeps one.",
    "I'am puts the apostrophe in the wrong place. It replaces the a, not the space.",
-   "I is is wrong: I takes am."
+   "I is'is wrong: I takes am."
   ]
  },
  {
