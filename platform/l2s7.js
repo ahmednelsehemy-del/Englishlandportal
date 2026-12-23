@@ -1122,29 +1122,7 @@ window.SPEAKING = {
 };
 
 /* ---------- 7. SHADOWING ---------- */
-window.SHADOW = {
- minTakes: 1,
- audio: 'au-s7-media1.mp3',
- lines: [
- { id: 's01', slow: 'l2s7-s01-slow.wav', who: 'Kyoko', text: 'We do not have to wear uniforms at our school.',
- tip: { en: 'The reduction is the point: hafta, not have to, and UNIFORMS takes the stress.', ar: 'الاختصار هو الهدف: hafta لا have to، والنبر على UNIFORMS.' } },
- { id: 's02', slow: 'l2s7-s02-slow.wav', who: 'Kyoko', text: 'So I like to wear pants, a T-shirt, and sneakers.',
- tip: { en: 'Three items, one beat each, voice a little higher on the last.', ar: 'ثلاثة أشياء، نبضة لكل واحدة، والصوت أعلى قليلاً في الأخيرة.' } },
- { id: 's03', slow: 'l2s7-s03-slow.wav', start: 9.29, end: 13.92, who: 'Kyoko', text: 'My friend has to wear a uniform, and she hates it.',
- tip: { en: 'hafta again, and HATES is the word that carries the feeling.', ar: 'hafta مرة أخرى، و HATES هي الكلمة التي تحمل الشعور.' } },
- { id: 's04', slow: 'l2s7-s04-slow.wav', who: 'Emre', text: 'I have to wear a suit and tie to work.',
- tip: { en: 'Flat and tired; hafta runs into the rest without emphasis.', ar: 'مسطحة ومتعبة، و hafta تمشي مع بقية الجملة بلا تشديد.' } },
- { id: 's05', slow: 'l2s7-s05-slow.wav', who: 'Emre', text: 'After work, I just want to go home and put on jeans and an old sweater.',
- tip: { en: 'The relief is in the speed: the second half comes out faster and lighter.', ar: 'الراحة في السرعة: النصف الثاني يخرج أسرع وأخف.' } },
- { id: 's06', slow: 'l2s7-s06-slow.wav', start: 21.71, end: 23.37, who: 'Emre', text: 'You know, something comfortable.',
- tip: { en: 'You know is a filler, said low and quick; COMFORTABLE is long and warm.', ar: 'You know حشو يُقال منخفضاً وسريعاً، و COMFORTABLE طويلة ودافئة.' } },
- { id: 's07', slow: 'l2s7-s07-slow.wav', who: 'Bethany', text: 'My boss likes to wear designer clothes, so I need to look good, too.',
- tip: { en: 'Brisk and sure; DESIGNER gets the stress and too lifts the end.', ar: 'سريعة وواثقة، والنبر على DESIGNER و too ترفع النهاية.' } },
- { id: 's08', slow: 'l2s7-s08-slow.wav', who: 'Bethany', text: 'I usually wear a nice skirt or dressy pants with a silk blouse and a jacket.',
- tip: { en: 'A long list said in one breath; silk and jacket are the two clear beats.', ar: 'قائمة طويلة في نفس واحد، و silk و jacket نبضتان واضحتان.' } }
- ],
- src: { en: 'The recording is the wanna and hafta practice.', ar: 'التسجيل هو تدريب wanna وhafta من الجلسة.' }
-};
+window.SHADOW = {"minTakes":1,"audio":"au-s7-media1.mp3","lines":[{"id":"s01","slow":"l2s7-s01-slow.wav","who":"Kyoko","text":"We do not have to wear uniforms at our school.","tip":{"en":"The reduction is the point: hafta, not have to, and UNIFORMS takes the stress.","ar":"الاختصار هو الهدف: hafta لا have to، والنبر على UNIFORMS."},"start":0.88,"end":3.67},{"id":"s02","slow":"l2s7-s02-slow.wav","who":"Kyoko","text":"So I like to wear pants, a T-shirt, and sneakers.","tip":{"en":"Three items, one beat each, voice a little higher on the last.","ar":"ثلاثة أشياء، نبضة لكل واحدة، والصوت أعلى قليلاً في الأخيرة."},"start":3.86,"end":7.92},{"id":"s03","slow":"l2s7-s03-slow.wav","start":10.7,"end":13.7,"who":"Kyoko","text":"My friend has to wear a uniform, and she hates it.","tip":{"en":"hafta again, and HATES is the word that carries the feeling.","ar":"hafta مرة أخرى، و HATES هي الكلمة التي تحمل الشعور."}},{"id":"s04","slow":"l2s7-s04-slow.wav","who":"Emre","text":"I have to wear a suit and tie to work.","tip":{"en":"Flat and tired; hafta runs into the rest without emphasis.","ar":"مسطحة ومتعبة، و hafta تمشي مع بقية الجملة بلا تشديد."},"start":14.32,"end":16.58},{"id":"s05","slow":"l2s7-s05-slow.wav","who":"Emre","text":"After work, I just want to go home and put on jeans and an old sweater.","tip":{"en":"The relief is in the speed: the second half comes out faster and lighter.","ar":"الراحة في السرعة: النصف الثاني يخرج أسرع وأخف."},"start":17.05,"end":21.65},{"id":"s06","slow":"l2s7-s06-slow.wav","start":21.69,"end":23.08,"who":"Emre","text":"You know, something comfortable.","tip":{"en":"You know is a filler, said low and quick; COMFORTABLE is long and warm.","ar":"You know حشو يُقال منخفضاً وسريعاً، و COMFORTABLE طويلة ودافئة."}},{"id":"s07","slow":"l2s7-s07-slow.wav","who":"Bethany","text":"My boss likes to wear designer clothes, so I need to look good, too.","tip":{"en":"Brisk and sure; DESIGNER gets the stress and too lifts the end.","ar":"سريعة وواثقة، والنبر على DESIGNER و too ترفع النهاية."},"start":24.38,"end":28.74},{"id":"s08","slow":"l2s7-s08-slow.wav","who":"Bethany","text":"I usually wear a nice skirt or dressy pants with a silk blouse and a jacket.","tip":{"en":"A long list said in one breath; silk and jacket are the two clear beats.","ar":"قائمة طويلة في نفس واحد، و silk و jacket نبضتان واضحتان."},"start":29.24,"end":35.54}],"src":{"en":"The recording is the wanna and hafta practice.","ar":"التسجيل هو تدريب wanna وhafta من الجلسة."}};
 
 /* ---------- 8. PREPARATION FOR SESSION 8 ---------- */
 window.PREP = {

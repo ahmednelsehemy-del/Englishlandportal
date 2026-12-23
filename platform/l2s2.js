@@ -777,29 +777,7 @@ window.SPEAKING = {
 };
 
 /* ---------- 7. SHADOWING ---------- */
-window.SHADOW = {
- minTakes: 1,
- audio: 'au-s2-media4.mp3',
- lines: [
- { id: 's01', slow: 'l2s2-s01-slow.wav', who: 'Eric', text: 'This soup is delicious.',
- tip: { en: 'Stress delicious and stop cleanly.', ar: 'شدّد على delicious وتوقف بوضوح.' } },
- { id: 's02', slow: 'l2s2-s02-slow.wav', start: 9.95, end: 12.42, who: 'Eric', text: 'You watch too much TV.',
- tip: { en: 'Stress too much.', ar: 'شدّد على too much.' } },
- { id: 's03', slow: 'l2s2-s03-slow.wav', start: 13.76, end: 15.51, who: 'Mandy', text: 'I hardly ever watch TV.',
- tip: { en: 'hardly ever as one block.', ar: 'hardly ever كتلة واحدة.' } },
- { id: 's04', slow: 'l2s2-s04-slow.wav', who: 'Eric', text: 'Are you serious?',
- tip: { en: 'A question, voice up at the end.', ar: 'سؤال، ارفع صوتك في النهاية.' } },
- { id: 's05', slow: 'l2s2-s05-slow.wav', who: 'Mandy', text: 'Sometimes I watch the morning shows.',
- tip: { en: 'sometimes first, then the shows.', ar: 'sometimes أولاً ثم البرامج.' } },
- { id: 's06', slow: 'l2s2-s06-slow.wav', start: 20.54, end: 22.57, who: 'Mandy', text: 'I usually watch the late movie.',
- tip: { en: 'usually clear, then late movie.', ar: 'usually واضحة ثم late movie.' } },
- { id: 's07', slow: 'l2s2-s07-slow.wav', start: 27.07, end: 28.7, who: 'Eric', text: 'You never talk to me.',
- tip: { en: 'Stress never.', ar: 'شدّد على never.' } },
- { id: 's08', slow: 'l2s2-s08-slow.wav', start: 29.13, end: 33.51, who: 'Mandy', text: 'I talk to you during the commercials.',
- tip: { en: 'Light and quick, like the joke it is.', ar: 'خفيفة وسريعة، فهي طرفة.' } }
- ],
- src: { en: 'Lines from the same recording you heard in Listening. A single line is spoken by the device voice because the recording has no pauses between the two speakers.', ar: 'سطور من نفس التسجيل الذي سمعته في الاستماع. السطر الواحد يُقرأ بصوت الجهاز لأن التسجيل لا يتخلله وقفات بين المتحدثين.' }
-};
+window.SHADOW = {"minTakes":1,"audio":"au-s2-media4.mp3","lines":[{"id":"s01","slow":"l2s2-s01-slow.wav","who":"Eric","text":"This soup is delicious.","tip":{"en":"Stress delicious and stop cleanly.","ar":"شدّد على delicious وتوقف بوضوح."},"start":0.19,"end":1.74},{"id":"s02","slow":"l2s2-s02-slow.wav","start":10.96,"end":12.15,"who":"Eric","text":"You watch too much TV.","tip":{"en":"Stress too much.","ar":"شدّد على too much."}},{"id":"s03","slow":"l2s2-s03-slow.wav","start":13.18,"end":15.43,"who":"Mandy","text":"I hardly ever watch TV.","tip":{"en":"hardly ever as one block.","ar":"hardly ever كتلة واحدة."}},{"id":"s04","slow":"l2s2-s04-slow.wav","who":"Eric","text":"Are you serious?","tip":{"en":"A question, voice up at the end.","ar":"سؤال، ارفع صوتك في النهاية."},"start":16.18,"end":17.37},{"id":"s05","slow":"l2s2-s05-slow.wav","who":"Mandy","text":"Sometimes I watch the morning shows.","tip":{"en":"sometimes first, then the shows.","ar":"sometimes أولاً ثم البرامج."},"start":18.21,"end":20.34},{"id":"s06","slow":"l2s2-s06-slow.wav","start":20.85,"end":22.4,"who":"Mandy","text":"I usually watch the late movie.","tip":{"en":"usually clear, then late movie.","ar":"usually واضحة ثم late movie."}},{"id":"s07","slow":"l2s2-s07-slow.wav","start":27.18,"end":28.48,"who":"Eric","text":"You never talk to me.","tip":{"en":"Stress never.","ar":"شدّد على never."}},{"id":"s08","slow":"l2s2-s08-slow.wav","start":30.69,"end":33.36,"who":"Mandy","text":"I talk to you during the commercials.","tip":{"en":"Light and quick, like the joke it is.","ar":"خفيفة وسريعة، فهي طرفة."}}],"src":{"en":"Lines from the same recording you heard in Listening. A single line is spoken by the device voice because the recording has no pauses between the two speakers.","ar":"سطور من نفس التسجيل الذي سمعته في الاستماع. السطر الواحد يُقرأ بصوت الجهاز لأن التسجيل لا يتخلله وقفات بين المتحدثين."}};
 
 /* ---------- 8. PREPARATION FOR SESSION 3 ---------- */
 window.PREP = {
