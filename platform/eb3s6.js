@@ -629,7 +629,7 @@ window.PREP = {
  "quiz": [
   {"id":"p1","q":"___ any beds in the apartment.","o":["There aren't","There isn't","There are","There is"],"a":0,
    "why":{"en":"Beds is plural and the sentence is negative, so There aren't.","ar":"beds جمع والجملة منفية، فبنقول There aren't."},
-   "w":["","There isn't goes with one thing.","There are is not negative, and any needs a negative or a question.","There is is singular and not negative."]},
+   "w":["","There isn't goes with one thing.","'There are' is not negative, and any needs a negative or a question.","'There is' is singular and not negative."]},
   {"id":"p2","q":"Is there a gym in your neighbourhood? — Yes, there ___.","o":["is","are","am","be"],"a":0,
    "why":{"en":"One gym takes is.","ar":"جيم واحد بياخد is."},
    "w":["","Are goes with two or more.","Am is only used with I.","Be cannot stand alone."]},
