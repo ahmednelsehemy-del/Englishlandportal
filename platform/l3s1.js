@@ -1323,7 +1323,7 @@ window.WRITING = {
  { en: 'Suggest with Let\'s … and answer with It\'s a deal.', ar: 'اقترح بـ Let\'s … ورد بـ It\'s a deal.' },
  { en: 'Use the sightseeing words: a ferry, a show, a store, an umbrella.', ar: 'استخدم كلمات السياحة: a ferry و a show و a store و an umbrella.' }
  ],
- starters: ['When it rains in my city, …', 'We can …', 'We can\'t …', 'Let\'s go to …', 'It\'s a deal.', 'You can buy …'],
+ starters: ['When it rains in my city, …', 'We can …', 'We can\'t …', 'Let\'s go to …', 'It\'s a deal…', 'You can buy …'],
  phrases: ['we can', 'we can\'t', 'Let\'s', 'It\'s a deal', 'you can'],
  model: 'When it rains in my city, we can do a lot of things. We can go to a museum, and we can drink tea in a small cafe. We can\'t go to the beach, because the sea is cold and the wind is strong. We can\'t take a ferry either. Let\'s go to a show in the evening, I say to my friend, and she answers: it\'s a deal. But first we can buy an umbrella at the store near the station. Then we walk to the theatre together. I like rainy days in Cairo.'
 };

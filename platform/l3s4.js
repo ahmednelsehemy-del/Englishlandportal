@@ -1623,7 +1623,7 @@ window.WRITING = {
  { en: 'Use didn\'t + the verb for what you did not do.', ar: 'استخدم didn\'t + الفعل للحاجة اللي ما عملهاش.' },
  { en: 'Say when: at nine, in the evening, until midnight, after dinner.', ar: 'قول إمتى: at nine و in the evening و until midnight و after dinner.' }
  ],
- starters: ['Last night I …', 'I didn\'t …', 'My friend …', 'We … until …', 'After that, I …', 'It was a long night.'],
+ starters: ['Last night I …', 'I didn\'t …', 'My friend …', 'We … until …', 'After that, I …', 'It was a long night…'],
  phrases: ['last night', 'didn\'t', 'until', 'after that', 'in the end'],
  model: 'Last night I stayed home, because I was tired. I cooked pasta and I listened to music in the kitchen. I didn\'t go out, and I didn\'t watch a movie. My brother called me at nine and we chatted for half an hour. After that I studied English for the test on Monday. I didn\'t finish everything, but I tried. I went to bed at midnight. It was a quiet night, and I liked it.'
 };

@@ -1601,7 +1601,7 @@ window.WRITING = {
  { en: 'Use had to + the verb for what was necessary.', ar: 'استخدم had to + الفعل للضروري.' },
  { en: 'Finish with what someone said: she said congratulations, or I am sorry to hear that.', ar: 'اختم باللي حد قاله: she said congratulations أو I am sorry to hear that.' }
  ],
- starters: ['Last month I had …', 'I had to …', 'Then my boss said …', 'In the end, …', 'My friend said …', 'It was a hard week.', 'Last week I …'],
+ starters: ['Last month I had …', 'I had to …', 'Then my boss said …', 'In the end, …', 'My friend said …', 'It was a hard week…', 'Last week I …'],
  phrases: ['had to', 'last week', 'in the end', 'congratulations', 'sorry to hear'],
  model: 'Last month I had a very hard week. I had to write a big report for my boss, and I had to finish it on Thursday. So I worked late on Monday, Tuesday and Wednesday. On Thursday my boss said I had to change some things, and I worked all day Friday too. I didn\'t have a minute to relax. But the report was good, and my boss loved it. She said congratulations, and I am going to present it next week. My friend said I am sorry to hear that you worked so hard, and then he bought me dinner.'
 };

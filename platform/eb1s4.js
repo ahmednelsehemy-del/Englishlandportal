@@ -643,7 +643,7 @@ window.WRITING = {
  { en: 'Say what you have for breakfast and for lunch.', ar: 'قُل بتفطر إيه وبتتغدّى إيه.' },
  { en: 'Finish with how you go to school.', ar: 'اختم بإزاي بتروح المدرسة.' }
  ],
- starters: ['My name is …', 'My phone number is …', 'I have … for breakfast.', 'I have … for lunch.', 'I go to school by …'],
+ starters: ['My name is …', 'My phone number is …', 'I have … for breakfast…', 'I have … for lunch…', 'I go to school by …'],
  phrases: ['my name is', 'my phone number is', 'for breakfast', 'for lunch', 'i go to school', 'by bus'],
  modelAr: [
  'اسمي عمر علي.',

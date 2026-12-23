@@ -657,7 +657,7 @@ window.WRITING = {
  { en: 'Say how your name is spelled.', ar: 'قُل إزاي يتتهجّى اسمك.' },
  { en: 'Finish with the class and the room you are in.', ar: 'اختم بالفصل والقاعة اللي أنت فيها.' }
  ],
- starters: ['My first name is …', 'My last name is …', 'How do you spell it?', 'I am here for an English class.', 'I am in Room …'],
+ starters: ['My first name is …', 'My last name is …', 'How do you spell it?', 'I am here for an English class…', 'I am in Room …'],
  phrases: ['my first name is', 'my last name is', 'spell', 'english class', 'i am in', 'room'],
  modelAr: [
  'اسمي الأول عمر.',

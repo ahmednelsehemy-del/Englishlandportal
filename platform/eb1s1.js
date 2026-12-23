@@ -616,7 +616,7 @@ window.WRITING = {
  { en: 'Fill every blank with your own information, not with the model.', ar: 'املأ كل فراغ بمعلوماتك أنت، لا بمعلومات النموذج.' },
  { en: 'Say each sentence out loud before you write it.', ar: 'قُل كل جملة بصوت عالٍ قبل أن تكتبها.' }
  ],
- starters: ['My name is …', 'I am … years old.', 'I am a student in … school.', 'I am from Egypt.', 'I live in …', 'I have …', 'My favourite food is …', 'I also like …', 'My favourite colour is …', 'In my free time, I …'],
+ starters: ['My name is …', 'I am … years old…', 'I am a student in … school…', 'I am from Egypt…', 'I live in …', 'I have …', 'My favourite food is …', 'I also like …', 'My favourite colour is …', 'In my free time, I …'],
  phrases: ['my name is', 'I am', 'years old', 'I am from', 'I live in', 'I have', 'my favourite', 'I also like', 'in my free time', 'student'],
  modelAr: [
  'اسمي عمر.',

@@ -1249,7 +1249,7 @@ window.WRITING = {
  { en: 'Then the opener, about something you could both see: It was really hot, so I said …', ar: 'وبعدها البداية، عن حاجة الاتنين شايفينها: It was really hot, so I said …' },
  { en: 'Use at least three of: Do you …? Are you …? actually, by the way, really, me too, I don\'t either.', ar: 'استخدم تلاتة على الأقل من: Do you …؟ Are you …؟ actually و by the way و really و me too و I don\'t either.' }
  ],
- starters: ['Last week I was in a long queue at the bank.', 'It was really hot, so I said: It\'s hot today, isn\'t it?', 'I asked: Do you come here a lot?', 'She said: Yes, I do, actually.', 'By the way, my name is …', 'I found out that she …', 'We both …', 'I don\'t either, she said.'],
+ starters: ['Last week I was in a long queue at the bank…', 'It was really hot, so I said: It\'s hot today, isn\'t it?', 'I asked: Do you come here a lot?', 'She said: Yes, I do, actually…', 'By the way, my name is …', 'I found out that she …', 'We both …', 'I don\'t either, she said…'],
  phrases: ['Do you', 'Are you', 'actually', 'by the way', 'me too', 'either'],
  model: 'Last week I was in a long queue at the bank, and the man in front of me looked at his watch three times. It was really hot, so I said: It\'s hot today, isn\'t it? He said: Yeah, it is, and he smiled. Then I asked: Do you come here a lot? He said: Yes, I do, actually, every week for my father. By the way, my name is Karim, I said, and he told me his name was Adel. I found out that he works in a school and he lives two streets away from me. We both hate waiting in queues, and we both drink a lot of tea, so we talked until the door opened.'
 };

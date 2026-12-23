@@ -841,7 +841,7 @@ window.WRITING = {
  { en: 'Then give your name, your age and where you are from.', ar: 'ثم اذكر اسمك وسنك ومن أين أنت.' },
  { en: 'Say each sentence out loud before you write it.', ar: 'قُل كل جملة بصوت عالٍ قبل أن تكتبها.' }
  ],
- starters: ['Good morning!', 'Hello. My name is …', 'I am … years old.', 'I am from …', 'Nice to meet you.'],
+ starters: ['Good morning!', 'Hello. My name is …', 'I am … years old…', 'I am from …', 'Nice to meet you…'],
  phrases: ['good morning', 'my name is', 'i am', 'years old', 'i am from', 'nice to meet you'],
  modelAr: [
  'صباح الخير!',

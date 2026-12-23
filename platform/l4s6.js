@@ -1229,14 +1229,14 @@ window.WRITING = {
  { en: 'Finish with one more suggestion and a friendly line.', ar: 'اختم بنصيحة كمان وسطر ودود.' }
  ],
  starters: [
- 'I get colds all the time too, so.',
- 'If you feel stressed.',
- 'When you get a cold.',
- 'Try to.',
- 'Get plenty of sleep if.',
- 'Take more breaks when.',
- 'And do not forget to.',
- 'I hope you feel better soon.'
+ 'I get colds all the time too, so…',
+ 'If you feel stressed…',
+ 'When you get a cold…',
+ 'Try to…',
+ 'Get plenty of sleep if…',
+ 'Take more breaks when…',
+ 'And do not forget to…',
+ 'I hope you feel better soon…'
  ],
  phrases: ['if you feel stressed', 'when you get a cold', 'take a break', 'get plenty of sleep', 'drink a lot of water', 'try exercising more'],
  model: 'I get colds all the time too, so I know how you feel. If you feel stressed, take a break and do not sit at your desk all day. When you get a cold, drink a lot of water and get plenty of sleep. Try exercising more, even a short walk after work. If you cannot sleep, do not drink coffee after four. Take more breaks when work is busy, because stress makes colds worse. And eat fruit every day. I hope you feel better soon.'

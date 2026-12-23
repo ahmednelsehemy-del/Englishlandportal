@@ -1101,7 +1101,7 @@ window.WRITING = {
  { en: 'Use at least three of: I am working, she is playing, they are not swimming, it is raining, right now, at the moment.', ar: 'استخدم ثلاثة على الأقل من: I am working وshe is playing وthey are not swimming وit is raining وright now وat the moment.' },
  { en: 'Finish with one thing you usually do on Saturday but are not doing today.', ar: 'اختم بشيء تفعله عادة يوم السبت ولا تفعله اليوم.' }
  ],
- starters: ['Right now I am …', 'My friend is …', 'They are not …', 'It is … today.', 'At the moment I am not …'],
+ starters: ['Right now I am …', 'My friend is …', 'They are not …', 'It is … today…', 'At the moment I am not …'],
  phrases: ['i am', 'is working', 'is playing', 'are not', 'is not', 'it is raining', 'right now', 'at the moment', 'today'],
  model: [
  'It is saturday afternoon and I am at home.',

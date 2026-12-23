@@ -619,7 +619,7 @@ window.WRITING = {
  { en: 'Use his and her with names and ages: My mother\'s name is Mona. She is 36.', ar: 'استخدم his و her مع الأسماء والأعمار.' },
  { en: 'Finish with one thing you do together.', ar: 'اختم بحاجة بتعملوها مع بعض.' }
  ],
- starters: ['Hello! This is my family.', 'There are … people in my family.', 'My mother\'s name is …', 'She is … years old.', 'My brother\'s name is …', 'We … together.'],
+ starters: ['Hello! This is my family…', 'There are … people in my family…', 'My mother\'s name is …', 'She is … years old…', 'My brother\'s name is …', 'We … together…'],
  phrases: ['my mother\'s name', 'his name', 'her name', 'years old', 'There are'],
  model: 'Hello! This is my family. There are four people in my family: my father, my mother, my sister and me. My mother\'s name is Mona. She is 36 years old. My sister\'s name is Nour and she is ten. We have dinner together every night.'
 };

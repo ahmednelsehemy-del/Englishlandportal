@@ -1020,14 +1020,14 @@ window.WRITING = {
  { en: 'Finish with one thing you are not going to do, and why.', ar: 'اختم بحاجة واحدة مش هتعملها، وليه.' }
  ],
  starters: [
- 'Next month, on the. of., my family is going to.',
- 'My. is going to.',
- 'We are going to buy. for.',
- 'I am going to send. a.',
- 'Are you going to.? I am, and my. is going to.',
- 'Nobody is going to.',
- 'My. is going to get. something.',
- 'I am not going to., because.'
+ 'Next month, on the. of., my family is going to…',
+ 'My. is going to…',
+ 'We are going to buy. for…',
+ 'I am going to send. a…',
+ 'Are you going to.? I am, and my. is going to…',
+ 'Nobody is going to…',
+ 'My. is going to get. something…',
+ 'I am not going to., because…'
  ],
  phrases: ['is going to', 'are going to', 'I am going to buy', 'send them', 'buy her', 'on the twenty-first', 'not going to', 'for the anniversary'],
  model: 'Next month, on the tenth of March, my family is going to celebrate my parents\' anniversary. My sister is going to book a table at a restaurant near the river, and my father is going to drive my mother there without telling her where they are going. I am going to buy my mother some flowers, and I am going to send my uncle a card, because he cannot come. My brother is going to get them a photograph of the whole family, and my aunt is going to make a cake. Nobody is going to say anything to my mother until the evening. I am not going to take any photographs with my phone, because last year I spent the whole dinner looking at it.'

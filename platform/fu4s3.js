@@ -623,10 +623,10 @@ window.WRITING = {
  { en: 'A sentence starts with a capital letter. So does a name.', ar: 'الجملة تبدأ بحرف كبير، وكذلك الاسم.' }
  ],
  starters: [
- 'This is my classroom.',
- 'These are the tables.',
- 'That is the board.',
- 'Those are the windows.',
+ 'This is my classroom…',
+ 'These are the tables…',
+ 'That is the board…',
+ 'Those are the windows…',
  'Our teacher is …'
  ],
  phrases: ['This is', 'These are', 'That is', 'Those are'],

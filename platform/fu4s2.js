@@ -524,7 +524,7 @@ window.WRITING = {
  { en: 'Say how old you are with I\'m.', ar: 'قل عمرك باستخدام I\'m.' },
  { en: 'Introduce a friend with This is my friend and His or Her name\'s.', ar: 'قدّم صديقك بـ This is my friend وHis أو Her name\'s.' }
  ],
- starters: ['Hello. My name\'s …', 'I\'m … years old.', 'This is my friend.', 'His name\'s …', 'Her name\'s …'],
+ starters: ['Hello. My name\'s …', 'I\'m … years old…', 'This is my friend…', 'His name\'s …', 'Her name\'s …'],
  phrases: ['My name\'s', 'I\'m nine', 'I\'m ten', 'This is my friend', 'His name\'s', 'Her name\'s', 'He\'s nine', 'She\'s ten', 'How are you?', 'I\'m fine'],
  model: [
  'Hello. My name\'s Ali.',

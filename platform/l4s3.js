@@ -1047,7 +1047,7 @@ window.WRITING = {
  { en: 'Then the questions you could ask another person: Are you into.? Do you.? Can you.?', ar: 'وبعدها الأسئلة اللي تسألها لحد تاني: Are you into …؟ Do you …؟ Can you …؟' },
  { en: 'Use at least three of: into, good at, interested in, actually, not really, I would rather.', ar: 'استخدم تلاتة على الأقل من: into و good at و interested in و actually و not really و I would rather.' }
  ],
- starters: ['In my free time I am really into.', 'I do it. times a week.', 'I am good at.', 'I can., but not very well.', 'I am interested in.', 'I am not really into., actually.', 'People often ask me: Are you into.?', 'I say: not really, but I.'],
+ starters: ['In my free time I am really into…', 'I do it. times a week…', 'I am good at…', 'I can., but not very well…', 'I am interested in…', 'I am not really into., actually…', 'People often ask me: Are you into.?', 'I say: not really, but I…'],
  phrases: ['into', 'good at', 'interested in', 'actually', 'not really', 'I would rather'],
  model: 'In my free time I am really into photography, and I take photos of the river near my building. I do it two or three times a week, usually before work. I am good at fixing things, so I also repair old cameras for my friends. I can play the guitar a little, but not very well, and I am interested in learning the piano one day. People often ask me: are you into sports? I say: not really, but I walk a lot. I am not really into computer games, actually. My brother loves them, and I would rather read a book.'
 };

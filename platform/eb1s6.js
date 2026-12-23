@@ -628,7 +628,7 @@ window.WRITING = {
  { en: 'Then name your favorite celebrity and the job.', ar: 'ثم اذكر مشهورك المفضل ووظيفته.' },
  { en: 'Finish with why you like them, and use his or her.', ar: 'اختم بليه بتحبه، واستخدم his أو her.' }
  ],
- starters: ['My family is …', 'My mother is a …', 'My favorite celebrity is …', 'He is a …', 'Her … is awesome.'],
+ starters: ['My family is …', 'My mother is a …', 'My favorite celebrity is …', 'He is a …', 'Her … is awesome…'],
  phrases: ['my family is', 'my mother', 'my favorite celebrity is', 'he is a', 'she is a', 'his', 'her'],
  modelAr: [
  'عيلتي كبيرة.',

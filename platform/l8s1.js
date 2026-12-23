@@ -637,14 +637,14 @@ window.WRITING = {
  { en: 'End with now, not then: Today I think. / I might. / I doubt that.', ar: 'اختم بالدلوقتي مش وقتها: النهاردة أنا شايف. / ممكن. / أنا أشك إن.' }
  ],
  starters: [
- 'Two years ago, I was really worried about.',
- 'I was worried that I would not.',
- 'The reason was simple:.',
- 'I could not sleep for a week, so.',
- 'My mother told me that.',
- 'In the end.',
- 'Today I think that.',
- 'I might still., but I doubt that.'
+ 'Two years ago, I was really worried about…',
+ 'I was worried that I would not…',
+ 'The reason was simple:…',
+ 'I could not sleep for a week, so…',
+ 'My mother told me that…',
+ 'In the end…',
+ 'Today I think that…',
+ 'I might still., but I doubt that…'
  ],
  phrases: ['I was worried that', 'the reason was', 'so I decided to', 'in the end', 'I might', 'I doubt that', 'by the time', 'the more I thought about it'],
  model: 'Two years ago, in my last year of school, I was really worried about the final exam. I was worried that I would not get the grade I needed, because my English was the weakest subject on my report. I could not sleep for a week, so I decided to do something about it. I talked to my teacher and she gave me a plan: twenty minutes of listening every day. In the end, I passed, and I passed well. Today I think that the worry was bigger than the problem. I might take another big exam next year, but I doubt that I will lose sleep over it again.'

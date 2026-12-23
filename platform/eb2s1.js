@@ -1116,7 +1116,7 @@ window.WRITING = {
  { en: 'Use there is and there are for your class.', ar: 'استخدم there is و there are لفصلك.' },
  { en: 'Finish with a date: My birthday is on …', ar: 'اختم بتاريخ: My birthday is on …' }
  ],
- starters: ['Hello. My name is …', 'I am … years old.', 'I am from …', 'I live in …', 'In my class there is …', 'There are … students.', 'In my bag there is …', 'My birthday is on …'],
+ starters: ['Hello. My name is …', 'I am … years old…', 'I am from …', 'I live in …', 'In my class there is …', 'There are … students…', 'In my bag there is …', 'My birthday is on …'],
  phrases: ['there is', 'there are', 'My name is', 'I am from', 'My birthday is on'],
  model: 'Hello. My name is Ahmed. I am twenty-nine years old. I am from Egypt and I live in the city of Kafr Elzayat. My family is small: my parents and my brother. In my class there is a teacher, a clock and a computer. There are five desks and five students. In my bag there is a notebook, a pen and an eraser. My birthday is on November 4th.'
 };

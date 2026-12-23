@@ -535,7 +535,7 @@ window.WRITING = {
  { en: 'Say how often and when.', ar: 'قل كم مرة ومتى.' },
  { en: 'Finish with one sentence about why free time is important to you.', ar: 'اختم بجملة عن سبب أهمية وقت الفراغ بالنسبة لك.' }
  ],
- starters: ['In my free time I …', 'I go out with …', 'I go to … once or twice a week.', 'On weekends I …', 'My family … only on special occasions.'],
+ starters: ['In my free time I …', 'I go out with …', 'I go to … once or twice a week…', 'On weekends I …', 'My family … only on special occasions…'],
  phrases: ['every night', 'every day', 'every week', 'once or twice a week', 'once a week', 'twice a week', 'once a month', 'twice a month', 'times a month', 'on weekends', 'on weeknights', 'special occasions', 'with my', 'go out', 'go to', 'go on the internet', 'eat out', 'relax'],
  model: [
  'My name is Omar and I love my free time.',

@@ -1186,7 +1186,7 @@ window.WRITING = {
  { en: 'Use at least three of: at 7:30, a quarter to, o clock, it starts at, let us meet, me too, me neither.', ar: 'استخدم ثلاثة على الأقل من: at 7:30 وa quarter to وo clock وit starts at وlet us meet وme too وme neither.' },
  { en: 'Finish with one thing you are not a big fan of, and say what you will do instead.', ar: 'اختم بشيء لا تحبه كثيراً، وقل ما ستفعله بدلاً منه.' }
  ],
- starters: ['On Friday evening I …', 'It starts at …', 'My friend says … and I say me too.', 'We meet at …', 'I am not a big fan of …', 'Instead, we …'],
+ starters: ['On Friday evening I …', 'It starts at …', 'My friend says … and I say me too…', 'We meet at …', 'I am not a big fan of …', 'Instead, we …'],
  phrases: ['at', 'a quarter', 'o clock', 'it starts', 'let us meet', 'me too', 'me neither', 'on saturday', 'on friday', 'in the afternoon'],
  model: [
  'This weekend I have two plans.',

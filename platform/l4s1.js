@@ -1198,7 +1198,7 @@ window.WRITING = {
  { en: 'Answer in the short way: yes, she is, no, he doesn\'t.', ar: 'جاوب بالطريقة القصيرة: yes, she is و no, he doesn\'t.' },
  { en: 'Say what you have in common: I do too, I don\'t either.', ar: 'قول إيه اللي بينكم: I do too و I don\'t either.' }
  ],
- starters: ['I met a new classmate today.', 'I asked: Are you …?', 'She said: Yes, I am.', 'I asked: Do you …?', 'We both …', 'I do too, and she doesn\'t either.'],
+ starters: ['I met a new classmate today…', 'I asked: Are you …?', 'She said: Yes, I am…', 'I asked: Do you …?', 'We both …', 'I do too, and she doesn\'t either…'],
  phrases: ['Are you', 'Do you', 'me too', 'either', 'we both'],
  model: 'I met a new classmate today, on the first day of the class. I asked her: Are you a full-time student? She said: No, I\'m not, I work in a shop in the morning. Then I asked: Do you like music? She said: Yes, I do, and I do too. We both like quiet music and we both drink a lot of coffee. She doesn\'t like loud music in the morning, and I don\'t either. We have two things in common already. I think we are going to be friends.'
 };

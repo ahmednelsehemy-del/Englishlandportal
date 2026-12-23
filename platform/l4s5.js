@@ -1043,7 +1043,7 @@ window.WRITING = {
  { en: 'Then a temporary thing: These days I am.', ar: 'وبعدها حاجة مؤقتة: These days I am …' },
  { en: 'Use at least three of: every day, every other day, once in a while, hardly ever, cut down on, give up.', ar: 'استخدم تلاتة على الأقل من: every day و every other day و once in a while و hardly ever و cut down on و give up.' }
  ],
- starters: ['I usually.', 'Every other day I.', 'These days I am.', 'I hardly ever.', 'I want to cut down on.', 'I gave up. last year.', 'I sleep about. hours a night.', 'I think I am.'],
+ starters: ['I usually…', 'Every other day I…', 'These days I am…', 'I hardly ever…', 'I want to cut down on…', 'I gave up. last year…', 'I sleep about. hours a night…', 'I think I am…'],
  phrases: ['every other day', 'once in a while', 'hardly ever', 'cut down on', 'give up', 'these days'],
  model: 'I usually walk to work, because it is only twenty minutes and I do not like the metro. Every other day I go to the gym after work, and I do about forty minutes there. These days I am trying to eat more vegetables, so I am cooking at home more often. I hardly ever drink coffee after five in the afternoon, because I sleep badly when I do. I want to cut down on sugar, but I still eat chocolate at the weekend. I gave up fizzy drinks last year and I do not miss them. I sleep about seven hours a night, and I get a checkup once a year. I think I am healthier than I was two years ago.'
 };

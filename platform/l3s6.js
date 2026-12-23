@@ -1529,7 +1529,7 @@ window.WRITING = {
  { en: 'Use the past for what happened: I made, I dropped, I forgot, I met.', ar: 'استخدم الماضي للي حصل: I made و I dropped و I forgot و I met.' },
  { en: 'Say who helped you: a woman called Salma helped me.', ar: 'قول مين ساعدك: a woman called Salma helped me.' }
  ],
- starters: ['My first day was …', 'I was … years old.', 'The people were …', 'I made a mistake: …', 'Then someone helped me.', 'After that, I …'],
+ starters: ['My first day was …', 'I was … years old…', 'The people were …', 'I made a mistake: …', 'Then someone helped me…', 'After that, I …'],
  phrases: ['was', 'were', 'first day', 'after that', 'helped me'],
  model: 'My first day at work was in 2019. I was twenty-three years old and I was very nervous. The office was big and the people were kind, but I forgot everybody\'s name in the first hour. I made two mistakes in my first report, and my manager wasn\'t happy. Then a colleague called Hoda helped me and showed me how to do it. We got along well after that. Now I am not nervous at all, and I remember every name.'
 };

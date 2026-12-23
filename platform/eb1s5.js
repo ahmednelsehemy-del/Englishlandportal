@@ -771,7 +771,7 @@ window.WRITING = {
  { en: 'Then say where your brother or your friend is.', ar: 'ثم قُل أخوك أو صاحبك فين.' },
  { en: 'Finish with three things in your bag, with a or an.', ar: 'اختم بتلات حاجات في شنطتك، مع a أو an.' }
  ],
- starters: ['I am at school now.', 'My brother is at home.', 'My bag is here.', 'In my bag there is a …', 'There is an …'],
+ starters: ['I am at school now…', 'My brother is at home…', 'My bag is here…', 'In my bag there is a …', 'There is an …'],
  phrases: ['i am', 'at school', 'at home', 'in my bag', 'there is a', 'there is an'],
  modelAr: [
  'أنا في المدرسة دلوقتي.',

@@ -1501,7 +1501,7 @@ window.WRITING = {
  { en: 'Give a reason for each no: I eat there a lot / it is spicy for me.', ar: 'قول سبب لكل رفض.' },
  { en: 'Finish with the decision: Let\'s go to … / It\'s a deal.', ar: 'اختم بالقرار: Let\'s go to … / It\'s a deal.' }
  ],
- starters: ['My friend and I want to eat out tonight.', 'We can go to …', 'But I can\'t eat …', 'I eat there a lot.', 'Let\'s go to …'],
+ starters: ['My friend and I want to eat out tonight…', 'We can go to …', 'But I can\'t eat …', 'I eat there a lot…', 'Let\'s go to …'],
  phrases: ['we can', 'I can\'t', 'Let\'s go', 'It\'s a deal', 'somewhere new'],
  model: 'My friend and I want to eat out tonight. We can go to the Italian restaurant near the gym, but I eat there a lot. We can try the Japanese place, but it is not my favourite. My friend loves Thai food, but I can\'t eat spicy food, so Thai is out. I know a Brazilian restaurant, but we eat there every Sunday. Let\'s check some restaurants online, I say. We find a Chinese buffet where you can eat all you want. In the end we go to the new place near the movie theatre, and we can eat hamburgers there.'
 };
