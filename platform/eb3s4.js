@@ -594,7 +594,7 @@ window.WRITING = {
   {"en": "Give a name and an age: My father's name is Omar and he's 40.", "ar": "قول اسم وسن: My father's name is Omar and he's 40."},
   {"en": "End every sentence with a full stop, and a question with a question mark.", "ar": "اختم كل جملة بنقطة، والسؤال بعلامة سؤال."}
  ],
- "starters": ["Hello! I'm ... and I'm ... .", "My father's name is ... and he's ... .", "My favourite subject is ... ."],
+ "starters": ["Hello! I'm ... and I'm ...", "My father's name is ... and he's ...", "My favourite subject is ..."],
  "model": ["Hello! I'm Sara and I'm eleven.", "My father's name is Omar and he's forty.", "My mother's name is Mona and she's a nurse.", "My brother is six and his favourite subject is art.", "My favourite subject is English, but math is hard for me."],
  "modelAr": ["أهلاً! أنا سارة وعندي حداشر سنة.", "اسم أبويا عمر وعنده أربعين سنة.", "اسم أمي منى وهي ممرضة.", "أخويا عنده ست سنين ومادته المفضلة الفنون.", "مادتي المفضلة الإنجليزي، بس الرياضيات صعبة عليّا."],
  "phrases": ["My father's name is", "My mother's name is", "my favourite subject", "he's / she's"]

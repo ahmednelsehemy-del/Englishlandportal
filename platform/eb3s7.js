@@ -798,7 +798,7 @@ window.WRITING = {
   {"en": "Say where each thing is: next to, across from, between, in, on, under.", "ar": "قول كل حاجة فين: next to, across from, between, in, on, under."},
   {"en": "Say who comes there: my friends come on Fridays.", "ar": "قول مين بييجي هناك: my friends come on Fridays."}
  ],
- "starters": ["This is my dream hangout.", "There's a ...", "There are two ..."],
+ "starters": ["This is my dream hangout…", "There's a ...", "There are two ..."],
  "model": ["This is my dream hangout.", "There's a really big TV next to the window, and there are two guitars across from it.", "There's a skatepark between the house and the park.", "There aren't any beds, but there are a lot of speakers.", "My friends come on Fridays and we listen to music."],
  "modelAr": ["ده مكاني المفضل المتخيل.","في تلفزيون كبير جنب الشباك، وجيتارين قصاده.","في سكيتبارك بين البيت والحديقة.","مفيش سراير، بس في سماعات كتير.","أصحابي بييجوا يوم الجمعة وبنسمع موسيقى."],
  "phrases": ["This is my dream hangout", "There's a", "There are", "next to"]

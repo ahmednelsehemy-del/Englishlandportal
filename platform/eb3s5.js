@@ -574,7 +574,7 @@ window.WRITING = {
   {"en": "Say what is in your neighbourhood: There is a mall. There are two restaurants.", "ar": "قول فيه إيه في حيّك: There is a mall. There are two restaurants."},
   {"en": "Say why you like it: The coffee is good. The people are friendly.", "ar": "قول ليه بتحبه: The coffee is good. The people are friendly."}
  ],
- "starters": ["My favourite hangout is ...", "It is next to ...", "There is a ... in my neighbourhood."],
+ "starters": ["My favourite hangout is ...", "It is next to ...", "There is a ... in my neighbourhood…"],
  "model": ["My favourite hangout is the coffee shop on our street.", "It is next to the park, across from the bank.", "There is a big mall in my neighbourhood, and there are two restaurants.", "I go to the coffee shop on Fridays with my brother.", "I like it because the coffee is good and the people are friendly."],
  "modelAr": ["مكاني المفضل القهوة اللي في شارعنا.","هي جنب الحديقة، قصاد البنك.","في مول كبير في حيّي، وفيه مطعمين.","بروح القهوة يوم الجمعة مع أخويا.","بحبها لأن القهوة حلوة والناس ودودة."],
  "phrases": ["My favourite hangout is", "next to", "across from", "There is a"]

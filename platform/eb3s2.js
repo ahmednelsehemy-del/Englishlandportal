@@ -672,7 +672,7 @@ window.WRITING = {
   {"en": "Say where they are in 2020: in Tokyo.", "ar": "قول فين في ٢٠٢٠: in Tokyo."},
   {"en": "Say your player, the country and the sport: He is from Jamaica. She is a volleyball player.", "ar": "قول لاعبك وبلده ورياضته: He is from Jamaica. She is a volleyball player."}
  ],
- "starters": ["The Olympic Games are very exciting.", "My favourite player is ...", "He is from ... / She is from ..."],
+ "starters": ["The Olympic Games are very exciting…", "My favourite player is ...", "He is from ... / She is from ..."],
  "model": ["The Olympic Games are very exciting.", "They are every four years.", "In 2020 they are in Tokyo.", "My favourite player is Dani Lins.", "She is from Brazil and she is a volleyball player."],
  "modelAr": ["الألعاب الأولمبية مثيرة جدًا.", "بتحصل كل أربع سنين.", "في ٢٠٢٠ في طوكيو.", "لاعبي المفضل داني لينس.", "هي من البرازيل ولاعبة كرة طائرة."],
  "phrases": ["every four years", "favourite player", "is from", "in Tokyo"]
