@@ -14,46 +14,47 @@ how many people there are, whether they are texting or calling, and how
 many interruptions happen. It also gives the reason Sarah interrupts,
 which the deck asks for on its second listening page.
 
-The timings are my estimates. Replace them with the measured ones when the
-recording exists and send them to me: the platform plays a single line by
-these numbers, so a wrong window cuts a sentence.
+DELIVERED. The recording is 77.47 seconds and the windows below are measured
+from it. The platform plays a single line by these numbers.
 
 =====================================================================
 CLIP 1 - the listening recording
-file: l6s4-listen.mp3        (mono, 24 kHz, 64 kbps, about 95 seconds)
+file: l6s4-listen.mp3        DELIVERED, 77.47 seconds
 =====================================================================
-00:00.00 - 00:05.00  C: Hello?
-00:05.00 - 00:11.00  A: Hi, Mum. It is Karim. Can I speak to Dad, please?
-00:11.00 - 00:15.00  C: Hold on, I have another call.
-00:15.00 - 00:20.00  B: Karim? It is Sarah. Mum is on the other line.
-00:20.00 - 00:26.00  A: Sarah, I only have five minutes. I need Dad about the car.
-00:26.00 - 00:31.00  B: He is in the garden. Call me back on my cell in ten minutes.
-00:31.00 - 00:36.00  A: Wait, wait. You are breaking up. Say that again.
-00:36.00 - 00:42.00  B: I said call me back on my cell. The landline is terrible today.
-00:42.00 - 00:47.00  A: Sorry, we got cut off. Sarah? Are you there?
-00:47.00 - 00:53.00  C: Karim, it is Mum. Sarah has gone to get your father.
-00:53.00 - 00:59.00  A: Mum, I am sorry. I think I have the wrong number the first time I called.
-00:59.00 - 01:05.00  C: You did. A man answered and said nobody called Karim lived there.
-01:05.00 - 01:11.00  A: That was embarrassing. Anyway, tell Dad I will call at six.
-01:11.00 - 01:16.00  C: I will. And Karim, you spend more time on the phone than your father does.
-01:16.00 - 01:22.00  A: I know. He makes fewer calls than anybody in this family.
-01:22.00 - 01:27.00  C: He talks less and listens more. That is why we are still married.
+00:02.00 - 00:02.84  C: Hello?
+00:03.84 - 00:07.54  A: Hi, Mum. It is Karim. Can I speak to Dad, please?
+00:08.04 - 00:09.70  C: Hold on, I have another call.
+00:10.70 - 00:14.04  B: Karim? It is Sarah. Mum is on the other line.
+00:14.54 - 00:18.00  A: Sarah, I only have five minutes. I need Dad about the car.
+00:18.50 - 00:21.98  B: He is in the garden. Call me back on my cell in ten minutes.
+00:22.48 - 00:26.46  A: Wait, wait. You are breaking up. Say that again.
+00:26.96 - 00:31.12  B: I said call me back on my cell. The landline is terrible today.
+00:31.62 - 00:34.84  A: Sorry, we got cut off. Sarah? Are you there?
+00:35.84 - 00:39.95  C: Karim, it is Mum. Sarah has gone to get your father.
+00:40.45 - 00:44.77  A: Mum, I am sorry. I had the wrong number the first time I called.
+00:45.27 - 00:50.75  C: You did. A man answered and said nobody called Karim lived there.
+00:51.25 - 00:56.64  A: That was embarrassing. Anyway, tell Dad I will call at six.
+00:57.64 - 01:03.33  C: I will. And Karim, you spend more time on the phone than your father does.
+01:03.83 - 01:07.71  A: I know. He makes fewer calls than anybody in this family.
+01:08.21 - 01:15.47  C: He talks less and listens more. That is why we are still married.
 
 =====================================================================
 CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-l6s4-s01-slow.wav   A: Hi, Mum. It is Karim. Can I speak to Dad, please?
-l6s4-s02-slow.wav   B: He is in the garden. Call me back on my cell in ten minutes.
-l6s4-s03-slow.wav   A: Wait, wait. You are breaking up. Say that again.
-l6s4-s04-slow.wav   A: Sorry, we got cut off. Sarah? Are you there?
-l6s4-s05-slow.wav   A: Mum, I am sorry. I think I have the wrong number the first time I called.
-l6s4-s06-slow.wav   C: He talks less and listens more. That is why we are still married.
+DELIVERED, one file per line. Every clip is a whole turn, so its window is the
+turn itself:
+l6s4-s01-slow.wav   03.84-07.54,  3.70 s  A: Hi, Mum. It is Karim. Can I speak to Dad, please?
+l6s4-s02-slow.wav   18.50-21.98,  3.48 s  B: He is in the garden. Call me back on my cell in ten minutes.
+l6s4-s03-slow.wav   22.48-26.46,  3.98 s  A: Wait, wait. You are breaking up. Say that again.
+l6s4-s04-slow.wav   31.62-34.84,  3.22 s  A: Sorry, we got cut off. Sarah? Are you there?
+l6s4-s05-slow.wav   40.45-44.77,  4.32 s  A: Mum, I am sorry. I had the wrong number the first time I called.
+l6s4-s06-slow.wav   68.21-75.47,  7.26 s  C: He talks less and listens more. That is why we are still married.
 
 =====================================================================
 CLIP 3 - the preparation video
-file: l6s4-prep.mp4          (about 50 seconds, one voice, with l6s4-prep-poster.jpg)
+file: l6s4-prep.mp4          DELIVERED, 49.67 seconds, one voice, titled "Before Session 5", with l6s4-prep-poster.jpg
 Session 5's language: more, less and fewer, used to compare how much people
 do something, with the countable and uncountable rule underneath.
 =====================================================================
