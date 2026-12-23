@@ -129,6 +129,7 @@
     'adult:6-3': { state: 'built', key: 'l6s3', title: { en: 'How we keep in touch', ar: 'بنفضل على تواصل إزاي' } },
     'adult:6-4': { state: 'built', key: 'l6s4', title: { en: 'On the phone', ar: 'على التليفون' } },
     'adult:6-5': { state: 'built', key: 'l6s5', title: { en: 'Which one is she?', ar: 'مين هي؟' } },
+    'adult:6-6': { state: 'built', key: 'l6s6', title: { en: 'The new neighbour', ar: 'الجار الجديد' } },
     /* the kids track: FU4 is the fourth children's level. Its first three sessions are staged but not
        built: their listening and shadowing have no audio yet, so they are not offered to a student. */
     'kids:4-1': { state: 'deck', key: 'fu4s1', title: { en: 'Welcome back! Meet my family', ar: 'أهلاً بعودتك! تعرّف على عائلتي' } },
