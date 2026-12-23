@@ -1427,7 +1427,7 @@ window.RETRIEVAL = {
      ],
      "a": 0,
      "why": {
-      "en": "They takes are, and the negative is are not, or aren't.",
+      "en": "They take \'are\', and the negative is \'are not\', or aren't.",
       "ar": "they تأخذ are، والنفي are not أو aren't."
      }
     },
