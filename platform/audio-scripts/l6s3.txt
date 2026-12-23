@@ -1,0 +1,67 @@
+LEVEL 6 SESSION 3 - HOW WE KEEP IN TOUCH
+Audio scripts. Nothing below is recorded yet.
+
+VOICES
+Voice A - Amira, a woman in her twenties, quick and sure of herself.
+Voice B - Karim, her older brother, calm, teases her gently.
+They are in their parents' living room on a Friday, and their mother and
+grandmother are in the room with them; nobody is alone at any point.
+Natural speed for the listening; the slow clips at 75 per cent of that
+speed with the pitch kept, same voices.
+
+The listening answers the deck's own question for its listening page: how
+does each person communicate with others? Every answer uses a comparative,
+which is the session's grammar.
+
+The timings are my estimates. Replace them with the measured ones when the
+recording exists and send them to me: the platform plays a single line by
+these numbers, so a wrong window cuts a sentence.
+
+=====================================================================
+CLIP 1 - the listening recording
+file: l6s3-listen.mp3        (mono, 24 kHz, 64 kbps, about 95 seconds)
+=====================================================================
+00:00.00 - 00:06.50  A: Ask me how I talk to everybody. Go on, ask.
+00:06.50 - 00:14.20  B: Fine. How do you talk to everybody, Amira?
+00:14.20 - 00:23.00  A: I text. I text my friends, I text my cousins, and I text you, even when you are in the next room.
+00:23.00 - 00:29.40  B: She does. It is quicker than calling, she says. It is also colder than calling, I say.
+00:29.40 - 00:37.80  A: It is quicker. And it is easier than calling, because I can answer when I have time.
+00:37.80 - 00:45.60  B: I am the opposite. I call people. I call our mother every morning, and I call grandmother every evening.
+00:45.60 - 00:52.20  A: He talks for an hour. A phone call is more personal than a text, he says, and then he talks for an hour.
+00:52.20 - 01:00.00  B: A phone call is more personal. You hear the voice. You hear if somebody is tired or happy.
+01:00.00 - 01:07.60  A: Our cousin Nour is worse than both of us. She sends voice notes. Five minutes long, every time.
+01:07.60 - 01:15.00  B: A voice note is warmer than a text and quicker than a call. That is what she says.
+01:15.00 - 01:22.00  A: And grandmother does not use any of it. She writes letters. Real letters, with a pen.
+01:22.00 - 01:28.00  B: A letter is slower than everything, and it is nicer than everything. She is right, you know.
+
+=====================================================================
+CLIP 2 - shadowing, one slow clip per line
+One line per clip, 75 per cent, pitch kept, same voice as the listening.
+The words must be identical to the listening.
+=====================================================================
+l6s3-s01-slow.wav   A: It is quicker. And it is easier than calling, because I can answer when I have time.
+l6s3-s02-slow.wav   B: I call our mother every morning, and I call grandmother every evening.
+l6s3-s03-slow.wav   A: A phone call is more personal than a text, he says, and then he talks for an hour.
+l6s3-s04-slow.wav   B: A phone call is more personal. You hear the voice. You hear if somebody is tired or happy.
+l6s3-s05-slow.wav   B: A voice note is warmer than a text and quicker than a call.
+l6s3-s06-slow.wav   B: A letter is slower than everything, and it is nicer than everything.
+
+=====================================================================
+CLIP 3 - the preparation video
+file: l6s3-prep.mp4          (about 50 seconds, one voice, with l6s3-prep-poster.jpg)
+Session 4's language, in a new place: the same comparatives, plus the
+superlative, used to choose between three things rather than two.
+=====================================================================
+Voice A: Next session, the same comparatives, and one more step.
+(pause)
+Voice A: Two things are easy: texting is quicker than calling, a letter is
+nicer than an email.
+(pause)
+Voice A: Three things need the superlative: texting is the quickest way, a
+letter is the nicest way, a phone call is the most personal way.
+(pause)
+Voice A: And the words you will need are the words for choosing: the best, the
+worst, the cheapest, the most expensive, and in my opinion.
+(pause)
+Voice A: Bring three ways of communicating and be ready to say which is the
+best for you, and why, in three sentences.
