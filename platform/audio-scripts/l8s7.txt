@@ -1,0 +1,64 @@
+LEVEL 8 SESSION 7 - FRIENDSHIP AND RELATIONSHIPS
+Audio scripts. Nothing below is recorded yet.
+
+VOICES
+Voice A - Adel, a man in his thirties, easy and slow.
+Voice B - Sherif, a man in his forties, warmer and a little faster.
+Both are neighbours in the same building; the rooftop has other neighbours
+on it, and the two are never alone in the scene.
+Natural speed for the listening; the slow clips at 75 per cent of that
+speed with the pitch kept, same voices.
+
+The timings below are my estimates. Replace them with the measured ones
+when the recording exists, and send them to me: the platform plays a
+single line by these numbers, so a window that is wrong cuts a sentence.
+
+=====================================================================
+CLIP 1 - the listening recording
+file: l8s7-listen.mp3        (mono, 24 kHz, 64 kbps, about 95 seconds)
+=====================================================================
+00:00.00 - 00:07.50  A: You have been here three weeks and I still do not know your name.
+00:07.50 - 00:15.20  B: Sherif. I moved into the flat under yours. My wife and I came from Alexandria.
+00:15.20 - 00:24.00  A: Adel. Welcome, newcomer. The rooftop is where everybody ends up on a Thursday.
+00:24.00 - 00:33.60  B: I have noticed. I do not know anyone here yet, and I am not good at starting.
+00:33.60 - 00:42.80  A: Nobody is. My icebreaker is a chess board and a bad cup of tea.
+00:42.80 - 00:52.40  B: That is a strange invitation, but it is the first one I have had.
+00:52.40 - 01:01.60  A: Six of us play every Thursday, the same six, the same hour. That is the whole secret.
+01:01.60 - 01:11.00  B: Consistency, then, not a big party. My old friends and I drifted apart after I moved.
+01:11.00 - 01:20.20  A: That happens. You do not argue with anyone, you simply stop calling.
+01:20.20 - 01:29.60  B: Exactly. Now the group I left behind feels like a clique I am no longer inside.
+01:29.60 - 01:38.00  A: Then come on Thursday and bring nothing. Trust takes a few weeks, not one evening.
+01:38.00 - 01:45.00  B: I will be there. And I will bring the tea, because yours sounds terrible.
+
+=====================================================================
+CLIP 2 - shadowing, one slow clip per line
+One line per clip, 75 per cent, pitch kept, same voice as the listening.
+The words must be identical to the listening.
+=====================================================================
+l8s7-s01-slow.wav   A: The rooftop is where everybody ends up on a Thursday.
+l8s7-s02-slow.wav   B: I do not know anyone here yet, and I am not good at starting.
+l8s7-s03-slow.wav   A: My icebreaker is a chess board and a bad cup of tea.
+l8s7-s04-slow.wav   A: Six of us play every Thursday, the same six, the same hour.
+l8s7-s05-slow.wav   B: My old friends and I drifted apart after I moved.
+l8s7-s06-slow.wav   A: Trust takes a few weeks, not one evening.
+
+=====================================================================
+CLIP 3 - the preparation video
+file: l8s7-prep.mp4          (about 60 seconds, one voice)
+Session 7 is the last session of Level 8, so this looks back over the
+level's own language rather than forward into a deck nobody has opened
+yet. If a Level 9 deck arrives before this is recorded, tell me and I
+will rewrite it for that session instead.
+=====================================================================
+Voice A: Eight sessions, and one question at the end of them. What keeps a
+relationship alive?
+(pause)
+Voice A: Not the big evening. The small, repeated thing: the Thursday game,
+the call on the way home, the message that expects no answer.
+(pause)
+Voice A: Three phrases from this level are worth keeping. To keep in touch,
+which is work, done often. To drift apart, which is what happens when nobody
+does the work. And to have a bond with somebody, which is the result.
+(pause)
+Voice A: In the next session you will describe one friendship of your own,
+and say what you did to keep it. Bring a real one.
