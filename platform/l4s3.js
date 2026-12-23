@@ -157,7 +157,7 @@ window.STUDY = [
  { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
  { en: 'Reading: the passage in the reading part again, and its questions.', ar: 'قراءة: القطعة في جزء القراءة تاني، وأسئلتها.' },
  { en: 'Write a paragraph about your interests, and be ready to give a presentation about them.', ar: 'اكتب فقرة عن اهتماماتك، وكن مستعد تعمل عرض عنها.' },
- { en: 'Shadowing: the daily schedule page on esl-lab.', ar: 'التقليد الصوتي: جدولك اليومي.' }
+ { en: 'Shadowing: every line in the shadowing part, slow first and then at the natural speed.', ar: 'التقليد الصوتي: كل سطر في جزء التقليد، بطيء الأول وبعدين بالسرعة الطبيعية.' }
  ] }
  ] }
 ];
