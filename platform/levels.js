@@ -115,8 +115,6 @@
     'adult:8-2': { state: 'built', key: 'l8s2', title: { en: 'The job interview: is it a one-way street?', ar: 'مقابلة العمل: طريق في اتجاه واحد؟' } },
     'adult:8-3': { state: 'built', key: 'l8s3', title: { en: 'Smart money: spending, saving, and the choices in between', ar: 'الفلوس الذكية: الصرف والتوفير والاختيارات بينهم' } },
     'adult:8-4': { state: 'built', key: 'l8s4', title: { en: 'Health and fitness: building habits that last', ar: 'الصحة واللياقة: عادات بتكمل' } },
-    'adult:8-5': { state: 'built', key: 'l8s5', title: { en: 'Food and culture: the stories behind our meals', ar: 'الأكل والثقافة: حكايات ورا أكلنا' } },
-    'adult:8-7': { state: 'built', key: 'l8s7', title: { en: 'Friendship and relationships: the bonds that shape us', ar: 'الصداقة والعلاقات: روابط بتشكلنا' } },
     /* EB2 has its own material, not Level 2's: its first session is built from the EB2 Session1 deck. */
     'prep:2-1': { state: 'built', key: 'eb2s1', title: { en: 'Welcome: you, your class and your numbers', ar: 'أهلاً بيك: أنت وفصلك والأرقام' } },
     'prep:3-1': { state: 'built', key: 'eb3s1', title: { en: 'Nationalities and celebrities', ar: 'الجنسيات والمشاهير' } },
@@ -126,7 +124,7 @@
     'prep:3-5': { state: 'built', key: 'eb3s5', title: { en: 'My hangouts: places in the city', ar: 'أماكني المفضلة: أماكن في المدينة' } },
     'prep:3-6': { state: 'built', key: 'eb3s6', title: { en: 'My bedroom: there is and there are', ar: 'أوضتي: there is و there are' } },
     'prep:3-7': { state: 'built', key: 'eb3s7', title: { en: 'Review and consolidation: my dream hangout', ar: 'مراجعة وتثبيت: مكاني المفضل المتخيل' } },
-    'adult:6-1': { state: 'deck', title: { en: 'Level 6, Session 1', ar: 'المستوى 6، الجلسة 1' } },
+    'adult:6-1': { state: 'built', key: 'l6s1', title: { en: 'Anecdotes in the past', ar: 'حكايات في الماضي' } },
     'adult:6-3': { state: 'deck', title: { en: 'Level 6, Session 3', ar: 'المستوى 6، الجلسة 3' } },
     /* the kids track: FU4 is the fourth children's level. Its first three sessions are staged but not
        built: their listening and shadowing have no audio yet, so they are not offered to a student. */
