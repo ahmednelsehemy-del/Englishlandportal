@@ -1179,28 +1179,7 @@ window.LISTEN = {
     },
     "start": 38.48,
     "end": 44.68
-   },
-   {
-    "id": "l09",
-    "who": "Youssef",
-    "text": "Okay, I understand now. So if I say \"it is a kind of\", people know what I mean?",
-    "ar": "تمام، فهمت. يعني لو قلت it is a kind of، الناس تفهم قصدي؟",
-    "tip": {
-     "en": "One long question: voice up at the very end.",
-     "ar": "سؤال طويل: ارفع صوتك في الآخر خالص."
-    }
-   },
-   {
-    "id": "l10",
-    "who": "Hana",
-    "text": "Yes. Say what kind of thing it is, then say what it is like, and anyone can understand you.",
-    "ar": "أيوه. قول الحاجة نوع إيه، وبعدين شبه إيه، وأي حد يفهمك.",
-    "tip": {
-     "en": "Two steps, both falling: the rule of the lesson.",
-     "ar": "خطوتين نازلتين: قاعدة الدرس."
-    }
-   }
-  ],
+   }],
   "tracks": [
    {
     "id": "deck",
@@ -1853,10 +1832,7 @@ window.SHADOW = {
  {"id":"s05","slow":"l3s3-s05-slow.wav","who":"Youssef","text":"I know tea. So you can drink it hot too?","ar":"أنا أعرف الشاي. يعني ممكن تشربها سخنة كمان؟","tip":{"en":"can is weak here.","ar":"can ضعيفة هنا."},"start":22.23,"end":25.59},
  {"id":"s06","slow":"l3s3-s06-slow.wav","who":"Hana","text":"Yes, you can. And this is basbousa. It is a kind of dessert, and it is kind of like a cake with syrup.","ar":"أيوه تقدر. ودي بسبوسة. هي نوع من الحلو، وشبه الكيك بالشربات.","tip":{"en":"The two phrases again, same shape as before.","ar":"العبارتين تاني بنفس الشكل."},"start":25.94,"end":34.62},
  {"id":"s07","slow":"l3s3-s07-slow.wav","who":"Youssef","text":"A cake with syrup? What is syrup?","ar":"كيك بالشربات؟ والشربات إيه؟","tip":{"en":"The question repeats the new word, then asks about it.","ar":"السؤال بيعيد الكلمة الجديدة وبعدها بيسأل عنها."},"start":34.97,"end":38.13},
- {"id":"s08","slow":"l3s3-s08-slow.wav","who":"Hana","text":"It is a kind of sweet sauce. It is kind of like honey, but it is thinner.","ar":"هو نوع من الصوص الحلو، وشبه العسل، بس أخف.","tip":{"en":"thinner is the important word at the end.","ar":"thinner هي الكلمة المهمة في الآخر."},"start":38.48,"end":44.68},
- {"id":"s09","slow":"l3s3-s09-slow.wav","who":"Youssef","text":"Okay, I understand now. So if I say \"it is a kind of\", people know what I mean?","ar":"تمام، فهمت. يعني لو قلت it is a kind of، الناس تفهم قصدي؟","tip":{"en":"One long question: voice up at the very end.","ar":"سؤال طويل: ارفع صوتك في الآخر خالص."}},
- {"id":"s10","slow":"l3s3-s10-slow.wav","who":"Hana","text":"Yes. Say what kind of thing it is, then say what it is like, and anyone can understand you.","ar":"أيوه. قول الحاجة نوع إيه، وبعدين شبه إيه، وأي حد يفهمك.","tip":{"en":"Two steps, both falling: the rule of the lesson.","ar":"خطوتين نازلتين: قاعدة الدرس."}}
- ],
+ {"id":"s08","slow":"l3s3-s08-slow.wav","who":"Hana","text":"It is a kind of sweet sauce. It is kind of like honey, but it is thinner.","ar":"هو نوع من الصوص الحلو، وشبه العسل، بس أخف.","tip":{"en":"thinner is the important word at the end.","ar":"thinner هي الكلمة المهمة في الآخر."},"start":38.48,"end":44.68}],
  src: { en: 'Lines from the recording you heard in Listening, in the order they are spoken. The recording has no pause between some turns, so the model for each line is the device voice until the line has its own time in the file.', ar: 'سطور من التسجيل اللي سمعته في الاستماع، بالترتيب. التسجيل مفيهوش وقفة بين بعض الأدوار، فالموديل لكل سطر بصوت الجهاز لحد ما يكون للسطر وقته في الملف.' }
 };
 
