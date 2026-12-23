@@ -13,42 +13,43 @@ The listening answers the deck's own question for its listening page: how
 does each person communicate with others? Every answer uses a comparative,
 which is the session's grammar.
 
-The timings are my estimates. Replace them with the measured ones when the
-recording exists and send them to me: the platform plays a single line by
-these numbers, so a wrong window cuts a sentence.
+DELIVERED. The recording is 85.67 seconds and the windows below are measured
+from it. The platform plays a single line by these numbers.
 
 =====================================================================
 CLIP 1 - the listening recording
-file: l6s3-listen.mp3        (mono, 24 kHz, 64 kbps, about 95 seconds)
+file: l6s3-listen.mp3        DELIVERED, 85.67 seconds
 =====================================================================
-00:00.00 - 00:06.50  A: Ask me how I talk to everybody. Go on, ask.
-00:06.50 - 00:14.20  B: Fine. How do you talk to everybody, Amira?
-00:14.20 - 00:23.00  A: I text. I text my friends, I text my cousins, and I text you, even when you are in the next room.
-00:23.00 - 00:29.40  B: She does. It is quicker than calling, she says. It is also colder than calling, I say.
-00:29.40 - 00:37.80  A: It is quicker. And it is easier than calling, because I can answer when I have time.
-00:37.80 - 00:45.60  B: I am the opposite. I call people. I call our mother every morning, and I call grandmother every evening.
-00:45.60 - 00:52.20  A: He talks for an hour. A phone call is more personal than a text, he says, and then he talks for an hour.
-00:52.20 - 01:00.00  B: A phone call is more personal. You hear the voice. You hear if somebody is tired or happy.
-01:00.00 - 01:07.60  A: Our cousin Nour is worse than both of us. She sends voice notes. Five minutes long, every time.
-01:07.60 - 01:15.00  B: A voice note is warmer than a text and quicker than a call. That is what she says.
-01:15.00 - 01:22.00  A: And grandmother does not use any of it. She writes letters. Real letters, with a pen.
-01:22.00 - 01:28.00  B: A letter is slower than everything, and it is nicer than everything. She is right, you know.
+00:02.00 - 00:05.50  A: Ask me how I talk to everybody. Go on, ask.
+00:06.00 - 00:09.59  B: Fine. How do you talk to everybody, Amira?
+00:10.59 - 00:17.81  A: I text. I text my friends, I text my cousins, and I text you, even when you are in the next room.
+00:18.31 - 00:24.88  B: She does. It is quicker than calling, she says. It is also colder than calling, I say.
+00:25.88 - 00:31.77  A: It is quicker. And it is easier than calling, because I can answer when I have time.
+00:32.27 - 00:39.60  B: I am the opposite. I call people. I call our mother every morning, and I call grandmother every evening.
+00:40.60 - 00:47.72  A: He talks for an hour. A phone call is more personal than a text, he says, and then he talks for an hour.
+00:48.22 - 00:54.58  B: A phone call is more personal. You hear the voice. You hear if somebody is tired or happy.
+00:55.08 - 01:01.71  A: Our cousin Nour is worse than both of us. She sends voice notes. Five minutes long, every time.
+01:02.21 - 01:08.29  B: A voice note is warmer than a text and quicker than a call. That is what she says.
+01:08.79 - 01:15.70  A: And grandmother does not use any of it. She writes letters. Real letters, with a pen.
+01:16.20 - 01:23.67  B: A letter is slower than everything, and it is nicer than everything. She is right, you know.
 
 =====================================================================
 CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-l6s3-s01-slow.wav   A: It is quicker. And it is easier than calling, because I can answer when I have time.
-l6s3-s02-slow.wav   B: I call our mother every morning, and I call grandmother every evening.
-l6s3-s03-slow.wav   A: A phone call is more personal than a text, he says, and then he talks for an hour.
-l6s3-s04-slow.wav   B: A phone call is more personal. You hear the voice. You hear if somebody is tired or happy.
-l6s3-s05-slow.wav   B: A voice note is warmer than a text and quicker than a call.
-l6s3-s06-slow.wav   B: A letter is slower than everything, and it is nicer than everything.
+DELIVERED, one file per line, with the measured window inside the listening.
+Four are cut inside a longer turn, so the window is the sentence, not the turn:
+l6s3-s01-slow.wav   25.88-31.77,  5.89 s  A: It is quicker. And it is easier than calling, because I can answer when I have time.
+l6s3-s02-slow.wav   35.44-39.60,  4.16 s  B: I call our mother every morning, and I call grandmother every evening.
+l6s3-s03-slow.wav   42.71-47.72,  5.01 s  A: A phone call is more personal than a text, he says, and then he talks for an hour.
+l6s3-s04-slow.wav   48.22-54.58,  6.36 s  B: A phone call is more personal. You hear the voice. You hear if somebody is tired or happy.
+l6s3-s05-slow.wav   62.21-67.05,  4.84 s  B: A voice note is warmer than a text and quicker than a call.
+l6s3-s06-slow.wav   76.20-81.49,  5.29 s  B: A letter is slower than everything, and it is nicer than everything.
 
 =====================================================================
 CLIP 3 - the preparation video
-file: l6s3-prep.mp4          (about 50 seconds, one voice, with l6s3-prep-poster.jpg)
+file: l6s3-prep.mp4          DELIVERED, 42.67 seconds, one voice, titled "Before Session 4", with l6s3-prep-poster.jpg
 Session 4's language, in a new place: the same comparatives, plus the
 superlative, used to choose between three things rather than two.
 =====================================================================
