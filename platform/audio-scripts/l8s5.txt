@@ -4,32 +4,33 @@ Audio scripts. Every clip below is needed before the session can be published.
 VOICES
 Voice A - Nour, a woman in her early thirties, warm, unhurried.
 Voice B - Hany, a man in his thirties, friendly, slightly faster.
-Natural speed for the listening; the slow clips at about two thirds of that speed, same voices.
+Natural speed for the listening; the slow clips at 75 per cent of that speed with the pitch kept, same voices.
 
 =====================================================================
 CLIP 1 - the listening recording
-file: l8s5-listen.mp3        (stereo, natural speed, about 1 minute 55 seconds)
+file: l8s5-listen.mp3        (mono, 24 kHz, 64 kbps, natural speed, 74.37 seconds - recorded)
 Both voices in one file, in this order, with the timings shown. The
 timings are what the platform uses to play a single line, so they must
 match the finished file to within a tenth of a second.
 =====================================================================
-00:00.00 - 00:07.60  A: This stall is always busy at lunch. What do you usually get here?
-00:07.60 - 00:16.20  B: The lentil soup, and the bread they make in front of you. I have been coming here for two years.
-00:16.20 - 00:25.40  A: I never cook lentils at home. My mother has a recipe she never writes down.
-00:25.40 - 00:36.10  B: Mine too. She says the ingredients change every time, so a written recipe would be a lie.
-00:36.10 - 00:47.00  A: My grandmother's dish is a lamb stew. It is the signature dish of every family wedding.
-00:47.00 - 00:54.60  B: Is the portion big? At weddings here it is enormous.
-00:54.60 - 01:05.20  A: Enormous, and there is always rice under it. The garnish is just parsley and pine nuts.
-01:05.20 - 01:16.40  B: I want to open a small place like this one day, with one dish only.
-01:16.40 - 01:24.10  A: One dish? Then you need a reservation book, not a menu.
-01:24.10 - 01:34.60  B: That is the plan. A small room, twelve tables, one cuisine done properly.
-01:34.60 - 01:44.00  A: Then invite me on the first night, and I will bring my grandmother's recipe.
-01:44.00 - 01:50.00  B: It is a deal. Bring the recipe and I will cook, and you will tell me if it is right.
+Measured on the finished recording, and these are the numbers the platform uses:
+l01  2.00 -  6.65  A: This stall is always busy at lunch. What do you usually get here?
+l02  7.15 - 11.65  B: The lentil soup, and the bread they make in front of you. I have been coming here for two years.
+l03 12.65 - 18.70  A: I never cook lentils at home. My mother has a recipe she never writes down.
+l04 19.20 - 24.26  B: Mine too. She says the ingredients change every time, so a written recipe would be a lie.
+l05 25.26 - 33.15  A: My grandmother's dish is a lamb stew. It is the signature dish of every family wedding.
+l06 33.65 - 36.97  B: Is the portion big? At weddings here it is enormous.
+l07 37.47 - 45.39  A: Enormous, and there is always rice under it. The garnish is just parsley and pine nuts.
+l08 46.39 - 49.98  B: I want to open a small place like this one day, with one dish only.
+l09 50.48 - 55.16  A: One dish? Then you need a reservation book, not a menu.
+l10 55.66 - 61.61  B: That is the plan. A small room, twelve tables, one cuisine done properly.
+l11 62.11 - 67.47  A: Then invite me on the first night, and I will bring my grandmother's recipe.
+l12 67.97 - 72.37  B: It is a deal. Bring the recipe and I will cook, and you will tell me if it is right.
 
 =====================================================================
 CLIP 2 - shadowing, one slow clip per line
-Each clip holds one line only, at slow speed, same voice as the
-listening. The natural version is played from the listening file at the
+Each clip holds one line only, at 75 per cent of natural speed with the
+pitch kept, same voice as the listening. All six are recorded. The natural version is played from the listening file at the
 timings above, so the words must be identical.
 =====================================================================
 l8s5-s01-slow.wav   A: My mother has a recipe she never writes down.
@@ -41,7 +42,7 @@ l8s5-s06-slow.wav   B: A small room, twelve tables, one cuisine done properly.
 
 =====================================================================
 CLIP 3 - the preparation video for the next session
-file: l8s5-prep.mp4          (about 90 seconds, one voice, pictures may be added later)
+file: l8s5-prep.mp4          (44.14 seconds, six cards with the narration - recorded)
 The next session is Level 8 Session 7, Friendship and Relationships. The
 video introduces its language, so it must not be the lecture's own
 material. Read it at a calm pace, with a short pause at each line break.
