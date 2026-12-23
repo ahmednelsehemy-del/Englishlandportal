@@ -1,0 +1,74 @@
+LEVEL 6 SESSION 4 - ON THE PHONE
+Audio scripts. Nothing below is recorded yet.
+
+VOICES
+Voice A - Karim, a man in his thirties, calling home on his lunch break.
+Voice B - Sarah, his younger sister, at home, in a hurry.
+Voice C - their mother, on the same line for the last three lines only.
+They are all in one family and the call is a family call; nobody is alone.
+Natural speed for the listening; the slow clips at 75 per cent of that
+speed with the pitch kept, same voices.
+
+The listening answers the deck's own questions for its phone conversation:
+how many people there are, whether they are texting or calling, and how
+many interruptions happen. It also gives the reason Sarah interrupts,
+which the deck asks for on its second listening page.
+
+The timings are my estimates. Replace them with the measured ones when the
+recording exists and send them to me: the platform plays a single line by
+these numbers, so a wrong window cuts a sentence.
+
+=====================================================================
+CLIP 1 - the listening recording
+file: l6s4-listen.mp3        (mono, 24 kHz, 64 kbps, about 95 seconds)
+=====================================================================
+00:00.00 - 00:05.00  C: Hello?
+00:05.00 - 00:11.00  A: Hi, Mum. It is Karim. Can I speak to Dad, please?
+00:11.00 - 00:15.00  C: Hold on, I have another call.
+00:15.00 - 00:20.00  B: Karim? It is Sarah. Mum is on the other line.
+00:20.00 - 00:26.00  A: Sarah, I only have five minutes. I need Dad about the car.
+00:26.00 - 00:31.00  B: He is in the garden. Call me back on my cell in ten minutes.
+00:31.00 - 00:36.00  A: Wait, wait. You are breaking up. Say that again.
+00:36.00 - 00:42.00  B: I said call me back on my cell. The landline is terrible today.
+00:42.00 - 00:47.00  A: Sorry, we got cut off. Sarah? Are you there?
+00:47.00 - 00:53.00  C: Karim, it is Mum. Sarah has gone to get your father.
+00:53.00 - 00:59.00  A: Mum, I am sorry. I think I have the wrong number the first time I called.
+00:59.00 - 01:05.00  C: You did. A man answered and said nobody called Karim lived there.
+01:05.00 - 01:11.00  A: That was embarrassing. Anyway, tell Dad I will call at six.
+01:11.00 - 01:16.00  C: I will. And Karim, you spend more time on the phone than your father does.
+01:16.00 - 01:22.00  A: I know. He makes fewer calls than anybody in this family.
+01:22.00 - 01:27.00  C: He talks less and listens more. That is why we are still married.
+
+=====================================================================
+CLIP 2 - shadowing, one slow clip per line
+One line per clip, 75 per cent, pitch kept, same voice as the listening.
+The words must be identical to the listening.
+=====================================================================
+l6s4-s01-slow.wav   A: Hi, Mum. It is Karim. Can I speak to Dad, please?
+l6s4-s02-slow.wav   B: He is in the garden. Call me back on my cell in ten minutes.
+l6s4-s03-slow.wav   A: Wait, wait. You are breaking up. Say that again.
+l6s4-s04-slow.wav   A: Sorry, we got cut off. Sarah? Are you there?
+l6s4-s05-slow.wav   A: Mum, I am sorry. I think I have the wrong number the first time I called.
+l6s4-s06-slow.wav   C: He talks less and listens more. That is why we are still married.
+
+=====================================================================
+CLIP 3 - the preparation video
+file: l6s4-prep.mp4          (about 50 seconds, one voice, with l6s4-prep-poster.jpg)
+Session 5's language: more, less and fewer, used to compare how much people
+do something, with the countable and uncountable rule underneath.
+=====================================================================
+Voice A: Next session, three small words that compare how much.
+(pause)
+Voice A: More for both kinds: more calls, more time, more patience.
+(pause)
+Voice A: Fewer for things you can count: fewer calls, fewer messages, fewer
+interruptions.
+(pause)
+Voice A: Less for things you cannot count: less time, less noise, less
+patience.
+(pause)
+Voice A: And the words you will need are the words for the phone: a missed
+call, a wrong number, to break up, to get cut off, to call somebody back.
+(pause)
+Voice A: Bring two sentences about your family: one with more and one with
+fewer or less.
