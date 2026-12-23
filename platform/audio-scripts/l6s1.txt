@@ -1,0 +1,65 @@
+LEVEL 6 SESSION 1 - ANECDOTES IN THE PAST
+Audio scripts. Nothing below is recorded yet.
+
+VOICES
+Voice A - Nadia, a woman in her late twenties, amused, a little quick.
+Voice B - Tarek, a man in his thirties, dry, tells a story well.
+They are colleagues in an office kitchen at lunch, and other colleagues
+are in and out of the room; the two are never alone.
+Natural speed for the listening; the slow clips at 75 per cent of that
+speed with the pitch kept, same voices.
+
+The timings are my estimates. Replace them with the measured ones when the
+recording exists and send them to me: the platform plays a single line by
+these numbers, so a wrong window cuts a sentence.
+
+=====================================================================
+CLIP 1 - the listening recording
+file: l6s1-listen.mp3        (mono, 24 kHz, 64 kbps, about 90 seconds)
+Three anecdotes: two of Tarek's, one of Nadia's. Each one uses the past
+continuous for what was happening and the past simple for what happened.
+=====================================================================
+00:00.00 - 00:06.50  A: You look pleased with yourself. What happened at lunch?
+00:06.50 - 00:14.20  B: I missed my stop this morning. I was talking to a woman on the train and I did not hear the station.
+00:14.20 - 00:21.00  A: You were talking, so you missed it. That is the whole story?
+00:21.00 - 00:29.40  B: That is the whole story. I was talking, the doors opened and closed, and I stayed in my seat.
+00:29.40 - 00:37.00  A: Mine is worse. Last year I walked into a glass door in front of twenty people.
+00:37.00 - 00:45.60  B: Were you looking at your phone?
+00:45.60 - 00:54.20  A: No. I was trying to look cool, and I was not looking where I was going.
+00:54.20 - 01:02.00  B: So you were trying to look cool and you walked into a door. That is a perfect sentence.
+01:02.00 - 01:10.40  A: Wait, there is more. A friend of mine deleted all my music files while she was updating my laptop.
+01:10.40 - 01:18.00  B: She deleted them, or she was deleting them?
+01:18.00 - 01:25.60  A: She deleted them. All of them. She was updating the laptop and she pressed the wrong thing.
+01:25.60 - 01:32.00  B: Next time, tell her to update nothing while you are watching.
+
+=====================================================================
+CLIP 2 - shadowing, one slow clip per line
+One line per clip, 75 per cent, pitch kept, same voice as the listening.
+The words must be identical to the listening.
+=====================================================================
+l6s1-s01-slow.wav   B: I was talking to a woman on the train and I did not hear the station.
+l6s1-s02-slow.wav   B: I was talking, the doors opened and closed, and I stayed in my seat.
+l6s1-s03-slow.wav   A: Last year I walked into a glass door in front of twenty people.
+l6s1-s04-slow.wav   A: I was trying to look cool, and I was not looking where I was going.
+l6s1-s05-slow.wav   A: A friend of mine deleted all my music files while she was updating my laptop.
+l6s1-s06-slow.wav   B: Next time, tell her to update nothing while you are watching.
+
+=====================================================================
+CLIP 3 - the preparation video
+file: l6s1-prep.mp4          (about 60 seconds, one voice, with l6s1-prep-poster.jpg)
+Session 2's language, introduced in a new place: the same two tenses, used
+for news rather than for anecdotes.
+=====================================================================
+Voice A: Next session, the same two tenses, and a different job.
+(pause)
+Voice A: The past continuous still sets the scene: I was walking home, it was
+raining, the street was empty.
+(pause)
+Voice A: The past simple still does the work: I heard something, I turned
+around, I saw nobody.
+(pause)
+Voice A: And the words you will need are the words for a piece of news: to
+hear about something, to find out, to be shocked, to be relieved.
+(pause)
+Voice A: Bring one piece of news of your own, good or bad, and be ready to tell
+it in three sentences.
