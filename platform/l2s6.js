@@ -232,7 +232,7 @@ window.PRACTICE = {
    "not"
   ],
   "a": 0,
-  "why": "They takes are, and the negative is are not, or aren't.",
+  "why": "They take \'are\', and the negative is \'are not\', or aren't.",
   "ar": "they تأخذ are، والنفي are not أو aren't.",
   "w": [
    "",
@@ -442,7 +442,7 @@ window.PRACTICE = {
    "not"
   ],
   "a": 0,
-  "why": "He takes is, so the negative is is not, or isn't.",
+  "why": "He takes \'is\', so the negative is \'is not\', or isn't.",
   "ar": "he تأخذ is، فالنفي is not أو isn't.",
   "w": [
    "",
