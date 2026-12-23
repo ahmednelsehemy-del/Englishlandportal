@@ -1165,7 +1165,7 @@ window.SPEAKING = {
 
 /* ---------- 7. SHADOWING ---------- */
 /* The first four lines are the recording, in the order they are spoken. The last
- four are the introduction sentences from, read by the device voice because this session
+ four are the introduction sentences from the book, read by the device voice because this session
  has no recording of them. */
 window.SHADOW = {
  minTakes: 1,
@@ -1196,7 +1196,7 @@ window.SHADOW = {
  ar: 'عيد ميلادي 4 نوفمبر.',
  tip: { en: 'November 4th: the month, then the ordinal, then a fall.', ar: 'November 4th: الشهر ثم الترتيبي ثم نزول.' } }
  ],
- src: { en: 'Lines 1 to 4 are the recording you heard in Listening, in order. Lines 5 to 8 are this session\'s own introduction sentences from, spoken by the device voice because this session has no recording of them.', ar: 'السطور 1 لـ 4 هي التسجيل اللي سمعته في الاستماع، بالترتيب. والسطور 5 لـ 8 هي جمل التعريف بصوت الجهاز لأن الجلسة مفيهوش تسجيل لها.' }
+ src: { en: 'Lines 1 to 4 are the recording you heard in Listening, in order. Lines 5 to 8 are this session\'s own introduction sentences from the book, spoken by the device voice because this session has no recording of them.', ar: 'السطور 1 لـ 4 هي التسجيل اللي سمعته في الاستماع، بالترتيب. والسطور 5 لـ 8 هي جمل التعريف بصوت الجهاز لأن الجلسة مفيهوش تسجيل لها.' }
 };
 
 /* ---------- 8. PREPARATION FOR SESSION 2 ---------- */
