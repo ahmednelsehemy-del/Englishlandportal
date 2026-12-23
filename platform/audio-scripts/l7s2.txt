@@ -1,0 +1,72 @@
+LEVEL 7 SESSION 2 - ALWAYS DOING SOMETHING
+Audio scripts. Nothing below is recorded yet.
+
+VOICES
+Voice A - Nour, a woman in her twenties, amused, talks fast.
+Voice B - Hassan, her colleague, calm, asks the questions.
+They are in the office kitchen at lunch, with other colleagues in and out of
+the room; nobody is alone at any point.
+Natural speed for the listening; the slow clips at 75 per cent of that
+speed with the pitch kept, same voices.
+
+The listening answers the deck's own question for its listening page: what
+is the new flatmate like? It uses the session's own structure, always with a
+continuous verb for a habit that happens too often, and the session's
+qualities: easygoing, disorganised, generous, funny, unreliable.
+
+The timings are my estimates. Replace them with the measured ones when the
+recording exists and send them to me: the platform plays a single line by
+these numbers, so a wrong window cuts a sentence.
+
+=====================================================================
+CLIP 1 - the listening recording
+file: l7s2-listen.mp3        (mono, 24 kHz, 64 kbps, about 90 seconds)
+=====================================================================
+00:00.00 - 00:06.00  B: So how is the new flat working out? You have three people there now.
+00:06.00 - 00:12.50  A: Four, with me. And the new one is a nice surprise, actually.
+00:12.50 - 00:18.00  B: What is she like?
+00:18.00 - 00:24.50  A: Easygoing. She is always laughing at something, and she never complains about the mess.
+00:24.50 - 00:30.00  B: That is better than the last one.
+00:30.00 - 00:36.50  A: Much better. The last one was always leaving her plates in the sink and then saying it was not her.
+00:36.50 - 00:42.00  B: And the new one? Is she organised?
+00:42.00 - 00:48.50  A: Not at all. She is always losing her keys, and she is always asking me what day it is.
+00:48.50 - 00:54.00  B: So she is disorganised, but easygoing.
+00:54.00 - 01:00.50  A: Exactly. And generous: she is always buying things for the flat and never asking for the money.
+01:00.50 - 01:06.00  B: What does she do?
+01:06.00 - 01:12.00  A: She teaches music. That is why she is always singing in the kitchen, even at seven in the morning.
+01:12.00 - 01:17.00  B: I would find that difficult.
+01:17.00 - 01:22.00  A: You would. You are always complaining about noise.
+
+=====================================================================
+CLIP 2 - shadowing, one slow clip per line
+One line per clip, 75 per cent, pitch kept, same voice as the listening.
+The words must be identical to the listening.
+=====================================================================
+l7s2-s01-slow.wav   A: Easygoing. She is always laughing at something, and she never complains about the mess.
+l7s2-s02-slow.wav   A: Much better. The last one was always leaving her plates in the sink and then saying it was not her.
+l7s2-s03-slow.wav   A: Not at all. She is always losing her keys, and she is always asking me what day it is.
+l7s2-s04-slow.wav   A: Exactly. And generous: she is always buying things for the flat and never asking for the money.
+l7s2-s05-slow.wav   A: She teaches music. That is why she is always singing in the kitchen, even at seven in the morning.
+l7s2-s06-slow.wav   A: You would. You are always complaining about noise.
+
+=====================================================================
+CLIP 3 - the preparation video
+file: l7s2-prep.mp4          (about 50 seconds, one voice, with l7s2-prep-poster.jpg)
+Session 3's language: the same always with a continuous verb, now with the
+words for how often, and the difference between a habit you accept and one
+that irritates you.
+=====================================================================
+Voice A: Next session, habits again, with a little more detail.
+(pause)
+Voice A: Always with a continuous verb means too often, and usually with
+feeling: he is always borrowing my things. She is always late.
+(pause)
+Voice A: The words for how often go with it: constantly, forever, all the time,
+again and again.
+(pause)
+Voice A: And the words you will need are the words for the small things that
+irritate: to borrow, to leave something somewhere, to interrupt, to complain,
+to forget, and to make a mess.
+(pause)
+Voice A: Bring two sentences about somebody you live with or work with: one habit
+you like, and one habit that irritates you.
