@@ -431,7 +431,7 @@ window.LISTEN = {
   "ar": "الاستماع: ماندى وإريك"
  },
  "lead": {
-  "en": "Mandy and Eric are at home. Listen once for the five questions below, then listen again in class and choose the frequency words on this session page.",
+  "en": "Mandy and Eric are at home. Listen once for the five questions below, then listen again in class and choose the frequency words on this page.",
   "ar": "ماندى وإريك في البيت. اسمع مرة واحدة للأسئلة الخمسة، ثم اسمع مرة أخرى في الحصة واختر ظروف التكرار في أسئلة الجلسة."
  },
  "src": {
@@ -460,7 +460,7 @@ window.LISTEN = {
     "ar": "اسمع الموقف أولاً"
    },
    "body": {
-    "en": "You do not need every word. First answer: who, where, what are they doing? The answers are on this session page, so you can check yourself.",
+    "en": "You do not need every word. First answer: who, where, what are they doing? The answers are on this page, so you can check yourself.",
     "ar": "لا تحتاج كل كلمة. أجب أولاً: من، وأين، وماذا يفعلون؟ الإجابات في أسئلة الجلسة، فتحقق منها بنفسك."
    },
    "phrase": "And you always have dinner in front of the TV. I mean, you never talk to me.",
@@ -491,7 +491,7 @@ window.LISTEN = {
     "ar": "اسمع كم مرة"
    },
    "body": {
-    "en": "The second time, listen for always, usually, sometimes, hardly ever and never. In class you choose the right word for each sentence on this session page.",
+    "en": "The second time, listen for always, usually, sometimes, hardly ever and never. In class you choose the right word for each sentence on this page.",
     "ar": "في المرة الثانية اسمع always وusually وsometimes وhardly ever وnever. في الحصة تختار الكلمة الصحيحة لكل جملة في أسئلة الجلسة."
    },
    "phrase": "Well, sometimes I watch the morning shows, and I usually watch the late movie.",
@@ -624,7 +624,7 @@ window.LISTEN = {
    ],
    "a": 0,
    "why": {
-    "en": "Two people speak: Mandy and Eric. This session page says \"2 people\".",
+    "en": "Two people speak: Mandy and Eric. This page says \"2 people\".",
     "ar": "شخصان يتحدثان: ماندى وإريك، والإجابة تقول 2 people."
    }
   },
@@ -642,7 +642,7 @@ window.LISTEN = {
    ],
    "a": 0,
    "why": {
-    "en": "They are eating dinner in front of the TV. This session page says \"Eating dinner and watching TV\".",
+    "en": "They are eating dinner in front of the TV. This page says \"Eating dinner and watching TV\".",
     "ar": "يأكلان العشاء أمام التلفاز، والإجابة تقول Eating dinner and watching TV."
    }
   },
@@ -660,7 +660,7 @@ window.LISTEN = {
    ],
    "a": 0,
    "why": {
-    "en": "They are at home. This session page says \"At home\".",
+    "en": "They are at home. This page says \"At home\".",
     "ar": "هما في البيت، والإجابة تقول At home."
    }
   },
@@ -678,7 +678,7 @@ window.LISTEN = {
    ],
    "a": 0,
    "why": {
-    "en": "They are husband and wife. This session page says \"Married\".",
+    "en": "They are husband and wife. This page says \"Married\".",
     "ar": "هما زوجان، والإجابة تقول Married."
    }
   },
