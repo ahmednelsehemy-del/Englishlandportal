@@ -1,0 +1,77 @@
+LEVEL 7 SESSION 1 - WHO DO YOU ADMIRE?
+Audio scripts. Nothing below is recorded yet.
+
+VOICES
+Voice A - the interviewer, a woman in her thirties, warm, keeps the pace.
+Voice B - Peter and Keith, two men in the same room, different ages: Peter
+is in his twenties, Keith is in his fifties.
+Voice C - Lisa and Eva, two women in the same room: Lisa is in her twenties,
+Eva is in her forties.
+It is a recorded interview in an office, with the four guests and the
+interviewer all in the room together; nobody is alone at any point.
+Natural speed for the listening; the slow clips at 75 per cent of that
+speed with the pitch kept, same voices.
+
+The listening answers the deck's own questions for its interview page: how
+many people are involved, what they are talking about, who Lisa describes,
+who Peter describes, how Keith describes his father, and who Eva describes.
+Every description uses the session's own words for qualities.
+
+The timings are my estimates. Replace them with the measured ones when the
+recording exists and send them to me: the platform plays a single line by
+these numbers, so a wrong window cuts a sentence.
+
+=====================================================================
+CLIP 1 - the listening recording
+file: l7s1-listen.mp3        (mono, 24 kHz, 64 kbps, about 95 seconds)
+=====================================================================
+00:00.00 - 00:06.00  A: We are asking five people the same question today: who do you admire?
+00:06.00 - 00:11.50  A: Lisa, you first.
+00:11.50 - 00:18.00  C: My sister. She is the most reliable person I know. If she says she will come, she comes.
+00:18.00 - 00:24.00  A: Is she like you?
+00:24.00 - 00:30.00  C: Not at all. I am the disorganised one. She plans everything, and she does it properly.
+00:30.00 - 00:36.00  A: Peter?
+00:36.00 - 00:43.00  B: My old teacher. He was honest with everybody, even when it was difficult, and he never talked about himself.
+00:43.00 - 00:48.00  A: What quality do you remember most?
+00:48.00 - 00:53.50  B: His patience. He answered the same question five times and made it sound new.
+00:53.50 - 01:00.00  A: Keith, you are next.
+01:00.00 - 01:07.00  B: My father. He is eighty now, and he is the most practical man in the family. He fixes everything himself.
+01:07.00 - 01:12.00  A: And what is he like to talk to?
+01:12.00 - 01:18.00  B: Direct. He tells you what he thinks immediately, and then he helps you fix the problem.
+01:18.00 - 01:23.00  A: Eva?
+01:23.00 - 01:29.00  C: My neighbour. She is generous with her time: she looks after the children of the whole building.
+01:29.00 - 01:34.00  A: Would you like to be like her?
+01:34.00 - 01:40.00  C: I would. She is laid-back about everything, and I am impatient about everything.
+01:40.00 - 01:45.00  A: Thank you, all four of you. That is the same question, five different answers.
+
+=====================================================================
+CLIP 2 - shadowing, one slow clip per line
+One line per clip, 75 per cent, pitch kept, same voice as the listening.
+The words must be identical to the listening.
+=====================================================================
+l7s1-s01-slow.wav   C: My sister. She is the most reliable person I know. If she says she will come, she comes.
+l7s1-s02-slow.wav   C: Not at all. I am the disorganised one. She plans everything, and she does it properly.
+l7s1-s03-slow.wav   B: My old teacher. He was honest with everybody, even when it was difficult, and he never talked about himself.
+l7s1-s04-slow.wav   B: My father. He is eighty now, and he is the most practical man in the family. He fixes everything himself.
+l7s1-s05-slow.wav   C: My neighbour. She is generous with her time: she looks after the children of the whole building.
+l7s1-s06-slow.wav   C: I would. She is laid-back about everything, and I am impatient about everything.
+
+=====================================================================
+CLIP 3 - the preparation video
+file: l7s1-prep.mp4          (about 50 seconds, one voice, with l7s1-prep-poster.jpg)
+Session 2's language: the same qualities, with the adverbs of manner that say
+how somebody does something, and the difference between an adjective and an
+adverb.
+=====================================================================
+Voice A: Next session, the same people, described more exactly.
+(pause)
+Voice A: An adjective describes the person: she is careful. An adverb describes
+the way she does something: she does it carefully.
+(pause)
+Voice A: Most adverbs take -ly: properly, correctly, immediately, automatically.
+Some do not change: fast, hard, late.
+(pause)
+Voice A: And a few are irregular: good becomes well.
+(pause)
+Voice A: Bring two sentences about somebody you know: one with an adjective, and
+one with an adverb saying how they do something.
