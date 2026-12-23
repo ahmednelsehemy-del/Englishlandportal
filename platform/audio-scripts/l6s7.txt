@@ -1,0 +1,76 @@
+LEVEL 6 SESSION 7 - NEXT YEAR
+Audio scripts. Nothing below is recorded yet.
+
+VOICES
+Voice A - Christy, a woman in her twenties, finishing college this year.
+Voice B - Paul, her brother, a year older, practical.
+Voice C - Laura, their cousin, lively, the one who asks the questions.
+They are at a family lunch in their grandmother's flat, with the rest of the
+family in the room; nobody is alone at any point.
+Natural speed for the listening; the slow clips at 75 per cent of that
+speed with the pitch kept, same voices.
+
+The listening answers the deck's own questions for its plans page: how many
+people speak, how many of them are men and how many are women, what they
+are talking about, and what each person's plan is for next year. Jim and
+Katy, who are married and part of the same family, and Joe are talked about
+in the recording but do not speak, which is the point of the question about
+how many people are speaking.
+
+The timings are my estimates. Replace them with the measured ones when the
+recording exists and send them to me: the platform plays a single line by
+these numbers, so a wrong window cuts a sentence.
+
+=====================================================================
+CLIP 1 - the listening recording
+file: l6s7-listen.mp3        (mono, 24 kHz, 64 kbps, about 95 seconds)
+=====================================================================
+00:00.00 - 00:05.50  C: Right. Everybody has to say one plan. Christy, you first.
+00:05.50 - 00:12.00  A: I am going to graduate in June, and then I am going to look for a job.
+00:12.00 - 00:17.00  C: A job in what?
+00:17.00 - 00:23.50  A: Anything with children. I might teach, but I am not sure yet.
+00:23.50 - 00:29.00  B: You will be good at it. You are patient with them.
+00:29.00 - 00:35.00  C: Paul, what about you?
+00:35.00 - 00:41.50  B: I am going to look for a better job, or ask for a promotion. I have not decided.
+00:41.50 - 00:47.00  C: And if they say no?
+00:47.00 - 00:53.00  B: Then I might travel around Europe, if I have the money. Probably I will not have it.
+00:53.00 - 00:59.50  C: Jim and Katy are going to have a baby in March, so they are not going anywhere.
+00:59.50 - 01:05.00  A: They told me last week. Katy is going to stop work in February.
+01:05.00 - 01:11.00  C: And Joe? Does anybody know what Joe is going to do?
+01:11.00 - 01:16.50  B: Joe will not tell anybody. He says he may move to another city.
+01:16.50 - 01:22.00  C: He will not move. He says that every year.
+01:22.00 - 01:27.00  A: He might, though. He has been saving since last summer.
+
+=====================================================================
+CLIP 2 - shadowing, one slow clip per line
+One line per clip, 75 per cent, pitch kept, same voice as the listening.
+The words must be identical to the listening.
+=====================================================================
+l6s7-s01-slow.wav   A: I am going to graduate in June, and then I am going to look for a job.
+l6s7-s02-slow.wav   A: Anything with children. I might teach, but I am not sure yet.
+l6s7-s03-slow.wav   B: I am going to look for a better job, or ask for a promotion. I have not decided.
+l6s7-s04-slow.wav   B: Then I might travel around Europe, if I have the money. Probably I will not have it.
+l6s7-s05-slow.wav   C: Jim and Katy are going to have a baby in March, so they are not going anywhere.
+l6s7-s06-slow.wav   B: Joe will not tell anybody. He says he may move to another city.
+
+=====================================================================
+CLIP 3 - the preparation video
+file: l6s7-prep.mp4          (about 55 seconds, one voice, with l6s7-prep-poster.jpg)
+The level is finished after this session, so the video looks forward to the
+next level: the same futures, used for decisions made now, and the language
+of a job interview.
+=====================================================================
+Voice A: Next level, the same futures, with one more job.
+(pause)
+Voice A: Going to for a plan you made before now: I am going to apply in May.
+(pause)
+Voice A: Will for a decision you make as you speak: I will send it today, then.
+(pause)
+Voice A: May and might for what is possible but not decided: I might take the
+course, I may wait a year.
+(pause)
+Voice A: And the words you will need are the words for work: an interview, an
+application, a CV, a salary, a full-time job and a part-time job.
+(pause)
+Voice A: Bring one sentence about a decision you have already made, and one
+about a decision you have not made yet.
