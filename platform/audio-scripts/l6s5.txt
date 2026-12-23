@@ -1,0 +1,69 @@
+LEVEL 6 SESSION 5 - WHICH ONE IS SHE?
+Audio scripts. Nothing below is recorded yet.
+
+VOICES
+Voice A - Mona, a woman in her thirties, patient, describing carefully.
+Voice B - Hany, her brother, at the same family lunch, quicker.
+Voice C - Hayley, their cousin, arriving at the end.
+They are at a family lunch in a garden, with the rest of the family around
+them; nobody is alone with anybody at any point.
+Natural speed for the listening; the slow clips at 75 per cent of that
+speed with the pitch kept, same voices.
+
+The listening answers the deck's own question for its picture page: which
+one is Hayley? It describes three people so that one of them can be
+picked out, which is the describing skill the session teaches.
+
+The timings are my estimates. Replace them with the measured ones when the
+recording exists and send them to me: the platform plays a single line by
+these numbers, so a wrong window cuts a sentence.
+
+=====================================================================
+CLIP 1 - the listening recording
+file: l6s5-listen.mp3        (mono, 24 kHz, 64 kbps, about 95 seconds)
+=====================================================================
+00:00.00 - 00:06.00  A: Hany, come and look at this photo. Which one is Hayley?
+00:06.00 - 00:11.00  B: I have only met her twice. Describe her to me.
+00:11.00 - 00:18.00  A: She is the tallest of the three women on the left. Long dark hair, and glasses.
+00:18.00 - 00:24.00  B: The one in the green dress, or the one next to her in blue?
+00:24.00 - 00:31.00  A: The green dress. She is thinner than the other two, and she is the only one laughing.
+00:31.00 - 00:37.00  B: I see her. She looks like our mother in that photo.
+00:37.00 - 00:44.00  A: She does. Same eyes. And she is the shortest of the three men on the right.
+00:44.00 - 00:50.00  B: Wait, now I am lost. Which men?
+00:50.00 - 00:57.00  A: Forget the men. Look at the woman in green again. Is that Hayley?
+00:57.00 - 01:03.00  B: That is Hayley. She is the one with the shortest hair, and she is wearing my jacket.
+01:03.00 - 01:09.00  C: I am here, you two. Stop looking at photos of me and say hello.
+01:09.00 - 01:15.00  A: Hayley! You are taller than I remembered, and your hair is much shorter.
+01:15.00 - 01:21.00  C: I cut it last month. Everybody says the same thing: you look different.
+
+=====================================================================
+CLIP 2 - shadowing, one slow clip per line
+One line per clip, 75 per cent, pitch kept, same voice as the listening.
+The words must be identical to the listening.
+=====================================================================
+l6s5-s01-slow.wav   A: She is the tallest of the three women on the left. Long dark hair, and glasses.
+l6s5-s02-slow.wav   A: The green dress. She is thinner than the other two, and she is the only one laughing.
+l6s5-s03-slow.wav   B: That is Hayley. She is the one with the shortest hair, and she is wearing my jacket.
+l6s5-s04-slow.wav   C: I am here, you two. Stop looking at photos of me and say hello.
+l6s5-s05-slow.wav   A: Hayley! You are taller than I remembered, and your hair is much shorter.
+l6s5-s06-slow.wav   C: I cut it last month. Everybody says the same thing: you look different.
+
+=====================================================================
+CLIP 3 - the preparation video
+file: l6s5-prep.mp4          (about 50 seconds, one voice, with l6s5-prep-poster.jpg)
+Session 6's language: describing people in more detail, with the order of
+adjectives and the words for build, hair and age.
+=====================================================================
+Voice A: Next session, describing somebody properly.
+(pause)
+Voice A: The order matters: size, then age, then shape, then colour, then what
+they are wearing. A tall young man in a grey jacket.
+(pause)
+Voice A: And the words you will need are the words for people: tall, short, slim,
+heavy, middle-aged, curly, straight, and a beard.
+(pause)
+Voice A: Two things to remember: the adjective comes before the noun, and the
+verb comes before the adjective.
+(pause)
+Voice A: Bring a photo of somebody in your family, and be ready to describe them
+in four sentences without saying their name.
