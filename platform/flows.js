@@ -2,8 +2,8 @@
 (function () {
   const EL = window.EL, { t, L, esc, en, icon } = EL;
   const V = EL.views, S = () => EL.S, STG = () => EL.S.stages;
-  /* the live stage list, so the grammar and vocabulary pages can say which stage this is */
-  const STAGES = EL.liveStages();
+  /* the stage list is read at render time: a module-level copy is empty until a session is open */
+  const STAGES = () => EL.liveStages();
   Object.assign(EL.T.en, { micOn: 'Microphone is on', tryMic: 'Try the microphone again', notScored: 'Not scored', mistakesN: '{n} to review', rKey: 'Key and reasons', writeNow: 'Write', keepGoing: 'Keep going', ofN: 'of', yourText: 'Your text', noRecYet: 'No recording yet', nowRec: 'Recording…', recAfter: 'Record your answer. Tap Stop when you finish.', stopFirst: 'Stop the recording first.', goOn: 'Go on', allLines: 'Finish shadowing', needTakes: 'Take {n} takes of every line to finish.', pickTake: 'Compare take', playBoth: 'Play model, then you', youLabel: 'You', nextQ: 'Next question', gIntro: 'Grammar questions', gBody: 'Every item here tests grammar only: do and does, word order, prepositions, short answers. Set in a cafe, a gym, a phone call, a family dinner. The key and the reason come after you submit.', vIntro: 'Vocabulary questions', vBody: 'Every item here tests words and phrases only: go out, eat out, on weeknights, once a month, special occasions. The key and the reason come after you submit.', orUpload: 'Or upload a recording from your phone', upHint: 'Record with your phone\'s voice recorder, then choose the file here. It counts the same way.', upTooShort: 'That file is {s} seconds. You need {n}.', upOk: 'Uploaded · {s} seconds', upUnreadable: 'We could not read this file. Please choose another one.', chooseFile: 'Choose the file', reviewTxt: 'See the key', toTeacherNote: 'Your teacher can listen to every recording you keep.' });
   Object.assign(EL.T.ar, { micOn: 'الميكروفون يعمل', tryMic: 'جرّب الميكروفون مرة أخرى', notScored: 'بدون درجة', mistakesN: '{n} للمراجعة', rKey: 'الإجابات والأسباب', writeNow: 'اكتب', keepGoing: 'واصل', ofN: 'من', yourText: 'نصك', noRecYet: 'لا يوجد تسجيل بعد', nowRec: 'جارٍ التسجيل…', recAfter: 'سجّل إجابتك. اضغط إيقاف عند الانتهاء.', stopFirst: 'أوقف التسجيل أولاً.', goOn: 'تابع', allLines: 'إنهاء التقليد الصوتي', needTakes: 'سجّل {n} محاولتين لكل جملة للإنهاء.', pickTake: 'قارن المحاولة', playBoth: 'شغّل النموذج ثم صوتك', youLabel: 'أنت', nextQ: 'السؤال التالي', gIntro: 'أسئلة القواعد', gBody: 'كل سؤال هنا يقيس القواعد فقط: do و does وترتيب الكلمات وحروف الجر والإجابات القصيرة، في مقهى ونادٍ ومكالمة وعشاء عائلي. تظهر الإجابات والأسباب بعد الإرسال.', vIntro: 'أسئلة المفردات', vBody: 'كل سؤال هنا يقيس الكلمات والعبارات فقط: go out و eat out و on weeknights و once a month و special occasions. تظهر الإجابات والأسباب بعد الإرسال.', orUpload: 'أو ارفع تسجيلاً من هاتفك', upHint: 'سجّل بتطبيق المسجّل في هاتفك ثم اختر الملف هنا. يُحتسب بنفس الطريقة.', upTooShort: 'الملف مدته {s} ثانية. تحتاج {n}.', upOk: 'تم الرفع · {s} ثانية', upUnreadable: 'مش قادرين نقرأ الملف ده. اختار ملف تاني لو سمحت.', chooseFile: 'اختر الملف', reviewTxt: 'اعرض الإجابات', toTeacherNote: 'يستطيع معلمك الاستماع إلى كل تسجيل تحتفظ به.' });
 
@@ -216,7 +216,7 @@
         pass ? `<a class="btn ghost" href="#/session/${EL.SKEY}/${id}">${t('retry')}</a><a class="btn primary" href="#/session/${EL.SKEY}">${t('continue')}</a>` : `<a class="btn ghost" href="#/session/${EL.SKEY}">${t('backToSession')}</a><button class="btn primary" type="button" data-bstart="${id}">${icon('retry')}<span>${t('retry')}</span></button>`);
     }
     const best = st.attempts.length ? Math.max(...st.attempts.map((a) => a.pct)) : null;
-    const n = STAGES.indexOf(id) + 1;
+    const STS = STAGES(), n = STS.indexOf(id) + 1;
     /* the session can say what its own questions are about; the default copy is Level 2's */
     const pick = (x, d) => (x == null ? d : (typeof x === 'string' ? x : L(x)));
     const intro = pick(id === 'grammar' ? P.gIntro : P.vIntro, id === 'grammar' ? t('gIntro') : t('vIntro'));
@@ -224,7 +224,7 @@
     const gameCard = (id === 'grammar' && window.GAME_HO) ? hoCard() : '';
     /* the count shown must be the count the stage really serves: the bank draws min(draw, this stage's own pool) */
     const bankN = Math.min(P.draw, idsOf(P, id).length) + Math.min(P.extraDraw || extraIdsOf(P, id).length, extraIdsOf(P, id).length);
-    return EL.shell(id, `<p class="eyebrow">${t('stageOf', { n, t: STAGES.length })}</p><h1>${esc(intro)}</h1>${EL.tutor('greeting', id, null, { size: 72, cls: 'mini' })}<p class="lead">${esc(body)}</p>
+    return EL.shell(id, `<p class="eyebrow">${t('stageOf', { n, t: STS.length })}</p><h1>${esc(intro)}</h1>${EL.tutor('greeting', id, null, { size: 72, cls: 'mini' })}<p class="lead">${esc(body)}</p>
       <ul class="facts-l"><li><b>${bankN}</b> ${pl(bankN, 'question')}</li><li><b>${Math.round(P.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')} · ${st.attempts.length} ${t('attempts')}</li>` : ''}</ul>${gameCard}${st.last ? `<a class="btn ghost" href="#/session/${EL.SKEY}/${id}/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
       `<span></span><button class="btn primary" type="button" data-bstart="${id}"><span>${st.attempts.length ? t('retry') : t('start')}</span>${icon('right', 'flip')}</button>`);
   };
