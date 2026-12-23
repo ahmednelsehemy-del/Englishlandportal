@@ -671,9 +671,9 @@ window.PRACTICE = {
   },
   "w": [
    "",
-   "He is is for a man.",
-   "They are is for two or more people.",
-   "It is is for a thing."
+   "'He is' is for a man.",
+   "'They are' is for two or more people.",
+   "'It is' is for a thing."
   ]
  },
  {
@@ -694,9 +694,9 @@ window.PRACTICE = {
   },
   "w": [
    "",
-   "She is is for a woman.",
-   "They are is for two or more people.",
-   "It is is for a thing."
+   "'She is' is for a woman.",
+   "'They are' is for two or more people.",
+   "'It is' is for a thing."
   ]
  },
  {
