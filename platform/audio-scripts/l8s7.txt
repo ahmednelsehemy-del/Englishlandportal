@@ -1,5 +1,5 @@
 LEVEL 8 SESSION 7 - FRIENDSHIP AND RELATIONSHIPS
-Audio scripts. Nothing below is recorded yet.
+Audio scripts. Recorded and in the repo: the listening, the six slow clips and the preparation video. Nothing here is outstanding.
 
 VOICES
 Voice A - Adel, a man in his thirties, easy and slow.
@@ -9,32 +9,37 @@ on it, and the two are never alone in the scene.
 Natural speed for the listening; the slow clips at 75 per cent of that
 speed with the pitch kept, same voices.
 
-The timings below are my estimates. Replace them with the measured ones
-when the recording exists, and send them to me: the platform plays a
-single line by these numbers, so a window that is wrong cuts a sentence.
+The timings below are the measured ones, taken from the delivered file, and
+they are what the platform plays by: a window that is wrong cuts a sentence.
 
 =====================================================================
 CLIP 1 - the listening recording
-file: l8s7-listen.mp3        (mono, 24 kHz, 64 kbps, about 95 seconds)
+file: l8s7-listen.mp3        (mono, 24 kHz, 64 kbps, 78.18 seconds - recorded)
 =====================================================================
-00:00.00 - 00:07.50  A: You have been here three weeks and I still do not know your name.
-00:07.50 - 00:15.20  B: Sherif. I moved into the flat under yours. My wife and I came from Alexandria.
-00:15.20 - 00:24.00  A: Adel. Welcome, newcomer. The rooftop is where everybody ends up on a Thursday.
-00:24.00 - 00:33.60  B: I have noticed. I do not know anyone here yet, and I am not good at starting.
-00:33.60 - 00:42.80  A: Nobody is. My icebreaker is a chess board and a bad cup of tea.
-00:42.80 - 00:52.40  B: That is a strange invitation, but it is the first one I have had.
-00:52.40 - 01:01.60  A: Six of us play every Thursday, the same six, the same hour. That is the whole secret.
-01:01.60 - 01:11.00  B: Consistency, then, not a big party. My old friends and I drifted apart after I moved.
-01:11.00 - 01:20.20  A: That happens. You do not argue with anyone, you simply stop calling.
-01:20.20 - 01:29.60  B: Exactly. Now the group I left behind feels like a clique I am no longer inside.
-01:29.60 - 01:38.00  A: Then come on Thursday and bring nothing. Trust takes a few weeks, not one evening.
-01:38.00 - 01:45.00  B: I will be there. And I will bring the tea, because yours sounds terrible.
+l01  2.00 -  7.02  A: You have been here three weeks and I still do not know your name.
+l02  7.52 - 11.93  B: Sherif. I moved into the flat under yours. My wife and I came from Alexandria.
+l03 12.93 - 19.43  A: Adel. Welcome, newcomer. The rooftop is where everybody ends up on a Thursday.
+l04 19.93 - 25.51  B: I have noticed. I do not know anyone here yet, and I am not good at starting.
+l05 26.51 - 32.27  A: Nobody is. My icebreaker is a chess board and a bad cup of tea.
+l06 32.77 - 37.10  B: That is a strange invitation, but it is the first one I have had.
+l07 38.10 - 45.16  A: Six of us play every Thursday, the same six, the same hour. That is the whole secret.
+l08 45.66 - 50.76  B: Consistency, then, not a big party. My old friends and I drifted apart after I moved.
+l09 51.26 - 56.26  A: That happens. You do not argue with anyone, you simply stop calling.
+l10 57.26 - 62.71  B: Exactly. Now the group I left behind feels like a clique I am no longer inside.
+l11 63.21 - 70.61  A: Then come on Thursday and bring nothing. Trust takes a few weeks, not one evening.
+l12 71.61 - 76.18  B: I will be there. And I will bring the tea, because yours sounds terrible.
 
 =====================================================================
 CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
+Three of these are cut inside a turn rather than at a turn boundary, because the
+line is part of a longer turn: s01 starts at "The rooftop" in l03, s02 at "I do not
+know anyone here yet" in l04, s03 at "My icebreaker" in l05, s04 stops before "That is
+the whole secret" in l07, s05 starts at "My old friends" in l08, s06 at "Trust takes"
+in l11. All six are recorded.
+
 l8s7-s01-slow.wav   A: The rooftop is where everybody ends up on a Thursday.
 l8s7-s02-slow.wav   B: I do not know anyone here yet, and I am not good at starting.
 l8s7-s03-slow.wav   A: My icebreaker is a chess board and a bad cup of tea.
@@ -44,7 +49,7 @@ l8s7-s06-slow.wav   A: Trust takes a few weeks, not one evening.
 
 =====================================================================
 CLIP 3 - the preparation video
-file: l8s7-prep.mp4          (about 60 seconds, one voice)
+file: l8s7-prep.mp4          (nine cards, one voice - recorded, with l8s7-prep-poster.jpg)
 Session 7 is the last session of Level 8, so this looks back over the
 level's own language rather than forward into a deck nobody has opened
 yet. If a Level 9 deck arrives before this is recorded, tell me and I
