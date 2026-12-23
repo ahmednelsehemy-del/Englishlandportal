@@ -1,5 +1,5 @@
 LEVEL 8 SESSION 5 - FOOD AND CULTURE
-Audio scripts. Every clip below is needed before the session can be published.
+Audio scripts. Clips 1 to 3 are recorded and in the repo. Clip 4, the six preparation words, is still needed.
 
 VOICES
 Voice A - Nour, a woman in her early thirties, warm, unhurried.
@@ -61,3 +61,17 @@ one day there is nothing left to say.
 (pause)
 Voice A: Next session, you will describe a friendship of your own, and say
 what kept it alive.
+
+=====================================================================
+CLIP 4 - the six preparation words, one clip each
+The preparation part's flip cards play a clip for each word. The
+platform asks for them by these exact names, so the name matters more
+than the folder. Same voice as the listening's Voice A, natural speed,
+one word said once, clearly, with a half-second of silence after it.
+=====================================================================
+prep-l8s5-w01.mp3   friendship
+prep-l8s5-w02.mp3   colleague
+prep-l8s5-w03.mp3   keep in touch
+prep-l8s5-w04.mp3   drift apart
+prep-l8s5-w05.mp3   argument
+prep-l8s5-w06.mp3   trust
