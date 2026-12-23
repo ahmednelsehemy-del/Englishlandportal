@@ -14,42 +14,43 @@ where Hugo was, who he was with, what they were doing, what happened, and
 how he solved the problem. The deck's slides carry no recording, so this
 script is the recording: the questions on the platform are written from it.
 
-The timings are my estimates. Replace them with the measured ones when the
-recording exists and send them to me: the platform plays a single line by
-these numbers, so a wrong window cuts a sentence.
+DELIVERED. The recording is 86.80 seconds and the windows below are measured
+from it. The platform plays a single line by these numbers.
 
 =====================================================================
 CLIP 1 - the listening recording
-file: l6s2-listen.mp3        (mono, 24 kHz, 64 kbps, about 95 seconds)
+file: l6s2-listen.mp3        DELIVERED, 86.80 seconds
 =====================================================================
-00:00.00 - 00:06.80  B: Hugo. Tell them about the curry. Tell them all of it.
-00:06.80 - 00:14.60  A: Right. Last Friday I was cooking curry for the family, in this kitchen, and I was very pleased with myself.
-00:14.60 - 00:21.40  B: He was not pleased for long.
-00:21.40 - 00:30.00  A: I was not. I was cooking and talking on the phone at the same time. I was telling a friend about the recipe, and I was not watching the pan.
-00:30.00 - 00:37.80  B: And what were you doing while he was talking? We were all in the next room.
-00:37.80 - 00:46.60  A: They were setting the table. Then my mother said she could smell something, and I turned round, and the pan was black.
-00:46.60 - 00:53.20  B: The pan was black, the kitchen was full of smoke, and the curry was gone.
-00:53.20 - 01:01.00  A: The curry was gone. I opened every window in the flat, and my brother stood at the door and waved a towel.
-01:01.00 - 01:09.40  B: And then he solved it, in the way he solves everything.
-01:09.40 - 01:18.20  A: I ordered pizza. Four of them. We ate pizza at the table with the windows open and the smoke still going out.
-01:18.20 - 01:25.00  B: It was hilarious. My mother still tells the story at every family lunch.
-01:25.00 - 01:32.00  A: She tells it better than me. In her version the pan is on fire.
+00:02.00 - 00:06.31  B: Hugo. Tell them about the curry. Tell them all of it.
+00:07.31 - 00:16.16  A: Right. Last Friday I was cooking curry for the family, in this kitchen, and I was very pleased with myself.
+00:16.66 - 00:19.39  B: He was not pleased for long.
+00:19.89 - 00:27.64  A: I was not. I was cooking and talking on the phone at the same time. I was telling a friend about the recipe, and I was not watching the pan.
+00:28.64 - 00:32.58  B: And what were you doing while he was talking? We were all in the next room.
+00:33.08 - 00:42.51  A: They were setting the table. Then my mother said she could smell something, and I turned round, and the pan was black.
+00:43.01 - 00:48.71  B: The pan was black, the kitchen was full of smoke, and the curry was gone.
+00:49.71 - 00:56.30  A: The curry was gone. I opened every window in the flat, and my brother stood at the door and waved a towel.
+00:56.80 - 01:01.10  B: And then he solved it, in the way he solves everything.
+01:01.60 - 01:11.43  A: I ordered pizza. Four of them. We ate pizza at the table with the windows open and the smoke still going out.
+01:11.93 - 01:19.00  B: It was hilarious. My mother still tells the story at every family lunch.
+01:19.50 - 01:24.80  A: She tells it better than me. In her version the pan is on fire.
 
 =====================================================================
 CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-l6s2-s01-slow.wav   A: Last Friday I was cooking curry for the family, in this kitchen, and I was very pleased with myself.
-l6s2-s02-slow.wav   A: I was telling a friend about the recipe, and I was not watching the pan.
-l6s2-s03-slow.wav   A: They were setting the table. Then my mother said she could smell something, and I turned round, and the pan was black.
-l6s2-s04-slow.wav   B: The pan was black, the kitchen was full of smoke, and the curry was gone.
-l6s2-s05-slow.wav   A: I opened every window in the flat, and my brother stood at the door and waved a towel.
-l6s2-s06-slow.wav   A: I ordered pizza. Four of them. We ate pizza at the table with the windows open and the smoke still going out.
+DELIVERED, one file per line, with the measured window inside the listening.
+Three are cut inside a longer turn, so the window is the sentence, not the turn:
+l6s2-s01-slow.wav   08.24-16.16, 10.55 s  A: Last Friday I was cooking curry for the family, in this kitchen, and I was very pleased with myself.
+l6s2-s02-slow.wav   23.99-27.64,  4.84 s  A: I was telling a friend about the recipe, and I was not watching the pan.
+l6s2-s03-slow.wav   33.08-42.51, 12.56 s  A: They were setting the table. Then my mother said she could smell something, and I turned round, and the pan was black.
+l6s2-s04-slow.wav   43.01-48.71,  7.37 s  B: The pan was black, the kitchen was full of smoke, and the curry was gone.
+l6s2-s05-slow.wav   51.30-56.30,  6.43 s  A: I opened every window in the flat, and my brother stood at the door and waved a towel.
+l6s2-s06-slow.wav   61.60-71.43, 13.09 s  A: I ordered pizza. Four of them. We ate pizza at the table with the windows open and the smoke still going out.
 
 =====================================================================
 CLIP 3 - the preparation video
-file: l6s2-prep.mp4          (about 55 seconds, one voice, with l6s2-prep-poster.jpg)
+file: l6s2-prep.mp4          DELIVERED, 49.17 seconds, one voice, titled "Before Session 3", with l6s2-prep-poster.jpg
 The same two tenses, one more job: telling a story with a problem and a
 solution. Nothing new is introduced, so the video is safe whatever the next
 deck covers.

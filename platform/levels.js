@@ -125,6 +125,7 @@
     'prep:3-6': { state: 'built', key: 'eb3s6', title: { en: 'My bedroom: there is and there are', ar: 'أوضتي: there is و there are' } },
     'prep:3-7': { state: 'built', key: 'eb3s7', title: { en: 'Review and consolidation: my dream hangout', ar: 'مراجعة وتثبيت: مكاني المفضل المتخيل' } },
     'adult:6-1': { state: 'built', key: 'l6s1', title: { en: 'Anecdotes in the past', ar: 'حكايات في الماضي' } },
+    'adult:6-2': { state: 'built', key: 'l6s2', title: { en: 'A pan on fire', ar: 'حلة على النار' } },
     'adult:6-3': { state: 'deck', title: { en: 'Level 6, Session 3', ar: 'المستوى 6، الجلسة 3' } },
     /* the kids track: FU4 is the fourth children's level. Its first three sessions are staged but not
        built: their listening and shadowing have no audio yet, so they are not offered to a student. */
