@@ -153,7 +153,7 @@ window.STUDY = [
  { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
  { en: 'Reading: the passage in the reading part again, and answer its questions without looking.', ar: 'قراءة: القطعة في جزء القراءة تاني، وجاوب أسئلتها من غير ما تبص.' },
  { en: 'Write a paragraph about how to keep a healthy lifestyle.', ar: 'اكتب فقرة عن إزاي تحافظ على حياة صحية.' },
- { en: 'Shadowing: the donating cars page on esl-lab.', ar: 'التقليد الصوتي: التبرع بالعربيات على esl-lab.' }
+ { en: 'Shadowing: every line in the shadowing part, slow first and then at the natural speed.', ar: 'التقليد الصوتي: كل سطر في جزء التقليد، بطيء الأول وبعدين بالسرعة الطبيعية.' }
  ] }
  ] }
 ];
