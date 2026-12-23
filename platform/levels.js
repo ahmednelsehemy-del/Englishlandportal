@@ -126,10 +126,11 @@
     'prep:3-7': { state: 'built', key: 'eb3s7', title: { en: 'Review and consolidation: my dream hangout', ar: 'مراجعة وتثبيت: مكاني المفضل المتخيل' } },
     'adult:6-1': { state: 'deck', title: { en: 'Level 6, Session 1', ar: 'المستوى 6، الجلسة 1' } },
     'adult:6-3': { state: 'deck', title: { en: 'Level 6, Session 3', ar: 'المستوى 6، الجلسة 3' } },
-    /* the kids track: FU4 is the fourth children's level, and its first session is built */
-    'kids:4-1': { state: 'built', key: 'fu4s1', title: { en: 'Welcome back! Meet my family', ar: 'أهلاً بعودتك! تعرّف على عائلتي' } },
-    'kids:4-2': { state: 'built', key: 'fu4s2', title: { en: 'Hello! How old are you?', ar: 'أهلاً! كم عمرك؟' } },
-    'kids:4-3': { state: 'built', key: 'fu4s3', title: { en: 'Our new things', ar: 'أشياءنا الجديدة' } }
+    /* the kids track: FU4 is the fourth children's level. Its first three sessions are staged but not
+       built: their listening and shadowing have no audio yet, so they are not offered to a student. */
+    'kids:4-1': { state: 'deck', key: 'fu4s1', title: { en: 'Welcome back! Meet my family', ar: 'أهلاً بعودتك! تعرّف على عائلتي' } },
+    'kids:4-2': { state: 'deck', key: 'fu4s2', title: { en: 'Hello! How old are you?', ar: 'أهلاً! كم عمرك؟' } },
+    'kids:4-3': { state: 'deck', key: 'fu4s3', title: { en: 'Our new things', ar: 'أشياءنا الجديدة' } }
   };
   L.session = (level, n, track) => S[(track || 'adult') + ':' + level + '-' + n] || { state: 'none' };
   L.key = (level, n, track) => { const s = L.session(level, n, track); return s.key || ((track || 'adult') + '-' + level + '-' + n); };
