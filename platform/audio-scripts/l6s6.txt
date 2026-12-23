@@ -1,0 +1,68 @@
+LEVEL 6 SESSION 6 - THE NEW NEIGHBOUR
+Audio scripts. Nothing below is recorded yet.
+
+VOICES
+Voice A - Dalia, a woman in her thirties, curious, describing carefully.
+Voice B - Sherif, her husband, calm, adds the details.
+They are on their balcony in the evening, with their two children and
+Dalia's mother in the flat behind them; nobody is alone.
+Natural speed for the listening; the slow clips at 75 per cent of that
+speed with the pitch kept, same voices.
+
+The listening answers the deck's own four questions for its listening page:
+are they talking about a man or a woman, what did the person look like,
+what is the name, and why did they start talking about them.
+
+The timings are my estimates. Replace them with the measured ones when the
+recording exists and send them to me: the platform plays a single line by
+these numbers, so a wrong window cuts a sentence.
+
+=====================================================================
+CLIP 1 - the listening recording
+file: l6s6-listen.mp3        (mono, 24 kHz, 64 kbps, about 90 seconds)
+=====================================================================
+00:00.00 - 00:05.50  A: Did you see the new neighbour this morning?
+00:05.50 - 00:11.00  B: The man with the beard? I saw him carrying boxes at seven.
+00:11.00 - 00:18.00  A: Not him. The woman. She was standing at the gate with a small boy.
+00:18.00 - 00:24.00  B: The tall one with the curly hair, in the blue coat?
+00:24.00 - 00:30.50  A: That is her. She is taller than me, and she looks about forty.
+00:30.50 - 00:36.00  B: And she has glasses. I noticed the glasses before anything else.
+00:36.00 - 00:42.00  A: I asked her name while the children were talking. It is Hala.
+00:42.00 - 00:48.00  B: Hala. And the boy is her son, not her grandson. She told me.
+00:48.00 - 00:54.50  A: We started talking because the two boys began playing together at the gate.
+00:54.50 - 01:00.00  B: That is how it always starts in this building. The children meet first.
+01:00.00 - 01:06.00  A: She said they moved from Alexandria last week, and she is a teacher.
+01:06.00 - 01:12.00  B: A teacher with curly hair and glasses. I will remember her now.
+01:12.00 - 01:18.00  A: You will, because she is the only person here who says good morning to everybody.
+01:18.00 - 01:23.00  B: Then she will be the most popular neighbour in the building by Friday.
+
+=====================================================================
+CLIP 2 - shadowing, one slow clip per line
+One line per clip, 75 per cent, pitch kept, same voice as the listening.
+The words must be identical to the listening.
+=====================================================================
+l6s6-s01-slow.wav   A: Not him. The woman. She was standing at the gate with a small boy.
+l6s6-s02-slow.wav   B: The tall one with the curly hair, in the blue coat?
+l6s6-s03-slow.wav   A: That is her. She is taller than me, and she looks about forty.
+l6s6-s04-slow.wav   A: I asked her name while the children were talking. It is Hala.
+l6s6-s05-slow.wav   A: We started talking because the two boys began playing together at the gate.
+l6s6-s06-slow.wav   A: You will, because she is the only person here who says good morning to everybody.
+
+=====================================================================
+CLIP 3 - the preparation video
+file: l6s6-prep.mp4          (about 50 seconds, one voice, with l6s6-prep-poster.jpg)
+Session 7's language: styles and appearance over time, with used to for what
+somebody wore or looked like before, and the words for clothes and style.
+=====================================================================
+Voice A: Next session, how somebody's style changes.
+(pause)
+Voice A: The past of a habit is used to: I used to wear black, she used to have
+long hair, they used to dress like that.
+(pause)
+Voice A: The negative is did not use to, and the question is did you use to.
+(pause)
+Voice A: And the words you will need are the words for style: a jacket, trainers,
+a scarf, a suit, smart, casual, and fashionable.
+(pause)
+Voice A: Bring one photo of yourself from five years ago, and be ready to say
+three things that have changed.
