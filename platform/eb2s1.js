@@ -150,7 +150,7 @@ window.PRACTICE = {
   "ar": "القائمة بتبدأ بحاجة واحدة، فبنقول there is.",
   "w": [
    "",
-   "There are is for more than one thing, and this list starts with one teacher.",
+   "'There are' is for more than one thing, and this list starts with one teacher.",
    "There have is not English. English says there is or there are.",
    "It is would need a noun that it refers to."
   ]
@@ -171,7 +171,7 @@ window.PRACTICE = {
   "ar": "خمس ديسكات أكتر من واحد، فبنقول there are.",
   "w": [
    "",
-   "There is is for one thing.",
+   "'There is' is for one thing.",
    "There have is not English.",
    "It is would need a noun that it refers to."
   ]
