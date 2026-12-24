@@ -589,7 +589,7 @@ window.READING = {
   "She sets one realistic goal with each child, usually a distance rather than a time, and she writes it on the wall. Progress is slow, she tells the parents, and that is normal. After two years her school fills every morning, and the parents who used to ask for faster results now ask for the same teacher."
  ],
    pass: 0.7,
-"qs": [
+"personal": {"q": {"en": "Write four sentences about somebody who taught you something practical, and how they taught it.", "ar": "اكتب أربع جمل عن حد علمك حاجة عملية، وعلمها لك إزاي."}, "help": [{"en": "Start with: My ... taught me how to ...", "ar": "ابدأ بـ: ..."}, {"en": "Say what worked and what did not: at first I could not ...", "ar": "استخدم كلمة من كلمات الجلسة."}]}, "qs": [
   { "id": "r1", "q": "How long did Nadia teach before she opened her own school?",
    "o": [
     "Two years",
