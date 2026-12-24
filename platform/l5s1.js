@@ -532,38 +532,32 @@ window.LISTEN = {
     ]
   },
   qs: [
-    {
-      q: 'How many people speak in the recording?',
+    { id: 'q1', q: 'How many people speak in the recording?',
       o: ['Four: a teacher and three students', 'Three: a teacher and two students', 'Two: a teacher and a student', 'Five: a teacher and four students'],
       a: 0,
       why: { en: 'Hoda, Omar, Nadia and Youssef all speak: four people in the room.', ar: 'هدى وعمر ونادية ويوسف كلهم بيتكلموا: أربعة في الأوضة.' }
     },
-    {
-      q: 'How does Omar spell his name?',
+    { id: 'q2', q: 'How does Omar spell his name?',
       o: ['O-M-A-R', 'O-M-A-R-E', 'O-M-E-R', 'O-M-A-H-R'],
       a: 0,
       why: { en: 'He says: Yes, O-M-A-R.', ar: 'هو بيقول: Yes, O-M-A-R.' }
     },
-    {
-      q: 'Where is Omar from?',
+    { id: 'q3', q: 'Where is Omar from?',
       o: ['Kafr El Zayyat', 'Cairo', 'Tanta', 'Alexandria'],
       a: 0,
       why: { en: 'He says: I\'m from Kafr El Zayyat.', ar: 'بيقول: I\'m from Kafr El Zayyat.' }
     },
-    {
-      q: 'What does Nadia do?',
+    { id: 'q4', q: 'What does Nadia do?',
       o: ['She is a nurse', 'She is a teacher', 'She is a student', 'She works in a shop'],
       a: 0,
       why: { en: 'She says: I\'m a nurse at the hospital in the next town.', ar: 'بتقول: I\'m a nurse at the hospital in the next town.' }
     },
-    {
-      q: 'How does Nadia come to class?',
+    { id: 'q5', q: 'How does Nadia come to class?',
       o: ['By bus', 'By car', 'On foot', 'By train'],
       a: 0,
       why: { en: 'She says: By bus. It takes about twenty minutes.', ar: 'بتقول: By bus. It takes about twenty minutes.' }
     },
-    {
-      q: 'Why is Youssef learning English?',
+    { id: 'q6', q: 'Why is Youssef learning English?',
       o: ['He wants to study abroad one day', 'He wants to work in a shop', 'He wants to read medical books', 'He wants to teach English'],
       a: 0,
       why: { en: 'He says: I want to study abroad one day, so I need English at university.', ar: 'بيقول: I want to study abroad one day, so I need English at university.' }
