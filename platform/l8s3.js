@@ -294,5 +294,5 @@ window.PREP = {
    { en: 'The words you need before Session 4', ar: 'الكلمات اللي هتحتاجها قبل الجلسة 4' }
   ]
  },
- wordsAudio: true
+ wordsAudio: false
 };

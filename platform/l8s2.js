@@ -299,7 +299,7 @@ window.PREP = {
    "ar": "كمال بيسأل وحسن بيجاوب: كمال هو المحاسب المعاش اللي جنبه."
   }
  },
- "wordsAudio": true,
+ "wordsAudio": false,
  "dialoguePending": false,
  "dialogue": [
   {
