@@ -581,38 +581,32 @@ window.READING = {
     'Two years later Sayed passed a B1 exam. He still listens on the bus, he still meets his neighbour, and he says the only rule he follows is this: ten minutes every day is better than two hours on Friday.'
   ],
   qs: [
-    {
-      q: 'Why did Sayed start learning English?',
+    { id: 'r1', q: 'Why did Sayed start learning English?',
       o: ['His son asked him a question he could not answer', 'His manager told him to', 'He wanted a job in a hotel', 'He wanted to pass an exam for work'],
       a: 0,
       why: { en: 'The first sentence says his son came home with an English book and asked him a question he could not answer.', ar: 'أول جملة بتقول إن ابنه رجع البيت بكتاب إنجليزي وسأله سؤال معرفش يجاوبه.' }
     },
-    {
-      q: 'What did he do on the bus every morning?',
+    { id: 'r2', q: 'What did he do on the bus every morning?',
       o: ['He listened to a short recording', 'He read the newspaper', 'He wrote new words in a notebook', 'He spoke to his neighbour'],
       a: 0,
       why: { en: 'He listened to a short recording of a conversation, ten minutes each way.', ar: 'كان بيسمع تسجيل قصير لكلام، عشر دقايق في كل اتجاه.' }
     },
-    {
-      q: 'What was the difficult part for him?',
+    { id: 'r3', q: 'What was the difficult part for him?',
       o: ['Speaking', 'Listening', 'Reading', 'Writing'],
       a: 0,
       why: { en: 'He says the listening was the easy part, and the difficult part was speaking.', ar: 'بيقول إن السماع كان السهل، والصعب كان الكلام.' }
     },
-    {
-      q: 'Who did he practise with?',
+    { id: 'r4', q: 'Who did he practise with?',
       o: ['A neighbour who worked in a hotel', 'His son', 'A teacher at a language school', 'A man from his office'],
       a: 0,
       why: { en: 'He found a neighbour who worked in a hotel and wanted to practise.', ar: 'لاقى جار بيشتغل في فندق وعايز يتمرن.' }
     },
-    {
-      q: 'How often did the two of them meet?',
+    { id: 'r5', q: 'How often did the two of them meet?',
       o: ['Twice a week', 'Every day', 'Once a month', 'Every Friday'],
       a: 0,
       why: { en: 'They met twice a week and talked for twenty minutes.', ar: 'كانوا بيتقابلوا مرتين في الأسبوع ويتكلموا عشرين دقيقة.' }
     },
-    {
-      q: 'What is the one rule Sayed follows?',
+    { id: 'r6', q: 'What is the one rule Sayed follows?',
       o: ['Ten minutes every day is better than two hours on Friday', 'Never study at the weekend', 'Always study with a teacher', 'Change the recording every week'],
       a: 0,
       why: { en: 'His last sentence gives his only rule: ten minutes every day is better than two hours on Friday.', ar: 'آخر جملة بتقول قاعدته الوحيدة: عشر دقايق كل يوم أحسن من ساعتين يوم الجمعة.' }

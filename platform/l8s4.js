@@ -502,8 +502,7 @@ window.LISTEN = {
   "audio": "l8s4-listen.mp3"
  },
  "qs": [
-  {
-   "q": "What did Tarek use to do every week?",
+  { "id": "q1", "q": "What did Tarek use to do every week?",
    "o": [
     "Swim at the club",
     "Play football",
@@ -516,8 +515,7 @@ window.LISTEN = {
     "ar": "بيقول إنه كان بيلعب كورة كل أسبوع."
    }
   },
-  {
-   "q": "How much is the membership?",
+  { "id": "q2", "q": "How much is the membership?",
    "o": [
     "400 pounds a month",
     "400 pounds a year",
@@ -530,8 +528,7 @@ window.LISTEN = {
     "ar": "رانيا بتقول العضوية ٤٠٠ جنيه في الشهر."
    }
   },
-  {
-   "q": "Why does Tarek need to be careful?",
+  { "id": "q3", "q": "Why does Tarek need to be careful?",
    "o": [
     "He has no time",
     "He had an injury in his knee",
@@ -544,8 +541,7 @@ window.LISTEN = {
     "ar": "بيقول إن عنده إصابة في ركبتي من سنتين."
    }
   },
-  {
-   "q": "What is included with the membership?",
+  { "id": "q4", "q": "What is included with the membership?",
    "o": [
     "A new diet plan",
     "A pair of shoes",
@@ -558,8 +554,7 @@ window.LISTEN = {
     "ar": "جلسة واحدة مع مدرب شخصي مشمولة."
    }
   },
-  {
-   "q": "What is Rania's advice at the end?",
+  { "id": "q5", "q": "What is Rania's advice at the end?",
    "o": [
     "Train hard every day",
     "Start small and let your body recover",
@@ -594,8 +589,7 @@ window.READING = {
   "She sets one realistic goal with each child, usually a distance rather than a time, and she writes it on the wall. Progress is slow, she tells the parents, and that is normal. After two years her school fills every morning, and the parents who used to ask for faster results now ask for the same teacher."
  ],
  "qs": [
-  {
-   "q": "How long did Nadia teach before she opened her own school?",
+  { "id": "r1", "q": "How long did Nadia teach before she opened her own school?",
    "o": [
     "Two years",
     "Six years",
@@ -608,8 +602,7 @@ window.READING = {
     "ar": "النص بيقول إنها درّست إحدى عشر سنة."
    }
   },
-  {
-   "q": "Why does every lesson begin with ten minutes of stretching?",
+  { "id": "r2", "q": "Why does every lesson begin with ten minutes of stretching?",
    "o": [
     "Because the pool is cold",
     "Because a boy hurt his shoulder",
@@ -622,8 +615,7 @@ window.READING = {
     "ar": "إصابة صغيرة في كتف ولد علمتها إن الجسم محتاج وقت قبل المجهود."
    }
   },
-  {
-   "q": "What kind of goal does she set with each child?",
+  { "id": "r3", "q": "What kind of goal does she set with each child?",
    "o": [
     "A distance rather than a time",
     "A time rather than a distance",
@@ -636,8 +628,7 @@ window.READING = {
     "ar": "النص بيقول غالباً مسافة مش وقت."
    }
   },
-  {
-   "q": "What do the parents ask for now?",
+  { "id": "r4", "q": "What do the parents ask for now?",
    "o": [
     "Faster results",
     "A bigger pool",

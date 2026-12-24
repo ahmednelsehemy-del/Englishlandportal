@@ -111,13 +111,13 @@ window.LISTEN = {
   { id: 'l08', who: 'Mostafa', start: 52.51, end: 58.59, slow: 'l8s2-l08-slow.wav', en: 'I do. I take pride in arriving early, so I will be there at half past three.', ar: 'أعرفه. أنا بفتخر إني بوصل بدري، فهكون هناك تلاتة ونص.' }
  ]},
  qs: [
-  { q: 'What is Mostafa looking for?', o: ['A role in marketing', 'A job in a bank', 'A training course only', 'A job in another country'], a: 0,
+  { id: 'q1', q: 'What is Mostafa looking for?', o: ['A role in marketing', 'A job in a bank', 'A training course only', 'A job in another country'], a: 0,
     why: { en: 'He says "I am looking for a role in marketing."', ar: 'هو بيقول "I am looking for a role in marketing".' } },
-  { q: 'Which expression of accomplishment does Mostafa use first?', o: ['take pride in', 'set a goal', 'rise to the challenge', 'run a business'], a: 1,
+  { id: 'q2', q: 'Which expression of accomplishment does Mostafa use first?', o: ['take pride in', 'set a goal', 'rise to the challenge', 'run a business'], a: 1,
     why: { en: 'He says "I set a goal for myself" before the others.', ar: 'بيقول "I set a goal for myself" قبل الباقي.' } },
-  { q: 'How does Nadia disagree with him?', o: ['You are wrong.', 'I am sorry, but I think you are being a bit unrealistic.', 'That is not true at all.', 'I do not want to talk about it.'], a: 1,
+  { id: 'q3', q: 'How does Nadia disagree with him?', o: ['You are wrong.', 'I am sorry, but I think you are being a bit unrealistic.', 'That is not true at all.', 'I do not want to talk about it.'], a: 1,
     why: { en: 'That is her line, with the softener "a bit".', ar: 'دي جملتها، وفيها التخفيف "a bit".' } },
-  { q: 'When is Mostafa going to the office?', o: ['At four', 'At half past three', 'At six weeks', 'Tomorrow morning'], a: 1,
+  { id: 'q4', q: 'When is Mostafa going to the office?', o: ['At four', 'At half past three', 'At six weeks', 'Tomorrow morning'], a: 1,
     why: { en: 'He says he will be there at half past three.', ar: 'بيقول هيكون هناك تلاتة ونص.' } }
  ]
 };
@@ -133,13 +133,13 @@ window.READING = {
   'The work is four hours a day, five days a week. Training is provided in the first month. The salary is discussed at the interview, and the company pays travel inside Cairo.'
  ],
  qs: [
-  { q: 'What two things does the guide advise visitors about?', o: ['Hotels and flights', 'Restaurants and shopping', 'Museums and tickets', 'Buses and trains'], a: 1,
+  { id: 'r1', q: 'What two things does the guide advise visitors about?', o: ['Hotels and flights', 'Restaurants and shopping', 'Museums and tickets', 'Buses and trains'], a: 1,
     why: { en: 'The ad says the guide advises on restaurants and shopping.', ar: 'الإعلان بيقول إن المرشد بينصح عن المطاعم والتسوق.' } },
-  { q: 'How much experience with groups does the ad ask for?', o: ['No experience', 'At least one year', 'Three years', 'Five years'], a: 1,
+  { id: 'r2', q: 'How much experience with groups does the ad ask for?', o: ['No experience', 'At least one year', 'Three years', 'Five years'], a: 1,
     why: { en: 'The requirements say at least one year of experience with groups.', ar: 'المتطلبات بتقول سنة خبرة على الأقل مع مجموعات.' } },
-  { q: 'When does the guide have to be able to work?', o: ['At night only', 'At the weekend', 'In the first month only', 'On Fridays only'], a: 1,
+  { id: 'r3', q: 'When does the guide have to be able to work?', o: ['At night only', 'At the weekend', 'In the first month only', 'On Fridays only'], a: 1,
     why: { en: 'The ad says you can work at the weekend.', ar: 'الإعلان بيقول تقدر تشتغل في الويك إند.' } },
-  { q: 'What does the company pay for besides the salary?', o: ['Food', 'Travel inside Cairo', 'A phone', 'A hotel'], a: 1,
+  { id: 'r4', q: 'What does the company pay for besides the salary?', o: ['Food', 'Travel inside Cairo', 'A phone', 'A hotel'], a: 1,
     why: { en: 'The ad says the company pays travel inside Cairo.', ar: 'الإعلان بيقول الشركة بتدفع المواصلات جوه القاهرة.' } }
  ]
 };
