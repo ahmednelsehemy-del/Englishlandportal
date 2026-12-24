@@ -112,7 +112,8 @@ window.READING = {
     'They do not want to borrow money from a bank because they do not want to have any debt. After a year, they check their bank account. They have enough money, and they can finally afford to start building.',
     'The managers also decide to splurge on very nice, comfortable chairs and big TVs for the students to enjoy. They know it is always smart to invest their money in a good place for students to learn.'
   ],
-  qs: [
+    pass: 0.7,
+qs: [
     { id: 'r1', q: 'What is the library called in the text?', o: ['A major income', 'A small debt', 'A major expense', 'A monthly budget'], a: 2, why: { en: 'The text calls it a major expense.', ar: 'النص بيقول إنه مصروف كبير.' } },
     { id: 'r2', q: 'Where does the academy get its income?', o: ['From course fees', 'From a bank loan', 'From the library', 'From the chairs'], a: 0, why: { en: 'The money comes from course fees, and the text names it as their income.', ar: 'الفلوس بتيجي من رسوم الكورسات، والنص بيسميها الإيراد.' } },
     { id: 'r3', q: 'Why do the managers refuse to borrow from a bank?', o: ['The bank said no', 'They want no debt', 'The fees are too high', 'They are saving for chairs'], a: 1, why: { en: 'They do not want to have any debt.', ar: 'مش عايزين يكون عليهم دين.' } },

@@ -588,7 +588,8 @@ window.READING = {
   "She learned quickly that consistency mattered more than intensity. Children who came twice a week for three months swam better than children who came every day for two weeks and then stopped. She also changed the way she taught stretching: every lesson now begins with ten minutes of it, because a small injury in the shoulder of one boy taught her that the body needs time before it works.",
   "She sets one realistic goal with each child, usually a distance rather than a time, and she writes it on the wall. Progress is slow, she tells the parents, and that is normal. After two years her school fills every morning, and the parents who used to ask for faster results now ask for the same teacher."
  ],
- "qs": [
+   pass: 0.7,
+"qs": [
   { "id": "r1", "q": "How long did Nadia teach before she opened her own school?",
    "o": [
     "Two years",

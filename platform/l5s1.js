@@ -591,7 +591,8 @@ window.READING = {
       { en: 'Finish with: I am going to ... , because ...', ar: 'اختم بـ: I am going to ... , because ...' }
     ]
   },
-  qs: [
+    pass: 0.7,
+qs: [
     { id: 'r1', q: 'Why did Sayed start learning English?',
       o: ['His son asked him a question he could not answer', 'His manager told him to', 'He wanted a job in a hotel', 'He wanted to pass an exam for work'],
       a: 0,

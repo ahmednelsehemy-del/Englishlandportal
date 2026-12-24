@@ -132,7 +132,8 @@ window.READING = {
   'Requirements. You have a university degree. You have at least one year of experience with groups. You speak English well and you know the history of Downtown. You are friendly, you are patient, and you can work at the weekend.',
   'The work is four hours a day, five days a week. Training is provided in the first month. The salary is discussed at the interview, and the company pays travel inside Cairo.'
  ],
- qs: [
+   pass: 0.7,
+qs: [
   { id: 'r1', q: 'What two things does the guide advise visitors about?', o: ['Hotels and flights', 'Restaurants and shopping', 'Museums and tickets', 'Buses and trains'], a: 1,
     why: { en: 'The ad says the guide advises on restaurants and shopping.', ar: 'الإعلان بيقول إن المرشد بينصح عن المطاعم والتسوق.' } },
   { id: 'r2', q: 'How much experience with groups does the ad ask for?', o: ['No experience', 'At least one year', 'Three years', 'Five years'], a: 1,
