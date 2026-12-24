@@ -1,0 +1,91 @@
+LEVEL 5 SESSION 1 - ORIENTATION AND GETTING TO KNOW EACH OTHER
+Audio scripts. Nothing below is recorded yet.
+
+WHAT THIS SESSION IS
+The deck is two files: "Orientation session.pptx" (the welcome, the course,
+the rules, how to find the material) and "Getting to Know Each Other - A2
+Conversation" (the speaking handout: warm-up, twenty conversation questions,
+useful language, find someone who). The session is the class's first evening,
+so the listening is that first evening itself: the teacher and three students
+in one room, introducing themselves.
+
+VOICES
+Voice A - the teacher, a woman in her forties, clear and warm, unhurried.
+Voice B - Omar, a man in his twenties, speaks a little quietly.
+Voice C - Nadia, a woman in her late twenties, confident.
+Voice D - Youssef, a man in his early twenties, a student.
+All four are in the same classroom at the same time, from the first line to
+the last: nobody is ever alone with one other person, and the room is a
+class, not a meeting between two people.
+
+The listening answers the session's own questions: who the people are, how
+the names are spelled, where each one is from, what each one does, how Nadia
+travels to class, and why each one is learning English. Every answer uses the
+words the session teaches: spell, from, live, work, student, repeat, slowly.
+
+The timings are my estimates. Replace them with the measured ones when the
+recording exists and send them to me: the platform plays a single line by
+these numbers, so a wrong window cuts a sentence.
+
+=====================================================================
+CLIP 1 - the listening recording
+file: l5s1-listen.mp3        (mono, 24 kHz, 64 kbps, about 88 seconds)
+=====================================================================
+00:00.00 - 00:02.00  (room tone, chairs, nothing said)
+00:02.00 - 00:08.00  A: Good evening, everyone. Welcome to A2. My name is Hoda, and I teach this group.
+00:08.30 - 00:11.80  B: Good evening. My name is Omar.
+00:12.10 - 00:15.60  A: How do you spell that? O-M-A-R?
+00:15.90 - 00:22.40  B: Yes, O-M-A-R. I'm from Kafr El Zayyat, and I work in my father's shop.
+00:22.70 - 00:25.20  A: Thank you, Omar. And you?
+00:25.50 - 00:30.50  C: I'm Nadia. I'm a nurse at the hospital in the next town.
+00:30.80 - 00:33.80  A: How do you come to class, Nadia?
+00:34.10 - 00:38.10  C: By bus. It takes about twenty minutes.
+00:38.40 - 00:40.90  A: Good. And you, at the back?
+00:41.20 - 00:48.70  D: I'm Youssef. I'm a student. I study engineering, and I live with my family near the school.
+00:49.00 - 00:54.00  A: Now one question for everybody: why are you learning English?
+00:54.30 - 00:59.80  B: I want to speak to customers in the shop. Some of them are tourists.
+01:00.10 - 01:06.10  C: I want to read medical books in English. Many of them are only in English.
+01:06.40 - 01:11.90  D: I want to study abroad one day, so I need English at university.
+01:12.20 - 01:18.70  A: Those are good reasons. Remember: in this room we speak English, even when it is difficult.
+01:19.00 - 01:26.00  A: And if you don't understand, say: Sorry, can you repeat that? We will say it again more slowly.
+
+=====================================================================
+CLIP 2 - shadowing, one slow clip per line
+One line per clip, 75 per cent, pitch kept, same voice as the listening.
+The words must be identical to the listening.
+=====================================================================
+l5s1-s01-slow.wav   B: Yes, O-M-A-R. I'm from Kafr El Zayyat, and I work in my father's shop.
+l5s1-s02-slow.wav   C: I'm Nadia. I'm a nurse at the hospital in the next town.
+l5s1-s03-slow.wav   C: By bus. It takes about twenty minutes.
+l5s1-s04-slow.wav   D: I'm Youssef. I'm a student. I study engineering, and I live with my family near the school.
+l5s1-s05-slow.wav   B: I want to speak to customers in the shop. Some of them are tourists.
+l5s1-s06-slow.wav   D: I want to study abroad one day, so I need English at university.
+
+=====================================================================
+CLIP 3 - the preparation video
+file: l5s1-prep.mp4          (about 48 seconds, one voice, with l5s1-prep-poster.jpg)
+The poster reads, in Arabic: قبل الجلسة ٢
+Session 2's language: the past, and the years when somebody was a child.
+Six cards, one idea each, in this order. Each card stays on screen while its
+sentence is spoken.
+=====================================================================
+Card 1 (0.0 - 6.0)
+Voice A: Next session we talk about childhood: the years when you were a child.
+(pause)
+Card 2 (6.0 - 13.5)
+Voice A: Where were you born? I was born in Tanta. She was born in Cairo.
+(pause)
+Card 3 (13.5 - 20.0)
+Voice A: Where did you grow up? I grew up in a small town near the river.
+(pause)
+Card 4 (20.0 - 26.5)
+Voice A: Kindergarten is the first school for very young children, before primary school.
+(pause)
+Card 5 (26.5 - 33.5)
+Voice A: At school you study subjects: maths, science, Arabic and English.
+(pause)
+Card 6 (33.5 - 41.0)
+Voice A: A person who speaks two languages is bilingual; three or more is multilingual.
+(pause)
+Card 6 holds (41.0 - 48.0)
+Voice A: Bring one sentence about where you were born, and one about where you grew up.
