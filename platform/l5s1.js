@@ -580,6 +580,17 @@ window.READING = {
     'After a month he knew every word of that recording, so he changed it for another one. He says the listening was the easy part. The difficult part was speaking, because there was nobody at home to speak to. Then he found a neighbour who worked in a hotel and wanted to practise, and the two of them met in the street outside their building twice a week and talked for twenty minutes, in English, about their day. His neighbour corrected him, and he corrected his neighbour, and neither of them was embarrassed.',
     'Two years later Sayed passed a B1 exam. He still listens on the bus, he still meets his neighbour, and he says the only rule he follows is this: ten minutes every day is better than two hours on Friday.'
   ],
+  personal: {
+    q: {
+      en: 'Now write about yourself, in four sentences: how you study English during the week, where you listen or read, who you practise with, and one thing you are going to change after reading about Sayed.',
+      ar: 'اكتب عن نفسك في أربع جمل: بتدرس إنجليزي إزاي خلال الأسبوع، وبتسمع أو بتقرا فين، وبتتمرن مع مين، وحاجة واحدة هتغيرها بعد ما قريت عن سايد.'
+    },
+    help: [
+      { en: 'Start with: I usually study English ...', ar: 'ابدأ بـ: I usually study English ...' },
+      { en: 'Use a frequency word: always, usually, sometimes, never.', ar: 'استخدم كلمة تكرار: always أو usually أو sometimes أو never.' },
+      { en: 'Finish with: I am going to ... , because ...', ar: 'اختم بـ: I am going to ... , because ...' }
+    ]
+  },
   qs: [
     { id: 'r1', q: 'Why did Sayed start learning English?',
       o: ['His son asked him a question he could not answer', 'His manager told him to', 'He wanted a job in a hotel', 'He wanted to pass an exam for work'],
