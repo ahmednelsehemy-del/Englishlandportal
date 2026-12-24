@@ -8,11 +8,12 @@
    the tasks at home no longer point at a video or a web page, the material
    lives on the platform rather than in Drive, and the listening is this
    class's own first evening.
-   The listening (88 s, four voices), the six slow clips and the preparation
-   video for Session 2 (48 s, six cards) are scripted in
-   audio-scripts/l5s1.txt and not recorded yet, so every window below is my
-   estimate and the session is registered as a deck with no material behind
-   it until the measured ones arrive. The preparation words have no clips, so
+   The listening (83.25 s, four voices), the six slow clips and the preparation
+   video for Session 2 (51.00 s, six cards, poster reads قبل الجلسة ٢) are in
+   this folder, and every window below is measured from the recording: sixteen
+   lines from 2.00 to 81.25, half a second between turns, and a full second
+   where the class moves to a new question. The script they were recorded from
+   is audio-scripts/l5s1.txt. The preparation words have no clips, so
    wordsAudio is off.
    Author: English Land builder <builder@englishlandacademy.info>
 */
@@ -484,7 +485,7 @@ window.LISTEN = {
       },
       phrase: 'why are you learning english?',
       line: 'l11',
-      say: { start: 49, end: 54 }
+      say: { start: 46.35, end: 51.34 }
     },
     {
       id: 'p2',
@@ -495,7 +496,7 @@ window.LISTEN = {
       },
       phrase: 'how do you spell that?',
       line: 'l03',
-      say: { start: 12.1, end: 15.6 }
+      say: { start: 12.05, end: 15.13 }
     },
     {
       id: 'p3',
@@ -506,28 +507,28 @@ window.LISTEN = {
       },
       phrase: 'sorry, can you repeat that?',
       line: 'l16',
-      say: { start: 79, end: 86 }
+      say: { start: 73.85, end: 81.25 }
     }
   ],
   dlg: {
     audio: 'l5s1-listen.mp3',
     lines: [
-      { id: 'l01', who: 'Teacher', start: 2, end: 8, text: 'Good evening, everyone. Welcome to A2. My name is Hoda, and I teach this group.', ar: 'مساء الخير يا جماعة. أهلاً بيكم في A2. اسمي هدى، وأنا بدرّس المجموعة دي.' },
-      { id: 'l02', who: 'Omar', start: 8.3, end: 11.8, text: 'Good evening. My name is Omar.', ar: 'مساء الخير. اسمي عمر.' },
-      { id: 'l03', who: 'Teacher', start: 12.1, end: 15.6, text: 'How do you spell that? O-M-A-R?', ar: 'بتهجى إزاي؟ O-M-A-R؟' },
-      { id: 'l04', who: 'Omar', start: 15.9, end: 22.4, text: 'Yes, O-M-A-R. I\'m from Kafr El Zayyat, and I work in my father\'s shop.', ar: 'أيوه، O-M-A-R. أنا من كفر الزيات، وبشتغل في محل أبوي.' },
-      { id: 'l05', who: 'Teacher', start: 22.7, end: 25.2, text: 'Thank you, Omar. And you?', ar: 'شكراً يا عمر. وانت؟' },
-      { id: 'l06', who: 'Nadia', start: 25.5, end: 30.5, text: 'I\'m Nadia. I\'m a nurse at the hospital in the next town.', ar: 'أنا نادية. أنا ممرضة في المستشفى في البلد اللي جنبنا.' },
-      { id: 'l07', who: 'Teacher', start: 30.8, end: 33.8, text: 'How do you come to class, Nadia?', ar: 'بتبجي الفصل إزاي يا نادية؟' },
-      { id: 'l08', who: 'Nadia', start: 34.1, end: 38.1, text: 'By bus. It takes about twenty minutes.', ar: 'بالأتوبيس. بتاخد حوالي عشرين دقيقة.' },
-      { id: 'l09', who: 'Teacher', start: 38.4, end: 40.9, text: 'Good. And you, at the back?', ar: 'تمام. وانت، اللي ورا؟' },
-      { id: 'l10', who: 'Youssef', start: 41.2, end: 48.7, text: 'I\'m Youssef. I\'m a student. I study engineering, and I live with my family near the school.', ar: 'أنا يوسف. أنا طالب. بدرس هندسة، وساكن مع عيلتي قريب من المدرسة.' },
-      { id: 'l11', who: 'Teacher', start: 49, end: 54, text: 'Now one question for everybody: why are you learning English?', ar: 'دلوقتي سؤال للكل: بتتعلموا إنجليزي ليه؟' },
-      { id: 'l12', who: 'Omar', start: 54.3, end: 59.8, text: 'I want to speak to customers in the shop. Some of them are tourists.', ar: 'عايز أتكلم مع العملاء في المحل. بعضهم سواح.' },
-      { id: 'l13', who: 'Nadia', start: 60.1, end: 66.1, text: 'I want to read medical books in English. Many of them are only in English.', ar: 'عايزة أقرا كتب طبية بالإنجليزي. كتير منها بالإنجليزي بس.' },
-      { id: 'l14', who: 'Youssef', start: 66.4, end: 71.9, text: 'I want to study abroad one day, so I need English at university.', ar: 'عايز أدرس بره يوم من الأيام، فمحتاج إنجليزي في الجامعة.' },
-      { id: 'l15', who: 'Teacher', start: 72.2, end: 78.7, text: 'Those are good reasons. Remember: in this room we speak English, even when it is difficult.', ar: 'دي أسباب حلوة. افتكروا: في الأوضة دي بنتكلم إنجليزي، حتى لما يكون صعب.' },
-      { id: 'l16', who: 'Teacher', start: 79, end: 86, text: 'And if you don\'t understand, say: Sorry, can you repeat that? We will say it again more slowly.', ar: 'ولو متفهمتوش، قولوا: Sorry, can you repeat that? هنقولها تاني بشكل أبطأ.' }
+      { id: 'l01', who: 'Teacher', start: 2, end: 8.65, text: 'Good evening, everyone. Welcome to A2. My name is Hoda, and I teach this group.', ar: 'مساء الخير يا جماعة. أهلاً بيكم في A2. اسمي هدى، وأنا بدرّس المجموعة دي.' },
+      { id: 'l02', who: 'Omar', start: 9.15, end: 11.55, text: 'Good evening. My name is Omar.', ar: 'مساء الخير. اسمي عمر.' },
+      { id: 'l03', who: 'Teacher', start: 12.05, end: 15.13, text: 'How do you spell that? O-M-A-R?', ar: 'بتهجى إزاي؟ O-M-A-R؟' },
+      { id: 'l04', who: 'Omar', start: 15.63, end: 23.06, text: 'Yes, O-M-A-R. I\'m from Kafr El Zayyat, and I work in my father\'s shop.', ar: 'أيوه، O-M-A-R. أنا من كفر الزيات، وبشتغل في محل أبوي.' },
+      { id: 'l05', who: 'Teacher', start: 23.56, end: 26.52, text: 'Thank you, Omar. And you?', ar: 'شكراً يا عمر. وانت؟' },
+      { id: 'l06', who: 'Nadia', start: 27.02, end: 30.71, text: 'I\'m Nadia. I\'m a nurse at the hospital in the next town.', ar: 'أنا نادية. أنا ممرضة في المستشفى في البلد اللي جنبنا.' },
+      { id: 'l07', who: 'Teacher', start: 31.21, end: 33.21, text: 'How do you come to class, Nadia?', ar: 'بتبجي الفصل إزاي يا نادية؟' },
+      { id: 'l08', who: 'Nadia', start: 33.71, end: 36.55, text: 'By bus. It takes about twenty minutes.', ar: 'بالأتوبيس. بتاخد حوالي عشرين دقيقة.' },
+      { id: 'l09', who: 'Teacher', start: 37.05, end: 40.05, text: 'Good. And you, at the back?', ar: 'تمام. وانت، اللي ورا؟' },
+      { id: 'l10', who: 'Youssef', start: 40.55, end: 45.35, text: 'I\'m Youssef. I\'m a student. I study engineering, and I live with my family near the school.', ar: 'أنا يوسف. أنا طالب. بدرس هندسة، وساكن مع عيلتي قريب من المدرسة.' },
+      { id: 'l11', who: 'Teacher', start: 46.35, end: 51.34, text: 'Now one question for everybody: why are you learning English?', ar: 'دلوقتي سؤال للكل: بتتعلموا إنجليزي ليه؟' },
+      { id: 'l12', who: 'Omar', start: 51.84, end: 55.89, text: 'I want to speak to customers in the shop. Some of them are tourists.', ar: 'عايز أتكلم مع العملاء في المحل. بعضهم سواح.' },
+      { id: 'l13', who: 'Nadia', start: 56.39, end: 60.35, text: 'I want to read medical books in English. Many of them are only in English.', ar: 'عايزة أقرا كتب طبية بالإنجليزي. كتير منها بالإنجليزي بس.' },
+      { id: 'l14', who: 'Youssef', start: 60.85, end: 64.78, text: 'I want to study abroad one day, so I need English at university.', ar: 'عايز أدرس بره يوم من الأيام، فمحتاج إنجليزي في الجامعة.' },
+      { id: 'l15', who: 'Teacher', start: 65.78, end: 73.35, text: 'Those are good reasons. Remember: in this room we speak English, even when it is difficult.', ar: 'دي أسباب حلوة. افتكروا: في الأوضة دي بنتكلم إنجليزي، حتى لما يكون صعب.' },
+      { id: 'l16', who: 'Teacher', start: 73.85, end: 81.25, text: 'And if you don\'t understand, say: Sorry, can you repeat that? We will say it again more slowly.', ar: 'ولو متفهمتوش، قولوا: Sorry, can you repeat that? هنقولها تاني بشكل أبطأ.' }
     ]
   },
   qs: [
@@ -675,16 +676,16 @@ window.SHADOW = {
   audio: 'l5s1-listen.mp3',
   minTakes: 1,
   note: {
-    en: 'Six lines, one per clip. Each window is the line\'s own window in the recording.',
-    ar: 'ست جمل، واحدة لكل مقطع. كل نافذة هي نافذة الجملة في التسجيل.'
+    en: 'Six lines, one per clip, in the voice of the line it comes from. Each window is that line\'s own measured window in the recording.',
+    ar: 'ست جمل، واحدة لكل مقطع، بصوت صاحب الجملة. كل نافذة هي نافذة الجملة المقاسة في التسجيل.'
   },
   lines: [
-    { id: 's01', who: 'Omar', slow: 'l5s1-s01-slow.wav', text: 'Yes, O-M-A-R. I\'m from Kafr El Zayyat, and I work in my father\'s shop.', start: 15.9, end: 22.4, ref: 'l04' },
-    { id: 's02', who: 'Nadia', slow: 'l5s1-s02-slow.wav', text: 'I\'m Nadia. I\'m a nurse at the hospital in the next town.', start: 25.5, end: 30.5, ref: 'l06' },
-    { id: 's03', who: 'Nadia', slow: 'l5s1-s03-slow.wav', text: 'By bus. It takes about twenty minutes.', start: 34.1, end: 38.1, ref: 'l08' },
-    { id: 's04', who: 'Youssef', slow: 'l5s1-s04-slow.wav', text: 'I\'m Youssef. I\'m a student. I study engineering, and I live with my family near the school.', start: 41.2, end: 48.7, ref: 'l10' },
-    { id: 's05', who: 'Omar', slow: 'l5s1-s05-slow.wav', text: 'I want to speak to customers in the shop. Some of them are tourists.', start: 54.3, end: 59.8, ref: 'l12' },
-    { id: 's06', who: 'Youssef', slow: 'l5s1-s06-slow.wav', text: 'I want to study abroad one day, so I need English at university.', start: 66.4, end: 71.9, ref: 'l14' }
+    { id: 's01', who: 'Omar', slow: 'l5s1-s01-slow.wav', text: 'Yes, O-M-A-R. I\'m from Kafr El Zayyat, and I work in my father\'s shop.', start: 15.63, end: 23.06, ref: 'l04' },
+    { id: 's02', who: 'Nadia', slow: 'l5s1-s02-slow.wav', text: 'I\'m Nadia. I\'m a nurse at the hospital in the next town.', start: 27.02, end: 30.71, ref: 'l06' },
+    { id: 's03', who: 'Nadia', slow: 'l5s1-s03-slow.wav', text: 'By bus. It takes about twenty minutes.', start: 33.71, end: 36.55, ref: 'l08' },
+    { id: 's04', who: 'Youssef', slow: 'l5s1-s04-slow.wav', text: 'I\'m Youssef. I\'m a student. I study engineering, and I live with my family near the school.', start: 40.55, end: 45.35, ref: 'l10' },
+    { id: 's05', who: 'Omar', slow: 'l5s1-s05-slow.wav', text: 'I want to speak to customers in the shop. Some of them are tourists.', start: 51.84, end: 55.89, ref: 'l12' },
+    { id: 's06', who: 'Youssef', slow: 'l5s1-s06-slow.wav', text: 'I want to study abroad one day, so I need English at university.', start: 60.85, end: 64.78, ref: 'l14' }
   ]
 };
 
@@ -776,9 +777,12 @@ window.PREP = {
     file: 'l5s1-prep.mp4',
     poster: 'l5s1-prep-poster.jpg',
     covers: [
-      { en: 'childhood, and the years when you were a child', ar: 'الطفولة، والسنين اللي كنت فيها طفل' },
-      { en: 'was born and grew up, with the place after them', ar: 'was born و grew up، والمكان بعدهم' },
-      { en: 'kindergarten, subject, bilingual and multilingual', ar: 'kindergarten و subject و bilingual و multilingual' }
+      { en: 'the title: before Session 2, childhood and the place you were born', ar: 'العنوان: قبل الجلسة ٢، الطفولة والمكان اللي اتولدت فيه' },
+      { en: 'was born, with the town after it: I was born in Tanta', ar: 'was born، والبلد بعدها: I was born in Tanta' },
+      { en: 'grew up, with the place after it: I grew up in a small town', ar: 'grew up، والمكان بعدها: I grew up in a small town' },
+      { en: 'kindergarten: the first school, before primary school', ar: 'kindergarten: أول مدرسة، قبل الابتدائي' },
+      { en: 'the subjects you study at school', ar: 'المواد اللي بتدرسها في المدرسة' },
+      { en: 'bilingual for two languages, multilingual for three or more', ar: 'bilingual للغتين، و multilingual لتلاتة أو أكتر' }
     ]
   },
   dialoguePending: true,

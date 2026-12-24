@@ -111,7 +111,7 @@
     'adult:4-5': { state: 'built', key: 'l4s5', title: { en: 'Healthy living, and unhealthy habits', ar: 'حياة صحية، وعادات مش صحية' } },
     'adult:4-6': { state: 'built', key: 'l4s6', title: { en: 'Really? How come? Keeping a conversation going', ar: 'بجد؟ إزاي كده؟ إزاي تخلي الكلام ماشي' } },
     'adult:4-7': { state: 'built', key: 'l4s7', title: { en: 'Birthdays: what are you going to do?', ar: 'أعياد الميلاد: هتعمل إيه؟' } },
-    'adult:5-1': { state: 'deck', key: 'l5s1', title: { en: 'Orientation, and getting to know each other', ar: 'أهلاً بيك، ونتعرف على بعض' } },
+    'adult:5-1': { state: 'built', key: 'l5s1', title: { en: 'Orientation, and getting to know each other', ar: 'أهلاً بيك، ونتعرف على بعض' } },
     'adult:7-1': { state: 'built', key: 'l7s1', title: { en: 'Who do you admire?', ar: 'مين اللي بتعجب بيه؟' } },
     'adult:8-1': { state: 'built', key: 'l8s1', title: { en: 'Life in 2050: what will the future look like?', ar: 'الحياة في 2050: المستقبل هيبقى شكله إيه؟' } },
     'adult:8-2': { state: 'built', key: 'l8s2', title: { en: 'The job interview: is it a one-way street?', ar: 'مقابلة العمل: طريق في اتجاه واحد؟' } },
