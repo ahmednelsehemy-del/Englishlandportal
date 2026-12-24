@@ -737,7 +737,7 @@ window.PREP = {
   title: { en: 'Before Session 2: the years when you were a child', ar: 'قبل الجلسة ٢: سنين الطفولة' },
   next: { level: 5, session: 2, title: { en: 'Childhood: where you were born, where you grew up', ar: 'الطفولة: اتولدت فين، وكبرت فين' } },
   pass: 0.7,
-  marks: 5,
+  marks: ['childhood', 'kindergarten', 'subject', 'bilingual'],
   errorNote: {
     en: 'This is preparation, not a test. A wrong answer costs nothing; it only tells you which word to listen to again.',
     ar: 'ده تحضير، مش امتحان. الإجابة الغلط مش بتكلف حاجة؛ بس بتقولك تسمع أنهي كلمة تاني.'
@@ -767,6 +767,8 @@ window.PREP = {
     { who: 'Karim', text: 'And school? Which subject did you like?', ar: 'والمدرسة؟ كنت بتحب أنهي مادة؟' },
     { who: 'Adel', text: 'Science. My nephew is bilingual now, Arabic and English, and he explains the science to me.', ar: 'العلوم. ابن أخويا بقى بيتكلم لغتين، عربي وإنجليزي، وهو اللي بيشرحلي العلوم.' }
   ],
+  
+  readingTitle: { en: 'The conversation: where Adel grew up', ar: 'المحادثة: عادل كبر فين' },
   readQ: {
     q: 'Where was Adel born?',
     o: ['In Tanta, in the hospital near the river', 'In this street', 'In Cairo', 'In the building where he lives now'],
