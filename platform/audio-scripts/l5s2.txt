@@ -1,0 +1,96 @@
+LEVEL 5 SESSION 2 - CHILDHOOD, AND WHERE YOU GREW UP
+Audio scripts. Nothing below is recorded yet.
+
+WHAT THIS SESSION IS
+The deck is "Session1.pptx" in the Level 5 folder, which carries Session 2 on
+its title slide and opens on childhood: was born, grew up, kindergarten, the
+school subjects, bilingual and multilingual, the past simple and did you. Book
+pages 44 and 45.
+
+The listening is the same class as Session 1, one week later: Hoda and the same
+three students, in the same room, talking about where they were born and where
+they grew up. The words of the Session 1 preparation video are the words this
+listening uses, so the student meets them again in speech.
+
+VOICES
+Voice A - Hoda, the teacher, a woman in her forties, clear and unhurried.
+Voice B - Omar, a man in his twenties, quieter than the others.
+Voice C - Nadia, a woman in her late twenties, confident.
+Voice D - Youssef, a man in his early twenties, a student.
+All four are in the same classroom for the whole recording; nobody is alone
+with one other person at any point.
+
+The listening answers the session's own questions: where each one was born,
+where each one grew up, whether they went to kindergarten, which subject they
+liked, who in their family speaks two languages, and what they argued about at
+school.
+
+The timings are my estimates. Replace them with the measured ones when the
+recording exists and send them to me: the platform plays a single line by these
+numbers, so a wrong window cuts a sentence.
+
+=====================================================================
+CLIP 1 - the listening recording
+file: l5s2-listen.mp3        (mono, 24 kHz, 64 kbps, about 85 seconds)
+=====================================================================
+00:00.00 - 00:02.00  (two seconds of silence, no room tone)
+00:02.00 - 00:07.00  A: Last week we said who we are. Tonight: where you come from. Omar, where were you born?
+00:07.50 - 00:13.00  B: I was born in Kafr El Zayyat, in the small hospital near the market. My mother says I was born on a Friday.
+00:13.50 - 00:16.50  A: And where did you grow up?
+00:17.00 - 00:23.00  B: In the same street, near my father's shop. My childhood was that street: football, bicycles, and my grandmother's door.
+00:23.50 - 00:26.00  A: Did you go to kindergarten?
+00:26.50 - 00:31.50  B: No. I went straight to primary school. My sister went to a kindergarten on the ground floor of our building.
+00:32.00 - 00:35.00  A: Nadia, what about you?
+00:35.50 - 00:41.00  C: I was born in Tanta, and I grew up there until I was twelve. Then my family moved here, and I finished school in this town.
+00:41.50 - 00:45.00  A: Which subject did you like at school?
+00:45.50 - 00:50.50  C: Science. I was not good at history, and my brother and I argued about homework every evening.
+00:51.00 - 00:54.00  A: Youssef?
+00:54.50 - 01:00.50  D: I grew up in a village about twenty minutes from here. I was born at home, not in a hospital, and my grandmother was there.
+01:01.00 - 01:05.50  A: And who in your family speaks two languages?
+01:06.00 - 01:12.00  D: My cousin. She is bilingual: Arabic at home, and English because she works with tourists. She is teaching me the difficult words.
+01:12.50 - 01:16.50  A: One last question: did you like school?
+01:17.00 - 01:22.50  C: I did. I liked the teachers more than the subjects.
+01:23.00 - 01:27.50  B: I did not like it at all. I liked the break, and I liked going home.
+01:28.00 - 01:32.00  A: Thank you. Next week: the things you say when you want to correct yourself.
+
+=====================================================================
+CLIP 2 - shadowing, one slow clip per line
+One line per clip, 75 per cent, pitch kept, same voice as the listening.
+The words must be identical to the listening.
+=====================================================================
+l5s2-s01-slow.wav   B: I was born in Kafr El Zayyat, in the small hospital near the market. My mother says I was born on a Friday.
+l5s2-s02-slow.wav   B: In the same street, near my father's shop. My childhood was that street: football, bicycles, and my grandmother's door.
+l5s2-s03-slow.wav   C: I was born in Tanta, and I grew up there until I was twelve. Then my family moved here, and I finished school in this town.
+l5s2-s04-slow.wav   C: Science. I was not good at history, and my brother and I argued about homework every evening.
+l5s2-s05-slow.wav   D: I grew up in a village about twenty minutes from here. I was born at home, not in a hospital, and my grandmother was there.
+l5s2-s06-slow.wav   D: My cousin. She is bilingual: Arabic at home, and English because she works with tourists. She is teaching me the difficult words.
+
+=====================================================================
+CLIP 3 - the preparation video
+file: l5s2-prep.mp4          (about 45 seconds, one voice, with l5s2-prep-poster.jpg)
+The poster reads, in Arabic: قبل الجلسة ٣
+Session 3's language: the things people say when they correct themselves, and
+the past simple that carries them.
+Six cards, one idea each, in this order. Each card stays on screen while its
+sentence is spoken.
+=====================================================================
+Card 1 (0.0 - 6.5)
+Voice A: Next session: how to correct yourself in English, in the middle of a sentence.
+(pause)
+Card 2 (6.5 - 13.5)
+Voice A: You say a wrong word, and you stop it: the museum is in ... I mean, the library.
+(pause)
+Card 3 (13.5 - 20.5)
+Voice A: Actually takes the sentence back to the truth: actually, it was Tuesday, not Monday.
+(pause)
+Card 4 (20.5 - 27.0)
+Voice A: No, wait is what you say while you are still thinking: no, wait, it was my sister.
+(pause)
+Card 5 (27.0 - 34.0)
+Voice A: Well gives you a moment: well, I think it was about four o'clock.
+(pause)
+Card 6 (34.0 - 41.0)
+Voice A: All four are followed by the past simple when you are talking about the past.
+(pause)
+Card 6 holds (41.0 - 45.0)
+Voice A: Bring one sentence where you correct yourself out loud.
