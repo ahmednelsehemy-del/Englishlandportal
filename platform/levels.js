@@ -115,6 +115,7 @@
     'adult:8-2': { state: 'built', key: 'l8s2', title: { en: 'The job interview: is it a one-way street?', ar: 'مقابلة العمل: طريق في اتجاه واحد؟' } },
     'adult:8-3': { state: 'built', key: 'l8s3', title: { en: 'Smart money: spending, saving, and the choices in between', ar: 'الفلوس الذكية: الصرف والتوفير والاختيارات بينهم' } },
     'adult:8-4': { state: 'built', key: 'l8s4', title: { en: 'Health and fitness: building habits that last', ar: 'الصحة واللياقة: عادات بتكمل' } },
+    'adult:8-7': { state: 'built', key: 'l8s7', title: { en: 'Friendship and relationships', ar: 'الصداقة والعلاقات' } },
     /* EB2 has its own material, not Level 2's: its first session is built from the EB2 Session1 deck. */
     'prep:2-1': { state: 'built', key: 'eb2s1', title: { en: 'Welcome: you, your class and your numbers', ar: 'أهلاً بيك: أنت وفصلك والأرقام' } },
     'prep:3-1': { state: 'built', key: 'eb3s1', title: { en: 'Nationalities and celebrities', ar: 'الجنسيات والمشاهير' } },
