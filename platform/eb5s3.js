@@ -944,168 +944,168 @@ window.LISTEN = {
    {
     "id": "l01",
     "who": "Hoda",
-    "start": 2.0,
-    "end": 7.4,
+    "start": 2.34,
+    "end": 9.1,
     "en": "This morning we have a visitor. Adel writes about food, and he travels to eat.",
     "ar": "النهاردة عندنا زائر. عادل بيكتب عن الأكل، وبيسافر عشان ياكل."
    },
    {
     "id": "l02",
     "who": "Adel",
-    "start": 7.9,
-    "end": 12.1,
+    "start": 9.6,
+    "end": 14.42,
     "en": "Thank you. Ask me anything you like. I am not shy about food.",
     "ar": "شكرًا. اسألوني أي حاجة. أنا مش مستحي من الأكل."
    },
    {
     "id": "l03",
     "who": "Nadia",
-    "start": 12.6,
-    "end": 16.4,
+    "start": 14.92,
+    "end": 16.34,
     "en": "Do you like cheese?",
     "ar": "بتحب الجبنة؟"
    },
    {
     "id": "l04",
     "who": "Adel",
-    "start": 16.9,
-    "end": 21.2,
+    "start": 16.84,
+    "end": 21.95,
     "en": "I do. I like every kind of cheese, and I eat it every morning with bread.",
     "ar": "بحبها. بحب كل أنواع الجبنة، وباكلها كل صباح مع العيش."
    },
    {
     "id": "l05",
     "who": "Nadia",
-    "start": 21.7,
-    "end": 25.1,
+    "start": 22.45,
+    "end": 24.48,
     "en": "Does your family like it too?",
     "ar": "وعيلتك بتحبها كمان؟"
    },
    {
     "id": "l06",
     "who": "Adel",
-    "start": 25.6,
-    "end": 30.4,
+    "start": 24.98,
+    "end": 31.97,
     "en": "My wife does, but my son doesn't. He doesn't eat any cheese at all, and he doesn't drink milk.",
     "ar": "مراتي بتحبها، بس ابني لأ. مش بياكل جبنة خالص، ومش بيشرب لبن."
    },
    {
     "id": "l07",
     "who": "Youssef",
-    "start": 30.9,
-    "end": 34.6,
+    "start": 32.47,
+    "end": 34.59,
     "en": "Do you eat insects?",
     "ar": "بتاكل حشرات؟"
    },
    {
     "id": "l08",
     "who": "Adel",
-    "start": 35.1,
-    "end": 40.2,
+    "start": 35.09,
+    "end": 42.89,
     "en": "I do, and I like them. They are cheap, and in some countries they are in the market, next to the fish.",
     "ar": "باكلها، وبحبها. رخيصة، وفي بلاد بتتباع في السوق، جنب السمك."
    },
    {
     "id": "l09",
     "who": "Youssef",
-    "start": 40.7,
-    "end": 44.1,
+    "start": 43.39,
+    "end": 45.46,
     "en": "Does it taste like chicken?",
     "ar": "طعمها زي الفراخ؟"
    },
    {
     "id": "l10",
     "who": "Adel",
-    "start": 44.6,
-    "end": 49.3,
+    "start": 45.96,
+    "end": 54.63,
     "en": "Everybody asks that. No, it doesn't taste like chicken. It tastes like nuts, most of the time.",
     "ar": "كل الناس بتسأل كده. لأ، مش زي الفراخ. طعمها زي المكسرات، غالبًا."
    },
    {
     "id": "l11",
     "who": "Hoda",
-    "start": 49.8,
-    "end": 53.2,
+    "start": 55.13,
+    "end": 57.02,
     "en": "How often do you travel?",
     "ar": "بتسافر كل قد إيه؟"
    },
    {
     "id": "l12",
     "who": "Adel",
-    "start": 53.7,
-    "end": 58.6,
+    "start": 57.52,
+    "end": 65.72,
     "en": "Six or seven times a year. I usually go for two weeks, and I always eat in the street, never in the hotel.",
     "ar": "ست أو سبع مرات في السنة. عادةً بسافر أسبوعين، ودايمًا باكل في الشارع، مش في الفندق."
    },
    {
     "id": "l13",
     "who": "Nadia",
-    "start": 59.1,
-    "end": 63.4,
+    "start": 66.22,
+    "end": 67.86,
     "en": "Do you like Japanese food?",
     "ar": "بتحب الأكل الياباني؟"
    },
    {
     "id": "l14",
     "who": "Adel",
-    "start": 63.9,
-    "end": 68.2,
+    "start": 68.36,
+    "end": 74.71,
     "en": "I do. I eat fish every day when I am there, and I always have soup for breakfast.",
     "ar": "بحبه. باكل سمك كل يوم وأنا هناك، ودايمًا باخد شوربة في الفطار."
    },
    {
     "id": "l15",
     "who": "Youssef",
-    "start": 68.7,
-    "end": 72.1,
+    "start": 75.21,
+    "end": 77.46,
     "en": "What food don't you like?",
     "ar": "إيه الأكل اللي مش بتحبه؟"
    },
    {
     "id": "l16",
     "who": "Adel",
-    "start": 72.6,
-    "end": 77.4,
+    "start": 77.96,
+    "end": 84.95,
     "en": "I don't like very sweet food. I mean, I like fruit, but I don't like cake or cola.",
     "ar": "مش بحب الأكل الحلو أوي. يعني، بحب الفاكهة، بس مش بحب الكيك ولا الكولا."
    },
    {
     "id": "l17",
     "who": "Hoda",
-    "start": 77.9,
-    "end": 81.2,
+    "start": 85.45,
+    "end": 87.94,
     "en": "And what do you want the class to remember?",
     "ar": "وعايز الفصل يفتكر إيه؟"
    },
    {
     "id": "l18",
     "who": "Adel",
-    "start": 81.7,
-    "end": 86.4,
+    "start": 88.44,
+    "end": 96.33,
     "en": "Try it once. You do not have to like it, but you have to try it once. That is the whole job.",
     "ar": "جربه مرة. مش لازم تحبه، بس لازم تجربه مرة. دي الشغلة كلها."
    },
    {
     "id": "l19",
     "who": "Nadia",
-    "start": 86.9,
-    "end": 90.2,
+    "start": 96.83,
+    "end": 99.62,
     "en": "Then I am going to try the fish soup on Thursday.",
     "ar": "يبقى هجرب شوربة السمك الخميس."
    },
    {
     "id": "l20",
     "who": "Hoda",
-    "start": 90.7,
-    "end": 94.1,
+    "start": 100.12,
+    "end": 102.85,
     "en": "Thursday is fruit day, Nadia.",
     "ar": "الخميس يوم الفاكهة يا نادية."
    },
    {
     "id": "l21",
     "who": "Adel",
-    "start": 94.6,
-    "end": 98.0,
+    "start": 103.35,
+    "end": 105.4,
     "en": "Fruit is a very good start.",
     "ar": "الفاكهة بداية حلوة أوي."
    }
@@ -1217,8 +1217,8 @@ window.SHADOW = {
    "id": "s01",
    "who": "Adel",
    "slow": "eb5s3-s01-slow.wav",
-   "start": 16.9,
-   "end": 21.2,
+   "start": 16.84,
+   "end": 21.95,
    "ref": "l04",
    "text": "I do. I like every kind of cheese, and I eat it every morning with bread.",
    "ar": "بحبها. بحب كل أنواع الجبنة، وباكلها كل صباح مع العيش.",
@@ -1231,8 +1231,8 @@ window.SHADOW = {
    "id": "s02",
    "who": "Adel",
    "slow": "eb5s3-s02-slow.wav",
-   "start": 25.6,
-   "end": 30.4,
+   "start": 24.98,
+   "end": 31.97,
    "ref": "l06",
    "text": "My wife does, but my son doesn't. He doesn't eat any cheese at all, and he doesn't drink milk.",
    "ar": "مراتي بتحبها، بس ابني لأ. مش بياكل جبنة خالص، ومش بيشرب لبن.",
@@ -1245,8 +1245,8 @@ window.SHADOW = {
    "id": "s03",
    "who": "Adel",
    "slow": "eb5s3-s03-slow.wav",
-   "start": 35.1,
-   "end": 40.2,
+   "start": 35.09,
+   "end": 42.89,
    "ref": "l08",
    "text": "I do, and I like them. They are cheap, and in some countries they are in the market, next to the fish.",
    "ar": "باكلها، وبحبها. رخيصة، وفي بلاد بتتباع في السوق، جنب السمك.",
@@ -1259,8 +1259,8 @@ window.SHADOW = {
    "id": "s04",
    "who": "Adel",
    "slow": "eb5s3-s04-slow.wav",
-   "start": 44.6,
-   "end": 49.3,
+   "start": 45.96,
+   "end": 54.63,
    "ref": "l10",
    "text": "Everybody asks that. No, it doesn't taste like chicken. It tastes like nuts, most of the time.",
    "ar": "كل الناس بتسأل كده. لأ، مش زي الفراخ. طعمها زي المكسرات، غالبًا.",
@@ -1273,8 +1273,8 @@ window.SHADOW = {
    "id": "s05",
    "who": "Adel",
    "slow": "eb5s3-s05-slow.wav",
-   "start": 53.7,
-   "end": 58.6,
+   "start": 57.52,
+   "end": 65.72,
    "ref": "l12",
    "text": "Six or seven times a year. I usually go for two weeks, and I always eat in the street, never in the hotel.",
    "ar": "ست أو سبع مرات في السنة. عادةً بسافر أسبوعين، ودايمًا باكل في الشارع، مش في الفندق.",
@@ -1287,8 +1287,8 @@ window.SHADOW = {
    "id": "s06",
    "who": "Adel",
    "slow": "eb5s3-s06-slow.wav",
-   "start": 81.7,
-   "end": 86.4,
+   "start": 88.44,
+   "end": 96.33,
    "ref": "l18",
    "text": "Try it once. You do not have to like it, but you have to try it once. That is the whole job.",
    "ar": "جربه مرة. مش لازم تحبه، بس لازم تجربه مرة. دي الشغلة كلها.",
@@ -1918,32 +1918,38 @@ window.PREP = {
   {
    "who": "Nadia",
    "text": "Do you help at home?",
-   "ar": "بتساعد في البيت؟"
+   "ar": "بتساعد في البيت؟",
+   "audio": "prep-eb5s3-s01.mp3"
   },
   {
    "who": "Youssef",
    "text": "I do. I make my bed every morning, and I wash the dishes after dinner.",
-   "ar": "بساعد. بعمل سريري كل صباح، وبغسل الأطباق بعد العشا."
+   "ar": "بساعد. بعمل سريري كل صباح، وبغسل الأطباق بعد العشا.",
+   "audio": "prep-eb5s3-s02.mp3"
   },
   {
    "who": "Nadia",
    "text": "How often do you wash the dishes?",
-   "ar": "بتغسل الأطباق كل قد إيه؟"
+   "ar": "بتغسل الأطباق كل قد إيه؟",
+   "audio": "prep-eb5s3-s03.mp3"
   },
   {
    "who": "Youssef",
    "text": "Every day, but my sister never does. She can cook, though, so she cooks and I clean.",
-   "ar": "كل يوم، بس أختي عمرها ما بتعملها. هي بتعرف تطبخ، فبتطبخ وأنا بنضف."
+   "ar": "كل يوم، بس أختي عمرها ما بتعملها. هي بتعرف تطبخ، فبتطبخ وأنا بنضف.",
+   "audio": "prep-eb5s3-s04.mp3"
   },
   {
    "who": "Nadia",
    "text": "I can't cook at all. I can only make tea.",
-   "ar": "أنا مش بعرف أطبخ خالص. بعرف أعمل شاي بس."
+   "ar": "أنا مش بعرف أطبخ خالص. بعرف أعمل شاي بس.",
+   "audio": "prep-eb5s3-s05.mp3"
   },
   {
    "who": "Youssef",
    "text": "Then you wash the dishes and I cook. That is fair.",
-   "ar": "يبقى تغسلي الأطباق وأنا أطبخ. ده عدل."
+   "ar": "يبقى تغسلي الأطباق وأنا أطبخ. ده عدل.",
+   "audio": "prep-eb5s3-s06.mp3"
   }
  ],
  "readQ": {
@@ -1960,7 +1966,7 @@ window.PREP = {
    "ar": "بيقول إن أخته بتعرف تطبخ، فهي بتطبخ وهو بينضف."
   }
  },
- "dialoguePending": true,
+ "dialoguePending": false,
  "wordsAudio": false,
  "video": {
   "file": "eb5s3-prep.mp4",
