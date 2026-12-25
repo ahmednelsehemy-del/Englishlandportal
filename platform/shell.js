@@ -397,7 +397,8 @@
     }
     if (p[0] === 'exam') {
       const lv = +p[1] || SH.level();
-      if (!window.EXAM || window.EXAM.level !== lv) { SH.loadExam(lv); return; }
+      /* a level with no exam file is never asked for one: the exam screen says so in words instead */
+      if (SH.examKnown(lv) !== false && (!window.EXAM || window.EXAM.level !== lv)) { SH.loadExam(lv); return; }
     }
     /* A tap on a part, or a link straight into one, can arrive before the session's own files are in
        the page. Bring the session in first and paint the part afterwards; falling through to the
@@ -581,6 +582,7 @@
       return '<a class="sh-chip ' + cls + '"' + href + (href ? '' : ' role="button" tabindex="0" data-act="locked" data-msg="' + esc(msg) + '"') + ' aria-label="' + esc(t('sess') + ' ' + s.n + ' · ' + title) + '" title="' + esc(title) + '">' + label + '</a>';
     };
     const examChip = (lvl) => {
+      if (SH.examKnown(lvl) !== true) return '';   /* no exam file on the server, so no chip */
       const e = SH.examOf(lvl);
       const done = !!(e && e.done);
       const cls = done ? (e.pass ? ' done' : ' no') : '';
@@ -588,6 +590,7 @@
       return '<a class="sh-exam' + cls + '" href="#/exam/' + lvl + '">' + (done && e.pass ? icon('check') : '') +
         '<span>' + esc(SH.levelName(lvl) + ' ' + t('exName')) + ' · ' + esc(label) + '</span></a>';
     };
+    SH.examProbeAll(rows.map((r) => r.level).filter((l, i, a) => a.indexOf(l) === i));
     return bar({ back: '#/home', title: '<span>' + t('pthTitle') + '</span>' }) +
       '<main class="page">' + freePicker() + '<p class="muted sm">' + esc(sub) + '</p>' +
       bands.map((b) => '<section class="sh-band"><h2 class="sh-band-h">' + esc(b.band) + '</h2>' +
@@ -1071,6 +1074,28 @@
     if (e.key === 'Enter' && document.getElementById('lg-pass') && document.activeElement && document.activeElement.id === 'lg-pass') signIn();
   });
 
+  /* ---------- which levels really have an exam ----------
+     A level's exam is a file of its own, exam-l<level>.js. This asks the server whether that file is
+     there, and the path screen draws the exam chip only for a level where it is. Nothing here is a
+     hand-written list: the day a level's exam is written, its chip comes back on the next visit with
+     no change to this file, and until then no student can open a door that leads to an error. */
+  const EXOK = (SH._exOk = SH._exOk || {});      /* level -> true or false, once the server answered */
+  const EXPROBE = (SH._exProbe = SH._exProbe || {});
+  SH.examKnown = (lvl) => EXOK[lvl];
+  SH.examProbe = (lvl) => {
+    if (EXPROBE[lvl]) return EXPROBE[lvl];
+    EXPROBE[lvl] = fetch('exam-l' + lvl + '.js', { method: 'HEAD', cache: 'no-store' })
+      .then((r) => { EXOK[lvl] = !!r.ok; })
+      .catch(() => { EXOK[lvl] = false; })
+      .then(() => { delete EXPROBE[lvl]; });
+    return EXPROBE[lvl];
+  };
+  SH.examProbeAll = (levels) => {
+    const unknown = levels.filter((l) => EXOK[l] === undefined);
+    if (!unknown.length) return;
+    Promise.all(unknown.map(SH.examProbe)).then(() => { if (levels.some((l) => EXOK[l] === true)) SH.render(); });
+  };
+
   /* ---------- the level exam ---------- */
   /* One exam per level, its own small record. It lives in localStorage beside the student, so the path
      screen can show it without loading the whole stage engine. */
@@ -1081,7 +1106,7 @@
   SH.examPassed = (lvl) => { const e = SH.examOf(lvl); return !!(e && e.pass); };
   SH.loadExam = async (lvl) => {
     try { await inject('exam-l' + lvl + '.js'); SH.render(); }
-    catch (e) { SH.toast(t('netErr')); }
+    catch (e) { EXOK[lvl] = false; SH.render(); }
   };
   SH.examLeft = (E, st) => {
     if (!st || !st.startedAt) return E.minutes * 60;
@@ -1121,6 +1146,9 @@
     const lvl = +lvlArg || SH.level();
     const E = window.EXAM;
     const back = bar({ back: '#/path', title: '<span>' + esc(SH.levelName(lvl)) + ' · ' + esc(t('exName')) + '</span>' });
+    if (SH.examKnown(lvl) === false) return back + '<main class="page"><h1 class="sh-h1">' + esc(SH.levelName(lvl)) + '</h1><p class="lead">' +
+      esc(L() === 'ar' ? 'مفيش امتحان للمستوى ده لحد دلوقتي. الجلسات مفتوحة، والامتحان هيتفتح لما يتكتب.' : 'There is no exam for this level yet. Its sessions are open; the exam opens when it is written.') +
+      '</p><a class="btn primary block" href="#/path">' + esc(t('pthTitle')) + '</a></main>';
     if (!E || E.level !== lvl) return back + '<main class="page"><p class="muted">' + esc(t('exLoading')) + '…</p></main>';
     const st = SH.examOf(lvl) || {};
     const head = '<main class="page"><h1 class="sh-h1">' + esc((E.title && (E.title[L()] || E.title.en)) || (t('exTitle') + ' ' + lvl)) + '</h1>';
