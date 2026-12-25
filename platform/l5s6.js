@@ -1875,32 +1875,38 @@ window.PREP = {
   {
    "who": "Karim",
    "text": "What are you doing this week? I never see you at lunch.",
-   "ar": "بتعملي إيه الأسبوع ده؟ عمري ما بشوفك في الغدا."
+   "ar": "بتعملي إيه الأسبوع ده؟ عمري ما بشوفك في الغدا.",
+   "audio": "prep-l5s6-s01.mp3"
   },
   {
    "who": "Salma",
    "text": "I'm working on the new files, so I eat at my desk. I usually eat with the others.",
-   "ar": "بشتغل على الملفات الجديدة، فبأكل على مكتبي. عادةً بأكل مع الباقي."
+   "ar": "بشتغل على الملفات الجديدة، فبأكل على مكتبي. عادةً بأكل مع الباقي.",
+   "audio": "prep-l5s6-s02.mp3"
   },
   {
    "who": "Karim",
    "text": "And you still go to the class on Tuesday?",
-   "ar": "ولسه بتروحي الكلاس يوم التلات؟"
+   "ar": "ولسه بتروحي الكلاس يوم التلات؟",
+   "audio": "prep-l5s6-s03.mp3"
   },
   {
    "who": "Salma",
    "text": "I do. I go every Tuesday. But this week I'm going on Thursday, because Tuesday is a holiday.",
-   "ar": "أيوه. بروح كل تلات. بس الأسبوع ده هروح الخميس، لأن التلات أجازة."
+   "ar": "أيوه. بروح كل تلات. بس الأسبوع ده هروح الخميس، لأن التلات أجازة.",
+   "audio": "prep-l5s6-s04.mp3"
   },
   {
    "who": "Karim",
    "text": "Thursday? I'm not working on Thursday, so I can come with you.",
-   "ar": "الخميس؟ أنا مش بشتغل الخميس، فأقدر أجي معاك."
+   "ar": "الخميس؟ أنا مش بشتغل الخميس، فأقدر أجي معاك.",
+   "audio": "prep-l5s6-s05.mp3"
   },
   {
    "who": "Salma",
    "text": "Then come. I'm not knowing the way. I mean, I don't know the way, so I need you.",
-   "ar": "يبقى تعال. أنا مش عارفة الطريق. يعني، مش عارفة الطريق، فمحتاجةك."
+   "ar": "يبقى تعال. أنا مش عارفة الطريق. يعني، مش عارفة الطريق، فمحتاجةك.",
+   "audio": "prep-l5s6-s06.mp3"
   }
  ],
  "readQ": {
@@ -1917,7 +1923,7 @@ window.PREP = {
    "ar": "بتروح كل تلات، والأسبوع ده هتروح الخميس لأن التلات أجازة."
   }
  },
- "dialoguePending": true,
+ "dialoguePending": false,
  "wordsAudio": false,
  "video": {
   "file": "l5s6-prep.mp4",
