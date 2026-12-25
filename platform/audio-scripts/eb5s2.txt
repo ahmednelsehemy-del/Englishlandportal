@@ -1,0 +1,130 @@
+EB5 SESSION 2 - HOW OFTEN? FOOD AND DRINK
+Audio scripts. Nothing here is recorded yet: the windows are the plan, and they
+become the measured ones when the recordings land.
+This file is not final until every window below is measured from the audio.
+
+WHAT THIS SESSION IS
+The deck is "EB5-Session2-COMPLETE.pptx", 29 slides, Unit 7 "Be good!", Metro
+Student Book pp. 83 and 84. Its spine, page by page: adverbs of frequency on
+p.83 with track 91 (the conversation) and the Flavia chart; food and drink on
+p.84 with track 92, the trays A to D; the school-lunches listening on track 93
+with Hiro, Ivy and Pascal; the workbook practice on W10 and W24; the
+frequency-line game; eight conversation questions; and a five-sentence writing
+task.
+
+The deck's own listening is the book's track 93, three students describing their
+school lunch. We do not have it, so the listening below is the session's own:
+the same class as Session 1, one week later, with three students describing what
+they eat at school and how often. It answers the deck's own questions - which
+country's lunch you prefer, which student has which lunch, and the true-or-false
+page - with our own food and our own adverbs of frequency.
+
+VOICES
+Voice A - Hoda, the teacher. (Hoda's voice.)
+Voice B - Youssef, a pupil. (Youssef's voice.)
+Voice C - Nadia, a pupil. (Nadia's voice.)
+Voice D - Karim, a pupil. (Karim's voice.)
+The conversation is in a classroom at lunch break, with other pupils in the room,
+so nobody is alone with one other person at any point.
+
+=====================================================================
+CLIP 1 - the listening recording
+file: eb5s2-listen.mp3        (mono, 24 kHz, 64 kbps, about 95 seconds)
+=====================================================================
+00:00.00 - 00:02.00  (two seconds of silence, no room tone)
+00:02.00 - 00:07.40  A: Three lunches, three countries. What do you eat at school, Youssef?
+00:07.90 - 00:14.20  B: Rice, beans, and sometimes chicken. I never eat the soup, and I always drink water.
+00:14.70 - 00:18.10  A: How often do you have fruit?
+00:18.60 - 00:23.30  B: Every day. My mother puts an apple in my bag, and I often eat it on the bus.
+00:23.80 - 00:28.10  A: Nadia, what about you?
+00:28.60 - 00:34.40  C: Pasta with tomato, and a salad. I sometimes have cheese as well, but not every day.
+00:34.90 - 00:39.20  A: And do you eat in the canteen?
+00:39.70 - 00:45.00  C: Always. I never bring food from home, because my mother works in the morning.
+00:45.50 - 00:49.10  A: Karim?
+00:49.60 - 00:55.30  D: I often have a sandwich, and I sometimes buy chips at the shop near the school.
+00:55.80 - 01:00.20  A: How often do you buy chips?
+01:00.70 - 01:05.40  D: Twice a week. I know it is not good, but they are cheap and I am always hungry.
+01:05.90 - 01:10.30  A: And what do you drink with it?
+01:10.80 - 01:15.20  D: Cola. I never drink water at school, and my mother does not know.
+01:15.70 - 01:20.40  A: So, three lunches: rice and beans, pasta and salad, and a sandwich with chips.
+01:20.90 - 01:25.60  A: Which one do you think is the healthiest, and which one do you want to eat?
+01:26.10 - 01:30.40  B: The pasta is healthy, but I want the chips.
+01:30.90 - 01:34.30  C: I want the chips too. I never buy them, but I want them.
+01:34.80 - 01:38.60  D: Then come with me on Thursday. Thursday is chips day.
+01:39.10 - 01:42.00  A: Thursday is not chips day. Thursday is fruit day.
+
+The deck's questions are all answered: three students speak, each describes one
+school lunch, and the adverbs are all in it - never, sometimes, often, always,
+every day and twice a week. The deck's true-or-false page follows the recording,
+not the book: Youssef never eats the soup, Nadia always eats in the canteen,
+Karim buys chips twice a week, and nobody drinks only water.
+
+=====================================================================
+CLIP 2 - shadowing, one slow clip per line
+One line per clip, 75 per cent, pitch kept, same voice as the listening.
+The words must be identical to the listening.
+=====================================================================
+eb5s2-s01-slow.wav   B: Rice, beans, and sometimes chicken. I never eat the soup, and I always drink water.
+eb5s2-s02-slow.wav   B: Every day. My mother puts an apple in my bag, and I often eat it on the bus.
+eb5s2-s03-slow.wav   C: Pasta with tomato, and a salad. I sometimes have cheese as well, but not every day.
+eb5s2-s04-slow.wav   C: Always. I never bring food from home, because my mother works in the morning.
+eb5s2-s05-slow.wav   D: Twice a week. I know it is not good, but they are cheap and I am always hungry.
+eb5s2-s06-slow.wav   D: Cola. I never drink water at school, and my mother does not know.
+
+=====================================================================
+CLIP 3 - the preparation video
+file: eb5s2-prep.mp4          (about 45 seconds, one voice, with eb5s2-prep-poster.jpg)
+The poster reads, in Arabic: قبل الجلسة ٣
+Session 3's language: Do you like ...? and Does he eat ...?, with short answers.
+Six cards, one idea each, in this order. Each card stays on screen while its
+sentence is spoken.
+=====================================================================
+Card 1 (0.0 - 6.5)
+Voice A: Next session: asking what people like, and what they eat.
+(pause)
+Card 2 (6.5 - 14.0)
+Voice A: With I, you, we and they you ask do: do you like cheese? Yes, I do. No, I don't.
+(pause)
+Card 3 (14.0 - 21.0)
+Voice A: With he, she and it you ask does, and the verb stays plain: does he eat fruit? Yes, he does.
+(pause)
+Card 4 (21.0 - 28.0)
+Voice A: The negative is don't or doesn't: I don't like cheese. She doesn't eat meat.
+(pause)
+Card 5 (28.0 - 35.5)
+Voice A: Do is for the person, not the food: does Kate like cheese, do Kate and Sam like cheese.
+(pause)
+Card 6 (35.5 - 42.0)
+Voice A: Bring two questions with do or does, and the short answers.
+(pause)
+Card 6 holds (42.0 - 45.0)
+
+=====================================================================
+NOTES FOR THE BUILD
+=====================================================================
+1. The deck's frequency-line game becomes a scored task in the platform: a
+   sentence appears, and the student places it on the line from never to always.
+   No pupil stands up to be scored.
+2. The deck's Flavia chart is the book's character. The session keeps the chart
+   as its own task with our own two pupils, so the answers come from the chart
+   the student can see, not from a printed key.
+3. Tracks 91, 92 and 93 are the book's and are replaced by the session's own
+   material, with the track numbers kept as small text on the cards.
+4. There are no external links anywhere in this deck.
+
+=====================================================================
+CLIP 4 - the preparation dialogue for Session 3 (not recorded yet)
+file: eb5s2-dialogue.mp3        (mono, 24 kHz, 64 kbps, about 30 seconds)
+Two pupils, Nadia and Karim, in the school corridor at break, with other pupils
+walking past, so nobody is alone. Six lines, alternating. It is a new parallel
+dialogue: it does not reuse Session 3's material.
+It carries Session 3's own language: do and does with short answers.
+The assembled file is joined with a 0.5 s lead-in, 0.5 s between turns and
+0.5 s tail, and each line's window is measured off that file.
+=====================================================================
+Voice C (Nadia): Do you like cheese?
+Voice D (Karim): I do, but my brother doesn't. He doesn't eat any cheese at all.
+Voice C (Nadia): Does he like eggs?
+Voice D (Karim): He does, and he eats two every morning. Does your sister like eggs?
+Voice C (Nadia): She doesn't. She only eats fruit and bread for breakfast.
+Voice D (Karim): Then she and my brother are the same. They both eat like birds.
