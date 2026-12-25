@@ -37,10 +37,12 @@ window.STUDY = [
    "Match a statement to the correction that takes it back.",
    "Ask and answer with did about a memory."
   ],
-  "tell": {
-   "en": "By the end you tell the class one memory of your first day, and you correct one thing in it out loud.",
-   "ar": "في الآخر بتحكي للفصل ذكرى واحدة من أول يوم مدرسة، وتصحّح حاجة فيها بصوت عالي."
-  }
+  "tell": [
+   {
+    "en": "By the end you tell the class one memory of your first day, and you correct one thing in it out loud.",
+    "ar": "في الآخر بتحكي للفصل ذكرى واحدة من أول يوم مدرسة، وتصحّح حاجة فيها بصوت عالي."
+   }
+  ]
  },
  {
   "id": "warmup",
@@ -59,10 +61,12 @@ window.STUDY = [
    "Did you go alone, or did somebody take you?",
    "Was it close enough to walk?"
   ],
-  "tell": {
-   "en": "Answer in the past: I walked, my mother took me, I went on the bus.",
-   "ar": "جاوب بالماضي: مشيت، أمي ودتني، ركبت الأتوبيس."
-  }
+  "tell": [
+   {
+    "en": "Answer in the past: I walked, my mother took me, I went on the bus.",
+    "ar": "جاوب بالماضي: مشيت، أمي ودتني، ركبت الأتوبيس."
+   }
+  ]
  },
  {
   "id": "listenfirst",
@@ -81,10 +85,12 @@ window.STUDY = [
    "Where are they?",
    "What are they talking about?"
   ],
-  "tell": {
-   "en": "You do not answer these from memory. You answer them after the recording, and you change your first answer if it was wrong.",
-   "ar": "الأسئلة دي مش بتتجاوب من ذاكرتك. بتجاوبها بعد التسجيل، وبتغيّر إجابتك الأولى لو كانت غلط."
-  }
+  "tell": [
+   {
+    "en": "You do not answer these from memory. You answer them after the recording, and you change your first answer if it was wrong.",
+    "ar": "الأسئلة دي مش بتتجاوب من ذاكرتك. بتجاوبها بعد التسجيل، وبتغيّر إجابتك الأولى لو كانت غلط."
+   }
+  ]
  },
  {
   "id": "notice",
@@ -147,10 +153,12 @@ window.STUDY = [
    "I took guitar lessons until I was 11.",
    "I still see some of my kindergarten friends."
   ],
-  "tell": {
-   "en": "Each statement has exactly one correction that changes the fact, not the subject. Say the pair out loud: statement, then correction.",
-   "ar": "كل جملة ليها تصحيح واحد بيغير الحقيقة، مش الموضوع. قول الاتنين بصوت عالي: الجملة، وبعدها التصحيح."
-  }
+  "tell": [
+   {
+    "en": "Each statement has exactly one correction that changes the fact, not the subject. Say the pair out loud: statement, then correction.",
+    "ar": "كل جملة ليها تصحيح واحد بيغير الحقيقة، مش الموضوع. قول الاتنين بصوت عالي: الجملة، وبعدها التصحيح."
+   }
+  ]
  },
  {
   "id": "imean",
@@ -243,10 +251,12 @@ window.STUDY = [
    "One word in that sentence that you want to change.",
    "The same sentence again, with I mean and the true word."
   ],
-  "tell": {
-   "en": "Four sentences in all: the memory, the correction, and how you felt about that day. Say it to the class before you write it.",
-   "ar": "أربع جمل في الآخر: الذكرى، والتصحيح، وإحساسك في اليوم ده. قولها للفصل قبل ما تكتبها."
-  }
+  "tell": [
+   {
+    "en": "Four sentences in all: the memory, the correction, and how you felt about that day. Say it to the class before you write it.",
+    "ar": "أربع جمل في الآخر: الذكرى، والتصحيح، وإحساسك في اليوم ده. قولها للفصل قبل ما تكتبها."
+   }
+  ]
  }
 ];
 
