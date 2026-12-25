@@ -79,12 +79,49 @@ l5s7-s05-slow.wav   A: Excuse me, how much is this bag?
 l5s7-s06-slow.wav   B: At seven, but I am here until eight, because I have to pack the stall.
 
 =====================================================================
-CLIP 3 - the preparation step: a question for you
-Session 7 is the last session of Level 5, so there is no Session 8 to prepare.
-The deck's own last page is homework: workbook unit 8, shadowing, and study for
-the test. I have not invented a preparation video for a session that does not
-exist. What I propose, and I am not building it until you say: the preparation
-step for Session 7 becomes preparation for the level's test - six cards on the
-four tenses the level taught (present simple, present continuous, past simple,
-going to), and a short dialogue between two students about what the test covers.
-Say which you want, or tell me the test's own shape and I will write to it.
+CLIP 3 - the preparation video
+file: l5s7-prep.mp4          (about 45 seconds, one voice, with l5s7-prep-poster.jpg)
+The poster reads, in Arabic: قبل الامتحان
+Session 7 is the last session of Level 5, so this preparation is for the level's
+test. Six cards on the four tenses the level taught, and on how to revise them.
+Nothing in it states the test's format, its length or its number of questions,
+because that is not settled and may change; the cards are about what to revise
+and how, and they promise no shape.
+Each card stays on screen while its sentence is spoken.
+=====================================================================
+Card 1 (0.0 - 6.5)
+Voice D: Before the test, revise the four tenses this level taught.
+(pause)
+Card 2 (6.5 - 14.0)
+Voice D: The present simple for what is always true: I work in an office. She goes to school by bus.
+(pause)
+Card 3 (14.0 - 21.0)
+Voice D: The present continuous for now and these days: I am working late this week.
+(pause)
+Card 4 (21.0 - 28.0)
+Voice D: The past simple for what finished: I went to the mall on Saturday. Did you buy anything?
+(pause)
+Card 5 (28.0 - 35.5)
+Voice D: And going to for a plan: I am going to revise on Thursday, and I am going to sleep early.
+(pause)
+Card 6 (35.5 - 42.0)
+Voice D: Bring one sentence in each of the four tenses, and the one question you would ask the teacher.
+(pause)
+Card 6 holds (42.0 - 45.0)
+
+=====================================================================
+CLIP 4 - the preparation dialogue
+file: l5s7-dialogue.mp3        (mono, 24 kHz, 64 kbps, about 30 seconds)
+Two students, Youssef and Nadia, in the school library with other students at the
+tables, so nobody is alone. Six lines, alternating. It is a new parallel
+dialogue. It carries the session's revision: the four tenses, and how two
+students revise them together. It states nothing about the test's shape.
+The assembled file is joined with a 0.5 s lead-in, 0.5 s between turns and
+0.5 s tail, and each line's window is measured off that file.
+=====================================================================
+Voice C (Youssef): How are you revising for the test?
+Voice A (Nadia): I am going to read my notes tonight, and I am going to write one sentence in each tense.
+Voice C (Youssef): Four sentences? That is not much.
+Voice A (Nadia): Four sentences I write myself, and then I say them out loud without looking. I mean, I write them first and then I say them.
+Voice C (Youssef): That is better than reading. I always read, and then I forget everything.
+Voice A (Nadia): Then write with me on Thursday. Two people remember more than one.
