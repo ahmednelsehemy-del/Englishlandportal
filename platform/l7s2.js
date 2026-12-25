@@ -457,16 +457,16 @@ window.PREP = {
     { id: 'p5', q: '"The children are always ___ a mess in the kitchen."', o: ['making', 'doing', 'make', 'made'], a: 0, why: T('A mess takes make, and the -ing form follows are always.', 'mess بتاخد make، والفعل بـ ing بيجي بعد are always.') }
   ],
   dialogue: [
-    { who: 'Adel', text: 'You look tired this morning, Karim. Is the new neighbour keeping you awake?', ar: 'شكلك تعبان الصبح ده يا كريم. الجار الجديد مسهرك؟' },
-    { who: 'Karim', text: 'Not keeping me awake. He is always moving furniture at eleven at night, and then he is always apologising in the morning.', ar: 'مش مسهرني. دايمًا بيحرك العفش الساعة حداشر بالليل، وبعدين دايمًا بيعتذر الصبح.' },
-    { who: 'Adel', text: 'And his brother, the one who visits every weekend?', ar: 'وأخوه، اللي بيجي كل ويك إند؟' },
-    { who: 'Karim', text: 'He is forever borrowing things: a ladder, a drill, my tools. He brings them back, but not always in one piece.', ar: 'دايمًا بيستلف حاجات: سلم، شنيور، عدّتي. بيرجّعها، بس مش دايمًا سليمة.' },
-    { who: 'Adel', text: 'My brother is the same. He is constantly complaining about his own flat, and all the time asking to use our kitchen.', ar: 'أخويا كده برضه. دايمًا بيشتكي من شقته، وطول الوقت بيطلب يستخدم مطبخنا.' },
-    { who: 'Karim', text: 'So we are both living next to somebody who is always doing something. At least they are friendly.', ar: 'يعني إحنا الاتنين ساكنين جنب حد دايمًا بيعمل حاجة. على الأقل هما ودودين.' }
+    { who: 'Adel', text: 'You look tired this morning, Karim. Is the new neighbour keeping you awake?', ar: 'شكلك تعبان الصبح ده يا كريم. الجار الجديد مسهرك؟', audio: 'prep-l7s2-s01.mp3' },
+    { who: 'Karim', text: 'Not keeping me awake. He is always moving furniture at eleven at night, and then he is always apologising in the morning.', ar: 'مش مسهرني. دايمًا بيحرك العفش الساعة حداشر بالليل، وبعدين دايمًا بيعتذر الصبح.', audio: 'prep-l7s2-s02.mp3' },
+    { who: 'Adel', text: 'And his brother, the one who visits every weekend?', ar: 'وأخوه، اللي بيجي كل ويك إند؟', audio: 'prep-l7s2-s03.mp3' },
+    { who: 'Karim', text: 'He is forever borrowing things: a ladder, a drill, my tools. He brings them back, but not always in one piece.', ar: 'دايمًا بيستلف حاجات: سلم، شنيور، عدّتي. بيرجّعها، بس مش دايمًا سليمة.', audio: 'prep-l7s2-s04.mp3' },
+    { who: 'Adel', text: 'My brother is the same. He is constantly complaining about his own flat, and all the time asking to use our kitchen.', ar: 'أخويا كده برضه. دايمًا بيشتكي من شقته، وطول الوقت بيطلب يستخدم مطبخنا.', audio: 'prep-l7s2-s05.mp3' },
+    { who: 'Karim', text: 'So we are both living next to somebody who is always doing something. At least they are friendly.', ar: 'يعني إحنا الاتنين ساكنين جنب حد دايمًا بيعمل حاجة. على الأقل هما ودودين.', audio: 'prep-l7s2-s06.mp3' }
   ],
   readQ: { q: 'What is the neighbour always doing at eleven at night?', o: ['Moving furniture', 'Borrowing tools', 'Complaining about his flat', 'Apologising'], a: 0,
     why: T('Karim says he is always moving furniture at eleven at night.', 'كريم بيقول إنه دايمًا بيحرك العفش الساعة حداشر بالليل.') },
-  dialoguePending: true,
+  dialoguePending: false,
   wordsAudio: false,
   video: {
     file: 'l7s2-prep.mp4', poster: 'l7s2-prep-poster.jpg',

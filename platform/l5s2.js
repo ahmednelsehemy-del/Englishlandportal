@@ -456,16 +456,16 @@ window.PREP = {
     { id: 'p5', q: '"He ___ me twice in one sentence, and he was right both times."', o: ['corrected', 'correct', 'correcting', 'was correct'], a: 0, why: T('The past of correct is corrected.', 'ماضي correct هو corrected.') }
   ],
   dialogue: [
-    { who: 'Salma', text: 'We said we would meet at the museum. I mean, at the library, on the ground floor.', ar: 'قلنا هنتقابل في المتحف. يعني، في المكتبة، في الدور الأرضي.' },
-    { who: 'Karim', text: 'The library on Talaat Harb Street?', ar: 'المكتبة اللي في شارع طلعت حرب؟' },
-    { who: 'Salma', text: 'Actually, no. The one near the school. Well, it is the same building as the school, but a different door.', ar: 'في الحقيقة لأ. اللي جنب المدرسة. طيب، هي نفس مبنى المدرسة، بس باب تاني.' },
-    { who: 'Karim', text: 'So I wait at the school door?', ar: 'فأنا أستنى عند باب المدرسة؟' },
-    { who: 'Salma', text: 'No, wait. The school door is closed after four. Wait at the library door, and I will explain when I get there.', ar: 'لأ، استنى. باب المدرسة بيتقفل بعد أربعة. استنى عند باب المكتبة، وأنا هشرح لما أوصل.' },
-    { who: 'Karim', text: 'Good. And if I make a mistake and go to the museum, I will call you.', ar: 'تمام. ولو غلطت ورحت المتحف، هكلمك.' }
+    { who: 'Salma', text: 'We said we would meet at the museum. I mean, at the library, on the ground floor.', ar: 'قلنا هنتقابل في المتحف. يعني، في المكتبة، في الدور الأرضي.', audio: 'prep-l5s2-s01.mp3' },
+    { who: 'Karim', text: 'The library on Talaat Harb Street?', ar: 'المكتبة اللي في شارع طلعت حرب؟', audio: 'prep-l5s2-s02.mp3' },
+    { who: 'Salma', text: 'Actually, no. The one near the school. Well, it is the same building as the school, but a different door.', ar: 'في الحقيقة لأ. اللي جنب المدرسة. طيب، هي نفس مبنى المدرسة، بس باب تاني.', audio: 'prep-l5s2-s03.mp3' },
+    { who: 'Karim', text: 'So I wait at the school door?', ar: 'فأنا أستنى عند باب المدرسة؟', audio: 'prep-l5s2-s04.mp3' },
+    { who: 'Salma', text: 'No, wait. The school door is closed after four. Wait at the library door, and I will explain when I get there.', ar: 'لأ، استنى. باب المدرسة بيتقفل بعد أربعة. استنى عند باب المكتبة، وأنا هشرح لما أوصل.', audio: 'prep-l5s2-s05.mp3' },
+    { who: 'Karim', text: 'Good. And if I make a mistake and go to the museum, I will call you.', ar: 'تمام. ولو غلطت ورحت المتحف، هكلمك.', audio: 'prep-l5s2-s06.mp3' }
   ],
   readQ: { q: 'Where does Salma want Karim to wait?', o: ['At the library door', 'At the school door', 'At the museum', 'At home'], a: 0,
     why: T('She says: wait at the library door, and I will explain when I get there.', 'بتقول: استنى عند باب المكتبة، وأنا هشرح لما أوصل.') },
-  dialoguePending: true,
+  dialoguePending: false,
   wordsAudio: false,
   video: {
     file: 'l5s2-prep.mp4', poster: 'l5s2-prep-poster.jpg',
