@@ -127,6 +127,7 @@
     'adult:8-7': { state: 'built', key: 'l8s7', title: { en: 'Friendship and relationships', ar: 'الصداقة والعلاقات' } },
     /* EB2 has its own material, not Level 2's: its first session is built from the EB2 Session1 deck. */
     'prep:2-1': { state: 'built', key: 'eb2s1', title: { en: 'Welcome: you, your class and your numbers', ar: 'أهلاً بيك: أنت وفصلك والأرقام' } },
+    'prep:5-6': { state: 'built', key: 'eb5s6', title: { en: 'Wh-questions and clothes', ar: 'أسئلة wh والهدوم' } },
     'prep:5-5': { state: 'built', key: 'eb5s5', title: { en: 'My style: describing people', ar: 'ستايلي: وصف الناس' } },
     'prep:5-4': { state: 'deck', title: { en: 'Session 4: waiting for the deck', ar: 'الجلسة ٤: مستنيين الديك' } },
     'prep:5-3': { state: 'built', key: 'eb5s3', title: { en: 'Do you like cheese?', ar: 'بتحب الجبنة؟' } },
