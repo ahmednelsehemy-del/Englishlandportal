@@ -947,160 +947,160 @@ window.LISTEN = {
    {
     "id": "l01",
     "who": "Hoda",
-    "start": 2.0,
-    "end": 7.4,
+    "start": 2.28,
+    "end": 7.01,
     "en": "Three lunches, three countries. What do you eat at school, Youssef?",
     "ar": "تلات غدا، وتلات بلاد. بتاكل إيه في المدرسة يا يوسف؟"
    },
    {
     "id": "l02",
     "who": "Youssef",
-    "start": 7.9,
-    "end": 14.2,
+    "start": 7.51,
+    "end": 14.98,
     "en": "Rice, beans, and sometimes chicken. I never eat the soup, and I always drink water.",
     "ar": "رز وفول، وأحيانًا فراخ. عمري ما باكل الشوربة، ودايمًا بشرب مية."
    },
    {
     "id": "l03",
     "who": "Hoda",
-    "start": 14.7,
-    "end": 18.1,
+    "start": 15.48,
+    "end": 17.59,
     "en": "How often do you have fruit?",
     "ar": "بتاخد فاكهة كل قد إيه؟"
    },
    {
     "id": "l04",
     "who": "Youssef",
-    "start": 18.6,
-    "end": 23.3,
+    "start": 18.09,
+    "end": 23.52,
     "en": "Every day. My mother puts an apple in my bag, and I often eat it on the bus.",
     "ar": "كل يوم. أمي بتحط تفاحة في شنطتي، وغالبًا باكلها في الأتوبيس."
    },
    {
     "id": "l05",
     "who": "Hoda",
-    "start": 23.8,
-    "end": 28.1,
+    "start": 24.02,
+    "end": 26.06,
     "en": "Nadia, what about you?",
     "ar": "نادية، وإنتي؟"
    },
    {
     "id": "l06",
     "who": "Nadia",
-    "start": 28.6,
-    "end": 34.4,
+    "start": 26.56,
+    "end": 32.1,
     "en": "Pasta with tomato, and a salad. I sometimes have cheese as well, but not every day.",
     "ar": "مكرونة بالطماطم وسلطة. أحيانًا باخد جبنة كمان، بس مش كل يوم."
    },
    {
     "id": "l07",
     "who": "Hoda",
-    "start": 34.9,
-    "end": 39.2,
+    "start": 32.6,
+    "end": 34.86,
     "en": "And do you eat in the canteen?",
     "ar": "وبتاكلوا في الكانتين؟"
    },
    {
     "id": "l08",
     "who": "Nadia",
-    "start": 39.7,
-    "end": 45.0,
+    "start": 35.36,
+    "end": 39.76,
     "en": "Always. I never bring food from home, because my mother works in the morning.",
     "ar": "دايمًا. عمري ما بجيب أكل من البيت، لأن أمي بتشتغل الصبح."
    },
    {
     "id": "l09",
     "who": "Hoda",
-    "start": 45.5,
-    "end": 49.1,
+    "start": 40.26,
+    "end": 41.1,
     "en": "Karim?",
     "ar": "كريم؟"
    },
    {
     "id": "l10",
     "who": "Karim",
-    "start": 49.6,
-    "end": 55.3,
+    "start": 41.6,
+    "end": 47.25,
     "en": "I often have a sandwich, and I sometimes buy chips at the shop near the school.",
     "ar": "غالبًا باخد ساندوتش، وأحيانًا بشتري شيبسي من الدكان اللي جنب المدرسة."
    },
    {
     "id": "l11",
     "who": "Hoda",
-    "start": 55.8,
-    "end": 60.2,
+    "start": 47.75,
+    "end": 49.97,
     "en": "How often do you buy chips?",
     "ar": "بتشتري شيبسي كل قد إيه؟"
    },
    {
     "id": "l12",
     "who": "Karim",
-    "start": 60.7,
-    "end": 65.4,
+    "start": 50.47,
+    "end": 57.58,
     "en": "Twice a week. I know it is not good, but they are cheap and I am always hungry.",
     "ar": "مرتين في الأسبوع. عارف إنه مش حلو، بس رخيص وأنا دايمًا جعان."
    },
    {
     "id": "l13",
     "who": "Hoda",
-    "start": 65.9,
-    "end": 70.3,
+    "start": 58.08,
+    "end": 60.01,
     "en": "And what do you drink with it?",
     "ar": "وبتشرب إيه معاه؟"
    },
    {
     "id": "l14",
     "who": "Karim",
-    "start": 70.8,
-    "end": 75.2,
+    "start": 60.51,
+    "end": 65.84,
     "en": "Cola. I never drink water at school, and my mother does not know.",
     "ar": "كولا. عمري ما بشرب مية في المدرسة، وأمي مش عارفة."
    },
    {
     "id": "l15",
     "who": "Hoda",
-    "start": 75.7,
-    "end": 80.4,
+    "start": 66.34,
+    "end": 72.92,
     "en": "So, three lunches: rice and beans, pasta and salad, and a sandwich with chips.",
     "ar": "يبقى تلات غدا: رز وفول، ومكرونة وسلطة، وساندوتش مع شيبسي."
    },
    {
     "id": "l16",
     "who": "Hoda",
-    "start": 80.9,
-    "end": 85.6,
+    "start": 73.42,
+    "end": 78.05,
     "en": "Which one do you think is the healthiest, and which one do you want to eat?",
     "ar": "إيه أصحهم في رأيكم، وإيه اللي عايزين تاكلوه؟"
    },
    {
     "id": "l17",
     "who": "Youssef",
-    "start": 86.1,
-    "end": 90.4,
+    "start": 78.55,
+    "end": 82.12,
     "en": "The pasta is healthy, but I want the chips.",
     "ar": "المكرونة صحية، بس أنا عايز الشيبسي."
    },
    {
     "id": "l18",
     "who": "Nadia",
-    "start": 90.9,
-    "end": 94.3,
+    "start": 82.62,
+    "end": 86.2,
     "en": "I want the chips too. I never buy them, but I want them.",
     "ar": "أنا كمان عايزة الشيبسي. عمري ما بشتريها، بس عايزاها."
    },
    {
     "id": "l19",
     "who": "Karim",
-    "start": 94.8,
-    "end": 98.6,
+    "start": 86.7,
+    "end": 90.35,
     "en": "Then come with me on Thursday. Thursday is chips day.",
     "ar": "يبقى تعالي معايا الخميس. الخميس يوم الشيبسي."
    },
    {
     "id": "l20",
     "who": "Hoda",
-    "start": 99.1,
-    "end": 102.0,
+    "start": 90.85,
+    "end": 94.78,
     "en": "Thursday is not chips day. Thursday is fruit day.",
     "ar": "الخميس مش يوم الشيبسي. الخميس يوم الفاكهة."
    }
@@ -1212,8 +1212,8 @@ window.SHADOW = {
    "id": "s01",
    "who": "Youssef",
    "slow": "eb5s2-s01-slow.wav",
-   "start": 7.9,
-   "end": 14.2,
+   "start": 7.51,
+   "end": 14.98,
    "ref": "l02",
    "text": "Rice, beans, and sometimes chicken. I never eat the soup, and I always drink water.",
    "ar": "رز وفول، وأحيانًا فراخ. عمري ما باكل الشوربة، ودايمًا بشرب مية.",
@@ -1226,8 +1226,8 @@ window.SHADOW = {
    "id": "s02",
    "who": "Youssef",
    "slow": "eb5s2-s02-slow.wav",
-   "start": 18.6,
-   "end": 23.3,
+   "start": 18.09,
+   "end": 23.52,
    "ref": "l04",
    "text": "Every day. My mother puts an apple in my bag, and I often eat it on the bus.",
    "ar": "كل يوم. أمي بتحط تفاحة في شنطتي، وغالبًا باكلها في الأتوبيس.",
@@ -1240,8 +1240,8 @@ window.SHADOW = {
    "id": "s03",
    "who": "Nadia",
    "slow": "eb5s2-s03-slow.wav",
-   "start": 28.6,
-   "end": 34.4,
+   "start": 26.56,
+   "end": 32.1,
    "ref": "l06",
    "text": "Pasta with tomato, and a salad. I sometimes have cheese as well, but not every day.",
    "ar": "مكرونة بالطماطم وسلطة. أحيانًا باخد جبنة كمان، بس مش كل يوم.",
@@ -1254,8 +1254,8 @@ window.SHADOW = {
    "id": "s04",
    "who": "Nadia",
    "slow": "eb5s2-s04-slow.wav",
-   "start": 39.7,
-   "end": 45.0,
+   "start": 35.36,
+   "end": 39.76,
    "ref": "l08",
    "text": "Always. I never bring food from home, because my mother works in the morning.",
    "ar": "دايمًا. عمري ما بجيب أكل من البيت، لأن أمي بتشتغل الصبح.",
@@ -1268,8 +1268,8 @@ window.SHADOW = {
    "id": "s05",
    "who": "Karim",
    "slow": "eb5s2-s05-slow.wav",
-   "start": 60.7,
-   "end": 65.4,
+   "start": 50.47,
+   "end": 57.58,
    "ref": "l12",
    "text": "Twice a week. I know it is not good, but they are cheap and I am always hungry.",
    "ar": "مرتين في الأسبوع. عارف إنه مش حلو، بس رخيص وأنا دايمًا جعان.",
@@ -1282,8 +1282,8 @@ window.SHADOW = {
    "id": "s06",
    "who": "Karim",
    "slow": "eb5s2-s06-slow.wav",
-   "start": 70.8,
-   "end": 75.2,
+   "start": 60.51,
+   "end": 65.84,
    "ref": "l14",
    "text": "Cola. I never drink water at school, and my mother does not know.",
    "ar": "كولا. عمري ما بشرب مية في المدرسة، وأمي مش عارفة.",
@@ -1912,32 +1912,38 @@ window.PREP = {
   {
    "who": "Nadia",
    "text": "Do you like cheese?",
-   "ar": "بتحب الجبنة؟"
+   "ar": "بتحب الجبنة؟",
+   "audio": "prep-eb5s2-s01.mp3"
   },
   {
    "who": "Karim",
    "text": "I do, but my brother doesn't. He doesn't eat any cheese at all.",
-   "ar": "بحبها، بس أخويا لأ. مش بياكل جبنة خالص."
+   "ar": "بحبها، بس أخويا لأ. مش بياكل جبنة خالص.",
+   "audio": "prep-eb5s2-s02.mp3"
   },
   {
    "who": "Nadia",
    "text": "Does he like eggs?",
-   "ar": "بيحب البيض؟"
+   "ar": "بيحب البيض؟",
+   "audio": "prep-eb5s2-s03.mp3"
   },
   {
    "who": "Karim",
    "text": "He does, and he eats two every morning. Does your sister like eggs?",
-   "ar": "بيحب، وبياكل اتنين كل صباح. وأختك بتحب البيض؟"
+   "ar": "بيحب، وبياكل اتنين كل صباح. وأختك بتحب البيض؟",
+   "audio": "prep-eb5s2-s04.mp3"
   },
   {
    "who": "Nadia",
    "text": "She doesn't. She only eats fruit and bread for breakfast.",
-   "ar": "لأ. بتاكل فاكهة وعيش بس في الفطار."
+   "ar": "لأ. بتاكل فاكهة وعيش بس في الفطار.",
+   "audio": "prep-eb5s2-s05.mp3"
   },
   {
    "who": "Karim",
    "text": "Then she and my brother are the same. They both eat like birds.",
-   "ar": "يبقى هي وأخويا زي بعض. الاتنين بياكلوا زي العصافير."
+   "ar": "يبقى هي وأخويا زي بعض. الاتنين بياكلوا زي العصافير.",
+   "audio": "prep-eb5s2-s06.mp3"
   }
  ],
  "readQ": {
@@ -1954,7 +1960,7 @@ window.PREP = {
    "ar": "كريم بيقول أخوه بيحب وبياكل اتنين كل صباح، ونادية بتقول أختها لأ."
   }
  },
- "dialoguePending": true,
+ "dialoguePending": false,
  "wordsAudio": false,
  "video": {
   "file": "eb5s2-prep.mp4",
