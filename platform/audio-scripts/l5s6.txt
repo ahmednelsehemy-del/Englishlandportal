@@ -1,0 +1,131 @@
+LEVEL 5 SESSION 6 - GOING AWAY
+Audio scripts. Nothing here is recorded yet: the windows are the plan, and they
+become the measured ones when the recordings land.
+This file is not final until every window below is measured from the audio.
+
+WHAT THIS SESSION IS
+The deck is "Session5 (2).pptx" in the Level 5 folder, 15 slides. Its title
+slide says SESSION 5, but its material is Session 6's: the homework check on
+echo questions from last session (did you say left side? at what time? 9:05 did
+you say?), then Unit 7, Going away - what you can see at an airport, what you do
+before a trip, a listening about Rita's trip, and a travel discussion. It is
+built as Session 6 on that basis.
+
+The deck's own listening is the book's, which we do not have, so the listening
+below is the session's own: two colleagues in a staff room, with other people
+coming and going, talking about a trip one of them is going to take. It answers
+the deck's own listening questions - how many people, what the relationship
+between them is, what they are talking about, whether Rita is ready, what she
+needs to do, where she is going, and what she is planning to do.
+
+VOICES
+Voice A - Rita, a woman in her thirties, going away.
+Voice B - Karim, a colleague, a man in his thirties.
+Voice C - Salma, another colleague, passing through.
+Voice D - Hoda, a fourth colleague, at the far end of the room.
+The whole conversation is in a staff room with other people coming and going, so
+nobody is alone with one other person at any point.
+
+=====================================================================
+CLIP 1 - the listening recording
+file: l5s6-listen.mp3        (mono, 24 kHz, 64 kbps, about 95 seconds)
+=====================================================================
+00:00.00 - 00:02.00  (two seconds of silence, no room tone)
+00:02.00 - 00:06.80  B: Rita, are you going away this week? You look like you are already at the airport.
+00:07.30 - 00:12.60  A: I am going on Thursday. I'm going to visit my sister in Turkey, and I have not packed anything.
+00:13.10 - 00:16.20  B: Nothing at all? Have you booked the ticket?
+00:16.70 - 00:22.00  A: I have. I booked it in March. The flight leaves at six in the morning, so I have to be at the airport at four.
+00:22.50 - 00:26.10  B: Four in the morning? Then you are going to pack tonight.
+00:26.60 - 00:32.40  A: Tonight, yes. And I'm going to check my passport first, because it took three weeks last year.
+00:32.90 - 00:36.40  C: Sorry, I heard the word passport. Are you travelling, Rita?
+00:36.90 - 00:42.20  A: On Thursday, for ten days. My sister lives near the coast, and she is going to show me the old town.
+00:42.70 - 00:47.10  C: Ten days in one bag? You are a better packer than me.
+00:47.60 - 00:52.40  A: I am taking hand luggage only. I mean, one small bag, and that is all. It is cheaper and it is faster.
+00:52.90 - 00:57.20  B: And what are you going to do there, apart from eating?
+00:57.70 - 01:03.80  A: I'm going to swim every morning, and I'm going to take a boat to the islands. My sister is going to work, so I will be alone in the day.
+01:04.30 - 01:08.60  D: Rita, do you need a lift to the airport on Thursday?
+01:09.10 - 01:13.40  A: That would help. Four in the morning is not a good time for a taxi.
+01:13.90 - 01:17.20  D: I am going that way anyway. I will pick you up at three thirty.
+01:17.70 - 01:21.00  A: Three thirty. Thank you. I will be ready, and I will be awake, I hope.
+01:21.50 - 01:26.20  B: And when you come back, you are going to tell us everything.
+01:26.70 - 01:30.40  A: I will. And I am going to bring something for the office, so nobody is angry with me.
+01:30.90 - 01:34.60  C: Bring sweets. The ones with nuts.
+01:35.10 - 01:38.00  A: Sweets with nuts. Noted.
+
+The deck's listening questions are all answered: four people speak, Rita and
+Karim are colleagues in the same staff room, they are talking about Rita's trip,
+she is not ready because she has not packed, she needs to pack tonight and check
+her passport, she is going to Turkey on Thursday for ten days, and she is going
+to swim, take a boat to the islands and see the old town with her sister.
+
+=====================================================================
+CLIP 2 - shadowing, one slow clip per line
+One line per clip, 75 per cent, pitch kept, same voice as the listening.
+The words must be identical to the listening.
+=====================================================================
+l5s6-s01-slow.wav   B: Rita, are you going away this week? You look like you are already at the airport.
+l5s6-s02-slow.wav   A: I am going on Thursday. I'm going to visit my sister in Turkey, and I have not packed anything.
+l5s6-s03-slow.wav   A: I have. I booked it in March. The flight leaves at six in the morning, so I have to be at the airport at four.
+l5s6-s04-slow.wav   A: Tonight, yes. And I'm going to check my passport first, because it took three weeks last year.
+l5s6-s05-slow.wav   A: I am taking hand luggage only. I mean, one small bag, and that is all. It is cheaper and it is faster.
+l5s6-s06-slow.wav   A: I'm going to swim every morning, and I'm going to take a boat to the islands. My sister is going to work, so I will be alone in the day.
+
+=====================================================================
+CLIP 3 - the preparation video
+file: l5s6-prep.mp4          (about 45 seconds, one voice, with l5s6-prep-poster.jpg)
+The poster reads, in Arabic: قبل الجلسة ٧
+Session 7 is the revision session: the present simple against the present
+continuous, and the words of the unit. Six cards, one idea each, in this order.
+Each card stays on screen while its sentence is spoken.
+=====================================================================
+Card 1 (0.0 - 6.5)
+Voice D: Next session: revision. The present simple and the present continuous, side by side.
+(pause)
+Card 2 (6.5 - 14.0)
+Voice D: The present simple is for what is always true or always happens: I work in an office. She goes to school by bus.
+(pause)
+Card 3 (14.0 - 21.5)
+Voice D: The present continuous is for now, or for these days: I am working late this week. She is staying with her sister.
+(pause)
+Card 4 (21.5 - 29.0)
+Voice D: Some verbs do not take the continuous: I know, I want, I like. Not I am knowing, not I am wanting.
+(pause)
+Card 5 (29.0 - 36.5)
+Voice D: Watch the time words: every day and usually go with the simple; now, at the moment and this week go with the continuous.
+(pause)
+Card 6 (36.5 - 43.0)
+Voice D: Bring three sentences about your week, one in each tense, and one sentence with a verb that never takes the continuous.
+(pause)
+Card 6 holds (43.0 - 45.0)
+
+=====================================================================
+NOTES FOR THE BUILD
+=====================================================================
+1. The deck's second slide is a Baamboozle past simple game and its revision
+   slide points at a Kahoot challenge. Neither survives the no-external-link
+   rule: both are rebuilt inside the session as its own scored tasks.
+2. The deck's homework check prints the checking questions with the answers in
+   the book; the session shows them with no answers on screen and marks them
+   after the student answers.
+3. Book reference, kept as small text on the cards: Unit 7 Going away.
+4. The deck has no picture work that needs replacing: its pictures are of an
+   airport and a suitcase, and the session draws its own for the same idea, with
+   no letters or numbers inside the drawing.
+
+=====================================================================
+CLIP 4 - the preparation dialogue for Session 7 (not recorded yet)
+file: l5s6-dialogue.mp3        (mono, 24 kHz, 64 kbps, about 30 seconds)
+Karim and Salma in the staff room, with the others around, so nobody is alone.
+Six lines, alternating. It is a new parallel dialogue: it does not reuse Session
+7's material.
+It carries Session 7's own language: the present simple against the present
+continuous.
+The assembled file is joined with a 0.5 s lead-in, 0.5 s between turns and
+0.5 s tail, and each line's window is measured off that file.
+=====================================================================
+Voice E (Karim): What are you doing this week? I never see you at lunch.
+Voice F (Salma): I'm working on the new files, so I eat at my desk. I usually eat with the others.
+Voice E (Karim): And you still go to the class on Tuesday?
+Voice F (Salma): I do. I go every Tuesday. But this week I'm going on Thursday, because Tuesday is a holiday.
+Voice E (Karim): Thursday? I'm not working on Thursday, so I can come with you.
+Voice F (Salma): Then come. I'm not knowing the way. I mean, I don't know the way, so I need you.
