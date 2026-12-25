@@ -750,6 +750,14 @@
         EL.sfx(Q && +d.i === Q.a ? 'correct' : 'wrong'); EL.save(); keep(EL.render);
       }
     }
+    else if (d.act === 'story-cantplay') {
+      /* the recording will not play: the questions open, and the fact that it was used goes with the
+         part so the teacher sees it, the same way the listening part records it */
+      const s2 = st.story; s2.watched = s2.watched || []; s2.unlock = s2.unlock || {};
+      s2.unlock[d.p] = true;
+      if (s2.watched.indexOf(d.p) < 0) s2.watched.push(d.p);
+      EL.save(); EL.render();
+    }
     else if (d.act === 'story-finish') {
       const S2 = window.STORY, s2 = st.story;
       const seenAll = S2 && S2.parts && S2.parts.every((x) => (s2.watched || []).indexOf(x.id) >= 0);

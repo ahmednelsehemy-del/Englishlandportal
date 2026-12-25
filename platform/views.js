@@ -772,7 +772,11 @@
         ? `<div class="story-text" dir="ltr" lang="en">${(Array.isArray(part.text) ? part.text : [part.text]).map((x) => `<p>${esc(typeof x === 'string' ? x : L(x))}</p>`).join('')}</div>${part.img ? `<figure class="story-fig"><img src="${esc(part.img)}" alt="" loading="lazy" onerror="EL.imgMissing(this)"></figure>` : ''}`
         : `<div class="vid"><video class="vid-el" controls playsinline preload="metadata" poster="${esc(part.poster || '')}" onended="EL.storyEnded('${part.id}')" ontimeupdate="EL.storyTick(this,'${part.id}')"><source src="${esc(part.file)}" type="video/mp4"></video></div>`}
       ${part.line ? `<p class="lead">${esc(L(part.line))}</p>` : ''}
-      <button class="btn ${watched ? 'ghost' : 'primary'} block" type="button" data-act="story-watched" data-p="${part.id}" ${watched ? 'disabled' : ''}>${watched ? icon('check') : ''}${part.text ? t('stRead') : t('prWatched')}</button>
+      ${part.text
+        ? `<button class="btn ${watched ? 'ghost' : 'primary'} block" type="button" data-act="story-watched" data-p="${part.id}" ${watched ? 'disabled' : ''}>${watched ? icon('check') : ''}${t('stRead')}</button>`
+        : (watched
+            ? `<p class="callout ok">${icon('check')} ${t('stWatched')}</p>`
+            : `<p class="callout">${t('stGateNote')} ${t('stCantPlayNote')}</p><button class="btn ghost block" type="button" data-act="story-cantplay" data-p="${part.id}">${t('stCantPlay')}</button>`)}
       ${quiz}`;
     const last = k === parts.length - 1;
     const back = k > 0 ? `<a class="btn ghost" href="#/session/${EL.SKEY}/story/${parts[k - 1].id}">${icon('left', 'flip')}</a>` : '<span></span>';
@@ -868,6 +872,7 @@
       if (s === 'speaking') detail = `${Object.keys(stg.speaking.answers).length}/6`;
       if (s === 'shadowing') detail = Object.values(stg.shadowing.takes).reduce((a, b) => a + b, 0) + ' ' + t('takes');
       if (s === 'prep') detail = stg.prep.quiz ? `${stg.prep.quiz.correct}/${window.PREP.quiz.length}` : '';
+      if (s === 'story' && window.STORY) { const qn = (window.STORY.parts || []).reduce((a, x) => a + (x.qs || []).length, 0); const an = Object.keys(stg.story.ans || {}).length; detail = `${an}/${qn}${(stg.story.unlock && Object.keys(stg.story.unlock).length) ? ' · ' + t('stUnlockTag') : ''}`; }
       const ap = EL.approvalStatus(s);
       return `<li><span class="st-ic ${st} sm">${st === 'done' ? icon('check') : st === 'locked' ? icon('lock') : icon(EL.stageIcon[s])}</span><span class="tr-main"><b>${EL.stageName(s)}</b><small class="muted">${esc(detail)}</small></span>${ap === 'approved' ? `<span class="pill ok">${t('approved')}</span>` : ap === 'pending' ? `<span class="pill warn">${t('pending')}</span>` : ap === 'redo' ? `<span class="pill bad">${t('redo')}</span>` : ''}</li>`;
     }).join('');
