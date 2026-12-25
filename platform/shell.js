@@ -346,15 +346,17 @@
      and a session that has no story keeps the parts it has. The story is always the last part: the stage
      registry already lists it after everything else. */
   const hasStory = () => !!(window.STORY && Array.isArray(window.STORY.parts) && window.STORY.parts.length);
-  const withStory = () => {
-    if (!hasStory()) return false;
-    if (Array.isArray(window.STAGES) && window.STAGES.indexOf('story') < 0) window.STAGES.push('story');
-    return true;
-  };
+  /* The part is added in exactly two cases, and never by accident:
+     - the session declares it itself (FU4 does, with its story inside the module);
+     - a story file was supplied beside the session, and it loaded.
+     A session that carries an old story block it does not offer keeps its parts as they are: EB1 has
+     story data left dormant on purpose, and it must stay dormant until a story is actually supplied. */
   const ensureStory = async (key) => {
-    if (withStory()) return true;
-    try { await inject(key + '-story.js'); } catch (e) { return false; } /* no story supplied yet */
-    return withStory();
+    if (Array.isArray(window.STAGES) && window.STAGES.indexOf('story') >= 0) return true;
+    try { await inject(key + '-story.js'); } catch (e) { return false; } /* no story supplied for this session */
+    if (!hasStory()) return false;
+    window.STAGES.push('story');
+    return true;
   };
   SH.openSession = async (n) => {
     const key = LEVELS.key(SH.level(), n, SH.track());
