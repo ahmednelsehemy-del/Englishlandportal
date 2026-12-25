@@ -306,7 +306,7 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '20261226a';
+  const BUILD = '20261226b';
   const injected = {};
   const inject = (src) => {
     if (injected[src]) return injected[src];
@@ -340,13 +340,29 @@
     }
     loaded.engine = key;
   };
+  /* ---------- the story part ----------
+     A story arrives as its own file beside the session's content file: <key>-story.js sets window.STORY,
+     the same shape the FU4 sessions use. Nothing in the session module changes when a story is supplied,
+     and a session that has no story keeps the parts it has. The story is always the last part: the stage
+     registry already lists it after everything else. */
+  const hasStory = () => !!(window.STORY && Array.isArray(window.STORY.parts) && window.STORY.parts.length);
+  const withStory = () => {
+    if (!hasStory()) return false;
+    if (Array.isArray(window.STAGES) && window.STAGES.indexOf('story') < 0) window.STAGES.push('story');
+    return true;
+  };
+  const ensureStory = async (key) => {
+    if (withStory()) return true;
+    try { await inject(key + '-story.js'); } catch (e) { return false; } /* no story supplied yet */
+    return withStory();
+  };
   SH.openSession = async (n) => {
     const key = LEVELS.key(SH.level(), n, SH.track());
     if (LEVELS.session(SH.level(), n, SH.track()).state !== 'built') return;
     /* another session is already open: reload before touching anything, so the new content file never
        lands beside the old one's globals. The page comes back on the same address and loads this key. */
     if (loaded.engine && loaded.engine !== key) { location.reload(); return; }
-    try { await ensureContent(key); await ensureEngine(key); loaded.current = key; SH.render(); }
+    try { await ensureContent(key); await ensureStory(key); await ensureEngine(key); loaded.current = key; SH.render(); }
     catch (e) {
       SH.toast(t('netErr'));
       const r = SH.route(), root = view();

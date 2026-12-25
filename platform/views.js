@@ -768,9 +768,11 @@
     </div>` : '';
     const inner = `<p class="eyebrow">${stageOf('story')} · ${esc(t('storyPart', { n: k + 1, t: parts.length }))}</p><h1>${esc(L(S2.title))}</h1>
       <div class="substeps">${pips}</div>
-      <div class="vid"><video class="vid-el" controls playsinline preload="metadata" poster="${esc(part.poster || '')}" onended="EL.storyEnded('${part.id}')" ontimeupdate="EL.storyTick(this,'${part.id}')"><source src="${esc(part.file)}" type="video/mp4"></video></div>
+      ${part.text
+        ? `<div class="story-text" dir="ltr" lang="en">${(Array.isArray(part.text) ? part.text : [part.text]).map((x) => `<p>${esc(typeof x === 'string' ? x : L(x))}</p>`).join('')}</div>${part.img ? `<figure class="story-fig"><img src="${esc(part.img)}" alt="" loading="lazy" onerror="EL.imgMissing(this)"></figure>` : ''}`
+        : `<div class="vid"><video class="vid-el" controls playsinline preload="metadata" poster="${esc(part.poster || '')}" onended="EL.storyEnded('${part.id}')" ontimeupdate="EL.storyTick(this,'${part.id}')"><source src="${esc(part.file)}" type="video/mp4"></video></div>`}
       ${part.line ? `<p class="lead">${esc(L(part.line))}</p>` : ''}
-      <button class="btn ${watched ? 'ghost' : 'primary'} block" type="button" data-act="story-watched" data-p="${part.id}" ${watched ? 'disabled' : ''}>${watched ? icon('check') : ''}${t('prWatched')}</button>
+      <button class="btn ${watched ? 'ghost' : 'primary'} block" type="button" data-act="story-watched" data-p="${part.id}" ${watched ? 'disabled' : ''}>${watched ? icon('check') : ''}${part.text ? t('stRead') : t('prWatched')}</button>
       ${quiz}`;
     const last = k === parts.length - 1;
     const back = k > 0 ? `<a class="btn ghost" href="#/session/${EL.SKEY}/story/${parts[k - 1].id}">${icon('left', 'flip')}</a>` : '<span></span>';

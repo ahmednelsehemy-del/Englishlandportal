@@ -210,6 +210,12 @@ html[lang=ar] .eyebrow{letter-spacing:0;text-transform:none;font-size:14px}
 /* the hear-it control on an example row: a full-size ear in the normal ink. At 20px and 45% opacity it
    read as a stray question mark on a phone, which is what a teacher saw. */
 .qa-r .say-line .ic{width:22px;height:22px;opacity:1;color:var(--navy);stroke-width:2.1}
+/* a story supplied as text rather than a video: the same part, read instead of watched */
+.story-text{background:#fff;border:1px solid var(--line);border-radius:var(--r-s);padding:14px 16px;margin-bottom:12px}
+.story-text p{margin:0 0 10px;color:var(--ink);line-height:1.65}
+.story-text p:last-child{margin-bottom:0}
+.story-fig{margin:0 0 12px}
+.story-fig img{width:100%;height:auto;border-radius:var(--r-s);display:block}
 .notes{display:grid;gap:10px;margin:16px 0 0}
 .notes li{padding-inline-start:18px;position:relative}
 .notes li:before{content:"";position:absolute;inset-inline-start:0;top:.7em;width:7px;height:7px;border-radius:50%;background:var(--gold)}
