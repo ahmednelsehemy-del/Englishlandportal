@@ -1819,32 +1819,38 @@ window.PREP = {
   {
    "who": "Mariam",
    "text": "Sami, do you like football?",
-   "ar": "سامي، بتحب الكورة؟"
+   "ar": "سامي، بتحب الكورة؟",
+   "audio": "prep-eb4s1-s01.mp3"
   },
   {
    "who": "Sami",
    "text": "I like watching it, but I can't play it well. I am good at basketball.",
-   "ar": "بحب أتفرج عليها، بس مش بعرف ألعبها كويس. أنا شاطر في الباسكت."
+   "ar": "بحب أتفرج عليها، بس مش بعرف ألعبها كويس. أنا شاطر في الباسكت.",
+   "audio": "prep-eb4s1-s02.mp3"
   },
   {
    "who": "Mariam",
    "text": "I don't like basketball. I like music, and I can play the guitar.",
-   "ar": "أنا مش بحب الباسكت. بحب الموسيقى، وبعرف ألعب جيتار."
+   "ar": "أنا مش بحب الباسكت. بحب الموسيقى، وبعرف ألعب جيتار.",
+   "audio": "prep-eb4s1-s03.mp3"
   },
   {
    "who": "Sami",
    "text": "Can you sing as well?",
-   "ar": "وبتعرفي تغني كمان؟"
+   "ar": "وبتعرفي تغني كمان؟",
+   "audio": "prep-eb4s1-s04.mp3"
   },
   {
    "who": "Mariam",
    "text": "No, I can't sing at all. But my sister can, and she is interested in music too.",
-   "ar": "لأ، مش بعرف أغني خالص. بس أختي بتعرف، وهي كمان مهتمة بالموسيقى."
+   "ar": "لأ، مش بعرف أغني خالص. بس أختي بتعرف، وهي كمان مهتمة بالموسيقى.",
+   "audio": "prep-eb4s1-s05.mp3"
   },
   {
    "who": "Sami",
    "text": "Then ask her to come with us on Friday. I also like music, and I can listen for hours.",
-   "ar": "يبقى قوليلها تيجي معانا الجمعة. أنا كمان بحب الموسيقى، وبعرف أسمع لساعات."
+   "ar": "يبقى قوليلها تيجي معانا الجمعة. أنا كمان بحب الموسيقى، وبعرف أسمع لساعات.",
+   "audio": "prep-eb4s1-s06.mp3"
   }
  ],
  "readQ": {
@@ -1861,7 +1867,7 @@ window.PREP = {
    "ar": "بيقول إنه شاطر في الباسكت، ومش بيعرف يلعب الكورة كويس."
   }
  },
- "dialoguePending": true,
+ "dialoguePending": false,
  "wordsAudio": false,
  "video": {
   "file": "eb4s1-prep.mp4",
