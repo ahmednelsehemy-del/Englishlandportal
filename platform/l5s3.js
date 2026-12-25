@@ -1899,36 +1899,43 @@ window.PREP = {
   }
  ],
  "dialogue": [
-  {
-   "who": "Nour",
-   "text": "Hana, what do you usually do after class?",
-   "ar": "هنا، بتعملي إيه عادةً بعد الكلاس؟"
-  },
-  {
-   "who": "Hana",
-   "text": "I usually go straight home, but sometimes I meet a friend for coffee near the station.",
-   "ar": "عادةً بروح على طول البيت، بس أحيانًا بقابل صاحبتي على قهوة جنب المحطة."
-  },
-  {
-   "who": "Nour",
-   "text": "How often do you go?",
-   "ar": "بتروحي كل قد إيه؟"
-  },
-  {
-   "who": "Hana",
-   "text": "Twice a week, on Monday and Thursday. I mean, not every week. Some weeks I am too tired.",
-   "ar": "مرتين في الأسبوع، الاتنين والخميس. يعني، مش كل أسبوع. فيه أسابيع بكون تعبانة أوي."
-  },
-  {
-   "who": "Nour",
-   "text": "And what do you do for a living? I mean, do you work in the evening as well?",
-   "ar": "وبتشتغلي إيه؟ يعني، بتشتغلي بالليل كمان؟"
-  },
-  {
-   "who": "Hana",
-   "text": "I work in a small office, and I finish at five. My brother works at night, so we meet at the weekend instead.",
-   "ar": "بشتغل في مكتب صغير، وبخلص الساعة خمسة. أخويا بيشتغل بالليل، فبنقابل بعض في الويك إند بدل كده."
-  }
+ {
+  "who": "Nour",
+  "text": "Hana, what do you usually do after class?",
+  "ar": "هنا، بتعملي إيه عادةً بعد الكلاس؟",
+  "audio": "prep-l5s3-s01.mp3"
+ },
+ {
+  "who": "Hana",
+  "text": "I usually go straight home, but sometimes I meet a friend for coffee near the station.",
+  "ar": "عادةً بروح على طول البيت، بس أحيانًا بقابل صاحبتي على قهوة جنب المحطة.",
+  "audio": "prep-l5s3-s02.mp3"
+ },
+ {
+  "who": "Nour",
+  "text": "How often do you go?",
+  "ar": "بتروحي كل قد إيه؟",
+  "audio": "prep-l5s3-s03.mp3"
+ },
+ {
+  "who": "Hana",
+  "text": "Twice a week, on Monday and Thursday. I mean, not every week. Some weeks I am too tired.",
+  "ar": "مرتين في الأسبوع، الاتنين والخميس. يعني، مش كل أسبوع. فيه أسابيع بكون تعبانة أوي.",
+  "audio": "prep-l5s3-s04.mp3"
+ },
+ {
+  "who": "Nour",
+  "text": "And what do you do for a living? I mean, do you work in the evening as well?",
+  "ar": "وبتشتغلي إيه؟ يعني، بتشتغلي بالليل كمان؟",
+  "audio": "prep-l5s3-s05.mp3"
+ },
+ {
+  "who": "Hana",
+  "text": "I work in a small office, and I finish at five. My brother works at night, so we meet at the weekend instead.",
+  "ar": "بشتغل في مكتب صغير، وبخلص الساعة خمسة. أخويا بيشتغل بالليل، فبنقابل بعض في الويك إند بدل كده.",
+  "audio": "prep-l5s3-s06.mp3"
+ }
+
  ],
  "readQ": {
   "q": "How often does Hana meet her friend, and what does she correct about it?",
@@ -1944,7 +1951,7 @@ window.PREP = {
    "ar": "بتقول مرتين في الأسبوع، وبعدين بتصحح: يعني، مش كل أسبوع."
   }
  },
- "dialoguePending": true,
+ "dialoguePending": false,
  "wordsAudio": false,
  "video": {
   "file": "l5s3-prep.mp4",
