@@ -7,12 +7,13 @@
    and a 4-5 sentence writing task.
    The reading here is our own, about four people who look different now, because
    the deck's is about six real celebrities. The listening is the session's own
-   (94.20 s), with six slow shadow clips and the preparation video for Session 6
+   (104.90 s), with six slow shadow clips and the preparation video for Session 6
    (six cards). The script they came from is audio-scripts/eb5s5.txt.
    Session 4 is not built: its deck will not open, and the preparation that
    introduces Session 5 lives in Session 4's page, so that preparation is missing
    until Session 4 lands. Reported, not written around.
-   The audio is not recorded yet, so this session is in levels.js as a deck.
+   The audio is recorded and wired: the listening, the six slow clips, the
+   preparation video, its poster and its six dialogue clips.
    Author: English Land builder <builder@englishlandacademy.info>
 */
 window.SESSION_KEY = 'eb5s5';
@@ -929,160 +930,160 @@ window.LISTEN = {
    {
     "id": "l01",
     "who": "Hoda",
-    "start": 2.0,
-    "end": 6.8,
+    "start": 2.3,
+    "end": 7.74,
     "en": "Welcome to the school style show. Our first model is coming out now.",
     "ar": "أهلاً بيكم في عرض أزياء المدرسة. أول موديل بيطلع دلوقتي."
    },
    {
     "id": "l02",
     "who": "Nadia",
-    "start": 7.3,
-    "end": 11.2,
+    "start": 8.24,
+    "end": 10.83,
     "en": "Which one? There are six people in the hall.",
     "ar": "أنهي واحد؟ فيه ستة في القاعة."
    },
    {
     "id": "l03",
     "who": "Hoda",
-    "start": 11.7,
-    "end": 17.4,
+    "start": 11.33,
+    "end": 18.65,
     "en": "The tall one, with long, dark, straight hair. She has glasses, and she is wearing a white shirt.",
     "ar": "الطويلة، شعرها طويل غامق ناعم. عندها نضارة، ولابسة قميص أبيض."
    },
    {
     "id": "l04",
     "who": "Nadia",
-    "start": 17.9,
-    "end": 21.1,
+    "start": 19.15,
+    "end": 22.18,
     "en": "I see her. She is very tall.",
     "ar": "شايفاها. هي طويلة أوي."
    },
    {
     "id": "l05",
     "who": "Hoda",
-    "start": 21.6,
-    "end": 26.3,
+    "start": 22.68,
+    "end": 29.41,
     "en": "And next is the short one, with short, curly hair. He has glasses too, but his are black.",
     "ar": "وبعده القصير، شعره قصير ومجعد. عنده نضارة كمان، بس بتاعته سودة."
    },
    {
     "id": "l06",
     "who": "Youssef",
-    "start": 26.8,
-    "end": 30.4,
+    "start": 29.91,
+    "end": 32.17,
     "en": "Is that the boy with the blue jacket?",
     "ar": "ده الولد اللي لابس الجاكيت الأزرق؟"
    },
    {
     "id": "l07",
     "who": "Hoda",
-    "start": 30.9,
-    "end": 35.6,
+    "start": 32.67,
+    "end": 38.23,
     "en": "That is him. He is the shortest in his class, and he is the fastest.",
     "ar": "هو نفسه. هو أقصر واحد في فصله، وأسرع واحد."
    },
    {
     "id": "l08",
     "who": "Youssef",
-    "start": 36.1,
-    "end": 40.2,
+    "start": 38.73,
+    "end": 41.33,
     "en": "And who is the girl with blond hair?",
     "ar": "ومين البنت اللي شعرها أشقر؟"
    },
    {
     "id": "l09",
     "who": "Hoda",
-    "start": 40.7,
-    "end": 46.1,
+    "start": 41.83,
+    "end": 51.87,
     "en": "That is Sara. She is not tall and she is not short. She has blond, curly hair, and she has no glasses.",
     "ar": "دي سارة. مش طويلة ومش قصيرة. شعرها أشقر ومجعد، ومفيش نضارة."
    },
    {
     "id": "l10",
     "who": "Nadia",
-    "start": 46.6,
-    "end": 50.3,
+    "start": 52.37,
+    "end": 54.16,
     "en": "Does she wear glasses at home?",
     "ar": "بتلبس نضارة في البيت؟"
    },
    {
     "id": "l11",
     "who": "Hoda",
-    "start": 50.8,
-    "end": 55.2,
+    "start": 54.66,
+    "end": 60.89,
     "en": "No, she doesn't. She only wears them for reading, and today she is not reading.",
     "ar": "لأ. بتلبسها للقراية بس، والنهاردة مش بتقرا."
    },
    {
     "id": "l12",
     "who": "Karim",
-    "start": 55.7,
-    "end": 59.4,
+    "start": 61.39,
+    "end": 63.72,
     "en": "Hoda, the next two are ready.",
     "ar": "هدى، الاتنين الجايين جاهزين."
    },
    {
     "id": "l13",
     "who": "Hoda",
-    "start": 59.9,
-    "end": 64.2,
+    "start": 64.22,
+    "end": 68.54,
     "en": "Thank you, Karim. Now, look at the two at the door.",
     "ar": "شكرًا يا كريم. بصوا على الاتنين اللي على الباب."
    },
    {
     "id": "l14",
     "who": "Youssef",
-    "start": 64.7,
-    "end": 69.3,
+    "start": 69.04,
+    "end": 74.99,
     "en": "The man has short, dark hair and a beard, and the woman has long, red hair.",
     "ar": "الراجل شعره قصير غامق وعنده دقن، والست شعرها طويل وأحمر."
    },
    {
     "id": "l15",
     "who": "Hoda",
-    "start": 69.8,
-    "end": 74.2,
+    "start": 75.49,
+    "end": 81.26,
     "en": "The woman is my sister, and the man is her husband. They are here to help with the coats.",
     "ar": "الست أختي، والراجل جوزها. هما هنا يساعدوا في الجواكيت."
    },
    {
     "id": "l16",
     "who": "Nadia",
-    "start": 74.7,
-    "end": 78.1,
+    "start": 81.76,
+    "end": 84.12,
     "en": "Your sister has very long hair.",
     "ar": "أختك شعرها طويل أوي."
    },
    {
     "id": "l17",
     "who": "Hoda",
-    "start": 78.6,
-    "end": 82.3,
+    "start": 84.62,
+    "end": 91.2,
     "en": "She does. She is the tallest woman in our family, and I am the shortest.",
     "ar": "أيوه. هي أطول واحدة في عيلتنا، وأنا أقصر واحدة."
    },
    {
     "id": "l18",
     "who": "Youssef",
-    "start": 82.8,
-    "end": 87.1,
+    "start": 91.7,
+    "end": 95.88,
     "en": "Then you are the same as me. I am the shortest in my class too.",
     "ar": "يبقى إنتي زيي. أنا كمان أقصر واحد في فصلي."
    },
    {
     "id": "l19",
     "who": "Hoda",
-    "start": 87.6,
-    "end": 91.0,
+    "start": 96.38,
+    "end": 100.66,
     "en": "Then we start a club. Thank you, everybody, for coming.",
     "ar": "يبقى نعمل نادي. شكرًا ليكم كلكم على الحضور."
    },
    {
     "id": "l20",
     "who": "Karim",
-    "start": 91.5,
-    "end": 94.2,
+    "start": 101.16,
+    "end": 104.4,
     "en": "The next group is ready when you are.",
     "ar": "المجموعة الجاية جاهزة لما تحبي."
    }
@@ -1194,8 +1195,8 @@ window.SHADOW = {
    "id": "s01",
    "who": "Hoda",
    "slow": "eb5s5-s01-slow.wav",
-   "start": 11.7,
-   "end": 17.4,
+   "start": 11.33,
+   "end": 18.65,
    "ref": "l03",
    "text": "The tall one, with long, dark, straight hair. She has glasses, and she is wearing a white shirt.",
    "ar": "الطويلة، شعرها طويل غامق ناعم. عندها نضارة، ولابسة قميص أبيض.",
@@ -1208,8 +1209,8 @@ window.SHADOW = {
    "id": "s02",
    "who": "Hoda",
    "slow": "eb5s5-s02-slow.wav",
-   "start": 21.6,
-   "end": 26.3,
+   "start": 22.68,
+   "end": 29.41,
    "ref": "l05",
    "text": "And next is the short one, with short, curly hair. He has glasses too, but his are black.",
    "ar": "وبعده القصير، شعره قصير ومجعد. عنده نضارة كمان، بس بتاعته سودة.",
@@ -1222,8 +1223,8 @@ window.SHADOW = {
    "id": "s03",
    "who": "Hoda",
    "slow": "eb5s5-s03-slow.wav",
-   "start": 30.9,
-   "end": 35.6,
+   "start": 32.67,
+   "end": 38.23,
    "ref": "l07",
    "text": "That is him. He is the shortest in his class, and he is the fastest.",
    "ar": "هو نفسه. هو أقصر واحد في فصله، وأسرع واحد.",
@@ -1236,8 +1237,8 @@ window.SHADOW = {
    "id": "s04",
    "who": "Hoda",
    "slow": "eb5s5-s04-slow.wav",
-   "start": 40.7,
-   "end": 46.1,
+   "start": 41.83,
+   "end": 51.87,
    "ref": "l09",
    "text": "That is Sara. She is not tall and she is not short. She has blond, curly hair, and she has no glasses.",
    "ar": "دي سارة. مش طويلة ومش قصيرة. شعرها أشقر ومجعد، ومفيش نضارة.",
@@ -1250,8 +1251,8 @@ window.SHADOW = {
    "id": "s05",
    "who": "Hoda",
    "slow": "eb5s5-s05-slow.wav",
-   "start": 69.8,
-   "end": 74.2,
+   "start": 75.49,
+   "end": 81.26,
    "ref": "l15",
    "text": "The woman is my sister, and the man is her husband. They are here to help with the coats.",
    "ar": "الست أختي، والراجل جوزها. هما هنا يساعدوا في الجواكيت.",
@@ -1264,8 +1265,8 @@ window.SHADOW = {
    "id": "s06",
    "who": "Hoda",
    "slow": "eb5s5-s06-slow.wav",
-   "start": 78.6,
-   "end": 82.3,
+   "start": 84.62,
+   "end": 91.2,
    "ref": "l17",
    "text": "She does. She is the tallest woman in our family, and I am the shortest.",
    "ar": "أيوه. هي أطول واحدة في عيلتنا، وأنا أقصر واحدة.",
@@ -1893,32 +1894,38 @@ window.PREP = {
   {
    "who": "Nadia",
    "text": "What do you wear to school every day?",
-   "ar": "بتلبس إيه في المدرسة كل يوم؟"
+   "ar": "بتلبس إيه في المدرسة كل يوم؟",
+   "audio": "prep-eb5s5-s01.mp3"
   },
   {
    "who": "Karim",
    "text": "A white shirt and dark trousers. And you?",
-   "ar": "قميص أبيض وبنطلون غامق. وإنتي؟"
+   "ar": "قميص أبيض وبنطلون غامق. وإنتي؟",
+   "audio": "prep-eb5s5-s02.mp3"
   },
   {
    "who": "Nadia",
    "text": "The same, but I wear a skirt when it is hot. Where do you buy your clothes?",
-   "ar": "نفس الحاجة، بس بلبس جيبة لما يكون حر. بتشتري هدومك منين؟"
+   "ar": "نفس الحاجة، بس بلبس جيبة لما يكون حر. بتشتري هدومك منين؟",
+   "audio": "prep-eb5s5-s03.mp3"
   },
   {
    "who": "Karim",
    "text": "At the shop near the station. When do you wear your blue jacket?",
-   "ar": "من الدكان اللي جنب المحطة. بتلبسي الجاكيت الأزرق امتى؟"
+   "ar": "من الدكان اللي جنب المحطة. بتلبسي الجاكيت الأزرق امتى؟",
+   "audio": "prep-eb5s5-s04.mp3"
   },
   {
    "who": "Nadia",
    "text": "Only at the weekend. What are you wearing now?",
-   "ar": "في الويك إند بس. لابس إيه دلوقتي؟"
+   "ar": "في الويك إند بس. لابس إيه دلوقتي؟",
+   "audio": "prep-eb5s5-s05.mp3"
   },
   {
    "who": "Karim",
    "text": "My school clothes. I mean, this is my uniform, and I am wearing it because the show starts in ten minutes.",
-   "ar": "هدوم المدرسة. يعني، ده الزي بتاعي، ولبسه لأن العرض بيبدأ بعد عشر دقايق."
+   "ar": "هدوم المدرسة. يعني، ده الزي بتاعي، ولبسه لأن العرض بيبدأ بعد عشر دقايق.",
+   "audio": "prep-eb5s5-s06.mp3"
   }
  ],
  "readQ": {
@@ -1935,7 +1942,7 @@ window.PREP = {
    "ar": "نادية بتلبس الجاكيت في الويك إند بس، وكريم في الزي بتاعه."
   }
  },
- "dialoguePending": true,
+ "dialoguePending": false,
  "wordsAudio": false,
  "video": {
   "file": "eb5s5-prep.mp4",
