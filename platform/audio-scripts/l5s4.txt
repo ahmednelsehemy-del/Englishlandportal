@@ -68,7 +68,7 @@ The words must be identical to the listening.
 l5s4-s01-slow.wav   A: Excuse me, is there a café with free Wi-Fi near here?
 l5s4-s02-slow.wav   B: Yes, there's one on Main Street, across from the big department store. It's right up this street, about two blocks.
 l5s4-s03-slow.wav   A: Thanks. And are there any cash machines around here?
-l5s4-s04-slow.wav   C: Go straight ahead for two blocks, then make a right at the corner. Walk up one more block, and it's on your left.
+l5s4-s04-slow.wav   C: I can't help you with the museum, but I know the way to the aquarium. Go straight ahead for two blocks, then make a right at the corner. Walk up one more block, and it's on your left, next to the ferry pier.
 l5s4-s05-slow.wav   C: Yes, the aquarium is right beside the ferry pier. You can't miss it. It's the big blue building.
 l5s4-s06-slow.wav   A: About ten minutes on foot. Go down this street until you see the stadium, then turn left.
 

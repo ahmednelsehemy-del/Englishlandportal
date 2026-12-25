@@ -111,6 +111,7 @@
     'adult:4-5': { state: 'built', key: 'l4s5', title: { en: 'Healthy living, and unhealthy habits', ar: 'حياة صحية، وعادات مش صحية' } },
     'adult:4-6': { state: 'built', key: 'l4s6', title: { en: 'Really? How come? Keeping a conversation going', ar: 'بجد؟ إزاي كده؟ إزاي تخلي الكلام ماشي' } },
     'adult:4-7': { state: 'built', key: 'l4s7', title: { en: 'Birthdays: what are you going to do?', ar: 'أعياد الميلاد: هتعمل إيه؟' } },
+    'adult:5-4': { state: 'built', key: 'l5s4', title: { en: 'Around town, and finding your way', ar: 'حوالين المدينة، وتعرف طريقك' } },
     'adult:5-3': { state: 'built', key: 'l5s3', title: { en: 'The first day of school, and correcting yourself', ar: 'أول يوم مدرسة، وتصحّح نفسك' } },
     'adult:5-2': { state: 'built', key: 'l5s2', title: { en: 'Childhood: where you were born, where you grew up', ar: 'الطفولة: اتولدت فين، وكبرت فين' } },
     'adult:5-1': { state: 'built', key: 'l5s1', title: { en: 'Orientation, and getting to know each other', ar: 'أهلاً بيك، ونتعرف على بعض' } },
