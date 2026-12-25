@@ -825,12 +825,12 @@ window.LISTEN = {
   "ar": "الاستماع: حاجة مفضلة واحدة"
  },
  "lead": {
-  "en": "A class talking about one favourite possession each, and about what they collect. Twenty turns, about ninety-five seconds. Listen once for the whole thing, then answer.",
+  "en": "A class talking about one favourite possession each, and about what they collect. Twenty turns, 96.18 seconds. Listen once for the whole thing, then answer.",
   "ar": "فصل بيتكلم عن حاجة مفضلة واحدة لكل واحد، وعن اللي بيجمعوه. عشرين دور، حوالي خمسة وتسعين ثانية. اسمع مرة كاملة، وبعدين جاوب."
  },
  "src": {
-  "en": "Recorded for this session. The script and the times are in platform/audio-scripts/eb4s4.txt. Book reference: Metro Student Book 2, page 59, Track 63.",
-  "ar": "متسجلة للجلسة دي. السكربت والتوقيتات في platform/audio-scripts/eb4s4.txt. مرجع الكتاب: Metro Student Book 2، صفحة ٥٩، Track 63."
+  "en": "Recorded for this session, 96.18 seconds. The script and the measured times are in platform/audio-scripts/eb4s4.txt. Book reference: Metro Student Book 2, page 59, Track 63.",
+  "ar": "متسجلة للجلسة دي، ٩٦٫١٨ ثانية. السكربت والتوقيتات المقيسة في platform/audio-scripts/eb4s4.txt. مرجع الكتاب: Metro Student Book 2، صفحة ٥٩، Track 63."
  },
  "people": {
   "Hoda": {
@@ -909,160 +909,160 @@ window.LISTEN = {
    {
     "id": "l01",
     "who": "Hoda",
-    "start": 2.0,
-    "end": 6.8,
+    "start": 2.26,
+    "end": 7.81,
     "en": "This week the class wrote about one favourite thing. Nadia, start us.",
     "ar": "الأسبوع ده الفصل كتب عن حاجة مفضلة واحدة. نادية، ابدئي."
    },
    {
     "id": "l02",
     "who": "Nadia",
-    "start": 7.3,
-    "end": 14.2,
+    "start": 8.86,
+    "end": 15.63,
     "en": "My sunglasses are my favourite possession. They are old and they are not expensive, but I take them everywhere.",
     "ar": "نضارتي هي حاجتي المفضلة. قديمة ومش غالية، بس باخدها معايا كل مكان."
    },
    {
     "id": "l03",
     "who": "Youssef",
-    "start": 14.7,
-    "end": 16.4,
+    "start": 16.74,
+    "end": 17.3,
     "en": "Are they new?",
     "ar": "هي جديدة؟"
    },
    {
     "id": "l04",
     "who": "Nadia",
-    "start": 16.9,
-    "end": 22.1,
+    "start": 18.45,
+    "end": 21.8,
     "en": "They are not new at all. My aunt gave them to me two years ago.",
     "ar": "مش جديدة خالص. خالتي أدتهالي من سنتين."
    },
    {
     "id": "l05",
     "who": "Hoda",
-    "start": 22.6,
-    "end": 25.6,
+    "start": 22.82,
+    "end": 24.41,
     "en": "What do you have in your bag, Youssef?",
     "ar": "عندك إيه في شنطتك يا يوسف؟"
    },
    {
     "id": "l06",
     "who": "Youssef",
-    "start": 26.1,
-    "end": 32.4,
+    "start": 25.68,
+    "end": 30.85,
     "en": "I have a laptop and a pair of headphones, and I don't have a wallet. I lose wallets.",
     "ar": "عندي لابتوب وجوز هيدفون، ومعنديش محفظة. أنا بضيع المحافظ."
    },
    {
     "id": "l07",
     "who": "Karim",
-    "start": 32.9,
-    "end": 39.8,
+    "start": 31.91,
+    "end": 36.98,
     "en": "I have a wallet and I don't have a laptop. My brother has a laptop and he never uses it.",
     "ar": "عندي محفظة ومعنديش لابتوب. أخويا عنده لابتوب وعمره ما استخدمه."
    },
    {
     "id": "l08",
     "who": "Hoda",
-    "start": 40.3,
-    "end": 42.6,
+    "start": 38.12,
+    "end": 39.9,
     "en": "Karim, what do you collect?",
     "ar": "كريم، بتجمع إيه؟"
    },
    {
     "id": "l09",
     "who": "Karim",
-    "start": 43.1,
-    "end": 48.3,
+    "start": 41.06,
+    "end": 45.95,
     "en": "I collect bus tickets. I have about four hundred, in a box under my bed.",
     "ar": "بجمع تذاكر الأتوبيس. عندي حوالي أربعميت، في علبة تحت السرير."
    },
    {
     "id": "l10",
     "who": "Nadia",
-    "start": 48.8,
-    "end": 51.4,
+    "start": 47.12,
+    "end": 49.52,
     "en": "That is not a collection. That is rubbish.",
     "ar": "دي مش مجموعة. ده زبالة."
    },
    {
     "id": "l11",
     "who": "Karim",
-    "start": 51.9,
-    "end": 54.3,
+    "start": 50.59,
+    "end": 53.87,
     "en": "It is a collection. Every ticket is a journey.",
     "ar": "دي مجموعة. كل تذكرة رحلة."
    },
    {
     "id": "l12",
     "who": "Hoda",
-    "start": 54.8,
-    "end": 57.2,
+    "start": 55.03,
+    "end": 56.77,
     "en": "Nadia, do you have a collection?",
     "ar": "نادية، عندك مجموعة؟"
    },
    {
     "id": "l13",
     "who": "Nadia",
-    "start": 57.7,
-    "end": 64.6,
+    "start": 57.82,
+    "end": 62.89,
     "en": "I don't. My sister has one: she has five hundred pencils, and she never writes with any of them.",
     "ar": "لأ. أختي عندها: عندها خمسميت قلم، وعمرها ما كتبت بواحد منهم."
    },
    {
     "id": "l14",
     "who": "Youssef",
-    "start": 65.1,
-    "end": 67.3,
+    "start": 64.12,
+    "end": 65.32,
     "en": "Five hundred pencils!",
     "ar": "خمسميت قلم!"
    },
    {
     "id": "l15",
     "who": "Hoda",
-    "start": 67.8,
-    "end": 72.4,
+    "start": 66.57,
+    "end": 71.0,
     "en": "And Nadia's sister has five hundred pencils, and she keeps every one.",
     "ar": "وأخت نادية عندها خمسميت قلم، وبتحتفظ بكل واحد."
    },
    {
     "id": "l16",
     "who": "Karim",
-    "start": 72.9,
-    "end": 75.2,
+    "start": 72.12,
+    "end": 74.6,
     "en": "Five hundred? Does she write with them?",
     "ar": "خمسميت؟ بتكتب بيهم؟"
    },
    {
     "id": "l17",
     "who": "Hoda",
-    "start": 75.7,
-    "end": 81.1,
+    "start": 75.6,
+    "end": 81.11,
     "en": "She doesn't write with one of them. She keeps them in order, and she knows where every one came from.",
     "ar": "مش بتكتب بواحد منهم. بترتبهم، وعارفة كل واحد جاي منين."
    },
    {
     "id": "l18",
     "who": "Nadia",
-    "start": 81.6,
-    "end": 84.1,
+    "start": 82.27,
+    "end": 84.06,
     "en": "I want to see that box of pencils.",
     "ar": "عايزة أشوف علبة الأقلام دي."
    },
    {
     "id": "l19",
     "who": "Youssef",
-    "start": 84.6,
-    "end": 87.6,
+    "start": 85.19,
+    "end": 87.13,
     "en": "I want to see my brother use his laptop.",
     "ar": "وأنا عايز أشوف أخويا بيستخدم اللابتوب بتاعه."
    },
    {
     "id": "l20",
     "who": "Hoda",
-    "start": 88.1,
-    "end": 94.2,
+    "start": 88.41,
+    "end": 93.86,
     "en": "Then that is your homework. Bring one possession next week, and tell us why it matters.",
     "ar": "يبقى ده واجبكم. هاتوا حاجة واحدة الأسبوع الجاي، وقولولنا ليه مهمة."
    }
@@ -1174,8 +1174,8 @@ window.SHADOW = {
    "id": "s01",
    "who": "Nadia",
    "slow": "eb4s4-s01-slow.wav",
-   "start": 7.3,
-   "end": 14.2,
+   "start": 8.86,
+   "end": 15.63,
    "ref": "l02",
    "text": "My sunglasses are my favourite possession. They are old and they are not expensive, but I take them everywhere.",
    "ar": "نضارتي هي حاجتي المفضلة. قديمة ومش غالية، بس باخدها معايا كل مكان.",
@@ -1188,8 +1188,8 @@ window.SHADOW = {
    "id": "s02",
    "who": "Youssef",
    "slow": "eb4s4-s02-slow.wav",
-   "start": 26.1,
-   "end": 32.4,
+   "start": 25.68,
+   "end": 30.85,
    "ref": "l06",
    "text": "I have a laptop and a pair of headphones, and I don't have a wallet. I lose wallets.",
    "ar": "عندي لابتوب وجوز هيدفون، ومعنديش محفظة. أنا بضيع المحافظ.",
@@ -1202,8 +1202,8 @@ window.SHADOW = {
    "id": "s03",
    "who": "Karim",
    "slow": "eb4s4-s03-slow.wav",
-   "start": 32.9,
-   "end": 39.8,
+   "start": 31.91,
+   "end": 36.98,
    "ref": "l07",
    "text": "I have a wallet and I don't have a laptop. My brother has a laptop and he never uses it.",
    "ar": "عندي محفظة ومعنديش لابتوب. أخويا عنده لابتوب وعمره ما استخدمه.",
@@ -1216,8 +1216,8 @@ window.SHADOW = {
    "id": "s04",
    "who": "Karim",
    "slow": "eb4s4-s04-slow.wav",
-   "start": 43.1,
-   "end": 48.3,
+   "start": 41.06,
+   "end": 45.95,
    "ref": "l09",
    "text": "I collect bus tickets. I have about four hundred, in a box under my bed.",
    "ar": "بجمع تذاكر أتوبيس. عندي حوالي أربعميت، في علبة تحت السرير.",
@@ -1230,8 +1230,8 @@ window.SHADOW = {
    "id": "s05",
    "who": "Nadia",
    "slow": "eb4s4-s05-slow.wav",
-   "start": 57.7,
-   "end": 64.6,
+   "start": 57.82,
+   "end": 62.89,
    "ref": "l13",
    "text": "I don't. My sister has one: she has five hundred pencils, and she never writes with any of them.",
    "ar": "لأ. أختي عندها: عندها خمسميت قلم، وعمرها ما كتبت بواحد منهم.",
@@ -1244,8 +1244,8 @@ window.SHADOW = {
    "id": "s06",
    "who": "Hoda",
    "slow": "eb4s4-s06-slow.wav",
-   "start": 75.7,
-   "end": 81.1,
+   "start": 75.6,
+   "end": 81.11,
    "ref": "l17",
    "text": "She doesn't write with one of them. She keeps them in order, and she knows where every one came from.",
    "ar": "مش بتكتب بواحد منهم. بترتبهم، وعارفة كل واحد جاي منين.",
