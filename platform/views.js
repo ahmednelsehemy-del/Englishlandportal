@@ -366,7 +366,17 @@
       return { q: 'What is this sentence doing? "' + r.q + '"', o: order.map((j) => String(L(rows[j].a))), a: order.indexOf(i), why: { en: '"' + r.q + '" — ' + String(L(r.a)) } };
     });
   }
-  function studyCard(c) { const x = studyCard0(c); const tt = STUTOR[c.type]; return x.replace(/<\/h1>/, '</h1>' + (tt ? EL.tutor(tt[0], tt[1], null, { size: 66, cls: 'mini' }) : '')); }
+  function studyCard(c) {
+    let x;
+    try { x = studyCard0(c); }
+    catch (e) {
+      /* a card that cannot draw must still show the words it carries, not "could not open" */
+      try { console.error('[lecture] card render failed', c && c.id, e); } catch (e2) {}
+      x = `<h1>${esc(L(c.title))}</h1>${leadLines(c)}`;
+    }
+    return finishCard(c, x);
+  }
+  function finishCard(c, x) { const tt = STUTOR[c.type]; return x.replace(/<\/h1>/, '</h1>' + (tt ? EL.tutor(tt[0], tt[1], null, { size: 66, cls: 'mini' }) : '')); }
   /* a review exercise from the book: the student fills the blanks, presses Check, and only after a
      try does Show answers appear. The completed lines must never sit under the picture: that hands
      the answers over before the student has done anything. */
@@ -441,16 +451,26 @@
     return `<figcaption><p class="muted sm">${esc(L(f.cap))}</p><ol class="wb" dir="ltr" lang="en">${rows}</ol>${foot}</figcaption>`;
   }
 
+  /* a card renders what it actually carries. When a card names a structure its data does not have,
+     it falls back to the structure it does have: a lesson never shows "could not open" over its own
+     content, and nothing is invented to fill the gap. */
+  const hasArr = (v) => Array.isArray(v) && v.length > 0;
+  function plainCard(c) {
+    return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}${c.rules ? `<p class="rules">${esc(L(c.rules))}</p>` : ''}` +
+      (hasArr(c.ask) ? `<h2 class="h3">${t('ask1')}</h2>${tickList(c, c.ask, 'Ask each one out loud, then tick it', 'ask')}` : '') +
+      (hasArr(c.tell) ? `<h2 class="h3 sec">${t('tell1')}</h2>${tickList(c, c.tell, 'Answer each one out loud, then tick it', 'tell')}` : '');
+  }
   function studyCard0(c) {
-    if (c.type === 'how') return `<h1>${esc(L(c.title))}</h1><dl class="facts">${c.facts.map((f) => `<div><dt>${esc(L(f.k))}</dt><dd>${esc(L(f.v))}</dd></div>`).join('')}</dl>
-      <h2 class="h3 sec">${esc(L(c.rulesTitle))}</h2>${tickList(c, c.rules, 'Tick each one as you do it')}${c.qs ? qsBlock(c) : ''}`;
-    if (c.type === 'vocab') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}<div class="vgrid">${c.items.map((v) => `<figure class="vcard">${v.img ? `<img src="${esc(v.img)}" alt="${esc(v.alt || v.en)}" loading="lazy">` : ''}<figcaption>${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}${en('<small>' + esc(v.ex) + '</small>', 'ex')}</figcaption></figure>`).join('')}</div>${vfBlock(c)}`;
+    if (c.type === 'how') return `<h1>${esc(L(c.title))}</h1><dl class="facts">${(c.facts || []).map((f) => `<div><dt>${esc(L(f.k))}</dt><dd>${esc(L(f.v))}</dd></div>`).join('')}</dl>
+      ${c.rulesTitle ? `<h2 class="h3 sec">${esc(L(c.rulesTitle))}</h2>` : ''}${tickList(c, c.rules, 'Tick each one as you do it')}${hasArr(c.qs) ? qsBlock(c) : ''}`;
+    if (c.type === 'vocab') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}<div class="vgrid">${(c.items || []).map((v) => `<figure class="vcard">${v.img ? `<img src="${esc(v.img)}" alt="${esc(v.alt || v.en)}" loading="lazy">` : ''}<figcaption>${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}${en('<small>' + esc(v.ex) + '</small>', 'ex')}</figcaption></figure>`).join('')}</div>${hasArr(c.items) ? vfBlock(c) : ''}`;
     if (c.type === 'pics') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}
       ${c.audio ? `<div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Listening' })}</div>` : ''}
-      <div class="pics">${(c.figs || []).map((f) => `<figure class="pic"><img src="${wbImg(c.id, f)}" alt="" loading="lazy" onerror="this.parentNode.style.display='none'">${(f.items && f.items.length) ? wbFig(c.id, f) : `<figcaption>${String(L(f.cap) || '').split(/(?<=[.!?])\s+/).map((x) => x.trim()).filter(Boolean).map((x) => `<button class="say-line bare cap-line" type="button" data-say="${esc(x)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(x)}</span>${icon('ear')}</button>`).join('')}</figcaption>`}${(f.words && f.words.length) ? `<ul class="pic-words">${f.words.map((w) => `<li class="${w.ok ? 'ok' : ''}"><button class="say-line bare" type="button" data-say="${esc(w.en)}" aria-label="${esc(t('sayIt'))}"><span class="say-t"><b dir="ltr" lang="en">${esc(w.en)}</b><span class="pron" dir="rtl" lang="ar">${esc(w.pron)}</span><span class="war" dir="rtl" lang="ar">${esc(w.ar)}</span></span>${icon('ear')}</button></li>`).join('')}</ul>` : ''}</figure>`).join('')}</div>`;
+      <div class="pics">${(c.figs || []).map((f) => `<figure class="pic"><img src="${wbImg(c.id, f)}" alt="" loading="lazy" onerror="EL.imgMissing(this)">${(f.items && f.items.length) ? wbFig(c.id, f) : `<figcaption>${String(L(f.cap) || '').split(/(?<=[.!?])\s+/).map((x) => x.trim()).filter(Boolean).map((x) => `<button class="say-line bare cap-line" type="button" data-say="${esc(x)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(x)}</span>${icon('ear')}</button>`).join('')}</figcaption>`}${(f.words && f.words.length) ? `<ul class="pic-words">${f.words.map((w) => `<li class="${w.ok ? 'ok' : ''}"><button class="say-line bare" type="button" data-say="${esc(w.en)}" aria-label="${esc(t('sayIt'))}"><span class="say-t"><b dir="ltr" lang="en">${esc(w.en)}</b><span class="pron" dir="rtl" lang="ar">${esc(w.pron)}</span><span class="war" dir="rtl" lang="ar">${esc(w.ar)}</span></span>${icon('ear')}</button></li>`).join('')}</ul>` : ''}</figure>`).join('')}</div>`;
     /* a word the child can hear: the whole row is the tap target, with the ear as the sign of it */
-    if (c.type === 'phrases') return `<h1>${esc(L(c.title))}</h1>${c.pic ? EL.pic(c.pic) : ''}${leadLines(c)}<ul class="phr phr-say">${c.items.map((v) => `<li><button class="say-line" type="button" data-say="${esc(v.en)}" aria-label="${esc(t('sayIt'))}">${v.img ? `<img class="thumb" src="${esc(v.img)}" alt="" loading="lazy" onerror="this.style.display='none'">` : ''}<span class="say-t">${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}</span>${icon('ear')}</button></li>`).join('')}</ul>`;
+    if (c.type === 'phrases') return `<h1>${esc(L(c.title))}</h1>${c.pic ? EL.pic(c.pic) : ''}${leadLines(c)}<ul class="phr phr-say">${(c.items || []).map((v) => `<li><button class="say-line" type="button" data-say="${esc(v.en)}" aria-label="${esc(t('sayIt'))}">${v.img ? `<img class="thumb" src="${esc(v.img)}" alt="" loading="lazy" onerror="EL.imgMissing(this)">` : ''}<span class="say-t">${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}</span>${icon('ear')}</button></li>`).join('')}</ul>`;
     if (c.type === 'survey') {
+      if (!hasArr(c.qs) || !c.form) return plainCard(c);
       /* the survey is the book's listen-and-tick form: real ticks, graded per question on Check */
       const sv = (S().stages.lecture.survey || {})[c.id] || {}, gr = !!(S().stages.lecture.svGraded || {})[c.id];
       const picked = (i) => (Array.isArray(sv[i]) ? sv[i] : []);
@@ -464,6 +484,7 @@
     }
     /* a game from the deck, played here: the deck's own questions and rules, scored on this card */
     if (c.type === 'game') {
+      if (!hasArr(c.qs)) return plainCard(c);
       const lec = S().stages.lecture, g = (lec.game || {})[c.id] || {}, gr = !!(lec.gameGraded || {})[c.id];
       return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}<p class="rules">${esc(L(c.rules))}</p>
       ${checkBar(c, 'gm')}
@@ -471,6 +492,7 @@
     }
     /* a role-play from the deck, done here: each role has its tasks, and the card scores the ticks */
     if (c.type === 'roleplay') {
+      if (!hasArr(c.roles)) return plainCard(c);
       const lec = S().stages.lecture, rp = (lec.rp || {})[c.id] || {}, tick = rp.tick || {};
       const total = c.roles.reduce((n, r) => n + r.tasks.length, 0);
       const done = Object.keys(tick).filter((k) => tick[k]).length;
@@ -484,8 +506,8 @@
       if (gq.length) c.qs = gq;
       return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}
       <h2 class="h3 sec">Examples</h2>
-      <div class="qa" dir="ltr" lang="en">${c.rows.map((r) => `<div class="qa-r"><button class="say-line bare" type="button" data-say="${esc(r.q)}" aria-label="${esc(t('sayIt'))}"><span class="say-t q">${esc(r.q)}</span>${icon('ear')}</button><div class="a">${esc(L(r.a))}</div></div>`).join('')}</div>
-      <h2 class="h3 sec">Rules</h2><ul class="notes">${c.rules.map((r) => `<li>${esc(L(r))}</li>`).join('')}</ul>
+      <div class="qa" dir="ltr" lang="en">${(c.rows || []).map((r) => `<div class="qa-r"><button class="say-line bare" type="button" data-say="${esc(r.q)}" aria-label="${esc(t('sayIt'))}"><span class="say-t q">${esc(r.q)}</span>${icon('ear')}</button><div class="a">${esc(L(r.a))}</div></div>`).join('')}</div>
+      ${hasArr(c.rules) ? `<h2 class="h3 sec">Rules</h2><ul class="notes">${c.rules.map((r) => `<li>${esc(L(r))}</li>`).join('')}</ul>` : ''}
       ${gq.length ? `<h2 class="h3 sec">Try it</h2>${qsBlock(c)}` : tickList(c, c.rules, 'Tick each rule when you can use it')}`;
     }
     /* a single recording on a study card: the book's own song, played where the song belongs */
@@ -496,8 +518,8 @@
     if (c.type === 'audio') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}
       <div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Listening', dur: 167 })}</div>
       <p class="muted xs">${esc(L(c.audioNote))}</p>
-      ${surveyForm(c)}
-      <details class="tr"><summary>${t('showTranscript')}</summary><div class="tr-b" dir="ltr" lang="en">${c.transcript.map(([w, x]) => `<p><b>${w}:</b> ${esc(x)}</p>`).join('')}<p class="muted xs">${esc(L(c.transcriptNote))}</p></div></details>`;
+      ${(hasArr(c.survey) && c.form) ? surveyForm(c) : ''}
+      <details class="tr"><summary>${t('showTranscript')}</summary><div class="tr-b" dir="ltr" lang="en">${(c.transcript || []).map(([w, x]) => `<p><b>${w}:</b> ${esc(x)}</p>`).join('')}<p class="muted xs">${esc(L(c.transcriptNote))}</p></div></details>`;
     /* a deck whose recording is a video: the video plays on the card itself, and its own lines sit
        under it with their Arabic, the same way a clip card carries a song's lines */
     if (c.type === 'video') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}
@@ -505,7 +527,7 @@
       ${(c.lines || []).map((l) => `<div class="tr-line" dir="ltr" lang="en">${esc(l.en)}${EL.mean(l.ar)}</div>`).join('')}
       ${tickList(c, (c.lines || []).map((l) => l.en), 'Say each line with the video, then tick it')}`;
     if (c.type === 'class') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}<h2 class="h3">${t('ask1')}</h2>${tickList(c, c.ask, 'Ask each one out loud, then tick it', 'ask')}<h2 class="h3 sec">${t('tell1')}</h2>${tickList(c, c.tell, 'Answer each one out loud, then tick it', 'tell')}`;
-    if (c.type === 'home') return `<h1>${esc(L(c.title))}</h1>${c.days.map((d, di) => `<h2 class="h3 sec">${esc(L(d.d))}</h2>${tickList(c, d.t, 'Tick each task when it is done', 'd' + di)}${d.t.filter((x) => x && x.link).map((x) => `<p><a class="btn small ghost" href="${x.link}" target="_blank" rel="noopener">${icon('link')} ${esc(L(x.linkLabel))}</a></p>`).join('')}`).join('')}`;
+    if (c.type === 'home') { if (!hasArr(c.days)) return plainCard(c); return `<h1>${esc(L(c.title))}</h1>${c.days.map((d, di) => `<h2 class="h3 sec">${esc(L(d.d))}</h2>${tickList(c, d.t, 'Tick each task when it is done', 'd' + di)}${d.t.filter((x) => x && x.link).map((x) => `<p><a class="btn small ghost" href="${x.link}" target="_blank" rel="noopener">${icon('link')} ${esc(L(x.linkLabel))}</a></p>`).join('')}`).join('')}`; }
     return '';
   }
   V.lecture = (idx) => { const __prev = EL.enOnly; EL.enOnly = true; try { return V.lecture0(idx); } finally { EL.enOnly = __prev; } };
@@ -581,8 +603,7 @@
         <div data-heard-watch="1">${TR ? TR.map((tr) => `<div class="stick-audio"><p class="muted sm">${esc(trackLabel(tr))}</p>${EL.player(tr.audio, { speed: true, label: trackLabel(tr) })}</div>`).join('') : (rec ? `<div class="stick-audio">${EL.player(D.dlg.audio, { speed: true, label: 'Dialogue' })}</div>` : `<button class="btn primary block" type="button" data-act="dlg-play">${icon('play')} ${esc(t('playAll'))}</button>`)}</div>
         <p class="tip">${t('lsDlgNote')} ${t('lsTwice')}</p>
         ${st.heard ? '' : `<p class="callout">${esc(t('lsGateNote'))} ${esc(t('lsCantHearNote'))}</p>`}
-        ${st.heard ? '' : `<p class="muted sm">${t('lsTrLocked')}</p>`}
-        <details class="tr"${st.heard ? ' open' : ''}><summary>${t('showTranscript')}</summary><div class="tr-b">${lines.map((l) => `<div class="tr-line" dir="ltr" lang="en"><b>${esc(L(D.people[l.who]))}:</b> ${(rec || D.dlg.tts) ? `<button class="say-line bare" type="button" data-act="dlg-line" data-p="${esc(l.id)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(l.text)}</span>${icon('ear')}</button>` : esc(l.text)}${EL.mean(l.ar)}</div>`).join('')}</div></details>
+        ${st.heard ? `<details class="tr" open><summary>${t('showTranscript')}</summary><div class="tr-b">${lines.map((l) => `<div class="tr-line" dir="ltr" lang="en"><b>${esc(L(D.people[l.who]))}:</b> ${(rec || D.dlg.tts) ? `<button class="say-line bare" type="button" data-act="dlg-line" data-p="${esc(l.id)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(l.text)}</span>${icon('ear')}</button>` : esc(l.text)}${EL.mean(l.ar)}</div>`).join('')}</div></details>` : `<p class="muted sm">${t('lsTrLocked')}</p>`}
         <p class="muted xs">${esc(L(D.src))}</p>`,
         `<a class="btn ghost" href="#/session/${EL.SKEY}/listen">${icon('left', 'flip')}<span>${t('back')}</span></a>${st.heard ? `<button class="btn primary" type="button" data-heard="1"><span>${t('lsQuestions')}</span>${icon('right', 'flip')}</button>` : `<button class="btn ghost" type="button" data-unlock="1"><span>${t('lsCantHear')}</span></button><button class="btn primary" type="button" disabled><span>${t('lsQuestions')}</span>${icon('lock')}</button>`}`, st.pre ? 1 / 3 : 0);
     }

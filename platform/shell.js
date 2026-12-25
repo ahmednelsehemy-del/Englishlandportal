@@ -230,6 +230,19 @@
     } catch (e) { return null; }
   };
   SH.setFreeView = (track, token) => { try { localStorage.setItem(FKEY, String(track) + ':' + String(token || '1')); } catch (e) {} };
+  /* the test account's way back to a clean session: the ticks it made on this device are dropped, so a
+     review never starts on yesterday's progress */
+  SH.resetThisSession = () => {
+    try {
+      const key = window.SESSION_KEY || '';
+      const id = (SH.studentId && SH.studentId()) || '';
+      if (key) localStorage.removeItem('el-' + key + (id ? '-' + id : '') + '-v1');
+      localStorage.removeItem('el-plat-acks-v1');
+    } catch (e) {}
+    try { if (window.EL && EL.reset) EL.reset(); } catch (e) {}
+    SH.toast(L() === 'ar' ? 'اتنضفت الجلسة' : 'Session cleared');
+    SH.render();
+  };
   SH.clearFreeView = () => { try { localStorage.removeItem(FKEY); } catch (e) {} };
 
   /* how long is this file: ask the server, where the bytes land, instead of decoding it here.
@@ -262,15 +275,26 @@
   /* the stages the sheet says are finished for this session */
   SH.doneStages = () => {
     const a = auth(); if (!a || a.role !== 'student') return {};
+    /* the test walk is a review of the platform, not a student's record: the sheet never fills it in */
+    if (SH.freePass()) return {};
     const course = String(a.student.course || '').toLowerCase();
     const lecture = SH.lectureKey(SH.sessionNow());
+    /* the session on screen, so a row written for one session can never complete another */
+    const lvl = SH.level(), sn = SH.sessionNow();
     const out = {};
     (API.tasks(a.student.id) || []).forEach((row) => {
       const c = String(row['Course'] || row.course || '').toLowerCase();
       const l = String(row['Lecture'] || row.lecture || '');
       const st = String(row['Stage'] || row.stage || '').toLowerCase();
       const status = String(row['Status'] || row.status || '').toLowerCase();
-      if (c === course && l === lecture && status === 'done') out[st] = row;
+      if (c !== course || l !== lecture || status !== 'done') return;
+      /* rows the platform wrote carry the level and session they belong to; a row that names
+         another session is another session's work and must not count here */
+      let d = null;
+      try { d = JSON.parse(row['Detail'] || row.detail || '{}'); } catch (e) { d = null; }
+      if (d && d.level != null && +d.level !== +lvl) return;
+      if (d && d.session != null && +d.session !== +sn) return;
+      out[st] = row;
     });
     return out;
   };
@@ -282,7 +306,7 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '20261222n';
+  const BUILD = '20261226a';
   const injected = {};
   const inject = (src) => {
     if (injected[src]) return injected[src];
@@ -546,6 +570,7 @@
     const adult = levelItems('adult');
     return '<section class="card pad free-pick"><p class="eyebrow">Test account · ' + esc(FREE_ID) + '</p>' +
       '<p class="muted sm">Every level, every session. Nothing here is saved to the sheet.</p>' +
+      '<p class="muted sm">A session you have already walked keeps its ticks on this device. <button class="btn ghost small" type="button" data-act="free-reset">Start this session clean</button></p>' +
       row('kids', 'Kids', kids) + row('prep', 'Preparatory and secondary', prep) + row('adult', 'Older students', adult) + '</section>';
   };
   SH.path = () => {
@@ -1067,6 +1092,7 @@
     else if (act === 'ses-retry') { const n = +b.getAttribute('data-n') || SH.sessionNow(); SH.opening = true; SH.openSession(n).then(() => { SH.opening = false; }); }
     else if (act === 'preview') { SH.setPreview(+b.getAttribute('data-level') || 2); SH.go('#/home'); }
     else if (act === 'ownlevel') { SH.clearPreview(); SH.clearFreeView(); SH.go('#/home'); }
+    else if (act === 'free-reset') { SH.resetThisSession(); }
     else if (act === 'free') { const v = String(b.getAttribute('data-free') || '').split(':'); SH.setFreeView(v[0], v[1]); SH.go('#/path'); }
     else if (act === 'release') { SH.setRelease(b.getAttribute('data-yes') === 'yes'); }
     else if (act === 'track') { SH.loadTracker(); }

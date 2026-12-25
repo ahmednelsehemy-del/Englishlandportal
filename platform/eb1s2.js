@@ -89,7 +89,7 @@ window.STUDY = [
  { en: 'an egg', pron: 'إج', ar: 'بيضة' }
  ]
  },
- { img: 'eb1s1-game-Sheep.jpg', cap: { en: 'Sheep', ar: 'خراف' },
+ { img: 'eb1s1-game-sheep.jpg', cap: { en: 'Sheep', ar: 'خراف' },
  words: [
  { en: 'Sheep', pron: 'شيب', ar: 'خراف', ok: true },
  { en: 'a goat', pron: 'جوت', ar: 'معزة' },
@@ -98,7 +98,7 @@ window.STUDY = [
  { en: 'a cow', pron: 'كاو', ar: 'بقرة' }
  ]
  },
- { img: 'eb1s1-game-Children.jpg', cap: { en: 'Children', ar: 'أطفال' },
+ { img: 'eb1s1-game-children.jpg', cap: { en: 'Children', ar: 'أطفال' },
  words: [
  { en: 'Children', pron: 'تشيلدرن', ar: 'أطفال', ok: true },
  { en: 'A man', pron: 'مان', ar: 'رجل' },
@@ -347,7 +347,7 @@ window.STUDY = [
  },
  {
  "q": "What is this?",
- "img": "eb1s1-game-Sheep.jpg",
+ "img": "eb1s1-game-sheep.jpg",
  "o": [
  "a goat",
  "Sheep",
@@ -363,7 +363,7 @@ window.STUDY = [
  },
  {
  "q": "What is this?",
- "img": "eb1s1-game-Children.jpg",
+ "img": "eb1s1-game-children.jpg",
  "o": [
  "A man",
  "women",

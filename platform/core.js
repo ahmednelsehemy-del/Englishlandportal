@@ -480,6 +480,14 @@
     const a = new Audio(src); a.preload = 'metadata'; a._ui = null;
     const known = (x) => (isFinite(x.duration) && x.duration > 0 ? x.duration : 0);
     a.addEventListener('loadedmetadata', () => { const u = a._ui; if (u && known(a)) u.dur.textContent = fmt(a.duration); });
+    /* a recording whose file is missing must not sit there looking ready to play */
+    a.addEventListener('error', () => {
+      const u = a._ui; if (!u || !u.p) return;
+      u.p.classList.add('pl-missing');
+      const note = u.p.querySelector('.pl-note') || u.p.appendChild(document.createElement('span'));
+      note.className = 'pl-note muted xs';
+      note.textContent = (EL.S && EL.S.lang === 'ar') ? 'التسجيل مش موجود' : 'Recording missing';
+    });
     a.addEventListener('timeupdate', () => { const u = a._ui; if (!u) return; const d = known(a); if (d) u.rg.value = (a.currentTime / d) * 1000; u.cur.textContent = fmt(a.currentTime); });
     a.addEventListener('ended', () => { const u = a._ui; if (!u) return; u.btn.innerHTML = icon('play'); u.p.classList.remove('on'); u.rg.value = 0; u.p.dispatchEvent(new CustomEvent('plended', { bubbles: true })); });
     a.addEventListener('pause', () => { const u = a._ui; if (!u) return; u.btn.innerHTML = icon('play'); u.p.classList.remove('on'); });
@@ -520,6 +528,16 @@
     a.src = url;
   });
   EL.playerEl = (root, sel) => root.querySelector(sel || '.player');
+  /* A picture that will not load used to be deleted from the page, so a broken file looked like a
+     lesson with no picture. It now says it is missing, in the student's own language. */
+  EL.imgMissing = (img) => {
+    try {
+      const el = document.createElement('span');
+      el.className = 'img-missing';
+      el.textContent = (EL.S && EL.S.lang === 'ar') ? 'الصورة مش موجودة' : 'Picture missing';
+      if (img && img.parentNode) img.parentNode.replaceChild(el, img);
+    } catch (e) {}
+  };
 
   /* a stage's own picture: one illustration at the top of the stage, drawn from the book.
      A session that has no picture simply does not set the key, so nothing renders. */
