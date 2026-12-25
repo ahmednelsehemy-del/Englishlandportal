@@ -1,0 +1,113 @@
+LEVEL 5 SESSION 3 - THE FIRST DAY OF SCHOOL, AND CORRECTING YOURSELF
+Audio scripts. Nothing here is recorded yet: the windows are the plan, and they
+become the measured ones when the recordings land.
+This file is not final until every window below is measured from the audio.
+
+WHAT THIS SESSION IS
+The deck is "Session2.pptx" in the Level 5 folder, which carries Session 2 on
+its title slide and Session 3 on its own numbering. It opens on childhood
+memories: how you got to school, the first day of school, kindergarten, and the
+expressions people use to correct themselves in the middle of a sentence -
+Actually, Well, No, wait, I mean. The deck's listening is Tom and Jessica
+looking at old photographs (book Track 2.10). That recording is the book's, and
+we do not have it, so the listening below is the session's own material: the
+same class as Session 1 and Session 2, one week later, telling the same kind of
+story in our own words. The deck's four listening questions and its two
+correction exercises are answered by it.
+
+VOICES
+Voice A - Hoda, the teacher, a woman in her forties, clear and unhurried.
+Voice B - Omar, a man in his twenties, quieter than the others.
+Voice C - Nadia, a woman in her late twenties, confident.
+Voice D - Youssef, a man in his early twenties, a student.
+All four are in the same classroom for the whole recording, so nobody is alone
+with one other person at any point. Same four voices as Sessions 1 and 2.
+
+The listening answers the session's own questions: how many people speak, where
+they are, what they are talking about, what the photographs were of, who sent
+them, what each one remembers about kindergarten, and what each one remembers
+about the first day of school.
+
+=====================================================================
+CLIP 1 - the listening recording
+file: l5s3-listen.mp3        (mono, 24 kHz, 64 kbps, about 100 seconds)
+=====================================================================
+00:00.00 - 00:02.00  (two seconds of silence, no room tone)
+00:02.00 - 00:08.20  A: Tonight: the first day of school. Not the whole year, just that one day. Omar?
+00:08.70 - 00:16.40  B: I remember my first day at primary school. I was five. No, wait, I was six, because my birthday is in October.
+00:16.90 - 00:19.10  A: And what do you remember about that morning?
+00:19.60 - 00:28.60  B: Well, my mother walked me to the gate, and I did not want to go in. I held her hand for a long time.
+00:29.10 - 00:30.40  A: Nadia?
+00:30.90 - 00:38.20  C: I remember my bag more than the day. I mean, I remember the bag was blue, and it was bigger than me.
+00:38.70 - 00:40.40  A: Did you go alone?
+00:40.90 - 00:49.60  C: No. My sister took me. Actually, my cousin took me, because my sister was ill that week.
+00:50.10 - 00:51.40  A: Youssef, what about you?
+00:51.90 - 00:58.40  D: I went on the bus. I remember the bus, because I got on the wrong one on the way home.
+00:58.90 - 01:00.20  A: What happened?
+01:00.70 - 01:11.20  D: Well, I kept riding until the driver asked me where I lived. Then he called the school. I mean, he called the school first, and the school called my father.
+01:11.70 - 01:13.60  A: Were you frightened?
+01:14.10 - 01:20.40  D: No, wait, I was not frightened. I was only four, so I thought it was a trip.
+01:20.90 - 01:22.60  A: And you, Omar, did you like it in the end?
+01:23.10 - 01:29.80  B: I did. Actually, I liked the second day more, because I knew where to sit.
+01:30.30 - 01:36.50  A: Next week: what you do after class, and how you spend your evening.
+
+Every correction in this recording is one of the session's four expressions, and
+each one corrects a fact that was just said, so the exercise on the deck's slide
+seven can be answered from it.
+
+=====================================================================
+CLIP 2 - shadowing, one slow clip per line
+One line per clip, 75 per cent, pitch kept, same voice as the listening.
+The words must be identical to the listening.
+=====================================================================
+l5s3-s01-slow.wav   B: I remember my first day at primary school. I was five. No, wait, I was six, because my birthday is in October.
+l5s3-s02-slow.wav   B: Well, my mother walked me to the gate, and I did not want to go in. I held her hand for a long time.
+l5s3-s03-slow.wav   C: I remember my bag more than the day. I mean, I remember the bag was blue, and it was bigger than me.
+l5s3-s04-slow.wav   C: No. My sister took me. Actually, my cousin took me, because my sister was ill that week.
+l5s3-s05-slow.wav   D: Well, I kept riding until the driver asked me where I lived. Then he called the school. I mean, he called the school first, and the school called my father.
+l5s3-s06-slow.wav   D: No, wait, I was not frightened. I was only four, so I thought it was a trip.
+
+=====================================================================
+CLIP 3 - the preparation video
+file: l5s3-prep.mp4          (about 45 seconds, one voice, with l5s3-prep-poster.jpg)
+The poster reads, in Arabic: قبل الجلسة ٤
+Session 4's language: what people do after class, how often they do it, what
+they do for a living, and I mean when you clarify what you have just said.
+Six cards, one idea each, in this order. Each card stays on screen while its
+sentence is spoken.
+=====================================================================
+Card 1 (0.0 - 6.5)
+Voice A: Next session: what people do after class, and what they do for a living.
+(pause)
+Card 2 (6.5 - 13.5)
+Voice A: After class I usually walk home. Usually goes before the verb, and the verb stays plain.
+(pause)
+Card 3 (13.5 - 20.5)
+Voice A: Sometimes, often and never sit in the same place: I sometimes meet a friend for coffee.
+(pause)
+Card 4 (20.5 - 27.0)
+Voice A: How often do you go to the gym? Twice a week. Once a month. Every evening.
+(pause)
+Card 5 (27.0 - 34.5)
+Voice A: What do you do for a living? asks about your job. I work in a bank. I am a teacher.
+(pause)
+Card 6 (34.5 - 41.5)
+Voice A: And when you clarify what you just said, you say I mean: do you have a job in the evening? I mean, do you work after class?
+(pause)
+Card 6 holds (41.5 - 45.0)
+Voice A: Bring one sentence about what you usually do after class.
+
+=====================================================================
+NOTES FOR THE BUILD
+=====================================================================
+1. The deck's slide seven prints its own answers in red. The session shows the
+   six sentences and the six corrections with no answers on screen, and marks
+   them after the student answers.
+2. The deck's slide eight prints its answers beside the word box. Same rule:
+   the words go in a box, the answers come after the attempt.
+3. The deck's homework slide points at a YouTube grammar lesson. Under the
+   no-external-link rule that link does not survive: the grammar it teaches is
+   built into the session's own grammar stage.
+4. Book reference, kept as small text on the listening card so a teacher with
+   the book can follow: Metro Student Book, Track 2.10, the first-day-of-school
+   conversation.
