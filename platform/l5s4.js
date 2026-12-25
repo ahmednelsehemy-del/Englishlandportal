@@ -146,25 +146,81 @@ window.STUDY = [
  },
  {
   "id": "map",
-  "type": "class",
+  "type": "phrases",
   "src": "deck Getting started",
+  "pic": "l5s4-map.png",
   "title": {
    "en": "The map: what can you do at each place?",
    "ar": "الخريطة: تعمل إيه في كل مكان؟"
   },
   "lead": {
-   "en": "The session draws its own map: two avenues across, three streets down, and a corner of shops. Read the names beside the drawing, then do what the deck asks.",
-   "ar": "الجلسة رسمت خريطتها: شارعين أفقيين، وتلات شوارع رأسية، وناصية محلات. اقرا الأسماء اللي جنب الرسمة، وبعدين اعمل اللي الديك بيطلبه."
+   "en": "The session's own map, drawn for this session: two avenues across, three streets down, and twelve blocks. There are no names inside the picture, so the twelve places are listed under it, in the order you meet them reading the map from the top left corner, block by block, left to right. Tap any name to hear it, then say what you can do there.",
+   "ar": "خريطة الجلسة، مرسومة للجلسة دي: شارعين أفقيين، وتلات شوارع رأسية، واتناشر بلوك. مفيش أسماء جوه الصورة، فالأماكن الاتناشر مكتوبة تحتها، بترتيب ما تقابلها وانت بتقرا الخريطة من الناحية اليسرى العليا، بلوك بلوك، من الشمال لليمين. اضغط أي اسم تسمعه، وبعدين قول تعمل إيه هناك."
   },
   "ask": [
-   "Name each place on the map and say what you can do there: there's a furniture store, I guess you can buy tables and chairs.",
-   "Which three places are on Main Street?",
+   "Top row, left to right: a furniture store, an internet café, a shoe shop, a department store.",
+   "Second row: a jewelry shop, a pizza restaurant, a cinema, a drugstore.",
+   "Third row: a supermarket, a flower shop, a bank, a diner.",
    "Where is the bank, and what is across the street from it?"
   ],
   "tell": [
    {
-    "en": "Use there's and there are, and add I guess when you are not sure: there's a flower shop, I guess you can buy flowers there.",
-    "ar": "استخدم there's و there are، وزود I guess لما مش متأكد: there's a flower shop, I guess you can buy flowers there."
+    "en": "Use there's and there are, and add I guess when you are not sure: there's a furniture store, I guess you can buy tables and chairs.",
+    "ar": "استخدم there's و there are، وزود I guess لما مش متأكد: there's a furniture store, I guess you can buy tables and chairs."
+   },
+   {
+    "en": "Then give one route on the map in four steps: go straight ahead, turn left, walk two blocks, it is on your right.",
+    "ar": "وبعدين قول طريق واحد على الخريطة في أربع خطوات: go straight ahead، و turn left، و walk two blocks، و it is on your right."
+   }
+  ],
+  "items": [
+   {
+    "en": "furniture store",
+    "ar": "محل أثاث"
+   },
+   {
+    "en": "internet café",
+    "ar": "كافيه إنترنت"
+   },
+   {
+    "en": "shoe shop",
+    "ar": "محل أحذية"
+   },
+   {
+    "en": "department store",
+    "ar": "ديبستور"
+   },
+   {
+    "en": "jewelry shop",
+    "ar": "محل مجوهرات"
+   },
+   {
+    "en": "pizza restaurant",
+    "ar": "مطعم بيتزا"
+   },
+   {
+    "en": "cinema",
+    "ar": "سينما"
+   },
+   {
+    "en": "drugstore",
+    "ar": "صيدلية كبيرة"
+   },
+   {
+    "en": "supermarket",
+    "ar": "سوبر ماركت"
+   },
+   {
+    "en": "flower shop",
+    "ar": "محل ورد"
+   },
+   {
+    "en": "bank",
+    "ar": "بنك"
+   },
+   {
+    "en": "diner",
+    "ar": "مطعم صغير"
    }
   ]
  },
