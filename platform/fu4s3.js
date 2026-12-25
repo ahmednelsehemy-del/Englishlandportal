@@ -656,7 +656,7 @@ window.SPEAKING = {
 window.SHADOW = {
  minTakes: 1,
  audio: 'fu4s3-song.mp3',
- src: { en: 'The lines \'s song. The recording of the whole song plays in the listening part; here each line is spoken by the device voice so you can copy it slowly.', ar: 'سطور أغنية النص. تسجيل الأغنية كاملة يُشغَّل في جزء الاستماع؛ وهنا يُقرأ كل سطر بصوت الجهاز لتقلّده ببطء.' },
+ src: { en: 'The lines \'s song. The recording of the whole song plays in the listening part; here each line is spoken by the device voice so you can copy it slowly.', ar: 'سطور أغنية النص. تسجيل الأغنية كاملة يُشغَّل في جزء الاستماع؛ وهنا يُقرأ كل سطر بصوت الجهاز لتقلّده ببطء.' },
  lines: [
  { id: 'l1', who: 'Song', text: 'What\'s in the classroom? What\'s in the classroom?' },
  { id: 'l2', who: 'Song', text: 'Let\'s have a look!' },
@@ -665,7 +665,8 @@ window.SHADOW = {
  { id: 'l5', who: 'Song', text: 'Drawers and a cupboard for you and for me.' },
  { id: 'l6', who: 'Song', text: 'What\'s in the classroom? What\'s over there?' },
  { id: 'l7', who: 'Song', text: 'A door and a window, a table and chair.' },
- { id: 'l8', who: 'Song', text: 'Posters and pictures, and work in a book.' }
+ { id: 'l8', who: 'Song', text: 'What\'s in the classroom? What can you see?' },
+ { id: 'l9', who: 'Song', text: 'A board and pegs for you and for me.' }
  ]
 };
 
