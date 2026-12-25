@@ -916,159 +916,159 @@ window.LISTEN = {
     "id": "l01",
     "who": "Nadia",
     "start": 2.0,
-    "end": 5.2,
+    "end": 5.21,
     "en": "Jay! You look terrible. What happened to you?",
     "ar": "جاي! شكلك وحش أوي. حصل لك إيه؟"
    },
    {
     "id": "l02",
     "who": "Jay",
-    "start": 5.7,
-    "end": 11.4,
+    "start": 5.71,
+    "end": 11.51,
     "en": "I went to bed late. I watched a film until midnight, and then I could not sleep.",
     "ar": "نمت متأخر. اتفرجت على فيلم لحد نص الليل، وبعدين مقدرتش أنام."
    },
    {
     "id": "l03",
     "who": "Youssef",
-    "start": 11.9,
-    "end": 15.1,
+    "start": 12.01,
+    "end": 15.23,
     "en": "Until midnight? On a school night?",
     "ar": "لحد نص الليل؟ في ليلة مدرسة؟"
    },
    {
     "id": "l04",
     "who": "Jay",
-    "start": 15.6,
-    "end": 20.3,
+    "start": 15.73,
+    "end": 21.79,
     "en": "I know. I always watch TV all evening, and then I am late for everything in the morning.",
     "ar": "عارف. أنا دايمًا بتفرج على التلفزيون طول المسا، وبعدين بتأخر في كل حاجة الصبح."
    },
    {
     "id": "l05",
     "who": "Nadia",
-    "start": 20.8,
-    "end": 24.1,
+    "start": 22.29,
+    "end": 23.38,
     "en": "Did you have breakfast?",
     "ar": "فطرت؟"
    },
    {
     "id": "l06",
     "who": "Jay",
-    "start": 24.6,
-    "end": 29.2,
+    "start": 23.88,
+    "end": 29.57,
     "en": "No. There was no time. I did my homework on the bus, and I ate nothing at all.",
     "ar": "لأ. مكنش فيه وقت. عملت الواجب في الأتوبيس، ومكلتش حاجة خالص."
    },
    {
     "id": "l07",
     "who": "Youssef",
-    "start": 29.7,
-    "end": 33.4,
+    "start": 30.07,
+    "end": 33.28,
     "en": "You did your homework on the bus? Was it good?",
     "ar": "عملت الواجب في الأتوبيس؟ كان حلو؟"
    },
    {
     "id": "l08",
     "who": "Jay",
-    "start": 33.9,
-    "end": 38.6,
+    "start": 33.78,
+    "end": 39.84,
     "en": "It was terrible. I wrote two sentences about the wrong page, and the teacher is going to see it.",
     "ar": "كان وحش. كتبت جملتين عن الصفحة الغلط، والمدرس هيكتشف."
    },
    {
     "id": "l09",
     "who": "Hoda",
-    "start": 39.1,
-    "end": 43.2,
+    "start": 40.34,
+    "end": 43.58,
     "en": "Jay, are you coming in? We are starting now.",
     "ar": "جاي، هتدخل؟ إحنا بنبدأ دلوقتي."
    },
    {
     "id": "l10",
     "who": "Jay",
-    "start": 43.7,
-    "end": 47.1,
+    "start": 44.08,
+    "end": 48.88,
     "en": "Coming. And it gets worse. We have P.E. today.",
     "ar": "جاي. وفيه أسوأ. عندنا رياضة النهاردة."
    },
    {
     "id": "l11",
     "who": "Nadia",
-    "start": 47.6,
-    "end": 51.3,
+    "start": 49.38,
+    "end": 51.9,
     "en": "You like P.E. What is the problem?",
     "ar": "إنت بتحب الرياضة. المشكلة إيه؟"
    },
    {
     "id": "l12",
     "who": "Jay",
-    "start": 51.8,
-    "end": 56.4,
+    "start": 52.4,
+    "end": 58.6,
     "en": "I forgot my gym clothes. I left them at home, on the chair, next to my bed.",
     "ar": "نسيت هدوم الرياضة. سيبتها في البيت، على الكرسي، جنب السرير."
    },
    {
     "id": "l13",
     "who": "Youssef",
-    "start": 56.9,
-    "end": 60.2,
+    "start": 59.1,
+    "end": 61.62,
     "en": "So you are going to sit and watch?",
     "ar": "يبقى هتقعد تتفرج؟"
    },
    {
     "id": "l14",
     "who": "Jay",
-    "start": 60.7,
-    "end": 65.3,
+    "start": 62.12,
+    "end": 69.19,
     "en": "I am going to sit and watch, and then I am going to take out the trash after school, because that is my job this week.",
     "ar": "هقعد أتفرج، وبعدين هطلع الزبالة بعد المدرسة، لأن ده شغلي الأسبوع ده."
    },
    {
     "id": "l15",
     "who": "Nadia",
-    "start": 65.8,
-    "end": 69.4,
+    "start": 69.69,
+    "end": 72.18,
     "en": "And tonight? Are you going to watch TV again?",
     "ar": "والليلة؟ هتتفرج على التلفزيون تاني؟"
    },
    {
     "id": "l16",
     "who": "Jay",
-    "start": 69.9,
-    "end": 74.2,
+    "start": 72.68,
+    "end": 81.64,
     "en": "No. Tonight I am going to bed at ten, and I am going to eat dinner first. I mean, I am going to eat dinner and then go to bed.",
     "ar": "لأ. الليلة هنام الساعة عشرة، وهتعشى الأول. يعني، هتعشى وبعدين أنام."
    },
    {
     "id": "l17",
     "who": "Hoda",
-    "start": 74.7,
-    "end": 78.1,
+    "start": 82.14,
+    "end": 84.87,
     "en": "Jay! Now, please.",
     "ar": "جاي! دلوقتي، لو سمحت."
    },
    {
     "id": "l18",
     "who": "Jay",
-    "start": 78.6,
-    "end": 81.2,
+    "start": 85.37,
+    "end": 88.59,
     "en": "I am coming. See you at break.",
     "ar": "جاي. أشوفكم في الفسحة."
    },
    {
     "id": "l19",
     "who": "Youssef",
-    "start": 81.7,
-    "end": 84.1,
+    "start": 89.09,
+    "end": 90.76,
     "en": "Good luck with the P.E. class.",
     "ar": "حظ سعيد في حصة الرياضة."
    },
    {
     "id": "l20",
     "who": "Nadia",
-    "start": 84.6,
-    "end": 87.0,
+    "start": 91.26,
+    "end": 92.71,
     "en": "And eat something!",
     "ar": "وكل حاجة!"
    }
@@ -1180,8 +1180,8 @@ window.SHADOW = {
    "id": "s01",
    "who": "Jay",
    "slow": "eb5s1-s01-slow.wav",
-   "start": 5.7,
-   "end": 11.4,
+   "start": 5.71,
+   "end": 11.51,
    "ref": "l02",
    "text": "I went to bed late. I watched a film until midnight, and then I could not sleep.",
    "ar": "نمت متأخر. اتفرجت على فيلم لحد نص الليل، وبعدين مقدرتش أنام.",
@@ -1194,8 +1194,8 @@ window.SHADOW = {
    "id": "s02",
    "who": "Jay",
    "slow": "eb5s1-s02-slow.wav",
-   "start": 15.6,
-   "end": 20.3,
+   "start": 15.73,
+   "end": 21.79,
    "ref": "l04",
    "text": "I know. I always watch TV all evening, and then I am late for everything in the morning.",
    "ar": "عارف. أنا دايمًا بتفرج على التلفزيون طول المسا، وبعدين بتأخر في كل حاجة الصبح.",
@@ -1208,8 +1208,8 @@ window.SHADOW = {
    "id": "s03",
    "who": "Jay",
    "slow": "eb5s1-s03-slow.wav",
-   "start": 24.6,
-   "end": 29.2,
+   "start": 23.88,
+   "end": 29.57,
    "ref": "l06",
    "text": "No. There was no time. I did my homework on the bus, and I ate nothing at all.",
    "ar": "لأ. مكنش فيه وقت. عملت الواجب في الأتوبيس، ومكلتش حاجة خالص.",
@@ -1222,8 +1222,8 @@ window.SHADOW = {
    "id": "s04",
    "who": "Jay",
    "slow": "eb5s1-s04-slow.wav",
-   "start": 33.9,
-   "end": 38.6,
+   "start": 33.78,
+   "end": 39.84,
    "ref": "l08",
    "text": "It was terrible. I wrote two sentences about the wrong page, and the teacher is going to see it.",
    "ar": "كان وحش. كتبت جملتين عن الصفحة الغلط، والمدرس هيكتشف.",
@@ -1236,8 +1236,8 @@ window.SHADOW = {
    "id": "s05",
    "who": "Jay",
    "slow": "eb5s1-s05-slow.wav",
-   "start": 51.8,
-   "end": 56.4,
+   "start": 52.4,
+   "end": 58.6,
    "ref": "l12",
    "text": "I forgot my gym clothes. I left them at home, on the chair, next to my bed.",
    "ar": "نسيت هدوم الرياضة. سيبتها في البيت، على الكرسي، جنب السرير.",
@@ -1250,8 +1250,8 @@ window.SHADOW = {
    "id": "s06",
    "who": "Jay",
    "slow": "eb5s1-s06-slow.wav",
-   "start": 69.9,
-   "end": 74.2,
+   "start": 72.68,
+   "end": 81.64,
    "ref": "l16",
    "text": "No. Tonight I am going to bed at ten, and I am going to eat dinner first. I mean, I am going to eat dinner and then go to bed.",
    "ar": "لأ. الليلة هنام الساعة عشرة، وهتعشى الأول. يعني، هتعشى وبعدين أنام.",
@@ -1882,32 +1882,38 @@ window.PREP = {
   {
    "who": "Nadia",
    "text": "How often do you eat in the canteen?",
-   "ar": "بتاكل في الكانتين كل قد إيه؟"
+   "ar": "بتاكل في الكانتين كل قد إيه؟",
+   "audio": "prep-eb5s1-s01.mp3"
   },
   {
    "who": "Youssef",
    "text": "Every day, but I never eat the soup. I always take the rice.",
-   "ar": "كل يوم، بس عمري ما باكل الشوربة. دايمًا باخد الرز."
+   "ar": "كل يوم، بس عمري ما باكل الشوربة. دايمًا باخد الرز.",
+   "audio": "prep-eb5s1-s02.mp3"
   },
   {
    "who": "Nadia",
    "text": "And do you eat fruit at school?",
-   "ar": "وبتاكل فاكهة في المدرسة؟"
+   "ar": "وبتاكل فاكهة في المدرسة؟",
+   "audio": "prep-eb5s1-s03.mp3"
   },
   {
    "who": "Youssef",
    "text": "Sometimes. I often bring an apple, but I sometimes forget it in my bag.",
-   "ar": "أحيانًا. غالبًا بجيب تفاحة، بس أحيانًا بنساها في الشنطة."
+   "ar": "أحيانًا. غالبًا بجيب تفاحة، بس أحيانًا بنساها في الشنطة.",
+   "audio": "prep-eb5s1-s04.mp3"
   },
   {
    "who": "Nadia",
    "text": "I am always hungry after P.E., so I eat a lot at lunch.",
-   "ar": "أنا دايمًا جعانة بعد الرياضة، فباكل كتير في الغدا."
+   "ar": "أنا دايمًا جعانة بعد الرياضة، فباكل كتير في الغدا.",
+   "audio": "prep-eb5s1-s05.mp3"
   },
   {
    "who": "Youssef",
    "text": "Then have the pasta on Thursday. It is the best day of the week.",
-   "ar": "يبقى خدي المكرونة الخميس. أحلى يوم في الأسبوع."
+   "ar": "يبقى خدي المكرونة الخميس. أحلى يوم في الأسبوع.",
+   "audio": "prep-eb5s1-s06.mp3"
   }
  ],
  "readQ": {
@@ -1924,7 +1930,7 @@ window.PREP = {
    "ar": "بياكل هناك كل يوم وعمره ما بياكل الشوربة."
   }
  },
- "dialoguePending": true,
+ "dialoguePending": false,
  "wordsAudio": false,
  "video": {
   "file": "eb5s1-prep.mp4",
