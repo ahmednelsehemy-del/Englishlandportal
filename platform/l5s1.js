@@ -760,12 +760,12 @@ window.PREP = {
     { id: 'p5', q: '"My brother and I ___ about the television every evening."', o: ['argued', 'argue with', 'were argue', 'arguing'], a: 0, why: { en: 'The past of argue is argued, and it needs no extra word.', ar: 'ماضي argue هو argued، ومش محتاج كلمة زيادة.' } }
   ],
   dialogue: [
-    { who: 'Karim', text: 'Uncle Adel, were you born here, in this street?', ar: 'عم عادل، انت اتولدت هنا، في الشارع ده؟' },
-    { who: 'Adel', text: 'No, I was born in Tanta, in the hospital near the river. I was four when my father moved here for work.', ar: 'لأ، اتولدت في طنطا، في المستشفى اللي جنب النيل. كان عندي أربع سنين لما أبويا اتنقل هنا للشغل.' },
-    { who: 'Karim', text: 'So you grew up in this building?', ar: 'يعني كبرت في العمارة دي؟' },
-    { who: 'Adel', text: 'In this building, yes. My childhood was in this street: football until dark, and a kindergarten run by a neighbour on the ground floor.', ar: 'في العمارة دي، أيوه. طفولتي كانت في الشارع ده: كورة لحد ما يضلم، وحضانة كانت جارتنا بتعملها في الدور الأرضي.' },
-    { who: 'Karim', text: 'And school? Which subject did you like?', ar: 'والمدرسة؟ كنت بتحب أنهي مادة؟' },
-    { who: 'Adel', text: 'Science. My nephew is bilingual now, Arabic and English, and he explains the science to me.', ar: 'العلوم. ابن أخويا بقى بيتكلم لغتين، عربي وإنجليزي، وهو اللي بيشرحلي العلوم.' }
+    { who: 'Karim', text: 'Uncle Adel, were you born here, in this street?', ar: 'عم عادل، انت اتولدت هنا، في الشارع ده؟', audio: 'prep-l5s1-s01.mp3' },
+    { who: 'Adel', text: 'No, I was born in Tanta, in the hospital near the river. I was four when my father moved here for work.', ar: 'لأ، اتولدت في طنطا، في المستشفى اللي جنب النيل. كان عندي أربع سنين لما أبويا اتنقل هنا للشغل.', audio: 'prep-l5s1-s02.mp3' },
+    { who: 'Karim', text: 'So you grew up in this building?', ar: 'يعني كبرت في العمارة دي؟', audio: 'prep-l5s1-s03.mp3' },
+    { who: 'Adel', text: 'In this building, yes. My childhood was in this street: football until dark, and a kindergarten run by a neighbour on the ground floor.', ar: 'في العمارة دي، أيوه. طفولتي كانت في الشارع ده: كورة لحد ما يضلم، وحضانة كانت جارتنا بتعملها في الدور الأرضي.', audio: 'prep-l5s1-s04.mp3' },
+    { who: 'Karim', text: 'And school? Which subject did you like?', ar: 'والمدرسة؟ كنت بتحب أنهي مادة؟', audio: 'prep-l5s1-s05.mp3' },
+    { who: 'Adel', text: 'Science. My nephew is bilingual now, Arabic and English, and he explains the science to me.', ar: 'العلوم. ابن أخويا بقى بيتكلم لغتين، عربي وإنجليزي، وهو اللي بيشرحلي العلوم.', audio: 'prep-l5s1-s06.mp3' }
   ],
   
   readingTitle: { en: 'The conversation: where Adel grew up', ar: 'المحادثة: عادل كبر فين' },
@@ -787,7 +787,7 @@ window.PREP = {
       { en: 'bilingual for two languages, multilingual for three or more', ar: 'bilingual للغتين، و multilingual لتلاتة أو أكتر' }
     ]
   },
-  dialoguePending: true,
+  dialoguePending: false,
   wordsAudio: false,
   videoQs: [
     { id: 'v1', q: 'What does the video say childhood is?', o: ['The years when you were a child', 'The years at university', 'The first year at work', 'The year you were born'], a: 0, why: { en: 'The video says childhood is the years when you were a child.', ar: 'الفيديو بيقول إن الطفولة هي السنين اللي كنت فيها طفل.' } },
