@@ -195,6 +195,50 @@ window.STUDY = [
     "en": "It is one of the hundred most common expressions in English, and it is the one you will use most in class.",
     "ar": "هي من أكتر مية تعبير شيوعًا في الإنجليزي، وهي اللي هتستخدمها أكتر في الفصل."
    }
+  ],
+  "qs": [
+   {
+    "q": "What is this sentence doing? \"Well, the teacher, I mean, the bus driver, had to call.\"",
+    "o": [
+     "It changes one word you have just said",
+     "It asks a question about the teacher",
+     "It ends the sentence",
+     "It makes the sentence negative"
+    ],
+    "a": 0,
+    "why": {
+     "en": "I mean changes the one word that was wrong: teacher becomes bus driver.",
+     "ar": "I mean بتغير الكلمة الغلط: teacher بقت bus driver."
+    }
+   },
+   {
+    "q": "What is this sentence doing? \"Did you read a lot of cartoons, I mean, comic books?\"",
+    "o": [
+     "It makes the word more exact",
+     "It asks a second question",
+     "It answers the first question",
+     "It changes the subject"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Cartoons is not exact, so I mean replaces it with comic books.",
+     "ar": "cartoons مش دقيقة، فـ I mean بتحط مكانها comic books."
+    }
+   },
+   {
+    "q": "What is this sentence doing? \"Were you good at playing chess, I mean, checkers?\"",
+    "o": [
+     "It corrects a word to the right game",
+     "It asks about two games at once",
+     "It says the game was easy",
+     "It says you played alone"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Chess was the wrong word; checkers is the right game.",
+     "ar": "chess كانت الكلمة الغلط، و checkers هي اللعبة الصح."
+    }
+   }
   ]
  },
  {
@@ -231,6 +275,50 @@ window.STUDY = [
    {
     "en": "Was and were do not take did: was he frightened, not did he was frightened.",
     "ar": "was و were مش بياخدوا did: was he frightened، مش did he was frightened."
+   }
+  ],
+  "qs": [
+   {
+    "q": "Which sentence is correct?",
+    "o": [
+     "Did you go alone?",
+     "Did you went alone?",
+     "Did you going alone?",
+     "Did you goes alone?"
+    ],
+    "a": 0,
+    "why": {
+     "en": "After did the verb goes back to its plain form: go.",
+     "ar": "بعد did الفعل بيرجع لأصله: go."
+    }
+   },
+   {
+    "q": "Which sentence is correct?",
+    "o": [
+     "Was he frightened?",
+     "Did he was frightened?",
+     "Were he frightened?",
+     "Did he frightened?"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Was and were do not take did, and he takes was.",
+     "ar": "was و were مش بياخدوا did، و he بتاخد was."
+    }
+   },
+   {
+    "q": "Which sentence is correct?",
+    "o": [
+     "I did not remember the day.",
+     "I did not remembered the day.",
+     "I was not remember the day.",
+     "I not remembered the day."
+    ],
+    "a": 0,
+    "why": {
+     "en": "The negative is did not plus the plain verb.",
+     "ar": "النفي هو did not والفعل في أصله."
+    }
    }
   ]
  },
