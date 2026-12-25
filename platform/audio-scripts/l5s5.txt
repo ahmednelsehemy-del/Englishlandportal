@@ -1,0 +1,134 @@
+LEVEL 5 SESSION 5 - CHECKING WHAT YOU HEARD, AND GOING AWAY
+Audio scripts. Nothing here is recorded yet: the windows are the plan, and they
+become the measured ones when the recordings land.
+This file is not final until every window below is measured from the audio.
+
+WHAT THIS SESSION IS
+The deck is "Session4 (2).pptx" in the Level 5 folder, 20 slides, title slide
+says Session 5. Its outcomes are the deck's own: practise checking information,
+learn echo questions, practise listening about giving directions, and read about
+Istanbul. The homework check is the deck's own six checking questions (did you
+say left side? I'm sorry, did you say on the left? at what time? 9:05 did you
+say?), then the echo questions themselves, then a listening about a woman and a
+hotel concierge, then the reading about Istanbul.
+
+The deck's own listening is the book's, which we do not have, so the listening
+below is the session's own: the same class as Sessions 1 to 4, in a hotel lobby,
+doing the same job with the same words. It answers the deck's five listening
+questions - what Maria wants, what the concierge recommends, how far the place
+is, where it is, and how long she has to wait for her order.
+
+VOICES
+Voice A - Maria, a woman in her thirties, a guest. (Nadia's voice.)
+Voice B - Omar, the concierge, a man in his twenties.
+Voice C - Youssef, another guest, waiting nearby.
+Voice D - Hoda, another guest, at the desk.
+The whole conversation is in a hotel lobby with other guests standing around, so
+nobody is alone with one other person at any point.
+
+=====================================================================
+CLIP 1 - the listening recording
+file: l5s5-listen.mp3        (mono, 24 kHz, 64 kbps, about 100 seconds)
+=====================================================================
+00:00.00 - 00:02.00  (two seconds of silence, no room tone)
+00:02.00 - 00:06.40  A: Excuse me, could you help me? I'd like to eat something near the hotel.
+00:06.90 - 00:12.10  B: Of course. There's a small fish restaurant two streets from here. The Blue Fish. It's very good.
+00:12.60 - 00:15.40  A: The Blue Fish, did you say?
+00:15.90 - 00:19.20  B: Yes, the Blue Fish. It's on the corner, next to the post office.
+00:19.70 - 00:23.30  A: And how far is it from here?
+00:23.80 - 00:28.60  B: About five minutes on foot. Go out of the hotel, turn right, and walk two blocks.
+00:29.10 - 00:32.80  A: I'm sorry, did you say two blocks or three?
+00:33.30 - 00:36.10  B: Two. You can't miss it. It has a blue door.
+00:36.60 - 00:41.20  C: Excuse me, at what time does the restaurant close? I'm going there too.
+00:41.70 - 00:45.60  B: At eleven, but the kitchen stops taking orders at half past ten.
+00:46.10 - 00:50.80  A: Then I should go now. Can I order by phone and collect it?
+00:51.30 - 00:56.40  B: You can. I can call them for you. What would you like? They do a very good fish soup.
+00:56.90 - 01:00.10  A: Fish soup, then. And a bottle of water.
+01:00.60 - 01:05.20  B: Right. And how long do you have to wait for the order?
+01:05.70 - 01:10.30  B: They say twenty minutes, so you can walk there slowly and it will be ready.
+01:10.80 - 01:14.20  D: Excuse me, is there a bank near the hotel as well?
+01:14.70 - 01:19.60  B: There is one opposite the restaurant, on the other side of the corner. It closes at five.
+01:20.10 - 01:23.00  D: Thank you. And the fish restaurant, is it open now?
+01:23.50 - 01:26.10  B: Since twelve. You are both in time.
+01:26.60 - 01:29.00  A: Thank you very much.
+01:29.50 - 01:32.00  B: Enjoy your evening.
+
+The five questions on the deck's listening slide are all answered: Maria wants
+something to eat near the hotel, the concierge recommends the Blue Fish, it is
+about five minutes on foot, it is on the corner next to the post office, and she
+has to wait about twenty minutes for the order. The deck's echo questions are
+all in it too: "The Blue Fish, did you say?", "did you say two blocks or three?",
+"at what time does the restaurant close?".
+
+=====================================================================
+CLIP 2 - shadowing, one slow clip per line
+One line per clip, 75 per cent, pitch kept, same voice as the listening.
+The words must be identical to the listening.
+=====================================================================
+l5s5-s01-slow.wav   A: Excuse me, could you help me? I'd like to eat something near the hotel.
+l5s5-s02-slow.wav   B: Of course. There's a small fish restaurant two streets from here. The Blue Fish. It's very good.
+l5s5-s03-slow.wav   A: The Blue Fish, did you say?
+l5s5-s04-slow.wav   B: About five minutes on foot. Go out of the hotel, turn right, and walk two blocks.
+l5s5-s05-slow.wav   A: I'm sorry, did you say two blocks or three?
+l5s5-s06-slow.wav   B: They say twenty minutes, so you can walk there slowly and it will be ready.
+
+=====================================================================
+CLIP 3 - the preparation video
+file: l5s5-prep.mp4          (about 45 seconds, one voice, with l5s5-prep-poster.jpg)
+The poster reads, in Arabic: قبل الجلسة ٦
+Session 6's language: Unit 7, going away, and what you do before a trip.
+Six cards, one idea each, in this order. Each card stays on screen while its
+sentence is spoken.
+=====================================================================
+Card 1 (0.0 - 6.5)
+Voice D: Next session: going away, and what you do before a trip.
+(pause)
+Card 2 (6.5 - 14.0)
+Voice D: To talk about a plan you use going to: I am going to travel in July. She is going to pack tonight.
+(pause)
+Card 3 (14.0 - 21.0)
+Voice D: Before a trip you book a ticket, pack a bag, and check your passport.
+(pause)
+Card 4 (21.0 - 28.0)
+Voice D: The bag you take on the plane is your luggage, and the small one is your hand luggage.
+(pause)
+Card 5 (28.0 - 35.5)
+Voice D: At the airport you check in, then you go through security, then you wait at the gate.
+(pause)
+Card 6 (35.5 - 42.0)
+Voice D: Bring three sentences about a trip you are going to take, and one thing you must do before it.
+(pause)
+Card 6 holds (42.0 - 45.0)
+
+=====================================================================
+NOTES FOR THE BUILD
+=====================================================================
+1. The deck's first slide is a Baamboozle game on the past simple. Under the
+   no-external-link rule it does not survive: the past simple game is rebuilt
+   inside the session as its own scored task.
+2. The deck's homework check prints the checking questions with the answers in
+   the book; the session shows the questions with no answers on screen and marks
+   them after the student answers.
+3. Book references, kept as small text on the cards: Unit 6 revision and Unit 7
+   Going away, and the reading about Istanbul.
+4. The Istanbul reading is the book's own text, which we do not carry word for
+   word: the session writes its own passage about the same city, with the
+   session's own words, and says so on the card.
+
+=====================================================================
+CLIP 4 - the preparation dialogue for Session 6 (not recorded yet)
+file: l5s5-dialogue.mp3        (mono, 24 kHz, 64 kbps, about 30 seconds)
+Karim and Salma again, in the same bus station, this time with a small group of
+travellers around them, so nobody is alone. Six lines, alternating. It is a new
+parallel dialogue: it does not reuse Session 6's listening, which is Rita and a
+friend talking about her trip.
+It carries Session 6's own language: going to, and what you do before a trip.
+The assembled file is joined with a 0.5 s lead-in, 0.5 s between turns and
+0.5 s tail, and each line's window is measured off that file.
+=====================================================================
+Voice E (Karim): Are you going away this summer?
+Voice F (Salma): I am. I'm going to visit my sister in Turkey, in July.
+Voice E (Karim): Turkey? And have you booked the ticket?
+Voice F (Salma): Not yet. I'm going to book it tonight, and then I'll pack. I mean, I'll pack after I check my passport.
+Voice E (Karim): My passport took three weeks last year, so check it early.
+Voice F (Salma): Three weeks? Then I'm going to check it this evening, before anything else.
