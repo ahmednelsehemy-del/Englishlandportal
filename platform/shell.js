@@ -536,11 +536,14 @@
     const btn = (trk, token, label, on) => '<button class="chip-btn' + (on ? ' on' : '') + '" type="button" data-free="' + trk + ':' + esc(token) + '">' + esc(label) + '</button>';
     const row = (trk, label, items) => '<div class="free-row"><b>' + esc(label) + '</b>' +
       items.map((it) => btn(trk, it.token, it.label, cur.track === trk && String(cur.token) === String(it.token))).join('') + '</div>';
-    const kids = [], adult = [];
-    for (let n = 1; n <= 8; n++) kids.push({ token: String(n), label: 'FU' + n });
-    for (let n = 1; n <= 16; n++) adult.push({ token: String(n), label: String(n) });
-    /* the preparatory track's levels carry the course names the sheet uses */
-    const prep = ['EB1', 'EB2', 'EB3'].map((x) => ({ token: x, label: x }));
+    const levelItems = (trk) => LEVELS.bandsFor(trk).reduce((all, band) => all.concat(band.levels), []).map((n) => {
+      const name = LEVELS.nameOf(trk, n);
+      const token = trk === 'prep' ? name : String(n);
+      return { token: token, label: name };
+    });
+    const kids = levelItems('kids');
+    const prep = levelItems('prep');
+    const adult = levelItems('adult');
     return '<section class="card pad free-pick"><p class="eyebrow">Test account · ' + esc(FREE_ID) + '</p>' +
       '<p class="muted sm">Every level, every session. Nothing here is saved to the sheet.</p>' +
       row('kids', 'Kids', kids) + row('prep', 'Preparatory and secondary', prep) + row('adult', 'Older students', adult) + '</section>';
