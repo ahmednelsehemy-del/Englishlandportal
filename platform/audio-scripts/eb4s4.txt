@@ -57,14 +57,15 @@ file: eb4s4-listen.mp3        (mono, 24 kHz, 64 kbps, about 95 seconds)
 00:54.80 - 00:57.20  A: Nadia, do you have a collection?
 00:57.70 - 01:04.60  B: I don't. My sister has one: she has five hundred pencils, and she never writes with any of them.
 01:05.10 - 01:07.30  C: Five hundred pencils!
-01:07.80 - 01:12.40  A: And there is a boy in the book who has nineteen thousand pencils.
-01:12.90 - 01:15.20  D: Nineteen thousand? Does he write?
-01:15.70 - 01:21.10  A: He draws. He has a room full of pencils, and his family has a shop.
-01:21.60 - 01:24.10  B: I want to see that room.
+01:07.80 - 01:12.40  A: And Nadia's sister has five hundred pencils, and she keeps every one.
+01:12.90 - 01:15.20  D: Five hundred? Does she write with them?
+01:15.70 - 01:21.10  A: She doesn't write with one of them. She keeps them in order, and she knows where every one came from.
+01:21.60 - 01:24.10  B: I want to see that box of pencils.
 01:24.60 - 01:27.60  C: I want to see my brother use his laptop.
 01:28.10 - 01:34.20  A: Then that is your homework. Bring one possession next week, and tell us why it matters.
 
-The deck's questions are answered: Nadia's possession is her sunglasses and they
+Every number in this recording is a number in this class or in Nadia's family, and
+none of them is a number from the book. The deck's questions are answered: Nadia's possession is her sunglasses and they
 are old, not new; Youssef has a laptop and headphones and no wallet; Karim has a
 wallet and no laptop, and collects bus tickets; Nadia has no collection, her
 sister has five hundred pencils. The deck's own answers about Phoebe and Ben are
@@ -80,7 +81,7 @@ eb4s4-s02-slow.wav   C: I have a laptop and a pair of headphones, and I don't ha
 eb4s4-s03-slow.wav   D: I have a wallet and I don't have a laptop. My brother has a laptop and he never uses it.
 eb4s4-s04-slow.wav   D: I collect bus tickets. I have about four hundred, in a box under my bed.
 eb4s4-s05-slow.wav   B: I don't. My sister has one: she has five hundred pencils, and she never writes with any of them.
-eb4s4-s06-slow.wav   A: He draws. He has a room full of pencils, and his family has a shop.
+eb4s4-s06-slow.wav   A: She doesn't write with one of them. She keeps them in order, and she knows where every one came from.
 
 =====================================================================
 NOTES FOR THE BUILD

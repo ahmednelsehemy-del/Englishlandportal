@@ -135,6 +135,7 @@
     'prep:5-1': { state: 'built', key: 'eb5s1', title: { en: 'Be good! Habits', ar: 'خليك شاطر! العادات' } },
     'prep:4-7': { state: 'deck', title: { en: 'Session 7: waiting for its deck', ar: 'الجلسة ٧: مستنيين الديك' } },
     'prep:4-5': { state: 'deck', title: { en: 'Session 5: waiting for its deck', ar: 'الجلسة ٥: مستنيين الديك' } },
+    'prep:4-4': { state: 'deck', key: 'eb4s4', title: { en: 'Favorite things: possessions', ar: 'حاجاتي المفضلة' } },
     'prep:4-3': { state: 'deck', title: { en: 'Session 3: waiting for its deck', ar: 'الجلسة ٣: مستنيين الديك' } },
     'prep:4-2': { state: 'built', key: 'eb4s2', title: { en: 'Like, abilities and can', ar: 'like والقدرات و can' } },
     'prep:4-1': { state: 'built', key: 'eb4s1', title: { en: 'This is fun! Interests and abilities', ar: 'ده ممتع! الاهتمامات والقدرات' } },
