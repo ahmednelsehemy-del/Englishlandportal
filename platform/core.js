@@ -43,7 +43,7 @@
       lecture: { seen: [], done: false, checks: {}, graded: false },
       grammar: { attempts: [], run: null, last: null, done: false },
       vocab: { attempts: [], run: null, last: null, done: false },
-      listen: { pre: false, heard: false, ans: {}, done: false },
+      listen: { pre: false, heard: false, unlock: false, ans: {}, done: false },
       reading: { attempts: [], run: null, last: null, personal: '', done: false },
       writing: { text: '', tries: 0, done: false, result: null },
       speaking: { answers: {}, submitted: false, done: false },
@@ -71,6 +71,14 @@
   EL.S = S;
   EL.fresh = freshState;
   EL.save = () => { try { localStorage.setItem(KEY(), JSON.stringify(EL.S)); } catch (e) {} };
+  /* The listening questions open only once the conversation has played to its end. A student whose
+     connection will not start the recording has one plain way through, and the fact that it was
+     used is kept with the part so the teacher sees it. */
+  EL.heardNow = () => {
+    const L = EL.S && EL.S.stages && EL.S.stages.listen;
+    if (!L || L.heard) return;
+    L.heard = true; EL.save(); try { EL.render(); } catch (e) {}
+  };
   EL.reset = () => { EL.S = freshState(); EL.save(); EL.blobs.clear(); idbClear(); };
 
   /* ---------- i18n ---------- */
@@ -148,7 +156,7 @@
       wIntro: 'الكتابة', wLimits: 'المهمة دي محتاجة:', wLimitsBody: '{s} جمل، و{w} كلمة على الأقل، و{p} عبارات على الأقل من اللي تحت.', wCount: 'الجمل', wWords: 'الكلمات', wPhrases: 'عبارات الدرس المستخدمة', wCheck: 'تحقق وأرسل', wIssues: 'أصلح هذه أولاً', wHelp: 'أفكار', wStarters: 'بدايات يمكنك استخدامها', wNeedSent: 'اكتب {n} جمل. لديك {c}.', wNeedWords: 'اكتب {n} كلمة على الأقل. لديك {c}.', wNeedPhr: 'استخدم {n} عبارات من الدرس. استخدمت {c}.', wCap: 'ابدأ كل جملة بحرف كبير.', wDot: 'أنهِ كل جملة بنقطة.', wI: 'اكتب I بحرف كبير.', wSent: 'فقرتك عند معلمك.', wAuto: 'تحقق تلقائي. سيقرأها معلمك أيضاً.', wPressContinue: 'اضغط "متابعة" بعد ما تقرأ التحقق. كده الجزء ده يخلص.', wYours: 'فقرتك', wModel: 'فقرة نموذجية', wModelWhy: 'ما الذي يجعلها جيدة', wPlaceholder: 'ابدأ الكتابة هنا…',
       wWhy1: 'الجملة 1 تقدم الموضوع.', wWhy2: 'كل جملة من 2 إلى 9 تعطي معلومة واحدة.', wWhy3: 'الجملة 10 تعطي سبباً باستخدام "because".', wWhy4: 'استخدم عبارات الدرس.',
       spIntro: 'التحدث', spIntroBody: '{n} أسئلة. تحدّث {s} ثانية على الأقل عن كل سؤال. يمكنك أن تواصل، ويمكنك التسجيل مرة أخرى.', spMin: 'تحدّث {s} ثانية على الأقل. يمكنك أن تواصل.', spAtLeast: 'على الأقل', spMinOk: 'المدة كافية. واصل أو أوقف متى شئت.', spTips: 'كيف تواصل الكلام', spRec: 'سجّل', spStop: 'إيقاف', spKeep: 'احتفظ بهذه الإجابة', spAgain: 'سجّل مرة أخرى', spShort: 'قصيرة جداً. تحتاج إلى {s} ثانية. سجّل مرة أخرى.', spLong: 'المدة كافية.', spSeconds: 'ثانية', spAnswered: 'تمت الإجابة', spSubmit: 'أرسل إلى المعلم', spSay: 'حاول أن تقول', spModel: 'إجابة نموذجية', spYourRec: 'تسجيلك', spNeed: 'أجب عن كل الأسئلة ({n}) لإرسالها.', spSentTeacher: 'إجاباتك عند معلمك.', spMic: 'تعذّر استخدام الميكروفون. اسمح به لهذه الصفحة.', spRecording: 'جارٍ التسجيل',
-      shIntro: 'التقليد الصوتي', shIntroBody: 'استمع إلى الجملة. قلها بنفس الطريقة. سجّل ثم قارن.', shLine: 'الجملة {a} من {b}', lsTrLocked: 'النص مقفول لحد ما تسمع. اسمع الأول، وبعدها اقرأ.', shModel: 'النموذج', shSlow: 'مقطّعة، ببطء', shNatural: 'موصولة، طبيعي', shSlowNote: 'الأول السطر مقطّع وبطء. وبعدها نفس السطر زي ما الناس بتقوله فعلاً، موصول. اسمع الاتنين، وبعدها قوله إنت.', shYou: 'أنت', shRecord: 'سجّل محاولة', shTake: 'المحاولة', shNoTake: 'لا توجد محاولة بعد', shBoth: 'شغّل النموذج ثم صوتك', shTakes: '{a} من {b} محاولات', shTipTitle: 'انتبه إلى',
+      shIntro: 'التقليد الصوتي', shIntroBody: 'استمع إلى الجملة. قلها بنفس الطريقة. سجّل ثم قارن.', shLine: 'الجملة {a} من {b}', lsTrLocked: 'النص مقفول لحد ما تسمع. اسمع الأول، وبعدها اقرأ.', lsCantHear: 'مش سامع؟', lsCantHearNote: 'لو التسجيل مش راضي يشتغل عندك، اضغط هنا مرة واحدة والأسئلة هتتفتح. معلمك هيشوف إنك استعملتها.', lsGateNote: 'الأسئلة بتتفتح لما المحادثة تخلص للآخر.', lsUnlockedTag: 'اتفتحت من غير سماع', shModel: 'النموذج', shSlow: 'مقطّعة، ببطء', shNatural: 'موصولة، طبيعي', shSlowNote: 'الأول السطر مقطّع وبطء. وبعدها نفس السطر زي ما الناس بتقوله فعلاً، موصول. اسمع الاتنين، وبعدها قوله إنت.', shYou: 'أنت', shRecord: 'سجّل محاولة', shTake: 'المحاولة', shNoTake: 'لا توجد محاولة بعد', shBoth: 'شغّل النموذج ثم صوتك', shTakes: '{a} من {b} محاولات', shTipTitle: 'انتبه إلى',
       ask: 'اطلب موافقة معلمي', askNote: 'لا تستطيع التسجيل؟ يمكن لمعلمك الموافقة على هذه المرحلة.', askSent: 'تم إرسال الطلب. سيقرر معلمك.', approvedByT: 'وافق معلمك على هذه المرحلة.',
       prIntro: 'التحضير للجلسة القادمة', prVocab: 'كلمات للحفظ', prVocabHint: 'اضغط على الكلمة لترى المعنى ومثالاً. افتح الكلمات كلها ({n}).', prQuiz: 'اختبار سريع', prRead: 'اقرأ المحادثة الجديدة', prTapLine: 'اضغط على علامة التشغيل في أي سطر لتسمعه.', prVideo: 'فيديو التحضير', prVideoStatus: 'الفيديو قيد الإنتاج', prVideoHint: 'شاهده هنا، على الموبايل أو الكمبيوتر. لما يخلص، الأسئلة اللي تحت بتتفتح.', prWatched: 'شاهدته', prCovers: 'سيشرح هذا الفيديو', prMin: 'حوالي {n} دقيقة', prScale: 'من always إلى never', prError: 'خطأ شائع', prAllFlipped: 'افتح كل الكلمات ({n}) أولاً.', prToFinish: 'أكمل هذه أولاً:', st_story: 'القصة', sd_story: 'شاهد القصة، جزء جزء.', storyQTitle: 'أسئلة على الجزء ده', storyQNote: 'جاوب على الأسئلة كلها لتكمل.', storyQDone: '{a} من {b}', storySoon: 'القصة جاية. معلمك هيفتحها هنا.', storyWatchFirst: 'شاهد الجزء ده للآخر الأول.', storyPart: 'الجزء {n} من {t}',
       doneTitle: 'اكتملت الجلسة 1', doneBody: 'انتهت الأجزاء التسعة. حصلت على ختم الجلسة 1.', doneNext: 'الجلسة 2 مفتوحة الآن.', toMap: 'العودة إلى خريطتك', toS2: 'افتح الجلسة 2',
@@ -487,6 +495,10 @@
       let a = store.get(src);
       if (!a) { a = mkAudio(src); store.set(src, a); audios.add(a); }
       p._audio = a;
+      /* the card that holds the conversation: its end is what opens the questions */
+      if (p.closest && p.closest('[data-heard-watch]')) {
+        p.addEventListener('plended', () => { try { EL.heardNow(); } catch (e) {} });
+      }
       const btn = p.querySelector('.pl-btn'), rg = p.querySelector('.pl-range'), cur = p.querySelector('.pl-cur'), dur = p.querySelector('.pl-dur'), sp = p.querySelector('.pl-speed');
       a._ui = { btn: btn, rg: rg, cur: cur, dur: dur, sp: sp, p: p };
       const known = (x) => (isFinite(x.duration) && x.duration > 0 ? x.duration : 0);

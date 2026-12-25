@@ -12,7 +12,7 @@
     stagesShort: 'stages', notOpened: 'Has not opened it', finished: 'Finished', lastDone: 'Last: {s}', you: 'you', tracker: 'Tracker', sampleRoster: 'The other students are sample data.',
     prVideoQs: 'Questions on the video', prWatchFirst: 'Watch the video first, then answer.', tabsPath: 'Path', stageNow: 'Next: {s}', openSession: 'Open session', sessionReady: 'Released. Not started.', sessionUnrel: 'Not released yet', sessionLockedPrev: 'Locked', waitingRel: 'Waiting for release', viewTeacher: 'Teacher', back2map: 'Map', gatesDone: '{n} of 9',
     s2Pending: 'Session 2 is prepared but your teacher has not released it yet.', teacherTitle: 'Teacher', releaseTab: 'Release', trackerTab: 'Tracker', released2: 'Released',
-    lsStep: 'Step {a} of {b}', lsPreTitle: 'How words join', lsPreSub: '{n} short points, with sound', lsAudioTitle: 'The conversation', lsAudioSub: 'One conversation, two speakers', lsQTitle: '{n} questions', lsQSub: '{a} of {b} answered', lsStart: 'Start', lsHear: 'Hear the conversation', lsTwice: 'Play it twice: first with your eyes closed, then with the transcript.', lsQuestions: 'Go to the questions', lsHeard: 'I heard it', lsPoint: 'Point {a} of {b}', lsNextPoint: 'Next point', lsTryFirst: 'The transcript is here if you need it, but try the questions first.', lsPreDone: 'Go to the conversation', lsAllAnswered: 'Answer all seven to finish.', lsDlgNote: 'You do not have to understand every word. Listen for what you just learned.', devOnly: 'Progress is saved on this device only for now.', encHow: 'How points, streak and seals work', encPts: 'Points: 20 for the lecture, 10 for each of the other eight parts. A whole lecture is 100.', encStreak: 'Streak: a day counts when you finish at least one part. Miss a day and it goes back to one.', encSeals: 'Seals: one for finishing a lecture, one for finishing a level, one for a seven-day streak.', wlEyebrow: 'English Land Academy', wlH1: 'English, in the order your class actually runs.', wlLead: 'Sixteen levels from A1 to B2. Each lecture opens after the live class, so nobody works ahead.', wlSignin: 'Sign in', wlDemo: 'See a lecture', wlBands: 'The path', wlP1: 'A live class first, then the lecture opens.', wlP2: 'Every answer shows the reason.', wlP3: 'Your teacher sees what you finished.', wlFoot: 'Design prototype. Sample data, not a live class.',
+    lsStep: 'Step {a} of {b}', lsPreTitle: 'How words join', lsPreSub: '{n} short points, with sound', lsAudioTitle: 'The conversation', lsAudioSub: 'One conversation, two speakers', lsQTitle: '{n} questions', lsQSub: '{a} of {b} answered', lsStart: 'Start', lsHear: 'Hear the conversation', lsTwice: 'Play it twice: first with your eyes closed, then with the transcript.', lsQuestions: 'Go to the questions', lsHeard: 'I heard it', lsPoint: 'Point {a} of {b}', lsNextPoint: 'Next point', lsTryFirst: 'The transcript is here if you need it, but try the questions first.', lsPreDone: 'Go to the conversation', lsAllAnswered: 'Answer all seven to finish.', lsCantHear: 'I cannot hear it', lsCantHearNote: 'If the recording will not play on your connection, press this once and the questions open. Your teacher sees that you used it.', lsGateNote: 'The questions open when the conversation has played to the end.', lsUnlockedTag: 'opened without hearing', lsDlgNote: 'You do not have to understand every word. Listen for what you just learned.', devOnly: 'Progress is saved on this device only for now.', encHow: 'How points, streak and seals work', encPts: 'Points: 20 for the lecture, 10 for each of the other eight parts. A whole lecture is 100.', encStreak: 'Streak: a day counts when you finish at least one part. Miss a day and it goes back to one.', encSeals: 'Seals: one for finishing a lecture, one for finishing a level, one for a seven-day streak.', wlEyebrow: 'English Land Academy', wlH1: 'English, in the order your class actually runs.', wlLead: 'Sixteen levels from A1 to B2. Each lecture opens after the live class, so nobody works ahead.', wlSignin: 'Sign in', wlDemo: 'See a lecture', wlBands: 'The path', wlP1: 'A live class first, then the lecture opens.', wlP2: 'Every answer shows the reason.', wlP3: 'Your teacher sees what you finished.', wlFoot: 'Design prototype. Sample data, not a live class.',
       lgH1: 'Sign in', lgSub: 'Your teacher gives you your login.', lgEmail: 'Email', lgPass: 'Password', lgGo: 'Sign in', lgHint: 'Forgot it? Ask your teacher.',
       hbTitle: 'My class', hbHi: 'Welcome back', hbLevelSub: 'Second of four levels in A1', hbNext: 'Next', hbGo: 'Continue', hbClass: 'Live class', hbClassV: 'Thursday, 7 pm', hbThisWeek: 'This week', hbThisWeekV: '{n} parts finished'
   });
@@ -533,7 +533,8 @@
 
   /* ---------- LISTENING ---------- */
   V.listen = (sub) => {
-    const D = window.LISTEN, st = S().stages.listen, r = EL.route(), step = sub || 'home';
+    const D = window.LISTEN, st = S().stages.listen, r = EL.route();
+    let step = sub || 'home';
 
     /* a session may ship its listening as one recording or as several. The single file is the
        default and is untouched; several files is the addition: each question names the track it
@@ -544,6 +545,9 @@
     const trackLabel = (t) => (t && t.label ? L(t.label) : '');
     if (!D.points) D.points = [];
     const answered = D.qs.filter((q) => st.ans[q.id] != null).length, all = answered === D.qs.length;
+    /* the questions stay shut until the conversation has played to its end, and a typed address
+       does not get round it: the step falls back to the recording */
+    if (step === 'q' && !st.heard) step = 'audio';
     const steps = [
       { k: 'pre', href: EL.SP + '/listen/pre/1', title: t('lsPreTitle'), sub: t('lsPreSub', { n: D.points.length }), done: !!st.pre },
       { k: 'audio', href: EL.SP + '/listen/audio', title: t('lsAudioTitle'), sub: t('lsAudioSub'), done: !!st.heard },
@@ -574,12 +578,13 @@
         <h1>${esc(L(D.title))}</h1>
         <p class="lead">${esc(L(D.dlg.note))}</p>
         ${EL.pic(D.pic)}
-        ${TR ? TR.map((tr) => `<div class="stick-audio"><p class="muted sm">${esc(trackLabel(tr))}</p>${EL.player(tr.audio, { speed: true, label: trackLabel(tr) })}</div>`).join('') : (rec ? `<div class="stick-audio">${EL.player(D.dlg.audio, { speed: true, label: 'Dialogue' })}</div>` : `<button class="btn primary block" type="button" data-act="dlg-play">${icon('play')} ${esc(t('playAll'))}</button>`)}
+        <div data-heard-watch="1">${TR ? TR.map((tr) => `<div class="stick-audio"><p class="muted sm">${esc(trackLabel(tr))}</p>${EL.player(tr.audio, { speed: true, label: trackLabel(tr) })}</div>`).join('') : (rec ? `<div class="stick-audio">${EL.player(D.dlg.audio, { speed: true, label: 'Dialogue' })}</div>` : `<button class="btn primary block" type="button" data-act="dlg-play">${icon('play')} ${esc(t('playAll'))}</button>`)}</div>
         <p class="tip">${t('lsDlgNote')} ${t('lsTwice')}</p>
+        ${st.heard ? '' : `<p class="callout">${esc(t('lsGateNote'))} ${esc(t('lsCantHearNote'))}</p>`}
         ${st.heard ? '' : `<p class="muted sm">${t('lsTrLocked')}</p>`}
         <details class="tr"${st.heard ? ' open' : ''}><summary>${t('showTranscript')}</summary><div class="tr-b">${lines.map((l) => `<div class="tr-line" dir="ltr" lang="en"><b>${esc(L(D.people[l.who]))}:</b> ${(rec || D.dlg.tts) ? `<button class="say-line bare" type="button" data-act="dlg-line" data-p="${esc(l.id)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(l.text)}</span>${icon('ear')}</button>` : esc(l.text)}${EL.mean(l.ar)}</div>`).join('')}</div></details>
         <p class="muted xs">${esc(L(D.src))}</p>`,
-        `<a class="btn ghost" href="#/session/${EL.SKEY}/listen">${icon('left', 'flip')}<span>${t('back')}</span></a><button class="btn primary" type="button" data-heard="1"><span>${t('lsQuestions')}</span>${icon('right', 'flip')}</button>`, st.pre ? 1 / 3 : 0);
+        `<a class="btn ghost" href="#/session/${EL.SKEY}/listen">${icon('left', 'flip')}<span>${t('back')}</span></a>${st.heard ? `<button class="btn primary" type="button" data-heard="1"><span>${t('lsQuestions')}</span>${icon('right', 'flip')}</button>` : `<button class="btn ghost" type="button" data-unlock="1"><span>${t('lsCantHear')}</span></button><button class="btn primary" type="button" disabled><span>${t('lsQuestions')}</span>${icon('lock')}</button>`}`, st.pre ? 1 / 3 : 0);
     }
 
     if (step === 'q') {
@@ -833,7 +838,7 @@
       const st = EL.stageStatus(s);
       let detail = '';
       if (s === 'lecture') detail = `${stg.lecture.seen.length}/${window.STUDY.length} cards`;
-      if (s === 'listen') detail = `${Object.keys(stg.listen.ans).length}/${window.LISTEN.qs.length}`;
+      if (s === 'listen') detail = `${Object.keys(stg.listen.ans).length}/${window.LISTEN.qs.length}${stg.listen.unlock ? ' · ' + t('lsUnlockedTag') : ''}`;
       if (s === 'grammar' || s === 'vocab') detail = stg[s].attempts.length ? `${stg[s].attempts.length} ${t('attempts')} · ${t('best')} ${Math.max(...stg[s].attempts.map((a) => a.pct))}%` : '';
       if (s === 'reading') detail = stg.reading.attempts.length ? `${stg.reading.attempts.length} ${t('attempts')} · ${t('best')} ${Math.max(...stg.reading.attempts.map((a) => a.pct))}%` : '';
       if (s === 'writing') detail = stg.writing.result ? `${stg.writing.result.sent} · ${stg.writing.result.words} ${t('words')}` : '';

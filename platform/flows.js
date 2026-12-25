@@ -587,7 +587,10 @@
     }
     if (d.login) { location.hash = '#/home'; EL.render(); return; }
     if (d.predone) { STG().listen.pre = true; EL.save(); location.hash = EL.SP + '/listen/audio'; EL.render(); return; }
-    if (d.heard) { STG().listen.heard = true; EL.save(); location.hash = EL.SP + '/listen/q'; EL.render(); return; }
+    /* the questions are shut until the conversation has played to its end; this is the one way past
+       a player that will not start, and the fact that it was used is kept with the part */
+    if (d.unlock) { const L = STG().listen; L.heard = true; L.unlock = true; EL.save(); location.hash = EL.SP + '/listen/q'; EL.render(); return; }
+    if (d.heard) { if (!STG().listen.heard) return; EL.save(); location.hash = EL.SP + '/listen/q'; EL.render(); return; }
     if (d.act === 'listen-finish') { EL.complete('listen'); location.hash = EL.SP + ''; EL.render(); return; }
     if (d.act === 'lecture-finish') { EL.complete('lecture'); EL.toast(t('saved')); location.hash = EL.SP + ''; EL.render(); return; }
     /* lecture listening checks: answered on the card that plays the recording */
