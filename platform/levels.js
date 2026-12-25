@@ -123,6 +123,7 @@
     'adult:8-1': { state: 'built', key: 'l8s1', title: { en: 'Life in 2050: what will the future look like?', ar: 'الحياة في 2050: المستقبل هيبقى شكله إيه؟' } },
     'adult:8-2': { state: 'built', key: 'l8s2', title: { en: 'The job interview: is it a one-way street?', ar: 'مقابلة العمل: طريق في اتجاه واحد؟' } },
     'adult:8-3': { state: 'built', key: 'l8s3', title: { en: 'Smart money: spending, saving, and the choices in between', ar: 'الفلوس الذكية: الصرف والتوفير والاختيارات بينهم' } },
+    'adult:8-5': { state: 'built', key: 'l8s5', title: { en: 'Food and culture: the stories behind our meals', ar: 'الأكل والثقافة: حكايات ورا أكلنا' } },
     'adult:8-4': { state: 'built', key: 'l8s4', title: { en: 'Health and fitness: building habits that last', ar: 'الصحة واللياقة: عادات بتكمل' } },
     'adult:8-7': { state: 'built', key: 'l8s7', title: { en: 'Friendship and relationships', ar: 'الصداقة والعلاقات' } },
     /* EB2 has its own material, not Level 2's: its first session is built from the EB2 Session1 deck. */
@@ -156,8 +157,8 @@
     'adult:6-7': { state: 'built', key: 'l6s7', title: { en: 'Next year', ar: 'السنة الجاية' } },
     /* the kids track: FU4 is the fourth children's level. Its first three sessions are staged but not
        built: their listening and shadowing have no audio yet, so they are not offered to a student. */
-    'kids:4-1': { state: 'deck', key: 'fu4s1', title: { en: 'Welcome back! Meet my family', ar: 'أهلاً بعودتك! تعرّف على عائلتي' } },
-    'kids:4-2': { state: 'deck', key: 'fu4s2', title: { en: 'Hello! How old are you?', ar: 'أهلاً! كم عمرك؟' } },
+    'kids:4-1': { state: 'built', key: 'fu4s1', title: { en: 'Welcome back! Meet my family', ar: 'أهلاً بعودتك! تعرّف على عائلتي' } },
+    'kids:4-2': { state: 'built', key: 'fu4s2', title: { en: 'Hello! How old are you?', ar: 'أهلاً! كم عمرك؟' } },
     'kids:4-3': { state: 'deck', key: 'fu4s3', title: { en: 'Our new things', ar: 'أشياءنا الجديدة' } }
   };
   L.session = (level, n, track) => S[(track || 'adult') + ':' + level + '-' + n] || { state: 'none' };
