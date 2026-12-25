@@ -67,3 +67,19 @@ does the work. And to have a bond with somebody, which is the result.
 (pause)
 Voice A: In the next session you will describe one friendship of your own,
 and say what you did to keep it. Bring a real one.
+
+=====================================================================
+CLIP 4 - the preparation dialogue (not recorded yet)
+file: l8s7-dialogue.mp3        (mono, 24 kHz, 64 kbps, about 30 seconds)
+Two men, Adel and Karim, in the office kitchen at lunch with other colleagues
+in and out of the room, so nobody is alone. Six lines, alternating. It looks
+back over the level's own words without reusing the session's listening.
+The assembled file is joined with a 0.5 s lead-in, 0.5 s between turns and
+0.5 s tail, and each line's window is measured off that file.
+=====================================================================
+Voice A (Adel): You finished the whole level, Karim. What stays with you?
+Voice B (Karim): The consistency. Twenty minutes every evening did more than three hours on a Friday.
+Voice A (Adel): And the class? Did it feel like a group by the end?
+Voice B (Karim): It did. There is a belonging you get when the same faces come back every week.
+Voice A (Adel): I noticed that too. The bond between the students was stronger than the lessons themselves.
+Voice B (Karim): And trust. Nobody was afraid to make a mistake in front of the others.

@@ -75,3 +75,19 @@ prep-l8s5-w03.mp3   keep in touch
 prep-l8s5-w04.mp3   drift apart
 prep-l8s5-w05.mp3   argument
 prep-l8s5-w06.mp3   trust
+
+=====================================================================
+CLIP 4 - the preparation dialogue (not recorded yet)
+file: l8s5-dialogue.mp3        (mono, 24 kHz, 64 kbps, about 30 seconds)
+Two women, Hana and Yara, at a café table with other people at the next
+tables, so nobody is alone. Six lines, alternating. Session 7's own language
+without using Session 7's listening material.
+The assembled file is joined with a 0.5 s lead-in, 0.5 s between turns and
+0.5 s tail, and each line's window is measured off that file.
+=====================================================================
+Voice A (Hana): Yara, I saw Sahar last week. We were so close at school, and now we barely talk.
+Voice B (Yara): That happens. People drift apart when their lives change, not because they stopped liking each other.
+Voice A (Hana): We had one argument about something silly, and then months passed without a word.
+Voice B (Yara): Did you try to keep in touch?
+Voice A (Hana): I sent two messages. She answered one. I did not want to be the one who always writes first.
+Voice B (Yara): Then write once more, and say it plainly: I miss you, and I am sorry about the argument. Trust works better than pride.
