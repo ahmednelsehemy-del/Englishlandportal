@@ -111,3 +111,19 @@ NOTES FOR THE BUILD
 4. Book reference, kept as small text on the listening card so a teacher with
    the book can follow: Metro Student Book, Track 2.10, the first-day-of-school
    conversation.
+
+=====================================================================
+CLIP 4 - the preparation dialogue for Session 4 (not recorded yet)
+file: l5s3-dialogue.mp3        (mono, 24 kHz, 64 kbps, about 30 seconds)
+Two women, Nour and Hana, in a staff room with other colleagues around, so
+nobody is alone. Six lines, alternating. It is a new parallel dialogue: it does
+not reuse Session 4's listening, which is Gabby, Fabio and Stan.
+The assembled file is joined with a 0.5 s lead-in, 0.5 s between turns and
+0.5 s tail, and each line's window is measured off that file.
+=====================================================================
+Voice A (Nour): Hana, what do you usually do after class?
+Voice B (Hana): I usually go straight home, but sometimes I meet a friend for coffee near the station.
+Voice A (Nour): How often do you go?
+Voice B (Hana): Twice a week, on Monday and Thursday. I mean, not every week. Some weeks I am too tired.
+Voice A (Nour): And what do you do for a living? I mean, do you work in the evening as well?
+Voice B (Hana): I work in a small office, and I finish at five. My brother works at night, so we meet at the weekend instead.
