@@ -28,5 +28,9 @@ built with its preparation stage absent because its preparation is for Session 3
 
 - EB5 Session 6: no preparation stage, because it introduces EB5 Session 7.
 - EB4 Session 2: no preparation stage, because it introduces EB4 Session 3.
+- EB4 Session 4: no preparation stage, because it introduces EB4 Session 5
+  (31,582,509 bytes, over the cap). The page is on disk, waiting on its audio.
+- EB4 Session 6: no preparation stage, because it introduces EB4 Session 7
+  (126,705,432 bytes). Script pushed; page next.
 - EB5 Session 5: built and live, and the preparation that introduces it lives in
   EB5 Session 4, so that preparation arrives with Session 4.
