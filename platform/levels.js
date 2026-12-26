@@ -159,7 +159,7 @@
        built: their listening and shadowing have no audio yet, so they are not offered to a student. */
     'kids:4-1': { state: 'built', key: 'fu4s1', title: { en: 'Welcome back! Meet my family', ar: 'أهلاً بعودتك! تعرّف على عائلتي' } },
     'kids:4-2': { state: 'built', key: 'fu4s2', title: { en: 'Hello! How old are you?', ar: 'أهلاً! كم عمرك؟' } },
-    'kids:4-3': { state: 'deck', key: 'fu4s3', title: { en: 'Our new things', ar: 'أشياءنا الجديدة' } }
+    'kids:4-3': { state: 'built', key: 'fu4s3', title: { en: 'Our new things', ar: 'أشياءنا الجديدة' } }
   };
   L.session = (level, n, track) => S[(track || 'adult') + ':' + level + '-' + n] || { state: 'none' };
   L.key = (level, n, track) => { const s = L.session(level, n, track); return s.key || ((track || 'adult') + '-' + level + '-' + n); };
