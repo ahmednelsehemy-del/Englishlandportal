@@ -8,7 +8,7 @@ Cards = one per slide. Pictures = the images kept from that deck after dropping 
 the school mark, flat panels, glyph icons and placeholder boxes. Blank = slides that are empty
 in the deck itself; those cards say so rather than showing an empty card.
 
-Every session here has been walked in the real session route as S100 with zero broken images
+Every session here has been walked in the real session route on the platform test account, with zero broken images
 and zero page errors. All of it is prepared and unpublished except Level 8 Session 2, the pilot.
 
 | Level | Session | Cards | Pictures | Blank slides in the deck |

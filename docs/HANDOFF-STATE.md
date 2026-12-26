@@ -57,7 +57,7 @@ Written 26 December 2026. Everything below was checked live unless it says other
 - Working copy: /workspace/repo/platform/ (80 .js files, 69 session files, 818 MB with media).
 - Local server for walks: `cd /workspace/repo/platform && python3 -m http.server 8099` then run
   the puppeteer scripts in /workspace/auto/.
-- Test account is exactly S100. Free-pass tokens: `adult:<level>` and `prep:EB<level>`.
+- A platform test account exists for these walks, and its credentials are held privately by Ahmed, not in this repository. How the free-pass view opens a level is written in the code, not here.
   `?gate=1` gives ordinary-student mode.
 - Walks: /workspace/auto/walkl8sN.js (session route), gradecheck.js (grades a quiz against the
   stored key, right and wrong), examwalk.js (walks the EB3 exam), storyslot.js (story part),
