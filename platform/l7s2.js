@@ -25,151 +25,23 @@ const MC = (id, ctx, q, o, a, whyEn, whyAr, w) => ({ id: id, kind: 'mc', ctx: ct
 const Q = (id, q, o, a, whyEn, whyAr) => ({ id: id, q: q, o: o, a: a, why: T(whyEn, whyAr) });
 
 window.STUDY = [
-  {
-    id: 'notice', type: 'grammar', src: 'deck Notice box',
-    title: T('Always with a continuous verb', 'always مع الفعل المستمر'),
-    lead: T('The deck\'s Notice box. Read the two columns, then use the pattern in the practice under this card.',
-           'صندوق Notice في الديك. اقرا العمودين، وبعدين استخدم الشكل ده في التمرين اللي تحت الكارت.'),
-    rows: [
-      { q: 'A thing that happens all the time', a: 'She is always losing her keys. He is always leaving his cup on the desk.' },
-      { q: 'The same thing with always and the simple', a: 'She always loses her keys. He always leaves his cup on the desk.' },
-      { q: 'What the continuous adds', a: 'Too often, and usually that it irritates somebody: it is a complaint, not a fact.' }
-    ],
-    rules: [
-      T('Always with the present continuous says the thing happens too often, and it carries feeling: She is always losing her keys means I am tired of it.',
-        'always مع المضارع المستمر معناها الحاجة بتحصل أكتر من اللازم، وفيها إحساس: She is always losing her keys معناها أنا زهقت منها.'),
-      T('The simple says the same fact without the feeling: She always loses her keys. Use it when you are describing, not complaining.',
-        'المضارع البسيط بيقول نفس الحقيقة من غير الإحساس: She always loses her keys. استخدمه وانت بتوصف، مش بتشتكي.'),
-      T('The pattern is always plus be plus the -ing form: is always doing, are always doing. Never always plus do.',
-        'الشكل هو always + be + الفعل بـ ing: is always doing و are always doing. مش always + الفعل العادي.')
-    ]
-  },
-  {
-    id: 'exerciseb', type: 'class', src: 'deck exercise B',
-    title: T('Seven sentences to turn round', 'سبع جمل نحوّلها'),
-    lead: T('The deck\'s exercise B. Each sentence is a fact; say it again as a complaint with always and the continuous.',
-           'تمرين B في الديك. كل جملة حقيقة؛ قولها تاني كشكوى بـ always والفعل المستمر.'),
-    ask: [
-      'He loses things.',
-      'They sing together.',
-      'She fixes my computer.',
-      'He comes home late and brings work home.',
-      'She made us laugh and told jokes.',
-      'She complains she is broke and buys expensive clothes.',
-      'He cancels plans at the last minute.'
-    ],
-    tell: [
-      T('The first four are in the present, so they take is or are always plus -ing: He is always losing things. They are always singing together.',
-        'الأربعة الأولانيين في المضارع، فبياخدوا is أو are always + ing: He is always losing things. They are always singing together.'),
-      T('The last three are in the past. Keep them in the past: She was always making us laugh. He was always cancelling plans at the last minute.',
-        'التلاتة الأخيرين في الماضي. سيبهم في الماضي: She was always making us laugh. He was always cancelling plans at the last minute.')
-    ]
-  },
-  {
-    id: 'pairwork', type: 'class', src: 'deck pair work',
-    title: T('Pair work: somebody you live with', 'شغل في أزواج: حد ساكن معاك'),
-    lead: T('The deck\'s pair work. Tell your partner about somebody you live with or work with: one habit you like, one that irritates you.',
-           'شغل الأزواج في الديك. قول لزميلك عن حد ساكن أو شغال معاه: عادة بتحبها، وعادة بتضايقك.'),
-    ask: [
-      'Who do you live with, or who do you work with every day?',
-      'What is one habit of theirs that you like?',
-      'What is one habit that irritates you?',
-      'How would you say the irritating one with always and the continuous?'
-    ],
-    tell: [
-      T('Answer the third question with the pattern, not with a list: She is always leaving the light on. He is always borrowing my pen.',
-        'جاوب السؤال التالت بالشكل ده، مش بقائمة: She is always leaving the light on. He is always borrowing my pen.'),
-      T('Then ask your partner the same four questions. A habit you like takes the simple: He always makes tea at four, and I like that.',
-        'وبعدين اسأل زميلك نفس الأربعة. العادة اللي بتحبها بتاخد المضارع البسيط: He always makes tea at four, and I like that.')
-    ]
-  }
-  ,
-  {
-    id: 'atleast', type: 'grammar', src: 'deck strategy page',
-    title: T('At least', 'at least'),
-    lead: T('The deck\'s strategy page: at least says the number is a minimum, not the exact figure.',
-           'صفحة الاستراتيجية في الديك: at least معناها الرقم حد أدنى، مش الرقم بالظبط.'),
-    rows: [
-      { q: 'A minimum', a: 'It takes at least twenty minutes. She has at least three brothers.' },
-      { q: 'With a habit and always', a: 'He is always at least ten minutes late.' },
-      { q: 'The opposite', a: 'At most says the number is the maximum: twenty minutes at most.' }
-    ],
-    rules: [
-      T('At least goes before the number: at least three, at least twenty minutes. Not three at least, and not at least of three.',
-        'at least بتيجي قبل الرقم: at least three و at least twenty minutes. مش three at least، ومش at least of three.'),
-      T('At most is the other end: it means no more than that number.',
-        'at most هي الطرف التاني: معناها مش أكتر من الرقم ده.')
-    ]
-  },
-  {
-    id: 'conversations', type: 'class', src: 'deck three conversations',
-    title: T('Three conversations to add at least to', 'تلات محادثات نحط فيها at least'),
-    lead: T('The deck gives three short conversations and asks you to put at least into each one.',
-           'الديك بيدي تلات محادثات قصيرة وبيطلب تحط at least في كل واحدة.'),
-    ask: [
-      'A: How long does the bus take? B: Twenty minutes.',
-      'A: Does she have brothers and sisters? B: Three brothers.',
-      'A: What time does he arrive? B: Ten minutes late, every day.'
-    ],
-    tell: [
-      T('The three answers become: at least twenty minutes; at least three brothers; he is always at least ten minutes late.',
-        'التلات إجابات بيبقوا: at least twenty minutes؛ at least three brothers؛ he is always at least ten minutes late.'),
-      T('Say each one aloud, then say which of the three is a complaint and why.',
-        'قول كل واحدة بصوت عالي، وبعدين قول أنهي واحدة فيهم شكوى وليه.')
-    ]
-  },
-  {
-    id: 'habits', type: 'class', src: 'deck group work',
-    title: T('Funny little habits', 'عادات صغيرة مضحكة'),
-    lead: T('The deck\'s group work: ten small habits. Which ones do you have, and which ones annoy the people around you?',
-           'شغل المجموعات في الديك: عشر عادات صغيرة. أنهي واحدة فيهم عندك، وأنهي واحدة بتضايق اللي حواليك؟'),
-    ask: [
-      'checking your phone messages', 'eating sweets or chewing gum', 'falling asleep in class',
-      'singing or whistling', 'forgetting things', 'telling jokes', 'losing things',
-      'daydreaming', 'breaking things', 'looking in mirrors'
-    ],
-    tell: [
-      T('Say yours with always and the continuous, and say who it annoys: I am always losing my keys, and my sister is always telling me about it.',
-        'قول بتاعتك بـ always والفعل المستمر، وقول بتضايق مين: I am always losing my keys, and my sister is always telling me about it.'),
-      T('Then find somebody in the group with the same habit, and tell the class what the two of you have in common.',
-        'وبعدين لاقي حد في المجموعة عنده نفس العادة، وقول للفصل بينكم إيه المشترك.')
-    ]
-  },
-  {
-    id: 'famous', type: 'class', src: 'deck discussion and biographies',
-    title: T('A fact about a famous person', 'حقيقة عن مشهور'),
-    lead: T('The deck\'s discussion page and its four biographies: Alicia Keys, Matt Damon, Alex Rodriguez and Lucy Liu, with an adjective match.',
-           'صفحة المناقشة والديك فيه أربع سير: أليشيا كيز، ومات ديمون، وأليكس رودريجيز، ولوسي ليو، مع تمرين مطابقة الصفات.'),
-    ask: [
-      'Do you know one surprising fact about a famous person?',
-      'supportive', 'versatile', 'demanding', 'humble', 'impeccable', 'accomplished'
-    ],
-    tell: [
-      T('The six adjectives mean: supportive gives help and encouragement; versatile does many different things well; demanding asks a lot of other people; humble does not talk about their own success; impeccable has no faults at all; accomplished has done a lot and is good at it.',
-        'الست صفات معناها: supportive بيساعد ويشجع؛ versatile بيعمل حاجات كتير كويس؛ demanding بيطلب كتير من الناس؛ humble مش بيتكلم عن نجاحه؛ impeccable مفيش فيه غلطة؛ accomplished عمل كتير وشاطر فيه.'),
-      T('Read one biography and answer in one sentence: which adjective fits that person, and which sentence in the biography shows it.',
-        'اقرا سيرة واحدة وجاوب في جملة واحدة: أنهي صفة تناسب الشخص ده، وأنهي جملة في السيرة بتثبتها.')
-    ]
-  },
-  {
-    id: 'profile', type: 'class', src: 'deck writing page',
-    title: T('Your personal profile', 'بروفايلك الشخصي'),
-    lead: T('The deck\'s last page: a short personal profile, using the expressions it lists.',
-           'آخر صفحة في الديك: بروفايل شخصي قصير، بالتعابير اللي بيذكرها.'),
-    ask: [
-      'Where were you born, and where did you grow up?',
-      'What are you like, and what are you not like?',
-      'What are you always doing that annoys somebody?',
-      'What do you do when you are not working or studying?',
-      'What are you good at, and what would you like to learn?'
-    ],
-    tell: [
-      T('Five answers, one sentence each, is the profile. The third one takes always with the continuous; the others take the present simple.',
-        'خمس إجابات، جملة لكل واحدة، هو البروفايل. التالتة بتاخد always مع الفعل المستمر، والباقي المضارع البسيط.'),
-      T('The writing stage below asks for exactly this, forty to seventy words, and marks it against the same five questions.',
-        'مرحلة الكتابة تحت بتطلب ده بالظبط، من أربعين لسبعين كلمة، وبتصححه على نفس الخمس أسئلة.')
-    ]
-  }
+{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 17, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Welcome to English land", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Session2", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s02-1.png"}, {"file": "deck/l7s2/s02-2.png"}], "notes": ""},
+{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 17, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen. What’s Jacob’s roommate like?", "b": false, "i": false}], "size": 48.0, "hangs": false}]}], "pics": [{"file": "deck/l7s2/s03-1.png"}], "notes": ""},
+{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 17, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and read, then practice.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l7s2/s04-1.png"}, {"file": "deck/l7s2/s04-2.png"}], "notes": ""},
+{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s05-1.png"}], "notes": ""},
+{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s06-1.png"}], "notes": ""},
+{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 17, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Read the conversation again. Underline ", "b": false, "i": false}, {"t": "at least", "b": true, "i": true}, {"t": ". What do you think the meaning of ", "b": false, "i": false}, {"t": "it is?", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l7s2/s07-1.png"}], "notes": ""},
+{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s08-1.png"}], "notes": ""},
+{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s09-1.png"}], "notes": ""},
+{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s10-1.png"}], "notes": ""},
+{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 17, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Discussion.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l7s2/s11-1.png"}, {"file": "deck/l7s2/s11-4.png"}, {"file": "deck/l7s2/s11-2.png"}, {"file": "deck/l7s2/s11-3.png"}], "notes": ""},
+{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s12-1.png"}], "notes": ""},
+{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s13-1.png"}, {"file": "deck/l7s2/s13-2.png"}], "notes": ""},
+{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s14-1.png"}, {"file": "deck/l7s2/s14-3.png"}, {"file": "deck/l7s2/s14-2.png"}, {"file": "deck/l7s2/s14-5.png"}, {"file": "deck/l7s2/s14-4.png"}], "notes": ""},
+{"id": "s15", "type": "deck", "src": "deck slide 15", "slide": 15, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s15-1.png"}], "notes": ""},
+{"id": "s16", "type": "deck", "src": "deck slide 16", "slide": 16, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s16-1.png"}], "notes": ""},
+{"id": "s17", "type": "deck", "src": "deck slide 17", "slide": 17, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s17-1.png"}], "notes": ""}
 ];
 
 window.PRACTICE = {

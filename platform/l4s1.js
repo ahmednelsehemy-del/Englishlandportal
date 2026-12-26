@@ -31,228 +31,26 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 
 /* ---------- 1. THE LECTURE ---------- */
 window.STUDY = [
- { id: 'warm', type: 'pics', src: 'session-t',
- title: { en: 'Warm-up: where do people make friends?', ar: 'التحضير: الناس بتتعرف على بعض فين؟' },
- lead: { en: 'This session opens with four pictures and one question: what can you see in the pictures? Look at all four first and say what is happening in each one. Then this session asks where people make friends, and which questions you can ask a new friend about each of these: school or work, home and family, free time, favourite things. In pairs, ask and answer, then tell the class what you found out about your partner.', ar: 'الجلسة بيبدأ بأربع صور وسؤال: شايف إيه في الصور؟ بص على الأربعة الأول وقول بيحصل إيه في كل واحدة. وبعدين الجلسة بيسأل الناس بتتعرف على بعض فين، وإيه الأسئلة اللي تقدر تسألها لصاحب جديد عن كل حاجة من دول: المدرسة أو الشغل، والبيت والعيلة، ووقت الفراغ، والحاجات المفضلة. في أزواج، اسأل وجاوب، وبعدين قول للفصل عرفت إيه عن زميلك.' },
- figs: [
- { img: 'img-l4s1-p1.png', cap: { en: 'A woman standing beside a table where two men are talking. This is school or work.', ar: 'ست واقفة جنب ترابيزة وراجلين بيتكلموا. دي المدرسة أو الشغل.' } },
- { img: 'img-l4s1-p2.png', cap: { en: 'A family sitting together outside, a ball in front of them. This is home and family.', ar: 'عيلة قاعدين مع بعض برة، وكورة قدامهم. دي البيت والعيلة.' } },
- { img: 'img-l4s1-p3.png', cap: { en: 'Two women with cups of tea in a kitchen, talking. This is free time.', ar: 'ستين بكوبايات شاي في مطبخ وبيتكلموا. ده وقت الفراغ.' } },
- { img: 'img-l4s1-p4.png', cap: { en: 'Two men in a workshop, one holding a guitar. This is favourite things.', ar: 'راجلين في ورشة، واحد ماسك جيتار. دي الحاجات المفضلة.' } }
- ],
- note: { en: '', ar: 'الصور الأربعة من الجلسة.' } },
-
- { id: 'pics1', type: 'pics', src: 'session',
- title: { en: ': Making friends', ar: 'الوحدة 1: تكوين صداقات' },
- lead: { en: 'The unit opener. Four lessons: ask questions to get to know your classmates with the simple present, talk about your favourite things and answer with too and either, start conversations with people you do not know, and read and write about small talk. This session is the first two.', ar: 'بداية الجلسة أربع دروس: اسأل أسئلة تعرف بها زمايلك باستخدام المضارع البسيط، واتكلم عن حاجاتك المفضلة ورد بـ too و either، وابدأ كلام مع ناس ما تعرفهاش، واقرا واكتب عن الكلام العابر. والجلسة دي أول درسین.' },
- figs: [
- { img: 'img-l4s1-unit.png',
- cap: { en: 'Making friends.: ask questions to get to know your classmates using the simple present.: talk about your favourite things, and use responses with too and either to show what you have in common.', ar: 'الوحدة 1 تكوين صداقات. الدرس A: اسأل أسئلة تعرف بها زمايلك بالمضارع البسيط. الدرس B: اتكلم عن حاجاتك المفضلة، واستخدم too و either عشان توضح اللي بينكم من شبه.' } }
- ],
- },
-
- { id: 'pics2', type: 'pics', src: 'session-t',
- title: { en: 'How well do you know your new classmates?', ar: 'تعرف زمايلك الجدد قد إيه؟' },
- lead: { en: 'The survey page, and it is the heart. Four boxes, and each box asks about a different part of a person: your name, home and family, lifestyle, and friends. Write the questions for your partner, ask them, and keep the answers for the speaking stage.', ar: 'استبيان الجلسة وهي قلب الجلسة دي. أربع خانات، وكل خانة بتسأل عن جزء مختلف من الشخص: اسمك، والبيت والعيلة، وأسلوب حياتك، وأصحابك. اكتب الأسئلة لزميلك، واسأله، واحتفظ بالإجابات لمرحلة الكلام.' },
- figs: [
- { img: 'img-l4s1-survey.png',
- cap: { en: 'How well do you know your new classmates? Your name: what is your name, what does your name mean, are you named after someone, do you like your name, do you have a middle name. Home and family: where do you live, do you like your neighbourhood, do you live alone or with your family, where are your parents from. Lifestyle: are you a full-time student, what is your major, what do you do for a living, how do you get to work or class, how long does it take. Friends: do you often make friends online, what is your best friend like, what does your best friend do, what do you and your friends do when you get together.', ar: 'تعرف زمايلك الجدد قد إيه؟ اسمك: اسمك إيه، واسمك معناه إيه، ومتسمى على حد، وبتحب اسمك، وعندك اسم أوسط. البيت والعيلة: ساكن فين، وبتحب حيك، وساكن لوحدك ولا مع عيلتك، وأهلك منين. أسلوب حياتك: طالب متفرغ، وتخصصك إيه، وبتشتغل إيه، وبتروح الشغل أو الكلية إزاي، والطريق بياخد قد إيه. أصحابك: بتكوّن أصحاب أونلاين كتير، وأعز صاحب ليك شكله إيه، وبيعمل إيه، وبتعملوا إيه لما تتقابلوا.' } }
- ],
- },
-
- { id: 'clip1', type: 'clip', src: 'audio',
- title: { en: 'The recording: be or do, the short answers', ar: 'التسجيل: be ولا do، والإجابات القصيرة' },
- lead: { en: 'The recording. One question starts with be: Are you from a big family? The other starts with do or does: Do you have any brothers and sisters? Listen for the two short answers: Yes, I am and Yes, I do.', ar: 'التسجيل نفسه، مراجعة لنمطين من الأسئلة جنب بعض. سؤال يبدأ بـ be: Are you from a big family؟ وسؤال يبدأ بـ do أو does: Do you have any brothers and sisters؟ اسمع الإجابتين القصيرتين: Yes, I am و Yes, I do.' },
- audio: 'l4s1-a1.mp3',
- lines: [
- { en: 'Are you from a big family? Yes, I am. I\'m one of six children. No, I\'m not. There are only two of us.', ar: 'إنت من عيلة كبيرة؟ أيوه. أنا واحد من ستة. لأ. احنا اتنين بس.' },
- { en: 'Are you and your friends full-time students? Yes, we are. We\'re English majors. No, we\'re not. We\'re part-time students.', ar: 'إنت وأصحابك طلبة متفرغين؟ أيوه. احنا في قسم إنجليزي. لأ. احنا طلبة جزء من الوقت.' },
- { en: 'What\'s your name? Is it Leo? Yes, it is. My name\'s Leo Green. No, it\'s not. It\'s Joe.', ar: 'اسمك إيه؟ ليو؟ أيوه. اسمي ليو جرين. لأ. اسمي جو.' },
- { en: 'Where are your parents from? Are they from Peru? Yes, they are. They\'re from Lima. No, they\'re not. My parents aren\'t from Peru.', ar: 'أهلك منين؟ من بيرو؟ أيوه. من ليما. لأ. أهلي مش من بيرو.' },
- { en: 'Do you have any brothers and sisters? Yes, I do. I have a brother. No, I don\'t. I\'m an only child.', ar: 'عندك إخوات؟ أيوه. عندي أخ. لأ. أنا وحيد.' },
- { en: 'Do you and your friends get together a lot? Yes, we do. We go out all the time. No, we don\'t. We don\'t have time.', ar: 'إنت وأصحابك بتتقابلوا كتير؟ أيوه. بنخرج على طول. لأ. ما عندناش وقت.' },
- { en: 'What does your brother do? Does he go to college? Yes, he does. He goes to the same college as me. No, he doesn\'t. He works at a bank.', ar: 'أخوك بيعمل إيه؟ بيروح الكلية؟ أيوه. بيروح نفس كليتي. لأ. بيشتغل في بنك.' },
- { en: 'Where do your parents live? Do they live nearby? Yes, they do. They live near here. No, they don\'t. They don\'t live around here.', ar: 'أهلك ساكنين فين؟ قريبين؟ أيوه. ساكنين قريب. لأ. ما ساكنينش هنا.' }
- ] },
-
- { id: 'grammar', type: 'grammar', src: 'session-t',
- title: { en: 'Grammar: be or do', ar: 'القواعد: be ولا do' },
- lead: { en: 'Two question types. Who someone is, or how they are, uses be. What someone does uses do or does. The short answer repeats the verb of the question.', ar: 'نوعين سؤال. مين الشخص أو حاله: be. واللي بيعمله: do أو does. والإجابة القصيرة بتعيد فعل السؤال.' },
- rows: [
- { q: 'Are you from a big family? Yes, I am.',
- a: { en: 'be + person: the short answer repeats am, is or are.', ar: 'be + الشخص: الإجابة القصيرة بتعيد am أو is أو are.' } },
- { q: 'Do you have any brothers and sisters? Yes, I do.',
- a: { en: 'do + person + the plain verb: the short answer repeats do.', ar: 'do + الشخص + الفعل الأساسي: والإجابة بتعيد do.' } },
- { q: 'Does he go to college? Yes, he does.',
- a: { en: 'With he, she and it the question uses does and the verb loses its -s.', ar: 'مع he و she و it السؤال بـ does والفعل بيفقد الـ s.' } }
- ],
- rules: [
- { en: 'Who someone is, or how they are: be. What someone does: do or does.', ar: 'مين الشخص أو حاله: be. واللي بيعمله: do أو does.' },
- { en: "Short answers: Yes, I am. No, I'm not. Yes, I do. No, I don't. Yes, he does. No, he doesn't.", ar: "الإجابات القصيرة: Yes, I am و No, I'm not و Yes, I do و No, I don't و Yes, he does و No, he doesn't." }
- ] },
-
- { id: 'grammar2', type: 'grammar', src: 'session-t',
- title: { en: 'Grammar: the short answer with too and either', ar: 'القواعد: الرد القصير بـ too و either' },
- lead: { en: 'When you have something in common with someone, the answer is short. Too comes after a positive verb, either after a negative one. So am I and neither am I say the same thing in a more formal way.', ar: 'لما يبقى بينك وبين حد حاجة مشتركة، الرد بيبقى قصير. too بعد الفعل المثبت، و either بعد الفعل المنفي. و So am I و neither am I نفس المعنى بشكل أرقى.' },
- rows: [
- { q: 'I love shopping. I do too.',
- a: { en: 'The same positive: too, after am, do or can.', ar: 'نفس المثبت: too بعد am أو do أو can.' } },
- { q: "I don't watch much television. I don't either.",
- a: { en: 'The same negative: either, after the negative verb.', ar: 'نفس المنفي: either بعد الفعل المنفي.' } },
- { q: "I can't afford anything new. I can't either.",
- a: { en: "can't either, not can't too.", ar: "can't either، مش can't too." } },
- { q: "I'm not an animal lover. Neither am I.",
- a: { en: "Neither am I and I'm not either mean the same thing.", ar: "Neither am I و I'm not either نفس المعنى." } }
- ],
- rules: [
- { en: 'The same positive: I am too, I do too, I can too. So am I, so do I.', ar: 'نفس المثبت: I am too و I do too و I can too. و So am I و so do I.' },
- { en: "The same negative: I'm not either, I don't either, I can't either. Neither am I, neither do I.", ar: "نفس المنفي: I'm not either و I don't either و I can't either. و Neither am I و neither do I." }
- ] },
-
- { id: 'beorgame', type: 'game', src: 'auth',
- title: { en: 'Game: be, do or can?', ar: 'لعبة: be ولا do ولا can؟' },
- lead: { en: 'The deck\'s revision game, played here instead of on an outside site: the short answers with too and either, so am I, so do I, neither am I, neither do I.', ar: 'لعبة المراجعة بتاعة الديك، بتتلعب هنا بدل موقع برة: الردود القصيرة بـ too و either، زي so am I و so do I و neither am I و neither do I.' },
- rules: { en: 'Choose the answer that agrees with the sentence, then check. One point for each right answer, and you can play again.', ar: 'اختار الرد اللي يتفق مع الجملة، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني.' },
- qs: [
- {
-  "q": "I am happy. Which answer agrees?",
-  "o": ["So am I", "So do I", "Neither am I", "So can I"],
-  "a": 0,
-  "why": {
-   "en": "The sentence uses be (am), so the agreeing answer uses be: So am I.",
-   "ar": "الجملة فيها be (am)، فالرد المتفق بيستخدم be: So am I."
-  }
- },
- {
-  "q": "I love Egypt. Which answer agrees?",
-  "o": ["So do I", "So am I", "Neither do I", "So can I"],
-  "a": 0,
-  "why": {
-   "en": "Love is an ordinary verb, so the answer uses do: So do I.",
-   "ar": "love فعل عادي، فالرد بيستخدم do: So do I."
-  }
- },
- {
-  "q": "I can speak English. Which answer agrees?",
-  "o": ["So can I", "So do I", "So am I", "Neither can I"],
-  "a": 0,
-  "why": {
-   "en": "The sentence uses can, so the answer uses can: So can I.",
-   "ar": "الجملة فيها can، فالرد بيستخدم can: So can I."
-  }
- },
- {
-  "q": "I am not happy. Which answer agrees?",
-  "o": ["Neither am I", "So am I", "Neither do I", "Me too"],
-  "a": 0,
-  "why": {
-   "en": "The sentence is negative with be, so the agreeing answer is Neither am I.",
-   "ar": "الجملة منفية بـ be، فالرد المتفق Neither am I."
-  }
- },
- {
-  "q": "I don't have a car. Which answer agrees?",
-  "o": ["Neither do I", "Neither am I", "So do I", "So have I"],
-  "a": 0,
-  "why": {
-   "en": "The sentence is negative with do, so the answer is Neither do I.",
-   "ar": "الجملة منفية بـ do، فالرد Neither do I."
-  }
- },
- {
-  "q": "I can't swim. Which answer agrees?",
-  "o": ["Neither can I", "Neither do I", "So can I", "Neither am I"],
-  "a": 0,
-  "why": {
-   "en": "The sentence is negative with can, so the answer is Neither can I.",
-   "ar": "الجملة منفية بـ can، فالرد Neither can I."
-  }
- },
- {
-  "q": "I have a brother. Which answer agrees?",
-  "o": ["So do I", "So am I", "Neither do I", "So can I"],
-  "a": 0,
-  "why": {
-   "en": "Have here is an ordinary verb in the present simple, so the answer is So do I.",
-   "ar": "have هنا فعل عادي في المضارع البسيط، فالرد So do I."
-  }
- },
- {
-  "q": "I'm not from Cairo. Which answer agrees?",
-  "o": ["Neither am I", "Neither do I", "So am I", "Me too"],
-  "a": 0,
-  "why": {
-   "en": "The sentence is negative with be, so the answer is Neither am I.",
-   "ar": "الجملة منفية بـ be، فالرد Neither am I."
-  }
- },
- {
-  "q": "I like football. Which answer agrees?",
-  "o": ["So do I", "So am I", "Neither do I", "So like I"],
-  "a": 0,
-  "why": {
-   "en": "Like is an ordinary verb, so the answer uses do: So do I.",
-   "ar": "like فعل عادي، فالرد بيستخدم do: So do I."
-  }
- },
- {
-  "q": "I don't eat meat. Which answer agrees?",
-  "o": ["Neither do I", "Neither am I", "So do I", "Me too"],
-  "a": 0,
-  "why": {
-   "en": "The sentence is negative with do, so the answer is Neither do I.",
-   "ar": "الجملة منفية بـ do، فالرد Neither do I."
-  }
- }
- ] },
-
- { id: 'clip2', type: 'clip', src: 'audio',
- title: { en: 'The recording: Miranda answers six questions', ar: 'التسجيل: ميراندا بتجاوب ست أسئلة' },
- lead: { en: 'The recording. Miranda answers six questions about herself: her favourite season, music, going out on weeknights, pets, her family and her weekends. Listen for the questions she is answering, because the questions themselves are this session\'s next activity.', ar: 'التسجيل نفسه. ميراندا بتجاوب ست أسئلة عن نفسها: الفصل المفضل، والموسيقى، والخروج في أيام الأسبوع، والحيوانات، وعيلتها، والويك إند. اسمع هي بتجاوب على أنهي أسئلة، لأن الأسئلة نفسها هي نشاط الجلسة اللي بعد كده.' },
- audio: 'l4s1-a2.mp3',
- lines: [
- { en: 'What is your favourite season? Well, spring is nice, but it\'s not really my favourite. I like winter here. It\'s really cold, but it\'s sunny and the sky is blue every day.', ar: 'إيه فصلك المفضل؟ الربيع حلو، بس مش المفضل عندي بجد. أنا بحب الشتا هنا. بارد جداً، بس الشمس طالعة والسماء زرقا كل يوم.' },
- { en: 'What is your favourite band? Wow, that\'s a hard one. I listen to a lot of different music, but I like Toy. They\'re really good, and they\'re not very well known.', ar: 'إيه الباند المفضل؟ سؤال صعب. بسمع موسيقى كتير مختلفة، بس بحب توي. هما حلوين جداً، ومش مشهورين قوي.' },
- { en: 'Do you ever go out on weeknights? Not really. Sometimes after work I go out for dinner with a friend, but usually I just go straight home.', ar: 'بتخرج في أيام الأسبوع؟ مش كتير. ساعات بعد الشغل بخرج أتعشى مع صاحب، بس عادةً بروح البيت على طول.' },
- { en: 'Do you have any pets? Well, I live in an apartment and we can\'t have them there. But I love animals, so I\'d like a cat. My apartment\'s pretty small, so I have a goldfish.', ar: 'عندك حيوانات؟ ساكنة في شقة وما ينفعش نربيهم. بس بحب الحيوانات، فنفسي في قطة. الشقة صغيرة، فعندي سمكة.' },
- { en: 'How much time do you spend with your family? Actually, these days not much. My parents live about an hour from here by car, so I usually only see them on holidays. I call my mom every Sunday, though.', ar: 'بتقضي وقت قد إيه مع عيلتك؟ الأيام دي مش كتير. أهلي ساكنين على بعد ساعة بالعربية، فبشوفهم في المناسبات بس. بس بكلّم أمي كل حد.' },
- { en: 'What do you usually do on the weekends? Oh, I don\'t really do anything special. I usually meet up with a friend or two and we go out for coffee and chat. ', ar: 'بتعمل إيه عادةً في الويك إند؟ ما بعملش حاجة مميزة. عادةً بتقابل مع صاحب أو اتنين ونخرج نشرب قهوة ونتكلم. ساعات ليلة الجمعة أو السبت نروح كلوب ونرقص.' }
- ] },
-
- { id: 'clip3', type: 'clip', src: 'audio',
- title: { en: 'The recording: things in common', ar: 'التسجيل: حاجات مشتركة' },
- lead: { en: 'The recording. Three short conversations between friends who find out they agree. Listen for the four short answers: I\'m not either, I don\'t either, I do too, I can\'t either, and one I am too.', ar: 'التسجيل نفسه، الدرس B. تلات محادثات قصيرة بين أصحاب بيكتشفوا إنهم متفقين. اسمع الإجابات القصيرة: I\'m not either و I don\'t either و I do too و I can\'t either، وواحدة I am too.' },
- audio: 'l4s1-a3.mp3',
- lines: [
- { en: 'Dogs are so noisy, and they always wreck things. I\'m just not an animal lover, I guess.', ar: 'الكلاب صوتها عالي وبتخرب كل حاجة. أظن أنا مش بحب الحيوانات.' },
- { en: 'Well, I\'m not either. I\'m allergic to dogs and cats.', ar: 'وأنا كمان مش بحبهم. عندي حساسية من الكلاب والقطط.' },
- { en: 'I don\'t watch much television. No, I don\'t either. I mean, I watch pro football.', ar: 'أنا ما بتفرجش على تلفزيون كتير. وأنا كمان لأ. قصدي بتفرج على كرة القدم الاحترافية.' },
- { en: 'Yeah, I do too, but that\'s about it.', ar: 'أيوه وأنا كمان، بس ده كل حاجة.' },
- { en: 'I love shopping. I can shop for hours. Too bad I can\'t afford anything new.', ar: 'أنا بحب التسوق. أقدر أتسوق ساعات. للأسف ما أقدرش أشتري حاجة جديدة.' },
- { en: 'I know. I can\'t either. I\'m broke.', ar: 'أنا عارف. وأنا كمان ما أقدرش. أنا مفلس.' },
- { en: 'Yeah, I am too.', ar: 'أيوه، وأنا كمان.' }
- ] },
-
- { id: 'talk', type: 'class', src: 'session',
- title: { en: 'Discuss the questions with your partner', ar: 'ناقش الأسئلة مع زميلك' },
- lead: { en: 'Six questions. These are the questions Miranda answered, so you have already heard one person\'s answers. Answer them yourself, then find one thing you and your partner have in common and say it with too or either.', ar: 'ست أسئلة دي نفس الأسئلة اللي ميراندا جاوبتها، فسمعت إجابات شخص واحد. جاوبها بنفسك، وبعدين لاقي حاجة مشتركة بينك وبين زميلك وقولها بـ too أو either.' },
- ask: ['Do you have any pets?', 'Do you ever go out on weeknights?', 'What\'s your favourite band?', 'What\'s your favourite season?', 'How much time do you spend with your family?', 'What do you usually do on the weekends?'],
- tell: ['Find one thing you and your partner have in common and say it: I do too, or I don\'t either.', 'Tell the class one difference between you and your partner.'] },
-
- {"id": "g1", "type": "game", "title": {"en": "Game: so am I, me too", "ar": "لعبة: so am I و me too"}, "lead": {"en": "The game. Each sentence on the left is said to you. Choose the answer this session teaches. One point for each right answer, and you can try again.", "ar": "لعبة الجلسة، بتتلعب هنا. كل جملة بتتقالك، واختار الإجابة اللي النص بيعلمها. نقطة لكل إجابة صح، وتقدر تعيد."}, "rules": {"en": "Four sentences. One right answer each. Your score is kept on this card.", "ar": "أربع جمل. إجابة صح واحدة لكل جملة. درجتك محفوظة على الكارت ده."}, "qs": [{"q": "I am happy.", "o": ["So do I.", "So am I.", "Neither am I."], "a": 1, "why": {"en": "am goes with am: So am I, or Me too.", "ar": "am بترد عليها am: So am I أو Me too."}}, {"q": "I love Egypt.", "o": ["I do too.", "I am too.", "So am I."], "a": 0, "why": {"en": "A verb in the simple present takes do: I do too, or So do I.", "ar": "الفعل في المضارع البسيط بياخد do: I do too أو So do I."}}, {"q": "I can speak English.", "o": ["So do I.", "Me neither.", "So can I."], "a": 2, "why": {"en": "can goes with can: So can I, or I can too.", "ar": "can بترد عليها can: So can I أو I can too."}}, {"q": "I am not happy.", "o": ["So am I.", "Neither am I.", "Me too."], "a": 1, "why": {"en": "A negative takes neither: Neither am I, or I am not either.", "ar": "النفي بياخد neither: Neither am I أو I am not either."}}]},
- {"id": "rp1", "type": "roleplay", "title": {"en": "Role-play: your first day in the class", "ar": "تمثيل: أول يوم في الكلاس"}, "lead": {"en": "The pair work. Two roles, five tasks each. Do them out loud with a partner, tick each one as you do it, then swap roles.", "ar": "شغل الزوجين في الجلسة، بيتعمل هنا. دورين وخمس مهام لكل دور. اعملوها بصوت عالي مع زميل، وعلّم على كل مهمة بعد ما تعملها، وبعدين اتبادلوا الأدوار."}, "rules": {"en": "Speak only in English. Use the phrases under each role. Tick a task only after you have said it.", "ar": "اتكلم إنجليزي بس. استخدم العبارات اللي تحت كل دور. علّم على المهمة بعد ما تقولها."}, "done": {"en": "Both roles done", "ar": "الدورين خلصوا"}, "hint": {"en": "Tick each task as you do it", "ar": "علّم على كل مهمة بعد ما تعملها"}, "roles": [{"role": "A: you are new in the class", "brief": "You do not know anyone here. You start the conversation.", "tasks": ["Say hello and ask if the seat is free.", "Ask if B is in this class too.", "Ask B whether they work or study.", "Answer B with Me too or I do too.", "Say goodbye using one of the phrases."], "phrases": ["Are you.?", "Do you.?", "Me too.", "I do too."]}, {"role": "B: you started last month", "brief": "Answer A, then ask one question back.", "tasks": ["Answer A's first question.", "Say whether you work or study.", "Ask A if they like music.", "Answer with I do too or I don't either.", "Say goodbye and give your name."], "phrases": ["I do too.", "I don't either.", "So do I.", "Neither do I."]}]},
- { id: 'home', type: 'home', src: 'session',
- title: { en: 'Tasks at home', ar: 'مهام المنزل' },
- days: [
- { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
- { en: 'Grammar: every question in the grammar part again, and say why each answer is right.', ar: 'قواعد: كل سؤال في جزء القواعد تاني، وقول ليه كل إجابة صح.' },
- { en: 'Prepare a short presentation: What is a friend?', ar: 'حضّر عرض قصير: إيه هو الصاحب؟' }
- ] },
- { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
- { en: "Shadowing: every line in the Shadowing stage, slow first and then natural, until all of them are done.", ar: "التقليد الصوتي: كل سطر في مرحلة Shadowing بتاعة الجلسة دي، البطيء الأول وبعدين الطبيعي، لحد ما تخلصهم كلهم." },
- { en: 'Write five questions you can ask a new classmate, using be for two of them and do or does for three.', ar: 'اكتب خمس أسئلة تسألها لزميل جديد، اتنين بـ be وتلاتة بـ do أو does.' }
- ] }
- ] }
+{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Welcome to ", "b": false, "i": false}, {"t": "english", "b": false, "i": false}, {"t": " land", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "session1", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 20, "blocks": [], "pics": [{"file": "deck/l4s1/s02-1.png"}], "notes": ""},
+{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "WHAT CAN YOU SEE IN THE PICTURES?", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l4s1/s03-1.png"}], "notes": ""},
+{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 20, "blocks": [], "pics": [{"file": "deck/l4s1/s04-1.png"}], "notes": ""},
+{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "What new things have you known about your partner?", "b": false, "i": false}], "size": 44.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FEEDBACK.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 20, "blocks": [], "pics": [{"file": "deck/l4s1/s06-1.png"}], "notes": ""},
+{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Are you an only child", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Are your parents from here", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Where does you mom work", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What do you and your family do on weekends?", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Do you have a car", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Does your sister live nearby", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What are your classmates like", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What’s your favorite color", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Let’s play a game", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "https://quizizz.com/admin/quiz/5f8efb63f36c44001f4c3980/verb-to-be-vs-dodoes?fromSearch=true&source", "b": false, "i": false}, {"t": "= ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listening ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l4s1/s09-2.png"}], "notes": ""},
+{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Discuss the questions with your ", "b": false, "i": false}, {"t": "prtner", "b": false, "i": false}, {"t": ".", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Do you have any pets?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Do you ever go out on weeknights?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "What’s your favorite band?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "What’s your favorite season?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "How much time do you spend with your family?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "What do you usually do on the weekends?", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "What are the things in common do people have in the three conversations?", "b": false, "i": false}], "size": 18.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listening", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 20, "blocks": [], "pics": [{"file": "deck/l4s1/s12-1.png"}, {"file": "deck/l4s1/s12-2.png"}], "notes": ""},
+{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 20, "blocks": [], "pics": [{"file": "deck/l4s1/s13-1.png"}], "notes": ""},
+{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 20, "blocks": [], "pics": [{"file": "deck/l4s1/s14-1.png"}], "notes": ""},
+{"id": "s15", "type": "deck", "src": "deck slide 15", "slide": 15, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": " I ", "b": false, "i": false}, {"t": "am", "b": false, "i": false}, {"t": " happy.", "b": false, "i": false}], "size": 72.0, "hangs": false}, {"runs": [{"t": "I ", "b": false, "i": false}, {"t": "am", "b": false, "i": false}, {"t": " too", "b": false, "i": false}], "size": 72.0, "hangs": false}, {"runs": [{"t": "Me too ", "b": false, "i": false}], "size": 72.0, "hangs": false}, {"runs": [{"t": "So ", "b": false, "i": false}, {"t": "am", "b": false, "i": false}, {"t": " I ", "b": false, "i": false}], "size": 72.0, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s16", "type": "deck", "src": "deck slide 16", "slide": 16, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "I ", "b": false, "i": false}, {"t": "love", "b": false, "i": false}, {"t": " Egypt", "b": false, "i": false}], "size": 66.0, "hangs": false}, {"runs": [{"t": "I ", "b": false, "i": false}, {"t": "do", "b": false, "i": false}, {"t": " too ", "b": false, "i": false}], "size": 66.0, "hangs": false}, {"runs": [{"t": "Me too", "b": false, "i": false}], "size": 66.0, "hangs": false}, {"runs": [{"t": "So ", "b": false, "i": false}, {"t": "do", "b": false, "i": false}, {"t": " I", "b": false, "i": false}], "size": 66.0, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s17", "type": "deck", "src": "deck slide 17", "slide": 17, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "I ", "b": false, "i": false}, {"t": "Can", "b": false, "i": false}, {"t": " speak English ", "b": false, "i": false}], "size": 36.0, "hangs": false}, {"runs": [{"t": "I ", "b": false, "i": false}, {"t": "can", "b": false, "i": false}, {"t": " too", "b": false, "i": false}], "size": 36.0, "hangs": false}, {"runs": [{"t": "Me too", "b": false, "i": false}], "size": 36.0, "hangs": false}, {"runs": [{"t": "So ", "b": false, "i": false}, {"t": "can", "b": false, "i": false}, {"t": " I ", "b": false, "i": false}], "size": 36.0, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s18", "type": "deck", "src": "deck slide 18", "slide": 18, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "I ", "b": false, "i": false}, {"t": "am", "b": false, "i": false}, {"t": " not happy", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "I ", "b": false, "i": false}, {"t": "am", "b": false, "i": false}, {"t": " not either.", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "Me neither", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "Neither ", "b": false, "i": false}, {"t": "am ", "b": false, "i": false}, {"t": "I ", "b": false, "i": false}], "size": 28.0, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s19", "type": "deck", "src": "deck slide 19", "slide": 19, "of": 20, "blocks": [], "pics": [{"file": "deck/l4s1/s19-1.png"}], "notes": ""},
+{"id": "s20", "type": "deck", "src": "deck slide 20", "slide": 20, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Homework", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1- presentation about “ What is a friend?”", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "2- Shadowing  ", "b": false, "i": false}, {"t": "https://www.esl-lab.com/easy/christmas-gifts", "b": false, "i": false}, {"t": "/", "b": false, "i": false}, {"t": " ", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "3- Workbook pages 2 – 3  ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""}
 ];
 
 /* ---------- 2. PRACTICE BANK ---------- */

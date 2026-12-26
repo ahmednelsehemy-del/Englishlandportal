@@ -23,230 +23,36 @@ window.SESSION_N = 1;
 window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep'];
 
 window.STUDY = [
-  {
-    id: 'aboutme',
-    type: 'class',
-    src: 'Orientation deck, About me',
-    title: { en: 'About me', ar: 'عني أنا' },
-    lead: {
-      en: 'The deck opens with the class guessing things about their teacher. Guess first, then check.',
-      ar: 'الديك بيفتح والفصل بيخمّن حاجات عن المدرس. خمّن الأول، وبعدين اتأكد.'
-    },
-    ask: [
-      "What's the teacher's name?",
-      'How old is he?',
-      "What's his favourite colour?",
-      "What's his favourite food?",
-      "What's his favourite film?",
-      'Where do you think he lives?'
-    ],
-    tell: [
-      {
-        en: 'His name is Ahmed, he is 31, his favourite colour is black, and he lives in Cairo. His favourite food is duck and stuffed vegetables, and his favourite film is X-large.',
-        ar: 'اسمه أحمد، عنده ٣١ سنة، لونه المفضل أسود، وساكن في القاهرة. أكله المفضل بط ومحشي، وفيلمه المفضل X-large.'
-      },
-      {
-        en: 'Now turn the questions round: your partner asks you the same six, and you answer with your own facts. Nobody is right or wrong here; the point is to speak on the first evening.',
-        ar: 'دلوقتي اعكس الأسئلة: زميلك يسألك نفس الستة، وتجاوب بحقايقك انت. مفيش صح وغلط هنا؛ المقصود إنك تتكلم أول يوم.'
-      }
-    ]
-  },
-  {
-    id: 'partner',
-    type: 'class',
-    src: 'Orientation deck, Ask your partner',
-    title: { en: 'Ask your partner, then tell the class', ar: 'اسأل زميلك، وبعدين قول للفصل' },
-    lead: {
-      en: 'Eight questions, in pairs, then one of you tells the class about the other. Notice how the questions change when you talk about somebody else.',
-      ar: 'تمانية أسئلة، في أزواج، وبعدين واحد فيكم يقول للفصل عن التاني. خد بالك الأسئلة بتتغير إزاي لما تتكلم عن حد تاني.'
-    },
-    ask: [
-      "What's your name?",
-      'What do you do for a living?',
-      'How old are you?',
-      "What's your favourite food?",
-      "What's your favourite colour?",
-      "What's your favourite film?",
-      'Where are you from?',
-      'Where do you live?'
-    ],
-    tell: [
-      {
-        en: 'When you tell the class, you and your become he or she and his or her: What is his name? What does she do? Where does he live?',
-        ar: 'لما تقول للفصل، you و your بيبقوا he أو she و his أو her: What is his name? What does she do? Where does he live?'
-      },
-      {
-        en: 'Use the person\'s name first, then the pronoun: This is Mona. She is a nurse, and she lives in Tanta.',
-        ar: 'قول اسم الشخص الأول، وبعدين الضمير: دي منى. هي ممرضة، وساكنة في طنطا.'
-      }
-    ]
-  },
-  {
-    id: 'course',
-    type: 'class',
-    src: 'Orientation deck, About the course and About the level',
-    title: { en: 'The course and this level', ar: 'الكورس والمستوى ده' },
-    lead: {
-      en: 'The deck\'s own numbers: how long the course runs, where it ends, and what this level asks of you.',
-      ar: 'أرقام الديك نفسها: الكورس بياخد قد إيه، وبينتهي فين، والمستوى ده بيطلب منك إيه.'
-    },
-    ask: [
-      'How long should this course last?',
-      "What's the ultimate goal of the course?",
-      'What is our level according to CEFR?',
-      "What's our goal for the next four months?",
-      'How many sessions should we have for one level?',
-      'How many sessions should you attend to take the level test?'
-    ],
-    tell: [
-      {
-        en: 'About seven months, from A2 to C1. This level is A2, and the goal for the next four months is B2.',
-        ar: 'حوالي سبع شهور، من A2 لـ C1. المستوى ده A2، والهدف في الأربع شهور الجاية B2.'
-      },
-      {
-        en: 'Seven sessions and an exam session in a level, and you attend five sessions to sit the level test. The tasks of each session are part of the session, not extra work.',
-        ar: 'سبع جلسات وجلسة امتحان في المستوى، وبتحضر خمس جلسات عشان تدخل امتحان المستوى. مهام كل جلسة جزء من الجلسة، مش شغل زيادة.'
-      }
-    ]
-  },
-  {
-    id: 'rules',
-    type: 'class',
-    src: 'Orientation deck, About the rules',
-    title: { en: 'The rules of this room', ar: 'قواعد الأوضة دي' },
-    lead: {
-      en: 'Six rules, and the deck\'s own words for each one.',
-      ar: 'ست قواعد، وبنفس كلام الديك.'
-    },
-    ask: [
-      'We cannot be late for more than fifteen minutes.',
-      'We speak only English in the class.',
-      'We do the tasks by the deadline.',
-      'We respect each other.',
-      'We try to say everything in English, even in the break and on WhatsApp.',
-      'We turn the camera on in the session.'
-    ],
-    tell: [
-      {
-        en: 'The last rule is the one that decides whether this works: English in the room, in the break, and in the group. When you do not have the word, use the sentence from the useful language table further down this page.',
-        ar: 'القاعدة الأخيرة هي اللي بتحدد إذا كان ده هينفع: إنجليزي في الأوضة، وفي البريكة، وفي الجروب. لما متلاقيش الكلمة، استخدم الجملة اللي في جدول اللغة المفيدة تحت في الصفحة دي.'
-      }
-    ]
-  }
-  ,{
-    id: 'where',
-    type: 'class',
-    src: 'Orientation deck, How to find your materials',
-    title: { en: 'Where your material lives', ar: 'المواد بتاعتك فين' },
-    lead: {
-      en: 'The deck says: go to the website, open your account, and the material is there. That is this page. Nothing in this course is opened from a Drive folder or a link any more.',
-      ar: 'الديك بيقول: افتح الموقع، افتح حسابك، والمواد هناك. دي الصفحة دي. مفيش حاجة في الكورس ده بتتفتح من فولدر درايف أو لينك تاني.'
-    },
-    ask: [
-      'Which stage of this session are you in now?',
-      'What comes after the lecture?',
-      'Where do you listen to the recording?',
-      'Where do you write your paragraph?',
-      'What has to be done before the next stage opens?'
-    ],
-    tell: [
-      {
-        en: 'Every session has ten stages: lecture, grammar, vocabulary, listening, reading, writing, speaking, shadowing, retrieval and preparation. A stage opens when the one before it is done, so nothing is skipped by accident.',
-        ar: 'كل جلسة فيها عشر مراحل: المحاضرة، القواعد، الكلمات، الاستماع، القراءة، الكتابة، التحدث، التظليل، الاسترجاع، والتحضير. المرحلة بتفتح لما اللي قبلها يخلص، فمفيش حاجة بتتخطى بالغلط.'
-      },
-      {
-        en: 'Your teacher sees which stages you finished and how you answered. That is the tracker, and it is how the class moves at the same speed.',
-        ar: 'مدرسك شايف أنهي مراحل خلصتها وجاوبت إزاي. ده التراكر، وبيه الفصل بيمشي بنفس السرعة.'
-      }
-    ]
-  },
-  {
-    id: 'language',
-    type: 'grammar',
-    src: 'Getting to Know Each Other, Useful language',
-    title: { en: 'Useful language for the first evening', ar: 'لغة مفيدة لأول ليلة' },
-    lead: {
-      en: 'The handout\'s own table. These six groups are what keeps a conversation alive when your English runs out.',
-      ar: 'جدول المذكرة نفسه. الست مجموعات دول هما اللي بيخلوا الكلام ماشي لما إنجليزيك يخلص.'
-    },
-    rows: [
-      { q: 'Answer yes or no', a: 'Yes, I do. / No, I don\'t. / Yes, I have. / No, I haven\'t.' },
-      { q: 'Say what you like', a: 'I really like... / I love... / I\'m into...' },
-      { q: 'Say what you don\'t like', a: 'I don\'t like... / I don\'t really like... / I hate...' },
-      { q: 'Say how often', a: 'always / usually / sometimes / never' },
-      { q: 'Ask back', a: 'And you? / What about you? / How about you?' },
-      { q: 'Show interest', a: 'Really? / That\'s nice! / Me too! / Cool!' },
-      { q: 'Ask for help', a: 'Sorry, can you repeat that? / What does ... mean? / Can you speak more slowly, please?' }
-    ],
-    rules: [
-      {
-        en: 'A short answer repeats the verb of the question: Do you have a pet? Yes, I do. Have you been to Alexandria? Yes, I have.',
-        ar: 'الإجابة القصيرة بتعيد فعل السؤال: Do you have a pet? Yes, I do. Have you been to Alexandria? Yes, I have.'
-      },
-      {
-        en: 'Always ask back once: And you? A conversation where only one person answers is an interview, not a conversation.',
-        ar: 'اسأل back مرة كل مرة: And you? الكلام اللي واحد بس بيجاوب فيه مش كلام، ده تحقيق.'
-      },
-      {
-        en: 'When you do not understand, say so in English instead of in Arabic: Sorry, can you repeat that? That is the sentence this class uses most.',
-        ar: 'لما متفهمش، قولها بالإنجليزي مش بالعربي: Sorry, can you repeat that? دي أكتر جملة هتتقال في الفصل ده.'
-      }
-    ]
-  },
-  {
-    id: 'find',
-    type: 'class',
-    src: 'Getting to Know Each Other, Find someone who',
-    title: { en: 'Find someone who', ar: 'لاقي حد بيعمل كده' },
-    lead: {
-      en: 'The handout\'s last part. Turn each line into a question, walk round the room, and write a name only when somebody says yes.',
-      ar: 'آخر جزء في المذكرة. حوّل كل سطر لسؤال، لف في الأوضة، واكتب اسم بس لما حد يقول أيوه.'
-    },
-    ask: [
-      'has a brother',
-      'lives near the school',
-      'can cook',
-      'likes football',
-      'has a pet',
-      'gets up before seven o\'clock',
-      'has been to another country',
-      'drinks tea every day',
-      'plays a musical instrument',
-      'has a birthday this month'
-    ],
-    tell: [
-      {
-        en: 'Do you have a brother? Yes, I do. Then ask one more question: what is his name? Write both the name and the extra answer.',
-        ar: 'Do you have a brother? أيوه. بعدها اسأل سؤال كمان: اسمه إيه؟ اكتب الاسم والإجابة الزيادة.'
-      },
-      {
-        en: 'At the end, tell the class two interesting things you learned: Ahmed can cook, and he makes very good koshari.',
-        ar: 'في الآخر قول للفصل حاجتين لطيفين عرفتهم: أحمد بيعرف يطبخ، وبيعمل كشري حلو جدًا.'
-      }
-    ]
-  },
-  {
-    id: 'home',
-    type: 'home',
-    src: 'Orientation deck, Tasks at home',
-    title: { en: 'Tasks at home', ar: 'مهام البيت' },
-    days: [
-      {
-        d: { en: 'Day 1', ar: 'اليوم الأول' },
-        t: [
-          { en: 'Write the six sentences about yourself from the writing stage, and read them aloud twice.', ar: 'اكتب الست جمل عن نفسك من مرحلة الكتابة، واقرأهم بصوت عالي مرتين.' },
-          { en: 'Shadow three lines of the recording: once with the text, once without.', ar: 'ظلل تلات جمل من التسجيل: مرة بالنص ومرة من غيره.' }
-        ]
-      },
-      {
-        d: { en: 'Day 2', ar: 'اليوم التاني' },
-        t: [
-          { en: 'Do the preparation stage for Session 2: the words for childhood, then the quiz.', ar: 'اعمل مرحلة التحضير للجلسة ٢: كلمات الطفولة، وبعدها الكويز.' },
-          { en: 'Answer the five conversation questions in the speaking stage out loud, one minute each.', ar: 'جاوب الخمس أسئلة في مرحلة التحدث بصوت عالي، دقيقة لكل واحد.' }
-        ]
-      }
-    ]
-  }
+{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Welcome to English land", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Session2", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s01-1.jpg"}], "notes": ""},
+{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "I will think of an object. Ask me questions to get it first.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Let’s play a quick game", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 30, "blocks": [], "pics": [{"file": "deck/l5s1/s03-1.jpg"}], "notes": ""},
+{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Let’s talk  about our childhood memories.", "b": false, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Presentation time.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- Talk about ", "b": false, "i": false}, {"t": "growing up ", "b": false, "i": false}, {"t": "and ", "b": false, "i": false}, {"t": "your family background ", "b": false, "i": false}, {"t": "using past simple.", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "2- Use ", "b": false, "i": false}, {"t": "simple past", "b": false, "i": false}, {"t": ", ", "b": false, "i": false}, {"t": "was and were born ", "b": false, "i": false}, {"t": "and ", "b": false, "i": false}, {"t": "time expressions.", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "3- Learn the right pronunciation of ", "b": false, "i": false}, {"t": "“ did you “", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": " .", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "4- Speak about ", "b": false, "i": false}, {"t": "favorite classes at school.", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "5- Learn and use “ ", "b": false, "i": false}, {"t": "Determiners “.", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "6- Speak about different ", "b": false, "i": false}, {"t": "school subjects.", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Class objectives!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "What can you see?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": " ", "b": false, "i": false}, {"t": "                                                             ", "b": false, "i": false}, {"t": "3", "b": false, "i": false}], "size": 36.0, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s06-1.png"}], "notes": ""},
+{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 30, "blocks": [], "pics": [{"file": "deck/l5s1/s07-1.png"}], "notes": ""},
+{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 30, "blocks": [], "pics": [{"file": "deck/l5s1/s08-1.png"}], "notes": ""},
+{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "WHAT DO YOU THINK THE MEANING OF THIS WORD?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1-Bilingual", "b": false, "i": true}], "size": 20.0, "hangs": false}, {"runs": [{"t": " ", "b": false, "i": false}, {"t": "someone who speaks  ", "b": false, "i": false}, {"t": "( one language – two languages – more than two language s)", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "2-Multilingual", "b": false, "i": true}], "size": 18.0, "hangs": false}, {"runs": [{"t": "someone who speaks  ", "b": false, "i": false}, {"t": "( one language – two languages – more than ", "b": false, "i": false}, {"t": "two languages ", "b": false, "i": false}, {"t": ")", "b": false, "i": false}], "size": 18.0, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- How many people are there?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "Two people.", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "2- Where are they?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "At a park.", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "3- What’s the relationship between them?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "New friends.", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "4- What are they talking about?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "Their childhood and where they grew up.", "b": false, "i": false}], "size": 22.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listen to the conversation;", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen, and answer the questions. ", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "From Seattle", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "From Hong ", "b": true, "i": false}, {"t": "K", "b": true, "i": false}, {"t": "ong", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "In Sao Paulo     ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "To Seattle in the U.S   ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Yes, she did.", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s11-1.png"}], "notes": ""},
+{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Practice the conversation  ", "b": false, "i": false}, {"t": "( page 44 )", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s12-1.png"}], "notes": ""},
+{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Notice!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s13-1.png"}], "notes": ""},
+{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and read the examples.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s14-1.png"}], "notes": ""},
+{"id": "s15", "type": "deck", "src": "deck slide 15", "slide": 15, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Complete the sentences ", "b": false, "i": false}, {"t": "(page 45)", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "b", "b": true, "i": false}, {"t": "orn ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Was ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Were born", "b": true, "i": false}], "size": 14.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "d", "b": true, "i": false}, {"t": "id  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "live", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "row up", "b": true, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Did ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "rew up   ", "b": true, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "stayed", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "was  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "were", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "was  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "ere ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "argue  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Did ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "did", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "fight", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "didn’t fight", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Didn’t talk", "b": true, "i": false}], "size": 14.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "were", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Did  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "have", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "worked  ", "b": true, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "was  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "ot  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "went  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Wasn’t", "b": true, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Did  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "et  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "d", "b": true, "i": false}, {"t": "id ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "d", "b": true, "i": false}, {"t": "o ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "ot  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "as ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "made   ", "b": true, "i": false}], "size": 16.0, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s15-1.png"}], "notes": ""},
+{"id": "s16", "type": "deck", "src": "deck slide 16", "slide": 16, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- Where was your mother born? Was your father born there too?", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "2- Where did you live when you were young? Did you grow up in a big city?", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "3- Who was your best friend in school? How long were you friends?", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "4- Did you and your best friend ever argue? What did you fight about?", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "5- Who took care of you when you were little? Did your mother have a job?", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "6- Did you ever get in trouble? What did you do? ", "b": false, "i": false}], "size": 18.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Discuss these questions with a partner.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s17", "type": "deck", "src": "deck slide 17", "slide": 17, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen, and notice the pronunciation of ", "b": false, "i": false}, {"t": "did you", "b": false, "i": false}], "size": 24.0, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s17-1.png"}], "notes": ""},
+{"id": "s18", "type": "deck", "src": "deck slide 18", "slide": 18, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and complete!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "o on any special trips", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "o with    ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "u", "b": true, "i": false}, {"t": "sually  go        ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "h", "b": true, "i": false}, {"t": "ave a good time  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "s", "b": true, "i": false}, {"t": "tay there      ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "d", "b": true, "i": false}, {"t": "o there    ", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s18-1.png"}], "notes": ""},
+{"id": "s19", "type": "deck", "src": "deck slide 19", "slide": 19, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Ask your partner these questions. Tell the class.", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "o on any special trips", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "o with    ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "u", "b": true, "i": false}, {"t": "sually  go        ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "h", "b": true, "i": false}, {"t": "ave a good time  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "s", "b": true, "i": false}, {"t": "tay there      ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "d", "b": true, "i": false}, {"t": "o there    ", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s19-1.png"}], "notes": ""},
+{"id": "s20", "type": "deck", "src": "deck slide 20", "slide": 20, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Discuss these questions with a partner.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s20-1.png"}], "notes": ""},
+{"id": "s21", "type": "deck", "src": "deck slide 21", "slide": 21, "of": 30, "blocks": [], "pics": [{"file": "deck/l5s1/s21-1.jpg"}], "notes": ""},
+{"id": "s22", "type": "deck", "src": "deck slide 22", "slide": 22, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "What were your favorite subjects at school?", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Who was your favorite teacher? Why?", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "What subjects were you good at?", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Did you prefer primary school, middle school, or high school? Why?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Discuss these questions with a partner.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s23", "type": "deck", "src": "deck slide 23", "slide": 23, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "What languages did those people learn at school?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listen to the interview;", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s24", "type": "deck", "src": "deck slide 24", "slide": 24, "of": 30, "blocks": [], "pics": [{"file": "deck/l5s1/s24-1.png"}], "notes": ""},
+{"id": "s25", "type": "deck", "src": "deck slide 25", "slide": 25, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and read ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s25-1.png"}], "notes": ""},
+{"id": "s26", "type": "deck", "src": "deck slide 26", "slide": 26, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Choose the correct answer.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s26-1.png"}], "notes": ""},
+{"id": "s27", "type": "deck", "src": "deck slide 27", "slide": 27, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and read the examples", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s27-1.png"}], "notes": ""},
+{"id": "s28", "type": "deck", "src": "deck slide 28", "slide": 28, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Some people like English      ( General )", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Some of the students in my school like English      ( Specific )", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Some of his classes are canceled .                            ( Specific)", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Explanation", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s29", "type": "deck", "src": "deck slide 29", "slide": 29, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "MAKE TRUE STATEMENTS:", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s29-1.png"}], "notes": ""},
+{"id": "s30", "type": "deck", "src": "deck slide 30", "slide": 30, "of": 30, "blocks": [], "pics": [{"file": "deck/l5s1/s30-1.png"}], "notes": ""}
 ];
 
 window.PRACTICE = {

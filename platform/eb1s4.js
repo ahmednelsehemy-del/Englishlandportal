@@ -15,276 +15,39 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 
 /* ---------- 1. THE LECTURE ---------- */
 window.STUDY = [
- { id: 'how', type: 'how', src: 'auth',
- title: { en: 'How this session works', ar: 'كيف تعمل هذه الجلسة' },
- facts: [
- { k: { en: 'Your level', ar: 'مستواك' }, v: { en: 'A1, the first step', ar: 'A1، أول خطوة' } },
- { k: { en: 'This session', ar: 'هذه الجلسة' }, v: { en: 'Your personal information: name, phone number, email address', ar: 'بياناتك: الاسم، ورقم التليفون، والإيميل' } },
- { k: { en: 'The words', ar: 'الكلمات' }, v: { en: 'Phone number, email address, breakfast, lunch, cheese, chicken', ar: 'رقم التليفون، الإيميل، الفطار، الغدا، جبنة، فراخ' } },
- { k: { en: 'To finish', ar: 'لتنهي' }, v: { en: 'Do every part in order. Say every English sentence out loud.', ar: 'أنجز كل جزء بالترتيب. قُل كل جملة إنجليزية بصوت عالٍ.' } },
- { k: { en: 'The order', ar: 'الترتيب' }, v: { en: 'Lecture, grammar, words, listening, reading, writing, speaking, shadowing, preparation', ar: 'الشرح، ثم القواعد، ثم الكلمات، ثم الاستماع، ثم القراءة، ثم الكتابة، ثم التحدث، ثم التقليد، ثم التحضير' } }
- ],
- rulesTitle: { en: 'Three things to remember', ar: 'ثلاثة أشياء تذكّرها' },
- rules: [
- { en: 'You do not need to understand every word. Understand the sentence.', ar: 'لست مضطراً لفهم كل كلمة. افهم الجملة.' },
- { en: 'Every answer shows the reason after you choose, in Arabic.', ar: 'كل إجابة تُظهر السبب بعد اختيارك، بالعربية.' },
- { en: 'Nothing here is timed. Take the time you need.', ar: 'لا شيء هنا محدد بوقت. خُذ وقتك.' }
- ] },
-
- { id: 'numbers', type: 'clip', src: 'session',
- title: { en: 'Listen: numbers and email addresses', ar: 'استمع: الأرقام والإيميلات' },
- lead: { en: 'The recording. Three people give a passport number, an ID number, a phone number and an email address.', ar: 'التسجيل، تمرين B. ثلاثة أشخاص يعطون رقم باسبور، ورقم هوية، ورقم تليفون، وإيميل.' },
- audio: 'eb1s4-ex1b.mp3',
- lines: [
- { en: 'My passport number is 649-321-508.', ar: 'رقم الباسبور بتاعي 649-321-508.' },
- { en: 'My ID number is 259-62-1883.', ar: 'رقم الهوية بتاعي 259-62-1883.' },
- { en: 'My cell phone number is 216-555-7708.', ar: 'رقم الموبايل بتاعي 216-555-7708.' },
- { en: 'My email address is dsmith6@cup.org.', ar: 'إيميلي هو dsmith6@cup.org.' },
- { en: '216-555-7708 is said: two-one-six, five-five-five, seven-seven-oh-eight.', ar: 'الرقم بيتقال: تو-وَن-سِكس، فايف-فايف-فايف، سِفِن-سِفِن-زيرو-إيت.' },
- { en: 'dsmith6@cup.org is said: d-smith-six-at-c-u-p-dot-org.', ar: 'الإيميل بيتقال: دي-سميث-سِكس-آت-سي-يو-بي-دوت-أورج.' }
- ] },
-
- { id: 'personal', type: 'phrases', src: 'session',
- title: { en: 'The questions about you', ar: 'الأسئلة عنك' },
- lead: { en: 'Five questions. Tap each one to hear it, then answer it about yourself.', ar: 'خمسة أسئلة المس كل واحد لتسمعه، ثم جاوب عليه عن نفسك.' },
- items: [
- { en: 'What\'s your name?', ar: 'اسمك إيه؟' },
- { en: 'What\'s your last name?', ar: 'اسم عائلتك إيه؟' },
- { en: 'What\'s your phone number?', ar: 'رقم تليفونك إيه؟' },
- { en: 'What\'s your email address?', ar: 'إيميلك إيه؟' },
- { en: 'What\'s your ID number?', ar: 'رقم هويتك إيه؟' },
- { en: 'It\'s …', ar: 'هو … (للرد على رقم أو إيميل)' }
- ] },
-
- { id: 'gym', type: 'clip', src: 'session',
- title: { en: 'Listen: at the gym', ar: 'استمع: في الجيم' },
- lead: { en: 'The recording. Victor Lopez wants a day pass, and the receptionist writes down his name, phone number and email address.', ar: 'التسجيل، تمرين 2A. فيكتور لوبيز عايز تذكرة يوم، والموظفة تكتب اسمه ورقمه وإيمه.' },
- audio: 'eb1s4-gym.mp3',
- lines: [
- { en: 'Hi! Are you a member?', ar: 'أهلاً! أنت عضو؟' },
- { en: 'No, I\'m just here for the day.', ar: 'لا، أنا هنا النهاردة بس.' },
- { en: 'OK. So, what\'s your name, please?', ar: 'حسناً. اسمك إيه من فضلك؟' },
- { en: 'Victor Lopez.', ar: 'فيكتور لوبيز.' },
- { en: 'And what\'s your phone number?', ar: 'ورقم تليفونك؟' },
- { en: 'It\'s 646-555-3048.', ar: 'هو 646-555-3048.' },
- { en: 'And your email address?', ar: 'وإيميلك؟' },
- { en: 'Um … it\'s vlopez6@cup.org.', ar: 'امم … هو vlopez6@cup.org.' },
- { en: 'OK. So it\'s $10 for today. Here\'s your pass.', ar: 'حسناً. يبقى عشرة دولار لليوم. اتفضل التذكرة.' },
- { en: 'Thanks.', ar: 'شكراً.' }
- ] },
-
- { id: 'form', type: 'grammar', src: 'session',
- title: { en: 'Grammar: It\'s, and the be verb', ar: 'القواعد: It\'s وفعل be' },
- lead: { en: 'A phone number and an email address take It\'s. Then the be verb with I, you, we. Read each pair out loud twice.', ar: 'رقم التليفون والإيميل بنرد عليهم بـ It\'s. وبعدين فعل be مع I وyou وwe. اقرأ كل زوج بصوت عالٍ مرتين.' },
- rows: [
- { q: 'What\'s your phone number?', a: 'It\'s 646-555-3048.' },
- { q: 'What\'s your email address?', a: 'It\'s vlopez6@cup.org.' },
- { q: 'Are you a member?', a: 'No, I\'m not.' },
- { q: 'Are you here for an English class?', a: 'Yes, I am.' },
- { q: 'Are we in the same class?', a: 'No, we aren\'t.' }
- ],
- rules: [
- { en: 'What\'s = What is. The answer starts with It\'s = It is.', ar: 'What\'s معناها What is. والجواب يبدأ بـ It\'s يعني It is.' },
- { en: 'I am, I\'m not, Am I? — you and we take are.', ar: 'I am و I\'m not والسؤال Am I؟ — وyou وwe يأخذان are.' },
- { en: 'In a negative short answer we use the contraction: No, I\'m not. No, we aren\'t.', ar: 'في الإجابة القصيرة المنفية نستخدم الاختصار: No, I\'m not. و No, we aren\'t.' },
- { en: 'In a phone number we say each digit on its own, and 0 is "oh".', ar: 'في رقم التليفون نقول كل رقم لوحده، والصفر بنقوله "oh".' }
- ] },
-
- { id: 'match', type: 'phrases', src: 'session',
- title: { en: 'How are you doing?', ar: 'How are you doing؟' },
- lead: { en: 'Five answers to learn by heart.', ar: 'من درس D في الجلسة. خمس إجابات تتحفظ.' },
- items: [
- { en: 'How are you doing?', ar: 'إيه أخبارك؟' },
- { en: 'Pretty good.', ar: 'كويس جداً.' },
- { en: 'How about you?', ar: 'وأنت إيه أخبارك؟' },
- { en: 'Concert', ar: 'حفلة موسيقية' },
- { en: 'Vacation', ar: 'إجازة' },
- { en: 'On business', ar: 'في شغل (سفر عمل)' }
- ] },
-
- { id: 'game', type: 'phrases', src: 'session',
- title: { en: 'The questions game', ar: 'لعبة الأسئلة' },
- lead: { en: 'Eight questions team game. Ask one, answer it, then pass the question on.', ar: 'تمانية أسئلة من لعبة الفرق في الجلسة. اسأل واحداً، أجب، ثم مرّر السؤال.' },
- items: [
- { en: 'Tell me about your family.', ar: 'احكي لي عن عيلتك.' },
- { en: 'What\'s your favorite food?', ar: 'أكلتك المفضلة إيه؟' },
- { en: 'Who is your best friend?', ar: 'مين أعز صاحب ليك؟' },
- { en: 'What\'s your favorite country?', ar: 'بلدك المفضلة إيه؟' },
- { en: 'What do you have for breakfast?', ar: 'بتفطر إيه؟' },
- { en: 'What do you have for lunch?', ar: 'بتتغدّى إيه؟' },
- { en: 'Do you have any pets?', ar: 'عندك حيوانات أليفة؟' },
- { en: 'Who is your favorite family member?', ar: 'مين أحب حد في عيلتك؟' }
- ] },
-
- {
- "id": "matchgame",
- "type": "game",
- "src": "session",
- "title": {
- "en": "Game: the matching exercise",
- "ar": "لعبة: تمرين التوصيل من الجلسة"
- },
- "lead": {
- "en": "The Match! exercise on. Five of its own pairs, and you choose the meaning of each one.",
- "ar": "تمرين التوصيل Match! من في الجلسة، بيتلعب هنا. خمس أزواج من التمرين نفسه، وانت تختار معنى كل واحد."
- },
- "rules": {
- "en": "Choose the meaning for each phrase, then check. One point for each right answer.",
- "ar": "اختار معنى كل عبارة، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
- },
- "qs": [
- {
- "q": "In the exercise, \"Concert\" means.",
- "o": [
- "a party with music",
- "a holiday",
- "very good",
- "how are you?"
- ],
- "a": 0,
- "why": {
- "en": "This session matches concert with a party with music.",
- "ar": "الجلسة بيوصّل concert بـ a party with music."
- }
- },
- {
- "q": "\"Pretty good\" means.",
- "o": [
- "a party with music",
- "very good",
- "a holiday",
- "and you?"
- ],
- "a": 1,
- "why": {
- "en": "This session matches pretty good with very good.",
- "ar": "الجلسة بيوصّل pretty good بـ very good."
- }
- },
- {
- "q": "\"How about you?\" means.",
- "o": [
- "a holiday",
- "very good",
- "and you?",
- "a party with music"
- ],
- "a": 2,
- "why": {
- "en": "How about you? is and you?",
- "ar": "How about you? معناها and you?."
- }
- },
- {
- "q": "\"Vacation\" means.",
- "o": [
- "a party with music",
- "and you?",
- "very good",
- "a holiday"
- ],
- "a": 3,
- "why": {
- "en": "Vacation is a holiday.",
- "ar": "vacation معناها holiday."
- }
- },
- {
- "q": "\"How are you doing?\" means.",
- "o": [
- "How are you?",
- "And you?",
- "Very good",
- "Goodbye"
- ],
- "a": 0,
- "why": {
- "en": "How are you doing? is another way to say how are you?",
- "ar": "How are you doing? طريقة تانية لقول how are you?."
- }
- }
- ]
- },
- {
- "id": "boxesrp",
- "type": "roleplay",
- "src": "session",
- "title": {
- "en": "Role-play: the questions game",
- "ar": "تمثيل: لعبة الأسئلة"
- },
- "lead": {
- "en": "This session opens with a team game: answer the questions to get points. Done here, one of you asks and keeps the points, the other answers, then swap. The questions are all here.",
- "ar": "الجلسة بيفتح بلعبة فرق: جاوب الأسئلة وخد نقاط. بتتعمل هنا: واحد يسأل ويحسب النقاط، والتاني يجاوب، وبعدين اتبادلوا. الأسئلة من قائمة الجلسة نفسها."
- },
- "rules": {
- "en": "English only. A full sentence is a point; one word is not. Tick each question you have asked or answered, then swap roles.",
- "ar": "إنجليزي بس. الجملة الكاملة بنقطة، والكلمة الواحدة لأ. علّم على كل سؤال سألته أو جاوبته، وبعدين اتبادلوا الأدوار."
- },
- "done": {
- "en": "Both roles done",
- "ar": "الدورين خلصوا"
- },
- "hint": {
- "en": "Tick each question as you do it",
- "ar": "علّم على كل سؤال بعد ما تعمله"
- },
- "roles": [
- {
- "role": "A: you ask",
- "brief": "Ask the questions, one at a time.",
- "tasks": [
- "Ask: What's your name?",
- "Ask: Where are you from?",
- "Ask: Tell me about your family.",
- "Ask: What's your favourite food?",
- "Ask: Who is your best friend?",
- "Ask: What's your favourite country?",
- "Ask: What do you have for breakfast?",
- "Ask: Do you have any pets?"
- ],
- "phrases": [
- "What's your name?",
- "Tell me about your family.",
- "What's your favourite country?"
- ]
- },
- {
- "role": "B: you answer",
- "brief": "Answer every question in a full sentence.",
- "tasks": [
- "Answer: My name is.",
- "Answer: I am from.",
- "Answer: My family is.",
- "Answer: My favourite food is.",
- "Answer: My best friend is.",
- "Answer: My favourite country is.",
- "Answer: I have. for breakfast.",
- "Answer: Yes, I have a. / No, I don't have any pets.",
- "Then swap roles and take the questions."
- ],
- "phrases": [
- "My name is.",
- "I am from.",
- "My favourite food is."
- ]
- }
- ]
- },
-
- { id: 'today', type: 'how', src: 'auth',
- title: { en: 'What you will do today', ar: 'ما ستفعله اليوم' },
- facts: [
- { k: { en: 'First', ar: 'أولاً' }, v: { en: 'Read the numbers, the questions about you, the gym conversation and the form.', ar: 'اقرأ الأرقام، والأسئلة عنك، ومحادثة الجيم، والاستمارة.' } },
- { k: { en: 'Then', ar: 'ثم' }, v: { en: 'Eight grammar questions and eight word questions, with the reason after each answer.', ar: 'تمانية أسئلة قواعد وتمانية أسئلة كلمات، مع السبب بعد كل إجابة.' } },
- { k: { en: 'After that', ar: 'بعد ذلك' }, v: { en: 'A new conversation at a clinic desk, then a short text about a phone number.', ar: 'محادثة جديدة عند مكتب عيادة، ثم نص قصير عن رقم تليفون.' } },
- { k: { en: 'To finish', ar: 'لتنهي' }, v: { en: 'Five sentences of writing, five spoken answers, eight shadowing lines, the preparation.', ar: 'خمس جمل كتابة، وخمس إجابات منطوقة، وتمانية أسطر تقليد، ثم التحضير.' } }
- ],
- rulesTitle: { en: 'Before you start', ar: 'قبل أن تبدأ' },
- rules: [
- { en: 'Read the Arabic first, then the English.', ar: 'اقرأ العربية أولاً، ثم الإنجليزية.' },
- { en: 'If an answer is wrong, read the reason, then try the next one.', ar: 'إذا كانت الإجابة خطأ، اقرأ السبب، ثم تابع.' }
- ] }
+{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Welcome to English land", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Session4", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s01-1.jpg"}], "notes": ""},
+{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Let’s play a quick game!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1- Make two or three teams.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "2-Answer the questions to reveal the boxes and get points.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "What’s your name?", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Where are you from?", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Tell me about your family.", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Your favourite food?", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Your best friend?", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What’s your favourite country?", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Three things you are afraid of?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What do you have for breakfast?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What time do you have breakfast?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What do you have for lunch?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What time do you eat lunch", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What’s for dinner tonight?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What time do you eat dinner?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Do you like action movies?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What’s your crush’s name?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Are you married, or single?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "How many kids do you have?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Who is your favourite family member?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Do you have any pets?", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "How do you go to work?", "b": false, "i": false}], "size": 28.0, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s03-1.png"}, {"file": "deck/eb1s4/s03-9.png"}, {"file": "deck/eb1s4/s03-3.png"}, {"file": "deck/eb1s4/s03-16.png"}, {"file": "deck/eb1s4/s03-17.png"}, {"file": "deck/eb1s4/s03-11.png"}, {"file": "deck/eb1s4/s03-8.png"}, {"file": "deck/eb1s4/s03-18.png"}, {"file": "deck/eb1s4/s03-7.png"}, {"file": "deck/eb1s4/s03-19.png"}, {"file": "deck/eb1s4/s03-20.png"}, {"file": "deck/eb1s4/s03-5.png"}, {"file": "deck/eb1s4/s03-10.png"}, {"file": "deck/eb1s4/s03-2.png"}, {"file": "deck/eb1s4/s03-15.png"}, {"file": "deck/eb1s4/s03-4.png"}, {"file": "deck/eb1s4/s03-12.png"}, {"file": "deck/eb1s4/s03-14.png"}, {"file": "deck/eb1s4/s03-6.png"}, {"file": "deck/eb1s4/s03-13.png"}], "notes": ""},
+{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Let’s check the workbook together", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s04-1.png"}], "notes": ""},
+{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 33, "blocks": [], "pics": [{"file": "deck/eb1s4/s05-1.png"}], "notes": ""},
+{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 33, "blocks": [], "pics": [{"file": "deck/eb1s4/s06-1.png"}], "notes": ""},
+{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Hi   ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "How are you?", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Nice to meet you    ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "I’m fine", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s07-1.png"}, {"file": "deck/eb1s4/s07-2.png"}], "notes": ""},
+{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Have a good evening", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Good night    ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "See you   ", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s08-1.png"}, {"file": "deck/eb1s4/s08-2.png"}], "notes": ""},
+{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "How", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Good", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "How are you?", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Have  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "You     ", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s09-1.png"}], "notes": ""},
+{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Workbook – ", "b": false, "i": false}, {"t": "page 47", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "l", "b": true, "i": false}, {"t": "ast   ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "f", "b": true, "i": false}, {"t": "irst ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "s", "b": true, "i": false}, {"t": "pell ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Mrs", "b": true, "i": false}, {"t": "  ", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s10-1.png"}], "notes": ""},
+{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Ahmed", "b": true, "i": false}, {"t": "                           ", "b": false, "i": false}, {"t": "Nazeeh", "b": true, "i": false}, {"t": "         ", "b": false, "i": false}, {"t": "Elsehemy", "b": true, "i": false}, {"t": "       ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "English class", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Level1 ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Ahmed ", "b": true, "i": false}, {"t": "Sehemy", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s11-1.png"}], "notes": ""},
+{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Workbook – ", "b": false, "i": false}, {"t": "page 48", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "am", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "are  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Am  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "are", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "a", "b": true, "i": false}, {"t": "re   ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Are", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": " am", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "a", "b": true, "i": false}, {"t": "re    ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "a", "b": true, "i": false}, {"t": "re  ", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s12-1.png"}], "notes": ""},
+{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "WORKBOOK – ", "b": false, "i": false}, {"t": "PAGE 48", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Are   ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "y", "b": true, "i": false}, {"t": "ou    ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "I’m    ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "n", "b": true, "i": false}, {"t": "ot  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Are ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "y", "b": true, "i": false}, {"t": "ou ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "I  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "a", "b": true, "i": false}, {"t": "m ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Are ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "e ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "e ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "a", "b": true, "i": false}, {"t": "re  ", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s13-1.png"}], "notes": ""},
+{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Answer the questions, then discuss.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s14-1.png"}], "notes": ""},
+{"id": "s15", "type": "deck", "src": "deck slide 15", "slide": 15, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Introduce yourself to the class in two minutes.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Time for presentation!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s16", "type": "deck", "src": "deck slide 16", "slide": 16, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Let’s play a game: ", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Say these numbers faster than others. ", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "45                     ", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "77", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "22 ", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "16", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "98 ", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "43", "b": false, "i": false}], "size": 18.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Lesson c: personal information", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s17", "type": "deck", "src": "deck slide 17", "slide": 17, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- My ", "b": false, "i": false}, {"t": "……………………….. number is………………………………….", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "2- My ", "b": false, "i": false}, {"t": "…………………………. Number is ……………………………..", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "3- My ", "b": false, "i": false}, {"t": "……………………………. Number is …………………………...", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "4- My ", "b": false, "i": false}, {"t": "--------------------------- address is ------------------------", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listen and complete.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s18", "type": "deck", "src": "deck slide 18", "slide": 18, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "LISTEN AGAIN, THEN PRACTICE. \t    Page 6", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s18-1.png"}], "notes": ""},
+{"id": "s19", "type": "deck", "src": "deck slide 19", "slide": 19, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "How many people are there?", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "    2  people", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Who are they?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "A customer and a receptionist.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Where are they?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "At the gym.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listen to the conversation.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s20", "type": "deck", "src": "deck slide 20", "slide": 20, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- Is ", "b": false, "i": true}, {"t": "the man a ", "b": false, "i": true}, {"t": "member at the gym?", "b": false, "i": true}], "size": 32.0, "hangs": false}, {"runs": [{"t": "NO", "b": false, "i": true}], "size": 24.0, "hangs": false}, {"runs": [{"t": "What’s his name", "b": false, "i": true}, {"t": "?", "b": false, "i": true}], "size": 32.0, "hangs": false}, {"runs": [{"t": "Victor Lopez", "b": false, "i": true}], "size": 26.0, "hangs": false}, {"runs": [{"t": "What’s his phone number", "b": false, "i": true}, {"t": "?", "b": false, "i": true}], "size": 32.0, "hangs": false}, {"runs": [{"t": "646-555-3048", "b": false, "i": true}], "size": 24.0, "hangs": false}, {"runs": [{"t": "What’s his email address", "b": false, "i": true}, {"t": "?", "b": false, "i": true}], "size": 32.0, "hangs": false}, {"runs": [{"t": "Vloqez6@cup.org", "b": false, "i": true}], "size": 26.0, "hangs": false}, {"runs": [{"t": "How much is the day", "b": false, "i": true}, {"t": "?", "b": false, "i": true}], "size": 32.0, "hangs": false}, {"runs": [{"t": "10 dollars", "b": false, "i": true}], "size": 26.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listen to the conversation and answer the questions.", "b": false, "i": false}], "size": 20.0, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s21", "type": "deck", "src": "deck slide 21", "slide": 21, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and read, then practice   ", "b": false, "i": false}, {"t": "(page 6)", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s21-1.png"}], "notes": ""},
+{"id": "s22", "type": "deck", "src": "deck slide 22", "slide": 22, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Page 6", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "y", "b": true, "i": false}, {"t": "our e-mail address?", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "It’s   ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "p", "b": true, "i": false}, {"t": "hone number ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "It’s ", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s22-1.png"}], "notes": ""},
+{"id": "s23", "type": "deck", "src": "deck slide 23", "slide": 23, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen to the examples, notice the form.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s23-1.png"}], "notes": ""},
+{"id": "s24", "type": "deck", "src": "deck slide 24", "slide": 24, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "PAGE 7", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s24-1.png"}], "notes": ""},
+{"id": "s25", "type": "deck", "src": "deck slide 25", "slide": 25, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- What’s your name?", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "2- What’s your last name?", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "3- What’s your phone number?", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "4- What’s your Email address?", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "5- What’s your ID number?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Practice the questions with a partner:", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s26", "type": "deck", "src": "deck slide 26", "slide": 26, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen, and complete the cards. ", "b": false, "i": false}, {"t": "(page 7)", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s26-1.png"}], "notes": ""},
+{"id": "s27", "type": "deck", "src": "deck slide 27", "slide": 27, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Ask your partner to complete the card ", "b": false, "i": false}, {"t": "page 7", "b": false, "i": false}, {"t": ".", "b": false, "i": false}], "size": 24.0, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s27-1.png"}], "notes": ""},
+{"id": "s28", "type": "deck", "src": "deck slide 28", "slide": 28, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Take a ten-minute break, guys <3 ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s4/s28-1.jpg"}], "notes": ""},
+{"id": "s29", "type": "deck", "src": "deck slide 29", "slide": 29, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Lesson D      Match!     ", "b": false, "i": false}, {"t": "(page 8)", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "c", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1- How ", "b": false, "i": false}, {"t": "are you doing? ", "b": false, "i": false}, {"t": "                                     a)  party ", "b": false, "i": false}, {"t": "with ", "b": false, "i": false}, {"t": "music     ", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "2- Pretty ", "b": false, "i": false}, {"t": "good ", "b": false, "i": false}, {"t": "                                                   b)  And you?                         ", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "3- Concert                                                         c) How are you? ", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "4- How ", "b": false, "i": false}, {"t": "about you? ", "b": false, "i": false}, {"t": "\t\t\t", "b": false, "i": false}, {"t": "  ", "b": false, "i": false}, {"t": " ", "b": false, "i": false}, {"t": "d", "b": false, "i": false}, {"t": ") Holiday", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "5-Vacation\t\t\t\t   e)  Very good.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "e ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "a ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "b ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "5", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "d ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s30", "type": "deck", "src": "deck slide 30", "slide": 30, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "How many people are there?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "Are they friends or meeting for the first time?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "Where are they?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listen to the conversation", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s31", "type": "deck", "src": "deck slide 31", "slide": 31, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": " Choose the correct answer:", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "1- It’s ", "b": false, "i": true}, {"t": "a ", "b": false, "i": true}, {"t": "(bad day – beautiful ", "b": false, "i": true}, {"t": "day – normal day)", "b": false, "i": true}], "size": 24.0, "hangs": false}, {"runs": [{"t": "2- Adam ", "b": false, "i": true}, {"t": "is ", "b": false, "i": true}, {"t": "(a Student – on ", "b": false, "i": true}, {"t": "vacation – on business)", "b": false, "i": true}], "size": 24.0, "hangs": false}, {"runs": [{"t": "3- Alicia ", "b": false, "i": true}, {"t": "is ", "b": false, "i": true}, {"t": "(a student – ", "b": false, "i": true}, {"t": "on vacation – on business)", "b": false, "i": true}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listen again! ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s32", "type": "deck", "src": "deck slide 32", "slide": 32, "of": 33, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Tasks at home ", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Day1- ", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Workbook pages (", "b": false, "i": false}, {"t": " ", "b": false, "i": false}, {"t": "49 - ", "b": false, "i": false}, {"t": "50 ", "b": false, "i": false}, {"t": ")", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Watch this video about verb to ", "b": false, "i": false}, {"t": "be  ", "b": false, "i": false}, {"t": "https://", "b": false, "i": false}, {"t": "www.youtube.com/watch?v=5kjCcBsBzUs", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Prepare a presentation about your hobbies.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Day2- ", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Workbook pages ( 51 – 52 )", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Watch this video ", "b": false, "i": false}, {"t": "about hobbies. ", "b": false, "i": false}, {"t": "https://", "b": false, "i": false}, {"t": "www.youtube.com/watch?v=IicUQ6xudZk", "b": false, "i": false}, {"t": " ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s33", "type": "deck", "src": "deck slide 33", "slide": 33, "of": 33, "blocks": [], "pics": [{"file": "deck/eb1s4/s33-1.png"}], "notes": ""}
 ];
 
 /* ---------- 2. PRACTICE ---------- */

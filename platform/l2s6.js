@@ -37,133 +37,30 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 
 /* ---------- 1. STUDY (the lecture) ---------- */
 window.STUDY = [
- { id: 'warm', type: 'class', src: 'session',
- title: { en: 'Warm-up: what are you doing?', ar: 'التحضير: ماذا تفعل الآن؟' },
- lead: { en: 'We start with these questions in class, in pairs, then we play a game. Answer about now and about these days, so use the present continuous: be + verb-ing. Use the simple present only for always and usually.', ar: 'نبدأ بهذه الأسئلة في الحصة في أزواج، ثم نلعب لعبة. أجب عن الآن وعن هذه الأيام، فاستخدم المضارع المستمر: be + الفعل مع ing. واستخدم المضارع البسيط فقط مع always وusually.' },
- ask: [
- 'What are you doing right now, this minute?',
- 'What are you doing this weekend?',
- 'What is the weather like today, and is it usually like this in this season?',
- 'What do you usually do on a weekend, and what are you doing differently this one?',
- 'You are at the beach and it is hot and humid. What are you doing, and what are the people around you doing?'
- ],
- tell: ['Tell the class one thing your partner is doing this weekend.'],
- linkLabel: { en: 'Open the game', ar: 'افتح اللعبة' } },
-
- { id: 'places', type: 'phrases', src: 'session-t',
- title: { en: 'Homework check: places around you', ar: 'مراجعة الواجب: أماكن حوالي' },
- lead: { en: 'These are the twelve words from the box. Say each one with a, an or some, and say what you can see in your own street.', ar: ' من النص، دي الكلمات الاثنتا عشرة من الصندوق، منقولة قول كل واحدة بـ a أو an أو some، وقول شايف إيه في شارعك.' },
- items: [
- { en: 'apartment buildings', ar: 'عمارات سكنية', ex: 'some apartment buildings' },
- { en: 'fast-food places', ar: 'مطاعم وجبات سريعة', ex: 'some fast-food places' },
- { en: 'a museum', ar: 'متحف', ex: 'a museum' },
- { en: 'a park', ar: 'حديقة', ex: 'a park' },
- { en: 'restaurants', ar: 'مطاعم', ex: 'some restaurants' },
- { en: 'a supermarket', ar: 'سوق كبير', ex: 'a supermarket' },
- { en: 'a club', ar: 'نادٍ', ex: 'a club' },
- { en: 'a movie theater', ar: 'سينما', ex: 'a movie theater' },
- { en: 'an outdoor cafe', ar: 'مقهى مفتوح', ex: 'an outdoor cafe' },
- { en: 'a post office', ar: 'مكتب بريد', ex: 'a post office' },
- { en: 'stores', ar: 'متاجر', ex: 'some stores' },
- { en: 'a swimming pool', ar: 'مسبح', ex: 'a swimming pool' }
- ] },
-
- { id: 'kayo', type: 'pics', src: 'session-t',
- title: { en: 'Kayo\'s day: write the times', ar: 'يوم كايو: اكتب الأوقات' },
- lead: { en: 'Exercise B. Read about Kayo\'s day and write each time in numbers. The answers: her bus comes at 7:55, she gets home at 9:15, she gets up at 6:25, she goes for lunch at 12:00, she starts work at 8:45, she meets her brother at 5:35, she eats breakfast at 7:20, she leaves work at 5:10, and she goes to bed at 10:30.', ar: 'التمرين B. اقرأ عن يوم كايو واكتب كل وقت بالأرقام. الإجابات من الكلمات في النص: الباص 7:55، تعود للبيت 9:15، تستيقظ 6:25، الغداء 12:00، تبدأ العمل 8:45، تقابل أخوها 5:35، الفطور 7:20، تترك العمل 5:10، وتنام 10:30.' },
- figs: [
- { img: 'img-s6-image7.jpg',
- cap: { en: 'Exercise B: nine sentences with the time in words.', ar: 'التمرين B: تسع جمل والوقت مكتوب بالكلمات.' } }
- ], },
-
- { id: 'weather', type: 'pics', src: 'session',
- title: { en: 'Seasons and weather', ar: 'الفصول والطقس' },
- lead: { en: 'Look at the six pictures and match them to the seasons: spring, summer, fall, winter, the rainy season and the dry season. Read from the pictures: 1 summer, 2 spring, 3 the rainy season, 4 fall, 5 winter, 6 the dry season. The weather words: It is hot and humid. It is warm and sunny. It is cool. It is often cloudy. It rains. It snows.', ar: 'انظر إلى الصور الست وطابقها مع الفصول: الربيع والصيف والخريف والشتاء وموسم الأمطار وموسم الجفاف. من الصور: 1 الصيف، 2 الربيع، 3 موسم الأمطار، 4 الخريف، 5 الشتاء، 6 موسم الجفاف. كلمات الطقس الجو حار ورطب، دافئ ومشمس، بارد قليلاً، غالباً غائم، تمطر، تثلج.' },
- figs: [
- { img: 'img-s6-image13.jpg',
- cap: { en: 'Six pictures and the weather words.', ar: 'ست صور وكلمات الطقس، من الجلسة.' } }
- ], },
-
- { id: 'voicemail', type: 'pics', src: 'session',
- title: { en: 'Anita\'s voicemail', ar: 'رسائل أنيتا الصوتية' },
- lead: { en: 'It is 2:30 p.m. on Saturday. Anita is at work in San Francisco. She usually relaxes on Saturdays, but she is working this weekend. Right now she is taking a break and listening to her voicemail, and all her friends are having fun: Yoko is skiing at a ski resort in Lake Tahoe and it is snowing there, Bill and Marcos are at the beach in Santa Cruz and they are not swimming because it is too cold and cloudy, and Nathan is in San Jose watching Katie and Rob play tennis in the sun.', ar: 'الساعة 2:30 بعد الظهر يوم السبت. أنيتا في العمل في سان فرانسيسكو. عادة تستريح السبت، لكنها تعمل هذا الأسبوع. الآن تأخذ استراحة وتسمع رسائلها، وكل أصدقائها يستمتعون: يوكو تتزلج في منتجع في بحيرة تاهو والثلج ينزل هناك، وبيل وماركوس على الشاطئ في سانتا كروز ولا يسبحان لأن الجو بارد وغائم، وناثان في سان خوسيه يشاهد كاتي وروب يلعبان التنس في الشمس.' },
- figs: [
- { img: 'img-s6-image15.jpg',
- cap: { en: 'The page with the four voicemails.', ar: 'الرسائل الأربع.' } }
- ], },
-
- { id: 'anita', type: 'pics', src: 'session-t',
- title: { en: 'What are Anita and her friends doing?', ar: 'ماذا تفعل أنيتا وأصدقاؤها؟' },
- lead: { en: 'Exercise C. Circle the correct words. The answers: 1 she is working, 2 I am skiing, 3 we are not, 4 They are playing tennis. Notice that each answer is about now, so it is the present continuous, not the simple present.', ar: 'التمرين C. ضع دائرة حول الكلمات الصحيحة. الإجابات: 1 she is working، 2 I am skiing، 3 we are not، 4 They are playing tennis. لاحظ أن كل إجابة عن الآن، فهي المضارع المستمر لا البسيط.' },
- figs: [
- { img: 'img-s6-image16.jpg',
- cap: { en: 'Exercise C, four sentences from the voicemails.', ar: 'التمرين C، أربع جمل من الرسائل.' } }
- ], },
-
- { id: 'grammar', type: 'grammar', src: 'session-t',
- title: { en: 'Grammar: the present continuous', ar: 'القواعد: المضارع المستمر' },
- lead: { en: 'Use the present continuous for something happening right now or today: be + verb-ing. I am calling from home. She is working this weekend. They are not swimming.', ar: 'استخدم المضارع المستمر لشيء يحدث الآن أو اليوم: be + الفعل مع ing. I am calling from home. She is working this weekend. They are not swimming.' },
- rows: [
- { q: 'I am working from home today.', a: 'I am, or I\'m, plus the verb with -ing.' },
- { q: 'She is having lunch with a friend.', a: 'She is, or she\'s, plus having. Have drops the e: having.' },
- { q: 'They are playing tennis.', a: 'They are, or they\'re, plus playing.' },
- { q: 'He is not working. / He isn\'t working.', a: 'The negative adds not after be. The short form is isn\'t.' },
- { q: 'We are not swimming. / We aren\'t swimming.', a: 'Plural negative: are not, or aren\'t.' },
- { q: 'It is raining right now.', a: 'Weather takes it is: it is raining, it is snowing.' },
- { q: 'Swim becomes swimming.', a: 'One short vowel and one consonant: double the consonant. Run becomes running.' },
- { q: 'Have becomes having.', a: 'A verb ending in e drops the e before -ing.' }
- ],
- rules: [
- { en: 'The present continuous is be + verb-ing: I am watching, she is working, they are playing.', ar: 'المضارع المستمر هو be + الفعل مع ing: I am watching، she is working، they are playing.' },
- { en: 'The negative is not after be: I am not working, she is not working, or the short forms I\'m not, isn\'t, aren\'t.', ar: 'النفي بـ not بعد be: I am not working، she is not working، أو الصيغ القصيرة I\'m not وisn\'t وaren\'t.' },
- { en: 'Use it for now and for these days. Use the simple present for always and usually.', ar: 'استخدمه للآن ولهذه الأيام، والمضارع البسيط لـ always وusually.' }
- ], },
-
- { id: 'gpage', type: 'pics', src: 'session',
- title: { en: 'The grammar page in the reading', ar: 'قاعدة القواعد في النص' },
- lead: { en: 'The same table in the reading: the subject and be, then the verb with -ing, then the rest of the sentence. Read one line aloud, then change the person and say it again.', ar: 'الجدول نفسه في النص: الفاعل وbe، ثم الفعل مع ing، ثم بقية الجملة. اقرأ سطراً بصوت عالٍ، ثم غيّر الشخص وقلها مرة أخرى.' },
- figs: [
- { img: 'img-s6-image17.jpg',
- cap: { en: 'Present continuous statements, the spelling box and the contractions note.', ar: 'جمل المضارع المستمر، وصندوق الإملاء، وملاحظة الاختصارات.' } }
- ], },
-
- { id: 'sports', type: 'pics', src: 'session-t',
- title: { en: 'What are they doing? Sports', ar: 'ماذا يفعلون؟ الرياضات' },
- lead: { en: 'Nine sports, all in the present continuous. Playing: basketball, football, volleyball. Doing: aerobics, weight training, karate. Bowling, running, biking. Say what each person is doing, then say what you are doing these days.', ar: 'تسع رياضات، كلها في المضارع المستمر. مع playing: كرة السلة وكرة القدم والكرة الطائرة. ومع doing: التمارين الرياضية والأثقال والكاراتيه. ثم البولينج والجري والدراجات. قل ما يفعله كل شخص، ثم قل ما تفعله أنت هذه الأيام.' },
- figs: [
- { img: 'img-s6-image20.jpg',
- cap: { en: 'Nine pictures: three with playing, three with doing, three with -ing only.', ar: 'تسع صور: ثلاث مع playing، وثلاث مع doing، وثلاث بـ ing فقط.' } }
- ], },
-
- { id: 'perfect', type: 'pics', src: 'session',
- title: { en: 'Talk about it: your perfect day', ar: 'تحدث: يومك المثالي' },
- lead: { en: 'Imagine you are having a perfect day. Answer the four questions: Where are you? What is the weather like? Who are you with? What are you doing? this session\'s model: "On my perfect day, I am at the beach. It is very hot and I am sleeping."', ar: 'تخيل أنك تعيش يوماً مثالياً. أجب عن الأسئلة الأربعة: أين أنت؟ كيف الطقس؟ مع من أنت؟ ماذا تفعل؟ مثال النص: في يومي المثالي أكون على الشاطئ، الجو حار جداً وأنا نائم.' },
- figs: [
- { img: 'img-s6-image19.jpg',
- cap: { en: 'The four questions and the model answer.', ar: 'الأسئلة الأربعة والإجابة النموذجية، من الجلسة.' } }
- ], },
-
- { id: 'carl', type: 'pics', src: 'session',
- title: { en: 'Is Carl studying?', ar: 'هل يدرس كارل؟' },
- lead: { en: 'Carl tells his father he is working very hard this semester, but right now he is watching a baseball game, the Yankees against the Red Sox. Listen to how the present continuous lets him say one thing and do another.', ar: 'كارل يقول لوالده إنه يعمل بجد هذا الفصل، لكنه الآن يشاهد مباراة بيسبول بين اليانكيز وريد سوكس. لاحظ كيف يسمح له المضارع المستمر أن يقول شيئاً ويفعل آخر.' },
- figs: [
- { img: 'img-s6-image21.jpg',
- cap: { en: 'The conversation is in the reading.', ar: 'المحادثة من، مطبوعة في النص.' } }
- ], },
-
- {"id": "g1", "type": "game", "title": {"en": "Game: present simple or present continuous", "ar": "لعبة: المضارع البسيط ولا المستمر"}, "lead": {"en": "The game. This session links to a present simple and present continuous game; these are that game's own sentences, typed and checked on this card.", "ar": "لعبة الجلسة، بتتلعب هنا. الجلسة بيحط لينك لعبة بين المضارع البسيط والمستمر؛ دي جمل اللعبة نفسها، بتتكتب وبتتصحح على الكارت ده."}, "rules": {"en": "Type the missing words, then check. One point for each right answer, and you can play again.", "ar": "اكتب الكلمات الناقصة، وبعدين اعمل تحقق. نقطة لكل إجابة صح، وتقدر تلعب تاني."}, "qs": [{"q": "She ______ (not/cook) fish for dinner today.", "a": "isn't cooking", "why": {"en": "Today and right now take the continuous: isn't cooking.", "ar": "today ودلوقتي بياخدوا المستمر: isn't cooking."}}, {"q": "Tina ______ (usually/wear) a dress to school.", "a": "usually wears", "why": {"en": "Usually is a habit, so the simple present: usually wears.", "ar": "usually عادة، فالمضارع البسيط: usually wears."}}, {"q": "My mum ______ (often/clean) the house on Saturdays.", "a": "often cleans", "why": {"en": "Often is a habit, so the simple present: often cleans.", "ar": "often عادة، فالمضارع البسيط: often cleans."}}]},
- { id: 'home', type: 'home', src: 'session',
- title: { en: 'Tasks at home', ar: 'مهام المنزل' },
- days: [
- { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
- { en: 'Words: every word in the words part, say each one with a, an or some.', ar: 'كلمات: كل كلمة في جزء الكلمات، قول كل واحدة بـ a أو an أو some.' },
- { en: "Grammar: write six sentences about what people around you are doing right now, then check them in the grammar part.", ar: "قواعد: اكتب ست جمل عن اللي الناس حواليك بيعملوه دلوقتي، وبعدين راجعهم في جزء القواعد بتاع الجلسة دي." }
- ] },
- { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
- { en: 'Shadowing: listen again and speak with the recording.', ar: 'التظليل الصوتي: اسمع مرة أخرى وتحدث مع التسجيل.' },
- { en: 'Write five sentences about what the people in your home are doing right now.', ar: 'اكتب خمس جمل عما يفعله من في بيتك الآن.' }
- ] }
- ] }
+{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 24, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Welcome to ", "b": false, "i": false}, {"t": "english", "b": false, "i": false}, {"t": " land", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Session 6", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 24, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Let’s answer these questions with a partner.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1- How was your ", "b": false, "i": false}, {"t": "Eid", "b": false, "i": false}, {"t": "?", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "2– How did you spend ", "b": false, "i": false}, {"t": "Eid", "b": false, "i": false}, {"t": "? ", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "3- Where did you spend it", "b": false, "i": false}, {"t": "?", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "4- What’s your favorite kind of meat", "b": false, "i": false}, {"t": "?", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "5- What do you think of the opinion “ sacrifice is cruel “", "b": false, "i": false}], "size": 18.0, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 24, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Let’s check homework together – page ", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Post office", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Movie theatre", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "restaurants", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Fast food places", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Swimming pool", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l2s6/s03-1.png"}, {"file": "deck/l2s6/s03-2.png"}], "notes": ""},
+{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 24, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Outdoor ", "b": true, "i": false}, {"t": "cafee", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "supermarket", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "park", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Club    ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Museum", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Stores ", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l2s6/s04-2.png"}, {"file": "deck/l2s6/s04-1.png"}], "notes": ""},
+{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 24, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Page 54", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "It’s eight-o-five", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "It’s five after eight", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "It’s three thirty", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "It’s nine o’clock", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "It’s ten forty", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "It’s twenty to eleven", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "It’s nine fifty", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "It’s ten to ten", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 24, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "3", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "9:15", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "5", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "8", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "6:25", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "12:00", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "7", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "4", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "8:45", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "5:35", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "7:20", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "5:10", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "9", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "6", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "10:30", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 24, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Page 56", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l2s6/s07-1.png"}], "notes": ""},
+{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 24, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "F ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "T ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "T ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "F ", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l2s6/s08-1.png"}], "notes": ""},
+{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 24, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Page 57 – about you", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l2s6/s09-1.png"}], "notes": ""},
+{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 24, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Let’s play a game!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "https://", "b": false, "i": false}, {"t": "www.baamboozle.com/game/102062", "b": false, "i": false}, {"t": " ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 24, "blocks": [], "pics": [{"file": "deck/l2s6/s11-1.png"}], "notes": ""},
+{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 24, "blocks": [], "pics": [{"file": "deck/l2s6/s12-1.png"}], "notes": ""},
+{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 24, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- How many speakers?", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "2- What’s the relationship between them?", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "3- Are they talking face-to-face or on the phone?", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "4- What’s ", "b": false, "i": false}, {"t": "the weather like in each place?", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listening! Listen to the conversation", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 24, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- Where’s Anita? What is she doing?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "2- Where are Yoko and Lisa? What are they doing?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "3- Where are Marcus and Bill? What are they doing?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "4- Where are Nathan, Katie and Rob? What are they doing?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listen again.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s15", "type": "deck", "src": "deck slide 15", "slide": 15, "of": 24, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and read", "b": false, "i": false}, {"t": ".", "b": false, "i": false}, {"t": "  ", "b": false, "i": false}, {"t": " ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l2s6/s15-1.png"}], "notes": ""},
+{"id": "s16", "type": "deck", "src": "deck slide 16", "slide": 16, "of": 24, "blocks": [], "pics": [{"file": "deck/l2s6/s16-1.png"}], "notes": ""},
+{"id": "s17", "type": "deck", "src": "deck slide 17", "slide": 17, "of": 24, "blocks": [], "pics": [{"file": "deck/l2s6/s17-1.png"}], "notes": ""},
+{"id": "s18", "type": "deck", "src": "deck slide 18", "slide": 18, "of": 24, "blocks": [], "pics": [{"file": "deck/l2s6/s18-1.png"}], "notes": ""},
+{"id": "s19", "type": "deck", "src": "deck slide 19", "slide": 19, "of": 24, "blocks": [], "pics": [{"file": "deck/l2s6/s19-1.png"}], "notes": ""},
+{"id": "s20", "type": "deck", "src": "deck slide 20", "slide": 20, "of": 24, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- What’s your favorite sport?", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "2- How often do you practice it? ", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "3- What sports don’t you like?", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Lead-in", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s21", "type": "deck", "src": "deck slide 21", "slide": 21, "of": 24, "blocks": [], "pics": [{"file": "deck/l2s6/s21-1.png"}], "notes": ""},
+{"id": "s22", "type": "deck", "src": "deck slide 22", "slide": 22, "of": 24, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- What is Carl doing now? What is he doing these days?", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "2- What is dad doing?", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listen to the conversation", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
+{"id": "s23", "type": "deck", "src": "deck slide 23", "slide": 23, "of": 24, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "(", "b": false, "i": false}, {"t": "Shadowing", "b": true, "i": false}, {"t": ")", "b": false, "i": false}], "size": 48.0, "hangs": false}]}], "pics": [{"file": "deck/l2s6/s23-1.png"}], "notes": ""},
+{"id": "s24", "type": "deck", "src": "deck slide 24", "slide": 24, "of": 24, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- Workbook pages 60 – 61 – 62 – 63", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "2- ", "b": false, "i": false}, {"t": "Shadowing", "b": false, "i": false}], "size": 36.0, "hangs": false}, {"runs": [{"t": "3- Watch this video about ", "b": false, "i": false}, {"t": "present continuous ", "b": false, "i": false}, {"t": "https://", "b": false, "i": false}, {"t": "www.youtube.com/watch?v=rFdhrR6Dpco", "b": false, "i": false}, {"t": " ", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Homework", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""}
 ];
 
 /* ---------- 2. PRACTICE BANK ---------- */
