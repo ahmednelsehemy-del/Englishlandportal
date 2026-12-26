@@ -64,12 +64,12 @@ window.PRACTICE = {
   "ctx": "Explaining a word",
   "q": "Kimbap is a kind of ___.",
   "o": [
+   "snack",
    "a snack",
    "snacks",
-   "snack",
    "the snack"
   ],
-  "a": 2,
+  "a": 0,
   "why": "After a kind of the group word takes no article: a kind of snack.",
   "ar": "بعد a kind of كلمة المجموعة بدون أداة: a kind of snack.",
   "w": [
@@ -85,12 +85,12 @@ window.PRACTICE = {
   "ctx": "Explaining a word",
   "q": "A crêpe is a kind of ___.",
   "o": [
-   "the dessert"
-  ,
+   "dessert",
    "a dessert",
    "desserts",
-   "dessert"],
-  "a": 3,
+   "the dessert"
+  ],
+  "a": 0,
   "why": "No article after a kind of.",
   "ar": "بدون أداة بعد a kind of.",
   "w": [
@@ -106,12 +106,12 @@ window.PRACTICE = {
   "ctx": "Comparing",
   "q": "A crêpe is kind of ___ a pancake.",
   "o": [
+   "like",
+   "as",
    "of",
    "from"
-  ,
-   "as",
-   "like"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "The fixed phrase is kind of like.",
   "ar": "العبارة الثابتة هي kind of like.",
   "w": [
@@ -127,12 +127,12 @@ window.PRACTICE = {
   "ctx": "Comparing",
   "q": "Gazpacho is kind of like tomato ___.",
   "o": [
-   "juices",
    "juice",
+   "a juice",
+   "juices",
    "the juice"
-  ,
-   "a juice"],
-  "a": 1,
+  ],
+  "a": 0,
   "why": "The recording says: It is kind of like tomato juice.",
   "ar": "التسجيل بيقول: It is kind of like tomato juice.",
   "w": [
@@ -149,10 +149,10 @@ window.PRACTICE = {
   "q": "A balalaika is kind of ___ a guitar.",
   "o": [
    "like",
-   "to"
-  ,
+   "as",
    "than",
-   "as"],
+   "to"
+  ],
   "a": 0,
   "why": "Kind of like + the thing you compare to.",
   "ar": "kind of like + الحاجة اللي بنقارن بيها.",
@@ -169,12 +169,12 @@ window.PRACTICE = {
   "ctx": "is / are",
   "q": "Lassi ___ a kind of drink.",
   "o": [
-   "am"
-  ,
-   "be",
+   "is",
    "are",
-   "is"],
-  "a": 3,
+   "be",
+   "am"
+  ],
+  "a": 0,
   "why": "One dish takes is.",
   "ar": "طبق واحد ياخد is.",
   "w": [
@@ -190,12 +190,12 @@ window.PRACTICE = {
   "ctx": "is / are",
   "q": "They ___ a kind of candy.",
   "o": [
-   "is",
-   "be"
-  ,
    "are",
-   "am"],
-  "a": 2,
+   "is",
+   "am",
+   "be"
+  ],
+  "a": 0,
   "why": "They is more than one, so the verb is are.",
   "ar": "they أكتر من واحد، فالفعل are.",
   "w": [
@@ -211,12 +211,12 @@ window.PRACTICE = {
   "ctx": "Asking",
   "q": "___ are sprinkles? \"They are a kind of candy.\"",
   "o": [
-   "When"
-  ,
-   "Where",
    "What",
-   "Who"],
-  "a": 2,
+   "Where",
+   "Who",
+   "When"
+  ],
+  "a": 0,
   "why": "The answer says what they are, so the question word is What.",
   "ar": "الإجابة بتقول هي إيه، فكلمة السؤال What.",
   "w": [
@@ -232,12 +232,12 @@ window.PRACTICE = {
   "ctx": "Asking",
   "q": "___ is lassi from? \"India.\"",
   "o": [
-   "Who",
-   "What",
    "Where",
+   "What",
+   "Who",
    "Why"
   ],
-  "a": 2,
+  "a": 0,
   "why": "The answer is a country, so the question word is Where.",
   "ar": "الإجابة بلد، فكلمة السؤال Where.",
   "w": [
@@ -253,12 +253,12 @@ window.PRACTICE = {
   "ctx": "Asking",
   "q": "___ language is the word hamburger from? \"German.\"",
   "o": [
+   "What",
    "Which of",
-   "Where"
-  ,
    "Who",
-   "What"],
-  "a": 3,
+   "Where"
+  ],
+  "a": 0,
   "why": "We ask What language … from? for the language.",
   "ar": "بنسأل What language … from؟ عن اللغة.",
   "w": [
@@ -274,12 +274,12 @@ window.PRACTICE = {
   "ctx": "Word origin",
   "q": "The word hamburger comes ___ the city of Hamburg.",
   "o": [
-   "at"
-  ,
-   "of",
    "from",
-   "in"],
-  "a": 2,
+   "of",
+   "in",
+   "at"
+  ],
+  "a": 0,
   "why": "Comes from + place.",
   "ar": "comes from + المكان.",
   "w": [
@@ -295,12 +295,12 @@ window.PRACTICE = {
   "ctx": "Word origin",
   "q": "The word tortilla is ___.",
   "o": [
-   "Spainish"
-  ,
-   "Spain",
    "Spanish",
-   "Spaniard"],
-  "a": 2,
+   "Spain",
+   "Spaniard",
+   "Spainish"
+  ],
+  "a": 0,
   "why": "The language is Spanish; Spain is the country.",
   "ar": "اللغة هي Spanish، و Spain هي البلد.",
   "w": [
@@ -316,12 +316,12 @@ window.PRACTICE = {
   "ctx": "Meaning",
   "q": "\"They are a kind of candy.\" This tells us ___.",
   "o": [
+   "what sprinkles are",
+   "where sprinkles are",
    "how many sprinkles",
    "when to eat sprinkles"
-  ,
-   "where sprinkles are",
-   "what sprinkles are"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "A kind of gives the group, so it tells you what the thing is.",
   "ar": "a kind of بتدي المجموعة، يعني بتقول الحاجة إيه.",
   "w": [
@@ -337,12 +337,12 @@ window.PRACTICE = {
   "ctx": "Meaning",
   "q": "\"It is kind of like a pancake.\" This ___.",
   "o": [
+   "compares a tortilla to something you know",
    "says a tortilla is a pancake",
-   "says a tortilla is sweet"
-  ,
    "asks a question about a tortilla",
-   "compares a tortilla to something you know"],
-  "a": 3,
+   "says a tortilla is sweet"
+  ],
+  "a": 0,
   "why": "Kind of like compares, it does not say the two things are the same.",
   "ar": "kind of like بتقارن، مش بتقول إن الاتنين نفس الحاجة.",
   "w": [
@@ -358,12 +358,12 @@ window.PRACTICE = {
   "ctx": "Strategy",
   "q": "Which answer explains a word to someone who does not know it?",
   "o": [
+   "It is a kind of dessert.",
+   "I do not like dessert.",
    "Where is the dessert?",
    "Two desserts, please."
-  ,
-   "I do not like dessert.",
-   "It is a kind of dessert."],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "Only the first one says what the thing is.",
   "ar": "الأولى بس هي اللي بتقول الحاجة إيه.",
   "w": [
@@ -379,12 +379,12 @@ window.PRACTICE = {
   "ctx": "Food words",
   "q": "Kimbap is a kind of ___. People eat it between meals.",
   "o": [
-   "drink",
-   "instrument"
-  ,
    "snack",
-   "soup"],
-  "a": 2,
+   "drink",
+   "soup",
+   "instrument"
+  ],
+  "a": 0,
   "why": "A snack is a small thing you eat between meals.",
   "ar": "snack حاجة صغيرة بتتاكل بين الوجبات.",
   "w": [
@@ -400,12 +400,12 @@ window.PRACTICE = {
   "ctx": "Food words",
   "q": "A crêpe is a kind of ___. People eat it after dinner.",
   "o": [
-   "bread"
-  ,
    "dessert",
    "soup",
-   "snack"],
-  "a": 1,
+   "snack",
+   "bread"
+  ],
+  "a": 0,
   "why": "A dessert comes at the end of the meal.",
   "ar": "dessert بتيجي في آخر الوجبة.",
   "w": [
@@ -421,12 +421,12 @@ window.PRACTICE = {
   "ctx": "Food words",
   "q": "Gazpacho is a kind of ___. People eat it with a spoon.",
   "o": [
+   "soup",
    "drink",
    "sandwich",
    "dessert"
-  ,
-   "soup"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "Soup is eaten with a spoon.",
   "ar": "الشوربة بتتاكل بالملعقة.",
   "w": [
@@ -443,10 +443,10 @@ window.PRACTICE = {
   "q": "Lassi is a kind of ___. You have it cold in a glass.",
   "o": [
    "drink",
+   "soup",
    "bread",
    "dessert"
-  ,
-   "soup"],
+  ],
   "a": 0,
   "why": "A lassi is a drink: it comes in a glass and you drink it.",
   "ar": "اللاسي مشروب: بييجي في كوب وبتشربه.",
@@ -463,12 +463,12 @@ window.PRACTICE = {
   "ctx": "Food words",
   "q": "A tortilla is a kind of ___. You can make a sandwich with it.",
   "o": [
-   "instrument"
-  ,
-   "drink",
    "bread",
-   "dessert"],
-  "a": 2,
+   "drink",
+   "dessert",
+   "instrument"
+  ],
+  "a": 0,
   "why": "The recording says: It is a kind of bread.",
   "ar": "التسجيل بيقول: It is a kind of bread.",
   "w": [
@@ -486,9 +486,9 @@ window.PRACTICE = {
   "o": [
    "sandwich",
    "soup",
+   "dessert",
    "drink"
-  ,
-   "dessert"],
+  ],
   "a": 0,
   "why": "The recording says: It is a kind of sandwich.",
   "ar": "التسجيل بيقول: It is a kind of sandwich.",
@@ -505,12 +505,12 @@ window.PRACTICE = {
   "ctx": "Music words",
   "q": "A balalaika is a kind of musical ___.",
   "o": [
+   "instrument",
    "machine",
-   "song"
-  ,
    "game",
-   "instrument"],
-  "a": 3,
+   "song"
+  ],
+  "a": 0,
   "why": "A balalaika is a musical instrument, kind of like a guitar.",
   "ar": "البلالايكا آلة موسيقية شبه الجيتار.",
   "w": [
@@ -526,12 +526,12 @@ window.PRACTICE = {
   "ctx": "Food words",
   "q": "Sprinkles are a kind of ___. You put them on ice cream.",
   "o": [
-   "drink"
-  ,
    "candy",
+   "soup",
    "bread",
-   "soup"],
-  "a": 1,
+   "drink"
+  ],
+  "a": 0,
   "why": "The recording says: They are a kind of candy.",
   "ar": "التسجيل بيقول: They are a kind of candy.",
   "w": [
@@ -547,12 +547,12 @@ window.PRACTICE = {
   "ctx": "Countries",
   "q": "Kimbap is from ___.",
   "o": [
-   "Spain",
-   "India"
-  ,
    "South Korea",
-   "France"],
-  "a": 2,
+   "Spain",
+   "France",
+   "India"
+  ],
+  "a": 0,
   "why": "Kimbap is from South Korea.",
   "ar": "الكيم باب من كوريا الجنوبية.",
   "w": [
@@ -568,12 +568,12 @@ window.PRACTICE = {
   "ctx": "Countries",
   "q": "They eat crêpes in ___.",
   "o": [
-   "Turkey",
+   "France",
    "India",
+   "Turkey",
    "Russia"
-  ,
-   "France"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "Crêpes are from France.",
   "ar": "الكريب من فرنسا.",
   "w": [
@@ -589,12 +589,12 @@ window.PRACTICE = {
   "ctx": "Countries",
   "q": "People eat tortillas all over Mexico and ___.",
   "o": [
-   "South Korea",
+   "Central America",
    "Central Asia",
+   "South Korea",
    "Germany"
-  ,
-   "Central America"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "The recording says: all over Mexico and Central America.",
   "ar": "التسجيل بيقول: all over Mexico and Central America.",
   "w": [
@@ -612,9 +612,9 @@ window.PRACTICE = {
   "o": [
    "Turkey",
    "Russia",
+   "Spain",
    "France"
-  ,
-   "Spain"],
+  ],
   "a": 0,
   "why": "The recording says: popular in both Greece and Turkey.",
   "ar": "التسجيل بيقول: popular in both Greece and Turkey.",
@@ -632,10 +632,10 @@ window.PRACTICE = {
   "q": "A tortilla is kind of like ___.",
   "o": [
    "a pancake",
+   "a drink",
    "a guitar",
    "a market"
-  ,
-   "a drink"],
+  ],
   "a": 0,
   "why": "The recording says a tortilla is a kind of bread, and it is kind of like a pancake.",
   "ar": "التسجيل بيقول إن التورتيا نوع من العيش وشبه البان كيك.",
@@ -652,12 +652,12 @@ window.PRACTICE = {
   "ctx": "Word origin",
   "q": "The word balalaika is ___.",
   "o": [
-   "Turkish"
-  ,
-   "Russia",
    "Russian",
-   "German"],
-  "a": 2,
+   "Russia",
+   "German",
+   "Turkish"
+  ],
+  "a": 0,
   "why": "The word is Russian; Russia is the country.",
   "ar": "الكلمة روسية، و Russia هي البلد.",
   "w": [
@@ -1136,11 +1136,11 @@ window.LISTEN = {
     "ar": "فيه كام واحد؟"
    },
    "o": [
-    "Three",
     "Two",
+    "Three",
     "Four"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
     "en": "Two people speak: Yuki and Stan.",
     "ar": "اتنين بيتكلموا: يوكي وستان."
@@ -1154,11 +1154,11 @@ window.LISTEN = {
     "ar": "هما فين؟"
    },
    "o": [
-    "At school"
-   ,
+    "At a restaurant",
     "At a food market",
-    "At a restaurant"],
-   "a": 2,
+    "At school"
+   ],
+   "a": 0,
    "why": {
     "en": "Yuki says this place is new and they are ordering food, so they are at a restaurant.",
     "ar": "يوكي بتقول المكان جديد وهما بيطلبوا أكل، يعني في مطعم."
@@ -1172,11 +1172,11 @@ window.LISTEN = {
     "ar": "بيعملوا إيه؟"
    },
    "o": [
-    "Buying clothes"
-   ,
+    "Ordering food",
     "Cooking dinner",
-    "Ordering food"],
-   "a": 2,
+    "Buying clothes"
+   ],
+   "a": 0,
    "why": {
     "en": "Yuki asks what Stan is having and Stan asks what Yuki ordered: they are ordering food.",
     "ar": "يوكي بتسأل ستان هتاخد إيه وستان بيسأل يوكي طلبت إيه: هما بيطلبوا أكل."
@@ -1190,11 +1190,11 @@ window.LISTEN = {
     "ar": "يوكي طلبت إيه؟"
    },
    "o": [
-    "Only a drink"
-   ,
     "The soup and a kimbap",
-    "The crêpe with ice cream"],
-   "a": 1,
+    "The crêpe with ice cream",
+    "Only a drink"
+   ],
+   "a": 0,
    "why": {
     "en": "Yuki says: The soup and a kimbap.",
     "ar": "يوكي بتقول: الشوربة وكيمباب."
@@ -1208,11 +1208,11 @@ window.LISTEN = {
     "ar": "ستان طلب إيه؟"
    },
    "o": [
-    "The soup and a kimbap",
     "A crêpe with ice cream and sprinkles",
+    "The soup and a kimbap",
     "A sandwich"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
     "en": "Stan says: I want the dessert. It is a crêpe with ice cream and sprinkles.",
     "ar": "ستان بيقول: أنا عايز الحلو. كريب بالآيس كريم والـ sprinkles."
@@ -1227,9 +1227,9 @@ window.LISTEN = {
    },
    "o": [
     "A kind of candy you put on ice cream",
+    "A kind of soup",
     "A kind of drink"
-   ,
-    "A kind of soup"],
+   ],
    "a": 0,
    "why": {
     "en": "Stan says they are a kind of candy, very small, and you put them on ice cream.",
@@ -1244,11 +1244,11 @@ window.LISTEN = {
     "ar": "هنا ويوسف فين؟"
    },
    "o": [
-    "In a classroom",
     "At a food market",
+    "In a classroom",
     "At the airport"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
     "en": "They are at a Friday market, looking at food.",
     "ar": "هم في سوق الجمعة بيبصوا على أكل."
@@ -1263,11 +1263,11 @@ window.LISTEN = {
     "ar": "الرغيف البلدي إيه؟"
    },
    "o": [
-    "A kind of drink",
     "A kind of bread",
+    "A kind of drink",
     "A kind of dessert"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
     "en": "Hana says: It is a kind of bread.",
     "ar": "هنا بتقول: It is a kind of bread."
@@ -1283,9 +1283,9 @@ window.LISTEN = {
    },
    "o": [
     "A kind of drink",
+    "A kind of bread",
     "A kind of sauce"
-   ,
-    "A kind of bread"],
+   ],
    "a": 0,
    "why": {
     "en": "She says: It is a kind of drink.",
@@ -1302,9 +1302,9 @@ window.LISTEN = {
    },
    "o": [
     "A cake with syrup",
+    "A pancake",
     "Honey"
-   ,
-    "A pancake"],
+   ],
    "a": 0,
    "why": {
     "en": "She says: it is kind of like a cake with syrup.",
@@ -1320,11 +1320,11 @@ window.LISTEN = {
     "ar": "الشربات إيه؟"
    },
    "o": [
-    "A kind of tea"
-   ,
     "A kind of sweet sauce",
-    "A kind of bread"],
-   "a": 1,
+    "A kind of bread",
+    "A kind of tea"
+   ],
+   "a": 0,
    "why": {
     "en": "She says: It is a kind of sweet sauce.",
     "ar": "بتقول: It is a kind of sweet sauce."
@@ -1339,11 +1339,11 @@ window.LISTEN = {
     "ar": "الشربات شبه إيه؟"
    },
    "o": [
-    "Tea, but cold",
     "Honey, but thinner",
+    "Tea, but cold",
     "A pancake, but bigger"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
     "en": "She says: It is kind of like honey, but it is thinner.",
     "ar": "بتقول: It is kind of like honey, but it is thinner."
@@ -1359,9 +1359,9 @@ window.LISTEN = {
    },
    "o": [
     "Three: baladi loaf, karkadeh, basbousa",
+    "Two: bread and tea",
     "Four"
-   ,
-    "Two: bread and tea"],
+   ],
    "a": 0,
    "why": {
     "en": "She explains the loaf, the drink and the dessert; syrup is the fourth word, asked by Youssef.",
@@ -1377,11 +1377,11 @@ window.LISTEN = {
     "ar": "الخطوتين في كل شرح إيه؟"
    },
    "o": [
-    "The country, then the colour"
-   ,
+    "What kind of thing it is, then what it is like",
     "The price, then the name",
-    "What kind of thing it is, then what it is like"],
-   "a": 2,
+    "The country, then the colour"
+   ],
+   "a": 0,
    "why": {
     "en": "Hana says it at the end: say what kind of thing it is, then say what it is like.",
     "ar": "هنا بتقولها في الآخر: قول نوعها إيه، وبعدين شبه إيه."
@@ -1396,11 +1396,11 @@ window.LISTEN = {
     "ar": "a kind of بتتقال إزاي في الكلام السريع؟"
    },
    "o": [
-    "Like three separate words",
     "Like one word, with the a almost gone",
+    "Like three separate words",
     "Like \"a kind off\""
    ],
-   "a": 1,
+   "a": 0,
    "why": {
     "en": "The a disappears into kind: almost /əˈkaɪndə/.",
     "ar": "الألف بتدوب في kind."
@@ -1415,11 +1415,11 @@ window.LISTEN = {
     "ar": "في kind of like، أنهي صوت بيتشال؟"
    },
    "o": [
-    "The k",
     "The f",
+    "The k",
     "The l"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
     "en": "The f is not said: /ˈkaɪndə laɪk/.",
     "ar": "الـ f مش بيتقال."
@@ -1453,11 +1453,11 @@ window.LISTEN = {
     "ar": "يوسف فهم إيه في الآخر؟"
    },
    "o": [
-    "That the market is closed"
-   ,
+    "That saying \"it is a kind of\" makes people understand",
     "That he does not like basbousa",
-    "That saying \"it is a kind of\" makes people understand"],
-   "a": 2,
+    "That the market is closed"
+   ],
+   "a": 0,
    "why": {
     "en": "He asks: so if I say \"it is a kind of\", people know what I mean?",
     "ar": "بيسأل: يعني لو قلت it is a kind of، الناس تفهم قصدي؟"
@@ -1477,22 +1477,22 @@ window.READING = {
  ],
  qs: [
  { id: 'r1', q: 'Which language is the word hamburger from?',
- o: [ 'Turkish', 'English','German', 'Spanish'], a: 2,
+ o: ['German', 'English', 'Spanish', 'Turkish'], a: 0,
  why: { en: 'The text says the word is German, and it comes from the city of Hamburg.', ar: 'النص بيقول إن الكلمة ألمانية وجاية من مدينة هامبورج.' } },
  { id: 'r2', q: 'A tortilla is a kind of what?',
- o: [ 'Dessert','Bread', 'Drink', 'Soup'], a: 1,
+ o: ['Bread', 'Dessert', 'Drink', 'Soup'], a: 0,
  why: { en: 'The text says a tortilla is a kind of bread.', ar: 'النص بيقول إن التورتيا نوع من العيش.' } },
  { id: 'r3', q: 'Why can you make a sandwich with a tortilla?',
- o: [ 'Because it is from Spain','Because it is kind of like a pancake, so you can put food inside it', 'Because it is a kind of dessert'], a: 1,
+ o: ['Because it is kind of like a pancake, so you can put food inside it', 'Because it is a kind of dessert', 'Because it is from Spain'], a: 0,
  why: { en: 'It is a kind of bread and kind of like a pancake, so food goes inside it.', ar: 'هي نوع من العيش وشبه البان كيك، فالأكل بيتحط جواها.' } },
  { id: 'r4', q: 'Which two countries is baklava popular in?',
- o: ['Greece and Turkey', 'France and India', 'Russia and Germany', 'Mexico and Spain'], a: 0,
+ o: ['Greece and Turkey', 'Mexico and Spain', 'Russia and Germany', 'France and India'], a: 0,
  why: { en: 'The text says baklava is popular in both Greece and Turkey.', ar: 'النص بيقول إن البقلاوة مشهورة في اليونان وتركيا.' } },
  { id: 'r5', q: 'What is a balalaika kind of like?',
  o: ['A guitar', 'A pancake', 'A sandwich', 'A drum'], a: 0,
  why: { en: 'A balalaika is a kind of musical instrument, and it is kind of like a guitar.', ar: 'البلالايكا آلة موسيقية شبه الجيتار.' } },
  { id: 'r6', q: 'Which dish in the text is from Spain?',
- o: [ 'Lassi', 'A crepe', 'Kimbap','Gazpacho'], a: 3,
+ o: ['Gazpacho', 'Kimbap', 'Lassi', 'A crepe'], a: 0,
  why: { en: 'The last paragraph says gazpacho is from Spain.', ar: 'الفقرة الأخيرة بتقول إن الغازباتشو من إسبانيا.' } }
  ],
  personal: {
@@ -1639,12 +1639,12 @@ window.PREP = {
    "id": "q1",
    "q": "Which word means \"جزيرة\"?",
    "o": [
-    "a castle",
     "a ferry",
+    "a statue",
+    "a castle",
     "an island"
-   ,
-    "a statue"],
-   "a": 2,
+   ],
+   "a": 3,
    "why": {
     "en": "an island means جزيرة.",
     "ar": "an island معناها جزيرة."
@@ -1654,12 +1654,12 @@ window.PREP = {
    "id": "q2",
    "q": "Which word means \"معدية\"?",
    "o": [
-    "an island",
     "a castle",
+    "a ferry",
+    "an island",
     "a statue"
-   ,
-    "a ferry"],
-   "a": 3,
+   ],
+   "a": 1,
    "why": {
     "en": "a ferry means معدية.",
     "ar": "a ferry معناها معدية."
@@ -1669,12 +1669,12 @@ window.PREP = {
    "id": "q3",
    "q": "Which word means \"قلعة\"?",
    "o": [
-    "a ferry"
-   ,
     "a statue",
+    "a castle",
     "an island",
-    "a castle"],
-   "a": 3,
+    "a ferry"
+   ],
+   "a": 1,
    "why": {
     "en": "a castle means قلعة.",
     "ar": "a castle معناها قلعة."
@@ -1686,10 +1686,10 @@ window.PREP = {
    "o": [
     "a castle",
     "a ferry",
+    "a statue",
     "an island"
-   ,
-    "a statue"],
-   "a": 3,
+   ],
+   "a": 2,
    "why": {
     "en": "a statue means تمثال.",
     "ar": "a statue معناها تمثال."
@@ -1731,12 +1731,12 @@ window.PREP = {
   "id": "read1",
   "q": "How many people speak in this conversation?",
   "o": [
-   "4",
    "2",
    "3",
+   "4",
    "5"
   ],
-  "a": 1,
+  "a": 0,
   "why": {
    "en": "2 people speak: Amir and Hoda.",
    "ar": "2 أشخاص بيتكلموا: Amir و Hoda."
@@ -1755,12 +1755,12 @@ window.PREP = {
    "id": "vq1",
    "q": "Who speaks first?",
    "o": [
-    "The teacher",
     "Amir",
     "Hoda",
+    "The teacher",
     "A third person"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
     "en": "Amir speaks first.",
     "ar": "Amir هو أول من يتكلم."
@@ -1770,12 +1770,12 @@ window.PREP = {
    "id": "vq2",
    "q": "How many people speak in the conversation?",
    "o": [
-    "One"
-   ,
-    "Four",
+    "Two",
     "Three",
-    "Two"],
-   "a": 3,
+    "Four",
+    "One"
+   ],
+   "a": 0,
    "why": {
     "en": "Two people speak: Amir and Hoda.",
     "ar": "شخصان يتكلمان: Amir وHoda."
@@ -1839,12 +1839,12 @@ window.RETRIEVAL = {
     "id": "l3s3-r1",
     "q": "In Italy most people speak ___.",
     "o": [
-     "an Italian",
      "Italian",
      "Italy",
+     "an Italian",
      "Italians"
     ],
-    "a": 1,
+    "a": 0,
     "why": {
      "en": "The language is Italian; Italy is the country.",
      "ar": "اللغة هي Italian، وItaly هي البلد."
@@ -1854,12 +1854,12 @@ window.RETRIEVAL = {
     "id": "l3s3-r2",
     "q": "In Japan most people speak ___.",
     "o": [
+     "Japanese",
      "Japan",
      "a Japanese",
-     "Japanese",
      "Japans"
     ],
-    "a": 2,
+    "a": 0,
     "why": {
      "en": "The language is Japanese; Japan is the country.",
      "ar": "اللغة هي Japanese، وJapan هي البلد."
@@ -1869,12 +1869,12 @@ window.RETRIEVAL = {
     "id": "l3s3-r3",
     "q": "Thai food is often ___.",
     "o": [
-     "spice",
-     "spicier"
-    ,
      "spicy",
-     "a spice"],
-    "a": 2,
+     "spice",
+     "a spice",
+     "spicier"
+    ],
+    "a": 0,
     "why": {
      "en": "The adjective is spicy: the food is spicy.",
      "ar": "الصفة هي spicy: الأكل spicy."
@@ -1884,12 +1884,12 @@ window.RETRIEVAL = {
     "id": "l3s3-r4",
     "q": "At a buffet we ___ eat a lot of different dishes.",
     "o": [
-     "can to",
      "can",
+     "can to",
      "cans",
      "are can"
     ],
-    "a": 1,
+    "a": 0,
     "why": {
      "en": "Can never takes to, and it never takes -s.",
      "ar": "can مابياخدش to ولا -s."
@@ -1907,12 +1907,12 @@ window.RETRIEVAL = {
     "id": "l3s3-r5",
     "q": "___ take the ferry to the Statue of Liberty.",
     "o": [
-     "Let",
      "Let's",
+     "Let",
+     "Lets",
      "We let's"
-    ,
-     "Lets"],
-    "a": 1,
+    ],
+    "a": 0,
     "why": {
      "en": "A suggestion with let us is Let's.",
      "ar": "الاقتراح بـ Let's."
@@ -1922,12 +1922,12 @@ window.RETRIEVAL = {
     "id": "l3s3-r6",
     "q": "It is raining. Take an ___.",
     "o": [
-     "show",
      "umbrella",
      "ferry",
+     "show",
      "store"
     ],
-    "a": 1,
+    "a": 0,
     "why": {
      "en": "In the rain you take an umbrella.",
      "ar": "في المطر بتاخد umbrella."
@@ -1937,12 +1937,12 @@ window.RETRIEVAL = {
     "id": "l3s3-r7",
     "q": "You ___ go sightseeing today. It is raining.",
     "o": [
-     "don't can",
-     "can",
      "can't",
+     "can",
+     "don't can",
      "not can"
     ],
-    "a": 2,
+    "a": 0,
     "why": {
      "en": "Rain means you are not able to go: can't.",
      "ar": "المطر معناه مش قادر تروح: can't."
@@ -1952,12 +1952,12 @@ window.RETRIEVAL = {
     "id": "l3s3-r8",
     "q": "On Broadway we can see a ___.",
     "o": [
-     "store"
-    ,
-     "umbrella",
      "show",
-     "ferry"],
-    "a": 2,
+     "ferry",
+     "umbrella",
+     "store"
+    ],
+    "a": 0,
     "why": {
      "en": "A Broadway show is what you watch in the theatre.",
      "ar": "عرض برودواي هو show."
@@ -1976,10 +1976,10 @@ window.RETRIEVAL = {
     "q": "You can ___ a ferry to the island.",
     "o": [
      "take",
-     "took"
-    ,
      "takes",
-     "taking"],
+     "taking",
+     "took"
+    ],
     "a": 0,
     "why": {
      "en": "After can the verb stays as it is: can take.",
@@ -1991,8 +1991,8 @@ window.RETRIEVAL = {
     "q": "There is a lot of food on one long table. It is a ___.",
     "o": [
      "buffet",
-     "show",
      "store",
+     "show",
      "ferry"
     ],
     "a": 0,
@@ -2005,12 +2005,12 @@ window.RETRIEVAL = {
     "id": "l3s3-r11",
     "q": "It is ___ today, so take an umbrella.",
     "o": [
+     "raining",
      "rain",
      "rains",
      "rained"
-    ,
-     "raining"],
-    "a": 3,
+    ],
+    "a": 0,
     "why": {
      "en": "After is we use the -ing form: it is raining.",
      "ar": "بعد is بنستخدم -ing: it is raining."

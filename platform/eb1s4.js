@@ -59,38 +59,38 @@ window.PRACTICE = {
  gBody: { en: 'Every question here tests grammar only: am, are and the contractions, It\'s for a number or an email, and the order of the words in a question. One short line each. The key and the reason come after you submit.', ar: 'كل سؤال هنا يقيس القواعد فقط: am وare والاختصارات، و It\'s للرقم والإيميل، وترتيب الكلمات في السؤال. كل سؤال سطر قصير، وتظهر الإجابات والأسباب بعد الإرسال.' },
  vBody: { en: 'Every question here tests words only: the personal information words, the meals, and the answers from lesson D. The key and the reason come after you submit.', ar: 'كل سؤال هنا يقيس الكلمات فقط: كلمات البيانات الشخصية، والوجبات، وإجابات درس D. تظهر الإجابات والأسباب بعد الإرسال.' },
  items: [
- { id: 'g1', kind: 'mc', ctx: { en: 'A phone number', ar: 'رقم تليفون' }, q: 'What\'s your phone number? — ______ 646-555-3048.', o: [ 'I\'m', 'You\'re', 'Are','It\'s'], a: 3,
+ { id: 'g1', kind: 'mc', ctx: { en: 'A phone number', ar: 'رقم تليفون' }, q: 'What\'s your phone number? — ______ 646-555-3048.', o: ['It\'s', 'I\'m', 'You\'re', 'Are'], a: 0,
  why: { en: 'A number is a thing, so the answer starts with It\'s.', ar: 'الرقم شيء، فالجواب يبدأ بـ It\'s.' } },
- { id: 'g2', kind: 'mc', ctx: { en: 'An email address', ar: 'إيميل' }, q: 'What\'s your email address? — ______ vlopez6@cup.org.', o: ['It\'s', 'Am', 'I\'m', 'We\'re'], a: 0,
+ { id: 'g2', kind: 'mc', ctx: { en: 'An email address', ar: 'إيميل' }, q: 'What\'s your email address? — ______ vlopez6@cup.org.', o: ['It\'s', 'I\'m', 'We\'re', 'Am'], a: 0,
  why: { en: 'An email address also takes It\'s.', ar: 'الإيميل كذلك يأخذ It\'s.' } },
- { id: 'g3', kind: 'mc', ctx: { en: 'At the gym', ar: 'في الجيم' }, q: 'Are you a member? — No, I ______.', o: [ 'isn\'t','\'m not', 'not am', 'aren\'t'], a: 1,
+ { id: 'g3', kind: 'mc', ctx: { en: 'At the gym', ar: 'في الجيم' }, q: 'Are you a member? — No, I ______.', o: ['\'m not', 'aren\'t', 'isn\'t', 'not am'], a: 0,
  why: { en: 'I am not = I\'m not.', ar: 'I am not = I\'m not.' } },
- { id: 'g4', kind: 'mc', ctx: { en: 'Two students', ar: 'طالبان' }, q: 'We ______ in the same class.', o: [ 'not are', 'isn\'t', 'am not','aren\'t'], a: 3,
+ { id: 'g4', kind: 'mc', ctx: { en: 'Two students', ar: 'طالبان' }, q: 'We ______ in the same class.', o: ['aren\'t', 'am not', 'isn\'t', 'not are'], a: 0,
  why: { en: 'we are not = we aren\'t.', ar: 'we are not = we aren\'t.' } },
- { id: 'g5', kind: 'mc', ctx: { en: 'A question', ar: 'سؤال' }, q: '______ you here for an English class?', o: [ 'Do', 'Is', 'Am','Are'], a: 3,
+ { id: 'g5', kind: 'mc', ctx: { en: 'A question', ar: 'سؤال' }, q: '______ you here for an English class?', o: ['Are', 'Am', 'Is', 'Do'], a: 0,
  why: { en: 'you takes are, and the verb comes first in a question.', ar: 'you تأخذ are، والفعل يأتي أولاً في السؤال.' } },
- { id: 'g6', kind: 'mc', ctx: { en: 'Yourself', ar: 'نفسك' }, q: 'I ______ from Egypt.', o: [ 'is','am', 'be', 'are'], a: 1,
+ { id: 'g6', kind: 'mc', ctx: { en: 'Yourself', ar: 'نفسك' }, q: 'I ______ from Egypt.', o: ['am', 'is', 'are', 'be'], a: 0,
  why: { en: 'I takes am.', ar: 'I تأخذ am.' } },
- { id: 'g7', kind: 'mc', ctx: { en: 'On the phone', ar: 'في التليفون' }, q: 'In a phone number, the digit 0 is said ______.', o: [ 'zero only', 'nothing', 'none','oh'], a: 3,
+ { id: 'g7', kind: 'mc', ctx: { en: 'On the phone', ar: 'في التليفون' }, q: 'In a phone number, the digit 0 is said ______.', o: ['oh', 'zero only', 'nothing', 'none'], a: 0,
  why: { en: 'In a phone number 0 is "oh": seven-seven-oh-eight.', ar: 'في رقم التليفون الصفر بنقوله "oh": seven-seven-oh-eight.' } },
- { id: 'g8', kind: 'mc', ctx: { en: 'A short answer', ar: 'إجابة قصيرة' }, q: 'Is it $10 for today? — Yes, ______.', o: [ 'we are','it is', 'you are', 'I am'], a: 1,
+ { id: 'g8', kind: 'mc', ctx: { en: 'A short answer', ar: 'إجابة قصيرة' }, q: 'Is it $10 for today? — Yes, ______.', o: ['it is', 'I am', 'you are', 'we are'], a: 0,
  why: { en: 'The short answer repeats the subject and the verb: Yes, it is.', ar: 'الإجابة القصيرة تعيد الفاعل والفعل: Yes, it is.' } },
 
- { id: 'v1', kind: 'mc', ctx: { en: 'On a form', ar: 'في استمارة' }, q: 'What is your ______ number?', o: [ 'email', 'school','phone', 'name'], a: 2,
+ { id: 'v1', kind: 'mc', ctx: { en: 'On a form', ar: 'في استمارة' }, q: 'What is your ______ number?', o: ['phone', 'email', 'school', 'name'], a: 0,
  why: { en: 'The fixed question is What is your phone number?', ar: 'السؤال الثابت هو What is your phone number؟' } },
- { id: 'v2', kind: 'mc', ctx: { en: 'On a form', ar: 'في استمارة' }, q: 'What is your ______ address?', o: [ 'room','email', 'class', 'phone'], a: 1,
+ { id: 'v2', kind: 'mc', ctx: { en: 'On a form', ar: 'في استمارة' }, q: 'What is your ______ address?', o: ['email', 'phone', 'room', 'class'], a: 0,
  why: { en: 'The fixed question is What is your email address?', ar: 'السؤال الثابت هو What is your email address؟' } },
- { id: 'v3', kind: 'mc', ctx: { en: 'In the morning', ar: 'في الصباح' }, q: 'I have bread and ______ for breakfast.', o: [ 'rice', 'chicken','cheese', 'bus'], a: 2,
+ { id: 'v3', kind: 'mc', ctx: { en: 'In the morning', ar: 'في الصباح' }, q: 'I have bread and ______ for breakfast.', o: ['cheese', 'rice', 'chicken', 'bus'], a: 0,
  why: { en: 'The pre-session sentence is bread and cheese for breakfast.', ar: 'جملة ما قبل الجلسة: bread and cheese for breakfast.' } },
- { id: 'v4', kind: 'mc', ctx: { en: 'In the afternoon', ar: 'بعد الظهر' }, q: 'I have rice and ______ for lunch.', o: ['chicken', 'coffee', 'bread', 'cheese'], a: 0,
+ { id: 'v4', kind: 'mc', ctx: { en: 'In the afternoon', ar: 'بعد الظهر' }, q: 'I have rice and ______ for lunch.', o: ['chicken', 'cheese', 'bread', 'coffee'], a: 0,
  why: { en: 'The pre-session sentence is rice and chicken for lunch.', ar: 'جملة ما قبل الجلسة: rice and chicken for lunch.' } },
- { id: 'v5', kind: 'mc', ctx: { en: 'Going to school', ar: 'الذهاب للمدرسة' }, q: 'I go to school ______ bus.', o: [ 'in', 'with', 'on','by'], a: 3,
+ { id: 'v5', kind: 'mc', ctx: { en: 'Going to school', ar: 'الذهاب للمدرسة' }, q: 'I go to school ______ bus.', o: ['by', 'in', 'on', 'with'], a: 0,
  why: { en: 'by bus, by car, by train — by for transport.', ar: 'by bus و by car و by train — بنستخدم by مع المواصلات.' } },
- { id: 'v6', kind: 'mc', ctx: { en: 'From lesson D', ar: 'من درس D' }, q: 'How are you doing? — ______', o: [ 'On business.','Pretty good.', 'Vacation.', 'Concert.'], a: 1,
+ { id: 'v6', kind: 'mc', ctx: { en: 'From lesson D', ar: 'من درس D' }, q: 'How are you doing? — ______', o: ['Pretty good.', 'Concert.', 'Vacation.', 'On business.'], a: 0,
  why: { en: 'How are you doing? is answered with Pretty good.', ar: 'How are you doing؟ يُجاب عنها بـ Pretty good.' } },
  { id: 'v7', kind: 'mc', ctx: { en: 'From the gym', ar: 'من الجيم' }, q: 'A person who pays to use the gym every month is a ______.', o: ['member', 'pass', 'day', 'receptionist'], a: 0,
  why: { en: 'The receptionist asks "Are you a member?"', ar: 'الموظفة تسأل "Are you a member؟"' } },
- { id: 'v8', kind: 'mc', ctx: { en: 'On the form', ar: 'في الاستمارة' }, q: 'A number on your passport is your ______ number.', o: ['passport', 'email', 'ID', 'phone'], a: 0,
+ { id: 'v8', kind: 'mc', ctx: { en: 'On the form', ar: 'في الاستمارة' }, q: 'A number on your passport is your ______ number.', o: ['passport', 'phone', 'email', 'ID'], a: 0,
  why: { en: 'The passport number is on the passport; the ID number is on the ID card.', ar: 'رقم الباسبور على الباسبور، ورقم الهوية على الكارت.' } }
  ]
 };
@@ -269,12 +269,12 @@ window.LISTEN = {
     "ar": "أين هما؟"
    },
    "o": [
-    "At school"
-   ,
+    "At the clinic desk",
     "At the gym",
     "At the library desk",
-    "At the clinic desk"],
-   "a": 3,
+    "At school"
+   ],
+   "a": 0,
    "why": {
     "en": "The situation: a clinic, and a man booking an appointment.",
     "ar": "الموقف: عيادة، وراجل يحجز ميعاد."
@@ -288,12 +288,12 @@ window.LISTEN = {
     "ar": "ما اسم الرجل؟"
    },
    "o": [
-    "Fouad Tarek"
-   ,
-    "Tarek Fahmy",
     "Tarek Fouad",
-    "Victor Lopez"],
-   "a": 2,
+    "Victor Lopez",
+    "Tarek Fahmy",
+    "Fouad Tarek"
+   ],
+   "a": 0,
    "why": {
     "en": "He says \"My name is Tarek Fouad.\"",
     "ar": "يقول \"My name is Tarek Fouad.\""
@@ -307,12 +307,12 @@ window.LISTEN = {
     "ar": "ما رقم تليفونه؟"
    },
    "o": [
-    "0100-555-3221"
-   ,
+    "0100-555-2231",
     "0100-555-2312",
     "646-555-3048",
-    "0100-555-2231"],
-   "a": 3,
+    "0100-555-3221"
+   ],
+   "a": 0,
    "why": {
     "en": "He says \"It's 0100-555-2231.\"",
     "ar": "يقول \"It's 0100-555-2231.\""
@@ -327,10 +327,10 @@ window.LISTEN = {
    },
    "o": [
     "Tuesday at four",
-    "Monday at four"
-   ,
     "Tuesday at five",
-    "Thursday at four"],
+    "Thursday at four",
+    "Monday at four"
+   ],
    "a": 0,
    "why": {
     "en": "Salma says \"Your appointment is on Tuesday at four.\"",
@@ -345,12 +345,12 @@ window.LISTEN = {
     "ar": "ما إيميله؟"
    },
    "o": [
-    "tarek.fouad@cup.org",
-    "tarekfouad@mail.com",
     "tarek.fouad@mail.com",
+    "tarekfouad@mail.com",
+    "tarek.fouad@cup.org",
     "fouad.tarek@mail.com"
    ],
-   "a": 2,
+   "a": 0,
    "why": {
     "en": "He says \"It's tarek.fouad@mail.com.\"",
     "ar": "يقول \"It's tarek.fouad@mail.com.\""
@@ -382,15 +382,15 @@ window.READING = {
  'الراجل يكتبه تاني ويديها الكارت. هنا تقول: شكراً. أشوفك بكرة.'
  ],
  qs: [
- { id: 'r1', q: 'Where is Hana?', qAr: 'أين هنا؟', o: ['At the library', 'At the gym', 'At school', 'At the clinic'], a: 0,
+ { id: 'r1', q: 'Where is Hana?', qAr: 'أين هنا؟', o: ['At the library', 'At the clinic', 'At the gym', 'At school'], a: 0,
  why: { en: 'The text says "Hana is at the library."', ar: 'النص يقول إن هنا في المكتبة.' } },
- { id: 'r2', q: 'What does Hana want?', qAr: 'ماذا تريد هنا؟', o: [ 'A book', 'A day pass','A library card', 'A new phone'], a: 2,
+ { id: 'r2', q: 'What does Hana want?', qAr: 'ماذا تريد هنا؟', o: ['A library card', 'A day pass', 'A book', 'A new phone'], a: 0,
  why: { en: 'The text says "She wants a library card."', ar: 'النص يقول إنها عايزة كارت عضوية.' } },
- { id: 'r3', q: 'What is wrong with the number the first time?', qAr: 'ما المشكلة في الرقم أول مرة؟', o: ['It has ten digits, not eleven', 'It is too long', 'It has no zero', 'It is the wrong number'], a: 0,
+ { id: 'r3', q: 'What is wrong with the number the first time?', qAr: 'ما المشكلة في الرقم أول مرة؟', o: ['It has ten digits, not eleven', 'It is the wrong number', 'It is too long', 'It has no zero'], a: 0,
  why: { en: 'The man says "This number has ten digits. I need eleven."', ar: 'الراجل يقول إن الرقم عشرة أرقام وهو محتاج حداشر.' } },
- { id: 'r4', q: 'What is the last digit of the number?', qAr: 'ما آخر رقم في الرقم؟', o: [ '4', '0','5', '1'], a: 2,
+ { id: 'r4', q: 'What is the last digit of the number?', qAr: 'ما آخر رقم في الرقم؟', o: ['5', '4', '1', '0'], a: 0,
  why: { en: 'Hana says "and 5 at the end."', ar: 'هنا تقول إن في الآخر خمسة.' } },
- { id: 'r5', q: 'What does Hana say at the end?', qAr: 'ماذا تقول هنا في النهاية؟', o: [ 'Nice to meet you','See you tomorrow', 'Good night', 'I am late'], a: 1,
+ { id: 'r5', q: 'What does Hana say at the end?', qAr: 'ماذا تقول هنا في النهاية؟', o: ['See you tomorrow', 'Good night', 'Nice to meet you', 'I am late'], a: 0,
  why: { en: 'The text says "See you tomorrow."', ar: 'النص يقول "See you tomorrow."' } }
  ],
  personal: { minWords: 10, en: 'Write two sentences with your phone number and your email address.', ar: 'اكتب جملتين برقم تليفونك وإيميلك.' },
@@ -563,12 +563,12 @@ window.PREP = {
    "id": "vq2",
    "q": "How many people speak in the conversation?",
    "o": [
+    "Two",
     "Three",
     "Four",
-    "Two",
     "One"
    ],
-   "a": 2,
+   "a": 0,
    "why": {
     "en": "Two people speak: Sam and Hoda.",
     "ar": "شخصان يتكلمان: Sam وHoda."
@@ -585,9 +585,9 @@ window.PREP = {
    "id": "q1",
    "q": "Which word means \"رقم تليفونك إيه؟\"?",
    "o": [
-    "What's your teacher's name?",
-    "What's your middle initial?",
     "What's your email address?",
+    "What's your middle initial?",
+    "What's your teacher's name?",
     "What's your phone number?"
    ],
    "a": 3,
@@ -601,11 +601,11 @@ window.PREP = {
    "q": "Which word means \"إيميلك إيه؟\"?",
    "o": [
     "What's your teacher's name?",
-    "What's your middle initial?"
-   ,
+    "What's your email address?",
     "What's your phone number?",
-    "What's your email address?"],
-   "a": 3,
+    "What's your middle initial?"
+   ],
+   "a": 1,
    "why": {
     "en": "What's your email address? means إيميلك إيه؟.",
     "ar": "What's your email address? معناها إيميلك إيه؟."
@@ -617,9 +617,9 @@ window.PREP = {
    "o": [
     "What's your middle initial?",
     "What's your teacher's name?",
+    "What's your phone number?",
     "What's your email address?"
-   ,
-    "What's your phone number?"],
+   ],
    "a": 1,
    "why": {
     "en": "What's your teacher's name? means اسم مدرّسك إيه؟.",
@@ -632,10 +632,10 @@ window.PREP = {
    "o": [
     "What's your teacher's name?",
     "What's your email address?",
+    "What's your middle initial?",
     "What's your phone number?"
-   ,
-    "What's your middle initial?"],
-   "a": 3,
+   ],
+   "a": 2,
    "why": {
     "en": "What's your middle initial? means أول حرف من اسمك الأوسط إيه؟.",
     "ar": "What's your middle initial? معناها أول حرف من اسمك الأوسط إيه؟."
@@ -684,12 +684,12 @@ window.PREP = {
   "id": "read1",
   "q": "How many people speak in this conversation?",
   "o": [
-   "4",
+   "2",
    "3",
+   "4",
    "5"
-  ,
-   "2"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": {
    "en": "2 people speak: Sam and Hoda.",
    "ar": "2 أشخاص بيتكلموا: Sam و Hoda."
@@ -712,15 +712,15 @@ window.STORY = {
  id: 'p4', session: 4, file: 'story-p4.mp4', poster: 'story-p4.jpg',
  line: { en: 'The uncle\'s house', ar: 'بيت العم' },
  qs: [
- { id: 'p4q1', q: 'What does Mansour\'s uncle look like?', o: ['Very old, thin and sad', 'Tall and happy', 'Young and strong', 'Rich and clean'], a: 0,
+ { id: 'p4q1', q: 'What does Mansour\'s uncle look like?', o: ['Very old, thin and sad', 'Young and strong', 'Tall and happy', 'Rich and clean'], a: 0,
  why: { en: 'The story says "Mansour\'s uncle is very old" and "He looks thin and sad."', ar: 'القصة تقول إن عمه عجوز جداً وإنه يبدو نحيفاً وحزيناً.' } },
- { id: 'p4q2', q: 'What does the uncle say he cannot do these days?', o: [ 'See', 'Walk', 'Speak','Remember anything'], a: 3,
+ { id: 'p4q2', q: 'What does the uncle say he cannot do these days?', o: ['Remember anything', 'Walk', 'See', 'Speak'], a: 0,
  why: { en: 'He says "I can\'t remember anything these days."', ar: 'يقول "I can\'t remember anything these days."' } },
- { id: 'p4q3', q: 'What does Mansour make for his uncle?', o: [ 'Some rice', 'Some bread','Some tea', 'Some coffee'], a: 2,
+ { id: 'p4q3', q: 'What does Mansour make for his uncle?', o: ['Some tea', 'Some bread', 'Some rice', 'Some coffee'], a: 0,
  why: { en: 'The story says "Mansour makes some tea, and his uncle smiles."', ar: 'القصة تقول إن منصور يعمل شاي وعمه يبتسم.' } },
- { id: 'p4q4', q: 'What does Mansour ask his uncle for?', o: [ 'A house', 'Some hay','Some work', 'Five hundred coins'], a: 2,
+ { id: 'p4q4', q: 'What does Mansour ask his uncle for?', o: ['Some work', 'Five hundred coins', 'A house', 'Some hay'], a: 0,
  why: { en: 'He says "Can you give me some work?"', ar: 'يقول "Can you give me some work؟"' } },
- { id: 'p4q5', q: 'What does the uncle not know?', o: [ 'Who Mansour is', 'What day it is', 'Where the donkey is','Where his money is'], a: 3,
+ { id: 'p4q5', q: 'What does the uncle not know?', o: ['Where his money is', 'Who Mansour is', 'What day it is', 'Where the donkey is'], a: 0,
  why: { en: 'The uncle says "I don\'t know where my money is. I can\'t remember."', ar: 'العم يقول إنه لا يعرف أين فلوسه وإنه لا يتذكر.' } }
  ]
  }
@@ -749,12 +749,12 @@ window.RETRIEVAL = {
      "type": "gap",
      "q": "At the repair counter: \"___ your surname, please?\"  \"It is Shawky.\"",
      "o": [
+      "What is",
+      "What are",
       "Who is",
       "Where is"
-     ,
-      "What are",
-      "What is"],
-     "a": 3,
+     ],
+     "a": 0,
      "why": {
       "en": "A surname is one thing, so the question is \"What is your surname?\".",
       "ar": "اسم العائلة حاجة واحدة، فالسؤال \"What is your surname?\"."
@@ -766,11 +766,11 @@ window.RETRIEVAL = {
      "q": "Mariam writes her mobile number on the ticket. \"My mobile number ___ 0122 447 9031.\"",
      "o": [
       "are",
-      "am",
       "is",
+      "am",
       "be"
      ],
-     "a": 2,
+     "a": 1,
      "why": {
       "en": "One number takes \"is\".",
       "ar": "رقم واحد بياخد \"is\"."
@@ -781,12 +781,12 @@ window.RETRIEVAL = {
      "type": "correct",
      "q": "Which question is written correctly at the counter?",
      "o": [
-      "Who your email address?"
-     ,
-      "What are your email address?",
       "What your email address?",
-      "What is your email address?"],
-     "a": 3,
+      "What is your email address?",
+      "What are your email address?",
+      "Who your email address?"
+     ],
+     "a": 1,
      "why": {
       "en": "The question needs \"is\" before \"your email address\".",
       "ar": "السؤال محتاج \"is\" قبل \"your email address\"."
@@ -797,12 +797,12 @@ window.RETRIEVAL = {
      "type": "gap",
      "q": "\"Are you a customer here?\"  \"Yes, I ___.\"",
      "o": [
-      "are",
       "am",
       "is",
+      "are",
       "be"
      ],
-     "a": 1,
+     "a": 0,
      "why": {
       "en": "The answer to \"Are you...?\" is \"Yes, I am.\"",
       "ar": "الرد على \"Are you...?\" هو \"Yes, I am.\""
@@ -821,12 +821,12 @@ window.RETRIEVAL = {
      "type": "gap",
      "q": "On the balcony: \"___ is your sister today?\"  \"She is much better, thank you.\"",
      "o": [
+      "How",
       "What",
-      "Where"
-     ,
       "Who",
-      "How"],
-     "a": 3,
+      "Where"
+     ],
+     "a": 0,
      "why": {
       "en": "\"How is she?\" asks about someone's state, and the answer describes it.",
       "ar": "\"How is she?\" بتسأل عن الحال، والرد بيوصفه."
@@ -839,9 +839,9 @@ window.RETRIEVAL = {
      "o": [
       "My",
       "I",
+      "Me",
       "Mine"
-     ,
-      "Me"],
+     ],
      "a": 0,
      "why": {
       "en": "Before a name you need \"My\", not \"I\".",
@@ -853,11 +853,11 @@ window.RETRIEVAL = {
      "type": "correct",
      "q": "Which line closes the short chat on the balcony?",
      "o": [
-      "What is your number?",
+      "How are you today?",
       "Catch you later.",
+      "What is your number?",
       "This is my sister."
-     ,
-      "How are you today?"],
+     ],
      "a": 1,
      "why": {
       "en": "\"Catch you later\" is how you take your leave.",
@@ -869,12 +869,12 @@ window.RETRIEVAL = {
      "type": "gap",
      "q": "Fady counts the chairs on the balcony: six and three are ___.",
      "o": [
-      "seven"
-     ,
-      "ten",
       "eight",
-      "nine"],
-     "a": 3,
+      "nine",
+      "ten",
+      "seven"
+     ],
+     "a": 1,
      "why": {
       "en": "Six and three make nine.",
       "ar": "ستة وتلاتة يساووا تسعة."
@@ -893,12 +893,12 @@ window.RETRIEVAL = {
      "type": "match",
      "q": "At the bus station, which word belongs with \"goodbye\"?",
      "o": [
-      "Thank you",
       "Hello",
+      "See you",
+      "Thank you",
       "Please"
-     ,
-      "See you"],
-     "a": 3,
+     ],
+     "a": 1,
      "why": {
       "en": "\"See you\" belongs to the same family as \"goodbye\".",
       "ar": "\"See you\" من نفس عيلة \"goodbye\"."
@@ -909,12 +909,12 @@ window.RETRIEVAL = {
      "type": "gap",
      "q": "The driver hands over the ticket. \"Here you are.\"  \"___ you.\"",
      "o": [
-      "Please",
       "Thank",
+      "Please",
+      "Sorry",
       "Hello"
-     ,
-      "Sorry"],
-     "a": 1,
+     ],
+     "a": 0,
      "why": {
       "en": "\"Thank you\" is the answer when someone hands you something.",
       "ar": "\"Thank you\" هي الرد لما حد يناوله حاجة."
@@ -936,12 +936,12 @@ window.RETRIEVAL = {
    {
     "q": "What does Bassem write on the card?",
     "o": [
-     "Her first name and her mobile number",
      "Her address and her age",
+     "Her first name and her mobile number",
+     "Her teacher's name",
      "The price of a new bicycle"
-    ,
-     "Her teacher's name"],
-    "a": 0,
+    ],
+    "a": 1,
     "why": {
      "en": "The passage says he writes her first name and her mobile number.",
      "ar": "النص بيقول إنه بيكتب اسمها الأول ورقم موبايلها."
@@ -950,12 +950,12 @@ window.RETRIEVAL = {
    {
     "q": "How many bicycles are in the window?",
     "o": [
-     "Eight",
      "Two",
+     "Eight",
+     "Ten",
      "Six"
-    ,
-     "Ten"],
-    "a": 3,
+    ],
+    "a": 2,
     "why": {
      "en": "Eight blue ones and two red ones make ten.",
      "ar": "تمانية زرقا واتنين حمرا يساووا عشرة."
@@ -964,12 +964,12 @@ window.RETRIEVAL = {
    {
     "q": "When will Aya come back?",
     "o": [
+     "On Saturday",
      "Tomorrow morning",
-     "She will not come back"
-    ,
      "Next month",
-     "On Saturday"],
-    "a": 3,
+     "She will not come back"
+    ],
+    "a": 0,
     "why": {
      "en": "She says \"See you on Saturday.\"",
      "ar": "هي بتقول \"See you on Saturday.\""

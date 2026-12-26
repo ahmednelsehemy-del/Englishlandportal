@@ -43,12 +43,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "asking about work",
   "q": "___ do you do for a living?",
   "o": [
-   "Where",
    "What",
    "Who",
+   "Where",
    "Which"
   ],
-  "a": 1,
+  "a": 0,
   "why": "What asks about the thing, and the thing here is your job.",
   "ar": "What بتسأل عن الحاجة، والحاجة هنا هي الشغل.",
   "w": [
@@ -64,12 +64,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "asking about work",
   "q": "What line of work ___ you in?",
   "o": [
-   "be"
-  ,
-   "is",
    "are",
-   "do"],
-  "a": 2,
+   "do",
+   "is",
+   "be"
+  ],
+  "a": 0,
   "why": "The phrase is what line of work are you in: you takes are.",
   "ar": "العبارة هي what line of work are you in، و you بتاخد are.",
   "w": [
@@ -86,10 +86,10 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "q": "My job is ___, but the work is quite tiring.",
   "o": [
    "interesting",
-   "interests"
-  ,
+   "interest",
    "interested",
-   "interest"],
+   "interests"
+  ],
   "a": 0,
   "why": "The -ing adjective describes the job itself: an interesting job.",
   "ar": "الصفة اللي بآخرها -ing بتوصف الشغل نفسه: an interesting job.",
@@ -106,12 +106,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "describing a job",
   "q": "The work is rather ___ and repetitive.",
   "o": [
-   "dullness",
+   "dull",
    "dully",
+   "dullness",
    "dulling"
-  ,
-   "dull"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "An adjective describes the work: the work is dull.",
   "ar": "الصفة بتوصف الشغل: the work is dull.",
   "w": [
@@ -127,12 +127,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "employment status",
   "q": "I have got a ___ job: I work five days a week.",
   "o": [
+   "full-time",
+   "fully-time",
    "full time job",
    "fulltime"
-  ,
-   "fully-time",
-   "full-time"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "Full-time is one word with a hyphen, and it comes before the noun.",
   "ar": "full-time كلمة واحدة بشرطة، وبتيجي قبل الاسم.",
   "w": [
@@ -148,12 +148,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "employment status",
   "q": "She does not work for an employer. She is ___.",
   "o": [
-   "employed self",
    "self-employed",
    "self-employing",
+   "employed self",
    "self-employee"
   ],
-  "a": 1,
+  "a": 0,
   "why": "Working for yourself is being self-employed.",
   "ar": "إنك تشتغل لنفسك هو self-employed.",
   "w": [
@@ -169,12 +169,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "unit vocabulary",
   "q": "Extra things you get from a job, like meals or a car, are ___.",
   "o": [
-   "sick leave",
    "one of the perks",
+   "a dead-end job",
+   "sick leave",
    "holiday entitlement"
-  ,
-   "a dead-end job"],
-  "a": 1,
+  ],
+  "a": 0,
   "why": "The extras that come with a job are the perks.",
   "ar": "المزايا الإضافية اللي بتيجي مع الشغل هي perks.",
   "w": [
@@ -190,12 +190,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "unit vocabulary",
   "q": "There is no chance of promotion where he works. He has ___.",
   "o": [
-   "holiday entitlement",
+   "a dead-end job",
    "a job-share",
+   "holiday entitlement",
    "a perk"
-  ,
-   "a dead-end job"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "A job with no chance of promotion is a dead-end job.",
   "ar": "الشغل اللي مفيش فيه ترقية هو dead-end job.",
   "w": [
@@ -211,12 +211,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "unit vocabulary",
   "q": "She gets twenty-five paid days off a year. That is her ___.",
   "o": [
+   "holiday entitlement",
    "sick leave",
    "maternity leave",
-   "holiday entitlement",
    "a perk"
   ],
-  "a": 2,
+  "a": 0,
   "why": "The paid days off you are allowed are your holiday entitlement.",
   "ar": "أيام الإجازة المدفوعة المسموح لك بيها هي holiday entitlement.",
   "w": [
@@ -232,12 +232,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "unit vocabulary",
   "q": "He has done the same job for fifteen years and never changed anything. He is ___.",
   "o": [
-   "nine-to-five",
    "stuck in a rut",
+   "nine-to-five",
+   "high-powered",
    "self-employed"
-  ,
-   "high-powered"],
-  "a": 1,
+  ],
+  "a": 0,
   "why": "Stuck in a rut means too fixed in the same routine.",
   "ar": "stuck in a rut معناها إنه واقف في نفس الروتين ومش قادر يتغير.",
   "w": [
@@ -253,12 +253,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "unit vocabulary",
   "q": "He was away from work for two weeks because he was ill. He took ___.",
   "o": [
-   "a job-share"
-  ,
    "sick leave",
    "holiday entitlement",
-   "maternity leave"],
-  "a": 1,
+   "maternity leave",
+   "a job-share"
+  ],
+  "a": 0,
   "why": "Time off because of illness is sick leave.",
   "ar": "الإجازة بسبب المرض هي sick leave.",
   "w": [
@@ -274,12 +274,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "unit vocabulary",
   "q": "He starts at nine in the morning and finishes at five in the evening. He works ___.",
   "o": [
-   "sick leave",
    "nine-to-five",
+   "a job-share",
+   "sick leave",
    "a perk"
-  ,
-   "a job-share"],
-  "a": 1,
+  ],
+  "a": 0,
   "why": "The regular day from nine to five is called nine-to-five.",
   "ar": "اليوم العادي من تسعة لخمسة اسمه nine-to-five.",
   "w": [
@@ -295,12 +295,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "unit vocabulary",
   "q": "She is a senior manager with a lot of responsibility in a big company. She has a ___ job.",
   "o": [
-   "nine-to-five"
-  ,
    "high-powered",
    "dead-end",
-   "part-time"],
-  "a": 1,
+   "part-time",
+   "nine-to-five"
+  ],
+  "a": 0,
   "why": "A job with power and responsibility is high-powered.",
   "ar": "الشغل اللي فيه سلطة ومسؤولية كبيرة هو high-powered.",
   "w": [
@@ -316,12 +316,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "unit vocabulary",
   "q": "Two people do one full-time job between them. They do a ___.",
   "o": [
-   "a perk",
    "job-share",
+   "sick leave",
+   "a perk",
    "a dead-end job"
-  ,
-   "sick leave"],
-  "a": 1,
+  ],
+  "a": 0,
   "why": "One job shared by two people is a job-share.",
   "ar": "شغل واحد بيتقاسمه شخصين هو job-share.",
   "w": [
@@ -337,12 +337,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "unit vocabulary",
   "q": "She is away from work for six months after her baby is born. She is on ___.",
   "o": [
+   "maternity leave",
+   "sick leave",
    "holiday entitlement",
    "a job-share"
-  ,
-   "maternity leave",
-   "sick leave"],
-  "a": 2,
+  ],
+  "a": 0,
   "why": "Time off around the birth of a baby is maternity leave.",
   "ar": "الإجازة حول ولادة الطفل هي maternity leave.",
   "w": [
@@ -358,12 +358,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "unit vocabulary",
   "q": "He only works three days a week, so he has a ___ job.",
   "o": [
-   "high-powered"
-  ,
    "part-time",
    "full-time",
-   "nine-to-five"],
-  "a": 1,
+   "nine-to-five",
+   "high-powered"
+  ],
+  "a": 0,
   "why": "Working fewer than the full week is part-time.",
   "ar": "الشغل أقل من الأسبوع الكامل هو part-time.",
   "w": [
@@ -379,12 +379,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "asking about work",
   "q": "\"___ do you work?\" \"At a bank in the city centre.\"",
   "o": [
-   "What",
-   "Which"
-  ,
    "Where",
-   "Who"],
-  "a": 2,
+   "What",
+   "Who",
+   "Which"
+  ],
+  "a": 0,
   "why": "The answer names a place, so the question is where.",
   "ar": "الإجابة فيها مكان، فالسؤال بـ where.",
   "w": [
@@ -401,8 +401,8 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "q": "\"What sort of work ___ you do?\" \"I am a nurse.\"",
   "o": [
    "do",
-   "is",
    "are",
+   "is",
    "does"
   ],
   "a": 0,
@@ -421,12 +421,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "asking about work",
   "q": "\"___ you like your job?\" \"Yes, I do.\"",
   "o": [
+   "Do",
    "Are",
-   "Is"
-  ,
    "Can",
-   "Do"],
-  "a": 3,
+   "Is"
+  ],
+  "a": 0,
   "why": "The answer uses do, so the question is do you like: like is a main verb.",
   "ar": "الإجابة فيها do، فالسؤال do you like، لأن like فعل أساسي.",
   "w": [
@@ -442,12 +442,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "describing a job",
   "q": "\"Is your job interesting?\" \"Yes, it ___.\"",
   "o": [
+   "is",
    "does",
-   "are"
-  ,
    "do",
-   "is"],
-  "a": 3,
+   "are"
+  ],
+  "a": 0,
   "why": "The question used is, so the short answer repeats is.",
   "ar": "السؤال كان بـ is، فالإجابة القصيرة بتعيد is.",
   "w": [
@@ -463,12 +463,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "describing a job",
   "q": "I work ___ nine and five, with an hour for lunch.",
   "o": [
-   "from",
    "between",
+   "from",
+   "at",
    "in"
-  ,
-   "at"],
-  "a": 1,
+  ],
+  "a": 0,
   "why": "Two times with and between them take between: between nine and five.",
   "ar": "وقتين بينهم and بياخدوا between: between nine and five.",
   "w": [
@@ -484,12 +484,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "describing a job",
   "q": "My job is quite ___ — I am on my feet all day.",
   "o": [
-   "tiredness"
-  ,
    "tiring",
    "tired",
-   "tire"],
-  "a": 1,
+   "tire",
+   "tiredness"
+  ],
+  "a": 0,
   "why": "The -ing adjective describes the job: a tiring job.",
   "ar": "الصفة اللي بآخرها -ing بتوصف الشغل: a tiring job.",
   "w": [
@@ -505,12 +505,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "describing a job",
   "q": "The work is ___ — I do the same thing every day.",
   "o": [
-   "repetition",
-   "repeat",
    "repetitive",
+   "repeat",
+   "repetition",
    "repeating"
   ],
-  "a": 2,
+  "a": 0,
   "why": "Repetitive is the adjective for work you do over and over.",
   "ar": "repetitive هي الصفة للشغل اللي بتعمله مراراً وتكراراً.",
   "w": [
@@ -526,12 +526,12 @@ window.PRACTICE = {"pass":0.75,"draw":15,"gIntro":{"en":"Grammar: the language o
   "ctx": "employment status",
   "q": "He has been in this job ___ three years.",
   "o": [
-   "from"
-  ,
+   "for",
    "since",
    "during",
-   "for"],
-  "a": 3,
+   "from"
+  ],
+  "a": 0,
   "why": "A length of time takes for: for three years.",
   "ar": "المدة الزمنية بتاخد for: for three years.",
   "w": [
@@ -796,11 +796,11 @@ window.LISTEN = {
    "id": "q1",
    "q": "What did the candidate teach in Japan?",
    "o": [
-    "Only English",
     "English and cooking",
+    "Only English",
     "Psychology"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
     "en": "He says: I taught English and culinary arts.",
     "ar": "بيقول: I taught English and culinary arts."
@@ -811,10 +811,10 @@ window.LISTEN = {
    "q": "Why did he return to the United States?",
    "o": [
     "He lost his job in Japan",
+    "He wanted to study again",
     "A former student asked him to work with him"
-   ,
-    "He wanted to study again"],
-   "a": 1,
+   ],
+   "a": 2,
    "why": {
     "en": "One of my former students opened a sushi restaurant and he asked me to work with him.",
     "ar": "واحد من طلابي القدامى فتح مطعم سوشي وطلب مني أشتغل معاه."
@@ -825,10 +825,10 @@ window.LISTEN = {
    "q": "How many people are applying for the position?",
    "o": [
     "Five",
+    "Fifteen",
     "Fifty"
-   ,
-    "Fifteen"],
-   "a": 2,
+   ],
+   "a": 1,
    "why": {
     "en": "We have 15 people who are applying for this position.",
     "ar": "عندنا 15 واحد متقدمين للوظيفة."
@@ -838,11 +838,11 @@ window.LISTEN = {
    "id": "q4",
    "q": "What is his second reason for being the best person for the job?",
    "o": [
-    "He has a background in counselling and advising",
     "He speaks four languages",
+    "He has a background in counselling and advising",
     "He has used games in class"
    ],
-   "a": 0,
+   "a": 1,
    "why": {
     "en": "Second, he says he has a background in academic and psychological counselling and advising.",
     "ar": "تاني سبب: عنده خلفية في الإرشاد الأكاديمي والنفسي."
@@ -852,11 +852,11 @@ window.LISTEN = {
    "id": "q5",
    "q": "What happens next?",
    "o": [
-    "He has to send an email"
-   ,
     "There are two rounds of interviews",
-    "He starts on Monday"],
-   "a": 1,
+    "He starts on Monday",
+    "He has to send an email"
+   ],
+   "a": 0,
    "why": {
     "en": "We're going to have two rounds of interviews, and they will contact him on Friday.",
     "ar": "فيه جولتين مقابلات، وهيكلموه يوم الجمعة."
@@ -865,7 +865,7 @@ window.LISTEN = {
  ]
 };
 
-window.READING = {"pass":0.6,"title":{"en":"Reading: Mohsen, Shalaby and Said talk about work","ar":"القراءة: محسن وشلبي وسعيد بيتكلموا عن الشغل"},"text":["Now Mohsen is sitting with his friends Shalaby and Said at the cafe, talking about the job market and their dreams.","Mohsen: I do a job-share with a friend of mine in a boutique and I enjoy it. I like working with customers, but unfortunately it's only temporary work. One of the perks of the job is I get discounts on the clothes.","Shalaby: I'd like to be my own boss one day. I'm interested in sales and I'd like to have a team to help me. I know being self-employed would be a challenge, but the idea of doing a nine-to-five job doesn't appeal to me at all.","Said: I'd hope to be working, not a high-powered job. I'm quite a creative person, so something where I can work with my hands would be nice, as long as I'm not stuck in a rut doing something boring in a dead-end job.","Then Mohsen asked them: what are the important things that anyone should find out before accepting any job?","Shalaby: I think you need to know about your area of responsibility and your salary, of course, and then all the things like holiday entitlement, maternity or paternity leave if you're thinking of having children, and what the situation is regarding sick leave."],"qs":[{"id":"r1","q":"What is Mohsen's job?","o":["He does a job-share in a boutique","He is self-employed","He works in an office"],"a":0,"why":{"en":"I do a job-share with a friend of mine in a boutique.","ar":"بيعمل job-share مع صاحبه في بوتيك."}},{"id":"r2","q":"What does Mohsen like about it?","o":["Working with customers and the discount","The salary","The long holiday"],"a":0,"why":{"en":"He likes working with customers, and one of the perks is discounts on the clothes.","ar":"بيحب الشغل مع الزباين، ومن مميزات الشغل الخصم على الهدوم."}},{"id":"r3","q":"What does Shalaby want to be?","o":["A manager in a big company","A teacher","His own boss"],"a":2,"why":{"en":"I'd like to be my own boss one day.","ar":"عايز يبقى رئيس نفسه يوم من الأيام."}},{"id":"r4","q":"Why does Said not want a high-powered job?","o":["He wants a nine-to-five job","He does not like money","He is a creative person and wants to work with his hands"],"a":2,"why":{"en":"I'm quite a creative person, so something where I can work with my hands would be nice.","ar":"إنسان مبدع، فحاجة بيشتغل بإيديه تناسبه."}},{"id":"r5","q":"What does Shalaby say you should find out before accepting a job?","o":["Only the salary","The name of your boss","Your area of responsibility, your salary, holiday entitlement, leave and sick leave"],"a":2,"why":{"en":"He lists area of responsibility, salary, holiday entitlement, maternity or paternity leave, and sick leave.","ar":"بيعدّ المسؤوليات والراتب والإجازات و leave و sick leave."}}],"personal":{"minWords":25,"prompt":{"en":"Which of the three friends is most like you, and why? Write three or four sentences.","ar":"مين من التلاتة أقرب ليك، وليه؟ اكتب تلات أو أربع جمل."}}};
+window.READING = {"pass":0.6,"title":{"en":"Reading: Mohsen, Shalaby and Said talk about work","ar":"القراءة: محسن وشلبي وسعيد بيتكلموا عن الشغل"},"text":["Now Mohsen is sitting with his friends Shalaby and Said at the cafe, talking about the job market and their dreams.","Mohsen: I do a job-share with a friend of mine in a boutique and I enjoy it. I like working with customers, but unfortunately it's only temporary work. One of the perks of the job is I get discounts on the clothes.","Shalaby: I'd like to be my own boss one day. I'm interested in sales and I'd like to have a team to help me. I know being self-employed would be a challenge, but the idea of doing a nine-to-five job doesn't appeal to me at all.","Said: I'd hope to be working, not a high-powered job. I'm quite a creative person, so something where I can work with my hands would be nice, as long as I'm not stuck in a rut doing something boring in a dead-end job.","Then Mohsen asked them: what are the important things that anyone should find out before accepting any job?","Shalaby: I think you need to know about your area of responsibility and your salary, of course, and then all the things like holiday entitlement, maternity or paternity leave if you're thinking of having children, and what the situation is regarding sick leave."],"qs":[{"id":"r1","q":"What is Mohsen's job?","o":["He does a job-share in a boutique","He is self-employed","He works in an office"],"a":0,"why":{"en":"I do a job-share with a friend of mine in a boutique.","ar":"بيعمل job-share مع صاحبه في بوتيك."}},{"id":"r2","q":"What does Mohsen like about it?","o":["The salary","Working with customers and the discount","The long holiday"],"a":1,"why":{"en":"He likes working with customers, and one of the perks is discounts on the clothes.","ar":"بيحب الشغل مع الزباين، ومن مميزات الشغل الخصم على الهدوم."}},{"id":"r3","q":"What does Shalaby want to be?","o":["A manager in a big company","A teacher","His own boss"],"a":2,"why":{"en":"I'd like to be my own boss one day.","ar":"عايز يبقى رئيس نفسه يوم من الأيام."}},{"id":"r4","q":"Why does Said not want a high-powered job?","o":["He is a creative person and wants to work with his hands","He does not like money","He wants a nine-to-five job"],"a":0,"why":{"en":"I'm quite a creative person, so something where I can work with my hands would be nice.","ar":"إنسان مبدع، فحاجة بيشتغل بإيديه تناسبه."}},{"id":"r5","q":"What does Shalaby say you should find out before accepting a job?","o":["Only the salary","Your area of responsibility, your salary, holiday entitlement, leave and sick leave","The name of your boss"],"a":1,"why":{"en":"He lists area of responsibility, salary, holiday entitlement, maternity or paternity leave, and sick leave.","ar":"بيعدّ المسؤوليات والراتب والإجازات و leave و sick leave."}}],"personal":{"minWords":25,"prompt":{"en":"Which of the three friends is most like you, and why? Write three or four sentences.","ar":"مين من التلاتة أقرب ليك، وليه؟ اكتب تلات أو أربع جمل."}}};
 
 window.WRITING = {"sentences": 5, "minWords": 60, "needPhrases": 3, "prompt": {"en": "Write a paragraph of five sentences about the job you want, and why you would be good at it.", "ar": "اكتب فقرة من خمس جمل عن الوظيفة اللي عايزها، وليه هتبقى شاطر فيها."}, "help": [{"en": "First sentence: the job you want, and why. The job I want is.", "ar": "الجملة الأولى: الوظيفة اللي عايزها، وليه. The job I want is …"}, {"en": "Then two reasons you would be good at it, one with First of all and one with And finally.", "ar": "وبعدين سببين تخليك شاطر فيها، واحد بـ First of all وواحد بـ And finally."}, {"en": "Last sentence: what you want to know before you accept a job, like holiday entitlement or sick leave.", "ar": "آخر جملة: عايز تعرف إيه قبل ما تقبل الوظيفة، زي holiday entitlement أو sick leave."}], "starters": ["The job I want is…", "I would be good at it because…", "First of all…", "And finally…", "Before I accept a job I want to know…"], "phrases": ["for a living", "one of the perks", "self-employed", "dead-end job", "holiday entitlement"], "model": "The job I want is teaching English to adults. I would be good at it because I have a background in languages, and I have worked with international students for three years. First of all, I understand that different students have different learning styles, so I use games, drama and role plays in class. And finally, I am patient with people who are nervous, and I always explain things twice. Before I accept a job I want to know my area of responsibility, my salary, my holiday entitlement and what the situation is with sick leave."};
 
@@ -921,12 +921,12 @@ window.PREP = {
    "id": "q1",
    "q": "Which word means \"صحة\"?",
    "o": [
-    "advice",
     "habit",
+    "weight",
+    "advice",
     "health"
-   ,
-    "weight"],
-   "a": 2,
+   ],
+   "a": 3,
    "why": {
     "en": "health means صحة.",
     "ar": "health معناها صحة."
@@ -936,12 +936,12 @@ window.PREP = {
    "id": "q2",
    "q": "Which word means \"عادة\"?",
    "o": [
-    "habit",
     "advice",
+    "habit",
+    "health",
     "weight"
-   ,
-    "health"],
-   "a": 0,
+   ],
+   "a": 1,
    "why": {
     "en": "habit means عادة.",
     "ar": "habit معناها عادة."
@@ -951,12 +951,12 @@ window.PREP = {
    "id": "q3",
    "q": "Which word means \"نصيحة\"?",
    "o": [
-    "advice",
     "weight",
+    "advice",
+    "health",
     "habit"
-   ,
-    "health"],
-   "a": 0,
+   ],
+   "a": 1,
    "why": {
     "en": "advice means نصيحة.",
     "ar": "advice معناها نصيحة."
@@ -966,12 +966,12 @@ window.PREP = {
    "id": "q4",
    "q": "Which word means \"وزن\"?",
    "o": [
-    "weight",
-    "habit",
     "advice",
+    "habit",
+    "weight",
     "health"
    ],
-   "a": 0,
+   "a": 2,
    "why": {
     "en": "weight means وزن.",
     "ar": "weight معناها وزن."
@@ -1013,12 +1013,12 @@ window.PREP = {
   "id": "read1",
   "q": "How many people speak in this conversation?",
   "o": [
-   "5"
-  ,
-   "4",
+   "2",
    "3",
-   "2"],
-  "a": 3,
+   "4",
+   "5"
+  ],
+  "a": 0,
   "why": {
    "en": "2 people speak: Dr Nabil and Heba.",
    "ar": "2 أشخاص بيتكلموا: Dr Nabil و Heba."
@@ -1053,12 +1053,12 @@ window.PREP = {
    "id": "vq2",
    "q": "How many people speak in the conversation?",
    "o": [
-    "Three",
     "Two",
+    "Three",
+    "Four",
     "One"
-   ,
-    "Four"],
-   "a": 1,
+   ],
+   "a": 0,
    "why": {
     "en": "Two people speak: Dr Nabil and Heba.",
     "ar": "شخصان يتكلمان: Dr Nabil وHeba."
@@ -1122,12 +1122,12 @@ window.RETRIEVAL = {
     "id": "l4s4-r1",
     "q": "___ you good at football?",
     "o": [
-     "Is"
-    ,
-     "Does",
+     "Are",
      "Do",
-     "Are"],
-    "a": 3,
+     "Does",
+     "Is"
+    ],
+    "a": 0,
     "why": {
      "en": "Good at is an adjective, so the question uses be: are you.",
      "ar": "good at صفة، فالسؤال بـ be: are you."
@@ -1138,10 +1138,10 @@ window.RETRIEVAL = {
     "q": "— Can you swim? — ___",
     "o": [
      "Yes, I can",
-     "Yes, can I"
-    ,
+     "Yes, I do",
      "Yes, I am",
-     "Yes, I do"],
+     "Yes, can I"
+    ],
     "a": 0,
     "why": {
      "en": "A short answer to a can question repeats can.",
@@ -1152,12 +1152,12 @@ window.RETRIEVAL = {
     "id": "l4s4-r3",
     "q": "— Do you like jazz? — ___, I prefer rock.",
     "o": [
-     "Either"
-    ,
-     "By the way",
      "Actually",
-     "Too"],
-    "a": 2,
+     "By the way",
+     "Too",
+     "Either"
+    ],
+    "a": 0,
     "why": {
      "en": "Actually corrects what was just said.",
      "ar": "actually بتصحح الكلام اللي اتقال."
@@ -1167,12 +1167,12 @@ window.RETRIEVAL = {
     "id": "l4s4-r4",
     "q": "___ the way, do you know Sara?",
     "o": [
-     "At"
-    ,
+     "By",
      "In",
      "On",
-     "By"],
-    "a": 3,
+     "At"
+    ],
+    "a": 0,
     "why": {
      "en": "The fixed phrase is by the way.",
      "ar": "التعبير الثابت هو by the way."
@@ -1191,10 +1191,10 @@ window.RETRIEVAL = {
     "q": "— Are you a student? — ___",
     "o": [
      "Yes, I am",
-     "Yes, I be"
-    ,
      "Yes, I do",
-     "Yes, I'm"],
+     "Yes, I'm",
+     "Yes, I be"
+    ],
     "a": 0,
     "why": {
      "en": "A short answer to a be question repeats am, and it is never shortened.",
@@ -1205,12 +1205,12 @@ window.RETRIEVAL = {
     "id": "l4s4-r6",
     "q": "___ she work in a shop?",
     "o": [
-     "Is",
      "Does",
+     "Do",
+     "Is",
      "Are"
-    ,
-     "Do"],
-    "a": 1,
+    ],
+    "a": 0,
     "why": {
      "en": "Work is a main verb and she takes does.",
      "ar": "work فعل أساسي، ومع she بنقول does."
@@ -1220,12 +1220,12 @@ window.RETRIEVAL = {
     "id": "l4s4-r7",
     "q": "— I like loud music. — ___",
     "o": [
-     "Neither am I"
-    ,
-     "I don't either",
+     "I do too",
      "So am I",
-     "I do too"],
-    "a": 3,
+     "I don't either",
+     "Neither am I"
+    ],
+    "a": 0,
     "why": {
      "en": "Agreeing with a positive sentence about a verb takes I do too.",
      "ar": "الموافقة على كلام مثبت بفعل بتاخد I do too."
@@ -1243,12 +1243,12 @@ window.RETRIEVAL = {
     "id": "l4s4-r8",
     "q": "___ you from a big family?",
     "o": [
-     "Is"
-    ,
+     "Are",
      "Do",
      "Does",
-     "Are"],
-    "a": 3,
+     "Is"
+    ],
+    "a": 0,
     "why": {
      "en": "From a family uses be, and with you it is are.",
      "ar": "السؤال عن الأصل بـ be، ومع you بنقول are."
@@ -1258,12 +1258,12 @@ window.RETRIEVAL = {
     "id": "l4s4-r9",
     "q": "— I'm not a full-time student. — ___",
     "o": [
-     "Me too"
-    ,
      "Neither am I",
      "So am I",
-     "I do too"],
-    "a": 1,
+     "I do too",
+     "Me too"
+    ],
+    "a": 0,
     "why": {
      "en": "Agreeing with a negative sentence with be takes Neither am I.",
      "ar": "الموافقة على نفي بـ be بتاخد Neither am I."
@@ -1273,12 +1273,12 @@ window.RETRIEVAL = {
     "id": "l4s4-r10",
     "q": "— She doesn't like loud music. — ___",
     "o": [
-     "Me too"
-    ,
-     "So am I",
+     "I don't either",
      "I do too",
-     "I don't either"],
-    "a": 3,
+     "So am I",
+     "Me too"
+    ],
+    "a": 0,
     "why": {
      "en": "Agreeing with a negative sentence takes I don't either.",
      "ar": "الموافقة على كلام منفي بتاخد I don't either."
@@ -1288,12 +1288,12 @@ window.RETRIEVAL = {
     "id": "l4s4-r11",
     "q": "___ you have any brothers or sisters?",
     "o": [
+     "Do",
      "Are",
      "Does",
-     "Do",
      "Is"
     ],
-    "a": 2,
+    "a": 0,
     "why": {
      "en": "Have is a main verb and you takes do.",
      "ar": "have فعل أساسي، ومع you بنقول do."
@@ -1304,10 +1304,10 @@ window.RETRIEVAL = {
     "q": "Where ___ you go on your vacation?",
     "o": [
      "did",
-     "was"
-    ,
+     "do",
      "were",
-     "do"],
+     "was"
+    ],
     "a": 0,
     "why": {
      "en": "A past question with a main verb takes did, and go stays go.",

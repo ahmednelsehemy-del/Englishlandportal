@@ -125,7 +125,7 @@ window.STUDY = [
  ] }
 ];
 /* ---------- 2. GRAMMAR AND VOCABULARY ---------- */
-window.PRACTICE = {"pass":0.7,"draw":15,"gIntro":{"en":"Grammar questions","ar":"أسئلة القواعد"},"gBody":{"en":"Grammar only: will and going to, might and may, by and in with a year, if with the future, and where probably goes in the sentence.","ar":"قواعد بس: will و going to، و might و may، و by و in مع السنة، و if مع المستقبل، وفين مكان probably في الجملة."},"vIntro":{"en":"Vocabulary questions","ar":"أسئلة المفردات"},"vBody":{"en":"Words only: the ten areas of life in the video, from nanotechnology to the smart home.","ar":"كلمات بس: العشرة مجالات في الفيديو، من النانو تكنولوجي للبيت الذكي."},"grammarIds":["g1","g2","g3","g4","g5","g6","g7","g8","g9","g10","g11","g12"],"vocabIds":["v1","v2","v3","v4","v5","v6","v7","v8","v9","v10","v11","v12"],"bank":[{"id":"g1","kind":"mc","ctx":"will / going to","q":"A: The phone is ringing. B: I ___ answer it.","o":["will","might to","am going to"],"a":0,"why":"A decision made now, as you speak, takes will.","ar":"قرار بيتاخد دلوقتي وإنت بتتكلم بياخد will.","w":["","Am going to is for a plan made before you speak, and this decision is made now.","Might cannot take to: it is might answer it."]},{"id":"g2","kind":"mc","ctx":"will / going to","q":"Look at those clouds. It ___ rain.","o":["is going to","will","might to"],"a":0,"why":"You can see the evidence now, so the plan is already there: going to.","ar":"إنت شايف الدليل قدامك، فالخطة موجودة خلاص: going to.","w":["","Will says you are sure, but the clouds are the evidence that the rain is already coming.","Might cannot take to: it is might rain."]},{"id":"g3","kind":"mc","ctx":"will / going to","q":"A: I cannot open this file. B: I ___ help you.","o":["going to","will","am going to"],"a":1,"why":"An offer made at the moment of speaking takes will.","ar":"الجلسة اللي بيتقال في اللحظة بياخد will.","w":["","Am going to needs a plan made earlier, and this offer is made now.","Going to without am has no auxiliary, so it cannot be the verb."]},{"id":"g4","kind":"mc","ctx":"will / going to","q":"We ___ visit my aunt on Friday. We booked the tickets.","o":["are going to","might","will"],"a":0,"why":"It is already planned, so going to.","ar":"الحاجة متخططة خلاص، فـ going to.","w":["","Will suggests a decision made now, and the tickets are already booked.","Might says you are not sure, and the tickets are booked."]},{"id":"g5","kind":"mc","ctx":"might / may","q":"I am not sure about the weather. It ___ rain later.","o":["will","might","is going to"],"a":1,"why":"You are not sure, so might. Will and going to say you are sure.","ar":"إنت مش متأكد، فـ might. أما will و going to فمعناهم إنك متأكد.","w":["","Will says you are sure, and the sentence says you are not sure.","Is going to says you are sure, and the sentence says you are not sure."]},{"id":"g6","kind":"mc","ctx":"might / may","q":"Which sentence says the least?","o":["Robots may teach some classes.","Robots are going to teach some classes.","Robots will teach some classes."],"a":0,"why":"May is the weakest of the three, so it says the least.","ar":"may أضعف واحدة من التلاتة، فبتقول أقل حاجة.","w":["","Will is a strong claim, so it says more than may.","Are going to is also strong, and it says more than may."]},{"id":"g7","kind":"mc","ctx":"by / in","q":"___ 2050, every school will have tablets. (it will be finished before then)","o":["In","By","At"],"a":1,"why":"By a year means at or before that year.","ar":"by مع السنة معناها عند السنة دي أو قبلها.","w":["","In a year means during that year, not before it.","At is for a clock time or a point, not for a year with a deadline."]},{"id":"g8","kind":"mc","ctx":"by / in","q":"Life ___ 2050 will be very different. (that is the period)","o":["in","by","on"],"a":0,"why":"In a year means during that year, inside that period.","ar":"in مع السنة معناها جواها، في الفترة دي.","w":["","By a year means at or before that year, not during it.","On is for a day or a date, not for a year as a period."]},{"id":"g9","kind":"mc","ctx":"if + future","q":"If it ___ tomorrow, we will stay at home.","o":["rains","is raining","will rain"],"a":0,"why":"After if, use the present, not will.","ar":"بعد if بنستخدم المضارع، مش will.","w":["","After if the clause takes the present, not will.","Is raining is present continuous, and the sentence is about a general possibility."]},{"id":"g10","kind":"mc","ctx":"if + future","q":"If cars drive themselves, there ___ fewer accidents.","o":["are","were","will be"],"a":2,"why":"The if clause takes the present and the other half takes will.","ar":"جملة if بتاخد المضارع، والنص التاني بياخد will.","w":["","Are is present, and the result half of the sentence takes will.","Were is past, and the sentence looks forward."]},{"id":"g11","kind":"mc","ctx":"the more. the more","q":"The more we get connected, ___ we stay apart.","o":["more","the more","the most"],"a":1,"why":"The pattern is the more., the more.","ar":"الشكل هو the more. the more.","w":["","More alone does not make the pattern: it is the more, the more.","The most is the superlative, and the pattern needs the comparative."]},{"id":"g12","kind":"mc","ctx":"probably","q":"Where does probably go?","o":["Probably the future will be worse it.","The future probably will be worse.","The future will probably be worse."],"a":2,"why":"Probably goes after will and before the verb.","ar":"probably بتيجي بعد will وقبل الفعل.","w":["","Probably goes after will, not before it.","It at the end has nothing to refer to, and probably is in the wrong place."]},{"id":"v1","kind":"mc","ctx":"nanotechnology","q":"Nanotechnology works with things that are ___.","o":["extremely large","extremely old","extremely small"],"a":2,"why":"Nano means very, very small: nanobots go into the brain.","ar":"نانو معناها صغير قوي: النانوبوتس بتدخل المخ.","w":["","Nano means very small, not large.","Age has nothing to do with the word nanotechnology."]},{"id":"v2","kind":"mc","ctx":"3D printing","q":"A 3D printer makes ___.","o":["paper copies of documents","solid objects, one layer at a time","photographs of objects"],"a":1,"why":"It builds an object layer by layer, in three dimensions.","ar":"بيصنع الحاجة طبقة ورا طبقة، بتلات أبعاد.","w":["","A printer that only copies paper is an ordinary printer.","A photograph is flat, and this printer builds an object."]},{"id":"v3","kind":"mc","ctx":"self-driving","q":"A self-driving car ___.","o":["drives itself to the garage for repairs","drives only at night","moves without a person driving it"],"a":2,"why":"Self-driving means the car drives itself.","ar":"self-driving معناها العربية بتسوق نفسها.","w":["","Nothing in self-driving is about the time of day.","Driving to a garage is a destination, not the meaning of self-driving."]},{"id":"v4","kind":"mc","ctx":"artificial intelligence","q":"Artificial intelligence is ___.","o":["a kind of computer screen","machines doing work that needs thinking","intelligence from another country"],"a":1,"why":"AI is machines doing jobs that need human thinking.","ar":"الذكاء الاصطناعي ماكينات بتعمل شغل محتاج تفكير.","w":["","Artificial means made by people, not from another country.","A screen is hardware, not intelligence."]},{"id":"v5","kind":"mc","ctx":"online degree","q":"If you do an online degree, you ___.","o":["study only at the university","study for a university qualification on the internet","buy a certificate"],"a":1,"why":"It is a real qualification, taught over the internet.","ar":"شهادة حقيقية، بس بتتدرس على الإنترنت.","w":["","Buying a certificate is not studying, and an online degree is a real course.","Online means over the internet, not at the university building."]},{"id":"v6","kind":"mc","ctx":"the metaverse","q":"The metaverse is ___.","o":["a computer-made world you go into with avatars","a kind of virtual reality headset","a new social media app for photos"],"a":0,"why":"It is a virtual environment where your avatar meets other avatars.","ar":"بيئة افتراضية الآفاتار بتاعك بيقابل فيها آفاتارات تانية.","w":["","The metaverse is a place you enter, not an app for photographs.","A headset is the equipment you use to enter it, not the world itself."]},{"id":"v7","kind":"mc","ctx":"cashless","q":"A cashless shop ___.","o":["takes no notes or coins","gives you cash back","is cheaper than other shops"],"a":0,"why":"Cashless means no paper money and no coins.","ar":"cashless معناها مفيش فلوس ورق ولا عملات.","w":["","Cash back is money out, and cashless is about taking no cash.","Price has nothing to do with the word cashless."]},{"id":"v8","kind":"mc","ctx":"smart home","q":"A smart home ___.","o":["is a home with a fast internet connection","controls itself with sensors and AI","is a home built by a computer"],"a":1,"why":"It senses what you need and works without commands.","ar":"بيحس بإنت محتاج إيه وبيشتغل من غير أوامر.","w":["","Fast internet is not what makes a home smart; it is the sensors and the AI.","The house is built by people; smart means how it runs."]},{"id":"v9","kind":"mc","ctx":"hologram","q":"A hologram is ___.","o":["a picture made of light that looks three-dimensional","a photograph printed on glass","a very large television"],"a":0,"why":"It is light, not glass or paper, and it looks solid.","ar":"دي نور، مش زجاج ولا ورق، وبتشكل حاجة مجسمة.","w":["","Size is not what makes a hologram; it is the light.","A hologram is light, not a print on glass."]},{"id":"v10","kind":"mc","ctx":"colony","q":"A colony on Mars is ___.","o":["a group of people living there, far from home","a holiday hotel","a laboratory with no people in it"],"a":0,"why":"A colony is a group of settlers living in a new place.","ar":"الكولوني مجموعة ناس عايشة في مكان جديد بعيد.","w":["","A colony has people living in it.","A hotel is a short stay, and a colony is where people settle."]},{"id":"v11","kind":"mc","ctx":"decade","q":"Two decades is ___.","o":["two years","twenty years","two hundred years"],"a":1,"why":"A decade is ten years, so two are twenty.","ar":"العقد عشرة سنين، فاتنين عشرين سنة.","w":["","Two decades is two times ten, so it is not two years.","Two hundred years would be twenty decades."]},{"id":"v12","kind":"mc","ctx":"prediction","q":"A prediction is ___.","o":["a report about what happened","a question about the present","a statement about what will happen"],"a":2,"why":"You predict the future, so a prediction is about what will happen.","ar":"إنت بتتوقع المستقبل، فالتوقع عن اللي هيحصل.","w":["","A report about the past looks back, and a prediction looks forward.","A prediction is not a question, and it is not about the present."]}]};
+window.PRACTICE = {"pass":0.7,"draw":15,"gIntro":{"en":"Grammar questions","ar":"أسئلة القواعد"},"gBody":{"en":"Grammar only: will and going to, might and may, by and in with a year, if with the future, and where probably goes in the sentence.","ar":"قواعد بس: will و going to، و might و may، و by و in مع السنة، و if مع المستقبل، وفين مكان probably في الجملة."},"vIntro":{"en":"Vocabulary questions","ar":"أسئلة المفردات"},"vBody":{"en":"Words only: the ten areas of life in the video, from nanotechnology to the smart home.","ar":"كلمات بس: العشرة مجالات في الفيديو، من النانو تكنولوجي للبيت الذكي."},"grammarIds":["g1","g2","g3","g4","g5","g6","g7","g8","g9","g10","g11","g12"],"vocabIds":["v1","v2","v3","v4","v5","v6","v7","v8","v9","v10","v11","v12"],"bank":[{"id":"g1","kind":"mc","ctx":"will / going to","q":"A: The phone is ringing. B: I ___ answer it.","o":["will","am going to","might to"],"a":0,"why":"A decision made now, as you speak, takes will.","ar":"قرار بيتاخد دلوقتي وإنت بتتكلم بياخد will.","w":["","Am going to is for a plan made before you speak, and this decision is made now.","Might cannot take to: it is might answer it."]},{"id":"g2","kind":"mc","ctx":"will / going to","q":"Look at those clouds. It ___ rain.","o":["is going to","will","might to"],"a":0,"why":"You can see the evidence now, so the plan is already there: going to.","ar":"إنت شايف الدليل قدامك، فالخطة موجودة خلاص: going to.","w":["","Will says you are sure, but the clouds are the evidence that the rain is already coming.","Might cannot take to: it is might rain."]},{"id":"g3","kind":"mc","ctx":"will / going to","q":"A: I cannot open this file. B: I ___ help you.","o":["will","am going to","going to"],"a":0,"why":"An offer made at the moment of speaking takes will.","ar":"الجلسة اللي بيتقال في اللحظة بياخد will.","w":["","Am going to needs a plan made earlier, and this offer is made now.","Going to without am has no auxiliary, so it cannot be the verb."]},{"id":"g4","kind":"mc","ctx":"will / going to","q":"We ___ visit my aunt on Friday. We booked the tickets.","o":["are going to","will","might"],"a":0,"why":"It is already planned, so going to.","ar":"الحاجة متخططة خلاص، فـ going to.","w":["","Will suggests a decision made now, and the tickets are already booked.","Might says you are not sure, and the tickets are booked."]},{"id":"g5","kind":"mc","ctx":"might / may","q":"I am not sure about the weather. It ___ rain later.","o":["might","will","is going to"],"a":0,"why":"You are not sure, so might. Will and going to say you are sure.","ar":"إنت مش متأكد، فـ might. أما will و going to فمعناهم إنك متأكد.","w":["","Will says you are sure, and the sentence says you are not sure.","Is going to says you are sure, and the sentence says you are not sure."]},{"id":"g6","kind":"mc","ctx":"might / may","q":"Which sentence says the least?","o":["Robots may teach some classes.","Robots will teach some classes.","Robots are going to teach some classes."],"a":0,"why":"May is the weakest of the three, so it says the least.","ar":"may أضعف واحدة من التلاتة، فبتقول أقل حاجة.","w":["","Will is a strong claim, so it says more than may.","Are going to is also strong, and it says more than may."]},{"id":"g7","kind":"mc","ctx":"by / in","q":"___ 2050, every school will have tablets. (it will be finished before then)","o":["By","In","At"],"a":0,"why":"By a year means at or before that year.","ar":"by مع السنة معناها عند السنة دي أو قبلها.","w":["","In a year means during that year, not before it.","At is for a clock time or a point, not for a year with a deadline."]},{"id":"g8","kind":"mc","ctx":"by / in","q":"Life ___ 2050 will be very different. (that is the period)","o":["in","by","on"],"a":0,"why":"In a year means during that year, inside that period.","ar":"in مع السنة معناها جواها، في الفترة دي.","w":["","By a year means at or before that year, not during it.","On is for a day or a date, not for a year as a period."]},{"id":"g9","kind":"mc","ctx":"if + future","q":"If it ___ tomorrow, we will stay at home.","o":["rains","will rain","is raining"],"a":0,"why":"After if, use the present, not will.","ar":"بعد if بنستخدم المضارع، مش will.","w":["","After if the clause takes the present, not will.","Is raining is present continuous, and the sentence is about a general possibility."]},{"id":"g10","kind":"mc","ctx":"if + future","q":"If cars drive themselves, there ___ fewer accidents.","o":["will be","are","were"],"a":0,"why":"The if clause takes the present and the other half takes will.","ar":"جملة if بتاخد المضارع، والنص التاني بياخد will.","w":["","Are is present, and the result half of the sentence takes will.","Were is past, and the sentence looks forward."]},{"id":"g11","kind":"mc","ctx":"the more. the more","q":"The more we get connected, ___ we stay apart.","o":["the more","more","the most"],"a":0,"why":"The pattern is the more., the more.","ar":"الشكل هو the more. the more.","w":["","More alone does not make the pattern: it is the more, the more.","The most is the superlative, and the pattern needs the comparative."]},{"id":"g12","kind":"mc","ctx":"probably","q":"Where does probably go?","o":["The future will probably be worse.","The future probably will be worse.","Probably the future will be worse it."],"a":0,"why":"Probably goes after will and before the verb.","ar":"probably بتيجي بعد will وقبل الفعل.","w":["","Probably goes after will, not before it.","It at the end has nothing to refer to, and probably is in the wrong place."]},{"id":"v1","kind":"mc","ctx":"nanotechnology","q":"Nanotechnology works with things that are ___.","o":["extremely small","extremely large","extremely old"],"a":0,"why":"Nano means very, very small: nanobots go into the brain.","ar":"نانو معناها صغير قوي: النانوبوتس بتدخل المخ.","w":["","Nano means very small, not large.","Age has nothing to do with the word nanotechnology."]},{"id":"v2","kind":"mc","ctx":"3D printing","q":"A 3D printer makes ___.","o":["solid objects, one layer at a time","paper copies of documents","photographs of objects"],"a":0,"why":"It builds an object layer by layer, in three dimensions.","ar":"بيصنع الحاجة طبقة ورا طبقة، بتلات أبعاد.","w":["","A printer that only copies paper is an ordinary printer.","A photograph is flat, and this printer builds an object."]},{"id":"v3","kind":"mc","ctx":"self-driving","q":"A self-driving car ___.","o":["moves without a person driving it","drives only at night","drives itself to the garage for repairs"],"a":0,"why":"Self-driving means the car drives itself.","ar":"self-driving معناها العربية بتسوق نفسها.","w":["","Nothing in self-driving is about the time of day.","Driving to a garage is a destination, not the meaning of self-driving."]},{"id":"v4","kind":"mc","ctx":"artificial intelligence","q":"Artificial intelligence is ___.","o":["machines doing work that needs thinking","intelligence from another country","a kind of computer screen"],"a":0,"why":"AI is machines doing jobs that need human thinking.","ar":"الذكاء الاصطناعي ماكينات بتعمل شغل محتاج تفكير.","w":["","Artificial means made by people, not from another country.","A screen is hardware, not intelligence."]},{"id":"v5","kind":"mc","ctx":"online degree","q":"If you do an online degree, you ___.","o":["study for a university qualification on the internet","buy a certificate","study only at the university"],"a":0,"why":"It is a real qualification, taught over the internet.","ar":"شهادة حقيقية، بس بتتدرس على الإنترنت.","w":["","Buying a certificate is not studying, and an online degree is a real course.","Online means over the internet, not at the university building."]},{"id":"v6","kind":"mc","ctx":"the metaverse","q":"The metaverse is ___.","o":["a computer-made world you go into with avatars","a new social media app for photos","a kind of virtual reality headset"],"a":0,"why":"It is a virtual environment where your avatar meets other avatars.","ar":"بيئة افتراضية الآفاتار بتاعك بيقابل فيها آفاتارات تانية.","w":["","The metaverse is a place you enter, not an app for photographs.","A headset is the equipment you use to enter it, not the world itself."]},{"id":"v7","kind":"mc","ctx":"cashless","q":"A cashless shop ___.","o":["takes no notes or coins","gives you cash back","is cheaper than other shops"],"a":0,"why":"Cashless means no paper money and no coins.","ar":"cashless معناها مفيش فلوس ورق ولا عملات.","w":["","Cash back is money out, and cashless is about taking no cash.","Price has nothing to do with the word cashless."]},{"id":"v8","kind":"mc","ctx":"smart home","q":"A smart home ___.","o":["controls itself with sensors and AI","is a home with a fast internet connection","is a home built by a computer"],"a":0,"why":"It senses what you need and works without commands.","ar":"بيحس بإنت محتاج إيه وبيشتغل من غير أوامر.","w":["","Fast internet is not what makes a home smart; it is the sensors and the AI.","The house is built by people; smart means how it runs."]},{"id":"v9","kind":"mc","ctx":"hologram","q":"A hologram is ___.","o":["a picture made of light that looks three-dimensional","a very large television","a photograph printed on glass"],"a":0,"why":"It is light, not glass or paper, and it looks solid.","ar":"دي نور، مش زجاج ولا ورق، وبتشكل حاجة مجسمة.","w":["","Size is not what makes a hologram; it is the light.","A hologram is light, not a print on glass."]},{"id":"v10","kind":"mc","ctx":"colony","q":"A colony on Mars is ___.","o":["a group of people living there, far from home","a laboratory with no people in it","a holiday hotel"],"a":0,"why":"A colony is a group of settlers living in a new place.","ar":"الكولوني مجموعة ناس عايشة في مكان جديد بعيد.","w":["","A colony has people living in it.","A hotel is a short stay, and a colony is where people settle."]},{"id":"v11","kind":"mc","ctx":"decade","q":"Two decades is ___.","o":["twenty years","two years","two hundred years"],"a":0,"why":"A decade is ten years, so two are twenty.","ar":"العقد عشرة سنين، فاتنين عشرين سنة.","w":["","Two decades is two times ten, so it is not two years.","Two hundred years would be twenty decades."]},{"id":"v12","kind":"mc","ctx":"prediction","q":"A prediction is ___.","o":["a statement about what will happen","a report about what happened","a question about the present"],"a":0,"why":"You predict the future, so a prediction is about what will happen.","ar":"إنت بتتوقع المستقبل، فالتوقع عن اللي هيحصل.","w":["","A report about the past looks back, and a prediction looks forward.","A prediction is not a question, and it is not about the present."]}]};
 /* ---------- 3. LISTENING ---------- */
 window.LISTEN = {
  "title": {
@@ -391,11 +391,11 @@ window.LISTEN = {
    "id": "q1",
    "q": "What is Karim going to do in September?",
    "o": [
-    "He is going to take the exam again."
-   ,
     "He is going to leave for a two-year course in Berlin.",
-    "He is going to start a new job in Cairo."],
-   "a": 1,
+    "He is going to start a new job in Cairo.",
+    "He is going to take the exam again."
+   ],
+   "a": 0,
    "why": {
     "en": "I got a place on a course in Berlin, so I am going to leave in September, because the course is two years.",
     "ar": "جالي مكان في كورس في برلين، فهسافر في سبتمبر، لأن الكورس سنتين."
@@ -433,11 +433,11 @@ window.LISTEN = {
    "id": "q4",
    "q": "What does Salma doubt?",
    "o": [
+    "That he will come back at all.",
     "That he will pass the exam.",
     "That the metro will reach the airport."
-   ,
-    "That he will come back at all."],
-   "a": 2,
+   ],
+   "a": 0,
    "why": {
     "en": "I doubt that you will come back at all.",
     "ar": "أنا أشك إنك هترجع أصلاً."
@@ -447,11 +447,11 @@ window.LISTEN = {
    "id": "q5",
    "q": "Which join does Karim use to give a purpose?",
    "o": [
-    "because"
-   ,
     "so that",
-    "so"],
-   "a": 1,
+    "so",
+    "because"
+   ],
+   "a": 0,
    "why": {
     "en": "I am saving money so that I can pay. - so that plus can is the purpose.",
     "ar": "so that مع can بتدي الهدف."
@@ -461,11 +461,11 @@ window.LISTEN = {
    "id": "q6",
    "q": "What does \"which means\" do in line 9?",
    "o": [
-    "It asks a question about the fact before it."
-   ,
+    "It explains what the fact before it involves.",
     "It gives the reason for the fact before it.",
-    "It explains what the fact before it involves."],
-   "a": 2,
+    "It asks a question about the fact before it."
+   ],
+   "a": 0,
    "why": {
     "en": "The course is two years, which means you will be away for a long time - it spells out the result of the fact.",
     "ar": "الكورس سنتين، وده معناه إنك هتبقى بعيد - بتفسر نتيجة الحقيقة دي."
@@ -487,22 +487,22 @@ window.READING = {
  ],
  qs: [
  { id: 'r1', q: 'What happened to the three things the article says The Jetsons promised?',
- o: [ 'All three exist today.', 'None of them exist today.','Two exist in some form, and the car still does not.'], a: 2,
+ o: ['Two exist in some form, and the car still does not.', 'All three exist today.', 'None of them exist today.'], a: 0,
  why: { en: 'They had a robot cleaner, video phones and a car that folded into a briefcase. Sixty years later, two of those three things exist in some form, and the car still does not.', ar: 'كان عندهم مكنسة روبوت وفيديو فون وعربية بتتقفل في شنطة. بعد ستين سنة، اتنين من التلاتة موجودين بشكل ما، والعربية لسه لأ.' } },
  { id: 'r2', q: 'Why does the article say the cash prediction is not really a prediction?',
- o: [ 'Because nobody uses cash anywhere.','Because in Sweden most people already use almost no cash.', 'Because the video was made in Sweden.'], a: 1,
+ o: ['Because in Sweden most people already use almost no cash.', 'Because nobody uses cash anywhere.', 'Because the video was made in Sweden.'], a: 0,
  why: { en: 'In Sweden, most people already use almost no cash, so this prediction is not really a prediction: it is a description of something that has started.', ar: 'في السويد معظم الناس ما بيستخدموش كاش تقريباً، فالتوقع ده مش توقع: ده وصف لحاجة بدأت.' } },
  { id: 'r3', q: 'Why are self-driving cars not everywhere yet?',
- o: [ 'The technology does not exist at all.','A self-driving car has to understand people and roads that are not simple.', 'Nobody wants to buy them.'], a: 1,
+ o: ['A self-driving car has to understand people and roads that are not simple.', 'The technology does not exist at all.', 'Nobody wants to buy them.'], a: 0,
  why: { en: 'A car that drives itself has to understand a pedestrian who waves, a police officer who points, and a road that is being repaired.', ar: 'العربية اللي بتسوق نفسها لازم تفهم واحد بيرفع إيده، وظابط بيرشّد، وطريق بيتصلح.' } },
  { id: 'r4', q: 'What is wrong with the space tourism prediction, according to the article?',
- o: [ 'The video gives no date for it.', 'Space tourism will never exist.','A technology only the very rich can buy does not change society.'], a: 2,
+ o: ['A technology only the very rich can buy does not change society.', 'Space tourism will never exist.', 'The video gives no date for it.'], a: 0,
  why: { en: 'A technology that only the very rich can buy is not a change in society; it is a new hobby for a small group of people.', ar: 'تكنولوجيا الأغنياء بس مش تغيير في المجتمع؛ دي هواية جديدة لمجموعة صغيرة.' } },
  { id: 'r5', q: 'What two questions should you ask about a prediction?',
  o: ['What has already started, and who pays?', 'When is the date, and who wrote it?', 'Is it in a film, and is it in the news?'], a: 0,
  why: { en: 'First, ask what has already started. Second, ask who pays.', ar: 'الأول: اسأل إيه اللي بدأ خلاص. والتاني: اسأل مين اللي بيدفع.' } },
  { id: 'r6', q: 'What does the last paragraph say about how the future arrives?',
- o: [ 'Only through big inventions by engineers.', 'Suddenly, all at once, in one year.','Slowly, through ordinary decisions, not in one morning.'], a: 2,
+ o: ['Slowly, through ordinary decisions, not in one morning.', 'Suddenly, all at once, in one year.', 'Only through big inventions by engineers.'], a: 0,
  why: { en: 'You will not wake up in it one morning. You will walk into it, one ordinary decision at a time.', ar: 'مش هتصحى تلاقي نفسك فيه يوم. إنت هتمشي نحوه، قرار عادي ورا قرار عادي.' } }
  ],
  personal: {
@@ -683,11 +683,11 @@ window.PREP = {
    "id": "q2",
    "q": "\"Look at those clouds. It ___ rain.\"",
    "o": [
+    "is going to",
     "will",
     "might to"
-   ,
-    "is going to"],
-   "a": 2,
+   ],
+   "a": 0,
    "why": {
     "en": "You can see the evidence, so going to.",
     "ar": "إنت شايف الدليل، فـ going to."
@@ -697,11 +697,11 @@ window.PREP = {
    "id": "q3",
    "q": "Which sentence is the least sure?",
    "o": [
-    "It is going to rain."
-   ,
     "It may rain.",
-    "It will rain."],
-   "a": 1,
+    "It will rain.",
+    "It is going to rain."
+   ],
+   "a": 0,
    "why": {
     "en": "May is the weakest of the three.",
     "ar": "may أضعف واحدة من التلاتة."
@@ -711,11 +711,11 @@ window.PREP = {
    "id": "q4",
    "q": "\"___ 2050, every school will have tablets.\" (finished before then)",
    "o": [
-    "In",
     "By",
+    "In",
     "At"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
     "en": "By a year means at or before it.",
     "ar": "by مع السنة معناها عندها أو قبلها."
@@ -757,12 +757,12 @@ window.PREP = {
   "id": "read1",
   "q": "How many people speak in this conversation?",
   "o": [
-   "5"
-  ,
-   "4",
    "2",
-   "3"],
-  "a": 2,
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
   "why": {
    "en": "2 people speak: Nour and Karim.",
    "ar": "2 أشخاص بيتكلموا: Nour و Karim."
@@ -783,12 +783,12 @@ window.PREP = {
    "id": "vq1",
    "q": "Who speaks first?",
    "o": [
-    "A third person"
-   ,
     "Nour",
     "Karim",
-    "The teacher"],
-   "a": 1,
+    "The teacher",
+    "A third person"
+   ],
+   "a": 0,
    "why": {
     "en": "Nour speaks first.",
     "ar": "Nour هو أول من يتكلم."
@@ -798,12 +798,12 @@ window.PREP = {
    "id": "vq2",
    "q": "How many people speak in the conversation?",
    "o": [
-    "One"
-   ,
     "Two",
     "Three",
-    "Four"],
-   "a": 1,
+    "Four",
+    "One"
+   ],
+   "a": 0,
    "why": {
     "en": "Two people speak: Nour and Karim.",
     "ar": "شخصان يتكلمان: Nour وKarim."
@@ -841,4 +841,4 @@ window.PREP = {
 };
 
 /* Spaced retrieval: earlier levels, three organised distances. */
-window.RETRIEVAL = {"title":{"en":"Spaced retrieval","ar":"الاسترجاع المتباعد"},"intro":{"en":"Language from earlier sessions and earlier levels, in situations it has never been in. Answer from memory first: the reasons come after you answer.","ar":"لغة من جلسات ومستويات فاتت، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."},"sourceLine":{"en":"earlier levels","ar":"مستويات فاتت"},"pools":{"d1":{"from":{"en":"the level before this one","ar":"المستوى اللي قبل ده"},"items":[{"id":"d1a","type":"gap","q":"At a family lunch: \"What are you ___ do next year?\"  \"I am going to study again.\"","o":["went to","going to","go to","go"],"a":1,"why":{"en":"Plans use \"going to\" plus the verb.","ar":"الخطط بتستخدم \"going to\" والفعل."}},{"id":"d1b","type":"choose","q":"\"I ___ work at nine every day, so I sleep early.\"","o":["having to","had to","has to","have to"],"a":3,"why":{"en":"With \"I\" the form is \"have to\".","ar":"مع \"I\" الشكل هو \"have to\"."}},{"id":"d1c","type":"correct","q":"Which sentence is about a habit that is bad for you?","o":["I sleep eight hours.","I drink water.","I walk to work every day.","I eat sweets every night."],"a":3,"why":{"en":"Sweets every night is the unhealthy habit.","ar":"حلويات كل ليلة هي العادة غير الصحية."}},{"id":"d1d","type":"gap","q":"At an interview: \"Why do you want this ___?\"  \"Because I like working with people.\"","o":["working","job","jobs","employ"],"a":1,"why":{"en":"One position is \"this job\".","ar":"وظيفة واحدة بتبقى \"this job\"."}},{"id":"d1e","type":"gap","q":"At the travel agent: \"We ___ fly to Alexandria on Friday. The tickets are booked.\"","o":["will","go","went","are going to"],"a":3,"why":{"en":"A plan already made takes \"are going to\".","ar":"الخطة اللي اتقررت قبل كده بتاخد \"are going to\"."}}]},"d3":{"from":{"en":"three levels back","ar":"تلات مستويات لورا"},"items":[{"id":"d3a","type":"gap","q":"On Monday morning: \"Where ___ you go last night?\"  \"To my cousin's house.\"","o":["do","are","did","was"],"a":2,"why":{"en":"A finished past action uses \"did\" in the question.","ar":"حدث خلص في الماضي بياخد \"did\" في السؤال."}},{"id":"d3b","type":"choose","q":"\"We ___ a film about the sea last week.\"","o":["watches","watching","watch","watched"],"a":3,"why":{"en":"\"Last week\" is finished, so the verb takes -ed.","ar":"\"Last week\" خلص، فالفعل بياخد ed."}},{"id":"d3c","type":"correct","q":"Which line says where someone went on vacation?","o":["I will go to Alexandria.","I am going to Alexandria.","I went to Alexandria last summer.","I go to Alexandria every year."],"a":2,"why":{"en":"\"Last summer\" is finished, so the past form is used.","ar":"\"Last summer\" خلص، فبيتستخدم الماضي."}},{"id":"d3d","type":"gap","q":"A dish from another country arrived at the table. \"Where is this ___ from?\"","o":["foods","dishes","dish","plates"],"a":2,"why":{"en":"One plate of food is a dish.","ar":"طبق واحد اسمه dish."}},{"id":"d3e","type":"gap","q":"At the clinic: \"I ___ my back two days ago.\"","o":["hurts","am hurting","have hurt","hurt"],"a":3,"why":{"en":"\"Two days ago\" is finished time, so the past simple.","ar":"\"Two days ago\" وقت خلص، فالماضي البسيط."}}]},"d6":{"from":{"en":"six levels back","ar":"ست مستويات لورا"},"items":[{"id":"d6a","type":"gap","q":"At the door: \"___ is your name?\"  \"It is Abeer.\"","o":["What","Who","Where","How"],"a":0,"why":{"en":"A name is asked for with \"What is your name?\".","ar":"الاسم بيتسأل عنه بـ \"What is your name?\"."}},{"id":"d6b","type":"choose","q":"\"___ a small shop near my house.\"","o":["It is","They are","There are","There is"],"a":3,"why":{"en":"One shop takes \"There is\".","ar":"محل واحد بياخد \"There is\"."}},{"id":"d6c","type":"gap","q":"In the classroom: \"___ many students in this class?\"","o":["Have","There are","Are there","Is there"],"a":2,"why":{"en":"A plural takes \"Are there\".","ar":"الجمع بياخد \"Are there\"."}},{"id":"d6d","type":"gap","q":"At the station: \"___ does the train leave?\"","o":["What","How many","What time","Which"],"a":2,"why":{"en":"A time is asked for with \"What time\".","ar":"الوقت بيتسأل عنه بـ \"What time\"."}}]}},"reading":{"from":{"en":"earlier levels","ar":"مستويات فاتت"},"text":["Last summer Hosny went to the sea with two friends. They stayed in a small hotel, ate fish every evening and swam before breakfast. He did not take many photographs, because he lost his phone on the second day.","Next summer he is going to go again, but this time he has to work in July, so the trip is going to be in August. Abeer, his sister, is going to come too. She wants to see the same hotel and the same small restaurant near the beach."],"qs":[{"q":"Where did Hosny go last summer?","o":["To the mountains","To his cousin's house","To the office","To the sea"],"a":3,"why":{"en":"The passage says he went to the sea with two friends.","ar":"النص بيقول إنه راح البحر مع صاحبين."}},{"q":"Why did he not take many photographs?","o":["He forgot the camera at home","He lost his phone","He did not like the sea","The hotel had no photographs"],"a":1,"why":{"en":"The passage says he lost his phone on the second day.","ar":"النص بيقول إنه ضيّع تليفونه في اليوم التاني."}},{"q":"When is the next trip going to be?","o":["In the winter","In August","Next week","In July"],"a":1,"why":{"en":"He has to work in July, so the trip is going to be in August.","ar":"لازم يشتغل في يوليو، فالرحلة هتبقى في أغسطس."}}]}};
+window.RETRIEVAL = {"title":{"en":"Spaced retrieval","ar":"الاسترجاع المتباعد"},"intro":{"en":"Language from earlier sessions and earlier levels, in situations it has never been in. Answer from memory first: the reasons come after you answer.","ar":"لغة من جلسات ومستويات فاتت، في مواقف عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد الإجابة."},"sourceLine":{"en":"earlier levels","ar":"مستويات فاتت"},"pools":{"d1":{"from":{"en":"the level before this one","ar":"المستوى اللي قبل ده"},"items":[{"id":"d1a","type":"gap","q":"At a family lunch: \"What are you ___ do next year?\"  \"I am going to study again.\"","o":["going to","go to","went to","go"],"a":0,"why":{"en":"Plans use \"going to\" plus the verb.","ar":"الخطط بتستخدم \"going to\" والفعل."}},{"id":"d1b","type":"choose","q":"\"I ___ work at nine every day, so I sleep early.\"","o":["have to","has to","having to","had to"],"a":0,"why":{"en":"With \"I\" the form is \"have to\".","ar":"مع \"I\" الشكل هو \"have to\"."}},{"id":"d1c","type":"correct","q":"Which sentence is about a habit that is bad for you?","o":["I walk to work every day.","I eat sweets every night.","I sleep eight hours.","I drink water."],"a":1,"why":{"en":"Sweets every night is the unhealthy habit.","ar":"حلويات كل ليلة هي العادة غير الصحية."}},{"id":"d1d","type":"gap","q":"At an interview: \"Why do you want this ___?\"  \"Because I like working with people.\"","o":["job","jobs","working","employ"],"a":0,"why":{"en":"One position is \"this job\".","ar":"وظيفة واحدة بتبقى \"this job\"."}},{"id":"d1e","type":"gap","q":"At the travel agent: \"We ___ fly to Alexandria on Friday. The tickets are booked.\"","o":["are going to","will","go","went"],"a":0,"why":{"en":"A plan already made takes \"are going to\".","ar":"الخطة اللي اتقررت قبل كده بتاخد \"are going to\"."}}]},"d3":{"from":{"en":"three levels back","ar":"تلات مستويات لورا"},"items":[{"id":"d3a","type":"gap","q":"On Monday morning: \"Where ___ you go last night?\"  \"To my cousin's house.\"","o":["did","do","are","was"],"a":0,"why":{"en":"A finished past action uses \"did\" in the question.","ar":"حدث خلص في الماضي بياخد \"did\" في السؤال."}},{"id":"d3b","type":"choose","q":"\"We ___ a film about the sea last week.\"","o":["watch","watched","watching","watches"],"a":1,"why":{"en":"\"Last week\" is finished, so the verb takes -ed.","ar":"\"Last week\" خلص، فالفعل بياخد ed."}},{"id":"d3c","type":"correct","q":"Which line says where someone went on vacation?","o":["I go to Alexandria every year.","I went to Alexandria last summer.","I am going to Alexandria.","I will go to Alexandria."],"a":1,"why":{"en":"\"Last summer\" is finished, so the past form is used.","ar":"\"Last summer\" خلص، فبيتستخدم الماضي."}},{"id":"d3d","type":"gap","q":"A dish from another country arrived at the table. \"Where is this ___ from?\"","o":["dish","dishes","foods","plates"],"a":0,"why":{"en":"One plate of food is a dish.","ar":"طبق واحد اسمه dish."}},{"id":"d3e","type":"gap","q":"At the clinic: \"I ___ my back two days ago.\"","o":["hurt","hurts","am hurting","have hurt"],"a":0,"why":{"en":"\"Two days ago\" is finished time, so the past simple.","ar":"\"Two days ago\" وقت خلص، فالماضي البسيط."}}]},"d6":{"from":{"en":"six levels back","ar":"ست مستويات لورا"},"items":[{"id":"d6a","type":"gap","q":"At the door: \"___ is your name?\"  \"It is Abeer.\"","o":["What","Who","How","Where"],"a":0,"why":{"en":"A name is asked for with \"What is your name?\".","ar":"الاسم بيتسأل عنه بـ \"What is your name?\"."}},{"id":"d6b","type":"choose","q":"\"___ a small shop near my house.\"","o":["There is","There are","It is","They are"],"a":0,"why":{"en":"One shop takes \"There is\".","ar":"محل واحد بياخد \"There is\"."}},{"id":"d6c","type":"gap","q":"In the classroom: \"___ many students in this class?\"","o":["Are there","Is there","There are","Have"],"a":0,"why":{"en":"A plural takes \"Are there\".","ar":"الجمع بياخد \"Are there\"."}},{"id":"d6d","type":"gap","q":"At the station: \"___ does the train leave?\"","o":["What time","What","Which","How many"],"a":0,"why":{"en":"A time is asked for with \"What time\".","ar":"الوقت بيتسأل عنه بـ \"What time\"."}}]}},"reading":{"from":{"en":"earlier levels","ar":"مستويات فاتت"},"text":["Last summer Hosny went to the sea with two friends. They stayed in a small hotel, ate fish every evening and swam before breakfast. He did not take many photographs, because he lost his phone on the second day.","Next summer he is going to go again, but this time he has to work in July, so the trip is going to be in August. Abeer, his sister, is going to come too. She wants to see the same hotel and the same small restaurant near the beach."],"qs":[{"q":"Where did Hosny go last summer?","o":["To the sea","To the mountains","To his cousin's house","To the office"],"a":0,"why":{"en":"The passage says he went to the sea with two friends.","ar":"النص بيقول إنه راح البحر مع صاحبين."}},{"q":"Why did he not take many photographs?","o":["He did not like the sea","He lost his phone","He forgot the camera at home","The hotel had no photographs"],"a":1,"why":{"en":"The passage says he lost his phone on the second day.","ar":"النص بيقول إنه ضيّع تليفونه في اليوم التاني."}},{"q":"When is the next trip going to be?","o":["In July","In August","Next week","In the winter"],"a":1,"why":{"en":"He has to work in July, so the trip is going to be in August.","ar":"لازم يشتغل في يوليو، فالرحلة هتبقى في أغسطس."}}]}};

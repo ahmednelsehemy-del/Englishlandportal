@@ -69,12 +69,12 @@ window.PRACTICE = {
    "ctx": "Asking about a place",
    "q": "___ there a bank near here?",
    "o": [
-    "Are",
-    "Was"
-   ,
     "Is",
-    "Did"],
-   "a": 2,
+    "Are",
+    "Did",
+    "Was"
+   ],
+   "a": 0,
    "why": "A bank is one thing, so the question takes is there.",
    "ar": "البنك حاجة واحدة، فالسؤال بياخد is there.",
    "w": [
@@ -90,12 +90,12 @@ window.PRACTICE = {
    "ctx": "Asking about more than one",
    "q": "___ there any cash machines around here?",
    "o": [
+    "Are",
     "Is",
-    "Does"
-   ,
     "Was",
-    "Are"],
-   "a": 3,
+    "Does"
+   ],
+   "a": 0,
    "why": "Cash machines is plural, so the question takes are there.",
    "ar": "cash machines جمع، فالسؤال بياخد are there.",
    "w": [
@@ -111,12 +111,12 @@ window.PRACTICE = {
    "ctx": "The short positive answer",
    "q": "\"Is there a café near here?\" \"Yes, there's ___ on Main Street.\"",
    "o": [
-    "any",
     "one",
+    "any",
+    "some",
     "a"
-   ,
-    "some"],
-   "a": 1,
+   ],
+   "a": 0,
    "why": "One stands for the single café you have just named.",
    "ar": "one بتقف مكان المقهى الواحد اللي قلته.",
    "w": [
@@ -132,12 +132,12 @@ window.PRACTICE = {
    "ctx": "The short positive answer, plural",
    "q": "\"Are there any ATMs here?\" \"Yes, there are ___ outside the bank.\"",
    "o": [
-    "one",
-    "any",
     "some",
+    "any",
+    "one",
     "much"
    ],
-   "a": 2,
+   "a": 0,
    "why": "A positive answer about a plural takes some.",
    "ar": "الإجابة المثبتة عن جمع بتاخد some.",
    "w": [
@@ -154,10 +154,10 @@ window.PRACTICE = {
    "q": "\"Is there a café here?\" \"No, there isn't ___ in this neighbourhood.\"",
    "o": [
     "one",
-    "none"
-   ,
+    "any",
     "some",
-    "any"],
+    "none"
+   ],
    "a": 0,
    "why": "The negative about a single thing keeps one.",
    "ar": "النفي عن حاجة واحدة بيحتفظ بـ one.",
@@ -174,12 +174,12 @@ window.PRACTICE = {
    "ctx": "The negative, plural",
    "q": "\"Are there any cash machines here?\" \"No, there aren't ___ nearby.\"",
    "o": [
-    "a"
-   ,
-    "one",
     "any",
-    "some"],
-   "a": 2,
+    "some",
+    "one",
+    "a"
+   ],
+   "a": 0,
    "why": "The negative about a plural keeps any.",
    "ar": "النفي عن جمع بيحتفظ بـ any.",
    "w": [
@@ -195,12 +195,12 @@ window.PRACTICE = {
    "ctx": "Where the café is",
    "q": "The café is ___ from the department store, on the other side of Main Street.",
    "o": [
+    "across",
+    "next",
     "opposite of",
     "front"
-   ,
-    "across",
-    "next"],
-   "a": 2,
+   ],
+   "a": 0,
    "why": "Across from means on the other side of the street.",
    "ar": "across from معناها في الناحية التانية من الشارع.",
    "w": [
@@ -216,12 +216,12 @@ window.PRACTICE = {
    "ctx": "Where the bank is",
    "q": "The bank is ___ to the cinema, in the same building.",
    "o": [
-    "across",
     "next",
+    "across",
     "beside of",
     "near of"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Next to means immediately beside.",
    "ar": "next to معناها جنب على طول.",
    "w": [
@@ -237,12 +237,12 @@ window.PRACTICE = {
    "ctx": "The first step of a route",
    "q": "Go ___ ahead for two blocks, and you will see the stadium.",
    "o": [
-    "direct",
-    "straightly",
     "straight",
+    "straightly",
+    "direct",
     "right"
    ],
-   "a": 2,
+   "a": 0,
    "why": "The phrase is go straight ahead.",
    "ar": "التعبير هو go straight ahead.",
    "w": [
@@ -258,12 +258,12 @@ window.PRACTICE = {
    "ctx": "The turn",
    "q": "___ a right at the corner, then walk up one block.",
    "o": [
-    "Take to",
+    "Make",
     "Do",
+    "Take to",
     "Go"
-   ,
-    "Make"],
-   "a": 3,
+   ],
+   "a": 0,
    "why": "The phrase is make a right, or turn right.",
    "ar": "التعبير هو make a right أو turn right.",
    "w": [
@@ -279,12 +279,12 @@ window.PRACTICE = {
    "ctx": "A past state and a past action",
    "q": "I ___ born in Cairo, and I ___ to school in the same street.",
    "o": [
-    "did / went"
-   ,
     "was / went",
+    "were / went",
     "was / go",
-    "were / went"],
-   "a": 1,
+    "did / went"
+   ],
+   "a": 0,
    "why": "I takes was for the state, and the action takes the past simple went.",
    "ar": "I بتاخد was للحالة، والفعل بياخد went.",
    "w": [
@@ -300,12 +300,12 @@ window.PRACTICE = {
    "ctx": "The past question",
    "q": "___ you grow up here? Yes, I ___.",
    "o": [
-    "Were / were",
+    "Did / did",
     "Was / was",
+    "Were / were",
     "Do / do"
-   ,
-    "Did / did"],
-   "a": 3,
+   ],
+   "a": 0,
    "why": "Grow up is an action, so the past question takes did, and the short answer repeats it.",
    "ar": "grow up فعل، فسؤال الماضي بياخد did، والإجابة القصيرة بتعيده.",
    "w": [
@@ -321,12 +321,12 @@ window.PRACTICE = {
    "ctx": "A big shop with many departments",
    "q": "She bought the sheets in the ___ on Main Street, on the third floor.",
    "o": [
-    "parking garage"
-   ,
-    "drugstore",
     "department store",
-    "deli"],
-   "a": 2,
+    "drugstore",
+    "deli",
+    "parking garage"
+   ],
+   "a": 0,
    "why": "A department store sells clothes, sheets, furniture and more, floor by floor.",
    "ar": "department store بيبيع هدوم وملايات وأثاث وأكتر، دور ورا دور.",
    "w": [
@@ -342,12 +342,12 @@ window.PRACTICE = {
    "ctx": "Where you buy medicine",
    "q": "I need something for a headache, so I am going to the ___.",
    "o": [
-    "ferry"
-   ,
-    "flower shop",
     "drugstore",
-    "jewelry store"],
-   "a": 2,
+    "jewelry store",
+    "flower shop",
+    "ferry"
+   ],
+   "a": 0,
    "why": "A drugstore sells medicine.",
    "ar": "drugstore بيبيع دوا.",
    "w": [
@@ -363,12 +363,12 @@ window.PRACTICE = {
    "ctx": "Where you get money",
    "q": "There are two ___ outside the bank, so you can take money out there.",
    "o": [
-    "cash desks",
     "cash machines",
+    "cash desks",
     "money shops",
     "coin boxes"
    ],
-   "a": 1,
+   "a": 0,
    "why": "A cash machine, or ATM, gives you money from your account.",
    "ar": "cash machine أو ATM بتطلعلك فلوس من حسابك.",
    "w": [
@@ -405,12 +405,12 @@ window.PRACTICE = {
    "ctx": "Where you buy a ring",
    "q": "He bought the ring in a small ___ next to the bank.",
    "o": [
-    "parking garage"
-   ,
     "jewelry store",
+    "deli",
     "drugstore",
-    "deli"],
-   "a": 1,
+    "parking garage"
+   ],
+   "a": 0,
    "why": "A jewelry store sells rings, watches and gold.",
    "ar": "jewelry store بيبيع خواتم وساعات ودهب.",
    "w": [
@@ -426,12 +426,12 @@ window.PRACTICE = {
    "ctx": "Where you buy flowers",
    "q": "It is her birthday, so I stopped at the ___ on the corner.",
    "o": [
-    "ferry"
-   ,
+    "flower shop",
     "furniture store",
     "convenience store",
-    "flower shop"],
-   "a": 3,
+    "ferry"
+   ],
+   "a": 0,
    "why": "A flower shop sells flowers.",
    "ar": "flower shop بيبيع ورد.",
    "w": [
@@ -448,8 +448,8 @@ window.PRACTICE = {
    "q": "I bought a sandwich and a coffee at the ___ and ate them in the park.",
    "o": [
     "deli",
-    "parking garage",
     "drugstore",
+    "parking garage",
     "department store"
    ],
    "a": 0,
@@ -469,10 +469,10 @@ window.PRACTICE = {
    "q": "The ___ on our street stays open until midnight, so we buy milk there.",
    "o": [
     "convenience store",
-    "department store"
-   ,
     "furniture store",
-    "jewelry store"],
+    "jewelry store",
+    "department store"
+   ],
    "a": 0,
    "why": "A convenience store is small, open long hours, and sells everyday things.",
    "ar": "convenience store صغير، فاتح ساعات طويلة، وبيبيع حاجات يومية.",
@@ -489,12 +489,12 @@ window.PRACTICE = {
    "ctx": "Where you leave the car in town",
    "q": "There is no space in the street, so we left the car in the ___.",
    "o": [
-    "subway entrance"
-   ,
     "parking garage",
+    "ferry",
     "deli",
-    "ferry"],
-   "a": 1,
+    "subway entrance"
+   ],
+   "a": 0,
    "why": "A parking garage is a building for cars.",
    "ar": "parking garage مبنى للعربيات.",
    "w": [
@@ -510,12 +510,12 @@ window.PRACTICE = {
    "ctx": "The way down to the train",
    "q": "The ___ is beside the shopping mall, and the train goes under the river.",
    "o": [
-    "flower shop"
-   ,
-    "parking garage",
     "subway entrance",
-    "ferry pier"],
-   "a": 2,
+    "parking garage",
+    "ferry pier",
+    "flower shop"
+   ],
+   "a": 0,
    "why": "A subway entrance is the stairs down to the underground train.",
    "ar": "subway entrance هي السلم اللي بينزل للقطر تحت الأرض.",
    "w": [
@@ -532,10 +532,10 @@ window.PRACTICE = {
    "q": "Go straight ahead for two ___, and the museum is on your left.",
    "o": [
     "blocks",
-    "corners"
-   ,
     "streets",
-    "roads"],
+    "roads",
+    "corners"
+   ],
    "a": 0,
    "why": "A block is the distance from one street to the next.",
    "ar": "block هي المسافة من شارع للشارع اللي بعده.",
@@ -552,12 +552,12 @@ window.PRACTICE = {
    "ctx": "The boat that crosses the water",
    "q": "We took the ___ across the river, and it took ten minutes.",
    "o": [
-    "deli"
-   ,
     "ferry",
+    "subway",
     "block",
-    "subway"],
-   "a": 1,
+    "deli"
+   ],
+   "a": 0,
    "why": "A ferry is a boat that carries people across water.",
    "ar": "ferry هي مركب بتنقل الناس عبر المية.",
    "w": [
@@ -792,12 +792,12 @@ window.LISTEN = {
    "id": "q1",
    "q": "How many people speak, and where are they?",
    "o": [
+    "Four, in a street with other people walking past",
     "Two, in a café",
     "Three, in a hotel",
     "Five, at a bus station"
-   ,
-    "Four, in a street with other people walking past"],
-   "a": 3,
+   ],
+   "a": 0,
    "why": {
     "en": "Nadia, Omar, Youssef and Hoda all speak, in the street.",
     "ar": "نادية وعمر ويوسف وهدى كلهم بيتكلموا، في الشارع."
@@ -807,12 +807,12 @@ window.LISTEN = {
    "id": "q2",
    "q": "What is Nadia asking about first?",
    "o": [
+    "A café with free Wi-Fi",
     "A bank",
-    "A subway station"
-   ,
     "A museum",
-    "A café with free Wi-Fi"],
-   "a": 3,
+    "A subway station"
+   ],
+   "a": 0,
    "why": {
     "en": "Her first question is about a café with free Wi-Fi.",
     "ar": "أول سؤال ليها عن قهوة فيها واي فاي مجاني."
@@ -822,12 +822,12 @@ window.LISTEN = {
    "id": "q3",
    "q": "Where is the café?",
    "o": [
+    "On Main Street, across from the department store",
     "Outside the bank",
-    "Beside the ferry pier"
-   ,
     "Next to the cinema",
-    "On Main Street, across from the department store"],
-   "a": 3,
+    "Beside the ferry pier"
+   ],
+   "a": 0,
    "why": {
     "en": "Omar says there is one on Main Street, across from the big department store.",
     "ar": "عمر بيقول فيه واحدة في شارع Main، قصاد الديبستور الكبير."
@@ -839,9 +839,9 @@ window.LISTEN = {
    "o": [
     "Outside the bank, across from the cinema",
     "In the shopping mall",
+    "At the end of the street",
     "Inside the museum"
-   ,
-    "At the end of the street"],
+   ],
    "a": 0,
    "why": {
     "en": "They are outside the bank, just across the street from the cinema.",
@@ -852,12 +852,12 @@ window.LISTEN = {
    "id": "q5",
    "q": "How does Youssef tell Hoda to get to the aquarium?",
    "o": [
-    "Straight ahead one block, then right, on the left",
+    "Straight ahead two blocks, right at the corner, up one block, on the left",
     "Left at the corner, then two blocks, on the right",
+    "Straight ahead one block, then right, on the left",
     "Down the street to the stadium, then left"
-   ,
-    "Straight ahead two blocks, right at the corner, up one block, on the left"],
-   "a": 3,
+   ],
+   "a": 0,
    "why": {
     "en": "He says go straight ahead for two blocks, make a right at the corner, walk up one more block, and it is on her left next to the ferry pier.",
     "ar": "بيقول امشي على طول بلوكين، وخد يمين عند الناصية، وامشي بلوك كمان، وهو على شمالها جنب مرسى المعدية."
@@ -867,12 +867,12 @@ window.LISTEN = {
    "id": "q6",
    "q": "How does Hoda get to the museum in the end?",
    "o": [
-    "She takes a taxi"
-   ,
     "She walks, about ten minutes, down the street to the stadium then left",
     "She takes the subway",
-    "She takes the ferry"],
-   "a": 1,
+    "She takes the ferry",
+    "She takes a taxi"
+   ],
+   "a": 0,
    "why": {
     "en": "The subway is closed, so she walks: about ten minutes, down this street until the stadium, then left.",
     "ar": "المترو مقفول، فهمشت: حوالي عشر دقايق، في الشارع لحد الاستاد، وبعدين شمال."
@@ -1009,12 +1009,12 @@ window.READING = {
    "id": "r1",
    "q": "Why did the map not help Salma on her first morning?",
    "o": [
-    "The town had no street names"
-   ,
+    "Every street looked the same",
     "She had no map",
     "Her phone was broken",
-    "Every street looked the same"],
-   "a": 3,
+    "The town had no street names"
+   ],
+   "a": 0,
    "why": {
     "en": "The passage says every street looked the same.",
     "ar": "النص بيقول إن كل الشوارع كانت شبه بعض."
@@ -1024,12 +1024,12 @@ window.READING = {
    "id": "r2",
    "q": "Where did the woman tell her the pharmacy was?",
    "o": [
-    "Opposite her building"
-   ,
-    "Beside the bank",
     "On the second avenue, next to the flower shop",
-    "On the third avenue, on the corner"],
-   "a": 2,
+    "On the third avenue, on the corner",
+    "Beside the bank",
+    "Opposite her building"
+   ],
+   "a": 0,
    "why": {
     "en": "The woman said second avenue, next to the flower shop.",
     "ar": "الست قالت الشارع التاني، جنب محل الورد."
@@ -1055,8 +1055,8 @@ window.READING = {
    "q": "What did she do differently the second time?",
    "o": [
     "She repeated the answer before she walked away",
-    "She took a taxi",
     "She wrote the answer down",
+    "She took a taxi",
     "She asked two people at once"
    ],
    "a": 0,
@@ -1070,8 +1070,8 @@ window.READING = {
    "q": "How does Salma give directions now?",
    "o": [
     "Slowly, in steps, with the last step twice",
-    "By drawing on paper",
     "Quickly, with a map",
+    "By drawing on paper",
     "By walking with the person"
    ],
    "a": 0,
@@ -1086,9 +1086,9 @@ window.READING = {
    "o": [
     "The ones who repeat the directions back",
     "The ones who say thank you",
+    "The ones who have a map",
     "The ones who ask twice"
-   ,
-    "The ones who have a map"],
+   ],
    "a": 0,
    "why": {
     "en": "The ones who repeat it back are the ones who arrive.",
@@ -1169,12 +1169,12 @@ window.RETRIEVAL = {
      "id": "d1a",
      "q": "\"She ___ to work by bus every day.\"",
      "o": [
-      "go",
       "goes",
+      "go",
+      "going",
       "is go"
-     ,
-      "going"],
-     "a": 1,
+     ],
+     "a": 0,
      "why": {
       "en": "She is third person, so the present simple verb takes -es.",
       "ar": "she شخص تالت، فالفعل بياخد es."
@@ -1184,12 +1184,12 @@ window.RETRIEVAL = {
      "id": "d1b",
      "q": "\"I ___ my homework before dinner, and my brother never does his.\"",
      "o": [
+      "always do",
       "do always",
       "am always do",
       "always doing"
-     ,
-      "always do"],
-     "a": 3,
+     ],
+     "a": 0,
      "why": {
       "en": "A frequency adverb goes before the main verb.",
       "ar": "ظرف التكرار بيجي قبل الفعل الأساسي."
@@ -1215,10 +1215,10 @@ window.RETRIEVAL = {
      "q": "\"He can ___ very fast, but he can't swim.\"",
      "o": [
       "run",
+      "runs",
       "running",
       "to run"
-     ,
-      "runs"],
+     ],
      "a": 0,
      "why": {
       "en": "After can the verb stays in its base form.",
@@ -1233,12 +1233,12 @@ window.RETRIEVAL = {
      "id": "d3a",
      "q": "\"Right now she ___ dinner, so she can't answer the phone.\"",
      "o": [
-      "cooking"
-     ,
+      "is cooking",
       "cooks",
       "cook",
-      "is cooking"],
-     "a": 3,
+      "cooking"
+     ],
+     "a": 0,
      "why": {
       "en": "Right now needs the present continuous.",
       "ar": "right now بتحتاج المضارع المستمر."
@@ -1248,12 +1248,12 @@ window.RETRIEVAL = {
      "id": "d3b",
      "q": "\"How ___ do you go to the club?\" \"Twice a week.\"",
      "o": [
-      "long"
-     ,
-      "many",
       "often",
-      "much"],
-     "a": 2,
+      "many",
+      "much",
+      "long"
+     ],
+     "a": 0,
      "why": {
       "en": "How often asks about frequency.",
       "ar": "how often بتسأل عن التكرار."
@@ -1263,12 +1263,12 @@ window.RETRIEVAL = {
      "id": "d3c",
      "q": "\"My brother is a good driver: he drives very ___.\"",
      "o": [
-      "care"
-     ,
-      "carefulness",
       "carefully",
-      "careful"],
-     "a": 2,
+      "careful",
+      "carefulness",
+      "care"
+     ],
+     "a": 0,
      "why": {
       "en": "A verb is described by an adverb.",
       "ar": "الفعل بيتوصف بظرف."
@@ -1297,12 +1297,12 @@ window.RETRIEVAL = {
      "id": "d6a",
      "q": "\"She is the ___ student in the class: she always finishes first.\"",
      "o": [
+      "fastest",
+      "faster",
       "fast",
       "most fast"
-     ,
-      "fastest",
-      "faster"],
-     "a": 2,
+     ],
+     "a": 0,
      "why": {
       "en": "One person against the whole class takes the superlative.",
       "ar": "شخص واحد مقابل الفصل كله بياخد التفضيل."
@@ -1312,12 +1312,12 @@ window.RETRIEVAL = {
      "id": "d6b",
      "q": "\"I have lived in this street ___ 2019.\"",
      "o": [
+      "since",
+      "for",
       "from",
       "during"
-     ,
-      "for",
-      "since"],
-     "a": 3,
+     ],
+     "a": 0,
      "why": {
       "en": "Since goes with the point the time started.",
       "ar": "since بتيجي مع نقطة بداية الوقت."
@@ -1327,12 +1327,12 @@ window.RETRIEVAL = {
      "id": "d6c",
      "q": "\"If it ___ tomorrow, we will stay at home.\"",
      "o": [
-      "is rain"
-     ,
       "rains",
       "will rain",
-      "rained"],
-     "a": 1,
+      "rained",
+      "is rain"
+     ],
+     "a": 0,
      "why": {
       "en": "After if, the present simple carries the future meaning.",
       "ar": "بعد if المضارع البسيط بيحمل معنى المستقبل."
@@ -1342,12 +1342,12 @@ window.RETRIEVAL = {
      "id": "d6d",
      "q": "\"He told me he ___ tired, and then he went home.\"",
      "o": [
-      "be"
-     ,
-      "were",
       "was",
-      "is"],
-     "a": 2,
+      "is",
+      "were",
+      "be"
+     ],
+     "a": 0,
      "why": {
       "en": "After told, the past is reported in the past.",
       "ar": "بعد told الماضي بيتبلغ بالماضي."
@@ -1370,8 +1370,8 @@ window.RETRIEVAL = {
     "q": "Where did Samir and Hoda grow up?",
     "o": [
      "In the same flat",
-     "In Cairo",
      "In different towns",
+     "In Cairo",
      "With their grandmother"
     ],
     "a": 0,
@@ -1384,12 +1384,12 @@ window.RETRIEVAL = {
     "id": "rr2",
     "q": "Why do they remember the school differently?",
     "o": [
-     "He left the school early"
-    ,
-     "She was younger than him",
+     "He remembers the strict teachers, she remembers the kind ones",
      "They went to different schools",
-     "He remembers the strict teachers, she remembers the kind ones"],
-    "a": 3,
+     "She was younger than him",
+     "He left the school early"
+    ],
+    "a": 0,
     "why": {
      "en": "Samir remembers the strict teachers; Hoda says he only remembers the ones who shouted.",
      "ar": "سمير فاكر المدرسين الصارمين؛ هدى بتقول إنه فاكر بس اللي كانوا بيزعقوا."
@@ -1399,12 +1399,12 @@ window.RETRIEVAL = {
     "id": "rr3",
     "q": "Who was the best teacher, and why?",
     "o": [
+     "The science teacher, because she explained everything twice",
      "The maths teacher, because he was strict",
      "The history teacher, because she was kind",
      "Nobody; they disagree"
-    ,
-     "The science teacher, because she explained everything twice"],
-    "a": 3,
+    ],
+    "a": 0,
     "why": {
      "en": "They agree that the science teacher was the best because she explained everything twice.",
      "ar": "الاتنين متفقين إن مدرسة العلوم كانت الأحسن لأنها كانت تشرح كل حاجة مرتين."
@@ -1514,12 +1514,12 @@ window.PREP = {
    "id": "p1",
    "q": "\"A ferry? ___ time?\"",
    "o": [
+    "What",
     "How",
     "Which",
-    "What",
     "Who"
    ],
-   "a": 2,
+   "a": 0,
    "why": {
     "en": "The question about the clock is what time.",
     "ar": "السؤال عن الساعة هو what time."
@@ -1531,9 +1531,9 @@ window.PREP = {
    "o": [
     "How",
     "What",
+    "Which",
     "Whose"
-   ,
-    "Which"],
+   ],
    "a": 0,
    "why": {
     "en": "The question about price is how much.",
@@ -1544,12 +1544,12 @@ window.PREP = {
    "id": "p3",
    "q": "\"The museum? ___ far is it from here?\"",
    "o": [
-    "What",
     "How",
+    "What",
     "Which",
     "Where"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
     "en": "The question about distance is how far.",
     "ar": "السؤال عن المسافة هو how far."
@@ -1559,12 +1559,12 @@ window.PREP = {
    "id": "p4",
    "q": "\"You're going ___?\" asked when you did not hear the place.",
    "o": [
-    "what",
     "where",
+    "what",
     "when",
     "who"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
     "en": "The question word for a place is where, and in an echo question it comes at the end.",
     "ar": "أداة المكان هي where، وفي السؤال التكراري بتيجي في الآخر."
@@ -1574,12 +1574,12 @@ window.PREP = {
    "id": "p5",
    "q": "\"The bus leaves at nine, ___?\"",
    "o": [
-    "is it",
-    "yes"
-   ,
     "right",
-    "no"],
-   "a": 2,
+    "is it",
+    "no",
+    "yes"
+   ],
+   "a": 0,
    "why": {
     "en": "Right at the end checks something you think you know.",
     "ar": "right في الآخر بتتأكد من حاجة بتفتكرها."
@@ -1627,12 +1627,12 @@ window.PREP = {
  "readQ": {
   "q": "What time does the second bus leave, and what time does it arrive?",
   "o": [
-   "It leaves at ten past ten and arrives at nine",
-   "It leaves at nine and arrives at half past one",
    "It leaves at ten past ten and arrives around half past one",
+   "It leaves at nine and arrives at half past one",
+   "It leaves at ten past ten and arrives at nine",
    "It leaves at half past one and arrives at ten past ten"
   ],
-  "a": 2,
+  "a": 0,
   "why": {
    "en": "Salma says there is another at ten past ten, and it gets there around half past one.",
    "ar": "سلمى بتقول فيه تاني الساعة عشرة وعشر، وبيوصل حوالي واحدة ونص."
@@ -1676,10 +1676,10 @@ window.PREP = {
    "q": "Where does the question word go in an echo question?",
    "o": [
     "At the end",
-    "It is left out"
-   ,
     "At the beginning",
-    "In the middle"],
+    "In the middle",
+    "It is left out"
+   ],
    "a": 0,
    "why": {
     "en": "The video says the question word goes last, not first.",
@@ -1690,12 +1690,12 @@ window.PREP = {
    "id": "v2",
    "q": "Which question words does the video name?",
    "o": [
-    "How many, how long, how often",
-    "Who, whose, which, when",
     "Where, how much, what time, how far, what kind of",
+    "Who, whose, which, when",
+    "How many, how long, how often",
     "Yes, no, right, sorry"
    ],
-   "a": 2,
+   "a": 0,
    "why": {
     "en": "It names exactly those five.",
     "ar": "بيسمي الخمسة دول بالظبط."
@@ -1705,12 +1705,12 @@ window.PREP = {
    "id": "v3",
    "q": "What do you add at the end to check something you think you know?",
    "o": [
-    "No",
+    "Right",
     "Yes",
+    "No",
     "Sorry"
-   ,
-    "Right"],
-   "a": 3,
+   ],
+   "a": 0,
    "why": {
     "en": "The video says the bus leaves at nine, right?",
     "ar": "الفيديو بيقول the bus leaves at nine, right؟"
@@ -1720,12 +1720,12 @@ window.PREP = {
    "id": "v4",
    "q": "What does the video ask you to bring to the next session?",
    "o": [
+    "One echo question and one check question",
     "A map of your street",
-    "A recorded voice note"
-   ,
     "Two photographs",
-    "One echo question and one check question"],
-   "a": 3,
+    "A recorded voice note"
+   ],
+   "a": 0,
    "why": {
     "en": "It asks for one echo question and one check question.",
     "ar": "بيطلب سؤال تكراري واحد وسؤال تأكد واحد."

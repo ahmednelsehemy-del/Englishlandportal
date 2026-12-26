@@ -43,38 +43,38 @@ window.PRACTICE = {
  gBody: { en: 'Every question here tests grammar only: he, she and they, is and are, and the possessive words his, her, their and our. One short line each. The key and the reason come after you submit.', ar: 'كل سؤال هنا يقيس القواعد فقط: he وshe وthey و is و are، وكلمات الملكية his و her و their و our. كل سؤال سطر قصير، وتظهر الإجابات والأسباب بعد الإرسال.' },
  vBody: { en: 'Every question here tests words only: the celebrity words and the family words. The key and the reason come after you submit.', ar: 'كل سؤال هنا يقيس الكلمات فقط: كلمات المشاهير وكلمات العيلة. تظهر الإجابات والأسباب بعد الإرسال.' },
  items: [
- { id: 'g1', kind: 'mc', ctx: { en: 'About Adele', ar: 'عن أديل' }, q: 'Adele is a singer. ______ voice is awesome.', o: [ 'His', 'Our', 'Their','Her'], a: 3,
+ { id: 'g1', kind: 'mc', ctx: { en: 'About Adele', ar: 'عن أديل' }, q: 'Adele is a singer. ______ voice is awesome.', o: ['Her', 'His', 'Their', 'Our'], a: 0,
  why: { en: 'Adele is a woman, so her voice.', ar: 'أديل ست، فنقول her voice.' } },
- { id: 'g2', kind: 'mc', ctx: { en: 'About Johnny Depp', ar: 'عن جوني ديب' }, q: 'Johnny Depp is an actor. ______ movies are great.', o: [ 'Its', 'Her', 'Their','His'], a: 3,
+ { id: 'g2', kind: 'mc', ctx: { en: 'About Johnny Depp', ar: 'عن جوني ديب' }, q: 'Johnny Depp is an actor. ______ movies are great.', o: ['His', 'Her', 'Their', 'Its'], a: 0,
  why: { en: 'Johnny Depp is a man, so his movies.', ar: 'جوني ديب راجل، فنقول his movies.' } },
- { id: 'g3', kind: 'mc', ctx: { en: 'Two tennis players', ar: 'لاعبان تنس' }, q: 'They are tennis players. ______ matches are exciting.', o: ['Their', 'His', 'Our', 'Her'], a: 0,
+ { id: 'g3', kind: 'mc', ctx: { en: 'Two tennis players', ar: 'لاعبان تنس' }, q: 'They are tennis players. ______ matches are exciting.', o: ['Their', 'His', 'Her', 'Our'], a: 0,
  why: { en: 'Two people take their.', ar: 'اتنين يأخذون their.' } },
- { id: 'g4', kind: 'mc', ctx: { en: 'You and me', ar: 'أنا وأنت' }, q: 'My best friend and I are fans. ______ team is not very good.', o: [ 'Her', 'Their','Our', 'His'], a: 2,
+ { id: 'g4', kind: 'mc', ctx: { en: 'You and me', ar: 'أنا وأنت' }, q: 'My best friend and I are fans. ______ team is not very good.', o: ['Our', 'Their', 'His', 'Her'], a: 0,
  why: { en: 'Me and my friend together take our.', ar: 'أنا وصاحبي مع بعض نأخذ our.' } },
- { id: 'g5', kind: 'mc', ctx: { en: 'A dog', ar: 'كلب' }, q: 'That is the dog\'s bone. It is ______ bone.', o: [ 'her','its', 'his', 'their'], a: 1,
+ { id: 'g5', kind: 'mc', ctx: { en: 'A dog', ar: 'كلب' }, q: 'That is the dog\'s bone. It is ______ bone.', o: ['its', 'his', 'her', 'their'], a: 0,
  why: { en: 'A thing takes its.', ar: 'الشيء يأخذ its.' } },
- { id: 'g6', kind: 'mc', ctx: { en: 'About a singer', ar: 'عن مغنية' }, q: 'She ______ a popular singer.', o: [ 'am','is', 'are', 'be'], a: 1,
+ { id: 'g6', kind: 'mc', ctx: { en: 'About a singer', ar: 'عن مغنية' }, q: 'She ______ a popular singer.', o: ['is', 'are', 'am', 'be'], a: 0,
  why: { en: 'she takes is.', ar: 'she تأخذ is.' } },
  { id: 'g7', kind: 'mc', ctx: { en: 'About two people', ar: 'عن شخصين' }, q: 'They ______ famous tennis players.', o: ['are', 'is', 'am', 'be'], a: 0,
  why: { en: 'they takes are.', ar: 'they تأخذ are.' } },
- { id: 'g8', kind: 'mc', ctx: { en: 'A question', ar: 'سؤال' }, q: '______ is your favorite celebrity?', o: [ 'Where', 'How','Who', 'What'], a: 2,
+ { id: 'g8', kind: 'mc', ctx: { en: 'A question', ar: 'سؤال' }, q: '______ is your favorite celebrity?', o: ['Who', 'What', 'Where', 'How'], a: 0,
  why: { en: 'We ask Who about a person.', ar: 'بنسأل بـ Who عن الشخص.' } },
 
- { id: 'v1', kind: 'mc', ctx: { en: 'A famous person', ar: 'شخص مشهور' }, q: 'My favorite ______ is Mohamed Salah.', o: [ 'class', 'room','celebrity', 'teacher'], a: 2,
+ { id: 'v1', kind: 'mc', ctx: { en: 'A famous person', ar: 'شخص مشهور' }, q: 'My favorite ______ is Mohamed Salah.', o: ['celebrity', 'teacher', 'room', 'class'], a: 0,
  why: { en: 'A celebrity is a famous person.', ar: 'الـ celebrity هو الشخص المشهور.' } },
- { id: 'v2', kind: 'mc', ctx: { en: 'Mohamed Salah', ar: 'محمد صلاح' }, q: 'He is a football ______.', o: [ 'singer', 'actor', 'teacher','player'], a: 3,
+ { id: 'v2', kind: 'mc', ctx: { en: 'Mohamed Salah', ar: 'محمد صلاح' }, q: 'He is a football ______.', o: ['player', 'singer', 'actor', 'teacher'], a: 0,
  why: { en: 'Salah plays football, so he is a football player.', ar: 'صلاح بيلعب كورة، فهو football player.' } },
- { id: 'v3', kind: 'mc', ctx: { en: 'About a player', ar: 'عن لاعب' }, q: 'His ______ are exciting.', o: [ 'voices', 'songs','matches', 'movies'], a: 2,
+ { id: 'v3', kind: 'mc', ctx: { en: 'About a player', ar: 'عن لاعب' }, q: 'His ______ are exciting.', o: ['matches', 'voices', 'songs', 'movies'], a: 0,
  why: { en: 'A player plays matches.', ar: 'اللاعب بيلعب ماتشات.' } },
- { id: 'v4', kind: 'mc', ctx: { en: 'About a song', ar: 'عن أغنية' }, q: 'Her ______ is awesome.', o: [ 'team', 'match','voice', 'player'], a: 2,
+ { id: 'v4', kind: 'mc', ctx: { en: 'About a song', ar: 'عن أغنية' }, q: 'Her ______ is awesome.', o: ['voice', 'match', 'team', 'player'], a: 0,
  why: { en: 'A singer has a voice.', ar: 'المغنية عندها صوت.' } },
  { id: 'v5', kind: 'mc', ctx: { en: 'Adele', ar: 'أديل' }, q: 'She is a popular ______.', o: ['singer', 'actor', 'player', 'teacher'], a: 0,
  why: { en: 'Adele sings, so she is a singer.', ar: 'أديل بتغني، فهي singer.' } },
- { id: 'v6', kind: 'mc', ctx: { en: 'About a film', ar: 'عن فيلم' }, q: 'Johnny Depp is an ______.', o: [ 'player', 'singer','actor', 'engineer'], a: 2,
+ { id: 'v6', kind: 'mc', ctx: { en: 'About a film', ar: 'عن فيلم' }, q: 'Johnny Depp is an ______.', o: ['actor', 'singer', 'player', 'engineer'], a: 0,
  why: { en: 'He acts in films, so he is an actor.', ar: 'هو بيمثل في أفلام، فهو actor.' } },
- { id: 'v7', kind: 'mc', ctx: { en: 'Your family', ar: 'عيلتك' }, q: 'My favorite ______ is my mother.', o: [ 'match','person', 'movie', 'voice'], a: 1,
+ { id: 'v7', kind: 'mc', ctx: { en: 'Your family', ar: 'عيلتك' }, q: 'My favorite ______ is my mother.', o: ['person', 'match', 'voice', 'movie'], a: 0,
  why: { en: 'A mother is a person.', ar: 'الأم شخص.' } },
- { id: 'v8', kind: 'mc', ctx: { en: 'About a team', ar: 'عن فريق' }, q: 'Their ______ are always exciting.', o: [ 'names', 'voices', 'rooms','matches'], a: 3,
+ { id: 'v8', kind: 'mc', ctx: { en: 'About a team', ar: 'عن فريق' }, q: 'Their ______ are always exciting.', o: ['matches', 'voices', 'names', 'rooms'], a: 0,
  why: { en: 'A team plays matches.', ar: 'الفريق بيلعب ماتشات.' } }
  ]
 };
@@ -254,10 +254,10 @@ window.LISTEN = {
    },
    "o": [
     "At a family party",
-    "At a concert"
-   ,
+    "At school",
     "At the gym",
-    "At school"],
+    "At a concert"
+   ],
    "a": 0,
    "why": {
     "en": "The situation: a family party, with cousins and aunts.",
@@ -272,12 +272,12 @@ window.LISTEN = {
     "ar": "من هي ليلى؟"
    },
    "o": [
-    "Yasmin's sister",
+    "Omar's aunt, a singer",
     "Omar's teacher",
+    "Yasmin's sister",
     "A football player"
-   ,
-    "Omar's aunt, a singer"],
-   "a": 3,
+   ],
+   "a": 0,
    "why": {
     "en": "Omar says \"That is my aunt Layla. She is a singer.\"",
     "ar": "عمر يقول إنها خالته ليلى وإنها مغنية."
@@ -291,12 +291,12 @@ window.LISTEN = {
     "ar": "ما وظيفة هاني؟"
    },
    "o": [
-    "A student"
-   ,
-    "A teacher",
+    "A football player",
     "A singer",
-    "A football player"],
-   "a": 3,
+    "A teacher",
+    "A student"
+   ],
+   "a": 0,
    "why": {
     "en": "Omar says \"He is a football player.\"",
     "ar": "عمر يقول إنه لاعب كورة."
@@ -310,12 +310,12 @@ window.LISTEN = {
     "ar": "كيف حال عيال هاني؟"
    },
    "o": [
-    "Sick"
-   ,
-    "Loud and angry",
     "Quiet and shy, but happy today",
-    "Sad and tired"],
-   "a": 2,
+    "Loud and angry",
+    "Sad and tired",
+    "Sick"
+   ],
+   "a": 0,
    "why": {
     "en": "Yasmin says they are very quiet, and Omar says they are shy but happy today.",
     "ar": "ياسمين تقول إنهم هاديين، وعمر يقول إنهم خجولين بس مبسوطين النهاردة."
@@ -329,12 +329,12 @@ window.LISTEN = {
     "ar": "ماذا يقول عمر عن صوت ليلى؟"
    },
    "o": [
+    "It is awesome",
     "It is not good",
     "It is very quiet",
-    "It is awesome",
     "He does not know"
    ],
-   "a": 2,
+   "a": 0,
    "why": {
     "en": "He says \"Her voice is awesome.\"",
     "ar": "يقول \"Her voice is awesome.\""
@@ -364,15 +364,15 @@ window.READING = {
  'بيتهم في القرية، وبنزورهم كل جمعة.'
  ],
  qs: [
- { id: 'r1', q: 'What is Salma\'s father\'s job?', qAr: 'ما وظيفة أبو سلمى؟', o: [ 'A nurse', 'A singer','A teacher', 'A football player'], a: 2,
+ { id: 'r1', q: 'What is Salma\'s father\'s job?', qAr: 'ما وظيفة أبو سلمى؟', o: ['A teacher', 'A nurse', 'A football player', 'A singer'], a: 0,
  why: { en: 'The text says "My father is a teacher."', ar: 'النص يقول إن أباها مدرّس.' } },
- { id: 'r2', q: 'Who is the nurse?', qAr: 'من الممرضة؟', o: [ 'Her sister','Her mother', 'Her grandmother', 'Salma'], a: 1,
+ { id: 'r2', q: 'Who is the nurse?', qAr: 'من الممرضة؟', o: ['Her mother', 'Her grandmother', 'Her sister', 'Salma'], a: 0,
  why: { en: 'The text says "My mother is a nurse."', ar: 'النص يقول إن أمها ممرضة.' } },
- { id: 'r3', q: 'What are Adel\'s matches like?', qAr: 'كيف ماتشات عادل؟', o: [ 'Very slow', 'Boring', 'Short','Always exciting'], a: 3,
+ { id: 'r3', q: 'What are Adel\'s matches like?', qAr: 'كيف ماتشات عادل؟', o: ['Always exciting', 'Very slow', 'Boring', 'Short'], a: 0,
  why: { en: 'The text says "His matches are always exciting."', ar: 'النص يقول إن ماتشاته دايماً حماسية.' } },
- { id: 'r4', q: 'Who is Salma\'s favorite person?', qAr: 'من أحب شخص عند سلمى؟', o: [ 'Her brother','Her grandmother', 'Her mother', 'Her father'], a: 1,
+ { id: 'r4', q: 'Who is Salma\'s favorite person?', qAr: 'من أحب شخص عند سلمى؟', o: ['Her grandmother', 'Her father', 'Her brother', 'Her mother'], a: 0,
  why: { en: 'The text says "My favorite person is my grandmother."', ar: 'النص يقول إن أحب شخص عندها تيتا.' } },
- { id: 'r5', q: 'When do they visit the village?', qAr: 'متى يزورون القرية؟', o: [ 'Every Monday', 'Every summer','Every Friday', 'Every day'], a: 2,
+ { id: 'r5', q: 'When do they visit the village?', qAr: 'متى يزورون القرية؟', o: ['Every Friday', 'Every Monday', 'Every summer', 'Every day'], a: 0,
  why: { en: 'The text says "we visit them every Friday."', ar: 'النص يقول إنهم بيزوروهم كل جمعة.' } }
  ],
  personal: { minWords: 10, en: 'Write two sentences about your favorite person. Use his or her.', ar: 'اكتب جملتين عن أحب شخص عندك. استخدم his أو her.' },
@@ -509,8 +509,8 @@ window.PREP = {
    "q": "Who speaks first?",
    "o": [
     "Adel",
-    "The teacher",
     "Rami",
+    "The teacher",
     "A third person"
    ],
    "a": 0,
@@ -524,8 +524,8 @@ window.PREP = {
    "q": "How many people speak in the conversation?",
    "o": [
     "Two",
-    "Four",
     "Three",
+    "Four",
     "One"
    ],
    "a": 0,
@@ -546,10 +546,10 @@ window.PREP = {
    "q": "My favorite ______ is Mohamed Salah.",
    "o": [
     "celebrity",
-    "room"
-   ,
     "teacher",
-    "singer"],
+    "singer",
+    "room"
+   ],
    "a": 0,
    "why": {
     "en": "A famous person is a celebrity.",
@@ -560,12 +560,12 @@ window.PREP = {
    "id": "pq2",
    "q": "______ matches are exciting.",
    "o": [
-    "Their",
-    "Her",
     "His",
+    "Her",
+    "Their",
     "Our"
    ],
-   "a": 2,
+   "a": 0,
    "why": {
     "en": "For one man we say his matches.",
     "ar": "لراجل واحد بنقول his matches."
@@ -575,12 +575,12 @@ window.PREP = {
    "id": "pq3",
    "q": "Her ______ is awesome.",
    "o": [
-    "team",
     "voice",
+    "match",
+    "team",
     "player"
-   ,
-    "match"],
-   "a": 1,
+   ],
+   "a": 0,
    "why": {
     "en": "A singer has a voice.",
     "ar": "المغنية عندها صوت."
@@ -622,12 +622,12 @@ window.PREP = {
   "id": "read1",
   "q": "How many people speak in this conversation?",
   "o": [
-   "5"
-  ,
-   "3",
    "2",
-   "4"],
-  "a": 2,
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
   "why": {
    "en": "2 people speak: Adel and Rami.",
    "ar": "2 أشخاص بيتكلموا: Adel و Rami."
@@ -672,15 +672,15 @@ window.STORY = {
  id: 'p6', session: 6, file: 'story-p6.mp4', poster: 'story-p6.jpg',
  line: { en: 'The donkey scratches the ground', ar: 'الحمار بيحك الأرض' },
  qs: [
- { id: 'p6q1', q: 'Where do Mansour and the donkey walk?', o: [ 'To the market','To the house', 'To the school', 'To the sea'], a: 1,
+ { id: 'p6q1', q: 'Where do Mansour and the donkey walk?', o: ['To the house', 'To the market', 'To the sea', 'To the school'], a: 0,
  why: { en: 'The story says "Mansour and the donkey walk to the house."', ar: 'القصة تقول إن منصور والحمار مشوا للبيت.' } },
- { id: 'p6q2', q: 'What does Mansour want to do?', o: ['Marry Marissa', 'Sell the house', 'Buy a new donkey', 'Find his money'], a: 0,
+ { id: 'p6q2', q: 'What does Mansour want to do?', o: ['Marry Marissa', 'Buy a new donkey', 'Sell the house', 'Find his money'], a: 0,
  why: { en: 'The story says "I want to marry Marissa."', ar: 'القصة تقول إنه عايز يتجوز ماريزا.' } },
- { id: 'p6q3', q: 'What does the donkey do when it is not hungry and not thirsty?', o: [ 'It eats the hay', 'It runs away', 'It sleeps','It scratches the ground again'], a: 3,
+ { id: 'p6q3', q: 'What does the donkey do when it is not hungry and not thirsty?', o: ['It scratches the ground again', 'It sleeps', 'It runs away', 'It eats the hay'], a: 0,
  why: { en: 'The story says "It just scratches the ground again."', ar: 'القصة تقول إنه بيحك الأرض تاني.' } },
- { id: 'p6q4', q: 'What does Mansour give the donkey?', o: [ 'Some coins', 'A new house','Some hay and some water', 'Some bread'], a: 2,
+ { id: 'p6q4', q: 'What does Mansour give the donkey?', o: ['Some hay and some water', 'Some bread', 'Some coins', 'A new house'], a: 0,
  why: { en: 'He gives it some hay, then some water.', ar: 'يدي له دريس، وبعدين ميه.' } },
- { id: 'p6q5', q: 'What does Mansour ask the donkey at the end?', o: [ 'Are you thirsty?', 'Where is the money?', 'Are you hungry?','Are you telling me something?'], a: 3,
+ { id: 'p6q5', q: 'What does Mansour ask the donkey at the end?', o: ['Are you telling me something?', 'Are you hungry?', 'Are you thirsty?', 'Where is the money?'], a: 0,
  why: { en: 'The last caption is "\'Are you telling me something?\' asks Mansour."', ar: 'آخر جملة في القصة: "Are you telling me something؟"' } }
  ]
  }
@@ -710,8 +710,8 @@ window.RETRIEVAL = {
      "q": "In the queue for tickets: \"Who is your favourite ___?\"  \"A goalkeeper from Brazil.\"",
      "o": [
       "football player",
-      "letter",
       "singer",
+      "letter",
       "member"
      ],
      "a": 0,
@@ -725,9 +725,9 @@ window.RETRIEVAL = {
      "type": "choose",
      "q": "\"She is my favourite ___.\"  \"I love her songs.\"",
      "o": [
-      "teacher",
-      "singer",
       "football player",
+      "singer",
+      "teacher",
       "actor"
      ],
      "a": 1,
@@ -741,12 +741,12 @@ window.RETRIEVAL = {
      "type": "correct",
      "q": "Which line names the person correctly?",
      "o": [
+      "He is a famous actor.",
       "He are a famous actor.",
       "He am a famous actor.",
       "He be a famous actor."
-     ,
-      "He is a famous actor."],
-     "a": 3,
+     ],
+     "a": 0,
      "why": {
       "en": "With \"he\" the verb is \"is\".",
       "ar": "مع \"he\" الفعل بيبقى \"is\"."
@@ -757,12 +757,12 @@ window.RETRIEVAL = {
      "type": "gap",
      "q": "\"Do you watch his ___?\"  \"Yes, every Saturday.\"",
      "o": [
+      "matches",
+      "songs",
       "letters",
       "members"
-     ,
-      "matches",
-      "songs"],
-     "a": 2,
+     ],
+     "a": 0,
      "why": {
       "en": "A football player plays in matches.",
       "ar": "لاعب الكورة بيلعب ماتشات."
@@ -781,12 +781,12 @@ window.RETRIEVAL = {
      "type": "gap",
      "q": "At the ticket desk: \"What is your ___ name?\"  \"It is Shaheen.\"",
      "o": [
+      "last",
       "first",
       "full",
       "middle"
-     ,
-      "last"],
-     "a": 3,
+     ],
+     "a": 0,
      "why": {
       "en": "\"Shaheen\" is the family name, so the question asks for the last name.",
       "ar": "\"Shaheen\" اسم العائلة، فالسؤال بيطلب الاسم الأخير."
@@ -797,12 +797,12 @@ window.RETRIEVAL = {
      "type": "choose",
      "q": "The form asks how to reach the buyer. \"My ___ number is 0111 903 4420.\"",
      "o": [
-      "match",
+      "phone",
       "letter",
+      "match",
       "member"
-     ,
-      "phone"],
-     "a": 3,
+     ],
+     "a": 0,
      "why": {
       "en": "A number with eleven digits is a phone number.",
       "ar": "رقم من حداشر رقم هو رقم تليفون."
@@ -813,12 +813,12 @@ window.RETRIEVAL = {
      "type": "correct",
      "q": "Which question asks for the email correctly?",
      "o": [
-      "Where is your email?"
-     ,
-      "Who is your email?",
       "What is your email?",
-      "What are your email?"],
-     "a": 2,
+      "What are your email?",
+      "Who is your email?",
+      "Where is your email?"
+     ],
+     "a": 0,
      "why": {
       "en": "The question needs is before your email.",
       "ar": "السؤال محتاج is قبل your email."
@@ -829,11 +829,11 @@ window.RETRIEVAL = {
      "type": "gap",
      "q": "Four friends buy tickets in the morning and five in the evening. That is ___ tickets.",
      "o": [
-      "ten",
+      "eight",
       "nine",
+      "ten",
       "seven"
-     ,
-      "eight"],
+     ],
      "a": 1,
      "why": {
       "en": "Four and five make nine.",
@@ -857,8 +857,8 @@ window.RETRIEVAL = {
     "q": "What does each buyer write on the form?",
     "o": [
      "A last name and a phone number",
-     "The name of the goalkeeper",
      "An email address only",
+     "The name of the goalkeeper",
      "The price of a ticket"
     ],
     "a": 0,
@@ -871,11 +871,11 @@ window.RETRIEVAL = {
     "q": "Who is Sabah's favourite player?",
     "o": [
      "A singer from Brazil",
-     "Her brother"
-    ,
+     "A goalkeeper from Brazil",
      "A teacher at the school",
-     "A goalkeeper from Brazil"],
-    "a": 3,
+     "Her brother"
+    ],
+    "a": 1,
     "why": {
      "en": "The passage says her favourite player is a goalkeeper from Brazil.",
      "ar": "النص بيقول لاعبها المفضل حارس مرمى من البرازيل."
@@ -884,12 +884,12 @@ window.RETRIEVAL = {
    {
     "q": "How many programmes does she sell that day?",
     "o": [
+     "Four",
      "Five",
      "Nine",
-     "Four",
      "Two"
     ],
-    "a": 1,
+    "a": 2,
     "why": {
      "en": "Four in the morning and five in the evening make nine.",
      "ar": "أربعة الصبح وخمسة بالليل يساووا تسعة."

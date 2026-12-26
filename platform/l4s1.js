@@ -71,10 +71,10 @@ window.PRACTICE = {
   "q": "___ you from a big family?",
   "o": [
    "Are",
+   "Do",
    "Does",
    "Is"
-  ,
-   "Do"],
+  ],
   "a": 0,
   "why": "Who someone is, or where they are from, uses be: are you.",
   "ar": "السؤال عن الشخص نفسه أو مصدره بياخد be: are you.",
@@ -91,12 +91,12 @@ window.PRACTICE = {
   "ctx": "be or do",
   "q": "___ you have any brothers and sisters?",
   "o": [
+   "Do",
+   "Are",
    "Does",
    "Is"
-  ,
-   "Do",
-   "Are"],
-  "a": 2,
+  ],
+  "a": 0,
   "why": "What someone has is a verb of its own, so the question uses do: do you have.",
   "ar": "اللي حد عنده ده فعل لوحده، فالسؤال بياخد do: do you have.",
   "w": [
@@ -112,12 +112,12 @@ window.PRACTICE = {
   "ctx": "be or do",
   "q": "___ he go to college?",
   "o": [
+   "Does",
    "Do",
    "Is",
-   "Does",
    "Are"
   ],
-  "a": 2,
+  "a": 0,
   "why": "He takes does, and the main verb goes back to its plain form: does he go.",
   "ar": "مع he بنستخدم does، والفعل الأساسي يرجع لصيغته الأصلية: does he go.",
   "w": [
@@ -133,12 +133,12 @@ window.PRACTICE = {
   "ctx": "be or do",
   "q": "\"Are you a full-time student?\" \"Yes, I ___.\"",
   "o": [
-   "are"
-  ,
+   "am",
    "do",
    "is",
-   "am"],
-  "a": 3,
+   "are"
+  ],
+  "a": 0,
   "why": "The short answer repeats the verb of the question, and the question used are: yes, I am.",
   "ar": "الإجابة القصيرة بتعيد فعل السؤال، والسؤال كان بـ are: yes, I am.",
   "w": [
@@ -156,9 +156,9 @@ window.PRACTICE = {
   "o": [
    "do",
    "are",
+   "does",
    "did"
-  ,
-   "does"],
+  ],
   "a": 0,
   "why": "The question used do, so the short answer repeats do: yes, we do.",
   "ar": "السؤال كان بـ do، فالإجابة القصيرة بتعيد do: yes, we do.",
@@ -175,12 +175,12 @@ window.PRACTICE = {
   "ctx": "be or do",
   "q": "\"Does your sister live nearby?\" \"No, she ___.\"",
   "o": [
+   "doesn't",
+   "isn't",
    "don't",
    "aren't"
-  ,
-   "isn't",
-   "doesn't"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "The question used does, so the negative short answer is doesn't.",
   "ar": "السؤال كان بـ does، فالنفي القصير بيبقى doesn't.",
   "w": [
@@ -196,12 +196,12 @@ window.PRACTICE = {
   "ctx": "too / either",
   "q": "\"I love shopping.\" \"I ___.\"",
   "o": [
-   "don't either",
-   "am too",
    "do too",
+   "am too",
+   "don't either",
    "can too"
   ],
-  "a": 2,
+  "a": 0,
   "why": "Love is a main verb, so the agreement uses do: I do too.",
   "ar": "love فعل أساسي، فالموافقة بتاخد do: I do too.",
   "w": [
@@ -218,8 +218,8 @@ window.PRACTICE = {
   "q": "\"I'm not an animal lover.\" \"___\"",
   "o": [
    "I'm not either.",
-   "I don't either.",
    "I'm not too.",
+   "I don't either.",
    "I am too."
   ],
   "a": 0,
@@ -238,12 +238,12 @@ window.PRACTICE = {
   "ctx": "too / either",
   "q": "\"I can't afford anything new.\" \"___\"",
   "o": [
-   "I don't either.",
-   "I can't too.",
    "I can't either.",
+   "I can't too.",
+   "I don't either.",
    "I'm not either."
   ],
-  "a": 2,
+  "a": 0,
   "why": "The sentence is negative and uses can, so the agreement is I can't either.",
   "ar": "الجملة منفية وبها can، فالموافقة I can't either.",
   "w": [
@@ -259,12 +259,12 @@ window.PRACTICE = {
   "ctx": "too / either",
   "q": "\"I don't watch much television.\" \"___\"",
   "o": [
-   "I do too.",
-   "I don't too.",
    "I don't either.",
+   "I don't too.",
+   "I do too.",
    "I'm not either."
   ],
-  "a": 2,
+  "a": 0,
   "why": "A negative with do takes I don't either, or neither do I.",
   "ar": "النفي بـ do بياخد I don't either، أو neither do I.",
   "w": [
@@ -281,8 +281,8 @@ window.PRACTICE = {
   "q": "Which sentence means the same as \"Me neither\"?",
   "o": [
    "Neither am I.",
-   "I am too.",
    "So am I.",
+   "I am too.",
    "Me too."
   ],
   "a": 0,
@@ -301,12 +301,12 @@ window.PRACTICE = {
   "ctx": "questions",
   "q": "Where ___ your mom work?",
   "o": [
+   "does",
    "do",
    "is",
    "are"
-  ,
-   "does"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "Your mom is one person, so the question takes does and work stays plain.",
   "ar": "مامتك شخص واحد، فالسؤال بياخد does و work تفضل زي ما هي.",
   "w": [
@@ -322,12 +322,12 @@ window.PRACTICE = {
   "ctx": "Family",
   "q": "My cousin has no brothers and sisters at all. She is an ___.",
   "o": [
+   "only child",
+   "old child",
    "only student",
    "alone child"
-  ,
-   "old child",
-   "only child"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "A child with no brothers or sisters is an only child. The article is an because only starts with a vowel sound.",
   "ar": "الطفل اللي مفيش له إخوات هو an only child. وبنستخدم an لأن only بتبدأ بصوت متحرك.",
   "w": [
@@ -344,10 +344,10 @@ window.PRACTICE = {
   "q": "We have no school in July and August. Those two months are the summer ___.",
   "o": [
    "holidays",
+   "weeknights",
    "errands",
    "seasons"
-  ,
-   "weeknights"],
+  ],
   "a": 0,
   "why": "The long break from school in summer is the summer holidays.",
   "ar": "الإجازة الطويلة من المدرسة في الصيف هي summer holidays.",
@@ -365,10 +365,10 @@ window.PRACTICE = {
   "q": "She has classes from nine to five every day and no job at all. She is a ___ student.",
   "o": [
    "full-time",
-   "free-time"
-  ,
    "part-time",
-   "only"],
+   "only",
+   "free-time"
+  ],
   "a": 0,
   "why": "A student who studies all day and does not work is a full-time student.",
   "ar": "الطالب اللي بيدرس طول اليوم ومبيشتغلش هو full-time student.",
@@ -386,8 +386,8 @@ window.PRACTICE = {
   "q": "He works in a shop in the morning and takes classes at night. He is a ___ student.",
   "o": [
    "part-time",
-   "weeknight",
    "full-time",
+   "weeknight",
    "holiday"
   ],
   "a": 0,
@@ -407,10 +407,10 @@ window.PRACTICE = {
   "q": "She studies English at university. English is her ___.",
   "o": [
    "major",
-   "holiday"
-  ,
+   "season",
    "band",
-   "season"],
+   "holiday"
+  ],
   "a": 0,
   "why": "The main subject you study at university is your major.",
   "ar": "التخصص الأساسي اللي بتدرسه في الجامعة هو الـ major.",
@@ -427,12 +427,12 @@ window.PRACTICE = {
   "ctx": "Free time",
   "q": "On Fridays my friends and I ___ at a café near the school.",
   "o": [
+   "get together",
+   "get up",
    "get home",
    "get on"
-  ,
-   "get up",
-   "get together"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "To meet people and spend time with them is to get together.",
   "ar": "إنك تقابل ناس وتقضي وقت معاهم هو get together.",
   "w": [
@@ -449,10 +449,10 @@ window.PRACTICE = {
   "q": "I call my mother every Sunday and we ___ for an hour.",
   "o": [
    "catch up",
-   "get up"
-  ,
+   "catch a bus",
    "catch a cold",
-   "catch a bus"],
+   "get up"
+  ],
   "a": 0,
   "why": "To catch up is to talk to someone after a time apart and hear their news.",
   "ar": "catch up معناه تتكلم مع حد بعد فترة وتحكيله أخبارك.",
@@ -469,12 +469,12 @@ window.PRACTICE = {
   "ctx": "Free time",
   "q": "There is a small orange fish in a bowl in her room. It is a ___.",
   "o": [
-   "club",
    "goldfish",
+   "season",
+   "club",
    "holiday"
-  ,
-   "season"],
-  "a": 1,
+  ],
+  "a": 0,
   "why": "A small orange fish kept in a bowl is a goldfish.",
   "ar": "السمكة الصغيرة البرتقالية اللي بتتحط في طاسة هي goldfish.",
   "w": [
@@ -490,12 +490,12 @@ window.PRACTICE = {
   "ctx": "Free time",
   "q": "Spring, summer, autumn and winter are the four ___ of the year.",
   "o": [
+   "seasons",
+   "holidays",
    "weeknights",
    "bands"
-  ,
-   "holidays",
-   "seasons"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "The four parts of the year are the seasons.",
   "ar": "الأربع أجزاء بتاعة السنة هي seasons.",
   "w": [
@@ -511,12 +511,12 @@ window.PRACTICE = {
   "ctx": "Things in common",
   "q": "Every time a cat comes near me, I sneeze and my eyes water. I am ___ to cats.",
   "o": [
-   "strict"
-  ,
-   "noisy",
+   "allergic",
    "broke",
-   "allergic"],
-  "a": 3,
+   "noisy",
+   "strict"
+  ],
+  "a": 0,
   "why": "When something makes you sneeze or makes your eyes water, you are allergic to it.",
   "ar": "لما حاجة بتخليك تعطس أو عينك تدمع، تبقى allergic ليها.",
   "w": [
@@ -533,10 +533,10 @@ window.PRACTICE = {
   "q": "I cannot come to the café this week. I have no money at all. I am completely ___.",
   "o": [
    "broke",
+   "allergic",
    "noisy",
    "strict"
-  ,
-   "allergic"],
+  ],
   "a": 0,
   "why": "To be broke is to have no money at all.",
   "ar": "تكون broke يعني مفيش معاك فلوس خالص.",
@@ -553,12 +553,12 @@ window.PRACTICE = {
   "ctx": "Things in common",
   "q": "The dog next door barks from morning to night. It is very ___.",
   "o": [
-   "allergic",
    "noisy",
+   "broke",
+   "allergic",
    "strict"
-  ,
-   "broke"],
-  "a": 1,
+  ],
+  "a": 0,
   "why": "A thing that makes a lot of sound is noisy.",
   "ar": "الحاجة اللي بتعمل صوت كتير هي noisy.",
   "w": [
@@ -822,11 +822,11 @@ window.LISTEN = {
    "id": "q2",
    "q": "What does Ziad do in the morning?",
    "o": [
-    "He sleeps"
-   ,
+    "He works",
     "He studies",
-    "He works"],
-   "a": 2,
+    "He sleeps"
+   ],
+   "a": 0,
    "why": {
     "en": "I work in the morning, he says.",
     "ar": "بيقول: I work in the morning."
@@ -836,11 +836,11 @@ window.LISTEN = {
    "id": "q3",
    "q": "Is Ziad a full-time student?",
    "o": [
-    "He is not a student"
-   ,
+    "No, he is a part-time student",
     "Yes, he is",
-    "No, he is a part-time student"],
-   "a": 2,
+    "He is not a student"
+   ],
+   "a": 0,
    "why": {
     "en": "So I'm a part-time student.",
     "ar": "فأنا طالب جزء من الوقت."
@@ -851,9 +851,9 @@ window.LISTEN = {
    "q": "What is Salma's job?",
    "o": [
     "She is a nurse",
+    "She is a teacher",
     "She is a driver"
-   ,
-    "She is a teacher"],
+   ],
    "a": 0,
    "why": {
     "en": "I'm a nurse, and I study here in the evening.",
@@ -864,11 +864,11 @@ window.LISTEN = {
    "id": "q5",
    "q": "What do they both like?",
    "o": [
+    "Music",
     "Loud music in the morning",
     "Coffee before class"
-   ,
-    "Music"],
-   "a": 2,
+   ],
+   "a": 0,
    "why": {
     "en": "I do too, Salma says about music.",
     "ar": "سلمى بتقول I do too عن الموسيقى."
@@ -893,9 +893,9 @@ window.LISTEN = {
    "q": "Who is good at English?",
    "o": [
     "Neither of them",
+    "Salma",
     "Ziad"
-   ,
-    "Salma"],
+   ],
    "a": 0,
    "why": {
     "en": "I'm not, and I'm not either: neither of them is.",
@@ -907,9 +907,9 @@ window.LISTEN = {
    "q": "How does Salma answer \"Do you work\"?",
    "o": [
     "Me too",
+    "I don't either",
     "So am I"
-   ,
-    "I don't either"],
+   ],
    "a": 0,
    "why": {
     "en": "She is a nurse, so she says me too.",
@@ -920,11 +920,11 @@ window.LISTEN = {
    "id": "q9",
    "q": "In \"Do you work?\", how do the two words sound?",
    "o": [
-    "Like \"do you\" slowly"
-   ,
     "Like one word: /dʒə/",
-    "Like two clear words"],
-   "a": 1,
+    "Like two clear words",
+    "Like \"do you\" slowly"
+   ],
+   "a": 0,
    "why": {
     "en": "Do you runs together in fast speech.",
     "ar": "Do you بتتصل في الكلام السريع."
@@ -934,11 +934,11 @@ window.LISTEN = {
    "id": "q10",
    "q": "Which answer agrees with a negative?",
    "o": [
-    "I do too",
     "I don't either",
+    "I do too",
     "Me too"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
     "en": "Either agrees with a negative; too agrees with a positive.",
     "ar": "either للاتفاق على نفي، و too للاتفاق على مثبت."
@@ -959,7 +959,7 @@ window.READING = {
  ],
  qs: [
  { id: 'r1', q: 'What is Miranda\'s favourite season?',
- o: [ 'Summer','Winter', 'Spring'], a: 1,
+ o: ['Winter', 'Spring', 'Summer'], a: 0,
  why: { en: 'She likes winter: cold, but sunny.', ar: 'بتحب الشتا: بارد بس مشمس.' } },
  { id: 'r2', q: 'Does she have a favourite band?',
  o: ['No, she doesn\'t really have one', 'Yes, Toy', 'Yes, a band from her city'], a: 0,
@@ -968,13 +968,13 @@ window.READING = {
  o: ['She goes straight home', 'She calls her mother', 'She visits her parents'], a: 0,
  why: { en: 'Usually I just go straight home.', ar: 'عادةً بروح البيت على طول.' } },
  { id: 'r4', q: 'Why does she have a goldfish and not a cat?',
- o: ['Her apartment is small and she cannot have pets', 'A cat is too expensive', 'She does not like cats'], a: 0,
+ o: ['Her apartment is small and she cannot have pets', 'She does not like cats', 'A cat is too expensive'], a: 0,
  why: { en: 'They cannot have pets there, and the apartment is small.', ar: 'ما ينفعش يربوا حيوانات هناك، والشقة صغيرة.' } },
  { id: 'r5', q: 'How often does she see her parents?',
- o: [ 'Every weekend','On holidays', 'Every Sunday'], a: 1,
+ o: ['On holidays', 'Every weekend', 'Every Sunday'], a: 0,
  why: { en: 'She sees them on holidays but calls her mother every Sunday.', ar: 'بتشوفهم في المناسبات بس بتكلم أمها كل حد.' } },
  { id: 'r6', q: 'What does she do on Saturday night sometimes?',
- o: [ 'She visits her parents','She has dinner with a friend', 'She studies English'], a: 1,
+ o: ['She has dinner with a friend', 'She studies English', 'She visits her parents'], a: 0,
  why: { en: 'Sometimes she has dinner with a friend at the weekend.', ar: 'ساعات بتتعشى مع صاحبتها في الويك إند.' } }
  ],
  personal: {
@@ -1133,12 +1133,12 @@ window.PREP = {
    "id": "q1",
    "q": "Which word means \"التخصص\"?",
    "o": [
+    "only child",
+    "for a living",
     "full-time job",
     "major"
-   ,
-    "for a living",
-    "only child"],
-   "a": 1,
+   ],
+   "a": 3,
    "why": {
     "en": "major means التخصص.",
     "ar": "major معناها التخصص."
@@ -1149,11 +1149,11 @@ window.PREP = {
    "q": "Which word means \"وحيد\"?",
    "o": [
     "full-time job",
-    "major",
     "only child",
+    "major",
     "for a living"
    ],
-   "a": 2,
+   "a": 1,
    "why": {
     "en": "only child means وحيد.",
     "ar": "only child معناها وحيد."
@@ -1163,12 +1163,12 @@ window.PREP = {
    "id": "q3",
    "q": "Which word means \"شغل كامل\"?",
    "o": [
-    "major",
     "for a living",
     "full-time job",
+    "major",
     "only child"
    ],
-   "a": 2,
+   "a": 1,
    "why": {
     "en": "full-time job means شغل كامل.",
     "ar": "full-time job معناها شغل كامل."
@@ -1179,10 +1179,10 @@ window.PREP = {
    "q": "Which word means \"كسب العيش\"?",
    "o": [
     "full-time job",
-    "major"
-   ,
+    "only child",
     "for a living",
-    "only child"],
+    "major"
+   ],
    "a": 2,
    "why": {
     "en": "for a living means the work you do to earn money: What do you do for a living?",
@@ -1225,12 +1225,12 @@ window.PREP = {
   "id": "read1",
   "q": "How many people speak in this conversation?",
   "o": [
-   "5"
-  ,
    "2",
    "3",
-   "4"],
-  "a": 1,
+   "4",
+   "5"
+  ],
+  "a": 0,
   "why": {
    "en": "2 people speak: Rami and Yasmin.",
    "ar": "2 أشخاص بيتكلموا: Rami و Yasmin."
@@ -1251,12 +1251,12 @@ window.PREP = {
    "id": "vq1",
    "q": "Who speaks first?",
    "o": [
-    "The teacher",
     "Rami",
+    "Yasmin",
+    "The teacher",
     "A third person"
-   ,
-    "Yasmin"],
-   "a": 1,
+   ],
+   "a": 0,
    "why": {
     "en": "Rami speaks first.",
     "ar": "Rami هو أول من يتكلم."
@@ -1268,9 +1268,9 @@ window.PREP = {
    "o": [
     "Two",
     "Three",
+    "Four",
     "One"
-   ,
-    "Four"],
+   ],
    "a": 0,
    "why": {
     "en": "Two people speak: Rami and Yasmin.",
@@ -1335,12 +1335,12 @@ window.RETRIEVAL = {
     "id": "l4s1-r1",
     "q": "___ you tired after the hike?",
     "o": [
-     "Was",
      "Were",
+     "Was",
+     "Did",
      "Are"
-    ,
-     "Did"],
-    "a": 1,
+    ],
+    "a": 0,
     "why": {
      "en": "The past of be with you is were.",
      "ar": "الماضي بتاع be مع you هو were."
@@ -1350,12 +1350,12 @@ window.RETRIEVAL = {
     "id": "l4s1-r2",
     "q": "Where ___ you go on your vacation?",
     "o": [
+     "did",
      "do",
-     "was"
-    ,
      "were",
-     "did"],
-    "a": 3,
+     "was"
+    ],
+    "a": 0,
     "why": {
      "en": "A past question with a main verb takes did, and go stays go.",
      "ar": "السؤال في الماضي بفعل أساسي بياخد did، وgo تفضل زي ما هي."
@@ -1365,12 +1365,12 @@ window.RETRIEVAL = {
     "id": "l4s1-r3",
     "q": "She ___ work late yesterday.",
     "o": [
-     "has to",
-     "have to",
      "had to",
+     "have to",
+     "has to",
      "having to"
     ],
-    "a": 2,
+    "a": 0,
     "why": {
      "en": "Yesterday is past, so it is had to.",
      "ar": "كلمة yesterday ماضي، فبنقول had to."
@@ -1380,12 +1380,12 @@ window.RETRIEVAL = {
     "id": "l4s1-r4",
     "q": "He ___ a taxi to the airport yesterday.",
     "o": [
+     "took",
+     "takes",
      "taken",
      "tooking"
-    ,
-     "took",
-     "takes"],
-    "a": 2,
+    ],
+    "a": 0,
     "why": {
      "en": "The past of take is took.",
      "ar": "ماضي take هو took."
@@ -1403,12 +1403,12 @@ window.RETRIEVAL = {
     "id": "l4s1-r5",
     "q": "Last night we ___ dinner at home.",
     "o": [
-     "cooks"
-    ,
      "cooked",
+     "cook",
      "cooking",
-     "cook"],
-    "a": 1,
+     "cooks"
+    ],
+    "a": 0,
     "why": {
      "en": "Last night is past, so the verb takes -ed: cooked.",
      "ar": "last night ماضي، فالفعل بياخد -ed: cooked."
@@ -1418,12 +1418,12 @@ window.RETRIEVAL = {
     "id": "l4s1-r6",
     "q": "He ___ watch the movie. He was tired.",
     "o": [
-     "don't",
      "didn't",
      "doesn't",
+     "don't",
      "wasn't"
     ],
-    "a": 1,
+    "a": 0,
     "why": {
      "en": "The negative of a past main verb is didn't.",
      "ar": "النفي في الماضي بـ didn't."
@@ -1433,12 +1433,12 @@ window.RETRIEVAL = {
     "id": "l4s1-r7",
     "q": "___ you clean the house yesterday?",
     "o": [
-     "Are"
-    ,
-     "Do",
      "Did",
-     "Were"],
-    "a": 2,
+     "Do",
+     "Were",
+     "Are"
+    ],
+    "a": 0,
     "why": {
      "en": "Clean is a main verb, so the past question starts with Did.",
      "ar": "clean فعل أساسي، فالسؤال في الماضي يبدأ بـ Did."
@@ -1448,12 +1448,12 @@ window.RETRIEVAL = {
     "id": "l4s1-r8",
     "q": "The piano is a kind of ___.",
     "o": [
-     "dessert"
-    ,
      "instrument",
      "snack",
-     "drink"],
-    "a": 1,
+     "drink",
+     "dessert"
+    ],
+    "a": 0,
     "why": {
      "en": "A piano is something you play music on: an instrument.",
      "ar": "البيانو آلة موسيقية: instrument."
@@ -1471,12 +1471,12 @@ window.RETRIEVAL = {
     "id": "l4s1-r9",
     "q": "In Italy most people speak ___.",
     "o": [
-     "Italians"
-    ,
-     "Italy",
      "Italian",
-     "an Italian"],
-    "a": 2,
+     "Italy",
+     "an Italian",
+     "Italians"
+    ],
+    "a": 0,
     "why": {
      "en": "The language is Italian; Italy is the country.",
      "ar": "اللغة هي Italian، وItaly هي البلد."
@@ -1486,12 +1486,12 @@ window.RETRIEVAL = {
     "id": "l4s1-r10",
     "q": "We ___ take a ferry to the island. It is cheap.",
     "o": [
-     "are can"
-    ,
+     "can",
      "can to",
      "cans",
-     "can"],
-    "a": 3,
+     "are can"
+    ],
+    "a": 0,
     "why": {
      "en": "Can never takes to, and it never takes -s.",
      "ar": "can مابياخدش to ولا -s."
@@ -1501,12 +1501,12 @@ window.RETRIEVAL = {
     "id": "l4s1-r11",
     "q": "___ take the ferry. It is faster.",
     "o": [
-     "We let's"
-    ,
      "Let's",
      "Let",
-     "Lets"],
-    "a": 1,
+     "Lets",
+     "We let's"
+    ],
+    "a": 0,
     "why": {
      "en": "A suggestion with let us is Let's.",
      "ar": "الاقتراح بـ Let's."
@@ -1516,12 +1516,12 @@ window.RETRIEVAL = {
     "id": "l4s1-r12",
     "q": "It is raining. Take an ___.",
     "o": [
-     "store"
-    ,
+     "umbrella",
      "ferry",
      "show",
-     "umbrella"],
-    "a": 3,
+     "store"
+    ],
+    "a": 0,
     "why": {
      "en": "In the rain you take an umbrella.",
      "ar": "في المطر بتاخد umbrella."

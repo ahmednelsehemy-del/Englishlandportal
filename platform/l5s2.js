@@ -20,20 +20,8 @@ window.SESSION_N = 2;
 window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep'];
 
 const T = (en, ar) => ({ en: en, ar: ar });
-/* the correct answer must not always be the first option: every item is mixed from its own id,
-   so the same id always gives the same order and the answer index moves with its option. */
-const mix = (id, o, a) => {
-  let h = 2166136261;
-  const k = String(id);
-  for (let i = 0; i < k.length; i++) { h ^= k.charCodeAt(i); h = Math.imul(h, 16777619); }
-  let s = h >>> 0 || 1;
-  const rnd = () => { s ^= s << 13; s ^= s >>> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; };
-  const p = o.map((_, i) => i);
-  for (let i = p.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); const t = p[i]; p[i] = p[j]; p[j] = t; }
-  return { o: p.map((i) => o[i]), a: p.indexOf(a) };
-};
-const MC = (id, ctx, q, o, a, whyEn, whyAr, w) => { const m = mix(id, o, a); return ({ id: id, kind: 'mc', ctx: ctx, q: q, o: m.o, a: m.a, why: whyEn, ar: whyAr, w: w }); };
-const Q = (id, q, o, a, whyEn, whyAr) => { const m = mix(id, o, a); return ({ id: id, q: q, o: m.o, a: m.a, why: T(whyEn, whyAr) }); };
+const MC = (id, ctx, q, o, a, whyEn, whyAr, w) => ({ id: id, kind: 'mc', ctx: ctx, q: q, o: o, a: a, why: whyEn, ar: whyAr, w: w });
+const Q = (id, q, o, a, whyEn, whyAr) => ({ id: id, q: q, o: o, a: a, why: T(whyEn, whyAr) });
 
 window.STUDY = [
 {"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 9, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Welcome to English land", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s2/s01-1.jpg"}], "notes": ""},
@@ -319,11 +307,11 @@ window.PREP = {
     { en: 'explain', ar: 'يشرح', pct: 100, ex: 'She explained the difference twice.', def: 'To make something clear by saying more about it.', src: 'session' }
   ],
   quiz: [
-    { id: 'p1', q: '"We met at the museum, ___ , at the library."', o: ['I mean', 'I meant it', 'I meaning', 'mean'], a: 0, why: T('I mean introduces the word you are correcting.', 'I mean بتقدم الكلمة اللي بتصححها.') },
-    { id: 'p2', q: '"It was Tuesday. ___ , no, it was Monday."', o: [ 'Act', 'Actual', 'Acting','Actually'], a: 3, why: T('Actually takes the sentence back to the truth.', 'actually بترجع الجملة للحقيقة.') },
-    { id: 'p3', q: '"It was my brother. No, ___ , it was my cousin."', o: [ 'waits','wait', 'waiting', 'waited'], a: 1, why: T('The phrase is no, wait.', 'التعبير هو no, wait.') },
-    { id: 'p4', q: '"___ , I think it was about four o\'clock."', o: [ 'Fine', 'Nice', 'Good','Well'], a: 3, why: T('Well gives you a moment before you answer.', 'well بتديك لحظة قبل ما تجاوب.') },
-    { id: 'p5', q: '"He ___ me twice in one sentence, and he was right both times."', o: [ 'correct', 'correcting', 'was correct','corrected'], a: 3, why: T('The past of correct is corrected.', 'ماضي correct هو corrected.') }
+    { id: 'p1', q: '"We met at the museum, ___ , at the library."', o: ['I mean', 'I meaning', 'I meant it', 'mean'], a: 0, why: T('I mean introduces the word you are correcting.', 'I mean بتقدم الكلمة اللي بتصححها.') },
+    { id: 'p2', q: '"It was Tuesday. ___ , no, it was Monday."', o: ['Actually', 'Actual', 'Acting', 'Act'], a: 0, why: T('Actually takes the sentence back to the truth.', 'actually بترجع الجملة للحقيقة.') },
+    { id: 'p3', q: '"It was my brother. No, ___ , it was my cousin."', o: ['wait', 'waits', 'waiting', 'waited'], a: 0, why: T('The phrase is no, wait.', 'التعبير هو no, wait.') },
+    { id: 'p4', q: '"___ , I think it was about four o\'clock."', o: ['Well', 'Good', 'Fine', 'Nice'], a: 0, why: T('Well gives you a moment before you answer.', 'well بتديك لحظة قبل ما تجاوب.') },
+    { id: 'p5', q: '"He ___ me twice in one sentence, and he was right both times."', o: ['corrected', 'correct', 'correcting', 'was correct'], a: 0, why: T('The past of correct is corrected.', 'ماضي correct هو corrected.') }
   ],
   dialogue: [
     { who: 'Salma', text: 'We said we would meet at the museum. I mean, at the library, on the ground floor.', ar: 'قلنا هنتقابل في المتحف. يعني، في المكتبة، في الدور الأرضي.', audio: 'prep-l5s2-s01.mp3' },
@@ -333,7 +321,7 @@ window.PREP = {
     { who: 'Salma', text: 'No, wait. The school door is closed after four. Wait at the library door, and I will explain when I get there.', ar: 'لأ، استنى. باب المدرسة بيتقفل بعد أربعة. استنى عند باب المكتبة، وأنا هشرح لما أوصل.', audio: 'prep-l5s2-s05.mp3' },
     { who: 'Karim', text: 'Good. And if I make a mistake and go to the museum, I will call you.', ar: 'تمام. ولو غلطت ورحت المتحف، هكلمك.', audio: 'prep-l5s2-s06.mp3' }
   ],
-  readQ: { q: 'Where does Salma want Karim to wait?', o: [ 'At the museum', 'At the school door', 'At home','At the library door'], a: 3,
+  readQ: { q: 'Where does Salma want Karim to wait?', o: ['At the library door', 'At the school door', 'At the museum', 'At home'], a: 0,
     why: T('She says: wait at the library door, and I will explain when I get there.', 'بتقول: استنى عند باب المكتبة، وأنا هشرح لما أوصل.') },
   dialoguePending: false,
   wordsAudio: false,
@@ -349,9 +337,9 @@ window.PREP = {
     ]
   },
   videoQs: [
-    { id: 'v1', q: 'What does I mean do in a sentence?', o: [ 'It asks a question', 'It makes it negative','It changes a word you have just said', 'It ends the sentence'], a: 2, why: T('The video says I mean changes a word you have just said.', 'الفيديو بيقول إن I mean بتغير كلمة قلتها.') },
-    { id: 'v2', q: 'What does actually do?', o: [ 'It changes the time','It takes the sentence back to the truth', 'It makes the sentence polite', 'It asks for repetition'], a: 1, why: T('The video says actually takes the sentence back to the truth.', 'الفيديو بيقول إن actually بترجع الجملة للحقيقة.') },
+    { id: 'v1', q: 'What does I mean do in a sentence?', o: ['It changes a word you have just said', 'It asks a question', 'It ends the sentence', 'It makes it negative'], a: 0, why: T('The video says I mean changes a word you have just said.', 'الفيديو بيقول إن I mean بتغير كلمة قلتها.') },
+    { id: 'v2', q: 'What does actually do?', o: ['It takes the sentence back to the truth', 'It makes the sentence polite', 'It asks for repetition', 'It changes the time'], a: 0, why: T('The video says actually takes the sentence back to the truth.', 'الفيديو بيقول إن actually بترجع الجملة للحقيقة.') },
     { id: 'v3', q: 'When do you say no, wait?', o: ['While you are still thinking', 'When you agree', 'When you say goodbye', 'When you ask a question'], a: 0, why: T('The video says it is what you say while you are still thinking.', 'الفيديو بيقول إنها بتتقال وانت لسه بتفكر.') },
-    { id: 'v4', q: 'Which tense follows all four of them in the video?', o: [ 'The imperative', 'The present perfect','The past simple', 'The future'], a: 2, why: T('The last card says all four are followed by the past simple when you talk about the past.', 'آخر كارت بيقول إن الأربعة بيتابعهم الماضي البسيط.') }
+    { id: 'v4', q: 'Which tense follows all four of them in the video?', o: ['The past simple', 'The present perfect', 'The future', 'The imperative'], a: 0, why: T('The last card says all four are followed by the past simple when you talk about the past.', 'آخر كارت بيقول إن الأربعة بيتابعهم الماضي البسيط.') }
   ]
 };

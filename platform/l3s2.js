@@ -111,10 +111,10 @@ window.STUDY = [
  {
  "q": "___ sit at outdoor cafes at night.",
  "o": [
+ "You can",
  "You can't"
- ,
- "You can"],
- "a": 1,
+ ],
+ "a": 0,
  "why": {
  "en": "The recording says you can sit at outdoor cafes at night.",
  "ar": "التسجيل بيقول إنك تقدر تقعد في كافيهات برة بالليل."
@@ -147,10 +147,10 @@ window.STUDY = [
  {
  "q": "___ see live music at a club.",
  "o": [
+ "You can",
  "You can't"
- ,
- "You can"],
- "a": 0,
+ ],
+ "a": 1,
  "why": {
  "en": "In the recording that one is the negative.",
  "ar": "في التسجيل دي الجملة المنفية."
@@ -159,10 +159,10 @@ window.STUDY = [
  {
  "q": "___ take a ferry to an island.",
  "o": [
+ "You can",
  "You can't"
- ,
- "You can"],
- "a": 1,
+ ],
+ "a": 0,
  "why": {
  "en": "You can take a ferry.",
  "ar": "تقدر تاخد معدية للجزيرة."
@@ -171,10 +171,10 @@ window.STUDY = [
  {
  "q": "___ go up a tower.",
  "o": [
+ "You can",
  "You can't"
- ,
- "You can"],
- "a": 1,
+ ],
+ "a": 0,
  "why": {
  "en": "You can go up a tower.",
  "ar": "تقدر تطلع برج."
@@ -183,12 +183,12 @@ window.STUDY = [
  {
  "q": "Which question asks about possibility?",
  "o": [
- "Where do you live?",
- "What is your name?"
- ,
  "Can we try somewhere new?",
- "How old are you?"],
- "a": 2,
+ "Where do you live?",
+ "How old are you?",
+ "What is your name?"
+ ],
+ "a": 0,
  "why": {
  "en": "Can asks if something is possible.",
  "ar": "can بتسأل إذا كان الحاجة ممكنة."
@@ -197,12 +197,12 @@ window.STUDY = [
  {
  "q": "After can, the verb is.",
  "o": [
- "the verb with no to and no -s",
  "the verb with -s",
  "the verb with to",
+ "the verb with no to and no -s",
  "the verb in the past"
  ],
- "a": 0,
+ "a": 2,
  "why": {
  "en": "Can takes the bare verb: can go, can sit.",
  "ar": "can بتاخد الفعل مجرد: can go و can sit."
@@ -211,12 +211,12 @@ window.STUDY = [
  {
  "q": "Which one is a question word, then can, then the person?",
  "o": [
- "Where can we go?",
  "Can you swim?",
+ "Where can we go?",
+ "You can swim.",
  "We can't go."
- ,
- "You can swim."],
- "a": 0,
+ ],
+ "a": 1,
  "why": {
  "en": "Where, then can, then we.",
  "ar": "Where وبعدها can وبعدها we."
@@ -390,12 +390,12 @@ window.PRACTICE = {
   "ctx": "can",
   "q": "What fun things ___ you do in your city?",
   "o": [
-   "are",
-   "cans",
    "can",
+   "cans",
+   "are",
    "do"
   ],
-  "a": 2,
+  "a": 0,
   "why": "The question asks what is possible, so it takes can: what can you do.",
   "ar": "السؤال عن اللي ممكن تعمله، فبياخد can: what can you do.",
   "w": [
@@ -411,12 +411,12 @@ window.PRACTICE = {
   "ctx": "can",
   "q": "You ___ go to the zoo on Mondays. It is closed.",
   "o": [
-   "aren't"
-  ,
-   "can",
    "can't",
-   "don't"],
-  "a": 2,
+   "can",
+   "don't",
+   "aren't"
+  ],
+  "a": 0,
   "why": "A closed zoo makes it impossible, so can't.",
   "ar": "الجنة مقفولة يوم الاتنين، فمش ممكن، يعني can't.",
   "w": [
@@ -432,12 +432,12 @@ window.PRACTICE = {
   "ctx": "can",
   "q": "She ___ speak three languages.",
   "o": [
+   "can",
+   "cans",
    "can to",
    "is can"
-  ,
-   "cans",
-   "can"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "Can never takes -s, even with she.",
   "ar": "can مبتاخدش -s حتى مع she.",
   "w": [
@@ -453,12 +453,12 @@ window.PRACTICE = {
   "ctx": "questions",
   "q": "___ we try somewhere new?",
   "o": [
-   "Is"
-  ,
    "Can",
+   "Do can",
    "Are",
-   "Do can"],
-  "a": 1,
+   "Is"
+  ],
+  "a": 0,
   "why": "A question with can starts with Can.",
   "ar": "السؤال بـ can بيبدأ بـ Can.",
   "w": [
@@ -475,10 +475,10 @@ window.PRACTICE = {
   "q": "Where ___ we go tonight?",
   "o": [
    "can",
-   "do can"
-  ,
+   "cans",
    "are go",
-   "cans"],
+   "do can"
+  ],
   "a": 0,
   "why": "The question word comes first, then can: where can we go.",
   "ar": "كلمة السؤال بتيجي الأول، وبعدها can: where can we go.",
@@ -495,12 +495,12 @@ window.PRACTICE = {
   "ctx": "can't",
   "q": "I ___ eat spicy food.",
   "o": [
-   "don't can",
-   "can't to"
-  ,
    "can't",
-   "not can"],
-  "a": 2,
+   "don't can",
+   "not can",
+   "can't to"
+  ],
+  "a": 0,
   "why": "The negative of can is can't: I can't eat.",
   "ar": "نفي can هو can't: I can't eat.",
   "w": [
@@ -518,9 +518,9 @@ window.PRACTICE = {
   "o": [
    "a suggestion",
    "a question about the past",
+   "a price",
    "a command"
-  ,
-   "a price"],
+  ],
   "a": 0,
   "why": "Can here offers a plan, so it is a suggestion.",
   "ar": "can هنا بتقترح خطة، فهي اقتراح.",
@@ -537,12 +537,12 @@ window.PRACTICE = {
   "ctx": "sound",
   "q": "In a sentence, which word is weak and short?",
   "o": [
-   "can't",
-   "neither"
-  ,
    "can",
-   "both"],
-  "a": 2,
+   "can't",
+   "both",
+   "neither"
+  ],
+  "a": 0,
   "why": "Can is weak and short in a sentence; can't is strong and long.",
   "ar": "can بتبقى ضعيفة وقصيرة في الجملة، و can't قوية وطويلة.",
   "w": [
@@ -579,12 +579,12 @@ window.PRACTICE = {
   "ctx": "meaning",
   "q": "\"I eat there a lot\" means ___.",
   "o": [
-   "not much"
-  ,
-   "once a year",
+   "often",
    "never",
-   "often"],
-  "a": 3,
+   "once a year",
+   "not much"
+  ],
+  "a": 0,
   "why": "A lot means often.",
   "ar": "a lot معناها كتير، يعني على طول.",
   "w": [
@@ -621,12 +621,12 @@ window.PRACTICE = {
   "ctx": "can",
   "q": "Which question asks about possibility?",
   "o": [
-   "Did you eat?",
-   "Are you eating now?",
    "Can you eat Indian food?",
+   "Are you eating now?",
+   "Did you eat?",
    "Is food ready?"
   ],
-  "a": 2,
+  "a": 0,
   "why": "Can asks what is possible for you.",
   "ar": "can بتسأل عن اللي ممكن تعمله.",
   "w": [
@@ -642,12 +642,12 @@ window.PRACTICE = {
   "ctx": "Countries",
   "q": "Which country is in Africa?",
   "o": [
-   "Italy",
    "Egypt",
+   "Italy",
    "Japan",
    "Brazil"
   ],
-  "a": 1,
+  "a": 0,
   "why": "Egypt is in Africa.",
   "ar": "مصر في أفريقيا.",
   "w": [
@@ -684,12 +684,12 @@ window.PRACTICE = {
   "ctx": "Countries",
   "q": "Which two countries are in Oceania?",
   "o": [
+   "Australia and New Zealand",
+   "Canada and Mexico",
    "Turkey and India",
    "Egypt and Kenya"
-  ,
-   "Canada and Mexico",
-   "Australia and New Zealand"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "Australia and New Zealand are in Oceania.",
   "ar": "أستراليا ونيوزيلندا في أوقيانوسيا.",
   "w": [
@@ -706,8 +706,8 @@ window.PRACTICE = {
   "q": "Which continent is Brazil in?",
   "o": [
    "South America",
-   "Africa",
    "Europe",
+   "Africa",
    "Asia"
   ],
   "a": 0,
@@ -726,12 +726,12 @@ window.PRACTICE = {
   "ctx": "Food words",
   "q": "Food from Mexico is ___.",
   "o": [
-   "Italy",
-   "Indian"
-  ,
    "Mexican",
-   "Japanese"],
-  "a": 2,
+   "Italy",
+   "Japanese",
+   "Indian"
+  ],
+  "a": 0,
   "why": "The country is Mexico, so the food is Mexican.",
   "ar": "البلد المكسيك، فالاكل مكسيكي: Mexican.",
   "w": [
@@ -747,12 +747,12 @@ window.PRACTICE = {
   "ctx": "Food words",
   "q": "Food from Italy is ___.",
   "o": [
-   "Italy food",
+   "Italian",
    "Italic",
+   "Italy food",
    "Italianish"
-  ,
-   "Italian"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "Italian food comes from Italy.",
   "ar": "الأكل الإيطالي هو Italian food.",
   "w": [
@@ -768,12 +768,12 @@ window.PRACTICE = {
   "ctx": "Food words",
   "q": "Food from Japan is ___.",
   "o": [
-   "Japan food",
    "Japanese",
+   "Japan food",
+   "Japany",
    "Japanish"
-  ,
-   "Japany"],
-  "a": 1,
+  ],
+  "a": 0,
   "why": "Japanese food comes from Japan.",
   "ar": "الأكل الياباني هو Japanese food.",
   "w": [
@@ -789,12 +789,12 @@ window.PRACTICE = {
   "ctx": "Food words",
   "q": "Food from Thailand is ___.",
   "o": [
-   "Thailand food",
    "Thai",
+   "Thailand food",
    "Thaish",
    "Thailish"
   ],
-  "a": 1,
+  "a": 0,
   "why": "Thai food comes from Thailand.",
   "ar": "الأكل التايلاندي هو Thai food.",
   "w": [
@@ -810,12 +810,12 @@ window.PRACTICE = {
   "ctx": "Restaurants",
   "q": "A ___ is a meal where you serve yourself and take what you want.",
   "o": [
-   "tip"
-  ,
    "buffet",
    "menu",
-   "bill"],
-  "a": 1,
+   "bill",
+   "tip"
+  ],
+  "a": 0,
   "why": "A meal where you serve yourself is a buffet.",
   "ar": "الأكلة اللي بتاخد منها بنفسك هي buffet.",
   "w": [
@@ -831,12 +831,12 @@ window.PRACTICE = {
   "ctx": "Restaurants",
   "q": "Hot food with a lot of pepper is ___.",
   "o": [
-   "boring"
-  ,
    "spicy",
    "sweet",
-   "salty"],
-  "a": 1,
+   "salty",
+   "boring"
+  ],
+  "a": 0,
   "why": "Hot food with pepper is spicy.",
   "ar": "الأكل الحار بالفلفل هو spicy.",
   "w": [
@@ -852,12 +852,12 @@ window.PRACTICE = {
   "ctx": "Plans",
   "q": "\"Let's go out for dinner tonight.\" This is ___.",
   "o": [
-   "a command"
-  ,
    "an invitation",
    "a question about yesterday",
-   "a price"],
-  "a": 1,
+   "a price",
+   "a command"
+  ],
+  "a": 0,
   "why": "Let's plus the verb makes an invitation.",
   "ar": "let's وبعدها الفعل بتعمل دعوة.",
   "w": [
@@ -873,12 +873,12 @@ window.PRACTICE = {
   "ctx": "Plans",
   "q": "\"Can we check out some restaurants online?\" \"Oh, good idea.\" The second person ___.",
   "o": [
-   "asks the price",
    "agrees",
    "refuses",
+   "asks the price",
    "changes the subject"
   ],
-  "a": 1,
+  "a": 0,
   "why": "Good idea shows agreement.",
   "ar": "good idea بتوري الموافقة.",
   "w": [
@@ -1109,11 +1109,11 @@ window.LISTEN = {
     "ar": "نور وكريم فين؟"
    },
    "o": [
-    "At school"
-   ,
+    "At a food festival",
     "In a supermarket",
-    "At a food festival"],
-   "a": 2,
+    "At school"
+   ],
+   "a": 0,
    "why": {
     "en": "They are at a food festival with many countries in one place.",
     "ar": "هم في مهرجان أكل فيه بلاد كتير في مكان واحد."
@@ -1127,11 +1127,11 @@ window.LISTEN = {
     "ar": "كريم ما يقدرش ياكل إيه؟"
    },
    "o": [
-    "Italian food"
-   ,
     "Spicy food",
-    "Mexican food"],
-   "a": 1,
+    "Mexican food",
+    "Italian food"
+   ],
+   "a": 0,
    "why": {
     "en": "He says: I can't eat spicy food.",
     "ar": "بيقول: I can't eat spicy food."
@@ -1163,11 +1163,11 @@ window.LISTEN = {
     "ar": "نور بتقول إيه عن المكسيكي؟"
    },
    "o": [
-    "She does not know it"
-   ,
     "She can eat it",
-    "She can't eat it"],
-   "a": 1,
+    "She can't eat it",
+    "She does not know it"
+   ],
+   "a": 0,
    "why": {
     "en": "She answers: Yes, I can.",
     "ar": "بترد: Yes, I can."
@@ -1200,9 +1200,9 @@ window.LISTEN = {
    },
    "o": [
     "She can, but she does not want to",
+    "She can't at all",
     "She loves it"
-   ,
-    "She can't at all"],
+   ],
    "a": 0,
    "why": {
     "en": "She says: I can, but I don't want to. It is very spicy for me too.",
@@ -1217,11 +1217,11 @@ window.LISTEN = {
     "ar": "قرروا ياخدوا إيه للبيت؟"
    },
    "o": [
+    "Mexican food and Italian bread",
     "Thai food and Indian food",
     "Nothing"
-   ,
-    "Mexican food and Italian bread"],
-   "a": 2,
+   ],
+   "a": 0,
    "why": {
     "en": "Karim says: let's take the Mexican food and the Italian bread.",
     "ar": "كريم بيقول: let's take the Mexican food and the Italian bread."
@@ -1253,11 +1253,11 @@ window.LISTEN = {
     "ar": "what about بتتقال إزاي؟"
    },
    "o": [
+    "Like one word",
     "Like three words",
     "Like \"what is about\""
-   ,
-    "Like one word"],
-   "a": 2,
+   ],
+   "a": 0,
    "why": {
     "en": "The two words join: /ˈwɒtəbaʊt/.",
     "ar": "الكلمتين بيتصلوا."
@@ -1271,11 +1271,11 @@ window.LISTEN = {
     "ar": "أكل تايلاند اسمه إيه؟"
    },
    "o": [
-    "Thaish"
-   ,
+    "Thai",
     "Thailand food",
-    "Thai"],
-   "a": 2,
+    "Thaish"
+   ],
+   "a": 0,
    "why": {
     "en": "Thai food, from Thailand.",
     "ar": "Thai food من تايلاند."
@@ -1287,9 +1287,9 @@ window.LISTEN = {
   "ctx": "The eight places",
   "q": "What can't you do at the beach?",
   "o": [
-   "play with a ball",
    "swim",
    "sit on the sand",
+   "play with a ball",
    "ski"
   ],
   "a": 3,
@@ -1308,12 +1308,12 @@ window.LISTEN = {
   "ctx": "The eight places",
   "q": "What can't you do at the moon?",
   "o": [
-   "live there"
-  ,
-   "walk slowly",
    "jump very high",
-   "see the Earth"],
-  "a": 0,
+   "see the Earth",
+   "walk slowly",
+   "live there"
+  ],
+  "a": 3,
   "why": "On the moon you can jump very high, but you cannot live there.",
   "ar": "على القمر تقدر تنط عالي جداً، بس ما تقدرش تعيش هناك.",
   "w": [
@@ -1330,11 +1330,11 @@ window.LISTEN = {
   "q": "What can't you do at a jungle?",
   "o": [
    "see monkeys",
-   "see snow"
-  ,
+   "hear birds",
    "walk in the trees",
-   "hear birds"],
-  "a": 1,
+   "see snow"
+  ],
+  "a": 3,
   "why": "In a jungle you can see monkeys and hear birds, but you cannot see snow.",
   "ar": "في الغابة تقدر تشوف قرود وتسمع عصافير، بس ما تقدرش تشوف تلج.",
   "w": [
@@ -1350,12 +1350,12 @@ window.LISTEN = {
   "ctx": "The eight places",
   "q": "What can't you do at a museum?",
   "o": [
-   "swim"
-  ,
-   "read about history",
    "see old things",
-   "take photos"],
-  "a": 0,
+   "read about history",
+   "take photos",
+   "swim"
+  ],
+  "a": 3,
   "why": "In a museum you can see old things and take photos, but you cannot swim.",
   "ar": "في المتحف تقدر تشوف حاجات قديمة وتصوّر، بس ما تقدرش تعوم.",
   "w": [
@@ -1372,11 +1372,11 @@ window.LISTEN = {
   "q": "What can't you do at a haunted house?",
   "o": [
    "hear strange sounds",
-   "sleep well"
-  ,
    "see dark rooms",
-   "run out fast"],
-  "a": 1,
+   "run out fast",
+   "sleep well"
+  ],
+  "a": 3,
   "why": "In a haunted house you can hear strange sounds, but you cannot sleep well.",
   "ar": "في بيت الأشباح تقدر تسمع أصوات غريبة، بس ما تقدرش تنام كويس.",
   "w": [
@@ -1393,11 +1393,11 @@ window.LISTEN = {
   "q": "What can't you do at a desert?",
   "o": [
    "ride a camel",
-   "swim"
-  ,
    "see sand",
-   "walk for hours"],
-  "a": 1,
+   "walk for hours",
+   "swim"
+  ],
+  "a": 3,
   "why": "In a desert you can ride a camel and see sand, but you cannot swim.",
   "ar": "في الصحراء تقدر تركب جمل وتشوف رمل، بس ما تقدرش تعوم.",
   "w": [
@@ -1434,9 +1434,9 @@ window.LISTEN = {
   "ctx": "The eight places",
   "q": "What can't you do at a castle?",
   "o": [
+   "see old walls",
    "walk in the garden",
    "take photos",
-   "see old walls",
    "sleep in it every night"
   ],
   "a": 3,
@@ -1464,22 +1464,22 @@ window.READING = {
  ],
  qs: [
  { id: 'r1', q: 'Why do they not go to the Italian restaurant?',
- o: [ 'It is far from the gym','He eats there a lot', 'It is closed'], a: 1,
+ o: ['He eats there a lot', 'It is closed', 'It is far from the gym'], a: 0,
  why: { en: 'He says he eats there a lot.', ar: 'بيقول إنه بياكل هناك كتير.' } },
  { id: 'r2', q: 'Why is Thai food a problem?',
- o: [ 'It is not open','It is a little spicy for him', 'It is too expensive'], a: 1,
+ o: ['It is a little spicy for him', 'It is too expensive', 'It is not open'], a: 0,
  why: { en: 'The text says it is a little spicy for him.', ar: 'النص بيقول إنه حار شوية عليه.' } },
  { id: 'r3', q: 'Why does he eat Brazilian food so often?',
- o: [ 'Because the restaurant is near','Because his grandmother is from Brazil', 'Because it is cheap'], a: 1,
+ o: ['Because his grandmother is from Brazil', 'Because it is cheap', 'Because the restaurant is near'], a: 0,
  why: { en: 'His grandmother is from Brazil, and they eat it every Sunday.', ar: 'جدته من البرازيل، وبياكلوه كل حد.' } },
  { id: 'r4', q: 'What do they look at online?',
- o: [ 'Train tickets', 'Movie times','Restaurants'], a: 2,
+ o: ['Restaurants', 'Movie times', 'Train tickets'], a: 0,
  why: { en: 'They check out some restaurants online.', ar: 'بيشوفوا مطاعم أونلاين.' } },
  { id: 'r5', q: 'Why is the Indian restaurant impossible for Richard?',
  o: ['Because he cannot eat spicy food', 'Because it is closed', 'Because it is far'], a: 0,
  why: { en: 'He cannot eat spicy food.', ar: 'ما يقدرش ياكل حار.' } },
  { id: 'r6', q: 'Where do they decide to go?',
- o: ['A new place near the movie theatre', 'The Indian restaurant', 'The Turkish restaurant'], a: 0,
+ o: ['A new place near the movie theatre', 'The Turkish restaurant', 'The Indian restaurant'], a: 0,
  why: { en: 'They decide on the new place near the movie theatre.', ar: 'اتفقوا على المكان الجديد اللي جنب السينما.' } }
  ],
  personal: {
@@ -1624,12 +1624,12 @@ window.PREP = {
    "id": "q1",
    "q": "Which word means \"سناك، أكلة خفيفة\"?",
    "o": [
-    "a snack"
-   ,
+    "a dessert",
     "a drink",
     "a soup",
-    "a dessert"],
-   "a": 0,
+    "a snack"
+   ],
+   "a": 3,
    "why": {
     "en": "a snack means سناك، أكلة خفيفة.",
     "ar": "a snack معناها سناك، أكلة خفيفة."
@@ -1639,12 +1639,12 @@ window.PREP = {
    "id": "q2",
    "q": "Which word means \"حلو\"?",
    "o": [
-    "a dessert",
     "a soup",
+    "a dessert",
+    "a snack",
     "a drink"
-   ,
-    "a snack"],
-   "a": 0,
+   ],
+   "a": 1,
    "why": {
     "en": "a dessert means حلو.",
     "ar": "a dessert معناها حلو."
@@ -1654,12 +1654,12 @@ window.PREP = {
    "id": "q3",
    "q": "Which word means \"شوربة\"?",
    "o": [
-    "a soup",
     "a drink",
+    "a soup",
+    "a snack",
     "a dessert"
-   ,
-    "a snack"],
-   "a": 0,
+   ],
+   "a": 1,
    "why": {
     "en": "a soup means شوربة.",
     "ar": "a soup معناها شوربة."
@@ -1669,12 +1669,12 @@ window.PREP = {
    "id": "q4",
    "q": "Which word means \"مشروب\"?",
    "o": [
+    "a soup",
+    "a dessert",
     "a drink",
     "a snack"
-   ,
-    "a dessert",
-    "a soup"],
-   "a": 0,
+   ],
+   "a": 2,
    "why": {
     "en": "a drink means مشروب.",
     "ar": "a drink معناها مشروب."
@@ -1716,12 +1716,12 @@ window.PREP = {
   "id": "read1",
   "q": "How many people speak in this conversation?",
   "o": [
-   "5"
-  ,
-   "4",
    "2",
-   "3"],
-  "a": 2,
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
   "why": {
    "en": "2 people speak: Rana and Omar.",
    "ar": "2 أشخاص بيتكلموا: Rana و Omar."
@@ -1740,12 +1740,12 @@ window.PREP = {
    "id": "vq1",
    "q": "Who speaks first?",
    "o": [
+    "Rana",
     "Omar",
     "The teacher",
     "A third person"
-   ,
-    "Rana"],
-   "a": 3,
+   ],
+   "a": 0,
    "why": {
     "en": "Rana speaks first.",
     "ar": "Rana هو أول من يتكلم."
@@ -1755,12 +1755,12 @@ window.PREP = {
    "id": "vq2",
    "q": "How many people speak in the conversation?",
    "o": [
+    "Two",
     "Three",
     "Four",
     "One"
-   ,
-    "Two"],
-   "a": 3,
+   ],
+   "a": 0,
    "why": {
     "en": "Two people speak: Rana and Omar.",
     "ar": "شخصان يتكلمان: Rana وOmar."
@@ -1824,12 +1824,12 @@ window.RETRIEVAL = {
      "id": "l3s1-l2s7-g1",
      "q": "I ___ wear a suit to work. It is the rule.",
      "o": [
-      "having to",
       "have to",
       "has to",
+      "having to",
       "am have to"
      ],
-     "a": 1,
+     "a": 0,
      "why": {
       "en": "I takes have to: I have to wear a suit.",
       "ar": "I تأخذ have to: I have to wear a suit."
@@ -1841,9 +1841,9 @@ window.RETRIEVAL = {
      "o": [
       "has to",
       "have to",
+      "haves to",
       "is have to"
-     ,
-      "haves to"],
+     ],
      "a": 0,
      "why": {
       "en": "She takes has to.",
@@ -1854,12 +1854,12 @@ window.RETRIEVAL = {
      "id": "l3s1-l2s7-g3",
      "q": "We ___ wear a uniform. We are lucky.",
      "o": [
-      "are not have to",
-      "does not have to",
       "do not have to",
+      "does not have to",
+      "are not have to",
       "not have to"
      ],
-     "a": 2,
+     "a": 0,
      "why": {
       "en": "The negative of have to is do not have to, or do not hafta in fast speech.",
       "ar": "نفي have to هو do not have to، أو do not hafta في الكلام السريع."
@@ -1869,12 +1869,12 @@ window.RETRIEVAL = {
      "id": "l2s7-g1",
      "q": "I ___ wear a suit to work. It is the rule.",
      "o": [
+      "have to",
       "has to",
-      "am have to"
-     ,
       "having to",
-      "have to"],
-     "a": 3,
+      "am have to"
+     ],
+     "a": 0,
      "why": {
       "en": "I takes have to: I have to wear a suit.",
       "ar": "I تأخذ have to: I have to wear a suit."
@@ -1893,10 +1893,10 @@ window.RETRIEVAL = {
      "q": "Look! She ___ TV.",
      "o": [
       "is watching",
-      "is watch"
-     ,
       "watches",
-      "watching"],
+      "watching",
+      "is watch"
+     ],
      "a": 0,
      "why": {
       "en": "Something happening now: she is watching.",
@@ -1907,12 +1907,12 @@ window.RETRIEVAL = {
      "id": "l2s6-g2",
      "q": "What ___ you doing now?",
      "o": [
+      "are",
       "do",
-      "be"
-     ,
       "is",
-      "are"],
-     "a": 3,
+      "be"
+     ],
+     "a": 0,
      "why": {
       "en": "You takes are: What are you doing now?",
       "ar": "you تأخذ are: What are you doing now?"
@@ -1922,12 +1922,12 @@ window.RETRIEVAL = {
      "id": "l2s5-g1",
      "q": "___ time does the concert start?",
      "o": [
-      "How",
       "What",
+      "Which",
+      "How",
       "Who"
-     ,
-      "Which"],
-     "a": 1,
+     ],
+     "a": 0,
      "why": {
       "en": "We ask What time. ? for the clock time.",
       "ar": "نسأل What time. ? عن الساعة."
@@ -1937,12 +1937,12 @@ window.RETRIEVAL = {
      "id": "l2s5-g2",
      "q": "The concert starts ___ 7:30.",
      "o": [
+      "at",
       "in",
       "on",
-      "at",
       "to"
      ],
-     "a": 2,
+     "a": 0,
      "why": {
       "en": "A clock time takes at: at 7:30, at noon, at midnight.",
       "ar": "الساعة تأخذ at: at 7:30، at noon، at midnight."
@@ -1961,8 +1961,8 @@ window.RETRIEVAL = {
      "q": "___ a big supermarket in Parkview.",
      "o": [
       "There's",
-      "It has",
       "There are",
+      "It has",
       "They have"
      ],
      "a": 0,
@@ -1975,12 +1975,12 @@ window.RETRIEVAL = {
      "id": "l2s4-g2",
      "q": "___ two nice outdoor cafes.",
      "o": [
-      "There is",
-      "There's",
       "There are",
+      "There's",
+      "There is",
       "It is"
      ],
-     "a": 2,
+     "a": 0,
      "why": {
       "en": "Two cafes is plural, so we use There are.",
       "ar": "مقهيان اثنان جمع، فنستخدم There are."
@@ -1990,12 +1990,12 @@ window.RETRIEVAL = {
      "id": "l2s3-g1",
      "q": "___ do you do after class? \"I usually go home.\"",
      "o": [
-      "When",
       "What",
       "Where",
+      "When",
       "Who"
      ],
-     "a": 1,
+     "a": 0,
      "why": {
       "en": "The answer describes an activity, so the question word is What.",
       "ar": "الإجابة تصف نشاطاً، فكلمة السؤال هي What."

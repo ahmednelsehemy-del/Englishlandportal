@@ -69,12 +69,12 @@ window.PRACTICE = {
   "ctx": "trip questions",
   "q": "Where ___ you go on your vacation?",
   "o": [
-   "do"
-  ,
-   "was",
    "did",
-   "were"],
-  "a": 2,
+   "was",
+   "were",
+   "do"
+  ],
+  "a": 0,
   "why": "Go is a main verb, so the past question takes did.",
   "ar": "go فعل أساسي، فسؤال الماضي بياخد did.",
   "w": [
@@ -90,12 +90,12 @@ window.PRACTICE = {
   "ctx": "trip questions",
   "q": "Where did she ___?",
   "o": [
+   "go",
    "went",
    "gone",
    "going"
-  ,
-   "go"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "After did the verb stays plain: did she go.",
   "ar": "بعد did الفعل بيفضل زي ما هو: did she go.",
   "w": [
@@ -111,12 +111,12 @@ window.PRACTICE = {
   "ctx": "trip questions",
   "q": "Who did she go ___?",
   "o": [
-   "at"
-  ,
-   "for",
    "with",
-   "to"],
-  "a": 2,
+   "to",
+   "for",
+   "at"
+  ],
+  "a": 0,
   "why": "With stays at the end of the question: who did she go with?",
   "ar": "with بتيجي في آخر السؤال: who did she go with?",
   "w": [
@@ -132,12 +132,12 @@ window.PRACTICE = {
   "ctx": "trip questions",
   "q": "What ___ the weather like?",
   "o": [
-   "did",
    "was",
+   "did",
+   "were",
    "is"
-  ,
-   "were"],
-  "a": 1,
+  ],
+  "a": 0,
   "why": "The weather is one thing, so it takes was.",
   "ar": "الطقس حاجة واحدة، فبياخد was.",
   "w": [
@@ -153,12 +153,12 @@ window.PRACTICE = {
   "ctx": "trip questions",
   "q": "How long ___ they there?",
   "o": [
-   "was",
-   "are"
-  ,
    "were",
-   "did"],
-  "a": 2,
+   "was",
+   "did",
+   "are"
+  ],
+  "a": 0,
   "why": "They takes were.",
   "ar": "they بتاخد were.",
   "w": [
@@ -174,12 +174,12 @@ window.PRACTICE = {
   "ctx": "was / were",
   "q": "It ___ last year.",
   "o": [
+   "was",
+   "were",
    "did",
    "is"
-  ,
-   "were",
-   "was"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "It takes was.",
   "ar": "it بتاخد was.",
   "w": [
@@ -195,12 +195,12 @@ window.PRACTICE = {
   "ctx": "was / were",
   "q": "I ___ very good at English.",
   "o": [
-   "am not"
-  ,
-   "didn't",
+   "wasn't",
    "weren't",
-   "wasn't"],
-  "a": 3,
+   "didn't",
+   "am not"
+  ],
+  "a": 0,
   "why": "The negative of was is wasn't, and I takes was.",
   "ar": "نفي was هو wasn't، و I بتاخد was.",
   "w": [
@@ -216,12 +216,12 @@ window.PRACTICE = {
   "ctx": "was / were",
   "q": "\"___ he smart?\" \"Yes, he ___.\"",
   "o": [
+   "Was / was",
    "Were / were",
    "Did / did",
-   "Was / was",
    "Was / were"
   ],
-  "a": 2,
+  "a": 0,
   "why": "He takes was in the question and in the short answer.",
   "ar": "he بتاخد was في السؤال وفي الإجابة القصيرة.",
   "w": [
@@ -237,12 +237,12 @@ window.PRACTICE = {
   "ctx": "was / were",
   "q": "My partner's English ___ very good, so he ___ happy with me.",
   "o": [
-   "didn't / didn't",
    "wasn't / wasn't",
    "weren't / weren't",
+   "didn't / didn't",
    "wasn't / weren't"
   ],
-  "a": 1,
+  "a": 0,
   "why": "English and he are both singular, so both gaps take wasn't.",
   "ar": "English و he الاتنين مفرد، فالاتنين بياخدوا wasn't.",
   "w": [
@@ -258,12 +258,12 @@ window.PRACTICE = {
   "ctx": "get in the past",
   "q": "We ___ lost in the mountains.",
   "o": [
-   "getted",
    "got",
+   "get",
+   "getted",
    "getting"
-  ,
-   "get"],
-  "a": 1,
+  ],
+  "a": 0,
   "why": "Get is irregular: get → got.",
   "ar": "get فعل شاذ: get → got.",
   "w": [
@@ -279,12 +279,12 @@ window.PRACTICE = {
   "ctx": "get in the past",
   "q": "We ___ a taxi to the airport.",
   "o": [
-   "getting"
-  ,
    "got",
    "get",
-   "getted"],
-  "a": 1,
+   "getted",
+   "getting"
+  ],
+  "a": 0,
   "why": "Get is irregular: get → got.",
   "ar": "get فعل شاذ: get → got.",
   "w": [
@@ -302,9 +302,9 @@ window.PRACTICE = {
   "o": [
    "How long",
    "Where",
+   "What",
    "Who"
-  ,
-   "What"],
+  ],
   "a": 0,
   "why": "The answer gives a length of time, so the question is how long.",
   "ar": "الإجابة بتدي مدة زمنية، فالسؤال how long.",
@@ -322,10 +322,10 @@ window.PRACTICE = {
   "q": "A party for you, presents, and all your friends. You were very ___.",
   "o": [
    "happy",
+   "scared",
    "quiet",
    "busy"
-  ,
-   "scared"],
+  ],
   "a": 0,
   "why": "A party with presents and friends makes you happy.",
   "ar": "حفلة وهدايا وأصحاب بتخليك happy.",
@@ -342,12 +342,12 @@ window.PRACTICE = {
   "ctx": "Adjectives",
   "q": "There are no clubs and no movie theatres in your town at night. It is very ___.",
   "o": [
+   "quiet",
    "busy",
    "nice",
    "noisy"
-  ,
-   "quiet"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "A town with nothing open at night is quiet.",
   "ar": "بلد مفيش فيها حاجة فاتحة بالليل بتبقى quiet.",
   "w": [
@@ -363,12 +363,12 @@ window.PRACTICE = {
   "ctx": "Adjectives",
   "q": "It is your first day and you meet your new boss. You were really ___.",
   "o": [
-   "happy",
-   "busy"
-  ,
    "nervous",
-   "quiet"],
-  "a": 2,
+   "happy",
+   "quiet",
+   "busy"
+  ],
+  "a": 0,
   "why": "Meeting a new boss on your first day makes you nervous.",
   "ar": "مقابلة مدير جديد في أول يوم بتخليك nervous.",
   "w": [
@@ -384,12 +384,12 @@ window.PRACTICE = {
   "ctx": "Adjectives",
   "q": "You had a lot of things to do all day. You were pretty ___.",
   "o": [
+   "busy",
    "scared",
-   "quiet"
-  ,
    "nice",
-   "busy"],
-  "a": 3,
+   "quiet"
+  ],
+  "a": 0,
   "why": "A day full of things to do makes you busy.",
   "ar": "يوم مليان حاجات يعملها بيخليك busy.",
   "w": [
@@ -405,12 +405,12 @@ window.PRACTICE = {
   "ctx": "Adjectives",
   "q": "Your friend's parents are friendly and kind. They are very ___.",
   "o": [
-   "busy"
-  ,
-   "quiet",
+   "nice",
    "scared",
-   "nice"],
-  "a": 3,
+   "quiet",
+   "busy"
+  ],
+  "a": 0,
   "why": "Friendly and kind people are nice.",
   "ar": "الناس الودودة والطيفة هي nice.",
   "w": [
@@ -427,10 +427,10 @@ window.PRACTICE = {
   "q": "It was dark and you heard a strange noise. You were ___.",
   "o": [
    "scared",
-   "nice"
-  ,
+   "happy",
    "busy",
-   "happy"],
+   "nice"
+  ],
   "a": 0,
   "why": "Dark and a strange noise make you scared.",
   "ar": "الضلمة وصوت غريب بيخليك scared.",
@@ -448,8 +448,8 @@ window.PRACTICE = {
   "q": "You could not find the way. You got ___.",
   "o": [
    "lost",
-   "married",
    "home",
+   "married",
    "sick"
   ],
   "a": 0,
@@ -469,10 +469,10 @@ window.PRACTICE = {
   "q": "You came back to your house. You got ___.",
   "o": [
    "home",
+   "sick",
    "lost",
    "married"
-  ,
-   "sick"],
+  ],
   "a": 0,
   "why": "Arriving at your house is getting home.",
   "ar": "الوصول لبيتك هو got home.",
@@ -489,12 +489,12 @@ window.PRACTICE = {
   "ctx": "Trip memories",
   "q": "You slept earlier than usual. You went to ___.",
   "o": [
-   "the mountains"
-  ,
    "bed",
    "home",
-   "the beach"],
-  "a": 1,
+   "the beach",
+   "the mountains"
+  ],
+  "a": 0,
   "why": "Going to sleep is going to bed.",
   "ar": "إنك تنام هو went to bed.",
   "w": [
@@ -510,12 +510,12 @@ window.PRACTICE = {
   "ctx": "Trip memories",
   "q": "You walked in the mountains for hours. You went ___.",
   "o": [
+   "hiking",
+   "snorkeling",
    "to bed",
    "camping"
-  ,
-   "snorkeling",
-   "hiking"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "A long walk in the mountains is hiking.",
   "ar": "المشي الطويل في الجبال هو hiking.",
   "w": [
@@ -531,12 +531,12 @@ window.PRACTICE = {
   "ctx": "Trip memories",
   "q": "You slept in a tent by the lake. You went ___.",
   "o": [
-   "skiing",
    "camping",
+   "skiing",
    "biking",
    "hiking"
   ],
-  "a": 1,
+  "a": 0,
   "why": "Sleeping in a tent is camping.",
   "ar": "النوم في خيمة هو camping.",
   "w": [
@@ -552,12 +552,12 @@ window.PRACTICE = {
   "ctx": "Trip memories",
   "q": "A famous singer wrote his name for you. You got his ___.",
   "o": [
-   "sunburn",
+   "autograph",
    "gift",
+   "sunburn",
    "picture"
-  ,
-   "autograph"],
-  "a": 3,
+  ],
+  "a": 0,
   "why": "A famous person's signature is an autograph.",
   "ar": "توقيع المشهور هو autograph.",
   "w": [
@@ -823,9 +823,9 @@ window.LISTEN = {
    "q": "Who did he go with?",
    "o": [
     "His brother",
+    "His wife",
     "Yara"
-   ,
-    "His wife"],
+   ],
    "a": 0,
    "why": {
     "en": "My brother and I.",
@@ -837,9 +837,9 @@ window.LISTEN = {
    "q": "How did they travel there?",
    "o": [
     "By train",
+    "By plane",
     "By car"
-   ,
-    "By plane"],
+   ],
    "a": 0,
    "why": {
     "en": "We took the train on Thursday night.",
@@ -851,9 +851,9 @@ window.LISTEN = {
    "q": "How long were they there?",
    "o": [
     "Four days",
+    "Two days",
     "A week"
-   ,
-    "Two days"],
+   ],
    "a": 0,
    "why": {
     "en": "Four days, and they came back yesterday afternoon.",
@@ -864,11 +864,11 @@ window.LISTEN = {
    "id": "q5",
    "q": "What did they visit in the evening?",
    "o": [
-    "The market",
     "The temple",
+    "The market",
     "A museum"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
     "en": "We visited the temple in the evening.",
     "ar": "زرنا المعبد بالليل."
@@ -878,11 +878,11 @@ window.LISTEN = {
    "id": "q6",
    "q": "Where did they swim?",
    "o": [
+    "In the Nile",
     "In the sea",
     "In a pool"
-   ,
-    "In the Nile"],
-   "a": 2,
+   ],
+   "a": 0,
    "why": {
     "en": "We went swimming in the Nile.",
     "ar": "عمنا في النيل."
@@ -892,11 +892,11 @@ window.LISTEN = {
    "id": "q7",
    "q": "What was the weather like in the day?",
    "o": [
+    "Hot, about forty degrees",
     "Cold and rainy",
     "Windy"
-   ,
-    "Hot, about forty degrees"],
-   "a": 2,
+   ],
+   "a": 0,
    "why": {
     "en": "It was hot in the day, about forty degrees.",
     "ar": "كان حر في النهار، حوالي أربعين درجة."
@@ -906,11 +906,11 @@ window.LISTEN = {
    "id": "q8",
    "q": "What happened to Tarek on the first day?",
    "o": [
-    "He lost his phone"
-   ,
+    "He got a bad sunburn",
     "He got lost",
-    "He got a bad sunburn"],
-   "a": 2,
+    "He lost his phone"
+   ],
+   "a": 0,
    "why": {
     "en": "I got a bad sunburn on the first day.",
     "ar": "اتحرقت من الشمس جامد أول يوم."
@@ -920,11 +920,11 @@ window.LISTEN = {
    "id": "q9",
    "q": "What happened to his brother?",
    "o": [
-    "He got a sunburn",
     "He got sick on the boat",
+    "He got a sunburn",
     "He got married"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
     "en": "My brother got sick on the boat.",
     "ar": "أخويا مرض في المركب."
@@ -934,11 +934,11 @@ window.LISTEN = {
    "id": "q10",
    "q": "In \"Where did you go?\", how does \"did you\" sound?",
    "o": [
+    "Like one word: /dɪdʒə/",
     "Like two clear words",
     "Like \"did Jew\""
-   ,
-    "Like one word: /dɪdʒə/"],
-   "a": 2,
+   ],
+   "a": 0,
    "why": {
     "en": "did you runs together in fast speech.",
     "ar": "did you بتتصل في الكلام السريع."
@@ -960,19 +960,19 @@ window.READING = {
  ],
  qs: [
  { id: 'r1', q: 'Who did the writer go with?',
- o: ['His cousin', 'His friends', 'His brother'], a: 0,
+ o: ['His cousin', 'His brother', 'His friends'], a: 0,
  why: { en: 'My cousin and I went on a road trip.', ar: 'أنا وابن عمي رحنا رحلة.' } },
  { id: 'r2', q: 'How did they travel?',
- o: [ 'By bus','By car', 'By train'], a: 1,
+ o: ['By car', 'By train', 'By bus'], a: 0,
  why: { en: 'We went by car.', ar: 'رحنا بالعربية.' } },
  { id: 'r3', q: 'What was the weather like?',
- o: [ 'Windy', 'Cold and rainy','Hot'], a: 2,
+ o: ['Hot', 'Cold and rainy', 'Windy'], a: 0,
  why: { en: 'The weather was hot and the road was quiet.', ar: 'الجو كان حر والطريق هادي.' } },
  { id: 'r4', q: 'What happened on the third day?',
- o: [ 'They got married','They got lost', 'They went home'], a: 1,
+ o: ['They got lost', 'They got married', 'They went home'], a: 0,
  why: { en: 'On the third day we got lost.', ar: 'في اليوم التالت ضعنا.' } },
  { id: 'r5', q: 'Why did they get scared?',
- o: [ 'A car stopped near them','It got dark and they had no map', 'They had no money'], a: 1,
+ o: ['It got dark and they had no map', 'A car stopped near them', 'They had no money'], a: 0,
  why: { en: 'There was no map and no internet, and it got dark.', ar: 'ما كانش فيه خريطة ولا نت، والدنيا ظلمت.' } },
  { id: 'r6', q: 'Who helped them?',
  o: ['An old man in a small town', 'A policeman', 'A fisherman'], a: 0,
@@ -1136,11 +1136,11 @@ window.PREP = {
    "id": "q1",
    "q": "Which sentence is correct?",
    "o": [
-    "Did you went to Aswan?",
     "Did you go to Aswan?",
+    "Did you went to Aswan?",
     "Did you going to Aswan?"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
     "en": "After did the verb is plain.",
     "ar": "بعد did الفعل أساسي."
@@ -1150,12 +1150,12 @@ window.PREP = {
    "id": "q2",
    "q": "\"___ they nice?\" \"Yes, they were.\"",
    "o": [
+    "Were",
     "Did",
-    "Do"
-   ,
     "Was",
-    "Were"],
-   "a": 3,
+    "Do"
+   ],
+   "a": 0,
    "why": {
     "en": "they takes were.",
     "ar": "they بتاخد were."
@@ -1165,11 +1165,11 @@ window.PREP = {
    "id": "q3",
    "q": "Which word ends in /t/?",
    "o": [
+    "worked",
     "played",
     "wanted"
-   ,
-    "worked"],
-   "a": 2,
+   ],
+   "a": 0,
    "why": {
     "en": "worked is /t/.",
     "ar": "worked فيها /t/."
@@ -1179,11 +1179,11 @@ window.PREP = {
    "id": "q4",
    "q": "Which question asks about the length of time?",
    "o": [
-    "Who did you go with?"
-   ,
     "How long were you there?",
-    "Where did you go?"],
-   "a": 1,
+    "Where did you go?",
+    "Who did you go with?"
+   ],
+   "a": 0,
    "why": {
     "en": "How long asks about time.",
     "ar": "how long بتسأل عن المدة."
@@ -1225,12 +1225,12 @@ window.PREP = {
   "id": "read1",
   "q": "How many people speak in this conversation?",
   "o": [
-   "5"
-  ,
-   "4",
+   "2",
    "3",
-   "2"],
-  "a": 3,
+   "4",
+   "5"
+  ],
+  "a": 0,
   "why": {
    "en": "2 people speak: Youssef and Mariam.",
    "ar": "2 أشخاص بيتكلموا: Youssef و Mariam."
@@ -1252,10 +1252,10 @@ window.PREP = {
    "q": "Who speaks first?",
    "o": [
     "Youssef",
-    "A third person"
-   ,
     "Mariam",
-    "The teacher"],
+    "The teacher",
+    "A third person"
+   ],
    "a": 0,
    "why": {
     "en": "Youssef speaks first.",
@@ -1266,12 +1266,12 @@ window.PREP = {
    "id": "vq2",
    "q": "How many people speak in the conversation?",
    "o": [
-    "Three",
     "Two",
+    "Three",
     "Four",
     "One"
    ],
-   "a": 1,
+   "a": 0,
    "why": {
     "en": "Two people speak: Youssef and Mariam.",
     "ar": "شخصان يتكلمان: Youssef وMariam."
@@ -1331,12 +1331,12 @@ window.RETRIEVAL = {
     "id": "l3s7-r1",
     "q": "___ you tired after the hike?",
     "o": [
-     "Are"
-    ,
-     "Did",
+     "Were",
      "Was",
-     "Were"],
-    "a": 3,
+     "Did",
+     "Are"
+    ],
+    "a": 0,
     "why": {
      "en": "The past of be with you is were: Were you tired?",
      "ar": "الماضي بتاع be مع you هو were: Were you tired?"
@@ -1346,12 +1346,12 @@ window.RETRIEVAL = {
     "id": "l3s7-r2",
     "q": "We ___ at the hotel at nine last night.",
     "o": [
+     "were",
      "was",
      "did",
      "are"
-    ,
-     "were"],
-    "a": 3,
+    ],
+    "a": 0,
     "why": {
      "en": "We takes were in the past.",
      "ar": "we بتاخد were في الماضي."
@@ -1361,12 +1361,12 @@ window.RETRIEVAL = {
     "id": "l3s7-r3",
     "q": "Where ___ you go on your vacation?",
     "o": [
+     "did",
+     "do",
      "were",
      "was"
-    ,
-     "did",
-     "do"],
-    "a": 2,
+    ],
+    "a": 0,
     "why": {
      "en": "A past question with a main verb takes did, and the verb stays go.",
      "ar": "السؤال في الماضي بفعل أساسي بياخد did، والفعل يفضل go."
@@ -1376,12 +1376,12 @@ window.RETRIEVAL = {
     "id": "l3s7-r4",
     "q": "I ___ work late yesterday. There was a report.",
     "o": [
-     "having to"
-    ,
      "had to",
      "have to",
-     "has to"],
-    "a": 1,
+     "has to",
+     "having to"
+    ],
+    "a": 0,
     "why": {
      "en": "Yesterday is past, so it is had to.",
      "ar": "كلمة yesterday ماضي، فبنقول had to."
@@ -1391,12 +1391,12 @@ window.RETRIEVAL = {
     "id": "l3s7-r5",
     "q": "___ you enjoy the trip?",
     "o": [
+     "Did",
      "Do",
      "Were",
      "Are"
-    ,
-     "Did"],
-    "a": 3,
+    ],
+    "a": 0,
     "why": {
      "en": "Enjoy is a main verb, so the past question uses did.",
      "ar": "enjoy فعل أساسي، فالسؤال في الماضي بـ did."
@@ -1415,10 +1415,10 @@ window.RETRIEVAL = {
     "q": "Last night I ___ dinner for my family.",
     "o": [
      "cooked",
-     "cooks"
-    ,
+     "cook",
      "cooking",
-     "cook"],
+     "cooks"
+    ],
     "a": 0,
     "why": {
      "en": "Last night is past, so the verb takes -ed: cooked.",
@@ -1430,8 +1430,8 @@ window.RETRIEVAL = {
     "q": "He ___ watch the movie. He was too tired.",
     "o": [
      "didn't",
-     "don't",
      "doesn't",
+     "don't",
      "wasn't"
     ],
     "a": 0,
@@ -1445,8 +1445,8 @@ window.RETRIEVAL = {
     "q": "___ you clean the house yesterday?",
     "o": [
      "Did",
-     "Were",
      "Do",
+     "Were",
      "Are"
     ],
     "a": 0,
@@ -1460,8 +1460,8 @@ window.RETRIEVAL = {
     "q": "A sandwich is a kind of ___.",
     "o": [
      "snack",
-     "soup",
      "drink",
+     "soup",
      "dessert"
     ],
     "a": 0,
@@ -1474,12 +1474,12 @@ window.RETRIEVAL = {
     "id": "l3s7-r10",
     "q": "This soup is kind of ___ a drink. It is very thin.",
     "o": [
-     "of",
      "like",
+     "as",
+     "of",
      "from"
-    ,
-     "as"],
-    "a": 1,
+    ],
+    "a": 0,
     "why": {
      "en": "The fixed phrase is kind of like.",
      "ar": "التعبير الثابت هو kind of like."
@@ -1497,12 +1497,12 @@ window.RETRIEVAL = {
     "id": "l3s7-r11",
     "q": "In Italy most people speak ___.",
     "o": [
-     "Italians"
-    ,
+     "Italian",
      "Italy",
      "an Italian",
-     "Italian"],
-    "a": 3,
+     "Italians"
+    ],
+    "a": 0,
     "why": {
      "en": "The language is Italian; Italy is the country.",
      "ar": "اللغة هي Italian، وItaly هي البلد."
@@ -1512,12 +1512,12 @@ window.RETRIEVAL = {
     "id": "l3s7-r12",
     "q": "We ___ take a ferry to the island. It is cheap.",
     "o": [
-     "can to",
-     "are can"
-    ,
      "can",
-     "cans"],
-    "a": 2,
+     "can to",
+     "cans",
+     "are can"
+    ],
+    "a": 0,
     "why": {
      "en": "Can never takes to, and it never takes -s.",
      "ar": "can مابياخدش to ولا -s."
@@ -1527,12 +1527,12 @@ window.RETRIEVAL = {
     "id": "l3s7-r13",
     "q": "___ go sightseeing this afternoon.",
     "o": [
-     "Lets",
      "Let's",
+     "Let",
+     "Lets",
      "We let's"
-    ,
-     "Let"],
-    "a": 1,
+    ],
+    "a": 0,
     "why": {
      "en": "A suggestion with let us is Let's.",
      "ar": "الاقتراح بـ Let's."
@@ -1542,12 +1542,12 @@ window.RETRIEVAL = {
     "id": "l3s7-r14",
     "q": "You ___ swim here. The water is dangerous.",
     "o": [
+     "can't",
+     "can",
      "don't can",
      "not can"
-    ,
-     "can't",
-     "can"],
-    "a": 2,
+    ],
+    "a": 0,
     "why": {
      "en": "Dangerous water means you are not able: can't.",
      "ar": "المية خطرة يعني مش قادر: can't."
