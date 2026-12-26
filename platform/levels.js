@@ -160,10 +160,10 @@
     'kids:4-1': { state: 'built', key: 'fu4s1', title: { en: 'Welcome back! Meet my family', ar: 'أهلاً بعودتك! تعرّف على عائلتي' } },
     'kids:4-2': { state: 'built', key: 'fu4s2', title: { en: 'Hello! How old are you?', ar: 'أهلاً! كم عمرك؟' } },
     'kids:4-3': { state: 'built', key: 'fu4s3', title: { en: 'Our new things', ar: 'أشياءنا الجديدة' } },
-    'kids:4-4': { state: 'deck', key: 'fu4s4', title: { en: "They're happy now!", ar: 'هم سعداء الآن!' } },
-    'kids:4-5': { state: 'deck', key: 'fu4s5', title: { en: 'If you are tired', ar: 'لو أنت تعبان' } },
-    'kids:4-6': { state: 'deck', key: 'fu4s6', title: { en: 'I can ride a bike!', ar: 'أستطيع ركوب الدراجة!' } },
-    'kids:4-7': { state: 'deck', key: 'fu4s7', title: { en: 'Toys and where they are', ar: 'الألعاب وأين هي' } }
+    'kids:4-4': { state: 'built', key: 'fu4s4', title: { en: "They're happy now!", ar: 'هم سعداء الآن!' } },
+    'kids:4-5': { state: 'built', key: 'fu4s5', title: { en: 'If you are tired', ar: 'لو أنت تعبان' } },
+    'kids:4-6': { state: 'built', key: 'fu4s6', title: { en: 'I can ride a bike!', ar: 'أستطيع ركوب الدراجة!' } },
+    'kids:4-7': { state: 'built', key: 'fu4s7', title: { en: 'Toys and where they are', ar: 'الألعاب وأين هي' } }
   };
   L.session = (level, n, track) => S[(track || 'adult') + ':' + level + '-' + n] || { state: 'none' };
   L.key = (level, n, track) => { const s = L.session(level, n, track); return s.key || ((track || 'adult') + '-' + level + '-' + n); };
