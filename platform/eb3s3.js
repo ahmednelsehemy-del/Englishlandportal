@@ -237,7 +237,7 @@ window.STUDY = [
  ] },
  { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
  { en: 'Shadowing: listen again and speak with the recording, on this page.', ar: 'التقليد الصوتي: اسمع تاني واتكلم مع التسجيل مع التسجيل ده.' },
- { en: 'Write five sentences with his, her and their about the people in your photo.', ar: 'اكتب خمس جمل بـ his و her و their عن الناس اللي في صورتك.' }
+ { en: 'Write five sentences with his, her and their about the people in Brooklyn\'s photo.', ar: 'اكتب خمس جمل بـ his و her و their عن الناس اللي في صورة بروكلين.' }
  ] }
  ] }
 ];
