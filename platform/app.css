@@ -704,3 +704,14 @@ button,.btn,.opt,.chip,.srow{touch-action:manipulation}
 .coach summary::-webkit-details-marker{display:none}
 .coach[open] summary{margin-bottom:10px}
 .coach-x{cursor:pointer}
+/* a lecture card that is the deck's own slide */
+.dl-h{margin:0 0 8px;color:var(--navy);font-family:Fraunces,Georgia,serif;line-height:1.25}
+.dl-p{margin:0 0 10px;color:var(--ink);line-height:1.6;position:relative}
+.dl-bul{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--gold);margin-inline-end:8px;vertical-align:middle}
+.dl-fig{margin:0 0 10px}
+.dl-fig img{width:100%;height:auto;border-radius:10px;display:block}
+.deck-t-wrap{overflow-x:auto;margin:0 0 12px;-webkit-overflow-scrolling:touch}
+.deck-t{border-collapse:collapse;width:100%;font-size:13px;min-width:280px}
+.deck-t th,.deck-t td{border:1px solid var(--line);padding:6px 8px;text-align:start;vertical-align:top}
+.deck-t th{background:#EAF0FE;color:var(--navy)}
+.dl-notes{margin-top:6px}

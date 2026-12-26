@@ -460,7 +460,37 @@
       (hasArr(c.ask) ? `<h2 class="h3">${t('ask1')}</h2>${tickList(c, c.ask, 'Ask each one out loud, then tick it', 'ask')}` : '') +
       (hasArr(c.tell) ? `<h2 class="h3 sec">${t('tell1')}</h2>${tickList(c, c.tell, 'Answer each one out loud, then tick it', 'tell')}` : '');
   }
+  /* ---------- a lecture card that IS the deck's slide ----------
+     The deck's own words in the deck's own order, its own pictures, its own table. Nothing is written
+     about them, nothing is summarised, nothing is invented. Teacher notes and a slide's printed answers
+     sit behind one tap, so a student is not handed the answers before the attempt. */
+  function deckCard(c) {
+    const ladder = (s) => (!s ? 15 : s >= 40 ? 26 : s >= 28 ? 21 : s >= 20 ? 17 : 15);
+    const isHead = (s) => !!s && s >= 28;
+    const runs = (rs) => (rs || []).map((r) => {
+      const t = esc(r.t);
+      return r.b && r.i ? `<b><i>${t}</i></b>` : r.b ? `<b>${t}</b>` : r.i ? `<i>${t}</i>` : t;
+    }).join('');
+    const body = (c.blocks || []).map((b) => {
+      if (b.kind === 'table') {
+        const rows = b.rows || [];
+        if (!rows.length) return '';
+        const head = rows[0], rest = rows.slice(1);
+        return `<div class="deck-t-wrap"><table class="deck-t"><thead><tr>${head.map((x) => `<th>${esc(x)}</th>`).join('')}</tr></thead>` +
+          `<tbody>${rest.map((r) => `<tr>${r.map((x) => `<td>${esc(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+      }
+      return (b.paras || []).map((p) => {
+        const tag = isHead(p.size) ? 'h2' : 'p';
+        const cls = isHead(p.size) ? 'dl-h' : 'dl-p';
+        return `<${tag} class="${cls}" style="font-size:${ladder(p.size)}px">${p.hangs ? '<span class="dl-bul" aria-hidden="true"></span>' : ''}${runs(p.runs)}</${tag}>`;
+      }).join('');
+    }).join('');
+    const pics = (c.pics || []).map((p) => `<figure class="dl-fig"><img src="${esc(p.file)}" alt="" loading="lazy" onerror="EL.imgMissing(this)"></figure>`).join('');
+    const notes = c.notes ? `<details class="tr dl-notes"><summary>${t('forTeacher')}</summary><div class="tr-b">${esc(c.notes)}</div></details>` : '';
+    return `${body}${pics}${notes}`;
+  }
   function studyCard0(c) {
+    if (c.type === 'deck') return deckCard(c);
     if (c.type === 'how') return `<h1>${esc(L(c.title))}</h1><dl class="facts">${(c.facts || []).map((f) => `<div><dt>${esc(L(f.k))}</dt><dd>${esc(L(f.v))}</dd></div>`).join('')}</dl>
       ${c.rulesTitle ? `<h2 class="h3 sec">${esc(L(c.rulesTitle))}</h2>` : ''}${tickList(c, c.rules, 'Tick each one as you do it')}${hasArr(c.qs) ? qsBlock(c) : ''}`;
     if (c.type === 'vocab') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}<div class="vgrid">${(c.items || []).map((v) => `<figure class="vcard">${v.img ? `<img src="${esc(v.img)}" alt="${esc(v.alt || v.en)}" loading="lazy">` : ''}<figcaption>${en('<b>' + esc(v.en) + '</b>')}${ARG(v)}${en('<small>' + esc(v.ex) + '</small>', 'ex')}</figcaption></figure>`).join('')}</div>${hasArr(c.items) ? vfBlock(c) : ''}`;
