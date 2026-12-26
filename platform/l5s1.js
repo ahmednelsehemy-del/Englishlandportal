@@ -72,7 +72,7 @@ window.PRACTICE = {
     {
       id: 'g1', kind: 'mc', ctx: 'Present simple question with you',
       q: '___ you have any brothers or sisters?',
-      o: ['Do', 'Are', 'Does', 'Have'], a: 0,
+      o: [ 'Are', 'Does', 'Have','Do'], a: 3,
       why: 'A present simple question with you takes do plus the base verb.',
       ar: 'سؤال المضارع البسيط مع you بياخد do والفعل الأساسي.',
       w: ['', 'Are asks about a description with be, not about having.', 'Does is for he, she and it, never for you.', 'Have would ask about an experience, and it needs a past participle after it.']
@@ -88,7 +88,7 @@ window.PRACTICE = {
     {
       id: 'g3', kind: 'mc', ctx: 'Be from',
       q: 'Where ___ you from?',
-      o: ['are', 'do', 'does', 'is'], a: 0,
+      o: ['are', 'is', 'does', 'do'], a: 0,
       why: 'Be from asks about somebody\'s town or country, and you takes are.',
       ar: 'Be from بيسأل عن بلدك أو مدينتك، و you بتاخد are.',
       w: ['', 'From needs the verb be; do from is not English.', 'Does is for he, she and it.', 'Is goes with he, she and it, not with you.']
@@ -96,7 +96,7 @@ window.PRACTICE = {
     {
       id: 'g4', kind: 'mc', ctx: 'Wh-question in the present simple',
       q: 'What time ___ you get up in the morning?',
-      o: ['do', 'are', 'does', 'have'], a: 0,
+      o: [ 'are','do', 'does', 'have'], a: 1,
       why: 'Get up is present simple, so a wh-question with you takes do.',
       ar: 'Get up مضارع بسيط، فسؤال wh مع you بياخد do.',
       w: ['', 'Are would need an -ing form: What time are you getting up?', 'Does goes with he, she and it.', 'Have would ask about possession.']
@@ -104,7 +104,7 @@ window.PRACTICE = {
     {
       id: 'g5', kind: 'mc', ctx: 'How do you come to class?',
       q: 'How ___ you come to class?',
-      o: ['do', 'are', 'does', 'is'], a: 0,
+      o: [ 'is', 'does','do', 'are'], a: 2,
       why: 'Come is a present simple verb, so the question takes do.',
       ar: 'Come فعل مضارع بسيط، فالسؤال بياخد do.',
       w: ['', 'Are come is not English: be cannot stand before a base verb.', 'Does goes with he, she and it.', 'Is come is not English for the same reason.']
@@ -112,7 +112,7 @@ window.PRACTICE = {
     {
       id: 'g6', kind: 'mc', ctx: 'Be in a question with a noun',
       q: '___ you a student, or do you work?',
-      o: ['Are', 'Do', 'Does', 'Is'], a: 0,
+      o: [ 'Do', 'Does','Are', 'Is'], a: 2,
       why: 'The question describes you with a noun, so it uses be: Are you a student?',
       ar: 'السؤال بيوصفك باسم، فبيستخدم be: Are you a student?',
       w: ['', 'Do you a student has no verb: do needs an action verb after it.', 'Does goes with he, she and it.', 'Is goes with he, she and it.']
@@ -120,7 +120,7 @@ window.PRACTICE = {
     {
       id: 'g7', kind: 'mc', ctx: 'Present continuous question',
       q: 'Why ___ you learning English?',
-      o: ['are', 'do', 'is', 'have'], a: 0,
+      o: ['are', 'do', 'have', 'is'], a: 0,
       why: 'Learning is an -ing form, so the question is present continuous with be.',
       ar: 'Learning شكل -ing، فالسؤال مضارع مستمر بـ be.',
       w: ['', 'Do you learning mixes do with an -ing form.', 'Is goes with he, she and it.', 'Have you learning is not a question form in English.']
@@ -128,7 +128,7 @@ window.PRACTICE = {
     {
       id: 'g8', kind: 'mc', ctx: 'Short answer with do',
       q: '"Do you have a pet?" "Yes, ___ ."',
-      o: ['I do', 'I have', 'I am', 'I does'], a: 0,
+      o: [ 'I does','I do', 'I am', 'I have'], a: 1,
       why: 'A short answer repeats the word the question started with: do.',
       ar: 'الإجابة القصيرة بتعيد الكلمة اللي السؤال بدأ بيها: do.',
       w: ['', 'I have repeats the main verb, but the short answer repeats do.', 'I am answers a question that used be.', 'I does is not a correct form: does goes with he, she and it.']
@@ -136,7 +136,7 @@ window.PRACTICE = {
     {
       id: 'g9', kind: 'mc', ctx: 'Short answer with does',
       q: '"Does he play football?" "No, ___ ."',
-      o: ['he doesn\'t', 'he don\'t', 'he isn\'t', 'he not'], a: 0,
+      o: [ 'he not', 'he don\'t','he doesn\'t', 'he isn\'t'], a: 2,
       why: 'The question used does, so the short answer uses doesn\'t.',
       ar: 'السؤال استخدم does، فالإجابة القصيرة بتستخدم doesn\'t.',
       w: ['', 'He don\'t uses the wrong form for he.', 'He isn\'t would answer a question that used be.', 'He not is not a sentence in English.']
@@ -144,7 +144,7 @@ window.PRACTICE = {
     {
       id: 'g10', kind: 'mc', ctx: 'How do you spell that?',
       q: '"How do you spell your family name?" "___ ."',
-      o: ['S-H-E-H-E-M-Y', 'I spell very good', 'From Shehemy', 'Yes, I do'], a: 0,
+      o: [ 'From Shehemy', 'I spell very good','S-H-E-H-E-M-Y', 'Yes, I do'], a: 2,
       why: 'Spelling a name means saying its letters one by one.',
       ar: 'تهجئة الاسم معناها تقول حروفه واحد واحد.',
       w: ['', 'The answer to how do you spell is the letters, not a comment about your spelling.', 'From answers where, not how do you spell.', 'Yes, I do answers a yes or no question.']
@@ -160,7 +160,7 @@ window.PRACTICE = {
     {
       id: 'g12', kind: 'mc', ctx: 'Talking about somebody else',
       q: 'When you tell the class about your partner, "Where do you live?" becomes ___ .',
-      o: ['Where does he live?', 'Where do he live?', 'Where he lives?', 'Where is he live?'], a: 0,
+      o: [ 'Where do he live?', 'Where is he live?','Where does he live?', 'Where he lives?'], a: 2,
       why: 'He takes does, and the main verb stays in the base form.',
       ar: 'he بتاخد does، والفعل الأساسي بيفضل زي ما هو.',
       w: ['', 'Do is wrong with he.', 'A question in English needs do or be before the person; without them it is a statement.', 'Is live mixes be with a base verb.']
@@ -169,7 +169,7 @@ window.PRACTICE = {
     {
       id: 'v1', kind: 'mc', ctx: 'spell',
       q: '"How do you ___ your family name?" "S-H-E-H-E-M-Y."',
-      o: ['spell', 'say', 'speak', 'tell'], a: 0,
+      o: [ 'speak', 'tell','spell', 'say'], a: 2,
       why: 'Spelling a word means saying its letters one by one.',
       ar: 'تهجئة الكلمة معناها تقول حروفها واحد واحد.',
       w: ['', 'Say is for the word itself: say your name.', 'Speak is for a language, or for speaking in general.', 'Tell needs a person after it: tell me your name.']
@@ -177,7 +177,7 @@ window.PRACTICE = {
     {
       id: 'v2', kind: 'mc', ctx: 'flat',
       q: 'There are eight families in our building, and each one has a ___ on its own floor.',
-      o: ['flat', 'house', 'garden', 'garage'], a: 0,
+      o: [ 'garage','flat', 'house', 'garden'], a: 1,
       why: 'A flat is a set of rooms on one floor of a building, where one family lives.',
       ar: 'flat شقة: مجموعة أوض في دور واحد في عمارة، بتسكنها عيلة واحدة.',
       w: ['', 'A house is a whole building, not one floor of a building.', 'A garden is the land outside, not rooms.', 'A garage is where you keep a car.']
@@ -185,7 +185,7 @@ window.PRACTICE = {
     {
       id: 'v3', kind: 'mc', ctx: 'favourite',
       q: '"Which is your ___ subject at school?" "Science, I think."',
-      o: ['favourite', 'famous', 'funny', 'free'], a: 0,
+      o: [ 'famous', 'funny','favourite', 'free'], a: 2,
       why: 'Favourite means the one you like most.',
       ar: 'favourite معناها اللي بتحبه أكتر.',
       w: ['', 'Famous means known by many people.', 'Funny means it makes you laugh.', 'Free means it costs nothing.']
@@ -193,7 +193,7 @@ window.PRACTICE = {
     {
       id: 'v4', kind: 'mc', ctx: 'cook',
       q: 'She is a very good ___ : she makes bread every morning.',
-      o: ['cook', 'cooker', 'kitchen', 'meal'], a: 0,
+      o: [ 'kitchen','cook', 'cooker', 'meal'], a: 1,
       why: 'A cook is a person who makes food.',
       ar: 'cook هو الشخص اللي بيعمل الأكل.',
       w: ['', 'A cooker is the machine you cook on, not the person.', 'A kitchen is the room.', 'A meal is the food you eat, not the person who makes it.']
@@ -201,7 +201,7 @@ window.PRACTICE = {
     {
       id: 'v5', kind: 'mc', ctx: 'pet',
       q: '"Do you have a ___ ?" "Yes, a cat called Simba."',
-      o: ['pet', 'farm', 'zoo', 'wild'], a: 0,
+      o: [ 'zoo', 'wild','pet', 'farm'], a: 2,
       why: 'A pet is an animal that lives with you at home.',
       ar: 'pet حيوان أليف بيعيش معاك في البيت.',
       w: ['', 'A farm is a place, not an animal.', 'A zoo is a place where wild animals are kept.', 'Wild describes animals that live away from people.']
@@ -209,7 +209,7 @@ window.PRACTICE = {
     {
       id: 'v6', kind: 'mc', ctx: 'holiday',
       q: 'Every August we go to Alexandria for our ___ : ten days, no work.',
-      o: ['holiday', 'weekend', 'evening', 'lesson'], a: 0,
+      o: [ 'weekend', 'lesson','holiday', 'evening'], a: 2,
       why: 'A holiday is time away from work, longer than a weekend.',
       ar: 'holiday إجازة: وقت بعيد عن الشغل، أطول من الويك إند.',
       w: ['', 'A weekend is two days, not ten.', 'An evening is part of one day.', 'A lesson is a class.']
@@ -217,7 +217,7 @@ window.PRACTICE = {
     {
       id: 'v7', kind: 'mc', ctx: 'weekend',
       q: 'Saturday and Sunday are the ___ in Egypt.',
-      o: ['weekend', 'holiday', 'weekdays', 'evening'], a: 0,
+      o: ['weekend', 'holiday', 'evening', 'weekdays'], a: 0,
       why: 'The weekend is the two days at the end of the week.',
       ar: 'weekend هما اليومين اللي في آخر الأسبوع.',
       w: ['', 'A holiday is a longer time away from work.', 'The weekdays are the working days, Sunday to Thursday here.', 'An evening is part of a day, not two days.']
@@ -225,7 +225,7 @@ window.PRACTICE = {
     {
       id: 'v8', kind: 'mc', ctx: 'repeat',
       q: '"Sorry, can you ___ that?" "Yes: my name is Nadia."',
-      o: ['repeat', 'return', 'reply', 'remember'], a: 0,
+      o: [ 'remember', 'return', 'reply','repeat'], a: 3,
       why: 'Repeat means say it again.',
       ar: 'repeat معناها قولها تاني.',
       w: ['', 'Return means go back to a place.', 'Reply means answer.', 'Remember means keep something in your mind.']
@@ -233,7 +233,7 @@ window.PRACTICE = {
     {
       id: 'v9', kind: 'mc', ctx: 'slowly',
       q: 'He walks very ___ , so we always wait for him at the corner.',
-      o: ['slowly', 'quickly', 'quietly', 'early'], a: 0,
+      o: [ 'early', 'quickly','slowly', 'quietly'], a: 2,
       why: 'Slowly means not fast, which is why the others wait for him.',
       ar: 'slowly معناها مش سريع، وعشان كده الباقي بيستنوه.',
       w: ['', 'Quickly means fast, and then nobody would be waiting.', 'Quietly is about noise, not speed.', 'Early is about time, not speed.']
@@ -241,7 +241,7 @@ window.PRACTICE = {
     {
       id: 'v10', kind: 'mc', ctx: 'nurse',
       q: 'My sister is a ___ : she works nights at the hospital and gives the patients their medicine.',
-      o: ['nurse', 'engineer', 'customer', 'tourist'], a: 0,
+      o: [ 'tourist','nurse', 'customer', 'engineer'], a: 1,
       why: 'A nurse looks after patients and gives them their medicine.',
       ar: 'nurse ممرضة: بتهتم بالمرضى وبتديهم الدوا.',
       w: ['', 'An engineer designs machines and buildings.', 'A customer buys something in a shop.', 'A tourist visits another country on holiday.']
@@ -249,7 +249,7 @@ window.PRACTICE = {
     {
       id: 'v11', kind: 'mc', ctx: 'customer',
       q: 'The shop is busy today: every ___ wants something different.',
-      o: ['customer', 'neighbour', 'manager', 'passenger'], a: 0,
+      o: [ 'manager', 'neighbour', 'passenger','customer'], a: 3,
       why: 'A customer is a person who buys something in a shop.',
       ar: 'customer عميل: شخص بيشتري من محل.',
       w: ['', 'A neighbour lives near you.', 'The manager runs the shop; he does not come in to buy.', 'A passenger travels in a bus, a train or a car.']
@@ -257,7 +257,7 @@ window.PRACTICE = {
     {
       id: 'v12', kind: 'mc', ctx: 'tourist',
       q: 'In summer many ___ come to Egypt and visit the Pyramids.',
-      o: ['tourists', 'customers', 'students', 'neighbours'], a: 0,
+      o: ['tourists', 'students', 'neighbours', 'customers'], a: 0,
       why: 'Tourists travel to another place on holiday.',
       ar: 'tourists سواح: بيسافروا لبلد تاني في إجازة.',
       w: ['', 'Customers buy things; the sentence is about visiting.', 'Students study at school or university.', 'Neighbours live near you; they do not come from another country to visit.']
@@ -339,33 +339,33 @@ window.LISTEN = {
   },
   qs: [
     { id: 'q1', q: 'How many people speak in the recording?',
-      o: ['Four: a teacher and three students', 'Three: a teacher and two students', 'Two: a teacher and a student', 'Five: a teacher and four students'],
-      a: 0,
+      o: [ 'Three: a teacher and two students','Four: a teacher and three students', 'Two: a teacher and a student', 'Five: a teacher and four students'],
+      a: 1,
       why: { en: 'Hoda, Omar, Nadia and Youssef all speak: four people in the room.', ar: 'هدى وعمر ونادية ويوسف كلهم بيتكلموا: أربعة في الأوضة.' }
     },
     { id: 'q2', q: 'How does Omar spell his name?',
-      o: ['O-M-A-R', 'O-M-A-R-E', 'O-M-E-R', 'O-M-A-H-R'],
-      a: 0,
+      o: [ 'O-M-A-H-R', 'O-M-A-R-E', 'O-M-E-R','O-M-A-R'],
+      a: 3,
       why: { en: 'He says: Yes, O-M-A-R.', ar: 'هو بيقول: Yes, O-M-A-R.' }
     },
     { id: 'q3', q: 'Where is Omar from?',
-      o: ['Kafr El Zayyat', 'Cairo', 'Tanta', 'Alexandria'],
-      a: 0,
+      o: [ 'Tanta', 'Cairo', 'Alexandria','Kafr El Zayyat'],
+      a: 3,
       why: { en: 'He says: I\'m from Kafr El Zayyat.', ar: 'بيقول: I\'m from Kafr El Zayyat.' }
     },
     { id: 'q4', q: 'What does Nadia do?',
-      o: ['She is a nurse', 'She is a teacher', 'She is a student', 'She works in a shop'],
-      a: 0,
+      o: [ 'She is a teacher','She is a nurse', 'She works in a shop', 'She is a student'],
+      a: 1,
       why: { en: 'She says: I\'m a nurse at the hospital in the next town.', ar: 'بتقول: I\'m a nurse at the hospital in the next town.' }
     },
     { id: 'q5', q: 'How does Nadia come to class?',
-      o: ['By bus', 'By car', 'On foot', 'By train'],
-      a: 0,
+      o: [ 'On foot','By bus', 'By car', 'By train'],
+      a: 1,
       why: { en: 'She says: By bus. It takes about twenty minutes.', ar: 'بتقول: By bus. It takes about twenty minutes.' }
     },
     { id: 'q6', q: 'Why is Youssef learning English?',
-      o: ['He wants to study abroad one day', 'He wants to work in a shop', 'He wants to read medical books', 'He wants to teach English'],
-      a: 0,
+      o: [ 'He wants to teach English','He wants to study abroad one day', 'He wants to read medical books', 'He wants to work in a shop'],
+      a: 1,
       why: { en: 'He says: I want to study abroad one day, so I need English at university.', ar: 'بيقول: I want to study abroad one day, so I need English at university.' }
     }
   ]
@@ -400,13 +400,13 @@ window.READING = {
     pass: 0.7,
 qs: [
     { id: 'r1', q: 'Why did Sayed start learning English?',
-      o: ['His son asked him a question he could not answer', 'His manager told him to', 'He wanted a job in a hotel', 'He wanted to pass an exam for work'],
-      a: 0,
+      o: [ 'His manager told him to', 'He wanted a job in a hotel', 'He wanted to pass an exam for work','His son asked him a question he could not answer'],
+      a: 3,
       why: { en: 'The first sentence says his son came home with an English book and asked him a question he could not answer.', ar: 'أول جملة بتقول إن ابنه رجع البيت بكتاب إنجليزي وسأله سؤال معرفش يجاوبه.' }
     },
     { id: 'r2', q: 'What did he do on the bus every morning?',
-      o: ['He listened to a short recording', 'He read the newspaper', 'He wrote new words in a notebook', 'He spoke to his neighbour'],
-      a: 0,
+      o: [ 'He read the newspaper', 'He wrote new words in a notebook','He listened to a short recording', 'He spoke to his neighbour'],
+      a: 2,
       why: { en: 'He listened to a short recording of a conversation, ten minutes each way.', ar: 'كان بيسمع تسجيل قصير لكلام، عشر دقايق في كل اتجاه.' }
     },
     { id: 'r3', q: 'What was the difficult part for him?',
@@ -415,18 +415,18 @@ qs: [
       why: { en: 'He says the listening was the easy part, and the difficult part was speaking.', ar: 'بيقول إن السماع كان السهل، والصعب كان الكلام.' }
     },
     { id: 'r4', q: 'Who did he practise with?',
-      o: ['A neighbour who worked in a hotel', 'His son', 'A teacher at a language school', 'A man from his office'],
-      a: 0,
+      o: [ 'A teacher at a language school','A neighbour who worked in a hotel', 'His son', 'A man from his office'],
+      a: 1,
       why: { en: 'He found a neighbour who worked in a hotel and wanted to practise.', ar: 'لاقى جار بيشتغل في فندق وعايز يتمرن.' }
     },
     { id: 'r5', q: 'How often did the two of them meet?',
-      o: ['Twice a week', 'Every day', 'Once a month', 'Every Friday'],
+      o: ['Twice a week', 'Every day', 'Every Friday', 'Once a month'],
       a: 0,
       why: { en: 'They met twice a week and talked for twenty minutes.', ar: 'كانوا بيتقابلوا مرتين في الأسبوع ويتكلموا عشرين دقيقة.' }
     },
     { id: 'r6', q: 'What is the one rule Sayed follows?',
-      o: ['Ten minutes every day is better than two hours on Friday', 'Never study at the weekend', 'Always study with a teacher', 'Change the recording every week'],
-      a: 0,
+      o: [ 'Change the recording every week','Ten minutes every day is better than two hours on Friday', 'Always study with a teacher', 'Never study at the weekend'],
+      a: 1,
       why: { en: 'His last sentence gives his only rule: ten minutes every day is better than two hours on Friday.', ar: 'آخر جملة بتقول قاعدته الوحيدة: عشر دقايق كل يوم أحسن من ساعتين يوم الجمعة.' }
     }
   ]
@@ -505,26 +505,26 @@ window.RETRIEVAL = {
   pools: {
     d1: {
       items: [
-        { id: 'd1a', type: 'gap', q: '"She ___ to work by bus every day."', o: ['goes', 'go', 'going', 'is go'], a: 0, why: { en: 'She is third person, so the present simple verb takes -es.', ar: 'she شخص تالت، فالفعل في المضارع البسيط بياخد -es.' } },
-        { id: 'd1b', type: 'gap', q: '"I ___ my homework before dinner, and my brother never does his."', o: ['always do', 'do always', 'am always do', 'always doing'], a: 0, why: { en: 'A frequency adverb goes before the main verb: I always do.', ar: 'ظرف التكرار بيجي قبل الفعل الأساسي: I always do.' } },
-        { id: 'd1c', type: 'gap', q: '"We ___ visit my grandmother next Friday; my mother has the tickets."', o: ['are going to', 'go to', 'going', 'will to'], a: 0, why: { en: 'A plan already decided takes be going to.', ar: 'الخطة اللي اتقررت خلاص بتاخد be going to.' } },
-        { id: 'd1d', type: 'gap', q: '"He can ___ very fast, but he can\'t swim."', o: ['run', 'runs', 'running', 'to run'], a: 0, why: { en: 'After can the verb stays in its base form.', ar: 'بعد can الفعل بيفضل في شكله الأساسي.' } }
+        { id: 'd1a', type: 'gap', q: '"She ___ to work by bus every day."', o: [ 'is go', 'going','goes', 'go'], a: 2, why: { en: 'She is third person, so the present simple verb takes -es.', ar: 'she شخص تالت، فالفعل في المضارع البسيط بياخد -es.' } },
+        { id: 'd1b', type: 'gap', q: '"I ___ my homework before dinner, and my brother never does his."', o: [ 'do always', 'always doing', 'am always do','always do'], a: 3, why: { en: 'A frequency adverb goes before the main verb: I always do.', ar: 'ظرف التكرار بيجي قبل الفعل الأساسي: I always do.' } },
+        { id: 'd1c', type: 'gap', q: '"We ___ visit my grandmother next Friday; my mother has the tickets."', o: [ 'going', 'will to','are going to', 'go to'], a: 2, why: { en: 'A plan already decided takes be going to.', ar: 'الخطة اللي اتقررت خلاص بتاخد be going to.' } },
+        { id: 'd1d', type: 'gap', q: '"He can ___ very fast, but he can\'t swim."', o: ['run', 'to run', 'runs', 'running'], a: 0, why: { en: 'After can the verb stays in its base form.', ar: 'بعد can الفعل بيفضل في شكله الأساسي.' } }
       ]
     },
     d3: {
       items: [
-        { id: 'd3a', type: 'gap', q: '"Right now she ___ dinner, so she can\'t answer the phone."', o: ['is cooking', 'cooks', 'cook', 'cooking'], a: 0, why: { en: 'Right now needs the present continuous: is cooking.', ar: 'right now بتحتاج المضارع المستمر: is cooking.' } },
-        { id: 'd3b', type: 'gap', q: '"How ___ do you go to the club?" "Twice a week."', o: ['often', 'many', 'much', 'long'], a: 0, why: { en: 'How often asks about frequency, and twice a week is a frequency.', ar: 'how often بتسأل عن التكرار، و twice a week تكرار.' } },
-        { id: 'd3c', type: 'gap', q: '"My brother is a good driver: he drives very ___."', o: ['carefully', 'careful', 'carefulness', 'care'], a: 0, why: { en: 'A verb is described by an adverb: drives carefully.', ar: 'الفعل بيتوصف بظرف: drives carefully.' } },
-        { id: 'd3d', type: 'gap', q: '"There ___ some milk in the fridge, but there aren\'t any eggs."', o: ['is', 'are', 'be', 'been'], a: 0, why: { en: 'Milk is uncountable, so it takes there is.', ar: 'milk غير معدود، فبياخد there is.' } }
+        { id: 'd3a', type: 'gap', q: '"Right now she ___ dinner, so she can\'t answer the phone."', o: ['is cooking', 'cooking', 'cooks', 'cook'], a: 0, why: { en: 'Right now needs the present continuous: is cooking.', ar: 'right now بتحتاج المضارع المستمر: is cooking.' } },
+        { id: 'd3b', type: 'gap', q: '"How ___ do you go to the club?" "Twice a week."', o: [ 'much','often', 'long', 'many'], a: 1, why: { en: 'How often asks about frequency, and twice a week is a frequency.', ar: 'how often بتسأل عن التكرار، و twice a week تكرار.' } },
+        { id: 'd3c', type: 'gap', q: '"My brother is a good driver: he drives very ___."', o: [ 'careful','carefully', 'care', 'carefulness'], a: 1, why: { en: 'A verb is described by an adverb: drives carefully.', ar: 'الفعل بيتوصف بظرف: drives carefully.' } },
+        { id: 'd3d', type: 'gap', q: '"There ___ some milk in the fridge, but there aren\'t any eggs."', o: [ 'be', 'been','is', 'are'], a: 2, why: { en: 'Milk is uncountable, so it takes there is.', ar: 'milk غير معدود، فبياخد there is.' } }
       ]
     },
     d6: {
       items: [
-        { id: 'd6a', type: 'gap', q: '"She is the ___ student in the class: she always finishes first."', o: ['fastest', 'faster', 'fast', 'most fast'], a: 0, why: { en: 'One person against the whole class takes the superlative: the fastest.', ar: 'شخص واحد مقابل الفصل كله بياخد التفضيل: the fastest.' } },
-        { id: 'd6b', type: 'gap', q: '"I have lived in this street ___ 2019."', o: ['since', 'for', 'from', 'during'], a: 0, why: { en: 'Since goes with the point the time started: since 2019.', ar: 'since بتيجي مع نقطة بداية الوقت: since 2019.' } },
-        { id: 'd6c', type: 'gap', q: '"If it ___ tomorrow, we will stay at home."', o: ['rains', 'will rain', 'rained', 'is rain'], a: 0, why: { en: 'After if, the present simple carries the future meaning.', ar: 'بعد if المضارع البسيط بيحمل معنى المستقبل.' } },
-        { id: 'd6d', type: 'gap', q: '"He told me he ___ tired, and then he went home."', o: ['was', 'is', 'were', 'be'], a: 0, why: { en: 'After told, the past is reported in the past: he was tired.', ar: 'بعد told الماضي بيتبلغ بالماضي: he was tired.' } }
+        { id: 'd6a', type: 'gap', q: '"She is the ___ student in the class: she always finishes first."', o: [ 'faster', 'fast','fastest', 'most fast'], a: 2, why: { en: 'One person against the whole class takes the superlative: the fastest.', ar: 'شخص واحد مقابل الفصل كله بياخد التفضيل: the fastest.' } },
+        { id: 'd6b', type: 'gap', q: '"I have lived in this street ___ 2019."', o: [ 'from', 'during','since', 'for'], a: 2, why: { en: 'Since goes with the point the time started: since 2019.', ar: 'since بتيجي مع نقطة بداية الوقت: since 2019.' } },
+        { id: 'd6c', type: 'gap', q: '"If it ___ tomorrow, we will stay at home."', o: [ 'rained', 'is rain', 'will rain','rains'], a: 3, why: { en: 'After if, the present simple carries the future meaning.', ar: 'بعد if المضارع البسيط بيحمل معنى المستقبل.' } },
+        { id: 'd6d', type: 'gap', q: '"He told me he ___ tired, and then he went home."', o: ['was', 'is', 'be', 'were'], a: 0, why: { en: 'After told, the past is reported in the past: he was tired.', ar: 'بعد told الماضي بيتبلغ بالماضي: he was tired.' } }
       ]
     }
   },
@@ -533,7 +533,7 @@ window.RETRIEVAL = {
     text: ['Adel and Samir live in the same building and work in the same office, and every morning they walk to the bus stop together. Adel is usually the first one down, because his children leave for school early. Samir is often late, and Adel waits for him at the door. Last month Samir decided to change his routine: he is going to get up half an hour earlier, and he is going to have breakfast at home instead of in the office. Adel has heard this plan before, so he says nothing and waits at the door, as always.'],
     qs: [
       { q: 'What do Adel and Samir do every morning?', o: ['They walk to the bus stop together', 'They drive to work together', 'They have breakfast in the office', 'They take their children to school'], a: 0, why: { en: 'The text says they walk to the bus stop together every morning.', ar: 'النص بيقول إنهم بيمشوا للموقف مع بعض كل صباح.' } },
-      { q: 'Why is Adel usually the first one down?', o: ['His children leave for school early', 'He gets up earlier than everybody', 'He does not have breakfast', 'He works closer to home'], a: 0, why: { en: 'The text gives the reason: his children leave for school early.', ar: 'النص بيقول السبب: ولاده بيخرجوا للمدرسة بدري.' } },
+      { q: 'Why is Adel usually the first one down?', o: [ 'He works closer to home', 'He does not have breakfast', 'He gets up earlier than everybody','His children leave for school early'], a: 3, why: { en: 'The text gives the reason: his children leave for school early.', ar: 'النص بيقول السبب: ولاده بيخرجوا للمدرسة بدري.' } },
       { q: 'What is Samir going to change?', o: ['He is going to get up half an hour earlier', 'He is going to change his job', 'He is going to move to another building', 'He is going to stop taking the bus'], a: 0, why: { en: 'He is going to get up half an hour earlier and have breakfast at home.', ar: 'هيصبح بدري نص ساعة وهيفطر في البيت.' } }
     ]
   }
@@ -559,11 +559,11 @@ window.PREP = {
     { en: 'argue', ar: 'يتخانق بالكلام', pct: 100, ex: 'My brother and I argued about the television every evening.', def: 'To speak angrily with somebody because you disagree.', src: 'session' }
   ],
   quiz: [
-    { id: 'p1', q: '"I ___ in Tanta, in the hospital near the river."', o: ['was born', 'grew up', 'was borned', 'am born'], a: 0, why: { en: 'Be born is fixed: I was born. It is never borned.', ar: 'be born ثابتة: I was born. مفيش borned.' } },
-    { id: 'p2', q: '"She ___ in a small town, and she moved to Cairo at eighteen."', o: ['grew up', 'grew', 'was grown', 'grow up'], a: 0, why: { en: 'Grow up in the past is grew up.', ar: 'grow up في الماضي بتبقى grew up.' } },
-    { id: 'p3', q: '"Science was my favourite ___ , and history was the hardest."', o: ['subject', 'object', 'lesson time', 'homework'], a: 0, why: { en: 'A subject is one of the things you study at school.', ar: 'subject مادة دراسية من اللي بتدرسها في المدرسة.' } },
-    { id: 'p4', q: '"Her children are ___ : Arabic at home, English at school."', o: ['bilingual', 'multilingual', 'kindergarten', 'childhood'], a: 0, why: { en: 'Two languages is bilingual; three or more is multilingual.', ar: 'لغتين bilingual، وتلاتة أو أكتر multilingual.' } },
-    { id: 'p5', q: '"My brother and I ___ about the television every evening."', o: ['argued', 'argue with', 'were argue', 'arguing'], a: 0, why: { en: 'The past of argue is argued, and it needs no extra word.', ar: 'ماضي argue هو argued، ومش محتاج كلمة زيادة.' } }
+    { id: 'p1', q: '"I ___ in Tanta, in the hospital near the river."', o: [ 'am born','was born', 'was borned', 'grew up'], a: 1, why: { en: 'Be born is fixed: I was born. It is never borned.', ar: 'be born ثابتة: I was born. مفيش borned.' } },
+    { id: 'p2', q: '"She ___ in a small town, and she moved to Cairo at eighteen."', o: ['grew up', 'grow up', 'grew', 'was grown'], a: 0, why: { en: 'Grow up in the past is grew up.', ar: 'grow up في الماضي بتبقى grew up.' } },
+    { id: 'p3', q: '"Science was my favourite ___ , and history was the hardest."', o: ['subject', 'lesson time', 'homework', 'object'], a: 0, why: { en: 'A subject is one of the things you study at school.', ar: 'subject مادة دراسية من اللي بتدرسها في المدرسة.' } },
+    { id: 'p4', q: '"Her children are ___ : Arabic at home, English at school."', o: [ 'kindergarten', 'childhood','bilingual', 'multilingual'], a: 2, why: { en: 'Two languages is bilingual; three or more is multilingual.', ar: 'لغتين bilingual، وتلاتة أو أكتر multilingual.' } },
+    { id: 'p5', q: '"My brother and I ___ about the television every evening."', o: ['argued', 'arguing', 'were argue', 'argue with'], a: 0, why: { en: 'The past of argue is argued, and it needs no extra word.', ar: 'ماضي argue هو argued، ومش محتاج كلمة زيادة.' } }
   ],
   dialogue: [
     { who: 'Karim', text: 'Uncle Adel, were you born here, in this street?', ar: 'عم عادل، انت اتولدت هنا، في الشارع ده؟', audio: 'prep-l5s1-s01.mp3' },
@@ -577,7 +577,7 @@ window.PREP = {
   readingTitle: { en: 'The conversation: where Adel grew up', ar: 'المحادثة: عادل كبر فين' },
   readQ: {
     q: 'Where was Adel born?',
-    o: ['In Tanta, in the hospital near the river', 'In this street', 'In Cairo', 'In the building where he lives now'],
+    o: ['In Tanta, in the hospital near the river', 'In the building where he lives now', 'In this street', 'In Cairo'],
     a: 0,
     why: { en: 'Adel says: I was born in Tanta, in the hospital near the river.', ar: 'عادل بيقول: اتولدت في طنطا، في المستشفى اللي جنب النيل.' }
   },
@@ -596,9 +596,9 @@ window.PREP = {
   dialoguePending: false,
   wordsAudio: false,
   videoQs: [
-    { id: 'v1', q: 'What does the video say childhood is?', o: ['The years when you were a child', 'The years at university', 'The first year at work', 'The year you were born'], a: 0, why: { en: 'The video says childhood is the years when you were a child.', ar: 'الفيديو بيقول إن الطفولة هي السنين اللي كنت فيها طفل.' } },
+    { id: 'v1', q: 'What does the video say childhood is?', o: [ 'The first year at work', 'The years at university', 'The year you were born','The years when you were a child'], a: 3, why: { en: 'The video says childhood is the years when you were a child.', ar: 'الفيديو بيقول إن الطفولة هي السنين اللي كنت فيها طفل.' } },
     { id: 'v2', q: 'Which two verbs does the video put with a place?', o: ['was born and grew up', 'lived and worked', 'came and went', 'studied and played'], a: 0, why: { en: 'I was born in Tanta. I grew up in a small town.', ar: 'I was born in Tanta. I grew up in a small town.' } },
-    { id: 'v3', q: 'What is kindergarten?', o: ['The first school for very young children', 'The last year of primary school', 'A subject at school', 'A language'], a: 0, why: { en: 'The video calls it the first school for very young children, before primary school.', ar: 'الفيديو بيقول إنها أول مدرسة للأطفال الصغيرين، قبل الابتدائي.' } },
-    { id: 'v4', q: 'How many languages does a multilingual person speak?', o: ['Three or more', 'Exactly two', 'One', 'Four only'], a: 0, why: { en: 'Two is bilingual; three or more is multilingual.', ar: 'اتنين bilingual، وتلاتة أو أكتر multilingual.' } }
+    { id: 'v3', q: 'What is kindergarten?', o: [ 'The last year of primary school', 'A subject at school','The first school for very young children', 'A language'], a: 2, why: { en: 'The video calls it the first school for very young children, before primary school.', ar: 'الفيديو بيقول إنها أول مدرسة للأطفال الصغيرين، قبل الابتدائي.' } },
+    { id: 'v4', q: 'How many languages does a multilingual person speak?', o: ['Three or more', 'One', 'Four only', 'Exactly two'], a: 0, why: { en: 'Two is bilingual; three or more is multilingual.', ar: 'اتنين bilingual، وتلاتة أو أكتر multilingual.' } }
   ]
 };

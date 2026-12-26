@@ -21,8 +21,20 @@ window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 
 
 /* small helpers, so every item below reads as one line */
 const T = (en, ar) => ({ en: en, ar: ar });
-const MC = (id, ctx, q, o, a, whyEn, whyAr, w) => ({ id: id, kind: 'mc', ctx: ctx, q: q, o: o, a: a, why: whyEn, ar: whyAr, w: w });
-const Q = (id, q, o, a, whyEn, whyAr) => ({ id: id, q: q, o: o, a: a, why: T(whyEn, whyAr) });
+/* the correct answer must not always be the first option, so every item is mixed from its own id:
+   the same id always gives the same order, and the answer index moves with its option. */
+const mix = (id, o, a) => {
+  let h = 2166136261;
+  const k = String(id);
+  for (let i = 0; i < k.length; i++) { h ^= k.charCodeAt(i); h = Math.imul(h, 16777619); }
+  let s2 = h >>> 0 || 1;
+  const rnd = () => { s2 ^= s2 << 13; s2 ^= s2 >>> 17; s2 ^= s2 << 5; s2 >>>= 0; return s2 / 4294967296; };
+  const p = o.map((_, i) => i);
+  for (let i = p.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); const t = p[i]; p[i] = p[j]; p[j] = t; }
+  return { o: p.map((i) => o[i]), a: p.indexOf(a) };
+};
+const MC = (id, ctx, q, o, a, whyEn, whyAr, w) => { const m = mix(id, o, a); return { id: id, kind: 'mc', ctx: ctx, q: q, o: m.o, a: m.a, why: whyEn, ar: whyAr, w: w }; };
+const Q = (id, q, o, a, whyEn, whyAr) => { const m = mix(id, o, a); return { id: id, q: q, o: m.o, a: m.a, why: T(whyEn, whyAr) }; };
 
 window.STUDY = [
 {"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 17, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Welcome to English land", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Session2", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
@@ -322,11 +334,11 @@ window.PREP = {
     { en: 'make a mess', ar: 'يكركب', pct: 100, ex: 'The children are always making a mess in the kitchen.', def: 'To make a place untidy.', src: 'session' }
   ],
   quiz: [
-    { id: 'p1', q: '"He is ___ checking his phone during meetings."', o: ['constantly', 'constant', 'constancy', 'constants'], a: 0, why: T('Constantly is the adverb, and it goes before the -ing form.', 'constantly هي الظرف، وبتيجي قبل الفعل بـ ing.') },
+    { id: 'p1', q: '"He is ___ checking his phone during meetings."', o: ['constantly', 'constancy', 'constants', 'constant'], a: 0, why: T('Constantly is the adverb, and it goes before the -ing form.', 'constantly هي الظرف، وبتيجي قبل الفعل بـ ing.') },
     { id: 'p2', q: '"She is ___ leaving her umbrella on the bus."', o: ['forever', 'for ever and', 'foreverly', 'forever more'], a: 0, why: T('Forever with always and the continuous means too often.', 'forever مع always والفعل المستمر معناها أكتر من اللازم.') },
-    { id: 'p3', q: '"He is always ___ my charger and forgetting to return it."', o: ['borrowing', 'lending', 'borrowed', 'borrow'], a: 0, why: T('You borrow something from somebody, and the -ing form follows is always.', 'انت بتستلف من حد بـ borrow، والفعل بـ ing بيجي بعد is always.') },
-    { id: 'p4', q: '"She is always ___ me when I am on the phone."', o: ['interrupting', 'interrupts', 'interrupted', 'interrupt'], a: 0, why: T('The -ing form follows is always.', 'الفعل بـ ing بيجي بعد is always.') },
-    { id: 'p5', q: '"The children are always ___ a mess in the kitchen."', o: ['making', 'doing', 'make', 'made'], a: 0, why: T('A mess takes make, and the -ing form follows are always.', 'mess بتاخد make، والفعل بـ ing بيجي بعد are always.') }
+    { id: 'p3', q: '"He is always ___ my charger and forgetting to return it."', o: [ 'lending','borrowing', 'borrow', 'borrowed'], a: 1, why: T('You borrow something from somebody, and the -ing form follows is always.', 'انت بتستلف من حد بـ borrow، والفعل بـ ing بيجي بعد is always.') },
+    { id: 'p4', q: '"She is always ___ me when I am on the phone."', o: ['interrupting', 'interrupt', 'interrupted', 'interrupts'], a: 0, why: T('The -ing form follows is always.', 'الفعل بـ ing بيجي بعد is always.') },
+    { id: 'p5', q: '"The children are always ___ a mess in the kitchen."', o: [ 'make','making', 'doing', 'made'], a: 1, why: T('A mess takes make, and the -ing form follows are always.', 'mess بتاخد make، والفعل بـ ing بيجي بعد are always.') }
   ],
   dialogue: [
     { who: 'Adel', text: 'You look tired this morning, Karim. Is the new neighbour keeping you awake?', ar: 'شكلك تعبان الصبح ده يا كريم. الجار الجديد مسهرك؟', audio: 'prep-l7s2-s01.mp3' },
@@ -336,7 +348,7 @@ window.PREP = {
     { who: 'Adel', text: 'My brother is the same. He is constantly complaining about his own flat, and all the time asking to use our kitchen.', ar: 'أخويا كده برضه. دايمًا بيشتكي من شقته، وطول الوقت بيطلب يستخدم مطبخنا.', audio: 'prep-l7s2-s05.mp3' },
     { who: 'Karim', text: 'So we are both living next to somebody who is always doing something. At least they are friendly.', ar: 'يعني إحنا الاتنين ساكنين جنب حد دايمًا بيعمل حاجة. على الأقل هما ودودين.', audio: 'prep-l7s2-s06.mp3' }
   ],
-  readQ: { q: 'What is the neighbour always doing at eleven at night?', o: ['Moving furniture', 'Borrowing tools', 'Complaining about his flat', 'Apologising'], a: 0,
+  readQ: { q: 'What is the neighbour always doing at eleven at night?', o: [ 'Apologising', 'Complaining about his flat', 'Borrowing tools','Moving furniture'], a: 3,
     why: T('Karim says he is always moving furniture at eleven at night.', 'كريم بيقول إنه دايمًا بيحرك العفش الساعة حداشر بالليل.') },
   dialoguePending: false,
   wordsAudio: false,
@@ -352,9 +364,9 @@ window.PREP = {
     ]
   },
   videoQs: [
-    { id: 'v1', q: 'What does always with a continuous verb add to a sentence?', o: ['Too often, and usually feeling', 'A finished action', 'A future plan', 'A number'], a: 0, why: T('The video says it means too often and usually carries feeling.', 'الفيديو بيقول إنها معناها أكتر من اللازم وفيها إحساس.') },
-    { id: 'v2', q: 'Which of these is one of the how-often words in the video?', o: ['constantly', 'carefully', 'suddenly', 'probably'], a: 0, why: T('The video lists constantly, forever, all the time and again and again.', 'الفيديو بيذكر constantly و forever و all the time و again and again.') },
-    { id: 'v3', q: 'Which verb does the video use for starting to speak while somebody else speaks?', o: ['interrupt', 'complain', 'borrow', 'forget'], a: 0, why: T('Interrupt is starting to speak while somebody else is speaking.', 'interrupt معناها تبدأ تتكلم وحد تاني بيتكلم.') },
-    { id: 'v4', q: 'What does the video ask you to bring?', o: ['Two sentences about somebody you live or work with', 'A photograph of your flat', 'A list of five verbs', 'One question for the teacher'], a: 0, why: T('The last card asks for two sentences: one habit you like, one that irritates you.', 'آخر كارت بيطلب جملتين: عادة بتحبها، وعادة بتضايقك.') }
+    { id: 'v1', q: 'What does always with a continuous verb add to a sentence?', o: [ 'A finished action', 'A number', 'A future plan','Too often, and usually feeling'], a: 3, why: T('The video says it means too often and usually carries feeling.', 'الفيديو بيقول إنها معناها أكتر من اللازم وفيها إحساس.') },
+    { id: 'v2', q: 'Which of these is one of the how-often words in the video?', o: ['constantly', 'suddenly', 'probably', 'carefully'], a: 0, why: T('The video lists constantly, forever, all the time and again and again.', 'الفيديو بيذكر constantly و forever و all the time و again and again.') },
+    { id: 'v3', q: 'Which verb does the video use for starting to speak while somebody else speaks?', o: ['interrupt', 'forget', 'borrow', 'complain'], a: 0, why: T('Interrupt is starting to speak while somebody else is speaking.', 'interrupt معناها تبدأ تتكلم وحد تاني بيتكلم.') },
+    { id: 'v4', q: 'What does the video ask you to bring?', o: ['Two sentences about somebody you live or work with', 'One question for the teacher', 'A list of five verbs', 'A photograph of your flat'], a: 0, why: T('The last card asks for two sentences: one habit you like, one that irritates you.', 'آخر كارت بيطلب جملتين: عادة بتحبها، وعادة بتضايقك.') }
   ]
 };

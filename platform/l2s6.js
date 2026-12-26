@@ -81,12 +81,12 @@ window.PRACTICE = {
   "ctx": "Present continuous",
   "q": "Look! She ___ TV.",
   "o": [
-   "is watching",
-   "watches",
-   "watching",
    "is watch"
-  ],
-  "a": 0,
+  ,
+   "watches",
+   "is watching",
+   "watching"],
+  "a": 2,
   "why": "Something happening now: she is watching.",
   "ar": "شيء يحدث الآن: she is watching.",
   "w": [
@@ -102,12 +102,12 @@ window.PRACTICE = {
   "ctx": "Present continuous",
   "q": "What ___ you doing now?",
   "o": [
-   "are",
    "do",
-   "is",
+   "are",
    "be"
-  ],
-  "a": 0,
+  ,
+   "is"],
+  "a": 1,
   "why": "You takes are: What are you doing now?",
   "ar": "you تأخذ are: What are you doing now?",
   "w": [
@@ -123,12 +123,12 @@ window.PRACTICE = {
   "ctx": "Negatives",
   "q": "They ___ swimming today. It is too cold.",
   "o": [
-   "are not",
-   "is not",
    "do not",
+   "is not",
+   "are not",
    "not"
   ],
-  "a": 0,
+  "a": 2,
   "why": "They take \'are\', and the negative is \'are not\', or aren't.",
   "ar": "they تأخذ are، والنفي are not أو aren't.",
   "w": [
@@ -145,10 +145,10 @@ window.PRACTICE = {
   "q": "It ___ right now. Take an umbrella.",
   "o": [
    "is raining",
-   "rains",
-   "raining",
    "is rain"
-  ],
+  ,
+   "rains",
+   "raining"],
   "a": 0,
   "why": "Weather happening now: it is raining.",
   "ar": "الطقس الآن: it is raining.",
@@ -165,12 +165,12 @@ window.PRACTICE = {
   "ctx": "Negatives",
   "q": "I ___ working today. It is a holiday.",
   "o": [
-   "am not",
-   "is not",
-   "are not",
    "do not"
-  ],
-  "a": 0,
+  ,
+   "is not",
+   "am not",
+   "are not"],
+  "a": 2,
   "why": "I takes am, so the negative is I am not working.",
   "ar": "I تأخذ am، فالنفي I am not working.",
   "w": [
@@ -186,12 +186,12 @@ window.PRACTICE = {
   "ctx": "Spelling",
   "q": "She is ___ lunch with a friend.",
   "o": [
-   "having",
    "haveing",
-   "have",
+   "having",
    "haves"
-  ],
-  "a": 0,
+  ,
+   "have"],
+  "a": 1,
   "why": "Have drops the e before -ing: having.",
   "ar": "have تحذف الـ e قبل ing: having.",
   "w": [
@@ -207,12 +207,12 @@ window.PRACTICE = {
   "ctx": "Spelling",
   "q": "They are ___ in the ocean.",
   "o": [
-   "swimming",
    "swiming",
-   "swim",
    "swims"
-  ],
-  "a": 0,
+  ,
+   "swim",
+   "swimming"],
+  "a": 3,
   "why": "Swim doubles the m: swimming.",
   "ar": "swim تضاعف الحرف m: swimming.",
   "w": [
@@ -228,12 +228,12 @@ window.PRACTICE = {
   "ctx": "Questions",
   "q": "___ they playing tennis?",
   "o": [
-   "Are",
-   "Is",
    "Do",
+   "Is",
+   "Are",
    "Does"
   ],
-  "a": 0,
+  "a": 2,
   "why": "They takes are: Are they playing tennis?",
   "ar": "they تأخذ are: Are they playing tennis?",
   "w": [
@@ -249,12 +249,12 @@ window.PRACTICE = {
   "ctx": "Simple or continuous",
   "q": "Anita usually relaxes on Saturdays, but today she ___.",
   "o": [
-   "is working",
-   "works",
    "work",
+   "works",
+   "is working",
    "is work"
   ],
-  "a": 0,
+  "a": 2,
   "why": "Usually is the simple present, but today is happening now: she is working.",
   "ar": "usually مع المضارع البسيط، لكن today يحدث الآن: she is working.",
   "w": [
@@ -270,12 +270,12 @@ window.PRACTICE = {
   "ctx": "Negatives",
   "q": "We ___ not swimming. It is too cold.",
   "o": [
+   "am"
+  ,
    "are",
    "is",
-   "do",
-   "am"
-  ],
-  "a": 0,
+   "do"],
+  "a": 1,
   "why": "We takes are: we are not swimming.",
   "ar": "we تأخذ are: we are not swimming.",
   "w": [
@@ -292,8 +292,8 @@ window.PRACTICE = {
   "q": "Which sentence is correct?",
   "o": [
    "She is working this weekend.",
-   "She working this weekend.",
    "She is work this weekend.",
+   "She working this weekend.",
    "She are working this weekend."
   ],
   "a": 0,
@@ -312,12 +312,12 @@ window.PRACTICE = {
   "ctx": "Present continuous",
   "q": "Right now I ___ a break.",
   "o": [
+   "taking",
    "am taking",
    "take",
-   "taking",
    "is taking"
   ],
-  "a": 0,
+  "a": 1,
   "why": "I takes am: I am taking a break.",
   "ar": "I تأخذ am: I am taking a break.",
   "w": [
@@ -333,12 +333,12 @@ window.PRACTICE = {
   "ctx": "Negatives",
   "q": "He ___ working today. He is on holiday.",
   "o": [
-   "is not",
    "are not",
    "do not",
    "not"
-  ],
-  "a": 0,
+  ,
+   "is not"],
+  "a": 3,
   "why": "He takes \'is\', so the negative is \'is not\', or isn't.",
   "ar": "he تأخذ is، فالنفي is not أو isn't.",
   "w": [
@@ -355,8 +355,8 @@ window.PRACTICE = {
   "q": "Which sentence is about right now?",
   "o": [
    "It is snowing in Lake Tahoe.",
-   "It usually snows in winter.",
    "It snows every year.",
+   "It usually snows in winter.",
    "It never snows here."
   ],
   "a": 0,
@@ -375,12 +375,12 @@ window.PRACTICE = {
   "ctx": "Weather",
   "q": "Water is falling from the sky all day. It is ___.",
   "o": [
-   "rainy",
-   "snowy",
    "icy",
+   "snowy",
    "sunny"
-  ],
-  "a": 0,
+  ,
+   "rainy"],
+  "a": 3,
   "why": "Rainy means it rains a lot.",
   "ar": "rainy تعني أن المطر ينزل كثيراً.",
   "w": [
@@ -397,10 +397,10 @@ window.PRACTICE = {
   "q": "White flakes are falling. It is ___.",
   "o": [
    "snowy",
-   "rainy",
-   "humid",
    "warm"
-  ],
+  ,
+   "humid",
+   "rainy"],
   "a": 0,
   "why": "Snowy means it snows.",
   "ar": "snowy تعني أن الثلج ينزل.",
@@ -418,10 +418,10 @@ window.PRACTICE = {
   "q": "The air is wet and heavy. It is hot and ___.",
   "o": [
    "humid",
-   "icy",
    "cool",
    "dry"
-  ],
+  ,
+   "icy"],
   "a": 0,
   "why": "Humid means the air has a lot of water in it.",
   "ar": "humid تعني أن الهواء فيه رطوبة كثيرة.",
@@ -438,12 +438,12 @@ window.PRACTICE = {
   "ctx": "Weather",
   "q": "It is not hot and not cold. It is ___.",
   "o": [
-   "warm",
    "icy",
-   "freezing",
+   "warm",
    "snowy"
-  ],
-  "a": 0,
+  ,
+   "freezing"],
+  "a": 1,
   "why": "Warm is between cool and hot.",
   "ar": "warm بين البارد والحار.",
   "w": [
@@ -459,12 +459,12 @@ window.PRACTICE = {
   "ctx": "Weather",
   "q": "There is ice on the road. It is ___.",
   "o": [
-   "icy",
    "humid",
-   "sunny",
+   "icy",
    "warm"
-  ],
-  "a": 0,
+  ,
+   "sunny"],
+  "a": 1,
   "why": "Icy means covered with ice.",
   "ar": "icy تعني مغطى بالجليد.",
   "w": [
@@ -480,12 +480,12 @@ window.PRACTICE = {
   "ctx": "Weather",
   "q": "You cannot see the sun. It is ___.",
   "o": [
+   "dry",
    "cloudy",
    "sunny",
-   "dry",
    "warm"
   ],
-  "a": 0,
+  "a": 1,
   "why": "Cloudy means there are many clouds.",
   "ar": "cloudy تعني أن الغيوم كثيرة.",
   "w": [
@@ -501,12 +501,12 @@ window.PRACTICE = {
   "ctx": "Weekend",
   "q": "Yoko is skiing at a ___ in Lake Tahoe.",
   "o": [
-   "ski resort",
    "beach",
-   "mall",
    "post office"
-  ],
-  "a": 0,
+  ,
+   "ski resort",
+   "mall"],
+  "a": 2,
   "why": "A ski resort is a place for skiing.",
   "ar": "ski resort مكان للتزلج.",
   "w": [
@@ -524,9 +524,9 @@ window.PRACTICE = {
   "o": [
    "beach",
    "museum",
-   "club",
    "stadium"
-  ],
+  ,
+   "club"],
   "a": 0,
   "why": "The beach is the sand next to the sea.",
   "ar": "beach هو الرمل بجانب البحر.",
@@ -543,12 +543,12 @@ window.PRACTICE = {
   "ctx": "Phones",
   "q": "Anita is listening to her ___.",
   "o": [
-   "voicemail",
-   "mailbox",
    "radio",
+   "mailbox",
    "alarm"
-  ],
-  "a": 0,
+  ,
+   "voicemail"],
+  "a": 3,
   "why": "A voicemail is a message you leave on a phone.",
   "ar": "voicemail رسالة تتركها على الهاتف.",
   "w": [
@@ -564,12 +564,12 @@ window.PRACTICE = {
   "ctx": "Sports",
   "q": "They are doing ___: jumping and stretching to music.",
   "o": [
-   "aerobics",
-   "karate",
-   "bowling",
    "biking"
-  ],
-  "a": 0,
+  ,
+   "karate",
+   "aerobics",
+   "bowling"],
+  "a": 2,
   "why": "Aerobics is exercise to music.",
   "ar": "aerobics تمارين على الموسيقى.",
   "w": [
@@ -585,12 +585,12 @@ window.PRACTICE = {
   "ctx": "Sports",
   "q": "They are doing ___: a Japanese fighting sport.",
   "o": [
-   "karate",
    "aerobics",
    "running",
+   "karate",
    "weight training"
   ],
-  "a": 0,
+  "a": 2,
   "why": "Karate is a fighting sport from Japan.",
   "ar": "karate رياضة قتالية من اليابان.",
   "w": [
@@ -606,12 +606,12 @@ window.PRACTICE = {
   "ctx": "Sports",
   "q": "They are doing ___: lifting heavy weights.",
   "o": [
-   "weight training",
-   "bowling",
-   "volleyball",
    "biking"
-  ],
-  "a": 0,
+  ,
+   "volleyball",
+   "weight training",
+   "bowling"],
+  "a": 2,
   "why": "Weight training uses heavy weights.",
   "ar": "weight training يستخدم الأثقال.",
   "w": [
@@ -627,12 +627,12 @@ window.PRACTICE = {
   "ctx": "Sports",
   "q": "They are ___: rolling a heavy ball at pins.",
   "o": [
-   "bowling",
    "running",
    "swimming",
+   "bowling",
    "skiing"
   ],
-  "a": 0,
+  "a": 2,
   "why": "Bowling: a heavy ball and ten pins.",
   "ar": "bowling: كرة ثقيلة وعشر قوارير.",
   "w": [
@@ -847,14 +847,14 @@ window.LISTEN = {
   {
    "id": "g1", "item": "people",
    "q": {"en": "How many speakers are there?", "ar": "كم متحدثاً هناك؟"},
-   "o": ["Four", "Three", "Two"],
-   "a": 0,
+   "o": [ "Three", "Two","Four"],
+   "a": 2,
    "why": {"en": "The narrator, then Yoko, Bill and Nathan: four speakers.", "ar": "الراوي، وبعده يوكو وبيل وناثان: أربعة متحدثين."}
   },
   {
    "id": "g2", "item": "relationship",
    "q": {"en": "What is the relationship between them?", "ar": "إيه علاقة المتحدثين ببعض؟"},
-   "o": ["Friends", "A teacher and her students", "Colleagues at work"],
+   "o": ["Friends", "Colleagues at work", "A teacher and her students"],
    "a": 0,
    "why": {"en": "They are friends: they invite Anita to join them and ask about her weekend.", "ar": "أصحاب: بيعزموا أنيتا تنضم ليهم وبيعرفوا عن ويك إندها."}
   },
@@ -873,11 +873,11 @@ window.LISTEN = {
     "ar": "كم رسالة صوتية تسمع أنيتا؟"
    },
    "o": [
-    "Three",
     "Two",
     "Four"
-   ],
-   "a": 0,
+   ,
+    "Three"],
+   "a": 2,
    "why": {
     "en": "Three: Yoko, Bill and Nathan.",
     "ar": "ثلاث: يوكو وبيل وناثان."
@@ -891,11 +891,11 @@ window.LISTEN = {
     "ar": "ماذا تفعل يوكو اليوم؟"
    },
    "o": [
-    "She is skiing at a ski resort",
-    "She is swimming at the beach",
     "She is playing tennis"
-   ],
-   "a": 0,
+   ,
+    "She is skiing at a ski resort",
+    "She is swimming at the beach"],
+   "a": 1,
    "why": {
     "en": "She is calling from a ski resort in Lake Tahoe, and she and Lisa are skiing.",
     "ar": "تتصل من منتجع تزلج في بحيرة تاهو، وهي وليزا تتزلجان."
@@ -927,11 +927,11 @@ window.LISTEN = {
     "ar": "ماذا تفعل كاتي وروب؟"
    },
    "o": [
-    "They are playing tennis",
     "They are watching TV",
+    "They are playing tennis",
     "They are swimming"
    ],
-   "a": 0,
+   "a": 1,
    "why": {
     "en": "Nathan says they are playing tennis and he is watching.",
     "ar": "يقول ناثان إنهما يلعبان التنس وهو يشاهد."
@@ -945,11 +945,11 @@ window.LISTEN = {
     "ar": "أين أنيتا، وماذا تفعل؟"
    },
    "o": [
-    "At work in San Francisco; she is working this weekend",
     "At the beach with Bill",
+    "At work in San Francisco; she is working this weekend",
     "At home, relaxing"
    ],
-   "a": 0,
+   "a": 1,
    "why": {
     "en": "She usually relaxes on Saturdays, but she is at work in San Francisco this weekend.",
     "ar": "عادة تستريح السبت، لكنها في العمل في سان فرانسيسكو هذا الأسبوع."
@@ -969,17 +969,17 @@ window.READING = {
  'At four o\'clock Nadia finishes work. It is raining in the city and she does not have an umbrella. She is standing at the bus stop when her phone rings. It is salma. "We are having dinner at the fish restaurant tonight. Are you coming?" Nadia is smiling for the first time all day. "I am coming," she says. "I am not working tomorrow."'
  ],
  qs: [
- { id: 'r1', q: 'Why is Nadia working this Saturday?', o: ['A colleague is ill', 'She always works on Saturdays', 'She needs the money', 'Her friends are away'], a: 0,
+ { id: 'r1', q: 'Why is Nadia working this Saturday?', o: [ 'Her friends are away', 'She always works on Saturdays','A colleague is ill', 'She needs the money'], a: 2,
  why: { en: 'The first paragraph says she is working this week because a colleague is ill.', ar: 'الفقرة الأولى تقول إنها تعمل هذا الأسبوع لأن زميلاً مريض.' } },
- { id: 'r2', q: 'What is the weather like in the mountains?', o: ['It is snowing and the road is icy', 'It is warm and sunny', 'It is raining'], a: 0,
+ { id: 'r2', q: 'What is the weather like in the mountains?', o: [ 'It is raining', 'It is warm and sunny','It is snowing and the road is icy'], a: 2,
  why: { en: 'The second paragraph says it is snowing and the road is icy, but the sun is out.', ar: 'الفقرة الثانية تقول إن الثلج ينزل والطريق متجمد، لكن الشمس ظاهرة.' } },
- { id: 'r3', q: 'Why are the children not swimming at the beach?', o: ['The water is cold', 'They do not like swimming', 'It is raining', 'They are eating'], a: 0,
+ { id: 'r3', q: 'Why are the children not swimming at the beach?', o: [ 'They are eating', 'It is raining', 'They do not like swimming','The water is cold'], a: 3,
  why: { en: 'The water is cold, so they are playing football on the sand instead.', ar: 'الماء بارد، لذلك يلعبون الكرة على الرمل بدلاً من السباحة.' } },
- { id: 'r4', q: 'What is Salma doing while the children play?', o: ['She is watching them, drinking tea and reading', 'She is swimming', 'She is cooking dinner', 'She is working'], a: 0,
+ { id: 'r4', q: 'What is Salma doing while the children play?', o: ['She is watching them, drinking tea and reading', 'She is swimming', 'She is working', 'She is cooking dinner'], a: 0,
  why: { en: 'She is watching the children, drinking tea and reading a book.', ar: 'تشاهد الأطفال وتشرب الشاي وتقرأ كتاباً.' } },
  { id: 'r5', q: 'What is the weather like in the city at four o\'clock?', o: ['It is raining', 'It is snowing', 'It is sunny and warm'], a: 0,
  why: { en: 'It is raining in the city and Nadia does not have an umbrella.', ar: 'الجو ممطر في المدينة ونادية لا تحمل مظلة.' } },
- { id: 'r6', q: 'What does Nadia decide to do?', o: ['She is coming to dinner at the fish restaurant', 'She is going home to sleep', 'She is going to the mountains', 'She is staying at work'], a: 0,
+ { id: 'r6', q: 'What does Nadia decide to do?', o: [ 'She is going home to sleep', 'She is staying at work','She is coming to dinner at the fish restaurant', 'She is going to the mountains'], a: 2,
  why: { en: 'She says "I am coming", and she is not working tomorrow.', ar: 'تقول I am coming، وهي لا تعمل غداً.' } }
  ],
  personal: {
@@ -1105,9 +1105,9 @@ window.PREP = {
    "id": "q1",
    "q": "Which word means \"بكم هذا؟\"?",
    "o": [
-    "How much are these?",
-    "What are you doing now?",
     "I am looking for a jacket.",
+    "What are you doing now?",
+    "How much are these?",
     "How much is this?"
    ],
    "a": 3,
@@ -1120,12 +1120,12 @@ window.PREP = {
    "id": "q2",
    "q": "Which word means \"بكم هذه؟\"?",
    "o": [
-    "I am looking for a jacket.",
-    "How much are these?",
     "How much is this?",
     "What are you doing now?"
-   ],
-   "a": 1,
+   ,
+    "How much are these?",
+    "I am looking for a jacket."],
+   "a": 2,
    "why": {
     "en": "How much are these? means بكم هذه؟.",
     "ar": "How much are these? معناها بكم هذه؟."
@@ -1135,12 +1135,12 @@ window.PREP = {
    "id": "q3",
    "q": "Which word means \"أبحث عن جاكيت.\"?",
    "o": [
+    "How much is this?",
     "What are you doing now?",
     "I am looking for a jacket.",
-    "How much is this?",
     "How much are these?"
    ],
-   "a": 1,
+   "a": 2,
    "why": {
     "en": "I am looking for a jacket. means أبحث عن جاكيت..",
     "ar": "I am looking for a jacket. معناها أبحث عن جاكيت.."
@@ -1152,10 +1152,10 @@ window.PREP = {
    "o": [
     "I am looking for a jacket.",
     "How much are these?",
-    "What are you doing now?",
     "How much is this?"
-   ],
-   "a": 2,
+   ,
+    "What are you doing now?"],
+   "a": 3,
    "why": {
     "en": "What are you doing now? means ماذا تفعل الآن؟.",
     "ar": "What are you doing now? معناها ماذا تفعل الآن؟."
@@ -1204,12 +1204,12 @@ window.PREP = {
   "id": "read1",
   "q": "How many people speak in this conversation?",
   "o": [
-   "2",
-   "3",
    "4",
    "5"
-  ],
-  "a": 0,
+  ,
+   "2",
+   "3"],
+  "a": 2,
   "why": {
    "en": "2 people speak: Walid and Amira.",
    "ar": "2 أشخاص بيتكلموا: Walid و Amira."
@@ -1221,10 +1221,10 @@ window.PREP = {
    "q": "Who speaks first?",
    "o": [
     "Walid",
-    "Amira",
-    "The teacher",
     "A third person"
-   ],
+   ,
+    "The teacher",
+    "Amira"],
    "a": 0,
    "why": {
     "en": "Walid speaks first.",
@@ -1235,12 +1235,12 @@ window.PREP = {
    "id": "vq2",
    "q": "How many people speak in the conversation?",
    "o": [
+    "One"
+   ,
     "Two",
     "Three",
-    "Four",
-    "One"
-   ],
-   "a": 0,
+    "Four"],
+   "a": 1,
    "why": {
     "en": "Two people speak: Walid and Amira.",
     "ar": "شخصان يتكلمان: Walid وAmira."
@@ -1304,12 +1304,12 @@ window.RETRIEVAL = {
      "id": "l2s5-g1",
      "q": "___ time does the concert start?",
      "o": [
-      "What",
-      "Which",
       "How",
+      "Which",
       "Who"
-     ],
-     "a": 0,
+     ,
+      "What"],
+     "a": 3,
      "why": {
       "en": "We ask What time. ? for the clock time.",
       "ar": "نسأل What time. ? عن الساعة."
@@ -1320,8 +1320,8 @@ window.RETRIEVAL = {
      "q": "The concert starts ___ 7:30.",
      "o": [
       "at",
-      "in",
       "on",
+      "in",
       "to"
      ],
      "a": 0,
@@ -1336,9 +1336,9 @@ window.RETRIEVAL = {
      "o": [
       "on",
       "in",
-      "at",
       "to"
-     ],
+     ,
+      "at"],
      "a": 0,
      "why": {
       "en": "A day takes on: on Saturday, on Friday night.",
@@ -1349,12 +1349,12 @@ window.RETRIEVAL = {
      "id": "l2s4-g1",
      "q": "___ a big supermarket in Parkview.",
      "o": [
-      "There's",
       "There are",
-      "It has",
       "They have"
-     ],
-     "a": 0,
+     ,
+      "There's",
+      "It has"],
+     "a": 2,
      "why": {
       "en": "One supermarket, so we use the singular: There's a big supermarket.",
       "ar": "سوق واحد كبير، لذلك نستخدم المفرد: There's a big supermarket."
@@ -1373,10 +1373,10 @@ window.RETRIEVAL = {
      "q": "___ do you do after class? \"I usually go home.\"",
      "o": [
       "What",
-      "Where",
-      "When",
       "Who"
-     ],
+     ,
+      "Where",
+      "When"],
      "a": 0,
      "why": {
       "en": "The answer describes an activity, so the question word is What.",
@@ -1387,12 +1387,12 @@ window.RETRIEVAL = {
      "id": "l2s3-g2",
      "q": "Which is the softer second question?",
      "o": [
+      "Do you go somewhere nice you?"
+     ,
       "I mean, do you go somewhere nice?",
       "Where you go?",
-      "You go somewhere nice?",
-      "Do you go somewhere nice you?"
-     ],
-     "a": 0,
+      "You go somewhere nice?"],
+     "a": 1,
      "why": {
       "en": "The second question starts with \"I mean,\" and keeps the question word order.",
       "ar": "السؤال الثاني يبدأ بـ I mean ويحافظ على ترتيب السؤال."
@@ -1402,12 +1402,12 @@ window.RETRIEVAL = {
      "id": "l2s2-v1",
      "q": "Which show tells you what happened in the world today?",
      "o": [
-      "the news",
-      "a sitcom",
       "a cartoon",
       "a game show"
-     ],
-     "a": 0,
+     ,
+      "the news",
+      "a sitcom"],
+     "a": 2,
      "why": {
       "en": "The news reports what happened. A sitcom is a funny story with the same people every week.",
       "ar": "النشرة الإخبارية تنقل ما حدث. أما sitcom فهي قصة كوميدية بنفس الأشخاص كل أسبوع."
@@ -1417,12 +1417,12 @@ window.RETRIEVAL = {
      "id": "l2s2-v2",
      "q": "My mother never misses her ___. It is a long drama about one family.",
      "o": [
-      "soap opera",
-      "documentary",
-      "game show",
       "talk show"
-     ],
-     "a": 0,
+     ,
+      "soap opera",
+      "game show",
+      "documentary"],
+     "a": 1,
      "why": {
       "en": "A soap opera is a long drama about the same family or group.",
       "ar": "soap opera دراما طويلة عن نفس العائلة أو المجموعة."
@@ -1442,9 +1442,9 @@ window.RETRIEVAL = {
      "o": [
       "How often",
       "How many",
-      "How long",
       "Who"
-     ],
+     ,
+      "How long"],
      "a": 0,
      "why": {
       "en": "\"Once or twice a week\" says how many times, so the question is How often.",
@@ -1455,12 +1455,12 @@ window.RETRIEVAL = {
      "id": "l2s1-p2",
      "q": "___ do you usually have lunch? \"At two o'clock.\"",
      "o": [
-      "When",
       "Where",
-      "Who",
       "How often"
-     ],
-     "a": 0,
+     ,
+      "When",
+      "Who"],
+     "a": 2,
      "why": {
       "en": "A time answer needs When. Where asks about a place.",
       "ar": "الإجابة بوقت تحتاج إلى When، أما Where فتسأل عن المكان."
