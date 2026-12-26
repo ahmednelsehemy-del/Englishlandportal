@@ -60,38 +60,38 @@ window.PRACTICE = {
  gBody: { en: 'Every question here tests grammar only: is and are, isn\'t and aren\'t, a and an, and the little word before a place. One short line each. The key and the reason come after you submit.', ar: 'كل سؤال هنا يقيس القواعد فقط: is وare وisn\'t وaren\'t و a و an، وحرف الجر قبل المكان. كل سؤال سطر قصير، وتظهر الإجابات والأسباب بعد الإرسال.' },
  vBody: { en: 'Every question here tests words only: where, now, brother, at home, pen, umbrella, and the answers people use. The key and the reason come after you submit.', ar: 'كل سؤال هنا يقيس الكلمات فقط: where و now و brother و at home و pen و umbrella، والإجابات اللي الناس بتستخدمها. تظهر الإجابات والأسباب بعد الإرسال.' },
  items: [
- { id: 'g1', kind: 'mc', ctx: { en: 'About you', ar: 'عنك' }, q: 'Where ______ you now?', o: ['are', 'is', 'am', 'be'], a: 0,
+ { id: 'g1', kind: 'mc', ctx: { en: 'About you', ar: 'عنك' }, q: 'Where ______ you now?', o: [ 'is', 'am','are', 'be'], a: 2,
  why: { en: 'you takes are: Where are you now?', ar: 'you تأخذ are: Where are you now؟' } },
- { id: 'g2', kind: 'mc', ctx: { en: 'About your brother', ar: 'عن أخوك' }, q: 'Where ______ your brother now?', o: ['is', 'are', 'am', 'be'], a: 0,
+ { id: 'g2', kind: 'mc', ctx: { en: 'About your brother', ar: 'عن أخوك' }, q: 'Where ______ your brother now?', o: [ 'am','is', 'be', 'are'], a: 1,
  why: { en: 'One person takes is.', ar: 'شخص واحد يأخذ is.' } },
- { id: 'g3', kind: 'mc', ctx: { en: 'Two classmates', ar: 'زميلان' }, q: 'Carmen and Suzanna ______ in the cafeteria.', o: ['are', 'is', 'am', 'be'], a: 0,
+ { id: 'g3', kind: 'mc', ctx: { en: 'Two classmates', ar: 'زميلان' }, q: 'Carmen and Suzanna ______ in the cafeteria.', o: ['are', 'be', 'am', 'is'], a: 0,
  why: { en: 'Two people take are.', ar: 'اتنين يأخذون are.' } },
- { id: 'g4', kind: 'mc', ctx: { en: 'A short answer', ar: 'إجابة قصيرة' }, q: 'Is Hiroki here today? — No, he ______.', o: ['isn\'t', 'aren\'t', 'am not', 'not is'], a: 0,
+ { id: 'g4', kind: 'mc', ctx: { en: 'A short answer', ar: 'إجابة قصيرة' }, q: 'Is Hiroki here today? — No, he ______.', o: [ 'not is', 'am not', 'aren\'t','isn\'t'], a: 3,
  why: { en: 'he is not = he isn\'t.', ar: 'he is not = he isn\'t.' } },
- { id: 'g5', kind: 'mc', ctx: { en: 'A short answer', ar: 'إجابة قصيرة' }, q: 'Are they in class? — No, they ______.', o: ['aren\'t', 'isn\'t', 'am not', 'not are'], a: 0,
+ { id: 'g5', kind: 'mc', ctx: { en: 'A short answer', ar: 'إجابة قصيرة' }, q: 'Are they in class? — No, they ______.', o: [ 'not are','aren\'t', 'isn\'t', 'am not'], a: 1,
  why: { en: 'they are not = they aren\'t.', ar: 'they are not = they aren\'t.' } },
- { id: 'g6', kind: 'mc', ctx: { en: 'In your bag', ar: 'في شنطتك' }, q: 'It\'s ______ umbrella.', o: ['an', 'a', 'the', 'two'], a: 0,
+ { id: 'g6', kind: 'mc', ctx: { en: 'In your bag', ar: 'في شنطتك' }, q: 'It\'s ______ umbrella.', o: [ 'a','an', 'two', 'the'], a: 1,
  why: { en: 'umbrella starts with a vowel sound, so an.', ar: 'umbrella تبدأ بصوت متحرك، فنقول an.' } },
- { id: 'g7', kind: 'mc', ctx: { en: 'On the desk', ar: 'على المكتب' }, q: 'It\'s ______ pen.', o: ['a', 'an', 'the', 'some'], a: 0,
+ { id: 'g7', kind: 'mc', ctx: { en: 'On the desk', ar: 'على المكتب' }, q: 'It\'s ______ pen.', o: [ 'an', 'the','a', 'some'], a: 2,
  why: { en: 'pen starts with a consonant sound, so a.', ar: 'pen تبدأ بصوت ساكن، فنقول a.' } },
- { id: 'g8', kind: 'mc', ctx: { en: 'At home', ar: 'في البيت' }, q: 'My brother is ______ home now.', o: ['at', 'in', 'on', 'to'], a: 0,
+ { id: 'g8', kind: 'mc', ctx: { en: 'At home', ar: 'في البيت' }, q: 'My brother is ______ home now.', o: [ 'to', 'in','at', 'on'], a: 2,
  why: { en: 'The fixed phrase is at home.', ar: 'التعبير الثابت هو at home.' } },
 
- { id: 'v1', kind: 'mc', ctx: { en: 'A question', ar: 'سؤال' }, q: '______ are you now?', o: ['Where', 'What', 'Who', 'How'], a: 0,
+ { id: 'v1', kind: 'mc', ctx: { en: 'A question', ar: 'سؤال' }, q: '______ are you now?', o: [ 'Who', 'How','Where', 'What'], a: 2,
  why: { en: 'Where asks about a place.', ar: 'Where تسأل عن المكان.' } },
- { id: 'v2', kind: 'mc', ctx: { en: 'Right now', ar: 'دلوقتي' }, q: 'I am in class ______.', o: ['now', 'no', 'not', 'know'], a: 0,
+ { id: 'v2', kind: 'mc', ctx: { en: 'Right now', ar: 'دلوقتي' }, q: 'I am in class ______.', o: [ 'know', 'no','now', 'not'], a: 2,
  why: { en: 'now means at this moment.', ar: 'now معناها في هذه اللحظة.' } },
- { id: 'v3', kind: 'mc', ctx: { en: 'Your family', ar: 'عيلتك' }, q: 'My ______ is at home now.', o: ['brother', 'umbrella', 'pen', 'class'], a: 0,
+ { id: 'v3', kind: 'mc', ctx: { en: 'Your family', ar: 'عيلتك' }, q: 'My ______ is at home now.', o: [ 'umbrella', 'class','brother', 'pen'], a: 2,
  why: { en: 'A brother is a person; an umbrella and a pen are things.', ar: 'brother شخص، وumbrella وpen أشياء.' } },
- { id: 'v4', kind: 'mc', ctx: { en: 'In your bag', ar: 'في شنطتك' }, q: 'I write with a ______.', o: ['pen', 'umbrella', 'book', 'bag'], a: 0,
+ { id: 'v4', kind: 'mc', ctx: { en: 'In your bag', ar: 'في شنطتك' }, q: 'I write with a ______.', o: [ 'book','pen', 'bag', 'umbrella'], a: 1,
  why: { en: 'You write with a pen.', ar: 'بتكتب بقلم.' } },
- { id: 'v5', kind: 'mc', ctx: { en: 'When it rains', ar: 'لما تمطر' }, q: 'When it rains, I open my ______.', o: ['umbrella', 'pen', 'book', 'ID card'], a: 0,
+ { id: 'v5', kind: 'mc', ctx: { en: 'When it rains', ar: 'لما تمطر' }, q: 'When it rains, I open my ______.', o: [ 'pen','umbrella', 'book', 'ID card'], a: 1,
  why: { en: 'An umbrella keeps the rain off you.', ar: 'الشمسية بتحميك من المطر.' } },
- { id: 'v6', kind: 'mc', ctx: { en: 'At the library', ar: 'في المكتبة' }, q: 'A person who pays to join a library is a ______.', o: ['member', 'teacher', 'student', 'card'], a: 0,
+ { id: 'v6', kind: 'mc', ctx: { en: 'At the library', ar: 'في المكتبة' }, q: 'A person who pays to join a library is a ______.', o: ['member', 'student', 'teacher', 'card'], a: 0,
  why: { en: 'The man asks "Are you a member of the library?"', ar: 'الموظف يسأل "Are you a member of the club؟"' } },
- { id: 'v7', kind: 'mc', ctx: { en: 'On a form', ar: 'في استمارة' }, q: 'Mark\'s middle ______ is A.', o: ['initial', 'name', 'number', 'address'], a: 0,
+ { id: 'v7', kind: 'mc', ctx: { en: 'On a form', ar: 'في استمارة' }, q: 'Mark\'s middle ______ is A.', o: [ 'number', 'name','initial', 'address'], a: 2,
  why: { en: 'A middle initial is one letter.', ar: 'الـ middle initial حرف واحد.' } },
- { id: 'v8', kind: 'mc', ctx: { en: 'A greeting', ar: 'تحية' }, q: 'How are you doing? — ______', o: ['Pretty good, thanks.', 'It\'s a pen.', 'At home.', 'Yes, I am.'], a: 0,
+ { id: 'v8', kind: 'mc', ctx: { en: 'A greeting', ar: 'تحية' }, q: 'How are you doing? — ______', o: [ 'Yes, I am.','Pretty good, thanks.', 'It\'s a pen.', 'At home.'], a: 1,
  why: { en: 'How are you doing? is answered with Pretty good, thanks.', ar: 'How are you doing؟ يُجاب عنها بـ Pretty good, thanks.' } }
  ]
 };
@@ -272,9 +272,9 @@ window.LISTEN = {
    "o": [
     "At the lost property desk in a station",
     "At the clinic desk",
-    "At the library desk",
     "In a classroom"
-   ],
+   ,
+    "At the library desk"],
    "a": 0,
    "why": {
     "en": "The situation: a lost bag, and a desk that keeps lost things.",
@@ -289,12 +289,12 @@ window.LISTEN = {
     "ar": "ما لون الشنطة؟"
    },
    "o": [
-    "Black",
     "Brown",
+    "Black",
     "Blue",
     "White"
    ],
-   "a": 0,
+   "a": 1,
    "why": {
     "en": "Hany says \"It is black.\"",
     "ar": "هاني يقول \"It is black.\""
@@ -308,12 +308,12 @@ window.LISTEN = {
     "ar": "ماذا يوجد داخل الشنطة؟"
    },
    "o": [
-    "A pen, a book and an ID card",
     "A pen and an umbrella",
-    "A book and a phone",
     "An ID card only"
-   ],
-   "a": 0,
+   ,
+    "A book and a phone",
+    "A pen, a book and an ID card"],
+   "a": 3,
    "why": {
     "en": "He says \"There is a pen and a book, and my ID card.\"",
     "ar": "يقول \"There is a pen and a book, and my ID card.\""
@@ -327,12 +327,12 @@ window.LISTEN = {
     "ar": "أين الشنطة؟"
    },
    "o": [
-    "Under the desk",
     "On the desk",
-    "In the car",
     "In the cafeteria"
-   ],
-   "a": 0,
+   ,
+    "Under the desk",
+    "In the car"],
+   "a": 2,
    "why": {
     "en": "Dina says \"It is under the desk.\"",
     "ar": "دينا تقول \"It is under the desk.\""
@@ -346,12 +346,12 @@ window.LISTEN = {
     "ar": "من هي دينا؟"
    },
    "o": [
-    "The woman at the desk",
-    "Hany's sister",
     "A teacher",
+    "Hany's sister",
+    "The woman at the desk",
     "A student"
    ],
-   "a": 0,
+   "a": 2,
    "why": {
     "en": "She works at the desk and finds the bag.",
     "ar": "هي اللي على المكتب وهي اللي لقيت الشنطة."
@@ -383,15 +383,15 @@ window.READING = {
  'سمير يقول: شكراً! هي هنا. أنا مبسوط دلوقتي.'
  ],
  qs: [
- { id: 'r1', q: 'Where is Samir?', qAr: 'أين سمير؟', o: ['In class at school', 'At home', 'At the library', 'At the clinic'], a: 0,
+ { id: 'r1', q: 'Where is Samir?', qAr: 'أين سمير؟', o: [ 'At home', 'At the library','In class at school', 'At the clinic'], a: 2,
  why: { en: 'The text says "he is in class" at school.', ar: 'النص يقول إنه في الفصل في المدرسة.' } },
- { id: 'r2', q: 'What is missing?', qAr: 'ما الشيء الناقص؟', o: ['His pencil case', 'His book', 'His bag', 'His pen'], a: 0,
+ { id: 'r2', q: 'What is missing?', qAr: 'ما الشيء الناقص؟', o: [ 'His bag', 'His book','His pencil case', 'His pen'], a: 2,
  why: { en: 'The text says "there is no pencil case".', ar: 'النص يقول إن مفيش مقلمة.' } },
- { id: 'r3', q: 'Where is the pencil case?', qAr: 'أين المقلمة؟', o: ['Under the chair', 'In the other bag', 'On the desk', 'In the teacher\'s bag'], a: 0,
+ { id: 'r3', q: 'Where is the pencil case?', qAr: 'أين المقلمة؟', o: ['Under the chair', 'On the desk', 'In the teacher\'s bag', 'In the other bag'], a: 0,
  why: { en: 'A boy says "It is under your chair!" and it is there.', ar: 'ولد يقول إنها تحت الكرسي، وهي فعلاً هناك.' } },
- { id: 'r4', q: 'What is in the pencil case?', qAr: 'ماذا يوجد في المقلمة؟', o: ['Two pens and an eraser', 'A pen and a book', 'An ID card', 'A phone'], a: 0,
+ { id: 'r4', q: 'What is in the pencil case?', qAr: 'ماذا يوجد في المقلمة؟', o: [ 'A phone', 'A pen and a book', 'An ID card','Two pens and an eraser'], a: 3,
  why: { en: 'The text says "with two pens and an eraser".', ar: 'النص يقول إن معاها قلمين وأستيكة.' } },
- { id: 'r5', q: 'How does Samir feel at the end?', qAr: 'كيف يشعر سمير في النهاية؟', o: ['Happy', 'Sad', 'Angry', 'Tired'], a: 0,
+ { id: 'r5', q: 'How does Samir feel at the end?', qAr: 'كيف يشعر سمير في النهاية؟', o: [ 'Tired', 'Angry','Happy', 'Sad'], a: 2,
  why: { en: 'He says "I am happy now."', ar: 'يقول "I am happy now."' } }
  ],
  personal: { minWords: 10, en: 'Write two sentences: where you are now, and what is in your bag.', ar: 'اكتب جملتين: أنت فين دلوقتي، وإيه اللي في شنطتك.' },
@@ -549,12 +549,12 @@ window.PREP = {
    "id": "vq1",
    "q": "Who speaks first?",
    "o": [
-    "Mona",
-    "Tarek",
-    "The teacher",
     "A third person"
-   ],
-   "a": 0,
+   ,
+    "Mona",
+    "The teacher",
+    "Tarek"],
+   "a": 1,
    "why": {
     "en": "Mona speaks first.",
     "ar": "Mona هو أول من يتكلم."
@@ -564,12 +564,12 @@ window.PREP = {
    "id": "vq2",
    "q": "How many people speak in the conversation?",
    "o": [
-    "Two",
     "Three",
-    "Four",
+    "Two",
     "One"
-   ],
-   "a": 0,
+   ,
+    "Four"],
+   "a": 1,
    "why": {
     "en": "Two people speak: Mona and Tarek.",
     "ar": "شخصان يتكلمان: Mona وTarek."
@@ -586,12 +586,12 @@ window.PREP = {
    "id": "q1",
    "q": "Which word means \"هو جوني ديب.\"?",
    "o": [
-    "He is an actor.",
-    "He is American.",
     "His movies are great.",
     "He is Johnny Depp."
-   ],
-   "a": 3,
+   ,
+    "He is American.",
+    "He is an actor."],
+   "a": 1,
    "why": {
     "en": "He is Johnny Depp. means هو جوني ديب..",
     "ar": "He is Johnny Depp. معناها هو جوني ديب.."
@@ -602,11 +602,11 @@ window.PREP = {
    "q": "Which word means \"هو ممثل.\"?",
    "o": [
     "His movies are great.",
-    "He is an actor.",
     "He is Johnny Depp.",
+    "He is an actor.",
     "He is American."
    ],
-   "a": 1,
+   "a": 2,
    "why": {
     "en": "He is an actor. means هو ممثل..",
     "ar": "He is an actor. معناها هو ممثل.."
@@ -616,12 +616,12 @@ window.PREP = {
    "id": "q3",
    "q": "Which word means \"أفلامه تحفة.\"?",
    "o": [
-    "He is American.",
-    "His movies are great.",
-    "He is Johnny Depp.",
     "He is an actor."
-   ],
-   "a": 1,
+   ,
+    "He is Johnny Depp.",
+    "His movies are great.",
+    "He is American."],
+   "a": 2,
    "why": {
     "en": "His movies are great. means أفلامه تحفة..",
     "ar": "His movies are great. معناها أفلامه تحفة.."
@@ -631,12 +631,12 @@ window.PREP = {
    "id": "q4",
    "q": "Which word means \"هو أمريكي.\"?",
    "o": [
-    "His movies are great.",
-    "He is an actor.",
     "He is American.",
+    "He is an actor.",
+    "His movies are great.",
     "He is Johnny Depp."
    ],
-   "a": 2,
+   "a": 0,
    "why": {
     "en": "He is American. means هو أمريكي..",
     "ar": "He is American. معناها هو أمريكي.."
@@ -685,12 +685,12 @@ window.PREP = {
   "id": "read1",
   "q": "How many people speak in this conversation?",
   "o": [
-   "2",
    "3",
+   "2",
    "4",
    "5"
   ],
-  "a": 0,
+  "a": 1,
   "why": {
    "en": "2 people speak: Mona and Tarek.",
    "ar": "2 أشخاص بيتكلموا: Mona و Tarek."
@@ -713,15 +713,15 @@ window.STORY = {
  id: 'p5', session: 5, file: 'story-p5.mp4', poster: 'story-p5.jpg',
  line: { en: 'The donkey goes to town', ar: 'الحمار يروح السوق' },
  qs: [
- { id: 'p5q1', q: 'Where do they go the next day?', o: ['Into town', 'To the market by the sea', 'To the big house', 'To the school'], a: 0,
+ { id: 'p5q1', q: 'Where do they go the next day?', o: [ 'To the market by the sea', 'To the big house','Into town', 'To the school'], a: 2,
  why: { en: 'The story says "So the next day they walk into town."', ar: 'القصة تقول إنهم في اليوم التالي مشوا للسوق.' } },
- { id: 'p5q2', q: 'What do people say about the donkey?', o: ['He is too thin and too old', 'He is very fast', 'He is very beautiful', 'He is too big'], a: 0,
+ { id: 'p5q2', q: 'What do people say about the donkey?', o: [ 'He is very beautiful', 'He is very fast', 'He is too big','He is too thin and too old'], a: 3,
  why: { en: 'They say "\'He\'s too thin!\'" and "\'He\'s too old!\'"', ar: 'يقولون إنه نحيف جداً وعجوز جداً.' } },
- { id: 'p5q3', q: 'What does Mansour tell his uncle to do?', o: ['Sell the donkey to him', 'Go home', 'Buy a horse', 'Ask the farmer for hay'], a: 0,
+ { id: 'p5q3', q: 'What does Mansour tell his uncle to do?', o: [ 'Ask the farmer for hay','Sell the donkey to him', 'Buy a horse', 'Go home'], a: 1,
  why: { en: 'Mansour says "\'Here, Uncle,\' says Mansour. \'Sell your donkey to me.\'"', ar: 'منصور يقول لعمه: بيع الحمار ليّا.' } },
- { id: 'p5q4', q: 'What does the uncle call Mansour?', o: ['A good boy', 'A rich man', 'A farmer', 'A teacher'], a: 0,
+ { id: 'p5q4', q: 'What does the uncle call Mansour?', o: [ 'A teacher', 'A farmer', 'A rich man','A good boy'], a: 3,
  why: { en: 'The uncle says "\'You are a good boy!\'"', ar: 'العم يقول له إنه ولد طيب.' } },
- { id: 'p5q5', q: 'What does Mansour have after that?', o: ['Only the donkey, and no money', 'Five hundred coins', 'A big house', 'A new job'], a: 0,
+ { id: 'p5q5', q: 'What does Mansour have after that?', o: [ 'A new job', 'A big house', 'Five hundred coins','Only the donkey, and no money'], a: 3,
  why: { en: 'The story says "But Mansour has no money now. He only has the donkey."', ar: 'القصة تقول إن منصور مبقاش معاه فلوس، ومعه الحمار بس.' } }
  ]
  }
@@ -750,12 +750,12 @@ window.RETRIEVAL = {
      "type": "gap",
      "q": "At the photography club: \"Is she a ___ of this club?\"  \"Yes, she is.\"",
      "o": [
-      "member",
-      "letter",
       "initial",
+      "letter",
       "teacher"
-     ],
-     "a": 0,
+     ,
+      "member"],
+     "a": 3,
      "why": {
       "en": "Someone who belongs to a club is a member.",
       "ar": "اللي بينتمي لنادي اسمه member."
@@ -766,12 +766,12 @@ window.RETRIEVAL = {
      "type": "choose",
      "q": "The form asks for one letter from the middle name. \"My middle ___ is N.\"",
      "o": [
-      "name",
-      "initial",
-      "number",
       "member"
-     ],
-     "a": 1,
+     ,
+      "number",
+      "initial",
+      "name"],
+     "a": 2,
      "why": {
       "en": "A single letter from a name is an initial.",
       "ar": "حرف واحد من الاسم اسمه initial."
@@ -782,12 +782,12 @@ window.RETRIEVAL = {
      "type": "correct",
      "q": "Which line asks about the teacher correctly?",
      "o": [
-      "Who your teacher is?",
-      "Who is your teacher?",
-      "What your teacher?",
       "Where is your teacher name?"
-     ],
-     "a": 1,
+     ,
+      "Who your teacher is?",
+      "What your teacher?",
+      "Who is your teacher?"],
+     "a": 3,
      "why": {
       "en": "\"Who is your teacher?\" is the question form.",
       "ar": "\"Who is your teacher?\" هي صيغة السؤال."
@@ -798,12 +798,12 @@ window.RETRIEVAL = {
      "type": "gap",
      "q": "\"Are you a student here?\"  \"No, I ___ not.\"",
      "o": [
-      "am",
       "is",
       "are",
+      "am",
       "be"
      ],
-     "a": 0,
+     "a": 2,
      "why": {
       "en": "The short answer to \"Are you...?\" is \"No, I am not.\"",
       "ar": "الرد القصير على \"Are you...?\" هو \"No, I am not.\""
@@ -822,12 +822,12 @@ window.RETRIEVAL = {
      "type": "gap",
      "q": "The club form has three boxes: first name, middle name and ___ name.",
      "o": [
-      "full",
       "last",
-      "letter",
+      "full",
       "initial"
-     ],
-     "a": 1,
+     ,
+      "letter"],
+     "a": 0,
      "why": {
       "en": "After the first and middle names comes the last name.",
       "ar": "بعد الاسم الأول والأوسط بيجي الاسم الأخير."
@@ -838,12 +838,12 @@ window.RETRIEVAL = {
      "type": "choose",
      "q": "\"What is your ___ name?\"  \"It is Zaki.\"",
      "o": [
-      "full",
       "middle",
       "last",
+      "full",
       "first"
      ],
-     "a": 2,
+     "a": 1,
      "why": {
       "en": "The answer \"Zaki\" is the family name, so the question asks for the last name.",
       "ar": "الإجابة \"Zaki\" اسم العائلة، فالسؤال بيطلب الاسم الأخير."
@@ -854,12 +854,12 @@ window.RETRIEVAL = {
      "type": "correct",
      "q": "Which line gives a whole name?",
      "o": [
-      "Rasha Sobhy Zaki",
       "Rasha",
-      "Zaki",
       "Sobhy"
-     ],
-     "a": 0,
+     ,
+      "Rasha Sobhy Zaki",
+      "Zaki"],
+     "a": 2,
      "why": {
       "en": "A full name has the first, middle and last name together.",
       "ar": "الاسم الكامل فيه الأول والأوسط والأخير مع بعض."
@@ -870,12 +870,12 @@ window.RETRIEVAL = {
      "type": "gap",
      "q": "Two members join in the morning and three in the evening. That is ___ members.",
      "o": [
-      "four",
-      "five",
       "six",
       "seven"
-     ],
-     "a": 1,
+     ,
+      "four",
+      "five"],
+     "a": 3,
      "why": {
       "en": "Two and three make five.",
       "ar": "اتنين وتلاتة يساووا خمسة."
@@ -897,12 +897,12 @@ window.RETRIEVAL = {
    {
     "q": "What does the secretary write for each member?",
     "o": [
-     "Only the first name",
      "The full name, the middle initial and the teacher who invited them",
+     "Only the first name",
      "The address and the phone number",
      "The name of the club"
     ],
-    "a": 1,
+    "a": 0,
     "why": {
      "en": "The passage lists those three things.",
      "ar": "النص بيذكر التلاتة دول."
@@ -911,11 +911,11 @@ window.RETRIEVAL = {
    {
     "q": "How many new members sign that day?",
     "o": [
-     "Two",
+     "Six"
+    ,
      "Three",
      "Five",
-     "Six"
-    ],
+     "Two"],
     "a": 1,
     "why": {
      "en": "Rasha plus two cousins makes three.",
@@ -925,9 +925,9 @@ window.RETRIEVAL = {
    {
     "q": "Is Rasha a student at the school?",
     "o": [
-     "Yes, she is",
-     "No, she is not",
      "She does not say",
+     "No, she is not",
+     "Yes, she is",
      "She is a teacher"
     ],
     "a": 1,

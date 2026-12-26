@@ -81,12 +81,12 @@ window.STUDY = [
     "id": "s1",
     "q": "\"Look! It ___ outside.\"",
     "o": [
-     "is raining",
      "rains",
-     "rain",
      "rained"
-    ],
-    "a": 0,
+    ,
+     "is raining",
+     "rain"],
+    "a": 2,
     "why": {
      "en": "Look marks now, so the continuous.",
      "ar": "look بتعلم على دلوقتي، فالمستمر."
@@ -96,12 +96,12 @@ window.STUDY = [
     "id": "s2",
     "q": "\"She ___ to school by bus every day.\"",
     "o": [
+     "go",
      "goes",
      "is going",
-     "go",
      "going"
     ],
-    "a": 0,
+    "a": 1,
     "why": {
      "en": "Every day is a habit, so the simple, and she takes -es.",
      "ar": "كل يوم عادة، فالبسيط، و she بتاخد es."
@@ -111,12 +111,12 @@ window.STUDY = [
     "id": "s3",
     "q": "\"I ___ late this week, so I eat at my desk.\"",
     "o": [
-     "am working",
      "work",
-     "works",
+     "am working",
      "worked"
-    ],
-    "a": 0,
+    ,
+     "works"],
+    "a": 1,
     "why": {
      "en": "This week is temporary, so the continuous.",
      "ar": "الأسبوع ده مؤقت، فالمستمر."
@@ -126,12 +126,12 @@ window.STUDY = [
     "id": "s4",
     "q": "\"I ___ the answer, so I do not need help.\"",
     "o": [
-     "know",
-     "am knowing",
      "knows",
      "knowing"
-    ],
-    "a": 0,
+    ,
+     "know",
+     "am knowing"],
+    "a": 2,
     "why": {
      "en": "Know never takes the continuous.",
      "ar": "know مش بتاخد المستمر."
@@ -368,12 +368,12 @@ window.PRACTICE = {
    "ctx": "Now",
    "q": "\"Look! It ___ outside.\"",
    "o": [
-    "is raining",
     "rains",
     "rain",
     "rained"
-   ],
-   "a": 0,
+   ,
+    "is raining"],
+   "a": 3,
    "why": "Look marks now, so the present continuous.",
    "ar": "look بتعلم على دلوقتي، فالمستمر.",
    "w": [
@@ -389,12 +389,12 @@ window.PRACTICE = {
    "ctx": "These days",
    "q": "\"I ___ late this week, so I eat at my desk.\"",
    "o": [
-    "am working",
     "work",
     "works",
     "worked"
-   ],
-   "a": 0,
+   ,
+    "am working"],
+   "a": 3,
    "why": "This week is temporary, so the continuous.",
    "ar": "الأسبوع ده مؤقت، فالمستمر.",
    "w": [
@@ -410,12 +410,12 @@ window.PRACTICE = {
    "ctx": "The verb that never takes it",
    "q": "\"I ___ the answer.\"",
    "o": [
-    "know",
+    "knowing"
+   ,
     "am knowing",
     "knows",
-    "knowing"
-   ],
-   "a": 0,
+    "know"],
+   "a": 3,
    "why": "Know is a verb of thinking and never takes the continuous.",
    "ar": "know فعل تفكير ومش بياخد المستمر.",
    "w": [
@@ -431,12 +431,12 @@ window.PRACTICE = {
    "ctx": "The negative now",
    "q": "\"They ___ anything today. It is a holiday.\"",
    "o": [
-    "aren't doing",
-    "don't do",
-    "doesn't do",
     "not doing"
-   ],
-   "a": 0,
+   ,
+    "doesn't do",
+    "aren't doing",
+    "don't do"],
+   "a": 2,
    "why": "Today is temporary, so the continuous negative.",
    "ar": "النهاردة مؤقت، فالنفي في المستمر.",
    "w": [
@@ -452,12 +452,12 @@ window.PRACTICE = {
    "ctx": "The price, one thing",
    "q": "\"___ much is this bag?\"",
    "o": [
-    "How",
     "What",
+    "How",
     "Which",
     "Who"
    ],
-   "a": 0,
+   "a": 1,
    "why": "The price question is how much.",
    "ar": "سؤال السعر هو how much.",
    "w": [
@@ -473,12 +473,12 @@ window.PRACTICE = {
    "ctx": "The price, more than one",
    "q": "\"How much ___ those earrings?\"",
    "o": [
-    "are",
+    "does"
+   ,
     "is",
     "do",
-    "does"
-   ],
-   "a": 0,
+    "are"],
+   "a": 3,
    "why": "Earrings is plural, so are.",
    "ar": "earrings جمع، فبتاخد are.",
    "w": [
@@ -494,12 +494,12 @@ window.PRACTICE = {
    "ctx": "Near, one",
    "q": "\"___ shirt is nice. I am holding it.\"",
    "o": [
-    "This",
     "These",
-    "Those",
     "That"
-   ],
-   "a": 0,
+   ,
+    "Those",
+    "This"],
+   "a": 3,
    "why": "One thing near you is this.",
    "ar": "حاجة واحدة قريبة هي this.",
    "w": [
@@ -515,12 +515,12 @@ window.PRACTICE = {
    "ctx": "Far, more than one",
    "q": "\"___ shoes over there are expensive.\"",
    "o": [
-    "Those",
     "These",
     "This",
     "That"
-   ],
-   "a": 0,
+   ,
+    "Those"],
+   "a": 3,
    "why": "More than one thing far away is those.",
    "ar": "أكتر من واحدة بعيدة هي those.",
    "w": [
@@ -557,12 +557,12 @@ window.PRACTICE = {
    "ctx": "The past of the mall question",
    "q": "\"When ___ the last time you went to a mall?\"",
    "o": [
-    "was",
     "is",
     "were",
+    "was",
     "did"
    ],
-   "a": 0,
+   "a": 2,
    "why": "The last time is one past event, so was.",
    "ar": "آخر مرة حدث ماضٍ واحد، فبتاخد was.",
    "w": [
@@ -578,12 +578,12 @@ window.PRACTICE = {
    "ctx": "The clothes you wear to work",
    "q": "\"He has to be ___ for work: a jacket and a tie.\"",
    "o": [
+    "sporty",
     "formal",
     "casual",
-    "sporty",
     "sleepy"
    ],
-   "a": 0,
+   "a": 1,
    "why": "A jacket and a tie are formal.",
    "ar": "الجاكيت والكرافة رسمي.",
    "w": [
@@ -599,12 +599,12 @@ window.PRACTICE = {
    "ctx": "What you wear at school",
    "q": "\"We have to wear a ___ : a white shirt and dark trousers.\"",
    "o": [
-    "uniform",
-    "jacket",
-    "blouse",
     "sneakers"
-   ],
-   "a": 0,
+   ,
+    "jacket",
+    "uniform",
+    "blouse"],
+   "a": 2,
    "why": "A uniform is the set of clothes a school makes you wear.",
    "ar": "الزي المدرسي هو الهدوم اللي المدرسة بتفرضها.",
    "w": [
@@ -620,12 +620,12 @@ window.PRACTICE = {
    "ctx": "The comfortable shoes",
    "q": "\"I wear pants and ___, because I walk a lot.\"",
    "o": [
-    "sneakers",
-    "a blouse",
-    "a skirt",
     "earrings"
-   ],
-   "a": 0,
+   ,
+    "a skirt",
+    "a blouse",
+    "sneakers"],
+   "a": 3,
    "why": "Sneakers are the comfortable sports shoes.",
    "ar": "sneakers هي الأحذية الرياضية المريحة.",
    "w": [
@@ -641,12 +641,12 @@ window.PRACTICE = {
    "ctx": "Work clothes",
    "q": "\"I have to be formal for work, so I wear a ___ and a skirt.\"",
    "o": [
-    "jacket",
     "sneaker",
+    "jacket",
     "earring",
     "bag"
    ],
-   "a": 0,
+   "a": 1,
    "why": "A jacket is the formal top layer.",
    "ar": "الجاكيت هو الطبقة الرسمية فوق.",
    "w": [
@@ -662,12 +662,12 @@ window.PRACTICE = {
    "ctx": "Not formal",
    "q": "\"At the weekend I wear ___ clothes: jeans and an old shirt.\"",
    "o": [
-    "casual",
-    "formal",
     "silk",
     "designer"
-   ],
-   "a": 0,
+   ,
+    "casual",
+    "formal"],
+   "a": 2,
    "why": "Casual is the opposite of formal.",
    "ar": "casual عكس formal.",
    "w": [
@@ -683,12 +683,12 @@ window.PRACTICE = {
    "ctx": "The expensive brand",
    "q": "\"She never buys ___ clothes. She says they cost too much.\"",
    "o": [
-    "designer",
     "casual",
     "flat",
+    "designer",
     "icy"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Designer clothes are from a famous, expensive brand.",
    "ar": "designer هي ماركة مشهورة وغالية.",
    "w": [
@@ -704,12 +704,12 @@ window.PRACTICE = {
    "ctx": "The women's shirt",
    "q": "\"She wears a silk ___.\"",
    "o": [
-    "blouse",
     "trousers",
-    "sneaker",
     "jacket"
-   ],
-   "a": 0,
+   ,
+    "blouse",
+    "sneaker"],
+   "a": 2,
    "why": "A blouse is a shirt for a woman, often silk.",
    "ar": "blouse قميص نسائي، غالبًا حرير.",
    "w": [
@@ -725,12 +725,12 @@ window.PRACTICE = {
    "ctx": "The material",
    "q": "\"The bag is ___, so it costs forty pounds.\"",
    "o": [
-    "leather",
-    "silk",
     "icy",
+    "leather",
     "flat"
-   ],
-   "a": 0,
+   ,
+    "silk"],
+   "a": 1,
    "why": "Leather is the material of the bag.",
    "ar": "الجلد هو مادة الشنطة.",
    "w": [
@@ -747,10 +747,10 @@ window.PRACTICE = {
    "q": "\"Those silver ___ are twelve pounds.\"",
    "o": [
     "earrings",
-    "sneakers",
     "trousers",
     "blouses"
-   ],
+   ,
+    "sneakers"],
    "a": 0,
    "why": "Earrings are the jewellery for the ears.",
    "ar": "earrings هي حلقان.",
@@ -788,12 +788,12 @@ window.PRACTICE = {
    "ctx": "The big shopping building",
    "q": "\"We spent the afternoon in the ___ , walking from shop to shop.\"",
    "o": [
-    "mall",
-    "stall",
     "belt",
     "corner"
-   ],
-   "a": 0,
+   ,
+    "mall",
+    "stall"],
+   "a": 2,
    "why": "A mall is a large building with many shops.",
    "ar": "المول مبنى كبير فيه محلات كتير.",
    "w": [
@@ -809,12 +809,12 @@ window.PRACTICE = {
    "ctx": "To finish work for the day",
    "q": "\"The stall ___ at seven, so come before then.\"",
    "o": [
-    "closes",
     "opens",
     "packs",
     "costs"
-   ],
-   "a": 0,
+   ,
+    "closes"],
+   "a": 3,
    "why": "A shop closes at the end of the day.",
    "ar": "المحل بيقفل في آخر اليوم.",
    "w": [
@@ -830,12 +830,12 @@ window.PRACTICE = {
    "ctx": "The money you pay",
    "q": "\"The bag ___ forty pounds.\"",
    "o": [
-    "costs",
-    "pays",
     "spends",
+    "costs",
     "takes"
-   ],
-   "a": 0,
+   ,
+    "pays"],
+   "a": 1,
    "why": "The thing costs; the person pays.",
    "ar": "الحاجة بتتكلف، والشخص بيدفع.",
    "w": [
@@ -1102,12 +1102,12 @@ window.LISTEN = {
    "id": "q1",
    "q": "How many people speak, and where are they?",
    "o": [
-    "Four, in a staff room and then at a market stall",
-    "Three, in a shop",
-    "Two, in a classroom",
     "Five, at a mall"
-   ],
-   "a": 0,
+   ,
+    "Three, in a shop",
+    "Four, in a staff room and then at a market stall",
+    "Two, in a classroom"],
+   "a": 2,
    "why": {
     "en": "Nadia, Youssef, Hoda and Karim all speak, first in the staff room and then at the stall.",
     "ar": "نادية ويوسف وهدى وكريم كلهم بيتكلموا، الأول في غرفة الموظفين وبعدين في السوق."
@@ -1119,9 +1119,9 @@ window.LISTEN = {
    "o": [
     "A uniform: a white shirt and dark trousers",
     "Pants and sneakers",
-    "A jacket and a skirt",
     "Designer clothes"
-   ],
+   ,
+    "A jacket and a skirt"],
    "a": 0,
    "why": {
     "en": "He says they have to wear a uniform, a white shirt and dark trousers.",
@@ -1132,12 +1132,12 @@ window.LISTEN = {
    "id": "q3",
    "q": "Why does Hoda have to be formal?",
    "o": [
-    "Because she meets people all day",
-    "Because she likes jackets",
-    "Because the office is cold",
     "Because she is a teacher"
-   ],
-   "a": 0,
+   ,
+    "Because the office is cold",
+    "Because she likes jackets",
+    "Because she meets people all day"],
+   "a": 3,
    "why": {
     "en": "She says she has to be formal because she meets people all day.",
     "ar": "بتقول لازم تكون رسمية لأنها بتقابل ناس طول اليوم."
@@ -1148,8 +1148,8 @@ window.LISTEN = {
    "q": "Does Hoda wear designer clothes?",
    "o": [
     "No, she never pays a lot for a t-shirt",
-    "Yes, every day",
     "Yes, at the weekend",
+    "Yes, every day",
     "She does not say"
    ],
    "a": 0,
@@ -1162,12 +1162,12 @@ window.LISTEN = {
    "id": "q5",
    "q": "What does the shopper want, and how much is it?",
    "o": [
-    "A bag, forty pounds",
-    "Earrings, twelve pounds",
-    "A jacket, twenty pounds",
     "Shoes, forty pounds"
-   ],
-   "a": 0,
+   ,
+    "A bag, forty pounds",
+    "A jacket, twenty pounds",
+    "Earrings, twelve pounds"],
+   "a": 1,
    "why": {
     "en": "She asks about the bag, and it is forty pounds.",
     "ar": "بتسأل عن الشنطة، وهي بأربعين جنيه."
@@ -1179,9 +1179,9 @@ window.LISTEN = {
    "o": [
     "Karim is not working on Saturday; his brother is",
     "The stall is closed all weekend",
-    "The earrings are sold",
     "She is travelling"
-   ],
+   ,
+    "The earrings are sold"],
    "a": 0,
    "why": {
     "en": "Karim says he is not working on Saturday, his brother is.",
@@ -1320,12 +1320,12 @@ window.READING = {
    "id": "r1",
    "q": "What time does the mall open, and when is it full?",
    "o": [
-    "It opens at ten and is full by eleven",
     "It opens at nine and is full at ten",
     "It opens at eleven and is full at noon",
+    "It opens at ten and is full by eleven",
     "It opens at six and is full at nine"
    ],
-   "a": 0,
+   "a": 2,
    "why": {
     "en": "The passage says it opens at ten and by eleven it is full.",
     "ar": "النص بيقول بيفتح عشرة وبحداشر يكون مليان."
@@ -1335,12 +1335,12 @@ window.READING = {
    "id": "r2",
    "q": "Why does the woman in the clothes shop wear flat shoes?",
    "o": [
-    "She stands all day",
     "She walks from end to end",
-    "She is late",
+    "She stands all day",
     "She is buying boots"
-   ],
-   "a": 0,
+   ,
+    "She is late"],
+   "a": 1,
    "why": {
     "en": "She wears flat shoes because she stands all day.",
     "ar": "بتلبس جزمة مسطحة لأنها بتوقف طول اليوم."
@@ -1350,12 +1350,12 @@ window.READING = {
    "id": "r3",
    "q": "What do the people who work there wear, according to the passage?",
    "o": [
-    "What is comfortable and clean, never designer clothes",
-    "Designer clothes only",
-    "Uniforms only",
     "Whatever they like, including suits"
-   ],
-   "a": 0,
+   ,
+    "Designer clothes only",
+    "What is comfortable and clean, never designer clothes",
+    "Uniforms only"],
+   "a": 2,
    "why": {
     "en": "The passage says nobody who works there wears designer clothes.",
     "ar": "النص بيقول محدش من اللي بيشتغل هناك بيلبس ماركات."
@@ -1365,12 +1365,12 @@ window.READING = {
    "id": "r4",
    "q": "What are the two friends doing?",
    "o": [
-    "Trying on the same jacket in two sizes",
-    "Buying boots",
     "Eating ice cream",
     "Selling earrings"
-   ],
-   "a": 0,
+   ,
+    "Buying boots",
+    "Trying on the same jacket in two sizes"],
+   "a": 3,
    "why": {
     "en": "They are trying on the same jacket in two different sizes.",
     "ar": "بيجربوا نفس الجاكيت في مقاسين."
@@ -1380,12 +1380,12 @@ window.READING = {
    "id": "r5",
    "q": "Where are the prices lower and the talking louder?",
    "o": [
-    "At the small stalls near the door",
     "Inside the clothes shop",
     "At the phone shop",
+    "At the small stalls near the door",
     "In the car park"
    ],
-   "a": 0,
+   "a": 2,
    "why": {
     "en": "Outside, at the small stalls near the door.",
     "ar": "بره، عند الدكاكين الصغيرة جنب الباب."
@@ -1395,12 +1395,12 @@ window.READING = {
    "id": "r6",
    "q": "When do the people who work there leave?",
    "o": [
-    "At nine, in the clothes they arrived in",
-    "At six, in new clothes",
-    "At eleven, in uniforms",
     "They do not leave"
-   ],
-   "a": 0,
+   ,
+    "At eleven, in uniforms",
+    "At six, in new clothes",
+    "At nine, in the clothes they arrived in"],
+   "a": 3,
    "why": {
     "en": "At nine the shutters come down, and they leave in the clothes they arrived in.",
     "ar": "الساعة تسعة الشيش بيتقفل، وبيخرجوا بنفس الهدوم اللي جم بيها."
@@ -1480,12 +1480,12 @@ window.RETRIEVAL = {
      "id": "d1a",
      "q": "\"She ___ to work by bus every day.\"",
      "o": [
+      "is go"
+     ,
       "goes",
       "go",
-      "going",
-      "is go"
-     ],
-     "a": 0,
+      "going"],
+     "a": 1,
      "why": {
       "en": "She is third person, so the present simple verb takes -es.",
       "ar": "she شخص تالت، فالفعل بياخد es."
@@ -1495,12 +1495,12 @@ window.RETRIEVAL = {
      "id": "d1b",
      "q": "\"I ___ my homework before dinner, and my brother never does his.\"",
      "o": [
-      "always do",
       "do always",
       "am always do",
       "always doing"
-     ],
-     "a": 0,
+     ,
+      "always do"],
+     "a": 3,
      "why": {
       "en": "A frequency adverb goes before the main verb.",
       "ar": "ظرف التكرار بيجي قبل الفعل الأساسي."
@@ -1510,12 +1510,12 @@ window.RETRIEVAL = {
      "id": "d1c",
      "q": "\"We ___ visit my grandmother next Friday; my mother has the tickets.\"",
      "o": [
-      "are going to",
-      "go to",
       "going",
+      "are going to",
       "will to"
-     ],
-     "a": 0,
+     ,
+      "go to"],
+     "a": 1,
      "why": {
       "en": "A plan already decided takes be going to.",
       "ar": "الخطة اللي اتقررت بتاخد be going to."
@@ -1525,12 +1525,12 @@ window.RETRIEVAL = {
      "id": "d1d",
      "q": "\"He can ___ very fast, but he can't swim.\"",
      "o": [
-      "run",
-      "runs",
       "running",
+      "runs",
       "to run"
-     ],
-     "a": 0,
+     ,
+      "run"],
+     "a": 3,
      "why": {
       "en": "After can the verb stays in its base form.",
       "ar": "بعد can الفعل بيفضل في شكله الأساسي."
@@ -1544,12 +1544,12 @@ window.RETRIEVAL = {
      "id": "d3a",
      "q": "\"Right now she ___ dinner, so she can't answer the phone.\"",
      "o": [
-      "is cooking",
-      "cooks",
       "cook",
+      "cooks",
+      "is cooking",
       "cooking"
      ],
-     "a": 0,
+     "a": 2,
      "why": {
       "en": "Right now needs the present continuous.",
       "ar": "right now بتحتاج المضارع المستمر."
@@ -1559,12 +1559,12 @@ window.RETRIEVAL = {
      "id": "d3b",
      "q": "\"How ___ do you go to the club?\" \"Twice a week.\"",
      "o": [
+      "long"
+     ,
       "often",
       "many",
-      "much",
-      "long"
-     ],
-     "a": 0,
+      "much"],
+     "a": 1,
      "why": {
       "en": "How often asks about frequency.",
       "ar": "how often بتسأل عن التكرار."
@@ -1574,12 +1574,12 @@ window.RETRIEVAL = {
      "id": "d3c",
      "q": "\"My brother is a good driver: he drives very ___.\"",
      "o": [
+      "carefulness",
       "carefully",
       "careful",
-      "carefulness",
       "care"
      ],
-     "a": 0,
+     "a": 1,
      "why": {
       "en": "A verb is described by an adverb.",
       "ar": "الفعل بيتوصف بظرف."
@@ -1608,12 +1608,12 @@ window.RETRIEVAL = {
      "id": "d6a",
      "q": "\"She is the ___ student in the class: she always finishes first.\"",
      "o": [
-      "fastest",
-      "faster",
-      "fast",
       "most fast"
-     ],
-     "a": 0,
+     ,
+      "fast",
+      "fastest",
+      "faster"],
+     "a": 2,
      "why": {
       "en": "One person against the whole class takes the superlative.",
       "ar": "شخص واحد مقابل الفصل كله بياخد التفضيل."
@@ -1623,12 +1623,12 @@ window.RETRIEVAL = {
      "id": "d6b",
      "q": "\"I have lived in this street ___ 2019.\"",
      "o": [
-      "since",
+      "during"
+     ,
       "for",
       "from",
-      "during"
-     ],
-     "a": 0,
+      "since"],
+     "a": 3,
      "why": {
       "en": "Since goes with the point the time started.",
       "ar": "since بتيجي مع نقطة بداية الوقت."
@@ -1638,12 +1638,12 @@ window.RETRIEVAL = {
      "id": "d6c",
      "q": "\"If it ___ tomorrow, we will stay at home.\"",
      "o": [
+      "rained",
       "rains",
       "will rain",
-      "rained",
       "is rain"
      ],
-     "a": 0,
+     "a": 1,
      "why": {
       "en": "After if, the present simple carries the future meaning.",
       "ar": "بعد if المضارع البسيط بيحمل معنى المستقبل."
@@ -1654,10 +1654,10 @@ window.RETRIEVAL = {
      "q": "\"He told me he ___ tired, and then he went home.\"",
      "o": [
       "was",
-      "is",
       "were",
       "be"
-     ],
+     ,
+      "is"],
      "a": 0,
      "why": {
       "en": "After told, the past is reported in the past.",
@@ -1680,12 +1680,12 @@ window.RETRIEVAL = {
     "id": "rr1",
     "q": "Where did Samir and Hoda grow up?",
     "o": [
-     "In the same flat",
      "In different towns",
-     "In Cairo",
+     "In the same flat",
      "With their grandmother"
-    ],
-    "a": 0,
+    ,
+     "In Cairo"],
+    "a": 1,
     "why": {
      "en": "The text says they grew up in the same flat.",
      "ar": "النص بيقول إنهم كبروا في نفس الشقة."
@@ -1695,12 +1695,12 @@ window.RETRIEVAL = {
     "id": "rr2",
     "q": "Why do they remember the school differently?",
     "o": [
-     "He remembers the strict teachers, she remembers the kind ones",
      "They went to different schools",
-     "She was younger than him",
+     "He remembers the strict teachers, she remembers the kind ones",
      "He left the school early"
-    ],
-    "a": 0,
+    ,
+     "She was younger than him"],
+    "a": 1,
     "why": {
      "en": "Samir remembers the strict teachers; Hoda says he only remembers the ones who shouted.",
      "ar": "سمير فاكر المدرسين الصارمين؛ هدى بتقول إنه فاكر بس اللي كانوا بيزعقوا."
@@ -1710,12 +1710,12 @@ window.RETRIEVAL = {
     "id": "rr3",
     "q": "Who was the best teacher, and why?",
     "o": [
-     "The science teacher, because she explained everything twice",
-     "The maths teacher, because he was strict",
      "The history teacher, because she was kind",
      "Nobody; they disagree"
-    ],
-    "a": 0,
+    ,
+     "The science teacher, because she explained everything twice",
+     "The maths teacher, because he was strict"],
+    "a": 2,
     "why": {
      "en": "They agree that the science teacher was the best because she explained everything twice.",
      "ar": "الاتنين متفقين إن مدرسة العلوم كانت الأحسن لأنها كانت تشرح كل حاجة مرتين."
@@ -1827,8 +1827,8 @@ window.PREP = {
    "q": "\"I ___ in an office. It is my job.\"",
    "o": [
     "work",
-    "am working",
     "worked",
+    "am working",
     "working"
    ],
    "a": 0,
@@ -1841,12 +1841,12 @@ window.PREP = {
    "id": "p2",
    "q": "\"I ___ late this week, so I eat at my desk.\"",
    "o": [
-    "am working",
-    "work",
-    "works",
     "worked"
-   ],
-   "a": 0,
+   ,
+    "works",
+    "work",
+    "am working"],
+   "a": 3,
    "why": {
     "en": "This week is temporary, so the present continuous.",
     "ar": "الأسبوع ده مؤقت، فالمستمر."
@@ -1856,12 +1856,12 @@ window.PREP = {
    "id": "p3",
    "q": "\"I ___ to the mall on Saturday.\"",
    "o": [
-    "went",
     "go",
-    "am going",
     "gone"
-   ],
-   "a": 0,
+   ,
+    "went",
+    "am going"],
+   "a": 2,
    "why": {
     "en": "Saturday is a finished time, so the past simple.",
     "ar": "السبت وقت خلص، فالماضي البسيط."
@@ -1871,12 +1871,12 @@ window.PREP = {
    "id": "p4",
    "q": "\"I ___ revise on Thursday. I have decided.\"",
    "o": [
-    "am going to",
     "go to",
-    "am go to",
     "going"
-   ],
-   "a": 0,
+   ,
+    "am go to",
+    "am going to"],
+   "a": 3,
    "why": {
     "en": "A decided plan takes am going to.",
     "ar": "الخطة المقررة بتاخد am going to."
@@ -1886,12 +1886,12 @@ window.PREP = {
    "id": "p5",
    "q": "\"I say the sentences ___ without looking.\"",
    "o": [
-    "out loud",
     "loud out",
-    "aloud out",
+    "out loud",
     "out loudly"
-   ],
-   "a": 0,
+   ,
+    "aloud out"],
+   "a": 1,
    "why": {
     "en": "The phrase is out loud.",
     "ar": "التعبير هو out loud."
@@ -1940,10 +1940,10 @@ window.PREP = {
   "q": "What is Nadia going to do tonight, and what does she do after she writes?",
   "o": [
    "Read her notes and write four sentences, then say them out loud without looking",
-   "Read her notes only",
    "Write ten sentences and give them to the teacher",
    "Nothing tonight, and revise on Thursday"
-  ],
+  ,
+   "Read her notes only"],
   "a": 0,
   "why": {
    "en": "She reads her notes, writes one sentence in each tense, and says them out loud without looking.",
@@ -1987,12 +1987,12 @@ window.PREP = {
    "id": "v1",
    "q": "How many tenses does the video ask you to revise?",
    "o": [
-    "Four",
     "Two",
     "Three",
     "Five"
-   ],
-   "a": 0,
+   ,
+    "Four"],
+   "a": 3,
    "why": {
     "en": "It names four: present simple, present continuous, past simple and going to.",
     "ar": "بيسمي أربعة: البسيط والمستمر والماضي و going to."
@@ -2002,12 +2002,12 @@ window.PREP = {
    "id": "v2",
    "q": "Which tense is for what finished at a known time?",
    "o": [
-    "The past simple",
     "The present simple",
+    "The past simple",
     "The present continuous",
     "Going to"
    ],
-   "a": 0,
+   "a": 1,
    "why": {
     "en": "The video says the past simple is for what finished.",
     "ar": "الفيديو بيقول الماضي البسيط للحاجة اللي خلصت."
@@ -2017,12 +2017,12 @@ window.PREP = {
    "id": "v3",
    "q": "Which form is for a plan you have decided?",
    "o": [
-    "Going to",
     "The past simple",
-    "The present simple",
+    "Going to",
     "The present continuous for now"
-   ],
-   "a": 0,
+   ,
+    "The present simple"],
+   "a": 1,
    "why": {
     "en": "The video uses going to for a plan.",
     "ar": "الفيديو بيستخدم going to للخطة."
@@ -2034,9 +2034,9 @@ window.PREP = {
    "o": [
     "One sentence in each of the four tenses, and one question for the teacher",
     "A list of ten verbs",
-    "A photograph of your notes",
     "A recorded voice note"
-   ],
+   ,
+    "A photograph of your notes"],
    "a": 0,
    "why": {
     "en": "It asks for one sentence in each tense and the one question you would ask the teacher.",

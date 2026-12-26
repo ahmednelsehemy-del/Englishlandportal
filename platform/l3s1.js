@@ -109,12 +109,12 @@ window.STUDY = [
  {
  "q": "Which one takes people across the water?",
  "o": [
- "a ferry",
- "a store",
  "a show",
  "the weather"
- ],
- "a": 0,
+ ,
+ "a ferry",
+ "a store"],
+ "a": 2,
  "why": {
  "en": "A ferry is the boat that crosses the water.",
  "ar": "ferry هي المعدية اللي بتعدي الماية."
@@ -123,9 +123,9 @@ window.STUDY = [
  {
  "q": "Which one is a famous statue in New York?",
  "o": [
- "the Empire State Building",
- "the Statue of Liberty",
  "a Broadway show",
+ "the Statue of Liberty",
+ "the Empire State Building",
  "a ferry"
  ],
  "a": 1,
@@ -137,12 +137,12 @@ window.STUDY = [
  {
  "q": "Which one is a very tall building?",
  "o": [
- "a store",
- "a ferry",
  "the Empire State Building",
+ "a ferry",
  "an umbrella"
- ],
- "a": 2,
+ ,
+ "a store"],
+ "a": 0,
  "why": {
  "en": "The Empire State Building is the tall one.",
  "ar": "الإمباير ستيت هو العمارة العالية."
@@ -151,12 +151,12 @@ window.STUDY = [
  {
  "q": "What do you take when it is raining?",
  "o": [
- "an umbrella",
- "a store",
- "a show",
  "a ferry"
- ],
- "a": 0,
+ ,
+ "a show",
+ "a store",
+ "an umbrella"],
+ "a": 3,
  "why": {
  "en": "When it is raining you take an umbrella.",
  "ar": "لما بتمطر بتاخد شمسية."
@@ -165,12 +165,12 @@ window.STUDY = [
  {
  "q": "\"It is raining.\" What is the weather like?",
  "o": [
- "sunny",
  "rainy",
  "snowy",
  "hot"
- ],
- "a": 1,
+ ,
+ "sunny"],
+ "a": 0,
  "why": {
  "en": "Raining means rainy.",
  "ar": "بتمطر معناها الجو مطير."
@@ -179,12 +179,12 @@ window.STUDY = [
  {
  "q": "Which one is a place where you buy things?",
  "o": [
- "a show",
- "a store",
- "a ferry",
  "the weather"
- ],
- "a": 1,
+ ,
+ "a show",
+ "a ferry",
+ "a store"],
+ "a": 3,
  "why": {
  "en": "A store is where you buy things.",
  "ar": "store هو المكان اللي بتشتري منه."
@@ -194,10 +194,10 @@ window.STUDY = [
  "q": "\"___ we go to a Broadway show?\" It is possible.",
  "o": [
  "Can",
- "Can't",
- "Are",
  "Do"
- ],
+ ,
+ "Are",
+ "Can't"],
  "a": 0,
  "why": {
  "en": "Can asks about what is possible.",
@@ -207,12 +207,12 @@ window.STUDY = [
  {
  "q": "After can, the verb is.",
  "o": [
- "with to",
  "with -s",
- "the bare verb",
  "in the past"
- ],
- "a": 2,
+ ,
+ "with to",
+ "the bare verb"],
+ "a": 3,
  "why": {
  "en": "Can takes the bare verb: can go, can see.",
  "ar": "can بتاخد الفعل مجرد: can go و can see."
@@ -221,10 +221,10 @@ window.STUDY = [
  {
  "q": "\"You ___ see the whole city from the top.\" It is not possible.",
  "o": [
- "can",
  "can't"
- ],
- "a": 1,
+ ,
+ "can"],
+ "a": 0,
  "why": {
  "en": "Can't is the negative: it is not possible.",
  "ar": "can't هي النفي: مش ممكن."
@@ -233,9 +233,9 @@ window.STUDY = [
  {
  "q": "Which question asks what is possible?",
  "o": [
- "Where do you live?",
- "What can we do here?",
  "How old are you?",
+ "What can we do here?",
+ "Where do you live?",
  "What is your name?"
  ],
  "a": 1,
@@ -353,12 +353,12 @@ window.PRACTICE = {
   "ctx": "can",
   "q": "We ___ take a ferry to the Statue of Liberty.",
   "o": [
-   "can",
    "can to",
+   "can",
    "cans",
    "are can"
   ],
-  "a": 0,
+  "a": 1,
   "why": "Can is followed by the verb with no to: can take.",
   "ar": "بعد can الفعل بييجي بدون to: can take.",
   "w": [
@@ -395,12 +395,12 @@ window.PRACTICE = {
   "ctx": "can't",
   "q": "You ___ see anything in the rain.",
   "o": [
-   "can't",
    "don't can",
-   "not can",
+   "can't",
    "can't to"
-  ],
-  "a": 0,
+  ,
+   "not can"],
+  "a": 1,
   "why": "The negative of can is can't: you can't see.",
   "ar": "نفي can هو can't: you can't see.",
   "w": [
@@ -416,12 +416,12 @@ window.PRACTICE = {
   "ctx": "questions",
   "q": "___ we buy an umbrella?",
   "o": [
-   "Can",
-   "Do can",
    "Are",
+   "Do can",
+   "Can",
    "Is"
   ],
-  "a": 0,
+  "a": 2,
   "why": "A question with can starts with Can: can we buy.",
   "ar": "السؤال بـ can بيبدأ بـ Can: can we buy.",
   "w": [
@@ -437,12 +437,12 @@ window.PRACTICE = {
   "ctx": "questions",
   "q": "You need help with a letter. \"___ you read this for me?\" \"Yes, of course.\"",
   "o": [
+   "Is"
+  ,
    "Can",
    "Are",
-   "Do",
-   "Is"
-  ],
-  "a": 0,
+   "Do"],
+  "a": 1,
   "why": "Can asks here what the other person is able to do for you.",
   "ar": "can هنا بتسأل عن قدرة الشخص إنه يساعدك.",
   "w": [
@@ -458,12 +458,12 @@ window.PRACTICE = {
   "ctx": "suggestions",
   "q": "___ go to a Broadway show.",
   "o": [
-   "Let's",
-   "Let",
-   "We let",
    "Let us to"
-  ],
-  "a": 0,
+  ,
+   "Let",
+   "Let's",
+   "We let"],
+  "a": 2,
   "why": "Let's plus the verb makes a suggestion.",
   "ar": "Let's وبعدها الفعل بتعمل اقتراح.",
   "w": [
@@ -479,12 +479,12 @@ window.PRACTICE = {
   "ctx": "suggestions",
   "q": "\"Let's go to a show.\" \"Okay, ___.\"",
   "o": [
-   "it's a deal",
-   "it is deal",
    "a deal is",
    "deal it"
-  ],
-  "a": 0,
+  ,
+   "it's a deal",
+   "it is deal"],
+  "a": 2,
   "why": "It's a deal says yes to the suggestion.",
   "ar": "it's a deal معناها موافق على الاقتراح.",
   "w": [
@@ -500,12 +500,12 @@ window.PRACTICE = {
   "ctx": "can",
   "q": "You have a ticket, so you ___ go in.",
   "o": [
+   "don't"
+  ,
    "can",
    "can't",
-   "aren't",
-   "don't"
-  ],
-  "a": 0,
+   "aren't"],
+  "a": 1,
   "why": "The ticket makes it possible, so can.",
   "ar": "التذكرة بتخلي الدخول ممكن، فبنقول can.",
   "w": [
@@ -521,12 +521,12 @@ window.PRACTICE = {
   "ctx": "can / can't",
   "q": "It is raining and you have no umbrella. You ___ go out now.",
   "o": [
-   "can't",
-   "can",
    "don't",
    "aren't"
-  ],
-  "a": 0,
+  ,
+   "can't",
+   "can"],
+  "a": 2,
   "why": "No umbrella in the rain makes it impossible, so can't.",
   "ar": "مفيش شمسية والمطر بينزل، فمش ممكن، يعني can't.",
   "w": [
@@ -543,10 +543,10 @@ window.PRACTICE = {
   "q": "There is a store over there, so we ___ buy an umbrella.",
   "o": [
    "can",
-   "can't",
-   "aren't",
    "don't"
-  ],
+  ,
+   "aren't",
+   "can't"],
   "a": 0,
   "why": "The store is there, so buying is possible: can.",
   "ar": "المحل موجود، فالشراء ممكن: can.",
@@ -564,10 +564,10 @@ window.PRACTICE = {
   "q": "Which sentence is correct?",
   "o": [
    "He can't come today.",
-   "He can't to come today.",
-   "He not can come today.",
    "He doesn't can come today."
-  ],
+  ,
+   "He not can come today.",
+   "He can't to come today."],
   "a": 0,
   "why": "Can't is followed by the verb with nothing between them.",
   "ar": "بعد can't الفعل بييجي على طول من غير حاجة بينهم.",
@@ -584,12 +584,12 @@ window.PRACTICE = {
   "ctx": "can / can't",
   "q": "Which question asks about ability?",
   "o": [
-   "Can you swim?",
    "Are you swimming?",
    "Do you swim now?",
+   "Can you swim?",
    "Is swim you?"
   ],
-  "a": 0,
+  "a": 2,
   "why": "Can you swim asks what you are able to do.",
   "ar": "can you swim بتسأل انت قادر تعمل إيه.",
   "w": [
@@ -605,12 +605,12 @@ window.PRACTICE = {
   "ctx": "Sightseeing",
   "q": "You cross the water on it.",
   "o": [
+   "an umbrella",
    "a ferry",
    "a store",
-   "an umbrella",
    "a show"
   ],
-  "a": 0,
+  "a": 1,
   "why": "A ferry carries people across the water.",
   "ar": "الـ ferry بينقل الناس عبر المية.",
   "w": [
@@ -626,12 +626,12 @@ window.PRACTICE = {
   "ctx": "Sightseeing",
   "q": "It is a very tall building in New York.",
   "o": [
-   "the Empire State Building",
-   "the Statue of Liberty",
    "a Broadway show",
+   "the Statue of Liberty",
+   "the Empire State Building",
    "a ferry"
   ],
-  "a": 0,
+  "a": 2,
   "why": "The Empire State Building is the very tall building in New York.",
   "ar": "الإمباير ستيت هو العمارة العالية في نيويورك.",
   "w": [
@@ -647,12 +647,12 @@ window.PRACTICE = {
   "ctx": "Sightseeing",
   "q": "It is a very big statue in New York harbour.",
   "o": [
-   "the Statue of Liberty",
-   "the Empire State Building",
    "a store",
+   "the Empire State Building",
+   "the Statue of Liberty",
    "a ferry"
   ],
-  "a": 0,
+  "a": 2,
   "why": "The Statue of Liberty is the big statue in the harbour.",
   "ar": "تمثال الحرية هو التمثال الكبير في المينا.",
   "w": [
@@ -668,12 +668,12 @@ window.PRACTICE = {
   "ctx": "Sightseeing",
   "q": "You watch actors and music there in the evening.",
   "o": [
+   "a ferry",
    "a Broadway show",
    "a store",
-   "a ferry",
    "the weather"
   ],
-  "a": 0,
+  "a": 1,
   "why": "A Broadway show is a theatre show with actors and music.",
   "ar": "الـ Broadway show عرض مسرحي فيه ممثلين ومزيكا.",
   "w": [
@@ -689,12 +689,12 @@ window.PRACTICE = {
   "ctx": "Weather",
   "q": "You open it when it rains.",
   "o": [
+   "a show",
    "an umbrella",
    "a ferry",
-   "a show",
    "a store"
   ],
-  "a": 0,
+  "a": 1,
   "why": "An umbrella keeps the rain off you.",
   "ar": "الشمسية بتحميك من المطر.",
   "w": [
@@ -710,12 +710,12 @@ window.PRACTICE = {
   "ctx": "Weather",
   "q": "Water is falling from the sky. It is ___.",
   "o": [
-   "raining",
+   "windy"
+  ,
    "sunny",
    "snowing",
-   "windy"
-  ],
-  "a": 0,
+   "raining"],
+  "a": 3,
   "why": "Water falling from the sky is rain, so it is raining.",
   "ar": "لما المية تنزل من السما، يبقى بتنطر.",
   "w": [
@@ -731,12 +731,12 @@ window.PRACTICE = {
   "ctx": "Places",
   "q": "You buy things in it.",
   "o": [
-   "a store",
    "a ferry",
-   "a show",
    "the weather"
-  ],
-  "a": 0,
+  ,
+   "a show",
+   "a store"],
+  "a": 3,
   "why": "A store sells things.",
   "ar": "المحل بيبيع حاجات.",
   "w": [
@@ -753,8 +753,8 @@ window.PRACTICE = {
   "q": "The highest part of a building is its ___.",
   "o": [
    "top",
-   "store",
    "ferry",
+   "store",
    "deal"
   ],
   "a": 0,
@@ -773,12 +773,12 @@ window.PRACTICE = {
   "ctx": "Phrases",
   "q": "\"It's a deal\" means ___.",
   "o": [
-   "I agree",
    "I do not agree",
    "I do not know",
+   "I agree",
    "It is expensive"
   ],
-  "a": 0,
+  "a": 2,
   "why": "It's a deal closes a suggestion, so it means I agree.",
   "ar": "it's a deal بتقفل الاقتراح، يعني موافق.",
   "w": [
@@ -794,12 +794,12 @@ window.PRACTICE = {
   "ctx": "Phrases",
   "q": "\"A ferry in this weather?\" shows the person ___.",
   "o": [
-   "does not like the idea",
    "loves the idea",
-   "is asking the price",
+   "does not like the idea",
    "is offering to pay"
-  ],
-  "a": 0,
+  ,
+   "is asking the price"],
+  "a": 1,
   "why": "Repeating the idea as a question in bad weather shows the person does not like it.",
   "ar": "تكرار الفكرة كسؤال في جو وحش بيوري إنه مش حابب الفكرة.",
   "w": [
@@ -815,12 +815,12 @@ window.PRACTICE = {
   "ctx": "Sightseeing",
   "q": "You go there to see famous places and take photographs. You go ___.",
   "o": [
-   "sightseeing",
    "shopping",
    "swimming",
+   "sightseeing",
    "working"
   ],
-  "a": 0,
+  "a": 2,
   "why": "Going to see famous places is going sightseeing.",
   "ar": "إنك تروح تشوف أماكن مشهورة هو sightseeing.",
   "w": [
@@ -836,12 +836,12 @@ window.PRACTICE = {
   "ctx": "Phrases",
   "q": "The opposite of \"It's a deal\" is ___.",
   "o": [
-   "No, thanks",
-   "I agree",
-   "Okay",
    "Sure"
-  ],
-  "a": 0,
+  ,
+   "No, thanks",
+   "Okay",
+   "I agree"],
+  "a": 1,
   "why": "It's a deal means yes, so its opposite is a refusal.",
   "ar": "it's a deal معناها موافق، فعكسها رفض.",
   "w": [
@@ -1095,11 +1095,11 @@ window.LISTEN = {
     "ar": "توم عنده كام يوم فاضي؟"
    },
    "o": [
-    "One",
-    "Two",
     "Three"
-   ],
-   "a": 0,
+   ,
+    "Two",
+    "One"],
+   "a": 2,
    "why": {
     "en": "He says: I have one free day.",
     "ar": "بيقول: I have one free day."
@@ -1113,11 +1113,11 @@ window.LISTEN = {
     "ar": "سلمى اقترحت إيه الأول؟"
    },
    "o": [
-    "The museum",
-    "The market",
     "A boat on the river"
-   ],
-   "a": 0,
+   ,
+    "The market",
+    "The museum"],
+   "a": 2,
    "why": {
     "en": "She says: We can go to the museum first.",
     "ar": "بتقول: We can go to the museum first."
@@ -1131,11 +1131,11 @@ window.LISTEN = {
     "ar": "ليه ما يقدروش يروحوا المتحف؟"
    },
    "o": [
-    "It is closed on Mondays",
-    "It is too expensive",
     "It is too far"
-   ],
-   "a": 0,
+   ,
+    "It is closed on Mondays",
+    "It is too expensive"],
+   "a": 1,
    "why": {
     "en": "Salma says: It is closed on Mondays.",
     "ar": "بتقول: It is closed on Mondays."
@@ -1149,11 +1149,11 @@ window.LISTEN = {
     "ar": "قرروا يعملوا إيه في النهار؟"
    },
    "o": [
-    "Take a boat on the river",
-    "Go to the museum",
     "Go shopping"
-   ],
-   "a": 0,
+   ,
+    "Go to the museum",
+    "Take a boat on the river"],
+   "a": 2,
    "why": {
     "en": "Tom asks: Can we take a boat on the river? and Salma says yes.",
     "ar": "توم بيسأل عن المركب وسلمى بتقول أيوه."
@@ -1168,9 +1168,9 @@ window.LISTEN = {
    },
    "o": [
     "Every twenty minutes",
-    "Every hour",
     "Every ten minutes"
-   ],
+   ,
+    "Every hour"],
    "a": 0,
    "why": {
     "en": "She says: There is a boat every twenty minutes.",
@@ -1185,11 +1185,11 @@ window.LISTEN = {
     "ar": "يعملوا إيه بالليل؟"
    },
    "o": [
-    "Go to the market, buy gifts and eat outside",
-    "Go to the museum",
     "Stay at home"
-   ],
-   "a": 0,
+   ,
+    "Go to the market, buy gifts and eat outside",
+    "Go to the museum"],
+   "a": 1,
    "why": {
     "en": "Salma says: Let's go to the market. You can buy gifts there, and we can eat outside.",
     "ar": "سلمى بتقول: يلا نروح السوق، تشتري هدايا وناكل برة."
@@ -1203,11 +1203,11 @@ window.LISTEN = {
     "ar": "توم ما يقدرش يشتري التذكرة امتى؟"
    },
    "o": [
-    "After six",
-    "Before six",
     "On Monday"
-   ],
-   "a": 0,
+   ,
+    "After six",
+    "Before six"],
+   "a": 1,
    "why": {
     "en": "Salma says: you can't buy it after six.",
     "ar": "سلمى بتقول: you can't buy it after six."
@@ -1221,11 +1221,11 @@ window.LISTEN = {
     "ar": "في المحادثة دي، أنهي كلمة طويلة وقوية؟"
    },
    "o": [
-    "can't",
-    "can",
     "the"
-   ],
-   "a": 0,
+   ,
+    "can",
+    "can't"],
+   "a": 2,
    "why": {
     "en": "can't is always strong; can is weak in a sentence.",
     "ar": "can't دايمًا قوية، و can ضعيفة في الجملة."
@@ -1239,11 +1239,11 @@ window.LISTEN = {
     "ar": "we can بتتقال إزاي؟"
    },
    "o": [
-    "Like one word, /wiːkən/",
     "Like two clear words",
+    "Like one word, /wiːkən/",
     "Like \"we cann\""
    ],
-   "a": 0,
+   "a": 1,
    "why": {
     "en": "we can runs together as one word.",
     "ar": "we can بتتصل كلمة واحدة."
@@ -1258,9 +1258,9 @@ window.LISTEN = {
    },
    "o": [
     "Can we take a boat?",
-    "What is the museum?",
     "Where is the market?"
-   ],
+   ,
+    "What is the museum?"],
    "a": 0,
    "why": {
     "en": "It answers Can we take a boat on the river?",
@@ -1280,28 +1280,28 @@ window.READING = {
  'Then Ethan has a better idea: let\'s go to a Broadway show. There are shows on Wednesday afternoons, so they can go today. Okay, it\'s a deal, says Emma. But first, can we buy an umbrella? Sure we can, says Ethan. Look, there\'s a store over there.'
  ],
  "qs": [
-  {"id": "g1", "q": {"en": "Where are Emma and Ethan?", "ar": "إيما وإيثان فين؟"}, "o": ["In New York", "In Cairo", "In London"], "a": 0,
+  {"id": "g1", "q": {"en": "Where are Emma and Ethan?", "ar": "إيما وإيثان فين؟"}, "o": ["In New York", "In London", "In Cairo"], "a": 0,
    "why": {"en": "The first line: they are in New York for a week.", "ar": "أول سطر: هما في نيويورك لمدة أسبوع."}},
-  {"id": "g2", "q": {"en": "What is the weather like?", "ar": "الجو عامل إيه؟"}, "o": ["It is raining", "It is sunny", "It is snowing"], "a": 0,
+  {"id": "g2", "q": {"en": "What is the weather like?", "ar": "الجو عامل إيه؟"}, "o": [ "It is sunny","It is raining", "It is snowing"], "a": 1,
    "why": {"en": "On Wednesday it rains all morning, and Emma says: Oh no, it is raining.", "ar": "يوم الأربع يوم الدنيا بتمطر الصبح كله، وإيما بتقول: Oh no, it is raining."}},
-  {"id": "g3", "q": {"en": "How many of Ethan's ideas does Emma say no to, and why?", "ar": "كام فكرة من أفكار إيثان إيما رفضتها، وليه؟"}, "o": ["Two: the ferry and the Empire State Building, because of the rain", "One: the ferry, because of the rain", "Two: the Empire State Building and the show, because of the rain", "Three: the ferry, the Empire State Building and the show, because of the rain"], "a": 0,
+  {"id": "g3", "q": {"en": "How many of Ethan's ideas does Emma say no to, and why?", "ar": "كام فكرة من أفكار إيثان إيما رفضتها، وليه؟"}, "o": ["Two: the ferry and the Empire State Building, because of the rain", "Two: the Empire State Building and the show, because of the rain", "One: the ferry, because of the rain", "Three: the ferry, the Empire State Building and the show, because of the rain"], "a": 0,
    "why": {"en": "Two ideas are turned down: the ferry, because of the weather, and the Empire State Building, because you cannot see anything in the rain. The show is not turned down: Emma says it is a deal.", "ar": "فكرتين مرفوضتين: المعدية بسبب الجو، والإمباير ستيت لأنك مش هتشوف حاجة في المطر. العرض مااترفضش: إيما قالت it is a deal."}},{ id: 'r1', q: 'How long are Emma and Ethan in New York?',
- o: ['For a week', 'For a day', 'For a month'], a: 0,
+ o: [ 'For a month', 'For a day','For a week'], a: 2,
  why: { en: 'The text says they are there for a week.', ar: 'النص بيقول إنهم هناك لمدة أسبوع.' } },
  { id: 'r2', q: 'Why can\'t they take the ferry?',
  o: ['Because of the weather', 'Because it is Wednesday', 'Because it is expensive'], a: 0,
  why: { en: 'Emma says: A ferry in this weather?', ar: 'إيما بتقول: A ferry in this weather?' } },
  { id: 'r3', q: 'What is the problem with the Empire State Building?',
- o: ['You can\'t see anything in the rain', 'It is closed on Wednesday', 'It is too far from the store'], a: 0,
+ o: [ 'It is closed on Wednesday', 'It is too far from the store','You can\'t see anything in the rain'], a: 2,
  why: { en: 'Emma says: you can\'t see anything in the rain.', ar: 'إيما بتقول: you can\'t see anything in the rain.' } },
  { id: 'r4', q: 'Why can they go to a show today?',
- o: ['Because there are shows on Wednesday afternoons', 'Because the shows are free', 'Because the rain stops'], a: 0,
+ o: [ 'Because the rain stops', 'Because the shows are free','Because there are shows on Wednesday afternoons'], a: 2,
  why: { en: 'The text says there are shows on Wednesday afternoons.', ar: 'النص بيقول فيه عروض بعد الضهر يوم الأربع.' } },
  { id: 'r5', q: 'What does Emma want to buy first?',
- o: ['An umbrella', 'A ticket', 'A coffee'], a: 0,
+ o: [ 'A coffee', 'A ticket','An umbrella'], a: 2,
  why: { en: 'She asks: can we buy an umbrella?', ar: 'بتسأل: can we buy an umbrella?' } },
  { id: 'r6', q: 'Where is the store?',
- o: ['Over there, near them', 'At the station', 'Inside the theatre'], a: 0,
+ o: [ 'Inside the theatre', 'At the station','Over there, near them'], a: 2,
  why: { en: 'Ethan says: Look, there\'s a store over there.', ar: 'إيثان بيقول: there\'s a store over there.' } }
  ],
  personal: {
@@ -1448,12 +1448,12 @@ window.PREP = {
    "id": "q1",
    "q": "Which word means \"تقدر تقعد في كافيهات برة بالليل.\"?",
    "o": [
-    "You can't go to a show every night.",
-    "You can't see live music at a club.",
-    "You can spend a day at the beach.",
     "You can sit at outdoor cafes at night."
-   ],
-   "a": 3,
+   ,
+    "You can't go to a show every night.",
+    "You can spend a day at the beach.",
+    "You can't see live music at a club."],
+   "a": 0,
    "why": {
     "en": "You can sit at outdoor cafes at night. means تقدر تقعد في كافيهات برة بالليل..",
     "ar": "You can sit at outdoor cafes at night. معناها تقدر تقعد في كافيهات برة بالليل.."
@@ -1463,12 +1463,12 @@ window.PREP = {
    "id": "q2",
    "q": "Which word means \"ما تقدرش تروح عرض كل ليلة.\"?",
    "o": [
-    "You can spend a day at the beach.",
-    "You can't go to a show every night.",
-    "You can sit at outdoor cafes at night.",
     "You can't see live music at a club."
-   ],
-   "a": 1,
+   ,
+    "You can sit at outdoor cafes at night.",
+    "You can spend a day at the beach.",
+    "You can't go to a show every night."],
+   "a": 3,
    "why": {
     "en": "You can't go to a show every night. means ما تقدرش تروح عرض كل ليلة..",
     "ar": "You can't go to a show every night. معناها ما تقدرش تروح عرض كل ليلة.."
@@ -1478,11 +1478,11 @@ window.PREP = {
    "id": "q3",
    "q": "Which word means \"تقدر تقضي يوم على الشاطئ.\"?",
    "o": [
-    "You can't see live music at a club.",
-    "You can spend a day at the beach.",
-    "You can sit at outdoor cafes at night.",
     "You can't go to a show every night."
-   ],
+   ,
+    "You can spend a day at the beach.",
+    "You can't see live music at a club.",
+    "You can sit at outdoor cafes at night."],
    "a": 1,
    "why": {
     "en": "You can spend a day at the beach. means تقدر تقضي يوم على الشاطئ..",
@@ -1493,12 +1493,12 @@ window.PREP = {
    "id": "q4",
    "q": "Which word means \"ما تقدرش تسمع موسيقى حية في كلوب.\"?",
    "o": [
-    "You can spend a day at the beach.",
-    "You can't go to a show every night.",
-    "You can't see live music at a club.",
     "You can sit at outdoor cafes at night."
-   ],
-   "a": 2,
+   ,
+    "You can't see live music at a club.",
+    "You can spend a day at the beach.",
+    "You can't go to a show every night."],
+   "a": 1,
    "why": {
     "en": "You can't see live music at a club. means ما تقدرش تسمع موسيقى حية في كلوب..",
     "ar": "You can't see live music at a club. معناها ما تقدرش تسمع موسيقى حية في كلوب.."
@@ -1540,12 +1540,12 @@ window.PREP = {
   "id": "read1",
   "q": "How many people speak in this conversation?",
   "o": [
-   "2",
-   "3",
    "4",
+   "3",
+   "2",
    "5"
   ],
-  "a": 0,
+  "a": 2,
   "why": {
    "en": "2 people speak: Emma and Khaled.",
    "ar": "2 أشخاص بيتكلموا: Emma و Khaled."
@@ -1564,12 +1564,12 @@ window.PREP = {
    "id": "vq1",
    "q": "Who speaks first?",
    "o": [
-    "Emma",
-    "Khaled",
-    "The teacher",
     "A third person"
-   ],
-   "a": 0,
+   ,
+    "Emma",
+    "The teacher",
+    "Khaled"],
+   "a": 1,
    "why": {
     "en": "Emma speaks first.",
     "ar": "Emma هو أول من يتكلم."
@@ -1579,12 +1579,12 @@ window.PREP = {
    "id": "vq2",
    "q": "How many people speak in the conversation?",
    "o": [
-    "Two",
-    "Three",
     "Four",
     "One"
-   ],
-   "a": 0,
+   ,
+    "Two",
+    "Three"],
+   "a": 2,
    "why": {
     "en": "Two people speak: Emma and Khaled.",
     "ar": "شخصان يتكلمان: Emma وKhaled."
@@ -1649,10 +1649,10 @@ window.RETRIEVAL = {
      "q": "I ___ wear a suit to work. It is the rule.",
      "o": [
       "have to",
-      "has to",
       "having to",
       "am have to"
-     ],
+     ,
+      "has to"],
      "a": 0,
      "why": {
       "en": "I takes have to: I have to wear a suit.",
@@ -1663,12 +1663,12 @@ window.RETRIEVAL = {
      "id": "l2s7-g2",
      "q": "She ___ wear a uniform at her school.",
      "o": [
-      "has to",
-      "have to",
       "haves to",
+      "have to",
+      "has to",
       "is have to"
      ],
-     "a": 0,
+     "a": 2,
      "why": {
       "en": "She takes has to.",
       "ar": "she تأخذ has to."
@@ -1678,12 +1678,12 @@ window.RETRIEVAL = {
      "id": "l2s7-g3",
      "q": "We ___ wear a uniform. We are lucky.",
      "o": [
-      "do not have to",
-      "does not have to",
-      "are not have to",
       "not have to"
-     ],
-     "a": 0,
+     ,
+      "does not have to",
+      "do not have to",
+      "are not have to"],
+     "a": 2,
      "why": {
       "en": "The negative of have to is do not have to, or do not hafta in fast speech.",
       "ar": "نفي have to هو do not have to، أو do not hafta في الكلام السريع."
@@ -1693,12 +1693,12 @@ window.RETRIEVAL = {
      "id": "l2s6-g1",
      "q": "Look! She ___ TV.",
      "o": [
-      "is watching",
+      "is watch"
+     ,
       "watches",
       "watching",
-      "is watch"
-     ],
-     "a": 0,
+      "is watching"],
+     "a": 3,
      "why": {
       "en": "Something happening now: she is watching.",
       "ar": "شيء يحدث الآن: she is watching."
@@ -1717,10 +1717,10 @@ window.RETRIEVAL = {
      "q": "___ time does the concert start?",
      "o": [
       "What",
-      "Which",
       "How",
       "Who"
-     ],
+     ,
+      "Which"],
      "a": 0,
      "why": {
       "en": "We ask What time. ? for the clock time.",
@@ -1731,12 +1731,12 @@ window.RETRIEVAL = {
      "id": "l2s5-g2",
      "q": "The concert starts ___ 7:30.",
      "o": [
-      "at",
-      "in",
       "on",
+      "in",
+      "at",
       "to"
      ],
-     "a": 0,
+     "a": 2,
      "why": {
       "en": "A clock time takes at: at 7:30, at noon, at midnight.",
       "ar": "الساعة تأخذ at: at 7:30، at noon، at midnight."
@@ -1747,8 +1747,8 @@ window.RETRIEVAL = {
      "q": "___ a big supermarket in Parkview.",
      "o": [
       "There's",
-      "There are",
       "It has",
+      "There are",
       "They have"
      ],
      "a": 0,
@@ -1761,12 +1761,12 @@ window.RETRIEVAL = {
      "id": "l2s4-g2",
      "q": "___ two nice outdoor cafes.",
      "o": [
-      "There are",
       "There's",
+      "There are",
       "There is",
       "It is"
      ],
-     "a": 0,
+     "a": 1,
      "why": {
       "en": "Two cafes is plural, so we use There are.",
       "ar": "مقهيان اثنان جمع، فنستخدم There are."
@@ -1784,12 +1784,12 @@ window.RETRIEVAL = {
      "id": "l2s3-g1",
      "q": "___ do you do after class? \"I usually go home.\"",
      "o": [
-      "What",
       "Where",
       "When",
+      "What",
       "Who"
      ],
-     "a": 0,
+     "a": 2,
      "why": {
       "en": "The answer describes an activity, so the question word is What.",
       "ar": "الإجابة تصف نشاطاً، فكلمة السؤال هي What."
@@ -1799,12 +1799,12 @@ window.RETRIEVAL = {
      "id": "l2s3-g2",
      "q": "Which is the softer second question?",
      "o": [
-      "I mean, do you go somewhere nice?",
-      "Where you go?",
       "You go somewhere nice?",
       "Do you go somewhere nice you?"
-     ],
-     "a": 0,
+     ,
+      "I mean, do you go somewhere nice?",
+      "Where you go?"],
+     "a": 2,
      "why": {
       "en": "The second question starts with \"I mean,\" and keeps the question word order.",
       "ar": "السؤال الثاني يبدأ بـ I mean ويحافظ على ترتيب السؤال."
@@ -1814,12 +1814,12 @@ window.RETRIEVAL = {
      "id": "l2s2-v1",
      "q": "Which show tells you what happened in the world today?",
      "o": [
+      "a cartoon",
       "the news",
       "a sitcom",
-      "a cartoon",
       "a game show"
      ],
-     "a": 0,
+     "a": 1,
      "why": {
       "en": "The news reports what happened. A sitcom is a funny story with the same people every week.",
       "ar": "النشرة الإخبارية تنقل ما حدث. أما sitcom فهي قصة كوميدية بنفس الأشخاص كل أسبوع."

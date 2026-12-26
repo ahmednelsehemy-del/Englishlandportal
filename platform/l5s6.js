@@ -105,12 +105,12 @@ window.STUDY = [
     "id": "s1",
     "q": "\"I ___ visit my sister in July.\"",
     "o": [
-     "am going to",
-     "go to",
-     "am go to",
      "going to"
-    ],
-    "a": 0,
+    ,
+     "am go to",
+     "go to",
+     "am going to"],
+    "a": 3,
     "why": {
      "en": "A decided plan takes am going to.",
      "ar": "الخطة المقررة بتاخد am going to."
@@ -120,12 +120,12 @@ window.STUDY = [
     "id": "s2",
     "q": "\"___ you going to pack tonight?\"",
     "o": [
-     "Are",
      "Do",
      "Will",
      "Have"
-    ],
-    "a": 0,
+    ,
+     "Are"],
+    "a": 3,
     "why": {
      "en": "The question puts are before you, and going to stays together.",
      "ar": "السؤال بيحط are قبل you، و going to بتفضل مع بعض."
@@ -135,12 +135,12 @@ window.STUDY = [
     "id": "s3",
     "q": "\"I'm ___ going to take a big bag.\"",
     "o": [
-     "not",
-     "no",
      "don't",
      "haven't"
-    ],
-    "a": 0,
+    ,
+     "no",
+     "not"],
+    "a": 3,
     "why": {
      "en": "The negative puts not after am.",
      "ar": "النفي بيحط not بعد am."
@@ -150,12 +150,12 @@ window.STUDY = [
     "id": "s4",
     "q": "\"She is going to work, so I ___ be alone in the day.\"",
     "o": [
-     "will",
-     "am going",
      "going to",
+     "will",
      "be"
-    ],
-    "a": 0,
+    ,
+     "am going"],
+    "a": 1,
     "why": {
      "en": "A result you decide as you speak takes will.",
      "ar": "النتيجة اللي بتقررها وانت بتتكلم بتاخد will."
@@ -321,10 +321,10 @@ window.PRACTICE = {
    "q": "\"I ___ visit my sister in Turkey.\"",
    "o": [
     "am going to",
-    "go to",
-    "am go to",
     "going to"
-   ],
+   ,
+    "am go to",
+    "go to"],
    "a": 0,
    "why": "A plan already decided takes am going to.",
    "ar": "الخطة المقررة بتاخد am going to.",
@@ -341,12 +341,12 @@ window.PRACTICE = {
    "ctx": "The question",
    "q": "\"___ you going to pack tonight?\"",
    "o": [
-    "Are",
-    "Do",
-    "Will",
     "Have"
-   ],
-   "a": 0,
+   ,
+    "Will",
+    "Do",
+    "Are"],
+   "a": 3,
    "why": "The question puts are before you.",
    "ar": "السؤال بيحط are قبل you.",
    "w": [
@@ -362,12 +362,12 @@ window.PRACTICE = {
    "ctx": "The negative",
    "q": "\"I'm ___ going to take a big bag.\"",
    "o": [
-    "not",
-    "no",
     "don't",
     "haven't"
-   ],
-   "a": 0,
+   ,
+    "not",
+    "no"],
+   "a": 2,
    "why": "The negative puts not after am.",
    "ar": "النفي بيحط not بعد am.",
    "w": [
@@ -383,12 +383,12 @@ window.PRACTICE = {
    "ctx": "The result",
    "q": "\"She is going to work, so I ___ be alone in the day.\"",
    "o": [
-    "will",
-    "am going",
-    "going to",
     "be"
-   ],
-   "a": 0,
+   ,
+    "going to",
+    "am going",
+    "will"],
+   "a": 3,
    "why": "A result decided as you speak takes will.",
    "ar": "النتيجة اللي بتتقرر وانت بتتكلم بتاخد will.",
    "w": [
@@ -405,10 +405,10 @@ window.PRACTICE = {
    "q": "\"I ___ check my passport before I book anything.\"",
    "o": [
     "have to",
-    "has to",
     "having to",
     "am have to"
-   ],
+   ,
+    "has to"],
    "a": 0,
    "why": "I takes have to.",
    "ar": "I بتاخد have to.",
@@ -425,12 +425,12 @@ window.PRACTICE = {
    "ctx": "What you must remember",
    "q": "\"You ___ to print your boarding pass.\"",
    "o": [
-    "need",
     "needs",
     "needing",
+    "need",
     "needed to"
    ],
-   "a": 0,
+   "a": 2,
    "why": "You takes need to.",
    "ar": "you بتاخد need to.",
    "w": [
@@ -447,10 +447,10 @@ window.PRACTICE = {
    "q": "\"I ___ the ticket in March, and I still have it.\"",
    "o": [
     "booked",
-    "book",
-    "am booking",
     "have book"
-   ],
+   ,
+    "book",
+    "am booking"],
    "a": 0,
    "why": "A finished action at a finished time takes the past simple.",
    "ar": "حدث خلص في وقت معروف بياخد الماضي البسيط.",
@@ -469,9 +469,9 @@ window.PRACTICE = {
    "o": [
     "check-in",
     "checking-in",
-    "checked-in",
     "check in"
-   ],
+   ,
+    "checked-in"],
    "a": 0,
    "why": "The desk is the check-in desk, with a hyphen.",
    "ar": "المكتب هو check-in desk، بشرطة.",
@@ -489,8 +489,8 @@ window.PRACTICE = {
    "q": "\"You wait at the ___ until they call your flight.\"",
    "o": [
     "gate",
-    "desk",
     "belt",
+    "desk",
     "counter"
    ],
    "a": 0,
@@ -509,12 +509,12 @@ window.PRACTICE = {
    "ctx": "The bag you keep",
    "q": "\"Your ___ goes under the seat in front of you.\"",
    "o": [
-    "hand luggage",
     "luggage",
     "suitcase",
     "baggage"
-   ],
-   "a": 0,
+   ,
+    "hand luggage"],
+   "a": 3,
    "why": "The small bag with you is hand luggage.",
    "ar": "الشنطة الصغيرة اللي معاك هي hand luggage.",
    "w": [
@@ -531,10 +531,10 @@ window.PRACTICE = {
    "q": "\"We are going for ten days, ___ Thursday.\"",
    "o": [
     "from",
-    "since",
     "until",
     "during"
-   ],
+   ,
+    "since"],
    "a": 0,
    "why": "From marks the start of a period.",
    "ar": "from بتعلم بداية مدة.",
@@ -551,12 +551,12 @@ window.PRACTICE = {
    "ctx": "The lift",
    "q": "\"Do you need a ___ to the airport?\"",
    "o": [
-    "lift",
-    "carry",
     "drive",
+    "lift",
     "travel"
-   ],
-   "a": 0,
+   ,
+    "carry"],
+   "a": 1,
    "why": "A lift is when somebody takes you in their car.",
    "ar": "lift هي إن حد يوصلك بعربيته.",
    "w": [
@@ -572,12 +572,12 @@ window.PRACTICE = {
    "ctx": "The document you travel with",
    "q": "\"Don't forget your ___, or you cannot leave the country.\"",
    "o": [
-    "passport",
+    "luggage"
+   ,
     "ticket",
     "boarding pass",
-    "luggage"
-   ],
-   "a": 0,
+    "passport"],
+   "a": 3,
    "why": "The passport is the document for crossing a border.",
    "ar": "جواز السفر هو المستند لعبور الحدود.",
    "w": [
@@ -593,12 +593,12 @@ window.PRACTICE = {
    "ctx": "What you book",
    "q": "\"I booked the ___ in March, so it was cheaper.\"",
    "o": [
-    "flight",
-    "gate",
     "belt",
     "desk"
-   ],
-   "a": 0,
+   ,
+    "flight",
+    "gate"],
+   "a": 2,
    "why": "You book a flight.",
    "ar": "بتحجز الرحلة.",
    "w": [
@@ -614,12 +614,12 @@ window.PRACTICE = {
    "ctx": "To put things in a bag",
    "q": "\"I have not ___ anything yet, and I leave on Thursday.\"",
    "o": [
-    "packed",
     "booked",
-    "checked",
     "printed"
-   ],
-   "a": 0,
+   ,
+    "checked",
+    "packed"],
+   "a": 3,
    "why": "Packing is putting your things in the bag.",
    "ar": "packing هي تحط حاجتك في الشنطة.",
    "w": [
@@ -635,12 +635,12 @@ window.PRACTICE = {
    "ctx": "The small bag",
    "q": "\"I am taking ___ only, one small bag.\"",
    "o": [
-    "hand luggage",
-    "luggage",
-    "a suitcase",
     "baggage"
-   ],
-   "a": 0,
+   ,
+    "a suitcase",
+    "luggage",
+    "hand luggage"],
+   "a": 3,
    "why": "Hand luggage is the small bag you keep with you.",
    "ar": "hand luggage هي الشنطة الصغيرة اللي معاك.",
    "w": [
@@ -656,12 +656,12 @@ window.PRACTICE = {
    "ctx": "At the desk",
    "q": "\"You ___ in two hours before the flight.\"",
    "o": [
-    "check",
-    "checked",
     "checking",
     "checks"
-   ],
-   "a": 0,
+   ,
+    "check",
+    "checked"],
+   "a": 2,
    "why": "The phrase is check in.",
    "ar": "التعبير هو check in.",
    "w": [
@@ -677,12 +677,12 @@ window.PRACTICE = {
    "ctx": "The paper for the plane",
    "q": "\"Show your ___ at the gate.\"",
    "o": [
-    "boarding pass",
-    "passport",
     "ticket",
     "luggage"
-   ],
-   "a": 0,
+   ,
+    "boarding pass",
+    "passport"],
+   "a": 2,
    "why": "The boarding pass is the paper for the plane.",
    "ar": "البوردننج باس هو الورقة بتاعة الطيارة.",
    "w": [
@@ -698,12 +698,12 @@ window.PRACTICE = {
    "ctx": "Where the bags come out",
    "q": "\"Wait for your bag at the ___ after you land.\"",
    "o": [
-    "baggage belt",
-    "gate",
-    "desk",
     "counter"
-   ],
-   "a": 0,
+   ,
+    "desk",
+    "baggage belt",
+    "gate"],
+   "a": 2,
    "why": "Bags come out on the baggage belt.",
    "ar": "الشنط بتطلع على السير.",
    "w": [
@@ -719,12 +719,12 @@ window.PRACTICE = {
    "ctx": "Where they look in your bag",
    "q": "\"They opened my bag at ___ and took out my water.\"",
    "o": [
-    "security",
-    "the gate",
     "the desk",
     "the belt"
-   ],
-   "a": 0,
+   ,
+    "security",
+    "the gate"],
+   "a": 2,
    "why": "Security is where bags are checked.",
    "ar": "الأمن هو اللي بيتفتش فيه الشنط.",
    "w": [
@@ -740,12 +740,12 @@ window.PRACTICE = {
    "ctx": "A place to stay",
    "q": "\"We booked a ___ near the coast for ten days.\"",
    "o": [
-    "hotel",
     "gate",
-    "flight",
+    "hotel",
     "belt"
-   ],
-   "a": 0,
+   ,
+    "flight"],
+   "a": 1,
    "why": "You stay in a hotel.",
    "ar": "بتقعد في فندق.",
    "w": [
@@ -762,10 +762,10 @@ window.PRACTICE = {
    "q": "\"My sister lives near the ___, so we can swim.\"",
    "o": [
     "coast",
-    "desk",
-    "gate",
     "belt"
-   ],
+   ,
+    "desk",
+    "gate"],
    "a": 0,
    "why": "The coast is the land beside the sea.",
    "ar": "الساحل هو الأرض جنب البحر.",
@@ -782,12 +782,12 @@ window.PRACTICE = {
    "ctx": "Away from home",
    "q": "\"She is ___ for ten days, so the office is quiet.\"",
    "o": [
-    "away",
     "out",
+    "away",
     "off",
     "far"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Away means not at home.",
    "ar": "away معناها مش في البيت.",
    "w": [
@@ -803,12 +803,12 @@ window.PRACTICE = {
    "ctx": "The trip back",
    "q": "\"When you ___ back, tell us everything.\"",
    "o": [
-    "come",
-    "go",
     "get",
+    "go",
+    "come",
     "take"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Come back is to return.",
    "ar": "come back معناها يرجع.",
    "w": [
@@ -1075,12 +1075,12 @@ window.LISTEN = {
    "id": "q1",
    "q": "How many people speak, and what is the relationship between them?",
    "o": [
-    "Four colleagues, in the same staff room",
     "Two friends, in a café",
     "Three students, in a class",
     "A family, at home"
-   ],
-   "a": 0,
+   ,
+    "Four colleagues, in the same staff room"],
+   "a": 3,
    "why": {
     "en": "Rita, Karim, Salma and Hoda are colleagues in the staff room.",
     "ar": "ريتا وكريم وسلمى وهدى زملاء في غرفة المدرسين."
@@ -1090,12 +1090,12 @@ window.LISTEN = {
    "id": "q2",
    "q": "Is Rita ready for the trip?",
    "o": [
-    "No, she has not packed anything",
     "Yes, she is packed",
-    "She is not going",
+    "No, she has not packed anything",
     "She packed last week"
-   ],
-   "a": 0,
+   ,
+    "She is not going"],
+   "a": 1,
    "why": {
     "en": "She says she has not packed anything.",
     "ar": "بتقول إنها لسه محزمتش حاجة."
@@ -1105,12 +1105,12 @@ window.LISTEN = {
    "id": "q3",
    "q": "What does she need to do first, and why?",
    "o": [
-    "Check her passport, because it took three weeks last year",
-    "Book the ticket, because it is cheaper",
-    "Print the boarding pass, because the printer is broken",
     "Pack, because the flight is at four"
-   ],
-   "a": 0,
+   ,
+    "Print the boarding pass, because the printer is broken",
+    "Book the ticket, because it is cheaper",
+    "Check her passport, because it took three weeks last year"],
+   "a": 3,
    "why": {
     "en": "She is going to check her passport first, because it took three weeks last year.",
     "ar": "هتتأكد من الجواز الأول، لأنه خد تلات أسابيع السنة اللي فاتت."
@@ -1122,9 +1122,9 @@ window.LISTEN = {
    "o": [
     "To Turkey, for ten days",
     "To Turkey, for a week",
-    "To the coast, for three days",
     "To the islands, for a month"
-   ],
+   ,
+    "To the coast, for three days"],
    "a": 0,
    "why": {
     "en": "She is going to visit her sister in Turkey, for ten days.",
@@ -1135,12 +1135,12 @@ window.LISTEN = {
    "id": "q5",
    "q": "What is she planning to do there?",
    "o": [
-    "Swim every morning and take a boat to the islands",
-    "Work with her sister",
-    "Stay in the hotel all day",
     "Visit three cities"
-   ],
-   "a": 0,
+   ,
+    "Work with her sister",
+    "Swim every morning and take a boat to the islands",
+    "Stay in the hotel all day"],
+   "a": 2,
    "why": {
     "en": "She is going to swim every morning and take a boat to the islands.",
     "ar": "هتعوم كل صباح وهتاخد مركب للجزر."
@@ -1150,12 +1150,12 @@ window.LISTEN = {
    "id": "q6",
    "q": "How is she getting to the airport at four in the morning?",
    "o": [
-    "Hoda is picking her up at three thirty",
-    "She is taking a taxi",
-    "She is walking",
     "Karim is driving her"
-   ],
-   "a": 0,
+   ,
+    "She is taking a taxi",
+    "Hoda is picking her up at three thirty",
+    "She is walking"],
+   "a": 2,
    "why": {
     "en": "Hoda says she will pick her up at three thirty.",
     "ar": "هدى بتقول هتجي آخدها تلاتة ونص."
@@ -1308,12 +1308,12 @@ window.READING = {
    "id": "r2",
    "q": "How long did the sister go to Turkey for, and with what?",
    "o": [
-    "Ten days with one small bag",
+    "Three days with hand luggage"
+   ,
     "A week with two bags",
     "Ten days with a big suitcase",
-    "Three days with hand luggage"
-   ],
-   "a": 0,
+    "Ten days with one small bag"],
+   "a": 3,
    "why": {
     "en": "Ten days, one small bag, and she came back with presents inside it.",
     "ar": "عشرة أيام، شنطة صغيرة واحدة، ورجعت وفيها هدايا."
@@ -1323,12 +1323,12 @@ window.READING = {
    "id": "r3",
    "q": "What does the writer do the night before a flight?",
    "o": [
-    "He gets up at two and packs again",
-    "He sleeps early",
     "He books the ticket",
+    "He gets up at two and packs again",
     "He calls the airline"
-   ],
-   "a": 0,
+   ,
+    "He sleeps early"],
+   "a": 1,
    "why": {
     "en": "He could not sleep, so he got up at two and packed again.",
     "ar": "مقدرش ينام، فقام الساعة اتنين وحزم تاني."
@@ -1338,12 +1338,12 @@ window.READING = {
    "id": "r4",
    "q": "What did security take out of his bag?",
    "o": [
-    "A bottle of water",
     "A pair of scissors",
+    "A bottle of water",
     "A phone charger",
     "A present"
    ],
-   "a": 0,
+   "a": 1,
    "why": {
     "en": "They took out a bottle of water he had forgotten.",
     "ar": "شالوا أزازة مية كان نسيها."
@@ -1354,10 +1354,10 @@ window.READING = {
    "q": "What are the three things the sister says you have to do?",
    "o": [
     "Check the passport, print the plane paper, tell somebody where you are going",
-    "Pack, book, and pay",
-    "Print, call, and pack",
     "Check the bag, the water, and the list"
-   ],
+   ,
+    "Pack, book, and pay",
+    "Print, call, and pack"],
    "a": 0,
    "why": {
     "en": "Those are the three she names.",
@@ -1368,12 +1368,12 @@ window.READING = {
    "id": "r6",
    "q": "Does the writer follow her advice?",
    "o": [
-    "He agrees with her, and still takes the list",
     "He does not agree with her",
-    "He never packs a list",
+    "He agrees with her, and still takes the list",
     "He stopped travelling"
-   ],
-   "a": 0,
+   ,
+    "He never packs a list"],
+   "a": 1,
    "why": {
     "en": "He says she is right, and he still takes the list.",
     "ar": "بيقول إنها صح، وبرضه بياخد اللستة."
@@ -1453,12 +1453,12 @@ window.RETRIEVAL = {
      "id": "d1a",
      "q": "\"She ___ to work by bus every day.\"",
      "o": [
-      "goes",
-      "go",
       "going",
+      "go",
       "is go"
-     ],
-     "a": 0,
+     ,
+      "goes"],
+     "a": 3,
      "why": {
       "en": "She is third person, so the present simple verb takes -es.",
       "ar": "she شخص تالت، فالفعل بياخد es."
@@ -1468,12 +1468,12 @@ window.RETRIEVAL = {
      "id": "d1b",
      "q": "\"I ___ my homework before dinner, and my brother never does his.\"",
      "o": [
-      "always do",
+      "always doing"
+     ,
       "do always",
       "am always do",
-      "always doing"
-     ],
-     "a": 0,
+      "always do"],
+     "a": 3,
      "why": {
       "en": "A frequency adverb goes before the main verb.",
       "ar": "ظرف التكرار بيجي قبل الفعل الأساسي."
@@ -1484,10 +1484,10 @@ window.RETRIEVAL = {
      "q": "\"We ___ visit my grandmother next Friday; my mother has the tickets.\"",
      "o": [
       "are going to",
-      "go to",
-      "going",
       "will to"
-     ],
+     ,
+      "going",
+      "go to"],
      "a": 0,
      "why": {
       "en": "A plan already decided takes be going to.",
@@ -1498,12 +1498,12 @@ window.RETRIEVAL = {
      "id": "d1d",
      "q": "\"He can ___ very fast, but he can't swim.\"",
      "o": [
-      "run",
-      "runs",
       "running",
+      "runs",
+      "run",
       "to run"
      ],
-     "a": 0,
+     "a": 2,
      "why": {
       "en": "After can the verb stays in its base form.",
       "ar": "بعد can الفعل بيفضل في شكله الأساسي."
@@ -1518,10 +1518,10 @@ window.RETRIEVAL = {
      "q": "\"Right now she ___ dinner, so she can't answer the phone.\"",
      "o": [
       "is cooking",
-      "cooks",
-      "cook",
       "cooking"
-     ],
+     ,
+      "cooks",
+      "cook"],
      "a": 0,
      "why": {
       "en": "Right now needs the present continuous.",
@@ -1532,12 +1532,12 @@ window.RETRIEVAL = {
      "id": "d3b",
      "q": "\"How ___ do you go to the club?\" \"Twice a week.\"",
      "o": [
-      "often",
+      "long"
+     ,
       "many",
       "much",
-      "long"
-     ],
-     "a": 0,
+      "often"],
+     "a": 3,
      "why": {
       "en": "How often asks about frequency.",
       "ar": "how often بتسأل عن التكرار."
@@ -1548,10 +1548,10 @@ window.RETRIEVAL = {
      "q": "\"My brother is a good driver: he drives very ___.\"",
      "o": [
       "carefully",
-      "careful",
-      "carefulness",
       "care"
-     ],
+     ,
+      "carefulness",
+      "careful"],
      "a": 0,
      "why": {
       "en": "A verb is described by an adverb.",
@@ -1562,12 +1562,12 @@ window.RETRIEVAL = {
      "id": "d3d",
      "q": "\"There ___ some milk in the fridge, but there aren't any eggs.\"",
      "o": [
-      "is",
-      "are",
-      "be",
       "been"
-     ],
-     "a": 0,
+     ,
+      "be",
+      "are",
+      "is"],
+     "a": 3,
      "why": {
       "en": "Milk is uncountable, so it takes there is.",
       "ar": "milk غير معدود، فبياخد there is."
@@ -1581,12 +1581,12 @@ window.RETRIEVAL = {
      "id": "d6a",
      "q": "\"She is the ___ student in the class: she always finishes first.\"",
      "o": [
-      "fastest",
       "faster",
       "fast",
       "most fast"
-     ],
-     "a": 0,
+     ,
+      "fastest"],
+     "a": 3,
      "why": {
       "en": "One person against the whole class takes the superlative.",
       "ar": "شخص واحد مقابل الفصل كله بياخد التفضيل."
@@ -1596,12 +1596,12 @@ window.RETRIEVAL = {
      "id": "d6b",
      "q": "\"I have lived in this street ___ 2019.\"",
      "o": [
-      "since",
-      "for",
-      "from",
       "during"
-     ],
-     "a": 0,
+     ,
+      "since",
+      "from",
+      "for"],
+     "a": 1,
      "why": {
       "en": "Since goes with the point the time started.",
       "ar": "since بتيجي مع نقطة بداية الوقت."
@@ -1626,12 +1626,12 @@ window.RETRIEVAL = {
      "id": "d6d",
      "q": "\"He told me he ___ tired, and then he went home.\"",
      "o": [
-      "was",
       "is",
-      "were",
+      "was",
       "be"
-     ],
-     "a": 0,
+     ,
+      "were"],
+     "a": 1,
      "why": {
       "en": "After told, the past is reported in the past.",
       "ar": "بعد told الماضي بيتبلغ بالماضي."
@@ -1653,12 +1653,12 @@ window.RETRIEVAL = {
     "id": "rr1",
     "q": "Where did Samir and Hoda grow up?",
     "o": [
-     "In the same flat",
-     "In different towns",
-     "In Cairo",
      "With their grandmother"
-    ],
-    "a": 0,
+    ,
+     "In Cairo",
+     "In different towns",
+     "In the same flat"],
+    "a": 3,
     "why": {
      "en": "The text says they grew up in the same flat.",
      "ar": "النص بيقول إنهم كبروا في نفس الشقة."
@@ -1668,12 +1668,12 @@ window.RETRIEVAL = {
     "id": "rr2",
     "q": "Why do they remember the school differently?",
     "o": [
-     "He remembers the strict teachers, she remembers the kind ones",
-     "They went to different schools",
-     "She was younger than him",
      "He left the school early"
-    ],
-    "a": 0,
+    ,
+     "She was younger than him",
+     "He remembers the strict teachers, she remembers the kind ones",
+     "They went to different schools"],
+    "a": 2,
     "why": {
      "en": "Samir remembers the strict teachers; Hoda says he only remembers the ones who shouted.",
      "ar": "سمير فاكر المدرسين الصارمين؛ هدى بتقول إنه فاكر بس اللي كانوا بيزعقوا."
@@ -1799,12 +1799,12 @@ window.PREP = {
    "id": "p1",
    "q": "\"She ___ to school by bus every day.\"",
    "o": [
-    "goes",
     "is going",
     "go",
     "going"
-   ],
-   "a": 0,
+   ,
+    "goes"],
+   "a": 3,
    "why": {
     "en": "Every day is a habit, so the present simple, and she takes -es.",
     "ar": "كل يوم عادة، فالمضارع البسيط، و she بتاخد es."
@@ -1814,12 +1814,12 @@ window.PREP = {
    "id": "p2",
    "q": "\"I ___ late this week, so I eat at my desk.\"",
    "o": [
-    "am working",
     "work",
-    "works",
+    "am working",
     "worked"
-   ],
-   "a": 0,
+   ,
+    "works"],
+   "a": 1,
    "why": {
     "en": "This week is temporary, so the present continuous.",
     "ar": "الأسبوع ده مؤقت، فالمضارع المستمر."
@@ -1829,12 +1829,12 @@ window.PREP = {
    "id": "p3",
    "q": "\"I ___ the way, so I do not need a map.\"",
    "o": [
-    "know",
-    "am knowing",
     "knows",
     "knowing"
-   ],
-   "a": 0,
+   ,
+    "know",
+    "am knowing"],
+   "a": 2,
    "why": {
     "en": "Know does not take the continuous.",
     "ar": "know مش بتاخد المستمر."
@@ -1844,12 +1844,12 @@ window.PREP = {
    "id": "p4",
    "q": "\"He ___ dinner at the moment.\"",
    "o": [
-    "is cooking",
-    "cooks",
     "cook",
     "cooked"
-   ],
-   "a": 0,
+   ,
+    "cooks",
+    "is cooking"],
+   "a": 3,
    "why": {
     "en": "At the moment is now, so the present continuous.",
     "ar": "at the moment معناها دلوقتي، فالمضارع المستمر."
@@ -1859,12 +1859,12 @@ window.PREP = {
    "id": "p5",
    "q": "\"I ___ eat with the others, but not this week.\"",
    "o": [
-    "usually",
     "am usually",
-    "usual",
+    "usually",
     "used"
-   ],
-   "a": 0,
+   ,
+    "usual"],
+   "a": 1,
    "why": {
     "en": "Usually is the frequency adverb, and it goes before the verb.",
     "ar": "usually ظرف تكرار، وبيجي قبل الفعل."
@@ -1912,12 +1912,12 @@ window.PREP = {
  "readQ": {
   "q": "When does Salma usually go to the class, and when is she going this week?",
   "o": [
-   "Every Tuesday, and this week on Thursday",
    "Every Thursday, and this week on Tuesday",
-   "Every day, and this week never",
+   "Every Tuesday, and this week on Thursday",
    "On Thursday, and this week on Tuesday"
-  ],
-  "a": 0,
+  ,
+   "Every day, and this week never"],
+  "a": 1,
   "why": {
    "en": "She goes every Tuesday, and this week she is going on Thursday because Tuesday is a holiday.",
    "ar": "بتروح كل تلات، والأسبوع ده هتروح الخميس لأن التلات أجازة."
@@ -1960,12 +1960,12 @@ window.PREP = {
    "id": "v1",
    "q": "Which tense is for what always happens?",
    "o": [
-    "The present simple",
-    "The present continuous",
-    "The past simple",
     "The future"
-   ],
-   "a": 0,
+   ,
+    "The past simple",
+    "The present simple",
+    "The present continuous"],
+   "a": 2,
    "why": {
     "en": "The video says the present simple is for what is always true or always happens.",
     "ar": "الفيديو بيقول إن البسيط للحاجة اللي دايماً بتحصل."
@@ -1975,12 +1975,12 @@ window.PREP = {
    "id": "v2",
    "q": "Which verbs does the video say never take the continuous?",
    "o": [
-    "Know, want, like",
     "Go, work, eat",
     "Swim, pack, book",
     "Come, see, tell"
-   ],
-   "a": 0,
+   ,
+    "Know, want, like"],
+   "a": 3,
    "why": {
     "en": "It names know, want and like.",
     "ar": "بيسمي know و want و like."
@@ -1990,12 +1990,12 @@ window.PREP = {
    "id": "v3",
    "q": "Which time words go with the continuous?",
    "o": [
-    "Now, at the moment, this week",
-    "Every day, usually, never",
-    "Yesterday, last week",
     "Tomorrow, next year"
-   ],
-   "a": 0,
+   ,
+    "Every day, usually, never",
+    "Now, at the moment, this week",
+    "Yesterday, last week"],
+   "a": 2,
    "why": {
     "en": "Now, at the moment and this week go with the continuous.",
     "ar": "now و at the moment و this week مع المستمر."
@@ -2005,12 +2005,12 @@ window.PREP = {
    "id": "v4",
    "q": "What does the video ask you to bring?",
    "o": [
-    "Three sentences about your week, one in each tense",
-    "A list of ten verbs",
     "A photograph",
     "A recorded voice note"
-   ],
-   "a": 0,
+   ,
+    "Three sentences about your week, one in each tense",
+    "A list of ten verbs"],
+   "a": 2,
    "why": {
     "en": "It asks for three sentences and one with a verb that never takes the continuous.",
     "ar": "بيطلب تلات جمل وواحدة بفعل مش بياخد المستمر."
