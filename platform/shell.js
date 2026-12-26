@@ -306,7 +306,7 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '20261226e';
+  const BUILD = '20261226f';
   const injected = {};
   const inject = (src) => {
     if (injected[src]) return injected[src];
@@ -1146,7 +1146,10 @@
   };
   const exNames = (lvl) => {
     const out = [];
-    if (exTrack() === 'prep') out.push('exam-eb' + lvl + '.js');
+    /* A prep-track paper of its own is only reachable from the platform test account until Ahmed has
+       read it. A real child falls through to the shared older-student paper, or to no chip at all
+       where that file does not exist. Removing this one condition puts the paper back for everyone. */
+    if (exTrack() === 'prep' && SH.freePass && SH.freePass()) out.push('exam-eb' + lvl + '.js');
     out.push('exam-l' + lvl + '.js');
     return out;
   };
