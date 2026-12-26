@@ -675,46 +675,46 @@ window.PREP = {
  "next": "exam",
  "vocab": [
   {
-   "en": "do a job-share",
-   "ar": "تقاسم الوظيفة بين شخصين",
+   "en": "classroom",
+   "ar": "الفصل",
    "pct": 100,
-   "ex": "",
-   "src": "next"
+   "ex": "This is our new classroom.",
+   "src": "session"
   },
   {
-   "en": "one of the perks",
-   "ar": "من مميزات الشغل",
+   "en": "board",
+   "ar": "السبورة",
+   "pct": 95,
+   "ex": "That is our new board.",
+   "src": "session"
+  },
+  {
+   "en": "peg",
+   "ar": "العلاقة (نعلّق عليها الشنطة)",
    "pct": 90,
-   "ex": "",
-   "src": "next"
+   "ex": "Those are your new pegs.",
+   "src": "session"
   },
   {
-   "en": "nine-to-five",
-   "ar": "شغل من 9 لـ 5",
-   "pct": 80,
-   "ex": "",
-   "src": "next"
+   "en": "cupboard",
+   "ar": "الدولاب",
+   "pct": 85,
+   "ex": "Drawers and a cupboard for you and for me.",
+   "src": "session"
   },
   {
-   "en": "self-employed",
-   "ar": "شغال لنفسك",
+   "en": "pencil case",
+   "ar": "المقلمة",
+   "pct": 75,
+   "ex": "This is my new pencil case.",
+   "src": "session"
+  },
+  {
+   "en": "upstairs",
+   "ar": "الدور العلوي",
    "pct": 70,
-   "ex": "",
-   "src": "next"
-  },
-  {
-   "en": "stuck in a rut",
-   "ar": "واقف مكانك من غير تغيير",
-   "pct": 60,
-   "ex": "",
-   "src": "next"
-  },
-  {
-   "en": "a dead-end job",
-   "ar": "شغل ملهوش مستقبل",
-   "pct": 50,
-   "ex": "",
-   "src": "next"
+   "ex": "My classroom is upstairs.",
+   "src": "session"
   }
  ],
  "errorNote": {
@@ -724,87 +724,62 @@ window.PREP = {
  "quiz": [
   {
    "id": "q1",
-   "q": "Which word means \"تقاسم الوظيفة بين شخصين\"?",
-   "o": [
-    "one of the perks",
-    "self-employed",
-    "nine-to-five",
-    "do a job-share"
-   ],
-   "a": 3,
+   "q": "Which word is the room where the class sits?",
+   "o": ["classroom", "cupboard", "peg", "board"],
+   "a": 0,
    "why": {
-    "en": "do a job-share means تقاسم الوظيفة بين شخصين.",
-    "ar": "do a job-share معناها تقاسم الوظيفة بين شخصين."
+    "en": "The class sits in the classroom. The other three are things inside it.",
+    "ar": "الحصة بتقعد في الفصل. التلاتة التانيين حاجات جوّه الفصل."
    }
   },
   {
    "id": "q2",
-   "q": "Which word means \"من مميزات الشغل\"?",
-   "o": [
-    "nine-to-five",
-    "one of the perks",
-    "do a job-share",
-    "self-employed"
-   ],
-   "a": 1,
+   "q": "Which word is the thing you hang your coat on?",
+   "o": ["peg", "board", "door", "window"],
+   "a": 0,
    "why": {
-    "en": "one of the perks means من مميزات الشغل.",
-    "ar": "one of the perks معناها من مميزات الشغل."
+    "en": "A peg is for hanging things on. The story says \"Those are your new pegs.\"",
+    "ar": "العلاقة بنعلّق عليها الحاجات. القصة بتقول \"Those are your new pegs.\""
    }
   },
   {
    "id": "q3",
-   "q": "Which word means \"شغل من 9 لـ 5\"?",
-   "o": [
-    "self-employed",
-    "nine-to-five",
-    "do a job-share",
-    "one of the perks"
-   ],
-   "a": 1,
+   "q": "Your classroom is on the floor above. Which word says that?",
+   "o": ["upstairs", "downstairs", "cupboard", "classroom"],
+   "a": 0,
    "why": {
-    "en": "nine-to-five means شغل من 9 لـ 5.",
-    "ar": "nine-to-five معناها شغل من 9 لـ 5."
+    "en": "Upstairs means on the floor above.",
+    "ar": "upstairs معناها في الدور اللي فوق."
    }
   },
   {
    "id": "q4",
-   "q": "Which word means \"شغال لنفسك\"?",
-   "o": [
-    "nine-to-five",
-    "one of the perks",
-    "self-employed",
-    "do a job-share"
-   ],
-   "a": 2,
+   "q": "Which word is the big thing that keeps books in the classroom?",
+   "o": ["cupboard", "pencil case", "poster", "chair"],
+   "a": 0,
    "why": {
-    "en": "self-employed means شغال لنفسك.",
-    "ar": "self-employed معناها شغال لنفسك."
+    "en": "A cupboard keeps books and things. The song says \"Drawers and a cupboard for you and for me.\"",
+    "ar": "الدولاب بيحفظ الكتب والحاجات. الأغنية بتقول \"Drawers and a cupboard for you and for me.\""
    }
   }
  ],
  "pass": 0.75,
  "readingTitle": {
-  "en": "A new conversation with the words for the exam",
-  "ar": "محادثة جديدة بكلمات الامتحان"
+  "en": "A new conversation with the words you learned",
+  "ar": "محادثة جديدة بكلمات الجلسة"
  },
  "marks": [
-  "do a job-share",
-  "one of the perks",
-  "nine-to-five",
-  "self-employed",
-  "stuck in a rut",
-  "a dead-end job"
+  "classroom",
+  "board",
+  "peg",
+  "cupboard",
+  "pencil case",
+  "upstairs"
  ],
  "readQ": {
   "id": "read1",
   "q": "How many people speak in this conversation?",
-  "o": [
-   "2",
-   "3",
-   "4",
-   "5"
-  ],
+  "o": ["2", "3", "4", "5"],
   "a": 0,
   "why": {
    "en": "2 people speak: Teacher and Nour.",
@@ -814,26 +789,26 @@ window.PREP = {
  "dialogue": [
   {
    "who": "Teacher",
-   "text": "Do a job-share with me this term.",
-   "ar": "خد شغل بالمشاركة معايا الترم ده.",
+   "text": "Look at our new classroom.",
+   "ar": "انظروا إلى فصلنا الجديد.",
    "audio": "prep-fu4s3-s01.mp3"
   },
   {
    "who": "Nour",
-   "text": "One of the perks is a shorter day.",
-   "ar": "من مميزاتها يوم أقصر.",
+   "text": "I like the big board.",
+   "ar": "أنا أحب السبورة الكبيرة.",
    "audio": "prep-fu4s3-s02.mp3"
   },
   {
    "who": "Teacher",
-   "text": "I am self-employed, not nine-to-five.",
-   "ar": "أنا بشتغل لحسابي مش من 9 لـ5.",
+   "text": "Your peg is near the door.",
+   "ar": "علاقتك قريبة من الباب.",
    "audio": "prep-fu4s3-s03.mp3"
   },
   {
    "who": "Nour",
-   "text": "I am stuck in a rut, not in a dead-end job.",
-   "ar": "أنا واقف في مكاني، بس مش شغل مسدود.",
+   "text": "My pencil case is in my bag.",
+   "ar": "مقلمتي في شنطتي.",
    "audio": "prep-fu4s3-s04.mp3"
   }
  ],
@@ -842,65 +817,11 @@ window.PREP = {
   "ar": "قبل الامتحان"
  },
  "task": {
-  "en": "Write one sentence with each new word and bring them to the class.",
-  "ar": "اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."
+  "en": "Say each new word out loud, then write one sentence with it and bring it to the class.",
+  "ar": "قول كل كلمة جديدة بصوت عالي، واكتب جملة واحدة بكل كلمة وهاتها معاك للحصة."
  },
- "videoQs": [
-  {
-   "id": "vq1",
-   "q": "Who speaks first?",
-   "o": [
-    "Teacher",
-    "Nour",
-    "The teacher",
-    "A third person"
-   ],
-   "a": 0,
-   "why": {
-    "en": "Teacher speaks first.",
-    "ar": "Teacher هو أول من يتكلم."
-   }
-  },
-  {
-   "id": "vq2",
-   "q": "How many people speak in the conversation?",
-   "o": [
-    "Two",
-    "Three",
-    "Four",
-    "One"
-   ],
-   "a": 0,
-   "why": {
-    "en": "Two people speak: Teacher and Nour.",
-    "ar": "شخصان يتكلمان: Teacher وNour."
-   }
-  }
- ],
  "dialoguePending": false,
- "wordsAudio": true,
- "video": {
-  "title": {
-   "en": "Before the exam",
-   "ar": "قبل الامتحان"
-  },
-  "file": "fu4s3-prep-v2.mp4",
-  "minutes": 1,
-  "covers": [
-   {
-    "en": "The words you have just learned",
-    "ar": "كلمات الجلسة التي أنهيتها"
-   },
-   {
-    "en": "A new conversation, written for this part",
-    "ar": "محادثة جديدة كتبت لهذا الجزء"
-   },
-   {
-    "en": "A quick check and a reading question",
-    "ar": "سؤال سريع وسؤال قراءة"
-   }
-  ]
- }
+ "wordsAudio": true
 };
 
 /* ---------- THE STORY: the part ----------
