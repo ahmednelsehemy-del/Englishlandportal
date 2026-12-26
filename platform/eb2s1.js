@@ -52,10 +52,10 @@ window.STUDY = [
  ] },
 
  { id: 'family', type: 'class', src: 'session',
- title: { en: 'Talk about your family', ar: 'اتكلم عن عيلتك' },
- lead: { en: 'This session gives a model: "I have a small family. My family consists of three members: my parents and my brother. My father is Nazih. He is 58 years old." Now say the same about your own family, with the real names and ages.', ar: 'الجلسة بيدي نموذج: عيلتي صغيرة، وبتتكون من تلات أفراد: أبوي وأمي وأخويا. أبوي اسمه نزيه وعمره 58 سنة. دلوقتي قول نفس الحاجة عن عيلتك بأسماء وأعمار حقيقية.' },
- ask: ['How many people are in your family?', 'What is your father\'s name? How old is he?', 'Do you have brothers or sisters?', 'What does your mother do?'],
- tell: ['Tell the class about your family in four sentences.', 'Whose family is the biggest in the class?'] },
+ title: { en: 'Talk about the family in the model', ar: 'اتكلم عن العيلة اللي في النموذج' },
+ lead: { en: 'This session gives a model: "I have a small family. My family consists of three members: my parents and my brother. My father is Nazih. He is 58 years old." Answer the questions about that family, the one in the model.', ar: 'الجلسة بيدي نموذج: عيلتي صغيرة، وبتتكون من تلات أفراد: أبوي وأمي وأخويا. أبوي اسمه نزيه وعمره 58 سنة. جاوب الأسئلة عن العيلة اللي في النموذج دي.' },
+ ask: ['How many people are in the family?', 'What is the father\'s name? How old is he?', 'Who are the three members of the family?', 'Is the family big or small?'],
+ tell: ['Say the model family again in four sentences.', 'Add one sentence about the brother, with his.'] },
 
  { id: 'pics1', type: 'pics', src: 'session',
  title: { en: 'Classroom language', ar: 'لغة الفصل' },
