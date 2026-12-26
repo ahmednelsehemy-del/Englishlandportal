@@ -56,7 +56,19 @@ window.STUDY = [
 ];
 
 /* ---------- 2. PRACTICE BANK ---------- */
-const mc = (id, ctx, q, o, a, why, ar) => ({ id, kind: 'mc', ctx, q, o, a, why, ar });
+/* the correct answer must not always be the first option: every item is mixed from its own id,
+   so the same id always gives the same order and the answer index moves with its option. */
+const mix = (id, o, a) => {
+  let h = 2166136261;
+  const k = String(id);
+  for (let i = 0; i < k.length; i++) { h ^= k.charCodeAt(i); h = Math.imul(h, 16777619); }
+  let s = h >>> 0 || 1;
+  const rnd = () => { s ^= s << 13; s ^= s >>> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; };
+  const p = o.map((_, i) => i);
+  for (let i = p.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); const t = p[i]; p[i] = p[j]; p[j] = t; }
+  return { o: p.map((i) => o[i]), a: p.indexOf(a) };
+};
+const mc = (id, ctx, q, o, a, why, ar) => { const m = mix(id, o, a); return ({ id, kind: 'mc', ctx, q, o: m.o, a: m.a, why, ar }); };
 const fl = (id, ctx, q, acc, why, ar) => ({ id, kind: 'fill', ctx, q, acc, why, ar });
 window.PRACTICE = {
  gIntro: { en: 'Grammar questions', ar: 'أسئلة القواعد' },
@@ -303,11 +315,11 @@ window.LISTEN = {
     "ar": "كم شخصاً يتحدث؟"
    },
    "o": [
-    "Two people",
     "Three people",
     "One person"
-   ],
-   "a": 0,
+   ,
+    "Two people"],
+   "a": 2,
    "why": {
     "en": "Two people speak: Stan and Gabby.",
     "ar": "شخصان يتحدثان: ستان وجابي."
@@ -325,8 +337,8 @@ window.LISTEN = {
    "id": "q7",
    "item": "relationship",
    "q": {"en": "What is the relationship between the two people?", "ar": "إيه علاقة الشخصين ببعض؟"},
-   "o": ["An interviewer and a student", "Two colleagues", "A teacher and a student"],
-   "a": 0,
+   "o": [ "Two colleagues", "A teacher and a student","An interviewer and a student"],
+   "a": 2,
    "why": {"en": "One asks the questions about life after class and the other answers them: an interviewer and a student.", "ar": "واحد بيسأل عن الحياة بعد الحصة والتاني بيجاوب: مذيع وطالبة."}
   },
   {
@@ -337,11 +349,11 @@ window.LISTEN = {
     "ar": "ماذا تفعل جابي عادة بعد الحصة؟"
    },
    "o": [
-    "She goes straight home",
-    "She goes to the gym",
     "She goes shopping"
-   ],
-   "a": 0,
+   ,
+    "She goes to the gym",
+    "She goes straight home"],
+   "a": 2,
    "why": {
     "en": "She says \"Well, usually\", answering \"Do you go straight home?\".",
     "ar": "تقول Well, usually رداً على Do you go straight home?"
@@ -355,11 +367,11 @@ window.LISTEN = {
     "ar": "وماذا تفعل أحياناً؟"
    },
    "o": [
-    "She meets a friend for dinner",
-    "She meets her teacher",
     "She goes to the cinema"
-   ],
-   "a": 0,
+   ,
+    "She meets her teacher",
+    "She meets a friend for dinner"],
+   "a": 2,
    "why": {
     "en": "\"Sometimes I meet a friend for dinner.\"",
     "ar": "تقول Sometimes I meet a friend for dinner."
@@ -391,11 +403,11 @@ window.LISTEN = {
     "ar": "أين يعمل ستان، وماذا يعمل؟"
    },
    "o": [
-    "At Fabio's, as a server",
-    "At a school, as a teacher",
     "At a gym, as a trainer"
-   ],
-   "a": 0,
+   ,
+    "At Fabio's, as a server",
+    "At a school, as a teacher"],
+   "a": 1,
    "why": {
     "en": "\"Well, actually, I work there. I'm a server.\"",
     "ar": "يقول Well, actually, I work there. I'm a server."
@@ -416,17 +428,17 @@ window.READING = {
  'The three friends meet once a month. Nadia asks the questions, because she is not too direct: "Do you have a job in the evening? I mean, do you work late?" Karim laughs. "I work every evening," he says. "I am a server."'
  ],
  qs: [
- { id: 'r1', q: 'Why does Nadia usually go straight home?', o: ['She studies in the evening.', 'She has no friends near work.', 'She works at night.', 'She does not like restaurants.'], a: 0,
+ { id: 'r1', q: 'Why does Nadia usually go straight home?', o: [ 'She does not like restaurants.','She studies in the evening.', 'She works at night.', 'She has no friends near work.'], a: 1,
  why: { en: 'The text says she goes straight home because she studies in the evening.', ar: 'النص يقول إنها تعود مباشرة لأنها تدرس في المساء.' } },
- { id: 'r2', q: 'When does Nadia meet a friend for dinner?', o: ['On Thursday', 'Every evening', 'On Sunday', 'On Saturday'], a: 0,
+ { id: 'r2', q: 'When does Nadia meet a friend for dinner?', o: [ 'On Saturday', 'On Sunday', 'Every evening','On Thursday'], a: 3,
  why: { en: 'She meets a friend only on Thursday, when the class is late.', ar: 'تقابل صديقاً يوم الخميس فقط، حين تتأخر الحصة.' } },
- { id: 'r3', q: 'What does Karim do before work?', o: ['He goes to the gym.', 'He goes shopping.', 'He studies.', 'He calls his sister.'], a: 0,
+ { id: 'r3', q: 'What does Karim do before work?', o: [ 'He studies.', 'He goes shopping.','He goes to the gym.', 'He calls his sister.'], a: 2,
  why: { en: 'He starts at five, so he goes to the gym in the morning before work.', ar: 'يبدأ الخامسة، فيذهب إلى الجيم صباحاً قبل العمل.' } },
- { id: 'r4', q: 'How often does Samir take the subway?', o: ['Twice a week', 'Every day', 'Never', 'Once a month'], a: 0,
+ { id: 'r4', q: 'How often does Samir take the subway?', o: [ 'Never', 'Every day', 'Once a month','Twice a week'], a: 3,
  why: { en: 'He takes the subway only twice a week, when he goes to the office.', ar: 'يأخذ المترو مرتين في الأسبوع فقط، حين يذهب إلى المكتب.' } },
- { id: 'r5', q: 'Why does Nadia ask the questions?', o: ['Because she is not too direct.', 'Because she is a teacher.', 'Because Karim asks her to.', 'Because Samir is quiet.'], a: 0,
+ { id: 'r5', q: 'Why does Nadia ask the questions?', o: [ 'Because Samir is quiet.', 'Because she is a teacher.', 'Because Karim asks her to.','Because she is not too direct.'], a: 3,
  why: { en: 'The text says she asks the questions because she is not too direct.', ar: 'النص يقول إنها تسأل لأنها ليست مباشرة جداً.' } },
- { id: 'r6', q: 'What do the three friends do once a month?', o: ['They meet.', 'They go shopping.', 'They study together.', 'They go to the gym.'], a: 0,
+ { id: 'r6', q: 'What do the three friends do once a month?', o: ['They meet.', 'They go shopping.', 'They go to the gym.', 'They study together.'], a: 0,
  why: { en: 'The last paragraph says the three friends meet once a month.', ar: 'الفقرة الأخيرة تقول إن الأصدقاء الثلاثة يلتقون مرة كل شهر.' } }
  ],
  personal: {
@@ -553,11 +565,11 @@ window.PREP = {
    "q": "Which word means \"أعني، …\"?",
    "o": [
     "for a living",
-    "straight home",
     "hang out with",
     "I mean, …"
-   ],
-   "a": 3,
+   ,
+    "straight home"],
+   "a": 2,
    "why": {
     "en": "I mean, … means أعني، ….",
     "ar": "I mean, … معناها أعني، …."
@@ -568,11 +580,11 @@ window.PREP = {
    "q": "Which word means \"لكسب العيش\"?",
    "o": [
     "hang out with",
-    "for a living",
     "I mean, …",
     "straight home"
-   ],
-   "a": 1,
+   ,
+    "for a living"],
+   "a": 3,
    "why": {
     "en": "for a living means لكسب العيش.",
     "ar": "for a living معناها لكسب العيش."
@@ -582,11 +594,11 @@ window.PREP = {
    "id": "q3",
    "q": "Which word means \"يتسكع مع\"?",
    "o": [
-    "straight home",
+    "for a living"
+   ,
     "hang out with",
     "I mean, …",
-    "for a living"
-   ],
+    "straight home"],
    "a": 1,
    "why": {
     "en": "hang out with means يتسكع مع.",
@@ -597,12 +609,12 @@ window.PREP = {
    "id": "q4",
    "q": "Which word means \"مباشرة إلى البيت\"?",
    "o": [
-    "hang out with",
-    "for a living",
     "straight home",
+    "for a living",
     "I mean, …"
-   ],
-   "a": 2,
+   ,
+    "hang out with"],
+   "a": 0,
    "why": {
     "en": "straight home means مباشرة إلى البيت.",
     "ar": "straight home معناها مباشرة إلى البيت."
@@ -652,10 +664,10 @@ window.PREP = {
   "q": "How many people speak in this conversation?",
   "o": [
    "2",
-   "3",
    "4",
    "5"
-  ],
+  ,
+   "3"],
   "a": 0,
   "why": {
    "en": "2 people speak: Bassem and Laila.",
@@ -667,12 +679,12 @@ window.PREP = {
    "id": "vq1",
    "q": "Who speaks first?",
    "o": [
-    "Bassem",
-    "Laila",
     "The teacher",
     "A third person"
-   ],
-   "a": 0,
+   ,
+    "Bassem",
+    "Laila"],
+   "a": 2,
    "why": {
     "en": "Bassem speaks first.",
     "ar": "Bassem هو أول من يتكلم."
@@ -682,12 +694,12 @@ window.PREP = {
    "id": "vq2",
    "q": "How many people speak in the conversation?",
    "o": [
-    "Two",
     "Three",
+    "Two",
     "Four",
     "One"
    ],
-   "a": 0,
+   "a": 1,
    "why": {
     "en": "Two people speak: Bassem and Laila.",
     "ar": "شخصان يتكلمان: Bassem وLaila."

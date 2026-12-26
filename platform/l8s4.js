@@ -60,7 +60,7 @@ window.STUDY = [
 {"id": "s24", "type": "deck", "src": "deck slide 24", "slide": 24, "of": 24, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Thank you", "b": true, "i": false}], "size": 44.0, "hangs": false}]}], "pics": [], "notes": ""}
 ];
 
-window.PRACTICE = {"pass":0.7,"draw":15,"gIntro":{"en":"The grammar of this session, in a new place","ar":"قواعد الجلسة دي، في مكان جديد"},"gBody":{"en":"Eight questions on the grammar the lecture itself uses: used to for a habit that has stopped, and the present and past simple for facts and finished actions. The people and the place are new, a swimmer in Alexandria, so nothing here is a memory test of the lecture. Review of earlier sessions' grammar is not here; it has its own labelled part at the end of the session.","ar":"تمانية أسئلة على القواعد اللي المحاضرة نفسها بتستخدمها: used to لعادة بطلت، والمضارع والماضي البسيط للحقائق والأحداث اللي خلصت. الناس والمكان جداد، سباح في الإسكندرية، فمفيش سؤال بيختبر حفظ المحاضرة. مراجعة قواعد الجلسات اللي فاتت مش هنا؛ ليها جزء لوحده في آخر الجلسة."},"vIntro":{"en":"The words of the session, in new sentences","ar":"كلمات الجلسة، في جمل جديدة"},"vBody":{"en":"Eight questions on the eight words themselves, each in a sentence that did not appear in the lecture or the reading.","ar":"تمانية أسئلة على الكلمات التمانية، كل واحدة في جملة ما جاتش في المحاضرة ولا في القراءة."},"bank":[{"id":"g1","kind":"mc","ctx":"At the pool","q":"Sami ___ swim every morning, but he stopped two years ago.","o":["used to","is used to","uses to","use to"],"a":0,"why":{"en":"A habit in the past that has stopped takes used to plus the base verb.","ar":"عادة في الماضي بطلت بتاخد used to وبعدها الفعل الأساسي."},"w":["","Is used to means accustomed to something, not a habit that has stopped.","Uses to is not a form; the phrase is used to.","Use to is the form after did, not the form with a subject: Sami used to."]},{"id":"g2","kind":"mc","ctx":"Last Tuesday","q":"He ___ his shoulder at training last Tuesday.","o":["is hurting","hurt","has hurt","hurts"],"a":1,"why":{"en":"Last Tuesday is a finished time, so the past simple: hurt.","ar":"الثلاثاء اللي فات وقت خلص، فالماضي البسيط: hurt."},"w":["Is hurting is present, and last Tuesday is finished time.","","Has hurt is present perfect, which does not go with a finished time like last Tuesday.","Hurts is present, and the injury is in the past."]},{"id":"g3","kind":"mc","ctx":"After the first week","q":"He ___ too much in his first week, so he needed a week to recover.","o":["has done","does","did","is doing"],"a":2,"why":{"en":"The whole sentence is finished time, so the past simple: did.","ar":"الجملة كلها وقت خلص، فالماضي البسيط: did."},"w":["Has done is present perfect, and the sentence reports a finished week.","Does is present, and the week is over.","","Is doing is present continuous, and the sentence is finished time."]},{"id":"g4","kind":"mc","ctx":"Every week","q":"He ___ at the pool three times a week now.","o":["is training always","train","training","trains"],"a":3,"why":{"en":"A regular fact now takes the simple present, and he needs the -s.","ar":"حقيقة منتظمة دلوقتي بتاخد المضارع البسيط، ومع he بنزود s."},"w":["Is training always puts the adverb in the wrong place, and a regular fact takes the simple form.","Train is the bare form, and he needs trains.","Training has no auxiliary and no tense.",""]},{"id":"g5","kind":"mc","ctx":"At the club","q":"He did not ___ to stretch before training, and now he always does.","o":["use","used","uses","using"],"a":0,"why":{"en":"After did not the base form: did not use to.","ar":"بعد did not بنستخدم الشكل الأساسي: did not use to."},"w":["","After did not the verb stays in the base form, so used is wrong here.","Uses is the -s form, and did not takes the base form.","Using is the -ing form, and did not takes the base form."]},{"id":"g6","kind":"mc","ctx":"On the phone","q":"___ you use to play football when you were at school?","o":["Do","Does","Were","Did"],"a":3,"why":{"en":"Used to in a question takes did, and used becomes use.","ar":"used to في السؤال بتاخد did، و used بتبقى use."},"w":["Do would leave used to unchanged, and the question needs did.","Does goes with he, she and it in the present, not with you in a past question.","Were would need a verb in the -ing form, not use to.",""]},{"id":"g7","kind":"mc","ctx":"Two years ago","q":"She ___ a small school of her own two years ago.","o":["opens","opened","has opened","is opening"],"a":1,"why":{"en":"Two years ago is finished time, so the past simple: opened.","ar":"من سنتين وقت خلص، فالماضي البسيط: opened."},"w":["Opens is present, and two years ago is finished time.","","Has opened is present perfect, which does not go with two years ago.","Is opening is present continuous, and the action is finished."]},{"id":"g8","kind":"mc","ctx":"Every child","q":"She ___ one realistic goal with each child.","o":["set","setting","sets","is set"],"a":2,"why":{"en":"A regular habit with she takes the simple present and the -s: sets.","ar":"عادة منتظمة مع she بتاخد المضارع البسيط و s: sets."},"w":["Set is the bare form, and she needs sets.","Setting has no auxiliary and no tense.","","Is set is passive, and the sentence is about what she does."]},{"id":"v1","kind":"mc","ctx":"Health words","q":"A period of physical exercise or training is a ___.","o":["diet","workout","habit","goal"],"a":1,"why":{"en":"A period of exercise is a workout.","ar":"فترة تمرين بدني هي workout."},"w":["A diet is the food you eat.","","A habit is something you do regularly.","A goal is something you aim for."]},{"id":"v2","kind":"mc","ctx":"Health words","q":"The energy you need to do something for a long time is your ___.","o":["injury","progress","nutrition","stamina"],"a":3,"why":{"en":"The energy to keep going is stamina.","ar":"الطاقة اللي تخليك تكمل هي stamina."},"w":["An injury is damage to the body.","Progress is moving forward, not the energy for it.","Nutrition is the food that fuels you, not the energy itself.",""]},{"id":"v3","kind":"mc","ctx":"Health words","q":"To return to a normal state of health after illness is to ___.","o":["recover","stretch","motivate","burn out"],"a":0,"why":{"en":"Returning to health is recovering.","ar":"الرجوع للصحة هو recover."},"w":["","Stretch is extending the muscles.","Motivate is giving someone a reason to act.","Burn out is becoming exhausted, the opposite of recovering."]},{"id":"v4","kind":"mc","ctx":"Health words","q":"The food a person usually eats is their ___.","o":["stamina","membership","diet","progress"],"a":2,"why":{"en":"The usual food is the diet.","ar":"الأكل المعتاد هو diet."},"w":["Stamina is the energy to keep going.","Membership is belonging to a club or gym.","","Progress is moving forward."]},{"id":"v5","kind":"mc","ctx":"Health words","q":"To extend your muscles to increase flexibility is to ___.","o":["recover","burn out","motivate","stretch"],"a":3,"why":{"en":"Extending the muscles is stretching.","ar":"تمديد العضلات هو stretch."},"w":["Recover is returning to health.","Burn out is becoming exhausted.","Motivate is giving a reason to act.",""]},{"id":"v6","kind":"mc","ctx":"Health words","q":"Something you do regularly, often without thinking about it, is a ___.","o":["habit","workout","injury","goal"],"a":0,"why":{"en":"Something regular and automatic is a habit.","ar":"الحاجة المنتظمة اللي بتتعمل من غير تفكير هي habit."},"w":["","A workout is one period of exercise, not something automatic.","An injury is damage to the body.","A goal is something you aim for."]},{"id":"v7","kind":"mc","ctx":"Health words","q":"To become extremely tired from too much effort is to ___.","o":["motivate","burn out","recover","stretch"],"a":1,"why":{"en":"Becoming extremely tired from too much is burning out.","ar":"التعب الشديد من المجهود الزيادة هو burn out."},"w":["Motivate is giving someone a reason to act.","","Recover is getting better.","Stretch is extending the muscles."]},{"id":"v8","kind":"mc","ctx":"Health words","q":"To give someone a reason to do something is to ___ them.","o":["injure","recover","motivate","stretch"],"a":2,"why":{"en":"Giving someone a reason is motivating them.","ar":"إنك تدّي حد سبب هو motivate."},"w":["Injure is to hurt someone.","Recover is to get better.","","Stretch is to extend the muscles."]},{"id":"g9","kind":"mc","ctx":"Looking back","q":"I ___ to go to the gym every day, but I stopped last year.","o":["used","use","am used","using"],"a":0,"why":"A habit in the past that has stopped takes used to plus the base verb.","w":["","Use is the form after did, not the form with I in a statement.","Am used to means accustomed, and it needs to plus -ing.","Using has no tense and cannot carry to go."]},{"id":"g10","kind":"mc","ctx":"Finished time","q":"He ___ his first marathon last April.","o":["runs","ran","has run","is running"],"a":1,"why":"Last April is finished time, so the past simple: ran.","w":["Runs is present, and last April is finished time.","","Has run is present perfect, which does not go with last April.","Is running is present continuous, and the race is over."]},{"id":"g11","kind":"mc","ctx":"Correcting a sentence","q":"Which sentence is right?","o":["She used to swim every day.","She is used to swim every day.","She uses to swim every day.","She use to swim every day."],"a":0,"why":"A past habit is used to plus the base verb: she used to swim.","w":["","Is used to takes -ing, not the base verb.","Uses to is not a form.","Use to is the form after did, not the form with she."]},{"id":"g12","kind":"mc","ctx":"Questions","q":"___ he use to work at the sports club?","o":["Did","Does","Was","Is"],"a":0,"why":"Used to in a question takes did, and used becomes use.","w":["","Does is present, and use to is about the past.","Was would need a verb in the -ing form.","Is is present, and the question is about the past."]},{"id":"v9","kind":"mc","ctx":"At the gym","q":"The gym charges 300 pounds a year for ___.","o":["membership","nutrition","progress","injury"],"a":0,"why":"Paying to belong to a gym is membership.","w":["","Nutrition is the food that fuels you.","Progress is moving forward.","An injury is damage to the body."]},{"id":"v10","kind":"mc","ctx":"Training","q":"He writes down his ___ every month: the weight he lifts and the kilometres he runs.","o":["progress","diet","membership","workout"],"a":0,"why":"The record of getting better over time is progress.","w":["","A diet is the food you eat.","Membership is belonging to the gym.","A workout is one period of exercise, not the record over months."]},{"id":"v11","kind":"mc","ctx":"Food and training","q":"Good ___ matters: fruit and vegetables give you energy for training.","o":["nutrition","stamina","routine","injury"],"a":0,"why":"The food that fuels the body is nutrition.","w":["","Stamina is the energy itself, not the food that gives it.","A routine is a regular way of doing things.","An injury is damage to the body."]},{"id":"v12","kind":"mc","ctx":"At the clinic","q":"He felt a sharp pain in his knee: it was a small ___.","o":["injury","diet","habit","progress"],"a":0,"why":"Damage to the body from training is an injury.","w":["","A diet is the food you eat.","A habit is something you do regularly.","Progress is moving forward."]}]};
+window.PRACTICE = {"pass":0.7,"draw":15,"gIntro":{"en":"The grammar of this session, in a new place","ar":"قواعد الجلسة دي، في مكان جديد"},"gBody":{"en":"Eight questions on the grammar the lecture itself uses: used to for a habit that has stopped, and the present and past simple for facts and finished actions. The people and the place are new, a swimmer in Alexandria, so nothing here is a memory test of the lecture. Review of earlier sessions' grammar is not here; it has its own labelled part at the end of the session.","ar":"تمانية أسئلة على القواعد اللي المحاضرة نفسها بتستخدمها: used to لعادة بطلت، والمضارع والماضي البسيط للحقائق والأحداث اللي خلصت. الناس والمكان جداد، سباح في الإسكندرية، فمفيش سؤال بيختبر حفظ المحاضرة. مراجعة قواعد الجلسات اللي فاتت مش هنا؛ ليها جزء لوحده في آخر الجلسة."},"vIntro":{"en":"The words of the session, in new sentences","ar":"كلمات الجلسة، في جمل جديدة"},"vBody":{"en":"Eight questions on the eight words themselves, each in a sentence that did not appear in the lecture or the reading.","ar":"تمانية أسئلة على الكلمات التمانية، كل واحدة في جملة ما جاتش في المحاضرة ولا في القراءة."},"bank":[{"id":"g1","kind":"mc","ctx":"At the pool","q":"Sami ___ swim every morning, but he stopped two years ago.","o":["used to","uses to","use to","is used to"],"a":0,"why":{"en":"A habit in the past that has stopped takes used to plus the base verb.","ar":"عادة في الماضي بطلت بتاخد used to وبعدها الفعل الأساسي."},"w":["","Is used to means accustomed to something, not a habit that has stopped.","Uses to is not a form; the phrase is used to.","Use to is the form after did, not the form with a subject: Sami used to."]},{"id":"g2","kind":"mc","ctx":"Last Tuesday","q":"He ___ his shoulder at training last Tuesday.","o":["has hurt","is hurting","hurts","hurt"],"a":3,"why":{"en":"Last Tuesday is a finished time, so the past simple: hurt.","ar":"الثلاثاء اللي فات وقت خلص، فالماضي البسيط: hurt."},"w":["Is hurting is present, and last Tuesday is finished time.","","Has hurt is present perfect, which does not go with a finished time like last Tuesday.","Hurts is present, and the injury is in the past."]},{"id":"g3","kind":"mc","ctx":"After the first week","q":"He ___ too much in his first week, so he needed a week to recover.","o":["did","has done","is doing","does"],"a":0,"why":{"en":"The whole sentence is finished time, so the past simple: did.","ar":"الجملة كلها وقت خلص، فالماضي البسيط: did."},"w":["Has done is present perfect, and the sentence reports a finished week.","Does is present, and the week is over.","","Is doing is present continuous, and the sentence is finished time."]},{"id":"g4","kind":"mc","ctx":"Every week","q":"He ___ at the pool three times a week now.","o":["training","train","is training always","trains"],"a":3,"why":{"en":"A regular fact now takes the simple present, and he needs the -s.","ar":"حقيقة منتظمة دلوقتي بتاخد المضارع البسيط، ومع he بنزود s."},"w":["Is training always puts the adverb in the wrong place, and a regular fact takes the simple form.","Train is the bare form, and he needs trains.","Training has no auxiliary and no tense.",""]},{"id":"g5","kind":"mc","ctx":"At the club","q":"He did not ___ to stretch before training, and now he always does.","o":["used","using","use","uses"],"a":2,"why":{"en":"After did not the base form: did not use to.","ar":"بعد did not بنستخدم الشكل الأساسي: did not use to."},"w":["","After did not the verb stays in the base form, so used is wrong here.","Uses is the -s form, and did not takes the base form.","Using is the -ing form, and did not takes the base form."]},{"id":"g6","kind":"mc","ctx":"On the phone","q":"___ you use to play football when you were at school?","o":["Do","Did","Were","Does"],"a":1,"why":{"en":"Used to in a question takes did, and used becomes use.","ar":"used to في السؤال بتاخد did، و used بتبقى use."},"w":["Do would leave used to unchanged, and the question needs did.","Does goes with he, she and it in the present, not with you in a past question.","Were would need a verb in the -ing form, not use to.",""]},{"id":"g7","kind":"mc","ctx":"Two years ago","q":"She ___ a small school of her own two years ago.","o":["has opened","is opening","opened","opens"],"a":2,"why":{"en":"Two years ago is finished time, so the past simple: opened.","ar":"من سنتين وقت خلص، فالماضي البسيط: opened."},"w":["Opens is present, and two years ago is finished time.","","Has opened is present perfect, which does not go with two years ago.","Is opening is present continuous, and the action is finished."]},{"id":"g8","kind":"mc","ctx":"Every child","q":"She ___ one realistic goal with each child.","o":["setting","sets","set","is set"],"a":1,"why":{"en":"A regular habit with she takes the simple present and the -s: sets.","ar":"عادة منتظمة مع she بتاخد المضارع البسيط و s: sets."},"w":["Set is the bare form, and she needs sets.","Setting has no auxiliary and no tense.","","Is set is passive, and the sentence is about what she does."]},{"id":"v1","kind":"mc","ctx":"Health words","q":"A period of physical exercise or training is a ___.","o":["goal","diet","workout","habit"],"a":2,"why":{"en":"A period of exercise is a workout.","ar":"فترة تمرين بدني هي workout."},"w":["A diet is the food you eat.","","A habit is something you do regularly.","A goal is something you aim for."]},{"id":"v2","kind":"mc","ctx":"Health words","q":"The energy you need to do something for a long time is your ___.","o":["progress","injury","nutrition","stamina"],"a":3,"why":{"en":"The energy to keep going is stamina.","ar":"الطاقة اللي تخليك تكمل هي stamina."},"w":["An injury is damage to the body.","Progress is moving forward, not the energy for it.","Nutrition is the food that fuels you, not the energy itself.",""]},{"id":"v3","kind":"mc","ctx":"Health words","q":"To return to a normal state of health after illness is to ___.","o":["stretch","recover","burn out","motivate"],"a":1,"why":{"en":"Returning to health is recovering.","ar":"الرجوع للصحة هو recover."},"w":["","Stretch is extending the muscles.","Motivate is giving someone a reason to act.","Burn out is becoming exhausted, the opposite of recovering."]},{"id":"v4","kind":"mc","ctx":"Health words","q":"The food a person usually eats is their ___.","o":["diet","progress","stamina","membership"],"a":0,"why":{"en":"The usual food is the diet.","ar":"الأكل المعتاد هو diet."},"w":["Stamina is the energy to keep going.","Membership is belonging to a club or gym.","","Progress is moving forward."]},{"id":"v5","kind":"mc","ctx":"Health words","q":"To extend your muscles to increase flexibility is to ___.","o":["burn out","recover","motivate","stretch"],"a":3,"why":{"en":"Extending the muscles is stretching.","ar":"تمديد العضلات هو stretch."},"w":["Recover is returning to health.","Burn out is becoming exhausted.","Motivate is giving a reason to act.",""]},{"id":"v6","kind":"mc","ctx":"Health words","q":"Something you do regularly, often without thinking about it, is a ___.","o":["habit","injury","goal","workout"],"a":0,"why":{"en":"Something regular and automatic is a habit.","ar":"الحاجة المنتظمة اللي بتتعمل من غير تفكير هي habit."},"w":["","A workout is one period of exercise, not something automatic.","An injury is damage to the body.","A goal is something you aim for."]},{"id":"v7","kind":"mc","ctx":"Health words","q":"To become extremely tired from too much effort is to ___.","o":["motivate","stretch","burn out","recover"],"a":2,"why":{"en":"Becoming extremely tired from too much is burning out.","ar":"التعب الشديد من المجهود الزيادة هو burn out."},"w":["Motivate is giving someone a reason to act.","","Recover is getting better.","Stretch is extending the muscles."]},{"id":"v8","kind":"mc","ctx":"Health words","q":"To give someone a reason to do something is to ___ them.","o":["injure","recover","stretch","motivate"],"a":3,"why":{"en":"Giving someone a reason is motivating them.","ar":"إنك تدّي حد سبب هو motivate."},"w":["Injure is to hurt someone.","Recover is to get better.","","Stretch is to extend the muscles."]},{"id":"g9","kind":"mc","ctx":"Looking back","q":"I ___ to go to the gym every day, but I stopped last year.","o":["used","using","am used","use"],"a":0,"why":"A habit in the past that has stopped takes used to plus the base verb.","w":["","Use is the form after did, not the form with I in a statement.","Am used to means accustomed, and it needs to plus -ing.","Using has no tense and cannot carry to go."]},{"id":"g10","kind":"mc","ctx":"Finished time","q":"He ___ his first marathon last April.","o":["ran","is running","runs","has run"],"a":0,"why":"Last April is finished time, so the past simple: ran.","w":["Runs is present, and last April is finished time.","","Has run is present perfect, which does not go with last April.","Is running is present continuous, and the race is over."]},{"id":"g11","kind":"mc","ctx":"Correcting a sentence","q":"Which sentence is right?","o":["She use to swim every day.","She uses to swim every day.","She is used to swim every day.","She used to swim every day."],"a":3,"why":"A past habit is used to plus the base verb: she used to swim.","w":["","Is used to takes -ing, not the base verb.","Uses to is not a form.","Use to is the form after did, not the form with she."]},{"id":"g12","kind":"mc","ctx":"Questions","q":"___ he use to work at the sports club?","o":["Does","Was","Did","Is"],"a":2,"why":"Used to in a question takes did, and used becomes use.","w":["","Does is present, and use to is about the past.","Was would need a verb in the -ing form.","Is is present, and the question is about the past."]},{"id":"v9","kind":"mc","ctx":"At the gym","q":"The gym charges 300 pounds a year for ___.","o":["injury","membership","progress","nutrition"],"a":1,"why":"Paying to belong to a gym is membership.","w":["","Nutrition is the food that fuels you.","Progress is moving forward.","An injury is damage to the body."]},{"id":"v10","kind":"mc","ctx":"Training","q":"He writes down his ___ every month: the weight he lifts and the kilometres he runs.","o":["membership","workout","diet","progress"],"a":3,"why":"The record of getting better over time is progress.","w":["","A diet is the food you eat.","Membership is belonging to the gym.","A workout is one period of exercise, not the record over months."]},{"id":"v11","kind":"mc","ctx":"Food and training","q":"Good ___ matters: fruit and vegetables give you energy for training.","o":["routine","stamina","injury","nutrition"],"a":3,"why":"The food that fuels the body is nutrition.","w":["","Stamina is the energy itself, not the food that gives it.","A routine is a regular way of doing things.","An injury is damage to the body."]},{"id":"v12","kind":"mc","ctx":"At the clinic","q":"He felt a sharp pain in his knee: it was a small ___.","o":["habit","diet","progress","injury"],"a":3,"why":"Damage to the body from training is an injury.","w":["","A diet is the food you eat.","A habit is something you do regularly.","Progress is moving forward."]}]};
 
 window.LISTEN = {
  "title": {
@@ -243,12 +243,12 @@ window.LISTEN = {
   },
   { "id": "q2", "q": "How much is the membership?",
    "o": [
-    "400 pounds a month",
-    "400 pounds a year",
-    "40 pounds a month",
     "It is free with a trainer"
-   ],
-   "a": 0,
+   ,
+    "400 pounds a month",
+    "40 pounds a month",
+    "400 pounds a year"],
+   "a": 1,
    "why": {
     "en": "Rania says the membership is 400 pounds a month.",
     "ar": "رانيا بتقول العضوية ٤٠٠ جنيه في الشهر."
@@ -256,12 +256,12 @@ window.LISTEN = {
   },
   { "id": "q3", "q": "Why does Tarek need to be careful?",
    "o": [
-    "He has no time",
-    "He had an injury in his knee",
-    "He is a beginner",
     "He does not like trainers"
-   ],
-   "a": 1,
+   ,
+    "He is a beginner",
+    "He has no time",
+    "He had an injury in his knee"],
+   "a": 3,
    "why": {
     "en": "He says he had an injury in his knee two years ago.",
     "ar": "بيقول إن عنده إصابة في ركبتي من سنتين."
@@ -269,12 +269,12 @@ window.LISTEN = {
   },
   { "id": "q4", "q": "What is included with the membership?",
    "o": [
-    "A new diet plan",
-    "A pair of shoes",
     "One session with a personal trainer",
     "A football shirt"
-   ],
-   "a": 2,
+   ,
+    "A new diet plan",
+    "A pair of shoes"],
+   "a": 0,
    "why": {
     "en": "One session with a personal trainer is included.",
     "ar": "جلسة واحدة مع مدرب شخصي مشمولة."
@@ -282,12 +282,12 @@ window.LISTEN = {
   },
   { "id": "q5", "q": "What is Rania's advice at the end?",
    "o": [
-    "Train hard every day",
-    "Start small and let your body recover",
-    "Change your diet first",
     "Buy a longer membership"
-   ],
-   "a": 1,
+   ,
+    "Change your diet first",
+    "Start small and let your body recover",
+    "Train hard every day"],
+   "a": 2,
    "why": {
     "en": "She says to start small and give the body time to recover between workouts.",
     "ar": "بتقول يبدأ صغير ويادّي جسمه وقت يتعافى بين التمارين."
@@ -320,10 +320,10 @@ window.READING = {
    "o": [
     "Two years",
     "Six years",
-    "Eleven years",
     "Three months"
-   ],
-   "a": 2,
+   ,
+    "Eleven years"],
+   "a": 3,
    "why": {
     "en": "The text says she taught for eleven years.",
     "ar": "النص بيقول إنها درّست إحدى عشر سنة."
@@ -331,11 +331,11 @@ window.READING = {
   },
   { "id": "r2", "q": "Why does every lesson begin with ten minutes of stretching?",
    "o": [
-    "Because the pool is cold",
-    "Because a boy hurt his shoulder",
-    "Because the parents asked for it",
     "Because it fills the morning"
-   ],
+   ,
+    "Because a boy hurt his shoulder",
+    "Because the pool is cold",
+    "Because the parents asked for it"],
    "a": 1,
    "why": {
     "en": "A small injury in one boy's shoulder taught her the body needs time before it works.",
@@ -344,12 +344,12 @@ window.READING = {
   },
   { "id": "r3", "q": "What kind of goal does she set with each child?",
    "o": [
-    "A distance rather than a time",
-    "A time rather than a distance",
-    "A medal",
     "A number of lessons"
-   ],
-   "a": 0,
+   ,
+    "A medal",
+    "A distance rather than a time",
+    "A time rather than a distance"],
+   "a": 2,
    "why": {
     "en": "The text says usually a distance rather than a time.",
     "ar": "النص بيقول غالباً مسافة مش وقت."
@@ -451,12 +451,12 @@ window.RETRIEVAL = {
      "type": "gap",
      "q": "At the bank: \"She ___ a budget every month, so she knows where the money goes.\"",
      "o": [
-      "is making always",
       "makes",
       "make",
       "making"
-     ],
-     "a": 1,
+     ,
+      "is making always"],
+     "a": 0,
      "why": {
       "en": "A regular habit takes the simple present: makes.",
       "ar": "العادة المنتظمة بتاخد المضارع البسيط: makes."
@@ -467,12 +467,12 @@ window.RETRIEVAL = {
      "type": "choose",
      "q": "\"I ___ that a small fund carries risk too.\"",
      "o": [
-      "am believing",
-      "believe",
-      "believes",
       "believing"
-     ],
-     "a": 1,
+     ,
+      "am believing",
+      "believes",
+      "believe"],
+     "a": 3,
      "why": {
       "en": "Believe is stative, so the simple present.",
       "ar": "believe فعل حالة، فالمضارع البسيط."
@@ -483,8 +483,8 @@ window.RETRIEVAL = {
      "type": "correct",
      "q": "Which sentence is correct?",
      "o": [
-      "He is owing two months of rent.",
       "He owe two months of rent.",
+      "He is owing two months of rent.",
       "He owes two months of rent.",
       "He owing two months of rent."
      ],
@@ -507,9 +507,9 @@ window.RETRIEVAL = {
      "type": "gap",
      "q": "At the interview: \"I ___ for a role in marketing, and I am currently working on two campaigns.\"",
      "o": [
-      "look",
-      "am looking",
       "looked",
+      "am looking",
+      "look",
       "looking"
      ],
      "a": 1,
@@ -523,12 +523,12 @@ window.RETRIEVAL = {
      "type": "choose",
      "q": "\"Last year I ___ a goal for myself and faced my fear of a change.\"",
      "o": [
-      "set",
       "am setting",
       "sets",
+      "set",
       "setting"
      ],
-     "a": 0,
+     "a": 2,
      "why": {
       "en": "A finished past action takes the past simple: set.",
       "ar": "حدث خلص في الماضي بياخد الماضي البسيط: set."
@@ -539,12 +539,12 @@ window.RETRIEVAL = {
      "type": "correct",
      "q": "Which question is correct?",
      "o": [
-      "Where you go last summer?",
-      "Where did you go last summer?",
-      "Where do you went last summer?",
       "Where are you go last summer?"
-     ],
-     "a": 1,
+     ,
+      "Where do you went last summer?",
+      "Where you go last summer?",
+      "Where did you go last summer?"],
+     "a": 3,
      "why": {
       "en": "A finished past question takes did plus the base verb.",
       "ar": "سؤال عن الماضي بياخد did والفعل الأساسي."
@@ -566,11 +566,11 @@ window.RETRIEVAL = {
    {
     "q": "How often does Kareem go to the gym now?",
     "o": [
-     "Three times a week",
+     "He stopped"
+    ,
      "Once a week",
      "Every day",
-     "He stopped"
-    ],
+     "Three times a week"],
     "a": 1,
     "why": {
      "en": "He goes once, on Fridays.",
@@ -580,12 +580,12 @@ window.RETRIEVAL = {
    {
     "q": "Why did he rest for two weeks?",
     "o": [
-     "He was on holiday",
-     "He hurt his back",
-     "The gym closed",
      "He had no money"
-    ],
-    "a": 1,
+    ,
+     "The gym closed",
+     "He was on holiday",
+     "He hurt his back"],
+    "a": 3,
     "why": {
      "en": "He hurt his back lifting too much.",
      "ar": "أذي ظهره لما شال تقيل."
@@ -595,11 +595,11 @@ window.RETRIEVAL = {
     "q": "Which expense will he not cut?",
     "o": [
      "His phone",
-     "His food",
      "The gym membership",
      "His transport"
-    ],
-    "a": 2,
+    ,
+     "His food"],
+    "a": 1,
     "why": {
      "en": "The gym membership is one of the expenses he refuses to cut.",
      "ar": "عضوية الجيم من المصاريف اللي بيرفض يقللها."
@@ -805,12 +805,12 @@ window.PREP = {
   "id": "read1",
   "q": "Where does this conversation happen?",
   "o": [
+   "In a school kitchen"
+  ,
    "In the courtyard of an apartment building",
    "In a restaurant",
-   "At a market stall",
-   "In a school kitchen"
-  ],
-  "a": 0,
+   "At a market stall"],
+  "a": 1,
   "why": {
    "en": "Salma and her brother Hany live in the building, and Youssef has come back from the market to the courtyard.",
    "ar": "سلمى وأخوها هاني ساكنين في العمارة، ويوسف رجع من السوق للحوش."
@@ -919,10 +919,10 @@ window.PREP = {
    "q": "\"Add the cumin at the end and ___ the soup just before serving.\"",
    "o": [
     "taste",
-    "season",
     "crave"
-   ],
-   "a": 1,
+   ,
+    "season"],
+   "a": 2,
    "why": {
     "en": "Season means to add salt or spices.",
     "ar": "season معناها تضيف ملح أو توابل."
@@ -985,12 +985,12 @@ window.PREP = {
    "id": "vq1",
    "q": "What dish is the family's own?",
    "o": [
-    "A lentil soup",
-    "A plate of koshari",
-    "A chicken stew",
     "A bread pudding"
-   ],
-   "a": 0,
+   ,
+    "A lentil soup",
+    "A chicken stew",
+    "A plate of koshari"],
+   "a": 1,
    "why": {
     "en": "The narration says it is a lentil soup, and the recipe lives in her mother's hands.",
     "ar": "التعليق بيقول إنها شوربة عدس، والوصفة في إيدين أمها."
@@ -1000,11 +1000,11 @@ window.PREP = {
    "id": "vq2",
    "q": "What are the ingredients named in the video?",
    "o": [
-    "Rice, tomato and onion",
-    "Lentils, onion, garlic and cumin",
-    "Beans, carrot and parsley",
     "Lentils, milk and sugar"
-   ],
+   ,
+    "Lentils, onion, garlic and cumin",
+    "Rice, tomato and onion",
+    "Beans, carrot and parsley"],
    "a": 1,
    "why": {
     "en": "Lentils, onion, garlic, and a little cumin.",
@@ -1015,12 +1015,12 @@ window.PREP = {
    "id": "vq3",
    "q": "Where does the flavour come from, according to the narration?",
    "o": [
-    "From how much you add",
-    "From when you season it",
     "From how long you cook it",
     "From the pot you use"
-   ],
-   "a": 1,
+   ,
+    "From when you season it",
+    "From how much you add"],
+   "a": 2,
    "why": {
     "en": "The flavour comes from when you season it, not from how much you add.",
     "ar": "الطعم بييجي من وقت التتبيل، مش من الكمية."
@@ -1030,12 +1030,12 @@ window.PREP = {
    "id": "vq4",
    "q": "Why is the dish still in the family?",
    "o": [
+    "Because the restaurant keeps it secret",
     "Because nobody outside likes it",
     "Because the recipe is written on a piece of paper",
-    "Because the restaurant keeps it secret",
     "Because it is only cooked at Ramadan"
    ],
-   "a": 1,
+   "a": 2,
    "why": {
     "en": "Nobody leaves without the recipe, written on a piece of paper by the door.",
     "ar": "محدش بيمشي من غير الوصفة، مكتوبة على ورقة عند الباب."
