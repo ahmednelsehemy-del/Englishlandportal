@@ -306,7 +306,7 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '20261226c';
+  const BUILD = '20261226e';
   const injected = {};
   const inject = (src) => {
     if (injected[src]) return injected[src];
@@ -353,10 +353,15 @@
      story data left dormant on purpose, and it must stay dormant until a story is actually supplied. */
   const ensureStory = async (key) => {
     if (Array.isArray(window.STAGES) && window.STAGES.indexOf('story') >= 0) return true;
-    try { await inject(key + '-story.js'); } catch (e) { return false; } /* no story supplied for this session */
-    if (!hasStory()) return false;
+    let supplied = false;
+    try { await inject(key + '-story.js'); supplied = hasStory(); } catch (e) { supplied = false; }
+    /* The story is a part of every session now, and the teacher supplies the story itself. With no
+       story file the part is still there and says so in words, so his stories drop in later with no
+       rebuild. A story block left dormant inside a session's own module is not this session's story,
+       so it is dropped rather than shown. */
+    if (!supplied) { try { window.STORY = null; } catch (e) {} }
     window.STAGES.push('story');
-    return true;
+    return supplied;
   };
   SH.openSession = async (n) => {
     const key = LEVELS.key(SH.level(), n, SH.track());
@@ -628,7 +633,7 @@
       return '<a class="sh-chip ' + cls + '"' + href + (href ? '' : ' role="button" tabindex="0" data-act="locked" data-msg="' + esc(msg) + '"') + ' aria-label="' + esc(t('sess') + ' ' + s.n + ' · ' + title) + '" title="' + esc(title) + '">' + label + '</a>';
     };
     const examChip = (lvl) => {
-      if (SH.examKnown(lvl) !== true) return '';   /* no exam file on the server, so no chip */
+      if (!SH.examKnown(lvl)) return '';   /* no exam file on the server, so no chip */
       const e = SH.examOf(lvl);
       const done = !!(e && e.done);
       const cls = done ? (e.pass ? ' done' : ' no') : '';
@@ -1122,25 +1127,46 @@
   });
 
   /* ---------- which levels really have an exam ----------
-     A level's exam is a file of its own, exam-l<level>.js. This asks the server whether that file is
-     there, and the path screen draws the exam chip only for a level where it is. Nothing here is a
-     hand-written list: the day a level's exam is written, its chip comes back on the next visit with
-     no change to this file, and until then no student can open a door that leads to an error. */
-  const EXOK = (SH._exOk = SH._exOk || {});      /* level -> true or false, once the server answered */
+     A level's exam is a file of its own. Level 1 is one material in both tracks, so one file serves
+     both. From level 2 on the prep track and the older-student track are different material, so the
+     prep track reads exam-eb<level>.js and the older-student track reads exam-l<level>.js; a prep
+     level with no file of its own falls back to the shared exam-l<level>.js, so nothing that already
+     works moves. This asks the server which file is there, and the path screen draws the exam chip
+     only for a level where one is. Nothing here is a hand-written list: the day a level's exam is
+     written, its chip comes back on the next visit, and until then no student opens a dead door. */
+  const EXOK = (SH._exOk = SH._exOk || {});      /* level -> the file that answered, or false */
   const EXPROBE = (SH._exProbe = SH._exProbe || {});
+  const exTrack = () => {
+    try { const fv = SH.freeView && SH.freeView(); if (fv && fv.track) return fv.track; } catch (e) {}
+    try {
+      const a = auth();
+      const c = (a && a.student && (a.student.course || a.student.group)) || '';
+      return (LEVELS.trackOf && c) ? LEVELS.trackOf(c) : '';
+    } catch (e) { return ''; }
+  };
+  const exNames = (lvl) => {
+    const out = [];
+    if (exTrack() === 'prep') out.push('exam-eb' + lvl + '.js');
+    out.push('exam-l' + lvl + '.js');
+    return out;
+  };
   SH.examKnown = (lvl) => EXOK[lvl];
   SH.examProbe = (lvl) => {
     if (EXPROBE[lvl]) return EXPROBE[lvl];
-    EXPROBE[lvl] = fetch('exam-l' + lvl + '.js', { method: 'HEAD', cache: 'no-store' })
-      .then((r) => { EXOK[lvl] = !!r.ok; })
-      .catch(() => { EXOK[lvl] = false; })
-      .then(() => { delete EXPROBE[lvl]; });
+    const names = exNames(lvl);
+    const step = (i) => {
+      if (i >= names.length) { EXOK[lvl] = false; return Promise.resolve(); }
+      return fetch(names[i], { method: 'HEAD', cache: 'no-store' })
+        .then((r) => { if (r.ok) { EXOK[lvl] = names[i]; return; } return step(i + 1); })
+        .catch(() => step(i + 1));
+    };
+    EXPROBE[lvl] = Promise.resolve(step(0)).then(() => { delete EXPROBE[lvl]; });
     return EXPROBE[lvl];
   };
   SH.examProbeAll = (levels) => {
     const unknown = levels.filter((l) => EXOK[l] === undefined);
     if (!unknown.length) return;
-    Promise.all(unknown.map(SH.examProbe)).then(() => { if (levels.some((l) => EXOK[l] === true)) SH.render(); });
+    Promise.all(unknown.map(SH.examProbe)).then(() => { if (levels.some((l) => !!EXOK[l])) SH.render(); });
   };
 
   /* ---------- the level exam ---------- */
@@ -1152,7 +1178,10 @@
   SH.examOf = (lvl) => exAll()[lvl] || null;
   SH.examPassed = (lvl) => { const e = SH.examOf(lvl); return !!(e && e.pass); };
   SH.loadExam = async (lvl) => {
-    try { await inject('exam-l' + lvl + '.js'); SH.render(); }
+    if (EXOK[lvl] === undefined) await SH.examProbe(lvl);
+    const file = EXOK[lvl];
+    if (!file) { SH.render(); return; }
+    try { await inject(file); SH.render(); }
     catch (e) { EXOK[lvl] = false; SH.render(); }
   };
   SH.examLeft = (E, st) => {
