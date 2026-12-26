@@ -34,10 +34,10 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 /* ---------- 1. THE LECTURE ---------- */
 window.STUDY = [
  { id: 'warm', type: 'class', src: 'session',
- title: { en: 'Warm-up: a family photo', ar: 'التحضير: صورة عيلة' },
- lead: { en: 'Bring a family photo, or use one on your phone. Show it to your partner. Your partner asks Who\'s he? Who\'s she? Who are they? and you answer with his name and his relation to you.', ar: 'هات صورة عيلة، أو استخدم واحدة على موبايلك. وريها لزميلك. زميلك يسأل Who\'s he? و Who\'s she? و Who are they? وأنت تجاوب بالاسم وصلة القرابة.' },
+ title: { en: 'Warm-up: Brooklyn\'s photo', ar: 'التحضير: صورة بروكلين' },
+ lead: { en: 'Brooklyn\'s photo is the photo in this session\'s reading. In it: her brother Lucas, her sister Mary, her father Sam, her aunt Liz, her grandma, her grandpa, her sister Sophia and her sister Emma. Your partner asks Who\'s he? Who\'s she? Who are they? How old is she? and you answer from the photo.', ar: 'صورة بروكلين هي الصورة اللي في قراية الجلسة. فيها: أخوها لوكاس، وأختها ماري، وأبوها سام، وخالتها ليز، وتيتا، وجدو، وأختها صوفيا، وأختها إيما. زميلك يسأل Who\'s he? و Who\'s she? و Who are they? و How old is she? وأنت تجاوب من الصورة.' },
  ask: ['Who\'s he?', 'Who\'s she?', 'Who are they?', 'How old is she?'],
- tell: ['Tell the class about one person in your photo.', 'Which family word was new for you?'] },
+ tell: ['Tell the class about one person in Brooklyn\'s photo.', 'Which family word was new for you?'] },
 
  { id: 'words', type: 'phrases', src: 'audio',
  title: { en: 'The family words', ar: 'كلمات العيلة' },
@@ -77,10 +77,10 @@ window.STUDY = [
  ], },
 
  { id: 'class', type: 'class', src: 'session',
- title: { en: 'In class: talk about a family photo', ar: 'في الحصة: اتكلم عن صورة عيلة' },
- lead: { en: 'Work in pairs. One of you shows a photo, the other asks the questions, then swap. Then answer the conversation questions about your family.', ar: 'اشتغلوا في أزواج. واحد يوري صورة والتاني يسأل أسئلة الجلسة، وبعدين اتبدلوا. وبعدها جاوبوا أسئلة الكلام عن العيلة.' },
- ask: ['What is your mother\'s name?', 'Who is your father?', 'How old is your mother?', 'How old is your brother?', 'Who is your favourite person in your family?'],
- tell: ['Tell the class one thing about your partner\'s family.', 'Whose family is the biggest in the class?'] },
+ title: { en: 'In class: talk about Brooklyn\'s photo', ar: 'في الحصة: اتكلم عن صورة بروكلين' },
+ lead: { en: 'Work in pairs. One of you answers as Brooklyn, the other asks the questions, then swap and answer about a different person in the photo.', ar: 'اشتغلوا في أزواج. واحد يجاوب مكان بروكلين والتاني يسأل، وبعدين اتبدلوا وجاوبوا عن شخص تاني في الصورة.' },
+ ask: ['What is her brother\'s name?', 'Who is her father?', 'How old is her sister Sophia?', 'How old is her grandma?', 'Whose photo is it?'],
+ tell: ['Tell the class one thing about Brooklyn\'s family.', 'Say one sentence with his or her about someone in the photo.'] },
 
  {
  "id": "familygame",
@@ -232,8 +232,8 @@ window.STUDY = [
  title: { en: 'Tasks at home', ar: 'مهام المنزل' },
  days: [
  { d: { en: 'Day 1', ar: 'اليوم الأول' }, t: [
- { en: 'Write four or five sentences about your family, starting "Hello! This is my family."', ar: 'اكتب أربع أو خمس جمل عن عيلتك، وابدأ بـ Hello! This is my family.' },
- { en: 'Draw your family tree with the nine words from the lecture.', ar: 'ارسم شجرة عيلتك بالكلمات التسعة من المحاضرة.' }
+ { en: 'Write four or five sentences about Brooklyn\'s family, starting "Hello! This is Brooklyn\'s family."', ar: 'اكتب أربع أو خمس جمل عن عيلة بروكلين، وابدأ بـ Hello! This is Brooklyn\'s family.' },
+ { en: 'Draw Brooklyn\'s family tree with the nine words from the lecture.', ar: 'ارسم شجرة عيلة بروكلين بالكلمات التسعة من المحاضرة.' }
  ] },
  { d: { en: 'Day 2', ar: 'اليوم الثاني' }, t: [
  { en: 'Shadowing: listen again and speak with the recording, on this page.', ar: 'التقليد الصوتي: اسمع تاني واتكلم مع التسجيل مع التسجيل ده.' },
@@ -601,11 +601,11 @@ window.READING = {
  why: { en: 'The text says they go there every Friday.', ar: 'النص بيقول بيروحوا كل جمعة.' } }
  ],
  personal: {
- q: { en: 'Describe your own family photo in four sentences: who is in it, and what they are like.', ar: 'اوصف صورة عيلتك في أربع جمل: مين فيها، وشبه إيه.' },
+ q: { en: 'Describe Brooklyn\'s family photo in four sentences: who is in it, and what they are like.', ar: 'اوصف صورة بروكلين في أربع جمل: مين فيها، وشبه إيه.' },
  help: [
- { en: 'Start with: This is my family photo.', ar: 'ابدأ بـ: This is my family photo.' },
- { en: 'Use his, her and their: Her name is … His name is …', ar: 'استخدم his و her و their: Her name is … His name is …' },
- { en: 'Say the ages: She is … years old.', ar: 'قول الأعمار: She is … years old.' }
+ { en: 'Start with: This is Brooklyn\'s family photo.', ar: 'ابدأ بـ: This is Brooklyn\'s family photo.' },
+ { en: 'Use his, her and their: Her name is Mary. His name is Sam.', ar: 'استخدم his و her و their: Her name is Mary. His name is Sam.' },
+ { en: 'Say the ages: Her sister Sophia is six.', ar: 'قول الأعمار: Her sister Sophia is six.' }
  ]
  }
 };
@@ -613,15 +613,15 @@ window.READING = {
 /* ---------- 5. WRITING ---------- */
 window.WRITING = {
  sentences: 5, minWords: 40, needPhrases: 2,
- prompt: { en: 'Write four or five sentences about your family, for your teacher. Start with "Hello! This is my family."', ar: 'اكتب أربع أو خمس جمل عن عيلتك لمدرسك. ابدأ بـ Hello! This is my family.' },
+ prompt: { en: 'Write four or five sentences about Brooklyn\'s family, for your teacher. Start with "Hello! This is Brooklyn\'s family."', ar: 'اكتب أربع أو خمس جمل عن عيلة بروكلين لمدرسك. ابدأ بـ Hello! This is Brooklyn\'s family.' },
  help: [
  { en: 'Say who is in the family: There are … people in my family.', ar: 'قول مين في العيلة: There are … people in my family.' },
  { en: 'Use his and her with names and ages: My mother\'s name is Mona. She is 36.', ar: 'استخدم his و her مع الأسماء والأعمار.' },
  { en: 'Finish with one thing you do together.', ar: 'اختم بحاجة بتعملوها مع بعض.' }
  ],
- starters: ['Hello! This is my family…', 'There are … people in my family…', 'My mother\'s name is …', 'She is … years old…', 'My brother\'s name is …', 'We … together…'],
- phrases: ['my mother\'s name', 'his name', 'her name', 'years old', 'There are'],
- model: 'Hello! This is my family. There are four people in my family: my father, my mother, my sister and me. My mother\'s name is Mona. She is 36 years old. My sister\'s name is Nour and she is ten. We have dinner together every night.'
+ starters: ['Hello! This is Brooklyn\'s family…', 'There are eight people in her family…', 'Her brother\'s name is Lucas…', 'Her sister Sophia is six years old…', 'They go to their grandparents\' house every Friday…'],
+ phrases: ['her brother\'s name', 'his name', 'her name', 'years old', 'There are'],
+ model: 'Hello! This is Brooklyn\'s family. There are eight people in her family: her father Sam, her mother, her brother Lucas, her sisters Mary, Sophia and Emma, her aunt Liz, and her grandparents. Her brother\'s name is Lucas and he is a football player. Her sister Sophia is six years old. They go to their grandparents\' house every Friday.'
 };
 
 /* ---------- 6. SPEAKING ---------- */
@@ -633,24 +633,24 @@ window.SPEAKING = {
  { en: 'If you stop, say one more person from the photo.', ar: 'لو وقفت، قول شخص تاني من الصورة.' }
  ],
  qs: [
- { id: 's1', q: 'Who is in your family photo? Say who each person is.',
- qAr: 'مين في صورة عيلتك؟ قول كل واحد مين.',
- use: ['This is …', 'He\'s my …', 'She\'s my …'],
- model: 'This is my family photo. This is my father, Sam. He is fifty. This is my mother. She is forty-five. And this is my brother, Ali.',
- modelAr: 'دي صورة عيلتي. ده أبوي سام، عمره خمسين. ودي أمي، عمرها خمسة وأربعين. وده أخويا علي.' },
- { id: 's2', q: 'Who is your favourite person in your family, and why?',
- qAr: 'مين أقرب واحد ليك في عيلتك، وليه؟',
- use: ['My favourite person is …', 'Because she …'],
- model: 'My favourite person is my aunt Liz. She is a singer in a band, and she is very cool. We listen to music together.',
- modelAr: 'أقرب واحدة ليا خالتي ليز. هي مغنية في فرقة، وهي لطيفة جداً. بنسمع موسيقى مع بعض.' },
- { id: 's3', q: 'Ask me three questions about my family photo.',
- qAr: 'اسألني تلات أسئلة عن صورة عيلتي.',
- use: ['Who\'s he?', 'Who\'s she?', 'How old is he?'],
- model: 'Who\'s he? Who\'s she? How old is your brother?',
- modelAr: 'مين ده؟ ومين دي؟ وأخوك عنده كام سنة؟' },
- { id: 's4', q: 'Describe your grandparents: their names, their ages and their house.',
- qAr: 'اوصف جدودك: أسماؤهم وأعمارهم وبيتهم.',
- use: ['My grandma is …', 'Their house is …'],
+ { id: 's1', q: 'Who is in Brooklyn\'s family photo? Say who each person is.',
+ qAr: 'مين في صورة بروكلين؟ قول كل واحد مين.',
+ use: ['This is …', 'He\'s her …', 'She\'s her …'],
+ model: 'This is Brooklyn\'s photo. This is her brother, Lucas. He is a football player. This is her sister, Mary. And this is her father, Sam.',
+ modelAr: 'دي صورة بروكلين. ده أخوها لوكاس، وهو لاعب كورة. ودي أختها ماري. وده أبوها سام.' },
+ { id: 's2', q: 'Who is Brooklyn\'s aunt Liz, and what does she do?',
+ qAr: 'مين خالة بروكلين ليز، وبتعمل إيه؟',
+ use: ['She is her …', 'She is a …'],
+ model: 'Her aunt Liz is her mother\'s sister. She is a singer in a band, and Brooklyn is a big fan of her band.',
+ modelAr: 'خالتها ليز هي أخت أمها. هي مغنية في فرقة، وبروكلين من أكبر مشجعين الفرقة.' },
+ { id: 's3', q: 'Ask me three questions about Brooklyn\'s family photo.',
+ qAr: 'اسألني تلات أسئلة عن صورة بروكلين.',
+ use: ['Who\'s he?', 'Who\'s she?', 'How old is she?'],
+ model: 'Who\'s he? Who\'s she? How old is her sister Sophia?',
+ modelAr: 'مين ده؟ ومين دي؟ وأختها صوفيا عندها كام سنة؟' },
+ { id: 's4', q: 'Describe Brooklyn\'s grandparents: their ages and their house.',
+ qAr: 'اوصف جدود بروكلين: أعمارهم وبيتهم.',
+ use: ['Her grandma is …', 'Their house is …'],
  model: 'My grandma is seventy-six. My grandpa is eighty. Their house is near the school, and we go there every Friday.',
  modelAr: 'جدتي عندها ستة وسبعين، وجدي تمانين. بيتهم قريب من المدرسة، وبنروح كل جمعة.' },
  { id: 's5', q: 'Whose phone is in your hand? Describe it with his, her or their.',

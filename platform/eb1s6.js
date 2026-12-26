@@ -106,17 +106,17 @@ window.STUDY = [
  ] },
 
  { id: 'family', type: 'phrases', src: 'session',
- title: { en: 'Tell me about your family', ar: 'احكي لي عن عيلتك' },
- lead: { en: 'The questions from the family card. Answer each one about your own family.', ar: 'أسئلة كارت العيلة جاوب كل واحد عن عيلتك.' },
+ title: { en: 'Tell me about Salma\'s family', ar: 'احكي لي عن عيلة سلمى' },
+ lead: { en: 'The questions from the family card, asked about Salma and her family in this session\'s reading.', ar: 'أسئلة كارت العيلة، بس عن سلمى وعيلتها اللي في قراية الجلسة.' },
  items: [
- { en: 'Tell me about your family.', ar: 'احكي لي عن عيلتك.' },
- { en: 'Who is your favorite person in your family? Why?', ar: 'مين أحب حد في عيلتك؟ وليه؟' },
- { en: 'What is your mother\'s name?', ar: 'اسم أمك إيه؟' },
- { en: 'What is your father\'s name?', ar: 'اسم أبوك إيه؟' },
- { en: 'Is your family big?', ar: 'عيلتك كبيرة؟' },
- { en: 'Is your brother a student?', ar: 'أخوك طالب؟' },
- { en: 'What is your brother\'s favorite food?', ar: 'أكلة أخوك المفضلة إيه؟' },
- { en: 'Are you happy with your family?', ar: 'انت مبسوط مع عيلتك؟' }
+ { en: 'Tell me about Salma\'s family.', ar: 'احكي لي عن عيلة سلمى.' },
+ { en: 'Who is her favorite person in her family? Why?', ar: 'مين أحب حد في عيلتها؟ وليه؟' },
+ { en: 'What is her mother\'s job?', ar: 'أمها شغلها إيه؟' },
+ { en: 'What is her father\'s job?', ar: 'أبوها شغله إيه؟' },
+ { en: 'Is her family big?', ar: 'عيلتها كبيرة؟' },
+ { en: 'What is her brother\'s job?', ar: 'أخوها شغله إيه؟' },
+ { en: 'How old is her grandmother?', ar: 'تيتا عندها كام سنة؟' },
+ { en: 'Is her grandmother tall?', ar: 'تيتا طويلة؟' }
  ] },
 
  {
