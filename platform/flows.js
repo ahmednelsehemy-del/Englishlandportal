@@ -750,18 +750,12 @@
         EL.sfx(Q && +d.i === Q.a ? 'correct' : 'wrong'); EL.save(); keep(EL.render);
       }
     }
-    else if (d.act === 'story-cantplay') {
-      /* the recording will not play: the questions open, and the fact that it was used goes with the
-         part so the teacher sees it, the same way the listening part records it */
-      const s2 = st.story; s2.watched = s2.watched || []; s2.unlock = s2.unlock || {};
-      s2.unlock[d.p] = true;
-      if (s2.watched.indexOf(d.p) < 0) s2.watched.push(d.p);
-      EL.save(); EL.render();
-    }
     else if (d.act === 'story-finish') {
       const S2 = window.STORY, s2 = st.story;
-      const seenAll = S2 && S2.parts && S2.parts.every((x) => (s2.watched || []).indexOf(x.id) >= 0);
-      const ansAll = S2 && S2.parts && S2.parts.every((x) => (x.qs || []).every((q) => (s2.ans || {})[x.id + ':' + q.id] != null));
+      /* only the parts this session shows count: the rest belong to other sessions and cannot be watched from here */
+      const vis = S2 && S2.parts ? S2.parts.filter((x) => !x.session || x.session === EL.SKEY) : [];
+      const seenAll = vis.length && vis.every((x) => (s2.watched || []).indexOf(x.id) >= 0);
+      const ansAll = vis.length && vis.every((x) => (x.qs || []).every((q) => (s2.ans || {})[x.id + ':' + q.id] != null));
       if (seenAll && ansAll) { EL.complete('story'); location.hash = EL.SP + ''; EL.render(); }
     }
   });
