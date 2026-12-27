@@ -332,6 +332,9 @@
      open any page once with ?dev=1, or set localStorage['el-plat-dev'] = '1'. */
   API.dev = () => {
     try {
+      /* the review layer belongs to the platform test account. Without this check any visitor could turn
+         it on with ?dev=1 and then walk a level they were never sold. */
+      if (!(window.SHELL && SHELL.freePass && SHELL.freePass())) return false;
       if (/[?&]dev=1(&|$)/.test(location.search)) { localStorage.setItem('el-plat-dev', '1'); return true; }
       return localStorage.getItem('el-plat-dev') === '1';
     } catch (e) { return false; }
