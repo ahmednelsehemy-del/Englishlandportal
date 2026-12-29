@@ -1,0 +1,1623 @@
+/* EB4 Session 3 - Superhumans and Review B.
+   The deck is "EB4-Session5-COMPLETE.pptx", 49 slides, Unit 5 "Favorite things",
+   Metro Student Book 2 pp. 62 to 66: the action verbs with track 66, the Anna and
+   Lucas listening with track 67, imperatives with track 68, asking for things in a
+   store with track 69, the three Star Choice reviews with track 70, the Watch
+   section about Blair's favourite things, and the workbook W8 and W21 pages.
+   The deck's own note says the main Watch video was cancelled on 25 December 2026,
+   so the Watch section becomes the session's own exercise, as the standing rule
+   says: no outside link survives into a session.
+   The listening here is the session's own, a class planning a shop for the school
+   fair, with six slow shadow clips. The script it came from is
+   audio-scripts/eb4s3.txt. The reading is our own, three reviews of things the
+   class bought for the fair, because the deck's texts are book reviews from the
+   Metro reader.
+   Author: English Land builder <builder@englishlandacademy.info>
+
+*/
+window.SESSION_KEY = 'eb4s3';
+
+window.SESSION_N = 3;
+
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval'];
+
+window.STUDY = [
+ {
+  "id": "objectives",
+  "type": "class",
+  "src": "deck p.53, unit 4, Metro Student Book 2 pp. 53-56 and writing p. 104",
+  "title": {
+   "en": "What this session does",
+   "ar": "الجلسة دي بتعمل إيه"
+  },
+  "lead": {
+   "en": "The deck's own unit page: Unit 4, This is fun!, book pages 53 to 56, plus the writing page. Real people with extraordinary abilities, and the language for saying what you can and cannot do.",
+   "ar": "صفحة الوحدة في الديك: الوحدة ٤، This is fun!، صفحات ٥٣ لـ٥٦، وكمان صفحة الكتابة. ناس حقيقية عندها قدرات غير عادية، واللغة اللي تقول بيها بتعرف تعمل إيه ومبتعرفش."
+  },
+  "ask": [
+   "Say what you can and cannot do: I can dive, I can't paint.",
+   "Ask somebody about their abilities: Can you swim?",
+   "Say where things are: there is a park, there are two shops.",
+   "Point at things near and far: this, that, these, those.",
+   "Say what you like and don't like.",
+   "Join two ideas with and or but."
+  ],
+  "tell": [
+   {
+    "en": "By the end you interview a partner about three abilities and write four sentences about what they can do.",
+    "ar": "في الآخر بتقابل شريكك وتسأله عن تلات قدرات، وتكتب أربع جمل عن اللي يعرفه."
+   }
+  ]
+ },
+ {
+  "id": "superhumans",
+  "type": "class",
+  "src": "deck pp.54-55, the Superhumans reading",
+  "title": {
+   "en": "Real superhumans",
+   "ar": "سوبرهيومان حقيقيين"
+  },
+  "lead": {
+   "en": "The deck's reading is about four people with extraordinary abilities: free diving, remembering long numbers, music without sight, and painting in sleep. Each one is introduced with the same question the deck asks: can you do this?",
+   "ar": "قراءة الديك عن أربعة عندهم قدرات غير عادية: الغوص الحر، وحفظ الأرقام الطويلة، والمزيكا من غير نظر، والرسم وإحنا نايمين. كل واحد بيتقدم بنفس السؤال اللي الديك بيسأله: تقدر تعمل كده؟"
+  },
+  "rows": [
+   {
+    "q": "Can you dive?",
+    "a": "Verna and Lucy dive deep on one breath."
+   },
+   {
+    "q": "Can you remember long numbers?",
+    "a": "Daniel Tammet remembers thousands of digits."
+   },
+   {
+    "q": "Can you play an instrument?",
+    "a": "Tony DeBlois plays several, and he cannot see."
+   },
+   {
+    "q": "Can you paint?",
+    "a": "Lee Hadwin paints in his sleep."
+   }
+  ],
+  "tell": [
+   {
+    "en": "The point of the reading is not that they are magic. It is that everybody can do something, and the question is what.",
+    "ar": "مقصود القراءة مش إنهم سحر. المقصود إن كل واحد يعرف يعمل حاجة، والسؤال هي إيه."
+   }
+  ]
+ },
+ {
+  "id": "abilities",
+  "type": "class",
+  "src": "deck p.55 and p.56, ability verbs and interests",
+  "title": {
+   "en": "Abilities and interests",
+   "ar": "القدرات والاهتمامات"
+  },
+  "lead": {
+   "en": "Ability verbs: cook, speak, sing, dance, paint, dive, swim, play an instrument. Interests: gaming, fashion, sport, music, reading, art.",
+   "ar": "أفعال القدرة: cook و speak و sing و dance و paint و dive و swim و play an instrument. والاهتمامات: gaming و fashion و sport و music و reading و art."
+  },
+  "rows": [
+   {
+    "q": "I can cook. / I can't cook.",
+    "a": "Can is the same for I, you, he, she, we and they."
+   },
+   {
+    "q": "Can you swim? Yes, I can. / No, I can't.",
+    "a": "The question puts can first."
+   },
+   {
+    "q": "I'm interested in music.",
+    "a": "An interest, not an ability."
+   },
+   {
+    "q": "I like gaming. / I don't like gaming.",
+    "a": "Like takes -ing when it is an activity."
+   }
+  ],
+  "tell": [
+   {
+    "en": "Can is about ability. Like is about pleasure. They are not the same question.",
+    "ar": "can عن القدرة. like عن الاستمتاع. مش نفس السؤال."
+   }
+  ]
+ },
+ {
+  "id": "thereis",
+  "type": "grammar",
+  "src": "deck p.56, Review B grammar 1 and 2",
+  "title": {
+   "en": "There is, there are, and pointing",
+   "ar": "في، وبنشاور"
+  },
+  "lead": {
+   "en": "There is one park. There are two shops. This is near me, that is far, these are near and more than one, those are far and more than one.",
+   "ar": "There is one park. و There are two shops. و this قريبة مني، و that بعيدة، و these قريبة وأكتر من واحدة، و those بعيدة وأكتر من واحدة."
+  },
+  "rows": [
+   {
+    "q": "There is a bank in my street.",
+    "a": "One thing takes there is."
+   },
+   {
+    "q": "There are two cafes.",
+    "a": "More than one takes there are."
+   },
+   {
+    "q": "Is there a park? Yes, there is.",
+    "a": "The question puts is first."
+   },
+   {
+    "q": "This book / these books",
+    "a": "Near you, one or many."
+   },
+   {
+    "q": "That shop / those shops",
+    "a": "Far from you, one or many."
+   }
+  ],
+  "tell": [
+   {
+    "en": "One and near is this; one and far is that; many and near is these; many and far is those.",
+    "ar": "واحدة قريبة this، وواحدة بعيدة that، وكتير قريب these، وكتير بعيد those."
+   }
+  ]
+ },
+ {
+  "id": "likecan",
+  "type": "grammar",
+  "src": "deck p.56, Review B grammar 3 and 4",
+  "title": {
+   "en": "Like, don't like, and questions with can",
+   "ar": "like و don't like والأسئلة بـ can"
+  },
+  "lead": {
+   "en": "I like sport. I don't like sport. Do you like sport? Yes, I do. Can you play the guitar? No, I can't.",
+   "ar": "I like sport. و I don't like sport. و Do you like sport? Yes, I do. و Can you play the guitar? No, I can't."
+  },
+  "rows": [
+   {
+    "q": "Do you like gaming? Yes, I do.",
+    "a": "Like takes do in the question."
+   },
+   {
+    "q": "Does she like art? Yes, she does.",
+    "a": "She takes does."
+   },
+   {
+    "q": "Can you sing? No, I can't.",
+    "a": "Can takes no do."
+   },
+   {
+    "q": "Don't say: Do you can sing?",
+    "a": "Can and do never go together in one question."
+   }
+  ],
+  "tell": [
+   {
+    "en": "Two question machines: do for like, and can on its own for ability. Never both.",
+    "ar": "ماكينتين للسؤال: do مع like، و can لوحدها للقدرة. مش الاتنين مع بعض."
+   }
+  ]
+ },
+ {
+  "id": "andbut",
+  "type": "class",
+  "src": "deck p.104, writing 4, exercises 1 to 5",
+  "title": {
+   "en": "And, but, and a report",
+   "ar": "and و but والتقرير"
+  },
+  "lead": {
+   "en": "And adds. But turns. Six pupils like football and three like gaming, but nobody likes chess. The deck's writing task is a short report about a class survey.",
+   "ar": "and بتضيف. but بتحول. ستة تلاميذ بيحبوا الكورة وتلاتة بيحبوا الجيمنج، بس محدش بيحب الشطرنج. مهمة الكتابة في الديك تقرير قصير عن استطلاع في الفصل."
+  },
+  "rows": [
+   {
+    "q": "I can sing and I can dance.",
+    "a": "And joins two things that are both true."
+   },
+   {
+    "q": "I can sing but I can't dance.",
+    "a": "But joins two things that pull against each other."
+   },
+   {
+    "q": "Eight pupils can swim.",
+    "a": "A report gives a number, then the people."
+   }
+  ],
+  "tell": [
+   {
+    "en": "A report sentence has a number and a fact: Five pupils can cook, but only one can dive.",
+    "ar": "جملة التقرير فيها رقم وحقيقة: خمسة بيعرفوا يطبخوا، بس واحد بس بيعرف يغوص."
+   }
+  ]
+ },
+ {
+  "id": "mime",
+  "type": "game",
+  "src": "deck p.56, the Can you...? mime race",
+  "title": {
+   "en": "Can you? Mime race",
+   "ar": "تقدر؟ سباق الإيماءة"
+  },
+  "lead": {
+   "en": "The deck's game: one pupil mimes an ability and the class guesses with Can you...? Here the mime is described and you choose the question or the answer.",
+   "ar": "لعبة الديك: تلميذ بيعمل قدرة والفصل بيخمن بـ Can you...? هنا الإيماءة موصوفة، وإنت تختار السؤال أو الإجابة."
+  },
+  "qs": [
+   {
+    "id": "m1",
+    "q": "Somebody moves their arms like water and holds their breath. What do you ask?",
+    "o": [
+     "Can you dive?",
+     "Can you swim?",
+     "Do you dive?",
+     "Are you dive?"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The mime is diving, and ability takes Can you...?",
+     "ar": "الإيماءة غوص، والقدرة بتاخد Can you...?"
+    }
+   },
+   {
+    "id": "m2",
+    "q": "Somebody moves their fingers on an invisible piano. What do you ask?",
+    "o": [
+     "Can you play the piano?",
+     "Can you play piano?",
+     "Do you can play?",
+     "You can play?"
+    ],
+    "a": 0,
+    "why": {
+     "en": "An instrument takes the, and ability takes Can you...?",
+     "ar": "الآلة بتاخد the، والقدرة بتاخد Can you...?"
+    }
+   },
+   {
+    "id": "m3",
+    "q": "Somebody shakes their head at a question about singing. What is the answer?",
+    "o": [
+     "No, I can't.",
+     "No, I don't can.",
+     "No, I not can.",
+     "No, I can not."
+    ],
+    "a": 0,
+    "why": {
+     "en": "The short answer to Can you...? is No, I can't.",
+     "ar": "الرد القصير على Can you...? هو No, I can't."
+    }
+   },
+   {
+    "id": "m4",
+    "q": "Somebody pretends to hold a pen and draw on paper. Which ability is it?",
+    "o": [
+     "painting",
+     "diving",
+     "cooking",
+     "singing"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A pen on paper is painting or drawing.",
+     "ar": "قلم على ورق معناها رسم."
+    }
+   }
+  ]
+ },
+ {
+  "id": "homework",
+  "type": "home",
+  "src": "deck p.40 of the deck, the writing homework",
+  "title": {
+   "en": "Homework",
+   "ar": "الواجب"
+  },
+  "lead": {
+   "en": "Five short sentences about you: two things you can do, one you cannot, one interest, and one place in your city with there is or there are.",
+   "ar": "خمس جمل قصيرة عنك: حاجتين بتعرف تعملهم، وحاجة لأ، واهتمام واحد، ومكان في مدينتك بـ there is أو there are."
+  },
+  "tell": [
+   {
+    "en": "Bring them to the next class.",
+    "ar": "هاتهم الحصة الجاية."
+   }
+  ]
+ }
+];
+
+window.PRACTICE = {
+ "pass": 0.7,
+ "draw": 15,
+ "gIntro": {
+  "en": "Twelve questions on there is, pointing words, like and can.",
+  "ar": "اتناشر سؤال على there is وكلمات الإشارة و like و can."
+ },
+ "gBody": {
+  "en": "Every one is a sentence from this session or one like it. One option is right, and every wrong option has its reason underneath.",
+  "ar": "كلهم جملة من الجلسة دي أو زيها. اختيار واحد صح، وكل اختيار غلط تحته سببه."
+ },
+ "vIntro": {
+  "en": "Twelve questions on places, furniture, interests and ability verbs.",
+  "ar": "اتناشر سؤال على الأماكن والأثاث والاهتمامات وأفعال القدرة."
+ },
+ "vBody": {
+  "en": "Meaning and use, in sentences this session has not used before.",
+  "ar": "المعنى والاستخدام، في جمل الجلسة ما استخدمتهاش قبل كده."
+ },
+ "bank": [
+  {
+   "id": "g1",
+   "kind": "mc",
+   "ctx": "There is and there are",
+   "q": "\"___ a bank in my street.\"",
+   "o": [
+    "There is",
+    "There are",
+    "It is",
+    "They are"
+   ],
+   "a": 0,
+   "why": "One place takes there is.",
+   "ar": "مكان واحد بياخد there is.",
+   "w": [
+    "",
+    "Two or more take there are.",
+    "It is names one thing you already know, not a place that exists.",
+    "They are needs a plural subject."
+   ]
+  },
+  {
+   "id": "g2",
+   "kind": "mc",
+   "ctx": "There is and there are",
+   "q": "\"___ two cafes near the school.\"",
+   "o": [
+    "There are",
+    "There is",
+    "It are",
+    "They is"
+   ],
+   "a": 0,
+   "why": "Two cafes takes there are.",
+   "ar": "اتنين كافيهات بياخدوا there are.",
+   "w": [
+    "",
+    "There is is for one thing.",
+    "It are is never correct.",
+    "They is is never correct."
+   ]
+  },
+  {
+   "id": "g3",
+   "kind": "mc",
+   "ctx": "The question with there",
+   "q": "\"___ a park near here?\"",
+   "o": [
+    "Is there",
+    "Are there",
+    "There is",
+    "Has there"
+   ],
+   "a": 0,
+   "why": "The question puts is first: is there.",
+   "ar": "السؤال بيقدم is: is there.",
+   "w": [
+    "",
+    "Are there is for more than one.",
+    "There is is the statement, not the question.",
+    "Has there is not English."
+   ]
+  },
+  {
+   "id": "g4",
+   "kind": "mc",
+   "ctx": "This and these",
+   "q": "\"___ books are mine.\" (near me, more than one)",
+   "o": [
+    "These",
+    "This",
+    "That",
+    "Those"
+   ],
+   "a": 0,
+   "why": "Near and more than one is these.",
+   "ar": "قريب وأكتر من واحد these.",
+   "w": [
+    "",
+    "This is one thing.",
+    "That is far.",
+    "Those is far and more than one."
+   ]
+  },
+  {
+   "id": "g5",
+   "kind": "mc",
+   "ctx": "That and those",
+   "q": "\"___ shops over there are closed.\"",
+   "o": [
+    "Those",
+    "These",
+    "That",
+    "This"
+   ],
+   "a": 0,
+   "why": "Far and more than one is those.",
+   "ar": "بعيد وأكتر من واحد those.",
+   "w": [
+    "",
+    "These is near.",
+    "That is one thing.",
+    "This is one thing near."
+   ]
+  },
+  {
+   "id": "g6",
+   "kind": "mc",
+   "ctx": "Questions with can",
+   "q": "\"___ you swim?\"",
+   "o": [
+    "Can",
+    "Do",
+    "Are",
+    "Is"
+   ],
+   "a": 0,
+   "why": "Ability takes can.",
+   "ar": "القدرة بتاخد can.",
+   "w": [
+    "",
+    "Do asks about habit or liking, not ability.",
+    "Are needs an -ing word.",
+    "Is needs he, she or it."
+   ]
+  },
+  {
+   "id": "g7",
+   "kind": "mc",
+   "ctx": "The short answer",
+   "q": "\"Can she paint? Yes, she ___.\"",
+   "o": [
+    "can",
+    "does",
+    "is",
+    "do"
+   ],
+   "a": 0,
+   "why": "The short answer repeats can.",
+   "ar": "الرد القصير بيكرر can.",
+   "w": [
+    "",
+    "Does answers a do question.",
+    "Is answers a be question.",
+    "Do is for I, you, we and they."
+   ]
+  },
+  {
+   "id": "g8",
+   "kind": "mc",
+   "ctx": "Like and don't like",
+   "q": "\"I ___ like chess. It is boring.\"",
+   "o": [
+    "don't",
+    "doesn't",
+    "not",
+    "no"
+   ],
+   "a": 0,
+   "why": "I takes don't.",
+   "ar": "I بتاخد don't.",
+   "w": [
+    "",
+    "Doesn't is for he, she and it.",
+    "Not needs do or don't in front of it.",
+    "No goes before a noun."
+   ]
+  },
+  {
+   "id": "g9",
+   "kind": "mc",
+   "ctx": "Like and don't like",
+   "q": "\"___ she like art?\"",
+   "o": [
+    "Does",
+    "Do",
+    "Is",
+    "Can"
+   ],
+   "a": 0,
+   "why": "She takes does in the question.",
+   "ar": "she بتاخد does في السؤال.",
+   "w": [
+    "",
+    "Do is for I, you, we and they.",
+    "Is asks about be, not liking.",
+    "Can asks about ability."
+   ]
+  },
+  {
+   "id": "g10",
+   "kind": "mc",
+   "ctx": "Can with no do",
+   "q": "\"___ you play the guitar?\" (ability)",
+   "o": [
+    "Can",
+    "Do",
+    "Does",
+    "Are"
+   ],
+   "a": 0,
+   "why": "Ability takes can, and can never takes do.",
+   "ar": "القدرة بتاخد can، و can مش بتاخد do.",
+   "w": [
+    "",
+    "Do you play asks about habit, not ability.",
+    "Does is for he, she and it.",
+    "Are needs an -ing word."
+   ]
+  },
+  {
+   "id": "g11",
+   "kind": "mc",
+   "ctx": "There is with a place",
+   "q": "\"___ a cinema and two banks in my town.\"",
+   "o": [
+    "There is",
+    "There are",
+    "There have",
+    "It have"
+   ],
+   "a": 0,
+   "why": "The first thing is singular, so there is.",
+   "ar": "أول حاجة مفرد، فـ there is.",
+   "w": [
+    "",
+    "There are would need the first thing to be plural.",
+    "There have is not English.",
+    "It have is not English."
+   ]
+  },
+  {
+   "id": "g12",
+   "kind": "mc",
+   "ctx": "This, that, these, those",
+   "q": "\"___ is my bag.\" (one thing, near me)",
+   "o": [
+    "This",
+    "These",
+    "Those",
+    "They"
+   ],
+   "a": 0,
+   "why": "One thing near you is this.",
+   "ar": "حاجة واحدة قريبة منك this.",
+   "w": [
+    "",
+    "These is more than one.",
+    "Those is far.",
+    "They cannot stand before is in this pattern."
+   ]
+  },
+  {
+   "id": "v1",
+   "kind": "mc",
+   "ctx": "Places in the city",
+   "q": "\"You buy medicine at the ___.\"",
+   "o": [
+    "chemist",
+    "cinema",
+    "bank",
+    "park"
+   ],
+   "a": 0,
+   "why": "A chemist sells medicine.",
+   "ar": "الصيدلية بتبيع دوا.",
+   "w": [
+    "",
+    "A cinema shows films.",
+    "A bank keeps money.",
+    "A park is open ground with trees."
+   ]
+  },
+  {
+   "id": "v2",
+   "kind": "mc",
+   "ctx": "Places in the city",
+   "q": "\"You keep your money in a ___.\"",
+   "o": [
+    "bank",
+    "chemist",
+    "cafe",
+    "school"
+   ],
+   "a": 0,
+   "why": "A bank keeps money.",
+   "ar": "البنك بيحفظ الفلوس.",
+   "w": [
+    "",
+    "A chemist sells medicine.",
+    "A cafe sells drinks.",
+    "A school is for lessons."
+   ]
+  },
+  {
+   "id": "v3",
+   "kind": "mc",
+   "ctx": "Furniture",
+   "q": "\"You sleep on a ___.\"",
+   "o": [
+    "bed",
+    "sofa",
+    "shelf",
+    "desk"
+   ],
+   "a": 0,
+   "why": "You sleep on a bed.",
+   "ar": "إنت بتنام على سرير.",
+   "w": [
+    "",
+    "A sofa is for sitting.",
+    "A shelf holds books.",
+    "A desk is for working."
+   ]
+  },
+  {
+   "id": "v4",
+   "kind": "mc",
+   "ctx": "Furniture",
+   "q": "\"You put your books on a ___.\"",
+   "o": [
+    "shelf",
+    "bed",
+    "fridge",
+    "sink"
+   ],
+   "a": 0,
+   "why": "Books go on a shelf.",
+   "ar": "الكتب بتتحط على رف.",
+   "w": [
+    "",
+    "A bed is for sleeping.",
+    "A fridge keeps food cold.",
+    "A sink is for washing."
+   ]
+  },
+  {
+   "id": "v5",
+   "kind": "mc",
+   "ctx": "Interests",
+   "q": "\"He loves ___ . He plays on his computer every evening.\"",
+   "o": [
+    "gaming",
+    "cooking",
+    "diving",
+    "painting"
+   ],
+   "a": 0,
+   "why": "Playing on a computer is gaming.",
+   "ar": "اللعب على الكمبيوتر جيمنج.",
+   "w": [
+    "",
+    "Cooking is making food.",
+    "Diving is in water.",
+    "Painting is with a brush."
+   ]
+  },
+  {
+   "id": "v6",
+   "kind": "mc",
+   "ctx": "Interests",
+   "q": "\"She is interested in ___ . She reads about clothes and colours.\"",
+   "o": [
+    "fashion",
+    "sport",
+    "music",
+    "art"
+   ],
+   "a": 0,
+   "why": "Clothes and colours are fashion.",
+   "ar": "الهدوم والألوان فاشون.",
+   "w": [
+    "",
+    "Sport is games and running.",
+    "Music is sound.",
+    "Art is painting and drawing."
+   ]
+  },
+  {
+   "id": "v7",
+   "kind": "mc",
+   "ctx": "Ability verbs",
+   "q": "\"I can ___ a cake for the party.\"",
+   "o": [
+    "cook",
+    "dive",
+    "sing",
+    "swim"
+   ],
+   "a": 0,
+   "why": "You cook a cake.",
+   "ar": "إنت بتطبخ الكيكة.",
+   "w": [
+    "",
+    "Dive is in water.",
+    "Sing is with your voice.",
+    "Swim is in water."
+   ]
+  },
+  {
+   "id": "v8",
+   "kind": "mc",
+   "ctx": "Ability verbs",
+   "q": "\"She can ___ three languages.\"",
+   "o": [
+    "speak",
+    "say",
+    "tell",
+    "talk"
+   ],
+   "a": 0,
+   "why": "You speak a language.",
+   "ar": "إنت بتتكلم لغة.",
+   "w": [
+    "",
+    "Say needs the words after it.",
+    "Tell needs a person after it.",
+    "Talk needs to before a person, and does not take a language as its object."
+   ]
+  },
+  {
+   "id": "v9",
+   "kind": "mc",
+   "ctx": "Ability verbs",
+   "q": "\"He can ___ the piano very well.\"",
+   "o": [
+    "play",
+    "do",
+    "make",
+    "use"
+   ],
+   "a": 0,
+   "why": "You play an instrument.",
+   "ar": "إنت بتعزف على آلة بـ play.",
+   "w": [
+    "",
+    "Do is for tasks and sports, not instruments.",
+    "Make is for building things.",
+    "Use is not how English talks about instruments."
+   ]
+  },
+  {
+   "id": "v10",
+   "kind": "mc",
+   "ctx": "Ability verbs",
+   "q": "\"They can ___ under water for a minute.\"",
+   "o": [
+    "dive",
+    "cook",
+    "paint",
+    "sing"
+   ],
+   "a": 0,
+   "why": "Diving is going under water.",
+   "ar": "الغوص هو النزول تحت المية.",
+   "w": [
+    "",
+    "Cooking is food.",
+    "Painting is a brush.",
+    "Singing is sound."
+   ]
+  },
+  {
+   "id": "v11",
+   "kind": "mc",
+   "ctx": "Places in the city",
+   "q": "\"We watch a film at the ___.\"",
+   "o": [
+    "cinema",
+    "bank",
+    "chemist",
+    "market"
+   ],
+   "a": 0,
+   "why": "Films are at the cinema.",
+   "ar": "الأفلام في السينما.",
+   "w": [
+    "",
+    "A bank keeps money.",
+    "A chemist sells medicine.",
+    "A market sells food and things."
+   ]
+  },
+  {
+   "id": "v12",
+   "kind": "mc",
+   "ctx": "Furniture",
+   "q": "\"The food stays cold in the ___.\"",
+   "o": [
+    "fridge",
+    "shelf",
+    "sofa",
+    "desk"
+   ],
+   "a": 0,
+   "why": "A fridge keeps food cold.",
+   "ar": "التلاجة بتحفظ الأكل بارد.",
+   "w": [
+    "",
+    "A shelf holds books.",
+    "A sofa is for sitting.",
+    "A desk is for working."
+   ]
+  }
+ ]
+};
+
+window.LISTEN = {
+ "title": {
+  "en": "Listening: what we can do",
+  "ar": "الاستماع: إحنا بنعرف نعمل إيه"
+ },
+ "lead": {
+  "en": "Four people in one classroom saying what they can and cannot do, and one of them who can cook. Fifteen turns. Listen once, then answer.",
+  "ar": "أربعة في فصل واحد بيقولوا بيعرفوا يعملوا إيه ومش بيعرفوا إيه، وواحد فيهم بيعرف يطبخ. خمساشر دور. اسمع مرة، وبعدين جاوب."
+ },
+ "src": {
+  "en": "Recorded for this session. The script and the measured times are in platform/audio-scripts/eb4s3.txt. Book reference: Metro Student Book 2, page 56, the can exercises.",
+  "ar": "متسجلة للجلسة دي. السكربت والتوقيتات المقيسة في platform/audio-scripts/eb4s3.txt. مرجع الكتاب: Metro Student Book 2، صفحة ٥٦، تمارين can."
+ },
+ "people": {
+  "Hoda": {
+   "en": "Hoda, the teacher",
+   "ar": "هدى، المدرسة"
+  },
+  "Nadia": {
+   "en": "Nadia, a pupil",
+   "ar": "نادية، تلميذة"
+  },
+  "Karim": {
+   "en": "Karim, a pupil",
+   "ar": "كريم، تلميذ"
+  },
+  "Youssef": {
+   "en": "Youssef, a pupil",
+   "ar": "يوسف، تلميذ"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "The deck asks what you can do. Before you hear it, say one thing you can do and one you cannot.",
+    "ar": "الديك بيسأل بتعرف تعمل إيه. قبل ما تسمع، قول حاجة بتعرف تعملها وحاجة لأ."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "While you listen",
+    "ar": "وإنت بتسمع"
+   },
+   "body": {
+    "en": "Listen for can and can't. Two people say what they cannot do, and one says what he can do instead.",
+    "ar": "ركز على can و can't. اتنين بيقولوا مش بيعرفوا يعملوا إيه، وواحد بيقول بيعرف يعمل إيه بدالها."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "After you listen",
+    "ar": "بعد ما تسمع"
+   },
+   "body": {
+    "en": "Say one question you heard with Can you, and who asked it.",
+    "ar": "قول سؤال واحد سمعته بـ Can you، ومين سأله."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "eb4s3-listen.mp3",
+  "lines": [
+   {
+    "id": "l01",
+    "who": "Hoda",
+    "start": 0.5,
+    "end": 7.571,
+    "en": "Today we are talking about what people can do. Not what they like, what they can do.",
+    "ar": "النهارده بنتكلم عن اللي الناس بتعرف تعمله. مش اللي بيحبوه، اللي بيعرفوا يعملوه."
+   },
+   {
+    "id": "l02",
+    "who": "Nadia",
+    "start": 8.072,
+    "end": 10.934,
+    "en": "I can swim, but I cannot dive.",
+    "ar": "أنا أعرف أعوم، بس مش أعرف أغوص."
+   },
+   {
+    "id": "l03",
+    "who": "Hoda",
+    "start": 11.434,
+    "end": 13.7,
+    "en": "Good. Can you dive, Karim?",
+    "ar": "تمام. تقدر تغوص يا كريم؟"
+   },
+   {
+    "id": "l04",
+    "who": "Karim",
+    "start": 14.2,
+    "end": 17.055,
+    "en": "No, I cannot. But I can play the guitar.",
+    "ar": "لأ، مش بقدر. بس بعرف أعزف جيتار."
+   },
+   {
+    "id": "l05",
+    "who": "Hoda",
+    "start": 17.555,
+    "end": 18.752,
+    "en": "How long can you play?",
+    "ar": "بتعزف بقالك قد إيه؟"
+   },
+   {
+    "id": "l06",
+    "who": "Karim",
+    "start": 19.252,
+    "end": 22.236,
+    "en": "About three years. I play every evening.",
+    "ar": "حوالي تلات سنين. بعزف كل مسا."
+   },
+   {
+    "id": "l07",
+    "who": "Youssef",
+    "start": 22.736,
+    "end": 25.899,
+    "en": "I cannot play anything, but I can cook.",
+    "ar": "أنا مش بعرف أعزف حاجة، بس بعرف أطبخ."
+   },
+   {
+    "id": "l08",
+    "who": "Hoda",
+    "start": 26.399,
+    "end": 28.188,
+    "en": "Can you cook a cake?",
+    "ar": "تعرف تعمل كيكة؟"
+   },
+   {
+    "id": "l09",
+    "who": "Youssef",
+    "start": 28.688,
+    "end": 30.928,
+    "en": "Yes, I can. A chocolate one.",
+    "ar": "أيوه، شوكولاتة."
+   },
+   {
+    "id": "l10",
+    "who": "Nadia",
+    "start": 31.428,
+    "end": 33.306,
+    "en": "Is there a kitchen in the school?",
+    "ar": "في مطبخ في المدرسة؟"
+   },
+   {
+    "id": "l11",
+    "who": "Hoda",
+    "start": 33.806,
+    "end": 37.228,
+    "en": "Yes, there is. There are two cookers in it.",
+    "ar": "أيوه، في. وفي بوتاجازتين فيه."
+   },
+   {
+    "id": "l12",
+    "who": "Karim",
+    "start": 37.728,
+    "end": 39.075,
+    "en": "Do you like cooking, Youssef?",
+    "ar": "بتحب الطبخ يا يوسف؟"
+   },
+   {
+    "id": "l13",
+    "who": "Youssef",
+    "start": 39.589,
+    "end": 43.791,
+    "en": "I love it. But I do not like washing the plates.",
+    "ar": "بحبه جداً. بس مش بحب أغسل الأطباق."
+   },
+   {
+    "id": "l14",
+    "who": "Hoda",
+    "start": 44.386,
+    "end": 51.624,
+    "en": "Nobody likes washing the plates. Now, one more: can you remember long numbers?",
+    "ar": "محدش بيحب يغسل الأطباق. سؤال كمان: تقدر تحفظ أرقام طويلة؟"
+   },
+   {
+    "id": "l15",
+    "who": "Nadia",
+    "start": 52.309,
+    "end": 57.433,
+    "en": "No, I cannot. I can remember faces, but not numbers.",
+    "ar": "لأ مش بقدر. بقدر أفتكر الوشوش، بس مش الأرقام."
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": "What can Nadia do?",
+   "o": [
+    "She can swim",
+    "She can dive",
+    "She can cook",
+    "She can play the guitar"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says she can swim but she cannot dive.",
+    "ar": "بتقول بتعرف تعوم بس مش بتعرف تغوص."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "What can Karim do?",
+   "o": [
+    "Play the guitar",
+    "Cook a cake",
+    "Dive",
+    "Remember numbers"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says he can play the guitar.",
+    "ar": "بيقول بيعرف يعزف جيتار."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "How long has Karim been playing?",
+   "o": [
+    "About three years",
+    "About three months",
+    "About ten years",
+    "About a year"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says about three years.",
+    "ar": "بيقول حوالي تلات سنين."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "What can Youssef cook?",
+   "o": [
+    "A chocolate cake",
+    "A pizza",
+    "Bread",
+    "Rice"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says he can cook a chocolate cake.",
+    "ar": "بيقول بيعرف يعمل كيكة شوكولاتة."
+   }
+  },
+  {
+   "id": "q5",
+   "q": "How many cookers are in the school kitchen?",
+   "o": [
+    "Two",
+    "One",
+    "Three",
+    "None"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Hoda says there are two cookers in it.",
+    "ar": "هدى بتقول في بوتاجازتين فيه."
+   }
+  },
+  {
+   "id": "q6",
+   "q": "What does Youssef not like?",
+   "o": [
+    "Washing the plates",
+    "Cooking",
+    "Chocolate",
+    "School"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says he does not like washing the plates.",
+    "ar": "بيقول مش بيحب يغسل الأطباق."
+   }
+  }
+ ]
+};
+
+window.SHADOW = {
+ "audio": "eb4s3-listen.mp3",
+ "minTakes": 1,
+ "note": {
+  "en": "Six lines from the listening, at their own timings in that file. The slow version of each line is a separate clip.",
+  "ar": "ستة سطور من الاستماع، بتوقيتاتها في الملف. النسخة البطيئة من كل سطر تسجيل لوحده."
+ },
+ "lines": [
+  {
+   "id": "s01",
+   "who": "Nadia",
+   "ref": "l02",
+   "slow": "eb4s3-s01-slow.wav",
+   "text": "I can swim, but I cannot dive.",
+   "ar": "أنا أعرف أعوم، بس مش أعرف أغوص.",
+   "tip": {
+    "en": "Can, then but, then can't.",
+    "ar": "can، وبعدين but، وبعدين can't."
+   },
+   "start": 8.072,
+   "end": 10.934
+  },
+  {
+   "id": "s02",
+   "who": "Karim",
+   "ref": "l04",
+   "slow": "eb4s3-s02-slow.wav",
+   "text": "No, I cannot. But I can play the guitar.",
+   "ar": "لأ، مش بقدر. بس بعرف أعزف جيتار.",
+   "tip": {
+    "en": "The short answer first, then what he can do.",
+    "ar": "الرد القصير الأول، وبعدين اللي يعرفه."
+   },
+   "start": 14.2,
+   "end": 17.055
+  },
+  {
+   "id": "s03",
+   "who": "Youssef",
+   "ref": "l07",
+   "slow": "eb4s3-s03-slow.wav",
+   "text": "I cannot play anything, but I can cook.",
+   "ar": "أنا مش بعرف أعزف حاجة، بس بعرف أطبخ.",
+   "tip": {
+    "en": "Anything after can't, then the ability he has.",
+    "ar": "anything بعد can't، وبعدين القدرة اللي عنده."
+   },
+   "start": 22.736,
+   "end": 25.899
+  },
+  {
+   "id": "s04",
+   "who": "Hoda",
+   "ref": "l11",
+   "slow": "eb4s3-s04-slow.wav",
+   "text": "Yes, there is. There are two cookers in it.",
+   "ar": "أيوه، في. وفي بوتاجازتين فيه.",
+   "tip": {
+    "en": "There is for one, there are for two.",
+    "ar": "there is لواحد، و there are لاتنين."
+   },
+   "start": 33.806,
+   "end": 37.228
+  },
+  {
+   "id": "s05",
+   "who": "Youssef",
+   "ref": "l13",
+   "slow": "eb4s3-s05-slow.wav",
+   "text": "I love it. But I do not like washing the plates.",
+   "ar": "بحبه جداً. بس مش بحب أغسل الأطباق.",
+   "tip": {
+    "en": "Love, then but, then don't like with -ing.",
+    "ar": "love، وبعدين but، وبعدين don't like مع -ing."
+   },
+   "start": 39.589,
+   "end": 43.791
+  },
+  {
+   "id": "s06",
+   "who": "Nadia",
+   "ref": "l15",
+   "slow": "eb4s3-s06-slow.wav",
+   "text": "No, I cannot. I can remember faces, but not numbers.",
+   "ar": "لأ مش بقدر. بقدر أفتكر الوشوش، بس مش الأرقام.",
+   "tip": {
+    "en": "Can't for one thing, can for another.",
+    "ar": "can't لحاجة، و can لحاجة تانية."
+   },
+   "start": 52.309,
+   "end": 57.433
+  }
+ ]
+};
+
+window.READING = {
+ "title": {
+  "en": "Reading: three unusual abilities",
+  "ar": "القراءة: تلات قدرات غير عادية"
+ },
+ "lead": {
+  "en": "A new passage, written for this session. The deck's reading is about real people from the book; this is our own, about three people in one family and what each of them can do.",
+  "ar": "نص جديد، مكتوب للجلسة دي. قراءة الديك عن ناس حقيقيين من الكتاب؛ والنص ده بتاعنا، عن تلاتة في عيلة واحدة وكل واحد بيعرف يعمل إيه."
+ },
+ "src": {
+  "en": "Written for this session, not from the deck.",
+  "ar": "مكتوب للجلسة دي، مش من الديك."
+ },
+ "passage": [
+  "Three people in the Hassan family can do something unusual, and none of them thinks it is unusual at all.",
+  "Mona can remember every street in the city. She does not use a map. If you say a shop, she says the street, and if you say the street, she says what is next to it. She cannot remember names, though. She forgets her cousins' names every summer.",
+  "Her brother Adel can hear a song once and play it. He cannot read music and he cannot sing, but his fingers find the notes. There is an old piano in the school hall and he plays it at break.",
+  "Their father can draw a face after one look. He draws the people he sees on the bus, and they are right: the nose, the eyes, the way the head turns. He cannot draw anything else. Ask him for a horse and he laughs.",
+  "Three abilities, three limits. That is the interesting part: every one of them can do something, and every one of them can't do something else."
+ ],
+ "pass": 0.7,
+ "personal": {
+  "en": "What can you do that other people find difficult, and what can't you do that they find easy? One sentence each.",
+  "ar": "إيه اللي بتعرف تعمله والناس بتلاقيه صعب، وإيه اللي مش بتعرف تعمله والناس بتلاقيه ساهل؟ جملة لكل واحد."
+ },
+ "qs": [
+  {
+   "id": "r1",
+   "q": "What can Mona remember?",
+   "o": [
+    "Every street in the city",
+    "Every name in her family",
+    "Every song she hears",
+    "Every face she sees"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She can remember every street, but she forgets names.",
+    "ar": "بتفتكر كل الشوارع، بس بتنسى الأسماء."
+   }
+  },
+  {
+   "id": "r2",
+   "q": "What can't Mona remember?",
+   "o": [
+    "Names",
+    "Streets",
+    "Shops",
+    "Maps"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She forgets her cousins' names every summer.",
+    "ar": "بتنسى أسماء ولاد عمها كل صيف."
+   }
+  },
+  {
+   "id": "r3",
+   "q": "What can Adel do?",
+   "o": [
+    "Play a song after hearing it once",
+    "Sing very well",
+    "Read music",
+    "Draw faces"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He hears a song once and plays it, but he cannot sing or read music.",
+    "ar": "بيسمع الأغنية مرة ويعزفها، بس مش بيغني ولا بيقرا النوتة."
+   }
+  },
+  {
+   "id": "r4",
+   "q": "Where does Adel play?",
+   "o": [
+    "On the old piano in the school hall",
+    "At home",
+    "In a music shop",
+    "On the bus"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He plays the old piano in the school hall at break.",
+    "ar": "بيعزف على البيانو القديم في قاعة المدرسة في الفسحة."
+   }
+  },
+  {
+   "id": "r5",
+   "q": "What can their father draw?",
+   "o": [
+    "Faces he has seen once",
+    "Horses",
+    "Anything",
+    "Songs"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He draws faces after one look, but he cannot draw a horse.",
+    "ar": "بيرسم الوشوش بعد نظرة واحدة، بس مش بيعرف يرسم حصان."
+   }
+  },
+  {
+   "id": "r6",
+   "q": "What does the passage say is the interesting part?",
+   "o": [
+    "Everybody can do something and can't do something else",
+    "That the family is famous",
+    "That the abilities are magic",
+    "That the school has a piano"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The last line: every one of them can do something and can't do something else.",
+    "ar": "آخر سطر: كل واحد فيهم بيعرف حاجة ومش بيعرف حاجة تانية."
+   }
+  }
+ ]
+};
+
+window.WRITING = {
+ "title": {
+  "en": "Writing: a survey report",
+  "ar": "الكتابة: تقرير استطلاع"
+ },
+ "lead": {
+  "en": "The deck's writing task: a short report about a class survey. Ask five people what they can do, count the answers, and write five sentences with and and but.",
+  "ar": "مهمة الكتابة في الديك: تقرير قصير عن استطلاع في الفصل. اسأل خمسة أشخاص بيعرفوا يعملوا إيه، وعُدّ الإجابات، واكتب خمس جمل بـ and و but."
+ },
+ "min": 35,
+ "max": 70,
+ "must": [
+  "how many people you asked",
+  "two things they can do, with numbers",
+  "one thing nobody can do",
+  "and and but used at least once each"
+ ],
+ "rubric": [
+  "Five short sentences, one idea each.",
+  "A number in every sentence that gives a result.",
+  "And joins, but turns.",
+  "Can and can't used correctly."
+ ],
+ "model": "I asked five people in my class. Three people can swim and two can dive. Four people can cook, but nobody can play the piano. Two people can sing, and one can paint. Nobody can remember long numbers.",
+ "checklist": [
+  "Five sentences",
+  "Numbers in each",
+  "And and but",
+  "Can and can't"
+ ]
+};
+
+window.SPEAKING = {
+ "title": {
+  "en": "Speaking: interview a superhuman",
+  "ar": "التحدث: قابل سوبرهيومان"
+ },
+ "lead": {
+  "en": "One minute for each question. The last two are the deck's role-play interview and the mime race.",
+  "ar": "دقيقة لكل سؤال. آخر اتنين مقابلة لعب الدور بتاعة الديك وسباق الإيماءة."
+ },
+ "need": 60,
+ "prompts": [
+  "What can you do well?",
+  "What can't you do at all?",
+  "Can you swim? Can you dive?",
+  "What do you like doing at the weekend?",
+  "Is there a park near your house? What is in it?",
+  "Role-play: you are a superhuman. Your partner asks Can you...? and you answer, then they guess your ability.",
+  "Mime race: mime one ability and let your partner ask the question."
+ ]
+};
+
+window.RETRIEVAL = {
+ "title": {
+  "en": "Spaced retrieval",
+  "ar": "الاسترجاع المتباعد"
+ },
+ "intro": {
+  "en": "Language from the sessions before this one, in sentences it has never been in. Answer from memory first: the reasons come after you answer.",
+  "ar": "لغة من الجلسات اللي قبل كده، في جمل عمرها ما كانت فيها. جاوب من ذاكرتك الأول: الأسباب بتظهر بعد ما تجاوب."
+ },
+ "sourceLine": {
+  "en": "EB4 Session 2, like and can; EB4 Session 1, this is fun and interests; Level 4 before that.",
+  "ar": "EB4 الجلسة ٢، like و can؛ EB4 الجلسة ١، This is fun والاهتمامات؛ والمستوى ٤ قبلهم."
+ },
+ "pools": {
+  "d1": {
+   "items": [
+    {
+     "id": "d1a",
+     "q": "\"I ___ playing football after school.\"",
+     "o": [
+      "like",
+      "likes",
+      "liking",
+      "am like"
+     ],
+     "a": 0,
+     "why": {
+      "en": "I takes like.",
+      "ar": "I بتاخد like."
+     }
+    },
+    {
+     "id": "d1b",
+     "q": "\"She ___ like sport at all.\"",
+     "o": [
+      "doesn't",
+      "don't",
+      "isn't",
+      "not"
+     ],
+     "a": 0,
+     "why": {
+      "en": "She takes doesn't.",
+      "ar": "she بتاخد doesn't."
+     }
+    },
+    {
+     "id": "d1c",
+     "q": "\"___ you like music?\"",
+     "o": [
+      "Do",
+      "Does",
+      "Are",
+      "Is"
+     ],
+     "a": 0,
+     "why": {
+      "en": "You takes do.",
+      "ar": "you بتاخد do."
+     }
+    },
+    {
+     "id": "d1d",
+     "q": "\"He likes ___ computer games.\"",
+     "o": [
+      "playing",
+      "play",
+      "plays",
+      "to playing"
+     ],
+     "a": 0,
+     "why": {
+      "en": "After like an activity takes -ing.",
+      "ar": "بعد like النشاط بياخد -ing."
+     }
+    }
+   ]
+  },
+  "d3": {
+   "items": [
+    {
+     "id": "d3a",
+     "q": "\"There ___ a new cafe near my house.\"",
+     "o": [
+      "is",
+      "are",
+      "have",
+      "has"
+     ],
+     "a": 0,
+     "why": {
+      "en": "One cafe takes is.",
+      "ar": "كافيه واحد بياخد is."
+     }
+    },
+    {
+     "id": "d3b",
+     "q": "\"___ there any shops on your street?\"",
+     "o": [
+      "Are",
+      "Is",
+      "Do",
+      "Have"
+     ],
+     "a": 0,
+     "why": {
+      "en": "Shops is plural, so are.",
+      "ar": "shops جمع، فـ are."
+     }
+    },
+    {
+     "id": "d3c",
+     "q": "\"This is my bag, and ___ are my shoes.\"",
+     "o": [
+      "these",
+      "this",
+      "that",
+      "it"
+     ],
+     "a": 0,
+     "why": {
+      "en": "Shoes are more than one and near, so these.",
+      "ar": "الجزم أكتر من واحدة وقريبة، فـ these."
+     }
+    },
+    {
+     "id": "d3d",
+     "q": "\"___ can he do? He can cook.\"",
+     "o": [
+      "What",
+      "Where",
+      "Who",
+      "Whose"
+     ],
+     "a": 0,
+     "why": {
+      "en": "What asks about the ability.",
+      "ar": "what بتسأل عن القدرة."
+     }
+    }
+   ]
+  },
+  "d6": {
+   "items": [
+    {
+     "id": "d6a",
+     "q": "\"She can ___ three languages.\"",
+     "o": [
+      "speak",
+      "speaks",
+      "speaking",
+      "to speak"
+     ],
+     "a": 0,
+     "why": {
+      "en": "After can the verb stays plain.",
+      "ar": "بعد can الفعل بيفضل زي ما هو."
+     }
+    },
+    {
+     "id": "d6b",
+     "q": "\"I ___ swim when I was six.\"",
+     "o": [
+      "could",
+      "can",
+      "am",
+      "was can"
+     ],
+     "a": 0,
+     "why": {
+      "en": "The past of can is could.",
+      "ar": "الماضي بتاع can هو could."
+     }
+    },
+    {
+     "id": "d6c",
+     "q": "\"Can they come? No, they ___.\"",
+     "o": [
+      "can't",
+      "don't",
+      "aren't",
+      "isn't"
+     ],
+     "a": 0,
+     "why": {
+      "en": "The short answer repeats can.",
+      "ar": "الرد القصير بيكرر can."
+     }
+    },
+    {
+     "id": "d6d",
+     "q": "\"___ you play the piano?\"",
+     "o": [
+      "Can",
+      "Do",
+      "Are",
+      "Is"
+     ],
+     "a": 0,
+     "why": {
+      "en": "Ability takes can.",
+      "ar": "القدرة بتاخد can."
+     }
+    }
+   ]
+  }
+ },
+ "reading": {
+  "en": "Answer without looking back at the session. The reasons appear after each answer.",
+  "ar": "جاوب من غير ما ترجع للجلسة. الأسباب بتظهر بعد كل إجابة."
+ }
+};

@@ -1,0 +1,62 @@
+EB4 Session 3 - listening script
+Recording: eb4s3-listen.mp3, 57.93 s, 24 kHz mono 64 kbps, 0.5 s lead-in, 0.5 s between turns, 0.5 s tail.
+Voices: Hoda Sulafat (adult female, teacher), Nadia Leda (young female), Youssef Achird (young male), Karim Zubenelgenubi (young male). Same mapping as EB4 Session 5.
+The negative is spoken in full ("cannot", "do not") in l02, l04, l07, l13 and l15 because the session teaches that form; l06 and l12 keep their contractions because they are not teaching it.
+
+l01 | Hoda | Today we are talking about what people can do. Not what they like, what they can do.
+l02 | Nadia | I can swim, but I cannot dive.
+l03 | Hoda | Good. Can you dive, Karim?
+l04 | Karim | No, I cannot. But I can play the guitar.
+l05 | Hoda | How long can you play?
+l06 | Karim | About three years. I play every evening.
+l07 | Youssef | I cannot play anything, but I can cook.
+l08 | Hoda | Can you cook a cake?
+l09 | Youssef | Yes, I can. A chocolate one.
+l10 | Nadia | Is there a kitchen in the school?
+l11 | Hoda | Yes, there is. There are two cookers in it.
+l12 | Karim | Do you like cooking, Youssef?
+l13 | Youssef | I love it. But I do not like washing the plates.
+l14 | Hoda | Nobody likes washing the plates. Now, one more: can you remember long numbers?
+l15 | Nadia | No, I cannot. I can remember faces, but not numbers.
+
+Measured turn windows in the file:
+l01 0.500 - 7.571
+l02 8.072 - 10.934
+l03 11.434 - 13.700
+l04 14.200 - 17.055
+l05 17.555 - 18.752
+l06 19.252 - 22.236
+l07 22.736 - 25.899
+l08 26.399 - 28.188
+l09 28.688 - 30.928
+l10 31.428 - 33.306
+l11 33.806 - 37.228
+l12 37.728 - 39.075
+l13 39.589 - 43.791
+l14 44.386 - 51.624
+l15 52.309 - 57.433
+
+Arabic (for the transcript under each line):
+l01 | النهارده بنتكلم عن اللي الناس بتعرف تعمله. مش اللي بيحبوه، اللي بيعرفوا يعملوه.
+l02 | أنا أعرف أعوم، بس مش أعرف أغوص.
+l03 | تمام. تقدر تغوص يا كريم؟
+l04 | لأ، مش بقدر. بس بعرف أعزف جيتار.
+l05 | بتعزف بقالك قد إيه؟
+l06 | حوالي تلات سنين. بعزف كل مسا.
+l07 | أنا مش بعرف أعزف حاجة، بس بعرف أطبخ.
+l08 | تعرف تعمل كيكة؟
+l09 | أيوه، شوكولاتة.
+l10 | في مطبخ في المدرسة؟
+l11 | أيوه، في. وفي بوتاجازتين فيه.
+l12 | بتحب الطبخ يا يوسف؟
+l13 | بحبه جداً. بس مش بحب أغسل الأطباق.
+l14 | محدش بيحب يغسل الأطباق. سؤال كمان: تقدر تحفظ أرقام طويلة؟
+l15 | لأ مش بقدر. بقدر أفتكر الوشوش، بس مش الأرقام.
+
+Shadow clips, slow, one file each:
+  s01 l02 Nadia    "I can swim, but I cannot dive."
+  s02 l04 Karim    "No, I cannot. But I can play the guitar."
+  s03 l07 Youssef  "I cannot play anything, but I can cook."
+  s04 l11 Hoda     "Yes, there is. There are two cookers in it."
+  s05 l13 Youssef  "I love it. But I do not like washing the plates."
+  s06 l15 Nadia    "No, I cannot. I can remember faces, but not numbers."

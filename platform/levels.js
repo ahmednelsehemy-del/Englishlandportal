@@ -138,7 +138,7 @@
     'prep:4-6': { state: 'built', key: 'eb4s6', title: { en: 'Your day: daily routines', ar: 'يومك: الروتين اليومي' } },
     'prep:4-5': { state: 'built', key: 'eb4s5', title: { en: 'Action verbs, and telling people what to do', ar: 'أفعال الحركة والأوامر' } },
     'prep:4-4': { state: 'built', key: 'eb4s4', title: { en: 'Favorite things: possessions', ar: 'حاجاتي المفضلة' } },
-    'prep:4-3': { state: 'deck', title: { en: 'Session 3: waiting for its deck', ar: 'الجلسة ٣: مستنيين الديك' } },
+    'prep:4-3': { state: 'built', key: 'eb4s3', title: { en: 'Superhumans, and what people can do', ar: 'سوبرهيومان، والناس بتعرف تعمل إيه' } },
     'prep:4-2': { state: 'built', key: 'eb4s2', title: { en: 'Like, abilities and can', ar: 'like والقدرات و can' } },
     'prep:4-1': { state: 'built', key: 'eb4s1', title: { en: 'This is fun! Interests and abilities', ar: 'ده ممتع! الاهتمامات والقدرات' } },
     'prep:3-1': { state: 'built', key: 'eb3s1', title: { en: 'Nationalities and celebrities', ar: 'الجنسيات والمشاهير' } },
