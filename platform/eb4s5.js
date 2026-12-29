@@ -1123,6 +1123,7 @@ window.SHADOW = {
     "en": "Two nouns, then the reason: a class shop, for the school fair.",
     "ar": "اسمين، وبعدين السبب: محل الفصل، لمعرض المدرسة."
    },
+   "slow": "eb4s5-s01-slow2.wav",
    "start": 0.5,
    "end": 7.476
   },
@@ -1136,6 +1137,7 @@ window.SHADOW = {
     "en": "Please before the verb, then the price at the end.",
     "ar": "Please قبل الفعل، والسعر في الآخر."
    },
+   "slow": "eb4s5-s02-slow.wav",
    "start": 9.976,
    "end": 14.928
   },
@@ -1149,6 +1151,7 @@ window.SHADOW = {
     "en": "Don't plus the verb, then the reason.",
     "ar": "Don't وبعدها الفعل، وبعدين السبب."
    },
+   "slow": "eb4s5-s03-slow.wav",
    "start": 15.525,
    "end": 18.754
   },
@@ -1162,6 +1165,7 @@ window.SHADOW = {
     "en": "The instruction first, and please at the end this time.",
     "ar": "الأمر الأول، و please في الآخر المرة دي."
    },
+   "slow": "eb4s5-s04-slow.wav",
    "start": 23.856,
    "end": 26.462
   },
@@ -1175,6 +1179,7 @@ window.SHADOW = {
     "en": "Can for the offer, then a number with about.",
     "ar": "can للعرض، وبعدين رقم مع about."
    },
+   "slow": "eb4s5-s05-slow.wav",
    "start": 32.458,
    "end": 35.499
   },
@@ -1188,6 +1193,7 @@ window.SHADOW = {
     "en": "Yes, then but, then the instruction, then who asked.",
     "ar": "أيوه، وبعدين but، وبعدين الأمر، وبعدين مين طلب."
    },
+   "slow": "eb4s5-s06-slow.wav",
    "start": 42.292,
    "end": 46.796
   }

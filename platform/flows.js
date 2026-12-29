@@ -35,6 +35,10 @@
     const right = revealed && isRight(it, ans);
     const whyObj = typeof it.why === 'string' ? { en: it.why, ar: it.ar } : (it.why || { en: '' });
     const whyTxt = L(whyObj);
+    /* the reason under the option the student actually picked: every bank item carries one for
+       each wrong option, and until now the screen only ever showed the right answer's reason */
+    const pickedIdx = Array.isArray(it.o) ? it.o.indexOf(ans) : -1;
+    const pickedWhy = (!right && pickedIdx > -1 && Array.isArray(it.w)) ? String(it.w[pickedIdx] || '').trim() : '';
     let body = '';
     if (getKind() === 'mc') {
       /* a run saved by an older build can be missing its option order (the bank item changed shape);
@@ -51,6 +55,7 @@
     const fb = revealed ? `<div class="qfb ${right ? 'ok' : 'no'}" role="status">
       ${EL.tutor(right ? 'celebrating' : 'correcting', right ? 'rightL' : 'wrongL', null, { size: 56, cls: 'mini', seed: it.id })}
       <p class="qfb-h">${right ? t('correct') : t('wrong')}</p>
+      ${pickedWhy ? `<p class="qfb-w"><b dir="ltr" lang="en">${esc(String(ans))}</b>: ${esc(pickedWhy)}</p>` : ''}
       ${right ? '' : `<p class="qfb-a">${t('correctAnswer')}: <b dir="ltr" lang="en">${esc(correctText(it))}</b></p>`}
       ${whyTxt ? `<p class="qfb-w"><b>${t('why')}.</b> ${esc(whyTxt)}</p>` : ''}</div>` : '';
     const last = run.idx === total - 1;
