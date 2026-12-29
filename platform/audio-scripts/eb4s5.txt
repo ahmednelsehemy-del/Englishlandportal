@@ -1,0 +1,46 @@
+EB4 Session 5 - listening script
+Recording: eb4s5-listen.mp3, 24 kHz mono 64 kbps, 0.5 s lead-in, 0.5 s between turns, 0.5 s tail.
+Voices: Hoda adult female (teacher), Nadia young female (pupil), Youssef young male (pupil), Karim young male (pupil).
+No two speakers share a voice; the adult never borrows a pupil's voice.
+
+l01 | Hoda | Today we are making a class shop for the school fair. Listen first, then tell me what we need.
+l02 | Nadia | Can I buy the notebooks?
+l03 | Hoda | Yes, please buy twenty notebooks. They are two dollars each.
+l04 | Youssef | Don't buy the blue ones. The blue ones are expensive.
+l05 | Nadia | OK. I'll buy the white ones.
+l06 | Karim | Can I have the posters?
+l07 | Hoda | Yes. Write the prices on them, please.
+l08 | Karim | How much is a notebook?
+l09 | Hoda | Two dollars. And don't forget the pens.
+l10 | Youssef | I can bring pens from home. I have about forty.
+l11 | Hoda | That's an awesome idea. Thank you.
+l12 | Nadia | What about drinks? Can we sell water?
+l13 | Hoda | Yes, but don't sell fizzy drinks. The school asked us not to.
+l14 | Karim | OK. Water and juice.
+l15 | Hoda | Good. Now open your books at page sixty-two.
+
+Arabic (for the transcript under each line):
+l01 | النهارده بنعمل محل للفصل في معرض المدرسة. اسمعوا الأول، وبعدين قولولي محتاجين إيه.
+l02 | أقدر أشتري الكشاكيل؟
+l03 | أيوه، اشتري عشرين كشكول لو سمحتي. الواحد بدولارين.
+l04 | متشتريش الأزرق. الأزرق غالي.
+l05 | ماشي. هشتري الأبيض.
+l06 | أقدر آخد البوسترات؟
+l07 | أيوه. اكتبي الأسعار عليها لو سمحتي.
+l08 | الكشكول بكام؟
+l09 | بدولارين. ومتنسيش الأقلام.
+l10 | أنا أجيب أقلام من البيت. عندي حوالي أربعين.
+l11 | دي فكرة عظيمة. شكراً.
+l12 | والشرب؟ نقدر نبيع ميه؟
+l13 | أيوه، بس متبيعوش مشروبات غازية. المدرسة طلبت مننا كده.
+l14 | ماشي. ميه وعصير.
+l15 | تمام. افتحوا الكتاب صفحة اتنين وستين.
+
+Shadow clips: six lines from the listening, slow version, one file each:
+  s01 l01 Hoda    "Today we are making a class shop for the school fair."
+  s02 l03 Hoda    "Yes, please buy twenty notebooks. They are two dollars each."
+  s03 l04 Youssef "Don't buy the blue ones. The blue ones are expensive."
+  s04 l07 Hoda    "Write the prices on them, please."
+  s05 l10 Youssef "I can bring pens from home. I have about forty."
+  s06 l13 Hoda    "Yes, but don't sell fizzy drinks. The school asked us not to."
+Files: eb4s5-s01-slow.wav ... eb4s5-s06-slow.wav
