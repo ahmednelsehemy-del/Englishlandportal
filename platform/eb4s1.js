@@ -858,37 +858,21 @@ window.LISTEN = {
   "ar": "تسجيل جديد، مكتوب للجلسة دي: تلات محادثات قصيرة في تلات أماكن - مكتبة المدرسة، وفناء العمارة، وباب العمارة. بيعمل نفس شغل سماع الديك، بكلمات الجلسة، وهو مش تسجيل الكتاب."
  },
  "src": {
-  "en": "Recorded for this session, 72.76 seconds, seven voices. The script and the measured times are in platform/audio-scripts/eb4s1.txt. Book reference: Metro Student Book 2, Track 53.",
-  "ar": "متسجل للجلسة دي، ٧٢٫٧٦ ثانية، سبع أصوات. السكربت والتوقيتات المقيسة في platform/audio-scripts/eb4s1.txt. مرجع الكتاب: Metro Student Book 2، Track 53."
+  "en": "The deck's own recording, track 53, book page 47: three conversations, That's Awesome!. It replaces the dialogue the platform used to play here. Windows measured off the deck's file.",
+  "ar": "تسجيل الديك نفسه، تراك ٥٣، صفحة ٤٧: تلات محادثات، That's Awesome!. حل محل الحوار اللي المنصة كانت بتشغله هنا. التوقيتات مقيسة من ملف الديك."
  },
  "people": {
-  "Toni": {
-   "en": "Toni, a girl in her first year",
-   "ar": "توني، بنت في أول سنة"
-  },
-  "Mariam": {
-   "en": "Mariam, her friend",
-   "ar": "مريم، صاحبتها"
-  },
-  "Karim": {
-   "en": "Karim, a boy from the same building",
-   "ar": "كريم، ولد من نفس العمارة"
-  },
-  "Adel": {
-   "en": "Adel, his brother",
-   "ar": "عادل، أخوه"
+  "Tony": {
+   "en": "Tony",
+   "ar": "توني"
   },
   "Leah": {
-   "en": "Leah, a neighbour",
-   "ar": "ليا، جارة"
+   "en": "Leah",
+   "ar": "ليا"
   },
-  "Hassan": {
-   "en": "Hassan, her neighbour",
-   "ar": "حسن، جارها"
-  },
-  "Sami": {
-   "en": "Sami, Leah's brother",
-   "ar": "سامي، أخو ليا"
+  "Jules": {
+   "en": "Jules, the singer",
+   "ar": "جولز، المغنية"
   }
  },
  "points": [
@@ -945,235 +929,123 @@ window.LISTEN = {
   }
  ],
  "dlg": {
-  "audio": "eb4s1-listen.mp3",
+  "audio": "eb4s1-listen-53.mp3",
   "lines": [
    {
     "id": "l01",
-    "who": "Toni",
-    "start": 2.0,
-    "end": 5.05,
-    "en": "Listen to this. It is new, from my cousin's band.",
-    "ar": "اسمع ده. جديد، من فرقة ابن خالتي."
+    "who": "Tony",
+    "start": 1.865,
+    "end": 38.006,
+    "en": "Conversation 1. Hey, Tony. Hey, Leah. What's up? I'm in my bedroom. What about you, Tony? I'm at the mall, in the computer store. Guess what? There's a new tablet here. What's it like? It's awesome. It's really fast.",
+    "ar": "محادثة ١. يا توني. يا ليا. إيه الأخبار؟ أنا في أوضتي. وإنت يا توني؟ أنا في المول، في محل الكمبيوتر. خمّن إيه؟ في تابلت جديد هنا. شكله إيه؟ تحفة. سريع جدًا."
    },
    {
     "id": "l02",
-    "who": "Mariam",
-    "start": 5.55,
-    "end": 8.35,
-    "en": "That's awesome. Who sings it?",
-    "ar": "ده جامد. مين بيغنيها؟"
+    "who": "Leah",
+    "start": 40.897,
+    "end": 67.513,
+    "en": "Conversation 2. Hey. What's this game? It's Race 3. Oh, wow. Is that your guitar under the desk? What? Oh, no. Sorry. It's okay. I'm not very good at this game. Well, it's a hard game.",
+    "ar": "محادثة ٢. هاي. اللعبة دي إيه؟ دي Race 3. يا سلام. ده جيتارك تحت الترابيزة؟ إيه؟ لأ، آسف. ولا يهمك. أنا مش شاطر في اللعبة دي. طيب، دي لعبة صعبة."
    },
    {
     "id": "l03",
-    "who": "Toni",
-    "start": 8.85,
-    "end": 13.01,
-    "en": "My cousin. He plays the guitar too, and he is very good at it.",
-    "ar": "ابن خالتي. بيعزف جيتار كمان، وهو شاطر فيه أوي."
-   },
-   {
-    "id": "l04",
-    "who": "Mariam",
-    "start": 13.51,
-    "end": 15.54,
-    "en": "Are you interested in music?",
-    "ar": "إنت مهتم بالموسيقى؟"
-   },
-   {
-    "id": "l05",
-    "who": "Toni",
-    "start": 16.04,
-    "end": 19.74,
-    "en": "Yes, I love it. I listen every day, on the bus.",
-    "ar": "أيوه، بحبها. بسمع كل يوم في الأتوبيس."
-   },
-   {
-    "id": "l06",
-    "who": "Karim",
-    "start": 21.24,
-    "end": 23.99,
-    "en": "Did you see the game last night?",
-    "ar": "شفت الماتش امبارح؟"
-   },
-   {
-    "id": "l07",
-    "who": "Adel",
-    "start": 24.49,
-    "end": 29.96,
-    "en": "Yes. Two goals in the last ten minutes, and the second one was beautiful.",
-    "ar": "أيوه. جونين في آخر عشر دقايق، والتاني كان جميل."
-   },
-   {
-    "id": "l08",
-    "who": "Karim",
-    "start": 30.46,
-    "end": 33.62,
-    "en": "That's awesome. I play football on Fridays with the neighbours.",
-    "ar": "ده جامد. أنا بلعب كورة يوم الجمعة مع الجيران."
-   },
-   {
-    "id": "l09",
-    "who": "Adel",
-    "start": 34.12,
-    "end": 35.55,
-    "en": "Are you good at it?",
-    "ar": "إنت شاطر فيها؟"
-   },
-   {
-    "id": "l10",
-    "who": "Karim",
-    "start": 36.05,
-    "end": 40.08,
-    "en": "Not really. But I like it, and I am not the worst.",
-    "ar": "مش أوي. بس بحبها، ومش أسوأ واحد."
-   },
-   {
-    "id": "l11",
-    "who": "Leah",
-    "start": 41.58,
-    "end": 44.24,
-    "en": "Hassan, are you interested in movies?",
-    "ar": "حسن، إنت مهتم بالأفلام؟"
-   },
-   {
-    "id": "l12",
-    "who": "Hassan",
-    "start": 44.74,
-    "end": 48.58,
-    "en": "Yes, I love old films. Black and white ones, mostly.",
-    "ar": "أيوه، بحب الأفلام القديمة. الأبيض والأسود أكتر."
-   },
-   {
-    "id": "l13",
-    "who": "Leah",
-    "start": 49.08,
-    "end": 53.93,
-    "en": "My brother Sami has hundreds of them. He watches one every night.",
-    "ar": "أخويا سامي عنده مئات منها. بيتفرج على واحد كل ليلة."
-   },
-   {
-    "id": "l14",
-    "who": "Sami",
-    "start": 54.43,
-    "end": 58.48,
-    "en": "Not hundreds. Fifty, maybe. And not every night.",
-    "ar": "مش مئات. خمسين يمكن. ومش كل ليلة."
-   },
-   {
-    "id": "l15",
-    "who": "Hassan",
-    "start": 58.98,
-    "end": 61.68,
-    "en": "That is still a lot. What is your favourite?",
-    "ar": "ده برضه كتير. إيه المفضل عندك؟"
-   },
-   {
-    "id": "l16",
-    "who": "Leah",
-    "start": 62.18,
-    "end": 67.44,
-    "en": "A black and white film about a train. Sami says it is boring.",
-    "ar": "فيلم أبيض وأسود عن قطر. سامي بيقول إنه ممل."
-   },
-   {
-    "id": "l17",
-    "who": "Sami",
-    "start": 67.94,
-    "end": 70.76,
-    "en": "It is slow. That is not the same thing.",
-    "ar": "هو بطيء. ده مش نفس الحاجة."
+    "who": "Jules",
+    "start": 69.463,
+    "end": 93.538,
+    "en": "Conversation 3. Check this out. It's new. That's totally awesome. Who is it? It's a British singer. Her name is Jules. This song's from a movie. It's great.",
+    "ar": "محادثة ٣. بص على ده. جديد. ده تحفة خالص. مين دي؟ مغنية بريطانية. اسمها جولز. الأغنية دي من فيلم. تحفة."
    }
   ]
  },
  "qs": [
   {
    "id": "q1",
-   "q": "Who sings the song in the first conversation?",
+   "q": "Where is Tony?",
    "o": [
-    "Toni's cousin",
-    "Toni",
-    "Mariam",
-    "A band from school"
+    "At the mall, in the computer store",
+    "In his bedroom",
+    "At school",
+    "In a restaurant"
    ],
    "a": 0,
    "why": {
-    "en": "Toni says her cousin sings it and plays the guitar too.",
-    "ar": "توني بتقول إن ابن خالتها بيغنيها وبيعزف جيتار كمان."
+    "en": "He says he is at the mall, in the computer store.",
+    "ar": "بيقول إنه في المول، في محل الكمبيوتر."
    }
   },
   {
    "id": "q2",
-   "q": "How often does Toni listen to music?",
+   "q": "What does Tony think of the new tablet?",
    "o": [
-    "Every day, on the bus",
-    "Every Friday",
-    "Only at the weekend",
-    "Once a month"
+    "It is awesome and really fast",
+    "It is too expensive",
+    "It is slow",
+    "It is too small"
    ],
    "a": 0,
    "why": {
-    "en": "She says she listens every day, on the bus.",
-    "ar": "بتقول إنها بتسمع كل يوم في الأتوبيس."
+    "en": "He says it is awesome and really fast.",
+    "ar": "بيقول إنه تحفة وسريع جدًا."
    }
   },
   {
    "id": "q3",
-   "q": "What does Karim do on Fridays?",
+   "q": "What is under the desk?",
    "o": [
-    "He plays football with the neighbours",
-    "He watches a film",
-    "He plays the guitar",
-    "He goes to the library"
+    "A guitar",
+    "A tablet",
+    "A game",
+    "A phone"
    ],
    "a": 0,
    "why": {
-    "en": "He says he plays football on Fridays with the neighbours.",
-    "ar": "بيقول إنه بيلعب كورة يوم الجمعة مع الجيران."
+    "en": "Leah asks if that is his guitar under the desk.",
+    "ar": "ليا بتسأل إذا كان ده جيتاره تحت الترابيزة."
    }
   },
   {
    "id": "q4",
-   "q": "Is Karim good at football?",
+   "q": "Who is good at the game?",
    "o": [
-    "Not really, but he likes it",
-    "Yes, he is the best",
-    "No, and he does not like it",
-    "He does not say"
+    "Neither of them",
+    "Tony",
+    "Leah",
+    "Both of them"
    ],
    "a": 0,
    "why": {
-    "en": "He says not really, but he likes it and he is not the worst.",
-    "ar": "بيقول مش أوي، بس بيحبها وهو مش أسوأ واحد."
+    "en": "One says I am not very good at this game, and the other calls it a hard game, so neither is good at it.",
+    "ar": "واحد بيقول مش شاطر في اللعبة، والتاني بيقول دي لعبة صعبة، فمفيش حد شاطر."
    }
   },
   {
    "id": "q5",
-   "q": "How many old films does Sami have?",
+   "q": "Where is the singer from?",
    "o": [
-    "About fifty",
-    "Hundreds",
-    "Ten",
-    "He has none"
+    "Britain",
+    "The United States",
+    "Italy",
+    "South Africa"
    ],
    "a": 0,
    "why": {
-    "en": "Sami corrects his sister: not hundreds, fifty, maybe.",
-    "ar": "سامي بيصحح أخته: مش مئات، خمسين يمكن."
+    "en": "The song is by a British singer, Jules.",
+    "ar": "الأغنية لمغنية بريطانية، جولز."
    }
   },
   {
    "id": "q6",
-   "q": "What is Leah's favourite film about?",
+   "q": "What is the song from?",
    "o": [
-    "A train",
-    "A football game",
-    "A guitar",
-    "A school"
+    "A movie",
+    "A game",
+    "A magazine",
+    "A restaurant"
    ],
    "a": 0,
    "why": {
-    "en": "She says it is a black and white film about a train.",
-    "ar": "بتقول إنه فيلم أبيض وأسود عن قطر."
+    "en": "The last line says the song is from a movie.",
+    "ar": "آخر سطر بيقول الأغنية من فيلم."
    }
   }
  ]
@@ -1276,20 +1148,21 @@ window.SHADOW = {
 
 window.READING = {
  "title": {
-  "en": "Reading: best friends",
-  "ar": "القراءة: أصحاب أعزاء"
+  "en": "Reading: Best Friends",
+  "ar": "القراءة: أعز صاحبين"
  },
  "lead": {
-  "en": "A new passage, written for this session. Two friends, the same class, and different interests.",
-  "ar": "نص جديد، مكتوب للجلسة دي. صاحبان، نفس الفصل، واهتمامات مختلفة."
+  "en": "The deck's own reading, book page 48, and the book's own recording of it, track 54. Alyssa and Kaylee are best friends and very different.",
+  "ar": "قراءة الديك، صفحة ٤٨، وتسجيل الكتاب نفسه، تراك ٥٤. أليسا وكايلي أعز صاحبين ومختلفين جدًا."
  },
  "src": {
-  "en": "Written for this session, not from the deck.",
-  "ar": "مكتوب للجلسة دي، مش من الديك."
+  "en": "The deck's reading text and the deck's embedded recording, track 54.",
+  "ar": "نص قراءة الديك والتسجيل المضمّن فيه، تراك ٥٤."
  },
  "passage": [
-  "Alyssa and Kaylee are in the same class, and they sit next to each other every day. Alyssa is interested in art. She draws in her notebook at break, and she is good at drawing animals. She is not interested in sport at all, and she does not like running.",
-  "Kaylee is the opposite. She is good at basketball, and she plays every Friday with the school team. She is not interested in art, but she likes Alyssa's drawings and puts one on her wall. Both of them like music, and they listen to the same songs on the bus. Alyssa can sing, and Kaylee cannot, so Kaylee plays the song and Alyssa sings it."
+  "I'm Alyssa, and this is Kaylee. We're 14, and our birthdays are on the same day, June 25th. Kaylee's apartment is across from my apartment, and we're in the same class. We're best friends, but we're very different.",
+  "I like music and sports. I'm good at basketball, and I'm on the school team. I like music too, but I don't like sports. I'm interested in art and fashion. My favourite website is teenvogue.com. It's really cool. My blog, alyssascloset.com, is about fashion, and it's popular at school.",
+  "I'm not a fan of fashion. Jeans and sneakers are my fashion. I'm interested in technology, and I like gaming a lot. My favourite game is The Sims. I don't like Kaylee's computer games, but I like messaging my friends on my phone. Kaylee likes messaging too."
  ],
  "pass": 0.7,
  "personal": {
@@ -1305,95 +1178,100 @@ window.READING = {
  "qs": [
   {
    "id": "r1",
-   "q": "What is Alyssa interested in?",
+   "q": "How old are Alyssa and Kaylee?",
    "o": [
-    "Art",
-    "Basketball",
-    "Music only",
-    "Shopping"
+    "14",
+    "13",
+    "15",
+    "16"
    ],
    "a": 0,
    "why": {
-    "en": "The passage says Alyssa is interested in art.",
-    "ar": "النص بيقول إن Alyssa مهتمة بالفن."
+    "en": "They say they are 14, and their birthdays are on the same day.",
+    "ar": "بيقولوا إنهم ١٤، وأعياد ميلادهم في نفس اليوم."
    }
   },
   {
    "id": "r2",
-   "q": "What is Kaylee good at?",
+   "q": "Where does Kaylee live?",
    "o": [
-    "Basketball",
-    "Drawing",
-    "Singing",
-    "Art"
+    "Across from Alyssa's apartment",
+    "In another city",
+    "In Alyssa's house",
+    "At school"
    ],
    "a": 0,
    "why": {
-    "en": "Kaylee is good at basketball and plays every Friday.",
-    "ar": "Kaylee شاطرة في الباسكت وبتلعب كل جمعة."
+    "en": "Kaylee's apartment is across from Alyssa's apartment.",
+    "ar": "شقة كايلي قصاد شقة أليسا."
    }
   },
   {
    "id": "r3",
-   "q": "What do they both like?",
+   "q": "What is Alyssa good at?",
    "o": [
-    "Music",
-    "Art",
     "Basketball",
-    "Shopping"
+    "Gaming",
+    "Fashion",
+    "Messaging"
    ],
    "a": 0,
    "why": {
-    "en": "The passage says both of them like music.",
-    "ar": "النص بيقول إن الاتنين بيحبوا الموسيقى."
+    "en": "She says she is good at basketball and on the school team.",
+    "ar": "بتقول إنها شاطرة في الباسكت وفريق المدرسة."
    }
   },
   {
    "id": "r4",
-   "q": "What does Kaylee do with one of Alyssa's drawings?",
+   "q": "What is Alyssa's blog about?",
    "o": [
-    "She puts it on her wall",
-    "She throws it away",
-    "She gives it to the teacher",
-    "She draws on it"
+    "Fashion",
+    "Basketball",
+    "Computer games",
+    "Music"
    ],
    "a": 0,
    "why": {
-    "en": "She likes the drawings and puts one on her wall.",
-    "ar": "هي بتحب الرسومات وحطت واحدة على الحيطة."
+    "en": "Her blog, alyssascloset.com, is about fashion.",
+    "ar": "مدونتها alyssascloset.com عن الموضة."
    }
   },
   {
    "id": "r5",
-   "q": "Who can sing?",
+   "q": "What does Kaylee like doing on her phone?",
    "o": [
-    "Alyssa",
-    "Kaylee",
-    "Both of them",
-    "Neither of them"
+    "Messaging her friends",
+    "Watching movies",
+    "Shopping",
+    "Reading blogs"
    ],
    "a": 0,
    "why": {
-    "en": "Alyssa can sing, and Kaylee cannot.",
-    "ar": "Alyssa بتعرف تغني، و Kaylee لأ."
+    "en": "She says she likes messaging her friends on her phone.",
+    "ar": "بتقول بتحب تبعت رسايل لصحابها على تليفونها."
    }
   },
   {
    "id": "r6",
-   "q": "How do they listen to music?",
+   "q": "What is Kaylee's favourite game?",
    "o": [
-    "On the bus",
-    "In the gym",
-    "At the cinema",
-    "In the library"
+    "The Sims",
+    "Race 3",
+    "Mamma Mia",
+    "Basketball"
    ],
    "a": 0,
    "why": {
-    "en": "They listen to the same songs on the bus.",
-    "ar": "بيسمعوا نفس الأغاني في الأتوبيس."
+    "en": "She says her favourite game is The Sims.",
+    "ar": "بتقول لعبتها المفضلة The Sims."
    }
   }
- ]
+ ],
+ "audio": "eb4s1-reading-54.mp3",
+ "audioLabel": {
+  "en": "Track 54, the book's recording of this text",
+  "ar": "تراك ٥٤، تسجيل الكتاب للنص ده"
+ }
 };
 
 window.WRITING = {
