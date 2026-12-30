@@ -851,11 +851,11 @@ window.PRACTICE = {
 window.LISTEN = {
  "title": {
   "en": "Listening: that's awesome!",
-  "ar": "الاستماع: ده جامد!"
+  "ar": "الاستماع: تحفة!"
  },
  "lead": {
-  "en": "A new recording, written for this session: three short conversations in three places - the school library, the yard of the building, and the door of the building. It does the same job as the deck's own listening, with the session's words, and it is not the book's audio.",
-  "ar": "تسجيل جديد، مكتوب للجلسة دي: تلات محادثات قصيرة في تلات أماكن - مكتبة المدرسة، وفناء العمارة، وباب العمارة. بيعمل نفس شغل سماع الديك، بكلمات الجلسة، وهو مش تسجيل الكتاب."
+  "en": "The book's own recording, track 53, page 47: three short conversations about a new tablet, a guitar under a desk, and a song from a movie. Listen once, then answer.",
+  "ar": "تسجيل الكتاب نفسه، تراك ٥٣، صفحة ٤٧: تلات محادثات قصيرة عن تابلت جديد، وجيتار تحت الترابيزة، وأغنية من فيلم. اسمع مرة، وبعدين جاوب."
  },
  "src": {
   "en": "The deck's own recording, track 53, book page 47: three conversations, That's Awesome!. It replaces the dialogue the platform used to play here. Windows measured off the deck's file.",
@@ -883,48 +883,30 @@ window.LISTEN = {
     "ar": "قبل ما تسمع"
    },
    "body": {
-    "en": "Three conversations, three places. Before you hear them, look at the three questions: who speaks in each one, what each person is interested in, and who plays an instrument.",
-    "ar": "تلات محادثات، وتلات أماكن. قبل ما تسمع، بص على التلات أسئلة: مين بيتكلم في كل واحدة، وكل واحد مهتم بإيه، ومين بيعزف آلة."
-   },
-   "phrase": "That's awesome.",
-   "line": "l02",
-   "say": {
-    "start": 5.55,
-    "end": 8.35
+    "en": "Three conversations, three places. Before you hear them: where would you hear a conversation about a tablet, and where about a song?",
+    "ar": "تلات محادثات، وتلات أماكن. قبل ما تسمعهم: فين ممكن تسمع محادثة عن تابلت، وفين عن أغنية؟"
    }
   },
   {
    "id": "p2",
    "head": {
-    "en": "How the words join",
-    "ar": "الكلام بيتوصل إزاي"
+    "en": "While you listen",
+    "ar": "وإنت بتسمع"
    },
    "body": {
-    "en": "Listen for interested in and good at, because both carry the answer: are you interested in music, are you good at it.",
-    "ar": "اسمع interested in و good at، لأن الاتنين فيهم الإجابة: are you interested in music، are you good at it."
-   },
-   "phrase": "He plays the guitar too, and he is very good at it.",
-   "line": "l03",
-   "say": {
-    "start": 8.85,
-    "end": 13.01
+    "en": "Listen for the thing each conversation is about: a tablet, a guitar, a song. Do not try to catch every word.",
+    "ar": "ركز على حاجة كل محادثة: تابلت، جيتار، أغنية. متحاولش تفهم كل كلمة."
    }
   },
   {
    "id": "p3",
    "head": {
-    "en": "The whole conversation",
-    "ar": "المحادثات كلها"
+    "en": "After you listen",
+    "ar": "بعد ما تسمع"
    },
    "body": {
-    "en": "Now all three, without stopping, and the place changes after the fifth and the tenth line. Then answer the six questions.",
-    "ar": "دلوقتي التلاتة كلهم، من غير توقف، والمكان بيتغير بعد السطر الخامس والعاشر. وبعدين جاوب الست أسئلة."
-   },
-   "phrase": "Not really. But I like it, and I am not the worst.",
-   "line": "l10",
-   "say": {
-    "start": 36.05,
-    "end": 40.08
+    "en": "Say where each conversation happens, and who is talking. Then answer the questions.",
+    "ar": "قول كل محادثة بتحصل فين، ومين اللي بيتكلم. وبعدين جاوب الأسئلة."
    }
   }
  ],
