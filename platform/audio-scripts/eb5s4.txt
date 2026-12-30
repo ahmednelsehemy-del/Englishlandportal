@@ -1,0 +1,23 @@
+EB5 Session 4 - listening script
+Recording: eb5s4-listen.mp3, 70.74 s, 24 kHz mono 64 kbps, 0.5 s lead-in, 0.5 s between turns, 0.5 s tail.
+Voices: Hoda Sulafat (adult female, teacher), Nadia Leda (young female), Youssef Achird (young male), Karim Zubenelgenubi (young male). Same mapping as EB4 Session 3 and 5.
+Every line is spoken in full forms: "cannot", "do not", "is not".
+The windows below were measured off the file: the recording was cut at every silence of 0.45 s or more, each piece was transcribed, and the pieces were joined to the fifteen turns. l02 came out as two pieces, l05 as three, and l07 as two sentences.
+
+l01 | Hoda    | 0.500-5.657   | Tomorrow is the school fair, and our class is selling food.
+l02 | Youssef | 5.657-7.958   | Good. What food are we making?
+l03 | Hoda    | 7.958-11.799  | You tell me. What does your family eat at a party?
+l04 | Nadia   | 11.799-17.105 | My family is from Alexandria, so we eat a lot of seafood.
+l05 | Hoda    | 17.105-21.918 | Seafood. Fish, and what else?
+l06 | Nadia   | 21.918-25.746 | Fish and shrimps, with rice and lemon.
+l07 | Karim   | 25.746-31.512 | My mother makes roast lamb on Friday. I like meat, so I eat a lot of it.
+l08 | Hoda    | 31.512-34.573 | Roast lamb is a good one for the fair.
+l09 | Youssef | 34.573-38.345 | I cannot cook meat, but I can make bread.
+l10 | Hoda    | 38.345-42.153 | Bread, yes. And vegetables?
+l11 | Youssef | 42.153-46.670 | My father cooks aubergines with tomatoes, so I know how to make that.
+l12 | Hoda    | 46.670-50.249 | Very good. And something sweet?
+l13 | Nadia   | 50.249-55.991 | Children like small sweets with sugar and nuts, so we sell many.
+l14 | Karim   | 55.991-60.236 | My cousin has a shop, so he gives us cheese for free.
+l15 | Hoda    | 60.236-70.489 | So we have seafood, roast lamb, bread, aubergines, cheese and sweets. That is a market stall!
+
+Shadow clips (each the same words as its line, recorded separately): eb5s4-s01-slow.wav on l04, s02 on l07, s03 on l11, s04 on l13, s05 on l14, s06 on l15.

@@ -130,7 +130,7 @@
     'prep:2-1': { state: 'built', key: 'eb2s1', title: { en: 'Welcome: you, your class and your numbers', ar: 'أهلاً بيك: أنت وفصلك والأرقام' } },
     'prep:5-6': { state: 'built', key: 'eb5s6', title: { en: 'Wh-questions and clothes', ar: 'أسئلة wh والهدوم' } },
     'prep:5-5': { state: 'built', key: 'eb5s5', title: { en: 'My style: describing people', ar: 'ستايلي: وصف الناس' } },
-    'prep:5-4': { state: 'deck', title: { en: 'Session 4: waiting for the deck', ar: 'الجلسة ٤: مستنيين الديك' } },
+    'prep:5-4': { state: 'built', key: 'eb5s4', title: { en: 'Borough Market, and what you eat', ar: 'سوق بورو، وبتاكل إيه' } },
     'prep:5-3': { state: 'built', key: 'eb5s3', title: { en: 'Do you like cheese?', ar: 'بتحب الجبنة؟' } },
     'prep:5-2': { state: 'built', key: 'eb5s2', title: { en: 'How often? Food and drink', ar: 'كل قد إيه؟ الأكل والشرب' } },
     'prep:5-1': { state: 'built', key: 'eb5s1', title: { en: 'Be good! Habits', ar: 'خليك شاطر! العادات' } },
