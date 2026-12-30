@@ -845,6 +845,22 @@ window.PRACTICE = {
     "A guitar is an instrument."
    ]
   }
+ ],
+ "audios": [
+  {
+   "file": "eb4s1-vocab-51.mp3",
+   "label": {
+    "en": "Track 51: the book's conversation for this vocabulary",
+    "ar": "تراك ٥١: محادثة الكتاب لكلمات الجلسة دي"
+   }
+  },
+  {
+   "file": "eb4s1-vocab-52.mp3",
+   "label": {
+    "en": "Track 52: the eight interests, listen and repeat",
+    "ar": "تراك ٥٢: التمانية اهتمامات، اسمع وكرر"
+   }
+  }
  ]
 };
 
@@ -1034,95 +1050,81 @@ window.LISTEN = {
 };
 
 window.SHADOW = {
- "audio": "eb4s1-listen.mp3",
+ "audio": "eb4s1-listen-53.mp3",
  "minTakes": 1,
  "note": {
-  "en": "Six lines from the listening, at their own timings in that file. The slow version of each line is a separate clip.",
-  "ar": "ستة سطور من الاستماع، بتوقيتاتها في الملف. النسخة البطيئة من كل سطر تسجيل لوحده."
+  "en": "Five short lines from the deck's own recording, track 53. Each slow clip is cut from that same recording and slowed to three quarters speed with the pitch kept, so the voice is the one the student has just heard.",
+  "ar": "خمس سطور قصيرة من تسجيل الديك نفسه، تراك ٥٣. كل تسجيل بطيء مقطوع من نفس التسجيل ومبطأ لـ٣/٤ السرعة مع الحفاظ على النبرة، فالصوت هو نفسه اللي الطالب سمعه."
  },
  "lines": [
   {
    "id": "s01",
-   "who": "Toni",
+   "who": "Leah",
    "slow": "eb4s1-s01-slow.wav",
-   "start": 8.85,
-   "end": 13.01,
-   "ref": "l03",
-   "text": "My cousin. He plays the guitar too, and he is very good at it.",
-   "ar": "ابن خالتي. بيعزف جيتار كمان، وهو شاطر فيه أوي.",
+   "start": 0,
+   "end": 1.561167,
+   "ref": "l02",
+   "text": "It's okay.",
+   "ar": "ولا يهمك.",
    "tip": {
-    "en": "Two short sentences, and good at runs together.",
-    "ar": "جملتين قصيرين، و good at بيتقالوا مع بعض."
+    "en": "Two words that run together: It's okay, with the stress on kay.",
+    "ar": "كلمتين بيتقالوا مع بعض: It's okay، والنبر على kay."
    }
   },
   {
    "id": "s02",
-   "who": "Toni",
+   "who": "Leah",
    "slow": "eb4s1-s02-slow.wav",
-   "start": 16.04,
-   "end": 19.74,
-   "ref": "l05",
-   "text": "Yes, I love it. I listen every day, on the bus.",
-   "ar": "أيوه، بحبها. بسمع كل يوم في الأتوبيس.",
+   "start": 0,
+   "end": 2.612583,
+   "ref": "l02",
+   "text": "I'm not very good at this game.",
+   "ar": "أنا مش شاطر أوي في اللعبة دي.",
    "tip": {
-    "en": "Every day carries the stress, and on the bus is quick.",
-    "ar": "every day عليها النبر، و on the bus بتتقال بسرعة."
+    "en": "Good at runs together, and the stress falls on not and game.",
+    "ar": "good at بيتقالوا مع بعض، والنبر على not و game."
    }
   },
   {
    "id": "s03",
-   "who": "Karim",
+   "who": "Tony",
    "slow": "eb4s1-s03-slow.wav",
-   "start": 30.46,
-   "end": 33.62,
-   "ref": "l08",
-   "text": "That's awesome. I play football on Fridays with the neighbours.",
-   "ar": "ده جامد. أنا بلعب كورة يوم الجمعة مع الجيران.",
+   "start": 0,
+   "end": 3.493,
+   "ref": "l02",
+   "text": "Well, it's a hard game.",
+   "ar": "طيب، دي لعبة صعبة.",
    "tip": {
-    "en": "That's awesome is one breath, and the stress falls on Fridays.",
-    "ar": "that's awesome في نفس واحد، والنبر على Fridays."
+    "en": "Well is one syllable and leads in: well, it's a hard game.",
+    "ar": "well مقطع واحد وبتفتح الجملة: well, it's a hard game."
    }
   },
   {
    "id": "s04",
-   "who": "Karim",
+   "who": "Leah",
    "slow": "eb4s1-s04-slow.wav",
-   "start": 36.05,
-   "end": 40.08,
-   "ref": "l10",
-   "text": "Not really. But I like it, and I am not the worst.",
-   "ar": "مش أوي. بس بحبها، ومش أسوأ واحد.",
+   "start": 0,
+   "end": 2.529125,
+   "ref": "l03",
+   "text": "Check this out.",
+   "ar": "بص على ده.",
    "tip": {
-    "en": "Not really is flat, and the worst is the loudest part.",
-    "ar": "not really بنبرة مسطحة، و the worst أعلى حاجة."
+    "en": "Three words, one beat: check this out, with out the longest.",
+    "ar": "تلات كلمات على نبضة واحدة: check this out، و out أطولهم."
    }
   },
   {
    "id": "s05",
    "who": "Leah",
    "slow": "eb4s1-s05-slow.wav",
-   "start": 49.08,
-   "end": 53.93,
-   "ref": "l13",
-   "text": "My brother Sami has hundreds of them. He watches one every night.",
-   "ar": "أخويا سامي عنده مئات منها. بيتفرج على واحد كل ليلة.",
+   "start": 0,
+   "end": 1.501667,
+   "ref": "l03",
+   "text": "It's new.",
+   "ar": "جديد.",
    "tip": {
-    "en": "Hundreds is long and stressed; every night is quicker.",
-    "ar": "hundreds طويلة وعليها نبر؛ every night أسرع."
-   }
-  },
-  {
-   "id": "s06",
-   "who": "Leah",
-   "slow": "eb4s1-s06-slow.wav",
-   "start": 62.18,
-   "end": 67.44,
-   "ref": "l16",
-   "text": "A black and white film about a train. Sami says it is boring.",
-   "ar": "فيلم أبيض وأسود عن قطر. سامي بيقول إنه ممل.",
-   "tip": {
-    "en": "Black and white runs as one block; boring falls at the end.",
-    "ar": "black and white بيتقالوا كبلوك واحد؛ boring بتنزل في الآخر."
+    "en": "Short and flat: It's new, no stress on It's.",
+    "ar": "قصيرة ومستوية: It's new، ومن غير تشديد على It's."
    }
   }
  ]

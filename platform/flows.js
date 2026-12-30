@@ -226,10 +226,16 @@
     const pick = (x, d) => (x == null ? d : (typeof x === 'string' ? x : L(x)));
     const intro = pick(id === 'grammar' ? P.gIntro : P.vIntro, id === 'grammar' ? t('gIntro') : t('vIntro'));
     const body = pick(id === 'grammar' ? P.gBody : P.vBody, id === 'grammar' ? t('gBody') : t('vBody'));
+    /* a deck that carries a recording for this stage plays it here, above the questions:
+       the vocabulary stage is where the book puts its listen-and-repeat tracks */
+    const stageAudios = (id === 'vocab' && Array.isArray(P.audios)) ? P.audios : [];
+    const audiosHtml = stageAudios.length
+      ? `<div class="stick-audio">${stageAudios.map((a) => EL.player(a.file, { speed: true, label: a.label ? L(a.label) : 'Vocabulary' })).join('')}</div>`
+      : '';
     const gameCard = (id === 'grammar' && window.GAME_HO) ? hoCard() : '';
     /* the count shown must be the count the stage really serves: the bank draws min(draw, this stage's own pool) */
     const bankN = Math.min(P.draw, idsOf(P, id).length) + Math.min(P.extraDraw || extraIdsOf(P, id).length, extraIdsOf(P, id).length);
-    return EL.shell(id, `<p class="eyebrow">${t('stageOf', { n, t: STS.length })}</p><h1>${esc(intro)}</h1>${EL.tutor('greeting', id, null, { size: 72, cls: 'mini' })}<p class="lead">${esc(body)}</p>
+    return EL.shell(id, `<p class="eyebrow">${t('stageOf', { n, t: STS.length })}</p><h1>${esc(intro)}</h1>${EL.tutor('greeting', id, null, { size: 72, cls: 'mini' })}<p class="lead">${esc(body)}</p>${audiosHtml}
       <ul class="facts-l"><li><b>${bankN}</b> ${pl(bankN, 'question')}</li><li><b>${Math.round(P.pass * 100)}%</b> ${t('passMark')}</li>${best != null ? `<li><b>${best}%</b> ${t('best')} · ${st.attempts.length} ${t('attempts')}</li>` : ''}</ul>${gameCard}${st.last ? `<a class="btn ghost" href="#/session/${EL.SKEY}/${id}/results">${t('review')} · ${st.last.pct}%</a>` : ''}`,
       `<span></span><button class="btn primary" type="button" data-bstart="${id}"><span>${st.attempts.length ? t('retry') : t('start')}</span>${icon('right', 'flip')}</button>`);
   };
