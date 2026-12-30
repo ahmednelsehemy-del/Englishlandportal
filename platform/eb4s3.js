@@ -1,17 +1,24 @@
-/* EB4 Session 3 - Superhumans and Review B.
-   The deck is "EB4-Session5-COMPLETE.pptx", 49 slides, Unit 5 "Favorite things",
-   Metro Student Book 2 pp. 62 to 66: the action verbs with track 66, the Anna and
-   Lucas listening with track 67, imperatives with track 68, asking for things in a
-   store with track 69, the three Star Choice reviews with track 70, the Watch
-   section about Blair's favourite things, and the workbook W8 and W21 pages.
-   The deck's own note says the main Watch video was cancelled on 25 December 2026,
-   so the Watch section becomes the session's own exercise, as the standing rule
-   says: no outside link survives into a session.
-   The listening here is the session's own, a class planning a shop for the school
-   fair, with six slow shadow clips. The script it came from is
-   audio-scripts/eb4s3.txt. The reading is our own, three reviews of things the
-   class bought for the fair, because the deck's texts are book reviews from the
-   Metro reader.
+/* EB4 Session 3 - Superhumans, and what people can do.
+   The deck is "EB4-Session3-COMPLETE.pptx", 40 slides, Unit 4 "This is fun!",
+   Metro Student Book 2 pages 53 to 56 and Writing page 104: the four-superhuman
+   reading on the book's track 60, the Watch section about Morgan, Connor, Alexa,
+   Seb and Beth, Review B (places in the city, bedroom furniture, the interests
+   endings, the eight ability verbs), the Review B grammar (there is and there
+   are, this that these those, like and do not like, questions with can, the Jaya
+   Gupta consolidation), the Kanzi workbook pages, the Superhuman role-play and
+   the Can You? mime race, and the survey report on page 104.
+   Deck audio, item by item:
+     - track 60, the four-superhuman reading, is embedded in the deck five times
+       (slides 2 to 6, one identical file, 108.92 s). It is uploaded here as
+       eb4s3-reading.mp3, re-encoded to 24 kHz mono 64 kbps, and it plays at the
+       top of the reading stage over the deck's own text. That is the deck's
+       recording, not ours.
+     - the deck carries no recording for the Watch video, which is an outside
+       link and so becomes our own listening; the listening dialogue is a
+       platform recording and the page says so.
+     - the six slow shadow clips are ours by design.
+   The earlier build note named the Session 5 deck by mistake; this is the
+   session's own deck.
    Author: English Land builder <builder@englishlandacademy.info>
 
 */
@@ -306,6 +313,134 @@ window.STUDY = [
      "en": "A pen on paper is painting or drawing.",
      "ar": "قلم على ورق معناها رسم."
     }
+   }
+  ]
+ },
+ {
+  "id": "pointing",
+  "type": "grammar",
+  "src": "deck p.56, Review B Grammar exercise 2: this, that, these, those",
+  "title": {
+   "en": "This, that, these, those",
+   "ar": "This و that و these و those"
+  },
+  "lead": {
+   "en": "One thing near you: this. One thing over there: that. Two or more near you: these. Two or more over there: those. The verb follows the number: this is, these are.",
+   "ar": "حاجة واحدة قريبة: this. وحاجة بعيدة: that. واتنين أو أكتر قريبين: these. واتنين أو أكتر بعيدين: those. والفعل بيتبع العدد: this is، و these are."
+  },
+  "rows": [
+   {
+    "q": "this book",
+    "a": "One book, in my hand."
+   },
+   {
+    "q": "that book",
+    "a": "One book, over there, not in my hand."
+   },
+   {
+    "q": "these books",
+    "a": "Two or more books, here."
+   },
+   {
+    "q": "those books",
+    "a": "Two or more books, over there."
+   },
+   {
+    "q": "This is my bag. / These are my books.",
+    "a": "Is with one, are with two or more."
+   }
+  ],
+  "tell": [
+   {
+    "en": "The s in these and those is the same s as in books: more than one.",
+    "ar": "الـ s في these و those هي نفس الـ s في books: أكتر من واحد."
+   }
+  ]
+ },
+ {
+  "id": "city",
+  "type": "class",
+  "src": "deck p.55, Review B Vocabulary exercises 1 and 2: places in the city, bedroom furniture",
+  "title": {
+   "en": "Places in the city, and the bedroom",
+   "ar": "أماكن في البلد، والأوضة"
+  },
+  "lead": {
+   "en": "The deck's two vocabulary pictures. Places: a bank, a cinema, a market, a park, a school, a shop, a hospital, a restaurant. Bedroom: a bed, a desk, a chair, a lamp, a wardrobe, a window, a door, a mirror.",
+   "ar": "صورتين فوكابلاري في الديك. الأماكن: bank و cinema و market و park و school و shop و hospital و restaurant. والأوضة: bed و desk و chair و lamp و wardrobe و window و door و mirror."
+  },
+  "rows": [
+   {
+    "q": "a bank",
+    "a": "You keep money there, or take money out."
+   },
+   {
+    "q": "a market",
+    "a": "Small stalls in the street, food and things."
+   },
+   {
+    "q": "a park",
+    "a": "Trees and grass, where you walk or play."
+   },
+   {
+    "q": "a wardrobe",
+    "a": "The tall cupboard in a bedroom for your clothes."
+   },
+   {
+    "q": "a lamp",
+    "a": "You turn it on when it is dark."
+   },
+   {
+    "q": "a mirror",
+    "a": "You look at your face in it."
+   }
+  ],
+  "ask": [
+   "What is there in your street?",
+   "Is there a park near your home?",
+   "What is in your bedroom?"
+  ],
+  "tell": [
+   {
+    "en": "There is one, there are two or more: There is a park. There are two shops.",
+    "ar": "There is لواحد، و there are لاتنين أو أكتر: There is a park. There are two shops."
+   }
+  ]
+ },
+ {
+  "id": "report",
+  "type": "class",
+  "src": "deck p.104, Writing 4 exercises 1 to 6, Simon's survey report",
+  "title": {
+   "en": "The survey report: and, but",
+   "ar": "تقرير الاستطلاع: and و but"
+  },
+  "lead": {
+   "en": "The deck's writing page. Simon asks the class about sport, counts the answers, and writes a short report. And adds a second true thing. But puts two different things side by side.",
+   "ar": "صفحة الكتابة في الديك. سايمون بيسأل الفصل عن الرياضة، ويعد الإجابات، ويكتب تقرير قصير. and بتضيف حاجة تانية صحيحة. و but بتحط حاجتين مختلفين جنب بعض."
+  },
+  "rows": [
+   {
+    "q": "and",
+    "a": "Two things that go together: I like football and basketball."
+   },
+   {
+    "q": "but",
+    "a": "Two things that do not go together: I like football, but I do not like tennis."
+   },
+   {
+    "q": "The chart",
+    "a": "The numbers first, then the sentences: eight pupils like football, three like tennis."
+   },
+   {
+    "q": "The report",
+    "a": "A title, the numbers, then and and but in the sentences."
+   }
+  ],
+  "tell": [
+   {
+    "en": "A report does not give your opinion. It gives the numbers you counted, and then what they mean.",
+    "ar": "التقرير مش بيدي رأيك. بيدي الأرقام اللي عديتها، وبعدين معناها."
    }
   ]
  },
@@ -853,6 +988,258 @@ window.PRACTICE = {
     "A sofa is for sitting.",
     "A desk is for working."
    ]
+  },
+  {
+   "id": "x1",
+   "kind": "mc",
+   "ctx": "One thing, near you",
+   "q": "\"___ is my bag.\"",
+   "o": [
+    "This",
+    "These",
+    "Those",
+    "That"
+   ],
+   "a": 0,
+   "why": "One thing near you takes this.",
+   "ar": "حاجة واحدة قريبة بتاخد this.",
+   "w": [
+    "",
+    "These is for two or more things.",
+    "Those is for things over there, not here.",
+    "That is for one thing over there, and the bag is here."
+   ]
+  },
+  {
+   "id": "x2",
+   "kind": "mc",
+   "ctx": "Two things, near you",
+   "q": "\"___ are my books.\"",
+   "o": [
+    "These",
+    "This",
+    "Those",
+    "That"
+   ],
+   "a": 0,
+   "why": "Two or more things near you take these.",
+   "ar": "اتنين أو أكتر قريبين بياخدوا these.",
+   "w": [
+    "",
+    "This is for one thing only.",
+    "Those is for things over there.",
+    "That is for one thing over there."
+   ]
+  },
+  {
+   "id": "x3",
+   "kind": "mc",
+   "ctx": "One thing, over there",
+   "q": "\"___ is the school, over there.\"",
+   "o": [
+    "That",
+    "This",
+    "These",
+    "Those"
+   ],
+   "a": 0,
+   "why": "One thing over there takes that.",
+   "ar": "حاجة واحدة بعيدة بتاخد that.",
+   "w": [
+    "",
+    "This is for something near the speaker.",
+    "These is for two or more things.",
+    "Those is for two or more things over there."
+   ]
+  },
+  {
+   "id": "x4",
+   "kind": "mc",
+   "ctx": "Two things, over there",
+   "q": "\"___ are the shops over there.\"",
+   "o": [
+    "Those",
+    "These",
+    "This",
+    "That"
+   ],
+   "a": 0,
+   "why": "Two or more things over there take those.",
+   "ar": "اتنين أو أكتر بعيدين بياخدوا those.",
+   "w": [
+    "",
+    "These is for things near the speaker.",
+    "This is for one thing near.",
+    "That is for one thing over there."
+   ]
+  },
+  {
+   "id": "x5",
+   "kind": "mc",
+   "ctx": "Money in the city",
+   "q": "\"You keep your money in a ___.\"",
+   "o": [
+    "bank",
+    "park",
+    "market",
+    "mirror"
+   ],
+   "a": 0,
+   "why": "A bank keeps money.",
+   "ar": "البنك بيحفظ الفلوس.",
+   "w": [
+    "",
+    "A park is trees and grass.",
+    "A market is stalls in the street.",
+    "A mirror is for your face, not for money."
+   ]
+  },
+  {
+   "id": "x6",
+   "kind": "mc",
+   "ctx": "Trees and grass",
+   "q": "\"There are trees and grass. Children play there. It is a ___.\"",
+   "o": [
+    "park",
+    "bank",
+    "wardrobe",
+    "hospital"
+   ],
+   "a": 0,
+   "why": "Trees and grass with children playing is a park.",
+   "ar": "شجر ونجيلة وعيال بيلعبوا دي حديقة: park.",
+   "w": [
+    "",
+    "A bank is for money.",
+    "A wardrobe is a cupboard for clothes.",
+    "A hospital is for people who are ill."
+   ]
+  },
+  {
+   "id": "x7",
+   "kind": "mc",
+   "ctx": "Clothes in the bedroom",
+   "q": "\"You keep your clothes in a ___.\"",
+   "o": [
+    "wardrobe",
+    "mirror",
+    "lamp",
+    "desk"
+   ],
+   "a": 0,
+   "why": "A wardrobe is the tall cupboard for clothes.",
+   "ar": "الدولاب cupboard طويل للهدوم.",
+   "w": [
+    "",
+    "A mirror is for looking at your face.",
+    "A lamp gives light.",
+    "A desk is for writing and working."
+   ]
+  },
+  {
+   "id": "x8",
+   "kind": "mc",
+   "ctx": "Light in the dark",
+   "q": "\"It is dark. Turn on the ___.\"",
+   "o": [
+    "lamp",
+    "mirror",
+    "bed",
+    "door"
+   ],
+   "a": 0,
+   "why": "A lamp gives light.",
+   "ar": "اللمبة بتدي نور.",
+   "w": [
+    "",
+    "A mirror shows your face, it does not make light.",
+    "A bed is for sleeping.",
+    "A door is for going in and out."
+   ]
+  },
+  {
+   "id": "x9",
+   "kind": "mc",
+   "ctx": "An ability with can",
+   "q": "\"She can ___ very well.\"",
+   "o": [
+    "sing",
+    "sings",
+    "to sing",
+    "singing"
+   ],
+   "a": 0,
+   "why": "After can the verb never changes and takes no to.",
+   "ar": "بعد can الفعل ما بيتغيرش وما بياخدش to.",
+   "w": [
+    "",
+    "The s belongs on the subject's verb elsewhere, never after can.",
+    "Can never takes to after it.",
+    "The -ing form needs a form of be before it."
+   ]
+  },
+  {
+   "id": "x10",
+   "kind": "mc",
+   "ctx": "Down into the water",
+   "q": "\"He can ___ 221 metres. He goes down head first.\"",
+   "o": [
+    "dive",
+    "swim",
+    "dance",
+    "draw"
+   ],
+   "a": 0,
+   "why": "Going down head first is diving.",
+   "ar": "النزول بالراس الأول هو dive.",
+   "w": [
+    "",
+    "Swimming is on the water, not down into it head first.",
+    "Dancing is to music.",
+    "Drawing is with a pencil."
+   ]
+  },
+  {
+   "id": "x11",
+   "kind": "mc",
+   "ctx": "and or but",
+   "q": "\"I like football, ___ I do not like tennis.\"",
+   "o": [
+    "but",
+    "and",
+    "or",
+    "so"
+   ],
+   "a": 0,
+   "why": "The two halves are against each other: like one, not the other. That is but.",
+   "ar": "النصين ضد بعض: بيحب ده ومش بيحب ده. دي but.",
+   "w": [
+    "",
+    "And adds a second thing that goes with the first, and these two do not go together.",
+    "Or offers a choice, and the sentence is not a choice.",
+    "So gives a result, and not liking tennis is not a result of liking football."
+   ]
+  },
+  {
+   "id": "x12",
+   "kind": "mc",
+   "ctx": "and or but",
+   "q": "\"I like football ___ basketball. I play both.\"",
+   "o": [
+    "and",
+    "but",
+    "or",
+    "because"
+   ],
+   "a": 0,
+   "why": "Both are liked, so the two go together: and.",
+   "ar": "الاتنين بيحبهم، فبيروحوا مع بعض: and.",
+   "w": [
+    "",
+    "But sets the two against each other, and here they are the same.",
+    "Or offers a choice between them, and he plays both.",
+    "Because gives a reason, and the sentence gives no reason."
+   ]
   }
  ]
 };
@@ -867,8 +1254,8 @@ window.LISTEN = {
   "ar": "أربعة في فصل واحد بيقولوا بيعرفوا يعملوا إيه ومش بيعرفوا إيه، وواحد فيهم بيعرف يطبخ. خمساشر دور. اسمع مرة، وبعدين جاوب."
  },
  "src": {
-  "en": "Recorded for this session. The script and the measured times are in platform/audio-scripts/eb4s3.txt. Book reference: Metro Student Book 2, page 56, the can exercises.",
-  "ar": "متسجلة للجلسة دي. السكربت والتوقيتات المقيسة في platform/audio-scripts/eb4s3.txt. مرجع الكتاب: Metro Student Book 2، صفحة ٥٦، تمارين can."
+  "en": "A platform recording, made for this session: the deck carries no listening dialogue of its own. Its own recording, track 60, is the reading, and it plays on the reading page. The script and the measured times are in platform/audio-scripts/eb4s3.txt.",
+  "ar": "تسجيل منصة، متعمل للجلسة دي: الديك مالوش حوار استماع خاص بيه. تسجيله هو، تراك ٦٠، هو القراءة، وبيتسمع في صفحة القراءة. السكربت والتوقيتات المقيسة في platform/audio-scripts/eb4s3.txt."
  },
  "people": {
   "Hoda": {
@@ -1239,23 +1626,23 @@ window.SHADOW = {
 
 window.READING = {
  "title": {
-  "en": "Reading: three unusual abilities",
-  "ar": "القراءة: تلات قدرات غير عادية"
+  "en": "Reading: the real superhumans",
+  "ar": "القراءة: الخارقين الحقيقيين"
  },
  "lead": {
-  "en": "A new passage, written for this session. The deck's reading is about real people from the book; this is our own, about three people in one family and what each of them can do.",
-  "ar": "نص جديد، مكتوب للجلسة دي. قراءة الديك عن ناس حقيقيين من الكتاب؛ والنص ده بتاعنا، عن تلاتة في عيلة واحدة وكل واحد بيعرف يعمل إيه."
+  "en": "The deck's own reading, book page 53, and the book's own recording of it, track 60. Listen once with the text shut, then read.",
+  "ar": "قراءة الديك، صفحة ٥٣، وتسجيل الكتاب نفسه، تراك ٦٠. اسمع مرة والنص مقفول، وبعدين اقرا."
  },
  "src": {
-  "en": "Written for this session, not from the deck.",
-  "ar": "مكتوب للجلسة دي، مش من الديك."
+  "en": "The deck's reading text and the deck's embedded recording, track 60.",
+  "ar": "نص قراءة الديك والتسجيل المضمّن في الديك، تراك ٦٠."
  },
  "passage": [
-  "Three people in the Hassan family can do something unusual, and none of them thinks it is unusual at all.",
-  "Mona can remember every street in the city. She does not use a map. If you say a shop, she says the street, and if you say the street, she says what is next to it. She cannot remember names, though. She forgets her cousins' names every summer.",
-  "Her brother Adel can hear a song once and play it. He cannot read music and he cannot sing, but his fingers find the notes. There is an old piano in the school hall and he plays it at break.",
-  "Their father can draw a face after one look. He draws the people he sees on the bus, and they are right: the nose, the eyes, the way the head turns. He cannot draw anything else. Ask him for a horse and he laughs.",
-  "Three abilities, three limits. That is the interesting part: every one of them can do something, and every one of them can't do something else."
+  "Do you like Superman or Spider-Man? Meet the real superhumans.",
+  "Diving. Verna van Schaik is a scuba diver from South Africa. She can dive 221 metres under the water. That is very hard. Lucy Wardle is an American high diver. She can dive 37 metres into water. Can you dive?",
+  "Memory. Daniel Tammet from the UK can speak ten languages. He is good at maths and he can remember long numbers. He can say 22,514 numbers of pi from memory in five hours. Can you remember long numbers?",
+  "Singing and music. Tony DeBlois from the US is an amazing musician. He can sing in eleven languages and he can play 23 instruments. His favourite instrument is the piano.",
+  "Art. Lee Hadwin is a British artist, but he cannot paint when he is awake. He can only paint when he is asleep. Can you paint?"
  ],
  "pass": 0.7,
  "personal": {
@@ -1265,95 +1652,85 @@ window.READING = {
  "qs": [
   {
    "id": "r1",
-   "q": "What can Mona remember?",
+   "q": "How far can Verna van Schaik dive?",
    "o": [
-    "Every street in the city",
-    "Every name in her family",
-    "Every song she hears",
-    "Every face she sees"
+    "221 metres",
+    "37 metres",
+    "22 metres",
+    "Eleven metres"
    ],
    "a": 0,
    "why": {
-    "en": "She can remember every street, but she forgets names.",
-    "ar": "بتفتكر كل الشوارع، بس بتنسى الأسماء."
+    "en": "The recording says she can dive 221 metres under the water.",
+    "ar": "التسجيل بيقول إنها تقدر تغوص ٢٢١ متر تحت الماء."
    }
   },
   {
    "id": "r2",
-   "q": "What can't Mona remember?",
+   "q": "Who is the high diver from America?",
    "o": [
-    "Names",
-    "Streets",
-    "Shops",
-    "Maps"
+    "Lucy Wardle",
+    "Verna van Schaik",
+    "Daniel Tammet",
+    "Tony DeBlois"
    ],
    "a": 0,
    "why": {
-    "en": "She forgets her cousins' names every summer.",
-    "ar": "بتنسى أسماء ولاد عمها كل صيف."
+    "en": "Lucy Wardle is the American high diver, and she dives 37 metres.",
+    "ar": "لوسي واردل هي الغواصة الأمريكية، وبتغوص ٣٧ متر."
    }
   },
   {
    "id": "r3",
-   "q": "What can Adel do?",
+   "q": "What can Daniel Tammet do?",
    "o": [
-    "Play a song after hearing it once",
-    "Sing very well",
-    "Read music",
-    "Draw faces"
+    "Speak ten languages and remember long numbers",
+    "Sing in eleven languages",
+    "Play 23 instruments",
+    "Paint in his sleep"
    ],
    "a": 0,
    "why": {
-    "en": "He hears a song once and plays it, but he cannot sing or read music.",
-    "ar": "بيسمع الأغنية مرة ويعزفها، بس مش بيغني ولا بيقرا النوتة."
+    "en": "He can speak ten languages and remember long numbers: 22,514 of pi.",
+    "ar": "بيقدر يتكلم عشر لغات ويفتكر أرقام طويلة: ٢٢٥١٤ رقم من باي."
    }
   },
   {
    "id": "r4",
-   "q": "Where does Adel play?",
+   "q": "How many instruments can Tony DeBlois play?",
    "o": [
-    "On the old piano in the school hall",
-    "At home",
-    "In a music shop",
-    "On the bus"
+    "23",
+    "11",
+    "10",
+    "37"
    ],
    "a": 0,
    "why": {
-    "en": "He plays the old piano in the school hall at break.",
-    "ar": "بيعزف على البيانو القديم في قاعة المدرسة في الفسحة."
+    "en": "He can sing in eleven languages and play 23 instruments, so 23 is the instruments.",
+    "ar": "بيغني بإحداشر لغة وبيلعب ٢٣ آلة، فـ ٢٣ دي عدد الآلات."
    }
   },
   {
    "id": "r5",
-   "q": "What can their father draw?",
+   "q": "When can Lee Hadwin paint?",
    "o": [
-    "Faces he has seen once",
-    "Horses",
-    "Anything",
-    "Songs"
+    "Only when he is asleep",
+    "Only in the morning",
+    "Only at school",
+    "Only when he is awake"
    ],
    "a": 0,
    "why": {
-    "en": "He draws faces after one look, but he cannot draw a horse.",
-    "ar": "بيرسم الوشوش بعد نظرة واحدة، بس مش بيعرف يرسم حصان."
-   }
-  },
-  {
-   "id": "r6",
-   "q": "What does the passage say is the interesting part?",
-   "o": [
-    "Everybody can do something and can't do something else",
-    "That the family is famous",
-    "That the abilities are magic",
-    "That the school has a piano"
-   ],
-   "a": 0,
-   "why": {
-    "en": "The last line: every one of them can do something and can't do something else.",
-    "ar": "آخر سطر: كل واحد فيهم بيعرف حاجة ومش بيعرف حاجة تانية."
+    "en": "He cannot paint when he is awake. He can only paint when he is asleep.",
+    "ar": "مش بيقدر يرسم وهو صاحي. بيرسم بس وهو نايم."
    }
   }
- ]
+ ],
+ "audio": "eb4s3-reading.mp3",
+ "audioLabel": {
+  "en": "Track 60, the book's recording of this text",
+  "ar": "تراك ٦٠، تسجيل الكتاب للنص ده"
+ }
 };
 
 window.WRITING = {

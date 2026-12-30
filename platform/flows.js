@@ -372,7 +372,10 @@
     /* each paragraph is a div, not a p: the meaning disclosure is a block, and a block inside a p
        makes the browser close the paragraph and drop the disclosure out of it */
     const RPARAS = R.text || R.passage || [];
-    const textHtml = `<h1>${esc(L(R.title))}</h1><div class="passage" dir="ltr" lang="en">${RPARAS.map((p, pi) => `<div class="pgh">${esc(p)}${EL.mean((R.textAr || [])[pi])}</div>`).join('')}</div>`;
+    /* a session whose deck carries the book's own recording of the reading plays it here,
+       above the text, so the deck's audio is what the student hears and not our substitute */
+    const audioHtml = R.audio ? `<div class="stick-audio">${EL.player(R.audio, { speed: true, label: R.audioLabel ? L(R.audioLabel) : t('reading') })}</div>` : '';
+    const textHtml = `<h1>${esc(L(R.title))}</h1>` + audioHtml + `<div class="passage" dir="ltr" lang="en">${RPARAS.map((p, pi) => `<div class="pgh">${esc(p)}${EL.mean((R.textAr || [])[pi])}</div>`).join('')}</div>`;
     if (st.run && st.run.personal) {
       const n = wc(st.personal), minW = R.personal.minWords || 10;
       /* the personal question is either its own object or the text itself, and the word minimum is
