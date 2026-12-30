@@ -19,7 +19,7 @@ window.SESSION_KEY = 'eb4s3';
 
 window.SESSION_N = 3;
 
-window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval'];
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep'];
 
 window.STUDY = [
  {
@@ -1620,4 +1620,238 @@ window.RETRIEVAL = {
   "en": "Answer without looking back at the session. The reasons appear after each answer.",
   "ar": "جاوب من غير ما ترجع للجلسة. الأسباب بتظهر بعد كل إجابة."
  }
+};
+
+window.PREP = {
+ "title": {
+  "en": "Preparation for the next session",
+  "ar": "تحضير للجلسة الجاية"
+ },
+ "next": {
+  "level": 4,
+  "session": 4,
+  "title": {
+   "en": "Have and has, and what is in the bag",
+   "ar": "have و has، واللي في الشنطة"
+  }
+ },
+ "pass": 0.7,
+ "marks": [
+  "have",
+  "has",
+  "it is",
+  "they are",
+  "bag",
+  "notebook"
+ ],
+ "readingTitle": {
+  "en": "The conversation: is that your bag?",
+  "ar": "المحادثة: دي شنطتك؟"
+ },
+ "errorNote": {
+  "en": "This is preparation, not a test. A wrong answer costs nothing; it only tells you which word to listen to again.",
+  "ar": "ده تحضير، مش امتحان. الإجابة الغلط مش بتكلف حاجة؛ بس بتقولك تسمع أنهي كلمة تاني."
+ },
+ "vocab": [
+  {
+   "en": "bag",
+   "ar": "شنطة",
+   "pct": 100,
+   "ex": "This is my bag.",
+   "def": "The thing you carry your books in.",
+   "src": "session"
+  },
+  {
+   "en": "notebook",
+   "ar": "كشكول",
+   "pct": 100,
+   "ex": "I have a blue notebook.",
+   "def": "A book with empty pages, for writing.",
+   "src": "session"
+  },
+  {
+   "en": "have",
+   "ar": "عندي / بامتلك",
+   "pct": 100,
+   "ex": "I have two books.",
+   "def": "Used with I, you, we and they.",
+   "src": "session"
+  },
+  {
+   "en": "has",
+   "ar": "عنده / بامتلك (له أو ليها)",
+   "pct": 100,
+   "ex": "She has a small red one.",
+   "def": "Used with he, she and it.",
+   "src": "session"
+  },
+  {
+   "en": "it is",
+   "ar": "هو / هي (للمفرد)",
+   "pct": 100,
+   "ex": "It is new.",
+   "def": "For one thing.",
+   "src": "session"
+  },
+  {
+   "en": "they are",
+   "ar": "هم (للجمع)",
+   "pct": 100,
+   "ex": "They are new.",
+   "def": "For two or more things.",
+   "src": "session"
+  },
+  {
+   "en": "small",
+   "ar": "صغير",
+   "pct": 100,
+   "ex": "She has a small red bag.",
+   "def": "Not big.",
+   "src": "session"
+  },
+  {
+   "en": "many",
+   "ar": "كتير",
+   "pct": 100,
+   "ex": "She has many things in it.",
+   "def": "A lot of things you can count.",
+   "src": "session"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "p1",
+   "q": "\"I ___ two books and a blue notebook.\"",
+   "o": [
+    "have",
+    "has",
+    "is",
+    "are"
+   ],
+   "a": 0,
+   "why": {
+    "en": "I takes have.",
+    "ar": "I بتاخد have."
+   }
+  },
+  {
+   "id": "p2",
+   "q": "\"She ___ a small red bag.\"",
+   "o": [
+    "has",
+    "have",
+    "is",
+    "are"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She takes has.",
+    "ar": "she بتاخد has."
+   }
+  },
+  {
+   "id": "p3",
+   "q": "\"___ is new.\" (one book)",
+   "o": [
+    "It",
+    "They",
+    "Them",
+    "Their"
+   ],
+   "a": 0,
+   "why": {
+    "en": "One book is it.",
+    "ar": "كتاب واحد يبقى it."
+   }
+  },
+  {
+   "id": "p4",
+   "q": "\"___ are new.\" (two books)",
+   "o": [
+    "They",
+    "It",
+    "Them",
+    "Their"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Two books are they.",
+    "ar": "كتابين يبقوا they."
+   }
+  },
+  {
+   "id": "p5",
+   "q": "\"He ___ many things in his bag.\"",
+   "o": [
+    "has",
+    "have",
+    "is",
+    "are"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He takes has.",
+    "ar": "he بتاخد has."
+   }
+  }
+ ],
+ "dialogue": [
+  {
+   "who": "Nadia",
+   "text": "Is that your bag?",
+   "ar": "دي شنطتك؟",
+   "audio": "prep-eb4s3-s01.mp3"
+  },
+  {
+   "who": "Youssef",
+   "text": "Yes, it is. It is new.",
+   "ar": "أيوه، هي. هي جديدة.",
+   "audio": "prep-eb4s3-s02.mp3"
+  },
+  {
+   "who": "Nadia",
+   "text": "What do you have in it?",
+   "ar": "عندك إيه فيها؟",
+   "audio": "prep-eb4s3-s03.mp3"
+  },
+  {
+   "who": "Youssef",
+   "text": "I have two books and a blue notebook.",
+   "ar": "عندي كتابين وكشكول أزرق.",
+   "audio": "prep-eb4s3-s04.mp3"
+  },
+  {
+   "who": "Nadia",
+   "text": "And your sister? Does she have a bag like that?",
+   "ar": "وأختك؟ عندها شنطة زي دي؟",
+   "audio": "prep-eb4s3-s05.mp3"
+  },
+  {
+   "who": "Youssef",
+   "text": "She has a small red one. She has many things in it.",
+   "ar": "عندها واحدة حمرا صغيرة. وعندها حاجات كتير فيها.",
+   "audio": "prep-eb4s3-s06.mp3"
+  }
+ ],
+ "readQ": {
+  "id": "r1",
+  "q": "What does Youssef have in his bag?",
+  "o": [
+   "Two books and a blue notebook",
+   "One book and a red pen",
+   "A red bag and a notebook",
+   "Three books and a pencil"
+  ],
+  "a": 0,
+  "why": {
+   "en": "He says he has two books and a blue notebook.",
+   "ar": "بيقول عنده كتابين وكشكول أزرق."
+  }
+ },
+ "videoNote": {
+  "en": "The video for this preparation is not recorded yet. Everything above is enough to come ready: the eight words, the five questions, and the conversation.",
+  "ar": "فيديو التحضير لسه متسجلش. اللي فوق كفاية تجهز بيه: التمانية كلمات، والخمس أسئلة، والمحادثة."
+ },
+ "dialoguePending": false,
+ "wordsAudio": false
 };

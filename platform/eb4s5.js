@@ -19,7 +19,7 @@ window.SESSION_KEY = 'eb4s5';
 
 window.SESSION_N = 5;
 
-window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval'];
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep'];
 
 window.STUDY = [
  {
@@ -1582,4 +1582,238 @@ window.RETRIEVAL = {
   "en": "Answer without looking back at the session. The reasons appear after each answer.",
   "ar": "جاوب من غير ما ترجع للجلسة. الأسباب بتظهر بعد كل إجابة."
  }
+};
+
+window.PREP = {
+ "title": {
+  "en": "Preparation for the next session",
+  "ar": "تحضير للجلسة الجاية"
+ },
+ "next": {
+  "level": 4,
+  "session": 6,
+  "title": {
+   "en": "The simple present, and times",
+   "ar": "المضارع البسيط، والأوقات"
+  }
+ },
+ "pass": 0.7,
+ "marks": [
+  "get up",
+  "have breakfast",
+  "at",
+  "on",
+  "homework",
+  "every day"
+ ],
+ "readingTitle": {
+  "en": "The conversation: what time do you get up?",
+  "ar": "المحادثة: بتصحى الساعة كام؟"
+ },
+ "errorNote": {
+  "en": "This is preparation, not a test. A wrong answer costs nothing; it only tells you which word to listen to again.",
+  "ar": "ده تحضير، مش امتحان. الإجابة الغلط مش بتكلف حاجة؛ بس بتقولك تسمع أنهي كلمة تاني."
+ },
+ "vocab": [
+  {
+   "en": "get up",
+   "ar": "أصحى من النوم",
+   "pct": 100,
+   "ex": "I get up at seven.",
+   "def": "To leave your bed in the morning.",
+   "src": "session"
+  },
+  {
+   "en": "have breakfast",
+   "ar": "أفطر",
+   "pct": 100,
+   "ex": "I have breakfast at half past seven.",
+   "def": "To eat the first meal of the day.",
+   "src": "session"
+  },
+  {
+   "en": "go to school",
+   "ar": "أروح المدرسة",
+   "pct": 100,
+   "ex": "I go to school on foot.",
+   "def": "To walk or travel to school.",
+   "src": "session"
+  },
+  {
+   "en": "on foot",
+   "ar": "مشي",
+   "pct": 100,
+   "ex": "I go to school on foot.",
+   "def": "Walking, not by bus or car.",
+   "src": "session"
+  },
+  {
+   "en": "homework",
+   "ar": "واجب",
+   "pct": 100,
+   "ex": "I do my homework at six.",
+   "def": "The work the teacher gives you for home.",
+   "src": "session"
+  },
+  {
+   "en": "watch television",
+   "ar": "أتفرج على التليفزيون",
+   "pct": 100,
+   "ex": "I watch television after dinner.",
+   "def": "To look at a programme.",
+   "src": "session"
+  },
+  {
+   "en": "half past",
+   "ar": "والنص",
+   "pct": 100,
+   "ex": "Half past seven is 7.30.",
+   "def": "Thirty minutes after the hour.",
+   "src": "session"
+  },
+  {
+   "en": "every day",
+   "ar": "كل يوم",
+   "pct": 100,
+   "ex": "I get up at seven every day.",
+   "def": "All the days of the week.",
+   "src": "session"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "p1",
+   "q": "\"I ___ up at seven every day.\"",
+   "o": [
+    "get",
+    "gets",
+    "getting",
+    "got"
+   ],
+   "a": 0,
+   "why": {
+    "en": "With I the verb is plain: I get up.",
+    "ar": "مع I الفعل زي ما هو: I get up."
+   }
+  },
+  {
+   "id": "p2",
+   "q": "\"We have breakfast ___ half past seven.\"",
+   "o": [
+    "at",
+    "on",
+    "in",
+    "to"
+   ],
+   "a": 0,
+   "why": {
+    "en": "A clock time takes at.",
+    "ar": "الساعة بتاخد at."
+   }
+  },
+  {
+   "id": "p3",
+   "q": "\"I go to school ___ foot.\"",
+   "o": [
+    "on",
+    "at",
+    "in",
+    "by"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The phrase is on foot.",
+    "ar": "التعبير هو on foot."
+   }
+  },
+  {
+   "id": "p4",
+   "q": "\"He goes to school ___ Friday.\"",
+   "o": [
+    "on",
+    "at",
+    "in",
+    "of"
+   ],
+   "a": 0,
+   "why": {
+    "en": "A day takes on.",
+    "ar": "اليوم بياخد on."
+   }
+  },
+  {
+   "id": "p5",
+   "q": "\"___ you get up at six?\"",
+   "o": [
+    "Do",
+    "Does",
+    "Are",
+    "Is"
+   ],
+   "a": 0,
+   "why": {
+    "en": "You takes do.",
+    "ar": "you بتاخد do."
+   }
+  }
+ ],
+ "dialogue": [
+  {
+   "who": "Karim",
+   "text": "What time do you get up?",
+   "ar": "بتصحى الساعة كام؟",
+   "audio": "prep-eb4s5-s01.mp3"
+  },
+  {
+   "who": "Hoda",
+   "text": "I get up at seven, and I have breakfast at half past seven.",
+   "ar": "بصحى الساعة سبعة، وبفطر الساعة سبعة والنص.",
+   "audio": "prep-eb4s5-s02.mp3"
+  },
+  {
+   "who": "Karim",
+   "text": "Do you go to school by bus?",
+   "ar": "بتروحي المدرسة بالأتوبيس؟",
+   "audio": "prep-eb4s5-s03.mp3"
+  },
+  {
+   "who": "Hoda",
+   "text": "I walk. I go to school on foot with my sister.",
+   "ar": "أنا بمشي. بروح المدرسة مشي مع أختي.",
+   "audio": "prep-eb4s5-s04.mp3"
+  },
+  {
+   "who": "Karim",
+   "text": "And in the evening? What do you do?",
+   "ar": "وبالليل؟ بتعملي إيه؟",
+   "audio": "prep-eb4s5-s05.mp3"
+  },
+  {
+   "who": "Hoda",
+   "text": "I do my homework at six, and I watch television after dinner.",
+   "ar": "بعمل واجبي الساعة ستة، وبتفرج على التليفزيون بعد العشا.",
+   "audio": "prep-eb4s5-s06.mp3"
+  }
+ ],
+ "readQ": {
+  "id": "r1",
+  "q": "How does Hoda go to school?",
+  "o": [
+   "On foot, with her sister",
+   "By bus",
+   "By car with her father",
+   "By train"
+  ],
+  "a": 0,
+  "why": {
+   "en": "She says she walks, and goes on foot with her sister.",
+   "ar": "بتقول بتمشي، وبتروح مشي مع أختها."
+  }
+ },
+ "videoNote": {
+  "en": "The video for this preparation is not recorded yet. Everything above is enough to come ready: the eight words, the five questions, and the conversation.",
+  "ar": "فيديو التحضير لسه متسجلش. اللي فوق كفاية تجهز بيه: التمانية كلمات، والخمس أسئلة، والمحادثة."
+ },
+ "dialoguePending": false,
+ "wordsAudio": false
 };
