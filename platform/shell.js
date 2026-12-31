@@ -306,7 +306,28 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '20261233d';
+  const BUILD = '20261233e';
+  /* A tab opened before a deploy keeps the engine it loaded in memory: the files are versioned, but
+     nothing in an old page asks the server whether a newer build exists. This checks the deployed
+     build number every few minutes and on every return to the tab, and reloads once when it differs,
+     so a phone that was left open never keeps running an engine from before a fix. */
+  SH.buildWatch = () => {
+    const check = async () => {
+      try {
+        const r = await fetch('build.txt?t=' + Date.now(), { cache: 'no-store' });
+        if (!r.ok) return;
+        const live = (await r.text()).trim();
+        if (live && live !== BUILD && !sessionStorage.getItem('el-reloaded-' + live)) {
+          sessionStorage.setItem('el-reloaded-' + live, '1');
+          location.reload();
+        }
+      } catch (e) {}
+    };
+    setTimeout(check, 20000);
+    setInterval(check, 300000);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) check(); });
+  };
+  SH.buildWatch();
   const injected = {};
   const inject = (src) => {
     if (injected[src]) return injected[src];
