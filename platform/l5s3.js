@@ -1,6 +1,9 @@
 /* Level 5 Session 3 - The first day of school, and correcting yourself.
-   The deck is "Session2.pptx" in the Level 5 folder, which numbers itself
-   Session 2 on its title slide: the warm-up about how you got to school, the
+   The deck is "Session3.pptx" in the Level 5 folder. Its title slide numbers
+   itself Session 4 and the module comment used to say Session2.pptx; the
+   pictures come from Session3.pptx, whose text matches this module slide for
+   slide (Session2.pptx has nine slides and cannot be this deck). The deck's
+   own content: the warm-up about how you got to school, the
    first-day-of-school conversation, the Notice box on correcting yourself, the
    matching page, the Strategy plus on I mean, and the homework slide.
    The deck's listening is the book's Track 2.10, which we do not have, so the
