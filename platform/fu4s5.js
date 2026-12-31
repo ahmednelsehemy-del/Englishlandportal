@@ -23,21 +23,805 @@ window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
 
 /* ---------- THE LECTURE: one card per slide, filled from the deck by mkstudy2.py ---------- */
+/* ---------- THE LECTURE: the deck's 14 exercises in the deck's order, then the how card ---------- */
 window.STUDY = [
-{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 14, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 2 · Lesson Three · Song", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Exercise 1", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.16", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [{"file": "deck/fu4s5/s01-1.jpg"}], "notes": "Source: Class Book page 16 (PDF page 17), Unit 2 · Lesson Three · Song, exercise 1."},
-{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 14, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 2 · Lesson Three · Song", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Exercise 2", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.16", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [{"file": "deck/fu4s5/s02-1.jpg"}], "notes": "Source: Class Book page 16 (PDF page 17), Unit 2 · Lesson Three · Song, exercise 2."},
-{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 14, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 2 · Lesson Three · Song", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Exercise 3", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.16", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [{"file": "deck/fu4s5/s03-1.jpg"}], "notes": "Source: Class Book page 16 (PDF page 17), Unit 2 · Lesson Three · Song, exercise 3."},
-{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 14, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 2 · Lesson Three · Song", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Role-Play", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "How Do You Feel?", "b": true, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "How to play", "b": true, "i": false}], "size": 17.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A:  ", "b": true, "i": false}, {"t": "Are you tired?", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "1", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "A tells B what to do; B shows a feeling.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "B:  ", "b": true, "i": false}, {"t": "Yes, I’m tired.", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A guesses the feeling and gives the action from the song.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A:  ", "b": true, "i": false}, {"t": "Go to sleep!", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "3", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "B does the action.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "B:  ", "b": true, "i": false}, {"t": "Snore, snore …", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Swap roles.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A:  ", "b": true, "i": false}, {"t": "Are you scared?", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "B:  ", "b": true, "i": false}, {"t": "Yes, I’m scared! (hug, hug)", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Useful language", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "tired", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "angry", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "scared", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "brave", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "nervous", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Go to sleep!", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Hug yourself!", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Stamp your feet!", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.16", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [], "notes": "Role-play for Unit 2 · Lesson Three · Song (Class Book p.16). Model the dialogue with a confident pupil first, then pairs practise and perform."},
-{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 14, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 2 · Lesson Three · Song", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Game", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "If You’re … and You Know It", "b": true, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Example", "b": true, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "How to play", "b": true, "i": false}], "size": 17.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Leader:  ", "b": true, "i": false}, {"t": "If you’re angry and you know it …", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "1", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "The leader holds up a feeling card.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "The leader sings “If you’re tired and you know it …”", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Class:  ", "b": true, "i": false}, {"t": "Stamp your feet! Stamp, stamp!", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "Everyone does the action: sleep, hug or stamp.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Wrong action? Sit down. The winner is the next leader.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Useful language", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "tired → Go to sleep!", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "scared → Hug yourself!", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "angry → Stamp your feet!", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "brave", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "nervous", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.16", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [], "notes": "Game for Unit 2 · Lesson Three · Song (Class Book p.16)."},
-{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 14, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 2 · Lesson Four · Phonics", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Exercise 1", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.17", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [{"file": "deck/fu4s5/s06-1.jpg"}], "notes": "Source: Class Book page 17 (PDF page 18), Unit 2 · Lesson Four · Phonics, exercise 1."},
-{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 14, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 2 · Lesson Four · Phonics", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Exercise 2", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.17", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [{"file": "deck/fu4s5/s07-1.jpg"}], "notes": "Source: Class Book page 17 (PDF page 18), Unit 2 · Lesson Four · Phonics, exercise 2."},
-{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 14, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 2 · Lesson Four · Phonics", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Exercise 3", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.17", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [{"file": "deck/fu4s5/s08-1.jpg"}], "notes": "Source: Class Book page 17 (PDF page 18), Unit 2 · Lesson Four · Phonics, exercise 3."},
-{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 14, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 2 · Lesson Four · Phonics", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Exercise 4", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.17", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [{"file": "deck/fu4s5/s09-1.jpg"}], "notes": "Source: Class Book page 17 (PDF page 18), Unit 2 · Lesson Four · Phonics, exercise 4."},
-{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 14, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 2 · Lesson Four · Phonics", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Role-Play", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Miss Wish’s Pictures", "b": true, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "How to play", "b": true, "i": false}], "size": 17.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Pupil:  ", "b": true, "i": false}, {"t": "Look at my teacher. Her name’s Miss Wish!", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "A is Miss Wish, the teacher; B is a pupil.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Miss Wish:  ", "b": true, "i": false}, {"t": "What’s this?", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "2", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "Miss Wish holds up a picture card.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Pupil:  ", "b": true, "i": false}, {"t": "It’s a fish. /sh/ … fish!", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "The pupil says the word and the sound: ch, sh or th.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Miss Wish:  ", "b": true, "i": false}, {"t": "And this?", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Pupil:  ", "b": true, "i": false}, {"t": "It’s a bath. /th/ … bath!", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "Swap roles.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Useful language", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "ch: chair, teacher", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "sh: shoes, fish", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "th: thumb, bath", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.17", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [], "notes": "Role-play for Unit 2 · Lesson Four · Phonics (Class Book p.17). Model the dialogue with a confident pupil first, then pairs practise and perform."},
-{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 14, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 2 · Lesson Four · Phonics", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Game", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Sound Corners", "b": true, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Example", "b": true, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "How to play", "b": true, "i": false}], "size": 17.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Teacher:  ", "b": true, "i": false}, {"t": "Shoes!", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "1", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "Put a ch card, an sh card and a th card in three corners.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "The teacher says a word from the chant.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Class:  ", "b": true, "i": false}, {"t": "sh corner! /sh/ … shoes!", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "Everyone walks to the correct sound corner.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Wrong corner? Sit out for one round.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Useful language", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "chair", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "teacher", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "shoes", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "fish", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "thumb", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "bath", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "ch", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "sh", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "th", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.17", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [], "notes": "Game for Unit 2 · Lesson Four · Phonics (Class Book p.17)."},
-{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 14, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 2 · Lesson Five · Skills Time", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Exercise 1", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.18", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [{"file": "deck/fu4s5/s12-1.jpg"}], "notes": "Source: Class Book page 18 (PDF page 19), Unit 2 · Lesson Five · Skills Time, exercise 1."},
-{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 14, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 2 · Lesson Five · Skills Time", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Exercise 2", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.18", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [{"file": "deck/fu4s5/s13-1.jpg"}], "notes": "Source: Class Book page 18 (PDF page 19), Unit 2 · Lesson Five · Skills Time, exercise 2."},
-{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 14, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 2 · Lesson Five · Skills Time", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Exercise 3", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.18", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [{"file": "deck/fu4s5/s14-1.jpg"}], "notes": "Source: Class Book page 18 (PDF page 19), Unit 2 · Lesson Five · Skills Time, exercise 3."}
+ {
+  "id": "how",
+  "type": "how",
+  "src": "deck 14 slides, Unit 2 Lessons Three to Five, book pp.16-18",
+  "title": {
+   "en": "How this session works",
+   "ar": "كيف تعمل الجلسة"
+  },
+  "facts": [
+   {
+    "k": {
+     "en": "Level",
+     "ar": "المستوى"
+    },
+    "v": {
+     "en": "A1 children, level 4",
+     "ar": "A1 أطفال، مستوى ٤"
+    }
+   },
+   {
+    "k": {
+     "en": "Deck",
+     "ar": "الديك"
+    },
+    "v": {
+     "en": "Family and Friends 2, Unit 2, Lessons Three to Five, pp.16-18, 14 exercises",
+     "ar": "Family and Friends 2، وحدة ٢، الدروس ٣-٥، ص١٦-١٨، ١٤ تمرين"
+    }
+   },
+   {
+    "k": {
+     "en": "To finish",
+     "ar": "لتنهي"
+    },
+    "v": {
+     "en": "Do every card in the deck's order and say the answers aloud.",
+     "ar": "أنجز كل كارت بترتيب الديك وقول الإجابات بصوت عالٍ."
+    }
+   }
+  ]
+ },
+ {
+  "id": "words1",
+  "type": "phrases",
+  "src": "deck p.16 L3 ex1, audio 19",
+  "title": {
+   "en": "Listen, point and repeat: feelings",
+   "ar": "اسمع وأشر وكرر: المشاعر"
+  },
+  "lead": {
+   "en": "Five feelings for the song. Play the recording and point at each picture.",
+   "ar": "خمس مشاعر للأغنية. شغّل التسجيل وأشر على كل صورة."
+  },
+  "items": [
+   {
+    "en": "tired",
+    "ar": "تعبان"
+   },
+   {
+    "en": "angry",
+    "ar": "غضبان"
+   },
+   {
+    "en": "scared",
+    "ar": "خايف"
+   },
+   {
+    "en": "brave",
+    "ar": "شجاع"
+   },
+   {
+    "en": "nervous",
+    "ar": "متوتر"
+   }
+  ],
+  "pic": "fu4s5-img1.jpg",
+  "audio": "fu4s5-aud1.mp3"
+ },
+ {
+  "id": "song1",
+  "type": "pics",
+  "src": "deck p.16 L3 ex2, audio 20",
+  "title": {
+   "en": "The feelings song",
+   "ar": "أغنية المشاعر"
+  },
+  "lead": {
+   "en": "Listen and follow the words, then sing with the recording.",
+   "ar": "اسمع وتابع الكلمات، وبعدين غنّي مع التسجيل."
+  },
+  "figs": [
+   {
+    "img": "fu4s5-img3.jpg",
+    "cap": "If you're tired and you know it, / Go to sleep! [Snore, snore] / If you're tired and you know it, / Go to sleep! [Snore, snore] / If you're tired and you know it, / And you really want to show it, / If you're tired and you know it, / Go to sleep! [Snore, snore] / If you're scared and you know it, / Hug yourself! [Hug, hug] / If you're angry and you know it, / Stamp your feet! [Stamp, stamp]"
+   }
+  ],
+  "audio": "fu4s5-aud2.mp3"
+ },
+ {
+  "id": "song2",
+  "type": "game",
+  "src": "deck p.16 L3 ex3",
+  "title": {
+   "en": "Sing and do",
+   "ar": "غنّي واعمل الحركة"
+  },
+  "lead": {
+   "en": "Sing again and do the action for each feeling.",
+   "ar": "غنّي تاني واعمل الحركة لكل شعور."
+  },
+  "rules": {
+   "en": "Choose the action from the song.",
+   "ar": "اختار الحركة من الأغنية."
+  },
+  "qs": [
+   {
+    "q": "If you're tired and you know it ...",
+    "o": [
+     "Go to sleep!",
+     "Hug yourself!",
+     "Stamp your feet!",
+     "Sit down!"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Tired: go to sleep.",
+     "ar": "تعبان: نام."
+    }
+   },
+   {
+    "q": "If you're scared and you know it ...",
+    "o": [
+     "Hug yourself!",
+     "Go to sleep!",
+     "Stamp your feet!",
+     "Clap your hands!"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Scared: hug yourself.",
+     "ar": "خايف: احضن نفسك."
+    }
+   },
+   {
+    "q": "If you're angry and you know it ...",
+    "o": [
+     "Stamp your feet!",
+     "Hug yourself!",
+     "Go to sleep!",
+     "Smile!"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Angry: stamp your feet.",
+     "ar": "غضبان: دُس برجلك."
+    }
+   },
+   {
+    "q": "The song says 'If you're tired and you know it'. What comes next?",
+    "o": [
+     "And you really want to show it",
+     "And you really want to hide it",
+     "And you want to eat it",
+     "And you want to read it"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The song says 'and you really want to show it'.",
+     "ar": "الأغنية بتقول and you really want to show it."
+    }
+   }
+  ]
+ },
+ {
+  "id": "rp1",
+  "type": "roleplay",
+  "src": "deck p.16 Role-Play: How Do You Feel?",
+  "title": {
+   "en": "Role-play: how do you feel?",
+   "ar": "لعب دور: إنت حاسس بإيه؟"
+  },
+  "lead": {
+   "en": "A tells B what to do; B shows a feeling.",
+   "ar": "A يقول لـ B يعمل إيه؛ و B يوري شعور."
+  },
+  "rules": {
+   "en": "A guesses the feeling and gives the song's action; B does it. Then swap.",
+   "ar": "A يخمّن الشعور ويقول حركة الأغنية؛ B يعملها. وبعدين اتبدلوا."
+  },
+  "roles": [
+   {
+    "role": "A",
+    "brief": "You guess and give the action.",
+    "tasks": [
+     "Ask Are you tired?",
+     "Say Go to sleep!",
+     "Ask Are you scared?"
+    ],
+    "phrases": [
+     "Are you tired?",
+     "Go to sleep!",
+     "Are you scared?"
+    ]
+   },
+   {
+    "role": "B",
+    "brief": "You show the feeling and answer.",
+    "tasks": [
+     "Answer Yes, I'm tired.",
+     "Do the action: Snore, snore ...",
+     "Answer Yes, I'm scared! and hug yourself."
+    ],
+    "phrases": [
+     "Yes, I'm tired.",
+     "Snore, snore ...",
+     "Yes, I'm scared!"
+    ]
+   }
+  ],
+  "done": {
+   "en": "Role-play done",
+   "ar": "خلص اللعب"
+  },
+  "hint": {
+   "en": "Tick each line as you say it.",
+   "ar": "علّم على كل سطر لما تقوله."
+  }
+ },
+ {
+  "id": "game1",
+  "type": "game",
+  "src": "deck p.16 Game: If You're ... and You Know It",
+  "title": {
+   "en": "Game: if you're ... and you know it",
+   "ar": "لعبة: لو إنت ... وإنت عارف"
+  },
+  "lead": {
+   "en": "The leader holds up a feeling card and sings; everyone does the action. Wrong action, sit down.",
+   "ar": "القائد يرفع كارت شعور ويغني؛ الكل يعمل الحركة. الحركة الغلط، اقعد."
+  },
+  "rules": {
+   "en": "Choose the action the class does.",
+   "ar": "اختار الحركة اللي الفصل بيعملها."
+  },
+  "qs": [
+   {
+    "q": "Leader sings: If you're angry and you know it ...",
+    "o": [
+     "Stamp your feet! Stamp, stamp!",
+     "Snore, snore!",
+     "Hug, hug!",
+     "Clap, clap!"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Angry: stamp your feet.",
+     "ar": "غضبان: دُس برجلك."
+    }
+   },
+   {
+    "q": "Leader sings: If you're scared and you know it ...",
+    "o": [
+     "Hug yourself! Hug, hug!",
+     "Stamp, stamp!",
+     "Snore, snore!",
+     "Jump, jump!"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Scared: hug yourself.",
+     "ar": "خايف: احضن نفسك."
+    }
+   },
+   {
+    "q": "Leader sings: If you're tired and you know it ...",
+    "o": [
+     "Go to sleep! Snore, snore!",
+     "Stamp your feet!",
+     "Hug yourself!",
+     "Wave your hands!"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Tired: go to sleep.",
+     "ar": "تعبان: نام."
+    }
+   },
+   {
+    "q": "The leader shows the 'nervous' card. Which action fits best?",
+    "o": [
+     "Take a deep breath and say I can do it",
+     "Stamp your feet",
+     "Go to sleep",
+     "Hug yourself"
+    ],
+    "a": 0,
+    "why": {
+     "en": "For nervous, the poem says I can do it.",
+     "ar": "للمتوتر: I can do it."
+    }
+   }
+  ]
+ },
+ {
+  "id": "ph1",
+  "type": "phrases",
+  "src": "deck p.17 L4 ex1, audio 21",
+  "title": {
+   "en": "Listen, point and repeat: ch, sh, th",
+   "ar": "اسمع وأشر وكرر: ch و sh و th"
+  },
+  "lead": {
+   "en": "Three sounds, two words for each. Play the recording and point.",
+   "ar": "تلات أصوات، وكلمتين لكل صوت. شغّل التسجيل وأشر."
+  },
+  "items": [
+   {
+    "en": "chair",
+    "ar": "كرسي (ch)"
+   },
+   {
+    "en": "teacher",
+    "ar": "مدرس (ch)"
+   },
+   {
+    "en": "shoes",
+    "ar": "جزمة (sh)"
+   },
+   {
+    "en": "fish",
+    "ar": "سمكة (sh)"
+   },
+   {
+    "en": "thumb",
+    "ar": "إبهام (th)"
+   },
+   {
+    "en": "bath",
+    "ar": "بانيو (th)"
+   }
+  ],
+  "pic": "fu4s5-img5.jpg",
+  "audio": "fu4s5-aud3.mp3"
+ },
+ {
+  "id": "ph2",
+  "type": "pics",
+  "src": "deck p.17 L4 ex2, audio 22",
+  "title": {
+   "en": "The Miss Wish chant",
+   "ar": "ترديد ميس ويش"
+  },
+  "lead": {
+   "en": "Listen and follow the chant, then say it with the recording.",
+   "ar": "اسمع وتابع الترديد، وبعدين قوله مع التسجيل."
+  },
+  "figs": [
+   {
+    "img": "fu4s5-img6.jpg",
+    "cap": "Look at my teacher, / sitting on a chair. / Her shoes are blue, / She's got long, black hair. / A picture of a bath, / And a picture of a fish. / Look at my teacher. / Her name's Miss Wish."
+   }
+  ],
+  "audio": "fu4s5-aud4.mp3"
+ },
+ {
+  "id": "ph3",
+  "type": "game",
+  "src": "deck p.17 L4 ex3",
+  "title": {
+   "en": "Read again: find ch, sh and th",
+   "ar": "اقرا تاني: لاقي ch و sh و th"
+  },
+  "lead": {
+   "en": "Circle the sounds in the chant.",
+   "ar": "ظلل الأصوات في الترديد."
+  },
+  "rules": {
+   "en": "Choose the sound in the word.",
+   "ar": "اختار الصوت اللي في الكلمة."
+  },
+  "qs": [
+   {
+    "q": "teacher",
+    "o": [
+     "ch",
+     "sh",
+     "th"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Teacher has ch.",
+     "ar": "teacher فيها ch."
+    }
+   },
+   {
+    "q": "shoes",
+    "o": [
+     "sh",
+     "ch",
+     "th"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Shoes has sh.",
+     "ar": "shoes فيها sh."
+    }
+   },
+   {
+    "q": "bath",
+    "o": [
+     "th",
+     "sh",
+     "ch"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Bath has th.",
+     "ar": "bath فيها th."
+    }
+   },
+   {
+    "q": "chair",
+    "o": [
+     "ch",
+     "th",
+     "sh"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Chair has ch.",
+     "ar": "chair فيها ch."
+    }
+   }
+  ]
+ },
+ {
+  "id": "ph4",
+  "type": "game",
+  "src": "deck p.17 L4 ex4",
+  "title": {
+   "en": "Listen and join the letters",
+   "ar": "اسمع ووصّل الحروف"
+  },
+  "lead": {
+   "en": "What has the teacher got? Join each picture to its sound.",
+   "ar": "المدرسة عندها إيه؟ وصّل كل صورة بصوتها."
+  },
+  "rules": {
+   "en": "Choose the sound for the picture.",
+   "ar": "اختار الصوت للصورة."
+  },
+  "qs": [
+   {
+    "q": "a picture of shoes",
+    "o": [
+     "sh",
+     "ch",
+     "th"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Shoes: sh.",
+     "ar": "shoes: sh."
+    }
+   },
+   {
+    "q": "a picture of a chair",
+    "o": [
+     "ch",
+     "sh",
+     "th"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Chair: ch.",
+     "ar": "chair: ch."
+    }
+   },
+   {
+    "q": "a picture of a thumb",
+    "o": [
+     "th",
+     "sh",
+     "ch"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Thumb: th.",
+     "ar": "thumb: th."
+    }
+   },
+   {
+    "q": "a picture of a fish",
+    "o": [
+     "sh",
+     "ch",
+     "th"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Fish: sh.",
+     "ar": "fish: sh."
+    }
+   }
+  ]
+ },
+ {
+  "id": "rp2",
+  "type": "roleplay",
+  "src": "deck p.17 Role-Play: Miss Wish's Pictures",
+  "title": {
+   "en": "Role-play: Miss Wish's pictures",
+   "ar": "لعب دور: صور ميس ويش"
+  },
+  "lead": {
+   "en": "A is Miss Wish; B is a pupil.",
+   "ar": "A هي ميس ويش؛ B تلميذ."
+  },
+  "rules": {
+   "en": "Miss Wish holds up a picture; the pupil says the word and the sound. Then swap.",
+   "ar": "ميس ويش ترفع صورة؛ التلميذ يقول الكلمة وصوتها. وبعدين اتبدلوا."
+  },
+  "roles": [
+   {
+    "role": "Miss Wish",
+    "brief": "You hold up the pictures.",
+    "tasks": [
+     "Ask What's this? (a fish)",
+     "Ask And this? (a bath)",
+     "Ask What's this? (shoes)"
+    ],
+    "phrases": [
+     "What's this?",
+     "And this?",
+     "What's this?"
+    ]
+   },
+   {
+    "role": "Pupil",
+    "brief": "You say the word and its sound.",
+    "tasks": [
+     "Say It's a fish. /sh/ ... fish!",
+     "Say It's a bath. /th/ ... bath!",
+     "Say They're shoes. /sh/ ... shoes!"
+    ],
+    "phrases": [
+     "It's a fish. /sh/ ... fish!",
+     "It's a bath. /th/ ... bath!",
+     "They're shoes. /sh/ ... shoes!"
+    ]
+   }
+  ],
+  "done": {
+   "en": "Role-play done",
+   "ar": "خلص اللعب"
+  },
+  "hint": {
+   "en": "Tick each line as you say it.",
+   "ar": "علّم على كل سطر لما تقوله."
+  }
+ },
+ {
+  "id": "ph5",
+  "type": "game",
+  "src": "deck p.17 Game: Sound Corners",
+  "title": {
+   "en": "Game: sound corners",
+   "ar": "لعبة: أركان الصوت"
+  },
+  "lead": {
+   "en": "Three corners: ch, sh, th. The teacher says a word and you walk to its corner.",
+   "ar": "تلات أركان: ch و sh و th. المدرس يقول كلمة وإنت تروح ركنها."
+  },
+  "rules": {
+   "en": "Choose the corner.",
+   "ar": "اختار الركن."
+  },
+  "qs": [
+   {
+    "q": "Teacher says: Shoes!",
+    "o": [
+     "sh corner",
+     "ch corner",
+     "th corner"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Shoes: sh.",
+     "ar": "shoes: sh."
+    }
+   },
+   {
+    "q": "Teacher says: Chair!",
+    "o": [
+     "ch corner",
+     "sh corner",
+     "th corner"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Chair: ch.",
+     "ar": "chair: ch."
+    }
+   },
+   {
+    "q": "Teacher says: Thumb!",
+    "o": [
+     "th corner",
+     "ch corner",
+     "sh corner"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Thumb: th.",
+     "ar": "thumb: th."
+    }
+   },
+   {
+    "q": "Teacher says: Bath!",
+    "o": [
+     "th corner",
+     "sh corner",
+     "ch corner"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Bath: th.",
+     "ar": "bath: th."
+    }
+   }
+  ]
+ },
+ {
+  "id": "sk1",
+  "type": "game",
+  "src": "deck p.18 L5 ex1",
+  "title": {
+   "en": "Reading: how does the girl feel?",
+   "ar": "قراءة: البنت حاسة بإيه؟"
+  },
+  "lead": {
+   "en": "Look at the three pictures and the poem 'My Feelings'.",
+   "ar": "بص على التلات صور وقصيدة My Feelings."
+  },
+  "rules": {
+   "en": "Choose the feeling the picture shows.",
+   "ar": "اختار الشعور اللي الصورة بتوضحه."
+  },
+  "qs": [
+   {
+    "q": "The girl is skipping with a rope and smiling.",
+    "o": [
+     "happy",
+     "sad",
+     "nervous",
+     "angry"
+    ],
+    "a": 0,
+    "why": {
+     "en": "She is happy: she smiles and laughs and plays.",
+     "ar": "هي مبسوطة: بتضحك وتلعب."
+    }
+   },
+   {
+    "q": "The girl is crying and her mum is with her.",
+    "o": [
+     "sad",
+     "happy",
+     "brave",
+     "tired"
+    ],
+    "a": 0,
+    "why": {
+     "en": "She is sad: she cries and tells her mum.",
+     "ar": "هي زعلانة: بتعيّط وتقول لمامتها."
+    }
+   },
+   {
+    "q": "The girl is standing high on a climbing frame, holding on.",
+    "o": [
+     "nervous",
+     "happy",
+     "angry",
+     "thirsty"
+    ],
+    "a": 0,
+    "why": {
+     "en": "She is nervous, but she is brave and carries on.",
+     "ar": "هي متوترة، بس شجاعة وتكمل."
+    }
+   },
+   {
+    "q": "What does the poem say she is never?",
+    "o": [
+     "bad",
+     "sad",
+     "happy",
+     "nervous"
+    ],
+    "a": 0,
+    "why": {
+     "en": "But I am never bad.",
+     "ar": "بس أنا عمري ما أكون وحش."
+    }
+   }
+  ]
+ },
+ {
+  "id": "sk2",
+  "type": "pics",
+  "src": "deck p.18 L5 ex2",
+  "title": {
+   "en": "Read and listen to the poem",
+   "ar": "اقرا واسمع القصيدة"
+  },
+  "lead": {
+   "en": "The deck's poem. The deck slide has no recording on it, so read it aloud and say it with the beat.",
+   "ar": "قصيدة الديك. سلايد الديك مفيهاش تسجيل، فاقراها بصوت عالٍ وقولها بالإيقاع."
+  },
+  "figs": [
+   {
+    "img": "fu4s5-img10.jpg",
+    "cap": "My Feelings. Sometimes I am happy. Sometimes I am sad. Sometimes I am nervous. But I am never bad. When I'm really happy, I smile and laugh and play. When I'm really happy, It's a very good day. When I'm really sad, I cry and tell my mum. We always talk together, Then happy times can come. When I'm really nervous, I'm brave and carry on. I say, \"I can do it!\" Until my nerves are gone."
+   }
+  ]
+ },
+ {
+  "id": "sk3",
+  "type": "game",
+  "src": "deck p.18 L5 ex3",
+  "title": {
+   "en": "Read again and match",
+   "ar": "اقرا تاني ووصّل"
+  },
+  "lead": {
+   "en": "Match each word from the poem to the feeling.",
+   "ar": "وصّل كل كلمة من القصيدة بالشعور."
+  },
+  "rules": {
+   "en": "Choose the feeling that goes with the word.",
+   "ar": "اختار الشعور اللي يناسب الكلمة."
+  },
+  "qs": [
+   {
+    "q": "play",
+    "o": [
+     "happy",
+     "sad",
+     "nervous"
+    ],
+    "a": 0,
+    "why": {
+     "en": "When I'm really happy, I play.",
+     "ar": "لما أكون مبسوط، بلعب."
+    }
+   },
+   {
+    "q": "cry",
+    "o": [
+     "sad",
+     "happy",
+     "nervous"
+    ],
+    "a": 0,
+    "why": {
+     "en": "When I'm really sad, I cry.",
+     "ar": "لما أكون زعلان، بعيّط."
+    }
+   },
+   {
+    "q": "laugh",
+    "o": [
+     "happy",
+     "nervous",
+     "sad"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Happy: I smile and laugh.",
+     "ar": "مبسوط: أضحك."
+    }
+   },
+   {
+    "q": "be brave and carry on",
+    "o": [
+     "nervous",
+     "sad",
+     "happy"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Nervous: I'm brave and carry on.",
+     "ar": "متوتر: أكون شجاع وأكمل."
+    }
+   }
+  ]
+ }
 ];
 
 /* ---------- PRACTICE: eight grammar questions and eight word questions ---------- */
