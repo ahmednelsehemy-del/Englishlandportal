@@ -73,7 +73,15 @@
        this question has been answered, so nobody can walk through the bank unanswered */
     const blocked = getKind() === 'mc' && !revealed;
     const foot = `${navBtn}${needsCheck ? checkBtn : (blocked && !last ? `<button class="btn primary" type="button" disabled>${t('next')}</button>` : nextBtn)}`;
-    return EL.shell(stage, `<p class="eyebrow">${t('question')} ${run.idx + 1} ${t('ofN')} ${total}${it.ctx ? ` · <span class="ctx">${esc(L(it.ctx))}</span>` : ''}</p>
+    /* the deck's recording stays reachable while the student answers, not only on the
+       opening screen: a student who comes back mid-run must be able to hear it again */
+    const qP = window.PRACTICE || {};
+    const qAudios = stage === 'vocab' && Array.isArray(qP.audios) ? qP.audios
+      : stage === 'grammar' && Array.isArray(qP.gAudios) ? qP.gAudios : [];
+    const qAudiosHtml = qAudios.length
+      ? `<div class="stick-audio">${qAudios.map((a) => EL.player(a.file, { speed: true, label: a.label ? L(a.label) : 'Recording' })).join('')}</div>`
+      : '';
+    return EL.shell(stage, `${qAudiosHtml}<p class="eyebrow">${t('question')} ${run.idx + 1} ${t('ofN')} ${total}${it.ctx ? ` · <span class="ctx">${esc(L(it.ctx))}</span>` : ''}</p>
       ${cueTxt ? `<p class="q-cue" dir="rtl" lang="ar">${esc(cueTxt)}</p>` : ''}
       ${picSrc ? `<figure class="q-pic"><img src="${esc(picSrc)}" alt="" loading="lazy" onerror="this.parentNode.style.display='none'"></figure>` : ''}
       <h1 class="q" dir="ltr" lang="en">${blank(it.q)}</h1>${body}${fb}
@@ -538,7 +546,9 @@
         rec = `<div class="recbox"><p class="${okLen ? 'ok' : 'no'}"><b>${Math.round(RS.dur)} ${t('spSeconds')}</b> · ${okLen ? t('spLong') : t('spShort', { s: n })}</p>${EL.player('rec:sp-draft', { compact: true, dur: RS.dur })}<div class="row"><button class="btn ghost" type="button" data-rec="start">${icon('mic')}<span>${t('spAgain')}</span></button><button class="btn primary" type="button" data-rec="keep" ${okLen ? '' : 'disabled'}>${t('spKeep')}</button></div></div>`;
       } else if (a) rec = `<div class="recbox"><p class="ok"><b>${icon('check')} ${Math.round(a.dur)} ${t('spSeconds')}</b> · ${t('spAnswered')}</p>${EL.player('rec:sp-' + q.id, { compact: true, dur: a.dur })}<button class="btn ghost" type="button" data-rec="start">${icon('mic')}<span>${t('spAgain')}</span></button></div>`;
       else rec = `<div class="recbox">${RS.err ? `<p class="callout bad">${t('spMic')}</p>` : ''}<button class="btn rec lg" type="button" data-rec="start">${icon('mic')}<span>${RS.err ? t('tryMic') : t('spRec')}</span></button><p class="muted sm">${t('spMin', { s: n })}</p>${upBox('spUp', 'sp:' + q.id, n)}</div>`;
-      return EL.shell('speaking', `<p class="eyebrow">${t('question')} ${i + 1} ${t('ofN')} ${qs.length}</p><h1 class="q" dir="ltr" lang="en">${esc(q.q)}</h1>${EL.mean(q.qAr)}
+      const spQ = Array.isArray(Sp.audios) ? Sp.audios : [];
+      const spQHtml = spQ.length ? `<div class="stick-audio">${spQ.map((a) => EL.player(a.file, { speed: true, label: a.label ? L(a.label) : 'Speaking' })).join('')}</div>` : '';
+      return EL.shell('speaking', `${spQHtml}<p class="eyebrow">${t('question')} ${i + 1} ${t('ofN')} ${qs.length}</p><h1 class="q" dir="ltr" lang="en">${esc(q.q)}</h1>${EL.mean(q.qAr)}
         <div class="say"><b>${t('spSay')}</b><ul dir="ltr" lang="en">${(q.use || []).map((u) => `<li>${esc(u)}</li>`).join('')}</ul></div>${rec}
         <p class="muted sm">${t('spTips')}: ${esc(L(Sp.tips[i % 3]))}</p>`,
         `<a class="btn ghost" href="#/session/${EL.SKEY}/speaking">${icon('left', 'flip')}<span>${t('back')}</span></a>${i < qs.length - 1 && a ? `<a class="btn primary" href="#/session/${EL.SKEY}/speaking/s${i + 2}"><span>${t('nextQ')}</span>${icon('right', 'flip')}</a>` : a ? `<a class="btn primary" href="#/session/${EL.SKEY}/speaking">${t('continue')}</a>` : '<span></span>'}`);
