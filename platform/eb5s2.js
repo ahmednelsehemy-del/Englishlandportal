@@ -854,38 +854,56 @@ window.PRACTICE = {
     "Angry is when you are cross."
    ]
   }
+ ],
+ "audios": [
+  {
+   "file": "eb5s2-vocab-92.mp3",
+   "label": {
+    "en": "The deck's food and drink trays, track 92",
+    "ar": "صواني الأكل والشرب بتاعة الديك، تراك ٩٢"
+   }
+  }
+ ],
+ "gAudios": [
+  {
+   "file": "eb5s2-grammar-91.mp3",
+   "label": {
+    "en": "The deck's grammar conversation, track 91",
+    "ar": "محادثة القواعد بتاع الديك، تراك ٩١"
+   }
+  }
  ]
-};
+};;
 
 window.LISTEN = {
  "title": {
-  "en": "Listening: three school lunches",
-  "ar": "الاستماع: تلات غدا مدرسة"
+  "en": "Listening: school lunches in three countries",
+  "ar": "الاستماع: غدا المدرسة في تلات بلاد"
  },
  "lead": {
-  "en": "A new conversation, written for this session: the same class as Session 1, with three pupils describing what they eat at school and how often. It is not the deck's own recording, which is the book's track 93.",
-  "ar": "محادثة جديدة، مكتوبة للجلسة دي: نفس الفصل بتاع الجلسة ١، وتلات تلاميذ بيوصفوا بياكلوا إيه في المدرسة وكل قد إيه. وهي مش تسجيل الديك، اللي هو Track 93 بتاع الكتاب."
+  "en": "Three students answer the same question about school lunch: Hiro in Japan, Ivy in Australia and Pascal in France. 86.28 seconds. Listen once for the whole thing, then answer.",
+  "ar": "تلات تلاميذ بيجاوبوا على نفس السؤال عن غدا المدرسة: هيرو في اليابان، آيفي في أستراليا، وباسكال في فرنسا. ٨٦٫٢٨ ثانية. اسمع مرة كاملة، وبعدين جاوب."
  },
  "src": {
-  "en": "Recorded for this session, 102.00 seconds. The script and the times are in platform/audio-scripts/eb5s2.txt. Book reference: Metro Student Book, page 84, Track 93.",
-  "ar": "متسجلة للجلسة دي، ١٠٢٫٠٠ ثانية. السكربت والتوقيتات في platform/audio-scripts/eb5s2.txt. مرجع الكتاب: Metro Student Book، صفحة ٨٤، Track 93."
+  "en": "The deck's own recording, slides 14 to 16, track 93. Nothing was re-recorded. Book reference: Metro Student Book, page 84, track 93.",
+  "ar": "تسجيل الديك نفسه، سلايد ١٤ لـ١٦، تراك ٩٣. مفيش حاجة اتسجلت تاني. مرجع الكتاب: Metro Student Book، صفحة ٨٤، تراك ٩٣."
  },
  "people": {
-  "Hoda": {
-   "en": "Hoda, the teacher",
-   "ar": "هدى، المدرسة"
+  "Narrator": {
+   "en": "The narrator",
+   "ar": "الراوي"
   },
-  "Youssef": {
-   "en": "Youssef, a pupil",
-   "ar": "يوسف، تلميذ"
+  "Hiro": {
+   "en": "Hiro, a student in Japan",
+   "ar": "هيرو، تلميذ في اليابان"
   },
-  "Nadia": {
-   "en": "Nadia, a pupil",
-   "ar": "نادية، تلميذة"
+  "Ivy": {
+   "en": "Ivy, a student in Australia",
+   "ar": "آيفي، تلميذة في أستراليا"
   },
-  "Karim": {
-   "en": "Karim, a pupil",
-   "ar": "كريم، تلميذ"
+  "Pascal": {
+   "en": "Pascal, a student in France",
+   "ar": "باسكال، تلميذ في فرنسا"
   }
  },
  "points": [
@@ -896,404 +914,428 @@ window.LISTEN = {
     "ar": "قبل ما تسمع"
    },
    "body": {
-    "en": "Four voices in a classroom at lunch break. Before you hear it, answer the deck's questions: how many people, and what are they talking about.",
-    "ar": "أربع أصوات في فصل في وقت الغدا. قبل ما تسمع، جاوب أسئلة الديك: كام واحد، وبيتكلموا في إيه."
+    "en": "The deck asks which country's school lunch you prefer. Before you hear it, answer from the card: three countries, three students, one question each.",
+    "ar": "الديك بيسأل غدا مدرسة أنهي بلد تفضله. قبل ما تسمع، جاوب من الكارت: تلات بلاد، تلات تلاميذ، سؤال لكل واحد."
    },
-   "phrase": "Three lunches, three countries.",
-   "line": "l01",
+   "phrase": "Do you like your school lunches, Hiro?",
+   "line": "l04",
    "say": {
-    "start": 2.0,
-    "end": 7.4
+    "start": 10.56,
+    "end": 14.06
    }
   },
   {
    "id": "p2",
    "head": {
-    "en": "Listen for how often",
-    "ar": "اسمع how often"
+    "en": "Three places, three ways",
+    "ar": "تلات أماكن، تلات طرق"
    },
    "body": {
-    "en": "Every student says how often. Listen for every day, twice a week, never, sometimes, often and always, and note who says each one.",
-    "ar": "كل تلميذ بيقول كل قد إيه. اسمع every day و twice a week و never و sometimes و often و always، وسجل مين قال كل واحدة."
+    "en": "Hiro eats in his classroom and the students clean up after. Ivy eats outside because it is always hot. Pascal has ninety minutes and a big meal with bread. Listen for where each one eats, and for the food each one names.",
+    "ar": "هيرو بياكل في فصله والتلاميذ بينضفوا بعدها. آيفي بتاكل بره لأن الجو حر. باسكال عنده ٩٠ دقيقة وأكلة كبيرة مع العيش. اسمع كل واحد بياكل فين، والأكل اللي كل واحد بيقوله."
    },
-   "phrase": "I never eat the soup, and I always drink water.",
-   "line": "l02",
+   "phrase": "Lunchtime is 90 minutes.",
+   "line": "l21",
    "say": {
-    "start": 7.9,
-    "end": 14.2
-   }
-  },
-  {
-   "id": "p3",
-   "head": {
-    "en": "The whole conversation",
-    "ar": "المحادثة كلها"
-   },
-   "body": {
-    "en": "Now the whole thing, once, without stopping. Then answer the six questions.",
-    "ar": "دلوقتي المحادثة كلها، مرة، من غير توقف. وبعدين جاوب الست أسئلة."
-   },
-   "phrase": "Twice a week. I know it is not good, but they are cheap and I am always hungry.",
-   "line": "l12",
-   "say": {
-    "start": 60.7,
-    "end": 65.4
+    "start": 68.92,
+    "end": 71.7
    }
   }
  ],
  "dlg": {
-  "audio": "eb5s2-listen.mp3",
+  "audio": "eb5s2-listen-93.mp3",
   "lines": [
    {
     "id": "l01",
-    "who": "Hoda",
-    "start": 2.28,
-    "end": 7.01,
-    "en": "Three lunches, three countries. What do you eat at school, Youssef?",
-    "ar": "تلات غدا، وتلات بلاد. بتاكل إيه في المدرسة يا يوسف؟"
+    "who": "Narrator",
+    "start": 0.0,
+    "end": 7.87,
+    "en": "Track 93. Unit 7 listening, exercises one, two and three. Hiro, Japan.",
+    "ar": "تراك ٩٣. الوحدة ٧ استماع، تمرين واحد واتنين وتلاتة. هيرو، اليابان."
    },
    {
     "id": "l02",
-    "who": "Youssef",
-    "start": 7.51,
-    "end": 14.98,
-    "en": "Rice, beans, and sometimes chicken. I never eat the soup, and I always drink water.",
-    "ar": "رز وفول، وأحيانًا فراخ. عمري ما باكل الشوربة، ودايمًا بشرب مية."
+    "who": "Narrator",
+    "start": 7.87,
+    "end": 9.09,
+    "en": "Hiro.",
+    "ar": "هيرو."
    },
    {
     "id": "l03",
-    "who": "Hoda",
-    "start": 15.48,
-    "end": 17.59,
-    "en": "How often do you have fruit?",
-    "ar": "بتاخد فاكهة كل قد إيه؟"
+    "who": "Narrator",
+    "start": 9.09,
+    "end": 10.56,
+    "en": "Japan.",
+    "ar": "اليابان."
    },
    {
     "id": "l04",
-    "who": "Youssef",
-    "start": 18.09,
-    "end": 23.52,
-    "en": "Every day. My mother puts an apple in my bag, and I often eat it on the bus.",
-    "ar": "كل يوم. أمي بتحط تفاحة في شنطتي، وغالبًا باكلها في الأتوبيس."
+    "who": "Narrator",
+    "start": 10.56,
+    "end": 14.06,
+    "en": "Do you like your school lunches, Hiro?",
+    "ar": "بتحب غدا المدرسة يا هيرو؟"
    },
    {
     "id": "l05",
-    "who": "Hoda",
-    "start": 24.02,
-    "end": 26.06,
-    "en": "Nadia, what about you?",
-    "ar": "نادية، وإنتي؟"
+    "who": "Hiro",
+    "start": 14.06,
+    "end": 17.48,
+    "en": "Yes, I do. They're good.",
+    "ar": "أيوه. هما حلوين."
    },
    {
     "id": "l06",
-    "who": "Nadia",
-    "start": 26.56,
-    "end": 32.1,
-    "en": "Pasta with tomato, and a salad. I sometimes have cheese as well, but not every day.",
-    "ar": "مكرونة بالطماطم وسلطة. أحيانًا باخد جبنة كمان، بس مش كل يوم."
+    "who": "Hiro",
+    "start": 17.48,
+    "end": 20.92,
+    "en": "We have fish or meat with rice.",
+    "ar": "بناخد سمك أو لحمة مع الرز."
    },
    {
     "id": "l07",
-    "who": "Hoda",
-    "start": 32.6,
-    "end": 34.86,
-    "en": "And do you eat in the canteen?",
-    "ar": "وبتاكلوا في الكانتين؟"
+    "who": "Hiro",
+    "start": 20.92,
+    "end": 23.04,
+    "en": "I really like rice.",
+    "ar": "أنا بحب الرز جدًا."
    },
    {
     "id": "l08",
-    "who": "Nadia",
-    "start": 35.36,
-    "end": 39.76,
-    "en": "Always. I never bring food from home, because my mother works in the morning.",
-    "ar": "دايمًا. عمري ما بجيب أكل من البيت، لأن أمي بتشتغل الصبح."
+    "who": "Hiro",
+    "start": 23.04,
+    "end": 26.94,
+    "en": "In Japan, we have lunch in our classrooms.",
+    "ar": "في اليابان بنتغدا في الفصول."
    },
    {
     "id": "l09",
-    "who": "Hoda",
-    "start": 40.26,
-    "end": 41.1,
-    "en": "Karim?",
-    "ar": "كريم؟"
+    "who": "Hiro",
+    "start": 26.94,
+    "end": 28.4,
+    "en": "Without a teacher.",
+    "ar": "من غير مدرس."
    },
    {
     "id": "l10",
-    "who": "Karim",
-    "start": 41.6,
-    "end": 47.25,
-    "en": "I often have a sandwich, and I sometimes buy chips at the shop near the school.",
-    "ar": "غالبًا باخد ساندوتش، وأحيانًا بشتري شيبسي من الدكان اللي جنب المدرسة."
+    "who": "Hiro",
+    "start": 28.4,
+    "end": 34.3,
+    "en": "After lunch, the students take out the trash and clean the desks.",
+    "ar": "بعد الغدا، التلاميذ بيطلّعوا الزبالة وينضفوا الديسكات."
    },
    {
     "id": "l11",
-    "who": "Hoda",
-    "start": 47.75,
-    "end": 49.97,
-    "en": "How often do you buy chips?",
-    "ar": "بتشتري شيبسي كل قد إيه؟"
+    "who": "Narrator",
+    "start": 34.3,
+    "end": 37.72,
+    "en": "Ivy, Australia.",
+    "ar": "آيفي، أستراليا."
    },
    {
     "id": "l12",
-    "who": "Karim",
-    "start": 50.47,
-    "end": 57.58,
-    "en": "Twice a week. I know it is not good, but they are cheap and I am always hungry.",
-    "ar": "مرتين في الأسبوع. عارف إنه مش حلو، بس رخيص وأنا دايمًا جعان."
+    "who": "Narrator",
+    "start": 38.97,
+    "end": 42.38,
+    "en": "Does your school cook food for students?",
+    "ar": "مدرستك بتطبخ أكل للتلاميذ؟"
    },
    {
     "id": "l13",
-    "who": "Hoda",
-    "start": 58.08,
-    "end": 60.01,
-    "en": "And what do you drink with it?",
-    "ar": "وبتشرب إيه معاه؟"
+    "who": "Ivy",
+    "start": 42.38,
+    "end": 44.27,
+    "en": "Yes, it does.",
+    "ar": "أيوه."
    },
    {
     "id": "l14",
-    "who": "Karim",
-    "start": 60.51,
-    "end": 65.84,
-    "en": "Cola. I never drink water at school, and my mother does not know.",
-    "ar": "كولا. عمري ما بشرب مية في المدرسة، وأمي مش عارفة."
+    "who": "Ivy",
+    "start": 44.27,
+    "end": 47.34,
+    "en": "I often have pasta and vegetables.",
+    "ar": "أنا كتير باكل مكرونة وخضار."
    },
    {
     "id": "l15",
-    "who": "Hoda",
-    "start": 66.34,
-    "end": 72.92,
-    "en": "So, three lunches: rice and beans, pasta and salad, and a sandwich with chips.",
-    "ar": "يبقى تلات غدا: رز وفول، ومكرونة وسلطة، وساندوتش مع شيبسي."
+    "who": "Ivy",
+    "start": 47.34,
+    "end": 51.5,
+    "en": "There is also pizza, but I never have that.",
+    "ar": "في كمان بيتزا، بس أنا عمري ما باكلها."
    },
    {
     "id": "l16",
-    "who": "Hoda",
-    "start": 73.42,
-    "end": 78.05,
-    "en": "Which one do you think is the healthiest, and which one do you want to eat?",
-    "ar": "إيه أصحهم في رأيكم، وإيه اللي عايزين تاكلوه؟"
+    "who": "Ivy",
+    "start": 51.5,
+    "end": 55.37,
+    "en": "It's always hot. So we eat outside.",
+    "ar": "الجو دايمًا حر. فبناكل بره."
    },
    {
     "id": "l17",
-    "who": "Youssef",
-    "start": 78.55,
-    "end": 82.12,
-    "en": "The pasta is healthy, but I want the chips.",
-    "ar": "المكرونة صحية، بس أنا عايز الشيبسي."
+    "who": "Ivy",
+    "start": 55.37,
+    "end": 59.41,
+    "en": "Some children have their own lunch from home.",
+    "ar": "بعض الأطفال بيجيبوا غداهم من البيت."
    },
    {
     "id": "l18",
-    "who": "Nadia",
-    "start": 82.62,
-    "end": 86.2,
-    "en": "I want the chips too. I never buy them, but I want them.",
-    "ar": "أنا كمان عايزة الشيبسي. عمري ما بشتريها، بس عايزاها."
+    "who": "Narrator",
+    "start": 59.41,
+    "end": 63.01,
+    "en": "Pascal, France.",
+    "ar": "باسكال، فرنسا."
    },
    {
     "id": "l19",
-    "who": "Karim",
-    "start": 86.7,
-    "end": 90.35,
-    "en": "Then come with me on Thursday. Thursday is chips day.",
-    "ar": "يبقى تعالي معايا الخميس. الخميس يوم الشيبسي."
+    "who": "Narrator",
+    "start": 63.01,
+    "end": 66.63,
+    "en": "Do you have lunch at school, Pascal?",
+    "ar": "بتتغدا في المدرسة يا باسكال؟"
    },
    {
     "id": "l20",
-    "who": "Hoda",
-    "start": 90.85,
-    "end": 94.78,
-    "en": "Thursday is not chips day. Thursday is fruit day.",
-    "ar": "الخميس مش يوم الشيبسي. الخميس يوم الفاكهة."
+    "who": "Pascal",
+    "start": 66.63,
+    "end": 68.92,
+    "en": "Yes, we do.",
+    "ar": "أيوه."
+   },
+   {
+    "id": "l21",
+    "who": "Pascal",
+    "start": 68.92,
+    "end": 71.7,
+    "en": "Lunchtime is 90 minutes.",
+    "ar": "وقت الغدا ٩٠ دقيقة."
+   },
+   {
+    "id": "l22",
+    "who": "Pascal",
+    "start": 71.7,
+    "end": 73.99,
+    "en": "And we have a big meal.",
+    "ar": "وبناكل أكلة كبيرة."
+   },
+   {
+    "id": "l23",
+    "who": "Pascal",
+    "start": 73.99,
+    "end": 77.04,
+    "en": "There's usually meat or fish.",
+    "ar": "في العادة لحمة أو سمك."
+   },
+   {
+    "id": "l24",
+    "who": "Pascal",
+    "start": 77.04,
+    "end": 79.61,
+    "en": "And we always have bread.",
+    "ar": "وودايمًا معانا عيش."
+   },
+   {
+    "id": "l25",
+    "who": "Pascal",
+    "start": 79.61,
+    "end": 84.84,
+    "en": "Oh, and my favourite, cheese.",
+    "ar": "آه، وحاجتي المفضلة، الجبنة."
    }
   ]
  },
  "qs": [
   {
    "id": "q1",
-   "q": "How many people speak, and where are they?",
+   "q": "Where is Hiro from?",
    "o": [
-    "Four, in a classroom at lunch break",
-    "Three, in a canteen",
-    "Two, at home",
-    "Five, in a shop"
+    "Japan",
+    "Australia",
+    "France",
+    "Egypt"
    ],
    "a": 0,
    "why": {
-    "en": "Hoda, Youssef, Nadia and Karim all speak, in the classroom at lunch break.",
-    "ar": "هدى ويوسف ونادية وكريم كلهم بيتكلموا، في الفصل في وقت الغدا."
+    "en": "The narrator says Hiro, Japan.",
+    "ar": "الراوي بيقول هيرو، اليابان."
    }
   },
   {
    "id": "q2",
-   "q": "What does Youssef eat, and what does he never eat?",
+   "q": "What does Hiro have with rice?",
    "o": [
-    "Rice, beans and sometimes chicken; he never eats the soup",
-    "Pasta and salad; he never eats rice",
-    "A sandwich and chips; he never eats fruit",
-    "Eggs and bread; he never eats chicken"
+    "Fish or meat",
+    "Pasta and vegetables",
+    "Pizza",
+    "Bread and cheese"
    ],
    "a": 0,
    "why": {
-    "en": "He says rice, beans and sometimes chicken, and he never eats the soup.",
-    "ar": "بيقول رز وفول وأحيانًا فراخ، وعمره ما بياكل الشوربة."
+    "en": "He says they have fish or meat with rice.",
+    "ar": "بيقول بناكل سمك أو لحمة مع الرز."
    }
   },
   {
    "id": "q3",
-   "q": "How often does Youssef have fruit?",
+   "q": "Where do students in Japan have lunch?",
    "o": [
-    "Every day",
-    "Twice a week",
-    "Never",
-    "Sometimes"
+    "In their classrooms",
+    "In a dining room",
+    "Outside",
+    "At home"
    ],
    "a": 0,
    "why": {
-    "en": "He says every day, because his mother puts an apple in his bag.",
-    "ar": "بيقول كل يوم، لأن أمه بتحط تفاحة في شنطته."
+    "en": "They have lunch in their classrooms, without a teacher.",
+    "ar": "بيتغدوا في الفصول، من غير مدرس."
    }
   },
   {
    "id": "q4",
-   "q": "What does Nadia eat, and where?",
+   "q": "What does Ivy never have?",
    "o": [
-    "Pasta with tomato and a salad, always in the canteen",
-    "Rice and beans, at home",
-    "A sandwich, at the shop",
-    "Chips, in the classroom"
+    "Pizza",
+    "Pasta",
+    "Vegetables",
+    "Rice"
    ],
    "a": 0,
    "why": {
-    "en": "She has pasta with tomato and a salad, and she always eats in the canteen.",
-    "ar": "بتاخد مكرونة بالطماطم وسلطة، ودايمًا بتاكل في الكانتين."
+    "en": "There is pizza, but she never has it.",
+    "ar": "في بيتزا، بس هي عمرها ما بتاكلها."
    }
   },
   {
    "id": "q5",
-   "q": "How often does Karim buy chips, and what does he drink with them?",
+   "q": "Why do Ivy and her friends eat outside?",
    "o": [
-    "Twice a week, and cola",
-    "Every day, and water",
-    "Never, and juice",
-    "Sometimes, and milk"
+    "It is always hot",
+    "There is no dining room",
+    "They like the garden",
+    "Lunch is very short"
    ],
    "a": 0,
    "why": {
-    "en": "He buys chips twice a week and drinks cola, which his mother does not know.",
-    "ar": "بيشتري شيبسي مرتين في الأسبوع وبيشرب كولا، وأمه مش عارفة."
+    "en": "It is always hot, so they eat outside.",
+    "ar": "الجو دايمًا حر، فبياكلوا بره."
    }
   },
   {
    "id": "q6",
-   "q": "What does Hoda say about Thursday at the end?",
+   "q": "How long is lunchtime in France?",
    "o": [
-    "Thursday is fruit day, not chips day",
-    "Thursday is chips day",
-    "Thursday is a holiday",
-    "Thursday is test day"
+    "90 minutes",
+    "30 minutes",
+    "60 minutes",
+    "45 minutes"
    ],
    "a": 0,
    "why": {
-    "en": "She says Thursday is not chips day, it is fruit day.",
-    "ar": "بتقول الخميس مش يوم الشيبسي، هو يوم الفاكهة."
+    "en": "Pascal says lunchtime is 90 minutes.",
+    "ar": "باسكال بيقول وقت الغدا ٩٠ دقيقة."
    }
   }
- ]
-};
+ ],
+ "extraAudios": []
+};;
 
 window.SHADOW = {
- "audio": "eb5s2-listen.mp3",
+ "audio": "eb5s2-listen-93.mp3",
  "minTakes": 1,
  "note": {
-  "en": "Six lines from the listening, at their own timings in that file. The slow version of each line is a separate clip.",
-  "ar": "ستة سطور من الاستماع، بتوقيتاتها في الملف. النسخة البطيئة من كل سطر تسجيل لوحده."
+  "en": "Six lines from the deck's own recording, at their own timings in that file. Each slow clip is cut from the same recording and slowed to three quarters speed with the pitch kept, and each line also keeps its natural clip.",
+  "ar": "ستة سطور من تسجيل الديك نفسه، بتوقيتاتها في الملف. كل نسخة بطيئة مقطوعة من نفس التسجيل ومبطأة لربع تلاتة مع الحفاظ على النبرة، وكل سطر معاه نسخته الطبيعية."
  },
  "lines": [
   {
    "id": "s01",
-   "who": "Youssef",
+   "who": "Narrator",
    "slow": "eb5s2-s01-slow.wav",
-   "start": 7.51,
-   "end": 14.98,
-   "ref": "l02",
-   "text": "Rice, beans, and sometimes chicken. I never eat the soup, and I always drink water.",
-   "ar": "رز وفول، وأحيانًا فراخ. عمري ما باكل الشوربة، ودايمًا بشرب مية.",
+   "nat": "eb5s2-s01-nat.mp3",
+   "start": 10.56,
+   "end": 14.06,
+   "text": "Do you like your school lunches, Hiro?",
+   "ar": "بتحب غدا المدرسة يا هيرو؟",
    "tip": {
-    "en": "The food first, then the two adverbs: never and always, both stressed.",
-    "ar": "الأكل الأول، وبعدين الظرفين: never و always، والاتنين مشددين."
+    "en": "The question rises, then the name falls.",
+    "ar": "اسمع الإيقاع، وبعدين قولها معاه."
    }
   },
   {
    "id": "s02",
-   "who": "Youssef",
+   "who": "Hiro",
    "slow": "eb5s2-s02-slow.wav",
-   "start": 18.09,
-   "end": 23.52,
-   "ref": "l04",
-   "text": "Every day. My mother puts an apple in my bag, and I often eat it on the bus.",
-   "ar": "كل يوم. أمي بتحط تفاحة في شنطتي، وغالبًا باكلها في الأتوبيس.",
+   "nat": "eb5s2-s02-nat.mp3",
+   "start": 23.04,
+   "end": 26.94,
+   "text": "In Japan, we have lunch in our classrooms.",
+   "ar": "في اليابان بنتغدا في الفصول.",
    "tip": {
-    "en": "Every day is the answer, then the reason with often.",
-    "ar": "every day هي الإجابة، وبعدين السبب بـ often."
+    "en": "In Japan, then the pause, then the place.",
+    "ar": "اسمع الإيقاع، وبعدين قولها معاه."
    }
   },
   {
    "id": "s03",
-   "who": "Nadia",
+   "who": "Hiro",
    "slow": "eb5s2-s03-slow.wav",
-   "start": 26.56,
-   "end": 32.1,
-   "ref": "l06",
-   "text": "Pasta with tomato, and a salad. I sometimes have cheese as well, but not every day.",
-   "ar": "مكرونة بالطماطم وسلطة. أحيانًا باخد جبنة كمان، بس مش كل يوم.",
+   "nat": "eb5s2-s03-nat.mp3",
+   "start": 28.4,
+   "end": 34.3,
+   "text": "After lunch, the students take out the trash and clean the desks.",
+   "ar": "بعد الغدا، التلاميذ بيطلّعوا الزبالة وينضفوا الديسكات.",
    "tip": {
-    "en": "Three foods, then the limit: but not every day.",
-    "ar": "تلات أكلات، وبعدين الحد: but not every day."
+    "en": "Two jobs joined by and: take out the trash, clean the desks.",
+    "ar": "اسمع الإيقاع، وبعدين قولها معاه."
    }
   },
   {
    "id": "s04",
-   "who": "Nadia",
+   "who": "Ivy",
    "slow": "eb5s2-s04-slow.wav",
-   "start": 35.36,
-   "end": 39.76,
-   "ref": "l08",
-   "text": "Always. I never bring food from home, because my mother works in the morning.",
-   "ar": "دايمًا. عمري ما بجيب أكل من البيت، لأن أمي بتشتغل الصبح.",
+   "nat": "eb5s2-s04-nat.mp3",
+   "start": 47.34,
+   "end": 51.5,
+   "text": "There is also pizza, but I never have that.",
+   "ar": "في كمان بيتزا، بس أنا عمري ما باكلها.",
    "tip": {
-    "en": "Always first, then never, then because.",
-    "ar": "always الأول، وبعدين never، وبعدين because."
+    "en": "The but turns the sentence, and never carries the stress.",
+    "ar": "اسمع الإيقاع، وبعدين قولها معاه."
    }
   },
   {
    "id": "s05",
-   "who": "Karim",
+   "who": "Ivy",
    "slow": "eb5s2-s05-slow.wav",
-   "start": 50.47,
-   "end": 57.58,
-   "ref": "l12",
-   "text": "Twice a week. I know it is not good, but they are cheap and I am always hungry.",
-   "ar": "مرتين في الأسبوع. عارف إنه مش حلو، بس رخيص وأنا دايمًا جعان.",
+   "nat": "eb5s2-s05-nat.mp3",
+   "start": 55.37,
+   "end": 59.41,
+   "text": "Some children have their own lunch from home.",
+   "ar": "بعض الأطفال بيجيبوا غداهم من البيت.",
    "tip": {
-    "en": "Twice a week, then the honest reason: cheap and always hungry.",
-    "ar": "twice a week، وبعدين السبب الصريح: رخيص ودايمًا جعان."
+    "en": "Their own, and from home at the end.",
+    "ar": "اسمع الإيقاع، وبعدين قولها معاه."
    }
   },
   {
    "id": "s06",
-   "who": "Karim",
+   "who": "Pascal",
    "slow": "eb5s2-s06-slow.wav",
-   "start": 60.51,
-   "end": 65.84,
-   "ref": "l14",
-   "text": "Cola. I never drink water at school, and my mother does not know.",
-   "ar": "كولا. عمري ما بشرب مية في المدرسة، وأمي مش عارفة.",
+   "nat": "eb5s2-s06-nat.mp3",
+   "start": 68.92,
+   "end": 71.7,
+   "text": "Lunchtime is 90 minutes.",
+   "ar": "وقت الغدا ٩٠ دقيقة.",
    "tip": {
-    "en": "Two negatives: never drink, does not know.",
-    "ar": "نفيين: never drink و does not know."
+    "en": "Ninety minutes runs together as one word group.",
+    "ar": "اسمع الإيقاع، وبعدين قولها معاه."
    }
   }
  ]
-};
+};;
 
 window.READING = {
  "title": {
