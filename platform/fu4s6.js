@@ -756,17 +756,22 @@ window.SHADOW = {
  "audio": "fu4s6-listen.mp3",
  "minTakes": 1,
  "note": {
-  "en": "Our own conversation, shadowed as one take from start to finish while it plays. Line-by-line clips follow when the turn boundaries are measured.",
-  "ar": "محادثتنا، تتظلل مرة واحدة من الأول للآخر وهي شغالة. مقاطع السطور تيجي لما نقيس حدود الأدوار."
+  "en": "Our own conversation, shadowed as one take from start to finish while it plays. The slow version is the same conversation at three quarters speed with the pitch kept.",
+  "ar": "محادثتنا، تتظلل مرة واحدة من الأول للآخر وهي شغالة. النسخة البطيئة نفس المحادثة بسرعة تلات ترباع مع الحفاظ على النبرة."
  },
  "lines": [
   {
    "id": "s01",
    "who": "Conversation",
+   "slow": "fu4s6-listen-slow.mp3",
    "start": 0,
    "end": 37.6,
    "text": "The whole conversation, from the first turn to the last.",
-   "ar": "المحادثة كلها، من أول دور لآخر دور."
+   "ar": "المحادثة كلها، من أول دور لآخر دور.",
+   "tip": {
+    "en": "Play the slow version first, then shadow the natural one.",
+    "ar": "شغّل النسخة البطيئة الأول، وبعدين ظلّل الطبيعية."
+   }
   }
  ]
 };

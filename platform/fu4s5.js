@@ -999,7 +999,29 @@ window.WRITING = {"sentences": 5, "minWords": 25, "needPhrases": 3, "prompt": {"
 window.SPEAKING = {"minSeconds": 8, "fastSeconds": 4, "qs": [{"en": "Are you tired today? Answer yes or no, then say why.", "ar": "هل أنت تعبان اليوم؟ أجب بنعم أو لا، ثم قل لماذا."}, {"en": "What do you do when you are really happy?", "ar": "ماذا تفعل عندما تكون سعيدًا جدًا؟"}, {"en": "When are you nervous? What do you say?", "ar": "متى تكون متوترًا؟ وماذا تقول؟"}, {"en": "Say one thing you can do when you are scared.", "ar": "قُل شيئًا واحدًا تستطيع فعله عندما تكون خائفًا."}], "tips": [{"en": "Say a whole sentence, not one word.", "ar": "قُل جملة كاملة، لا كلمة واحدة."}, {"en": "Use the poem's words: I say, I can do it!", "ar": "استخدم كلمات القصيدة."}, {"en": "Take your time. Nothing here is timed.", "ar": "خُذ وقتك."}]};
 
 /* ---------- SHADOWING: the song, verse by verse, all four read off the recording ---------- */
-window.SHADOW = {"audio": "fu4s5-song.mp3", "minTakes": 1, "note": "Every verse of the song has been read off the recording, one stretch at a time, at increased gain where the music covered the voice. The song opens with \"and sing If You're Happy and You Know It\" and then sings four verses: tired, go to sleep; angry, stamp your feet; scared, hug yourself; brave, say I can. Between them the track is instrumental. Nothing is inferred.", "lines": [{"id": "l1", "who": "Song", "text": "If you're tired and you know it, go to sleep."}, {"id": "l2", "who": "Song", "text": "If you're angry and you know it, stamp your feet."}, {"id": "l3", "who": "Song", "text": "If you're scared and you know it, hug yourself."}, {"id": "l4", "who": "Song", "text": "If you're brave and you know it, say I can."}]};
+window.SHADOW = {
+ "audio": "fu4s5-listen.mp3",
+ "minTakes": 1,
+ "note": {
+  "en": "Our own conversation, shadowed as one take from start to finish while it plays. The slow version is the same conversation at three quarters speed with the pitch kept.",
+  "ar": "محادثتنا، تتظلل مرة واحدة من الأول للآخر وهي شغالة. النسخة البطيئة نفس المحادثة بسرعة تلات ترباع مع الحفاظ على النبرة."
+ },
+ "lines": [
+  {
+   "id": "s01",
+   "who": "Conversation",
+   "slow": "fu4s5-listen-slow.mp3",
+   "start": 0,
+   "end": 48.4,
+   "text": "The whole conversation, from the first turn to the last.",
+   "ar": "المحادثة كلها، من أول دور لآخر دور.",
+   "tip": {
+    "en": "Play the slow version first, then shadow the natural one.",
+    "ar": "شغّل النسخة البطيئة الأول، وبعدين ظلّل الطبيعية."
+   }
+  }
+ ]
+};
 
 /* ---------- PREPARATION for Session 6 ---------- */
 window.PREP = {"next": 6, "title": {"en": "Next time: I can ride a bike!", "ar": "المرة القادمة: أستطيع ركوب الدراجة!"}, "vocab": [{"en": "ride a bike", "ar": "يركب دراجة", "audio": "prep-fu4s5-w01.mp3"}, {"en": "ride a horse", "ar": "يركب حصانًا", "audio": "prep-fu4s5-w02.mp3"}, {"en": "skate", "ar": "يتزحلق على الجليد", "audio": "prep-fu4s5-w03.mp3"}, {"en": "skateboard", "ar": "لوح التزحلق", "audio": "prep-fu4s5-w04.mp3"}, {"en": "play tennis", "ar": "يلعب تنس", "audio": "prep-fu4s5-w05.mp3"}], "wordsAudio": true, "errorNote": {"en": "Each word is the recording's own, cut from Session 6's words track.", "ar": "كل كلمة من التسجيل نفسه."}, "quiz": [{"id": "q1", "q": "You do this on a horse.", "o": ["ride a horse", "ride a bike", "skate", "play tennis"], "a": 0, "why": "Ride a horse: you sit on the horse and it goes."}, {"id": "q2", "q": "You stand on a board with four wheels.", "o": ["skateboard", "skate", "play football", "ride a bike"], "a": 0, "why": "A skateboard is the board with four wheels."}, {"id": "q3", "q": "You hit a ball over a net with a racket.", "o": ["play tennis", "play football", "skate", "ride a horse"], "a": 0, "why": "Tennis is the game with a racket and a net."}, {"id": "q4", "q": "You move on ice with boots that have blades.", "o": ["skate", "skateboard", "ride a bike", "play tennis"], "a": 0, "why": "Skate: you move on the ice with skates."}], "pass": 0.7, "readingTitle": {"en": "The words you will hear", "ar": "الكلمات التي ستسمعها"}, "marks": [{"en": "ride a bike", "ar": "يركب دراجة"}, {"en": "ride a horse", "ar": "يركب حصانًا"}, {"en": "skate", "ar": "يتزحلق"}, {"en": "skateboard", "ar": "لوح التزحلق"}, {"en": "play tennis", "ar": "يلعب تنس"}], "readQ": {"en": "Which of these can you do? Say one you can do and one you can't.", "ar": "أي من هذه تستطيع فعله؟"}, "dialogue": [{"who": "Tim", "text": "Grandpa, can you help me? I can't ride a bike.", "audio": "prep-fu4s5-s01.mp3"}, {"who": "Grandpa", "text": "Yes, I can help you. Look at me.", "audio": "prep-fu4s5-s02.mp3"}, {"who": "Tim", "text": "Can I ride it now?", "audio": "prep-fu4s5-s03.mp3"}, {"who": "Grandpa", "text": "Yes, you can. You can ride a bike!", "audio": "prep-fu4s5-s04.mp3"}], "dialoguePending": false, "task": {"en": "Before next time: listen to the five words twice, and be ready to say one thing you can do and one thing you can't.", "ar": "قبل المرة القادمة: اسمع الكلمات الخمس مرتين."}};

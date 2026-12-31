@@ -899,178 +899,186 @@ window.PRACTICE = {
 
 window.LISTEN = {
  "title": {
-  "en": "Listening: the chores survey",
-  "ar": "استماع: استطلاع الأعمال المنزلية"
+  "en": "Listening: a survey of chores",
+  "ar": "الاستماع: استطلاع عن شغل البيت"
  },
  "lead": {
-  "en": "A platform recording, made for this session: a pupil surveys Ana about the chores she and her brother do at home. It uses the simple present with he and she, does and doesn't, the -s and -es endings, and time phrases with in and at, and it is not the book's recording.",
-  "ar": "تسجيل من المنصة، معمول للجلسة دي: تلميذ بيسأل آنا عن الأعمال اللي هي وأخوها بيعملوها في البيت. بيستخدم المضارع البسيط مع he وshe وdoes وdoesn't ونهايات -s و-es وظروف الوقت بـ in وat، وده مش تسجيل الكتاب."
+  "en": "Two parts of one survey. Part one gives the minutes each group spends on chores; part two gives the numbers for each chore. Part one is 23.84 seconds and part two is 49.35. Listen to both, then answer.",
+  "ar": "جزئين من استطلاع واحد. الجزء الأول بيدي الدقايق اللي كل مجموعة بتقضيها في شغل البيت؛ والتاني بيدي الأرقام لكل شغلانة. الأول ٢٣٫٨٤ ثانية والتاني ٤٩٫٣٥. اسمع الاتنين، وبعدين جاوب."
  },
- "audio": "eb4s7-listen.mp3",
- "tts": true,
- "intro": {
-  "en": "The chores survey",
-  "ar": "استطلاع الأعمال"
+ "src": {
+  "en": "The deck's own recording. Slide 5 carries part one and slide 6 carries part two; nothing was re-recorded. Book reference: Metro Student Book 2, the chores unit.",
+  "ar": "تسجيل الديك نفسه. سلايد ٥ فيه الجزء الأول وسلايد ٦ فيه التاني؛ مفيش حاجة اتسجلت تاني. مرجع الكتاب: Metro Student Book 2، وحدة شغل البيت."
  },
+ "people": {
+  "Narrator": {
+   "en": "The narrator, reading the survey results",
+   "ar": "الراوي، بيقرا نتايج الاستطلاع"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "The deck asks who does more chores at home. Before you hear it, answer from the card: two groups, one school, one week.",
+    "ar": "الديك بيسأل مين بيعمل شغل بيت أكتر. قبل ما تسمع، جاوب من الكارت: مجموعتين، مدرسة واحدة، أسبوع واحد."
+   },
+   "phrase": "Girls spend twenty-eight minutes on chores every week.",
+   "line": "l02",
+   "say": {
+    "start": 10.26,
+    "end": 15.58
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "Part two: the numbers",
+    "ar": "الجزء التاني: الأرقام"
+   },
+   "body": {
+    "en": "Bedrooms, beds, cooking and dishes, each with a percentage for girls and one for boys. Three of the four go one way and one goes the other, so listen for but.",
+    "ar": "الأوض، السراير، الطبخ، والأطباق، وكل واحدة بنسبة للبنات ونسبة للولاد. تلاتة من الأربعة في اتجاه وواحد في الاتجاه التاني، فخد بالك من but."
+   },
+   "phrase": "But 85% of boys make their beds.",
+   "line": "m3",
+   "say": {
+    "start": 16.43,
+    "end": 20.49
+   }
+  }
+ ],
  "dlg": {
-  "audio": "eb4s7-listen.mp3",
-  "tts": true,
+  "audio": "eb4s7-listen-80.mp3",
   "lines": [
    {
-    "id": "l1",
-    "who": "Boy",
-    "text": "Excuse me, Ana. Can I ask you about chores at home?"
+    "id": "l01",
+    "who": "Narrator",
+    "start": 5.85,
+    "end": 10.26,
+    "en": "This is a survey of chores at our school.",
+    "ar": "ده استطلاع عن شغل البيت في مدرستنا."
    },
    {
-    "id": "l2",
-    "who": "Ana",
-    "text": "Yes, of course. What do you want to know?"
+    "id": "l02",
+    "who": "Narrator",
+    "start": 10.26,
+    "end": 15.58,
+    "en": "Girls spend twenty-eight minutes on chores every week.",
+    "ar": "البنات بيقضوا تمانية وعشرين دقيقة في شغل البيت كل أسبوع."
    },
    {
-    "id": "l3",
-    "who": "Boy",
-    "text": "What do you do every morning?"
-   },
-   {
-    "id": "l4",
-    "who": "Ana",
-    "text": "I make my bed and I feed the cat. Then I go to school at eight."
-   },
-   {
-    "id": "l5",
-    "who": "Boy",
-    "text": "And your brother? What does he do?"
-   },
-   {
-    "id": "l6",
-    "who": "Ana",
-    "text": "He doesn't do much! He washes the dishes at night and he takes out the rubbish."
-   },
-   {
-    "id": "l7",
-    "who": "Boy",
-    "text": "Does he help in the morning?"
-   },
-   {
-    "id": "l8",
-    "who": "Ana",
-    "text": "No, he doesn't. He never gets up early! But on Saturday he cleans his room."
-   },
-   {
-    "id": "l9",
-    "who": "Boy",
-    "text": "Thanks. That's all I need."
+    "id": "l03",
+    "who": "Narrator",
+    "start": 15.58,
+    "end": 22.32,
+    "en": "But boys only spend fifteen minutes every week on chores.",
+    "ar": "بس الولاد بيقضوا خمسة عشر دقيقة بس في الأسبوع."
    }
   ]
  },
- "note": {
-  "en": "The recording is one continuous track with short pauses between the turns, so the whole conversation plays from the recording and a single line is spoken by the device voice.",
-  "ar": "التسجيل مقطع واحد فيه وقفات قصيرة بين السطور، فالمحادثة كلها بتشتغل من التسجيل والسطر الواحد بيتقال بصوت الجهاز."
- },
+ "extraAudios": [
+  {
+   "file": "eb4s7-listen-81.mp3",
+   "label": {
+    "en": "Part 2: bedrooms, beds and dishes",
+    "ar": "الجزء التاني: الأوض والسراير والأطباق"
+   }
+  }
+ ],
  "qs": [
   {
-   "id": "l1q",
-   "q": "What does Ana do every morning?",
+   "id": "q1",
+   "q": "How many minutes a week do girls spend on chores?",
    "o": [
-    "She makes her bed and feeds the cat",
-    "She washes the dishes",
-    "She cleans her room",
-    "She goes to the shop"
+    "28",
+    "15",
+    "85",
+    "20"
    ],
    "a": 0,
    "why": {
-    "en": "She says \"I make my bed and I feed the cat.\"",
-    "ar": "She says \"I make my bed and I feed the cat.\""
+    "en": "Girls spend twenty-eight minutes, boys fifteen.",
+    "ar": "البنات ٢٨ دقيقة، والولاد ١٥."
    }
   },
   {
-   "id": "l2q",
-   "q": "What time does Ana go to school?",
+   "id": "q2",
+   "q": "How many minutes a week do boys spend on chores?",
    "o": [
-    "At eight",
-    "At seven",
-    "At nine",
-    "In the evening"
+    "15",
+    "28",
+    "30",
+    "10"
    ],
    "a": 0,
    "why": {
-    "en": "She says \"Then I go to school at eight.\"",
-    "ar": "She says \"Then I go to school at eight.\""
+    "en": "Boys only spend fifteen minutes.",
+    "ar": "الولاد ١٥ دقيقة بس."
    }
   },
   {
-   "id": "l3q",
-   "q": "What does her brother do at night?",
+   "id": "q3",
+   "q": "What percentage of boys make their beds?",
    "o": [
-    "He washes the dishes and takes out the rubbish",
-    "He makes his bed",
-    "He feeds the cat",
-    "He cleans his room"
+    "85%",
+    "75%",
+    "65%",
+    "80%"
    ],
    "a": 0,
    "why": {
-    "en": "Ana says \"He washes the dishes at night and he takes out the rubbish.\"",
-    "ar": "Ana says \"He washes the dishes at night and he takes out the rubbish.\""
+    "en": "85% of boys make their beds.",
+    "ar": "٨٥٪ من الولاد بيرتبوا سريرهم."
    }
   },
   {
-   "id": "l4q",
-   "q": "Does her brother help in the morning?",
+   "id": "q4",
+   "q": "What percentage of girls clean their rooms?",
    "o": [
-    "No, he doesn't",
-    "Yes, he does",
-    "Yes, every morning",
-    "The recording does not say"
+    "80%",
+    "65%",
+    "85%",
+    "30%"
    ],
    "a": 0,
    "why": {
-    "en": "Ana answers \"No, he doesn't.\"",
-    "ar": "Ana answers \"No, he doesn't.\""
+    "en": "80% of girls and 65% of boys clean their rooms.",
+    "ar": "٨٠٪ من البنات و٦٥٪ من الولاد بينضفوا أوضهم."
    }
   },
   {
-   "id": "l5q",
-   "q": "What does he do on Saturday?",
+   "id": "q5",
+   "q": "Which chore do more girls than boys help with?",
    "o": [
-    "He cleans his room",
-    "He goes to school",
-    "He washes the dishes",
-    "He feeds the cat"
+    "Cooking",
+    "Making the bed",
+    "Washing the dishes",
+    "Cleaning the room"
    ],
    "a": 0,
    "why": {
-    "en": "Ana says \"But on Saturday he cleans his room.\"",
-    "ar": "Ana says \"But on Saturday he cleans his room.\""
+    "en": "30% of girls and 15% of boys help with cooking; on the beds and the dishes the boys are higher.",
+    "ar": "٣٠٪ من البنات و١٥٪ من الولاد بيساعدوا في الطبخ؛ وفي السراير والأطباق الولاد أعلى."
    }
   },
   {
-   "id": "l6q",
-   "q": "Does Ana's brother get up early?",
+   "id": "q6",
+   "q": "Which group washes the dishes more?",
    "o": [
-    "No, he never gets up early",
-    "Yes, at six",
-    "Yes, at eight",
-    "The recording does not say"
+    "Boys, 20%",
+    "Girls, 20%",
+    "Both the same",
+    "Neither group"
    ],
    "a": 0,
    "why": {
-    "en": "Ana says \"He never gets up early!\"",
-    "ar": "Ana says \"He never gets up early!\""
-   }
-  },
-  {
-   "id": "l7q",
-   "q": "Who does the boy ask?",
-   "o": [
-    "Ana",
-    "Ana's brother",
-    "Ana's teacher",
-    "Ana's mother"
-   ],
-   "a": 0,
-   "why": {
-    "en": "He says \"Excuse me, Ana. Can I ask you about chores at home?\"",
-    "ar": "He says \"Excuse me, Ana. Can I ask you about chores at home?\""
+    "en": "About 10% of girls and 20% of boys wash the dishes.",
+    "ar": "حوالي ١٠٪ من البنات و٢٠٪ من الولاد بيغسلوا الأطباق."
    }
   }
  ]
@@ -1080,17 +1088,22 @@ window.SHADOW = {
  "audio": "eb4s7-listen.mp3",
  "minTakes": 1,
  "note": {
-  "en": "Our own conversation, shadowed as one take from start to finish while it plays. Line-by-line clips follow when the turn boundaries are measured.",
-  "ar": "محادثتنا، تتظلل مرة واحدة من الأول للآخر وهي شغالة. مقاطع السطور تيجي لما نقيس حدود الأدوار."
+  "en": "Our own conversation, shadowed as one take from start to finish while it plays. The slow version is the same conversation at three quarters speed with the pitch kept.",
+  "ar": "محادثتنا، تتظلل مرة واحدة من الأول للآخر وهي شغالة. النسخة البطيئة نفس المحادثة بسرعة تلات ترباع مع الحفاظ على النبرة."
  },
  "lines": [
   {
    "id": "s01",
    "who": "Conversation",
+   "slow": "eb4s7-listen-slow.mp3",
    "start": 0,
    "end": 38.1,
    "text": "The whole conversation, from the first turn to the last.",
-   "ar": "المحادثة كلها، من أول دور لآخر دور."
+   "ar": "المحادثة كلها، من أول دور لآخر دور.",
+   "tip": {
+    "en": "Play the slow version first, then shadow the natural one.",
+    "ar": "شغّل النسخة البطيئة الأول، وبعدين ظلّل الطبيعية."
+   }
   }
  ]
 };
