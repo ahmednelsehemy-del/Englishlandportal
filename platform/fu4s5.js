@@ -986,6 +986,18 @@ window.LISTEN = {
     "ar": "She says \"Now you say them with me.\""
    }
   }
+ ],
+ "points": [
+  {
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Three things to hear: whose photos they are, what the aunt and the dog have got, and which sounds the children practise.",
+    "ar": "تلات حاجات تسمعها: صور مين، وعند العمة والكلب إيه، والأطفال بيتدربوا على أنهي أصوات."
+   }
+  }
  ]
 };
 

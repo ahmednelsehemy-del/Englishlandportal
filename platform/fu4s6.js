@@ -724,6 +724,18 @@ window.LISTEN = {
     "ar": "He says \"I can try. Look, Mum! I can stand on it!\""
    }
   }
+ ],
+ "points": [
+  {
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Three things to hear: what Adam can do, what his sister can do, and what he tries at the end.",
+    "ar": "تلات حاجات تسمعها: آدم يعرف يعمل إيه، وأخته تعرف تعمل إيه، وبيجرب إيه في الآخر."
+   }
+  }
  ]
 };
 

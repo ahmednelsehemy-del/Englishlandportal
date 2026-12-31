@@ -1073,6 +1073,18 @@ window.LISTEN = {
     "ar": "Tom says \"she walks the big dog at four.\""
    }
   }
+ ],
+ "points": [
+  {
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Three things to hear: what Tom does in the morning, who looks after the cats, and what the manager does at four.",
+    "ar": "تلات حاجات تسمعها: توم بيعمل إيه الصبح، ومين بيهتم بالقطط، والمدير بيعمل إيه الساعة أربعة."
+   }
+  }
  ]
 };
 

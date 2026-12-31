@@ -880,6 +880,18 @@ window.LISTEN = {
     "ar": "Dad says \"No, they aren't sad. They're happy.\""
    }
   }
+ ],
+ "points": [
+  {
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Three things to hear: who is at the match, how the players feel, and how the boy feels. Then answer the six questions.",
+    "ar": "تلات حاجات تسمعها: مين في الماتش، والمجموعة حاسة بإيه، والولد حاسس بإيه. وبعدين جاوب الست أسئلة."
+   }
+  }
  ]
 };
 

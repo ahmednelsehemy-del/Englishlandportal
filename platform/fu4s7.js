@@ -218,6 +218,18 @@ window.LISTEN = {
     "ar": "She says \"I can spell fig too: f ... i ... g.\""
    }
   }
+ ],
+ "points": [
+  {
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Three things to hear: where the bag is, which words they spell, and what Dad gives the girl.",
+    "ar": "تلات حاجات تسمعها: الشنطة فين، وبيتهجّوا أنهي كلمات، وبابا بيدي البنت إيه."
+   }
+  }
  ]
 };
 
