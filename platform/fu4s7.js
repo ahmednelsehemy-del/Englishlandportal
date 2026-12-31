@@ -57,7 +57,169 @@ window.STUDY = [
 window.PRACTICE = {"pass": 0.7, "draw": 15, "gIntro": {"en": "Grammar questions", "ar": "أسئلة القواعد"}, "gBody": {"en": "Every item here asks about this session only: a and an, this and these, has got and have got, and can.", "ar": "كل سؤال هنا عن هذه الجلسة فقط: a وan، وthis وthese، وhas got وhave got، وcan."}, "vIntro": {"en": "Word questions", "ar": "أسئلة الكلمات"}, "vBody": {"en": "Every item here asks about the toys of this session and the five vowel sounds.", "ar": "كل سؤال هنا عن ألعاب هذه الجلسة وأصوات الحروف الخمسة."}, "grammarIds": ["g1", "g2", "g3", "g4", "g5", "g6", "g7", "g8"], "vocabIds": ["v1", "v2", "v3", "v4", "v5", "v6", "v7", "v8"], "bank": [{"id": "g1", "kind": "mc", "ctx": "One toy", "q": "This is ___ bike.", "o": ["a", "an", "the two", "some"], "a": 0, "why": "Bike starts with a consonant sound, so it takes a.", "ar": "bike تبدأ بصوت ساكن، فتأخذ a."}, {"id": "g2", "kind": "mc", "ctx": "One toy", "q": "This is ___ orange scooter.", "o": ["an", "a", "some", "two"], "a": 0, "why": "Orange starts with a vowel sound, so it takes an.", "ar": "orange تبدأ بصوت متحرك، فتأخذ an."}, {"id": "g3", "kind": "mc", "ctx": "Two things", "q": "___ are my brother's skates.", "o": ["These", "This", "It", "That"], "a": 0, "why": "Skates is plural and near, so it is These.", "ar": "skates جمع وقريب، فنستخدم These."}, {"id": "g4", "kind": "mc", "ctx": "One thing", "q": "___ is my new scooter.", "o": ["This", "These", "They", "Those"], "a": 0, "why": "One thing near you takes This.", "ar": "شيء واحد قريب يأخذ This."}, {"id": "g5", "kind": "mc", "ctx": "What it has", "q": "It ___ got big wheels.", "o": ["has", "have", "is", "are"], "a": 0, "why": "With it the verb is has: \"It has got big wheels.\"", "ar": "مع it نستخدم has."}, {"id": "g6", "kind": "mc", "ctx": "What they have", "q": "They ___ got two swings.", "o": ["have", "has", "is", "are"], "a": 0, "why": "With they the verb is have: \"They have got two swings.\"", "ar": "مع they نستخدم have."}, {"id": "g7", "kind": "mc", "ctx": "About you", "q": "I can't ___ this bike. It's very big.", "o": ["ride", "rides", "riding", "to ride"], "a": 0, "why": "After can't the verb has no ending: \"I can't ride this bike.\"", "ar": "بعد can't الفعل بلا إضافة."}, {"id": "g8", "kind": "mc", "ctx": "Asking", "q": "Can you spell it, ___?", "o": ["please", "thank you", "sorry", "yes"], "a": 0, "why": "The classroom question is \"Can you spell it, please?\"", "ar": "السؤال \"Can you spell it, please?\""}, {"id": "v1", "kind": "mc", "ctx": "Which toy?", "q": "It has two wheels and you ride it.", "o": ["a bike", "a scooter", "skates", "a swing"], "a": 0, "why": "A bike has two wheels.", "ar": "الدراجة بعجلتين."}, {"id": "v2", "kind": "mc", "ctx": "Which toy?", "q": "It has two small wheels and you push with your foot.", "o": ["a scooter", "a bike", "a swing", "skates"], "a": 0, "why": "A scooter: you push with your foot.", "ar": "الـ scooter تدفعها بقدمك."}, {"id": "v3", "kind": "mc", "ctx": "Which toy?", "q": "You wear these on your feet and roll.", "o": ["skates", "a swing", "a bike", "a scooter"], "a": 0, "why": "Skates go on your feet.", "ar": "الـ skates تُلبس في القدم."}, {"id": "v4", "kind": "mc", "ctx": "Which toy?", "q": "Two children can play on it in the garden.", "o": ["a swing", "a bike", "skates", "a scooter"], "a": 0, "why": "The advert says two children can play together on the swing.", "ar": "الإعلان يقول إن طفلين يمكن أن يلعبا على الـ swing."}, {"id": "v5", "kind": "mc", "ctx": "The five vowels", "q": "Which word has the sound /a/ as in cat?", "o": ["van", "peg", "bin", "dog"], "a": 0, "why": "Van has the short /a/.", "ar": "van بها /a/ قصيرة."}, {"id": "v6", "kind": "mc", "ctx": "The five vowels", "q": "Which word has the sound /e/ as in bed?", "o": ["peg", "van", "fig", "bus"], "a": 0, "why": "Peg has the short /e/.", "ar": "peg بها /e/ قصيرة."}, {"id": "v7", "kind": "mc", "ctx": "The five vowels", "q": "Which word has the sound /i/ as in fig?", "o": ["bin", "bed", "mop", "jug"], "a": 0, "why": "Bin has the short /i/.", "ar": "bin بها /i/ قصيرة."}, {"id": "v8", "kind": "mc", "ctx": "The five vowels", "q": "Which word has the sound /o/ as in dog?", "o": ["mop", "bus", "peg", "fig"], "a": 0, "why": "Mop has the short /o/.", "ar": "mop بها /o/ قصيرة."}]};
 
 /* ---------- LISTENING: listen and number ---------- */
-window.LISTEN = {"audio": "fu4s7-listen.mp3", "tts": true, "intro": {"en": "Listen and number", "ar": "استمع ورقّم"}, "dlg": {"audio": "fu4s7-listen.mp3", "tts": true, "lines": [{"id": "l1", "who": "Recording", "text": "One. Bed."}, {"id": "l2", "who": "Recording", "text": "Two. Dog."}, {"id": "l3", "who": "Recording", "text": "Three. Van."}, {"id": "l4", "who": "Recording", "text": "Four. Bus."}, {"id": "l5", "who": "Recording", "text": "Five. Fig."}, {"id": "l6", "who": "Recording", "text": "Six. Peg."}]}, "note": "The recording says each word once, in the order the deck numbers them, so it plays as it is and the questions ask which number each word is.", "qs": [{"id": "l1q", "q": "Which number is the dog?", "o": ["2", "1", "4", "6"], "a": 0, "why": "The recording says \"Two. Dog.\""}, {"id": "l2q", "q": "Which number is the van?", "o": ["3", "2", "5", "1"], "a": 0, "why": "The recording says \"Three. Van.\""}, {"id": "l3q", "q": "Which number is the bus?", "o": ["4", "3", "6", "2"], "a": 0, "why": "The recording says \"Four. Bus.\""}, {"id": "l4q", "q": "Which number is the fig?", "o": ["5", "4", "1", "3"], "a": 0, "why": "The recording says \"Five. Fig.\""}, {"id": "l5q", "q": "Which number is the peg?", "o": ["6", "5", "2", "4"], "a": 0, "why": "The recording says \"Six. Peg.\""}]};
+window.LISTEN = {
+ "title": {
+  "en": "Listening: the lost skateboard",
+  "ar": "استماع: السكاتبورد الضايع"
+ },
+ "lead": {
+  "en": "A platform recording, made for this session: two children look for a lost skateboard and then ask about a word and its spelling. It uses in front of, behind, next to, between, a and an, and the classroom question What's this in English?, and it is not the book's recording.",
+  "ar": "تسجيل من المنصة، معمول للجلسة دي: طفلين بيدوروا على سكاتبورد ضايع وبعدين بيسألوا عن كلمة وتهجئتها. بيستخدم in front of وbehind وnext to وbetween وa وan وسؤال الفصل What's this in English? وده مش تسجيل الكتاب."
+ },
+ "audio": "fu4s7-listen.mp3",
+ "tts": true,
+ "intro": {
+  "en": "The lost skateboard",
+  "ar": "السكاتبورد الضايع"
+ },
+ "dlg": {
+  "audio": "fu4s7-listen.mp3",
+  "tts": true,
+  "lines": [
+   {
+    "id": "l1",
+    "who": "Girl",
+    "text": "Where's my skateboard? It's not in front of the table."
+   },
+   {
+    "id": "l2",
+    "who": "Boy",
+    "text": "Is it behind the door?"
+   },
+   {
+    "id": "l3",
+    "who": "Girl",
+    "text": "No, it isn't. The ball is there, next to the skates."
+   },
+   {
+    "id": "l4",
+    "who": "Boy",
+    "text": "Look, it's between the box and the bike."
+   },
+   {
+    "id": "l5",
+    "who": "Girl",
+    "text": "Yes! Thank you. What's this in English?"
+   },
+   {
+    "id": "l6",
+    "who": "Boy",
+    "text": "It's a swing. A swing, s-w-i-n-g."
+   },
+   {
+    "id": "l7",
+    "who": "Girl",
+    "text": "Sorry? Speak more slowly, please."
+   },
+   {
+    "id": "l8",
+    "who": "Boy",
+    "text": "S ... w ... i ... n ... g. Swing. And the middle sound is i, like in fig."
+   },
+   {
+    "id": "l9",
+    "who": "Girl",
+    "text": "I can spell it now. S-w-i-n-g."
+   }
+  ]
+ },
+ "note": {
+  "en": "The recording is one continuous track with short pauses between the turns, so the whole conversation plays from the recording and a single line is spoken by the device voice.",
+  "ar": "التسجيل مقطع واحد فيه وقفات قصيرة بين السطور، فالمحادثة كلها بتشتغل من التسجيل والسطر الواحد بيتقال بصوت الجهاز."
+ },
+ "qs": [
+  {
+   "id": "l1q",
+   "q": "Where is the skateboard not?",
+   "o": [
+    "In front of the table",
+    "Between the box and the bike",
+    "Next to the skates",
+    "Behind the door"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The girl says \"It's not in front of the table.\"",
+    "ar": "The girl says \"It's not in front of the table.\""
+   }
+  },
+  {
+   "id": "l2q",
+   "q": "Where is the ball?",
+   "o": [
+    "Next to the skates",
+    "In front of the table",
+    "Between the box and the bike",
+    "Behind the door"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The girl says \"The ball is there, next to the skates.\"",
+    "ar": "The girl says \"The ball is there, next to the skates.\""
+   }
+  },
+  {
+   "id": "l3q",
+   "q": "Where is the skateboard?",
+   "o": [
+    "Between the box and the bike",
+    "Behind the door",
+    "In front of the table",
+    "On the table"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The boy says \"Look, it's between the box and the bike.\"",
+    "ar": "The boy says \"Look, it's between the box and the bike.\""
+   }
+  },
+  {
+   "id": "l4q",
+   "q": "Which word does the girl ask about?",
+   "o": [
+    "Swing",
+    "Skateboard",
+    "Skates",
+    "Fig"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The boy answers \"It's a swing.\"",
+    "ar": "The boy answers \"It's a swing.\""
+   }
+  },
+  {
+   "id": "l5q",
+   "q": "How does the boy spell it?",
+   "o": [
+    "s-w-i-n-g",
+    "s-w-e-n-g",
+    "s-w-i-g-n",
+    "s-i-w-n-g"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He spells it \"S ... w ... i ... n ... g.\"",
+    "ar": "He spells it \"S ... w ... i ... n ... g.\""
+   }
+  },
+  {
+   "id": "l6q",
+   "q": "Which middle sound is in swing?",
+   "o": [
+    "i, like in fig",
+    "a, like in van",
+    "o, like in dog",
+    "u, like in bus"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"the middle sound is i, like in fig.\"",
+    "ar": "He says \"the middle sound is i, like in fig.\""
+   }
+  }
+ ]
+};
 
 /* ---------- READING: the toys page, questions from the recording's own words ---------- */
 window.READING = {"pic": "deck/fu4s7/s08-1.jpg", "title": {"en": "Toys for children", "ar": "ألعاب للأطفال"}, "pass": 0.6, "text": [], "picNote": {"en": "The page is above, exactly as the book prints it. Read it there.", "ar": "الصفحة أعلاه كما طبعها الكتاب."}, "note": {"en": "Six questions about the toys page. Every answer is in the recording's own words for that page.", "ar": "ستة أسئلة عن صفحة الألعاب. كل إجابة في كلمات التسجيل نفسه."}, "qs": [{"id": "r1", "q": "Who is the bike perfect for?", "o": ["Children aged seven to ten", "Babies", "Grandpas", "Teachers"], "a": 0, "why": {"en": "The recording says \"This is a perfect bike for children aged seven to ten.\"", "ar": "التسجيل يقول ذلك."}}, {"id": "r2", "q": "What colour is the scooter available in?", "o": ["Pink, green or blue", "Red, yellow or black", "Blue and yellow", "Green and orange"], "a": 0, "why": {"en": "The recording says \"It is available in pink, green or blue.\"", "ar": "التسجيل يقول \"pink, green or blue\"."}}, {"id": "r3", "q": "How many wheels does each skate have?", "o": ["Four", "Two", "Three", "One"], "a": 0, "why": {"en": "The recording says \"These skates have four wheels on each skate.\"", "ar": "التسجيل يقول \"four wheels on each skate\"."}}, {"id": "r4", "q": "Where can you ride the bike?", "o": ["On grass or sand", "Only at home", "In the classroom", "On the bus"], "a": 0, "why": {"en": "The recording says \"You can ride it on grass or sand.\"", "ar": "التسجيل يقول \"on grass or sand\"."}}, {"id": "r5", "q": "How many children can play on the swing?", "o": ["Two", "One", "Three", "Four"], "a": 0, "why": {"en": "The recording says \"Two children can play together.\"", "ar": "التسجيل يقول \"Two children can play together\"."}}, {"id": "r6", "q": "What colour are the seats of the swing?", "o": ["Blue and yellow", "Pink and green", "Red and black", "Green and orange"], "a": 0, "why": {"en": "The recording says \"The seats are blue and yellow.\"", "ar": "التسجيل يقول \"blue and yellow\"."}}], "personal": {"en": "Now say which of these toys you would like, and why.", "ar": "الآن قُل أي لعبة من هذه تحبها ولماذا."}};

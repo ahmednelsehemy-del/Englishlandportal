@@ -734,6 +734,8 @@ window.STUDY = [
  },
  {
   "id": "sk2",
+  "audio": "fu4s5-poem.mp3",
+  "audioNote": {"en": "A platform recording of the poem, made for this session: the deck prints track 24 and carries no file, so this is our own reading, not the book recording.", "ar": "تسجيل من المنصة للقصيدة، معمول للجلسة دي: الديك بيطبع تراك ٢٤ ومفيهوش ملف، فدي قراءتنا إحنا مش تسجيل الكتاب."},
   "type": "pics",
   "src": "deck p.18 L5 ex2",
   "title": {
@@ -828,7 +830,164 @@ window.STUDY = [
 window.PRACTICE = {"pass": 0.7, "draw": 15, "gIntro": {"en": "Grammar questions", "ar": "أسئلة القواعد"}, "gBody": {"en": "Every item here asks about this session only: asking how someone feels and answering yes or no.", "ar": "كل سؤال هنا عن هذه الجلسة فقط: السؤال عن شعور أحد والإجابة بنعم أو لا."}, "vIntro": {"en": "Word questions", "ar": "أسئلة الكلمات"}, "vBody": {"en": "Every item here asks about the words of this session and the sounds ch, sh and th.", "ar": "كل سؤال هنا عن كلمات هذه الجلسة وأصوات ch وsh وth."}, "grammarIds": ["g1", "g2", "g3", "g4", "g5", "g6", "g7", "g8"], "vocabIds": ["v1", "v2", "v3", "v4", "v5", "v6", "v7", "v8"], "bank": [{"id": "g1", "kind": "mc", "ctx": "Asking about you", "q": "___ you tired?", "o": ["Are", "Is", "Am", "Do"], "a": 0, "why": "You ask about one person you are talking to with Are: \"Are you tired?\"", "ar": "تسأل عن الشخص الذي تكلمه بـ Are."}, {"id": "g2", "kind": "mc", "ctx": "Yes", "q": "Are you scared? Yes, I ___.", "o": ["am", "are", "is", "do"], "a": 0, "why": "The question uses Are you, so the short answer is Yes, I am.", "ar": "السؤال بـ Are you، فالإجابة Yes, I am."}, {"id": "g3", "kind": "mc", "ctx": "No", "q": "Are you angry? No, I'm ___.", "o": ["not", "no", "don't", "aren't"], "a": 0, "why": "A negative short answer is No, I'm not.", "ar": "الإجابة المنفية No, I'm not."}, {"id": "g4", "kind": "mc", "ctx": "Asking about him", "q": "___ he nervous?", "o": ["Is", "Are", "Am", "Do"], "a": 0, "why": "One other person takes Is: \"Is he nervous?\"", "ar": "شخص واحد آخر يأخذ Is."}, {"id": "g5", "kind": "mc", "ctx": "No, about him", "q": "Is he hungry? No, he ___.", "o": ["isn't", "aren't", "am not", "don't"], "a": 0, "why": "The question uses Is he, so the short answer is No, he isn't.", "ar": "السؤال بـ Is he، فالإجابة No, he isn't."}, {"id": "g6", "kind": "mc", "ctx": "Asking about two people", "q": "___ they happy?", "o": ["Are", "Is", "Am", "Does"], "a": 0, "why": "Two people take Are: \"Are they happy?\"", "ar": "شخصان يأخذان Are."}, {"id": "g7", "kind": "mc", "ctx": "Yes, about them", "q": "Are they cold? Yes, they ___.", "o": ["are", "is", "am", "do"], "a": 0, "why": "The question uses Are they, so the short answer is Yes, they are.", "ar": "السؤال بـ Are they، فالإجابة Yes, they are."}, {"id": "g8", "kind": "mc", "ctx": "Talking about yourself", "q": "I ___ brave. I can do it!", "o": ["am", "is", "are", "be"], "a": 0, "why": "With I the verb is am: \"I am brave.\"", "ar": "مع I نستخدم am."}, {"id": "v1", "kind": "mc", "ctx": "ch, sh or th?", "q": "Which word begins with the sound /ch/?", "o": ["chair", "shoes", "fish", "thumb"], "a": 0, "why": "Chair begins with /ch/.", "ar": "chair تبدأ بصوت /ch/."}, {"id": "v2", "kind": "mc", "ctx": "ch, sh or th?", "q": "Which word begins with the sound /sh/?", "o": ["shoes", "chair", "thumb", "bath"], "a": 0, "why": "Shoes begins with /sh/.", "ar": "shoes تبدأ بصوت /sh/."}, {"id": "v3", "kind": "mc", "ctx": "ch, sh or th?", "q": "Which word begins with the sound /th/?", "o": ["thumb", "chair", "fish", "shoes"], "a": 0, "why": "Thumb begins with /th/.", "ar": "thumb تبدأ بصوت /th/."}, {"id": "v4", "kind": "mc", "ctx": "In the chant", "q": "Look at my ___, sitting on a chair.", "o": ["teacher", "shoes", "bath", "thumb"], "a": 0, "why": "The chant says \"Look at my teacher, sitting on a chair.\"", "ar": "الأنشودة تقول \"Look at my teacher, sitting on a chair.\""}, {"id": "v5", "kind": "mc", "ctx": "In the chant", "q": "Her ___ are blue.", "o": ["shoes", "fish", "thumb", "bath"], "a": 0, "why": "The chant says \"Her shoes are blue.\"", "ar": "الأنشودة تقول \"Her shoes are blue.\""}, {"id": "v6", "kind": "mc", "ctx": "Which sound?", "q": "Which word has the sound /sh/ in it?", "o": ["fish", "chair", "thumb", "bath"], "a": 0, "why": "Fish ends with /sh/.", "ar": "fish تنتهي بصوت /sh/."}, {"id": "v7", "kind": "mc", "ctx": "Which sound?", "q": "Which word has the sound /th/ in it?", "o": ["bath", "shoes", "teacher", "chair"], "a": 0, "why": "Bath ends with /th/.", "ar": "bath تنتهي بصوت /th/."}, {"id": "v8", "kind": "mc", "ctx": "Which sound?", "q": "Which word has the sound /ch/ in it?", "o": ["teacher", "fish", "bath", "shoes"], "a": 0, "why": "Teacher has /ch/ in the middle.", "ar": "teacher بها صوت /ch/ في الوسط."}]};
 
 /* ---------- LISTENING: the deck's own chant recording ---------- */
-window.LISTEN = {"audio": "fu4s5-chant.mp3", "tts": true, "intro": {"en": "The chant", "ar": "الأنشودة"}, "dlg": {"audio": "fu4s5-chant.mp3", "tts": true, "lines": [{"id": "l1", "who": "Chant", "text": "Look at my teacher, sitting on a chair."}, {"id": "l2", "who": "Chant", "text": "Her shoes are blue."}, {"id": "l3", "who": "Chant", "text": "She's got long black hair."}, {"id": "l4", "who": "Chant", "text": "A picture of a bath and a picture of a fish."}, {"id": "l5", "who": "Chant", "text": "Look at my teacher, her name's Miss Wish."}]}, "qs": [{"id": "l1q", "q": "Where is the teacher sitting?", "o": ["On a chair", "On a table", "On a bed", "On the floor"], "a": 0, "why": "The chant says \"sitting on a chair\"."}, {"id": "l2q", "q": "What colour are her shoes?", "o": ["Blue", "Black", "Brown", "White"], "a": 0, "why": "The chant says \"Her shoes are blue.\""}, {"id": "l3q", "q": "What colour is her hair?", "o": ["Black", "Blue", "Brown", "White"], "a": 0, "why": "The chant says \"She's got long black hair.\""}, {"id": "l4q", "q": "What two things are in the pictures?", "o": ["A bath and a fish", "A chair and a shoe", "A thumb and a bath", "A fish and a chair"], "a": 0, "why": "The chant says \"A picture of a bath and a picture of a fish.\""}, {"id": "l5q", "q": "What is the teacher's name?", "o": ["Miss Wish", "Miss Fish", "Mrs Chair", "Miss Thumb"], "a": 0, "why": "The chant ends \"her name's Miss Wish\"."}], "note": "The chant is one continuous track with no pauses between its lines: measured at a 0.2 second threshold it runs unbroken from 3.2 to 26.7 seconds. So the whole chant plays from the recording and a single line is spoken by the device voice, the same way Session 3's dialogue works."};
+window.LISTEN = {
+ "title": {
+  "en": "Listening: Miss Wish's classroom",
+  "ar": "استماع: فصل ميس ويش"
+ },
+ "lead": {
+  "en": "A platform recording, made for this session: two children talk about their teacher and the sound picture on the wall. It uses has got, descriptions, and the ch, sh and th sounds, and it is not the book's recording.",
+  "ar": "تسجيل من المنصة، معمول للجلسة دي: طفلين بيتكلموا عن مدرستهم وعن صورة الأصوات على الحيطة. بيستخدم has got والوصف وأصوات ch وsh وth، وده مش تسجيل الكتاب."
+ },
+ "audio": "fu4s5-listen.mp3",
+ "tts": true,
+ "intro": {
+  "en": "Miss Wish's classroom",
+  "ar": "فصل ميس ويش"
+ },
+ "dlg": {
+  "audio": "fu4s5-listen.mp3",
+  "tts": true,
+  "lines": [
+   {
+    "id": "l1",
+    "who": "Boy",
+    "text": "Who's that woman? She's got long black hair."
+   },
+   {
+    "id": "l2",
+    "who": "Girl",
+    "text": "That's Miss Wish. She's our teacher."
+   },
+   {
+    "id": "l3",
+    "who": "Boy",
+    "text": "Has she got a chair in the classroom?"
+   },
+   {
+    "id": "l4",
+    "who": "Girl",
+    "text": "Yes, she has. She sits on a chair and reads to us."
+   },
+   {
+    "id": "l5",
+    "who": "Boy",
+    "text": "Look at the picture on the wall. A bath and a fish!"
+   },
+   {
+    "id": "l6",
+    "who": "Girl",
+    "text": "That's our sound picture. Bath, fish, thumb. Say them with me."
+   },
+   {
+    "id": "l7",
+    "who": "Boy",
+    "text": "Bath. Fish. Thumb. They're hard!"
+   },
+   {
+    "id": "l8",
+    "who": "Girl",
+    "text": "Miss Wish says them slowly first. She's got a big smile."
+   }
+  ]
+ },
+ "note": {
+  "en": "The recording is one continuous track with short pauses between the turns, so the whole conversation plays from the recording and a single line is spoken by the device voice.",
+  "ar": "التسجيل مقطع واحد فيه وقفات قصيرة بين السطور، فالمحادثة كلها بتشتغل من التسجيل والسطر الواحد بيتقال بصوت الجهاز."
+ },
+ "qs": [
+  {
+   "id": "l1q",
+   "q": "Who is the woman?",
+   "o": [
+    "Miss Wish, the teacher",
+    "The boy's mother",
+    "A pupil",
+    "The girl's sister"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The girl says \"That's Miss Wish. She's our teacher.\"",
+    "ar": "The girl says \"That's Miss Wish. She's our teacher.\""
+   }
+  },
+  {
+   "id": "l2q",
+   "q": "What colour is her hair?",
+   "o": [
+    "Black",
+    "Brown",
+    "Red",
+    "White"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The boy says \"She's got long black hair.\"",
+    "ar": "The boy says \"She's got long black hair.\""
+   }
+  },
+  {
+   "id": "l3q",
+   "q": "Where does she sit?",
+   "o": [
+    "On a chair",
+    "On a table",
+    "On the floor",
+    "On a box"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The girl says \"She sits on a chair and reads to us.\"",
+    "ar": "The girl says \"She sits on a chair and reads to us.\""
+   }
+  },
+  {
+   "id": "l4q",
+   "q": "What is on the wall?",
+   "o": [
+    "A picture of a bath and a fish",
+    "A picture of a bus",
+    "A clock",
+    "A board"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The boy says \"Look at the picture on the wall. A bath and a fish!\"",
+    "ar": "The boy says \"Look at the picture on the wall. A bath and a fish!\""
+   }
+  },
+  {
+   "id": "l5q",
+   "q": "Which three sounds are in the picture?",
+   "o": [
+    "ch, sh and th",
+    "a, e and i",
+    "s, t and p",
+    "b, f and m"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The girl names bath, fish and thumb, the ch, sh and th sounds.",
+    "ar": "The girl names bath, fish and thumb, the ch, sh and th sounds."
+   }
+  },
+  {
+   "id": "l6q",
+   "q": "How does Miss Wish say the hard sounds first?",
+   "o": [
+    "Slowly",
+    "Quickly",
+    "Loudly",
+    "She does not say them"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The girl says \"Miss Wish says them slowly first.\"",
+    "ar": "The girl says \"Miss Wish says them slowly first.\""
+   }
+  }
+ ]
+};
 
 /* ---------- READING: the poem page, shown as the deck carries it ---------- */
 window.READING = {"pic": "deck/fu4s5/s12-1.jpg", "title": {"en": "My Feelings", "ar": "أشعاري"}, "pass": 0.6, "text": [], "picNote": {"en": "The poem is on the page above, exactly as the book prints it. Read it there.", "ar": "القصيدة على الصفحة أعلاه كما طبعها الكتاب."}, "note": {"en": "Six questions about the poem. Every answer is in the poem.", "ar": "ستة أسئلة عن القصيدة. كل إجابة موجودة فيها."}, "qs": [{"id": "r1", "q": "What does she do when she is really happy?", "o": ["She smiles and laughs and plays", "She cries and tells her mum", "She says I can do it", "She goes to sleep"], "a": 0, "why": {"en": "The poem says \"When I'm really happy, I smile and laugh and play.\"", "ar": "القصيدة تقول \"I smile and laugh and play.\""}}, {"id": "r2", "q": "Who does she tell when she is really sad?", "o": ["Her mum", "Her teacher", "Her friend", "Her dad"], "a": 0, "why": {"en": "The poem says \"I cry and tell my mum.\"", "ar": "القصيدة تقول \"I cry and tell my mum.\""}}, {"id": "r3", "q": "What does she say when she is nervous?", "o": ["I can do it!", "I am sad.", "Help me!", "I am tired."], "a": 0, "why": {"en": "The poem says \"I say, I can do it!\"", "ar": "القصيدة تقول \"I say, I can do it!\""}}, {"id": "r4", "q": "Is she sometimes nervous?", "o": ["Yes, she is", "No, she isn't", "She is always nervous", "The poem does not say"], "a": 0, "why": {"en": "The poem says \"Sometimes I am nervous.\"", "ar": "القصيدة تقول \"Sometimes I am nervous.\""}}, {"id": "r5", "q": "What can come after she talks with her mum?", "o": ["Happy times", "A bad day", "A new teacher", "Her shoes"], "a": 0, "why": {"en": "The poem says \"Then happy times can come.\"", "ar": "القصيدة تقول \"Then happy times can come.\""}}, {"id": "r6", "q": "Is she ever bad?", "o": ["No, she is never bad", "Yes, sometimes", "Yes, when she is angry", "The poem does not say"], "a": 0, "why": {"en": "The poem says \"But I am never bad.\"", "ar": "القصيدة تقول \"But I am never bad.\""}}], "personal": {"en": "Now say one thing you do when you are happy.", "ar": "الآن قُل شيئًا تفعله عندما تكون سعيدًا."}};

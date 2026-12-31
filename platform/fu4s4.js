@@ -724,7 +724,149 @@ window.STUDY = [
 window.PRACTICE = {"pass": 0.7, "draw": 15, "gIntro": {"en": "Grammar questions", "ar": "أسئلة القواعد"}, "gBody": {"en": "Every item here asks about this session only: am, is and are with feelings, and the short answers.", "ar": "كل سؤال هنا عن هذه الجلسة فقط: am وis وare مع المشاعر، والإجابات القصيرة."}, "vIntro": {"en": "Word questions", "ar": "أسئلة الكلمات"}, "vBody": {"en": "Every item here asks about the six feeling words of this session. The answer and the reason come after you choose.", "ar": "كل سؤال هنا عن كلمات الشعور الست في هذه الجلسة. الإجابة والسبب يظهران بعد اختيارك."}, "grammarIds": ["g1", "g2", "g3", "g4", "g5", "g6", "g7", "g8"], "vocabIds": ["v1", "v2", "v3", "v4", "v5", "v6", "v7", "v8"], "bank": [{"id": "g1", "kind": "mc", "ctx": "After the game", "q": "___ happy now.", "o": ["They're", "They", "Their", "There"], "a": 0, "why": "They're is they + are: \"They're happy now.\" They on its own leaves the sentence without a verb."}, {"id": "g2", "kind": "mc", "ctx": "In the garden", "q": "The babies ___ hungry.", "o": ["are", "is", "am", "be"], "a": 0, "why": "The babies is plural, so the verb is are."}, {"id": "g3", "kind": "mc", "ctx": "On a cold day", "q": "I ___ cold.", "o": ["am", "is", "are", "be"], "a": 0, "why": "With I the verb is am: \"I am cold.\""}, {"id": "g4", "kind": "mc", "ctx": "At the table", "q": "He ___ thirsty.", "o": ["is", "are", "am", "be"], "a": 0, "why": "He is one person, so the verb is is."}, {"id": "g5", "kind": "mc", "ctx": "Asking about two people", "q": "___ they hot?", "o": ["Are", "Is", "Am", "Do"], "a": 0, "why": "They takes are, and a question puts it first: \"Are they hot?\""}, {"id": "g6", "kind": "mc", "ctx": "Answering about your group", "q": "Are you happy? Yes, we ___.", "o": ["are", "aren't", "is", "am"], "a": 0, "why": "The question starts with Are you, so the short answer is Yes, we are."}, {"id": "g7", "kind": "mc", "ctx": "Answering about two people", "q": "Are they cold? No, they ___.", "o": ["aren't", "are", "isn't", "don't"], "a": 0, "why": "A No answer with they is No, they aren't."}, {"id": "g8", "kind": "mc", "ctx": "Saying how you are not", "q": "We ___ sad.", "o": ["aren't", "isn't", "not", "no"], "a": 0, "why": "We takes are, and the negative is aren't: \"We aren't sad.\""}, {"id": "v1", "ctx": "Look at the picture", "img": "fu4s4-vocab-hot.png", "q": "Which word is this?", "o": ["hot", "cold", "hungry", "thirsty"], "a": 0, "why": "He is hot: he is sweating and fanning his face.", "kind": "mc"}, {"id": "v2", "ctx": "Look at the picture", "img": "fu4s4-vocab-cold.png", "q": "Which word is this?", "o": ["cold", "hot", "sad", "hungry"], "a": 0, "why": "She is cold: she is shivering and holding her arms.", "kind": "mc"}, {"id": "v3", "ctx": "Look at the picture", "img": "fu4s4-vocab-hungry.png", "q": "Which word is this?", "o": ["hungry", "thirsty", "happy", "cold"], "a": 0, "why": "He is hungry: he is holding his stomach and looking at the food.", "kind": "mc"}, {"id": "v4", "ctx": "Look at the picture", "img": "fu4s4-vocab-thirsty.png", "q": "Which word is this?", "o": ["thirsty", "hungry", "hot", "sad"], "a": 0, "why": "She is thirsty: she is reaching for the glass of water.", "kind": "mc"}, {"id": "v5", "ctx": "Look at the picture", "img": "fu4s4-vocab-happy.png", "q": "Which word is this?", "o": ["happy", "sad", "cold", "hungry"], "a": 0, "why": "He is happy: he is smiling and waving.", "kind": "mc"}, {"id": "v6", "ctx": "Look at the picture", "img": "fu4s4-vocab-sad.png", "q": "Which word is this?", "o": ["sad", "happy", "hot", "thirsty"], "a": 0, "why": "She is sad: she is crying.", "kind": "mc"}, {"id": "v7", "ctx": "In the kitchen", "q": "I want some water. I am ___.", "o": ["thirsty", "hungry", "cold", "happy"], "a": 0, "why": "Water is what a thirsty person wants; food is what a hungry person wants.", "kind": "mc"}, {"id": "v8", "ctx": "At the table", "q": "I want a sandwich. I am ___.", "o": ["hungry", "thirsty", "sad", "cold"], "a": 0, "why": "A sandwich is food, so the word is hungry.", "kind": "mc"}]};
 
 /* ---------- LISTENING: the deck's own recording of the babysitters conversation ---------- */
-window.LISTEN = {"audio": "fu4s4-listen.mp3", "tts": true, "intro": {"en": "The babysitters", "ar": "جليسات الأطفال"}, "dlg": {"audio": "fu4s4-listen.mp3", "tts": true, "lines": [{"id": "l1", "who": "Girl", "start": 12.86, "end": 18.91, "text": "Hello, babies! They're twins, brother and sister."}, {"id": "l2", "who": "Girl", "start": 20.85, "end": 29.74, "text": "Oh no, they're crying. Are they hot? No, they aren't."}, {"id": "l3", "who": "Mum", "start": 30.56, "end": 36.94, "text": "Are they cold? No, they aren't cold."}, {"id": "l4", "who": "Boy", "start": 38.49, "end": 48.26, "text": "Look, apples. Can the babies eat apples? Yes, what a good idea."}, {"id": "l5", "who": "Mum", "start": 50.28, "end": 56.88, "text": "Look, they're hungry. Yes, they like apples."}, {"id": "l6", "who": "Girl", "start": 58.45, "end": 63.42, "text": "They're happy now, and we're happy too."}]}, "qs": [{"id": "l1q", "q": "Who are the babies?", "o": ["Twins, a brother and a sister", "Two friends", "The girl's cousins", "The boy's brothers"], "a": 0, "why": "The girl says \"They're twins, brother and sister.\""}, {"id": "l2q", "q": "Are the babies hot?", "o": ["No, they aren't", "Yes, they are", "Yes, they're very hot", "The story does not say"], "a": 0, "why": "The girl asks \"Are they hot?\" and the answer is \"No, they aren't.\""}, {"id": "l3q", "q": "Are the babies cold?", "o": ["No, they aren't cold", "Yes, they're cold", "Yes, they're cold and hungry", "The story does not say"], "a": 0, "why": "The answer in the story is \"No, they aren't cold.\""}, {"id": "l4q", "q": "What do the babies eat?", "o": ["Apples", "Bread", "Milk", "Bananas"], "a": 0, "why": "The boy says \"Look, apples\" and the babies eat them."}, {"id": "l5q", "q": "How do the babies feel at the end?", "o": ["Happy", "Hungry", "Cold", "Thirsty"], "a": 0, "why": "The last line says \"They're happy now, and we're happy too.\""}]};
+window.LISTEN = {
+ "title": {
+  "en": "Listening: the new puppy",
+  "ar": "استماع: الكلب الصغير"
+ },
+ "lead": {
+  "en": "A platform recording, made for this session: a girl, her brother and their mother with a new puppy and two kittens. It uses this lesson's language - feelings, we're and they're, and Are they ...? - and it is not the book's recording.",
+  "ar": "تسجيل من المنصة، معمول للجلسة دي: بنت وأخوها وأمهم مع كلب صغير وقطتين. بيستخدم لغة الدرس: المشاعر، وwe're وthey're، وAre they ...? وده مش تسجيل الكتاب."
+ },
+ "audio": "fu4s4-listen.mp3",
+ "tts": true,
+ "intro": {
+  "en": "The new puppy",
+  "ar": "الكلب الصغير"
+ },
+ "dlg": {
+  "audio": "fu4s4-listen.mp3",
+  "tts": true,
+  "lines": [
+   {
+    "id": "l1",
+    "who": "Girl",
+    "text": "Look, Mum. The puppy is in the box."
+   },
+   {
+    "id": "l2",
+    "who": "Mum",
+    "text": "Is he cold? He's very small."
+   },
+   {
+    "id": "l3",
+    "who": "Girl",
+    "text": "No, he isn't cold. He's hungry."
+   },
+   {
+    "id": "l4",
+    "who": "Boy",
+    "text": "Can he eat this? We're giving him milk."
+   },
+   {
+    "id": "l5",
+    "who": "Mum",
+    "text": "Yes, he can. Look, he's happy now."
+   },
+   {
+    "id": "l6",
+    "who": "Girl",
+    "text": "He's happy and we're happy too. Can we call him Biscuit?"
+   },
+   {
+    "id": "l7",
+    "who": "Mum",
+    "text": "Yes. And the kittens are hungry too. Are they thirsty?"
+   },
+   {
+    "id": "l8",
+    "who": "Boy",
+    "text": "No, they aren't thirsty. They're sleepy. Look at them."
+   }
+  ]
+ },
+ "note": {
+  "en": "The recording is one continuous track with short pauses between the turns, so the whole conversation plays from the recording and a single line is spoken by the device voice.",
+  "ar": "التسجيل مقطع واحد فيه وقفات قصيرة بين السطور، فالمحادثة كلها بتشتغل من التسجيل والسطر الواحد بيتقال بصوت الجهاز."
+ },
+ "qs": [
+  {
+   "id": "l1q",
+   "q": "Is the puppy cold?",
+   "o": [
+    "No, he isn't",
+    "Yes, he is",
+    "Yes, very cold",
+    "The recording does not say"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The girl says \"No, he isn't cold. He's hungry.\"",
+    "ar": "The girl says \"No, he isn't cold. He's hungry.\""
+   }
+  },
+  {
+   "id": "l2q",
+   "q": "What are they giving the puppy?",
+   "o": [
+    "Milk",
+    "Apples",
+    "Water",
+    "Bread"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The boy says \"We're giving him milk.\"",
+    "ar": "The boy says \"We're giving him milk.\""
+   }
+  },
+  {
+   "id": "l3q",
+   "q": "How does the puppy feel at the end?",
+   "o": [
+    "Happy",
+    "Cold",
+    "Thirsty",
+    "Sleepy"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The mother says \"Look, he's happy now.\"",
+    "ar": "The mother says \"Look, he's happy now.\""
+   }
+  },
+  {
+   "id": "l4q",
+   "q": "What does the girl want to call the puppy?",
+   "o": [
+    "Biscuit",
+    "Teddy",
+    "Rosy",
+    "Milk"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She asks \"Can we call him Biscuit?\"",
+    "ar": "She asks \"Can we call him Biscuit?\""
+   }
+  },
+  {
+   "id": "l5q",
+   "q": "Are the kittens thirsty?",
+   "o": [
+    "No, they aren't thirsty",
+    "Yes, they are thirsty",
+    "Yes, and they are cold",
+    "The recording does not say"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The boy says \"No, they aren't thirsty. They're sleepy.\"",
+    "ar": "The boy says \"No, they aren't thirsty. They're sleepy.\""
+   }
+  }
+ ]
+};
 
 /* ---------- READING: the deck's own conversation as the passage, questions from that text only ---------- */
 window.READING = {"title": {"en": "The babies are hungry", "ar": "الأطفال جائعون"}, "pass": 0.6, "text": ["Hello, babies! They're twins, brother and sister.", "Oh no, they're crying. Are they hot? No, they aren't.", "Are they cold? No, they aren't cold.", "Look, apples. Can the babies eat apples? Yes, what a good idea.", "Look, they're hungry. Yes, they like apples.", "They're happy now, and we're happy too."], "note": {"en": "Six questions about the conversation. Every answer is in it.", "ar": "ستة أسئلة عن الحوار. كل إجابة موجودة فيه."}, "qs": [{"id": "r1", "q": "Who are the babies?", "o": ["Twins, a brother and a sister", "Two friends", "The girl's cousins", "The boy's brothers"], "a": 0, "why": {"en": "The girl says \"They're twins, brother and sister.\"", "ar": "البنت تقول \"They're twins, brother and sister.\""}}, {"id": "r2", "q": "Are the babies hot?", "o": ["No, they aren't", "Yes, they are", "Yes, they're hot", "No, they're cold"], "a": 0, "why": {"en": "The girl asks \"Are they hot?\" and answers \"No, they aren't.\"", "ar": "البنت تسأل \"Are they hot?\" وتجيب \"No, they aren't.\""}}, {"id": "r3", "q": "What do they give the babies?", "o": ["Apples", "Milk", "Bread", "Water"], "a": 0, "why": {"en": "The boy says \"Look, apples.\"", "ar": "الولد يقول \"Look, apples.\""}}, {"id": "r4", "q": "Why are the babies crying?", "o": ["They're hungry", "They're hot", "They're cold", "They're thirsty"], "a": 0, "why": {"en": "The mum says \"Look, they're hungry.\"", "ar": "الأم تقول \"Look, they're hungry.\""}}, {"id": "r5", "q": "Do the babies like apples?", "o": ["Yes, they do", "No, they don't", "Yes, they are", "No, they aren't"], "a": 0, "why": {"en": "The mum says \"Yes, they like apples.\"", "ar": "الأم تقول \"Yes, they like apples.\""}}, {"id": "r6", "q": "How are the babies now?", "o": ["Happy", "Hungry", "Cold", "Hot"], "a": 0, "why": {"en": "The girl says \"They're happy now.\"", "ar": "البنت تقول \"They're happy now.\""}}], "personal": {"en": "Now say three things about a baby you know.", "ar": "الآن قُل ثلاثة أشياء عن طفل تعرفه."}};
@@ -736,7 +878,24 @@ window.WRITING = {"sentences": 5, "minWords": 25, "needPhrases": 2, "prompt": {"
 window.SPEAKING = {"minSeconds": 12, "fastSeconds": 5, "qs": [{"id": "s1", "q": "Say how you feel today, and why.", "use": ["I'm …", "because …"], "model": "I'm happy because it is Friday."}, {"id": "s2", "q": "Say how two people in your family feel.", "use": ["My mum is …", "My brother is …"], "model": "My mum is tired and my brother is hungry."}, {"id": "s3", "q": "Ask somebody if they are hot or cold, then answer.", "use": ["Are you hot?", "Are you cold?", "No, I'm not."], "model": "Are you cold? No, I'm not. Are you hot? Yes, I am."}, {"id": "s4", "q": "Look at the babies in the story. Say how they feel at the start and at the end.", "use": ["At the start they're …", "Now they're …"], "model": "At the start they're crying and hungry. Now they're happy."}], "tips": [{"en": "Say the whole sentence, not one word.", "ar": "قل الجملة كاملة وليس كلمة واحدة."}, {"en": "He's for one person, They're for two or more.", "ar": "He's لشخص واحد، وThey're لاتنين أو أكتر."}, {"en": "Speak slowly. The words matter more than the speed.", "ar": "تحدث ببطء. الكلمات أهم من السرعة."}]};
 
 /* ---------- SHADOWING: the conversation line by line ---------- */
-window.SHADOW = {"audio": "fu4s4-listen.mp3", "minTakes": 1, "lines": [{"id": "l1", "who": "Girl", "start": 12.86, "end": 18.91, "text": "Hello, babies! They're twins, brother and sister."}, {"id": "l2", "who": "Girl", "start": 20.85, "end": 29.74, "text": "Oh no, they're crying. Are they hot? No, they aren't."}, {"id": "l3", "who": "Mum", "start": 30.56, "end": 36.94, "text": "Are they cold? No, they aren't cold."}, {"id": "l4", "who": "Boy", "start": 38.49, "end": 48.26, "text": "Look, apples. Can the babies eat apples? Yes, what a good idea."}, {"id": "l5", "who": "Mum", "start": 50.28, "end": 56.88, "text": "Look, they're hungry. Yes, they like apples."}, {"id": "l6", "who": "Girl", "start": 58.45, "end": 63.42, "text": "They're happy now, and we're happy too."}]};
+window.SHADOW = {
+ "audio": "fu4s4-listen.mp3",
+ "minTakes": 1,
+ "note": {
+  "en": "Our own conversation, shadowed as one take from start to finish while it plays. Line-by-line clips follow when the turn boundaries are measured.",
+  "ar": "محادثتنا، تتظلل مرة واحدة من الأول للآخر وهي شغالة. مقاطع السطور تيجي لما نقيس حدود الأدوار."
+ },
+ "lines": [
+  {
+   "id": "s01",
+   "who": "Conversation",
+   "start": 0,
+   "end": 45.72,
+   "text": "The whole conversation, from the first turn to the last.",
+   "ar": "المحادثة كلها، من أول دور لآخر دور."
+  }
+ ]
+};
 
 /* ---------- PREPARATION ---------- */
 window.PREP = {"next": 5, "title": {"en": "Words to memorise before the next session", "ar": "كلمات تحفظها قبل الجلسة الجاية"}, "vocab": [{"en": "tired", "ar": "تعبان", "pct": 100, "ex": "I'm tired. I want to sleep.", "src": "next", "audio": "prep-fu4s4-w01.mp3"}, {"en": "angry", "ar": "غضبان", "pct": 90, "ex": "He's angry. Look at his face.", "src": "next", "audio": "prep-fu4s4-w02.mp3"}, {"en": "scared", "ar": "خايف", "pct": 80, "ex": "The baby is scared of the dog.", "src": "next", "audio": "prep-fu4s4-w03.mp3"}, {"en": "brave", "ar": "شجاع", "pct": 70, "ex": "I'm not scared. I'm brave!", "src": "next", "audio": "prep-fu4s4-w04.mp3"}, {"en": "nervous", "ar": "متوتر", "pct": 60, "ex": "Are you nervous? No, I'm not.", "src": "next", "audio": "prep-fu4s4-w05.mp3"}], "wordsAudio": true, "errorNote": {"en": "Say each word out loud three times, then cover the English and say it from the Arabic. A word you can say is a word you can use.", "ar": "قول كل كلمة بصوت عالي تلات مرات، وبعدين غطّي الإنجليزي وقولها من العربي. الكلمة اللي تعرف تقولها هي اللي تعرف تستخدمها."}, "quiz": [{"id": "q1", "q": "Which word means \"تعبان\"?", "o": ["tired", "angry", "scared", "brave"], "a": 0, "why": {"en": "Tired is how you feel when you want to sleep.", "ar": "tired هي إحساسك لما تكون عايز تنام."}}, {"id": "q2", "q": "Which word means \"خايف\"?", "o": ["scared", "brave", "tired", "nervous"], "a": 0, "why": {"en": "Scared is when something frightens you.", "ar": "scared لما حاجة تخوّفك."}}, {"id": "q3", "q": "You are not afraid of anything. Which word says that?", "o": ["brave", "scared", "tired", "angry"], "a": 0, "why": {"en": "Brave means you are not afraid.", "ar": "brave معناها إنك مش خايف."}}, {"id": "q4", "q": "How do you feel before a test?", "o": ["nervous", "happy", "brave", "tired"], "a": 0, "why": {"en": "Nervous is how people often feel before a test.", "ar": "nervous إحساس الناس قبل الامتحان."}}], "pass": 0.75, "readingTitle": {"en": "A new conversation with the words for the next session", "ar": "محادثة جديدة بكلمات الجلسة الجاية"}, "marks": ["tired", "angry", "scared", "brave", "nervous"], "readQ": {"id": "read1", "q": "How many people speak in this conversation?", "o": ["2", "3", "4", "5"], "a": 0, "why": {"en": "2 people speak: Sara and Ali.", "ar": "2 أشخاص بيتكلموا: Sara و Ali."}}, "dialogue": [{"who": "Sara", "text": "I'm tired. I want to sleep.", "ar": "أنا تعبانة. عايزة أنام.", "audio": "prep-fu4s4-s01.mp3"}, {"who": "Ali", "text": "I'm not scared. I'm brave!", "ar": "أنا مش خايف. أنا شجاع!", "audio": "prep-fu4s4-s02.mp3"}, {"who": "Sara", "text": "Are you nervous?", "ar": "إنت متوتر؟", "audio": "prep-fu4s4-s03.mp3"}, {"who": "Ali", "text": "No, I'm not nervous. I'm happy.", "ar": "لا، أنا مش متوتر. أنا مبسوط.", "audio": "prep-fu4s4-s04.mp3"}], "dialoguePending": false, "task": {"en": "Say each new word out loud, then write one sentence with it and bring it to the class.", "ar": "قول كل كلمة جديدة بصوت عالي، واكتب جملة واحدة بكل كلمة وهاتها معاك للحصة."}};
