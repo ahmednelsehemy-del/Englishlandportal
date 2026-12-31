@@ -1101,7 +1101,7 @@ window.SHADOW = {
    "text": "Many students do bedroom chores.",
    "ar": "تلاميذ كتير بيعملوا شغل في أوضهم.",
    "tip": {
-    "en": "One sentence, four numbers, and the stress falls on survey.",
+    "en": "One sentence, and the stress falls on bedroom, not on chores.",
     "ar": "اسمع العدد الأول، وبعده الفعل."
    },
    "nat": "eb4s7-s01-nat.mp3"
