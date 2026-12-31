@@ -574,8 +574,8 @@ window.LISTEN = {
   "ar": "ستسمع يارا وكريم ولينا في أول يوم دراسي. استمع مرة دون أن تقرأ، ثم استمع مرة أخرى."
  },
  "src": {
-  "en": "A conversation written for this lesson. It is played by the device voice for now, one line at a time, and a recorded version can replace it with the same lines.",
-  "ar": "محادثة كتبت لهذا الدرس. تُشغّل الآن بصوت الجهاز، سطراً سطراً، ويمكن استبدالها بتسجيل بنفس السطور."
+  "en": "The lesson's own recording. Tap a line to hear that line on its own.",
+  "ar": "تسجيل الدرس نفسه. المس أي سطر لتسمعه لوحده."
  },
  "pass": 0.6,
  "people": {
@@ -773,7 +773,7 @@ window.LISTEN = {
    }
   }
  ]
-};
+};;
 
 window.SHADOW = {
  audio: 'fu4s2-listen.mp3',

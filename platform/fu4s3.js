@@ -379,8 +379,8 @@ window.LISTEN = {
   "ar": "معلمة تُري تلميذاً جديداً الفصل. استمع مرة دون قراءة، ثم استمع مرة أخرى."
  },
  "src": {
-  "en": "The recording. Tap a line to hear it in the device voice.",
-  "ar": "التسجيل لمحادثة. المس سطراً لتسمعه بصوت الجهاز."
+  "en": "The lesson's own recording. Tap a line to hear that line on its own.",
+  "ar": "تسجيل الدرس نفسه. المس أي سطر لتسمعه لوحده."
  },
  "pass": 0.6,
  "people": {
@@ -574,7 +574,7 @@ window.LISTEN = {
    }
   }
  ]
-};
+};;
 
 /* ---------- READING: a passage in the shape, not a copy page ---------- */
 window.READING = {
