@@ -816,38 +816,55 @@ window.PRACTICE = {
     "A shop is where you buy it."
    ]
   }
+ ],
+ "audios": [
+  {
+   "file": "eb4s4-vocab-61.mp3",
+   "label": {
+    "en": "Track 61: Jenna's sunglasses",
+    "ar": "تراك ٦١: نظارة جينا"
+   }
+  },
+  {
+   "file": "eb4s4-vocab-62.mp3",
+   "label": {
+    "en": "Track 62: the eight possessions",
+    "ar": "تراك ٦٢: التمانية حاجات"
+   }
+  }
+ ],
+ "gAudios": [
+  {
+   "file": "eb4s4-grammar-65.mp3",
+   "label": {
+    "en": "Track 65: Kat and her sister's collections",
+    "ar": "تراك ٦٥: كات ومجموعة أختها"
+   }
+  }
  ]
 };
 
 window.LISTEN = {
  "title": {
-  "en": "Listening: one favourite thing",
-  "ar": "الاستماع: حاجة مفضلة واحدة"
+  "en": "Listening: my favorite thing",
+  "ar": "الاستماع: حاجتي المفضلة"
  },
  "lead": {
-  "en": "A class talking about one favourite possession each, and about what they collect. Twenty turns, 96.18 seconds. Listen once for the whole thing, then answer.",
-  "ar": "فصل بيتكلم عن حاجة مفضلة واحدة لكل واحد، وعن اللي بيجمعوه. عشرين دور، حوالي خمسة وتسعين ثانية. اسمع مرة كاملة، وبعدين جاوب."
+  "en": "The book's own recording, track 63, page 59: Phoebe and Ben from the website, each talking about a favourite possession. Listen once, then answer.",
+  "ar": "تسجيل الكتاب نفسه، تراك ٦٣، صفحة ٥٩: فيبي وبن من الموقع، كل واحد بيتكلم عن حاجة بيحبها. اسمع مرة، وبعدين جاوب."
  },
  "src": {
-  "en": "Recorded for this session, 96.18 seconds. The script and the measured times are in platform/audio-scripts/eb4s4.txt. Book reference: Metro Student Book 2, page 59, Track 63.",
-  "ar": "متسجلة للجلسة دي، ٩٦٫١٨ ثانية. السكربت والتوقيتات المقيسة في platform/audio-scripts/eb4s4.txt. مرجع الكتاب: Metro Student Book 2، صفحة ٥٩، Track 63."
+  "en": "The deck's own recording, track 63, book page 59. Windows measured off the deck's file.",
+  "ar": "تسجيل الديك نفسه، تراك ٦٣، صفحة ٥٩. التوقيتات مقيسة من ملف الديك."
  },
  "people": {
-  "Hoda": {
-   "en": "Hoda, the teacher",
-   "ar": "هدى، المدرسة"
+  "Phoebe": {
+   "en": "Phoebe, talking about her laptop",
+   "ar": "فيبي، بتتكلم عن اللابتوب بتاعها"
   },
-  "Nadia": {
-   "en": "Nadia, a pupil",
-   "ar": "نادية، تلميذة"
-  },
-  "Youssef": {
-   "en": "Youssef, a pupil",
-   "ar": "يوسف، تلميذ"
-  },
-  "Karim": {
-   "en": "Karim, a pupil",
-   "ar": "كريم، تلميذ"
+  "Ben": {
+   "en": "Ben, talking about his bike",
+   "ar": "بن، بيتكلم عن عجلته"
   }
  },
  "points": [
@@ -858,400 +875,238 @@ window.LISTEN = {
     "ar": "قبل ما تسمع"
    },
    "body": {
-    "en": "The deck asks whose possession is whose. Before you hear it, answer from the card: four people in one classroom, each with one thing to talk about.",
-    "ar": "الديك بيسأل حاجة مين لمين. قبل ما تسمع، جاوب من الكارت: أربعة في فصل واحد، كل واحد عنده حاجة يتكلم عنها."
-   },
-   "phrase": "My sunglasses are my favourite possession.",
-   "line": "l02",
-   "say": {
-    "start": 7.3,
-    "end": 14.2
+    "en": "Two people, two possessions. Before you hear them: which possession would you talk about, and why?",
+    "ar": "اتنين، وحاجتين. قبل ما تسمع: إنت هتتكلم عن أنهي حاجة، وليه؟"
    }
   },
   {
    "id": "p2",
    "head": {
-    "en": "What each one has",
-    "ar": "كل واحد عنده إيه"
+    "en": "While you listen",
+    "ar": "وإنت بتسمع"
    },
    "body": {
-    "en": "Nadia has old sunglasses, Youssef has a laptop and headphones and no wallet, Karim has a wallet and no laptop. Karim collects bus tickets; Nadia's sister collects pencils.",
-    "ar": "نادية عندها نضارة قديمة، ويوسف عنده لابتوب وهيدفون ومن غير محفظة، وكريم عنده محفظة ومن غير لابتوب. كريم بيجمع تذاكر أتوبيس، وأخت نادية بتجمع أقلام."
-   },
-   "phrase": "I have a laptop and a pair of headphones, and I don't have a wallet.",
-   "line": "l06",
-   "say": {
-    "start": 26.1,
-    "end": 32.4
+    "en": "Listen for the thing, its colour or country, and what it is good for.",
+    "ar": "ركز على الحاجة، ولونها أو بلدها، وهي كويسة في إيه."
    }
   },
   {
    "id": "p3",
    "head": {
-    "en": "At the end",
-    "ar": "في الآخر"
+    "en": "After you listen",
+    "ar": "بعد ما تسمع"
    },
    "body": {
-    "en": "The teacher sets the homework: bring one possession and say why it matters. Every number in this recording is a number in this class or in Nadia's family, not a number from the book.",
-    "ar": "المدرسة حددت الواجب: هاتوا حاجة واحدة وقولوا ليه مهمة. كل رقم في التسجيل ده رقم في الفصل أو في عيلة نادية، مش رقم من الكتاب."
-   },
-   "phrase": "Bring one possession next week, and tell us why it matters.",
-   "line": "l20",
-   "say": {
-    "start": 88.1,
-    "end": 94.2
+    "en": "Say what each person has, and one thing it can or cannot do.",
+    "ar": "قول كل واحد عنده إيه، وحاجة واحدة يقدر أو مش يقدر يعملها."
    }
   }
  ],
  "dlg": {
-  "audio": "eb4s4-listen.mp3",
+  "audio": "eb4s4-listen-63.mp3",
   "lines": [
    {
     "id": "l01",
-    "who": "Hoda",
-    "start": 2.26,
-    "end": 7.81,
-    "en": "This week the class wrote about one favourite thing. Nadia, start us.",
-    "ar": "الأسبوع ده الفصل كتب عن حاجة مفضلة واحدة. نادية، ابدئي."
+    "who": "Phoebe",
+    "start": 9.997,
+    "end": 32.441,
+    "en": "I really like my laptop. It's six months, no, a year old now. It isn't a really fast computer. You can't play amazing games on it, but it's really good for homework. There's a Japanese flag on it. I'm not Japanese, I'm from the US, but the Japanese flag is cool.",
+    "ar": "بحب اللابتوب بتاعي جدًا. عنده ست شهور، لأ، سنة دلوقتي. مش كمبيوتر سريع أوي. مش هتقدر تلعب عليه ألعاب جامدة، بس هو كويس جدًا للواجب. عليه علم ياباني. أنا مش يابانية، أنا من أمريكا، بس العلم الياباني شكله حلو."
    },
    {
     "id": "l02",
-    "who": "Nadia",
-    "start": 8.86,
-    "end": 15.63,
-    "en": "My sunglasses are my favourite possession. They are old and they are not expensive, but I take them everywhere.",
-    "ar": "نضارتي هي حاجتي المفضلة. قديمة ومش غالية، بس باخدها معايا كل مكان."
-   },
-   {
-    "id": "l03",
-    "who": "Youssef",
-    "start": 16.74,
-    "end": 17.3,
-    "en": "Are they new?",
-    "ar": "هي جديدة؟"
-   },
-   {
-    "id": "l04",
-    "who": "Nadia",
-    "start": 18.45,
-    "end": 21.8,
-    "en": "They are not new at all. My aunt gave them to me two years ago.",
-    "ar": "مش جديدة خالص. خالتي أدتهالي من سنتين."
-   },
-   {
-    "id": "l05",
-    "who": "Hoda",
-    "start": 22.82,
-    "end": 24.41,
-    "en": "What do you have in your bag, Youssef?",
-    "ar": "عندك إيه في شنطتك يا يوسف؟"
-   },
-   {
-    "id": "l06",
-    "who": "Youssef",
-    "start": 25.68,
-    "end": 30.85,
-    "en": "I have a laptop and a pair of headphones, and I don't have a wallet. I lose wallets.",
-    "ar": "عندي لابتوب وجوز هيدفون، ومعنديش محفظة. أنا بضيع المحافظ."
-   },
-   {
-    "id": "l07",
-    "who": "Karim",
-    "start": 31.91,
-    "end": 36.98,
-    "en": "I have a wallet and I don't have a laptop. My brother has a laptop and he never uses it.",
-    "ar": "عندي محفظة ومعنديش لابتوب. أخويا عنده لابتوب وعمره ما استخدمه."
-   },
-   {
-    "id": "l08",
-    "who": "Hoda",
-    "start": 38.12,
-    "end": 39.9,
-    "en": "Karim, what do you collect?",
-    "ar": "كريم، بتجمع إيه؟"
-   },
-   {
-    "id": "l09",
-    "who": "Karim",
-    "start": 41.06,
-    "end": 45.95,
-    "en": "I collect bus tickets. I have about four hundred, in a box under my bed.",
-    "ar": "بجمع تذاكر الأتوبيس. عندي حوالي أربعميت، في علبة تحت السرير."
-   },
-   {
-    "id": "l10",
-    "who": "Nadia",
-    "start": 47.12,
-    "end": 49.52,
-    "en": "That is not a collection. That is rubbish.",
-    "ar": "دي مش مجموعة. ده زبالة."
-   },
-   {
-    "id": "l11",
-    "who": "Karim",
-    "start": 50.59,
-    "end": 53.87,
-    "en": "It is a collection. Every ticket is a journey.",
-    "ar": "دي مجموعة. كل تذكرة رحلة."
-   },
-   {
-    "id": "l12",
-    "who": "Hoda",
-    "start": 55.03,
-    "end": 56.77,
-    "en": "Nadia, do you have a collection?",
-    "ar": "نادية، عندك مجموعة؟"
-   },
-   {
-    "id": "l13",
-    "who": "Nadia",
-    "start": 57.82,
-    "end": 62.89,
-    "en": "I don't. My sister has one: she has five hundred pencils, and she never writes with any of them.",
-    "ar": "لأ. أختي عندها: عندها خمسميت قلم، وعمرها ما كتبت بواحد منهم."
-   },
-   {
-    "id": "l14",
-    "who": "Youssef",
-    "start": 64.12,
-    "end": 65.32,
-    "en": "Five hundred pencils!",
-    "ar": "خمسميت قلم!"
-   },
-   {
-    "id": "l15",
-    "who": "Hoda",
-    "start": 66.57,
-    "end": 71.0,
-    "en": "And Nadia's sister has five hundred pencils, and she keeps every one.",
-    "ar": "وأخت نادية عندها خمسميت قلم، وبتحتفظ بكل واحد."
-   },
-   {
-    "id": "l16",
-    "who": "Karim",
-    "start": 72.12,
-    "end": 74.6,
-    "en": "Five hundred? Does she write with them?",
-    "ar": "خمسميت؟ بتكتب بيهم؟"
-   },
-   {
-    "id": "l17",
-    "who": "Hoda",
-    "start": 75.6,
-    "end": 81.11,
-    "en": "She doesn't write with one of them. She keeps them in order, and she knows where every one came from.",
-    "ar": "مش بتكتب بواحد منهم. بترتبهم، وعارفة كل واحد جاي منين."
-   },
-   {
-    "id": "l18",
-    "who": "Nadia",
-    "start": 82.27,
-    "end": 84.06,
-    "en": "I want to see that box of pencils.",
-    "ar": "عايزة أشوف علبة الأقلام دي."
-   },
-   {
-    "id": "l19",
-    "who": "Youssef",
-    "start": 85.19,
-    "end": 87.13,
-    "en": "I want to see my brother use his laptop.",
-    "ar": "وأنا عايز أشوف أخويا بيستخدم اللابتوب بتاعه."
-   },
-   {
-    "id": "l20",
-    "who": "Hoda",
-    "start": 88.41,
-    "end": 93.86,
-    "en": "Then that is your homework. Bring one possession next week, and tell us why it matters.",
-    "ar": "يبقى ده واجبكم. هاتوا حاجة واحدة الأسبوع الجاي، وقولولنا ليه مهمة."
+    "who": "Ben",
+    "start": 34.487,
+    "end": 62.574,
+    "en": "It's my birthday today, and this is my present from my parents. The bike isn't new, but it's really cool. It's blue, my favorite color. I really like BMX, and there's a BMX track near my apartment. It's my favorite hangout after school.",
+    "ar": "النهارده عيد ميلادي، ودي هدية من أبوي وأمي. العجلة مش جديدة، بس هي تحفة. لونها أزرق، لوني المفضل. بحب الـBMX جدًا، وفي تراك BMX قريب من شقتي. ده مكاني المفضل بعد المدرسة."
    }
   ]
  },
  "qs": [
   {
    "id": "q1",
-   "q": "What is Nadia's favourite possession?",
+   "q": "What is Phoebe's favorite thing?",
    "o": [
-    "Her sunglasses",
-    "Her headphones",
-    "Her wallet",
-    "Her bike"
+    "Her laptop",
+    "Her bike",
+    "Her watch",
+    "Her sunglasses"
    ],
    "a": 0,
    "why": {
-    "en": "She says her sunglasses are her favourite possession.",
-    "ar": "بتقول إن نضارتها هي حاجتها المفضلة."
+    "en": "She says she really likes her laptop.",
+    "ar": "بتقول بتحب اللابتوب بتاعها جدًا."
    }
   },
   {
    "id": "q2",
-   "q": "Are Nadia's sunglasses new?",
+   "q": "How old is the laptop?",
    "o": [
-    "No, her aunt gave them to her two years ago",
-    "Yes, she bought them last week",
-    "No, her sister gave them to her",
-    "Yes, they are brand new"
+    "A year",
+    "Six months",
+    "Two years",
+    "Twenty years"
    ],
    "a": 0,
    "why": {
-    "en": "They are not new at all: her aunt gave them to her two years ago.",
-    "ar": "مش جديدة خالص: خالتها أدتهالي من سنتين."
+    "en": "She says six months, no, a year old now.",
+    "ar": "بتقول ست شهور، لأ، سنة دلوقتي."
    }
   },
   {
    "id": "q3",
-   "q": "What does Youssef have in his bag?",
+   "q": "What is the laptop good for?",
    "o": [
-    "A laptop and headphones, and no wallet",
-    "A wallet and a laptop",
-    "A skateboard and a wallet",
-    "Headphones and a wallet"
+    "Homework",
+    "Amazing games",
+    "Music",
+    "Photographs"
    ],
    "a": 0,
    "why": {
-    "en": "He has a laptop and a pair of headphones, and he doesn't have a wallet.",
-    "ar": "عنده لابتوب وجوز هيدفون، ومعندوش محفظة."
+    "en": "She says you cannot play amazing games on it, but it is really good for homework.",
+    "ar": "بتقول مش هتقدر تلعب ألعاب جامدة عليه، بس هو كويس جدًا للواجب."
    }
   },
   {
    "id": "q4",
-   "q": "What does Karim collect?",
+   "q": "What is on the laptop?",
    "o": [
-    "Bus tickets",
-    "Pencils",
-    "Wallets",
-    "Skateboards"
+    "A Japanese flag",
+    "A dragon",
+    "A photograph of Ben",
+    "A blue sticker"
    ],
    "a": 0,
    "why": {
-    "en": "He collects bus tickets, about four hundred of them.",
-    "ar": "بيجمع تذاكر أتوبيس، حوالي أربعميت."
+    "en": "She says there is a Japanese flag on it, though she is from the US.",
+    "ar": "بتقول عليه علم ياباني، وهي من أمريكا."
    }
   },
   {
    "id": "q5",
-   "q": "Who has a collection of five hundred pencils?",
+   "q": "Where is Ben's bike from?",
    "o": [
-    "Nadia's sister",
-    "Nadia",
-    "Karim's brother",
-    "Youssef"
+    "His parents, as a birthday present",
+    "A shop near his apartment",
+    "His friend Phoebe",
+    "The BMX track"
    ],
    "a": 0,
    "why": {
-    "en": "Nadia says her sister has five hundred pencils and never writes with any of them.",
-    "ar": "نادية بتقول إن أختها عندها خمسميت قلم وعمرها ما كتبت بواحد."
+    "en": "He says it is his birthday and the bike is his present from his parents.",
+    "ar": "بيقول النهارده عيد ميلاده والعجلة هدية من أبوه وأمه."
    }
   },
   {
    "id": "q6",
-   "q": "What does the teacher say about Nadia's sister and her pencils?",
+   "q": "Why is the bike his favorite thing to do after school?",
    "o": [
-    "She keeps every one and knows where each came from",
-    "She writes with all of them",
-    "She has nineteen thousand",
-    "She sells them in a shop"
+    "There is a BMX track near his apartment",
+    "It is new",
+    "It is a present",
+    "It is Japanese"
    ],
    "a": 0,
    "why": {
-    "en": "She doesn't write with one of them: she keeps them in order and knows where every one came from.",
-    "ar": "مش بتكتب بواحد منهم: بترتبهم وعارفة كل واحد جاي منين."
+    "en": "He says there is a BMX track near his apartment and it is his favorite hangout after school.",
+    "ar": "بيقول في تراك BMX قريب من شقته وده مكانه المفضل بعد المدرسة."
    }
   }
  ]
 };
 
 window.SHADOW = {
- "audio": "eb4s4-listen.mp3",
+ "audio": "eb4s4-listen-63.mp3",
  "minTakes": 1,
  "note": {
-  "en": "Six lines from the listening, at their own timings in that file. The slow version of each line is a separate clip.",
-  "ar": "ستة سطور من الاستماع، بتوقيتاتها في الملف. النسخة البطيئة من كل سطر تسجيل لوحده."
+  "en": "Six short lines from the deck's own recording, track 63. Each slow clip is cut from that same recording and slowed to three quarters speed with the pitch kept.",
+  "ar": "ستة سطور قصيرة من تسجيل الديك نفسه، تراك ٦٣. كل تسجيل بطيء مقطوع من نفس التسجيل ومبطأ لـ٣/٤ السرعة مع الحفاظ على النبرة."
  },
  "lines": [
   {
    "id": "s01",
-   "who": "Nadia",
+   "who": "Phoebe",
    "slow": "eb4s4-s01-slow.wav",
-   "start": 8.86,
-   "end": 15.63,
-   "ref": "l02",
-   "text": "My sunglasses are my favourite possession. They are old and they are not expensive, but I take them everywhere.",
-   "ar": "نضارتي هي حاجتي المفضلة. قديمة ومش غالية، بس باخدها معايا كل مكان.",
+   "start": 0,
+   "end": 2.825667,
+   "ref": "l01",
+   "text": "I really like my laptop.",
+   "ar": "بحب اللابتوب بتاعي جدًا.",
    "tip": {
-    "en": "Possession, then two adjectives, then but.",
-    "ar": "possession، وبعدين صفتين، وبعدين but."
+    "en": "Really carries the stress, laptop is two words joined.",
+    "ar": "really عليها النبر، و laptop كلمتين متصلين."
    }
   },
   {
    "id": "s02",
-   "who": "Youssef",
+   "who": "Phoebe",
    "slow": "eb4s4-s02-slow.wav",
-   "start": 25.68,
-   "end": 30.85,
-   "ref": "l06",
-   "text": "I have a laptop and a pair of headphones, and I don't have a wallet. I lose wallets.",
-   "ar": "عندي لابتوب وجوز هيدفون، ومعنديش محفظة. أنا بضيع المحافظ.",
+   "start": 0,
+   "end": 3.575333,
+   "ref": "l01",
+   "text": "It isn't a really fast computer.",
+   "ar": "مش كمبيوتر سريع أوي.",
    "tip": {
-    "en": "Have, then a pair of, then don't have.",
-    "ar": "have، وبعدين a pair of، وبعدين don't have."
+    "en": "Isn't runs together, and the stress falls on fast.",
+    "ar": "isn't بيتقالوا مع بعض، والنبر على fast."
    }
   },
   {
    "id": "s03",
-   "who": "Karim",
+   "who": "Phoebe",
    "slow": "eb4s4-s03-slow.wav",
-   "start": 31.91,
-   "end": 36.98,
-   "ref": "l07",
-   "text": "I have a wallet and I don't have a laptop. My brother has a laptop and he never uses it.",
-   "ar": "عندي محفظة ومعنديش لابتوب. أخويا عنده لابتوب وعمره ما استخدمه.",
+   "start": 0,
+   "end": 3.117375,
+   "ref": "l01",
+   "text": "But it's really good for homework.",
+   "ar": "بس هو كويس جدًا للواجب.",
    "tip": {
-    "en": "Have, don't have, then has for his brother.",
-    "ar": "have، و don't have، وبعدين has لأخوه."
+    "en": "Good for runs together, and homework has the stress.",
+    "ar": "good for بيتقالوا مع بعض، و homework عليها النبر."
    }
   },
   {
    "id": "s04",
-   "who": "Karim",
+   "who": "Ben",
    "slow": "eb4s4-s04-slow.wav",
-   "start": 41.06,
-   "end": 45.95,
-   "ref": "l09",
-   "text": "I collect bus tickets. I have about four hundred, in a box under my bed.",
-   "ar": "بجمع تذاكر أتوبيس. عندي حوالي أربعميت، في علبة تحت السرير.",
+   "start": 0,
+   "end": 3.6,
+   "ref": "l02",
+   "text": "It's my birthday today.",
+   "ar": "النهارده عيد ميلادي.",
    "tip": {
-    "en": "Collect, then the number, then where they are.",
-    "ar": "collect، وبعدين الرقم، وبعدين هما فين."
+    "en": "Birthday has the stress, and today falls at the end.",
+    "ar": "birthday عليها النبر، و today بتنزل في الآخر."
    }
   },
   {
    "id": "s05",
-   "who": "Nadia",
+   "who": "Ben",
    "slow": "eb4s4-s05-slow.wav",
-   "start": 57.82,
-   "end": 62.89,
-   "ref": "l13",
-   "text": "I don't. My sister has one: she has five hundred pencils, and she never writes with any of them.",
-   "ar": "لأ. أختي عندها: عندها خمسميت قلم، وعمرها ما كتبت بواحد منهم.",
+   "start": 0,
+   "end": 3.385833,
+   "ref": "l02",
+   "text": "But it's really cool.",
+   "ar": "بس هي تحفة.",
    "tip": {
-    "en": "Don't for her, has for her sister.",
-    "ar": "don't ليها، و has لأختها."
+    "en": "Short and warm: cool is long and falls.",
+    "ar": "قصيرة ودافية: cool طويلة وبتنزل."
    }
   },
   {
    "id": "s06",
-   "who": "Hoda",
+   "who": "Ben",
    "slow": "eb4s4-s06-slow.wav",
-   "start": 75.6,
-   "end": 81.11,
-   "ref": "l17",
-   "text": "She doesn't write with one of them. She keeps them in order, and she knows where every one came from.",
-   "ar": "مش بتكتب بواحد منهم. بترتبهم، وعارفة كل واحد جاي منين.",
+   "start": 0,
+   "end": 5.151792,
+   "ref": "l02",
+   "text": "And there's a BMX track near my apartment.",
+   "ar": "وفي تراك BMX قريب من شقتي.",
    "tip": {
-    "en": "Doesn't for the negative, then two presents in a row.",
-    "ar": "doesn't للنفي، وبعدين مضارعين ورا بعض."
+    "en": "BMX is three letters said fast: bee-em-ex.",
+    "ar": "BMX تلات حروف بتتقال بسرعة: بي-إم-إكس."
    }
   }
  ]
@@ -1259,22 +1114,22 @@ window.SHADOW = {
 
 window.READING = {
  "title": {
-  "en": "Reading: three collections",
-  "ar": "القراءة: تلات مجموعات"
+  "en": "Reading: amazing collections",
+  "ar": "القراءة: مجموعات مذهلة"
  },
  "lead": {
-  "en": "A new passage, written for this session. The deck's article is about real collectors from the book; this is our own, about three people in one street.",
-  "ar": "نص جديد، مكتوب للجلسة دي. مقال الديك عن جامعين حقيقيين من الكتاب؛ والنص ده بتاعنا، عن تلاتة في شارع واحد."
+  "en": "The deck's own reading, book page 60, and the book's own recording, track 64. Four collectors and their world records.",
+  "ar": "قراءة الديك، صفحة ٦٠، وتسجيل الكتاب نفسه، تراك ٦٤. أربعة هواة جمع وأرقامهم القياسية."
  },
  "src": {
-  "en": "Written for this session, not from the deck.",
-  "ar": "مكتوب للجلسة دي، مش من الديك."
+  "en": "The deck's reading text and the deck's embedded recording, track 64.",
+  "ar": "نص قراءة الديك والتسجيل المضمّن فيه، تراك ٦٤."
  },
  "passage": [
-  "Three people in our street collect something, and none of them collects anything expensive. Hassan collects bottle tops. He has about two thousand, in old ice-cream boxes, and he does not have a favourite: he says a collection with a favourite is not a collection, it is a shop.",
-  "Mona collects bus tickets, like Karim in the class. She has tickets from eleven countries, and the oldest is from 1998. She doesn't have a car, and she says that is why she knows the buses of every city she visits.",
-  "And Samir collects excuses. He has a notebook, and in it he writes what people say when they are late: the bus, the traffic, the alarm clock, the cat. He has four hundred and six excuses and he doesn't have one of his own, because he is never late.",
-  "Their street has one rule about collections: you can look, and you can ask, but you don't touch. Hassan says the rule is older than the collections themselves, and it is the only thing all three of them agree about."
+  "Joshua Mueller is American, and he has the world record for his collection. He has over 1,500 pairs of basketball sneakers. The value of his best pair is $200, and one pair is 20 years old. Joshua can wear a different pair every day for over four years.",
+  "Charlotte Lee is a professor. She also has the world record, for her collection of over 5,600 rubber ducks. Some ducks are worth over $200. Charlotte also has a website, Duck Planet, for other people with rubber duck collections.",
+  "Tushar Lakhanpal is from India, and Emilio Arenas is from Uruguay. They both have really big pencil collections. Emilio is 71 years old. He has 18,000 pencils from 72 countries, but he does not have the world record.",
+  "Tushar has 19,000 pencils from over 40 different countries. It is an amazing collection because Tushar is only 17."
  ],
  "pass": 0.7,
  "personal": {
@@ -1290,95 +1145,100 @@ window.READING = {
  "qs": [
   {
    "id": "r1",
-   "q": "What does Hassan collect, and how many does he have?",
+   "q": "What does Joshua Mueller collect?",
    "o": [
-    "Bottle tops, about two thousand",
-    "Bus tickets, about four hundred",
-    "Excuses, four hundred and six",
-    "Pencils, five hundred"
+    "Basketball sneakers",
+    "Rubber ducks",
+    "Pencils",
+    "Sunglasses"
    ],
    "a": 0,
    "why": {
-    "en": "He collects bottle tops, about two thousand, in old ice-cream boxes.",
-    "ar": "بيجمع غطيان الزجاجات، حوالي ألفين، في علب آيس كريم قديمة."
+    "en": "He has over 1,500 pairs of basketball sneakers.",
+    "ar": "عنده أكتر من ١٥٠٠ جزمة باسكت."
    }
   },
   {
    "id": "r2",
-   "q": "Why does Hassan say a collection with a favourite is not a collection?",
+   "q": "How much is his best pair worth?",
    "o": [
-    "Because then it is a shop",
-    "Because it is too small",
-    "Because he has no favourites",
-    "Because he sells them"
+    "$200",
+    "$1,500",
+    "$5,600",
+    "$18,000"
    ],
    "a": 0,
    "why": {
-    "en": "He says a collection with a favourite is not a collection, it is a shop.",
-    "ar": "بيقول إن المجموعة اللي فيها المفضل مش مجموعة، دي دكان."
+    "en": "The recording says the value of his best pair is $200.",
+    "ar": "التسجيل بيقول أغلى جزمة عنده بـ٢٠٠ دولار."
    }
   },
   {
    "id": "r3",
-   "q": "How many countries do Mona's tickets come from?",
+   "q": "What does Charlotte Lee collect?",
    "o": [
-    "Eleven",
-    "Four",
-    "Two",
-    "Nineteen"
+    "Rubber ducks",
+    "Pencils",
+    "Sneakers",
+    "Watches"
    ],
    "a": 0,
    "why": {
-    "en": "She has tickets from eleven countries, and the oldest is from 1998.",
-    "ar": "عندها تذاكر من حداشر بلد، وأقدمها من ١٩٩٨."
+    "en": "She has a collection of over 5,600 rubber ducks.",
+    "ar": "عندها أكتر من ٥٦٠٠ بطة مطاطية."
    }
   },
   {
    "id": "r4",
-   "q": "Why does Mona know the buses of every city she visits?",
+   "q": "Who has 18,000 pencils?",
    "o": [
-    "Because she doesn't have a car",
-    "Because she is a driver",
-    "Because she collects cars",
-    "Because she works in a bus station"
+    "Emilio Arenas",
+    "Tushar Lakhanpal",
+    "Joshua Mueller",
+    "Charlotte Lee"
    ],
    "a": 0,
    "why": {
-    "en": "She doesn't have a car, and she says that is why.",
-    "ar": "معندهاش عربية، وبتقول إن ده السبب."
+    "en": "Emilio is 71 and has 18,000 pencils from 72 countries.",
+    "ar": "إميليو عنده ٧١ سنة وعنده ١٨٠٠٠ قلم من ٧٢ بلد."
    }
   },
   {
    "id": "r5",
-   "q": "What does Samir write in his notebook?",
+   "q": "Why is Tushar's collection amazing?",
    "o": [
-    "What people say when they are late",
-    "What people eat for lunch",
-    "The times of buses",
-    "The names of his friends"
+    "He is only 17",
+    "He has the world record",
+    "He has the oldest pencils",
+    "He is a professor"
    ],
    "a": 0,
    "why": {
-    "en": "He writes the excuses people give when they are late: the bus, the traffic, the alarm clock, the cat.",
-    "ar": "بيكتب الأعذار اللي الناس بتقولها لما تتأخر: الأتوبيس، الزحمة، المنبه، القطة."
+    "en": "It is amazing because Tushar is only 17.",
+    "ar": "مذهلة لأن توشار عنده ١٧ سنة بس."
    }
   },
   {
    "id": "r6",
-   "q": "What is the street's one rule about collections?",
+   "q": "Who has the world record for pencils?",
    "o": [
-    "You can look and ask, but you don't touch",
-    "You must buy something",
-    "You must have a favourite",
-    "You can take one thing"
+    "Nobody in the text",
+    "Emilio",
+    "Tushar",
+    "Charlotte"
    ],
    "a": 0,
    "why": {
-    "en": "You can look and ask, but you don't touch.",
-    "ar": "تقدر تبص وتسأل، بس متلمسش."
+    "en": "The text says Emilio does not have the world record, and does not say Tushar has it either.",
+    "ar": "النص بيقول إميليو معندوش الرقم القياسي، ومبيقولش إن توشار عنده."
    }
   }
- ]
+ ],
+ "audio": "eb4s4-reading-64.mp3",
+ "audioLabel": {
+  "en": "Track 64, the book's recording of this text",
+  "ar": "تراك ٦٤، تسجيل الكتاب للنص ده"
+ }
 };
 
 window.WRITING = {
