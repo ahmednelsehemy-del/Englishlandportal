@@ -734,6 +734,10 @@ window.LISTEN = {
    "body": {
     "en": "Three things to hear: what Adam can do, what his sister can do, and what he tries at the end.",
     "ar": "تلات حاجات تسمعها: آدم يعرف يعمل إيه، وأخته تعرف تعمل إيه، وبيجرب إيه في الآخر."
+   },
+   "where": {
+    "en": "You will hear the whole conversation on the next step. Play it once, then answer the questions.",
+    "ar": "هتسمع المحادثة كلها في الخطوة اللي بعدها. شغّلها مرة، وبعدين جاوب الأسئلة."
    }
   }
  ]

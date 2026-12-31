@@ -996,6 +996,10 @@ window.LISTEN = {
    "body": {
     "en": "Three things to hear: whose photos they are, what the aunt and the dog have got, and which sounds the children practise.",
     "ar": "تلات حاجات تسمعها: صور مين، وعند العمة والكلب إيه، والأطفال بيتدربوا على أنهي أصوات."
+   },
+   "where": {
+    "en": "You will hear the whole conversation on the next step. Play it once, then answer the questions.",
+    "ar": "هتسمع المحادثة كلها في الخطوة اللي بعدها. شغّلها مرة، وبعدين جاوب الأسئلة."
    }
   }
  ]

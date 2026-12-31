@@ -1083,6 +1083,10 @@ window.LISTEN = {
    "body": {
     "en": "Three things to hear: what Tom does in the morning, who looks after the cats, and what the manager does at four.",
     "ar": "تلات حاجات تسمعها: توم بيعمل إيه الصبح، ومين بيهتم بالقطط، والمدير بيعمل إيه الساعة أربعة."
+   },
+   "where": {
+    "en": "You will hear the whole conversation on the next step. Play it once, then answer the questions.",
+    "ar": "هتسمع المحادثة كلها في الخطوة اللي بعدها. شغّلها مرة، وبعدين جاوب الأسئلة."
    }
   }
  ]

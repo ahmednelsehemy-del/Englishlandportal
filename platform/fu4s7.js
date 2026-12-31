@@ -228,6 +228,10 @@ window.LISTEN = {
    "body": {
     "en": "Three things to hear: where the bag is, which words they spell, and what Dad gives the girl.",
     "ar": "تلات حاجات تسمعها: الشنطة فين، وبيتهجّوا أنهي كلمات، وبابا بيدي البنت إيه."
+   },
+   "where": {
+    "en": "You will hear the whole conversation on the next step. Play it once, then answer the questions.",
+    "ar": "هتسمع المحادثة كلها في الخطوة اللي بعدها. شغّلها مرة، وبعدين جاوب الأسئلة."
    }
   }
  ]

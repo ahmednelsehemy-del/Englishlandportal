@@ -890,6 +890,10 @@ window.LISTEN = {
    "body": {
     "en": "Three things to hear: who is at the match, how the players feel, and how the boy feels. Then answer the six questions.",
     "ar": "تلات حاجات تسمعها: مين في الماتش، والمجموعة حاسة بإيه، والولد حاسس بإيه. وبعدين جاوب الست أسئلة."
+   },
+   "where": {
+    "en": "You will hear the whole conversation on the next step. Play it once, then answer the questions.",
+    "ar": "هتسمع المحادثة كلها في الخطوة اللي بعدها. شغّلها مرة، وبعدين جاوب الأسئلة."
    }
   }
  ]
