@@ -7,9 +7,13 @@
  items are printed pages the platform cannot reproduce; nothing here invents a
  word or a structure the lesson does not teach.
 
- STATUS: built, pictures not yet uploaded. Every new picture is named fu4s2-* so it can
- never overwrite a session 1 file. A picture that is not there yet hides itself, so the
- session reads correctly with no drawings at all.
+ STATUS: the lecture is rebuilt on the deck's own exercises, in the deck's order, with the
+ deck's four recordings and its pictures: the photo story (audio 02), true or false, listen
+ and number (audio 03), point and say, the family-photo role-play, hello, introduce a friend,
+ the days song (audio 04), meet-my-friend, days jump, toys, numbers ten to twenty, the eleven
+ colours, listen and point (audio 05), the toy shop. The listening, reading, writing,
+ speaking and shadowing stages stay the platform's own design. Every picture is named
+ fu4s2-* and a picture that is not there hides itself.
 */
 window.SESSION_KEY = 'fu4s2';
 window.SESSION_LEVEL = 4;
@@ -159,251 +163,954 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 
 /* ---------- 1. STUDY: the cards a child reads before anything else ---------- */
 window.STUDY = [
- { id: 'how', type: 'how', src: 'auth',
- title: { en: 'How this session works', ar: 'كيف تعمل هذه الجلسة' },
- facts: [
- { k: { en: 'Your level', ar: 'مستواك' }, v: { en: 'A1 for children, level 4', ar: 'A1 للأطفال، المستوى 4 (FU4)' } },
- { k: { en: 'This session', ar: 'هذه الجلسة' }, v: { en: 'Saying hello, saying how old you are, and naming your toys', ar: 'تقول أهلاً، وتقول عمرك، وتسمّي ألعابك' } },
- { k: { en: 'The words', ar: 'الكلمات' }, v: { en: 'The family words, the days of the week, the toys and the colours', ar: 'كلمات العائلة، وأيام الأسبوع، والألعاب، والألوان' } },
- { k: { en: 'To finish', ar: 'لتنهي' }, v: { en: 'Do every part, and say your answers out loud', ar: 'أنجز كل جزء، وقُل إجاباتك بصوت عالٍ' } }
- ],
- rulesTitle: { en: 'In our class', ar: 'في حصتنا' },
- rules: [
- { en: 'Say hello in English when you come in.', ar: 'قل أهلاً بالإنجليزية عندما تدخل.' },
- { en: 'Ask your friend "How are you?" and listen to the answer.', ar: 'اسأل صديقك "How are you?" واستمع للإجابة.' },
- { en: 'Count the toys out loud, not in your head.', ar: 'عُدّ الألعاب بصوت عالٍ، لا في سرك.' },
- { en: 'If you do not know, say "I do not know yet".', ar: 'إذا لم تعرف قل: "I do not know yet".' }
- ]
- },
- /* the family card is the same cast as session 1, on purpose: same pictures, same words */
- { id: 'family', type: 'phrases', src: 'book',
- title: { en: 'My family again', ar: 'عائلتي مرة أخرى' },
- lead: { en: 'These are the same people as last time. Point at each one and say the word.', ar: 'هؤلاء نفس الأشخاص المرة الماضية. أشر إلى كل واحد وقل الكلمة.' },
- items: [
- { en: 'mum', img: 'vocab-mum.png', ar: 'ماما' }, { en: 'dad', img: 'vocab-dad.png', ar: 'بابا' },
- { en: 'brother', img: 'vocab-brother.png', ar: 'أخ' }, { en: 'sister', img: 'vocab-sister.png', ar: 'أخت' },
- { en: 'grandma', img: 'vocab-grandma.png', ar: 'جدة' }, { en: 'grandpa', img: 'vocab-grandpa.png', ar: 'جد' },
- { en: 'aunt', img: 'vocab-aunt.png', ar: 'خالة / عمة' }, { en: 'uncle', img: 'vocab-uncle.png', ar: 'خال / عم' },
- { en: 'cousin', img: 'vocab-cousin.png', ar: 'ابن/بنت الخال أو العم' }
- ]
- },
- { id: 'hair', type: 'grammar', src: 'book',
- title: { en: 'I\'ve got. He\'s got.', ar: 'أنا عندي. هو عنده.' },
- lead: { en: 'This is how we describe somebody in the family.', ar: 'هكذا نصف شخصاً في العائلة.' },
- rows: [
- { q: 'I\'ve got brown hair.', a: 'أنا عندي شعر بني.' },
- { q: 'She\'s got long, black hair.', a: 'هي عندها شعر طويل أسود.' },
- { q: 'He\'s got short, brown hair.', a: 'هو عنده شعر قصير بني.' },
- { q: 'Grandma\'s got white hair.', a: 'الجدة عندها شعر أبيض.' },
- { q: 'Tim\'s got green eyes.', a: 'تيم عنده عيون خضراء.' }
- ],
- rules: [
- { en: 'I\'ve got for yourself. He\'s got and She\'s got for other people.', ar: 'I\'ve got لنفسك، وHe\'s got وShe\'s got للآخرين.' },
- { en: 'Long, short, curly, straight, brown, black, white come before hair.', ar: 'الصفات تأتي قبل كلمة hair.' }
- ]
- },
- { id: 'hello', type: 'phrases', src: 'book',
- title: { en: 'Hello. How are you?', ar: 'أهلاً. كيف حالك؟' },
- lead: { en: 'Four questions you will use every day. Tap each one and say it back.', ar: 'أربعة أسئلة ستستخدمها كل يوم. اضغط على كل واحد وقلها بعده.' },
- items: [
- { en: 'Hello. How are you?', ar: 'أهلاً. كيف حالك؟' },
- { en: 'I\'m fine, thank you.', ar: 'أنا بخير، شكراً.' },
- { en: 'What\'s your name?', ar: 'ما اسمك؟' },
- { en: 'My name\'s Kim.', ar: 'اسمي كيم.' },
- { en: 'How old are you?', ar: 'كم عمرك؟' },
- { en: 'I\'m nine.', ar: 'عمري تسع سنوات.' }
- ]
- },
- { id: 'friend', type: 'phrases', src: 'book',
- title: { en: 'This is my friend', ar: 'هذا صديقي' },
- lead: { en: 'Introduce a friend to somebody new. His for a boy, Her for a girl.', ar: 'قدّم صديقك لشخص جديد. His للولد وHer للبنت.' },
- items: [
- { en: 'This is my friend.', ar: 'هذا صديقي.' },
- { en: 'His name\'s James.', ar: 'اسمه جيمس.' },
- { en: 'Her name\'s Ann.', ar: 'اسمها آن.' },
- { en: 'He\'s nine.', ar: 'عمره تسع سنوات.' },
- { en: 'She\'s ten.', ar: 'عمرها عشر سنوات.' }
- ]
- },
- { id: 'days', type: 'phrases', src: 'book',
- title: { en: 'The days of the week', ar: 'أيام الأسبوع' },
- lead: { en: 'Seven days, in order. Say them with me, then say them alone.', ar: 'سبعة أيام بالترتيب. قلها معي، ثم قلها وحدك.' },
- items: [
- { en: 'Monday', ar: 'الاثنين' }, { en: 'Tuesday', ar: 'الثلاثاء' }, { en: 'Wednesday', ar: 'الأربعاء' },
- { en: 'Thursday', ar: 'الخميس' }, { en: 'Friday', ar: 'الجمعة' }, { en: 'Saturday', ar: 'السبت' },
- { en: 'Sunday', ar: 'الأحد' }
- ]
- },
- { id: 'toys', type: 'phrases', src: 'book',
- title: { en: 'My toys', ar: 'ألعابي' },
- lead: { en: 'Seven toys. Point at each picture and say the word.', ar: 'سبع ألعاب. أشر إلى كل صورة وقل الكلمة.' },
- items: [
- { en: 'ball', img: 'fu4s2-vocab-ball.png', ar: 'كرة' },
- { en: 'car', img: 'fu4s2-vocab-car.png', ar: 'سيارة' },
- { en: 'train', img: 'fu4s2-vocab-train.png', ar: 'قطار' },
- { en: 'doll', img: 'fu4s2-vocab-doll.png', ar: 'دمية' },
- { en: 'teddy', img: 'fu4s2-vocab-teddy.png', ar: 'دبدوب' },
- { en: 'puzzle', img: 'fu4s2-vocab-puzzle.png', ar: 'بازل' },
- { en: 'bike', img: 'fu4s2-vocab-bike.png', ar: 'دراجة' }
- ]
- },
- { id: 'colours', type: 'phrases', src: 'book',
- title: { en: 'The colours', ar: 'الألوان' },
- lead: { en: 'Six colours. Then count: how many things are there?', ar: 'ستة ألوان. ثم عُدّ: كم شيئاً هناك؟' },
- items: [
- { en: 'red', img: 'fu4s2-vocab-red.png', ar: 'أحمر' },
- { en: 'yellow', img: 'fu4s2-vocab-yellow.png', ar: 'أصفر' },
- { en: 'pink', img: 'fu4s2-vocab-pink.png', ar: 'زهري' },
- { en: 'purple', img: 'fu4s2-vocab-purple.png', ar: 'بنفسجي' },
- { en: 'orange', img: 'fu4s2-vocab-orange.png', ar: 'برتقالي' },
- { en: 'grey', img: 'fu4s2-vocab-grey.png', ar: 'رمادي' }
- ]
+ {
+  "id": "how",
+  "type": "how",
+  "src": "deck p.5-7, Starter Lesson Two to Four",
+  "title": {
+   "en": "How this session works",
+   "ar": "كيف تعمل هذه الجلسة"
+  },
+  "facts": [
+   {
+    "k": {
+     "en": "Your level",
+     "ar": "مستواك"
+    },
+    "v": {
+     "en": "A1 for children, level 4",
+     "ar": "A1 للأطفال، المستوى 4 (FU4)"
+    }
+   },
+   {
+    "k": {
+     "en": "The deck",
+     "ar": "الديك"
+    },
+    "v": {
+     "en": "Family and Friends 2, Starter, Lesson Two, Three and Four, book pages 5, 6 and 7",
+     "ar": "Family and Friends 2، Starter، الدرس ٢ و٣ و٤، صفحات ٥ و٦ و٧"
+    }
+   },
+   {
+    "k": {
+     "en": "This session",
+     "ar": "هذه الجلسة"
+    },
+    "v": {
+     "en": "The photo story of Rosy, Tim and Billy, the family words, greetings and ages, the days song, and the toys, colours and numbers",
+     "ar": "قصة روزي وتيم وبيلي المصورة، وكلمات العائلة، والتحية والعمر، وأغنية الأيام، والألعاب والألوان والأرقام"
+    }
+   },
+   {
+    "k": {
+     "en": "To finish",
+     "ar": "لتنهي"
+    },
+    "v": {
+     "en": "Do every card in order, and say your answers out loud",
+     "ar": "أنجز كل كارت بالترتيب، وقُل إجاباتك بصوت عالٍ"
+    }
+   }
+  ]
  },
  {
- "id": "wordsgame2",
- "type": "game",
- "src": "session",
- "title": {
- "en": "Game: my toys, my colours, my days",
- "ar": "لعبة: ألعابي وألواني وأيامي"
- },
- "lead": {
- "en": "The words for toys, colours and the days of the week.",
- "ar": "كلمات الجلسة عن الألعاب والألوان وأيام الأسبوع، بتتلعب هنا."
- },
- "rules": {
- "en": "Choose the word, then check. One point for each right answer.",
- "ar": "اختار الكلمة، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
- },
- "qs": [
- {
- "q": "You can kick it and throw it. What is it?",
- "o": [
- "ball",
- "doll",
- "puzzle",
- "train"
- ],
- "a": 0,
- "why": {
- "en": "A ball is for kicking and throwing.",
- "ar": "الكورة للشوت والرمي."
- }
+  "id": "story",
+  "type": "pics",
+  "src": "deck p.5, Lesson Two exercise 1, audio 02",
+  "title": {
+   "en": "The photo story: Rosy, Tim and Billy",
+   "ar": "القصة المصورة: روزي وتيم وبيلي"
+  },
+  "lead": {
+   "en": "Rosy films her family with a video camera. Listen to the story and repeat each line, then act it with a partner.",
+   "ar": "روزي بتصور عيلتها بكاميرا. اسمع القصة وكرر كل سطر، وبعدين مثلها مع زميلك."
+  },
+  "audio": "fu4s2-story-02.mp3",
+  "figs": [
+   {
+    "img": "fu4s2-story.jpg",
+    "cap": "Hello. My name's Rosy. I've got brown hair. This is my cousin, Tim. He's got green eyes. Hello, everyone! I've got a little brother. His name's Billy. He's two. He's got curly hair. This is Billy's bedroom. He's got lots of teddy bears. Where's Billy? Is he under the bed? No, he isn't. Look! This isn't a teddy bear. It's me! Billy!"
+   }
+  ]
  },
  {
- "q": "It goes on tracks and says choo choo. What is it?",
- "o": [
- "car",
- "train",
- "bike",
- "teddy"
- ],
- "a": 1,
- "why": {
- "en": "A train goes on tracks.",
- "ar": "القطر بيمشي على قضبان."
- }
+  "id": "tf",
+  "type": "game",
+  "src": "deck p.5, Lesson Two exercise 2 and the Family True or False game",
+  "title": {
+   "en": "True or false: the story",
+   "ar": "صح أم خطأ: القصة"
+  },
+  "lead": {
+   "en": "Six sentences about the story. Say true or false, then check. These are the book's own sentences.",
+   "ar": "ست جمل عن القصة. قول صح أو خطأ، وبعدين اعمل تحقق. دي جمل الكتاب نفسه."
+  },
+  "rules": {
+   "en": "Read the sentence, choose True or False, then check. One point for each right answer.",
+   "ar": "اقرا الجملة، اختار صح أو خطأ، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
+  },
+  "qs": [
+   {
+    "q": "Rosy's got brown hair.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Rosy says she has got brown hair.",
+     "ar": "روزي بتقول عندها شعر بني."
+    }
+   },
+   {
+    "q": "Tim is Rosy's brother.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "why": {
+     "en": "Tim is her cousin, not her brother. Billy is her brother.",
+     "ar": "تيم ابن خالتها/عمها، مش أخوها. بيلي هو أخوها."
+    }
+   },
+   {
+    "q": "Tim's got brown eyes.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "why": {
+     "en": "Tim has got green eyes.",
+     "ar": "تيم عنده عيون خضراء."
+    }
+   },
+   {
+    "q": "Billy's got curly hair.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Billy is two and he has got curly hair.",
+     "ar": "بيلي عنده سنتين وشعره كيرلي."
+    }
+   },
+   {
+    "q": "Billy is four.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "why": {
+     "en": "Billy is two.",
+     "ar": "بيلي عنده سنتين."
+    }
+   },
+   {
+    "q": "Billy is under the bed.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 1,
+    "why": {
+     "en": "He is not under the bed. The teddy bear is Billy.",
+     "ar": "هو مش تحت السرير. الدبدوب هو بيلي."
+    }
+   }
+  ]
  },
  {
- "q": "You can hug it and it is soft. What is it?",
- "o": [
- "puzzle",
- "car",
- "teddy",
- "ball"
- ],
- "a": 2,
- "why": {
- "en": "A teddy is soft and you hug it.",
- "ar": "الدبدوب طري وبتعانقه."
- }
+  "id": "familyphoto",
+  "type": "pics",
+  "src": "deck p.5, Lesson Two exercise 3, audio 03",
+  "title": {
+   "en": "Listen and number: the family photo",
+   "ar": "اسمع ورقّم: صورة العائلة"
+  },
+  "lead": {
+   "en": "Nine people in one photo. Listen to the recording and number them 1 to 9, then check with the game on the next card.",
+   "ar": "تسع أشخاص في صورة واحدة. اسمع التسجيل ورقّمهم من ١ لـ٩، وبعدين اتأكد من اللعبة اللي في الكارت اللي بعده."
+  },
+  "audio": "fu4s2-number-03.mp3",
+  "figs": [
+   {
+    "img": "fu4s2-familyphoto.jpg",
+    "cap": "One. This is Rosy's mum. She's got curly hair. It's brown. Two. This is Rosy's dad. He's got short black hair. Three. This is Rosy's brother. His name's Billy. He's got short curly hair and brown eyes. Four. This is Rosy. She's Billy's sister. She's got brown hair. It's straight. Five. This is Rosy's grandma. She's got white hair. Six. This is Rosy's grandpa. He's got short white hair. Seven. This is Rosy's aunt. She's got brown hair and green eyes. Eight. This is Rosy's uncle. He's got black hair and brown eyes. Nine. And this is Rosy and Billy's cousin. His name's Tim. He's got short brown hair and green eyes."
+   }
+  ]
  },
  {
- "q": "You put the pieces together. What is it?",
- "o": [
- "doll",
- "train",
- "ball",
- "puzzle"
- ],
- "a": 3,
- "why": {
- "en": "A puzzle is the pieces you put together.",
- "ar": "البازل قطع بتجمعها."
- }
+  "id": "whonum",
+  "type": "game",
+  "src": "deck p.5, Lesson Two exercise 3, audio 03",
+  "title": {
+   "en": "Who is number one?",
+   "ar": "مين رقم واحد؟"
+  },
+  "lead": {
+   "en": "The recording numbers nine people. Answer from what you heard, in the same order.",
+   "ar": "التسجيل بيرقّم تسع أشخاص. جاوب من اللي سمعته، بنفس الترتيب."
+  },
+  "rules": {
+   "en": "Choose the person the recording describes, then check.",
+   "ar": "اختار الشخص اللي التسجيل بيوصفه، وبعدين اعمل تحقق."
+  },
+  "qs": [
+   {
+    "q": "One: curly brown hair. Who is it?",
+    "o": [
+     "Rosy's mum",
+     "Rosy's aunt",
+     "Rosy's grandma",
+     "Rosy"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Number one is Rosy's mum, with curly brown hair.",
+     "ar": "رقم واحد ماما روزي، شعرها بني كيرلي."
+    }
+   },
+   {
+    "q": "Two: short black hair. Who is it?",
+    "o": [
+     "Rosy's dad",
+     "Rosy's uncle",
+     "Rosy's grandpa",
+     "Tim"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Number two is Rosy's dad.",
+     "ar": "رقم اتنين بابا روزي."
+    }
+   },
+   {
+    "q": "Three: short curly hair and brown eyes. Who is it?",
+    "o": [
+     "Billy",
+     "Tim",
+     "Rosy's dad",
+     "Rosy's uncle"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Number three is Billy, Rosy's brother.",
+     "ar": "رقم تلاتة بيلي، أخو روزي."
+    }
+   },
+   {
+    "q": "Four: brown hair, straight. Who is it?",
+    "o": [
+     "Rosy",
+     "Rosy's mum",
+     "Rosy's aunt",
+     "Rosy's grandma"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Number four is Rosy herself.",
+     "ar": "رقم أربعة روزي نفسها."
+    }
+   },
+   {
+    "q": "Five: white hair. Who is it?",
+    "o": [
+     "Rosy's grandma",
+     "Rosy's grandpa",
+     "Rosy's mum",
+     "Rosy's aunt"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Number five is Rosy's grandma.",
+     "ar": "رقم خمسة جدتها."
+    }
+   },
+   {
+    "q": "Six: short white hair. Who is it?",
+    "o": [
+     "Rosy's grandpa",
+     "Rosy's grandma",
+     "Rosy's dad",
+     "Rosy's uncle"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Number six is Rosy's grandpa.",
+     "ar": "رقم ستة جدها."
+    }
+   },
+   {
+    "q": "Seven: brown hair and green eyes. Who is it?",
+    "o": [
+     "Rosy's aunt",
+     "Rosy's mum",
+     "Rosy",
+     "Rosy's uncle"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Number seven is Rosy's aunt.",
+     "ar": "رقم سبعة خالتها/عمتها."
+    }
+   },
+   {
+    "q": "Eight: black hair and brown eyes. Who is it?",
+    "o": [
+     "Rosy's uncle",
+     "Rosy's dad",
+     "Rosy's grandpa",
+     "Tim"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Number eight is Rosy's uncle.",
+     "ar": "رقم تمانية خالها/عمها."
+    }
+   },
+   {
+    "q": "Nine: short brown hair and green eyes. Who is it?",
+    "o": [
+     "Tim",
+     "Billy",
+     "Rosy's dad",
+     "Rosy's uncle"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Number nine is Tim, the cousin.",
+     "ar": "رقم تسعة تيم، ابن الخال/العم."
+    }
+   }
+  ]
  },
  {
- "q": "Which colour is the colour of the sun?",
- "o": [
- "yellow",
- "red",
- "purple",
- "grey"
- ],
- "a": 0,
- "why": {
- "en": "The sun is yellow.",
- "ar": "الشمس صفراء."
- }
+  "id": "point",
+  "type": "phrases",
+  "src": "deck p.5, Lesson Two exercise 4",
+  "title": {
+   "en": "Point and say: hair",
+   "ar": "أشر وقول: الشعر"
+  },
+  "lead": {
+   "en": "Seven words for hair. Point at somebody in the photo and say a full sentence with I've got, He's got or She's got.",
+   "ar": "سبع كلمات عن الشعر. أشر على حد في الصورة وقول جملة كاملة بـ I've got أو He's got أو She's got."
+  },
+  "pic": "fu4s2-point.jpg",
+  "items": [
+   {
+    "en": "long",
+    "ar": "طويل"
+   },
+   {
+    "en": "short",
+    "ar": "قصير"
+   },
+   {
+    "en": "curly",
+    "ar": "كيرلي"
+   },
+   {
+    "en": "straight",
+    "ar": "مفرود"
+   },
+   {
+    "en": "brown",
+    "ar": "بني"
+   },
+   {
+    "en": "black",
+    "ar": "أسود"
+   },
+   {
+    "en": "white",
+    "ar": "أبيض"
+   }
+  ]
  },
  {
- "q": "Which colour do you get when you mix red and blue?",
- "o": [
- "pink",
- "purple",
- "yellow",
- "grey"
- ],
- "a": 1,
- "why": {
- "en": "Red and blue make purple.",
- "ar": "أحمر وأزرق بيعملوا بنفسجي."
- }
+  "id": "rpfamily",
+  "type": "roleplay",
+  "src": "deck p.5, Role-Play: My Family Photo",
+  "title": {
+   "en": "Role-play: my family photo",
+   "ar": "لعب دور: صورة عيلتي"
+  },
+  "lead": {
+   "en": "The deck's role-play. Draw or bring a family photo, then do it in pairs.",
+   "ar": "لعب الدور بتاع الديك. ارسم أو هات صورة عيلة، وبعدين اعمله في مجموعات اتنين."
+  },
+  "rules": {
+   "en": "One of you shows the photo and describes one person at a time; the other asks Who's this?",
+   "ar": "واحد يعرض الصورة ويوصف شخص واحد كل مرة، والتاني يسأل Who's this?"
+  },
+  "roles": [
+   {
+    "role": "A",
+    "brief": "Show the photo, one person at a time.",
+    "tasks": [
+     "Ask Who's this? for each person.",
+     "Ask about the hair: Has he got long hair? Has she got curly hair?",
+     "Say thank you and ask about one more person."
+    ],
+    "phrases": [
+     "Who's this?",
+     "Has he got long hair?",
+     "Has she got curly hair?"
+    ]
+   },
+   {
+    "role": "B",
+    "brief": "Say who each person is and describe the hair.",
+    "tasks": [
+     "Say This is my mum. She's got curly hair.",
+     "Say This is my grandpa. He's got short, white hair.",
+     "Describe three people in the photo."
+    ],
+    "phrases": [
+     "This is my mum.",
+     "She's got curly hair.",
+     "He's got short, white hair."
+    ]
+   }
+  ],
+  "done": {
+   "en": "Role-play done",
+   "ar": "اللعب خلص"
+  },
+  "hint": {
+   "en": "Tick each line as you say it.",
+   "ar": "علّم على كل سطر لما تقوله."
+  }
  },
  {
- "q": "Which day comes after Monday?",
- "o": [
- "Sunday",
- "Friday",
- "Tuesday",
- "Wednesday"
- ],
- "a": 2,
- "why": {
- "en": "Monday, Tuesday.",
- "ar": "الاثنين ثم الثلاثاء."
- }
+  "id": "hello",
+  "type": "phrases",
+  "src": "deck p.6, Lesson Three exercise 1",
+  "title": {
+   "en": "Ask and answer: hello, name, age",
+   "ar": "اسأل وجاوب: التحية والاسم والعمر"
+  },
+  "lead": {
+   "en": "The book's three questions. Tap each one, then ask your partner all three.",
+   "ar": "التلات أسئلة بتاعة الكتاب. اضغط على كل واحد، وبعدين اسأل زميلك التلاتة."
+  },
+  "pic": "fu4s2-hello.jpg",
+  "items": [
+   {
+    "en": "Hello. How are you?",
+    "ar": "أهلاً. كيف حالك؟"
+   },
+   {
+    "en": "I'm fine, thank you.",
+    "ar": "أنا بخير، شكراً."
+   },
+   {
+    "en": "What's your name?",
+    "ar": "ما اسمك؟"
+   },
+   {
+    "en": "My name's Kim.",
+    "ar": "اسمي كيم."
+   },
+   {
+    "en": "How old are you?",
+    "ar": "كم عمرك؟"
+   },
+   {
+    "en": "I'm nine.",
+    "ar": "عمري تسع سنوات."
+   }
+  ]
  },
  {
- "q": "Which day comes before Sunday?",
- "o": [
- "Monday",
- "Thursday",
- "Tuesday",
- "Saturday"
- ],
- "a": 3,
- "why": {
- "en": "Saturday, Sunday.",
- "ar": "السبت ثم الأحد."
- }
+  "id": "friend",
+  "type": "phrases",
+  "src": "deck p.6, Lesson Three exercise 2",
+  "title": {
+   "en": "Introduce a friend",
+   "ar": "قدّم صديقك"
+  },
+  "lead": {
+   "en": "Look at the two pictures and finish the second one: Her name's ... She's ...",
+   "ar": "بص على الصورتين وكمّل التانية: Her name's ... She's ..."
+  },
+  "pic": "fu4s2-friend.jpg",
+  "items": [
+   {
+    "en": "This is my friend.",
+    "ar": "هذا صديقي."
+   },
+   {
+    "en": "His name's James.",
+    "ar": "اسمه جيمس."
+   },
+   {
+    "en": "He's nine.",
+    "ar": "عمره تسع سنوات."
+   },
+   {
+    "en": "Her name's Ann.",
+    "ar": "اسمها آن."
+   },
+   {
+    "en": "She's ten.",
+    "ar": "عمرها عشر سنوات."
+   }
+  ]
  },
  {
- "q": "Kim says: I'm nine. How old is she?",
- "o": [
- "ten",
- "eleven",
- "nine"
- ],
- "a": 2,
- "why": {
- "en": "I'm nine means nine years old.",
- "ar": "I'm nine معناها عمرها تسع سنين."
+  "id": "song",
+  "type": "pics",
+  "src": "deck p.6, Lesson Three exercises 3 and 4, audio 04",
+  "title": {
+   "en": "The days song: Monday, Tuesday, Wednesday, Jump!",
+   "ar": "أغنية الأيام: Monday, Tuesday, Wednesday, Jump!"
+  },
+  "lead": {
+   "en": "Listen and sing. Then sing and do: jump on Wednesday, bump down on Friday, say Hi on Sunday.",
+   "ar": "اسمع وغنّي. وبعدين غنّي واعمل: اقفز يوم الأربع، وانزل يوم الجمعة، وقول Hi يوم الحد."
+  },
+  "audio": "fu4s2-song-04.mp3",
+  "figs": [
+   {
+    "img": "fu4s2-song.jpg",
+    "cap": "Monday, Tuesday, Wednesday, Jump! Thursday, Friday, Down with a bump! Saturday, Sunday, Let's say 'Hi!' Days of the week. Let's say 'Goodbye!'"
+   }
+  ]
+ },
+ {
+  "id": "rpmeet",
+  "type": "roleplay",
+  "src": "deck p.6, Role-Play: Meet My Friend",
+  "title": {
+   "en": "Role-play: meet my friend",
+   "ar": "لعب دور: قابل صديقي"
+  },
+  "lead": {
+   "en": "The deck's role-play, in groups of three: A, B and a new friend C.",
+   "ar": "لعب الدور بتاع الديك، في مجموعات تلاتة: A و B وصديق جديد C."
+  },
+  "rules": {
+   "en": "A greets B and asks the questions, B answers and introduces C, then change roles.",
+   "ar": "A يسلّم على B ويسأل، و B يجاوب ويقدّم C، وبعدين بدّلوا الأدوار."
+  },
+  "roles": [
+   {
+    "role": "A",
+    "brief": "You meet B and a new friend.",
+    "tasks": [
+     "Say Hello. How are you?",
+     "Ask What's your name? and How old are you?",
+     "Ask about the new friend: How old is she?"
+    ],
+    "phrases": [
+     "Hello. How are you?",
+     "What's your name?",
+     "How old are you?"
+    ]
+   },
+   {
+    "role": "B",
+    "brief": "You answer and introduce the new friend.",
+    "tasks": [
+     "Answer I'm fine, thank you.",
+     "Say My name's Kim.",
+     "Introduce C: This is my friend. Her name's Ann. She's nine."
+    ],
+    "phrases": [
+     "I'm fine, thank you.",
+     "My name's Kim.",
+     "This is my friend. Her name's Ann."
+    ]
+   },
+   {
+    "role": "C",
+    "brief": "You are the new friend.",
+    "tasks": [
+     "Say Hello. Nice to meet you.",
+     "Say your name and your age.",
+     "Ask one question back."
+    ],
+    "phrases": [
+     "Hello. Nice to meet you.",
+     "My name's ...",
+     "I'm nine."
+    ]
+   }
+  ],
+  "done": {
+   "en": "Role-play done",
+   "ar": "اللعب خلص"
+  },
+  "hint": {
+   "en": "Tick each line as you say it.",
+   "ar": "علّم على كل سطر لما تقوله."
+  }
+ },
+ {
+  "id": "daysjump",
+  "type": "game",
+  "src": "deck p.6, Game: Days of the Week Jump!",
+  "title": {
+   "en": "Days of the Week Jump!",
+   "ar": "Days of the Week Jump!"
+  },
+  "lead": {
+   "en": "The deck's game. Say the days in order; on Wednesday you jump, on Friday you bump down, on Sunday you say Hi.",
+   "ar": "لعبة الديك. قول الأيام بالترتيب؛ يوم الأربع تقفز، ويوم الجمعة تنزل، ويوم الحد تقول Hi."
+  },
+  "rules": {
+   "en": "Answer the seven questions, then check.",
+   "ar": "جاوب على السبعة أسئلة، وبعدين اعمل تحقق."
+  },
+  "qs": [
+   {
+    "q": "Which day comes after Monday?",
+    "o": [
+     "Tuesday",
+     "Wednesday",
+     "Sunday",
+     "Friday"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Monday, Tuesday.",
+     "ar": "الاثنين، الثلاثاء."
+    }
+   },
+   {
+    "q": "Which day comes before Sunday?",
+    "o": [
+     "Saturday",
+     "Friday",
+     "Monday",
+     "Thursday"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Saturday, Sunday.",
+     "ar": "السبت، الحد."
+    }
+   },
+   {
+    "q": "On which day do you jump in the song?",
+    "o": [
+     "Wednesday",
+     "Monday",
+     "Saturday",
+     "Sunday"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Monday, Tuesday, Wednesday, Jump!",
+     "ar": "Monday, Tuesday, Wednesday, Jump!"
+    }
+   },
+   {
+    "q": "On which day do you bump down?",
+    "o": [
+     "Friday",
+     "Thursday",
+     "Tuesday",
+     "Sunday"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Thursday, Friday, Down with a bump!",
+     "ar": "Thursday, Friday, Down with a bump!"
+    }
+   },
+   {
+    "q": "On which day do you say Hi?",
+    "o": [
+     "Sunday",
+     "Saturday",
+     "Friday",
+     "Wednesday"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Saturday, Sunday, Let's say Hi!",
+     "ar": "Saturday, Sunday, Let's say Hi!"
+    }
+   },
+   {
+    "q": "How many days are there in the week?",
+    "o": [
+     "Seven",
+     "Five",
+     "Six",
+     "Eight"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Monday to Sunday is seven.",
+     "ar": "من الاثنين للحد سبعة."
+    }
+   },
+   {
+    "q": "Which day is missing: Monday, Tuesday, ___, Thursday?",
+    "o": [
+     "Wednesday",
+     "Friday",
+     "Sunday",
+     "Saturday"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Wednesday comes third.",
+     "ar": "الأربع هو التالت."
+    }
+   }
+  ]
+ },
+ {
+  "id": "toys",
+  "type": "phrases",
+  "src": "deck p.7, Lesson Four exercise 1",
+  "title": {
+   "en": "Look and say: my toys",
+   "ar": "بص وقول: ألعابي"
+  },
+  "lead": {
+   "en": "Seven toys in the picture. Count them: How many cars are there? There are ... cars.",
+   "ar": "سبع ألعاب في الصورة. عُدّهم: How many cars are there? There are ... cars."
+  },
+  "pic": "fu4s2-toys.jpg",
+  "items": [
+   {
+    "en": "ball",
+    "ar": "كرة"
+   },
+   {
+    "en": "car",
+    "ar": "سيارة"
+   },
+   {
+    "en": "train",
+    "ar": "قطار"
+   },
+   {
+    "en": "doll",
+    "ar": "دمية"
+   },
+   {
+    "en": "teddy",
+    "ar": "دبدوب"
+   },
+   {
+    "en": "puzzle",
+    "ar": "بازل"
+   },
+   {
+    "en": "bike",
+    "ar": "دراجة"
+   }
+  ]
+ },
+ {
+  "id": "numbers",
+  "type": "phrases",
+  "src": "deck p.7, Lesson Four exercise 3",
+  "title": {
+   "en": "Write the numbers: ten to twenty",
+   "ar": "اكتب الأرقام: من عشرة لعشرين"
+  },
+  "lead": {
+   "en": "The book's list. Say each number, then write it as a digit in your notebook.",
+   "ar": "قائمة الكتاب. قول كل رقم، وبعدين اكتبه بالأرقام في كشكولك."
+  },
+  "pic": "fu4s2-write.jpg",
+  "items": [
+   {
+    "en": "ten",
+    "ar": "عشرة"
+   },
+   {
+    "en": "eleven",
+    "ar": "حداشر"
+   },
+   {
+    "en": "twelve",
+    "ar": "اتناشر"
+   },
+   {
+    "en": "thirteen",
+    "ar": "تلتاشر"
+   },
+   {
+    "en": "fourteen",
+    "ar": "أربعتاشر"
+   },
+   {
+    "en": "fifteen",
+    "ar": "خمستاشر"
+   },
+   {
+    "en": "sixteen",
+    "ar": "ستاشر"
+   },
+   {
+    "en": "seventeen",
+    "ar": "سبعتاشر"
+   },
+   {
+    "en": "eighteen",
+    "ar": "تمنتاشر"
+   },
+   {
+    "en": "nineteen",
+    "ar": "تسعتاشر"
+   },
+   {
+    "en": "twenty",
+    "ar": "عشرين"
+   }
+  ]
+ },
+ {
+  "id": "colours",
+  "type": "phrases",
+  "src": "deck p.7, Lesson Four exercise 2",
+  "title": {
+   "en": "The colours: eleven words",
+   "ar": "الألوان: حداشر كلمة"
+  },
+  "lead": {
+   "en": "The book's colour box, all eleven. Look at the racing cars and say the colour of each number.",
+   "ar": "صندوق الألوان بتاع الكتاب، كله حداشر. بص على عربيات السباق وقول لون كل رقم."
+  },
+  "pic": "fu4s2-cars.jpg",
+  "items": [
+   {
+    "en": "red",
+    "ar": "أحمر"
+   },
+   {
+    "en": "green",
+    "ar": "أخضر"
+   },
+   {
+    "en": "blue",
+    "ar": "أزرق"
+   },
+   {
+    "en": "yellow",
+    "ar": "أصفر"
+   },
+   {
+    "en": "pink",
+    "ar": "زهري"
+   },
+   {
+    "en": "purple",
+    "ar": "بنفسجي"
+   },
+   {
+    "en": "black",
+    "ar": "أسود"
+   },
+   {
+    "en": "white",
+    "ar": "أبيض"
+   },
+   {
+    "en": "brown",
+    "ar": "بني"
+   },
+   {
+    "en": "orange",
+    "ar": "برتقالي"
+   },
+   {
+    "en": "grey",
+    "ar": "رمادي"
+   }
+  ]
+ },
+ {
+  "id": "point2",
+  "type": "pics",
+  "src": "deck p.7, Lesson Four exercise 2, audio 05",
+  "title": {
+   "en": "Listen and point: numbers and colours",
+   "ar": "اسمع وأشر: الأرقام والألوان"
+  },
+  "lead": {
+   "en": "Listen to the numbers ten to twenty, point at each car, then ask and answer: What colour is number 18? It's ...",
+   "ar": "اسمع الأرقام من عشرة لعشرين، أشر على كل عربية، وبعدين اسأل وجاوب: What colour is number 18? It's ..."
+  },
+  "audio": "fu4s2-numbers-05.mp3",
+  "figs": [
+   {
+    "img": "fu4s2-cars.jpg",
+    "cap": "ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty"
+   }
+  ]
+ },
+ {
+  "id": "rptoy",
+  "type": "roleplay",
+  "src": "deck p.7, Role-Play: Toy Shop Count",
+  "title": {
+   "en": "Role-play: the toy shop",
+   "ar": "لعب دور: محل الألعاب"
+  },
+  "lead": {
+   "en": "The deck's role-play. Put toys on the desk: one of you sells, one buys.",
+   "ar": "لعب الدور بتاع الديك. حط ألعاب على الترابيزة: واحد يبيع وواحد يشتري."
+  },
+  "rules": {
+   "en": "The customer asks how many and what colour; the shopkeeper counts and answers.",
+   "ar": "الزبون يسأل كام ولون إيه؛ البياع يعدّ ويجاوب."
+  },
+  "roles": [
+   {
+    "role": "Shopkeeper",
+    "brief": "You count the toys and answer.",
+    "tasks": [
+     "Answer How many cars are there? with There are twelve cars.",
+     "Answer What colour is number 18? with It's orange.",
+     "Ask the customer: How many teddies do you want?"
+    ],
+    "phrases": [
+     "There are twelve cars.",
+     "It's orange.",
+     "How many teddies do you want?"
+    ]
+   },
+   {
+    "role": "Customer",
+    "brief": "You ask about the toys.",
+    "tasks": [
+     "Ask How many cars are there?",
+     "Ask What colour is number 18?",
+     "Ask for three teddies."
+    ],
+    "phrases": [
+     "How many cars are there?",
+     "What colour is number 18?",
+     "Three teddies, please."
+    ]
+   }
+  ],
+  "done": {
+   "en": "Role-play done",
+   "ar": "اللعب خلص"
+  },
+  "hint": {
+   "en": "Tick each line as you say it.",
+   "ar": "علّم على كل سطر لما تقوله."
+  }
  }
- }
- ]
- }
-];
+];;
 
 /* ---------- 2. THE TWO BANKS: grammar and words ---------- */
 (function () {
