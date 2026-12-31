@@ -1110,199 +1110,171 @@ window.SHADOW = {
 
 window.READING = {
  "title": {
-  "en": "Reading: a working morning",
-  "ar": "القراءة: صباح شغل"
+  "en": "Reading: the night bus",
+  "ar": "القراءة: أتوبيس الليل"
  },
  "lead": {
-  "en": "A new passage, written for this session, about a girl who illustrates books before lunch. Every time in it takes at.",
-  "ar": "نص جديد، مكتوب للجلسة دي، عن بنت بترسم كتب قبل الغدا. كل توقيت فيه بياخد at."
+  "en": "A passage written for this session about a man who drives a bus at night, and what he does before and after work. Every time in it takes at, and every verb after he takes its -s.",
+  "ar": "نص مكتوب للجلسة دي عن راجل بيسوق أتوبيس بالليل، وبيعمل إيه قبل الشغل وبعده. كل توقيت فيه بياخد at، وكل فعل بعد he بياخد -s."
  },
  "src": {
-  "en": "Written for this session. The deck's reading on slide 17 to 21 is the Mina May page from the book, and this passage follows the same facts.",
-  "ar": "مكتوب للجلسة دي. قراءة الديك في سلايد ١٧ لـ٢١ هي صفحة Mina May من الكتاب، والنص ده ماشي على نفس المعلومات."
+  "en": "Written for this session, in a context of its own. The deck's reading is the Mina May page from the book; this is a different person, a different job and a different day, using the same language.",
+  "ar": "مكتوب للجلسة دي، في سياق خاص بيه. قراءة الديك صفحة Mina May من الكتاب؛ وده شخص تاني وشغل تاني ويوم تاني، بنفس اللغة."
  },
  "passage": [
-  "At half past eight, Mina May has breakfast. She is thirteen, and she has already illustrated three stories, so her morning is a working morning: breakfast at eight thirty, and work at nine.",
-  "Mina draws in a small room at the top of the house. She draws for two hours, and at eleven o'clock she has a singing lesson, because a long morning of drawing hurts her back and her voice still works. After lunch she draws for two hours more. At four o'clock she stops: she meets a friend, or she goes to the cinema, and she does not think about the pictures at all.",
-  "The stories are about a girl called Wendy Quill, and Mina's mother writes them. Her mother is Wendy Meddour. The three stories are in fourteen languages now, so a child in Cairo reads the same page as a child in Bristol. Mina says the drawings take longer than the words, and that is the way she likes it."
+  "Sam is a bus driver. He works at night.",
+  "He gets up at four in the afternoon and he eats his breakfast.",
+  "At six he washes the dishes and he cleans the kitchen.",
+  "He starts work at nine and he drives until five in the morning.",
+  "He doesn't stop for long. He drinks coffee at midnight and he helps the last passengers.",
+  "At six in the morning he goes home, and he sleeps until two.",
+  "On Sunday he doesn't work. He plays football with his son and he cooks dinner for the family."
  ],
- "pass": 0.7,
- "personal": {
-  "q": {
-   "en": "Now write four sentences: one chore you do and its time, one chore you never do, one person at home and what they do with he or she, and one number from the survey you remember.",
-   "ar": "اكتب أربع جمل: شغلانة بتعملها وتوقيتها، وشغلانة عمرك ما بتعملها، وشخص في البيت وبيعمل إيه بـ he أو she، ورقم واحد من الاستطلاع فاكره."
-  },
-  "model": {
-   "en": "I make my bed at seven, before school. I never wash the dishes, because my brother does them at eight. My sister cleans her room on Fridays, and she sets the table every evening. The survey says 85% of boys make their beds.",
-   "ar": "برتب سريري الساعة سبعة، قبل المدرسة. عمري ما بغسل الأطباق، لأن أخويا بيغسلهم الساعة تمانية. أختي بتنضف أوضتها يوم الجمعة، وبتجهز السفرة كل يوم بالليل. الاستطلاع بيقول ٨٥٪ من الولاد بيرتبوا سريرهم."
-  }
- },
+ "pass": 0.6,
+ "personal": false,
  "qs": [
   {
    "id": "r1",
-   "q": "How old is Mina?",
+   "q": "What is Sam's job?",
    "o": [
-    "Thirteen",
-    "Thirty",
-    "Fourteen",
-    "Eight"
+    "He is a bus driver",
+    "He is a teacher",
+    "He is a cook",
+    "He is a footballer"
    ],
    "a": 0,
    "why": {
-    "en": "She is thirteen.",
-    "ar": "عندها تلتاشر سنة."
+    "en": "The passage says Sam is a bus driver.",
+    "ar": "The passage says Sam is a bus driver."
    }
   },
   {
    "id": "r2",
-   "q": "What time does she start work?",
+   "q": "What time does he get up?",
    "o": [
-    "At nine",
-    "At eight thirty",
-    "At eleven",
-    "At four"
+    "At four in the afternoon",
+    "At six in the morning",
+    "At nine at night",
+    "At two in the afternoon"
    ],
    "a": 0,
    "why": {
-    "en": "Breakfast at eight thirty, and work at nine.",
-    "ar": "الفطار ٨:٣٠، والشغل ٩."
+    "en": "He gets up at four in the afternoon.",
+    "ar": "He gets up at four in the afternoon."
    }
   },
   {
    "id": "r3",
-   "q": "What does she do at eleven o'clock?",
+   "q": "What does he do at six?",
    "o": [
-    "She has a singing lesson",
-    "She draws",
-    "She meets a friend",
-    "She has breakfast"
+    "He washes the dishes and cleans the kitchen",
+    "He drives the bus",
+    "He plays football",
+    "He sleeps"
    ],
    "a": 0,
    "why": {
-    "en": "At eleven she has a singing lesson.",
-    "ar": "الساعة ١١ عندها درس غنا."
+    "en": "At six he washes the dishes and cleans the kitchen.",
+    "ar": "At six he washes the dishes and cleans the kitchen."
    }
   },
   {
    "id": "r4",
-   "q": "Who writes the stories?",
+   "q": "When does he start work?",
    "o": [
-    "Her mother",
-    "Mina",
-    "Wendy Quill",
-    "Her sister"
+    "At nine",
+    "At five",
+    "At four",
+    "At midnight"
    ],
    "a": 0,
    "why": {
-    "en": "Her mother writes them; Mina draws.",
-    "ar": "أمها بتكتبهم؛ مينا بترسم."
+    "en": "He starts work at nine.",
+    "ar": "He starts work at nine."
    }
   },
   {
    "id": "r5",
-   "q": "What does she do at four o'clock?",
+   "q": "What does he drink at midnight?",
    "o": [
-    "She meets a friend or goes to the cinema",
-    "She draws for two hours more",
-    "She has a singing lesson",
-    "She has breakfast"
+    "Coffee",
+    "Water",
+    "Milk",
+    "Tea"
    ],
    "a": 0,
    "why": {
-    "en": "At four she stops and meets a friend, or goes to the cinema.",
-    "ar": "الساعة ٤ بتوقف وتقابل صاحبتها، أو تروح السينما."
+    "en": "He drinks coffee at midnight.",
+    "ar": "He drinks coffee at midnight."
    }
   },
   {
    "id": "r6",
-   "q": "How many languages are the three stories in?",
+   "q": "Does he work on Sunday?",
    "o": [
-    "Fourteen",
-    "Three",
-    "Four",
-    "Forty"
+    "No, he doesn't",
+    "Yes, he does",
+    "Yes, in the morning only",
+    "The passage does not say"
    ],
    "a": 0,
    "why": {
-    "en": "Fourteen languages; three is the number of stories.",
-    "ar": "أربعتاشر لغة؛ وتلاتة هو عدد القصص."
+    "en": "On Sunday he doesn't work.",
+    "ar": "On Sunday he doesn't work."
    }
   }
- ],
- "audio": "eb4s7-reading-85.mp3",
- "audioLabel": {
-  "en": "The deck's reading page, track 85",
-  "ar": "صفحة القراءة بتاع الديك، تراك ٨٥"
- }
+ ]
 };
 
 window.WRITING = {
  "title": {
-  "en": "Writing: the chores in your house",
-  "ar": "الكتابة: شغل البيت عندكم"
+  "en": "Writing: somebody else's week",
+  "ar": "الكتابة: أسبوع حد تاني"
  },
  "lead": {
-  "en": "The deck's homework: six to eight sentences about the chores in your house, with how often, and one sentence about somebody else with he or she.",
-  "ar": "واجب الديك: ست لتمان جمل عن شغل البيت عندكم، بالتكرار، وجملة عن حد تاني بـ he أو she."
+  "en": "Write six to eight sentences about the week of somebody else - a neighbour, a grandparent, a cousin, or a person you invent. Use he or she with the verb in its -s form, and give times with in and at.",
+  "ar": "اكتب ست لتمان جمل عن أسبوع حد تاني: جار، جد، ابن خال، أو شخص من تأليفك. استخدم he أو she والفعل بـ -s، وحدد الأوقات بـ in وat."
  },
  "min": 40,
  "max": 80,
  "must": [
-  "three chores",
-  "how often each one happens",
-  "one chore you don't do",
-  "one sentence about somebody else with he or she and the -s"
+  "three things the person does",
+  "when each one happens, with in or at",
+  "one thing the person doesn't do",
+  "every verb after he or she with its -s"
  ],
  "rubric": [
   "Six to eight sentences.",
-  "Three chores, each with a frequency: every day, on Mondays, at the weekend.",
-  "One thing you don't do.",
-  "One sentence with he or she, and the verb with -s."
+  "Three routines, each with a time: at seven, in the morning, on Saturday.",
+  "One thing he or she doesn't do.",
+  "He or she with the -s form: gets, washes, goes, doesn't."
  ],
- "model": "I make my bed every morning at seven, and I take out the rubbish on Mondays and Thursdays. I wash the dishes after dinner, at about eight o'clock, and I help with the cooking at the weekend. I don't clean my room very often, because my sister cleans it. My sister makes her bed at six thirty, and she sets the table every evening.",
+ "model": "My neighbour is a nurse. She gets up at five in the morning. She doesn't eat at home, so she has breakfast at the hospital. In the afternoon she sleeps. On Friday she plays tennis with her sister, and at night she reads.",
  "checklist": [
-  "Did you write six to eight sentences?",
-  "Does every chore have a frequency?",
-  "Is there one thing you don't do?",
-  "Is there one he or she sentence with -s on the verb?"
+  "Six to eight sentences",
+  "He or she with the -s form",
+  "Times with in and at",
+  "One negative sentence"
  ]
 };
 
 window.SPEAKING = {
  "title": {
-  "en": "Speaking: chores, and the survey",
-  "ar": "التحدث: شغل البيت، والاستطلاع"
+  "en": "Speaking: a week, and a person you know",
+  "ar": "التحدث: أسبوع، وشخص تعرفه"
  },
  "lead": {
-  "en": "One minute for each question. The last two are the deck's survey role-play and its class survey.",
-  "ar": "دقيقة لكل سؤال. آخر اتنين لعب الدور بتاع الاستطلاع، والاستطلاع الصفي."
+  "en": "One minute for each question. Talk about your own week and about somebody else's, with he or she and the -s form.",
+  "ar": "دقيقة لكل سؤال. اتكلم عن أسبوعك وعن أسبوع حد تاني، بـ he أو she والفعل بـ -s."
  },
  "need": 60,
  "prompts": [
-  "What chores do you do at home?",
-  "How often do you make your bed?",
-  "Who washes the dishes in your house?",
-  "Do you help with the cooking? What do you make?",
-  "What time do you do your chores?",
-  "Which chore do you hate, and why?",
-  "Role-play: your partner is a reporter doing a chores survey. Answer five questions with numbers, then ask them five.",
-  "Class survey: ask three people what they do, and tell the class what each one does, with he or she and the -s."
- ],
- "audios": [
-  {
-   "file": "eb4s7-speak-83.mp3",
-   "label": {
-    "en": "The deck's speaking recording, track 83",
-    "ar": "تسجيل التحدث بتاع الديك، تراك ٨٣"
-   }
-  },
-  {
-   "file": "eb4s7-speak-84.mp3",
-   "label": {
-    "en": "The deck's in, at and on recording, track 84",
-    "ar": "تسجيل in و at و on بتاع الديك، تراك ٨٤"
-   }
-  }
+  "What do you do in the morning before school or work?",
+  "What time do you have lunch, and who makes it?",
+  "What do you do at the weekend?",
+  "Tell me about somebody you know: what does he or she do every day?",
+  "What does that person never do, and why?",
+  "Describe a day in your week, from morning to night, with times."
  ]
 };
 
