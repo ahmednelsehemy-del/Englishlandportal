@@ -130,343 +130,902 @@ window.STAGE_KIND = {
 };
 window.STUDY = [
  {
-  "id": "warm",
-  "type": "class",
-  "src": "session",
+  "id": "how",
+  "type": "how",
+  "src": "deck 14 slides, Unit 2 Global Talent, book pp.23-25",
   "title": {
-   "en": "Warm-up: a star you like",
-   "ar": "التحضير: نجم بتحبه"
+   "en": "How this session works",
+   "ar": "كيف تعمل الجلسة"
   },
-  "lead": {
-   "en": "In pairs, name one singer, one actor and one soccer player you like. Say the name only in English; the class will guess the country.",
-   "ar": "في أزواج، سمّي مغني وممثل ولاعب كورة بتحبهم. قول الاسم بالإنجليزي بس، والفصل يخمّن البلد."
-  },
-  "ask": [
-   "Who is your favourite singer?",
-   "Who is your favourite actor?",
-   "Who is your favourite soccer player?"
-  ],
-  "tell": [
-   "Tell the class one name and one country.",
-   "Which star is from the U.K.?"
-  ]
- },
- {
-  "id": "opener",
-  "type": "pics",
-  "src": "unit opener, book p. 23",
-  "title": {
-   "en": "The unit opener: he is from the U.K.",
-   "ar": "افتتاحية الوحدة: هو من بريطانيا"
-  },
-  "lead": {
-   "en": "His name is Ed Sheeran. He sings. Look at the picture: which country is he from? The answer is the U.K., so he is British. In this unit you talk about nationalities, and about the stars you like.",
-   "ar": "اسمه إد شيران. هو بيغني. بص على الصورة: هو من أنهي بلد؟ الإجابة بريطانيا، فهو British. في الوحدة دي بتتكلم عن الجنسيات وعن النجوم اللي بتحبهم."
-  },
-  "ask": [
-   "Which country is Ed Sheeran from?",
-   "Is he American?"
-  ],
-  "tell": [
-   "He is from the U.K. He is British.",
-   "She is from the U.S. She is American."
-  ]
- },
- {
-  "id": "words",
-  "type": "phrases",
-  "src": "book p. 24, exercises 2 and 3",
-  "title": {
-   "en": "The twelve nationalities",
-   "ar": "الجنسيات الاتناشر"
-  },
-  "lead": {
-   "en": "The twelve nationalities of the unit, each with its country. A nationality always starts with a capital letter.",
-   "ar": "جنسيات الوحدة الاتناشر، كل واحدة مع بلدها. الجنسية بتبدأ بحرف كبير."
-  },
-  "items": [
+  "facts": [
    {
-    "en": "American — the U.S.",
-    "ar": "أمريكي — أمريكا",
-    "ex": "Taylor Swift is American."
+    "k": {
+     "en": "Level",
+     "ar": "المستوى"
+    },
+    "v": {
+     "en": "A2, English Basics 3",
+     "ar": "A2، إنجليزي أساسيات ٣"
+    }
    },
    {
-    "en": "Australian — Australia",
-    "ar": "أسترالي — أستراليا",
-    "ex": "Hugh Jackman is Australian."
+    "k": {
+     "en": "Deck",
+     "ar": "الديك"
+    },
+    "v": {
+     "en": "Metro, Unit 2 Global Talent, book pp.23-25: five vocabulary exercises, two listening exercises, the role-play, the flag race and the homework",
+     "ar": "Metro، وحدة ٢ Global Talent، ص٢٣-٢٥: خمس تمارين مفردات، تمرينين استماع، لعب دور، لعبة الأعلام، والواجب"
+    }
    },
    {
-    "en": "Brazilian — Brazil",
-    "ar": "برازيلي — البرازيل",
-    "ex": "Marquinhos is Brazilian."
-   },
-   {
-    "en": "British — the U.K.",
-    "ar": "بريطاني — بريطانيا",
-    "ex": "Adele is British."
-   },
-   {
-    "en": "Chinese — China",
-    "ar": "صيني — الصين",
-    "ex": "Lang Lang is Chinese."
-   },
-   {
-    "en": "Colombian — Colombia",
-    "ar": "كولومبي — كولومبيا",
-    "ex": "James Rodríguez is Colombian."
-   },
-   {
-    "en": "Indian — India",
-    "ar": "هندي — الهند",
-    "ex": "A person from India is Indian."
-   },
-   {
-    "en": "Jamaican — Jamaica",
-    "ar": "جامايكي — جامايكا",
-    "ex": "Usain Bolt is Jamaican."
-   },
-   {
-    "en": "Japanese — Japan",
-    "ar": "ياباني — اليابان",
-    "ex": "A person from Japan is Japanese."
-   },
-   {
-    "en": "Mexican — Mexico",
-    "ar": "مكسيكي — المكسيك",
-    "ex": "A person from Mexico is Mexican."
-   },
-   {
-    "en": "South African — South Africa",
-    "ar": "جنوب أفريقي — جنوب أفريقيا",
-    "ex": "A person from South Africa is South African."
-   },
-   {
-    "en": "Spanish — Spain",
-    "ar": "إسباني — إسبانيا",
-    "ex": "A person from Spain is Spanish."
+    "k": {
+     "en": "To finish",
+     "ar": "لتنهي"
+    },
+    "v": {
+     "en": "Do every card in the deck's order and say the answers aloud.",
+     "ar": "أنجز كل كارت بترتيب الديك وقول الإجابات بصوت عالٍ."
+    }
    }
   ]
  },
  {
-  "id": "jobs",
-  "type": "phrases",
-  "src": "book pp. 24-25",
-  "title": {
-   "en": "The four jobs of the unit",
-   "ar": "المهن الأربع في الوحدة"
-  },
-  "lead": {
-   "en": "Four words for what a star does, with a sentence for each.",
-   "ar": "أربع كلمات بتقول النجم بيعمل إيه، ومعاها جملة لكل واحدة."
-  },
-  "items": [
-   {
-    "en": "a singer",
-    "ar": "مغني",
-    "ex": "Adele is a singer."
-   },
-   {
-    "en": "an actor",
-    "ar": "ممثل",
-    "ex": "Daniel Radcliffe is an actor."
-   },
-   {
-    "en": "a soccer player",
-    "ar": "لاعب كورة",
-    "ex": "Marquinhos is a soccer player."
-   },
-   {
-    "en": "a musician",
-    "ar": "عازف موسيقى",
-    "ex": "Lang Lang is a musician."
-   }
-  ]
- },
- {
- "id": "grammar",
- "type": "grammar",
- "src": "session grammar, from the unit's be lesson",
- "title": {
-  "en": "Grammar: is and are, and the questions with be",
-  "ar": "القواعد: is و are والأسئلة بفعل be"
- },
- "lead": {
-  "en": "One person takes is, two or more take are. To ask, put is or are first: Is she British? To ask about the country, start with Where: Where is she from? To say no, use isn't or aren't.",
-  "ar": "شخص واحد بياخد is، واتنين أو أكتر بياخدوا are. للسؤال، قدّم is أو are: Is she British? ولو بتسأل عن البلد، ابدأ بـ Where: Where is she from? وللنفي استخدم isn't أو aren't."
- },
- "rows": [
-  {
-   "q": "Adele is British.",
-   "a": {
-    "en": "One person takes is.",
-    "ar": "شخص واحد بياخد is."
-   }
-  },
-  {
-   "q": "Adele and Ed Sheeran are British.",
-   "a": {
-    "en": "Two people take are.",
-    "ar": "شخصين بياخدوا are."
-   }
-  },
-  {
-   "q": "Is she American? — No, she isn't.",
-   "a": {
-    "en": "The question puts is first; the short answer repeats it.",
-    "ar": "السؤال بيقدّم is، والإجابة القصيرة بتعيدها."
-   }
-  },
-  {
-   "q": "Where is she from? — She is from London.",
-   "a": {
-    "en": "Where asks about the country or the city.",
-    "ar": "Where بتسأل عن البلد أو المدينة."
-   }
-  },
-  {
-   "q": "They are not Mexican. — They aren't Mexican.",
-   "a": {
-    "en": "Two people take aren't.",
-    "ar": "اتنين بياخدوا aren't."
-   }
-  }
- ],
- "rules": [
-  {
-   "en": "One person takes is: Adele is British.",
-   "ar": "شخص واحد بياخد is: Adele is British."
-  },
-  {
-   "en": "Two or more take are: Adele and Ed are British.",
-   "ar": "اتنين أو أكتر بياخدوا are: Adele and Ed are British."
-  },
-  {
-   "en": "A question puts is or are first: Is she American?",
-   "ar": "السؤال بيقدّم is أو are: Is she American?"
-  },
-  {
-   "en": "A negative adds not: she isn't, they aren't.",
-   "ar": "النفي بيضيف not: she isn't و they aren't."
-  },
-  {
-   "en": "Where asks about the country or the city: Where is she from?",
-   "ar": "Where بتسأل عن البلد أو المدينة: Where is she from?"
-  }
- ]
-},
- {
-  "id": "stars",
-  "type": "phrases",
-  "src": "book p. 25, exercise 4",
-  "title": {
-   "en": "Six stars and their nationalities",
-   "ar": "ست نجوم وجنسياتهم"
-  },
-  "lead": {
-   "en": "The six people of exercise 4, with the job and the nationality the book gives.",
-   "ar": "الست أشخاص بتوع التمرين 4، مع المهنة والجنسية اللي الكتاب بيقولهم."
-  },
-  "items": [
-   {
-    "en": "Taylor Swift — American singer",
-    "ar": "تايلور سويفت — مغنية أمريكية",
-    "ex": "Taylor Swift is an American singer."
-   },
-   {
-    "en": "Marquinhos — Brazilian soccer player",
-    "ar": "ماركينيوس — لاعب برازيلي",
-    "ex": "Marquinhos is a Brazilian soccer player."
-   },
-   {
-    "en": "Daniel Radcliffe — British actor",
-    "ar": "دانييل رادكليف — ممثل بريطاني",
-    "ex": "Daniel Radcliffe is a British actor."
-   },
-   {
-    "en": "Lang Lang — Chinese musician",
-    "ar": "لانج لانج — عازف صيني",
-    "ex": "Lang Lang is a Chinese musician."
-   },
-   {
-    "en": "James Rodríguez — Colombian soccer player",
-    "ar": "خاميس رودريجيز — لاعب كولومبي",
-    "ex": "James Rodríguez is a Colombian soccer player."
-   },
-   {
-    "en": "Hugh Jackman — Australian actor",
-    "ar": "هيو جاكمان — ممثل أسترالي",
-    "ex": "Hugh Jackman is an Australian actor."
-   }
-  ]
- },
- {
-  "id": "flags",
+  "id": "v1",
   "type": "game",
-  "src": "book p. 24, the guitar of flags",
+  "src": "deck p.24 Vocabulary 1 — Adele, track 28",
   "title": {
-   "en": "Game: the flag race",
-   "ar": "لعبة: سباق الأعلام"
+   "en": "Read the factfile: Adele",
+   "ar": "اقرا البطاقة: أديل"
   },
   "lead": {
-   "en": "Twelve flags, twelve nationalities. Say the nationality of the flag the teacher shows. Round two: the teacher says a country and you say the nationality and a star from that country.",
-   "ar": "اتناشر علم واتناشر جنسية. قول جنسية العلم اللي المدرس بيوريه. الجولة التانية: المدرس يقول بلد وانت تقول الجنسية ونجم من البلد دي."
+   "en": "Read the factfile and choose the correct answer. The deck prints track 28 here and carries no file for it, so read the factfile aloud and check yourself against the answer.",
+   "ar": "اقرا البطاقة واختار الإجابة الصح. الديك بيطبع تراك ٢٨ هنا ومفيهوش ملف، فاقرا البطاقة بصوت عالٍ وصحح لنفسك."
   },
   "rules": {
-   "en": "English only. One point for each correct nationality, one more for the star.",
-   "ar": "إنجليزي بس. نقطة لكل جنسية صح، ونقطة كمان للنجم."
+   "en": "Choose the correct answer.",
+   "ar": "اختار الإجابة الصح."
   },
   "qs": [
    {
-    "q": "A — Spanish",
-    "a": "Spain",
+    "q": "Adele is a popular singer. She's British. She's from London, in ___.",
+    "o": [
+     "the U.K.",
+     "the U.S.",
+     "the U.A.E.",
+     "Australia"
+    ],
+    "a": 0,
     "why": {
-     "en": "A person from Spain is Spanish.",
-     "ar": "اللي من إسبانيا Spanish."
+     "en": "London is in the U.K.",
+     "ar": "لندن في المملكة المتحدة."
+    },
+    "img": "eb3s1-v1.png"
+   },
+   {
+    "q": "What is Adele's nationality?",
+    "o": [
+     "British",
+     "American",
+     "Australian",
+     "Irish"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The factfile says \"She's British.\"",
+     "ar": "البطاقة بتقول إنها بريطانية."
     }
    },
    {
-    "q": "B — Japanese",
-    "a": "Japan",
+    "q": "Adele is from ___.",
+    "o": [
+     "London",
+     "New York",
+     "Sydney",
+     "Dublin"
+    ],
+    "a": 0,
     "why": {
-     "en": "A person from Japan is Japanese.",
-     "ar": "اللي من اليابان Japanese."
-    }
-   },
-   {
-    "q": "D — British",
-    "a": "the U.K.",
-    "why": {
-     "en": "A person from the U.K. is British.",
-     "ar": "اللي من بريطانيا British."
-    }
-   },
-   {
-    "q": "J — Brazilian",
-    "a": "Brazil",
-    "why": {
-     "en": "A person from Brazil is Brazilian.",
-     "ar": "اللي من البرازيل Brazilian."
-    }
-   },
-   {
-    "q": "H — Chinese",
-    "a": "China",
-    "why": {
-     "en": "A person from China is Chinese.",
-     "ar": "اللي من الصين Chinese."
-    }
-   },
-   {
-    "q": "K — American",
-    "a": "the U.S.",
-    "why": {
-     "en": "A person from the U.S. is American.",
-     "ar": "اللي من أمريكا American."
+     "en": "The factfile says she's from London.",
+     "ar": "البطاقة بتقول إنها من لندن."
     }
    }
   ]
+ },
+ {
+  "id": "v2",
+  "type": "game",
+  "src": "deck p.24 Vocabulary 2 — match the nationalities with the flags",
+  "title": {
+   "en": "Match the nationalities with the flags",
+   "ar": "وصّل الجنسيات بالأعلام"
+  },
+  "lead": {
+   "en": "Twelve nationalities, twelve flags on the guitar case: A Spain, B Japan, C South Africa, D the U.K., E Mexico, F Australia, G Colombia, H China, I India, J Brazil, K the U.S., L Jamaica.",
+   "ar": "اتناشر جنسية واتناشر علم على شنطة الجيتار: A إسبانيا، B اليابان، C جنوب أفريقيا، D المملكة المتحدة، E المكسيك، F أستراليا، G كولومبيا، H الصين، I الهند، J البرازيل، K أمريكا، L جامايكا."
+  },
+  "rules": {
+   "en": "Choose the flag letter for each nationality.",
+   "ar": "اختار حرف العلم لكل جنسية."
+  },
+  "qs": [
+   {
+    "q": "Spanish",
+    "o": [
+     "A",
+     "D",
+     "E",
+     "K"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A is the flag of Spain: Spanish.",
+     "ar": "A علم إسبانيا: Spanish."
+    },
+    "img": "eb3s1-v2b.png"
+   },
+   {
+    "q": "Japanese",
+    "o": [
+     "B",
+     "H",
+     "I",
+     "C"
+    ],
+    "a": 0,
+    "why": {
+     "en": "B is Japan: Japanese.",
+     "ar": "B اليابان: Japanese."
+    }
+   },
+   {
+    "q": "South African",
+    "o": [
+     "C",
+     "L",
+     "J",
+     "F"
+    ],
+    "a": 0,
+    "why": {
+     "en": "C is South Africa: South African.",
+     "ar": "C جنوب أفريقيا: South African."
+    }
+   },
+   {
+    "q": "British",
+    "o": [
+     "D",
+     "K",
+     "F",
+     "B"
+    ],
+    "a": 0,
+    "why": {
+     "en": "D is the U.K.: British.",
+     "ar": "D المملكة المتحدة: British."
+    }
+   },
+   {
+    "q": "Mexican",
+    "o": [
+     "E",
+     "A",
+     "G",
+     "K"
+    ],
+    "a": 0,
+    "why": {
+     "en": "E is Mexico: Mexican.",
+     "ar": "E المكسيك: Mexican."
+    }
+   },
+   {
+    "q": "Australian",
+    "o": [
+     "F",
+     "D",
+     "C",
+     "B"
+    ],
+    "a": 0,
+    "why": {
+     "en": "F is Australia: Australian.",
+     "ar": "F أستراليا: Australian."
+    }
+   },
+   {
+    "q": "Colombian",
+    "o": [
+     "G",
+     "E",
+     "J",
+     "K"
+    ],
+    "a": 0,
+    "why": {
+     "en": "G is Colombia: Colombian.",
+     "ar": "G كولومبيا: Colombian."
+    }
+   },
+   {
+    "q": "Chinese",
+    "o": [
+     "H",
+     "B",
+     "I",
+     "C"
+    ],
+    "a": 0,
+    "why": {
+     "en": "H is China: Chinese.",
+     "ar": "H الصين: Chinese."
+    }
+   },
+   {
+    "q": "Indian",
+    "o": [
+     "I",
+     "H",
+     "J",
+     "L"
+    ],
+    "a": 0,
+    "why": {
+     "en": "I is India: Indian.",
+     "ar": "I الهند: Indian."
+    }
+   },
+   {
+    "q": "Brazilian",
+    "o": [
+     "J",
+     "G",
+     "I",
+     "L"
+    ],
+    "a": 0,
+    "why": {
+     "en": "J is Brazil: Brazilian.",
+     "ar": "J البرازيل: Brazilian."
+    }
+   },
+   {
+    "q": "American",
+    "o": [
+     "K",
+     "D",
+     "F",
+     "A"
+    ],
+    "a": 0,
+    "why": {
+     "en": "K is the U.S.: American.",
+     "ar": "K أمريكا: American."
+    }
+   },
+   {
+    "q": "Jamaican",
+    "o": [
+     "L",
+     "C",
+     "J",
+     "I"
+    ],
+    "a": 0,
+    "why": {
+     "en": "L is Jamaica: Jamaican.",
+     "ar": "L جامايكا: Jamaican."
+    }
+   }
+  ]
+ },
+ {
+  "id": "v3",
+  "type": "game",
+  "src": "deck p.24 Vocabulary 3 — write the countries and nationalities, track 29",
+  "title": {
+   "en": "Write the countries and nationalities",
+   "ar": "اكتب البلاد والجنسيات"
+  },
+  "lead": {
+   "en": "The book prints track 29 here and the deck carries no file for it, so say each pair aloud as you write it. The book's example is the United States (the U.S.) — American.",
+   "ar": "الكتاب بيطبع تراك ٢٩ هنا والديك مفيهوش ملف، فقول كل جوز بصوت عالٍ وانت بتكتب. مثال الكتاب: the United States (the U.S.) — American."
+  },
+  "rules": {
+   "en": "Choose the country for each nationality.",
+   "ar": "اختار البلد لكل جنسية."
+  },
+  "qs": [
+   {
+    "q": "American",
+    "o": [
+     "the United States",
+     "the U.K.",
+     "Australia",
+     "Mexico"
+    ],
+    "a": 0,
+    "why": {
+     "en": "American comes from the United States.",
+     "ar": "American من الولايات المتحدة."
+    }
+   },
+   {
+    "q": "British",
+    "o": [
+     "the U.K.",
+     "the U.S.",
+     "Brazil",
+     "India"
+    ],
+    "a": 0,
+    "why": {
+     "en": "British comes from the U.K.",
+     "ar": "British من المملكة المتحدة."
+    }
+   },
+   {
+    "q": "Brazilian",
+    "o": [
+     "Brazil",
+     "Jamaica",
+     "China",
+     "Colombia"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Brazilian comes from Brazil.",
+     "ar": "Brazilian من البرازيل."
+    }
+   },
+   {
+    "q": "Chinese",
+    "o": [
+     "China",
+     "Japan",
+     "India",
+     "Mexico"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Chinese comes from China.",
+     "ar": "Chinese من الصين."
+    }
+   },
+   {
+    "q": "Jamaican",
+    "o": [
+     "Jamaica",
+     "South Africa",
+     "Australia",
+     "Colombia"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Jamaican comes from Jamaica.",
+     "ar": "Jamaican من جامايكا."
+    }
+   },
+   {
+    "q": "Mexican",
+    "o": [
+     "Mexico",
+     "Spain",
+     "India",
+     "China"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Mexican comes from Mexico.",
+     "ar": "Mexican من المكسيك."
+    }
+   }
+  ]
+ },
+ {
+  "id": "v4",
+  "type": "game",
+  "src": "deck p.25 Vocabulary 4 — complete the nationalities and match the people",
+  "title": {
+   "en": "Complete the nationalities and match the people",
+   "ar": "كمّل الجنسيات ووصّل الأشخاص"
+  },
+  "lead": {
+   "en": "Six people, six pictures A to F. Complete each nationality, then match the person with the picture.",
+   "ar": "ست أشخاص وست صور من A لـ F. كمّل كل جنسية، وبعدين وصّل الشخص بالصورة."
+  },
+  "rules": {
+   "en": "Choose the nationality and the picture letter.",
+   "ar": "اختار الجنسية وحرف الصورة."
+  },
+  "qs": [
+   {
+    "q": "Taylor Swift is an ___ singer. (picture C)",
+    "o": [
+     "American",
+     "Australian",
+     "British",
+     "Brazilian"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Taylor Swift is American, picture C.",
+     "ar": "تايلور سويفت أمريكية، صورة C."
+    },
+    "img": "eb3s1-v4b.png"
+   },
+   {
+    "q": "Marquinhos is a ___ soccer player. (picture E)",
+    "o": [
+     "Brazilian",
+     "Colombian",
+     "Mexican",
+     "Jamaican"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Marquinhos is Brazilian, picture E.",
+     "ar": "ماركينهوس برازيلي، صورة E."
+    }
+   },
+   {
+    "q": "Daniel Radcliffe is a ___ actor. (picture F)",
+    "o": [
+     "British",
+     "American",
+     "Australian",
+     "Indian"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Daniel Radcliffe is British, picture F.",
+     "ar": "دانيال رادكليف بريطاني، صورة F."
+    }
+   },
+   {
+    "q": "Lang Lang is a ___ musician. (picture D)",
+    "o": [
+     "Chinese",
+     "Japanese",
+     "Indian",
+     "South African"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Lang Lang is Chinese, picture D.",
+     "ar": "لانج لانج صيني، صورة D."
+    }
+   },
+   {
+    "q": "James Rodríguez is a ___ soccer player. (picture A)",
+    "o": [
+     "Colombian",
+     "Brazilian",
+     "Spanish",
+     "Mexican"
+    ],
+    "a": 0,
+    "why": {
+     "en": "James Rodríguez is Colombian, picture A.",
+     "ar": "خاميس رودريجيز كولومبي، صورة A."
+    }
+   },
+   {
+    "q": "Hugh Jackman is an ___ actor. (picture B)",
+    "o": [
+     "Australian",
+     "American",
+     "British",
+     "South African"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Hugh Jackman is Australian, picture B.",
+     "ar": "هيو جاكمان أسترالي، صورة B."
+    }
+   }
+  ]
+ },
+ {
+  "id": "v5",
+  "type": "phrases",
+  "src": "deck p.25 Vocabulary 5 — your turn",
+  "title": {
+   "en": "Your turn: describe your favourite stars",
+   "ar": "دورك: اوصف نجومك المفضلين"
+  },
+  "lead": {
+   "en": "Say the model sentences, then say your own about three stars.",
+   "ar": "قول الجمل النموذجية، وبعدين قول جمل من عندك عن تلات نجوم."
+  },
+  "items": [
+   {
+    "en": "My favorite singer is Katy Perry. She's American.",
+    "ar": "مطربتي المفضلة كاتي بيري. هي أمريكية."
+   },
+   {
+    "en": "My favorite singer is Ariana Grande. She's American.",
+    "ar": "مطربتي المفضلة أريانا جراندي. هي أمريكية."
+   },
+   {
+    "en": "My favorite actor is Daniel Radcliffe. He's British.",
+    "ar": "ممثلي المفضل دانيال رادكليف. هو بريطاني."
+   },
+   {
+    "en": "My favorite soccer player is James Rodríguez. He's Colombian.",
+    "ar": "لاعبي المفضل خاميس رودريجيز. هو كولومبي."
+   }
+  ],
+  "pic": "eb3s1-v5.png"
+ },
+ {
+  "id": "l1",
+  "type": "game",
+  "src": "deck p.25 Listening 1 — where is she from? track 30",
+  "title": {
+   "en": "Listen 1: where is she from?",
+   "ar": "استماع ١: هي منين؟"
+  },
+  "lead": {
+   "en": "Listen and complete the gaps with American or British.",
+   "ar": "اسمع وكمّل الفراغات بـ American أو British."
+  },
+  "rules": {
+   "en": "Choose the nationality you hear.",
+   "ar": "اختار الجنسية اللي تسمعها."
+  },
+  "qs": [
+   {
+    "q": "Demi Lovato is ___.",
+    "o": [
+     "American",
+     "British",
+     "Australian",
+     "Canadian"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The recording gives Demi Lovato's nationality as American.",
+     "ar": "التسجيل بيقول إن ديمي لوفاتو أمريكية."
+    },
+    "img": "eb3s1-l1a.png"
+   },
+   {
+    "q": "Emma Watson is ___.",
+    "o": [
+     "British",
+     "American",
+     "Irish",
+     "Australian"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The recording gives Emma Watson's nationality as British.",
+     "ar": "التسجيل بيقول إن إيما واتسون بريطانية."
+    }
+   }
+  ],
+  "audio": "eb3s1-aud1.mp3"
+ },
+ {
+  "id": "l2",
+  "type": "game",
+  "src": "deck p.25 Listening 2 — listen again and choose, track 30",
+  "title": {
+   "en": "Listen again and choose the correct words",
+   "ar": "اسمع تاني واختار الكلمات الصح"
+  },
+  "lead": {
+   "en": "Six sentences. Listen again and choose the correct word in each one.",
+   "ar": "ست جمل. اسمع تاني واختار الكلمة الصح في كل جملة."
+  },
+  "rules": {
+   "en": "Choose the correct word.",
+   "ar": "اختار الكلمة الصح."
+  },
+  "qs": [
+   {
+    "q": "Demi Lovato is ___ .",
+    "o": [
+     "on TV",
+     "in a movie",
+     "on the radio",
+     "at school"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The book circles \"on TV\" as the answer.",
+     "ar": "الكتاب محدد on TV كإجابة."
+    },
+    "img": "eb3s1-l2.png"
+   },
+   {
+    "q": "___ is Demi Lovato's friend.",
+    "o": [
+     "Taylor Swift",
+     "Kristen Stewart",
+     "Emma Watson",
+     "Jennifer Lawrence"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The recording names Taylor Swift as her friend.",
+     "ar": "التسجيل بيقول إن تايلور سويفت صاحبتها."
+    }
+   },
+   {
+    "q": "Demi Lovato is from ___ .",
+    "o": [
+     "Los Angeles",
+     "Oxford",
+     "London",
+     "New York"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The recording gives Los Angeles.",
+     "ar": "التسجيل بيقول لوس أنجلوس."
+    }
+   },
+   {
+    "q": "___ is in X-Men.",
+    "o": [
+     "Jennifer Lawrence",
+     "Emma Watson",
+     "Taylor Swift",
+     "Demi Lovato"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The recording says \"Jennifer Lawrence is in X-Men.\"",
+     "ar": "التسجيل بيقول إن جنيفر لورانس في X-Men."
+    }
+   },
+   {
+    "q": "The movie ___ X-Men.",
+    "o": [
+     "isn't",
+     "is",
+     "was",
+     "is not X-Men"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The recording says \"the movie isn't X-Men\".",
+     "ar": "التسجيل بيقول إن الفيلم مش X-Men."
+    }
+   },
+   {
+    "q": "Emma Watson is ___ .",
+    "o": [
+     "an actor",
+     "a singer",
+     "a musician",
+     "a soccer player"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Emma Watson is an actor.",
+     "ar": "إيما واتسون ممثلة."
+    }
+   }
+  ],
+  "audio": "eb3s1-aud1.mp3"
+ },
+ {
+  "id": "rp1",
+  "type": "roleplay",
+  "src": "deck p.25 Role-Play — Meet a Star",
+  "title": {
+   "en": "Role-play: meet a star",
+   "ar": "لعب دور: قابل نجمة"
+  },
+  "lead": {
+   "en": "Choose a famous person from the lesson, then ask and answer about your star.",
+   "ar": "اختار شخص مشهور من الدرس، وبعدين اسأل وجاوب عن نجمك."
+  },
+  "rules": {
+   "en": "A asks, B answers, then swap. Use the deck's useful language.",
+   "ar": "A يسأل وB يجاوب، وبعدين اتبدلوا. استخدم لغة الدرس."
+  },
+  "roles": [
+   {
+    "role": "A",
+    "brief": "You ask about the star.",
+    "tasks": [
+     "Ask Who is your favorite singer?",
+     "Ask Where is she from?",
+     "Ask Is she American?"
+    ],
+    "phrases": [
+     "Who is your favorite singer?",
+     "Where is she from?",
+     "Is she American?"
+    ]
+   },
+   {
+    "role": "B",
+    "brief": "You answer about the star.",
+    "tasks": [
+     "Say My favorite singer is Adele. She is British.",
+     "Say She is from London, in the U.K.",
+     "Say No, she isn't. She is British."
+    ],
+    "phrases": [
+     "My favorite singer is Adele. She is British.",
+     "She is from London, in the U.K.",
+     "No, she isn't. She is British."
+    ]
+   }
+  ],
+  "done": {
+   "en": "Role-play done",
+   "ar": "خلص اللعب"
+  },
+  "hint": {
+   "en": "Tick each line as you say it.",
+   "ar": "علّم على كل سطر لما تقوله."
+  }
+ },
+ {
+  "id": "g1",
+  "type": "game",
+  "src": "deck p.25 Game — Flag Race",
+  "title": {
+   "en": "Game: flag race",
+   "ar": "لعبة: سباق الأعلام"
+  },
+  "lead": {
+   "en": "The teacher shows a flag; the first pupil to say the nationality wins a point. Round two: the teacher says a country and you say the nationality and a famous person.",
+   "ar": "المدرس يوري علم؛ أول واحد يقول الجنسية ياخد نقطة. الدور التاني: المدرس يقول بلد وانت تقول الجنسية وشخص مشهور."
+  },
+  "rules": {
+   "en": "Choose the nationality for each flag letter.",
+   "ar": "اختار الجنسية لكل حرف علم."
+  },
+  "qs": [
+   {
+    "q": "The teacher shows flag K.",
+    "o": [
+     "American",
+     "British",
+     "Australian",
+     "Mexican"
+    ],
+    "a": 0,
+    "why": {
+     "en": "K is the U.S.: American.",
+     "ar": "K أمريكا: American."
+    }
+   },
+   {
+    "q": "The teacher shows flag L.",
+    "o": [
+     "Jamaican",
+     "South African",
+     "Brazilian",
+     "Indian"
+    ],
+    "a": 0,
+    "why": {
+     "en": "L is Jamaica: Jamaican.",
+     "ar": "L جامايكا: Jamaican."
+    }
+   },
+   {
+    "q": "The teacher says: China!",
+    "o": [
+     "Chinese! Lang Lang!",
+     "Japanese! Lang Lang!",
+     "Chinese! Hugh Jackman!",
+     "Indian! Lang Lang!"
+    ],
+    "a": 0,
+    "why": {
+     "en": "China gives Chinese, and Lang Lang is the pianist named in the deck.",
+     "ar": "الصين تعطي Chinese، ولانج لانج هو العازف المذكور في الديك."
+    }
+   },
+   {
+    "q": "The teacher says: Colombia!",
+    "o": [
+     "Colombian! James Rodríguez!",
+     "Brazilian! Neymar!",
+     "Colombian! Hugh Jackman!",
+     "Mexican! James Rodríguez!"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Colombia gives Colombian, and James Rodríguez is the footballer named in the deck.",
+     "ar": "كولومبيا تعطي Colombian، وخاميس رودريجيز اللاعب المذكور في الديك."
+    }
+   }
+  ]
+ },
+ {
+  "id": "cq",
+  "type": "phrases",
+  "src": "deck p.25 Conversation Questions",
+  "title": {
+   "en": "Conversation questions: nationalities",
+   "ar": "أسئلة المحادثة: الجنسيات"
+  },
+  "lead": {
+   "en": "Eight questions. Answer each one aloud, then ask your partner.",
+   "ar": "تمانية أسئلة. جاوب كل واحد بصوت عالٍ، وبعدين اسأل زميلك."
+  },
+  "items": [
+   {
+    "en": "Who is your favorite singer?",
+    "ar": "مين مطربك المفضل؟"
+   },
+   {
+    "en": "Is she British?",
+    "ar": "هي بريطانية؟"
+   },
+   {
+    "en": "Where is she from?",
+    "ar": "هي منين؟"
+   },
+   {
+    "en": "Who is your favorite actor?",
+    "ar": "مين ممثلك المفضل؟"
+   },
+   {
+    "en": "Is he American?",
+    "ar": "هو أمريكي؟"
+   },
+   {
+    "en": "Who is your favorite soccer player?",
+    "ar": "مين لاعبك المفضل؟"
+   },
+   {
+    "en": "Is Taylor Swift American?",
+    "ar": "تايلور سويفت أمريكية؟"
+   },
+   {
+    "en": "Where are you from?",
+    "ar": "انت منين؟"
+   }
+  ]
+ },
+ {
+  "id": "hw",
+  "type": "phrases",
+  "src": "deck p.25 Homework — writing task",
+  "title": {
+   "en": "Homework: my favourite famous person",
+   "ar": "الواجب: شخصي المفضل المشهور"
+  },
+  "lead": {
+   "en": "Write four or five sentences about your favourite famous person: name, job, nationality, where he or she is from.",
+   "ar": "اكتب أربع أو خمس جمل عن شخصك المشهور المفضل: الاسم، الوظيفة، الجنسية، وهو/هي منين."
+  },
+  "items": [
+   {
+    "en": "My favorite singer is Adele.",
+    "ar": "مطربتي المفضلة أديل."
+   },
+   {
+    "en": "She is a singer.",
+    "ar": "هي مطربة."
+   },
+   {
+    "en": "She is British.",
+    "ar": "هي بريطانية."
+   },
+   {
+    "en": "She is from London, in the U.K.",
+    "ar": "هي من لندن، في المملكة المتحدة."
+   },
+   {
+    "en": "She is very popular.",
+    "ar": "هي مشهورة جداً."
+   }
+  ]
  }
-];
+];;
 window.PRACTICE = {
  "pass": 0.7,
  "draw": 15,
