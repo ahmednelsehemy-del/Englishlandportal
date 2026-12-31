@@ -1906,251 +1906,212 @@ window.LISTEN = {
  ]
 };
 window.READING = {
- "pass": 0.7,
+ "pass": 0.6,
  "title": {
-  "en": "Reading: three stars, three countries",
-  "ar": "القراءة: تلات نجوم وتلات بلاد"
+  "en": "Reading: new students in class 3B",
+  "ar": "القراءة: طلبة جداد في فصل ٣ب"
  },
  "text": [
-  "Three stars, three countries. Adele is a singer. She is British, and she is from London, in the U.K. Her songs are slow and strong.",
-  "Marquinhos is a soccer player. He is Brazilian, and he is from São Paulo, in Brazil. He plays for his country.",
-  "Lang Lang is a musician. He is Chinese, and he is from Shenyang, in China. He plays the piano for thousands of people."
+  "There are four new students in class 3B this year.",
+  "Marco is from Italy. He is Italian, and he is from Rome. He plays football after school.",
+  "Aiko is from Japan. She is Japanese, and she is from Osaka. She draws very well.",
+  "Nadia is from Egypt. She is Egyptian, and she is from Alexandria. She speaks three languages.",
+  "Tom is from Australia. He is Australian, and he is from Sydney. He is a very good swimmer.",
+  "The class is making a map on the wall. Every student writes a name and a country on it."
  ],
+ "note": {
+  "en": "Five questions about the passage. Every answer is in it.",
+  "ar": "خمس أسئلة عن النص. كل إجابة موجودة فيه."
+ },
  "qs": [
   {
    "id": "r1",
-   "q": "Where is Adele from?",
+   "q": "Where is Marco from?",
    "o": [
-    "London, in the U.K.",
-    "São Paulo, in Brazil",
-    "Shenyang, in China"
+    "Italy",
+    "Japan",
+    "Egypt",
+    "Australia"
    ],
    "a": 0,
    "why": {
-    "en": "The text says: she is from London, in the U.K.",
-    "ar": "النص بيقول: she is from London, in the U.K."
+    "en": "The passage says Marco is from Italy.",
+    "ar": "The passage says Marco is from Italy."
    }
   },
   {
    "id": "r2",
-   "q": "What is Marquinhos's nationality?",
+   "q": "What is Aiko's nationality?",
    "o": [
-    "Brazilian",
-    "British",
-    "Chinese"
+    "Japanese",
+    "Chinese",
+    "Italian",
+    "Egyptian"
    ],
    "a": 0,
    "why": {
-    "en": "The text says he is Brazilian.",
-    "ar": "النص بيقول إنه Brazilian."
+    "en": "She is from Japan, so she is Japanese.",
+    "ar": "She is from Japan, so she is Japanese."
    }
   },
   {
    "id": "r3",
-   "q": "What does Lang Lang do?",
+   "q": "Who speaks three languages?",
    "o": [
-    "He plays the piano.",
-    "He plays soccer.",
-    "He sings."
+    "Nadia",
+    "Marco",
+    "Aiko",
+    "Tom"
    ],
    "a": 0,
    "why": {
-    "en": "The text says he is a musician and plays the piano.",
-    "ar": "النص بيقول إنه musician وبيلعب بيانو."
+    "en": "The passage says Nadia speaks three languages.",
+    "ar": "The passage says Nadia speaks three languages."
    }
   },
   {
    "id": "r4",
-   "q": "Which two stars are from the same country?",
+   "q": "What is Tom very good at?",
    "o": [
-    "No two of them are.",
-    "Adele and Lang Lang.",
-    "Marquinhos and Adele."
+    "Swimming",
+    "Football",
+    "Drawing",
+    "Singing"
    ],
    "a": 0,
    "why": {
-    "en": "One is British, one is Brazilian, one is Chinese.",
-    "ar": "واحدة بريطانية وواحد برازيلي وواحد صيني."
+    "en": "The passage says he is a very good swimmer.",
+    "ar": "The passage says he is a very good swimmer."
    }
   },
   {
    "id": "r5",
-   "q": "The word strong describes ...",
+   "q": "What is the class making?",
    "o": [
-    "Adele's songs",
-    "Marquinhos's country",
-    "Lang Lang's piano"
+    "A map on the wall",
+    "A song",
+    "A football team",
+    "A test"
    ],
    "a": 0,
    "why": {
-    "en": "The text says her songs are slow and strong.",
-    "ar": "النص بيقول إن أغانيها slow and strong."
+    "en": "The class is making a map on the wall.",
+    "ar": "The class is making a map on the wall."
    }
   }
- ],
- "personal": {
-  "q": {
-   "en": "Now you: which star do you like, and what is her or his nationality?",
-   "ar": "دورك: بتحب أنهي نجم، وجنسيته إيه؟"
-  },
-  "help": [
-   {
-    "en": "My favourite singer is ...",
-    "ar": "مغنيي المفضل هو ..."
-   },
-   {
-    "en": "He is American. / She is British.",
-    "ar": "هو أمريكي. / هي بريطانية."
-   },
-   {
-    "en": "He is from ... / She is from ...",
-    "ar": "هو من ... / هي من ..."
-   }
-  ]
- }
+ ]
 };
 window.WRITING = {
  "sentences": 5,
  "minWords": 40,
  "needPhrases": 2,
  "prompt": {
-  "en": "Write four or five sentences about your favourite famous person, for your teacher. Start with \"My favourite singer is ...\" or \"My favourite actor is ...\".",
-  "ar": "اكتب أربع أو خمس جمل عن النجم اللي بتحبه، لمدرسك. ابدأ بـ My favourite singer is ... أو My favourite actor is ..."
+  "en": "Write four or five sentences about a person you know - a classmate, a friend or someone in your family. Say the name, the job or the school year, the nationality, and where the person is from.",
+  "ar": "اكتب أربع أو خمس جمل عن شخص تعرفه: زميل، صاحب، أو حد في عيلتك. قول الاسم، والوظيفة أو السنة الدراسية، والجنسية، وهو/هي منين."
  },
  "help": [
   {
-   "en": "Say the job: singer, actor, soccer player, musician.",
-   "ar": "قول المهنة: singer أو actor أو soccer player أو musician."
+   "en": "Say who the person is: my classmate, my cousin, my neighbour.",
+   "ar": "قول مين الشخص: زميلك، ابن خالتك، جارك."
   },
   {
-   "en": "Say the nationality: American, British, Brazilian, Chinese, Colombian, Australian.",
-   "ar": "قول الجنسية: American أو British أو Brazilian أو Chinese أو Colombian أو Australian."
+   "en": "Say the nationality: Italian, Japanese, Egyptian, Australian, British.",
+   "ar": "قول الجنسية: Italian أو Japanese أو Egyptian أو Australian أو British."
   },
   {
-   "en": "Say where the person is from: He is from ... / She is from ...",
-   "ar": "قول الشخص منين: He is from ... / She is from ..."
+   "en": "Say where the person is from: from Rome, from Osaka, from Alexandria.",
+   "ar": "قول هو/هي منين: from Rome أو from Osaka أو from Alexandria."
+  },
+  {
+   "en": "Use he or she, and is: He is Italian. She is from Japan.",
+   "ar": "استخدم he أو she مع is: He is Italian. She is from Japan."
   }
  ],
  "starters": [
-  "My favourite singer is ...",
-  "My favourite actor is ...",
-  "My favourite soccer player is ..."
+  "My classmate is ...",
+  "He is ... / She is ...",
+  "He is from ... / She is from ...",
+  "He is a very good ..."
  ],
  "phrases": [
-  "He is from",
-  "She is from",
-  "He is a",
-  "She is a",
-  "is American",
-  "is British"
+  "is from",
+  "he is",
+  "she is"
  ],
- "model": "My favourite singer is Adele. She is British. She is from London, in the U.K. She is a popular singer. Her songs are slow and strong."
+ "model": "My classmate is Marco. He is from Italy, so he is Italian. He is a very good football player. He is from Rome, and he speaks English and Italian."
 };
 window.SPEAKING = {
  "minSeconds": 20,
  "fastSeconds": 12,
  "tips": [
   {
-   "en": "Answer with a full sentence: My favourite singer is Adele.",
-   "ar": "جاوب بجملة كاملة: My favourite singer is Adele."
+   "en": "Answer with a full sentence: My classmate is Marco. He is Italian.",
+   "ar": "جاوب بجملة كاملة: My classmate is Marco. He is Italian."
   },
   {
    "en": "Use is for one person and are for two or more.",
    "ar": "استخدم is لشخص واحد و are لاتنين أو أكتر."
   },
   {
-   "en": "Say the nationality with a capital letter: British, American.",
-   "ar": "الجنسية بحرف كبير: British و American."
+   "en": "Say the nationality with a capital letter: Italian, Egyptian.",
+   "ar": "الجنسية بحرف كبير: Italian و Egyptian."
   }
  ],
  "qs": [
   {
    "id": "s1",
-   "q": "Who is your favourite singer?",
-   "qAr": "مين مغنيك المفضل؟",
+   "q": "Who is a new student in your class, or who is a person you know from another country?",
+   "qAr": "مين الطالب الجديد في فصلك، أو مين شخص تعرفه من بلد تانية؟",
    "use": [
-    "My favourite singer is ...",
-    "He is ... / She is ..."
+    "My classmate is ...",
+    "I know a person from ..."
    ],
-   "model": "My favourite singer is Adele. She is British.",
-   "modelAr": "مغنيتي المفضلة أديل. هي بريطانية."
+   "model": "My classmate is Aiko. She is Japanese.",
+   "modelAr": "زميلي في الفصل أيكو. هي يابانية."
   },
   {
    "id": "s2",
-   "q": "Is she British?",
-   "qAr": "هي بريطانية؟",
+   "q": "Where is that person from?",
+   "qAr": "الشخص ده منين؟",
    "use": [
-    "Yes, she is.",
-    "No, she isn't."
+    "He is from ...",
+    "She is from ..."
    ],
-   "model": "Yes, she is. She is from London.",
-   "modelAr": "أيوه. هي من لندن."
+   "model": "She is from Osaka, in Japan.",
+   "modelAr": "هي من أوساكا في اليابان."
   },
   {
    "id": "s3",
-   "q": "Where is she from?",
-   "qAr": "هي منين؟",
+   "q": "What is that person's nationality?",
+   "qAr": "جنسية الشخص ده إيه؟",
    "use": [
-    "She is from ...",
-    "He is from ..."
+    "He is ...",
+    "She is ..."
    ],
-   "model": "She is from London, in the U.K.",
-   "modelAr": "هي من لندن في بريطانيا."
+   "model": "She is Japanese.",
+   "modelAr": "هي يابانية."
   },
   {
    "id": "s4",
-   "q": "Who is your favourite actor?",
-   "qAr": "مين ممثلك المفضل؟",
+   "q": "What is that person good at?",
+   "qAr": "الشخص ده شاطر في إيه؟",
    "use": [
-    "My favourite actor is ...",
-    "He is ... / She is ..."
+    "He is a very good ...",
+    "She is a very good ..."
    ],
-   "model": "My favourite actor is Daniel Radcliffe. He is British.",
-   "modelAr": "ممثلي المفضل دانييل رادكليف. هو بريطاني."
+   "model": "She is a very good swimmer.",
+   "modelAr": "هي سبّاحة شاطرة."
   },
   {
    "id": "s5",
-   "q": "Is he American?",
-   "qAr": "هو أمريكي؟",
-   "use": [
-    "No, he isn't.",
-    "Yes, he is."
-   ],
-   "model": "No, he isn't. He is British.",
-   "modelAr": "لأ. هو بريطاني."
-  },
-  {
-   "id": "s6",
-   "q": "Who is your favourite soccer player?",
-   "qAr": "مين لاعبك المفضل؟",
-   "use": [
-    "My favourite soccer player is ...",
-    "He is from ..."
-   ],
-   "model": "My favourite soccer player is Marquinhos. He is from Brazil.",
-   "modelAr": "لاعبي المفضل ماركينيوس. هو من البرازيل."
-  },
-  {
-   "id": "s7",
-   "q": "Is Taylor Swift American?",
-   "qAr": "تايلور سويفت أمريكية؟",
-   "use": [
-    "Yes, she is.",
-    "She is from the U.S."
-   ],
-   "model": "Yes, she is. She is American, and she is from the U.S.",
-   "modelAr": "أيوه. هي أمريكية ومن أمريكا."
-  },
-  {
-   "id": "s8",
-   "q": "Where are you from?",
-   "qAr": "انت منين؟",
+   "q": "And you? Where are you from, and what is your nationality?",
+   "qAr": "وانت؟ منين، وجنسيتك إيه؟",
    "use": [
     "I am from ...",
-    "I am Egyptian."
+    "I am ..."
    ],
-   "model": "I am from Cairo, in Egypt. I am Egyptian.",
-   "modelAr": "أنا من القاهرة في مصر. أنا مصري."
+   "model": "I am from Alexandria, in Egypt. I am Egyptian.",
+   "modelAr": "أنا من الإسكندرية في مصر. أنا مصري."
   }
  ]
 };
