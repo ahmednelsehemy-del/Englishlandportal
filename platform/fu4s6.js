@@ -743,7 +743,117 @@ window.LISTEN = {
 };
 
 /* ---------- READING: the same conversation as the passage ---------- */
-window.READING = {"title": {"en": "Teach me, Grandpa!", "ar": "علّمني يا جدي!"}, "pass": 0.6, "text": ["Tim: I can skate. I can swim. And I can skateboard. But I can't ride a bike.", "Tim: Can you teach me, please, grandpa?", "Grandpa: Yes, of course.", "Tim: I'm scared, grandpa.", "Grandpa: Be brave. I'm here behind you.", "Tim: Grandpa, are you there?", "Grandpa: Yes, I'm here. Don't stop.", "Tim: I can't do this. I can't ride a bike.", "Tim: Are you still there?", "Grandpa: Tim! Look, you can ride a bike now.", "Tim: Wow. Thanks, grandpa."], "note": {"en": "The passage is the conversation in the deck's own recording, word for word. Every answer is in it.", "ar": "النص هو الحوار في تسجيل المنهج نفسه، كلمة بكلمة."}, "qs": [{"id": "r1", "q": "What can Tim do already?", "o": ["Skate, swim and skateboard", "Ride a bike", "Play football", "Nothing"], "a": 0, "why": {"en": "Tim says \"I can skate. I can swim. And I can skateboard.\"", "ar": "تيم يقول ذلك."}}, {"id": "r2", "q": "What can't Tim do?", "o": ["Ride a bike", "Skate", "Swim", "Skateboard"], "a": 0, "why": {"en": "Tim says \"But I can't ride a bike.\"", "ar": "تيم يقول \"I can't ride a bike.\""}}, {"id": "r3", "q": "What does Tim ask Grandpa?", "o": ["To teach him", "To go home", "To ride a horse", "To play tennis"], "a": 0, "why": {"en": "Tim says \"Can you teach me, please, grandpa?\"", "ar": "تيم يطلب أن يعلّمه."}}, {"id": "r4", "q": "How does Tim feel at first?", "o": ["Scared", "Happy", "Angry", "Tired"], "a": 0, "why": {"en": "Tim says \"I'm scared, grandpa.\"", "ar": "تيم يقول \"I'm scared.\""}}, {"id": "r5", "q": "What does Grandpa tell Tim to do?", "o": ["Be brave and not stop", "Go home", "Sit down", "Ride a horse"], "a": 0, "why": {"en": "Grandpa says \"Be brave. I'm here behind you.\" and \"Don't stop.\"", "ar": "جده يقول \"Be brave\" و\"Don't stop\"."}}, {"id": "r6", "q": "How does the story end?", "o": ["Tim can ride a bike now", "Tim can't ride a bike", "Tim goes home", "Tim rides a horse"], "a": 0, "why": {"en": "Grandpa says \"Look, you can ride a bike now.\"", "ar": "جده يقول \"you can ride a bike now\"."}}], "personal": {"en": "Now say one thing you can do and one thing you can't.", "ar": "الآن قُل شيئًا تستطيعه وشيئًا لا تستطيعه."}};
+window.READING = {
+ "title": {
+  "en": "The picnic",
+  "ar": "النزهة"
+ },
+ "pass": 0.6,
+ "text": [
+  "Mum and the children are going on a picnic.",
+  "\"Can you carry the bag, Tom?\" asks Mum. \"Yes, I can.\"",
+  "\"Can you climb that tree, Lily?\" \"No, I can't. But I can run fast.\"",
+  "\"Can your brother swim?\" \"Yes, he can. He can swim and he can ride a bike.\"",
+  "\"Can he skateboard?\" \"No, he can't. But he can try.\"",
+  "They eat under the tree. \"Can we come again?\" \"Yes, we can!\""
+ ],
+ "note": {
+  "en": "Six questions about the passage. Every answer is in it.",
+  "ar": "ست أسئلة عن النص. كل إجابة موجودة فيه."
+ },
+ "qs": [
+  {
+   "id": "r1",
+   "q": "What are Mum and the children doing?",
+   "o": [
+    "Going on a picnic",
+    "Going to school",
+    "Playing tennis",
+    "Cleaning the car"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The passage says they are going on a picnic.",
+    "ar": "The passage says they are going on a picnic."
+   }
+  },
+  {
+   "id": "r2",
+   "q": "Can Tom carry the bag?",
+   "o": [
+    "Yes, he can",
+    "No, he can't",
+    "Yes, but only the box",
+    "The passage does not say"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Tom says \"Yes, I can.\"",
+    "ar": "Tom says \"Yes, I can.\""
+   }
+  },
+  {
+   "id": "r3",
+   "q": "Can Lily climb the tree?",
+   "o": [
+    "No, she can't",
+    "Yes, she can",
+    "Yes, very well",
+    "The passage does not say"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says \"No, I can't. But I can run fast.\"",
+    "ar": "She says \"No, I can't. But I can run fast.\""
+   }
+  },
+  {
+   "id": "r4",
+   "q": "What can Lily do?",
+   "o": [
+    "Run fast",
+    "Swim",
+    "Skateboard",
+    "Ride a bike"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says she can run fast.",
+    "ar": "She says she can run fast."
+   }
+  },
+  {
+   "id": "r5",
+   "q": "Can her brother swim?",
+   "o": [
+    "Yes, he can",
+    "No, he can't",
+    "Yes, but not well",
+    "The passage does not say"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The answer is \"Yes, he can.\"",
+    "ar": "The answer is \"Yes, he can.\""
+   }
+  },
+  {
+   "id": "r6",
+   "q": "Can he skateboard?",
+   "o": [
+    "No, he can't",
+    "Yes, he can",
+    "Yes, and he can swim too",
+    "The passage does not say"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The answer is \"No, he can't. But he can try.\"",
+    "ar": "The answer is \"No, he can't. But he can try.\""
+   }
+  }
+ ]
+};
 
 /* ---------- WRITING ---------- */
 window.WRITING = {"sentences": 5, "minWords": 25, "needPhrases": 3, "prompt": {"en": "Write five sentences about what you can do and what you can't.", "ar": "اكتب خمس جمل عمّا تستطيع فعله وعمّا لا تستطيع."}, "help": [{"en": "Start with something you can do: I can ride a bike.", "ar": "ابدأ بشيء تستطيعه."}, {"en": "Then something you can't: I can't skate.", "ar": "ثم شيء لا تستطيعه."}, {"en": "Join two ideas with but: I can swim, but I can't skate.", "ar": "اربط فكرتين بـ but."}], "starters": ["I can ride a bike.", "I can't skate.", "I can play tennis, but I can't ...", "My friend can ...", "Can you ...? Yes, I can."], "phrases": ["can", "can't", "ride a bike", "ride a horse", "skate", "skateboard", "play tennis", "play football", "but", "I", "my friend"], "model": ["I can ride a bike.", "I can play football, but I can't play tennis.", "My friend can skate.", "I can't skateboard.", "Can you ride a horse? Yes, I can."]};

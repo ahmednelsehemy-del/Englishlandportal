@@ -222,7 +222,117 @@ window.LISTEN = {
 };
 
 /* ---------- READING: the toys page, questions from the recording's own words ---------- */
-window.READING = {"pic": "deck/fu4s7/s08-1.jpg", "title": {"en": "Toys for children", "ar": "ألعاب للأطفال"}, "pass": 0.6, "text": [], "picNote": {"en": "The page is above, exactly as the book prints it. Read it there.", "ar": "الصفحة أعلاه كما طبعها الكتاب."}, "note": {"en": "Six questions about the toys page. Every answer is in the recording's own words for that page.", "ar": "ستة أسئلة عن صفحة الألعاب. كل إجابة في كلمات التسجيل نفسه."}, "qs": [{"id": "r1", "q": "Who is the bike perfect for?", "o": ["Children aged seven to ten", "Babies", "Grandpas", "Teachers"], "a": 0, "why": {"en": "The recording says \"This is a perfect bike for children aged seven to ten.\"", "ar": "التسجيل يقول ذلك."}}, {"id": "r2", "q": "What colour is the scooter available in?", "o": ["Pink, green or blue", "Red, yellow or black", "Blue and yellow", "Green and orange"], "a": 0, "why": {"en": "The recording says \"It is available in pink, green or blue.\"", "ar": "التسجيل يقول \"pink, green or blue\"."}}, {"id": "r3", "q": "How many wheels does each skate have?", "o": ["Four", "Two", "Three", "One"], "a": 0, "why": {"en": "The recording says \"These skates have four wheels on each skate.\"", "ar": "التسجيل يقول \"four wheels on each skate\"."}}, {"id": "r4", "q": "Where can you ride the bike?", "o": ["On grass or sand", "Only at home", "In the classroom", "On the bus"], "a": 0, "why": {"en": "The recording says \"You can ride it on grass or sand.\"", "ar": "التسجيل يقول \"on grass or sand\"."}}, {"id": "r5", "q": "How many children can play on the swing?", "o": ["Two", "One", "Three", "Four"], "a": 0, "why": {"en": "The recording says \"Two children can play together.\"", "ar": "التسجيل يقول \"Two children can play together\"."}}, {"id": "r6", "q": "What colour are the seats of the swing?", "o": ["Blue and yellow", "Pink and green", "Red and black", "Green and orange"], "a": 0, "why": {"en": "The recording says \"The seats are blue and yellow.\"", "ar": "التسجيل يقول \"blue and yellow\"."}}], "personal": {"en": "Now say which of these toys you would like, and why.", "ar": "الآن قُل أي لعبة من هذه تحبها ولماذا."}};
+window.READING = {
+ "title": {
+  "en": "A present for Mum",
+  "ar": "هدية لماما"
+ },
+ "pass": 0.6,
+ "text": [
+  "It is Mum's birthday. The children have got a present.",
+  "\"Where's the card?\" asks Ben. \"It's next to the box,\" says Anna.",
+  "\"Where's the box?\" \"It's behind the chair, in front of the window.\"",
+  "\"What's this in English?\" asks Ben. \"It's a jug. J-u-g.\"",
+  "\"And this?\" \"A fig. F-i-g. The middle sound is i.\"",
+  "They give Mum an apple, a fig and the jug. \"Can you spell jug?\" she asks. \"J-u-g!\" they say."
+ ],
+ "note": {
+  "en": "Six questions about the passage. Every answer is in it.",
+  "ar": "ست أسئلة عن النص. كل إجابة موجودة فيه."
+ },
+ "qs": [
+  {
+   "id": "r1",
+   "q": "What have the children got?",
+   "o": [
+    "A present",
+    "A bike",
+    "A mop",
+    "A cat"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The passage says they have got a present.",
+    "ar": "The passage says they have got a present."
+   }
+  },
+  {
+   "id": "r2",
+   "q": "Where is the card?",
+   "o": [
+    "Next to the box",
+    "Behind the chair",
+    "In front of the window",
+    "On the bed"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Anna says \"It's next to the box.\"",
+    "ar": "Anna says \"It's next to the box.\""
+   }
+  },
+  {
+   "id": "r3",
+   "q": "Where is the box?",
+   "o": [
+    "Behind the chair, in front of the window",
+    "Next to the card",
+    "On the table",
+    "Between the chairs"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Anna says \"It's behind the chair, in front of the window.\"",
+    "ar": "Anna says \"It's behind the chair, in front of the window.\""
+   }
+  },
+  {
+   "id": "r4",
+   "q": "What is the jug spelled with?",
+   "o": [
+    "J-u-g",
+    "J-u-g-e",
+    "G-u-j",
+    "J-a-g"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Ben says \"J-u-g.\"",
+    "ar": "Ben says \"J-u-g.\""
+   }
+  },
+  {
+   "id": "r5",
+   "q": "What is the middle sound in fig?",
+   "o": [
+    "i",
+    "a",
+    "u",
+    "o"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Anna says \"The middle sound is i.\"",
+    "ar": "Anna says \"The middle sound is i.\""
+   }
+  },
+  {
+   "id": "r6",
+   "q": "What does Mum get?",
+   "o": [
+    "An apple, a fig and the jug",
+    "A fig and a mop",
+    "An apple and a box",
+    "A jug and a card"
+   ],
+   "a": 0,
+   "why": {
+    "en": "They give her an apple, a fig and the jug.",
+    "ar": "They give her an apple, a fig and the jug."
+   }
+  }
+ ]
+};
 
 /* ---------- WRITING ---------- */
 window.WRITING = {"sentences": 5, "minWords": 25, "needPhrases": 3, "prompt": {"en": "Write five sentences about your favourite toy.", "ar": "اكتب خمس جمل عن لعبتك المفضلة."}, "help": [{"en": "Say what it is: This is my bike.", "ar": "قُل ما هي: This is my bike."}, {"en": "Say what it has got: It has got two wheels.", "ar": "قُل ماذا بها: It has got two wheels."}, {"en": "Say what you can do: I can ride it in the park.", "ar": "قُل ماذا تستطيع: I can ride it in the park."}], "starters": ["This is my ...", "It has got ...", "It is ...", "I can ...", "I can't ..."], "phrases": ["bike", "scooter", "skates", "swing", "wheels", "big", "small", "red", "blue", "green", "park", "garden", "can", "has got"], "model": ["This is my bike.", "It has got two big wheels.", "It is red and black.", "I can ride it in the park.", "I can't ride it in the house."]};

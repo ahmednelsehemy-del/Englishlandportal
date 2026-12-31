@@ -869,7 +869,117 @@ window.LISTEN = {
 };
 
 /* ---------- READING: the deck's own conversation as the passage, questions from that text only ---------- */
-window.READING = {"title": {"en": "The babies are hungry", "ar": "الأطفال جائعون"}, "pass": 0.6, "text": ["Hello, babies! They're twins, brother and sister.", "Oh no, they're crying. Are they hot? No, they aren't.", "Are they cold? No, they aren't cold.", "Look, apples. Can the babies eat apples? Yes, what a good idea.", "Look, they're hungry. Yes, they like apples.", "They're happy now, and we're happy too."], "note": {"en": "Six questions about the conversation. Every answer is in it.", "ar": "ستة أسئلة عن الحوار. كل إجابة موجودة فيه."}, "qs": [{"id": "r1", "q": "Who are the babies?", "o": ["Twins, a brother and a sister", "Two friends", "The girl's cousins", "The boy's brothers"], "a": 0, "why": {"en": "The girl says \"They're twins, brother and sister.\"", "ar": "البنت تقول \"They're twins, brother and sister.\""}}, {"id": "r2", "q": "Are the babies hot?", "o": ["No, they aren't", "Yes, they are", "Yes, they're hot", "No, they're cold"], "a": 0, "why": {"en": "The girl asks \"Are they hot?\" and answers \"No, they aren't.\"", "ar": "البنت تسأل \"Are they hot?\" وتجيب \"No, they aren't.\""}}, {"id": "r3", "q": "What do they give the babies?", "o": ["Apples", "Milk", "Bread", "Water"], "a": 0, "why": {"en": "The boy says \"Look, apples.\"", "ar": "الولد يقول \"Look, apples.\""}}, {"id": "r4", "q": "Why are the babies crying?", "o": ["They're hungry", "They're hot", "They're cold", "They're thirsty"], "a": 0, "why": {"en": "The mum says \"Look, they're hungry.\"", "ar": "الأم تقول \"Look, they're hungry.\""}}, {"id": "r5", "q": "Do the babies like apples?", "o": ["Yes, they do", "No, they don't", "Yes, they are", "No, they aren't"], "a": 0, "why": {"en": "The mum says \"Yes, they like apples.\"", "ar": "الأم تقول \"Yes, they like apples.\""}}, {"id": "r6", "q": "How are the babies now?", "o": ["Happy", "Hungry", "Cold", "Hot"], "a": 0, "why": {"en": "The girl says \"They're happy now.\"", "ar": "البنت تقول \"They're happy now.\""}}], "personal": {"en": "Now say three things about a baby you know.", "ar": "الآن قُل ثلاثة أشياء عن طفل تعرفه."}};
+window.READING = {
+ "title": {
+  "en": "The new school",
+  "ar": "المدرسة الجديدة"
+ },
+ "pass": 0.6,
+ "text": [
+  "It is Adam's first day at the new school.",
+  "He is nervous. His sister says, \"We're here with you.\"",
+  "The teacher is happy. \"Are you cold?\" she asks. \"No, I'm not cold.\"",
+  "\"Are you hungry?\" \"Yes, I am!\"",
+  "Adam eats and plays football. He is happy now.",
+  "\"Are they your new friends?\" asks Mum. \"Yes, they are!\" says Adam."
+ ],
+ "note": {
+  "en": "Six questions about the passage. Every answer is in it.",
+  "ar": "ست أسئلة عن النص. كل إجابة موجودة فيه."
+ },
+ "qs": [
+  {
+   "id": "r1",
+   "q": "How does Adam feel at the start?",
+   "o": [
+    "Nervous",
+    "Happy",
+    "Angry",
+    "Tired"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The passage says \"He is nervous.\"",
+    "ar": "The passage says \"He is nervous.\""
+   }
+  },
+  {
+   "id": "r2",
+   "q": "Who is with Adam?",
+   "o": [
+    "His sister",
+    "His brother",
+    "His dog",
+    "Nobody"
+   ],
+   "a": 0,
+   "why": {
+    "en": "His sister says \"We're here with you.\"",
+    "ar": "His sister says \"We're here with you.\""
+   }
+  },
+  {
+   "id": "r3",
+   "q": "Is Adam cold?",
+   "o": [
+    "No, he isn't",
+    "Yes, he is",
+    "Yes, very cold",
+    "The passage does not say"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"No, I'm not cold.\"",
+    "ar": "He says \"No, I'm not cold.\""
+   }
+  },
+  {
+   "id": "r4",
+   "q": "Is Adam hungry?",
+   "o": [
+    "Yes, he is",
+    "No, he isn't",
+    "Yes, and he is cold",
+    "The passage does not say"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"Yes, I am!\"",
+    "ar": "He says \"Yes, I am!\""
+   }
+  },
+  {
+   "id": "r5",
+   "q": "What does Adam do at school?",
+   "o": [
+    "He eats and plays football",
+    "He reads and sleeps",
+    "He cries",
+    "He goes home"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The passage says he eats and plays football.",
+    "ar": "The passage says he eats and plays football."
+   }
+  },
+  {
+   "id": "r6",
+   "q": "Are the children his new friends?",
+   "o": [
+    "Yes, they are",
+    "No, they aren't",
+    "They're his cousins",
+    "The passage does not say"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Adam says \"Yes, they are!\"",
+    "ar": "Adam says \"Yes, they are!\""
+   }
+  }
+ ]
+};
 
 /* ---------- WRITING ---------- */
 window.WRITING = {"sentences": 5, "minWords": 25, "needPhrases": 2, "prompt": {"en": "Write five sentences about how you and the people at home feel today.", "ar": "اكتب خمس جمل عن إحساسك وإحساس اللي في البيت النهاردة."}, "help": [{"en": "Start with how you feel: I'm tired.", "ar": "ابدأ بإحساسك: I'm tired."}, {"en": "Then one person: My mum is happy.", "ar": "وبعدين شخص واحد: My mum is happy."}, {"en": "Finish with a negative: We aren't sad.", "ar": "واختم بالنفي: We aren't sad."}], "starters": ["Today I'm …", "My mum is …", "My brother is …", "He isn't …", "We're …"], "phrases": ["I'm", "He's", "She's", "They're", "We're", "isn't", "aren't", "happy", "hungry", "tired", "thirsty", "cold", "hot", "sad"], "model": ["Today I'm happy.", "My mum is tired.", "My brother is hungry.", "He isn't sad.", "We're happy at home."]};

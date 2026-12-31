@@ -990,7 +990,117 @@ window.LISTEN = {
 };
 
 /* ---------- READING: the poem page, shown as the deck carries it ---------- */
-window.READING = {"pic": "deck/fu4s5/s12-1.jpg", "title": {"en": "My Feelings", "ar": "أشعاري"}, "pass": 0.6, "text": [], "picNote": {"en": "The poem is on the page above, exactly as the book prints it. Read it there.", "ar": "القصيدة على الصفحة أعلاه كما طبعها الكتاب."}, "note": {"en": "Six questions about the poem. Every answer is in the poem.", "ar": "ستة أسئلة عن القصيدة. كل إجابة موجودة فيها."}, "qs": [{"id": "r1", "q": "What does she do when she is really happy?", "o": ["She smiles and laughs and plays", "She cries and tells her mum", "She says I can do it", "She goes to sleep"], "a": 0, "why": {"en": "The poem says \"When I'm really happy, I smile and laugh and play.\"", "ar": "القصيدة تقول \"I smile and laugh and play.\""}}, {"id": "r2", "q": "Who does she tell when she is really sad?", "o": ["Her mum", "Her teacher", "Her friend", "Her dad"], "a": 0, "why": {"en": "The poem says \"I cry and tell my mum.\"", "ar": "القصيدة تقول \"I cry and tell my mum.\""}}, {"id": "r3", "q": "What does she say when she is nervous?", "o": ["I can do it!", "I am sad.", "Help me!", "I am tired."], "a": 0, "why": {"en": "The poem says \"I say, I can do it!\"", "ar": "القصيدة تقول \"I say, I can do it!\""}}, {"id": "r4", "q": "Is she sometimes nervous?", "o": ["Yes, she is", "No, she isn't", "She is always nervous", "The poem does not say"], "a": 0, "why": {"en": "The poem says \"Sometimes I am nervous.\"", "ar": "القصيدة تقول \"Sometimes I am nervous.\""}}, {"id": "r5", "q": "What can come after she talks with her mum?", "o": ["Happy times", "A bad day", "A new teacher", "Her shoes"], "a": 0, "why": {"en": "The poem says \"Then happy times can come.\"", "ar": "القصيدة تقول \"Then happy times can come.\""}}, {"id": "r6", "q": "Is she ever bad?", "o": ["No, she is never bad", "Yes, sometimes", "Yes, when she is angry", "The poem does not say"], "a": 0, "why": {"en": "The poem says \"But I am never bad.\"", "ar": "القصيدة تقول \"But I am never bad.\""}}], "personal": {"en": "Now say one thing you do when you are happy.", "ar": "الآن قُل شيئًا تفعله عندما تكون سعيدًا."}};
+window.READING = {
+ "title": {
+  "en": "Grandma's shop",
+  "ar": "محل جدتي"
+ },
+ "pass": 0.6,
+ "text": [
+  "My grandma has got a small shop.",
+  "She has got three chairs, a table and a big fish in a bowl.",
+  "She has got cheese and fresh fish, and shoes next to the door.",
+  "\"Say it slowly,\" she says. \"Ch-eese. F-ish. Sh-oo-s.\"",
+  "My little brother has got a sore thumb. \"Th-umb,\" says Grandma.",
+  "She has got a big smile, and she has got the best shop in the street."
+ ],
+ "note": {
+  "en": "Six questions about the passage. Every answer is in it.",
+  "ar": "ست أسئلة عن النص. كل إجابة موجودة فيه."
+ },
+ "qs": [
+  {
+   "id": "r1",
+   "q": "What has Grandma got?",
+   "o": [
+    "A small shop",
+    "A big school",
+    "A farm",
+    "A boat"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The passage says she has got a small shop.",
+    "ar": "The passage says she has got a small shop."
+   }
+  },
+  {
+   "id": "r2",
+   "q": "How many chairs has she got?",
+   "o": [
+    "Three",
+    "Two",
+    "Five",
+    "One"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She has got three chairs.",
+    "ar": "She has got three chairs."
+   }
+  },
+  {
+   "id": "r3",
+   "q": "What is in the bowl?",
+   "o": [
+    "A big fish",
+    "Cheese",
+    "Shoes",
+    "A thumb"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She has got a big fish in a bowl.",
+    "ar": "She has got a big fish in a bowl."
+   }
+  },
+  {
+   "id": "r4",
+   "q": "Where are the shoes?",
+   "o": [
+    "Next to the door",
+    "On the table",
+    "In the bowl",
+    "Behind the chairs"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The passage says the shoes are next to the door.",
+    "ar": "The passage says the shoes are next to the door."
+   }
+  },
+  {
+   "id": "r5",
+   "q": "Who has got a sore thumb?",
+   "o": [
+    "Her little brother",
+    "Grandma",
+    "The fish",
+    "The teacher"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The passage says my little brother has got a sore thumb.",
+    "ar": "The passage says my little brother has got a sore thumb."
+   }
+  },
+  {
+   "id": "r6",
+   "q": "Which three sounds does Grandma practise?",
+   "o": [
+    "ch, sh and th",
+    "a, e and i",
+    "b, f and m",
+    "s, t and p"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says ch-eese, f-ish and th-umb: ch, sh and th.",
+    "ar": "She says ch-eese, f-ish and th-umb: ch, sh and th."
+   }
+  }
+ ]
+};
 
 /* ---------- WRITING ---------- */
 window.WRITING = {"sentences": 5, "minWords": 25, "needPhrases": 3, "prompt": {"en": "Write five sentences about how you feel and what you do.", "ar": "اكتب خمس جمل عن شعورك وما تفعله."}, "help": [{"en": "Start with how you feel: I'm happy today.", "ar": "ابدأ بشعورك: I'm happy today."}, {"en": "Then say what you do: When I'm happy, I play.", "ar": "ثم قُل ماذا تفعل."}, {"en": "Finish with a negative: I'm not sad.", "ar": "اختم بجملة منفية: I'm not sad."}], "starters": ["I'm happy today.", "When I'm happy, I ...", "Sometimes I am nervous.", "I'm not scared.", "I say, I can do it!"], "phrases": ["happy", "sad", "nervous", "brave", "tired", "angry", "scared", "laugh", "play", "cry", "my mum", "I can do it", "not", "really"], "model": ["I'm happy today.", "When I'm happy, I smile and play.", "Sometimes I am nervous, but I'm brave.", "I say, I can do it!", "I'm not sad today."]};
