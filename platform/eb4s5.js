@@ -840,25 +840,33 @@ window.PRACTICE = {
 
 window.LISTEN = {
  "title": {
-  "en": "Listening: that's an awesome idea!",
-  "ar": "الاستماع: دي فكرة تحفة!"
+  "en": "Listening: the class shop",
+  "ar": "الاستماع: محل الفصل"
  },
  "lead": {
-  "en": "The book's own recording, track 67, page 62: Anna and Lucas in a mall, and a present for a brother. Three conversations. Listen once, then answer.",
-  "ar": "تسجيل الكتاب نفسه، تراك ٦٧، صفحة ٦٢: آنا ولوكاس في مول، وهدية لأخ. تلات محادثات. اسمع مرة، وبعدين جاوب."
+  "en": "A class planning a shop for the school fair, and one assistant who says no. Fifteen turns. Listen once for the whole thing, then answer.",
+  "ar": "فصل بيخطط لمحل في معرض المدرسة، وواحد بيقول لأ. خمساشر دور. اسمع مرة كاملة، وبعدين جاوب."
  },
  "src": {
-  "en": "The deck's own recording, track 67, book page 62. Windows measured off the deck's file.",
-  "ar": "تسجيل الديك نفسه، تراك ٦٧، صفحة ٦٢. التوقيتات مقيسة من ملف الديك."
+  "en": "Recorded for this session. The script and the measured times are in platform/audio-scripts/eb4s5.txt. Book reference: Metro Student Book 2, page 62, Track 67.",
+  "ar": "متسجلة للجلسة دي. السكربت والتوقيتات المقيسة في platform/audio-scripts/eb4s5.txt. مرجع الكتاب: Metro Student Book 2، صفحة ٦٢، تراك ٦٧."
  },
  "people": {
-  "Anna": {
-   "en": "Anna",
-   "ar": "آنا"
+  "Hoda": {
+   "en": "Hoda, the teacher",
+   "ar": "هدى، المدرسة"
   },
-  "Lucas": {
-   "en": "Lucas",
-   "ar": "لوكاس"
+  "Nadia": {
+   "en": "Nadia, a pupil",
+   "ar": "نادية، تلميذة"
+  },
+  "Youssef": {
+   "en": "Youssef, a pupil",
+   "ar": "يوسف، تلميذ"
+  },
+  "Karim": {
+   "en": "Karim, a pupil",
+   "ar": "كريم، تلميذ"
   }
  },
  "points": [
@@ -869,8 +877,8 @@ window.LISTEN = {
     "ar": "قبل ما تسمع"
    },
    "body": {
-    "en": "Two friends, a mall, and not much money. Before you hear them: how can you get a present when you only have ten dollars?",
-    "ar": "صاحبين، ومول، وفلوس قليلة. قبل ما تسمع: إزاي تجيب هدية ومعاك عشر دولار بس؟"
+    "en": "The deck asks about Anna and Lucas and their idea. Here it is a class shop. Before you hear it: what does a shop need before it opens?",
+    "ar": "الديك بيسأل عن آنا ولوكاس وفكرتهم. هنا محل فصل. قبل ما تسمع: المحل محتاج إيه قبل ما يفتح؟"
    }
   },
   {
@@ -880,8 +888,8 @@ window.LISTEN = {
     "ar": "وإنت بتسمع"
    },
    "body": {
-    "en": "Listen for the prices: $50, $10, $15, $12, $2. The numbers carry the story.",
-    "ar": "ركز على الأسعار: ٥٠ و١٠ و١٥ و١٢ و٢. الأرقام هي الحكاية."
+    "en": "Listen for the numbers and for the word don't. Two things are refused in this conversation, and both are said with don't.",
+    "ar": "ركز على الأرقام وعلى كلمة don't. حاجتين مرفوضين في الكلام ده، والاتنين اتقالوا بـ don't."
    }
   },
   {
@@ -891,225 +899,321 @@ window.LISTEN = {
     "ar": "بعد ما تسمع"
    },
    "body": {
-    "en": "Say what Lucas sells, what he buys, and who gives money to whom at the end.",
-    "ar": "قول لوكاس باع إيه، واشترى إيه، ومين دفع لمين في الآخر."
+    "en": "Say one instruction you heard, and who said it.",
+    "ar": "قول أمر واحد سمعته، ومين قاله."
    }
   }
  ],
  "dlg": {
-  "audio": "eb4s5-listen-67.mp3",
+  "audio": "eb4s5-listen.mp3",
   "lines": [
    {
     "id": "l01",
-    "who": "Anna",
-    "start": 8.032,
-    "end": 27.524,
-    "en": "Hey Lucas, I like these sunglasses. But you have sunglasses, Anna. Yeah. Oh, and they're $50. I only have $10. Sell your old sunglasses. No way.",
-    "ar": "يا لوكاس، عاجبني النظارة دي. بس عندك نظارة يا آنا. أيوه. وثمنها ٥٠ دولار. معايا ١٠ دولار بس. بيع نظارتك القديمة. مستحيل."
+    "who": "Hoda",
+    "start": 0.5,
+    "end": 7.476,
+    "en": "Today we are making a class shop for the school fair. Listen first, then tell me what we need.",
+    "ar": "النهارده بنعمل محل للفصل في معرض المدرسة. اسمعوا الأول، وبعدين قولولي محتاجين إيه."
    },
    {
     "id": "l02",
-    "who": "Lucas",
-    "start": 29.376,
-    "end": 52.191,
-    "en": "Today is my brother's birthday. I don't have a present. Oh. Hey, do you like those red headphones? Yeah, they're cool. Wow, they're only $15. I have an idea. Buy the headphones for your brother. That's an awesome idea.",
-    "ar": "النهارده عيد ميلاد أخويا. معنديش هدية. آه. هاي، عاجبك السماعة الحمرا دي؟ أيوه، تحفة. واو، بـ١٥ دولار بس. عندي فكرة. اشتري السماعة لأخوك. دي فكرة تحفة."
+    "who": "Nadia",
+    "start": 7.999,
+    "end": 9.481,
+    "en": "Can I buy the notebooks?",
+    "ar": "أقدر أشتري الكشاكيل؟"
    },
    {
     "id": "l03",
-    "who": "Anna",
-    "start": 54.207,
-    "end": 81.9,
-    "en": "Now I have a present for my brother. Oh look, this green bracelet is cool. Ah, it's $12. I can give you $2. Here. Really? Thanks, Lucas. You're welcome. Now, there's a movie theater next to this mall. But I don't have... That's okay.",
-    "ar": "دلوقتي عندي هدية لأخويا. بص، الإسورة الخضرا دي حلوة. آه، بـ١٢ دولار. أقدر أديك ٢ دولار. اتفضل. بجد؟ شكرًا يا لوكاس. العفو. في سينما جنب المول ده. بس معنديش... ولا يهمك."
+    "who": "Hoda",
+    "start": 9.976,
+    "end": 14.928,
+    "en": "Yes, please buy twenty notebooks. They are two dollars each.",
+    "ar": "أيوه، اشتري عشرين كشكول لو سمحتي. الواحد بدولارين."
+   },
+   {
+    "id": "l04",
+    "who": "Youssef",
+    "start": 15.525,
+    "end": 18.754,
+    "en": "Do not buy the blue ones. The blue ones are expensive.",
+    "ar": "متشتريش الأزرق. الأزرق غالي."
+   },
+   {
+    "id": "l05",
+    "who": "Nadia",
+    "start": 19.336,
+    "end": 21.481,
+    "en": "OK. I'll buy the white ones.",
+    "ar": "ماشي. هشتري الأبيض."
+   },
+   {
+    "id": "l06",
+    "who": "Karim",
+    "start": 21.975,
+    "end": 23.356,
+    "en": "Can I have the posters?",
+    "ar": "أقدر آخد البوسترات؟"
+   },
+   {
+    "id": "l07",
+    "who": "Hoda",
+    "start": 23.856,
+    "end": 26.462,
+    "en": "Yes. Write the prices on them, please.",
+    "ar": "أيوه. اكتبي الأسعار عليها لو سمحتي."
+   },
+   {
+    "id": "l08",
+    "who": "Karim",
+    "start": 26.951,
+    "end": 28.322,
+    "en": "How much is a notebook?",
+    "ar": "الكشكول بكام؟"
+   },
+   {
+    "id": "l09",
+    "who": "Hoda",
+    "start": 28.822,
+    "end": 31.969,
+    "en": "Two dollars. And do not forget the pens.",
+    "ar": "بدولارين. ومتنسيش الأقلام."
+   },
+   {
+    "id": "l10",
+    "who": "Youssef",
+    "start": 32.458,
+    "end": 35.499,
+    "en": "I can bring pens from home. I have about forty.",
+    "ar": "أنا أجيب أقلام من البيت. عندي حوالي أربعين."
+   },
+   {
+    "id": "l11",
+    "who": "Hoda",
+    "start": 36.0,
+    "end": 38.691,
+    "en": "That's an awesome idea. Thank you.",
+    "ar": "دي فكرة عظيمة. شكراً."
+   },
+   {
+    "id": "l12",
+    "who": "Nadia",
+    "start": 39.192,
+    "end": 41.792,
+    "en": "What about drinks? Can we sell water?",
+    "ar": "والشرب؟ نقدر نبيع ميه؟"
+   },
+   {
+    "id": "l13",
+    "who": "Hoda",
+    "start": 42.292,
+    "end": 46.796,
+    "en": "Yes, but do not sell fizzy drinks. The school asked us not to.",
+    "ar": "أيوه، بس متبيعوش مشروبات غازية. المدرسة طلبت مننا كده."
+   },
+   {
+    "id": "l14",
+    "who": "Karim",
+    "start": 47.296,
+    "end": 51.16,
+    "en": "OK. Water and juice.",
+    "ar": "ماشي. ميه وعصير."
+   },
+   {
+    "id": "l15",
+    "who": "Hoda",
+    "start": 51.66,
+    "end": 56.098,
+    "en": "Good. Now open your books at page sixty-two.",
+    "ar": "تمام. افتحوا الكتاب صفحة اتنين وستين."
    }
   ]
  },
  "qs": [
   {
    "id": "q1",
-   "q": "What does Anna want to buy?",
+   "q": "What are the class making?",
    "o": [
-    "Sunglasses",
-    "Headphones",
-    "A bracelet",
-    "A game"
+    "A shop for the school fair",
+    "A poster for the exam",
+    "A cake for the teacher",
+    "A list of books"
    ],
    "a": 0,
    "why": {
-    "en": "She says she likes these sunglasses, and they are $50.",
-    "ar": "بتقول عاجبها النظارة، وثمنها ٥٠ دولار."
+    "en": "Hoda says they are making a class shop for the school fair.",
+    "ar": "هدى بتقول إنهم بيعملوا محل للفصل في معرض المدرسة."
    }
   },
   {
    "id": "q2",
-   "q": "How much money does Anna have?",
+   "q": "How many notebooks does Hoda ask for?",
    "o": [
-    "$10",
-    "$50",
-    "$15",
-    "$2"
+    "Twenty",
+    "Two",
+    "Twelve",
+    "Forty"
    ],
    "a": 0,
    "why": {
-    "en": "She says she only has $10.",
-    "ar": "بتقول معاها ١٠ دولار بس."
+    "en": "She says buy twenty notebooks.",
+    "ar": "بتقول اشتري عشرين كشكول."
    }
   },
   {
    "id": "q3",
-   "q": "What does Lucas tell her to do?",
+   "q": "Which notebooks must Nadia not buy?",
    "o": [
-    "Sell her old sunglasses",
-    "Borrow the money",
-    "Wait for her birthday",
-    "Buy the cheaper ones"
+    "The blue ones",
+    "The white ones",
+    "The big ones",
+    "The cheap ones"
    ],
    "a": 0,
    "why": {
-    "en": "He says: sell your old sunglasses.",
-    "ar": "بيقول: بيع نظارتك القديمة."
+    "en": "Youssef says: Do not buy the blue ones, because they are expensive.",
+    "ar": "يوسف بيقول: متشتريش الأزرق، لأنه غالي."
    }
   },
   {
    "id": "q4",
-   "q": "What does Anna buy for her brother?",
+   "q": "What does Hoda ask Karim to write?",
    "o": [
-    "Red headphones",
-    "Green sunglasses",
-    "A bracelet",
-    "A game"
+    "The prices on the posters",
+    "His name on the board",
+    "The questions on the page",
+    "The numbers in his book"
    ],
    "a": 0,
    "why": {
-    "en": "Lucas points at the red headphones for $15, and she buys them for her brother.",
-    "ar": "لوكاس ورّاها السماعة الحمرا بـ١٥ دولار، وهي اشترتها لأخوها."
+    "en": "She says write the prices on them, about the posters.",
+    "ar": "بتقول اكتب الأسعار عليهم، عن البوسترات."
    }
   },
   {
    "id": "q5",
-   "q": "How much is the green bracelet?",
+   "q": "How many pens can Youssef bring?",
    "o": [
-    "$12",
-    "$15",
-    "$2",
-    "$50"
+    "About forty",
+    "About fourteen",
+    "About four",
+    "About twenty"
    ],
    "a": 0,
    "why": {
-    "en": "The bracelet is $12.",
-    "ar": "الإسورة بـ١٢ دولار."
+    "en": "He says he has about forty pens at home.",
+    "ar": "بيقول عنده حوالي أربعين قلم في البيت."
    }
   },
   {
    "id": "q6",
-   "q": "Who gives $2, and to whom?",
+   "q": "What must the class not sell?",
    "o": [
-    "Lucas gives Anna $2",
-    "Anna gives Lucas $2",
-    "The shop gives Lucas $2",
-    "Anna's brother gives her $2"
+    "Fizzy drinks",
+    "Water",
+    "Juice",
+    "Notebooks"
    ],
    "a": 0,
    "why": {
-    "en": "Lucas says I can give you $2, and hands it to Anna so she can buy the bracelet.",
-    "ar": "لوكاس بيقول أقدر أديك ٢ دولار، وبيديهم لآنا عشان تشتري الإسورة."
+    "en": "Hoda says: Do not sell fizzy drinks, because the school asked them not to.",
+    "ar": "هدى بتقول: متبيعوش مشروبات غازية، لأن المدرسة طلبت كده."
    }
   }
  ]
 };
 
 window.SHADOW = {
- "audio": "eb4s5-vocab-66.mp3",
+ "audio": "eb4s5-listen.mp3",
  "minTakes": 1,
  "note": {
-  "en": "Six short lines from the deck's own track 66, the imperatives recording. Each slow clip is cut from that same recording and slowed to three quarters speed with the pitch kept, so the voice is the book narrator's.",
-  "ar": "ستة سطور قصيرة من تراك ٦٦ بتاع الديك، تسجيل الأوامر. كل تسجيل بطيء مقطوع من نفس التسجيل ومبطأ لـ٣/٤ السرعة مع الحفاظ على النبرة، فالصوت صوت راوي الكتاب."
+  "en": "Six lines from the listening, at their own timings in that file. The slow version of each line is a separate clip.",
+  "ar": "ستة سطور من الاستماع، بتوقيتاتها في الملف. النسخة البطيئة من كل سطر تسجيل لوحده."
  },
  "lines": [
   {
    "id": "s01",
-   "who": "Narrator",
-   "slow": "eb4s5-s01-slow.wav",
-   "start": 0,
-   "end": 2.4525,
+   "who": "Hoda",
    "ref": "l01",
-   "text": "That's my water.",
-   "ar": "ده ميه بتاعي.",
+   "text": "Today we are making a class shop for the school fair.",
+   "ar": "النهارده بنعمل محل للفصل في معرض المدرسة.",
    "tip": {
-    "en": "Two words run together: That's my, then water with the stress.",
-    "ar": "كلمتين مع بعض: That's my، وبعدها water عليها النبر."
-   }
+    "en": "Two nouns, then the reason: a class shop, for the school fair.",
+    "ar": "اسمين، وبعدين السبب: محل الفصل، لمعرض المدرسة."
+   },
+   "slow": "eb4s5-s01-slow2.wav",
+   "start": 0.5,
+   "end": 7.476
   },
   {
    "id": "s02",
-   "who": "Narrator",
-   "slow": "eb4s5-s02-slow.wav",
-   "start": 0,
-   "end": 3.188333,
-   "ref": "l01",
-   "text": "Don't drink it.",
-   "ar": "متشربهاش.",
+   "who": "Hoda",
+   "ref": "l03",
+   "text": "Yes, please buy twenty notebooks. They are two dollars each.",
+   "ar": "أيوه، اشتري عشرين كشكول لو سمحتي. الواحد بدولارين.",
    "tip": {
-    "en": "Don't is one beat, and drink takes the stress.",
-    "ar": "Don't نبضة واحدة، و drink عليها النبر."
-   }
+    "en": "Please before the verb, then the price at the end.",
+    "ar": "Please قبل الفعل، والسعر في الآخر."
+   },
+   "slow": "eb4s5-s02-slow.wav",
+   "start": 9.976,
+   "end": 14.928
   },
   {
    "id": "s03",
-   "who": "Narrator",
-   "slow": "eb4s5-s03-slow.wav",
-   "start": 0,
-   "end": 2.747958,
-   "ref": "l01",
-   "text": "Don't buy that game.",
-   "ar": "متشتريش اللعبة دي.",
+   "who": "Youssef",
+   "ref": "l04",
+   "text": "Do not buy the blue ones. The blue ones are expensive.",
+   "ar": "متشتريش الأزرق. الأزرق غالي.",
    "tip": {
-    "en": "Don't buy runs together, and game falls at the end.",
-    "ar": "Don't buy مع بعض، و game بتنزل في الآخر."
-   }
+    "en": "Don't plus the verb, then the reason.",
+    "ar": "Don't وبعدها الفعل، وبعدين السبب."
+   },
+   "slow": "eb4s5-s03-slow.wav",
+   "start": 15.525,
+   "end": 18.754
   },
   {
    "id": "s04",
-   "who": "Narrator",
-   "slow": "eb4s5-s04-slow.wav",
-   "start": 0,
-   "end": 4.744625,
-   "ref": "l01",
-   "text": "You can sell your old things online.",
-   "ar": "تقدر تبيع حاجتك القديمة أونلاين.",
+   "who": "Hoda",
+   "ref": "l07",
+   "text": "Write the prices on them, please.",
+   "ar": "اكتبي الأسعار عليهم لو سمحتي.",
    "tip": {
-    "en": "Sell your runs together, and the stress falls on old and online.",
-    "ar": "sell your مع بعض، والنبر على old و online."
-   }
+    "en": "The instruction first, and please at the end this time.",
+    "ar": "الأمر الأول، و please في الآخر المرة دي."
+   },
+   "slow": "eb4s5-s04-slow.wav",
+   "start": 23.856,
+   "end": 26.462
   },
   {
    "id": "s05",
-   "who": "Narrator",
-   "slow": "eb4s5-s05-slow.wav",
-   "start": 0,
-   "end": 4.32,
-   "ref": "l01",
-   "text": "Don't walk on the flowers.",
-   "ar": "متمشيش على الورد.",
+   "who": "Youssef",
+   "ref": "l10",
+   "text": "I can bring pens from home. I have about forty.",
+   "ar": "أنا أجيب أقلام من البيت. عندي حوالي أربعين.",
    "tip": {
-    "en": "Walk on runs together, and flowers carries the stress.",
-    "ar": "walk on مع بعض، و flowers عليها النبر."
-   }
+    "en": "Can for the offer, then a number with about.",
+    "ar": "can للعرض، وبعدين رقم مع about."
+   },
+   "slow": "eb4s5-s05-slow.wav",
+   "start": 32.458,
+   "end": 35.499
   },
   {
    "id": "s06",
-   "who": "Narrator",
-   "slow": "eb4s5-s06-slow.wav",
-   "start": 0,
-   "end": 5.093,
-   "ref": "l01",
-   "text": "Don't talk in the exam, please.",
-   "ar": "متتكلمش في الامتحان، لو سمحت.",
+   "who": "Hoda",
+   "ref": "l13",
+   "text": "Yes, but do not sell fizzy drinks. The school asked us not to.",
+   "ar": "أيوه، بس متبيعوش مشروبات غازية. المدرسة طلبت مننا كده.",
    "tip": {
-    "en": "A small pause after exam, then please, softer.",
-    "ar": "وقفة صغيرة بعد exam، وبعدها please بهدوء."
-   }
+    "en": "Yes, then but, then the instruction, then who asked.",
+    "ar": "أيوه، وبعدين but، وبعدين الأمر، وبعدين مين طلب."
+   },
+   "slow": "eb4s5-s06-slow.wav",
+   "start": 42.292,
+   "end": 46.796
   }
  ]
 };
@@ -1120,17 +1224,19 @@ window.READING = {
   "ar": "القراءة: تلات مراجعات قصيرة"
  },
  "lead": {
-  "en": "The deck's own reading, book page 64, and the book's own recording, track 70: three reviews with star ratings.",
-  "ar": "قراءة الديك، صفحة ٦٤، وتسجيل الكتاب نفسه، تراك ٧٠: تلات مراجعات بتقييم نجوم."
+  "en": "A new passage, written for this session. The deck's reading is three Star Choice reviews from the book; this is our own, about three things a class bought and what they thought of them.",
+  "ar": "نص جديد، مكتوب للجلسة دي. قراءة الديك تلات مراجعات من الكتاب؛ والنص ده بتاعنا، عن تلات حاجات الفصل اشتراها ورأيهم فيها."
  },
  "src": {
-  "en": "The deck's reading text and the deck's embedded recording, track 70.",
-  "ar": "نص قراءة الديك والتسجيل المضمّن فيه، تراك ٧٠."
+  "en": "Written for this session, not from the deck.",
+  "ar": "مكتوب للجلسة دي، مش من الديك."
  },
  "passage": [
-  "1. Altron Z2 16.6-inch notebook. Awesome laptop, but do not buy the old Z1. By Maddie. I have the new Z2. It is very fast. I can play all my games on it. My brother has the old Z1. It is only 18 months old, but it is really slow.",
-  "2. Big Game Part 2. Do not read this book. By James. This is the second book in the Big Game series. There are three books in all. The first book is interesting and exciting, but this book is kind of boring. It is also very long. It has 226 pages. There are movies of all the books. They are very good.",
-  "3. Planet Earth: The Final Battle. Really hard. By Zoe. I am a big fan of gaming. It is awesome and I have about 50 games. Planet Earth is fun, but it is really hard. I cannot finish level seven. The music is also terrible."
+  "Our class bought three things for the school fair, and we wrote a review of each one.",
+  "The Kettle Nine is a small kettle for the class kitchen. It boils two cups in ninety seconds, and it is cheap: eleven dollars. Two things are wrong with it. The cord is very short, so you cannot put it near the table, and the lid gets hot. Don't touch the lid! Three stars.",
+  "The Foldaway Desk is a desk you can carry. It weighs two kilos and it folds into a bag. It is wonderful for a small room. But read the small words first: it holds eight kilos, not more, so don't put your books on it all at once. Five stars, because it does exactly what it says.",
+  "The Bright Lamp is the third thing we bought. It is beautiful and the light is good, but the switch is under the base, so you have to lift the lamp to turn it on. Two of us gave up and used the light on the phone instead. One star.",
+  "Our advice is simple: buy the desk, think about the kettle, and don't buy the lamp."
  ],
  "pass": 0.7,
  "personal": {
@@ -1140,100 +1246,95 @@ window.READING = {
  "qs": [
   {
    "id": "r1",
-   "q": "Which laptop does Maddie say is fast?",
+   "q": "What is the Kettle Nine good at?",
    "o": [
-    "The new Z2",
-    "The old Z1",
-    "Both of them",
-    "Neither of them"
+    "Boiling two cups in ninety seconds",
+    "Holding eight kilos",
+    "Folding into a bag",
+    "Lighting a room"
    ],
    "a": 0,
    "why": {
-    "en": "She has the new Z2 and says it is very fast; the old Z1 is really slow.",
-    "ar": "عندها Z2 الجديد وبتقول إنه سريع جدًا؛ والقديم Z1 بطيء جدًا."
+    "en": "The passage says it boils two cups in ninety seconds.",
+    "ar": "النص بيقول بتغلي كوبايتين في تسعين ثانية."
    }
   },
   {
    "id": "r2",
-   "q": "What does James say about Big Game Part 2?",
+   "q": "Why should you not touch the kettle's lid?",
    "o": [
-    "Do not read it",
-    "It is exciting",
-    "It is short",
-    "It has no movies"
+    "It gets hot",
+    "It is broken",
+    "It is too small",
+    "It costs money"
    ],
    "a": 0,
    "why": {
-    "en": "His review begins: do not read this book, and he calls it kind of boring.",
-    "ar": "مراجعته بتبدأ: متقراش الكتاب ده، وبيقول عليه ممل شوية."
+    "en": "The review says the lid gets hot, then Don't touch the lid!",
+    "ar": "المراجعة بتقول الغطا بيسخن، وبعدين Don't touch the lid!"
    }
   },
   {
    "id": "r3",
-   "q": "How many pages does the book have?",
+   "q": "What is the problem with the Bright Lamp?",
    "o": [
-    "226",
-    "50",
-    "18",
-    "7"
+    "The switch is under the base",
+    "The light is too strong",
+    "It is too expensive",
+    "The cord is too long"
    ],
    "a": 0,
    "why": {
-    "en": "He says it is very long, with 226 pages.",
-    "ar": "بيقول إنه طويل جدًا، ٢٢٦ صفحة."
+    "en": "The switch is under the base, so you have to lift the lamp.",
+    "ar": "المفتاح تحت القاعدة، فلازم ترفع اللمبة."
    }
   },
   {
    "id": "r4",
-   "q": "What does Zoe think of Planet Earth?",
+   "q": "Which thing does the class tell you to buy?",
    "o": [
-    "Fun but really hard",
-    "Boring and short",
-    "Easy and exciting",
-    "Terrible in every way"
+    "The desk",
+    "The kettle",
+    "The lamp",
+    "None of them"
    ],
    "a": 0,
    "why": {
-    "en": "She says it is fun, but it is really hard, and she cannot finish level seven.",
-    "ar": "بتقول إنها ممتعة، بس صعبة جدًا، ومش قادرة تخلص المستوى السابع."
+    "en": "Their advice: buy the desk, think about the kettle, don't buy the lamp.",
+    "ar": "نصيحتهم: اشتري المكتب، فكر في الكاتيل، ومتشتريش اللمبة."
    }
   },
   {
    "id": "r5",
-   "q": "What does Zoe say about the music?",
+   "q": "Which thing got one star?",
    "o": [
-    "It is terrible",
-    "It is great",
-    "It is loud",
-    "It is the best part"
+    "The lamp",
+    "The desk",
+    "The kettle",
+    "The phone"
    ],
    "a": 0,
    "why": {
-    "en": "The last line says the music is also terrible.",
-    "ar": "آخر سطر بيقول الموسيقى كمان سيئة."
+    "en": "The Bright Lamp got one star.",
+    "ar": "اللمبة أخدت نجمة واحدة."
    }
   },
   {
    "id": "r6",
-   "q": "Which review gives the highest rating?",
+   "q": "What does the review of the desk warn you about?",
    "o": [
-    "The Altron Z2",
-    "Big Game Part 2",
-    "Planet Earth",
-    "They are all the same"
+    "It holds only eight kilos",
+    "It is hard to carry",
+    "It is very expensive",
+    "It is too big for a bag"
    ],
    "a": 0,
    "why": {
-    "en": "Maddie's review calls the laptop awesome, James says do not read his book, and Zoe says the game is really hard with terrible music.",
-    "ar": "مراجعة مادي بتقول اللابتوب تحفة، وجيمس بيقول متقراش كتابه، وزوي بتقول اللعبة صعبة جدًا وموسيقاها سيئة."
+    "en": "It holds eight kilos, not more.",
+    "ar": "بتشيل تمن كيلو، مش أكتر."
    }
   }
- ],
- "audio": "eb4s5-reading-70.mp3",
- "audioLabel": {
-  "en": "Track 70, the book's recording of the three reviews",
-  "ar": "تراك ٧٠، تسجيل الكتاب للتلات مراجعات"
- }
+ ]
 };
 
 window.WRITING = {
