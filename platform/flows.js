@@ -745,6 +745,9 @@
     else if (d.act === 'queue-retry') { API.retryAll(); EL.toast(t('savingNow')); EL.render(); return; }
     /* story */
     else if (d.act === 'story-watched') { const s2 = st.story; s2.watched = s2.watched || []; if (s2.watched.indexOf(d.p) < 0) { s2.watched.push(d.p); EL.save(); EL.render(); } }
+    /* the story's own way past a video that will not play: it opened the part without watching it,
+       and the mark stays with the part so the teacher sees it */
+    else if (d.act === 'story-cantplay') { const s2 = st.story; s2.watched = s2.watched || []; s2.unlock = s2.unlock || []; if (s2.watched.indexOf(d.p) < 0) s2.watched.push(d.p); if (s2.unlock.indexOf(d.p) < 0) s2.unlock.push(d.p); EL.save(); EL.render(); }
     else if (d.act === 'dlg-play') {
       const D = window.LISTEN, dg = D && D.dlg, lines = (dg && dg.lines) || [];
       /* the recorded file plays whole when it is there; the device voice is the fallback, not a second choice */

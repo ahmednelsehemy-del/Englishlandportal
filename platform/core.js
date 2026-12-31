@@ -74,10 +74,13 @@
   /* The listening questions open only once the conversation has played to its end. A student whose
      connection will not start the recording has one plain way through, and the fact that it was
      used is kept with the part so the teacher sees it. */
-  EL.heardNow = () => {
+  EL.heardNow = (viaUnlock) => {
     const L = EL.S && EL.S.stages && EL.S.stages.listen;
-    if (!L || L.heard) return;
-    L.heard = true; EL.save(); try { EL.render(); } catch (e) {}
+    if (!L) return;
+    if (L.heard && !(viaUnlock && !L.unlock)) return;
+    L.heard = true;
+    if (viaUnlock) L.unlock = true;
+    EL.save(); try { EL.render(); } catch (e) {}
   };
   EL.reset = () => { EL.S = freshState(); EL.save(); EL.blobs.clear(); idbClear(); };
 
@@ -487,8 +490,15 @@
       const note = u.p.querySelector('.pl-note') || u.p.appendChild(document.createElement('span'));
       note.className = 'pl-note muted xs';
       note.textContent = (EL.S && EL.S.lang === 'ar') ? 'التسجيل مش موجود' : 'Recording missing';
+      /* a file that will not load is not something the student can wait out: the questions open,
+         and the part keeps the mark that it was opened without hearing it */
+      if (u.p && u.p.closest && u.p.closest('[data-heard-watch]')) { try { EL.heardNow(true); } catch (e) {} }
     });
-    a.addEventListener('timeupdate', () => { const u = a._ui; if (!u) return; const d = known(a); if (d) u.rg.value = (a.currentTime / d) * 1000; u.cur.textContent = fmt(a.currentTime); });
+    a.addEventListener('timeupdate', () => { const u = a._ui; if (!u) return; const d = known(a); if (d) u.rg.value = (a.currentTime / d) * 1000; u.cur.textContent = fmt(a.currentTime);
+      /* a recording that has reached its last two seconds has been heard. Waiting only for the
+         ended event left the questions shut whenever the browser stopped the sound a moment
+         early: a phone call, a locked screen, a stalled stream, or a tap on pause at the end. */
+      if (d && a.currentTime >= d - 2 && u.p && u.p.closest && u.p.closest('[data-heard-watch]')) { try { EL.heardNow(); } catch (e) {} } });
     a.addEventListener('ended', () => { const u = a._ui; if (!u) return; u.btn.innerHTML = icon('play'); u.p.classList.remove('on'); u.rg.value = 0; u.p.dispatchEvent(new CustomEvent('plended', { bubbles: true })); });
     a.addEventListener('pause', () => { const u = a._ui; if (!u) return; u.btn.innerHTML = icon('play'); u.p.classList.remove('on'); });
     a.addEventListener('play', () => { try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {} audios.forEach((o) => { if (o !== a) o.pause(); }); if (EL._dlgA && EL._dlgA !== a) { try { EL._dlgA.pause(); } catch (e) {} } const u = a._ui; if (!u) return; u.btn.innerHTML = icon('pause'); u.p.classList.add('on'); u.p.dispatchEvent(new CustomEvent('plplay', { bubbles: true })); });

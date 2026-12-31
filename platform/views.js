@@ -636,7 +636,7 @@
         ${st.heard ? '' : `<p class="callout">${esc(t('lsGateNote'))} ${esc(t('lsCantHearNote'))}</p>`}
         ${st.heard ? `<details class="tr" open><summary>${t('showTranscript')}</summary><div class="tr-b">${lines.map((l) => `<div class="tr-line" dir="ltr" lang="en"><b>${esc(L(D.people[l.who]))}:</b> ${(rec || D.dlg.tts) ? `<button class="say-line bare" type="button" data-act="dlg-line" data-p="${esc(l.id)}" aria-label="${esc(t('sayIt'))}"><span class="say-t">${esc(l.text)}</span>${icon('ear')}</button>` : esc(l.text)}${EL.mean(l.ar)}</div>`).join('')}</div></details>` : `<p class="muted sm">${t('lsTrLocked')}</p>`}
         <p class="muted xs">${esc(L(D.src))}</p>`,
-        `<a class="btn ghost" href="#/session/${EL.SKEY}/listen">${icon('left', 'flip')}<span>${t('back')}</span></a>${st.heard ? `<button class="btn primary" type="button" data-heard="1"><span>${t('lsQuestions')}</span>${icon('right', 'flip')}</button>` : `<button class="btn ghost" type="button" data-unlock="1"><span>${t('lsCantHear')}</span></button><button class="btn primary" type="button" disabled><span>${t('lsQuestions')}</span>${icon('lock')}</button>`}`, st.pre ? 1 / 3 : 0);
+        `<a class="btn ghost" href="#/session/${EL.SKEY}/listen">${icon('left', 'flip')}<span>${t('back')}</span></a>${st.heard ? `<button class="btn primary" type="button" data-heard="1"><span>${t('lsQuestions')}</span>${icon('right', 'flip')}</button>` : `<button class="btn primary" type="button" data-unlock="1"><span>${t('lsCantHear')}</span></button><button class="btn ghost" type="button" disabled><span>${t('lsQuestions')}</span>${icon('lock')}</button>`}`, st.pre ? 1 / 3 : 0);
     }
 
     if (step === 'q') {
