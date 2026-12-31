@@ -726,62 +726,62 @@ window.PRACTICE = {"pass": 0.7, "draw": 15, "gIntro": {"en": "Grammar questions"
 /* ---------- LISTENING: the deck's own recording of the babysitters conversation ---------- */
 window.LISTEN = {
  "title": {
-  "en": "Listening: the new puppy",
-  "ar": "استماع: الكلب الصغير"
+  "en": "Listening: a rainy football match",
+  "ar": "استماع: ماتش كورة في المطر"
  },
  "lead": {
-  "en": "A platform recording, made for this session: a girl, her brother and their mother with a new puppy and two kittens. It uses this lesson's language - feelings, we're and they're, and Are they ...? - and it is not the book's recording.",
-  "ar": "تسجيل من المنصة، معمول للجلسة دي: بنت وأخوها وأمهم مع كلب صغير وقطتين. بيستخدم لغة الدرس: المشاعر، وwe're وthey're، وAre they ...? وده مش تسجيل الكتاب."
+  "en": "A platform recording, made for this session: a girl and her dad watch a match in the rain, and her brother is cold and thirsty. It uses this lesson's language - feelings, we're and they're, Are they ...? - and it is not the book's story.",
+  "ar": "تسجيل من المنصة، معمول للجلسة دي: بنت وباباها بيتفرجوا على ماتش في المطر، وأخوها بردان وعطشان. بيستخدم لغة الدرس: المشاعر، وwe're وthey're، وAre they ...? وده مش قصة الكتاب."
  },
- "audio": "fu4s4-listen.mp3",
+ "audio": "fu4s4-listen2.mp3",
  "tts": true,
  "intro": {
-  "en": "The new puppy",
-  "ar": "الكلب الصغير"
+  "en": "A rainy football match",
+  "ar": "ماتش كورة في المطر"
  },
  "dlg": {
-  "audio": "fu4s4-listen.mp3",
+  "audio": "fu4s4-listen2.mp3",
   "tts": true,
   "lines": [
    {
     "id": "l1",
     "who": "Girl",
-    "text": "Look, Mum. The puppy is in the box."
+    "text": "Look at the rain! Are the players cold?"
    },
    {
     "id": "l2",
-    "who": "Mum",
-    "text": "Is he cold? He's very small."
+    "who": "Dad",
+    "text": "Yes, they are. They're very cold and wet."
    },
    {
     "id": "l3",
     "who": "Girl",
-    "text": "No, he isn't cold. He's hungry."
+    "text": "Are they hungry too?"
    },
    {
     "id": "l4",
-    "who": "Boy",
-    "text": "Can he eat this? We're giving him milk."
+    "who": "Dad",
+    "text": "No, they aren't hungry. They're tired. Look at them run."
    },
    {
     "id": "l5",
-    "who": "Mum",
-    "text": "Yes, he can. Look, he's happy now."
+    "who": "Boy",
+    "text": "I'm cold, Dad. And I'm thirsty."
    },
    {
     "id": "l6",
-    "who": "Girl",
-    "text": "He's happy and we're happy too. Can we call him Biscuit?"
+    "who": "Dad",
+    "text": "Here's the flask. We're warm now, and the players are still cold!"
    },
    {
     "id": "l7",
-    "who": "Mum",
-    "text": "Yes. And the kittens are hungry too. Are they thirsty?"
+    "who": "Girl",
+    "text": "Are they sad?"
    },
    {
     "id": "l8",
-    "who": "Boy",
-    "text": "No, they aren't thirsty. They're sleepy. Look at them."
+    "who": "Dad",
+    "text": "No, they aren't sad. They're happy. They love the rain!"
    }
   ]
  },
@@ -792,77 +792,92 @@ window.LISTEN = {
  "qs": [
   {
    "id": "l1q",
-   "q": "Is the puppy cold?",
+   "q": "Are the players cold?",
    "o": [
-    "No, he isn't",
-    "Yes, he is",
-    "Yes, very cold",
+    "Yes, they are",
+    "No, they aren't",
+    "Yes, but only the girl",
     "The recording does not say"
    ],
    "a": 0,
    "why": {
-    "en": "The girl says \"No, he isn't cold. He's hungry.\"",
-    "ar": "The girl says \"No, he isn't cold. He's hungry.\""
+    "en": "Dad says \"Yes, they are. They're very cold and wet.\"",
+    "ar": "Dad says \"Yes, they are. They're very cold and wet.\""
    }
   },
   {
    "id": "l2q",
-   "q": "What are they giving the puppy?",
+   "q": "Are the players hungry?",
    "o": [
-    "Milk",
-    "Apples",
-    "Water",
-    "Bread"
-   ],
-   "a": 0,
-   "why": {
-    "en": "The boy says \"We're giving him milk.\"",
-    "ar": "The boy says \"We're giving him milk.\""
-   }
-  },
-  {
-   "id": "l3q",
-   "q": "How does the puppy feel at the end?",
-   "o": [
-    "Happy",
-    "Cold",
-    "Thirsty",
-    "Sleepy"
-   ],
-   "a": 0,
-   "why": {
-    "en": "The mother says \"Look, he's happy now.\"",
-    "ar": "The mother says \"Look, he's happy now.\""
-   }
-  },
-  {
-   "id": "l4q",
-   "q": "What does the girl want to call the puppy?",
-   "o": [
-    "Biscuit",
-    "Teddy",
-    "Rosy",
-    "Milk"
-   ],
-   "a": 0,
-   "why": {
-    "en": "She asks \"Can we call him Biscuit?\"",
-    "ar": "She asks \"Can we call him Biscuit?\""
-   }
-  },
-  {
-   "id": "l5q",
-   "q": "Are the kittens thirsty?",
-   "o": [
-    "No, they aren't thirsty",
-    "Yes, they are thirsty",
+    "No, they aren't",
+    "Yes, they are",
     "Yes, and they are cold",
     "The recording does not say"
    ],
    "a": 0,
    "why": {
-    "en": "The boy says \"No, they aren't thirsty. They're sleepy.\"",
-    "ar": "The boy says \"No, they aren't thirsty. They're sleepy.\""
+    "en": "Dad says \"No, they aren't hungry. They're tired.\"",
+    "ar": "Dad says \"No, they aren't hungry. They're tired.\""
+   }
+  },
+  {
+   "id": "l3q",
+   "q": "How does the boy feel?",
+   "o": [
+    "Cold and thirsty",
+    "Hot and hungry",
+    "Happy",
+    "Sleepy"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"I'm cold, Dad. And I'm thirsty.\"",
+    "ar": "He says \"I'm cold, Dad. And I'm thirsty.\""
+   }
+  },
+  {
+   "id": "l4q",
+   "q": "What does Dad give the boy?",
+   "o": [
+    "The flask",
+    "An apple",
+    "A coat",
+    "A ball"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Dad says \"Here's the flask.\"",
+    "ar": "Dad says \"Here's the flask.\""
+   }
+  },
+  {
+   "id": "l5q",
+   "q": "Are the players still cold?",
+   "o": [
+    "Yes, they are",
+    "No, they aren't",
+    "Yes, but they are warm too",
+    "The recording does not say"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Dad says \"the players are still cold!\"",
+    "ar": "Dad says \"the players are still cold!\""
+   }
+  },
+  {
+   "id": "l6q",
+   "q": "Are the players sad?",
+   "o": [
+    "No, they aren't sad",
+    "Yes, they are sad",
+    "Yes, and they are cold",
+    "The recording does not say"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Dad says \"No, they aren't sad. They're happy.\"",
+    "ar": "Dad says \"No, they aren't sad. They're happy.\""
    }
   }
  ]
@@ -989,7 +1004,7 @@ window.SPEAKING = {"minSeconds": 12, "fastSeconds": 5, "qs": [{"id": "s1", "q": 
 
 /* ---------- SHADOWING: the conversation line by line ---------- */
 window.SHADOW = {
- "audio": "fu4s4-listen.mp3",
+ "audio": "fu4s4-listen2.mp3",
  "minTakes": 1,
  "note": {
   "en": "Our own conversation, shadowed as one take from start to finish while it plays. The slow version is the same conversation at three quarters speed with the pitch kept.",
@@ -999,9 +1014,9 @@ window.SHADOW = {
   {
    "id": "s01",
    "who": "Conversation",
-   "slow": "fu4s4-listen-slow.mp3",
+   "slow": "fu4s4-listen2-slow.mp3",
    "start": 0,
-   "end": 45.72,
+   "end": 35.44,
    "text": "The whole conversation, from the first turn to the last.",
    "ar": "المحادثة كلها، من أول دور لآخر دور.",
    "tip": {

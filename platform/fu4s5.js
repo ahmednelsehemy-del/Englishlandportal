@@ -832,62 +832,62 @@ window.PRACTICE = {"pass": 0.7, "draw": 15, "gIntro": {"en": "Grammar questions"
 /* ---------- LISTENING: the deck's own chant recording ---------- */
 window.LISTEN = {
  "title": {
-  "en": "Listening: Miss Wish's classroom",
-  "ar": "استماع: فصل ميس ويش"
+  "en": "Listening: photos on my phone",
+  "ar": "استماع: صور على تليفوني"
  },
  "lead": {
-  "en": "A platform recording, made for this session: two children talk about their teacher and the sound picture on the wall. It uses has got, descriptions, and the ch, sh and th sounds, and it is not the book's recording.",
-  "ar": "تسجيل من المنصة، معمول للجلسة دي: طفلين بيتكلموا عن مدرستهم وعن صورة الأصوات على الحيطة. بيستخدم has got والوصف وأصوات ch وsh وth، وده مش تسجيل الكتاب."
+  "en": "A platform recording, made for this session: Sara shows family photos and the children practise the th, sh and ch sounds that come out of them. It uses has got and descriptions, and it is not the book's teacher or its picture.",
+  "ar": "تسجيل من المنصة، معمول للجلسة دي: سارة بتوري صور العيلة والأطفال بيتدربوا على أصوات th وsh وch اللي فيها. بيستخدم has got والوصف، ومش مدرسة الكتاب ولا صورته."
  },
- "audio": "fu4s5-listen.mp3",
+ "audio": "fu4s5-listen2.mp3",
  "tts": true,
  "intro": {
-  "en": "Miss Wish's classroom",
-  "ar": "فصل ميس ويش"
+  "en": "Photos on my phone",
+  "ar": "صور على تليفوني"
  },
  "dlg": {
-  "audio": "fu4s5-listen.mp3",
+  "audio": "fu4s5-listen2.mp3",
   "tts": true,
   "lines": [
    {
     "id": "l1",
     "who": "Boy",
-    "text": "Who's that woman? She's got long black hair."
+    "text": "Show me the photos on your phone, Sara."
    },
    {
     "id": "l2",
-    "who": "Girl",
-    "text": "That's Miss Wish. She's our teacher."
+    "who": "Sara",
+    "text": "Look. This is my aunt. She's got short brown hair and a big smile."
    },
    {
     "id": "l3",
     "who": "Boy",
-    "text": "Has she got a chair in the classroom?"
+    "text": "Has she got a dog?"
    },
    {
     "id": "l4",
-    "who": "Girl",
-    "text": "Yes, she has. She sits on a chair and reads to us."
+    "who": "Sara",
+    "text": "Yes, she has. It's got three legs and one ear! Three. Th-ree."
    },
    {
     "id": "l5",
     "who": "Boy",
-    "text": "Look at the picture on the wall. A bath and a fish!"
+    "text": "Three. Thumb, three, bath. Those are hard sounds."
    },
    {
     "id": "l6",
-    "who": "Girl",
-    "text": "That's our sound picture. Bath, fish, thumb. Say them with me."
+    "who": "Sara",
+    "text": "Say them slowly: th-umb, th-ree, b-ath. And here is my cousin with her fish."
    },
    {
     "id": "l7",
     "who": "Boy",
-    "text": "Bath. Fish. Thumb. They're hard!"
+    "text": "Fish! Sh. And she's got new shoes. Sh-oo-s."
    },
    {
     "id": "l8",
-    "who": "Girl",
-    "text": "Miss Wish says them slowly first. She's got a big smile."
+    "who": "Sara",
+    "text": "Ch-air, ch-eese, sh-oo-s, f-ish. Now you say them with me."
    }
   ]
  },
@@ -898,92 +898,92 @@ window.LISTEN = {
  "qs": [
   {
    "id": "l1q",
-   "q": "Who is the woman?",
+   "q": "What is Sara showing?",
    "o": [
-    "Miss Wish, the teacher",
-    "The boy's mother",
-    "A pupil",
-    "The girl's sister"
+    "Photos on her phone",
+    "A book",
+    "A dog",
+    "Her shoes"
    ],
    "a": 0,
    "why": {
-    "en": "The girl says \"That's Miss Wish. She's our teacher.\"",
-    "ar": "The girl says \"That's Miss Wish. She's our teacher.\""
+    "en": "The boy says \"Show me the photos on your phone, Sara.\"",
+    "ar": "The boy says \"Show me the photos on your phone, Sara.\""
    }
   },
   {
    "id": "l2q",
-   "q": "What colour is her hair?",
+   "q": "What has her aunt got?",
    "o": [
-    "Black",
-    "Brown",
-    "Red",
-    "White"
+    "Short brown hair and a big smile",
+    "Long black hair",
+    "A new chair",
+    "Three dogs"
    ],
    "a": 0,
    "why": {
-    "en": "The boy says \"She's got long black hair.\"",
-    "ar": "The boy says \"She's got long black hair.\""
+    "en": "Sara says \"She's got short brown hair and a big smile.\"",
+    "ar": "Sara says \"She's got short brown hair and a big smile.\""
    }
   },
   {
    "id": "l3q",
-   "q": "Where does she sit?",
+   "q": "What has the dog got?",
    "o": [
-    "On a chair",
-    "On a table",
-    "On the floor",
-    "On a box"
+    "Three legs and one ear",
+    "Two ears and a big smile",
+    "Four legs",
+    "New shoes"
    ],
    "a": 0,
    "why": {
-    "en": "The girl says \"She sits on a chair and reads to us.\"",
-    "ar": "The girl says \"She sits on a chair and reads to us.\""
+    "en": "Sara says \"It's got three legs and one ear!\"",
+    "ar": "Sara says \"It's got three legs and one ear!\""
    }
   },
   {
    "id": "l4q",
-   "q": "What is on the wall?",
+   "q": "Which sounds are hard for the boy?",
    "o": [
-    "A picture of a bath and a fish",
-    "A picture of a bus",
-    "A clock",
-    "A board"
+    "th, sh and ch",
+    "a, e and i",
+    "b, f and m",
+    "s, t and p"
    ],
    "a": 0,
    "why": {
-    "en": "The boy says \"Look at the picture on the wall. A bath and a fish!\"",
-    "ar": "The boy says \"Look at the picture on the wall. A bath and a fish!\""
+    "en": "He names three, thumb, bath, then fish and shoes: th, sh and ch.",
+    "ar": "He names three, thumb, bath, then fish and shoes: th, sh and ch."
    }
   },
   {
    "id": "l5q",
-   "q": "Which three sounds are in the picture?",
+   "q": "What has the cousin got?",
    "o": [
-    "ch, sh and th",
-    "a, e and i",
-    "s, t and p",
-    "b, f and m"
+    "A fish and new shoes",
+    "A dog and a chair",
+    "A phone",
+    "Short hair"
    ],
    "a": 0,
    "why": {
-    "en": "The girl names bath, fish and thumb, the ch, sh and th sounds.",
-    "ar": "The girl names bath, fish and thumb, the ch, sh and th sounds."
+    "en": "Sara says her cousin has a fish, and the boy says she has new shoes.",
+    "ar": "Sara says her cousin has a fish, and the boy says she has new shoes."
    }
   },
   {
    "id": "l6q",
-   "q": "How does Miss Wish say the hard sounds first?",
+   "q": "What does Sara ask the boy to do at the end?",
    "o": [
-    "Slowly",
-    "Quickly",
-    "Loudly",
-    "She does not say them"
+    "Say the sounds with her",
+    "Go home",
+    "Take a photo",
+    "Feed the fish"
    ],
    "a": 0,
    "why": {
-    "en": "The girl says \"Miss Wish says them slowly first.\"",
-    "ar": "The girl says \"Miss Wish says them slowly first.\""
+    "en": "She says \"Now you say them with me.\"",
+    "ar": "She says \"Now you say them with me.\""
    }
   }
  ]
@@ -1110,7 +1110,7 @@ window.SPEAKING = {"minSeconds": 8, "fastSeconds": 4, "qs": [{"en": "Are you tir
 
 /* ---------- SHADOWING: the song, verse by verse, all four read off the recording ---------- */
 window.SHADOW = {
- "audio": "fu4s5-listen.mp3",
+ "audio": "fu4s5-listen2.mp3",
  "minTakes": 1,
  "note": {
   "en": "Our own conversation, shadowed as one take from start to finish while it plays. The slow version is the same conversation at three quarters speed with the pitch kept.",
@@ -1120,9 +1120,9 @@ window.SHADOW = {
   {
    "id": "s01",
    "who": "Conversation",
-   "slow": "fu4s5-listen-slow.mp3",
+   "slow": "fu4s5-listen2-slow.mp3",
    "start": 0,
-   "end": 48.4,
+   "end": 54.2,
    "text": "The whole conversation, from the first turn to the last.",
    "ar": "المحادثة كلها، من أول دور لآخر دور.",
    "tip": {

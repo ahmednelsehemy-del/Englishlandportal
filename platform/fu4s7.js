@@ -59,67 +59,67 @@ window.PRACTICE = {"pass": 0.7, "draw": 15, "gIntro": {"en": "Grammar questions"
 /* ---------- LISTENING: listen and number ---------- */
 window.LISTEN = {
  "title": {
-  "en": "Listening: the lost skateboard",
-  "ar": "استماع: السكاتبورد الضايع"
+  "en": "Listening: in the car",
+  "ar": "استماع: في العربية"
  },
  "lead": {
-  "en": "A platform recording, made for this session: two children look for a lost skateboard and then ask about a word and its spelling. It uses in front of, behind, next to, between, a and an, and the classroom question What's this in English?, and it is not the book's recording.",
-  "ar": "تسجيل من المنصة، معمول للجلسة دي: طفلين بيدوروا على سكاتبورد ضايع وبعدين بيسألوا عن كلمة وتهجئتها. بيستخدم in front of وbehind وnext to وbetween وa وan وسؤال الفصل What's this in English? وده مش تسجيل الكتاب."
+  "en": "A platform recording, made for this session: a girl and her dad are in the car, looking for her bag and spelling words off the road signs. It uses in front of, behind, next to and between, a and an, and the middle sounds a, e, i, o and u, and it is not the book's tidy-up scene.",
+  "ar": "تسجيل من المنصة، معمول للجلسة دي: بنت وباباها في العربية بيدوروا على شنطتها وبيتهجّوا كلمات من لافتات الطريق. بيستخدم in front of وbehind وnext to وbetween وa وan والأصوات a وe وi وo وu، ومش مشهد الترتيب بتاع الكتاب."
  },
- "audio": "fu4s7-listen.mp3",
+ "audio": "fu4s7-listen2.mp3",
  "tts": true,
  "intro": {
-  "en": "The lost skateboard",
-  "ar": "السكاتبورد الضايع"
+  "en": "In the car",
+  "ar": "في العربية"
  },
  "dlg": {
-  "audio": "fu4s7-listen.mp3",
+  "audio": "fu4s7-listen2.mp3",
   "tts": true,
   "lines": [
    {
     "id": "l1",
     "who": "Girl",
-    "text": "Where's my skateboard? It's not in front of the table."
+    "text": "Where's my bag? It's not next to me."
    },
    {
     "id": "l2",
-    "who": "Boy",
-    "text": "Is it behind the door?"
+    "who": "Dad",
+    "text": "Look between the seats. Is it there?"
    },
    {
     "id": "l3",
     "who": "Girl",
-    "text": "No, it isn't. The ball is there, next to the skates."
+    "text": "No. It's behind your chair! I've got it."
    },
    {
     "id": "l4",
-    "who": "Boy",
-    "text": "Look, it's between the box and the bike."
+    "who": "Dad",
+    "text": "Good. Now, spell the word on the sign: jug."
    },
    {
     "id": "l5",
     "who": "Girl",
-    "text": "Yes! Thank you. What's this in English?"
+    "text": "J ... u ... g. Jug. The middle sound is u."
    },
    {
     "id": "l6",
-    "who": "Boy",
-    "text": "It's a swing. A swing, s-w-i-n-g."
+    "who": "Dad",
+    "text": "Right. And this word? Mop."
    },
    {
     "id": "l7",
     "who": "Girl",
-    "text": "Sorry? Speak more slowly, please."
+    "text": "M ... o ... p. Mop. o!"
    },
    {
     "id": "l8",
-    "who": "Boy",
-    "text": "S ... w ... i ... n ... g. Swing. And the middle sound is i, like in fig."
+    "who": "Dad",
+    "text": "Have an apple and a banana, and we can play a spelling game."
    },
    {
     "id": "l9",
     "who": "Girl",
-    "text": "I can spell it now. S-w-i-n-g."
+    "text": "An apple, a banana. I can spell fig too: f ... i ... g. Fig!"
    }
   ]
  },
@@ -130,92 +130,92 @@ window.LISTEN = {
  "qs": [
   {
    "id": "l1q",
-   "q": "Where is the skateboard not?",
+   "q": "Where is the bag?",
    "o": [
-    "In front of the table",
-    "Between the box and the bike",
-    "Next to the skates",
-    "Behind the door"
+    "Behind Dad's chair",
+    "Next to the girl",
+    "Between the seats",
+    "On the sign"
    ],
    "a": 0,
    "why": {
-    "en": "The girl says \"It's not in front of the table.\"",
-    "ar": "The girl says \"It's not in front of the table.\""
+    "en": "The girl says \"It's behind your chair! I've got it.\"",
+    "ar": "The girl says \"It's behind your chair! I've got it.\""
    }
   },
   {
    "id": "l2q",
-   "q": "Where is the ball?",
+   "q": "What does Dad say first?",
    "o": [
-    "Next to the skates",
-    "In front of the table",
-    "Between the box and the bike",
-    "Behind the door"
+    "Look between the seats",
+    "Look behind the car",
+    "Look next to the door",
+    "Look in the bag"
    ],
    "a": 0,
    "why": {
-    "en": "The girl says \"The ball is there, next to the skates.\"",
-    "ar": "The girl says \"The ball is there, next to the skates.\""
+    "en": "Dad says \"Look between the seats.\"",
+    "ar": "Dad says \"Look between the seats.\""
    }
   },
   {
    "id": "l3q",
-   "q": "Where is the skateboard?",
+   "q": "Which word does the girl spell first?",
    "o": [
-    "Between the box and the bike",
-    "Behind the door",
-    "In front of the table",
-    "On the table"
+    "Jug",
+    "Mop",
+    "Fig",
+    "Bag"
    ],
    "a": 0,
    "why": {
-    "en": "The boy says \"Look, it's between the box and the bike.\"",
-    "ar": "The boy says \"Look, it's between the box and the bike.\""
+    "en": "Dad says \"spell the word on the sign: jug.\"",
+    "ar": "Dad says \"spell the word on the sign: jug.\""
    }
   },
   {
    "id": "l4q",
-   "q": "Which word does the girl ask about?",
+   "q": "What is the middle sound in jug?",
    "o": [
-    "Swing",
-    "Skateboard",
-    "Skates",
-    "Fig"
+    "u",
+    "a",
+    "o",
+    "i"
    ],
    "a": 0,
    "why": {
-    "en": "The boy answers \"It's a swing.\"",
-    "ar": "The boy answers \"It's a swing.\""
+    "en": "The girl says \"The middle sound is u.\"",
+    "ar": "The girl says \"The middle sound is u.\""
    }
   },
   {
    "id": "l5q",
-   "q": "How does the boy spell it?",
+   "q": "What does Dad give her?",
    "o": [
-    "s-w-i-n-g",
-    "s-w-e-n-g",
-    "s-w-i-g-n",
-    "s-i-w-n-g"
+    "An apple and a banana",
+    "A jug and a mop",
+    "A bag",
+    "A fig"
    ],
    "a": 0,
    "why": {
-    "en": "He spells it \"S ... w ... i ... n ... g.\"",
-    "ar": "He spells it \"S ... w ... i ... n ... g.\""
+    "en": "Dad says \"Have an apple and a banana.\"",
+    "ar": "Dad says \"Have an apple and a banana.\""
    }
   },
   {
    "id": "l6q",
-   "q": "Which middle sound is in swing?",
+   "q": "Which word does the girl spell last?",
    "o": [
-    "i, like in fig",
-    "a, like in van",
-    "o, like in dog",
-    "u, like in bus"
+    "Fig",
+    "Jug",
+    "Mop",
+    "Banana"
    ],
    "a": 0,
    "why": {
-    "en": "He says \"the middle sound is i, like in fig.\"",
-    "ar": "He says \"the middle sound is i, like in fig.\""
+    "en": "She says \"I can spell fig too: f ... i ... g.\"",
+    "ar": "She says \"I can spell fig too: f ... i ... g.\""
    }
   }
  ]
@@ -342,7 +342,7 @@ window.SPEAKING = {"minSeconds": 8, "fastSeconds": 4, "qs": [{"en": "What is you
 
 /* ---------- SHADOWING: the phonics chant ---------- */
 window.SHADOW = {
- "audio": "fu4s7-listen.mp3",
+ "audio": "fu4s7-listen2.mp3",
  "minTakes": 1,
  "note": {
   "en": "Our own conversation, shadowed as one take from start to finish while it plays. The slow version is the same conversation at three quarters speed with the pitch kept.",
@@ -352,9 +352,9 @@ window.SHADOW = {
   {
    "id": "s01",
    "who": "Conversation",
-   "slow": "fu4s7-listen-slow.mp3",
+   "slow": "fu4s7-listen2-slow.mp3",
    "start": 0,
-   "end": 56.16,
+   "end": 46.64,
    "text": "The whole conversation, from the first turn to the last.",
    "ar": "المحادثة كلها، من أول دور لآخر دور.",
    "tip": {

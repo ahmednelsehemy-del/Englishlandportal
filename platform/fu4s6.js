@@ -585,62 +585,62 @@ window.PRACTICE = {"pass": 0.7, "draw": 15, "gIntro": {"en": "Grammar questions"
 /* ---------- LISTENING: the deck's own recording of Tim and Grandpa ---------- */
 window.LISTEN = {
  "title": {
-  "en": "Listening: the school sports club",
-  "ar": "استماع: نادي الرياضة في المدرسة"
+  "en": "Listening: at the beach",
+  "ar": "استماع: على البحر"
  },
  "lead": {
-  "en": "A platform recording, made for this session: two children at the school sports club talk about what they can and cannot do. It uses can and can't with activities, and it is not the book's recording.",
-  "ar": "تسجيل من المنصة، معمول للجلسة دي: طفلين في نادي الرياضة بيتكلموا عن اللي يعرفوا يعملوه واللي لأ. بيستخدم can وcan't مع الأنشطة، وده مش تسجيل الكتاب."
+  "en": "A platform recording, made for this session: a mother asks Adam what he and his sister can do at the beach. It uses can and can't with activities, and it is not the book's story.",
+  "ar": "تسجيل من المنصة، معمول للجلسة دي: أم بتسأل آدم هو وأخته يعرفوا يعملوا إيه على البحر. بيستخدم can وcan't مع الأنشطة، وده مش قصة الكتاب."
  },
- "audio": "fu4s6-listen.mp3",
+ "audio": "fu4s6-listen2.mp3",
  "tts": true,
  "intro": {
-  "en": "The school sports club",
-  "ar": "نادي الرياضة"
+  "en": "At the beach",
+  "ar": "على البحر"
  },
  "dlg": {
-  "audio": "fu4s6-listen.mp3",
+  "audio": "fu4s6-listen2.mp3",
   "tts": true,
   "lines": [
    {
     "id": "l1",
-    "who": "Boy",
-    "text": "Can you skate, Sara?"
+    "who": "Mum",
+    "text": "Can you swim, Adam?"
    },
    {
     "id": "l2",
-    "who": "Sara",
-    "text": "Yes, I can. I can skate and I can skateboard."
+    "who": "Adam",
+    "text": "No, I can't. But I can play football on the sand."
    },
    {
     "id": "l3",
-    "who": "Boy",
-    "text": "Can you ride a horse?"
+    "who": "Mum",
+    "text": "Can your sister swim?"
    },
    {
     "id": "l4",
-    "who": "Sara",
-    "text": "No, I can't. But my brother can. He rides a horse on Friday."
+    "who": "Adam",
+    "text": "Yes, she can. She can swim and she can skateboard."
    },
    {
     "id": "l5",
-    "who": "Boy",
-    "text": "I can't skate. Can you teach me?"
+    "who": "Mum",
+    "text": "Can she ride a horse?"
    },
    {
     "id": "l6",
-    "who": "Sara",
-    "text": "Yes, of course. Be brave. I'm here, behind you."
+    "who": "Adam",
+    "text": "No, she can't. But she can ride a bike. Look at her!"
    },
    {
     "id": "l7",
-    "who": "Boy",
-    "text": "Look! I can skate now."
+    "who": "Mum",
+    "text": "And can you skateboard?"
    },
    {
     "id": "l8",
-    "who": "Sara",
-    "text": "You can! And you can't stop smiling."
+    "who": "Adam",
+    "text": "No, I can't skateboard. But I can try. Look, Mum! I can stand on it!"
    }
   ]
  },
@@ -651,52 +651,7 @@ window.LISTEN = {
  "qs": [
   {
    "id": "l1q",
-   "q": "What can Sara do?",
-   "o": [
-    "Skate and skateboard",
-    "Ride a horse",
-    "Play tennis",
-    "Nothing"
-   ],
-   "a": 0,
-   "why": {
-    "en": "Sara says \"I can skate and I can skateboard.\"",
-    "ar": "Sara says \"I can skate and I can skateboard.\""
-   }
-  },
-  {
-   "id": "l2q",
-   "q": "Can Sara ride a horse?",
-   "o": [
-    "No, she can't",
-    "Yes, she can",
-    "Yes, but only on Friday",
-    "The recording does not say"
-   ],
-   "a": 0,
-   "why": {
-    "en": "She says \"No, I can't. But my brother can.\"",
-    "ar": "She says \"No, I can't. But my brother can.\""
-   }
-  },
-  {
-   "id": "l3q",
-   "q": "When does her brother ride a horse?",
-   "o": [
-    "On Friday",
-    "On Monday",
-    "Every day",
-    "At the weekend"
-   ],
-   "a": 0,
-   "why": {
-    "en": "She says \"He rides a horse on Friday.\"",
-    "ar": "She says \"He rides a horse on Friday.\""
-   }
-  },
-  {
-   "id": "l4q",
-   "q": "Can the boy skate at the start?",
+   "q": "Can Adam swim?",
    "o": [
     "No, he can't",
     "Yes, he can",
@@ -705,38 +660,68 @@ window.LISTEN = {
    ],
    "a": 0,
    "why": {
-    "en": "He says \"I can't skate. Can you teach me?\"",
-    "ar": "He says \"I can't skate. Can you teach me?\""
+    "en": "Adam says \"No, I can't.\"",
+    "ar": "Adam says \"No, I can't.\""
+   }
+  },
+  {
+   "id": "l2q",
+   "q": "What can Adam do?",
+   "o": [
+    "Play football on the sand",
+    "Swim",
+    "Skateboard",
+    "Ride a horse"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"But I can play football on the sand.\"",
+    "ar": "He says \"But I can play football on the sand.\""
+   }
+  },
+  {
+   "id": "l3q",
+   "q": "Can his sister swim?",
+   "o": [
+    "Yes, she can",
+    "No, she can't",
+    "Yes, but not today",
+    "The recording does not say"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Adam says \"Yes, she can.\"",
+    "ar": "Adam says \"Yes, she can.\""
+   }
+  },
+  {
+   "id": "l4q",
+   "q": "Can she ride a horse?",
+   "o": [
+    "No, she can't",
+    "Yes, she can",
+    "Yes, every day",
+    "The recording does not say"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Adam says \"No, she can't. But she can ride a bike.\"",
+    "ar": "Adam says \"No, she can't. But she can ride a bike.\""
    }
   },
   {
    "id": "l5q",
-   "q": "What does Sara say to help him?",
+   "q": "What does Adam try at the end?",
    "o": [
-    "Be brave. I'm here, behind you.",
-    "Stop now.",
-    "You can't do it.",
-    "Sit down."
+    "He stands on the skateboard",
+    "He swims",
+    "He rides a bike",
+    "He plays football"
    ],
    "a": 0,
    "why": {
-    "en": "Sara says \"Be brave. I'm here, behind you.\"",
-    "ar": "Sara says \"Be brave. I'm here, behind you.\""
-   }
-  },
-  {
-   "id": "l6q",
-   "q": "What can the boy do at the end?",
-   "o": [
-    "Skate",
-    "Skateboard",
-    "Ride a horse",
-    "Play tennis"
-   ],
-   "a": 0,
-   "why": {
-    "en": "He says \"Look! I can skate now.\"",
-    "ar": "He says \"Look! I can skate now.\""
+    "en": "He says \"I can try. Look, Mum! I can stand on it!\"",
+    "ar": "He says \"I can try. Look, Mum! I can stand on it!\""
    }
   }
  ]
@@ -863,7 +848,7 @@ window.SPEAKING = {"minSeconds": 8, "fastSeconds": 4, "qs": [{"en": "What can yo
 
 /* ---------- SHADOWING: the conversation line by line ---------- */
 window.SHADOW = {
- "audio": "fu4s6-listen.mp3",
+ "audio": "fu4s6-listen2.mp3",
  "minTakes": 1,
  "note": {
   "en": "Our own conversation, shadowed as one take from start to finish while it plays. The slow version is the same conversation at three quarters speed with the pitch kept.",
@@ -873,9 +858,9 @@ window.SHADOW = {
   {
    "id": "s01",
    "who": "Conversation",
-   "slow": "fu4s6-listen-slow.mp3",
+   "slow": "fu4s6-listen2-slow.mp3",
    "start": 0,
-   "end": 37.6,
+   "end": 31.52,
    "text": "The whole conversation, from the first turn to the last.",
    "ar": "المحادثة كلها، من أول دور لآخر دور.",
    "tip": {
