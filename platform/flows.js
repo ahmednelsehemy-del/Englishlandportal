@@ -228,7 +228,8 @@
     const body = pick(id === 'grammar' ? P.gBody : P.vBody, id === 'grammar' ? t('gBody') : t('vBody'));
     /* a deck that carries a recording for this stage plays it here, above the questions:
        the vocabulary stage is where the book puts its listen-and-repeat tracks */
-    const stageAudios = (id === 'vocab' && Array.isArray(P.audios)) ? P.audios : [];
+    const stageAudios = id === 'vocab' && Array.isArray(P.audios) ? P.audios
+      : id === 'grammar' && Array.isArray(P.gAudios) ? P.gAudios : [];
     const audiosHtml = stageAudios.length
       ? `<div class="stick-audio">${stageAudios.map((a) => EL.player(a.file, { speed: true, label: a.label ? L(a.label) : 'Vocabulary' })).join('')}</div>`
       : '';

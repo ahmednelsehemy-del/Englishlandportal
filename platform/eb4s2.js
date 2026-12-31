@@ -885,38 +885,59 @@ window.PRACTICE = {
     "Have is for possession."
    ]
   }
+ ],
+ "audios": [
+  {
+   "file": "eb4s2-vocab-56.mp3",
+   "label": {
+    "en": "Track 56: the nine abilities, listen and check",
+    "ar": "تراك ٥٦: التسعة قدرات، اسمع وتأكد"
+   }
+  }
+ ],
+ "gAudios": [
+  {
+   "file": "eb4s2-grammar-55.mp3",
+   "label": {
+    "en": "Track 55: the book's conversation, New Sneakers",
+    "ar": "تراك ٥٥: محادثة الكتاب، New Sneakers"
+   }
+  },
+  {
+   "file": "eb4s2-grammar-58.mp3",
+   "label": {
+    "en": "Track 58: the message, choose the correct word",
+    "ar": "تراك ٥٨: الرسالة، اختار الكلمة الصح"
+   }
+  }
  ]
 };
 
 window.LISTEN = {
  "title": {
-  "en": "Listening: the audition",
-  "ar": "الاستماع: الاختبار"
+  "en": "Listening: about me",
+  "ar": "الاستماع: عني"
  },
  "lead": {
-  "en": "A talent-show audition in a classroom: the teacher and three pupils, twenty-one turns. Listen once for the whole thing, then answer.",
-  "ar": "اختبار مواهب في فصل: المدرسة وتلات تلاميذ، واحد وعشرين دور. اسمع مرة كاملة، وبعدين جاوب."
+  "en": "The book's own recording, track 57, page 50: three people, and each one says what they can do. Listen once, then answer.",
+  "ar": "تسجيل الكتاب نفسه، تراك ٥٧، صفحة ٥٠: تلات أشخاص، وكل واحد بيقول هو يقدر يعمل إيه. اسمع مرة، وبعدين جاوب."
  },
  "src": {
-  "en": "Recorded for this session, 90.04 seconds. The script and the times are in platform/audio-scripts/eb4s2.txt. Book reference: Metro Student Book 2, page 50, Track 57.",
-  "ar": "متسجلة للجلسة دي، ٩٠٫٠٤ ثانية. السكربت والتوقيتات في platform/audio-scripts/eb4s2.txt. مرجع الكتاب: Metro Student Book 2، صفحة ٥٠، Track 57."
+  "en": "The deck's own recording, track 57, book page 50. Windows measured off the deck's file.",
+  "ar": "تسجيل الديك نفسه، تراك ٥٧، صفحة ٥٠. التوقيتات مقيسة من ملف الديك."
  },
  "people": {
-  "Hoda": {
-   "en": "Hoda, the teacher",
-   "ar": "هدى، المدرسة"
+  "Speaker 1": {
+   "en": "Speaker 1, a pupil who likes music",
+   "ar": "المتحدث ١، تلميذ بيحب الموسيقى"
   },
-  "Nadia": {
-   "en": "Nadia, a pupil",
-   "ar": "نادية، تلميذة"
+  "Speaker 2": {
+   "en": "Speaker 2, a pupil with a new pool",
+   "ar": "المتحدث ٢، تلميذ عنده حمام سباحة جديد"
   },
-  "Youssef": {
-   "en": "Youssef, a pupil",
-   "ar": "يوسف، تلميذ"
-  },
-  "Karim": {
-   "en": "Karim, a pupil",
-   "ar": "كريم، تلميذ"
+  "Speaker 3": {
+   "en": "Speaker 3, a pupil who speaks three languages",
+   "ar": "المتحدث ٣، تلميذ بيتكلم تلات لغات"
   }
  },
  "points": [
@@ -927,408 +948,246 @@ window.LISTEN = {
     "ar": "قبل ما تسمع"
    },
    "body": {
-    "en": "The deck asks which verb the three speakers all use. Before you hear it, answer from the card: who speaks, and what the audition is for.",
-    "ar": "الديك بيسأل أنهي فعل التلاتة كلهم بيستخدموه. قبل ما تسمع، جاوب من الكارت: مين بيتكلم، والاختبار على إيه."
-   },
-   "phrase": "Tell us what you like, and what you can do.",
-   "line": "l01",
-   "say": {
-    "start": 2.29,
-    "end": 6.8
+    "en": "Three people, and one verb they all use. Before you hear them: which verb says what a person is able to do?",
+    "ar": "تلات أشخاص، وفعل واحد كلهم بيستخدموه. قبل ما تسمع: أنهي فعل بيقول إن الشخص قادر يعمل حاجة؟"
    }
   },
   {
    "id": "p2",
    "head": {
-    "en": "What each one can do",
-    "ar": "كل واحد بيعرف يعمل إيه"
+    "en": "While you listen",
+    "ar": "وإنت بتسمع"
    },
    "body": {
-    "en": "Nadia sings and plays the guitar; Youssef swims, dives, draws and speaks a little French; Karim plays tennis and swims. Nobody can dance.",
-    "ar": "نادية بتغني وبتعزف جيتار؛ يوسف بيعوم ويغوص وبيرسم وبيتكلم فرنساوي شوية؛ كريم بيلعب تنس وبيعوم. محدش بيعرف يرقص."
-   },
-   "phrase": "I can play the guitar, but I don't like playing in front of people.",
-   "line": "l04",
-   "say": {
-    "start": 14.18,
-    "end": 17.39
+    "en": "Count the things each person can do. The first has two, the second has two, the third has three languages.",
+    "ar": "عد الحاجات اللي كل واحد يقدر يعملها. الأول عنده اتنين، والتاني اتنين، والتالت تلات لغات."
    }
   },
   {
    "id": "p3",
    "head": {
-    "en": "At the end",
-    "ar": "في الآخر"
+    "en": "After you listen",
+    "ar": "بعد ما تسمع"
    },
    "body": {
-    "en": "The teacher sums up the show, and Karim adds that nobody can dance. The teacher repeats it, and that is the last line.",
-    "ar": "المدرسة لخصت العرض، وكريم ضاف إن محدش بيعرف يرقص. المدرسة كررتها، ودي آخر جملة."
-   },
-   "phrase": "Nobody can dance. That is the show.",
-   "line": "l21",
-   "say": {
-    "start": 84.94,
-    "end": 88.04
+    "en": "Say one thing each person can do, with can and the plain verb.",
+    "ar": "قول حاجة واحدة كل واحد يقدر يعملها، بـ can والفعل في أصله."
    }
   }
  ],
  "dlg": {
-  "audio": "eb4s2-listen.mp3",
+  "audio": "eb4s2-listen-57.mp3",
   "lines": [
    {
     "id": "l01",
-    "who": "Hoda",
-    "start": 2.29,
-    "end": 6.8,
-    "en": "Next is Nadia. Tell us what you like, and what you can do.",
-    "ar": "التالي نادية. قوليلنا بتحبي إيه، وبتعرفي تعملي إيه."
+    "who": "Speaker 1",
+    "start": 1.894,
+    "end": 21.792,
+    "en": "I like my music class at school. The teacher's awesome. I can play the guitar and I can sing. It's my favorite subject.",
+    "ar": "بحب حصة الموسيقى في المدرسة. المدرس تحفة. بعرف أعزف جيتار وأغني. دي المادة المفضلة عندي."
    },
    {
     "id": "l02",
-    "who": "Nadia",
-    "start": 7.3,
-    "end": 11.18,
-    "en": "I like music, and I can sing. I can't dance at all.",
-    "ar": "بحب الموسيقى، وبعرف أغني. مش بعرف أرقص خالص."
+    "who": "Speaker 2",
+    "start": 23.916,
+    "end": 34.237,
+    "en": "There's a new swimming pool in my town. It's across from my apartment. I like the pool. I can swim and dive.",
+    "ar": "في حمام سباحة جديد في بلدي. قصاد شقتي. بحب الحمام. بعرف أعوم وأغوص."
    },
    {
     "id": "l03",
-    "who": "Hoda",
-    "start": 11.68,
-    "end": 13.68,
-    "en": "Can you play an instrument?",
-    "ar": "بتعرفي تعزفي آلة؟"
-   },
-   {
-    "id": "l04",
-    "who": "Nadia",
-    "start": 14.18,
-    "end": 17.39,
-    "en": "I can play the guitar, but I don't like playing in front of people.",
-    "ar": "بعرف أعزف جيتار، بس مش بحب أعزف قدام ناس."
-   },
-   {
-    "id": "l05",
-    "who": "Karim",
-    "start": 17.89,
-    "end": 19.68,
-    "en": "Do you like pop music?",
-    "ar": "بتحبي البوب ميوزيك؟"
-   },
-   {
-    "id": "l06",
-    "who": "Nadia",
-    "start": 20.18,
-    "end": 24.63,
-    "en": "I do. I like old pop music, and I don't like the new songs.",
-    "ar": "أيوه. بحب البوب القديم، ومش بحب الأغاني الجديدة."
-   },
-   {
-    "id": "l07",
-    "who": "Hoda",
-    "start": 25.13,
-    "end": 28.4,
-    "en": "Thank you, Nadia. Youssef, your turn.",
-    "ar": "شكرًا يا نادية. يوسف، دورك."
-   },
-   {
-    "id": "l08",
-    "who": "Youssef",
-    "start": 28.9,
-    "end": 35.09,
-    "en": "I like sports. I can swim and I can dive, but I can't play tennis.",
-    "ar": "بحب الرياضة. بعرف أعوم وأغوص، بس مش بعرف ألعب تنس."
-   },
-   {
-    "id": "l09",
-    "who": "Karim",
-    "start": 35.59,
-    "end": 37.12,
-    "en": "Can you cook?",
-    "ar": "بتعرف تطبخ؟"
-   },
-   {
-    "id": "l10",
-    "who": "Youssef",
-    "start": 37.62,
-    "end": 43.51,
-    "en": "I can't cook, and I don't like cooking. My sister can cook very well.",
-    "ar": "مش بعرف أطبخ، ومش بحب الطبخ. أختي بتعرف تطبخ كويس أوي."
-   },
-   {
-    "id": "l11",
-    "who": "Hoda",
-    "start": 44.01,
-    "end": 45.92,
-    "en": "What about languages?",
-    "ar": "واللغات؟"
-   },
-   {
-    "id": "l12",
-    "who": "Youssef",
-    "start": 46.42,
-    "end": 51.32,
-    "en": "I can speak English and a little French. I can't speak Spanish.",
-    "ar": "بعرف أتكلم إنجليزي وفرنساوي شوية. مش بعرف إسباني."
-   },
-   {
-    "id": "l13",
-    "who": "Nadia",
-    "start": 51.82,
-    "end": 53.14,
-    "en": "Can you draw?",
-    "ar": "بتعرف ترسم؟"
-   },
-   {
-    "id": "l14",
-    "who": "Youssef",
-    "start": 53.64,
-    "end": 57.55,
-    "en": "I can draw, but I don't like my drawings.",
-    "ar": "بعرف أرسم، بس مش بحب رسوماتي."
-   },
-   {
-    "id": "l15",
-    "who": "Hoda",
-    "start": 58.05,
-    "end": 60.6,
-    "en": "Karim, you are last.",
-    "ar": "كريم، إنت الآخر."
-   },
-   {
-    "id": "l16",
-    "who": "Karim",
-    "start": 61.1,
-    "end": 65.93,
-    "en": "I can play tennis and I can swim, but I can't sing.",
-    "ar": "بعرف ألعب تنس وأعوم، بس مش بعرف أغني."
-   },
-   {
-    "id": "l17",
-    "who": "Hoda",
-    "start": 66.43,
-    "end": 67.91,
-    "en": "Can you dance?",
-    "ar": "بتعرف ترقص؟"
-   },
-   {
-    "id": "l18",
-    "who": "Karim",
-    "start": 68.41,
-    "end": 74.66,
-    "en": "No, I can't, and I don't like dancing. I like watching.",
-    "ar": "لأ، مش بعرف، ومش بحب الرقص. بحب أتفرج."
-   },
-   {
-    "id": "l19",
-    "who": "Hoda",
-    "start": 75.16,
-    "end": 81.24,
-    "en": "Then we have our show: one singer, one swimmer and one tennis player.",
-    "ar": "يبقى عندنا عرض: مغنية وواحد بيعوم وواحد بيلعب تنس."
-   },
-   {
-    "id": "l20",
-    "who": "Karim",
-    "start": 81.74,
-    "end": 84.44,
-    "en": "And nobody can dance.",
-    "ar": "ومحدش بيعرف يرقص."
-   },
-   {
-    "id": "l21",
-    "who": "Hoda",
-    "start": 84.94,
-    "end": 88.04,
-    "en": "Nobody can dance. That is the show.",
-    "ar": "محدش بيعرف يرقص. ده العرض."
+    "who": "Speaker 3",
+    "start": 36.297,
+    "end": 58.077,
+    "en": "I can speak three languages. My dad is from Colombia, so I can speak Spanish. My mom is Brazilian, so I can also speak Portuguese. And I can speak English, too. I like languages. My favorite language is Spanish.",
+    "ar": "بعرف أتكلم تلات لغات. أبويا من كولومبيا، فبعرف أتكلم إسباني. أمي برازيلية، فبعرف كمان أتكلم برتغالي. وبعرف إنجليزي كمان. بحب اللغات. لغتي المفضلة الإسباني."
    }
   ]
  },
  "qs": [
   {
    "id": "q1",
-   "q": "What is happening in the recording?",
+   "q": "What is Speaker 1's favorite subject?",
    "o": [
-    "A talent-show audition in a classroom",
-    "A football match",
-    "A music lesson",
-    "A birthday party"
+    "Music",
+    "Spanish",
+    "Sport",
+    "Art"
    ],
    "a": 0,
    "why": {
-    "en": "The teacher takes three pupils one by one and asks what they can do.",
-    "ar": "المدرسة بتاخد التلاميذ واحد واحد وتسألهم بيعرفوا يعملوا إيه."
+    "en": "He says music is his favorite subject.",
+    "ar": "بيقول الموسيقى مادته المفضلة."
    }
   },
   {
    "id": "q2",
-   "q": "Which verb do all three pupils use?",
+   "q": "What can Speaker 1 do?",
    "o": [
-    "Can",
-    "Like",
-    "Play",
-    "Speak"
+    "Play the guitar and sing",
+    "Swim and dive",
+    "Speak three languages",
+    "Draw and paint"
    ],
    "a": 0,
    "why": {
-    "en": "Each of them says what they can and can't do.",
-    "ar": "كل واحد منهم بيقول بيعرف وبمش بعرف يعمل إيه."
+    "en": "He says he can play the guitar and he can sing.",
+    "ar": "بيقول بعرف أعزف جيتار وأغني."
    }
   },
   {
    "id": "q3",
-   "q": "What can Nadia do, and what can't she do?",
+   "q": "Where is the new swimming pool?",
    "o": [
-    "She can sing and play the guitar, and she can't dance",
-    "She can dance and sing, and she can't cook",
-    "She can play tennis and swim, and she can't sing",
-    "She can draw and dive, and she can't speak French"
+    "Across from Speaker 2's apartment",
+    "In the school",
+    "Next to the music class",
+    "In another town"
    ],
    "a": 0,
    "why": {
-    "en": "She says she can sing, she can play the guitar, and she can't dance at all.",
-    "ar": "بتقول إنها بتعرف تغني وتعزف جيتار، ومش بتعرف ترقص خالص."
+    "en": "He says it is across from his apartment.",
+    "ar": "بيقول إنه قصاد شقته."
    }
   },
   {
    "id": "q4",
-   "q": "What does Youssef say about cooking?",
+   "q": "Why can Speaker 3 speak Spanish?",
    "o": [
-    "He can't cook and doesn't like cooking",
-    "He can cook very well",
-    "He likes cooking but can't",
-    "He can cook only with his sister"
+    "Her dad is from Colombia",
+    "Her mom is Brazilian",
+    "She studies it at school",
+    "She lives in Spain"
    ],
    "a": 0,
    "why": {
-    "en": "He says he can't cook and doesn't like cooking; his sister can.",
-    "ar": "بيقول مش بيعرف يطبخ ومش بيحب الطبخ؛ أخته هي اللي بتعرف."
+    "en": "She says her dad is from Colombia, so she can speak Spanish.",
+    "ar": "بتقول أبوها من كولومبيا، فبتعرف تتكلم إسباني."
    }
   },
   {
    "id": "q5",
-   "q": "What can Karim do?",
+   "q": "Why can she also speak Portuguese?",
    "o": [
-    "Play tennis and swim, but not sing",
-    "Sing and dance",
-    "Cook and draw",
-    "Speak Spanish and French"
+    "Her mom is Brazilian",
+    "Her dad is from Colombia",
+    "She learned it online",
+    "Her teacher is Portuguese"
    ],
    "a": 0,
    "why": {
-    "en": "He says he can play tennis and swim, but he can't sing.",
-    "ar": "بيقول بيعرف يلعب تنس ويعوم، بس مش بيعرف يغني."
+    "en": "Her mom is Brazilian, so she can also speak Portuguese.",
+    "ar": "أمها برازيلية، فبتعرف كمان برتغالي."
    }
   },
   {
    "id": "q6",
-   "q": "What does the teacher say about the show at the end?",
+   "q": "How many languages can Speaker 3 speak?",
    "o": [
-    "There is one singer, one swimmer and one tennis player, and nobody can dance",
-    "There are four singers",
-    "Nobody can be in the show",
-    "The show is next week"
+    "Three",
+    "Two",
+    "Four",
+    "One"
    ],
    "a": 0,
    "why": {
-    "en": "She sums it up as one singer, one swimmer and one tennis player, and Karim adds that nobody can dance.",
-    "ar": "بتلخصها: مغنية وواحد بيعوم وواحد بيلعب تنس، وكريم بيضيف إن محدش بيعرف يرقص."
+    "en": "She says she can speak three: Spanish, Portuguese and English.",
+    "ar": "بتقول تلاتة: إسباني وبرتغالي وإنجليزي."
    }
   }
  ]
 };
 
 window.SHADOW = {
- "audio": "eb4s2-listen.mp3",
+ "audio": "eb4s2-listen-57.mp3",
  "minTakes": 1,
  "note": {
-  "en": "Six lines from the listening, at their own timings in that file. The slow version of each line is a separate clip.",
-  "ar": "ستة سطور من الاستماع، بتوقيتاتها في الملف. النسخة البطيئة من كل سطر تسجيل لوحده."
+  "en": "Six short lines from the deck's own recording, track 57. Each slow clip is cut from that same recording and slowed to three quarters speed with the pitch kept.",
+  "ar": "ستة سطور قصيرة من تسجيل الديك نفسه، تراك ٥٧. كل تسجيل بطيء مقطوع من نفس التسجيل ومبطأ لـ٣/٤ السرعة مع الحفاظ على النبرة."
  },
  "lines": [
   {
    "id": "s01",
-   "who": "Nadia",
+   "who": "Speaker 1",
    "slow": "eb4s2-s01-slow.wav",
-   "start": 14.18,
-   "end": 17.39,
-   "ref": "l04",
-   "text": "I can play the guitar, but I don't like playing in front of people.",
-   "ar": "بعرف أعزف جيتار، بس مش بحب أعزف قدام ناس.",
+   "start": 0,
+   "end": 4.942667,
+   "ref": "l01",
+   "text": "I can play the guitar and I can sing.",
+   "ar": "بعرف أعزف جيتار وأغني.",
    "tip": {
-    "en": "Can, then but, then don't like.",
-    "ar": "can، وبعدين but، وبعدين don't like."
+    "en": "Two can phrases joined by and, both verbs plain.",
+    "ar": "عبارتين بـ can بينهم and، والفعلين في أصلهم."
    }
   },
   {
    "id": "s02",
-   "who": "Youssef",
+   "who": "Speaker 2",
    "slow": "eb4s2-s02-slow.wav",
-   "start": 28.9,
-   "end": 35.09,
-   "ref": "l08",
-   "text": "I like sports. I can swim and I can dive, but I can't play tennis.",
-   "ar": "بحب الرياضة. بعرف أعوم وأغوص، بس مش بعرف ألعب تنس.",
+   "start": 0,
+   "end": 4.076167,
+   "ref": "l02",
+   "text": "There's a new swimming pool in my town.",
+   "ar": "في حمام سباحة جديد في بلدي.",
    "tip": {
-    "en": "Two can, then one can't.",
-    "ar": "اتنين can، وبعدين can't."
+    "en": "There's runs together, and the stress falls on new and pool.",
+    "ar": "There's بيتقالوا مع بعض، والنبر على new و pool."
    }
   },
   {
    "id": "s03",
-   "who": "Youssef",
+   "who": "Speaker 2",
    "slow": "eb4s2-s03-slow.wav",
-   "start": 37.62,
-   "end": 43.51,
-   "ref": "l10",
-   "text": "I can't cook, and I don't like cooking. My sister can cook very well.",
-   "ar": "مش بعرف أطبخ، ومش بحب الطبخ. أختي بتعرف تطبخ كويس أوي.",
+   "start": 0,
+   "end": 2.662708,
+   "ref": "l02",
+   "text": "I can swim and dive.",
+   "ar": "بعرف أعوم وأغوص.",
    "tip": {
-    "en": "Can't for ability, don't like for feeling.",
-    "ar": "can't للقدرة، و don't like للشعور."
+    "en": "Short and even: swim and dive, the two verbs level.",
+    "ar": "قصيرة ومستوية: swim and dive، الفعلين على نفس المستوى."
    }
   },
   {
    "id": "s04",
-   "who": "Youssef",
+   "who": "Speaker 3",
    "slow": "eb4s2-s04-slow.wav",
-   "start": 46.42,
-   "end": 51.32,
-   "ref": "l12",
-   "text": "I can speak English and a little French. I can't speak Spanish.",
-   "ar": "بعرف أتكلم إنجليزي وفرنساوي شوية. مش بعرف أتكلم إسباني.",
+   "start": 0,
+   "end": 4.159625,
+   "ref": "l03",
+   "text": "I can speak three languages.",
+   "ar": "بعرف أتكلم تلات لغات.",
    "tip": {
-    "en": "Speak for languages, never say or talk.",
-    "ar": "speak للغات، مش say ولا talk."
+    "en": "Speak ends in a k sound, and languages has three syllables.",
+    "ar": "speak بتنتهي بصوت k، و languages تلات مقاطع."
    }
   },
   {
    "id": "s05",
-   "who": "Karim",
+   "who": "Speaker 3",
    "slow": "eb4s2-s05-slow.wav",
-   "start": 61.1,
-   "end": 65.93,
-   "ref": "l16",
-   "text": "I can play tennis and I can swim, but I can't sing.",
-   "ar": "بعرف ألعب تنس وأعوم، بس مش بعرف أغني.",
+   "start": 0,
+   "end": 4.084333,
+   "ref": "l03",
+   "text": "So I can also speak Portuguese.",
+   "ar": "فبعرف كمان أتكلم برتغالي.",
    "tip": {
-    "en": "Play for a sport, then can't for the one he cannot do.",
-    "ar": "play للرياضة، وبعدين can't للحاجة اللي مش بيعرفها."
+    "en": "So leads in, and the stress falls on also and Portuguese.",
+    "ar": "so بتفتح، والنبر على also و Portuguese."
    }
   },
   {
    "id": "s06",
-   "who": "Karim",
+   "who": "Speaker 3",
    "slow": "eb4s2-s06-slow.wav",
-   "start": 68.41,
-   "end": 74.66,
-   "ref": "l18",
-   "text": "No, I can't, and I don't like dancing. I like watching.",
-   "ar": "لأ، مش بعرف، ومش بحب الرقص. بحب أتفرج.",
+   "start": 0,
+   "end": 3.358958,
+   "ref": "l03",
+   "text": "My favorite language is Spanish.",
+   "ar": "لغتي المفضلة الإسباني.",
    "tip": {
-    "en": "The short answer first, then the feeling.",
-    "ar": "الإجابة القصيرة الأول، وبعدين الشعور."
+    "en": "Favorite is two syllables here: fav-rite. Spanish ends with a sh sound.",
+    "ar": "favorite مقطعين هنا: fav-rite. و Spanish بتنتهي بصوت sh."
    }
   }
  ]
@@ -1336,23 +1195,23 @@ window.SHADOW = {
 
 window.READING = {
  "title": {
-  "en": "Reading: five people, five abilities",
-  "ar": "القراءة: خمسة أشخاص، خمس قدرات"
+  "en": "Reading: the real superhumans",
+  "ar": "القراءة: الخارقين الحقيقيين"
  },
  "lead": {
-  "en": "A new passage, written for this session. The deck's reading is about real people with unusual abilities; this is our own, about five invented people in one class.",
-  "ar": "نص جديد، مكتوب للجلسة دي. قراءة الديك عن ناس حقيقيين عندهم قدرات غريبة؛ والنص ده بتاعنا، عن خمسة متخيلين في فصل واحد."
+  "en": "The deck's own reading, book page 53, and the book's own recording of it, track 60.",
+  "ar": "قراءة الديك، صفحة ٥٣، وتسجيل الكتاب نفسه، تراك ٦٠."
  },
  "src": {
-  "en": "Written for this session, not from the deck.",
-  "ar": "مكتوب للجلسة دي، مش من الديك."
+  "en": "The deck's reading text and the deck's embedded recording, track 60.",
+  "ar": "نص قراءة الديك والتسجيل المضمّن فيه، تراك ٦٠."
  },
  "passage": [
-  "Our class is not famous, but it can do more than people think. Sara can dive from the high board, and she can hold her breath for a minute and a half. She can't swim fast, and she says that is why she likes diving: you only have to go down once.",
-  "Omar can speak four languages, and he is thirteen. He can speak Arabic, English, a little German and enough French to ask for food. He can't write German, and he says writing is harder than speaking because nobody is watching your face.",
-  "Mona can draw. She can draw a person in four minutes with a pencil, and the person looks like the person. She can't draw a car, and she can't draw anything from her imagination; she needs to see it first.",
-  "Hassan can cook one thing, and he can cook it perfectly: bread. He can't make a cake and he can't make soup, but every Friday the whole family waits for his bread.",
-  "And Rania? Rania can't sing, can't dance, can't dive, can't draw, and can't speak a second language. She can listen. She is the one who remembers who said what, and when, and why. Every group needs one."
+  "Do you like Superman or Spider-Man? Meet the real superhumans.",
+  "Diving. Verna van Schaik is a scuba diver from South Africa. She can dive 221 metres under the water. That is very hard. Lucy Wardle is an American high diver. She can dive 37 metres into water. Can you dive?",
+  "Memory. Daniel Tammet from the UK can speak ten languages. He is good at maths and he can remember long numbers. He can say 22,514 numbers of pi from memory in five hours. Can you remember long numbers?",
+  "Singing and music. Tony DeBlois from the US is an amazing musician. He can sing in eleven languages and he can play 23 instruments. His favourite instrument is the piano.",
+  "Art. Lee Hadwin is a British artist, but he cannot paint when he is awake. He can only paint when he is asleep. Can you paint?"
  ],
  "pass": 0.7,
  "personal": {
@@ -1368,95 +1227,100 @@ window.READING = {
  "qs": [
   {
    "id": "r1",
-   "q": "What can Sara do, and what can't she do?",
+   "q": "How far can Verna van Schaik dive?",
    "o": [
-    "She can dive and hold her breath, and she can't swim fast",
-    "She can swim fast and dive",
-    "She can't dive but she can swim",
-    "She can hold her breath and swim fast"
+    "221 metres",
+    "37 metres",
+    "22 metres",
+    "Eleven metres"
    ],
    "a": 0,
    "why": {
-    "en": "She can dive from the high board and hold her breath, and she can't swim fast.",
-    "ar": "بتعرف تغوص من اللوح العالي وتحبس نفسها، ومش بتعرف تعوم بسرعة."
+    "en": "The recording says she can dive 221 metres under the water.",
+    "ar": "التسجيل بيقول إنها تقدر تغوص ٢٢١ متر تحت الماء."
    }
   },
   {
    "id": "r2",
-   "q": "Why does Sara like diving?",
+   "q": "Who is the high diver from America?",
    "o": [
-    "You only have to go down once",
-    "It is easy",
-    "She can swim fast",
-    "Her friend dives"
+    "Lucy Wardle",
+    "Verna van Schaik",
+    "Daniel Tammet",
+    "Tony DeBlois"
    ],
    "a": 0,
    "why": {
-    "en": "She says that is why she likes diving: you only have to go down once.",
-    "ar": "بتقول عشان كده بتحب الغوص: بتنزل مرة واحدة بس."
+    "en": "Lucy Wardle is the American high diver, and she dives 37 metres.",
+    "ar": "لوسي واردل هي الغواصة الأمريكية، وبتغوص ٣٧ متر."
    }
   },
   {
    "id": "r3",
-   "q": "Which language can Omar NOT write?",
+   "q": "What can Daniel Tammet do?",
    "o": [
-    "German",
-    "Arabic",
-    "English",
-    "French"
+    "Speak ten languages and remember long numbers",
+    "Sing in eleven languages",
+    "Play 23 instruments",
+    "Paint in his sleep"
    ],
    "a": 0,
    "why": {
-    "en": "He can't write German, and he says writing is harder than speaking.",
-    "ar": "مش بيعرف يكتب ألماني، وبيقول الكتابة أصعب من الكلام."
+    "en": "He can speak ten languages and remember long numbers.",
+    "ar": "بيقدر يتكلم عشر لغات ويفتكر أرقام طويلة."
    }
   },
   {
    "id": "r4",
-   "q": "What can't Mona draw?",
+   "q": "How many instruments can Tony DeBlois play?",
    "o": [
-    "A car, or anything from her imagination",
-    "A person",
-    "A face",
-    "A pencil drawing"
+    "23",
+    "11",
+    "10",
+    "37"
    ],
    "a": 0,
    "why": {
-    "en": "She can't draw a car and can't draw anything from her imagination.",
-    "ar": "مش بتعرف ترسم عربية ولا ترسم من خيالها."
+    "en": "He can play 23 instruments, and sing in eleven languages.",
+    "ar": "بيلعب ٢٣ آلة، وبيغني بإحداشر لغة."
    }
   },
   {
    "id": "r5",
-   "q": "What can Hassan cook?",
+   "q": "When can Lee Hadwin paint?",
    "o": [
-    "Bread, and only bread",
-    "Cake and soup",
-    "Everything",
-    "Nothing"
+    "Only when he is asleep",
+    "Only in the morning",
+    "Only at school",
+    "Only when he is awake"
    ],
    "a": 0,
    "why": {
-    "en": "He can cook one thing perfectly: bread.",
-    "ar": "بيعرف يعمل حاجة واحدة بإتقان: العيش."
+    "en": "He cannot paint when he is awake; only when he is asleep.",
+    "ar": "مش بيقدر يرسم وهو صاحي؛ بس وهو نايم."
    }
   },
   {
    "id": "r6",
-   "q": "What is Rania's ability?",
+   "q": "What is the reading about?",
    "o": [
-    "She can listen and remember who said what",
-    "She can sing",
-    "She can dive",
-    "She can speak a second language"
+    "Four people with unusual abilities",
+    "Four schools in Britain",
+    "A swimming pool",
+    "A music class"
    ],
    "a": 0,
    "why": {
-    "en": "She can't do any of the others, but she listens and remembers who said what, when and why.",
-    "ar": "مش بتعرف حاجة من التانية، بس بتسمع وتفتكر مين قال إيه وامتى وليه."
+    "en": "It is about Verna, Lucy, Daniel, Tony and Lee, and what each of them can do.",
+    "ar": "عن فيرنا ولوسي ودانيال وتوني ولي، وكل واحد فيهم يقدر يعمل إيه."
    }
   }
- ]
+ ],
+ "audio": "eb4s2-reading-60.mp3",
+ "audioLabel": {
+  "en": "Track 60, the book's recording of this text",
+  "ar": "تراك ٦٠، تسجيل الكتاب للنص ده"
+ }
 };
 
 window.WRITING = {
