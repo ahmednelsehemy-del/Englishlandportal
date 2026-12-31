@@ -858,29 +858,33 @@ window.PRACTICE = {
 
 window.LISTEN = {
  "title": {
-  "en": "Listening: find Vince and Sandra",
-  "ar": "الاستماع: دور على فينس وساندرا"
+  "en": "Listening: the school style show",
+  "ar": "الاستماع: عرض أزياء المدرسة"
  },
  "lead": {
-  "en": "Two friends look at a magazine and describe two people until they find them: Vince Cornwell, a singer, and Sandra West, who is on TV. 93.46 seconds. Listen once for the whole thing, then answer.",
-  "ar": "صاحبان بيبصوا على مجلة وبيوصفوا شخصين لحد ما يلاقوهم: فينس كورنويل المطرب، وساندرا ويست اللي على التليفزيون. ٩٣٫٤٦ ثانية. اسمع مرة كاملة، وبعدين جاوب."
+  "en": "A new conversation, written for this session: a presenter describes people at a school style show, and two pupils in the audience check who she means. It is not the deck's own recording, which is the book's track 99.",
+  "ar": "محادثة جديدة، مكتوبة للجلسة دي: مقدمة بتوصف ناس في عرض أزياء المدرسة، وتلميذين في الجمهور بيتأكدوا من مين تقصد. وهي مش تسجيل الديك، اللي هو Track 99 بتاع الكتاب."
  },
  "src": {
-  "en": "The deck's own recording, slides 8 and 9, track 99. Nothing was re-recorded. Book reference: Metro Student Book, page 91, track 99.",
-  "ar": "تسجيل الديك نفسه، سلايد ٨ و٩، تراك ٩٩. مفيش حاجة اتسجلت تاني. مرجع الكتاب: Metro Student Book، صفحة ٩١، تراك ٩٩."
+  "en": "Recorded for this session, 94.20 seconds. The script and the times are in platform/audio-scripts/eb5s5.txt. Book reference: Metro Student Book, page 91, Track 99.",
+  "ar": "متسجلة للجلسة دي، ٩٤٫٢٠ ثانية. السكربت والتوقيتات في platform/audio-scripts/eb5s5.txt. مرجع الكتاب: Metro Student Book، صفحة ٩١، Track 99."
  },
  "people": {
-  "Narrator": {
-   "en": "The narrator",
-   "ar": "الراوي"
+  "Hoda": {
+   "en": "Hoda, the presenter",
+   "ar": "هدى، المقدمة"
   },
-  "A": {
-   "en": "A, looking at the magazine",
-   "ar": "أ، بيبص على المجلة"
+  "Nadia": {
+   "en": "Nadia, in the audience",
+   "ar": "نادية، في الجمهور"
   },
-  "B": {
-   "en": "B, describing the people",
-   "ar": "ب، بيوصف الناس"
+  "Youssef": {
+   "en": "Youssef, in the audience",
+   "ar": "يوسف، في الجمهور"
+  },
+  "Karim": {
+   "en": "Karim, backstage",
+   "ar": "كريم، ورا الكواليس"
   }
  },
  "points": [
@@ -891,440 +895,400 @@ window.LISTEN = {
     "ar": "قبل ما تسمع"
    },
    "body": {
-    "en": "The deck asks you to find Vince Cornwell and Sandra West and write the letter. Before you hear it, look at the two descriptions on the card: one singer, one TV presenter.",
-    "ar": "الديك بيطلب تلاقي فينس كورنويل وساندرا ويست وتكتب الحرف. قبل ما تسمع، بص على الوصفين على الكارت: مطرب واحد، ومذيعة واحدة."
+    "en": "Four voices in the school hall, with the audience present. Before you hear it, answer the deck's questions: where are the people, and how many are described.",
+    "ar": "أربع أصوات في قاعة المدرسة، والجمهور موجود. قبل ما تسمع، جاوب أسئلة الديك: الناس فين، وكام واحد بيتوصفوا."
    },
-   "phrase": "He has glasses, and he's very tall.",
-   "line": "l12",
+   "phrase": "Welcome to the school style show.",
+   "line": "l01",
    "say": {
-    "start": 36.69,
-    "end": 40.65
+    "start": 2.0,
+    "end": 6.8
    }
   },
   {
    "id": "p2",
    "head": {
-    "en": "Describing a person",
-    "ar": "وصف شخص"
+    "en": "Listen for has and is",
+    "ar": "اسمع has و is"
    },
    "body": {
-    "en": "Both descriptions use has and the same order: hair, then glasses or a bracelet, then height. Listen for that order and you will find each person before the recording names them.",
-    "ar": "الوصفين بيستخدموا has وبنفس الترتيب: الشعر، وبعدها نضارة أو إسورة، وبعدها الطول. اسمع الترتيب ده وهتلاقي كل واحد قبل ما التسجيل يقول اسمه."
+    "en": "Every description uses has for hair and eyes, and is for height. Listen for which word comes before which detail.",
+    "ar": "كل وصف بيستخدم has للشعر والعينين، و is للطول. اسمع أنهي كلمة بتيجي قبل أنهي تفصيلة."
    },
-   "phrase": "She has a big bracelet and sunglasses.",
-   "line": "l25",
+   "phrase": "The tall one, with long, dark, straight hair. She has glasses.",
+   "line": "l03",
    "say": {
-    "start": 78.32,
-    "end": 81.88
+    "start": 11.7,
+    "end": 17.4
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "The whole conversation",
+    "ar": "المحادثة كلها"
+   },
+   "body": {
+    "en": "Now the whole thing, once, without stopping. Then answer the six questions.",
+    "ar": "دلوقتي المحادثة كلها، مرة، من غير توقف. وبعدين جاوب الست أسئلة."
+   },
+   "phrase": "She is the tallest woman in our family, and I am the shortest.",
+   "line": "l17",
+   "say": {
+    "start": 78.6,
+    "end": 82.3
    }
   }
  ],
  "dlg": {
-  "audio": "eb5s5-listen-99.mp3",
+  "audio": "eb5s5-listen.mp3",
   "lines": [
    {
     "id": "l01",
-    "who": "Narrator",
-    "start": 0.0,
-    "end": 8.54,
-    "en": "Track 99. Unit 8 listening, exercises two and three.",
-    "ar": "تراك ٩٩. الوحدة ٨ استماع، تمرين اتنين وتلاتة."
+    "who": "Hoda",
+    "start": 2.3,
+    "end": 7.74,
+    "en": "Welcome to the school style show. Our first model is coming out now.",
+    "ar": "أهلاً بيكم في عرض أزياء المدرسة. أول موديل بيطلع دلوقتي."
    },
    {
     "id": "l02",
-    "who": "A",
-    "start": 8.54,
-    "end": 11.5,
-    "en": "Look. It's Vince Cornwell.",
-    "ar": "بص. ده فينس كورنويل."
+    "who": "Nadia",
+    "start": 8.24,
+    "end": 10.83,
+    "en": "Which one? There are six people in the hall.",
+    "ar": "أنهي واحد؟ فيه ستة في القاعة."
    },
    {
     "id": "l03",
-    "who": "B",
-    "start": 11.5,
-    "end": 14.54,
-    "en": "Who? Vince Cornwell?",
-    "ar": "مين؟ فينس كورنويل؟"
+    "who": "Hoda",
+    "start": 11.33,
+    "end": 18.65,
+    "en": "The tall one, with long, dark, straight hair. She has glasses, and she is wearing a white shirt.",
+    "ar": "الطويلة، شعرها طويل غامق ناعم. عندها نضارة، ولابسة قميص أبيض."
    },
    {
     "id": "l04",
-    "who": "B",
-    "start": 14.54,
-    "end": 16.37,
-    "en": "He's the singer in that new Australian band.",
-    "ar": "هو المطرب في الفرقة الأسترالية الجديدة دي."
+    "who": "Nadia",
+    "start": 19.15,
+    "end": 22.18,
+    "en": "I see her. She is very tall.",
+    "ar": "شايفاها. هي طويلة أوي."
    },
    {
     "id": "l05",
-    "who": "A",
-    "start": 16.37,
-    "end": 20.84,
-    "en": "You mean Bee Band?",
-    "ar": "قصدك بي باند؟"
+    "who": "Hoda",
+    "start": 22.68,
+    "end": 29.41,
+    "en": "And next is the short one, with short, curly hair. He has glasses too, but his are black.",
+    "ar": "وبعده القصير، شعره قصير ومجعد. عنده نضارة كمان، بس بتاعته سودة."
    },
    {
     "id": "l06",
-    "who": "B",
-    "start": 20.84,
-    "end": 23.76,
-    "en": "Huh. They're boring.",
-    "ar": "هم. هما مملين."
+    "who": "Youssef",
+    "start": 29.91,
+    "end": 32.17,
+    "en": "Is that the boy with the blue jacket?",
+    "ar": "ده الولد اللي لابس الجاكيت الأزرق؟"
    },
    {
     "id": "l07",
-    "who": "A",
-    "start": 23.76,
-    "end": 26.13,
-    "en": "Maybe. But Vince Cornwell's cute.",
-    "ar": "يمكن. بس فينس كورنويل لطيف."
+    "who": "Hoda",
+    "start": 32.67,
+    "end": 38.23,
+    "en": "That is him. He is the shortest in his class, and he is the fastest.",
+    "ar": "هو نفسه. هو أقصر واحد في فصله، وأسرع واحد."
    },
    {
     "id": "l08",
-    "who": "A",
-    "start": 26.13,
-    "end": 30.48,
-    "en": "Is he the guy with the long hair?",
-    "ar": "هو الراجل اللي شعره طويل؟"
+    "who": "Youssef",
+    "start": 38.73,
+    "end": 41.33,
+    "en": "And who is the girl with blond hair?",
+    "ar": "ومين البنت اللي شعرها أشقر؟"
    },
    {
     "id": "l09",
-    "who": "B",
-    "start": 30.48,
-    "end": 32.18,
-    "en": "No.",
-    "ar": "لأ."
+    "who": "Hoda",
+    "start": 41.83,
+    "end": 51.87,
+    "en": "That is Sara. She is not tall and she is not short. She has blond, curly hair, and she has no glasses.",
+    "ar": "دي سارة. مش طويلة ومش قصيرة. شعرها أشقر ومجعد، ومفيش نضارة."
    },
    {
     "id": "l10",
-    "who": "B",
-    "start": 32.18,
-    "end": 35.28,
-    "en": "Vince Cornwell is the guy with the jeans.",
-    "ar": "فينس كورنويل هو اللي لابس الجينز."
+    "who": "Nadia",
+    "start": 52.37,
+    "end": 54.16,
+    "en": "Does she wear glasses at home?",
+    "ar": "بتلبس نضارة في البيت؟"
    },
    {
     "id": "l11",
-    "who": "B",
-    "start": 35.28,
-    "end": 36.69,
-    "en": "He has short dark hair.",
-    "ar": "شعره قصير وغامق."
+    "who": "Hoda",
+    "start": 54.66,
+    "end": 60.89,
+    "en": "No, she doesn't. She only wears them for reading, and today she is not reading.",
+    "ar": "لأ. بتلبسها للقراية بس، والنهاردة مش بتقرا."
    },
    {
     "id": "l12",
-    "who": "B",
-    "start": 36.69,
-    "end": 40.65,
-    "en": "He has glasses, and he's very tall.",
-    "ar": "لابس نضارة، وهو طويل جدًا."
+    "who": "Karim",
+    "start": 61.39,
+    "end": 63.72,
+    "en": "Hoda, the next two are ready.",
+    "ar": "هدى، الاتنين الجايين جاهزين."
    },
    {
     "id": "l13",
-    "who": "A",
-    "start": 40.65,
-    "end": 43.82,
-    "en": "Okay. I can see him. Look.",
-    "ar": "طيب. شايفه. بص."
+    "who": "Hoda",
+    "start": 64.22,
+    "end": 68.54,
+    "en": "Thank you, Karim. Now, look at the two at the door.",
+    "ar": "شكرًا يا كريم. بصوا على الاتنين اللي على الباب."
    },
    {
     "id": "l14",
-    "who": "A",
-    "start": 43.82,
-    "end": 48.51,
-    "en": "There's Sandra West.",
-    "ar": "دي ساندرا ويست."
+    "who": "Youssef",
+    "start": 69.04,
+    "end": 74.99,
+    "en": "The man has short, dark hair and a beard, and the woman has long, red hair.",
+    "ar": "الراجل شعره قصير غامق وعنده دقن، والست شعرها طويل وأحمر."
    },
    {
     "id": "l15",
-    "who": "B",
-    "start": 48.51,
-    "end": 51.07,
-    "en": "Who's Sandra West?",
-    "ar": "مين ساندرا ويست؟"
+    "who": "Hoda",
+    "start": 75.49,
+    "end": 81.26,
+    "en": "The woman is my sister, and the man is her husband. They are here to help with the coats.",
+    "ar": "الست أختي، والراجل جوزها. هما هنا يساعدوا في الجواكيت."
    },
    {
     "id": "l16",
-    "who": "B",
-    "start": 51.07,
-    "end": 54.27,
-    "en": "What? She's on TV.",
-    "ar": "إيه؟ هي على التليفزيون."
+    "who": "Nadia",
+    "start": 81.76,
+    "end": 84.12,
+    "en": "Your sister has very long hair.",
+    "ar": "أختك شعرها طويل أوي."
    },
    {
     "id": "l17",
-    "who": "B",
-    "start": 54.27,
-    "end": 58.21,
-    "en": "She's funny. She's from the UK.",
-    "ar": "هي مضحكة. وهي من إنجلترا."
+    "who": "Hoda",
+    "start": 84.62,
+    "end": 91.2,
+    "en": "She does. She is the tallest woman in our family, and I am the shortest.",
+    "ar": "أيوه. هي أطول واحدة في عيلتنا، وأنا أقصر واحدة."
    },
    {
     "id": "l18",
-    "who": "A",
-    "start": 58.21,
-    "end": 60.94,
-    "en": "Oh. Where is she?",
-    "ar": "آه. هي فين؟"
+    "who": "Youssef",
+    "start": 91.7,
+    "end": 95.88,
+    "en": "Then you are the same as me. I am the shortest in my class too.",
+    "ar": "يبقى إنتي زيي. أنا كمان أقصر واحد في فصلي."
    },
    {
     "id": "l19",
-    "who": "B",
-    "start": 60.94,
-    "end": 64.2,
-    "en": "She's there, next to Vince Cornwell.",
-    "ar": "هي هناك، جنب فينس كورنويل."
+    "who": "Hoda",
+    "start": 96.38,
+    "end": 100.66,
+    "en": "Then we start a club. Thank you, everybody, for coming.",
+    "ar": "يبقى نعمل نادي. شكرًا ليكم كلكم على الحضور."
    },
    {
     "id": "l20",
-    "who": "A",
-    "start": 64.2,
-    "end": 68.62,
-    "en": "Aha. Does she have blonde hair?",
-    "ar": "آها. شعرها أصفر؟"
-   },
-   {
-    "id": "l21",
-    "who": "B",
-    "start": 68.62,
-    "end": 71.69,
-    "en": "Yes. That's her.",
-    "ar": "أيوه. دي هي."
-   },
-   {
-    "id": "l22",
-    "who": "B",
-    "start": 71.69,
-    "end": 72.95,
-    "en": "I can see her.",
-    "ar": "شايفها."
-   },
-   {
-    "id": "l23",
-    "who": "A",
-    "start": 72.95,
-    "end": 75.15,
-    "en": "Does she have black jeans?",
-    "ar": "لابسة جينز أسود؟"
-   },
-   {
-    "id": "l24",
-    "who": "B",
-    "start": 75.15,
-    "end": 78.32,
-    "en": "No, she doesn't.",
-    "ar": "لأ، مش لابسة."
-   },
-   {
-    "id": "l25",
-    "who": "B",
-    "start": 78.32,
-    "end": 81.88,
-    "en": "She has a big bracelet and sunglasses.",
-    "ar": "عندها إسورة كبيرة ونضارة شمس."
-   },
-   {
-    "id": "l26",
-    "who": "B",
-    "start": 81.88,
-    "end": 85.98,
-    "en": "She's tall, and she's very pretty.",
-    "ar": "هي طويلة، وهي جميلة جدًا."
-   },
-   {
-    "id": "l27",
-    "who": "B",
-    "start": 85.98,
-    "end": 88.8,
-    "en": "She has long hair.",
-    "ar": "شعرها طويل."
+    "who": "Karim",
+    "start": 101.16,
+    "end": 104.4,
+    "en": "The next group is ready when you are.",
+    "ar": "المجموعة الجاية جاهزة لما تحبي."
    }
   ]
  },
  "qs": [
   {
    "id": "q1",
-   "q": "Who is Vince Cornwell?",
+   "q": "Where are the people, and how many speak?",
    "o": [
-    "The singer in a new Australian band",
-    "A TV presenter",
-    "A football player",
-    "A photographer"
+    "Four, in the school hall at a style show",
+    "Three, in a shop",
+    "Two, in a classroom",
+    "Five, at a station"
    ],
    "a": 0,
    "why": {
-    "en": "B says he is the singer in that new Australian band.",
-    "ar": "ب بيقول إنه المطرب في الفرقة الأسترالية الجديدة."
+    "en": "Hoda, Nadia, Youssef and Karim speak, in the school hall.",
+    "ar": "هدى ونادية ويوسف وكريم بيتكلموا، في قاعة المدرسة."
    }
   },
   {
    "id": "q2",
-   "q": "What does Vince Cornwell look like?",
+   "q": "What does the first model look like?",
    "o": [
-    "Short dark hair and glasses",
-    "Long blonde hair",
-    "Short blonde hair and a bracelet",
-    "Curly brown hair"
+    "Tall, long dark straight hair, glasses, a white shirt",
+    "Short, curly hair, no glasses",
+    "Tall, blond hair, a blue jacket",
+    "Short, red hair, glasses"
    ],
    "a": 0,
    "why": {
-    "en": "He has short dark hair, glasses, and he is very tall.",
-    "ar": "شعره قصير غامق، وبي لبس نضارة، وهو طويل جدًا."
+    "en": "The first model is tall with long, dark, straight hair, glasses and a white shirt.",
+    "ar": "أول موديل طويلة، شعرها طويل غامق ناعم، وعندها نضارة، ولابسة قميص أبيض."
    }
   },
   {
    "id": "q3",
-   "q": "Which band do they talk about?",
+   "q": "What does the second model look like?",
    "o": [
-    "Bee Band",
-    "The Cornwells",
-    "The Australian Two",
-    "West Band"
+    "Short, short curly hair, black glasses",
+    "Tall, long straight hair, no glasses",
+    "Medium height, blond hair",
+    "Short, red hair, a beard"
    ],
    "a": 0,
    "why": {
-    "en": "A asks You mean Bee Band?",
-    "ar": "أ بيسأل: قصدك بي باند؟"
+    "en": "He is short with short, curly hair and black glasses.",
+    "ar": "هو قصير، شعره قصير ومجعد، ونضارته سودة."
    }
   },
   {
    "id": "q4",
-   "q": "Where is Sandra West from?",
+   "q": "What does Sara look like?",
    "o": [
-    "The UK",
-    "Australia",
-    "The USA",
-    "Canada"
+    "Medium height, blond curly hair, no glasses on",
+    "Tall with dark straight hair",
+    "Short with black glasses",
+    "Tall with red hair"
    ],
    "a": 0,
    "why": {
-    "en": "B says she is from the UK.",
-    "ar": "ب بيقول إنها من إنجلترا."
+    "en": "Sara is not tall and not short, with blond, curly hair and no glasses today.",
+    "ar": "سارة مش طويلة ومش قصيرة، شعرها أشقر ومجعد، ومن غير نضارة النهاردة."
    }
   },
   {
    "id": "q5",
-   "q": "What colour is Sandra West's hair?",
+   "q": "Who are the two people at the door?",
    "o": [
-    "Blonde",
-    "Black",
-    "Brown",
-    "Red"
+    "Hoda's sister and her husband",
+    "Two pupils",
+    "The next models",
+    "Two teachers"
    ],
    "a": 0,
    "why": {
-    "en": "A asks Does she have blonde hair? and B says yes.",
-    "ar": "أ بيسأل شعرها أصفر؟ وب بيقول أيوه."
+    "en": "They are Hoda's sister and her husband, helping with the coats.",
+    "ar": "هما أخت هدى وجوزها، بيساعدوا في الجواكيت."
    }
   },
   {
    "id": "q6",
-   "q": "What does Sandra West have?",
+   "q": "Who is the tallest woman in Hoda's family, and who is the shortest?",
    "o": [
-    "A big bracelet and sunglasses",
-    "Glasses and a hat",
-    "A big bag and a watch",
-    "Short hair and jeans"
+    "Her sister is the tallest, and Hoda is the shortest",
+    "Hoda is the tallest, and her sister is the shortest",
+    "Sara is the tallest",
+    "Karim is the shortest"
    ],
    "a": 0,
    "why": {
-    "en": "She has a big bracelet and sunglasses, and she does not have black jeans.",
-    "ar": "عندها إسورة كبيرة ونضارة شمس، ومش لابسة جينز أسود."
+    "en": "Hoda says her sister is the tallest woman in the family and she is the shortest.",
+    "ar": "هدى بتقول إن أختها أطول واحدة في العيلة وهي أقصر واحدة."
    }
   }
- ],
- "extraAudios": []
+ ]
 };;
 
 window.SHADOW = {
- "audio": "eb5s5-listen-99.mp3",
+ "audio": "eb5s5-listen.mp3",
  "minTakes": 1,
  "note": {
-  "en": "Six lines from the deck's own recording, at their own timings in that file. Each slow clip is cut from the same recording and slowed to three quarters speed with the pitch kept, and each line also keeps its natural clip.",
-  "ar": "ستة سطور من تسجيل الديك نفسه، بتوقيتاتها في الملف. كل نسخة بطيئة مقطوعة من نفس التسجيل ومبطأة لربع تلاتة مع الحفاظ على النبرة، وكل سطر معاه نسخته الطبيعية."
+  "en": "Six lines from the listening, at their own timings in that file. The slow version of each line is a separate clip.",
+  "ar": "ستة سطور من الاستماع، بتوقيتاتها في الملف. النسخة البطيئة من كل سطر تسجيل لوحده."
  },
  "lines": [
   {
    "id": "s01",
-   "who": "A",
+   "who": "Hoda",
    "slow": "eb5s5-s01-slow.wav",
-   "nat": "eb5s5-s01-nat.mp3",
-   "start": 8.54,
-   "end": 11.5,
-   "text": "Look. It's Vince Cornwell.",
-   "ar": "بص. ده فينس كورنويل.",
+   "start": 11.33,
+   "end": 18.65,
+   "ref": "l03",
+   "text": "The tall one, with long, dark, straight hair. She has glasses, and she is wearing a white shirt.",
+   "ar": "الطويلة، شعرها طويل غامق ناعم. عندها نضارة، ولابسة قميص أبيض.",
    "tip": {
-    "en": "Two short sentences; the stress falls on the name.",
-    "ar": "اسمع الإيقاع، وبعدين قولها معاه."
+    "en": "Four details in one turn: tall, long, dark, straight. Pause after each.",
+    "ar": "أربع تفاصيل في نفس الدور: طويلة، طويل، غامق، ناعم. وقف بعد كل واحدة."
    }
   },
   {
    "id": "s02",
-   "who": "B",
+   "who": "Hoda",
    "slow": "eb5s5-s02-slow.wav",
-   "nat": "eb5s5-s02-nat.mp3",
-   "start": 14.54,
-   "end": 16.37,
-   "text": "He's the singer in that new Australian band.",
-   "ar": "هو المطرب في الفرقة الأسترالية الجديدة دي.",
+   "start": 22.68,
+   "end": 29.41,
+   "ref": "l05",
+   "text": "And next is the short one, with short, curly hair. He has glasses too, but his are black.",
+   "ar": "وبعده القصير، شعره قصير ومجعد. عنده نضارة كمان، بس بتاعته سودة.",
    "tip": {
-    "en": "Singer, then the whole phrase that new Australian band runs together.",
-    "ar": "اسمع الإيقاع، وبعدين قولها معاه."
+    "en": "Short twice: the person and the hair. Keep them separate.",
+    "ar": "short مرتين: الشخص والشعر. خليهم منفصلين."
    }
   },
   {
    "id": "s03",
-   "who": "B",
+   "who": "Hoda",
    "slow": "eb5s5-s03-slow.wav",
-   "nat": "eb5s5-s03-nat.mp3",
-   "start": 32.18,
-   "end": 35.28,
-   "text": "Vince Cornwell is the guy with the jeans.",
-   "ar": "فينس كورنويل هو اللي لابس الجينز.",
+   "start": 32.67,
+   "end": 38.23,
+   "ref": "l07",
+   "text": "That is him. He is the shortest in his class, and he is the fastest.",
+   "ar": "هو نفسه. هو أقصر واحد في فصله، وأسرع واحد.",
    "tip": {
-    "en": "The name first, then the guy with the jeans.",
-    "ar": "اسمع الإيقاع، وبعدين قولها معاه."
+    "en": "Two superlatives: the shortest and the fastest.",
+    "ar": "درجتي تفضيل: الأقصر والأسرع."
    }
   },
   {
    "id": "s04",
-   "who": "B",
+   "who": "Hoda",
    "slow": "eb5s5-s04-slow.wav",
-   "nat": "eb5s5-s04-nat.mp3",
-   "start": 36.69,
-   "end": 40.65,
-   "text": "He has glasses, and he's very tall.",
-   "ar": "لابس نضارة، وهو طويل جدًا.",
+   "start": 41.83,
+   "end": 51.87,
+   "ref": "l09",
+   "text": "That is Sara. She is not tall and she is not short. She has blond, curly hair, and she has no glasses.",
+   "ar": "دي سارة. مش طويلة ومش قصيرة. شعرها أشقر ومجعد، ومفيش نضارة.",
    "tip": {
-    "en": "Two halves joined by and; very tall takes the stress.",
-    "ar": "اسمع الإيقاع، وبعدين قولها معاه."
+    "en": "Not tall, not short, then the hair, then no glasses.",
+    "ar": "مش طويلة، مش قصيرة، وبعدين الشعر، وبعدين من غير نضارة."
    }
   },
   {
    "id": "s05",
-   "who": "B",
+   "who": "Hoda",
    "slow": "eb5s5-s05-slow.wav",
-   "nat": "eb5s5-s05-nat.mp3",
-   "start": 60.94,
-   "end": 64.2,
-   "text": "She's there, next to Vince Cornwell.",
-   "ar": "هي هناك، جنب فينس كورنويل.",
+   "start": 75.49,
+   "end": 81.26,
+   "ref": "l15",
+   "text": "The woman is my sister, and the man is her husband. They are here to help with the coats.",
+   "ar": "الست أختي، والراجل جوزها. هما هنا يساعدوا في الجواكيت.",
    "tip": {
-    "en": "She's there, then next to, then the name.",
-    "ar": "اسمع الإيقاع، وبعدين قولها معاه."
+    "en": "Who the two people are, and why they are there.",
+    "ar": "مين الاتنين، وليه هما موجودين."
    }
   },
   {
    "id": "s06",
-   "who": "B",
+   "who": "Hoda",
    "slow": "eb5s5-s06-slow.wav",
-   "nat": "eb5s5-s06-nat.mp3",
-   "start": 78.32,
-   "end": 81.88,
-   "text": "She has a big bracelet and sunglasses.",
-   "ar": "عندها إسورة كبيرة ونضارة شمس.",
+   "start": 84.62,
+   "end": 91.2,
+   "ref": "l17",
+   "text": "She does. She is the tallest woman in our family, and I am the shortest.",
+   "ar": "أيوه. هي أطول واحدة في عيلتنا، وأنا أقصر واحدة.",
    "tip": {
-    "en": "A big bracelet, then and sunglasses.",
-    "ar": "اسمع الإيقاع، وبعدين قولها معاه."
+    "en": "The tallest and the shortest in one breath, with a pause between.",
+    "ar": "الأطول والأقصر في نفس النفس، ووقف بينهم."
    }
   }
  ]
@@ -1332,21 +1296,21 @@ window.SHADOW = {
 
 window.READING = {
  "title": {
-  "en": "Reading: they're different now",
-  "ar": "القراءة: شكلهم اتغير دلوقتي"
+  "en": "Reading: different now",
+  "ar": "القراءة: شكلهم اتغير"
  },
  "lead": {
-  "en": "Six famous people as children, from the deck's reading page: what they looked like, what they liked, and where they lived. Read, then answer.",
-  "ar": "ست مشاهير وهما صغيرين، من صفحة القراءة بتاعة الديك: شكلهم كان إيه، وكانوا بيحبوا إيه، وكانوا عايشين فين. اقرا، وبعدين جاوب."
+  "en": "A new passage, written for this session. The deck's reading is about six real celebrities and their old photographs; this is our own, about four people who look different now.",
+  "ar": "نص جديد، مكتوب للجلسة دي. قراءة الديك عن ستة مشاهير وصورهم القديمة؛ والنص ده بتاعنا، عن أربعة أشخاص شكلهم اتغير."
  },
  "src": {
-  "en": "The deck's own recording, slides 10 and 11, track 100. The passage below follows the same facts. Book reference: Metro Student Book, page 92.",
-  "ar": "تسجيل الديك نفسه، سلايد ١٠ و١١، تراك ١٠٠. النص تحت ماشي على نفس المعلومات. مرجع الكتاب: Metro Student Book، صفحة ٩٢."
+  "en": "Written for this session, not from the deck.",
+  "ar": "مكتوب للجلسة دي، مش من الديك."
  },
  "passage": [
-  "They are different now. In this picture, Britney Spears is about twelve, with long blonde hair. She likes dancing and singing, and she is a big fan of Madonna. Orlando Bloom is seven in his school picture. He has short brown hair, he is British, but he can speak French, and his favourite football team is Manchester United.",
-  "Cristiano Ronaldo is about three, with curly brown hair, and he plays football every day. He lives on Madeira, a Portuguese island in the Atlantic Ocean. Kate Winslet is thirteen in her picture, at the beach, with long blonde hair. Her parents are actors, she goes to a theatre school, and she is in a TV show called Shrinks.",
-  "Lewis Hamilton is seven. He has short black hair and a happy face, he has a go-kart, and he is a big fan of Formula One motor racing. And Kate Moss? She is thirteen, with long brown hair. She loves music and she lives in London."
+  "My aunt keeps two photographs on the same shelf: one of her at seventeen, and one of her last year. In the first she is very thin, with long, straight, black hair and no glasses. In the second she is not thin at all, her hair is short and grey, and she wears glasses all the time. She says the woman in the first photograph is a stranger, and the woman in the second is her.",
+  "Her brother, my uncle, changed in the other direction. He was short and round at school, with curly hair and a red face, and the other boys called him names. Now he is the tallest man in the family, he has short grey hair and a beard, and nobody calls him anything but his name.",
+  "Their mother, my grandmother, looks the same in every photograph: short, with white hair and small glasses, and the same straight back. She says it is not a mystery. She has eaten the same breakfast for fifty years, she walks every morning, and she has never once dyed her hair. When I asked her which of the four of us she looks like, she said none of us, and then she said I have her hands."
  ],
  "pass": 0.7,
  "personal": {
@@ -1362,100 +1326,95 @@ window.READING = {
  "qs": [
   {
    "id": "r1",
-   "q": "How old is Britney Spears in the picture?",
+   "q": "How does the aunt look in the first photograph?",
    "o": [
-    "About twelve",
-    "Seven",
-    "Thirteen",
-    "Three"
+    "Very thin, long straight black hair, no glasses",
+    "Short, grey hair, glasses",
+    "Tall with curly hair",
+    "Round with a beard"
    ],
    "a": 0,
    "why": {
-    "en": "She is about twelve.",
-    "ar": "عندها حوالي اتناشر سنة."
+    "en": "In the first she is very thin, with long, straight, black hair and no glasses.",
+    "ar": "في الأولى هي رفيعة أوي، شعرها طويل أسود ناعم، ومن غير نضارة."
    }
   },
   {
    "id": "r2",
-   "q": "What does Britney Spears like?",
+   "q": "How does she look now?",
    "o": [
-    "Dancing and singing",
-    "Football",
-    "Motor racing",
-    "Music in London"
+    "Not thin, short grey hair, glasses all the time",
+    "Thin with long black hair",
+    "Tall with red hair",
+    "Short with a beard"
    ],
    "a": 0,
    "why": {
-    "en": "She likes dancing and singing, and she is a fan of Madonna.",
-    "ar": "بتحب الرقص والغنا، وهي من معجبي مادونا."
+    "en": "In the second she is not thin, her hair is short and grey, and she wears glasses.",
+    "ar": "في التانية مش رفيعة، شعرها قصير ورمادي، وبتلبس نضارة."
    }
   },
   {
    "id": "r3",
-   "q": "What can Orlando Bloom speak?",
+   "q": "What did the uncle look like at school?",
    "o": [
-    "French",
-    "Spanish",
-    "Portuguese",
-    "Italian"
+    "Short and round, curly hair, a red face",
+    "Tall with grey hair",
+    "Thin with long hair",
+    "Short with glasses"
    ],
    "a": 0,
    "why": {
-    "en": "He is British but he can speak French.",
-    "ar": "هو بريطاني بس بيتكلم فرنساوي."
+    "en": "He was short and round, with curly hair and a red face.",
+    "ar": "كان قصير ومتخن، شعره مجعد ووشه أحمر."
    }
   },
   {
    "id": "r4",
-   "q": "Where does Cristiano Ronaldo live as a child?",
+   "q": "What does the uncle look like now?",
    "o": [
-    "On Madeira",
-    "In London",
-    "In Manchester",
-    "In Paris"
+    "The tallest man in the family, short grey hair, a beard",
+    "Short and round",
+    "Thin with black hair",
+    "The same as at school"
    ],
    "a": 0,
    "why": {
-    "en": "He lives on Madeira, a Portuguese island.",
-    "ar": "عايش في ماديرا، جزيرة برتغالية."
+    "en": "Now he is the tallest man in the family, with short grey hair and a beard.",
+    "ar": "دلوقتي هو أطول راجل في العيلة، شعره قصير رمادي وعنده دقن."
    }
   },
   {
    "id": "r5",
-   "q": "What does Lewis Hamilton have?",
+   "q": "Why does the grandmother look the same in every photograph?",
    "o": [
-    "A go-kart",
-    "A bike",
-    "A guitar",
-    "A football"
+    "The same breakfast for fifty years, a walk every morning, never dyed her hair",
+    "She never takes photographs",
+    "She is the tallest",
+    "She wears a beard"
    ],
    "a": 0,
    "why": {
-    "en": "He has a go-kart and he is a fan of Formula One.",
-    "ar": "عنده عربية كارتينج وهو من معجبي الفورمولا ١."
+    "en": "She says it is not a mystery: the same breakfast, a walk, and no dye.",
+    "ar": "بتقول إنها مش حكاية: نفس الفطار، ومشي كل صباح، ومن غير صبغة."
    }
   },
   {
    "id": "r6",
-   "q": "Where does Kate Moss live?",
+   "q": "What does the grandmother say when she is asked who she looks like?",
    "o": [
-    "In London",
-    "On Madeira",
-    "In Manchester",
-    "In Manchester United"
+    "None of us, and then that the writer has her hands",
+    "That she looks like the uncle",
+    "That she looks like the aunt",
+    "That she does not know"
    ],
    "a": 0,
    "why": {
-    "en": "She lives in London.",
-    "ar": "هي عايشة في لندن."
+    "en": "She says none of us, and then that the writer has her hands.",
+    "ar": "بتقول ولا واحد فينا، وبعدين إن الكاتب واخد إيديها."
    }
   }
- ],
- "audio": "eb5s5-reading-100.mp3",
- "audioLabel": {
-  "en": "The deck's reading page, track 100",
-  "ar": "صفحة القراءة بتاع الديك، تراك ١٠٠"
- }
+ ]
 };;
 
 window.WRITING = {

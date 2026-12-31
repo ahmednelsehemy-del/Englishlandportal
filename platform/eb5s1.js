@@ -850,29 +850,33 @@ window.PRACTICE = {
 
 window.LISTEN = {
  "title": {
-  "en": "Listening: look at the time",
-  "ar": "الاستماع: بص على الساعة"
+  "en": "Listening: Jay's morning",
+  "ar": "الاستماع: صباح جاي"
  },
  "lead": {
-  "en": "Jay and his mother, one school morning, 86.41 seconds. Listen once for the whole thing, then answer.",
-  "ar": "جاي وأمه، صباح مدرسة واحد، ٨٦٫٤١ ثانية. اسمع مرة كاملة، وبعدين جاوب."
+  "en": "A new conversation, written for this session: Jay, at school, telling two classmates what his morning was like, with other pupils in the corridor. It is not the deck's own recording, which is the book's track 89.",
+  "ar": "محادثة جديدة، مكتوبة للجلسة دي: جاي، في المدرسة، بيحكي لزميلين صباحه إزاي، وتلاميذ تانيين في الطرقة. وهي مش تسجيل الديك، اللي هو Track 89 بتاع الكتاب."
  },
  "src": {
-  "en": "The deck's own recording, slide 10, track 89. Nothing was re-recorded. Book reference: Metro Student Book, page 81, track 89.",
-  "ar": "تسجيل الديك نفسه، سلايد ١٠، تراك ٨٩. مفيش حاجة اتسجلت تاني. مرجع الكتاب: Metro Student Book، صفحة ٨١، تراك ٨٩."
+  "en": "Recorded for this session, 87.00 seconds. The script and the times are in platform/audio-scripts/eb5s1.txt. Book reference: Metro Student Book, page 81, Track 89.",
+  "ar": "متسجلة للجلسة دي، ٨٧٫٠٠ ثانية. السكربت والتوقيتات في platform/audio-scripts/eb5s1.txt. مرجع الكتاب: Metro Student Book، صفحة ٨١، Track 89."
  },
  "people": {
-  "Narrator": {
-   "en": "The narrator",
-   "ar": "الراوي"
-  },
   "Jay": {
-   "en": "Jay, a schoolboy",
+   "en": "Jay, a pupil",
    "ar": "جاي، تلميذ"
   },
-  "Mom": {
-   "en": "Jay's mother",
-   "ar": "أم جاي"
+  "Nadia": {
+   "en": "Nadia, a classmate",
+   "ar": "نادية، زميلة"
+  },
+  "Youssef": {
+   "en": "Youssef, another classmate",
+   "ar": "يوسف، زميل تاني"
+  },
+  "Hoda": {
+   "en": "Hoda, the teacher",
+   "ar": "هدى، المدرسة"
   }
  },
  "points": [
@@ -883,400 +887,400 @@ window.LISTEN = {
     "ar": "قبل ما تسمع"
    },
    "body": {
-    "en": "The deck asks where Jay is and what time of day it is. Before you hear it, answer from the card: one kitchen, one school morning, a mother and her son.",
-    "ar": "الديك بيسأل جاي فين والوقت إيه. قبل ما تسمع، جاوب من الكارت: مطبخ واحد، صباح مدرسة، أم وابنها."
+    "en": "Four voices in a school corridor at break, with other pupils walking past. Before you hear it, answer the deck's two questions: where is Jay, and is it morning, afternoon or evening?",
+    "ar": "أربع أصوات في طرقة مدرسة في الفسحة، وتلاميذ ماشيين. قبل ما تسمع، جاوب سؤالين الديك: جاي فين، وصبح ولا بعد الضهر ولا بالليل؟"
    },
-   "phrase": "You always go to bed late, Jay.",
-   "line": "l03",
+   "phrase": "Jay! You look terrible. What happened to you?",
+   "line": "l01",
    "say": {
-    "start": 9.9,
-    "end": 12.57
+    "start": 2.0,
+    "end": 5.2
    }
   },
   {
    "id": "p2",
    "head": {
-    "en": "Two watches, two times",
-    "ar": "عرضين، توقيتين"
+    "en": "The two bad habits",
+    "ar": "العادتين الوحشين"
    },
    "body": {
-    "en": "Jay's phone says 8:30 and his mother's watch says 8:45. Listen for the moment the two times meet, and for the three things he has to take with him.",
-    "ar": "تليفون جاي بيقول ٨:٣٠ وساعة أمه بتقول ٨:٤٥. اسمع للحظة اللي التوقيتين يتقابلوا فيها، وللتلات حاجات اللي لازم ياخدها معاه."
+    "en": "The deck asks you to check two of Jay's bad habits. Listen for the two things he says he always does, and for what follows from them.",
+    "ar": "الديك بيطلب تحدد عادتين وحشين لجاي. اسمع الحاجتين اللي بيقول إنه بيعملهم دايمًا، واللي بيحصل بعديهم."
    },
-   "phrase": "It's 8:45 on my watch.",
-   "line": "l07",
+   "phrase": "I always watch TV all evening, and then I am late for everything in the morning.",
+   "line": "l04",
    "say": {
-    "start": 24.19,
-    "end": 27.55
+    "start": 15.6,
+    "end": 20.3
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "The whole conversation",
+    "ar": "المحادثة كلها"
+   },
+   "body": {
+    "en": "Now the whole thing, once, without stopping. Then answer the six questions.",
+    "ar": "دلوقتي المحادثة كلها، مرة، من غير توقف. وبعدين جاوب الست أسئلة."
+   },
+   "phrase": "I forgot my gym clothes. I left them at home, on the chair, next to my bed.",
+   "line": "l12",
+   "say": {
+    "start": 51.8,
+    "end": 56.4
    }
   }
  ],
  "dlg": {
-  "audio": "eb5s1-listen-89.mp3",
+  "audio": "eb5s1-listen.mp3",
   "lines": [
    {
     "id": "l01",
-    "who": "Narrator",
-    "start": 0.0,
-    "end": 8.16,
-    "en": "Track 89. Unit 7 listening, exercises one, two and three.",
-    "ar": "تراك ٨٩. الوحدة ٧ استماع، تمرين واحد واتنين وتلاتة."
+    "who": "Nadia",
+    "start": 2.0,
+    "end": 5.21,
+    "en": "Jay! You look terrible. What happened to you?",
+    "ar": "جاي! شكلك وحش أوي. حصل لك إيه؟"
    },
    {
     "id": "l02",
     "who": "Jay",
-    "start": 8.16,
-    "end": 9.9,
-    "en": "I'm tired, Mom.",
-    "ar": "أنا تعبان يا ماما."
+    "start": 5.71,
+    "end": 11.51,
+    "en": "I went to bed late. I watched a film until midnight, and then I could not sleep.",
+    "ar": "نمت متأخر. اتفرجت على فيلم لحد نص الليل، وبعدين مقدرتش أنام."
    },
    {
     "id": "l03",
-    "who": "Mom",
-    "start": 9.9,
-    "end": 12.57,
-    "en": "Well. You always go to bed late, Jay.",
-    "ar": "طيب. إنت دايمًا بتنام متأخر يا جاي."
+    "who": "Youssef",
+    "start": 12.01,
+    "end": 15.23,
+    "en": "Until midnight? On a school night?",
+    "ar": "لحد نص الليل؟ في ليلة مدرسة؟"
    },
    {
     "id": "l04",
     "who": "Jay",
-    "start": 12.57,
-    "end": 15.75,
-    "en": "That's because I have two hours of homework every night.",
-    "ar": "ده لأن عندي ساعتين واجب كل ليلة."
+    "start": 15.73,
+    "end": 21.79,
+    "en": "I know. I always watch TV all evening, and then I am late for everything in the morning.",
+    "ar": "عارف. أنا دايمًا بتفرج على التلفزيون طول المسا، وبعدين بتأخر في كل حاجة الصبح."
    },
    {
     "id": "l05",
-    "who": "Mom",
-    "start": 15.75,
-    "end": 20.32,
-    "en": "Hmm. Look at the time. You're late for school.",
-    "ar": "هم. بص على الساعة. إنت متأخر على المدرسة."
+    "who": "Nadia",
+    "start": 22.29,
+    "end": 23.38,
+    "en": "Did you have breakfast?",
+    "ar": "فطرت؟"
    },
    {
     "id": "l06",
     "who": "Jay",
-    "start": 20.32,
-    "end": 24.19,
-    "en": "No, I'm not. It's only 8:30.",
-    "ar": "لأ، مش متأخر. الساعة ٨:٣٠ بس."
+    "start": 23.88,
+    "end": 29.57,
+    "en": "No. There was no time. I did my homework on the bus, and I ate nothing at all.",
+    "ar": "لأ. مكنش فيه وقت. عملت الواجب في الأتوبيس، ومكلتش حاجة خالص."
    },
    {
     "id": "l07",
-    "who": "Mom",
-    "start": 24.19,
-    "end": 27.55,
-    "en": "What? It's 8:45 on my watch.",
-    "ar": "إيه؟ الساعة ٨:٤٥ على ساعتي."
+    "who": "Youssef",
+    "start": 30.07,
+    "end": 33.28,
+    "en": "You did your homework on the bus? Was it good?",
+    "ar": "عملت الواجب في الأتوبيس؟ كان حلو؟"
    },
    {
     "id": "l08",
     "who": "Jay",
-    "start": 27.55,
-    "end": 30.56,
-    "en": "Well, it's wrong. Look at my phone. Oh.",
-    "ar": "طيب، هي غلط. بص على تليفوني. أوه."
+    "start": 33.78,
+    "end": 39.84,
+    "en": "It was terrible. I wrote two sentences about the wrong page, and the teacher is going to see it.",
+    "ar": "كان وحش. كتبت جملتين عن الصفحة الغلط، والمدرس هيكتشف."
    },
    {
     "id": "l09",
-    "who": "Mom",
-    "start": 30.56,
-    "end": 35.4,
-    "en": "Okay. Don't forget your math homework.",
-    "ar": "طيب. متنساش واجب الرياضة."
+    "who": "Hoda",
+    "start": 40.34,
+    "end": 43.58,
+    "en": "Jay, are you coming in? We are starting now.",
+    "ar": "جاي، هتدخل؟ إحنا بنبدأ دلوقتي."
    },
    {
     "id": "l10",
     "who": "Jay",
-    "start": 35.4,
-    "end": 39.68,
-    "en": "It's in my backpack.",
-    "ar": "هو في شنطتي."
+    "start": 44.08,
+    "end": 48.88,
+    "en": "Coming. And it gets worse. We have P.E. today.",
+    "ar": "جاي. وفيه أسوأ. عندنا رياضة النهاردة."
    },
    {
     "id": "l11",
-    "who": "Mom",
-    "start": 39.68,
-    "end": 40.99,
-    "en": "And what about your lunch?",
-    "ar": "والغدا بتاعك؟"
+    "who": "Nadia",
+    "start": 49.38,
+    "end": 51.9,
+    "en": "You like P.E. What is the problem?",
+    "ar": "إنت بتحب الرياضة. المشكلة إيه؟"
    },
    {
     "id": "l12",
     "who": "Jay",
-    "start": 40.99,
-    "end": 43.77,
-    "en": "In my backpack.",
-    "ar": "في شنطتي."
+    "start": 52.4,
+    "end": 58.6,
+    "en": "I forgot my gym clothes. I left them at home, on the chair, next to my bed.",
+    "ar": "نسيت هدوم الرياضة. سيبتها في البيت، على الكرسي، جنب السرير."
    },
    {
     "id": "l13",
-    "who": "Mom",
-    "start": 43.77,
-    "end": 45.97,
-    "en": "Is it PE today?",
-    "ar": "عندك رياضة النهاردة؟"
+    "who": "Youssef",
+    "start": 59.1,
+    "end": 61.62,
+    "en": "So you are going to sit and watch?",
+    "ar": "يبقى هتقعد تتفرج؟"
    },
    {
     "id": "l14",
     "who": "Jay",
-    "start": 45.97,
-    "end": 47.99,
-    "en": "Um, yes.",
-    "ar": "أم، أيوه."
+    "start": 62.12,
+    "end": 69.19,
+    "en": "I am going to sit and watch, and then I am going to take out the trash after school, because that is my job this week.",
+    "ar": "هقعد أتفرج، وبعدين هطلع الزبالة بعد المدرسة، لأن ده شغلي الأسبوع ده."
    },
    {
     "id": "l15",
-    "who": "Mom",
-    "start": 47.99,
-    "end": 49.99,
-    "en": "And do you have your gym clothes?",
-    "ar": "ومعاك هدوم الرياضة؟"
+    "who": "Nadia",
+    "start": 69.69,
+    "end": 72.18,
+    "en": "And tonight? Are you going to watch TV again?",
+    "ar": "والليلة؟ هتتفرج على التلفزيون تاني؟"
    },
    {
     "id": "l16",
     "who": "Jay",
-    "start": 49.99,
-    "end": 54.57,
-    "en": "Oh. No, I don't.",
-    "ar": "أوه. لأ، معنديش."
+    "start": 72.68,
+    "end": 81.64,
+    "en": "No. Tonight I am going to bed at ten, and I am going to eat dinner first. I mean, I am going to eat dinner and then go to bed.",
+    "ar": "لأ. الليلة هنام الساعة عشرة، وهتعشى الأول. يعني، هتعشى وبعدين أنام."
    },
    {
     "id": "l17",
-    "who": "Jay",
-    "start": 54.57,
-    "end": 57.07,
-    "en": "Thanks, Mom.",
-    "ar": "شكرًا يا ماما."
+    "who": "Hoda",
+    "start": 82.14,
+    "end": 84.87,
+    "en": "Jay! Now, please.",
+    "ar": "جاي! دلوقتي، لو سمحت."
    },
    {
     "id": "l18",
-    "who": "Mom",
-    "start": 57.07,
-    "end": 61.66,
-    "en": "Where are they? Are they in your closet?",
-    "ar": "فين هما؟ في الدولاب؟"
+    "who": "Jay",
+    "start": 85.37,
+    "end": 88.59,
+    "en": "I am coming. See you at break.",
+    "ar": "جاي. أشوفكم في الفسحة."
    },
    {
     "id": "l19",
-    "who": "Jay",
-    "start": 61.66,
-    "end": 65.94,
-    "en": "They're here under the bed.",
-    "ar": "هما هنا تحت السرير."
+    "who": "Youssef",
+    "start": 89.09,
+    "end": 90.76,
+    "en": "Good luck with the P.E. class.",
+    "ar": "حظ سعيد في حصة الرياضة."
    },
    {
     "id": "l20",
-    "who": "Mom",
-    "start": 65.94,
-    "end": 71.5,
-    "en": "Oh, and Jay, take out the trash, please.",
-    "ar": "آه، وجاي، طلّع الزبالة لو سمحت."
-   },
-   {
-    "id": "l21",
-    "who": "Jay",
-    "start": 71.5,
-    "end": 74.43,
-    "en": "Okay.",
-    "ar": "طيب."
-   },
-   {
-    "id": "l22",
-    "who": "Jay",
-    "start": 74.43,
-    "end": 78.77,
-    "en": "Now I am late. Bye.",
-    "ar": "كده أنا اتأخرت. سلام."
+    "who": "Nadia",
+    "start": 91.26,
+    "end": 92.71,
+    "en": "And eat something!",
+    "ar": "وكل حاجة!"
    }
   ]
  },
  "qs": [
   {
    "id": "q1",
-   "q": "What time is it on Jay's phone?",
+   "q": "Where is Jay, and what time of day is it?",
    "o": [
-    "8:30",
-    "8:45",
-    "8:15",
-    "9:00"
+    "At school, in the corridor, in the morning",
+    "At home, in the evening",
+    "In the park, in the afternoon",
+    "In the gym, at night"
    ],
    "a": 0,
    "why": {
-    "en": "Jay says it is only 8:30.",
-    "ar": "جاي بيقول الساعة ٨:٣٠ بس."
+    "en": "He is at school in the corridor at break, before the first lesson, in the morning.",
+    "ar": "هو في المدرسة في الطرقة في الفسحة، قبل أول حصة، الصبح."
    }
   },
   {
    "id": "q2",
-   "q": "What time is it on his mother's watch?",
+   "q": "Which two of Jay's habits are bad?",
    "o": [
-    "8:45",
-    "8:30",
-    "8:00",
-    "9:15"
+    "Watching TV all evening, and going to bed late",
+    "Eating fruit, and playing sports",
+    "Studying for tests, and being on time",
+    "Eating breakfast, and going to bed early"
    ],
    "a": 0,
    "why": {
-    "en": "Her watch says 8:45.",
-    "ar": "ساعتها بتقول ٨:٤٥."
+    "en": "He says he always watches TV all evening, and he went to bed late.",
+    "ar": "بيقول إنه دايمًا بيتفرج طول المسا، ونام متأخر."
    }
   },
   {
    "id": "q3",
-   "q": "Why does Jay go to bed late?",
+   "q": "What did he do about his homework?",
    "o": [
-    "He has two hours of homework",
-    "He watches television",
-    "He plays football",
-    "He reads in bed"
+    "He did it on the bus, about the wrong page",
+    "He did it the night before",
+    "He forgot to do it",
+    "He did it in the classroom"
    ],
    "a": 0,
    "why": {
-    "en": "He says he has two hours of homework every night.",
-    "ar": "بيقول عنده ساعتين واجب كل ليلة."
+    "en": "He did it on the bus, two sentences about the wrong page.",
+    "ar": "عمله في الأتوبيس، جملتين عن الصفحة الغلط."
    }
   },
   {
    "id": "q4",
-   "q": "Where is his math homework?",
+   "q": "What did he have for breakfast?",
    "o": [
-    "In his backpack",
-    "Under the bed",
-    "In his closet",
-    "On the table"
+    "Nothing at all",
+    "Bread and cheese",
+    "Fruit",
+    "Fast food"
    ],
    "a": 0,
    "why": {
-    "en": "It is in his backpack, and so is his lunch.",
-    "ar": "هو في شنطته، والغدا كمان."
+    "en": "He says there was no time and he ate nothing at all.",
+    "ar": "بيقول مكنش فيه وقت ومكلش حاجة خالص."
    }
   },
   {
    "id": "q5",
-   "q": "Where are his gym clothes?",
+   "q": "Why can he not take part in P.E. today?",
    "o": [
-    "Under the bed",
-    "In his closet",
-    "In his backpack",
-    "At school"
+    "He forgot his gym clothes at home",
+    "He is ill",
+    "The class is cancelled",
+    "He has no shoes"
    ],
    "a": 0,
    "why": {
-    "en": "They are under the bed; his mother asks about the closet first.",
-    "ar": "هما تحت السرير؛ أمه سألت عن الدولاب الأول."
+    "en": "He forgot his gym clothes and left them at home, on the chair.",
+    "ar": "نسي هدوم الرياضة وسابها في البيت على الكرسي."
    }
   },
   {
    "id": "q6",
-   "q": "What does his mother ask him to do at the end?",
+   "q": "What is he going to do after school, and what is he going to change tonight?",
    "o": [
-    "Take out the trash",
-    "Wash the dishes",
-    "Make his bed",
-    "Set the table"
+    "Take out the trash, and go to bed at ten after dinner",
+    "Play sports, and watch a film",
+    "Study for a test, and eat fast food",
+    "Go home, and sleep all evening"
    ],
    "a": 0,
    "why": {
-    "en": "She asks him to take out the trash.",
-    "ar": "بتقوله يطلّع الزبالة."
+    "en": "He is going to take out the trash, and tonight he is going to eat dinner and go to bed at ten.",
+    "ar": "هيطلع الزبالة، والليلة هيتعشى وينام الساعة عشرة."
    }
   }
- ],
- "extraAudios": []
+ ]
 };;
 
 window.SHADOW = {
- "audio": "eb5s1-listen-89.mp3",
+ "audio": "eb5s1-listen.mp3",
  "minTakes": 1,
  "note": {
-  "en": "Six lines from the deck's own recording, at their own timings in that file. Each slow clip is cut from the same recording and slowed to three quarters speed with the pitch kept, and each line also keeps its natural clip.",
-  "ar": "ستة سطور من تسجيل الديك نفسه، بتوقيتاتها في الملف. كل نسخة بطيئة مقطوعة من نفس التسجيل ومبطأة لربع تلاتة مع الحفاظ على النبرة، وكل سطر معاه نسخته الطبيعية."
+  "en": "Six lines from the listening, at their own timings in that file. The slow version of each line is a separate clip.",
+  "ar": "ستة سطور من الاستماع، بتوقيتاتها في الملف. النسخة البطيئة من كل سطر تسجيل لوحده."
  },
  "lines": [
   {
    "id": "s01",
-   "who": "Mom",
+   "who": "Jay",
    "slow": "eb5s1-s01-slow.wav",
-   "nat": "eb5s1-s01-nat.mp3",
-   "start": 9.9,
-   "end": 12.57,
-   "text": "You always go to bed late, Jay.",
-   "ar": "إنت دايمًا بتنام متأخر يا جاي.",
+   "start": 5.71,
+   "end": 11.51,
+   "ref": "l02",
+   "text": "I went to bed late. I watched a film until midnight, and then I could not sleep.",
+   "ar": "نمت متأخر. اتفرجت على فيلم لحد نص الليل، وبعدين مقدرتش أنام.",
    "tip": {
-    "en": "always before go, and the falling tone on Jay.",
-    "ar": "اسمع الإيقاع، وبعدين قولها معاه."
+    "en": "Two facts and a result: bed late, film until midnight, could not sleep.",
+    "ar": "معلومتين ونتيجة: نام متأخر، وفيلم لحد نص الليل، ومقدرش ينام."
    }
   },
   {
    "id": "s02",
    "who": "Jay",
    "slow": "eb5s1-s02-slow.wav",
-   "nat": "eb5s1-s02-nat.mp3",
-   "start": 12.57,
-   "end": 15.75,
-   "text": "That's because I have two hours of homework every night.",
-   "ar": "ده لأن عندي ساعتين واجب كل ليلة.",
+   "start": 15.73,
+   "end": 21.79,
+   "ref": "l04",
+   "text": "I know. I always watch TV all evening, and then I am late for everything in the morning.",
+   "ar": "عارف. أنا دايمًا بتفرج على التلفزيون طول المسا، وبعدين بتأخر في كل حاجة الصبح.",
    "tip": {
-    "en": "two hours, and the stress on homework.",
-    "ar": "اسمع الإيقاع، وبعدين قولها معاه."
+    "en": "Always carries the habit, and then carries the result. Stress both.",
+    "ar": "always بتحمل العادة، و then بتحمل النتيجة. شدد عليهم."
    }
   },
   {
    "id": "s03",
-   "who": "Mom",
+   "who": "Jay",
    "slow": "eb5s1-s03-slow.wav",
-   "nat": "eb5s1-s03-nat.mp3",
-   "start": 15.75,
-   "end": 20.32,
-   "text": "Look at the time. You're late for school.",
-   "ar": "بص على الساعة. إنت متأخر على المدرسة.",
+   "start": 23.88,
+   "end": 29.57,
+   "ref": "l06",
+   "text": "No. There was no time. I did my homework on the bus, and I ate nothing at all.",
+   "ar": "لأ. مكنش فيه وقت. عملت الواجب في الأتوبيس، ومكلتش حاجة خالص.",
    "tip": {
-    "en": "Two short sentences; late for school runs together.",
-    "ar": "اسمع الإيقاع، وبعدين قولها معاه."
+    "en": "Three short sentences, each said flatly: no, no time, nothing at all.",
+    "ar": "تلات جمل قصيرة، كل واحدة بتقول بهدوء: لأ، مفيش وقت، ولا حاجة خالص."
    }
   },
   {
    "id": "s04",
-   "who": "Mom",
+   "who": "Jay",
    "slow": "eb5s1-s04-slow.wav",
-   "nat": "eb5s1-s04-nat.mp3",
-   "start": 24.19,
-   "end": 27.55,
-   "text": "What? It's 8:45 on my watch.",
-   "ar": "إيه؟ الساعة ٨:٤٥ على ساعتي.",
+   "start": 33.78,
+   "end": 39.84,
+   "ref": "l08",
+   "text": "It was terrible. I wrote two sentences about the wrong page, and the teacher is going to see it.",
+   "ar": "كان وحش. كتبت جملتين عن الصفحة الغلط، والمدرس هيكتشف.",
    "tip": {
-    "en": "The question, then eight forty-five, then on my watch.",
-    "ar": "اسمع الإيقاع، وبعدين قولها معاه."
+    "en": "Two sentences about the wrong page, and the last one is the worry.",
+    "ar": "جملتين عن الصفحة الغلط، وآخر واحدة هي القلق."
    }
   },
   {
    "id": "s05",
-   "who": "Mom",
+   "who": "Jay",
    "slow": "eb5s1-s05-slow.wav",
-   "nat": "eb5s1-s05-nat.mp3",
-   "start": 30.56,
-   "end": 35.4,
-   "text": "Don't forget your math homework.",
-   "ar": "متنساش واجب الرياضة.",
+   "start": 52.4,
+   "end": 58.6,
+   "ref": "l12",
+   "text": "I forgot my gym clothes. I left them at home, on the chair, next to my bed.",
+   "ar": "نسيت هدوم الرياضة. سيبتها في البيت، على الكرسي، جنب السرير.",
    "tip": {
-    "en": "Don't, then forget your, and the stress on math.",
-    "ar": "اسمع الإيقاع، وبعدين قولها معاه."
+    "en": "Where the clothes are is the point: at home, on the chair, next to the bed.",
+    "ar": "مكان الهدوم هو المهم: في البيت، على الكرسي، جنب السرير."
    }
   },
   {
    "id": "s06",
-   "who": "Mom",
+   "who": "Jay",
    "slow": "eb5s1-s06-slow.wav",
-   "nat": "eb5s1-s06-nat.mp3",
-   "start": 65.94,
-   "end": 71.5,
-   "text": "Oh, and Jay, take out the trash, please.",
-   "ar": "آه، وجاي، طلّع الزبالة لو سمحت.",
+   "start": 72.68,
+   "end": 81.64,
+   "ref": "l16",
+   "text": "No. Tonight I am going to bed at ten, and I am going to eat dinner first. I mean, I am going to eat dinner and then go to bed.",
+   "ar": "لأ. الليلة هنام الساعة عشرة، وهتعشى الأول. يعني، هتعشى وبعدين أنام.",
    "tip": {
-    "en": "Three parts: Oh, the name, then the request with please at the end.",
-    "ar": "اسمع الإيقاع، وبعدين قولها معاه."
+    "en": "The plan, then the correction with I mean, then the plan again in order.",
+    "ar": "الخطة، وبعدين التصحيح بـ I mean، وبعدين الخطة تاني بالترتيب."
    }
   }
  ]
@@ -1402,12 +1406,7 @@ window.READING = {
     "ar": "بتقول إن العادة هي اللي بتعمله لما محدش بيبص."
    }
   }
- ],
- "audio": "eb5s1-reading-90.mp3",
- "audioLabel": {
-  "en": "The deck's reading page, track 90",
-  "ar": "صفحة القراءة بتاع الديك، تراك ٩٠"
- }
+ ]
 };;
 
 window.WRITING = {

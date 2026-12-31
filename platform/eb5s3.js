@@ -1311,21 +1311,21 @@ window.SHADOW = {
 
 window.READING = {
  "title": {
-  "en": "Reading: a food adventurer",
-  "ar": "القراءة: مغامر أكل"
+  "en": "Reading: the man who eats everything once",
+  "ar": "القراءة: الراجل اللي بياكل كل حاجة مرة"
  },
  "lead": {
-  "en": "The deck's reading page, read out on the recording. Stefan Gates is a British TV host who writes about food, and the recording asks four questions about him. Read, then answer.",
-  "ar": "صفحة القراءة بتاعة الديك، مقروءة في التسجيل. ستيفان جيتس مذيع بريطاني بيكتب عن الأكل، والتسجيل بيسأل أربع أسئلة عنه. اقرا، وبعدين جاوب."
+  "en": "A new passage, written for this session. The deck's reading is a profile of Stefan Gates from the book; this is our own profile of the same kind of visitor, the one the class interviews in the listening.",
+  "ar": "نص جديد، مكتوب للجلسة دي. قراءة الديك بروفايل عن ستيفان جيتس من الكتاب؛ والنص ده بروفايل من عندنا لنفس نوع الزائر، اللي الفصل بيقابله في الاستماع."
  },
  "src": {
-  "en": "The deck's own recording, slides 12 to 14, track 96. The passage below follows the same facts. Book reference: Metro Student Book, page 87.",
-  "ar": "تسجيل الديك نفسه، سلايد ١٢ لـ١٤، تراك ٩٦. النص تحت ماشي على نفس المعلومات. مرجع الكتاب: Metro Student Book، صفحة ٨٧."
+  "en": "Written for this session, not from the deck.",
+  "ar": "مكتوب للجلسة دي، مش من الديك."
  },
  "passage": [
-  "Stefan Gates is a British TV host, and he also writes books. The subject is always the same: food. He can cook, but he only cooks interesting food. His favourite is his hot cheese sandwich: you put cheese between two pieces of bread, and then you sit on it.",
-  "He also goes to schools and teaches students about the science of food. He likes food from different countries, and his favourite is Japanese food. When he visits a new country, he gets up early and goes to the street markets, because they often sell the best food. He buys interesting things there, and then he cooks them.",
-  "Does he like all food? No, he doesn't. On his TV show he eats spiders, red ants and insects, and he says they are very good for you. But he hates bad pizza. That is the one thing he will not eat."
+  "Adel is a food writer. He does not work in a restaurant and he does not teach cooking. He travels, he eats, and he writes about what he finds. He goes away six or seven times a year, usually for two weeks, and he always eats in the street. He says a hotel kitchen tells you nothing about a country.",
+  "He eats almost everything, and he eats it once. Insects, yes. Fish soup for breakfast, yes. Very hot food, yes. What he does not like is sweet food: he does not eat cake, and he does not drink cola. He says sugar hides the taste of everything else. His wife likes cheese as much as he does, and their son likes neither cheese nor milk, which makes dinner interesting.",
+  "He has one rule for the pupils he talks to. Try it once. You do not have to like it, and nobody is going to make you eat it again, but you have to try it once. He says the children who try the strange food are usually the ones who come back for more, and the ones who refuse are usually the ones who are frightened of the name, not of the taste."
  ],
  "pass": 0.7,
  "personal": {
@@ -1341,100 +1341,95 @@ window.READING = {
  "qs": [
   {
    "id": "r1",
-   "q": "What is Stefan Gates's job?",
+   "q": "What does Adel do for work?",
    "o": [
-    "A TV host and writer",
-    "A cook in a school",
-    "A market seller",
-    "A teacher of maths"
+    "He writes about food and travels",
+    "He cooks in a restaurant",
+    "He teaches cooking",
+    "He sells food"
    ],
    "a": 0,
    "why": {
-    "en": "He is a British TV host who also writes books.",
-    "ar": "هو مذيع بريطاني وبيكتب كتب كمان."
+    "en": "He is a food writer: he travels, eats and writes about it.",
+    "ar": "هو كاتب أكل: بيسافر وبياكل وبيكتب."
    }
   },
   {
    "id": "r2",
-   "q": "What is his favourite food?",
+   "q": "How often does he go away, and for how long?",
    "o": [
-    "His hot cheese sandwich",
-    "Japanese food",
-    "Bad pizza",
-    "Red ants"
+    "Six or seven times a year, for two weeks",
+    "Twice a year, for a month",
+    "Every month, for a week",
+    "Once a year, for two weeks"
    ],
    "a": 0,
    "why": {
-    "en": "The recording says his favourite is his hot cheese sandwich, and later that Japanese food is his favourite kind of food from other countries.",
-    "ar": "التسجيل بيقول إن ساندويتش الجبنة السخن هو المفضل، وبعدين إن الأكل الياباني هو المفضل من بلاد تانية."
+    "en": "Six or seven times a year, usually for two weeks.",
+    "ar": "ست أو سبع مرات في السنة، عادةً أسبوعين."
    }
   },
   {
    "id": "r3",
-   "q": "What does he do in a new country?",
+   "q": "Why does he always eat in the street?",
    "o": [
-    "He gets up early and goes to street markets",
-    "He cooks in a restaurant",
-    "He visits schools all day",
-    "He writes a book"
+    "He says a hotel kitchen tells you nothing about a country",
+    "Because it is cheaper",
+    "Because he cannot cook",
+    "Because hotels are closed"
    ],
    "a": 0,
    "why": {
-    "en": "He gets up early and goes to the street markets.",
-    "ar": "بيصحى بدري ويروح الأسواق."
+    "en": "He says a hotel kitchen tells you nothing about a country.",
+    "ar": "بيقول إن مطبخ الفندق مش بيقولك حاجة عن البلد."
    }
   },
   {
    "id": "r4",
-   "q": "Why does he go to street markets?",
+   "q": "What food does he not like?",
    "o": [
-    "They often sell the best food",
-    "They are cheap",
-    "He meets his friends there",
-    "He sells his books there"
+    "Sweet food, such as cake and cola",
+    "Fish soup",
+    "Insects",
+    "Hot food"
    ],
    "a": 0,
    "why": {
-    "en": "They often sell the best food.",
-    "ar": "كتير بيبيعوا أحسن أكل."
+    "en": "He does not eat cake and does not drink cola, because sugar hides the taste.",
+    "ar": "مش بياكل كيك ومش بيشرب كولا، لأن السكر بيغطي الطعم."
    }
   },
   {
    "id": "r5",
-   "q": "What does he eat on his TV show?",
+   "q": "What does his son not like?",
    "o": [
-    "Spiders, red ants and insects",
-    "Only cheese sandwiches",
-    "Japanese food only",
-    "Pizza"
+    "Cheese and milk",
+    "Fish and soup",
+    "Fruit and bread",
+    "Insects"
    ],
    "a": 0,
    "why": {
-    "en": "He eats spiders, red ants and insects.",
-    "ar": "بياكل عناكب ونمل أحمر وحشرات."
+    "en": "His son likes neither cheese nor milk.",
+    "ar": "ابنه مش بيحب الجبنة ولا اللبن."
    }
   },
   {
    "id": "r6",
-   "q": "What food does he hate?",
+   "q": "What is his rule for pupils?",
    "o": [
-    "Bad pizza",
-    "Cheese",
-    "Japanese food",
-    "Bread"
+    "Try it once, even if you do not like it",
+    "Never eat strange food",
+    "Only eat what you know",
+    "Ask your parents first"
    ],
    "a": 0,
    "why": {
-    "en": "He hates bad pizza.",
-    "ar": "بيكره البيتزا الوحشة."
+    "en": "His rule is try it once, and nobody makes you eat it again.",
+    "ar": "قاعدته: جربه مرة، ومحدش هيجبرك تاكله تاني."
    }
   }
- ],
- "audio": "eb5s3-reading-96.mp3",
- "audioLabel": {
-  "en": "The deck's reading page, track 96",
-  "ar": "صفحة القراءة بتاع الديك، تراك ٩٦"
- }
+ ]
 };;
 
 window.WRITING = {
