@@ -163,230 +163,470 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 
 /* ---------- 1. STUDY: the cards a child reads before anything else ---------- */
 window.STUDY = [
- { id: 'how', type: 'how', src: 'auth',
- title: { en: 'How this level works', ar: 'كيف يعمل هذا المستوى' },
- facts: [
- { k: { en: 'Your level', ar: 'مستواك' }, v: { en: 'A1 for children, level 4', ar: 'A1 للأطفال، المستوى 4 (FU4)' } },
- { k: { en: 'Sessions', ar: 'الجلسات' }, v: { en: 'Seven sessions, one story at the end', ar: 'سبع جلسات، وقصة في النهاية' } },
- { k: { en: 'Each session', ar: 'كل جلسة' }, v: { en: 'Nine small parts. Finish one to open the next', ar: 'تسعة أجزاء صغيرة. أنهِ جزءاً ليُفتح التالي' } },
- { k: { en: 'To finish a session', ar: 'لإنهاء الجلسة' }, v: { en: 'Do every part, and say your answers out loud', ar: 'أنجز كل جزء، وقُل إجاباتك بصوت عالٍ' } }
- ],
- rulesTitle: { en: 'In our class', ar: 'في حصتنا' },
- rules: [
- { en: 'Speak English, even a little.', ar: 'تحدث بالإنجليزية، ولو قليلاً.' },
- { en: 'Listen to your friend and wait your turn.', ar: 'استمع لصديقك وانتظر دورك.' },
- { en: 'Say the words out loud, not in your head.', ar: 'قل الكلمات بصوت عالٍ، لا في سرك.' },
- { en: 'If you do not know, say "I do not know yet".', ar: 'إذا لم تعرف قل: "I do not know yet".' }
- ]
- },
- { id: 'family', type: 'phrases', src: 'book',
- title: { en: 'My family', ar: 'عائلتي' },
- lead: { en: 'These are the people in Rosy\'s family, from the picture on. Point at each one and say the word.', ar: 'هؤلاء أفراد عائلة روزي، من الصورة في. أشر إلى كل واحد وقل الكلمة.' },
- items: [
- { en: 'mum', img: 'vocab-mum.png', ar: 'ماما' }, { en: 'dad', img: 'vocab-dad.png', ar: 'بابا' },
- { en: 'brother', img: 'vocab-brother.png', ar: 'أخ' }, { en: 'sister', img: 'vocab-sister.png', ar: 'أخت' },
- { en: 'grandma', img: 'vocab-grandma.png', ar: 'جدة' }, { en: 'grandpa', img: 'vocab-grandpa.png', ar: 'جد' },
- { en: 'aunt', img: 'vocab-aunt.png', ar: 'خالة / عمة' }, { en: 'uncle', img: 'vocab-uncle.png', ar: 'خال / عم' },
- { en: 'cousin', img: 'vocab-cousin.png', ar: 'ابن/بنت الخال أو العم' }
- ]
- },
- { id: 'got', type: 'grammar', src: 'book',
- title: { en: 'I\'ve got. He\'s got.', ar: 'أنا عندي. هو عنده.' },
- lead: { en: 'We use have got to say what someone has. Read each line aloud twice.', ar: 'نستخدم have got للحديث عما يملكه شخص. اقرأ كل سطر بصوت عالٍ مرتين.' },
- rows: [
- { q: 'I\'ve got brown hair.', a: 'أنا عندي شعر بني.' },
- { q: 'He\'s got green eyes.', a: 'هو عنده عيون خضراء.' },
- { q: 'She\'s got curly hair.', a: 'هي عندها شعر مجعد.' },
- { q: 'Billy\'s got lots of teddy bears.', a: 'بيلي عنده دببة كثيرة.' }
- ],
- rules: [
- { en: "I have got = I\'ve got.", ar: 'أقول I\'ve got وليس I have got في الكلام العادي.' },
- { en: "He has got = He\'s got. She has got = She\'s got.", ar: 'مع he و she نقول He\'s got و She\'s got، ولا نقول He have got.' }
- ]
- },
- { id: 'where', type: 'phrases', src: 'session',
- title: { en: 'Where\'s Billy?', ar: 'أين بيلي؟' },
- lead: { en: 'This is the question from the game in the lesson. The answer is short: Yes, he is. / No, he isn\'t.', ar: 'هذا سؤال اللعبة في الدرس. الإجابة قصيرة.' },
- items: [
- { en: 'Where\'s Billy?', ar: 'أين بيلي؟' },
- { en: 'Is he under the bed?', ar: 'هل هو تحت السرير؟' },
- { en: 'Yes, he is.', ar: 'نعم.' },
- { en: 'No, he isn\'t.', ar: 'لا.' },
- { en: 'bed', img: 'vocab-bed.png', ar: 'سرير' }, { en: 'table', img: 'vocab-table.png', ar: 'ترابيزة' },
- { en: 'chair', img: 'vocab-chair.png', ar: 'كرسي' }, { en: 'bag', img: 'vocab-bag.png', ar: 'شنطة' }
- ]
- },
- { id: 'comic', type: 'pics', src: 'book',
- title: { en: 'The video tour: six pictures', ar: '\u062c\u0648\u0644\u0629 \u0627\u0644\u0641\u064a\u062f\u064a\u0648: \u0633\u062a \u0635\u0648\u0631' },
- lead: { en: 'Rosy films her family. Look at each picture and read its line aloud, in order.', ar: '\u0631\u0648\u0632\u064a \u062a\u0635\u0648\u0651\u0631 \u0639\u0627\u0626\u0644\u062a\u0647\u0627. \u0627\u0646\u0638\u0631 \u0644\u0643\u0644 \u0635\u0648\u0631\u0629 \u0648\u0627\u0642\u0631\u0623 \u0633\u0637\u0631\u0647\u0627 \u0628\u0635\u0648\u062a \u0639\u0627\u0644\u064d\u060c \u0628\u0627\u0644\u062a\u0631\u062a\u064a\u0628.' },
- audio: 'fu4s1-story.mp3', /* the: the six panels read aloud, in order */
- figs: [
- { img: 'fu4s1-comic-1.jpg', cap: { en: '1. Hello. My name\'s Rosy. I\'ve got brown hair.', ar: '1. \u0645\u0631\u062d\u0628\u0627\u064b. \u0627\u0633\u0645\u064a \u0631\u0648\u0632\u064a. \u0639\u0646\u062f\u064a \u0634\u0639\u0631 \u0628\u0646\u064a.' } },
- { img: 'fu4s1-comic-2.jpg', cap: { en: '2. This is my cousin, Tim. He\'s got green eyes.', ar: '2. \u0647\u0630\u0627 \u0627\u0628\u0646 \u0639\u0645\u064a \u062a\u064a\u0645. \u0639\u0646\u062f\u0647 \u0639\u064a\u0648\u0646 \u062e\u0636\u0631\u0627\u0621.' } },
- { img: 'fu4s1-comic-3.jpg', cap: { en: '3. I\'ve got a little brother. His name\'s Billy. He\'s two. He\'s got curly hair.', ar: '3. \u0639\u0646\u062f\u064a \u0623\u062e \u0635\u063a\u064a\u0631. \u0627\u0633\u0645\u0647 \u0628\u064a\u0644\u064a. \u0639\u0645\u0631\u0647 \u0633\u0646\u062a\u0627\u0646. \u0639\u0646\u062f\u0647 \u0634\u0639\u0631 \u0645\u062c\u0639\u062f.' } },
- { img: 'fu4s1-comic-4.jpg', cap: { en: '4. This is Billy\'s bedroom. He\'s got lots of teddy bears.', ar: '4. \u0647\u0630\u0647 \u063a\u0631\u0641\u0629 \u0628\u064a\u0644\u064a. \u0639\u0646\u062f\u0647 \u062f\u0628\u0628\u0629 \u0643\u062b\u064a\u0631\u0629.' } },
- { img: 'fu4s1-comic-5.jpg', cap: { en: '5. Where\'s Billy? Is he under the bed? No, he isn\'t.', ar: '5. \u0623\u064a\u0646 \u0628\u064a\u0644\u064a\u061f \u0647\u0644 \u0647\u0648 \u062a\u062d\u062a \u0627\u0644\u0633\u0631\u064a\u0631\u061f \u0644\u0627.' } },
- { img: 'fu4s1-comic-6.jpg', cap: { en: '6. Look! This isn\'t a teddy bear. It\'s me! Billy!', ar: '6. \u0627\u0646\u0638\u0631! \u0647\u0630\u0627 \u0644\u064a\u0633 \u062f\u0628\u0627\u064b. \u0625\u0646\u0647 \u0623\u0646\u0627! \u0628\u064a\u0644\u064a!' } }
- ]
- },
- { id: 'familypic', type: 'pics', src: 'book',
- title: { en: 'Rosy\'s family', ar: '\u0639\u0627\u0626\u0644\u0629 \u0631\u0648\u0632\u064a' },
- /* the page's own listen-and-number recording: one to nine, the people in the picture, in this order */
- audio: 'fu4s1-track03.mp3',
- lead: { en: 'The family picture from. Play the recording, then point at each person in the order it numbers them.', ar: '\u0635\u0648\u0631\u0629 \u0627\u0644\u0639\u0627\u0626\u0644\u0629. \u0634\u063a\u0651\u0644 \u0627\u0644\u062a\u0633\u062c\u064a\u0644\u060c \u062b\u0645 \u0623\u0634\u0631 \u0625\u0644\u0649 \u0643\u0644 \u0634\u062e\u0635 \u0628\u0627\u0644\u062a\u0631\u062a\u064a\u0628.' },
- figs: [
- { img: 'fu4s1-family.jpg', cap: { en: '1 mum · 2 dad · 3 Billy · 4 Rosy · 5 grandma · 6 grandpa · 7 aunt · 8 uncle · 9 cousin Tim', ar: '1 \u0645\u0627\u0645\u0627 · 2 \u0628\u0627\u0628\u0627 · 3 \u0628\u064a\u0644\u064a · 4 \u0631\u0648\u0632\u064a · 5 \u0627\u0644\u062c\u062f\u0629 · 6 \u0627\u0644\u062c\u062f · 7 \u0627\u0644\u062e\u0627\u0644\u0629 · 8 \u0627\u0644\u062e\u0627\u0644 · 9 \u062a\u064a\u0645 \u0627\u0628\u0646 \u0627\u0644\u0639\u0645' } }
- ]
- },
- { id: 'song', type: 'clip', src: 'book',
- title: { en: 'The welcome song', ar: '\u0623\u063a\u0646\u064a\u0629 \u0627\u0644\u062a\u0631\u062d\u064a\u0628' },
- lead: { en: 'This is the song the class sings. Play it and sing along.', ar: '\u0647\u0630\u0647 \u0627\u0644\u0623\u063a\u0646\u064a\u0629 \u0627\u0644\u062a\u064a \u064a\u063a\u0646\u064a\u0647\u0627 \u0627\u0644\u0635\u0641. \u0634\u063a\u0651\u0644\u0647\u0627 \u0648\u063a\u0646\u0650 \u0645\u0639\u0647\u0627.' },
- audio: 'fu4s1-song.mp3',
- lines: [
- 'Welcome back, to all our friends.',
- 'Fun and learning never end!',
- 'Welcome back, it\'s a happy day.',
- 'A day for learning, a day for play!'
- ],
-
+ {
+  "id": "how",
+  "type": "how",
+  "src": "deck p.4-5, Starter Lesson One and Lesson Two",
+  "title": {
+   "en": "How this session works",
+   "ar": "كيف تعمل هذه الجلسة"
+  },
+  "facts": [
+   {
+    "k": {
+     "en": "Your level",
+     "ar": "مستواك"
+    },
+    "v": {
+     "en": "A1 for children, level 4",
+     "ar": "A1 للأطفال، المستوى 4 (FU4)"
+    }
+   },
+   {
+    "k": {
+     "en": "The deck",
+     "ar": "الديك"
+    },
+    "v": {
+     "en": "Family and Friends 2, Starter, Lesson One and Lesson Two, book pages 4 and 5",
+     "ar": "Family and Friends 2، Starter، الدرس الأول والتاني، صفحتا ٤ و٥"
+    }
+   },
+   {
+    "k": {
+     "en": "This session",
+     "ar": "هذه الجلسة"
+    },
+    "v": {
+     "en": "The Welcome song in two verses, the video tour story with Rosy and Billy, and the words for the family and the classroom",
+     "ar": "أغنية Welcome في مقطعين، وقصة الجولة بالفيديو مع روزي وبيلي، وكلمات العيلة والفصل"
+    }
+   },
+   {
+    "k": {
+     "en": "To finish",
+     "ar": "لتنهي"
+    },
+    "v": {
+     "en": "Do every card in order, and sing and say the lines out loud",
+     "ar": "أنجز كل كارت بالترتيب، وغنّي وقول السطور بصوت عالٍ"
+    }
+   }
+  ]
  },
  {
- "id": "wheregame",
- "type": "game",
- "src": "session",
- "title": {
- "en": "Game: where is Billy?",
- "ar": "لعبة: بيلي فين؟"
- },
- "lead": {
- "en": "The question and answer game: where is Billy, and the short answers Yes, he is and No, he isn't.",
- "ar": "لعبة السؤال والجواب بتتلعب هنا: بيلي فين، والإجابات القصيرة Yes, he is و No, he isn't."
- },
- "rules": {
- "en": "Choose the answer, then check. One point for each right answer.",
- "ar": "اختار الإجابة، وبعدين اعمل تحقق. نقطة لكل إجابة صح."
- },
- "qs": [
- {
- "q": "Billy is under the bed. Is he under the bed?",
- "o": [
- "Yes, he is.",
- "No, he isn't."
- ],
- "a": 0,
- "why": {
- "en": "He is under the bed, so yes.",
- "ar": "هو تحت السرير، فالإجابة yes."
- }
- },
- {
- "q": "Billy is on the chair. Is he under the bed?",
- "o": [
- "Yes, he is.",
- "No, he isn't."
- ],
- "a": 1,
- "why": {
- "en": "He is on the chair, not under the bed.",
- "ar": "هو على الكرسي، مش تحت السرير."
- }
- },
- {
- "q": "You sleep in it. What is it?",
- "o": [
- "table",
- "chair",
- "bed",
- "bag"
- ],
- "a": 2,
- "why": {
- "en": "You sleep in a bed.",
- "ar": "بتنام في السرير."
- }
+  "id": "family",
+  "type": "phrases",
+  "src": "deck p.4, the words the story uses",
+  "title": {
+   "en": "The family words",
+   "ar": "كلمات العيلة"
+  },
+  "lead": {
+   "en": "Nine people in the story. Point at each one and say the word.",
+   "ar": "تسع أشخاص في القصة. أشر على كل واحد وقول الكلمة."
+  },
+  "items": [
+   {
+    "en": "mum",
+    "ar": "ماما"
+   },
+   {
+    "en": "dad",
+    "ar": "بابا"
+   },
+   {
+    "en": "brother",
+    "ar": "أخ"
+   },
+   {
+    "en": "sister",
+    "ar": "أخت"
+   },
+   {
+    "en": "grandma",
+    "ar": "جدة"
+   },
+   {
+    "en": "grandpa",
+    "ar": "جد"
+   },
+   {
+    "en": "aunt",
+    "ar": "خالة / عمة"
+   },
+   {
+    "en": "uncle",
+    "ar": "خال / عم"
+   },
+   {
+    "en": "cousin",
+    "ar": "ابن/بنت الخال أو العم"
+   }
+  ]
  },
  {
- "q": "You eat on it. What is it?",
- "o": [
- "bag",
- "bed",
- "chair",
- "table"
- ],
- "a": 3,
- "why": {
- "en": "You eat at a table.",
- "ar": "بتاكل على الترابيزة."
- }
+  "id": "song",
+  "type": "pics",
+  "src": "deck p.4, Lesson One exercise 1, audio 01",
+  "title": {
+   "en": "Listen and sing: the Welcome song",
+   "ar": "اسمع وغنّي: أغنية Welcome"
+  },
+  "lead": {
+   "en": "The deck's song, both verses. Listen once, then sing verse one with the recording, then verse two.",
+   "ar": "أغنية الديك، المقطعين. اسمع مرة، وبعدين غنّي المقطع الأول مع التسجيل، وبعدين التاني."
+  },
+  "audio": "fu4s1-aud1.mp3",
+  "figs": [
+   {
+    "img": "fu4s1-ex1.jpg",
+    "cap": "Welcome back, to all our friends. Fun and learning, never end! Welcome back, it's a happy day. A day for learning, a day for play!"
+   }
+  ]
  },
  {
- "q": "You sit on it. What is it?",
- "o": [
- "chair",
- "bed",
- "bag",
- "table"
- ],
- "a": 0,
- "why": {
- "en": "You sit on a chair.",
- "ar": "بتقعد على الكرسي."
- }
+  "id": "singdo",
+  "type": "game",
+  "src": "deck p.4, Lesson One exercise 2, audio 01",
+  "title": {
+   "en": "Sing and do: which line comes next?",
+   "ar": "غنّي واعمل: أنهي سطر بعده؟"
+  },
+  "lead": {
+   "en": "The deck's second exercise: sing the song again with the actions. Answer these six questions from the song, then sing it with the actions.",
+   "ar": "تمرين الديك التاني: غنّي الأغنية تاني مع الحركات. جاوب على الست أسئلة من الأغنية، وبعدين غنّيها مع الحركات."
+  },
+  "rules": {
+   "en": "Choose the line that comes next in the song, then check.",
+   "ar": "اختار السطر اللي بعده في الأغنية، وبعدين اعمل تحقق."
+  },
+  "qs": [
+   {
+    "q": "Welcome back, ___",
+    "o": [
+     "to all our friends",
+     "a happy day",
+     "a day for play",
+     "never end"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Verse one: Welcome back, to all our friends.",
+     "ar": "المقطع الأول: Welcome back, to all our friends."
+    }
+   },
+   {
+    "q": "Fun and learning, ___",
+    "o": [
+     "never end!",
+     "a day for play",
+     "it's a happy day",
+     "welcome back"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Fun and learning, never end!",
+     "ar": "Fun and learning, never end!"
+    }
+   },
+   {
+    "q": "Welcome back, ___",
+    "o": [
+     "it's a happy day",
+     "to all our friends",
+     "never end",
+     "fun and learning"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Verse two starts Welcome back, it's a happy day.",
+     "ar": "المقطع التاني بيبدأ Welcome back, it's a happy day."
+    }
+   },
+   {
+    "q": "A day for learning, ___",
+    "o": [
+     "a day for play!",
+     "never end",
+     "it's a happy day",
+     "to all our friends"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A day for learning, a day for play!",
+     "ar": "A day for learning, a day for play!"
+    }
+   },
+   {
+    "q": "How many verses does the song have?",
+    "o": [
+     "Two",
+     "One",
+     "Three",
+     "Four"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The deck has two verses, one for each exercise.",
+     "ar": "الديك فيه مقطعين، واحد لكل تمرين."
+    }
+   },
+   {
+    "q": "Which line is in the first verse only?",
+    "o": [
+     "To all our friends",
+     "It's a happy day",
+     "A day for play",
+     "Welcome back"
+    ],
+    "a": 0,
+    "why": {
+     "en": "To all our friends is in verse one; the other lines are in verse two.",
+     "ar": "To all our friends في المقطع الأول؛ الباقي في التاني."
+    }
+   }
+  ]
  },
  {
- "q": "You carry the readings in it. What is it?",
- "o": [
- "table",
- "bag",
- "bed",
- "chair"
- ],
- "a": 1,
- "why": {
- "en": "You carry books in a bag.",
- "ar": "بتشيل كتبك في الشنطة."
- }
+  "id": "story",
+  "type": "pics",
+  "src": "deck p.4, Lesson One exercise 3, audio 02",
+  "title": {
+   "en": "The video tour: Rosy's new classroom",
+   "ar": "الجولة بالفيديو: فصل روزي الجديد"
+  },
+  "lead": {
+   "en": "Rosy films the new classroom and the new things. Listen and read, then say each line with the recording.",
+   "ar": "روزي بتصور الفصل الجديد والحاجات الجديدة. اسمع واقرا، وبعدين قول كل سطر مع التسجيل."
+  },
+  "audio": "fu4s1-aud2.mp3",
+  "figs": [
+   {
+    "img": "fu4s1-story.jpg",
+    "cap": "Look at the classroom. These are your new tables and chairs. Those are your new pegs. Animal pegs! That is our new whiteboard. And this is the new computer. Look! Wow! Do you like our new things? Yes, we do. And is this a new teddy, Rosy? No ... This is my new pencil case. Look, new pencils and pens!"
+   }
+  ]
  },
  {
- "q": "\"___ Billy?\" He is under the bed.",
- "o": [
- "Where's",
- "Who's",
- "What's"
- ],
- "a": 0,
- "why": {
- "en": "Where asks about a place.",
- "ar": "where بتسأل عن المكان."
- }
+  "id": "rp",
+  "type": "roleplay",
+  "src": "deck p.4, Role-Play: Video Tour, Meet My Family",
+  "title": {
+   "en": "Role-play: the video tour",
+   "ar": "لعب دور: الجولة بالفيديو"
+  },
+  "lead": {
+   "en": "The deck's role-play. One of you is the camera, one is the guide.",
+   "ar": "لعب الدور بتاع الديك. واحد الكاميرا وواحد المرشد."
+  },
+  "rules": {
+   "en": "The guide introduces a family member and describes them; the camera asks Where's ...?",
+   "ar": "المرشد يقدّم فرد من العيلة ويوصفه؛ الكاميرا تسأل Where's ...?"
+  },
+  "roles": [
+   {
+    "role": "The camera",
+    "brief": "You film and ask.",
+    "tasks": [
+     "Say Hello. My name's Rosy.",
+     "Ask Where's Billy? Is he under the bed?",
+     "Ask about one more person."
+    ],
+    "phrases": [
+     "Hello. My name's Rosy.",
+     "Where's Billy?",
+     "Is he under the bed?"
+    ]
+   },
+   {
+    "role": "The guide",
+    "brief": "You show the family and describe them.",
+    "tasks": [
+     "Say This is my cousin, Tim. He's got green eyes.",
+     "Say I've got a little brother. His name's Billy.",
+     "Answer No, he isn't, or Yes, he is."
+    ],
+    "phrases": [
+     "This is my cousin, Tim.",
+     "He's got green eyes.",
+     "No, he isn't."
+    ]
+   }
+  ],
+  "done": {
+   "en": "Role-play done",
+   "ar": "اللعب خلص"
+  },
+  "hint": {
+   "en": "Tick each line as you say it.",
+   "ar": "علّم على كل سطر لما تقوله."
+  }
  },
  {
- "q": "Rosy says: I've got brown hair. What colour is her hair?",
- "o": [
- "green",
- "brown",
- "red"
- ],
- "a": 1,
- "why": {
- "en": "This session says brown hair.",
- "ar": "الجلسة بيقول brown hair."
- }
+  "id": "wheregame",
+  "type": "game",
+  "src": "deck p.4, Game: Where's Billy?",
+  "title": {
+   "en": "Game: where's Billy?",
+   "ar": "لعبة: بيلي فين؟"
+  },
+  "lead": {
+   "en": "The deck's game. Billy hides, the class hides a teddy, and Billy guesses where it is.",
+   "ar": "لعبة الديك. بيلي بيستخبى، والفصل بيخبي دبدوب، وبيلي بيخمّن هو فين."
+  },
+  "rules": {
+   "en": "Answer the nine questions, then check.",
+   "ar": "جاوب على التسع أسئلة، وبعدين اعمل تحقق."
+  },
+  "qs": [
+   {
+    "q": "Is he under the bed?",
+    "o": [
+     "No, he isn't.",
+     "Yes, he is.",
+     "Yes, they are.",
+     "No, she isn't."
+    ],
+    "a": 0,
+    "why": {
+     "en": "Billy is not under the bed; the teddy bear is Billy.",
+     "ar": "بيلي مش تحت السرير؛ الدبدوب هو بيلي."
+    }
+   },
+   {
+    "q": "Is he under the desk?",
+    "o": [
+     "No, he isn't.",
+     "Yes, he is.",
+     "Yes, they are.",
+     "No, it isn't."
+    ],
+    "a": 0,
+    "why": {
+     "en": "The answer to Is he ...? is Yes, he is or No, he isn't.",
+     "ar": "الرد على Is he ...? هو Yes, he is أو No, he isn't."
+    }
+   },
+   {
+    "q": "Is he in the bag?",
+    "o": [
+     "No, he isn't.",
+     "Yes, he is.",
+     "Yes, she is.",
+     "No, they aren't."
+    ],
+    "a": 0,
+    "why": {
+     "en": "He takes he, not she.",
+     "ar": "بياخد he مش she."
+    }
+   },
+   {
+    "q": "Is he on the chair?",
+    "o": [
+     "Yes, he is.",
+     "Yes, they are.",
+     "No, she isn't.",
+     "No, it isn't."
+    ],
+    "a": 0,
+    "why": {
+     "en": "On the chair is a place, and he is on it.",
+     "ar": "On the chair مكان، وهو عليها."
+    }
+   },
+   {
+    "q": "Where's the teddy?",
+    "o": [
+     "It's under the desk.",
+     "He's under the desk.",
+     "They're under the desk.",
+     "She's under the desk."
+    ],
+    "a": 0,
+    "why": {
+     "en": "The teddy is a thing, so it takes it.",
+     "ar": "الدبدوب حاجة، فبياخد it."
+    }
+   },
+   {
+    "q": "Is Billy under the bed in the story?",
+    "o": [
+     "No, he isn't.",
+     "Yes, he is.",
+     "Yes, she is.",
+     "No, it isn't."
+    ],
+    "a": 0,
+    "why": {
+     "en": "In the story he is not; he is the teddy bear.",
+     "ar": "في القصة لأ؛ هو الدبدوب."
+    }
+   },
+   {
+    "q": "Where's the bag?",
+    "o": [
+     "It's on the table.",
+     "He's on the table.",
+     "They're on the table.",
+     "She's on the table."
+    ],
+    "a": 0,
+    "why": {
+     "en": "A bag is a thing, so it takes it.",
+     "ar": "الشنطة حاجة، فبتاخد it."
+    }
+   },
+   {
+    "q": "Are the books under the chair?",
+    "o": [
+     "Yes, they are.",
+     "Yes, it is.",
+     "No, he isn't.",
+     "Yes, she is."
+    ],
+    "a": 0,
+    "why": {
+     "en": "Books is plural, so they are.",
+     "ar": "الكتب جمع، فـ they are."
+    }
+   },
+   {
+    "q": "Is Rosy under the bed?",
+    "o": [
+     "No, she isn't.",
+     "No, he isn't.",
+     "Yes, he is.",
+     "No, it isn't."
+    ],
+    "a": 0,
+    "why": {
+     "en": "Rosy is a girl, so she.",
+     "ar": "روزي بنت، فـ she."
+    }
+   }
+  ]
  },
  {
- "q": "Tim is Rosy's ___.",
- "o": [
- "brother",
- "dad",
- "cousin"
- ],
- "a": 2,
- "why": {
- "en": "This session says: This is my cousin, Tim.",
- "ar": "الجلسة بيقول: This is my cousin, Tim."
- }
- }
- ]
+  "id": "act",
+  "type": "pics",
+  "src": "deck p.5, Lesson Two exercise 1, audio 02",
+  "title": {
+   "en": "Listen again and act the story",
+   "ar": "اسمع تاني ومثّل القصة"
+  },
+  "lead": {
+   "en": "The deck's Lesson Two exercise: listen to the story again, repeat each line, then act it with a partner.",
+   "ar": "تمرين الدرس التاني في الديك: اسمع القصة تاني، كرر كل سطر، وبعدين مثلها مع زميلك."
+  },
+  "audio": "fu4s1-aud2.mp3",
+  "figs": [
+   {
+    "img": "fu4s1-act.jpg",
+    "cap": "Look at the classroom. These are your new tables and chairs. Those are your new pegs. Animal pegs! That is our new whiteboard. And this is the new computer. Look! Wow! Do you like our new things? Yes, we do. And is this a new teddy, Rosy? No ... This is my new pencil case. Look, new pencils and pens!"
+   }
+  ]
  }
 ];
 
