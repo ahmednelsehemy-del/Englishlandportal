@@ -596,6 +596,13 @@
     const trackOf = (id) => (TR ? (TR.find((x) => x.id === id) || TR[0]) : null);
     const trackLabel = (t) => (t && t.label ? L(t.label) : '');
     if (!D.points) D.points = [];
+    /* a listening stage with no points would leave step one with nothing to render and the pupil
+       with a dead page, so the step always has at least the instruction it needs */
+    if (!D.points.length) D.points = [{
+      head: { en: 'Before you listen', ar: 'قبل ما تسمع' },
+      body: (D.lead && typeof D.lead === 'object') ? D.lead : { en: 'Listen once from start to finish, then answer the questions.', ar: 'اسمع مرة من الأول للآخر، وبعدين جاوب الأسئلة.' },
+      where: { en: 'You will hear the whole conversation on the next step.', ar: 'هتسمع المحادثة كلها في الخطوة اللي بعدها.' }
+    }];
     const answered = D.qs.filter((q) => st.ans[q.id] != null).length, all = answered === D.qs.length;
     /* the questions stay shut until the conversation has played to its end, and a typed address
        does not get round it: the step falls back to the recording */
