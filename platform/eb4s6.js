@@ -821,38 +821,62 @@ window.PRACTICE = {
     "Mornings takes in, and it is not a day."
    ]
   }
+ ],
+ "audios": [
+  {
+   "file": "eb4s6-vocab-71.mp3",
+   "label": {
+    "en": "Track 71: Taylor's routine",
+    "ar": "تراك ٧١: يوم تايلور"
+   }
+  },
+  {
+   "file": "eb4s6-vocab-72.mp3",
+   "label": {
+    "en": "Track 72: the daily routines, listen and repeat",
+    "ar": "تراك ٧٢: الروتين اليومي، اسمع وكرر"
+   }
+  },
+  {
+   "file": "eb4s6-vocab-73.mp3",
+   "label": {
+    "en": "Track 73: listen and write the times",
+    "ar": "تراك ٧٣: اسمع واكتب الأوقات"
+   }
+  }
+ ],
+ "gAudios": [
+  {
+   "file": "eb4s6-grammar-78.mp3",
+   "label": {
+    "en": "Track 78: guess the job, the simple present",
+    "ar": "تراك ٧٨: خمّن الوظيفة، المضارع البسيط"
+   }
+  }
  ]
 };
 
 window.LISTEN = {
  "title": {
-  "en": "Listening: three days, hour by hour",
-  "ar": "الاستماع: تلات أيام، ساعة بساعة"
+  "en": "Listening: Alicia's routine",
+  "ar": "الاستماع: يوم أليسيا"
  },
  "lead": {
-  "en": "Three pupils comparing their school days and then their Saturdays. Twenty turns, 98.62 seconds. Listen once for the whole thing, then answer.",
-  "ar": "تلات تلاميذ بيقارنوا أيام المدرسة، وبعدين السبت. عشرين دور، ٩٨٫٦٢ ثانية. اسمع مرة كاملة، وبعدين جاوب."
+  "en": "The book's own recordings, tracks 74, 75 and 76, page 59: Alicia from Bogota, and Carter from Boston, each describing a day. Listen once, then answer.",
+  "ar": "تسجيلات الكتاب نفسها، تراكات ٧٤ و٧٥ و٧٦، صفحة ٥٩: أليسيا من بوجوتا، وكارتر من بوستون، كل واحد بيوصف يومه. اسمع مرة، وبعدين جاوب."
  },
  "src": {
-  "en": "Recorded for this session, 98.62 seconds. The script and the measured times are in platform/audio-scripts/eb4s6.txt. Book reference: Metro Student Book 2, page 69, Tracks 74 to 76.",
-  "ar": "متسجلة للجلسة دي، ٩٨٫٦٢ ثانية. السكربت والتوقيتات المقيسة في platform/audio-scripts/eb4s6.txt. مرجع الكتاب: Metro Student Book 2، صفحة ٦٩، التراكات ٧٤ لـ٧٦."
+  "en": "The deck's own recordings, tracks 74, 75 and 76. The main player is Alicia's first part; the two extra players are her second part and Carter's day.",
+  "ar": "تسجيلات الديك نفسها، تراكات ٧٤ و٧٥ و٧٦. المشغل الأساسي الجزء الأول من أليسيا؛ والمشغلين الزيادة الجزء التاني بتاعها ويوم كارتر."
  },
  "people": {
-  "Hoda": {
-   "en": "Hoda, the teacher",
-   "ar": "هدى، المدرسة"
+  "Alicia": {
+   "en": "Alicia, from Bogota",
+   "ar": "أليسيا، من بوجوتا"
   },
-  "Nadia": {
-   "en": "Nadia, a pupil",
-   "ar": "نادية، تلميذة"
-  },
-  "Youssef": {
-   "en": "Youssef, a pupil",
-   "ar": "يوسف، تلميذ"
-  },
-  "Karim": {
-   "en": "Karim, a pupil",
-   "ar": "كريم، تلميذ"
+  "Carter": {
+   "en": "Carter, from Boston",
+   "ar": "كارتر، من بوستون"
   }
  },
  "points": [
@@ -863,400 +887,246 @@ window.LISTEN = {
     "ar": "قبل ما تسمع"
    },
    "body": {
-    "en": "The deck asks whose classes are only in the morning. Before you hear it, answer from the card: four people, one classroom, one school day.",
-    "ar": "الديك بيسأل حصص مين الصبح بس. قبل ما تسمع، جاوب من الكارت: أربعة في فصل واحد، ويوم مدرسة واحد."
-   },
-   "phrase": "At six forty-five. I take a shower, and I have breakfast at seven.",
-   "line": "l02",
-   "say": {
-    "start": 8.03,
-    "end": 12.37
+    "en": "Two pupils in two countries, both describing a school day. Before you hear them: what time do you get up, and what time does your school start?",
+    "ar": "تلميذين في بلدين، كل واحد بيوصف يوم مدرسة. قبل ما تسمع: إنت بتصحى الساعة كام، ومدرستك بتبدأ كام؟"
    }
   },
   {
    "id": "p2",
    "head": {
-    "en": "Who does what, and when",
-    "ar": "مين بيعمل إيه، وامتى"
+    "en": "While you listen",
+    "ar": "وإنت بتسمع"
    },
    "body": {
-    "en": "Nadia gets up at six forty-five and goes to bed at ten. Youssef gets up at seven fifteen, doesn't have breakfast, and goes to bed at eleven thirty. Karim's classes finish at three thirty and he has dinner at eight.",
-    "ar": "نادية بتقوم ستة وخمسة وأربعين وبتنام عشرة. يوسف بيقوم سبعة وربع، ومش بيفطر، وبيتنام حداشر وتلت. حصص كريم بتخلص تلاتة وتلت وبيتعشا تمانية."
-   },
-   "phrase": "At two thirty, after classes. I go home at two, and I have lunch at home.",
-   "line": "l07",
-   "say": {
-    "start": 32.6,
-    "end": 36.76
+    "en": "Listen for the times only. Alicia says 6:00, 6:45, 7:00, 12:00, 1:00, 4:00, 7:30, 9:30. Carter's day is later.",
+    "ar": "ركز على الأوقات بس. أليسيا بتقول ٦ و٦:٤٥ و٧ و١٢ و١ و٤ و٧:٣٠ و٩:٣٠. ويوم كارتر متأخر عنها."
    }
   },
   {
    "id": "p3",
    "head": {
-    "en": "At the end",
-    "ar": "في الآخر"
+    "en": "After you listen",
+    "ar": "بعد ما تسمع"
    },
    "body": {
-    "en": "The teacher says Monday is the hard day for all three of them, and Karim says it is the hard day for everybody. The homework is the day written down, with times.",
-    "ar": "المدرسة قالت إن الاتنين يوم صعب لتلاتتهم، وكريم قال إنه صعب على الكل. والواجب هو اليوم مكتوب بالتوقيتات."
-   },
-   "phrase": "True. Now write it down: your day, with times, and one thing you don't do.",
-   "line": "l20",
-   "say": {
-    "start": 89.82,
-    "end": 96.41
+    "en": "Say one thing the same for both, and one thing that is different.",
+    "ar": "قول حاجة واحدة زي بعض، وحاجة واحدة مختلفة."
    }
   }
  ],
  "dlg": {
-  "audio": "eb4s6-listen.mp3",
+  "audio": "eb4s6-listen-74.mp3",
   "lines": [
    {
     "id": "l01",
-    "who": "Hoda",
-    "start": 2.24,
-    "end": 6.92,
-    "en": "Today, your day. Nadia, what time do you get up on a school day?",
-    "ar": "النهاردة، يومك. نادية، بتقومي الساعة كام في يوم المدرسة؟"
-   },
-   {
-    "id": "l02",
-    "who": "Nadia",
-    "start": 8.03,
-    "end": 12.37,
-    "en": "At six forty-five. I take a shower, and I have breakfast at seven.",
-    "ar": "الساعة ستة وخمسة وأربعين. باخد دش، وبفطر الساعة سبعة."
-   },
-   {
-    "id": "l03",
-    "who": "Youssef",
-    "start": 13.42,
-    "end": 19.09,
-    "en": "Seven? I don't have breakfast. I get up at seven fifteen and I run to school.",
-    "ar": "سبعة؟ أنا مش بفطر. بقوم الساعة سبعة وربع وباجري على المدرسة."
-   },
-   {
-    "id": "l04",
-    "who": "Nadia",
-    "start": 20.22,
-    "end": 23.47,
-    "en": "You don't have breakfast? That is why you sleep in class.",
-    "ar": "إنت مش بتفطر؟ عشان كده بتنام في الحصة."
-   },
-   {
-    "id": "l05",
-    "who": "Youssef",
-    "start": 24.55,
-    "end": 27.87,
-    "en": "I don't sleep. I close my eyes and think.",
-    "ar": "أنا مش بنام. بقفل عيني وبفكر."
-   },
-   {
-    "id": "l06",
-    "who": "Hoda",
-    "start": 29.25,
-    "end": 31.38,
-    "en": "What time do you have lunch, Youssef?",
-    "ar": "بتتغدا الساعة كام يا يوسف؟"
-   },
-   {
-    "id": "l07",
-    "who": "Youssef",
-    "start": 32.6,
-    "end": 36.76,
-    "en": "At two thirty, after classes. I go home at two, and I have lunch at home.",
-    "ar": "الساعة اتنين وتلت، بعد الحصص. بروح البيت الساعة اتنين، وبغدا في البيت."
-   },
-   {
-    "id": "l08",
-    "who": "Karim",
-    "start": 37.99,
-    "end": 42.36,
-    "en": "I have lunch at school. I don't go home. My classes finish at three thirty.",
-    "ar": "أنا بغدا في المدرسة. مش بروح البيت. حصصي بتخلص الساعة تلاتة وتلت."
-   },
-   {
-    "id": "l09",
-    "who": "Hoda",
-    "start": 43.68,
-    "end": 44.78,
-    "en": "And the evening?",
-    "ar": "وبالليل؟"
-   },
-   {
-    "id": "l10",
-    "who": "Karim",
-    "start": 45.96,
-    "end": 49.56,
-    "en": "I do my homework at five thirty, and I have dinner at eight.",
-    "ar": "بعمل الواجب الساعة خمسة وتلت، وبعشا الساعة تمانية."
-   },
-   {
-    "id": "l11",
-    "who": "Nadia",
-    "start": 50.66,
-    "end": 54.95,
-    "en": "I have dinner at seven, and I watch a film after that. I go to bed at ten.",
-    "ar": "أنا بعشا الساعة سبعة، وبعدها بتفرج على فيلم. بنام الساعة عشرة."
-   },
-   {
-    "id": "l12",
-    "who": "Youssef",
-    "start": 55.95,
-    "end": 60.49,
-    "en": "Ten? I go to bed at eleven thirty. I am never tired in the morning.",
-    "ar": "عشرة؟ أنا بنام الساعة حداشر وتلت. عمري ما بتعب الصبح."
-   },
-   {
-    "id": "l13",
-    "who": "Nadia",
-    "start": 61.83,
-    "end": 63.93,
-    "en": "You are always tired in the morning.",
-    "ar": "إنت دايمًا تعبان الصبح."
-   },
-   {
-    "id": "l14",
-    "who": "Hoda",
-    "start": 65.08,
-    "end": 67.6,
-    "en": "What about the weekend? Do you get up early?",
-    "ar": "والويك إند؟ بتقوموا بدري؟"
-   },
-   {
-    "id": "l15",
-    "who": "Youssef",
-    "start": 68.61,
-    "end": 71.34,
-    "en": "No, I don't. On Saturdays I get up at eleven.",
-    "ar": "لأ. يوم السبت بقوم الساعة حداشر."
-   },
-   {
-    "id": "l16",
-    "who": "Karim",
-    "start": 72.53,
-    "end": 75.86,
-    "en": "I get up at seven on Saturdays too. I play football at nine.",
-    "ar": "أنا كمان بقوم سبعة يوم السبت. بلعب كورة الساعة تسعة."
-   },
-   {
-    "id": "l17",
-    "who": "Nadia",
-    "start": 76.98,
-    "end": 83.04,
-    "en": "I don't play football. I draw on Saturday mornings, and I go to my aunt's house in the afternoon.",
-    "ar": "أنا مش بلعب كورة. برسم صباح السبت، وبعد الظهر بروح عند خالتي."
-   },
-   {
-    "id": "l18",
-    "who": "Hoda",
-    "start": 84.03,
-    "end": 86.07,
-    "en": "Then Monday is the hard day for all three of you.",
-    "ar": "يبقى الاتنين هو اليوم الصعب لتلاتتكم."
-   },
-   {
-    "id": "l19",
-    "who": "Karim",
-    "start": 87.05,
-    "end": 88.64,
-    "en": "Monday is the hard day for everybody.",
-    "ar": "الاتنين يوم صعب على الكل."
-   },
-   {
-    "id": "l20",
-    "who": "Hoda",
-    "start": 89.82,
-    "end": 96.41,
-    "en": "True. Now write it down: your day, with times, and one thing you don't do.",
-    "ar": "صح. اكتبوه دلوقتي: يومكم، بالتوقيتات، وحاجة واحدة مش بتعملوها."
+    "who": "Alicia",
+    "start": 1.965,
+    "end": 81.406,
+    "en": "Hi, my name's Alicia and I'm from Bogota, Colombia. I get up at 6:00 and I have breakfast with my family. I go to school at 6:45. We have classes at 7:00. I go home at 12:00 and I have lunch with my mom at 1:00. I do my homework in the afternoon. I play soccer at 4:00. I have dinner at 7:30. I go to bed at 9:30.",
+    "ar": "أهلاً، اسمي أليسيا وأنا من بوجوتا، كولومبيا. بصحى الساعة ٦ وبفطر مع أهلي. بروح المدرسة ٦:٤٥. الحصص ٧:٠٠. برجع البيت ١٢ وبغدا مع ماما الساعة ١. بعمل واجبي بعد الضهر. بلعب كورة الساعة ٤. بتعشى ٧:٣٠. بنام ٩:٣٠."
    }
   ]
  },
  "qs": [
   {
    "id": "q1",
-   "q": "What time does Nadia get up?",
+   "q": "What time does Alicia get up?",
    "o": [
-    "At six forty-five",
-    "At seven fifteen",
-    "At seven",
-    "At eleven"
+    "6:00",
+    "7:00",
+    "6:45",
+    "8:00"
    ],
    "a": 0,
    "why": {
-    "en": "She says at six forty-five, and then she takes a shower.",
-    "ar": "بتقول ستة وخمسة وأربعين، وبعدها بتاخد دش."
+    "en": "She says she gets up at 6:00.",
+    "ar": "بتقول بتصحى الساعة ٦."
    }
   },
   {
    "id": "q2",
-   "q": "Who doesn't have breakfast?",
+   "q": "What time does Alicia go to school?",
    "o": [
-    "Youssef",
-    "Nadia",
-    "Karim",
-    "Hoda"
+    "6:45",
+    "6:00",
+    "7:00",
+    "7:45"
    ],
    "a": 0,
    "why": {
-    "en": "Youssef says he doesn't have breakfast and runs to school.",
-    "ar": "يوسف بيقول إنه مش بيفطر وباجري على المدرسة."
+    "en": "She goes to school at 6:45.",
+    "ar": "بتروح المدرسة ٦:٤٥."
    }
   },
   {
    "id": "q3",
-   "q": "What time do Karim's classes finish?",
+   "q": "Who does Alicia have lunch with?",
    "o": [
-    "At three thirty",
-    "At two",
-    "At two thirty",
-    "At five thirty"
+    "Her mom",
+    "Her dad",
+    "Her friends",
+    "Her teacher"
    ],
    "a": 0,
    "why": {
-    "en": "He says his classes finish at three thirty.",
-    "ar": "بيقول حصصه بتخلص الساعة تلاتة وتلت."
+    "en": "She has lunch with her mom at 1:00.",
+    "ar": "بتغدا مع ماما الساعة ١."
    }
   },
   {
    "id": "q4",
-   "q": "What time does Youssef go to bed?",
+   "q": "What time does Carter get up?",
    "o": [
-    "At eleven thirty",
-    "At ten",
-    "At eight",
-    "At seven"
+    "7:00",
+    "6:00",
+    "7:45",
+    "8:00"
    ],
    "a": 0,
    "why": {
-    "en": "He goes to bed at eleven thirty and says he is never tired in the morning.",
-    "ar": "بيتنام حداشر وتلت وبيقول عمره ما بيتعب الصبح."
+    "en": "Carter says he gets up at 7:00, an hour after Alicia.",
+    "ar": "كارتر بيقول بيصحى ٧، بعد أليسيا بساعة."
    }
   },
   {
    "id": "q5",
-   "q": "What does Karim do at nine on Saturdays?",
+   "q": "Whose classes are only in the morning?",
    "o": [
-    "He plays football",
-    "He gets up",
-    "He draws",
-    "He goes to his aunt's house"
+    "Alicia's",
+    "Carter's",
+    "Both of them",
+    "Neither of them"
    ],
    "a": 0,
    "why": {
-    "en": "He gets up at seven and plays football at nine.",
-    "ar": "بيقوم سبعة ويلعب كورة تسعة."
+    "en": "Alicia's classes start at 7:00 and she goes home at 12:00; Carter has classes again at 1:30.",
+    "ar": "حصص أليسيا بتبدأ ٧ وهي بترجع ١٢؛ وكارتر عنده حصص تاني ١:٣٠."
    }
   },
   {
    "id": "q6",
-   "q": "What does Nadia do on Saturday mornings?",
+   "q": "What time does Carter have lunch?",
    "o": [
-    "She draws",
-    "She plays football",
-    "She gets up at eleven",
-    "She has classes"
+    "12:30",
+    "1:00",
+    "12:00",
+    "2:30"
    ],
    "a": 0,
    "why": {
-    "en": "She says she doesn't play football: she draws on Saturday mornings.",
-    "ar": "بتقول إنها مش بتلعب كورة: بترسم صباح السبت."
+    "en": "He says they have lunch at 12:30.",
+    "ar": "بيقول بيتغدوا ١٢:٣٠."
+   }
+  }
+ ],
+ "extraAudios": [
+  {
+   "file": "eb4s6-listen-75.mp3",
+   "label": {
+    "en": "Track 75: Alicia again, for the true or false",
+    "ar": "تراك ٧٥: أليسيا تاني، لسؤال صح أو غلط"
+   }
+  },
+  {
+   "file": "eb4s6-listen-76.mp3",
+   "label": {
+    "en": "Track 76: Carter's day, from Boston",
+    "ar": "تراك ٧٦: يوم كارتر، من بوستون"
    }
   }
  ]
 };
 
 window.SHADOW = {
- "audio": "eb4s6-listen.mp3",
+ "audio": "eb4s6-listen-74.mp3",
  "minTakes": 1,
  "note": {
-  "en": "Six lines from the listening, at their own timings in that file. The slow version of each line is a separate clip.",
-  "ar": "ستة سطور من الاستماع، بتوقيتاتها في الملف. النسخة البطيئة من كل سطر تسجيل لوحده."
+  "en": "Six short lines from the deck's own track 74, Alicia's day. Each slow clip is cut from that same recording and slowed to three quarters speed with the pitch kept.",
+  "ar": "ستة سطور قصيرة من تراك ٧٤ بتاع الديك، يوم أليسيا. كل تسجيل بطيء مقطوع من نفس التسجيل ومبطأ لـ٣/٤ السرعة مع الحفاظ على النبرة."
  },
  "lines": [
   {
    "id": "s01",
-   "who": "Nadia",
+   "who": "Alicia",
    "slow": "eb4s6-s01-slow.wav",
-   "start": 8.03,
-   "end": 12.37,
-   "ref": "l02",
-   "text": "At six forty-five. I take a shower, and I have breakfast at seven.",
-   "ar": "الساعة ستة وخمسة وأربعين. باخد دش، وبفطر الساعة سبعة.",
+   "start": 0,
+   "end": 5.039667,
+   "ref": "l01",
+   "text": "I go to school at 6:45.",
+   "ar": "بروح المدرسة ٦:٤٥.",
    "tip": {
-    "en": "Two times, and take with a shower.",
-    "ar": "توقيتين، و take مع a shower."
+    "en": "Six forty-five: say the hour, then forty-five, with the stress on five.",
+    "ar": "ستة خمسة وأربعين: الساعة الأول، وبعدها خمسة وأربعين، والنبر على five."
    }
   },
   {
    "id": "s02",
-   "who": "Youssef",
+   "who": "Alicia",
    "slow": "eb4s6-s02-slow.wav",
-   "start": 13.42,
-   "end": 19.09,
-   "ref": "l03",
-   "text": "Seven? I don't have breakfast. I get up at seven fifteen and I run to school.",
-   "ar": "سبعة؟ أنا مش بفطر. بقوم الساعة سبعة وربع وباجري على المدرسة.",
+   "start": 0,
+   "end": 4.381,
+   "ref": "l01",
+   "text": "We have classes at 7:00.",
+   "ar": "الحصص الساعة ٧:٠٠.",
    "tip": {
-    "en": "Don't for the negative, then two routines with times.",
-    "ar": "don't للنفي، وبعدين عادتين بتوقيتات."
+    "en": "Seven o'clock, not seven hours. The stress falls on classes.",
+    "ar": "seven o'clock، مش seven hours. والنبر على classes."
    }
   },
   {
    "id": "s03",
-   "who": "Youssef",
+   "who": "Alicia",
    "slow": "eb4s6-s03-slow.wav",
-   "start": 32.6,
-   "end": 36.76,
-   "ref": "l07",
-   "text": "At two thirty, after classes. I go home at two, and I have lunch at home.",
-   "ar": "الساعة اتنين وتلت، بعد الحصص. بروح البيت الساعة اتنين، وبغدا في البيت.",
+   "start": 0,
+   "end": 4.372667,
+   "ref": "l01",
+   "text": "I go home at 12:00.",
+   "ar": "برجع البيت ١٢:٠٠.",
    "tip": {
-    "en": "At twice, then home and lunch.",
-    "ar": "at مرتين، وبعدين home و lunch."
+    "en": "Twelve o'clock, with the stress on twelve.",
+    "ar": "twelve o'clock، والنبر على twelve."
    }
   },
   {
    "id": "s04",
-   "who": "Nadia",
+   "who": "Alicia",
    "slow": "eb4s6-s04-slow.wav",
-   "start": 50.66,
-   "end": 54.95,
-   "ref": "l11",
-   "text": "I have dinner at seven, and I watch a film after that. I go to bed at ten.",
-   "ar": "أنا بعشا الساعة سبعة، وبعدها بتفرج على فيلم. بنام الساعة عشرة.",
+   "start": 0,
+   "end": 5.158,
+   "ref": "l01",
+   "text": "And I have lunch with my mom at 1:00.",
+   "ar": "وبغدا مع ماما الساعة ١:٠٠.",
    "tip": {
-    "en": "Three routines in one turn, each with its time.",
-    "ar": "تلات عادات في دور واحد، كل واحدة بتوقيتها."
+    "en": "Lunch with runs together, and one o'clock closes the line.",
+    "ar": "lunch with مع بعض، و one o'clock بتقفل السطر."
    }
   },
   {
    "id": "s05",
-   "who": "Karim",
+   "who": "Alicia",
    "slow": "eb4s6-s05-slow.wav",
-   "start": 72.53,
-   "end": 75.86,
-   "ref": "l16",
-   "text": "I get up at seven on Saturdays too. I play football at nine.",
-   "ar": "أنا كمان بقوم سبعة يوم السبت. بلعب كورة الساعة تسعة.",
+   "start": 0,
+   "end": 4.026333,
+   "ref": "l01",
+   "text": "We have dinner at 7:30.",
+   "ar": "بتعشى ٧:٣٠.",
    "tip": {
-    "en": "At for the clock, on for the day.",
-    "ar": "at للساعة، و on لليوم."
+    "en": "Seven thirty: the stress falls on thirty.",
+    "ar": "سبعة وتلاتين: النبر على thirty."
    }
   },
   {
    "id": "s06",
-   "who": "Nadia",
+   "who": "Alicia",
    "slow": "eb4s6-s06-slow.wav",
-   "start": 76.98,
-   "end": 83.04,
-   "ref": "l17",
-   "text": "I don't play football. I draw on Saturday mornings, and I go to my aunt's house in the afternoon.",
-   "ar": "أنا مش بلعب كورة. برسم صباح السبت، وبعد الظهر بروح عند خالتي.",
+   "start": 0,
+   "end": 5.083,
+   "ref": "l01",
+   "text": "I go to bed at 9:30.",
+   "ar": "بنام ٩:٣٠.",
    "tip": {
-    "en": "Don't, then two routines with on and in.",
-    "ar": "don't، وبعدين عادتين بـ on و in."
+    "en": "Go to bed runs together: go-ta-bed.",
+    "ar": "go to bed بيتقالوا مع بعض: جو-تا-بيد."
    }
   }
  ]
@@ -1264,22 +1134,24 @@ window.SHADOW = {
 
 window.READING = {
  "title": {
-  "en": "Reading: a week at the camp",
-  "ar": "القراءة: أسبوع في الكامب"
+  "en": "Reading: Coding Camp",
+  "ar": "القراءة: معسكر البرمجة"
  },
  "lead": {
-  "en": "A new passage, written for this session. The deck's reading is Coding Camp from the book; this is our own, about a summer camp with a schedule and one pupil who does not follow it.",
-  "ar": "نص جديد، مكتوب للجلسة دي. قراءة الديك عن كامب البرمجة من الكتاب؛ والنص ده بتاعنا، عن كامب صيف بجدول وتلميذ واحد مش ماشي عليه."
+  "en": "The deck's own reading, page 60, and the book's own recording, track 77: a week at a camp where teenagers write games and apps.",
+  "ar": "قراءة الديك، صفحة ٦٠، وتسجيل الكتاب نفسه، تراك ٧٧: أسبوع في معسكر بيكتب فيه المراهقين ألعاب وتطبيقات."
  },
  "src": {
-  "en": "Written for this session, not from the deck.",
-  "ar": "مكتوب للجلسة دي، مش من الديك."
+  "en": "The deck's reading text and the deck's embedded recording, track 77.",
+  "ar": "نص قراءة الديك والتسجيل المضمّن فيه، تراك ٧٧."
  },
  "passage": [
-  "The schedule on the wall of the camp says: get up at eight, breakfast at eight thirty, classes all morning, lunch at one, sport at three, dinner at seven thirty, and lights out at eleven thirty. Most of the pupils follow it. Karim does not.",
-  "Karim gets up at seven, because he likes the hour before anybody else is awake. He has breakfast at seven fifteen, alone, and he doesn't have lunch with the others: he takes a sandwich and eats it by the pool. He doesn't do sport at three; he does his homework at three, because the afternoon is the only quiet time.",
-  "The teachers do not stop him, and they don't tell him to change. On the last day he says the camp taught him one thing: a schedule is not a rule, it is a question, and everybody answers it differently.",
-  "But he is at dinner at seven thirty, every night, and he is in bed at eleven thirty, like everybody else. The last two lines of the schedule are the ones he keeps."
+  "Do you love computer games and apps? Come to Coding Camp and write your own.",
+  "Teenagers come for a week of coding and write apps and games. But we do not go home every day. We stay at camp.",
+  "Our day starts at 8:00. We have breakfast at 8:30 and we share ideas with the other coders and compare projects. Then we write code for new games and apps all day. We work with other coders in small groups, but we do not have classes or teachers. Coding is not hard.",
+  "We eat dinner at 7:30 and in the evenings we watch movies or play games. We go to bed at about 11:30.",
+  "We learn how to code, meet new friends, and at the end of the week there is a big gaming competition.",
+  "I love Coding Camp because we make phone apps and computer games. Coding is totally awesome."
  ],
  "pass": 0.7,
  "personal": {
@@ -1295,95 +1167,100 @@ window.READING = {
  "qs": [
   {
    "id": "r1",
-   "q": "What time does the schedule say the pupils get up?",
+   "q": "How long do teenagers stay at Coding Camp?",
    "o": [
-    "At eight",
-    "At seven",
-    "At seven fifteen",
-    "At eight thirty"
+    "A week",
+    "A day",
+    "A month",
+    "A weekend"
    ],
    "a": 0,
    "why": {
-    "en": "The schedule says get up at eight; Karim gets up at seven.",
-    "ar": "الجدول بيقول قوموا تمانية؛ كريم بيقوم سبعة."
+    "en": "They come for a week of coding, and they stay at camp.",
+    "ar": "بييجوا أسبوع برمجة، وبيباتوا في المعسكر."
    }
   },
   {
    "id": "r2",
-   "q": "Why does Karim get up at seven?",
+   "q": "What time does the day start?",
    "o": [
-    "He likes the hour before anybody else is awake",
-    "He has classes at seven",
-    "He cannot sleep",
-    "The teachers tell him to"
+    "8:00",
+    "7:30",
+    "8:30",
+    "11:30"
    ],
    "a": 0,
    "why": {
-    "en": "He gets up at seven because he likes the hour before anybody else is awake.",
-    "ar": "بيقوم سبعة لأنه بيحب الساعة اللي قبل ما حد يصحى."
+    "en": "The text says the day starts at 8:00, and breakfast is at 8:30.",
+    "ar": "النص بيقول اليوم يبدأ ٨، والفطار ٨:٣٠."
    }
   },
   {
    "id": "r3",
-   "q": "Where does Karim have lunch?",
+   "q": "Do they have classes and teachers?",
    "o": [
-    "By the pool, with a sandwich",
-    "In the dining room with the others",
-    "At home",
-    "He doesn't have lunch"
+    "No, they work in small groups without classes",
+    "Yes, every morning",
+    "Yes, in the evening",
+    "Only on the last day"
    ],
    "a": 0,
    "why": {
-    "en": "He takes a sandwich and eats it by the pool.",
-    "ar": "بياخد ساندوتش وبياكله جنب البيسين."
+    "en": "They work in small groups, but they do not have classes or teachers.",
+    "ar": "بيشتغلوا في مجموعات صغيرة، بس من غير حصص ولا مدرسين."
    }
   },
   {
    "id": "r4",
-   "q": "What does Karim do at three o'clock?",
+   "q": "What time do they have dinner?",
    "o": [
-    "His homework",
-    "Sport",
-    "Lunch",
-    "Dinner"
+    "7:30",
+    "8:00",
+    "11:30",
+    "6:30"
    ],
    "a": 0,
    "why": {
-    "en": "He doesn't do sport at three: he does his homework, because the afternoon is quiet.",
-    "ar": "مش بيعمل رياضة تلاتة: بيعمل الواجب، لأن بعد الظهر هادي."
+    "en": "They eat dinner at 7:30 and go to bed at about 11:30.",
+    "ar": "بيتعشوا ٧:٣٠ وبيناموا حوالي ١١:٣٠."
    }
   },
   {
    "id": "r5",
-   "q": "What does Karim say the camp taught him?",
+   "q": "What happens at the end of the week?",
    "o": [
-    "A schedule is not a rule, it is a question",
-    "Schedules are useless",
-    "Sport is the best hour",
-    "He should get up at eight"
+    "A big gaming competition",
+    "A test",
+    "A football match",
+    "A party"
    ],
    "a": 0,
    "why": {
-    "en": "He says a schedule is not a rule, it is a question, and everybody answers it differently.",
-    "ar": "بيقول الجدول مش قاعدة، ده سؤال، وكل واحد بيجاوب بشكل مختلف."
+    "en": "There is a big gaming competition at the end of the week.",
+    "ar": "في مسابقة ألعاب كبيرة آخر الأسبوع."
    }
   },
   {
    "id": "r6",
-   "q": "Which lines of the schedule does Karim keep?",
+   "q": "Why does the writer love Coding Camp?",
    "o": [
-    "Dinner at seven thirty and bed at eleven thirty",
-    "Getting up at eight and lunch at one",
-    "Sport at three",
-    "Breakfast at eight thirty"
+    "They make phone apps and computer games",
+    "The food is good",
+    "There is no homework",
+    "It is near the sea"
    ],
    "a": 0,
    "why": {
-    "en": "He is at dinner at seven thirty and in bed at eleven thirty, like everybody else.",
-    "ar": "بيتعشا سبعة وتلت وبيتنام حداشر وتلت زي الكل."
+    "en": "The writer says: because we make phone apps and computer games.",
+    "ar": "الكاتب بيقول: لأننا بنعمل تطبيقات موبايل وألعاب كمبيوتر."
    }
   }
- ]
+ ],
+ "audio": "eb4s6-reading-77.mp3",
+ "audioLabel": {
+  "en": "Track 77, the book's recording of this text",
+  "ar": "تراك ٧٧، تسجيل الكتاب للنص ده"
+ }
 };
 
 window.WRITING = {
