@@ -122,7 +122,8 @@ window.STUDY = [
    "en": "Choose the word.",
    "ar": "اختار الكلمة."
   },
-  "qs": [
+  "audio": "fu4s3-aud2.mp3",
+ "qs": [
    {
     "q": "You write on it at the front of the class.",
     "o": [
