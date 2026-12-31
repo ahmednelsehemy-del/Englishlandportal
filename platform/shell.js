@@ -306,7 +306,7 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '202612344';
+  const BUILD = '202612345';
   /* A tab opened before a deploy keeps the engine it loaded in memory: the files are versioned, but
      nothing in an old page asks the server whether a newer build exists. This checks the deployed
      build number every few minutes and on every return to the tab, and reloads once when it differs,

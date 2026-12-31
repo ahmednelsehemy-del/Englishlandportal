@@ -21,18 +21,562 @@ window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
 
 /* ---------- THE LECTURE: one card per slide, filled from the deck by mkstudy2.py ---------- */
+/* ---------- THE LECTURE: the deck's 9 exercises in the deck's order ---------- */
 window.STUDY = [
-{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 11, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Welcome to English Land", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Session6", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 11, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 3", "b": true, "i": false}], "size": 58.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "I can ride a bike!", "b": true, "i": false}], "size": 32.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 11, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 3 · Lesson One · Words", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Exercise 1", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.20", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [{"file": "deck/fu4s6/s03-1.jpg"}], "notes": "Source: Class Book page 20 (PDF page 21), Unit 3 · Lesson One · Words, exercise 1."},
-{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 11, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 3 · Lesson One · Words", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Exercise 2", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.20", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [{"file": "deck/fu4s6/s04-1.jpg"}], "notes": "Source: Class Book page 20 (PDF page 21), Unit 3 · Lesson One · Words, exercise 2."},
-{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 11, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 3 · Lesson One · Words", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Exercise 3", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.20", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [{"file": "deck/fu4s6/s05-1.jpg"}], "notes": "Source: Class Book page 20 (PDF page 21), Unit 3 · Lesson One · Words, exercise 3."},
-{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 11, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 3 · Lesson One · Words", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Role-Play", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Teach Me, Grandpa!", "b": true, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "How to play", "b": true, "i": false}], "size": 17.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Tim:  ", "b": true, "i": false}, {"t": "I can skate. But I can’t ride a bike.", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "1", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "A is Tim; B is Grandpa.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Tim:  ", "b": true, "i": false}, {"t": "Can you teach me, please, Grandpa?", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Tim asks Grandpa for help to ride a bike.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Grandpa:  ", "b": true, "i": false}, {"t": "Yes, of course.", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "3", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "Act it out: Tim is scared, then happy.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Tim:  ", "b": true, "i": false}, {"t": "I’m scared, Grandpa.", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Swap roles, then choose a new activity (skate, ride a horse …).", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Grandpa:  ", "b": true, "i": false}, {"t": "Be brave. I’m here, behind you.", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Grandpa:  ", "b": true, "i": false}, {"t": "Look. You can ride a bike now!", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Useful language", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "ride a bike", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "ride a horse", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "skate", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "skateboard", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "play tennis", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "play football", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "I can …", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "I can’t …", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.20", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [], "notes": "Role-play for Unit 3 · Lesson One · Words (Class Book p.20). Model the dialogue with a confident pupil first, then pairs practise and perform."},
-{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 11, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 3 · Lesson One · Words", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Game", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Action Charades", "b": true, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Example", "b": true, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "How to play", "b": true, "i": false}], "size": 17.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Class:  ", "b": true, "i": false}, {"t": "Ride a horse?", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "1", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "Put the six activity cards in a bag.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "A pupil takes a card and mimes the activity.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Mime:  ", "b": true, "i": false}, {"t": "No!", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4", "b": true, "i": false}], "size": 14.67, "hangs": false}, {"runs": [{"t": "The class guesses: “Play tennis!”", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Class:  ", "b": true, "i": false}, {"t": "Ride a bike!", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "The first correct guess takes the next card.", "b": false, "i": false}], "size": 15.33, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Mime:  ", "b": true, "i": false}, {"t": "Yes!", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Useful language", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "ride a bike", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "ride a horse", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "skate", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "skateboard", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "play tennis", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "play football", "b": true, "i": false}], "size": 14.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.20", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [], "notes": "Game for Unit 3 · Lesson One · Words (Class Book p.20)."},
-{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 11, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 3 · Lesson Two · Grammar", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Exercise 1", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.21", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [{"file": "deck/fu4s6/s08-1.jpg"}], "notes": "Source: Class Book page 21 (PDF page 22), Unit 3 · Lesson Two · Grammar, exercise 1."},
-{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 11, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 3 · Lesson Two · Grammar", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Exercise 2", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.21", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [{"file": "deck/fu4s6/s09-1.jpg"}], "notes": "Source: Class Book page 21 (PDF page 22), Unit 3 · Lesson Two · Grammar, exercise 2."},
-{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 11, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 3 · Lesson Two · Grammar", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Exercise 3", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.21", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [{"file": "deck/fu4s6/s10-1.jpg"}], "notes": "Source: Class Book page 21 (PDF page 22), Unit 3 · Lesson Two · Grammar, exercise 3."},
-{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 11, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Unit 3 · Lesson Two · Grammar", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Exercise 4", "b": true, "i": false}], "size": 18.67, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Family and Friends 2 · Class Book p.21", "b": false, "i": false}], "size": 10.67, "hangs": false}]}], "pics": [{"file": "deck/fu4s6/s11-1.jpg"}], "notes": "Source: Class Book page 21 (PDF page 22), Unit 3 · Lesson Two · Grammar, exercise 4."}
+ {
+  "id": "how",
+  "type": "how",
+  "src": "deck 11 slides, Unit 3 Lessons One and Two, book pp.20-21",
+  "title": {
+   "en": "How this session works",
+   "ar": "كيف تعمل الجلسة"
+  },
+  "facts": [
+   {
+    "k": {
+     "en": "Level",
+     "ar": "المستوى"
+    },
+    "v": {
+     "en": "A1 children, level 4",
+     "ar": "A1 أطفال، مستوى ٤"
+    }
+   },
+   {
+    "k": {
+     "en": "Deck",
+     "ar": "الديك"
+    },
+    "v": {
+     "en": "Family and Friends 2, Unit 3, Lessons One and Two, pp.20-21, 9 exercises",
+     "ar": "Family and Friends 2، وحدة ٣، الدروس ١-٢، ص٢٠-٢١، ٩ تمارين"
+    }
+   },
+   {
+    "k": {
+     "en": "To finish",
+     "ar": "لتنهي"
+    },
+    "v": {
+     "en": "Do every card in the deck's order and say the answers aloud.",
+     "ar": "أنجز كل كارت بترتيب الديك وقول الإجابات بصوت عالٍ."
+    }
+   }
+  ]
+ },
+ {
+  "id": "words1",
+  "type": "phrases",
+  "src": "deck p.20 L1 ex1, audio 26",
+  "title": {
+   "en": "Listen, point and repeat: activities",
+   "ar": "اسمع وأشر وكرر: الأنشطة"
+  },
+  "lead": {
+   "en": "Six activities. Play the recording and point at each picture.",
+   "ar": "ست أنشطة. شغّل التسجيل وأشر على كل صورة."
+  },
+  "items": [
+   {
+    "en": "ride a bike",
+    "ar": "يسوق عجلة"
+   },
+   {
+    "en": "ride a horse",
+    "ar": "يركب حصان"
+   },
+   {
+    "en": "skate",
+    "ar": "يتزحلق"
+   },
+   {
+    "en": "skateboard",
+    "ar": "سكاتبورد"
+   },
+   {
+    "en": "play tennis",
+    "ar": "يلعب تنس"
+   },
+   {
+    "en": "play football",
+    "ar": "يلعب كورة"
+   }
+  ],
+  "pic": "fu4s6-img1.jpg",
+  "audio": "fu4s6-aud1.mp3"
+ },
+ {
+  "id": "words2",
+  "type": "game",
+  "src": "deck p.20 L1 ex2: the book prints track 27, the deck has no file for it",
+  "title": {
+   "en": "Listen and chant",
+   "ar": "اسمع وردّد"
+  },
+  "lead": {
+   "en": "The chant uses the same six activities. The deck slide has no recording on it, so say the chant with the beat: Ride a bike! Ride a horse! Skate! Skateboard! Play tennis! Play football!",
+   "ar": "الترديد بنفس الست أنشطة. سلايد الديك مفيهاش تسجيل، فقول الترديد بالإيقاع: Ride a bike! Ride a horse! Skate! Skateboard! Play tennis! Play football!"
+  },
+  "rules": {
+   "en": "Choose the activity.",
+   "ar": "اختار النشاط."
+  },
+  "qs": [
+   {
+    "q": "You do it on two wheels with pedals.",
+    "o": [
+     "ride a bike",
+     "ride a horse",
+     "skate",
+     "play tennis"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A bike has two wheels and pedals.",
+     "ar": "العجلة بعجلتين ودواسات."
+    },
+    "img": "fu4s6-img3.jpg"
+   },
+   {
+    "q": "You do it on an animal.",
+    "o": [
+     "ride a horse",
+     "ride a bike",
+     "skateboard",
+     "play football"
+    ],
+    "a": 0,
+    "why": {
+     "en": "You ride a horse.",
+     "ar": "بتركب الحصان."
+    }
+   },
+   {
+    "q": "You hit a ball over a net with a racket, one against one.",
+    "o": [
+     "play tennis",
+     "play football",
+     "skate",
+     "ride a bike"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Tennis: a racket and a net.",
+     "ar": "التنس: مضرب وشبكة."
+    }
+   },
+   {
+    "q": "You kick a ball into a goal.",
+    "o": [
+     "play football",
+     "play tennis",
+     "skateboard",
+     "ride a horse"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Football: kick the ball.",
+     "ar": "الكورة: تشوط الكورة."
+    }
+   }
+  ]
+ },
+ {
+  "id": "story1",
+  "type": "pics",
+  "src": "deck p.20 L1 ex3, audio 28",
+  "title": {
+   "en": "Listen and read: Tim and Grandpa",
+   "ar": "اسمع واقرا: تيم وجده"
+  },
+  "lead": {
+   "en": "Tim can skate and skateboard, but he can't ride a bike. Read, then say each line with the recording.",
+   "ar": "تيم يعرف يتزحلق وسكاتبورد، بس مش عارف يسوق عجلة. اقرا، وبعدين قول كل سطر مع التسجيل."
+  },
+  "figs": [
+   {
+    "img": "fu4s6-img4.jpg",
+    "cap": "1 I can skate. I can swim. And I can skateboard. 2 But I can't ride a bike. Can you teach me please, Grandpa? Yes, of course. 3 I'm scared, Grandpa. Be brave. I'm here, behind you. 4 Grandpa. Are you there? Yes, I'm here. Don't stop! 5 I can't do this. I can't ride a bike. Are you still there? Tim! 6 Look. You can ride a bike now! Wow! Thanks Grandpa!"
+   }
+  ],
+  "audio": "fu4s6-aud2.mp3"
+ },
+ {
+  "id": "rp1",
+  "type": "roleplay",
+  "src": "deck p.20 Role-Play: Teach Me, Grandpa!",
+  "title": {
+   "en": "Role-play: teach me, Grandpa!",
+   "ar": "لعب دور: علّمني يا جدي!"
+  },
+  "lead": {
+   "en": "A is Tim; B is Grandpa.",
+   "ar": "A هو تيم؛ B هو جده."
+  },
+  "rules": {
+   "en": "Tim asks for help; act it out, scared then happy, then swap and choose a new activity.",
+   "ar": "تيم يطلب المساعدة؛ مثّلها، خايف وبعدين مبسوط، وبعدين اتبدلوا واختاروا نشاط جديد."
+  },
+  "roles": [
+   {
+    "role": "Tim",
+    "brief": "You ask Grandpa to teach you.",
+    "tasks": [
+     "Say I can skate. But I can't ride a bike.",
+     "Say Can you teach me, please, Grandpa?",
+     "Say I'm scared, Grandpa."
+    ],
+    "phrases": [
+     "I can skate. But I can't ride a bike.",
+     "Can you teach me, please, Grandpa?",
+     "I'm scared, Grandpa."
+    ]
+   },
+   {
+    "role": "Grandpa",
+    "brief": "You help Tim.",
+    "tasks": [
+     "Say Yes, of course.",
+     "Say Be brave. I'm here, behind you.",
+     "Say Look. You can ride a bike now!"
+    ],
+    "phrases": [
+     "Yes, of course.",
+     "Be brave. I'm here, behind you.",
+     "Look. You can ride a bike now!"
+    ]
+   }
+  ],
+  "done": {
+   "en": "Role-play done",
+   "ar": "خلص اللعب"
+  },
+  "hint": {
+   "en": "Tick each line as you say it.",
+   "ar": "علّم على كل سطر لما تقوله."
+  }
+ },
+ {
+  "id": "game1",
+  "type": "game",
+  "src": "deck p.20 Game: Action Charades",
+  "title": {
+   "en": "Game: action charades",
+   "ar": "لعبة: مثّل النشاط"
+  },
+  "lead": {
+   "en": "Six activity cards in a bag. One pupil mimes; the class guesses.",
+   "ar": "ست كروت في شنطة. واحد يمثل والباقي يخمنوا."
+  },
+  "rules": {
+   "en": "Choose the activity the mime shows.",
+   "ar": "اختار النشاط اللي التمثيل بيوضحه."
+  },
+  "qs": [
+   {
+    "q": "Mime: hands holding handlebars, legs going round.",
+    "o": [
+     "ride a bike",
+     "ride a horse",
+     "skate",
+     "play tennis"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Handlebars and pedals: a bike.",
+     "ar": "مقود ودواسات: عجلة."
+    }
+   },
+   {
+    "q": "Mime: sitting high, holding reins, bouncing.",
+    "o": [
+     "ride a horse",
+     "ride a bike",
+     "skateboard",
+     "play football"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Reins and bouncing: a horse.",
+     "ar": "لجام وتنطيط: حصان."
+    }
+   },
+   {
+    "q": "Mime: swinging a racket at a ball.",
+    "o": [
+     "play tennis",
+     "play football",
+     "skate",
+     "ride a horse"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A racket: tennis.",
+     "ar": "مضرب: تنس."
+    }
+   },
+   {
+    "q": "Mime: kicking with one foot.",
+    "o": [
+     "play football",
+     "play tennis",
+     "skateboard",
+     "ride a bike"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Kicking: football.",
+     "ar": "الشوط: كورة."
+    }
+   }
+  ]
+ },
+ {
+  "id": "story2",
+  "type": "pics",
+  "src": "deck p.21 L2 ex1, audio 28",
+  "title": {
+   "en": "Listen again and act the story",
+   "ar": "اسمع تاني ومثّل القصة"
+  },
+  "lead": {
+   "en": "The deck's Lesson Two exercise: listen to the story again, repeat each line, then act it.",
+   "ar": "تمرين الدرس التاني: اسمع القصة تاني، كرر كل سطر، وبعدين مثلها."
+  },
+  "figs": [
+   {
+    "img": "fu4s6-img5.jpg",
+    "cap": "1 I can skate. I can swim. And I can skateboard. 2 But I can't ride a bike. Can you teach me please, Grandpa? Yes, of course. 3 I'm scared, Grandpa. Be brave. I'm here, behind you. 4 Grandpa. Are you there? Yes, I'm here. Don't stop! 5 I can't do this. I can't ride a bike. Are you still there? Tim! 6 Look. You can ride a bike now! Wow! Thanks Grandpa!"
+   }
+  ],
+  "audio": "fu4s6-aud2.mp3"
+ },
+ {
+  "id": "look2",
+  "type": "pics",
+  "src": "deck p.21 L2 ex2, Look and say",
+  "title": {
+   "en": "Look and say",
+   "ar": "بص وقول"
+  },
+  "lead": {
+   "en": "Four sentences from the picture. Say each one, then find the same idea in the rules card.",
+   "ar": "أربع جمل من الصورة. قول كل واحدة، وبعدين لاقي نفس الفكرة في كارت القواعد."
+  },
+  "figs": [
+   {
+    "img": "fu4s6-img6.jpg",
+    "cap": "I can skate. I can't skateboard. Can she play tennis? Yes, she can. Can he ride a bike? No, he can't."
+   }
+  ]
+ },
+ {
+  "id": "learn2",
+  "type": "grammar",
+  "src": "deck p.21 L2 ex2, Look and say",
+  "title": {
+   "en": "I can and I can't",
+   "ar": "I can و I can't"
+  },
+  "lead": {
+   "en": "Can says you know how to do something. Can't says you don't. Ask Can he ...? Can she ...? Can they ...? and answer Yes, he can. or No, he can't.",
+   "ar": "can معناها تعرف تعملها. can't معناها لأ. اسأل Can he ...? Can she ...? Can they ...? وجاوب Yes, he can. أو No, he can't."
+  },
+  "rows": [
+   {
+    "q": "I can skate.",
+    "a": "I know how to skate."
+   },
+   {
+    "q": "I can't skateboard.",
+    "a": "I do not know how to skateboard."
+   },
+   {
+    "q": "Can she play tennis? Yes, she can.",
+    "a": "She knows how."
+   },
+   {
+    "q": "Can he ride a bike? No, he can't.",
+    "a": "He does not know how."
+   }
+  ],
+  "rules": [
+   {
+    "en": "Can is the same for I, he, she, they.",
+    "ar": "can زي ما هي مع I و he و she و they."
+   },
+   {
+    "en": "Can't = can not.",
+    "ar": "can't = can not."
+   }
+  ]
+ },
+ {
+  "id": "write2",
+  "type": "game",
+  "src": "deck p.21 L2 ex3, Write",
+  "title": {
+   "en": "Write: He, She, They with can or can't",
+   "ar": "اكتب: He أو She أو They مع can أو can't"
+  },
+  "lead": {
+   "en": "Look at each picture: who is it, and can they do it?",
+   "ar": "بص على كل صورة: مين، ويعرف يعملها ولا لأ؟"
+  },
+  "rules": {
+   "en": "Choose the words that fit the picture.",
+   "ar": "اختار الكلمات اللي تناسب الصورة."
+  },
+  "qs": [
+   {
+    "q": "A boy next to a horse. He is not riding it.",
+    "o": [
+     "He can't ride a horse.",
+     "He can ride a horse.",
+     "She can't ride a horse.",
+     "They can ride a horse."
+    ],
+    "a": 0,
+    "why": {
+     "en": "One boy who cannot: he can't.",
+     "ar": "ولد واحد مش عارف: he can't."
+    },
+    "img": "fu4s6-img7.jpg"
+   },
+   {
+    "q": "Two boys on a pitch, the ball on the ground, one is upset.",
+    "o": [
+     "They can't play football.",
+     "They can play football.",
+     "He can't play football.",
+     "She can play football."
+    ],
+    "a": 0,
+    "why": {
+     "en": "Two boys who cannot: they can't.",
+     "ar": "ولدين مش عارفين: they can't."
+    }
+   },
+   {
+    "q": "A girl is skating fast.",
+    "o": [
+     "She can skate.",
+     "He can skate.",
+     "She can't skate.",
+     "They can skate."
+    ],
+    "a": 0,
+    "why": {
+     "en": "One girl who can: she can.",
+     "ar": "بنت واحدة عارفة: she can."
+    }
+   },
+   {
+    "q": "Two women are playing tennis.",
+    "o": [
+     "They can play tennis.",
+     "They can't play tennis.",
+     "She can play tennis.",
+     "He can play tennis."
+    ],
+    "a": 0,
+    "why": {
+     "en": "Two people who can: they can.",
+     "ar": "اتنين عارفين: they can."
+    }
+   },
+   {
+    "q": "A girl is on crutches and the skateboard is on the ground.",
+    "o": [
+     "She can't skateboard.",
+     "She can skateboard.",
+     "They can't skateboard.",
+     "He can't skateboard."
+    ],
+    "a": 0,
+    "why": {
+     "en": "One girl who cannot: she can't.",
+     "ar": "بنت مش عارفة: she can't."
+    }
+   }
+  ]
+ },
+ {
+  "id": "ask2",
+  "type": "game",
+  "src": "deck p.21 L2 ex4, Point, ask and answer",
+  "title": {
+   "en": "Point, ask and answer",
+   "ar": "أشر واسأل وجاوب"
+  },
+  "lead": {
+   "en": "The same six pictures. Ask Can he ...? Can she ...? Can they ...? and answer.",
+   "ar": "نفس الست صور. اسأل Can he ...? Can she ...? Can they ...? وجاوب."
+  },
+  "rules": {
+   "en": "Choose the answer for each question.",
+   "ar": "اختار الإجابة لكل سؤال."
+  },
+  "qs": [
+   {
+    "q": "Can he ride a bike? (the boy on the bike)",
+    "o": [
+     "Yes, he can.",
+     "No, he can't.",
+     "Yes, she can.",
+     "No, they can't."
+    ],
+    "a": 0,
+    "why": {
+     "en": "He is riding it: yes, he can.",
+     "ar": "هو راكبها: yes, he can."
+    },
+    "img": "fu4s6-img8.jpg"
+   },
+   {
+    "q": "Can he ride a horse? (the boy beside the horse)",
+    "o": [
+     "No, he can't.",
+     "Yes, he can.",
+     "Yes, they can.",
+     "No, she can't."
+    ],
+    "a": 0,
+    "why": {
+     "en": "He is not on it: no, he can't.",
+     "ar": "هو مش راكب: no, he can't."
+    }
+   },
+   {
+    "q": "Can she play tennis? (the girl with the racket)",
+    "o": [
+     "Yes, she can.",
+     "No, she can't.",
+     "Yes, he can.",
+     "No, they can't."
+    ],
+    "a": 0,
+    "why": {
+     "en": "She is playing: yes, she can.",
+     "ar": "هي بتلعب: yes, she can."
+    }
+   },
+   {
+    "q": "Can they play football? (the two boys with the ball on the ground)",
+    "o": [
+     "No, they can't.",
+     "Yes, they can.",
+     "No, he can't.",
+     "Yes, she can."
+    ],
+    "a": 0,
+    "why": {
+     "en": "They are not playing: no, they can't.",
+     "ar": "هم مش بيلعبوا: no, they can't."
+    }
+   }
+  ]
+ }
 ];
 
 /* ---------- PRACTICE ---------- */
