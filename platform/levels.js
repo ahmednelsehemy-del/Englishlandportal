@@ -134,7 +134,7 @@
     'prep:5-3': { state: 'built', key: 'eb5s3', title: { en: 'Do you like cheese?', ar: 'بتحب الجبنة؟' } },
     'prep:5-2': { state: 'built', key: 'eb5s2', title: { en: 'How often? Food and drink', ar: 'كل قد إيه؟ الأكل والشرب' } },
     'prep:5-1': { state: 'built', key: 'eb5s1', title: { en: 'Be good! Habits', ar: 'خليك شاطر! العادات' } },
-    'prep:4-7': { state: 'deck', title: { en: 'Session 7: waiting for its deck', ar: 'الجلسة ٧: مستنيين الديك' } },
+    'prep:4-7': { state: 'built', key: 'eb4s7', title: { en: 'Chores: a survey of chores', ar: 'شغل البيت: استطلاع' } },
     'prep:4-6': { state: 'built', key: 'eb4s6', title: { en: 'Your day: daily routines', ar: 'يومك: الروتين اليومي' } },
     'prep:4-5': { state: 'built', key: 'eb4s5', title: { en: 'Action verbs, and telling people what to do', ar: 'أفعال الحركة والأوامر' } },
     'prep:4-4': { state: 'built', key: 'eb4s4', title: { en: 'Favorite things: possessions', ar: 'حاجاتي المفضلة' } },
