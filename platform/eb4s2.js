@@ -1374,6 +1374,15 @@ window.SPEAKING = {
   "Can you cook? What can you cook?",
   "Role-play: you are a talent-show judge and your partner is the star. Ask four Can you...? questions and answer four.",
   "Mime game: mime one ability without talking, and let your partner ask Can you...? until they get it."
+ ],
+ "audios": [
+  {
+   "file": "eb4s2-speak-59.mp3",
+   "label": {
+    "en": "Track 59: Eva's survey, the book's model conversation",
+    "ar": "تراك ٥٩: استطلاع إيفا، محادثة الكتاب النموذجية"
+   }
+  }
  ]
 };
 
