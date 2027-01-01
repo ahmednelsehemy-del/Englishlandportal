@@ -60,12 +60,12 @@ CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-l5s3-s01-slow.wav   B: I remember my first day at primary school. I was five. No, wait, I was six, because my birthday is in October.
-l5s3-s02-slow.wav   B: Well, my mother walked me to the gate, and I did not want to go in. I held her hand for a long time.
-l5s3-s03-slow.wav   C: I remember my bag more than the day. I mean, I remember the bag was blue, and it was bigger than me.
-l5s3-s04-slow.wav   C: No. My sister took me. Actually, my cousin took me, because my sister was ill that week.
-l5s3-s05-slow.wav   D: Well, I kept riding until the driver asked me where I lived. Then he called the school. I mean, he called the school first, and the school called my father.
-l5s3-s06-slow.wav   D: No, wait, I was not frightened. I was only four, so I thought it was a trip.
+l5s3-s01-slow.mp3   B: I remember my first day at primary school. I was five. No, wait, I was six, because my birthday is in October.
+l5s3-s02-slow.mp3   B: Well, my mother walked me to the gate, and I did not want to go in. I held her hand for a long time.
+l5s3-s03-slow.mp3   C: I remember my bag more than the day. I mean, I remember the bag was blue, and it was bigger than me.
+l5s3-s04-slow.mp3   C: No. My sister took me. Actually, my cousin took me, because my sister was ill that week.
+l5s3-s05-slow.mp3   D: Well, I kept riding until the driver asked me where I lived. Then he called the school. I mean, he called the school first, and the school called my father.
+l5s3-s06-slow.mp3   D: No, wait, I was not frightened. I was only four, so I thought it was a trip.
 
 =====================================================================
 CLIP 3 - the preparation video

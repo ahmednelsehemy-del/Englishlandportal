@@ -65,12 +65,12 @@ CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-l5s5-s01-slow.wav   A: Excuse me, could you help me? I'd like to eat something near the hotel.
-l5s5-s02-slow.wav   B: Of course. There's a small fish restaurant two streets from here. The Blue Fish. It's very good.
-l5s5-s03-slow.wav   A: The Blue Fish, did you say?
-l5s5-s04-slow.wav   B: About five minutes on foot. Go out of the hotel, turn right, and walk two blocks.
-l5s5-s05-slow.wav   A: I'm sorry, did you say two blocks or three?
-l5s5-s06-slow.wav   B: They say twenty minutes, so you can walk there slowly and it will be ready.
+l5s5-s01-slow.mp3   A: Excuse me, could you help me? I'd like to eat something near the hotel.
+l5s5-s02-slow.mp3   B: Of course. There's a small fish restaurant two streets from here. The Blue Fish. It's very good.
+l5s5-s03-slow.mp3   A: The Blue Fish, did you say?
+l5s5-s04-slow.mp3   B: About five minutes on foot. Go out of the hotel, turn right, and walk two blocks.
+l5s5-s05-slow.mp3   A: I'm sorry, did you say two blocks or three?
+l5s5-s06-slow.mp3   B: They say twenty minutes, so you can walk there slowly and it will be ready.
 
 =====================================================================
 CLIP 3 - the preparation video

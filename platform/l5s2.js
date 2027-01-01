@@ -243,12 +243,12 @@ window.SHADOW = {
   note: T('Six lines, one per clip, in the voice of the person who says it. Each window is that line\'s own measured window in the recording.',
          'ست جمل، واحدة لكل مقطع، بصوت صاحبها. كل نافذة هي نافذة الجملة المقاسة في التسجيل.'),
   lines: [
-    { id: 's01', who: 'Omar', slow: 'l5s2-s01-slow.wav', text: 'I was born in Kafr El Zayyat, in the small hospital near the market. My mother says I was born on a Friday.', start: 9.64, end: 17.8, ref: 'l02' },
-    { id: 's02', who: 'Omar', slow: 'l5s2-s02-slow.wav', text: 'In the same street, near my father\'s shop. My childhood was that street: football, bicycles, and my grandmother\'s door.', start: 20.41, end: 29.95, ref: 'l04' },
-    { id: 's03', who: 'Nadia', slow: 'l5s2-s03-slow.wav', text: 'I was born in Tanta, and I grew up there until I was twelve. Then my family moved here, and I finished school in this town.', start: 41.41, end: 49.44, ref: 'l08' },
-    { id: 's04', who: 'Nadia', slow: 'l5s2-s04-slow.wav', text: 'Science. I was not good at history, and my brother and I argued about homework every evening.', start: 52.84, end: 59.23, ref: 'l10' },
-    { id: 's05', who: 'Youssef', slow: 'l5s2-s05-slow.wav', text: 'I grew up in a village about twenty minutes from here. I was born at home, not in a hospital, and my grandmother was there.', start: 61.57, end: 67.98, ref: 'l12' },
-    { id: 's06', who: 'Youssef', slow: 'l5s2-s06-slow.wav', text: 'My cousin. She\'s bilingual: Arabic at home, and English because she works with tourists. She\'s teaching me the difficult words.', start: 72.59, end: 79.64, ref: 'l14' }
+    { id: 's01', who: 'Omar', slow: 'l5s2-s01-slow.mp3', text: 'I was born in Kafr El Zayyat, in the small hospital near the market. My mother says I was born on a Friday.', start: 9.64, end: 17.8, ref: 'l02' },
+    { id: 's02', who: 'Omar', slow: 'l5s2-s02-slow.mp3', text: 'In the same street, near my father\'s shop. My childhood was that street: football, bicycles, and my grandmother\'s door.', start: 20.41, end: 29.95, ref: 'l04' },
+    { id: 's03', who: 'Nadia', slow: 'l5s2-s03-slow.mp3', text: 'I was born in Tanta, and I grew up there until I was twelve. Then my family moved here, and I finished school in this town.', start: 41.41, end: 49.44, ref: 'l08' },
+    { id: 's04', who: 'Nadia', slow: 'l5s2-s04-slow.mp3', text: 'Science. I was not good at history, and my brother and I argued about homework every evening.', start: 52.84, end: 59.23, ref: 'l10' },
+    { id: 's05', who: 'Youssef', slow: 'l5s2-s05-slow.mp3', text: 'I grew up in a village about twenty minutes from here. I was born at home, not in a hospital, and my grandmother was there.', start: 61.57, end: 67.98, ref: 'l12' },
+    { id: 's06', who: 'Youssef', slow: 'l5s2-s06-slow.mp3', text: 'My cousin. She\'s bilingual: Arabic at home, and English because she works with tourists. She\'s teaching me the difficult words.', start: 72.59, end: 79.64, ref: 'l14' }
   ]
 };
 

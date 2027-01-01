@@ -1174,7 +1174,7 @@ window.SHADOW = {
   {
    "id": "s01",
    "who": "Karim",
-   "slow": "l5s6-s01-slow.wav",
+   "slow": "l5s6-s01-slow.mp3",
    "start": 2.0,
    "end": 6.54,
    "ref": "l01",
@@ -1188,7 +1188,7 @@ window.SHADOW = {
   {
    "id": "s02",
    "who": "Rita",
-   "slow": "l5s6-s02-slow.wav",
+   "slow": "l5s6-s02-slow.mp3",
    "start": 7.04,
    "end": 12.76,
    "ref": "l02",
@@ -1202,7 +1202,7 @@ window.SHADOW = {
   {
    "id": "s03",
    "who": "Rita",
-   "slow": "l5s6-s03-slow.wav",
+   "slow": "l5s6-s03-slow.mp3",
    "start": 16.31,
    "end": 22.64,
    "ref": "l04",
@@ -1216,7 +1216,7 @@ window.SHADOW = {
   {
    "id": "s04",
    "who": "Rita",
-   "slow": "l5s6-s04-slow.wav",
+   "slow": "l5s6-s04-slow.mp3",
    "start": 27.18,
    "end": 32.11,
    "ref": "l06",
@@ -1230,7 +1230,7 @@ window.SHADOW = {
   {
    "id": "s05",
    "who": "Rita",
-   "slow": "l5s6-s05-slow.wav",
+   "slow": "l5s6-s05-slow.mp3",
    "start": 46.18,
    "end": 52.23,
    "ref": "l10",
@@ -1244,7 +1244,7 @@ window.SHADOW = {
   {
    "id": "s06",
    "who": "Rita",
-   "slow": "l5s6-s06-slow.wav",
+   "slow": "l5s6-s06-slow.mp3",
    "start": 56.01,
    "end": 62.28,
    "ref": "l12",

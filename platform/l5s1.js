@@ -486,12 +486,12 @@ window.SHADOW = {
     ar: 'ست جمل، واحدة لكل مقطع، بصوت صاحب الجملة. كل نافذة هي نافذة الجملة المقاسة في التسجيل.'
   },
   lines: [
-    { id: 's01', who: 'Omar', slow: 'l5s1-s01-slow.wav', text: 'Yes, O-M-A-R. I\'m from Kafr El Zayyat, and I work in my father\'s shop.', start: 15.63, end: 23.06, ref: 'l04' },
-    { id: 's02', who: 'Nadia', slow: 'l5s1-s02-slow.wav', text: 'I\'m Nadia. I\'m a nurse at the hospital in the next town.', start: 27.02, end: 30.71, ref: 'l06' },
-    { id: 's03', who: 'Nadia', slow: 'l5s1-s03-slow.wav', text: 'By bus. It takes about twenty minutes.', start: 33.71, end: 36.55, ref: 'l08' },
-    { id: 's04', who: 'Youssef', slow: 'l5s1-s04-slow.wav', text: 'I\'m Youssef. I\'m a student. I study engineering, and I live with my family near the school.', start: 40.55, end: 45.35, ref: 'l10' },
-    { id: 's05', who: 'Omar', slow: 'l5s1-s05-slow.wav', text: 'I want to speak to customers in the shop. Some of them are tourists.', start: 51.84, end: 55.89, ref: 'l12' },
-    { id: 's06', who: 'Youssef', slow: 'l5s1-s06-slow.wav', text: 'I want to study abroad one day, so I need English at university.', start: 60.85, end: 64.78, ref: 'l14' }
+    { id: 's01', who: 'Omar', slow: 'l5s1-s01-slow.mp3', text: 'Yes, O-M-A-R. I\'m from Kafr El Zayyat, and I work in my father\'s shop.', start: 15.63, end: 23.06, ref: 'l04' },
+    { id: 's02', who: 'Nadia', slow: 'l5s1-s02-slow.mp3', text: 'I\'m Nadia. I\'m a nurse at the hospital in the next town.', start: 27.02, end: 30.71, ref: 'l06' },
+    { id: 's03', who: 'Nadia', slow: 'l5s1-s03-slow.mp3', text: 'By bus. It takes about twenty minutes.', start: 33.71, end: 36.55, ref: 'l08' },
+    { id: 's04', who: 'Youssef', slow: 'l5s1-s04-slow.mp3', text: 'I\'m Youssef. I\'m a student. I study engineering, and I live with my family near the school.', start: 40.55, end: 45.35, ref: 'l10' },
+    { id: 's05', who: 'Omar', slow: 'l5s1-s05-slow.mp3', text: 'I want to speak to customers in the shop. Some of them are tourists.', start: 51.84, end: 55.89, ref: 'l12' },
+    { id: 's06', who: 'Youssef', slow: 'l5s1-s06-slow.mp3', text: 'I want to study abroad one day, so I need English at university.', start: 60.85, end: 64.78, ref: 'l14' }
   ]
 };
 

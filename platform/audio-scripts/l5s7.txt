@@ -71,12 +71,12 @@ CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-l5s7-s01-slow.wav   C: We have to wear a uniform: a white shirt and dark trousers. I don't like it, but I wear it every day.
-l5s7-s02-slow.wav   C: Pants and sneakers, always. I like to be comfortable, and a uniform is not comfortable.
-l5s7-s03-slow.wav   D: I have to be formal, because I meet people all day. A jacket, a skirt, and flat shoes. I am standing for six hours.
-l5s7-s04-slow.wav   D: Jeans and an old shirt. I don't wear designer clothes at all, and I never pay a lot for a t-shirt.
-l5s7-s05-slow.wav   A: Excuse me, how much is this bag?
-l5s7-s06-slow.wav   B: At seven, but I am here until eight, because I have to pack the stall.
+l5s7-s01-slow.mp3   C: We have to wear a uniform: a white shirt and dark trousers. I don't like it, but I wear it every day.
+l5s7-s02-slow.mp3   C: Pants and sneakers, always. I like to be comfortable, and a uniform is not comfortable.
+l5s7-s03-slow.mp3   D: I have to be formal, because I meet people all day. A jacket, a skirt, and flat shoes. I am standing for six hours.
+l5s7-s04-slow.mp3   D: Jeans and an old shirt. I don't wear designer clothes at all, and I never pay a lot for a t-shirt.
+l5s7-s05-slow.mp3   A: Excuse me, how much is this bag?
+l5s7-s06-slow.mp3   B: At seven, but I am here until eight, because I have to pack the stall.
 
 =====================================================================
 CLIP 3 - the preparation video

@@ -63,12 +63,12 @@ CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-l5s6-s01-slow.wav   B: Rita, are you going away this week? You look like you are already at the airport.
-l5s6-s02-slow.wav   A: I am going on Thursday. I'm going to visit my sister in Turkey, and I have not packed anything.
-l5s6-s03-slow.wav   A: I have. I booked it in March. The flight leaves at six in the morning, so I have to be at the airport at four.
-l5s6-s04-slow.wav   A: Tonight, yes. And I'm going to check my passport first, because it took three weeks last year.
-l5s6-s05-slow.wav   A: I am taking hand luggage only. I mean, one small bag, and that is all. It is cheaper and it is faster.
-l5s6-s06-slow.wav   A: I'm going to swim every morning, and I'm going to take a boat to the islands. My sister is going to work, so I will be alone in the day.
+l5s6-s01-slow.mp3   B: Rita, are you going away this week? You look like you are already at the airport.
+l5s6-s02-slow.mp3   A: I am going on Thursday. I'm going to visit my sister in Turkey, and I have not packed anything.
+l5s6-s03-slow.mp3   A: I have. I booked it in March. The flight leaves at six in the morning, so I have to be at the airport at four.
+l5s6-s04-slow.mp3   A: Tonight, yes. And I'm going to check my passport first, because it took three weeks last year.
+l5s6-s05-slow.mp3   A: I am taking hand luggage only. I mean, one small bag, and that is all. It is cheaper and it is faster.
+l5s6-s06-slow.mp3   A: I'm going to swim every morning, and I'm going to take a boat to the islands. My sister is going to work, so I will be alone in the day.
 
 =====================================================================
 CLIP 3 - the preparation video

@@ -64,12 +64,12 @@ SETTLED: line l14 is written with the contractions the voice uses - "she's
 bilingual" and "she's teaching me" - because the learner shadows what they hear.
 The transcript and the session text both read she's there.
 =====================================================================
-l5s2-s01-slow.wav   B: I was born in Kafr El Zayyat, in the small hospital near the market. My mother says I was born on a Friday.
-l5s2-s02-slow.wav   B: In the same street, near my father's shop. My childhood was that street: football, bicycles, and my grandmother's door.
-l5s2-s03-slow.wav   C: I was born in Tanta, and I grew up there until I was twelve. Then my family moved here, and I finished school in this town.
-l5s2-s04-slow.wav   C: Science. I was not good at history, and my brother and I argued about homework every evening.
-l5s2-s05-slow.wav   D: I grew up in a village about twenty minutes from here. I was born at home, not in a hospital, and my grandmother was there.
-l5s2-s06-slow.wav   D: My cousin. She's bilingual: Arabic at home, and English because she works with tourists. She's teaching me the difficult words.
+l5s2-s01-slow.mp3   B: I was born in Kafr El Zayyat, in the small hospital near the market. My mother says I was born on a Friday.
+l5s2-s02-slow.mp3   B: In the same street, near my father's shop. My childhood was that street: football, bicycles, and my grandmother's door.
+l5s2-s03-slow.mp3   C: I was born in Tanta, and I grew up there until I was twelve. Then my family moved here, and I finished school in this town.
+l5s2-s04-slow.mp3   C: Science. I was not good at history, and my brother and I argued about homework every evening.
+l5s2-s05-slow.mp3   D: I grew up in a village about twenty minutes from here. I was born at home, not in a hospital, and my grandmother was there.
+l5s2-s06-slow.mp3   D: My cousin. She's bilingual: Arabic at home, and English because she works with tourists. She's teaching me the difficult words.
 
 =====================================================================
 CLIP 3 - the preparation video
