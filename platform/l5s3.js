@@ -22,21 +22,689 @@ window.SESSION_N = 3;
 window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep'];
 
 window.STUDY = [
-{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 15, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Welcome to ", "b": false, "i": false}, {"t": "english", "b": false, "i": false}, {"t": " land", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Session 4", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 15, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Homework check!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1904", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "t", "b": true, "i": false}, {"t": "wo thousand six         ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2008", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "t", "b": true, "i": false}, {"t": "wenty thirteen", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1977   ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "n", "b": true, "i": false}, {"t": "ineteen ninety eight", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s3/s02-1.webp"}], "notes": ""},
-{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 15, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "d", "b": true, "i": false}, {"t": "id   ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "eren’t ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "were", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "were", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "d", "b": true, "i": false}, {"t": "id  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "ere ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "d", "b": true, "i": false}, {"t": "id   ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "d", "b": true, "i": false}, {"t": "idn’t", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "as   ", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s3/s03-1.webp"}], "notes": ""},
-{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 15, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "as  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "ere ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "asn’t ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "were", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "d", "b": true, "i": false}, {"t": "id   ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "d", "b": true, "i": false}, {"t": "idn’t ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "as ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "ere ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "ere  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "eren’t ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "was", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "as  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Wasn’t", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 15, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "i", "b": true, "i": false}, {"t": "n  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "hen ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "i", "b": true, "i": false}, {"t": "n   ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "hen ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "u", "b": true, "i": false}, {"t": "ntil ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Then", "b": true, "i": false}, {"t": ", ", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "f", "b": true, "i": false}, {"t": "or ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "l", "b": true, "i": false}, {"t": "ong ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "when   ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "f", "b": true, "i": false}, {"t": "or ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "f", "b": true, "i": false}, {"t": "rom ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "t", "b": true, "i": false}, {"t": "o ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "f", "b": true, "i": false}, {"t": "or  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Then", "b": true, "i": false}, {"t": ", ", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Last ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "i", "b": true, "i": false}, {"t": "n  ", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 15, "blocks": [], "pics": [{"file": "deck/l5s3/s06-1.webp"}, {"file": "deck/l5s3/s06-2.webp"}], "notes": ""},
-{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 15, "blocks": [], "pics": [{"file": "deck/l5s3/s07-1.webp"}, {"file": "deck/l5s3/s07-2.webp"}], "notes": ""},
-{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 15, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen to the conversation and answer the questions", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "How many people are there? ", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "What is Sonia asking about? How can she get there?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 15, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and read, then practice.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s3/s09-1.webp"}], "notes": ""},
-{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 15, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Can you find the Cash machines and ", "b": false, "i": false}, {"t": "wifi", "b": false, "i": false}, {"t": " ", "b": false, "i": false}, {"t": "cofee", "b": false, "i": false}, {"t": " shop on the map?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}], "pics": [{"file": "deck/l5s3/s10-1.webp"}], "notes": ""},
-{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 15, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "COMPLETE THE SENTENCES.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s3/s11-1.webp"}], "notes": ""},
-{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 15, "blocks": [], "pics": [{"file": "deck/l5s3/s12-1.webp"}], "notes": ""},
-{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 15, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and complete ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s3/s13-1.webp"}], "notes": ""},
-{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 15, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and read, then practice.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s3/s14-2.webp"}], "notes": ""},
-{"id": "s15", "type": "deck", "src": "deck slide 15", "slide": 15, "of": 15, "blocks": [], "pics": [{"file": "deck/l5s3/s15-1.webp"}], "notes": ""}
+ {
+  "id": "s01",
+  "type": "class",
+  "src": "deck slide 1",
+  "title": {
+   "en": "Session 3: around town",
+   "ar": "الجلسة ٣: حوالين المدينة"
+  },
+  "lead": {
+   "en": "This session is Unit 6: finding places and getting around. Is there a bank near here? Are there any cash machines? Go straight, turn left, walk two blocks. Book pages 54 to 56. The deck's title slide says Session 4, but this is Session 3 of the level.",
+   "ar": "الجلسة دي الوحدة ٦: تلاقي أماكن وتتحرك في المدينة. فيه بنك قريب؟ فيه ماكينات فلوس؟ امشي على طول، ولف شمال، وامشي بلوكين. صفحات ٥٤ لـ٥٦. سلايد العنوان في الديك مكتوب عليه Session 4، لكن دي الجلسة ٣ في المستوى."
+  }
+ },
+ {
+  "id": "s02",
+  "type": "game",
+  "src": "deck slide 2 - homework check",
+  "title": {
+   "en": "The years",
+   "ar": "السنين"
+  },
+  "lead": {
+   "en": "Say each year in words, or write the year in numbers. Eight items.",
+   "ar": "قول كل سنة بالكلمات، أو اكتب السنة بالأرقام. تمانية بنود."
+  },
+  "rules": {
+   "en": "Type the year in numbers, or in words.",
+   "ar": "اكتب السنة بالأرقام، أو بالكلمات."
+  },
+  "qs": [
+   {
+    "q": "1 twenty ten",
+    "a": "2010",
+    "why": {
+     "en": "Twenty ten is 2010.",
+     "ar": "twenty ten هي ٢٠١٠."
+    }
+   },
+   {
+    "q": "2 nineteen oh-four",
+    "a": "1904",
+    "why": {
+     "en": "Nineteen oh-four is 1904.",
+     "ar": "nineteen oh-four هي ١٩٠٤."
+    }
+   },
+   {
+    "q": "3 two thousand eight",
+    "a": "2008",
+    "why": {
+     "en": "Two thousand eight is 2008.",
+     "ar": "two thousand eight هي ٢٠٠٨."
+    }
+   },
+   {
+    "q": "4 nineteen seventy-seven",
+    "a": "1977",
+    "why": {
+     "en": "Nineteen seventy-seven is 1977.",
+     "ar": "nineteen seventy-seven هي ١٩٧٧."
+    }
+   },
+   {
+    "q": "5 1982",
+    "a": "nineteen eighty-two",
+    "why": {
+     "en": "1982 is said nineteen eighty-two.",
+     "ar": "١٩٨٢ بتتقال nineteen eighty-two."
+    }
+   },
+   {
+    "q": "6 2006",
+    "a": "two thousand six",
+    "why": {
+     "en": "2006 is said two thousand six.",
+     "ar": "٢٠٠٦ بتتقال two thousand six."
+    }
+   },
+   {
+    "q": "7 2013",
+    "a": "twenty thirteen",
+    "why": {
+     "en": "2013 is said twenty thirteen.",
+     "ar": "٢٠١٣ بتتقال twenty thirteen."
+    }
+   },
+   {
+    "q": "8 1998",
+    "a": "nineteen ninety-eight",
+    "why": {
+     "en": "1998 is said nineteen ninety-eight.",
+     "ar": "١٩٩٨ بتتقال nineteen ninety-eight."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/l5s3/s02-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s03",
+  "type": "game",
+  "src": "deck slide 3 - Rick and Dina",
+  "title": {
+   "en": "Rick and Dina in Miami",
+   "ar": "ريك ودينا في ميامي"
+  },
+  "lead": {
+   "en": "Complete the conversation with was, wasn't, were, weren't, did or didn't.",
+   "ar": "كمّل المحادثة بـ was أو wasn't أو were أو weren't أو did أو didn't."
+  },
+  "rules": {
+   "en": "One word for each gap.",
+   "ar": "كلمة واحدة لكل فراغ."
+  },
+  "qs": [
+   {
+    "q": "Dina: Yes, I ___, but we ___ born here.",
+    "a": "did / weren't",
+    "why": {
+     "en": "She did grow up there, but they were not born there, so weren't.",
+     "ar": "هي فعلاً كبرت هناك، بس مااتولدوش هناك، فـ weren't."
+    }
+   },
+   {
+    "q": "Dina: My sister and I ___ born in Puerto Rico, and we moved here when we ___ kids.",
+    "a": "were / were",
+    "why": {
+     "en": "Two people take were, and kids is plural too.",
+     "ar": "اتنين بياخدوا were، و kids جمع برضه."
+    }
+   },
+   {
+    "q": "Rick: So, ___ you study English when you ___ in school in Puerto Rico?",
+    "a": "did / were",
+    "why": {
+     "en": "A past question takes did, and you in the past takes were.",
+     "ar": "السؤال في الماضي بـ did، و you في الماضي بتاخد were."
+    }
+   },
+   {
+    "q": "Dina: Yes, we ___ - for a few years - but we ___ really learn English until we came here.",
+    "a": "did / didn't",
+    "why": {
+     "en": "The short yes answer is did, and not learning until later is didn't.",
+     "ar": "إجابة الإيجاب القصيرة did، وعدم التعلم إلا بعدين didn't."
+    }
+   },
+   {
+    "q": "Rick: And now you speak English better than I do - and I ___ born here!",
+    "a": "was",
+    "why": {
+     "en": "I takes was.",
+     "ar": "I بتاخد was."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/l5s3/s03-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s04",
+  "type": "game",
+  "src": "deck slide 4 - Thomas and Grandma",
+  "title": {
+   "en": "Thomas and his grandmother",
+   "ar": "توماس وجدته"
+  },
+  "lead": {
+   "en": "The same exercise, a longer conversation. Every gap is was, wasn't, were, weren't, did or didn't.",
+   "ar": "نفس التمرين، محادثة أطول. كل فراغ was أو wasn't أو were أو weren't أو did أو didn't."
+  },
+  "rules": {
+   "en": "One word for each gap.",
+   "ar": "كلمة واحدة لكل فراغ."
+  },
+  "qs": [
+   {
+    "q": "Grandma: I ___ born in 1934.",
+    "a": "was",
+    "why": {
+     "en": "One person takes was.",
+     "ar": "شخص واحد بياخد was."
+    }
+   },
+   {
+    "q": "Thomas: Really? ___ you born here in Los Angeles?",
+    "a": "Were",
+    "why": {
+     "en": "A past question with you takes Were.",
+     "ar": "سؤال ماضي مع you بياخد Were."
+    }
+   },
+   {
+    "q": "Grandma: No, I ___. Your grandfather and I ___ both born in China.",
+    "a": "wasn't / were",
+    "why": {
+     "en": "Negative answer is wasn't, and two people take were.",
+     "ar": "إجابة النفي wasn't، واتنين بياخدوا were."
+    }
+   },
+   {
+    "q": "Thomas: So when ___ you come to the U.S.?",
+    "a": "did",
+    "why": {
+     "en": "A past question with you takes did plus the base verb.",
+     "ar": "سؤال ماضي مع you بـ did والفعل الأساسي."
+    }
+   },
+   {
+    "q": "Grandma: My family ___ move here until I ___ 13 years old.",
+    "a": "didn't / was",
+    "why": {
+     "en": "Not moving until later is didn't, and I takes was.",
+     "ar": "عدم الانتقال إلا بعدين didn't، و I بتاخد was."
+    }
+   },
+   {
+    "q": "Thomas: Really? So ___ you sad to leave all your friends and family in China?",
+    "a": "were",
+    "why": {
+     "en": "You takes were.",
+     "ar": "you بتاخد were."
+    }
+   },
+   {
+    "q": "Grandma: Yes, we ___. But we ___ sad for long.",
+    "a": "were / weren't",
+    "why": {
+     "en": "The yes answer is were, and not for long is weren't.",
+     "ar": "إجابة الإيجاب were، وعدم الحزن طويلاً weren't."
+    }
+   },
+   {
+    "q": "Thomas: When ___ Grandpa born?",
+    "a": "was",
+    "why": {
+     "en": "One person takes was.",
+     "ar": "شخص واحد بياخد was."
+    }
+   },
+   {
+    "q": "Grandma: He ___ born in 1933, but he says he ___ really born until 1952.",
+    "a": "was / wasn't",
+    "why": {
+     "en": "One person takes was, and the joke is wasn't born until 1952.",
+     "ar": "شخص واحد بياخد was، والنكتة إنه مااتولدش إلا ١٩٥٢."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/l5s3/s04-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s05",
+  "type": "game",
+  "src": "deck slide 5 - the time expressions story",
+  "title": {
+   "en": "Mi-young: fill the story",
+   "ar": "مي-يونج: كمّل الحكاية"
+  },
+  "lead": {
+   "en": "Fill the story with the words in the box: ago, for, from, in, last, long, then, to, until, when. Some words are used more than once.",
+   "ar": "كمّل الحكاية بالكلمات اللي في الصندوق: ago و for و from و in و last و long و then و to و until و when. بعض الكلمات بتتستخدم أكتر من مرة."
+  },
+  "rules": {
+   "en": "One word for each gap.",
+   "ar": "كلمة واحدة لكل فراغ."
+  },
+  "qs": [
+   {
+    "q": "Mi-young and I met ___ 1994.",
+    "a": "in",
+    "why": {
+     "en": "A year takes in.",
+     "ar": "السنة بتاخد in."
+    }
+   },
+   {
+    "q": "We were very young ___ we became friends.",
+    "a": "when",
+    "why": {
+     "en": "A point in time takes when.",
+     "ar": "اللحظة الزمنية بتاخد when."
+    }
+   },
+   {
+    "q": "She was born in Busan, South Korea, ___ 1990.",
+    "a": "in",
+    "why": {
+     "en": "A year takes in.",
+     "ar": "السنة بتاخد in."
+    }
+   },
+   {
+    "q": "Her family moved to the U.S. ___ she was three years old.",
+    "a": "when",
+    "why": {
+     "en": "The age marks the moment, so when.",
+     "ar": "السن بيحدد اللحظة، فـ when."
+    }
+   },
+   {
+    "q": "They lived in Chicago ___ Mi-young was 15.",
+    "a": "until",
+    "why": {
+     "en": "The stay ended at 15, so until.",
+     "ar": "الإقامة خلصت عند ١٥، فـ until."
+    }
+   },
+   {
+    "q": "___ they moved to New York City.",
+    "a": "Then",
+    "why": {
+     "en": "The next event in the story takes Then.",
+     "ar": "الحدث اللي بعده في الحكاية بياخد Then."
+    }
+   },
+   {
+    "q": "I cried ___ a long time after they moved.",
+    "a": "for",
+    "why": {
+     "en": "A length of time takes for.",
+     "ar": "مدة زمنية بتاخد for."
+    }
+   },
+   {
+    "q": "Mi-young didn't live in New York ___ because she came back to Chicago.",
+    "a": "long",
+    "why": {
+     "en": "Not for a long time is didn't live there long.",
+     "ar": "مش لمدة طويلة = didn't live there long."
+    }
+   },
+   {
+    "q": "She came back for college ___ she was 18.",
+    "a": "when",
+    "why": {
+     "en": "The age marks the moment, so when.",
+     "ar": "السن بيحدد اللحظة، فـ when."
+    }
+   },
+   {
+    "q": "We were roommates at the University of Chicago ___ four years.",
+    "a": "for",
+    "why": {
+     "en": "A length of time takes for.",
+     "ar": "مدة زمنية بتاخد for."
+    }
+   },
+   {
+    "q": "___ 2008 ___ 2012.",
+    "a": "from / to",
+    "why": {
+     "en": "A range takes from ... to.",
+     "ar": "المدى بياخد from ... to."
+    }
+   },
+   {
+    "q": "We shared an apartment ___ a few months.",
+    "a": "for",
+    "why": {
+     "en": "A length of time takes for.",
+     "ar": "مدة زمنية بتاخد for."
+    }
+   },
+   {
+    "q": "___ she got a great job in Phoenix.",
+    "a": "Then",
+    "why": {
+     "en": "The next event takes Then.",
+     "ar": "الحدث اللي بعده بياخد Then."
+    }
+   },
+   {
+    "q": "___ month she called and said there's a perfect job for me.",
+    "a": "Last",
+    "why": {
+     "en": "Last month is the finished past.",
+     "ar": "Last month ماضي منتهي."
+    }
+   },
+   {
+    "q": "I'm going there ___ October for an interview.",
+    "a": "in",
+    "why": {
+     "en": "A month takes in.",
+     "ar": "الشهر بياخد in."
+    }
+   }
+  ]
+ },
+ {
+  "id": "s06",
+  "type": "class",
+  "src": "deck slides 6 and 7 - the book pages",
+  "title": {
+   "en": "Places in town",
+   "ar": "أماكن في المدينة"
+  },
+  "lead": {
+   "en": "Two book pages of places around town. Read each place aloud, then close the book and name eight places you can see from your own street.",
+   "ar": "صفحتين من الكتاب عن أماكن في المدينة. اقرا كل مكان بصوت عالي، وبعدين اقفل الكتاب وسمّي تمانية أماكن موجودة في شارعك انت."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s3/s06-1.webp"
+   },
+   {
+    "file": "deck/l5s3/s06-2.webp"
+   },
+   {
+    "file": "deck/l5s3/s07-1.webp"
+   },
+   {
+    "file": "deck/l5s3/s07-2.webp"
+   }
+  ]
+ },
+ {
+  "id": "s07",
+  "type": "class",
+  "src": "deck slide 8 - Sonia asks",
+  "title": {
+   "en": "Sonia is looking for something",
+   "ar": "سونيا بتدوّر على حاجة"
+  },
+  "lead": {
+   "en": "Play the conversation once and answer: how many people are there, what is Sonia asking about, and how can she get there. Then play again and note the two things she asks for: a café with free Wi-Fi, and cash machines.",
+   "ar": "شغّل المحادثة مرة وجاوب: كام واحد، وسونيا بتسأل عن إيه، وإزاي تقدر توصل. وبعدين شغّلها تاني وسجّل الحاجتين اللي بتسأل عنهم: كافيه فيه واي فاي مجاني، وماكينات فلوس."
+  },
+  "audio": "l5s3-track1.mp3"
+ },
+ {
+  "id": "s08",
+  "type": "class",
+  "src": "deck slide 9 - the conversation",
+  "title": {
+   "en": "Read the conversation, page 54",
+   "ar": "اقرا المحادثة، صفحة ٥٤"
+  },
+  "lead": {
+   "en": "Read it in pairs, then swap. Then answer from the conversation: where is the café, and where are the cash machines?",
+   "ar": "اقراها في مجموعات اتنين، وبعدين اتبادلوا. وبعدين جاوب من المحادثة: الكافيه فين، وماكينات الفلوس فين؟"
+  },
+  "pics": [
+   {
+    "file": "deck/l5s3/s09-1.webp"
+   }
+  ],
+  "audio": "l5s3-track1.mp3"
+ },
+ {
+  "id": "s09",
+  "type": "game",
+  "src": "deck slide 9 - where is it",
+  "title": {
+   "en": "Where is the café, where are the ATMs?",
+   "ar": "الكافيه فين، والـ ATMs فين؟"
+  },
+  "lead": {
+   "en": "Answer from the conversation you have just heard.",
+   "ar": "جاوب من المحادثة اللي سمعتها."
+  },
+  "rules": {
+   "en": "One answer for each question.",
+   "ar": "إجابة واحدة لكل سؤال."
+  },
+  "qs": [
+   {
+    "q": "Where is the café with free Wi-Fi?",
+    "a": "On Main Street, across from the big department store, right up the street.",
+    "why": {
+     "en": "Jack says: there's one on Main Street across from the big department store. It's right up this street.",
+     "ar": "چاك بيقول: there's one on Main Street across from the big department store. It's right up this street."
+    }
+   },
+   {
+    "q": "Where are the cash machines?",
+    "a": "Over there, outside the bank, just across the street.",
+    "why": {
+     "en": "Jack says: there are some ATMs over there outside the bank just across the street.",
+     "ar": "چاك بيقول: there are some ATMs over there outside the bank just across the street."
+    }
+   }
+  ],
+  "audio": "l5s3-track1.mp3"
+ },
+ {
+  "id": "s10",
+  "type": "class",
+  "src": "deck slide 10 - the map",
+  "title": {
+   "en": "Find it on the map",
+   "ar": "لاقيهم على الخريطة"
+  },
+  "lead": {
+   "en": "Look at the map and find three things: the cash machines, the café with Wi-Fi, and the department store. Say where each one is with across from, next to, on the corner of and between.",
+   "ar": "بص على الخريطة ولاقي تلات حاجات: ماكينات الفلوس، والكافيه اللي فيه واي فاي، والديبارتمنت ستور. قول كل واحدة فين بـ across from و next to و on the corner of و between."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s3/s10-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s11",
+  "type": "game",
+  "src": "deck slide 11 - complete the questions",
+  "title": {
+   "en": "Is there or are there?",
+   "ar": "Is there ولا are there؟"
+  },
+  "lead": {
+   "en": "Complete the two questions and answers. One thing takes is there, more than one takes are there.",
+   "ar": "كمّل السؤالين والإجابتين. حاجة واحدة بتاخد is there، وأكتر من واحدة are there."
+  },
+  "rules": {
+   "en": "Type the missing words.",
+   "ar": "اكتب الكلمات الناقصة."
+  },
+  "qs": [
+   {
+    "q": "1 A: ___ a furniture store near here?  B: Yes, there's ___ on Beach Street.",
+    "a": "Is there / one",
+    "why": {
+     "en": "One store takes Is there, and the short answer repeats it with one.",
+     "ar": "متجر واحد بياخد Is there، والإجابة بتعيدها بـ one."
+    }
+   },
+   {
+    "q": "2 A: ___ any ATMs around here?  B: Yes, there are ___ cash machines just across the street.",
+    "a": "Are there / some",
+    "why": {
+     "en": "ATMs are plural, so Are there, and the answer takes some.",
+     "ar": "ATMs جمع، فـ Are there، والإجابة بتاخد some."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/l5s3/s11-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s12",
+  "type": "class",
+  "src": "deck slide 12 - listen and read",
+  "title": {
+   "en": "Listen and read the grammar examples",
+   "ar": "اتسمع واقرا أمثلة القاعدة"
+  },
+  "lead": {
+   "en": "Play the recording and read the examples: Is there a café with free Wi-Fi near here? Yes, there is. There's one on Main Street. / No, there isn't. There isn't one in this neighborhood. Are there any cash machines near here? Yes, there are. There are some outside the bank. / No, there aren't. There aren't any nearby. Then say the rule in Arabic to your partner.",
+   "ar": "شغّل التسجيل واقرا الأمثلة: Is there a café with free Wi-Fi near here? Yes, there is. There's one on Main Street. / No, there isn't. There isn't one in this neighborhood. Are there any cash machines near here? Yes, there are. There are some outside the bank. / No, there aren't. There aren't any nearby. وبعدين قول القاعدة بالعربي لزميلك."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s3/s12-1.webp"
+   }
+  ],
+  "audio": "l5s3-track2.mp3"
+ },
+ {
+  "id": "s13",
+  "type": "game",
+  "src": "deck slide 13 - listen and complete",
+  "title": {
+   "en": "Six questions about the neighborhood",
+   "ar": "ست أسئلة عن الحيّ"
+  },
+  "lead": {
+   "en": "Listen and complete the six questions, then ask and answer them with your partner.",
+   "ar": "اتسمع وكمّل الست أسئلة، وبعدين اسأل وجاوب مع زميلك."
+  },
+  "rules": {
+   "en": "Type the missing words.",
+   "ar": "اكتب الكلمات الناقصة."
+  },
+  "qs": [
+   {
+    "q": "1 Are there any nice ___ near your home?",
+    "a": "bookstores",
+    "why": {
+     "en": "The recording says: are there any nice bookstores near your home?",
+     "ar": "التسجيل بيقول: are there any nice bookstores near your home?"
+    }
+   },
+   {
+    "q": "2 Is there a ___ around here?",
+    "a": "post office",
+    "why": {
+     "en": "The recording says: is there a post office around here?",
+     "ar": "التسجيل بيقول: is there a post office around here?"
+    }
+   },
+   {
+    "q": "3 Is there a ___ in this area?",
+    "a": "furniture store",
+    "why": {
+     "en": "The recording says: is there a furniture store in this area?",
+     "ar": "التسجيل بيقول: is there a furniture store in this area?"
+    }
+   },
+   {
+    "q": "4 Are there any good ___ in this neighborhood?",
+    "a": "coffee shops",
+    "why": {
+     "en": "The recording says: are there any good coffee shops in this neighborhood?",
+     "ar": "التسجيل بيقول: are there any good coffee shops in this neighborhood?"
+    }
+   },
+   {
+    "q": "5 Is there a good ___ near your home?",
+    "a": "department store",
+    "why": {
+     "en": "The recording says: is there a good department store near your home?",
+     "ar": "التسجيل بيقول: is there a good department store near your home?"
+    }
+   },
+   {
+    "q": "6 Are there any ___ around here?",
+    "a": "cash machines",
+    "why": {
+     "en": "The recording says: are there any cash machines around here?",
+     "ar": "التسجيل بيقول: are there any cash machines around here?"
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/l5s3/s13-1.webp"
+   }
+  ],
+  "audio": "l5s3-track3.mp3"
+ },
+ {
+  "id": "s14",
+  "type": "class",
+  "src": "deck slide 14 - directions",
+  "title": {
+   "en": "Listen: two sets of directions",
+   "ar": "اتسمع: اتجاهين"
+  },
+  "lead": {
+   "en": "Play the recording and follow the directions on the map: the Rock and Roll Museum (go straight for two blocks, you see a ferry terminal, make a right, go down about a block, it's on the left) and Panther Stadium (go to the end of this block, turn right, walk up two blocks). Then give one set of directions to your partner.",
+   "ar": "شغّل التسجيل وتابع الاتجاهات على الخريطة: متحف الروك أند رول (امشي على طول بلوكين، هتشوف محطة عبارات، لف يمين، امشي حوالي بلوك، هو على الشمال) واستاد پانثر (روح لآخر البلوك، لف يمين، امشي بلوكين). وبعدين ادّي اتجاهات لزميلك."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s3/s14-2.webp"
+   }
+  ],
+  "audio": "l5s3-track4.mp3"
+ },
+ {
+  "id": "s15",
+  "type": "class",
+  "src": "deck slide 15 - put the directions in order",
+  "title": {
+   "en": "Put the directions in order",
+   "ar": "رتب الاتجاهات"
+  },
+  "lead": {
+   "en": "Two tasks on the page: you are at the Ocean Hotel and someone asks you the way to Symphony Hall; you are outside the parking garage and you ask the way to the aquarium. Put the lines in order, then practise both in pairs. The order depends on the map, so check it against the map rather than guessing.",
+   "ar": "مهمتين في الصفحة: انت في أوشن هوتيل وحد بيسألك عن طريق سيمفوني هول؛ وانت بره الجراج وبتسأل عن طريق الأكواريوم. رتب السطور، وبعدين اتمرنوا على الاتنين في مجموعات اتنين. الترتيب بيعتمد على الخريطة، فراجعه على الخريطة بدل التخمين."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s3/s15-1.webp"
+   }
+  ]
+ }
 ];
 
 window.PRACTICE = {
