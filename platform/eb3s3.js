@@ -4,9 +4,8 @@
    deck's own two Watch videos on their cards. The listening, the reading, the writing, the
    speaking, the shadowing and the prep are OURS, in new situations: a notebook in the school
    library, a bakery in Alexandria, a school football photo. They teach the same language only.
-   The listening and the shadowing have their lines written and their recordings NOT in yet: the
-   files are named eb3s3-listen.mp3 and eb3s3-listen-slow.mp3 and the stages do not play until
-   those recordings land. Nothing here is a production release until they do. */
+   The listening recording is in (44.1 s, eleven turns) with its slow model at 0.75, and the six
+   shadow clips are cut from it line by line. */
 window.SESSION_KEY = "eb3s3";
 window.SESSION_LEVEL = 3;
 window.SESSION_N = 3;
@@ -3524,17 +3523,6 @@ window.LISTEN = {
   "audio": "eb3s3-listen.mp3",
   "lines": [
    {
-    "id": "l01",
-    "who": "Book",
-    "text": "Listening. One conversation in the school library.",
-    "tip": {
-     "en": "the instruction, before the conversation starts.",
-     "ar": "التعليمات قبل ما المحادثة تبدأ."
-    },
-    "start": 0,
-    "end": 0
-   },
-   {
     "id": "l02",
     "who": "Karim",
     "text": "Hana, look at this notebook. It has a photo inside it.",
@@ -3542,8 +3530,8 @@ window.LISTEN = {
      "en": "Surprised, showing the notebook.",
      "ar": "متفاجئ، بيوري الكشكول."
     },
-    "start": 0,
-    "end": 0
+    "start": 0.0,
+    "end": 4.43
    },
    {
     "id": "l03",
@@ -3553,8 +3541,8 @@ window.LISTEN = {
      "en": "A question about the owner: voice up at the end.",
      "ar": "سؤال عن المالك: الصوت بيطلع في الآخر."
     },
-    "start": 0,
-    "end": 0
+    "start": 5.7,
+    "end": 7.05
    },
    {
     "id": "l04",
@@ -3564,8 +3552,8 @@ window.LISTEN = {
      "en": "The owner takes 's: Sara's.",
      "ar": "المالكة بتاخد 's: Sara's."
     },
-    "start": 0,
-    "end": 0
+    "start": 8.29,
+    "end": 10.71
    },
    {
     "id": "l05",
@@ -3575,8 +3563,8 @@ window.LISTEN = {
      "en": "Who for a person.",
      "ar": "Who لشخص."
     },
-    "start": 0,
-    "end": 0
+    "start": 11.82,
+    "end": 13.58
    },
    {
     "id": "l06",
@@ -3586,8 +3574,8 @@ window.LISTEN = {
      "en": "brother's name, then his age.",
      "ar": "اسم الأخ، وبعدها سنه."
     },
-    "start": 0,
-    "end": 0
+    "start": 14.76,
+    "end": 17.25
    },
    {
     "id": "l07",
@@ -3597,8 +3585,8 @@ window.LISTEN = {
      "en": "A yes or no question.",
      "ar": "سؤال نعم أو لا."
     },
-    "start": 0,
-    "end": 0
+    "start": 18.58,
+    "end": 19.7
    },
    {
     "id": "l08",
@@ -3608,8 +3596,8 @@ window.LISTEN = {
      "en": "Short answer first, then who she is.",
      "ar": "إجابة قصيرة الأول، وبعدها هي مين."
     },
-    "start": 0,
-    "end": 0
+    "start": 21.0,
+    "end": 25.01
    },
    {
     "id": "l09",
@@ -3619,8 +3607,8 @@ window.LISTEN = {
      "en": "Two questions together.",
      "ar": "سؤالين مع بعض."
     },
-    "start": 0,
-    "end": 0
+    "start": 26.35,
+    "end": 29.29
    },
    {
     "id": "l10",
@@ -3630,8 +3618,8 @@ window.LISTEN = {
      "en": "her grandmother's house: the house of her grandmother.",
      "ar": "her grandmother's house: بيت جدتها."
     },
-    "start": 0,
-    "end": 0
+    "start": 30.44,
+    "end": 35.67
    },
    {
     "id": "l11",
@@ -3641,8 +3629,8 @@ window.LISTEN = {
      "en": "Offering to help.",
      "ar": "بتعرض المساعدة."
     },
-    "start": 0,
-    "end": 0
+    "start": 36.75,
+    "end": 39.28
    },
    {
     "id": "l12",
@@ -3652,14 +3640,10 @@ window.LISTEN = {
      "en": "Their for a class that is not ours.",
      "ar": "Their لفصل مش فصلنا."
     },
-    "start": 0,
-    "end": 0
+    "start": 40.46,
+    "end": 43.2
    }
-  ],
-  "note": {
-   "en": "The recording for this conversation is not in the app yet.",
-   "ar": "التسجيل بتاع المحادثة دي لسه مش في التطبيق."
-  }
+  ]
  },
  "qs": [
   {
@@ -4054,8 +4038,8 @@ window.SHADOW = {
     "en": "A question about the owner: voice up at the end.",
     "ar": "سؤال عن المالك: الصوت بيطلع في الآخر."
    },
-   "start": 0,
-   "end": 0
+   "start": 5.7,
+   "end": 7.05
   },
   {
    "id": "s02",
@@ -4066,8 +4050,8 @@ window.SHADOW = {
     "en": "The owner takes 's: Sara's.",
     "ar": "المالكة بتاخد 's: Sara's."
    },
-   "start": 0,
-   "end": 0
+   "start": 8.29,
+   "end": 10.71
   },
   {
    "id": "s03",
@@ -4078,8 +4062,8 @@ window.SHADOW = {
     "en": "Who for a person, with the stress on who.",
     "ar": "Who لشخص، والنبرة على who."
    },
-   "start": 0,
-   "end": 0
+   "start": 11.82,
+   "end": 13.58
   },
   {
    "id": "s04",
@@ -4090,8 +4074,8 @@ window.SHADOW = {
     "en": "brother's name first, then the age.",
     "ar": "اسم الأخ الأول، وبعدها السن."
    },
-   "start": 0,
-   "end": 0
+   "start": 14.76,
+   "end": 17.25
   },
   {
    "id": "s05",
@@ -4102,8 +4086,8 @@ window.SHADOW = {
     "en": "A yes or no question, and her points to Sara.",
     "ar": "سؤال نعم أو لا، وher بترجع على سارة."
    },
-   "start": 0,
-   "end": 0
+   "start": 28.23,
+   "end": 29.29
   },
   {
    "id": "s06",
@@ -4114,8 +4098,8 @@ window.SHADOW = {
     "en": "Short answer first, then the age.",
     "ar": "إجابة قصيرة الأول، وبعدها السن."
    },
-   "start": 0,
-   "end": 0
+   "start": 30.44,
+   "end": 33.08
   }
  ]
 };
@@ -4416,5 +4400,5 @@ window.RETRIEVAL = {
 };
 
 /* The slow model: one clip per shadow line, cut from this session's own recording and slowed with
-   the pitch kept. The clips are named after the lines and land with the recording. */
+   the pitch kept, so the pupil hears the same voice at two speeds. */
 window.SHADOW.lines.forEach((l) => { l.slow = 'eb3s3-shadow-slow-' + String(l.id).slice(1) + '.mp3'; });
