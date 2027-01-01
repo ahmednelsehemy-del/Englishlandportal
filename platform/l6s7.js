@@ -15,26 +15,363 @@ window.SESSION_N = 7;
 window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep'];
 
 window.STUDY = [
-{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Welcome to ", "b": false, "i": false}, {"t": "english", "b": false, "i": false}, {"t": " land", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Session7 – level6", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Let’s play a game", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 20, "blocks": [], "pics": [{"file": "deck/l6s7/s03-1.webp"}], "notes": ""},
-{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "What can you see in the pictures?", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l6s7/s04-1.webp"}, {"file": "deck/l6s7/s04-2.webp"}], "notes": ""},
-{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- where do you see yourself in five years?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "2- What is your plan for achieving that goal?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "3- Are you optimistic, or pessimistic about your future? ", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Discuss these questions with a partner.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Are you going to do any of these things this year?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}], "pics": [{"file": "deck/l6s7/s06-1.webp"}], "notes": ""},
-{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Tell the class about your partner.", "b": false, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FEEDBACK!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- How many people speaking? How many males? How many females?", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "2- What are they speaking about?", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listening!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen again!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What are the plans of each one for the next year?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Christy:", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Laura:", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Paul:", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Jim and Katy", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Joe: ", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Graduate from college and look for a job.", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Look for a better job or get a promotion.", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Might travel around Europe if he has money", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Have a baby", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Retire and move to Florida or Arizona.", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and read, then practice.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l6s7/s10-1.webp"}], "notes": ""},
-{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "will", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "on’t", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "may", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "might", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "is going to", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l6s7/s11-2.webp"}, {"file": "deck/l6s7/s11-1.webp"}], "notes": ""},
-{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 20, "blocks": [], "pics": [{"file": "deck/l6s7/s12-1.webp"}], "notes": ""},
-{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Warning!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l6s7/s13-1.webp"}], "notes": ""},
-{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 20, "blocks": [], "pics": [{"file": "deck/l6s7/s14-1.webp"}], "notes": ""},
-{"id": "s15", "type": "deck", "src": "deck slide 15", "slide": 15, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Ask and answer the questions with a partner.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1- What are you going to do at the end of this course?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "2- Are your friends going away for vacation this summer?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "3- Are you going to look for a new job next year?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s16", "type": "deck", "src": "deck slide 16", "slide": 16, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "What are Drew and ", "b": false, "i": false}, {"t": "Becca", "b": false, "i": false}, {"t": " talking about?", "b": false, "i": false}], "size": 36.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listening! Listen and answer the question.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s17", "type": "deck", "src": "deck slide 17", "slide": 17, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- Drew and ", "b": false, "i": false}, {"t": "Becca", "b": false, "i": false}, {"t": " are   ", "b": false, "i": false}, {"t": "( Classmates – siblings – married )", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "2- ", "b": false, "i": false}, {"t": "Becca", "b": false, "i": false}, {"t": " may go to      ", "b": false, "i": false}, {"t": "( Medical school – law school – school of commerce )", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "3- ", "b": false, "i": false}, {"t": "Becca", "b": false, "i": false}, {"t": " wants to be     ", "b": false, "i": false}, {"t": "( a lawyer – a chemist – a journalist )", "b": false, "i": false}], "size": 18.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listen and choose the correct answer.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s18", "type": "deck", "src": "deck slide 18", "slide": 18, "of": 20, "blocks": [], "pics": [{"file": "deck/l6s7/s18-1.webp"}], "notes": ""},
-{"id": "s19", "type": "deck", "src": "deck slide 19", "slide": 19, "of": 20, "blocks": [], "pics": [{"file": "deck/l6s7/s19-1.webp"}], "notes": ""},
-{"id": "s20", "type": "deck", "src": "deck slide 20", "slide": 20, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Read the article, then summarize it.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l6s7/s20-1.webp"}], "notes": ""}
+ {
+  "id": "s01",
+  "type": "class",
+  "src": "deck slide 1",
+  "title": {
+   "en": "Session 7: plans and predictions",
+   "ar": "الجلسة ٧: الخطط والتوقعات"
+  },
+  "lead": {
+   "en": "This session is talking about the future: what you are going to do, what you will do, and what you might do. The grammar is will, won't, may, might and is going to, and the listening is people making plans for next year.",
+   "ar": "الجلسة دي كلام عن المستقبل: هتعمل إيه، وإيه اللي هتعمله، وإيه اللي ممكن تعمله. القاعدة هي will و won't و may و might و is going to، والسماع ناس بتحط خطط للسنة الجاية."
+  }
+ },
+ {
+  "id": "s02",
+  "type": "class",
+  "src": "deck slide 2 - the game",
+  "title": {
+   "en": "Let's play a game",
+   "ar": "نلعب لعبة"
+  },
+  "lead": {
+   "en": "The warm-up game on the page. Play it in two teams before the topic starts.",
+   "ar": "لعبة التسخين اللي في الصفحة. العبوها فريقين قبل ما نبدأ الموضوع."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s7/s03-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s03",
+  "type": "class",
+  "src": "deck slide 4 - what can you see",
+  "title": {
+   "en": "What can you see in the pictures?",
+   "ar": "بتشوف إيه في الصور؟"
+  },
+  "lead": {
+   "en": "Look at the two pictures and describe them. Then guess what the people are planning.",
+   "ar": "بص على الصورتين واوصفهم. وبعدين خمّن الناس بتخطط لإيه."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s7/s04-1.webp"
+   },
+   {
+    "file": "deck/l6s7/s04-2.webp"
+   }
+  ]
+ },
+ {
+  "id": "s04",
+  "type": "class",
+  "src": "deck slide 5 - discuss",
+  "title": {
+   "en": "Three questions about your future",
+   "ar": "تلات أسئلة عن مستقبلك"
+  },
+  "lead": {
+   "en": "Discuss in pairs: where do you see yourself in five years? What is your plan for achieving that goal? Are you optimistic or pessimistic about your future? Answer with is going to for the plan and will for the prediction.",
+   "ar": "ناقش في مجموعات اتنين: شايف نفسك فين بعد خمس سنين؟ وإيه خطتك عشان توصل للهدف ده؟ وانت متفائل ولا متشائم بمستقبلك؟ جاوب بـ is going to للخطة و will للتوقع."
+  }
+ },
+ {
+  "id": "s05",
+  "type": "class",
+  "src": "deck slide 6 - this year",
+  "title": {
+   "en": "Are you going to do any of these?",
+   "ar": "هتعمل حاجة من دول السنة دي؟"
+  },
+  "lead": {
+   "en": "Look at the list and say which ones you are going to do this year, which you might do, and which you definitely will not do. Use going to, might and won't.",
+   "ar": "بص على القايمة وقول أنهي حاجات هتعملها السنة دي، وأنهي ممكن تعملها، وأنهي مش هتعملها أكيد. استخدم going to و might و won't."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s7/s06-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s06",
+  "type": "class",
+  "src": "deck slide 7 - feedback",
+  "title": {
+   "en": "Tell the class about your partner",
+   "ar": "احكي للفصل عن زميلك"
+  },
+  "lead": {
+   "en": "Report your partner's plans to the class in three sentences, using the same future forms: He is going to..., She might..., He won't...",
+   "ar": "احكي خطط زميلك للفصل في تلات جمل، بنفس صيغ المستقبل: He is going to... و She might... و He won't..."
+  }
+ },
+ {
+  "id": "s07",
+  "type": "class",
+  "src": "deck slide 8 - listening",
+  "title": {
+   "en": "Listening: how many people?",
+   "ar": "سماع: كام واحد؟"
+  },
+  "lead": {
+   "en": "Play the recording once and answer: how many people are speaking, how many are men, how many are women, and what are they talking about.",
+   "ar": "شغّل التسجيل مرة وجاوب: كام واحد بيتكلم، وكام راجل، وكام ست، وبيتكلموا في إيه."
+  },
+  "audio": "l6s7-track1.mp3"
+ },
+ {
+  "id": "s07k",
+  "type": "game",
+  "src": "deck slide 9 - the plans of each person",
+  "title": {
+   "en": "Who is going to do what?",
+   "ar": "مين هيعمل إيه؟"
+  },
+  "lead": {
+   "en": "Match each person with their plan for next year, from the recording.",
+   "ar": "طابق كل شخص مع خطته للسنة الجاية، من التسجيل."
+  },
+  "rules": {
+   "en": "One plan for each person.",
+   "ar": "خطة واحدة لكل شخص."
+  },
+  "qs": [
+   {
+    "q": "Christy",
+    "a": "She is graduating from college next June, so she will look for a job; it won't be easy, so she may go on for a master's degree.",
+    "why": {
+     "en": "Christy says: I'm graduating from college next June, so I guess I'll look for a job... I may go on for a master's degree.",
+     "ar": "كريستي بتقول: I'm graduating from college next June, so I guess I'll look for a job... I may go on for a master's degree."
+    }
+   },
+   {
+    "q": "Laura",
+    "a": "She might look for a better job, and before that she is going to ask her boss for a promotion, though she probably won't get one.",
+    "why": {
+     "en": "Laura says: I might look for a better job... I'm going to ask my boss for a promotion. But I probably won't get one.",
+     "ar": "لورا بتقول: I might look for a better job... I'm going to ask my boss for a promotion. But I probably won't get one."
+    }
+   },
+   {
+    "q": "Paul",
+    "a": "Some friends are going to travel around Europe for two months; he hopes to go, but it will be expensive and he might not be able to afford it.",
+    "why": {
+     "en": "Paul says: some of my friends are going to travel around Europe... it'll be expensive, and I might not be able to afford it.",
+     "ar": "پول بيقول: some of my friends are going to travel around Europe... it'll be expensive, and I might not be able to afford it."
+    }
+   },
+   {
+    "q": "Jim and Katy",
+    "a": "They are going to have a baby in March, so both of them will probably take some time off work.",
+    "why": {
+     "en": "Jim and Katy say: we're going to have a baby in March, so both of us will probably take some time off from work.",
+     "ar": "چيم وكاتي بيقولوا: we're going to have a baby in March, so both of us will probably take some time off from work."
+    }
+   },
+   {
+    "q": "Joe",
+    "a": "He is going to retire at 65 in June, and they will probably move to Florida in the fall or maybe Arizona.",
+    "why": {
+     "en": "Joe says: I'm going to retire... we'll probably move to Florida in the fall or maybe Arizona.",
+     "ar": "چو بيقول: I'm going to retire... we'll probably move to Florida in the fall or maybe Arizona."
+    }
+   }
+  ],
+  "audio": "l6s7-track1.mp3"
+ },
+ {
+  "id": "s08",
+  "type": "class",
+  "src": "deck slide 10 - listen and read",
+  "title": {
+   "en": "Listen and read, then practise",
+   "ar": "اتسمع واقرا، وبعدين اتمرن"
+  },
+  "lead": {
+   "en": "Play the recording again and read the interviews. Then read them in pairs, one of you asking and one answering, and swap.",
+   "ar": "شغّل التسجيل تاني واقرا المقابلات. وبعدين اقراها في مجموعات اتنين، واحد يسأل وواحد يجاوب، وبعدين اتبادلوا."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s7/s10-1.webp"
+   }
+  ],
+  "audio": "l6s7-track1.mp3"
+ },
+ {
+  "id": "s09",
+  "type": "game",
+  "src": "deck slide 11 and 12 - the five sentences",
+  "title": {
+   "en": "Will, won't, may, might or going to",
+   "ar": "will ولا won't ولا may ولا might ولا going to"
+  },
+  "lead": {
+   "en": "Complete each sentence with the future form that matches how sure the speaker is: sure means will or won't, already decided means is going to, possible or not sure means may or might.",
+   "ar": "كمّل كل جملة بصيغة المستقبل اللي تطابق درجة تأكد المتحدث: لو متأكد يبقى will أو won't، ولو القرار اتاخد يبقى is going to، ولو ممكن أو مش متأكد يبقى may أو might."
+  },
+  "rules": {
+   "en": "One future form for each sentence.",
+   "ar": "صيغة مستقبل واحدة لكل جملة."
+  },
+  "qs": [
+   {
+    "q": "1 Paul says it ___ be expensive to go to Europe. He's sure about that.",
+    "a": "will",
+    "why": {
+     "en": "He is sure, so will.",
+     "ar": "هو متأكد، فـ will."
+    }
+   },
+   {
+    "q": "2 Laura thinks she probably ___ get a promotion. She's 95% certain her boss will say no.",
+    "a": "won't",
+    "why": {
+     "en": "She is 95% certain it will not happen, so won't.",
+     "ar": "متأكدة ٩٥٪ إنها مش هتحصل، فـ won't."
+    }
+   },
+   {
+    "q": "3 Christy says she ___ study for a master's degree. She's not sure, though.",
+    "a": "may / might",
+    "why": {
+     "en": "Not sure means may or might.",
+     "ar": "مش متأكدة يعني may أو might."
+    }
+   },
+   {
+    "q": "4 Laura says she ___ look for a better job. She says it's possible.",
+    "a": "may / might",
+    "why": {
+     "en": "Possible means may or might.",
+     "ar": "ممكن يعني may أو might."
+    }
+   },
+   {
+    "q": "5 Joe says he ___ retire next June. He's already decided.",
+    "a": "is going to",
+    "why": {
+     "en": "Already decided means is going to.",
+     "ar": "القرار اتاخد يعني is going to."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/l6s7/s11-2.webp"
+   }
+  ]
+ },
+ {
+  "id": "s10",
+  "type": "class",
+  "src": "deck slide 13 - the warning",
+  "title": {
+   "en": "Common error: not can",
+   "ar": "غلطة شائعة: مش can"
+  },
+  "lead": {
+   "en": "The page warns: do not use can for predictions. Use may or might. I may go away for vacation, not I can go away for vacation. Say the rule in Arabic to your partner, then correct three predictions of your own.",
+   "ar": "الصفحة بتحذر: متستخدمش can للتوقعات. استخدم may أو might. I may go away for vacation، مش I can go away for vacation. قول القاعدة بالعربي لزميلك، وبعدين صحّح تلات توقعات من عندك."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s7/s13-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s11",
+  "type": "class",
+  "src": "deck slide 14 - grammar practice",
+  "title": {
+   "en": "Grammar practice",
+   "ar": "تمرين القاعدة"
+  },
+  "lead": {
+   "en": "Work through the grammar practice on the page, then compare with your partner and say which form you chose and why.",
+   "ar": "اشتغل على تمرين القاعدة في الصفحة، وبعدين قارن مع زميلك وقول اخترت أنهي صيغة وليه."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s7/s12-1.webp"
+   },
+   {
+    "file": "deck/l6s7/s14-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s12",
+  "type": "class",
+  "src": "deck slide 15 - ask and answer",
+  "title": {
+   "en": "Ask and answer",
+   "ar": "اسأل وجاوب"
+  },
+  "lead": {
+   "en": "Three questions in pairs: What are you going to do at the end of this course? Are your friends going away for vacation this summer? Are you going to look for a new job next year? Answer with going to, then ask the question back.",
+   "ar": "تلات أسئلة في مجموعات اتنين: هتعمل إيه في آخر الكورس؟ وأصحابك مسافرين أجازة الصيف ده؟ وهتدور على شغل جديد السنة الجاية؟ جاوب بـ going to، وبعدين اسأل السؤال راجع."
+  }
+ },
+ {
+  "id": "s13",
+  "type": "class",
+  "src": "deck slide 16 - second listening",
+  "title": {
+   "en": "Listening: Drew and Becca",
+   "ar": "سماع: درو وبيكا"
+  },
+  "lead": {
+   "en": "The deck's second listening is Drew and Becca, with three questions on the next page (are they classmates, siblings or married; which school may Becca go to; what does she want to be). That recording is NOT in the deck file - it holds only one audio file, the page 118 interviews - so play it from the book's own audio if you have it, or read the transcript from the course pack.",
+   "ar": "السماع التاني في الديك درو وبيكا، ومعه تلات أسئلة في الصفحة اللي بعده (أصحاب ولا أخوات ولا متزوجين؛ وبيكا ممكن تدخل أنهي كلية؛ وعايزة تبقى إيه). التسجيل ده مش موجود في ملف الديك - فيه تسجيل واحد بس، مقابلات صفحة ١١٨ - فشغّله من صوت الكتاب لو عندك، أو اقرا النص من ملف الكورس."
+  }
+ },
+ {
+  "id": "s14",
+  "type": "class",
+  "src": "deck slides 18 and 19 - the pages",
+  "title": {
+   "en": "The pages after the listening",
+   "ar": "الصفحات اللي بعد السماع"
+  },
+  "lead": {
+   "en": "Work through the two pages after the listening, then tell your partner one plan of your own for next year using going to and one prediction using might.",
+   "ar": "اشتغل على الصفحتين اللي بعد السماع، وبعدين قول لزميلك خطة من عندك للسنة الجاية بـ going to وتوقع بـ might."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s7/s18-1.webp"
+   },
+   {
+    "file": "deck/l6s7/s19-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s15",
+  "type": "class",
+  "src": "deck slide 20 - the article",
+  "title": {
+   "en": "Read and summarise",
+   "ar": "اقرا ولخّص"
+  },
+  "lead": {
+   "en": "Read the article, then summarise it in three sentences: what it is about, one fact from it, and what you think about it. Use might or will when you give your opinion about the future.",
+   "ar": "اقرا المقال، وبعدين لخّصه في تلات جمل: عن إيه، وفاكرة واحدة منه، ورأيك فيه إيه. استخدم might أو will لما تدّي رأيك في المستقبل."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s7/s20-1.webp"
+   }
+  ]
+ }
 ];
 
 window.PRACTICE = {"pass": 0.7, "draw": 15, "gIntro": {"en": "Going to, will, may and might", "ar": "going to و will و may و might"}, "gBody": {"en": "Every item tests the session's own grammar: going to for a plan, will for a decision made now, may and might for what is possible, with their negatives and questions, in sentences about work and study.", "ar": "كل سؤال على قواعد الجلسة: going to للخطة، و will للقرار في اللحظة، و may و might للممكن، مع النفي والسؤال، في جمل عن الشغل والدراسة."}, "vIntro": {"en": "The eight words for plans and work", "ar": "كلمات الخطط والشغل التمانية"}, "vBody": {"en": "Every item tests one of the session's own words: a plan, a goal, a promotion, an interview, an application, a salary, a full-time job and a part-time job, in sentences that are not the lecture's.", "ar": "كل سؤال على كلمة من كلمات الجلسة: a plan و a goal و a promotion و an interview و an application و a salary و a full-time job و a part-time job، في جمل مش بتاعة المحاضرة."}, "bank": [{"id": "g1", "kind": "mc", "ctx": "Going to", "q": "I ___ graduate in June, and then look for a job.", "o": ["am going to", "going to", "go to", "will going to"], "a": 0, "why": "A plan made before now takes am going to.", "ar": "الخطة اللي اتقررت قبل كده بتاخد am going to.", "w": ["", "Going to needs the verb be.", "Go to is not the future.", "Will going to mixes two forms."]}, {"id": "g2", "kind": "mc", "ctx": "Will", "q": "The phone is ringing. I ___ answer it.", "o": ["will", "am going to", "might", "may"], "a": 0, "why": "A decision made as you speak takes will.", "ar": "القرار في لحظة الكلام بياخد will.", "w": ["", "Am going to needs a plan made before.", "Might is only a possibility.", "May is only a possibility."]}, {"id": "g3", "kind": "mc", "ctx": "Might", "q": "I am not sure about the course. I ___ take it next year.", "o": ["might", "will", "am going to", "won't"], "a": 0, "why": "A possibility not decided takes might.", "ar": "الاحتمال اللي مش متقرر بياخد might.", "w": ["", "Will says it is decided.", "Am going to says it is planned.", "Won't says it will not happen."]}, {"id": "g4", "kind": "mc", "ctx": "May", "q": "She ___ move to another city, but nothing is decided.", "o": ["may", "is going to", "will", "won't"], "a": 0, "why": "Nothing decided takes may.", "ar": "اللي مش متقرر بياخد may.", "w": ["", "Is going to says it is planned.", "Will says it is decided.", "Won't says it will not happen."]}, {"id": "g5", "kind": "mc", "ctx": "The negative", "q": "He says he ___ tell anybody his plan.", "o": ["won't", "doesn't will", "not will", "will not to"], "a": 0, "why": "The negative of will is won't.", "ar": "نفي will هو won't.", "w": ["", "Doesn't will is not a form.", "Not will has the words in the wrong order.", "Will not to adds a to that is not used."]}, {"id": "g6", "kind": "mc", "ctx": "The negative", "q": "I ___ be at the meeting: I am on holiday.", "o": ["won't", "don't will", "am not going", "not going"], "a": 0, "why": "A future negative takes won't or am not going to.", "ar": "النفي في المستقبل بياخد won't أو am not going to.", "w": ["", "Don't will is not a form.", "Am not going needs to plus the verb.", "Not going needs am and to."]}, {"id": "g7", "kind": "mc", "ctx": "The question", "q": "___ you going to look for a new job?", "o": ["Are", "Do", "Will", "Have"], "a": 0, "why": "Going to questions start with the verb be.", "ar": "سؤال going to بيبدأ بفعل be.", "w": ["", "Do would need the base verb.", "Will going to mixes two forms.", "Have is the wrong auxiliary."]}, {"id": "g8", "kind": "mc", "ctx": "The question", "q": "___ you travel this summer?", "o": ["Will", "Are", "Do", "Going"], "a": 0, "why": "A will question starts with will.", "ar": "سؤال will بيبدأ بـ will.", "w": ["", "Are would need going to plus -ing.", "Do asks about a habit.", "Going needs are and to."]}, {"id": "g9", "kind": "mc", "ctx": "Choosing", "q": "A: \"The bag is heavy.\" B: \"I ___ carry it.\"", "o": ["will", "am going to", "might", "may"], "a": 0, "why": "An offer made as you speak takes will.", "ar": "العرض في لحظة الكلام بياخد will.", "w": ["", "Am going to needs a plan made before.", "Might is a possibility, not an offer.", "May is a possibility, not an offer."]}, {"id": "g10", "kind": "mc", "ctx": "Choosing", "q": "\"Have you decided about the trip?\" \"Yes, we ___ go in August.\"", "o": ["are going to", "will", "might", "may"], "a": 0, "why": "A decided plan takes are going to.", "ar": "الخطة المتقررة بتاخد are going to.", "w": ["", "Will suggests a decision made now.", "Might says it is not decided.", "May says it is not decided."]}, {"id": "g11", "kind": "mc", "ctx": "Correcting", "q": "Which sentence is right?", "o": ["I am not going to apply this year.", "I not going to apply this year.", "I am not going apply this year.", "I don't going to apply this year."], "a": 0, "why": "Going to needs be, and the negative is am not going to.", "ar": "going to محتاجة be، والنفي am not going to.", "w": ["", "The verb be is missing.", "The to before apply is missing.", "Don't going to is not a form."]}, {"id": "g12", "kind": "mc", "ctx": "Whole sentence", "q": "Which sentence is right?", "o": ["She might look for a better job, but she has not decided.", "She might to look for a better job, but she has not decided.", "She mays look for a better job, but she has not decided.", "She might looking for a better job, but she has not decided."], "a": 0, "why": "Might takes the bare verb.", "ar": "might بتاخد الفعل بدون to.", "w": ["", "Might takes no to.", "Mays is not a form.", "Might takes the bare verb, not -ing."]}, {"id": "v1", "kind": "mc", "ctx": "Work words", "q": "A meeting where somebody asks you questions for a job is ___.", "o": ["an interview", "an application", "a promotion", "a salary"], "a": 0, "why": "The meeting is an interview.", "ar": "المقابلة هي interview.", "w": ["", "An application is the form you send.", "A promotion is a better job in the same place.", "A salary is the money."]}, {"id": "v2", "kind": "mc", "ctx": "Work words", "q": "The form you send to ask for a job is ___.", "o": ["an application", "an interview", "a salary", "a goal"], "a": 0, "why": "The form is an application.", "ar": "الطلب هو application.", "w": ["", "An interview is the meeting.", "A salary is the money.", "A goal is what you aim at."]}, {"id": "v3", "kind": "mc", "ctx": "Work words", "q": "A better job in the same company is ___.", "o": ["a promotion", "an interview", "an application", "a plan"], "a": 0, "why": "A step up in the same company is a promotion.", "ar": "الخطوة لفوق في نفس الشركة هي promotion.", "w": ["", "An interview is a meeting.", "An application is a form.", "A plan is what you intend to do."]}, {"id": "v4", "kind": "mc", "ctx": "Work words", "q": "The money you are paid every month is your ___.", "o": ["salary", "promotion", "goal", "plan"], "a": 0, "why": "Monthly pay is a salary.", "ar": "المرتب الشهري هو salary.", "w": ["", "A promotion is a better job.", "A goal is what you aim at.", "A plan is what you intend."]}, {"id": "v5", "kind": "mc", "ctx": "Work words", "q": "A job of forty hours a week is a ___.", "o": ["full-time job", "part-time job", "a promotion", "an application"], "a": 0, "why": "Forty hours a week is full-time.", "ar": "أربعين ساعة في الأسبوع full-time.", "w": ["", "Part-time is fewer hours.", "A promotion is a better job.", "An application is a form."]}, {"id": "v6", "kind": "mc", "ctx": "Work words", "q": "A job of three days a week is a ___.", "o": ["part-time job", "full-time job", "a promotion", "a salary"], "a": 0, "why": "Three days a week is part-time.", "ar": "تلات أيام في الأسبوع part-time.", "w": ["", "Full-time is more hours.", "A promotion is a better job.", "A salary is the money."]}, {"id": "v7", "kind": "mc", "ctx": "Work words", "q": "Something you aim to do is ___.", "o": ["a goal", "a salary", "an interview", "a promotion"], "a": 0, "why": "What you aim at is a goal.", "ar": "اللي بتستهدفه هو goal.", "w": ["", "A salary is money.", "An interview is a meeting.", "A promotion is a better job."]}, {"id": "v8", "kind": "mc", "ctx": "Work words", "q": "What you intend to do, step by step, is ___.", "o": ["a plan", "a goal", "a salary", "an interview"], "a": 0, "why": "The steps you intend are a plan.", "ar": "الخطوات اللي ناوي عليها هي plan.", "w": ["", "A goal is the aim itself.", "A salary is money.", "An interview is a meeting."]}, {"id": "v9", "kind": "mc", "ctx": "The story", "q": "Christy is going to ___ in June.", "o": ["graduate", "graduation", "graduated", "be graduate"], "a": 0, "why": "After going to the verb is bare: graduate.", "ar": "بعد going to الفعل بييجي بدون تصريف.", "w": ["", "Graduation is the noun.", "Graduated is past.", "Be graduate is not a form."]}, {"id": "v10", "kind": "mc", "ctx": "The story", "q": "Jim and Katy expect a baby, so they are not ___ to move to another city.", "o": ["going", "go", "went", "gone"], "a": 0, "why": "The negative of going to keeps going.", "ar": "نفي going to بيفضل فيه going.", "w": ["", "Go needs to before it.", "Went is past.", "Gone needs have."]}, {"id": "v11", "kind": "mc", "ctx": "The story", "q": "Paul might travel if he ___ the money.", "o": ["has", "will have", "having", "had"], "a": 0, "why": "After if the present takes the place of the future.", "ar": "بعد if المضارع بياخد مكان المستقبل.", "w": ["", "Will have is not used after if in this pattern.", "Having is not a finite verb.", "Had is past, and the plan is future."]}, {"id": "v12", "kind": "mc", "ctx": "The story", "q": "Joe says he may move, but the family thinks he ___.", "o": ["won't", "doesn't", "isn't", "not"], "a": 0, "why": "The family's opinion about the future takes won't.", "ar": "رأي العيلة في المستقبل بياخد won't.", "w": ["", "Doesn't needs a main verb.", "Isn't needs -ing or an adjective.", "Not alone cannot start the answer."]}]};
