@@ -200,7 +200,7 @@ window.STUDY = [
      "en": "London is in the U.K.",
      "ar": "لندن في المملكة المتحدة."
     },
-    "img": "eb3s1-v1.png"
+    "img": "eb3s1-v1.webp"
    },
    {
     "q": "What is Adele's nationality?",
@@ -262,7 +262,7 @@ window.STUDY = [
      "en": "A is the flag of Spain: Spanish.",
      "ar": "A علم إسبانيا: Spanish."
     },
-    "img": "eb3s1-v2b.png"
+    "img": "eb3s1-v2b.webp"
    },
    {
     "q": "Japanese",
@@ -553,7 +553,7 @@ window.STUDY = [
      "en": "Taylor Swift is American, picture C.",
      "ar": "تايلور سويفت أمريكية، صورة C."
     },
-    "img": "eb3s1-v4b.png"
+    "img": "eb3s1-v4b.webp"
    },
    {
     "q": "Marquinhos is a ___ soccer player. (picture E)",
@@ -657,7 +657,7 @@ window.STUDY = [
     "ar": "لاعبي المفضل خاميس رودريجيز. هو كولومبي."
    }
   ],
-  "pic": "eb3s1-v5.png"
+  "pic": "eb3s1-v5.webp"
  },
  {
   "id": "l1",
@@ -689,7 +689,7 @@ window.STUDY = [
      "en": "The recording gives Demi Lovato's nationality as American.",
      "ar": "التسجيل بيقول إن ديمي لوفاتو أمريكية."
     },
-    "img": "eb3s1-l1a.png"
+    "img": "eb3s1-l1a.webp"
    },
    {
     "q": "Emma Watson is ___.",
@@ -738,7 +738,7 @@ window.STUDY = [
      "en": "The book circles \"on TV\" as the answer.",
      "ar": "الكتاب محدد on TV كإجابة."
     },
-    "img": "eb3s1-l2.png"
+    "img": "eb3s1-l2.webp"
    },
    {
     "q": "___ is Demi Lovato's friend.",
@@ -2393,7 +2393,7 @@ window.PREP = {
    "ar": "فيديو الجلسة 2"
   },
   "file": "eb3s1-prep-s2.mp4",
-   "poster": "eb3s1-prep-s2-poster.jpg",
+   "poster": "eb3s1-prep-s2-poster.webp",
   "minutes": 1,
   "covers": [
    {

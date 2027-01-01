@@ -326,7 +326,7 @@ window.PREP = {
   dialoguePending: false,
   wordsAudio: false,
   video: {
-    file: 'l5s2-prep.mp4', poster: 'l5s2-prep-poster.jpg',
+    file: 'l5s2-prep.mp4', poster: 'l5s2-prep-poster.webp',
     covers: [
       T('the title: before Session 3, correcting yourself out loud', 'العنوان: قبل الجلسة ٣، تصحّح نفسك وانت بتتكلم'),
       T('I mean, when you change a word you have just said', 'I mean، لما تغير كلمة قلتها'),

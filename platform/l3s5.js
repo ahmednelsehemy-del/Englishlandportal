@@ -44,7 +44,7 @@ window.STUDY = [
  title: { en: 'Last week: tick what you did', ar: 'الأسبوع اللي فات: علّم على اللي عملته' },
  lead: { en: 'This is the page. Nine things people did last week, all in the past, and most of them are irregular: bought, had, made, saw, read, went, took, got, met, did, wrote. Tick the ones you did, then say a full sentence for each tick.', ar: 'دي تسع حاجات عملها ناس الأسبوع اللي فات، كلها في الماضي، وأغلبها شاذة: bought و had و made و saw و read و went و took و got و met و did و wrote. علّم على اللي عملته، وبعدين قول جملة كاملة لكل واحدة علّمت عليها.' },
  figs: [
- { img: 'img-l3s5-lastweek.png',
+ { img: 'img-l3s5-lastweek.webp',
  cap: { en: 'Last week. I bought a sweater, I had a piano lesson, I made a lot of phone calls, I saw three movies, I read a couple of books, I went to a party, I took an exam and got an A, I met someone interesting, I did a lot of work and I wrote three reports.', ar: 'الأسبوع اللي فات. اشتريت بلوفر، وخدت درس بيانو، وعملت مكالمات كتير، وشفت تلات أفلام، وقريت كتابين، ورحت حفلة، وخدت امتحان وجبت A، وقابلت حد مثير، وعملت شغل كتير وكتبت تلات تقارير.' } }
  ],
  },
@@ -53,7 +53,7 @@ window.STUDY = [
  title: { en: 'Pronunciation: the three sounds of -ed', ar: 'النطق: تلات أصوات لـ ed' },
  lead: { en: 'This session spends a whole page on this. The ending -ed has three sounds, and the sound depends on the last sound of the verb. After t or d it is /ɪd/ and it adds a syllable: wanted, needed. After the voiceless sounds it is /t/: helped, looked, washed, watched, laughed, kissed, fixed. After the voiced sounds it is /d/: called, cleaned, offered, loved, used, followed, enjoyed. The next card is the recording that practises it.', ar: 'الجلسة بيصرف جزء كامل على ده. نهاية ed ليها تلات أصوات، والصوت بيعتمد على آخر صوت في الفعل. بعد t أو d بتبقى /ɪd/ وبتزود مقطع: wanted و needed. وبعد الأصوات المهموسة بتبقى /t/: helped و looked و washed و watched و laughed و kissed و fixed. وبعد الأصوات المجهورة بتبقى /d/: called و cleaned و offered و loved و used و followed و enjoyed. والكارت اللي بعده هو التسجيل اللي بيتدرب عليه.' },
  figs: [
- { img: 'img-l3s5-ed.png',
+ { img: 'img-l3s5-ed.webp',
  cap: { en: 'The pronunciation chart: /ɪd/ after t and d, /t/ after the voiceless sounds, /d/ after the voiced sounds.', ar: 'جدول النطق /ɪd/ بعد t و d، و /t/ بعد الأصوات المهموسة، و /d/ بعد الأصوات المجهورة.' } }
  ],
  },

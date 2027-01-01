@@ -583,7 +583,7 @@ window.PREP = {
   },
   video: {
     file: 'l5s1-prep.mp4',
-    poster: 'l5s1-prep-poster.jpg',
+    poster: 'l5s1-prep-poster.webp',
     covers: [
       { en: 'the title: before Session 2, childhood and the place you were born', ar: 'العنوان: قبل الجلسة ٢، الطفولة والمكان اللي اتولدت فيه' },
       { en: 'was born, with the town after it: I was born in Tanta', ar: 'was born، والبلد بعدها: I was born in Tanta' },

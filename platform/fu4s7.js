@@ -118,7 +118,7 @@ window.STUDY = [
     "ar": "كوز"
    }
   ],
-  "pic": "fu4s7-img2.jpg",
+  "pic": "fu4s7-img2.webp",
   "audio": "fu4s7-aud1.mp3"
  },
  {
@@ -135,7 +135,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s7-img3.jpg",
+    "img": "fu4s7-img3.webp",
     "cap": "A cat, cat, cat is in a van, van, van. A peg, peg, peg is by my bed, bed, bed. A fig, fig, fig is in the bin, bin, bin. A dog, dog, dog has got a mop, mop, mop. A mum, mum, mum is on the bus, bus, bus."
    }
   ],
@@ -508,7 +508,7 @@ window.STUDY = [
      "en": "The bike: big wheels, grass or sand, the beach or park.",
      "ar": "العجلة: عجل كبير، نجيل أو رمل، البحر أو الحديقة."
     },
-    "img": "fu4s7-img8.jpg"
+    "img": "fu4s7-img8.webp"
    },
    {
     "q": "It has got two small wheels and it is fast.",
@@ -596,7 +596,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s7-img9.jpg",
+    "img": "fu4s7-img9.webp",
     "cap": "This is a perfect bike for children aged 7 to 10. It has got big wheels. You can ride it on grass or sand, so take it to the beach or park. Scooters are really good fun. This scooter is fast and easy to ride. It has two small wheels. It is available in pink, green or blue. Are you or your friend learning to skate? These skates have four wheels on each skate, so they are easy and safe for new skaters. They look fantastic, too! This swing is perfect for fun in your garden. Two children can play together as there are two swings. The seats are blue and yellow."
    }
   ],
@@ -632,7 +632,7 @@ window.STUDY = [
      "en": "The skates have four wheels on each skate.",
      "ar": "السكاتس فيها أربع عجل في كل حزاء."
     },
-    "img": "fu4s7-img10.jpg"
+    "img": "fu4s7-img10.webp"
    },
    {
     "q": "It's got small wheels.",
@@ -866,7 +866,7 @@ window.STUDY = [
      "en": "The book prints 1 under the skateboard.",
      "ar": "الكتاب كاتب ١ تحت السكاتبورد."
     },
-    "img": "fu4s7-img13.jpg"
+    "img": "fu4s7-img13.webp"
    },
    {
     "q": "the skates",
@@ -943,7 +943,7 @@ window.STUDY = [
      "en": "The skateboard lies in front of the table, as the deck's bubble says.",
      "ar": "السكاتبورد قدام الترابيزة، زي ما مكتوب في الديك."
     },
-    "img": "fu4s7-img14.jpg"
+    "img": "fu4s7-img14.webp"
    },
    {
     "q": "Where are the skates?",
@@ -1019,7 +1019,7 @@ window.STUDY = [
      "en": "Orange starts with o, a vowel: an orange bike.",
      "ar": "orange بتبدأ بـ o وهو حرف متحرك: an orange bike."
     },
-    "img": "fu4s7-img15.jpg"
+    "img": "fu4s7-img15.webp"
    },
    {
     "q": "This is ___ skateboard.",
@@ -1209,7 +1209,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s7-img19.jpg",
+    "img": "fu4s7-img19.webp",
     "cap": "James: What's this in English? Kate: It's a computer. James: Sorry? Speak more slowly, please. Kate: A c-o-m-p-u-t-e-r. James: Can you spell it, please? Kate: C-o-m-p-u-t-e-r. James: Thank you."
    }
   ],
@@ -1245,7 +1245,7 @@ window.STUDY = [
      "en": "The book prints 1 under that picture.",
      "ar": "الكتاب كاتب ١ تحت الصورة دي."
     },
-    "img": "fu4s7-img20.jpg"
+    "img": "fu4s7-img20.webp"
    },
    {
     "q": "A teacher gives out books at a table.",
@@ -1322,7 +1322,7 @@ window.STUDY = [
      "en": "Table: T-a-b-l-e.",
      "ar": "table: T-a-b-l-e."
     },
-    "img": "fu4s7-img21.jpg"
+    "img": "fu4s7-img21.webp"
    },
    {
     "q": "What's this in English? (a chair)",
@@ -1526,7 +1526,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s7-img24.jpg",
+    "img": "fu4s7-img24.webp",
     "cap": "James: What's this in English? Kate: It's a computer. James: Sorry? Speak more slowly, please. Kate: A c-o-m-p-u-t-e-r. James: Can you spell it, please? Kate: C-o-m-p-u-t-e-r. James: Thank you."
    }
   ],
@@ -1546,7 +1546,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s7-img25.jpg",
+    "img": "fu4s7-img25.webp",
     "cap": "1 Colour the pictures. Write the words. 2 Cut out the wheels and the door. 3 Put a pencil through the centre. 4 Spin the wheel."
    }
   ]
@@ -1565,7 +1565,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s7-img26.jpg",
+    "img": "fu4s7-img26.webp",
     "cap": "Let's spin the wheel! What's this in English? It's a table. Speak more slowly, please. It's a table."
    }
   ]

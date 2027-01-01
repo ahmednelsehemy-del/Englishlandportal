@@ -188,7 +188,7 @@ window.STUDY = [
   "audio": "eb3s3-aud1.mp3",
   "figs": [
    {
-    "img": "eb3s3-x1.png",
+    "img": "eb3s3-x1.webp",
     "cap": "The family tree: grandmother is number 1, and me is number 8."
    }
   ]
@@ -366,7 +366,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "eb3s3-x2.png",
+    "img": "eb3s3-x2.webp",
     "cap": "My family, with the six gaps."
    }
   ]
@@ -530,7 +530,7 @@ window.STUDY = [
   "audio": "eb3s3-aud2.mp3",
   "figs": [
    {
-    "img": "eb3s3-x3.png",
+    "img": "eb3s3-x3.webp",
     "cap": "Brooklyn's photo: me, and the person we are asking about."
    }
   ]
@@ -669,7 +669,7 @@ window.STUDY = [
   "audio": "eb3s3-aud4.mp3",
   "figs": [
    {
-    "img": "eb3s3-x6.png",
+    "img": "eb3s3-x6.webp",
     "cap": "The conversation: Karen, here's your brother's cell phone."
    }
   ]
@@ -971,7 +971,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "eb3s3-x9.png",
+    "img": "eb3s3-x9.webp",
     "cap": "1 two cousins on a laptop, 2 four children with backpacks, 3 two boys meeting in the street."
    }
   ]
@@ -1245,7 +1245,7 @@ window.STUDY = [
   "audio": "eb3s3-aud5.mp3",
   "figs": [
    {
-    "img": "eb3s3-x12.png",
+    "img": "eb3s3-x12.webp",
     "cap": "Match 1-4 with a-d: grandmother, grandfather, father, mother."
    }
   ]
@@ -1364,7 +1364,7 @@ window.STUDY = [
   "audio": "eb3s3-aud6.mp3",
   "figs": [
    {
-    "img": "eb3s3-x13.png",
+    "img": "eb3s3-x13.webp",
     "cap": "Match 1-4 with a-d: Who's he? Who are they? Who's she? Are they your grandparents?"
    }
   ]
@@ -1671,7 +1671,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "eb3s3-x18.png",
+    "img": "eb3s3-x18.webp",
     "cap": "A, B and C: the three brothers in different photos."
    }
   ]
@@ -2002,7 +2002,7 @@ window.STUDY = [
   "audio": "eb3s3-aud8.mp3",
   "figs": [
    {
-    "img": "eb3s3-x21.png",
+    "img": "eb3s3-x21.webp",
     "cap": "The Jellybaby blog: Brothers with talent, with the three brothers and their films."
    }
   ]
@@ -2045,7 +2045,7 @@ window.STUDY = [
    "ar": "ده إعلان الفيديو بتاع الكتاب، ٤٥ ثانية. اتفرج عليه مرة من غير ما توقف: الناس دي فين؟"
   },
   "file": "eb3s3-watch-preview.mp4",
-  "poster": "eb3s3-x23.png",
+  "poster": "eb3s3-x23.webp",
   "lines": [
    {
     "en": "Metro. Watch. Preview: The Salazar family.",
@@ -2193,7 +2193,7 @@ window.STUDY = [
    "ar": "ده الفيديو الكامل، دقيقتين و١٦ ثانية. اتفرج عليه مرة وتابع العيلة: نانسي، جاب، إسرائيل، تايلور، جابرييل، وجابرييلي. كل واحد بيقول سنة وبيرثداي."
   },
   "file": "eb3s3-watch-family.mp4",
-  "poster": "eb3s3-x24.png",
+  "poster": "eb3s3-x24.webp",
   "lines": [
    {
     "en": "This is Taylor and her mother, Nancy. And this is Taylor's father. His name's Gabe Salazar.",

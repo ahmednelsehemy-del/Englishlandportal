@@ -60,7 +60,7 @@ window.STUDY = [
  title: { en: 'Notice: how Yuki keeps Stan talking', ar: 'خد بالك: يوكي بتخلي ستان يكمل إزاي' },
  lead: { en: 'The Notice strip. Two moves, and you can hear both in the recording. First, comment on what the other person says. Second, ask a follow-up question about it. Find the two comments and the two questions Yuki uses with Stan.', ar: 'شريط Notice بتاع الجلسة نفسها. حركتين، وتقدر تسمع الاتنين في التسجيل. الأول: علّق على اللي بيقوله التاني. التاني: اسأل سؤال تابع عنه. لاقي التعليقين والسؤالين اللي يوكي استخدمتهم مع ستان.' },
  figs: [
- { img: 'img-l4s6-notice.png',
+ { img: 'img-l4s6-notice.webp',
  cap: { en: 'Notice how Yuki encourages Stan to continue talking. She comments on what Stan says and asks follow-up questions. Find examples in the conversation. In the blue panel, the example pair: "I\'m so tired." / "Really? How come?"', ar: 'خد بالك يوكي بتشجع ستان يكمل كلام إزاي. بتعلّق على اللي بيقوله وبتسأل أسئلة تابع. لاقي أمثلة في المحادثة. وفي المربع الأزرق المثال بتاع الجلسة: I\'m so tired. / Really? How come?' } }
  ],
  },{ id: 'match', type: 'grammar', src: 'session-t',
@@ -106,10 +106,10 @@ window.STUDY = [
  title: { en: 'Coping with stress: four pictures', ar: 'التعامل مع الضغط: أربع صور' },
  lead: { en: 'Listening: Coping with stress. Four people, four ways of dealing with stress. Work from the pictures: say what each person is doing, guess one more thing they might do when they feel stressed, then answer for yourself.', ar: ' في الجلسة، Listening: Coping with stress. أربعة أشخاص وأربع طرق للتعامل مع الضغط. النص فيه تسجيلين للدي (1.31 و 1.32) ومفيش واحد منهم في الجلسة، فاشتغل من الصور: قول كل واحد بيعمل إيه، وخمّن حاجة تانية ممكن يعملها لما يحس بضغط، وبعدها جاوب عن نفسك.' },
  figs: [
- { img: 'img-l4s6-stress1.png', cap: { en: 'A woman painting at an easel outdoors. What is she doing, and why does that help with stress?', ar: 'ست بترسم على ستاند بره. بتعمل إيه، وليه ده بيساعد مع الضغط؟' } },
- { img: 'img-l4s6-stress2.png', cap: { en: 'A woman on an exercise bike. She is moving fast. What is the other thing she might do when she is stressed?', ar: 'ست على دراجة تمرين. بتتحرك بسرعة. إيه الحاجة التانية اللي ممكن تعملها لما تكون مضغوطة؟' } },
- { img: 'img-l4s6-stress3.png', cap: { en: 'A woman sitting quietly on the grass by the water. She is not moving at all. What is she doing with her breathing?', ar: 'ست قاعدة بهدوء على النجيلة جنب المية. مش بتتحرك خالص. بتعمل إيه في نفسها؟' } },
- { img: 'img-l4s6-stress4.png', cap: { en: 'A man on a mountain bike in the mountains. What kind of exercise is this, and where is it?', ar: 'راجل على دراجة جبلية في الجبال. ده نوع رياضة إيه، وفين؟' } }
+ { img: 'img-l4s6-stress1.webp', cap: { en: 'A woman painting at an easel outdoors. What is she doing, and why does that help with stress?', ar: 'ست بترسم على ستاند بره. بتعمل إيه، وليه ده بيساعد مع الضغط؟' } },
+ { img: 'img-l4s6-stress2.webp', cap: { en: 'A woman on an exercise bike. She is moving fast. What is the other thing she might do when she is stressed?', ar: 'ست على دراجة تمرين. بتتحرك بسرعة. إيه الحاجة التانية اللي ممكن تعملها لما تكون مضغوطة؟' } },
+ { img: 'img-l4s6-stress3.webp', cap: { en: 'A woman sitting quietly on the grass by the water. She is not moving at all. What is she doing with her breathing?', ar: 'ست قاعدة بهدوء على النجيلة جنب المية. مش بتتحرك خالص. بتعمل إيه في نفسها؟' } },
+ { img: 'img-l4s6-stress4.webp', cap: { en: 'A man on a mountain bike in the mountains. What kind of exercise is this, and where is it?', ar: 'راجل على دراجة جبلية في الجبال. ده نوع رياضة إيه، وفين؟' } }
  ],
  note: { en: 'Pictures.', ar: 'الصور من الجلسة.' } },{ id: 'sweet', type: 'class', src: 'session',
  title: { en: 'Sweet dreams: ask, and keep asking', ar: 'أحلام حلوة: اسأل، وكمّل تسأل' },

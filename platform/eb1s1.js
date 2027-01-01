@@ -929,7 +929,7 @@ window.STORY = {
  pass: 0.6,
  parts: [
  {
- id: 'p1', session: 1, file: 'story-p1.mp4', poster: 'story-p1.jpg',
+ id: 'p1', session: 1, file: 'story-p1.mp4', poster: 'story-p1.webp',
  line: { en: 'The girl with brown eyes', ar: 'البنت ذات العيون البنية' },
  qs: [
  { id: 'p1q1', q: 'What does Mansour come to sell?', o: ['Watermelons', 'Flowers', 'Bread', 'Clothes'], a: 0,

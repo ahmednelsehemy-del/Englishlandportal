@@ -710,7 +710,7 @@ window.STORY = {
  pass: 0.6,
  parts: [
  {
- id: 'p5', session: 5, file: 'story-p5.mp4', poster: 'story-p5.jpg',
+ id: 'p5', session: 5, file: 'story-p5.mp4', poster: 'story-p5.webp',
  line: { en: 'The donkey goes to town', ar: 'الحمار يروح السوق' },
  qs: [
  { id: 'p5q1', q: 'Where do they go the next day?', o: ['Into town', 'To the market by the sea', 'To the big house', 'To the school'], a: 0,

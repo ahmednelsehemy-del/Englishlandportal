@@ -1988,7 +1988,7 @@ window.PREP = {
  "wordsAudio": false,
  "video": {
   "file": "eb5s3-prep.mp4",
-  "poster": "eb5s3-prep-poster.jpg",
+  "poster": "eb5s3-prep-poster.webp",
   "covers": [
    {
     "en": "the title: before Session 4, chores and can",

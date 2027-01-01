@@ -669,7 +669,7 @@ window.STORY = {
  pass: 0.6,
  parts: [
  {
- id: 'p6', session: 6, file: 'story-p6.mp4', poster: 'story-p6.jpg',
+ id: 'p6', session: 6, file: 'story-p6.mp4', poster: 'story-p6.webp',
  line: { en: 'The donkey scratches the ground', ar: 'الحمار بيحك الأرض' },
  qs: [
  { id: 'p6q1', q: 'Where do Mansour and the donkey walk?', o: ['To the house', 'To the market', 'To the sea', 'To the school'], a: 0,

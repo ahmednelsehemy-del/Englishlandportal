@@ -48,7 +48,7 @@ window.STUDY = [
  title: { en: 'Places in a city', ar: 'أماكن في المدينة' },
  lead: { en: 'What places can you see in the pictures? Do you have any of them in your city?', ar: 'ما الأماكن التي تراها في الصور؟ هل يوجد أي منها في مدينتك؟' },
  figs: [
- { img: 'img-s4-image6.jpg',
+ { img: 'img-s4-image6.webp',
  cap: { en: 'Four places: a mall, a stadium, a museum and a park.', ar: 'أربعة أماكن مول، استاد، متحف، وحديقة.' } }
  ],
  note: { en: 'Pictures.', ar: 'الصور من الجلسة.' } },
@@ -57,7 +57,7 @@ window.STUDY = [
  title: { en: 'Look at Parkview', ar: 'انظر إلى باركفيو' },
  lead: { en: 'Look at the picture. Do you like Parkview? Why? In class you tell a partner about your own neighborhood.', ar: 'انظر إلى الصورة. هل تحب باركفيو؟ لماذا؟ في الحصة تحكي لزميلك عن حيّك أنت.' },
  figs: [
- { img: 'img-s4-image7.jpg',
+ { img: 'img-s4-image7.webp',
  cap: { en: 'Parkview, the neighborhood three people talk about in the listening.', ar: 'باركفيو، الحيّ الذي يتحدث عنه ثلاثة أشخاص في الاستماع.' } }
  ],
  },
@@ -66,7 +66,7 @@ window.STUDY = [
  title: { en: 'A week in the planner', ar: 'أسبوع في المفكرة' },
  lead: { en: 'Read the weekly planner and the eight sentences. Are they true or false? This session gives the answers F, T, F, F, F, T, T. In class you correct the false ones.', ar: 'اقرأ مفكرة الأسبوع والجمل الثماني. هل هي صحيحة أم خاطئة؟ إجابات الجلسة F ثم T ثم F ثم F ثم F ثم T ثم T. في الحصة تصحح الجمل الخاطئة.' },
  figs: [
- { img: 'img-s4-image4.jpg',
+ { img: 'img-s4-image4.webp',
  cap: { en: 'The weekly planner and the true or false sentences.', ar: 'مفكرة الأسبوع وجمل الصواب والخطأ، من الجلسة.' } }
  ] },
 
@@ -93,7 +93,7 @@ window.STUDY = [
  title: { en: 'Match the two parts', ar: 'وصّل الجزأين' },
  lead: { en: 'Exercise A. Match the two parts of the sentences about Parkview. This session gives the answers: 1 d, 2 c, 3 e, 4 b, 5 a.', ar: 'التمرين A. وصّل جزأي الجمل عن باركفيو. إجابات الجلسة: 1 d، 2 c، 3 e، 4 b، 5 a.' },
  figs: [
- { img: 'img-s4-image13.jpg',
+ { img: 'img-s4-image13.webp',
  cap: { en: 'Exercise A: there\'s a, there\'s no, there are no, there are a couple of, there are a lot of.', ar: 'التمرين A there\'s a، there\'s no، there are no، there are a couple of، there are a lot of.' } }
  ] },
 

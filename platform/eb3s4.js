@@ -642,7 +642,7 @@ window.PREP = {
  "video": {
   "title": {"en": "The video for Session 5", "ar": "فيديو الجلسة 5"},
   "file": "eb3s4-prep-s5.mp4",
-  "poster": "eb3s4-prep-s5-poster.jpg",
+  "poster": "eb3s4-prep-s5-poster.webp",
   "minutes": 1,
   "covers": [
    {"en": "The city places you have just learned", "ar": "أماكن المدينة اللي اتعلمتها"},

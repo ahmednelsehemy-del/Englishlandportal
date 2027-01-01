@@ -660,7 +660,7 @@ window.PREP = {
  ],
  "dialoguePending": false,
  "wordsAudio": false,
- "video": {"title":{"en":"The video for Session 6","ar":"فيديو الجلسة 6"},"file":"eb3s5-prep-s6.mp4","poster":"eb3s5-prep-s6-poster.jpg","minutes":1,
+ "video": {"title":{"en":"The video for Session 6","ar":"فيديو الجلسة 6"},"file":"eb3s5-prep-s6.mp4","poster":"eb3s5-prep-s6-poster.webp","minutes":1,
   "covers":[{"en":"The bedroom words you have just learned","ar":"كلمات أوضة النوم اللي اتعلمتها"},{"en":"A new conversation, written for this part","ar":"محادثة جديدة مكتوبة للجزء ده"},{"en":"A quick check and a reading question","ar":"سؤال سريع وسؤال قراءة"}]},
  "task": {"en":"Write one sentence with each new word and bring them to the class.","ar":"اكتب جملة واحدة بكل كلمة جديدة وهاتهم معاك للحصة."}
 };

@@ -341,7 +341,7 @@ window.PREP = {
   dialoguePending: false,
   wordsAudio: false,
   video: {
-    file: 'l7s2-prep.mp4', poster: 'l7s2-prep-poster.jpg',
+    file: 'l7s2-prep.mp4', poster: 'l7s2-prep-poster.webp',
     covers: [
       T('the title: before Session 3, habits and how often', 'العنوان: قبل الجلسة ٣، العادات وكام مرة'),
       T('always with a continuous verb means too often, and usually carries feeling', 'always مع الفعل المستمر معناها أكتر من اللازم، وفيها إحساس'),

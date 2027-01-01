@@ -642,7 +642,7 @@
   EL.shuffle = (arr) => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   EL.norm = (s) => String(s || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/\s+/g, ' ').trim().replace(/[.!?]+$/, '');
   EL.pct = (n, d) => (d ? Math.round((n / d) * 100) : 0);
-  EL.logo = () => `<img class="logo" src="img-logo.jpg" alt="English Land" width="88" height="34">`;
+  EL.logo = () => `<img class="logo" src="img-logo.webp" alt="English Land" width="88" height="34">`;
   EL.langBtn = () => `<button class="chip-btn" type="button" data-act="lang" aria-label="Language">${icon('globe')}<span>${EL.S.lang === 'en' ? 'العربية' : 'English'}</span></button>`;
   EL.bar = (opts) => `<header class="topbar">
       ${opts.back ? `<a class="icon-btn" href="${opts.back}" aria-label="${esc(t('back'))}">${icon('left', 'flip')}</a>` : `<span class="brand">${EL.logo()}</span>`}

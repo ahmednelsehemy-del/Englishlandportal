@@ -63,12 +63,12 @@ window.STUDY = [
  lead: { en: 'Do you do these things every day? Every week? Once a month?', ar: 'هل تفعل هذه الأشياء كل يوم؟ كل أسبوع؟ مرة في الشهر؟' },
  ask: ['every day', 'every week', 'once a month'],
  items: [
- { img: 'img-go-movies.jpg', en: 'go to the movies', ar: 'الذهاب إلى السينما', ex: 'I go to the movies once a month.' },
- { img: 'img-eat-out.jpg', en: 'eat out', ar: 'تناول الطعام خارج المنزل', ex: 'We eat out on special occasions.' },
- { img: 'img-relax-tv.jpg', en: 'relax in front of the TV', ar: 'أسترخي أمام التلفزيون', ex: 'On weeknights I relax in front of the TV.' },
- { img: 'img-rent-movies.jpg', alt: 'renting movies', en: 'rent movies', ar: 'أستأجر أفلاماً', ex: 'Sometimes we rent movies.' },
- { img: 'img-go-gym.jpg', alt: 'a gym', en: 'go to the gym', ar: 'أذهب إلى الجيم', ex: 'I go to the gym with my brother.' },
- { img: 'img-go-internet.jpg', en: 'go on the Internet', ar: 'تصفّح الإنترنت', ex: 'I go on the Internet every night.' }
+ { img: 'img-go-movies.webp', en: 'go to the movies', ar: 'الذهاب إلى السينما', ex: 'I go to the movies once a month.' },
+ { img: 'img-eat-out.webp', en: 'eat out', ar: 'تناول الطعام خارج المنزل', ex: 'We eat out on special occasions.' },
+ { img: 'img-relax-tv.webp', en: 'relax in front of the TV', ar: 'أسترخي أمام التلفزيون', ex: 'On weeknights I relax in front of the TV.' },
+ { img: 'img-rent-movies.webp', alt: 'renting movies', en: 'rent movies', ar: 'أستأجر أفلاماً', ex: 'Sometimes we rent movies.' },
+ { img: 'img-go-gym.webp', alt: 'a gym', en: 'go to the gym', ar: 'أذهب إلى الجيم', ex: 'I go to the gym with my brother.' },
+ { img: 'img-go-internet.webp', en: 'go on the Internet', ar: 'تصفّح الإنترنت', ex: 'I go on the Internet every night.' }
  ],
  },
 

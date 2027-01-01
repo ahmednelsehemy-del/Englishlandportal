@@ -1982,7 +1982,7 @@ window.PREP = {
  "wordsAudio": false,
  "video": {
   "file": "eb5s2-prep.mp4",
-  "poster": "eb5s2-prep-poster.jpg",
+  "poster": "eb5s2-prep-poster.webp",
   "covers": [
    {
     "en": "the title: before Session 3, do and does",

@@ -61,7 +61,7 @@ window.STUDY = [
  title: { en: 'Alicia and Dave, and their calendar', ar: 'أليسيا وديف، وكالندر العيلة' },
  lead: { en: 'This session\'s: listen to Alicia and her brother Dave, and find the three events on their calendar. Look at the picture first: Alicia is holding a pen, Dave is standing by a wall calendar, and both of them are looking at it. Say what you can see, then guess the three dates before you hear the conversation. The recording is in the listening stage, right after the grammar, and you will check your three guesses there.', ar: ' في الجلسة: اسمع أليسيا وأخوها ديف، ولاقي التلات مناسبات اللي على كالندرهم. بص على الصورة الأول: أليسيا ماسكة قلم، وديف واقف جنب كالندر على الحيطة، والاتنين بيبصوا عليه. قول شايف إيه، وبعدها خمّن التلات تواريخ قبل ما تسمع المحادثة. التسجيل موجود في مرحلة الاستماع، بعد القواعد على طول، وهتتأكد من تخميناتك هناك.' },
  figs: [
- { img: 'img-l4s7-calendar.png',
+ { img: 'img-l4s7-calendar.webp',
  cap: { en: 'A young woman with a pen in her hand and a young man standing beside a wall calendar for May. The dates 1, 10 and 23 are marked on it. What is the woman about to write, and why is the man smiling?', ar: 'شابة ماسكة قلم، وشاب واقف جنب كالندر على الحيطة لشهر مايو. التواريخ 1 و 10 و 23 متعلّم عليهم. الست هتكتب إيه، والراجل بيبتسم ليه؟' } }
  ],
  },
@@ -70,7 +70,7 @@ window.STUDY = [
  title: { en: 'The grammar page: going to, and who gets it', ar: 'قاعدة القواعد: going to، ومين اللي بياخد الحاجة' },
  lead: { en: 'This session\'s, its grammar panel, in full. Two things on one page. First the future with be going to: I am going to buy, she is going to be 50, they are going to have a party, and the question form, what are you going to do? Second the indirect object: buy, give and send take two objects, and the person comes first: buy my mother something. Then the same person as a pronoun: buy her something. Read the panel top to bottom, left to right, and then listen to the recording of it on the next card.', ar: ' في الجلسة، لوحة القواعد كاملة. حاجتين في واحدة. الأول المستقبل بـ be going to: I am going to buy و she is going to be 50 و they are going to have a party، وصيغة السؤال what are you going to do؟ والتاني المفعول غير المباشر: buy و give و send بياخدوا مفعولين، والشخص بييجي الأول: buy my mother something. وبعدها نفس الشخص كضمير: buy her something. اقرأ اللوحة من فوق لتحت، ومن الشمال لليمين، وبعدها اسمع تسجيل الجلسة ليها في الكارت اللي بعده.' },
  figs: [
- { img: 'img-l4s7-grammar.png',
+ { img: 'img-l4s7-grammar.webp',
  cap: { en: 'The grammar panel: be going to on the left with its positive, question and short-answer forms, and indirect objects on the right with the pronoun list me, you, him, her, us, them. The recording for this panel is 2.03.', ar: 'لوحة القواعد: be going to على الشمال بالإثبات والسؤال والجواب القصير، والمفعول غير المباشر على اليمين مع الضماير me, you, him, her, us, them. وتسجيل اللوحة دي رقمه 2.03.' } }
  ],
  },{ id: 'grec', type: 'clip', src: 'audio',
@@ -98,7 +98,7 @@ window.STUDY = [
  title: { en: 'Speaking naturally: going to', ar: 'الكلام الطبيعي: going to' },
  lead: { en: 'This session\'s, Speaking naturally. Three sentences, and the point is how going to is said when people talk fast: it comes out as gonna, or as "goin\' ta", and the going is never as clear as it is in writing. Look at the three sentences, then listen to the recording on the next card. Do not write gonna in your own work: it is speech, not spelling.', ar: ' في الجلسة، Speaking naturally. تلات جمل، والهدف هو إزاي going to بتتقال لما الناس بتتكلم بسرعة: بتطلع gonna، أو goin ta، و going مش واضحة زي الكتابة. بص على التلات جمل، وبعدها اسمع تسجيل الجلسة في الكارت اللي بعده. وما تكتبش gonna في شغلك: دي طريقة كلام، مش كتابة.' },
  figs: [
- { img: 'img-l4s7-speaking.png',
+ { img: 'img-l4s7-speaking.webp',
  cap: { en: 'Speaking naturally, going to. Three sentences at the top in red going to, then exercise A, listen and repeat, and exercise B, five questions with words missing. The recordings are 2.04 and 2.05.', ar: 'Speaking naturally, going to. تلات جمل فوق وفيها going to بالأحمر، وبعدها تمرين A اسمع وردد، وتمرين B خمس أسئلة ناقصة كلمات. والتسجيلين 2.04 و 2.05.' } }
  ],
  },

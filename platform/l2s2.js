@@ -41,7 +41,7 @@ window.STUDY = [
  title: { en: 'Eight kinds of TV show', ar: 'ثمانية أنواع من برامج التلفاز' },
  lead: { en: 'Look at the picture before you read the words. Which two shows do you watch?', ar: 'انظر إلى الصورة قبل أن تقرأ الكلمات. أي برنامجين تشاهدهما؟' },
  figs: [
- { img: 'img-s2-image15.jpg',
+ { img: 'img-s2-image15.webp',
  cap: { en: 'The eight kinds of show: a cartoon, a soap opera, a talk show, a game show, a documentary, a reality show, a sitcom, and the news.', ar: 'الأنواع الثمانية: كرتون، مسلسل درامي، برنامج حواري، برنامج مسابقات، فيلم وثائقي، برنامج واقعي، مسلسل كوميدي، والنشرة.' } }
  ],
  },
@@ -99,7 +99,7 @@ window.STUDY = [
  title: { en: 'Picture task: add the frequency word', ar: 'مهمة الصورة: أضف ظرف التكرار' },
  lead: { en: 'Eight sentences. In the live session you add always, usually, sometimes, hardly ever or never so that each sentence is true for you.', ar: 'ثماني جمل. في الحصة تضيف always أو usually أو sometimes أو hardly ever أو never حتى تكون كل جملة صحيحة بالنسبة لك.' },
  figs: [
- { img: 'img-s2-image14.png', cap: { en: 'It task. The box of common errors is on the same page.', ar: 'مهمة الصورة ومربع الأخطاء الشائعة في نفس المهمة.' } }
+ { img: 'img-s2-image14.webp', cap: { en: 'It task. The box of common errors is on the same page.', ar: 'مهمة الصورة ومربع الأخطاء الشائعة في نفس المهمة.' } }
  ] },
 
  { id: 'class', type: 'class', src: 'session',

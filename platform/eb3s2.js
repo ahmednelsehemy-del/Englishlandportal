@@ -174,7 +174,7 @@ window.STUDY = [
   "audio": "eb3s2-aud1.mp3",
   "figs": [
    {
-    "img": "eb3s2-x2.png",
+    "img": "eb3s2-x2.webp",
     "cap": "The blog page: Aiko Hisakawa's Sports spot, with the table of host cities."
    }
   ]
@@ -521,7 +521,7 @@ window.STUDY = [
   "audio": "eb3s2-aud2.mp3",
   "figs": [
    {
-    "img": "eb3s2-x5.png",
+    "img": "eb3s2-x5.webp",
     "cap": "The conversation about the actor Dev Patel."
    }
   ]
@@ -1904,7 +1904,7 @@ window.PREP = {
  "video": {
   "title": {"en": "The video for Session 3", "ar": "فيديو الجلسة 3"},
   "file": "eb3s2-prep-s3.mp4",
-  "poster": "eb3s2-prep-s3-poster.jpg",
+  "poster": "eb3s2-prep-s3-poster.webp",
   "minutes": 1,
   "covers": [
    {"en": "The family words you have just learned", "ar": "كلمات العيلة اللي اتعلمتها"},

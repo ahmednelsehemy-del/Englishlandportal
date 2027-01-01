@@ -964,7 +964,7 @@ window.STORY = {
  pass: 0.6,
  parts: [
  {
- id: 'p3', session: 3, file: 'story-p3.mp4', poster: 'story-p3.jpg',
+ id: 'p3', session: 3, file: 'story-p3.mp4', poster: 'story-p3.webp',
  line: { en: 'Poor donkey', ar: 'المسكين الحمار' },
  qs: [
  { id: 'p3q1', q: 'What does Mansour think of his uncle\'s house?', o: ['It does not look good.', 'It looks new.', 'It is very big.', 'It is near the market.'], a: 0,

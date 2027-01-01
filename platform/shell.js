@@ -130,7 +130,7 @@
   };
   const icon = (n, cls) => '<svg class="ic ' + (cls || '') + '" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + (P[n] || '') + '</svg>';
   SH.icon = icon;
-  const logo = () => '<img class="logo" src="img-logo.jpg" alt="English Land" width="88" height="34">';
+  const logo = () => '<img class="logo" src="img-logo.webp" alt="English Land" width="88" height="34">';
   const langBtn = () => '<button class="chip-btn" type="button" data-act="lang" aria-label="Language">' + icon('globe') + '<span>' + (L() === 'en' ? 'العربية' : 'English') + '</span></button>';
   const bar = (o) => '<header class="topbar">' +
     (o.back ? '<a class="icon-btn" href="' + o.back + '" aria-label="' + esc(t('back')) + '">' + icon('left', 'flip') + '</a>' : '<span class="brand">' + logo() + '</span>') +

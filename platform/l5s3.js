@@ -1646,7 +1646,7 @@ window.PREP = {
  "wordsAudio": false,
  "video": {
   "file": "l5s3-prep.mp4",
-  "poster": "l5s3-prep-poster.jpg",
+  "poster": "l5s3-prep-poster.webp",
   "covers": [
    {
     "en": "the title: before Session 4, after class and what you do",

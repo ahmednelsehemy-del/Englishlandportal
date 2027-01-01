@@ -103,7 +103,7 @@ window.STUDY = [
     "ar": "سبورة"
    }
   ],
-  "pic": "fu4s3-words1.jpg",
+  "pic": "fu4s3-words1.webp",
   "audio": "fu4s3-aud1.mp3"
  },
  {
@@ -196,7 +196,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s3-words3.jpg",
+    "img": "fu4s3-words3.webp",
     "cap": "Look at the classroom. These are your new tables and chairs. Those are your new pegs. Animal pegs! That is our new whiteboard. And this is the new computer. Do you like our new things? Yes, we do. Is this a new teddy, Rosy? No ... This is my new pencil case."
    }
   ],
@@ -346,7 +346,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s3-gram1.jpg",
+    "img": "fu4s3-gram1.webp",
     "cap": "Look at the classroom. These are your new tables and chairs. Those are your new pegs. Animal pegs! That is our new whiteboard. And this is the new computer. Do you like our new things? Yes, we do. Is this a new teddy, Rosy? No ... This is my new pencil case."
    }
   ],
@@ -506,7 +506,7 @@ window.STUDY = [
     "ar": "علاقات"
    }
   ],
-  "pic": "fu4s3-gram4.jpg"
+  "pic": "fu4s3-gram4.webp"
  },
  {
   "id": "rp2",
@@ -661,7 +661,7 @@ window.STUDY = [
     "ar": "مشغل سيديهات"
    }
   ],
-  "pic": "fu4s3-song1.jpg",
+  "pic": "fu4s3-song1.webp",
   "audio": "fu4s3-aud4.mp3"
  },
  {
@@ -678,7 +678,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s3-song2.jpg",
+    "img": "fu4s3-song2.webp",
     "cap": "What's in the classroom? / Let's have a look! / Posters and pictures, / And work in a book. // What can you see? / Drawers and a cupboard / For you and for me. // What's over there? / A door and a window, / A table and chair. // What can you see? / A board and pegs / For you and for me."
    }
   ],
@@ -903,7 +903,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s3-phon1.jpg",
+    "img": "fu4s3-phon1.webp",
     "cap": "A B C D E F G / H I J K L M N / O P Q R S T / U V W X Y Z"
    }
   ]
@@ -1230,7 +1230,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s3-skill1.jpg",
+    "img": "fu4s3-skill1.webp",
     "cap": "1 My name's Peter. I go to Orange Park School. Look at these pictures of my school. 2 Our classroom is upstairs. It's very big and bright. 3 I'm in class 3C. There are 12 girls and 14 boys in my class. Our teacher is Mrs Cooper. 4 There are lots of pictures and posters on the wall. 5 We sit at tables. I sit with my friend Henry. 6 There is a swimming pool, too. I love my school."
    }
   ]
@@ -1249,7 +1249,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s3-skill2.jpg",
+    "img": "fu4s3-skill2.webp",
     "cap": "My name's Peter. I go to Orange Park School. Our classroom is upstairs. It's very big and bright. I'm in class 3C. There are 12 girls and 14 boys in my class. Our teacher is Mrs Cooper. There are lots of pictures and posters on the wall. We sit at tables. I sit with my friend Henry. There is a swimming pool, too. I love my school."
    }
   ],
@@ -1482,7 +1482,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s3-skill4.jpg",
+    "img": "fu4s3-skill4.webp",
     "cap": "Welcome to Primary 2. Listen and number: the door, the windows, the board, the teacher, the children, the letter poster."
    }
   ],
@@ -1522,7 +1522,7 @@ window.STUDY = [
     "ar": "أبواب"
    }
   ],
-  "pic": "fu4s3-skill5.jpg"
+  "pic": "fu4s3-skill5.webp"
  },
  {
   "id": "write6",
@@ -1776,11 +1776,11 @@ window.PRACTICE = {
  why: 'A poster goes on the wall. The song says "Posters and pictures".', ar: 'الملصق يُعلَّق على الحائط.' }
  ],
  pics: {
- g1: 'fu4s3-grammar-1.png', g2: 'fu4s3-grammar-2.png', g3: 'fu4s3-grammar-3.png', g4: 'fu4s3-grammar-4.png',
- v1: 'fu4s3-vocab-classroom.png', v2: 'fu4s3-vocab-board.png', v3: 'fu4s3-vocab-pencilcase.png', v4: 'fu4s3-vocab-peg.png',
- v5: 'fu4s3-vocab-table.png', v6: 'fu4s3-vocab-cupboard.png', v7: 'fu4s3-vocab-cdplayer.png', v8: 'fu4s3-vocab-computer.png'
+ g1: 'fu4s3-grammar-1.webp', g2: 'fu4s3-grammar-2.webp', g3: 'fu4s3-grammar-3.webp', g4: 'fu4s3-grammar-4.webp',
+ v1: 'fu4s3-vocab-classroom.webp', v2: 'fu4s3-vocab-board.webp', v3: 'fu4s3-vocab-pencilcase.webp', v4: 'fu4s3-vocab-peg.webp',
+ v5: 'fu4s3-vocab-table.webp', v6: 'fu4s3-vocab-cupboard.webp', v7: 'fu4s3-vocab-cdplayer.webp', v8: 'fu4s3-vocab-computer.webp'
  },
- picsAfter: { v1: 'fu4s3-vocab-classroom.png' },
+ picsAfter: { v1: 'fu4s3-vocab-classroom.webp' },
  cues: {
  g5: 'خلي بالك: bags جمع، لذلك are ومعها These.',
  g7: 'خلي بالك: pencils جمع، لذلك are ومعها Those.'
@@ -1792,7 +1792,7 @@ window.PRACTICE = {
  conversation plays from the real recording and a single line is spoken by the device voice.
  If fu4s3-dialogue.mp3 is not in the repository yet, everything falls back to the device voice. */
 window.LISTEN = {
- "pic": "fu4s3-listen-classroom.png",
+ "pic": "fu4s3-listen-classroom.webp",
  "title": {
   "en": "Listening: our new classroom",
   "ar": "الاستماع: فصلنا الجديد"
@@ -2005,7 +2005,7 @@ window.LISTEN = {
 
 /* ---------- READING: a passage in the shape, not a copy page ---------- */
 window.READING = {
- pic: 'fu4s3-reading-school.png',
+ pic: 'fu4s3-reading-school.webp',
  title: { en: 'Our classroom upstairs', ar: 'فصلنا في الطابق العلوي' },
  pass: 0.6,
  text: [
@@ -2038,7 +2038,7 @@ window.READING = {
 
 /* ---------- WRITING: five sentences ---------- */
 window.WRITING = {
- pic: 'fu4s3-writing-classroom.png',
+ pic: 'fu4s3-writing-classroom.webp',
  sentences: 5,
  minWords: 25,
  needPhrases: 2,
@@ -2062,7 +2062,7 @@ window.WRITING = {
 
 /* ---------- SPEAKING: count and point, from ---------- */
 window.SPEAKING = {
- pic: 'fu4s3-speak-classroom.png',
+ pic: 'fu4s3-speak-classroom.webp',
  minSeconds: 12,
  fastSeconds: 5,
  qs: [
@@ -2259,7 +2259,7 @@ window.STORY = {
  title: { en: 'The story', ar: 'القصة' },
  pass: 0.6,
  parts: [
- { id: 'p3', session: 3, file: 'story-p3.mp4', poster: 'story-p3.jpg',
+ { id: 'p3', session: 3, file: 'story-p3.mp4', poster: 'story-p3.webp',
  line: { en: 'Poor donkey', ar: 'مسكين يا حمار' },
  qs: [
  { id: 'p3q1', q: 'What does the uncle\'s house look like?', o: ['Old and broken', 'New and big', 'Small and new', 'White and clean'], a: 0,

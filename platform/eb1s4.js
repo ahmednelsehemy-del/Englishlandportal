@@ -709,7 +709,7 @@ window.STORY = {
  pass: 0.6,
  parts: [
  {
- id: 'p4', session: 4, file: 'story-p4.mp4', poster: 'story-p4.jpg',
+ id: 'p4', session: 4, file: 'story-p4.mp4', poster: 'story-p4.webp',
  line: { en: 'The uncle\'s house', ar: 'بيت العم' },
  qs: [
  { id: 'p4q1', q: 'What does Mansour\'s uncle look like?', o: ['Very old, thin and sad', 'Young and strong', 'Tall and happy', 'Rich and clean'], a: 0,

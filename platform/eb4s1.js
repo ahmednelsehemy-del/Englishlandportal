@@ -1887,7 +1887,7 @@ window.PREP = {
  "wordsAudio": false,
  "video": {
   "file": "eb4s1-prep.mp4",
-  "poster": "eb4s1-prep-poster.jpg",
+  "poster": "eb4s1-prep-poster.webp",
   "covers": [
    {
     "en": "the title: what you like and what you can do",

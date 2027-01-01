@@ -1954,7 +1954,7 @@ window.PREP = {
  "wordsAudio": false,
  "video": {
   "file": "l5s7-prep.mp4",
-  "poster": "l5s7-prep-poster.jpg",
+  "poster": "l5s7-prep-poster.webp",
   "covers": [
    {
     "en": "the title: before the test, the four tenses",

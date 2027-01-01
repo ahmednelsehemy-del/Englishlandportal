@@ -1927,7 +1927,7 @@ window.PREP = {
  "wordsAudio": false,
  "video": {
   "file": "l5s6-prep.mp4",
-  "poster": "l5s6-prep-poster.jpg",
+  "poster": "l5s6-prep-poster.webp",
   "covers": [
    {
     "en": "the title: before Session 7, the two presents",

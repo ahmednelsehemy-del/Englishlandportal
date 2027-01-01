@@ -1957,7 +1957,7 @@ window.PREP = {
  "wordsAudio": false,
  "video": {
   "file": "eb5s1-prep.mp4",
-  "poster": "eb5s1-prep-poster.jpg",
+  "poster": "eb5s1-prep-poster.webp",
   "covers": [
    {
     "en": "the title: before Session 2, how often and food",

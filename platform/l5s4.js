@@ -1642,7 +1642,7 @@ window.PREP = {
  "wordsAudio": false,
  "video": {
   "file": "l5s4-prep.mp4",
-  "poster": "l5s4-prep-poster.jpg",
+  "poster": "l5s4-prep-poster.webp",
   "covers": [
    {
     "en": "the title: before Session 5, checking what you heard",

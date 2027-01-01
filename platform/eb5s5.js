@@ -1962,7 +1962,7 @@ window.PREP = {
  "wordsAudio": false,
  "video": {
   "file": "eb5s5-prep.mp4",
-  "poster": "eb5s5-prep-poster.jpg",
+  "poster": "eb5s5-prep-poster.webp",
   "covers": [
    {
     "en": "the title: before Session 6, wh-questions and clothes",

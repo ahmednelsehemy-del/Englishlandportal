@@ -52,7 +52,7 @@ window.STUDY = [
  title: { en: 'Homework check: what is the weather like?', ar: 'مراجعة الواجب: كيف الطقس؟' },
  lead: { en: 'Write two sentences about each picture. this session gives you number 1: It is hot. It is sunny. For the other five, say what you see and what the temperature feels like, and we compare them in class. Useful words: raining, rainy, windy, cold, snowing, freezing, foggy.', ar: '. اكتب جملتين عن كل صورة. النص يعطيك رقم 1: الجو حار ومشمس. أما الخمس الأخرى فقل ما تراه وكيف تشعر بالحرارة، ونقارنها في الحصة. كلمات مفيدة: ممطر، عاصف، بارد، ثلج، متجمد، ضباب.' },
  figs: [
- { img: 'img-s7-image3.jpg',
+ { img: 'img-s7-image3.webp',
  cap: { en: 'Six pictures and a thermometer with each one.', ar: 'ست صور وميزان حرارة مع كل واحدة.' } }
  ], },
 
@@ -60,7 +60,7 @@ window.STUDY = [
  title: { en: 'Homework check: the phone call', ar: 'مراجعة الواجب: المكالمة' },
  lead: { en: 'Complete the conversation with the present continuous. The answers, in order: I am spending, are having, are relaxing, are not doing, I am reading, is swimming, I am not working, I am eating, I am eating, I am waiting.', ar: '. أكمل المحادثة بالمضارع المستمر. الإجابات بالترتيب: I am spending وare having وare relaxing وare not doing وI am reading وis swimming وI am not working وI am eating وI am eating وI am waiting.' },
  figs: [
- { img: 'img-s7-image5.jpg',
+ { img: 'img-s7-image5.webp',
  cap: { en: 'The conversation between Erin and Ken, with the verbs in brackets.', ar: 'المحادثة بين إيرين وكين، والأفعال بين قوسين.' } }
  ], },
 
@@ -68,7 +68,7 @@ window.STUDY = [
  title: { en: 'What are they wearing?', ar: 'ماذا يلبسون؟' },
  lead: { en: 'Look at the four pictures. What are the people wearing? Use the words: pants and a top, a dress and high heels, jeans, a cardigan, a sweatshirt, a suit and tie, sweatpants, a T-shirt.', ar: 'انظر إلى الصور الأربع. ماذا يلبس الناس؟ استخدم الكلمات: بنطال وقميص، وفستان وكعب عالٍ، وجينز، وكارديجان، وسويت شيرت، وبدلة وربطة عنق، وبنطال رياضي، وتي شيرت.' },
  figs: [
- { img: 'img-s7-image8.jpg',
+ { img: 'img-s7-image8.webp',
  cap: { en: 'Four people and the word box.', ar: 'أربعة أشخاص وصندوق الكلمات، من الجلسة.' } }
  ], },
 
@@ -76,7 +76,7 @@ window.STUDY = [
  title: { en: 'What do you have to wear?', ar: 'ماذا يجب أن تلبس؟' },
  lead: { en: 'Three people, three answers. Kyoko does not have to wear a uniform, so she wears pants, a T-shirt and sneakers. Emre has to wear a suit and tie to work, and after work he puts on jeans and an old sweater. Bethany needs to look good because her boss wears designer clothes, so she wears a skirt or dressy pants with a silk blouse and high heels.', ar: 'ثلاثة أشخاص وثلاث إجابات. كيوكو لا يجب أن تلبس زياً مدرسياً، فتلعب بنطال وتي شيرت وحذاء رياضياً. إمره يجب أن يلبس بدلة وربطة عنق في العمل، وبعده يلبس جينز وسترة قديمة. بيثاني تحتاج أن تبدو حسنة لأن مديرها يلبس ماركات، فتلعب جيبة أو بنطالاً أنيقاً مع بلوزة حريرية وكعب عالٍ.' },
  figs: [
- { img: 'img-s7-image10.jpg',
+ { img: 'img-s7-image10.webp',
  cap: { en: 'Kyoko, Emre and Bethany, with what each one says.', ar: 'كيوكو وإمره وبيثاني، وما يقوله كل منهم.' } }
  ], },
 
@@ -84,7 +84,7 @@ window.STUDY = [
  title: { en: 'Wanna and hafta', ar: 'wanna وhafta' },
  lead: { en: 'In fast speech want to becomes wanna, and have to becomes hafta. I wanna buy some new clothes. What do you wanna buy? I hafta buy some new clothes. What do you hafta buy?', ar: 'في الكلام السريع تصبح want to هي wanna، وhave to هي hafta. أريد شراء ملابس جديدة. ماذا تريد أن تشتري؟ يجب أن أشتري ملابس جديدة. ماذا يجب أن تشتري؟' },
  figs: [
- { img: 'img-s7-image14.jpg',
+ { img: 'img-s7-image14.webp',
  cap: { en: 'The two reductions with their examples.', ar: 'الاختصاران مع أمثلتهما، من الجلسة.' } }
  ], },
 
@@ -92,7 +92,7 @@ window.STUDY = [
  title: { en: 'Things to buy', ar: 'أشياء للشراء' },
  lead: { en: 'Listen and say the words: a baseball cap, a belt, a backpack, a briefcase, a purse, shoes and socks, a bracelet and a ring, a necklace and earrings, a coat and boots, a hat, a scarf and gloves. Which of these do you have, and which do you want to buy?', ar: 'اسمع وقل الكلمات: قبعة بيسبول، وحزام، وحقيبة ظهر، وحقيبة أعمال، وحقيبة يد، وحذاء وجوارب، وسوار وخاتم، وعقد وأقراط، ومعطف وجزم، وقبعة ووشاح وقفازات. أيها تملك، وأيها تريد شراءه؟' },
  figs: [
- { img: 'img-s7-image18.jpg',
+ { img: 'img-s7-image18.webp',
  cap: { en: 'Ten items with their labels.', ar: 'عشرة أشياء مع أسمائها، من الجلسة.' } }
  ], },
 
@@ -117,7 +117,7 @@ window.STUDY = [
  title: { en: 'The grammar page in the reading', ar: 'قاعدة القواعد في النص' },
  lead: { en: 'The same table in the reading: how much is it and how much are they, with this, these, that and those, and the prices written in words underneath.', ar: 'الجدول نفسه في النص: how much is it وhow much are they، مع this وthese وthat وthose، والأسعار مكتوبة بالكلمات تحته.' },
  figs: [
- { img: 'img-s7-image22.jpg',
+ { img: 'img-s7-image22.webp',
  cap: { en: 'The table and the prices.', ar: 'الجدول والأسعار، من الجلسة.' } }
  ], },
 
@@ -125,7 +125,7 @@ window.STUDY = [
  title: { en: 'The Dubai Mall', ar: 'دبي مول' },
  lead: { en: 'Read the page about the Dubai Mall. Over a thousand stores, a gold souk, an aquarium, an ice rink and a cinema, all in one building. Then ask yourself: what is in it for someone who does not want to buy anything?', ar: 'اقرأ النص عن دبي مول. أكثر من ألف متجر، وسوق ذهب، وحوض أسماك، وحلبة تزلج، وسينما، كل ذلك في مبنى واحد. ثم اسأل نفسك: ماذا فيه لمن لا يريد شراء شيء؟' },
  figs: [
- { img: 'img-s7-image26.jpg',
+ { img: 'img-s7-image26.webp',
  cap: { en: 'The Dubai Mall page: shopping, entertainment, lifestyle.', ar: 'نص دبي مول: تسوق وترفيه وأسلوب حياة.' } }
  ], },
 

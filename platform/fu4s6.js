@@ -102,7 +102,7 @@ window.STUDY = [
     "ar": "يلعب كورة"
    }
   ],
-  "pic": "fu4s6-img1.jpg",
+  "pic": "fu4s6-img1.webp",
   "audio": "fu4s6-aud1.mp3"
  },
  {
@@ -135,7 +135,7 @@ window.STUDY = [
      "en": "A bike has two wheels and pedals.",
      "ar": "العجلة بعجلتين ودواسات."
     },
-    "img": "fu4s6-img3.jpg"
+    "img": "fu4s6-img3.webp"
    },
    {
     "q": "You do it on an animal.",
@@ -195,7 +195,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s6-img4.jpg",
+    "img": "fu4s6-img4.webp",
     "cap": "1 I can skate. I can swim. And I can skateboard. 2 But I can't ride a bike. Can you teach me please, Grandpa? Yes, of course. 3 I'm scared, Grandpa. Be brave. I'm here, behind you. 4 Grandpa. Are you there? Yes, I'm here. Don't stop! 5 I can't do this. I can't ride a bike. Are you still there? Tim! 6 Look. You can ride a bike now! Wow! Thanks Grandpa!"
    }
   ],
@@ -345,7 +345,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s6-img5.jpg",
+    "img": "fu4s6-img5.webp",
     "cap": "1 I can skate. I can swim. And I can skateboard. 2 But I can't ride a bike. Can you teach me please, Grandpa? Yes, of course. 3 I'm scared, Grandpa. Be brave. I'm here, behind you. 4 Grandpa. Are you there? Yes, I'm here. Don't stop! 5 I can't do this. I can't ride a bike. Are you still there? Tim! 6 Look. You can ride a bike now! Wow! Thanks Grandpa!"
    }
   ],
@@ -365,7 +365,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s6-img6.jpg",
+    "img": "fu4s6-img6.webp",
     "cap": "I can skate. I can't skateboard. Can she play tennis? Yes, she can. Can he ride a bike? No, he can't."
    }
   ]
@@ -441,7 +441,7 @@ window.STUDY = [
      "en": "One boy who cannot: he can't.",
      "ar": "ولد واحد مش عارف: he can't."
     },
-    "img": "fu4s6-img7.jpg"
+    "img": "fu4s6-img7.webp"
    },
    {
     "q": "Two boys on a pitch, the ball on the ground, one is upset.",
@@ -531,7 +531,7 @@ window.STUDY = [
      "en": "He is riding it: yes, he can.",
      "ar": "هو راكبها: yes, he can."
     },
-    "img": "fu4s6-img8.jpg"
+    "img": "fu4s6-img8.webp"
    },
    {
     "q": "Can he ride a horse? (the boy beside the horse)",

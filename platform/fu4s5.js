@@ -100,7 +100,7 @@ window.STUDY = [
     "ar": "متوتر"
    }
   ],
-  "pic": "fu4s5-img1.jpg",
+  "pic": "fu4s5-img1.webp",
   "audio": "fu4s5-aud1.mp3"
  },
  {
@@ -117,7 +117,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s5-img3.jpg",
+    "img": "fu4s5-img3.webp",
     "cap": "If you're tired and you know it, / Go to sleep! [Snore, snore] / If you're tired and you know it, / Go to sleep! [Snore, snore] / If you're tired and you know it, / And you really want to show it, / If you're tired and you know it, / Go to sleep! [Snore, snore] / If you're scared and you know it, / Hug yourself! [Hug, hug] / If you're angry and you know it, / Stamp your feet! [Stamp, stamp]"
    }
   ],
@@ -366,7 +366,7 @@ window.STUDY = [
     "ar": "بانيو (th)"
    }
   ],
-  "pic": "fu4s5-img5.jpg",
+  "pic": "fu4s5-img5.webp",
   "audio": "fu4s5-aud3.mp3"
  },
  {
@@ -383,7 +383,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s5-img6.jpg",
+    "img": "fu4s5-img6.webp",
     "cap": "Look at my teacher, / sitting on a chair. / Her shoes are blue, / She's got long, black hair. / A picture of a bath, / And a picture of a fish. / Look at my teacher. / Her name's Miss Wish."
    }
   ],
@@ -748,7 +748,7 @@ window.STUDY = [
   },
   "figs": [
    {
-    "img": "fu4s5-img10.jpg",
+    "img": "fu4s5-img10.webp",
     "cap": "My Feelings. Sometimes I am happy. Sometimes I am sad. Sometimes I am nervous. But I am never bad. When I'm really happy, I smile and laugh and play. When I'm really happy, It's a very good day. When I'm really sad, I cry and tell my mum. We always talk together, Then happy times can come. When I'm really nervous, I'm brave and carry on. I say, \"I can do it!\" Until my nerves are gone."
    }
   ]

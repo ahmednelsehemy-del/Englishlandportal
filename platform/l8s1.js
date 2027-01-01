@@ -42,11 +42,11 @@ window.STUDY = [
  title: { en: 'Lead-in: what can you see in these pictures?', ar: 'التحضير: شايف إيه في الصور دي؟' },
  lead: { en: 'This session opens with three pictures and one question of its own: what can you see in these pictures? Look at each one and say what is happening, who is doing it, and what it has to do with the future. Then this session asks its second question: how do you envision the world and society evolving in the next few decades? Answer that one too, in three sentences, before you go on.', ar: 'الجلسة بيفتح بتلات صور وسؤال من عنده: شايف إيه في الصور دي؟ بص على كل صورة وقول بيحصل إيه، ومين اللي بيعمله، وإيه علاقته بالمستقبل. وبعدها الجلسة بيسأل سؤاله التاني: إزاي تتخيل العالم والمجتمع يتطوروا في الكام عقد الجايين؟ جاوب على ده كمان، في تلات جمل، قبل ما تكمل.' },
  figs: [
- { img: 'img-l8s1-vr.jpg',
+ { img: 'img-l8s1-vr.webp',
  cap: { en: 'A woman wearing a virtual reality headset, with her hands out in front of her. What is she looking at, and where is she really?', ar: 'ست لابسة نضارة واقع افتراضي، وإيديها ممدودة قدامها. هي بصّة على إيه، وهي أصلاً فين؟' } },
- { img: 'img-l8s1-network.png',
+ { img: 'img-l8s1-network.webp',
  cap: { en: 'A group of people around a laptop, with lines drawn from one screen to another. What do the lines show, and why is that about the future?', ar: 'مجموعة ناس حوالين لاب توب، وفي خطوط مرسومة من شاشة لشاشة. الخطوط بتوري إيه، وليه ده عن المستقبل؟' } },
- { img: 'img-l8s1-world.jpg',
+ { img: 'img-l8s1-world.webp',
  cap: { en: 'People working on laptops, with a map of the world behind them. Where are these people working, and where is their office?', ar: 'ناس بتشتغل على لاب توب، وخريطة العالم وراهم. الناس دول بيشتغلوا فين، ومكتبهم فين؟' } }
  ],
  note: { en: 'The three pictures are the, from and.', ar: 'التلات صور من الجلسة نفسها، من الجزء والجزء.' } },
@@ -61,7 +61,7 @@ window.STUDY = [
  title: { en: 'The video: life in 2050', ar: 'الفيديو: الحياة في 2050' },
  lead: { en: 'The recording, nine minutes and fifty seconds. It goes through eight areas of life and says what each one may look like in 2050: nanotechnology, 3D printing, medicine, transport, space, artificial intelligence, education, the metaverse, money and the home. Watch it once without stopping. Then read the ten lines below, which are the video\'s own words, in the order they are spoken.', ar: 'تسجيل الجلسة نفسها، تسع دقايق وخمسين ثانية، وهو التسجيل الوحيد في الجلسة دي. بيمشي على تمانية مجالات في الحياة ويقول كل واحد شكله ممكن يبقى إيه في 2050: النانو تكنولوجي، الطباعة ثلاثية الأبعاد، الطب، المواصلات، الفضاء، الذكاء الاصطناعي، التعليم، الميتافيرس، الفلوس، والبيت. اتفرج عليه مرة من غير ما توقف. وبعدها اقرأ العشر سطور اللي تحت، وهي كلام الفيديو نفسه، بالترتيب اللي بيتقال بيه.' },
  file: 'l8s1-video.mp4',
- poster: 'img-l8s1-poster.jpg',
+ poster: 'img-l8s1-poster.webp',
  lines: [
  { en: 'I was curious about what the next 30 years would look like, so I did a little digging into what life might look like in 2050 for us.', ar: 'كنت عايز أعرف التلاتين سنة الجايين هيبقوا شكلهم إيه، فدورت شوية في الحياة ممكن تبقى إزاي في 2050.' },
  { en: 'Experts in the field believe that nanobots will, in the future, be fitted into our brains to connect us to the virtual world more readily and faster.', ar: 'الخبراء في المجال بيؤمنوا إن النانوبوتس في المستقبل هتتركب في مخنا عشان توصّلنا بالعالم الافتراضي أسرع وأسهل.' },

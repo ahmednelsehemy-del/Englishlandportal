@@ -48,9 +48,9 @@ window.STUDY = [
  title: { en: 'What time is it?', ar: 'كم الساعة؟' },
  lead: { en: 'Eight clocks. In class you read them one by one: It is eleven o clock. It is ten thirty. The next card gives you the words for every time you need.', ar: 'ثماني ساعات. في الحصة تقرأها واحدة واحدة: إنها الحادية عشرة تماماً. إنها العاشرة والنصف. البطاقة التالية تعطيك كلمات كل وقت تحتاجه.' },
  figs: [
- { img: 'img-s5-image3.jpg',
+ { img: 'img-s5-image3.webp',
  cap: { en: 'Four clocks: two digital, an alarm clock and a tablet.', ar: 'أربع ساعات: ساعتان رقميتان، وساعة منبه، وجهاز لوحي.' } },
- { img: 'img-s5-image4.jpg',
+ { img: 'img-s5-image4.webp',
  cap: { en: 'Four more: a pocket watch, a phone, a bedside clock and a wall clock.', ar: 'أربع أخرى: ساعة جيب، وهاتف، وساعة بجوار السرير، وساعة حائط.' } }
  ], },
 
@@ -72,7 +72,7 @@ window.STUDY = [
  title: { en: 'Ask a partner about the time', ar: 'اسأل زميلك عن الوقت' },
  lead: { en: 'Exercise B, pair work. The eight clocks show 5:15, 8:30, 7:00, 12:00 p.m., 1:05, 12:00 a.m., 9:45 and 3:40. In class you take turns: What time is it? It is a quarter after five.', ar: 'التمرين B، عمل في أزواج. الساعات الثماني تُظهر 5:15 و8:30 و7:00 و12:00 ظهراً و1:05 و12:00 ليلاً و9:45 و3:40. في الحصة تتبادلان السؤال: كم الساعة؟ إنها الخامسة والربع.' },
  figs: [
- { img: 'img-s5-image14.jpg',
+ { img: 'img-s5-image14.webp',
  cap: { en: 'The eight clocks of exercise B.', ar: 'الساعات الثماني للتمرين B، من الجلسة.' } }
  ], },
 
@@ -80,7 +80,7 @@ window.STUDY = [
  title: { en: 'What is on this weekend?', ar: 'ما الفعاليات هذا الأسبوع؟' },
  lead: { en: 'Listen to the radio show and complete the chart. The answers, from the recording: the concert is at the park and starts at 5:30 p.m. The art exhibit is at the museum, all afternoon on Sunday, and starts at 12:00 noon. The soccer match is at the stadium at 3:30, not at 3:00. The play is at the city theatre on Saturday night and starts at 7:45.', ar: 'اسمع البرنامج الإذاعي وأكمل الجدول. الإجابات من التسجيل: الحفل في الحديقة ويبدأ 5:30 مساءً. معرض الفنون في المتحف طوال عصر الأحد ويبدأ 12:00 ظهراً. مباراة كرة القدم في الاستاد 3:30 وليس 3:00. المسرحية في مسرح المدينة ليلة السبت وتبدأ 7:45.' },
  figs: [
- { img: 'img-s5-image15.jpg',
+ { img: 'img-s5-image15.webp',
  cap: { en: 'The chart: event, where it is, what time it starts.', ar: 'الجدول: الفعالية، مكانها، ووقت بدايتها.' } }
  ], },
 
@@ -88,7 +88,7 @@ window.STUDY = [
  title: { en: 'What time is the concert?', ar: 'في أي ساعة الحفل؟' },
  lead: { en: 'Kyle invites Erin to a free concert at the park. Watch how they find a time that works for both: the concert starts at 7:30, it is 5:30 now, she finishes at about 6:00, so they meet at 7:00, and then earlier, around 6:45, because there are not usually many seats.', ar: 'كايل يدعو إيرين إلى حفل مجاني في الحديقة. لاحظ كيف وجدا وقتاً يناسب الاثنين: الحفل يبدأ 7:30، والساعة الآن 5:30، وهي تنتهي حوالي 6:00، فيتقابلان 7:00، ثم يقدمان الموعد إلى 6:45 لأن المقاعد لا تكون كثيرة عادة.' },
  figs: [
- { img: 'img-s5-image17.jpg',
+ { img: 'img-s5-image17.webp',
  cap: { en: 'The conversation from, with the times underlined in the reading.', ar: 'المحادثة من، والأوقات مسطّرة في النص.' } }
  ], },
 
@@ -108,7 +108,7 @@ window.STUDY = [
  title: { en: 'Write me too or me neither', ar: 'اكتب me too أو me neither' },
  lead: { en: 'Exercise D. The answers, in order: me too, me neither, me neither, me too, me neither, me too. Read each first sentence and ask: is it positive or negative?', ar: 'التمرين D. الإجابات بالترتيب: me too، me neither، me neither، me too، me neither، me too. اقرأ الجملة الأولى واسأل: هل هي مثبتة أم منفية؟' },
  figs: [
- { img: 'img-s5-image19.jpg',
+ { img: 'img-s5-image19.webp',
  cap: { en: 'Exercise D, six short conversations.', ar: 'التمرين D، ست محادثات قصيرة، من الجلسة.' } }
  ], },
 
@@ -126,7 +126,7 @@ window.STUDY = [
  title: { en: 'Let us go there', ar: 'لنذهب إلى هناك' },
  lead: { en: 'Three pairs of people choose a place to go. The answers: 1 a, to shop. 2 a, to have fun. 3 b, to eat. Listen for the reason each time: big department stores are always busy, Jen is not a fan of jazz, and Michael never eats fast food.', ar: 'ثلاثة أزواج يختارون مكاناً للذهاب. الإجابات: 1 a للتسوق، 2 a للترفيه، 3 b للأكل. اسمع السبب في كل مرة: المتاجر الكبيرة دائماً مزدحمة، وجين لا تحب الجاز، ومايكل لا يأكل الطعام السريع أبداً.' },
  figs: [
- { img: 'img-s5-image20.jpg',
+ { img: 'img-s5-image20.webp',
  cap: { en: 'Exercise A: circle a or b for each pair.', ar: 'التمرين A: ضع دائرة حول a أو b لكل زوج.' } }
  ], },
 

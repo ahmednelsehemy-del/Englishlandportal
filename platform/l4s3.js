@@ -43,7 +43,7 @@ window.STUDY = [
  title: { en: 'Starting a conversation: six starters', ar: 'بداية الكلام: ست بدايات' },
  lead: { en: 'The page for. Six conversation starters in a box, two short conversations under it, and one answer is given so you can see the pattern. Choose the starter that fits each conversation.', ar: 'جزء الدرس ست بدايات كلام في صندوق، وتحتهم محادثتين قصيرتين، وإجابة واحدة معمولة عشان تشوف الطريقة. اختار البداية اللي تناسب كل محادثة.' },
  figs: [
- { img: 'img-l4s3-starters.png',
+ { img: 'img-l4s3-starters.webp',
  cap: { en: 'the starters are Is this your first English class here? / Hi. Are you new here? Do you live around here? / Is it me, or is it kind of noisy in here? / You look really nice today. That\'s a beautiful jacket. / Boy, the food is great. And this cake is really wonderful. / Oh, it\'s cold. Can I close the window? Conversation 1: A Oh, it\'s cold. Can I close the window? B Sorry, I just opened it. I\'m a little warm, actually. Conversation 2: A You look really nice today. That\'s a beautiful jacket. B Thanks. Actually, it\'s from China.', ar: 'البدايات هي Is this your first English class here؟ و Hi. Are you new here? Do you live around here؟ و Is it me, or is it kind of noisy in here؟ و You look really nice today. That\'s a beautiful jacket. و Boy, the food is great. And this cake is really wonderful. و Oh, it\'s cold. Can I close the window؟ المحادثة 1: A Oh, it\'s cold. Can I close the window؟ B Sorry, I just opened it. I\'m a little warm, actually. المحادثة 2: A You look really nice today. That\'s a beautiful jacket. B Thanks. Actually, it\'s from China.' } }
  ],
  },
@@ -52,7 +52,7 @@ window.STUDY = [
  title: { en: 'Um, actually: match the starter to the answer', ar: 'Um, actually: وصّل البداية بالإجابة' },
  lead: { en: 'The next page, and the heart of this lesson: every answer in the right-hand box uses actually, and actually is doing a different job in each one. It can soften a no, correct what the other person expects, or add a small surprising fact.', ar: 'النص اللي بعدها في الجلسة، وقلب الدرس ده: كل إجابة في الصندوق اليمين فيها actually، و actually شغالة شغلانة مختلفة في كل واحدة. مرة بتلطف رفض، ومرة بتصحح اللي التاني متوقعه، ومرة بتضيف حقيقة صغيرة مفاجئة.' },
  figs: [
- { img: 'img-l4s3-match.png',
+ { img: 'img-l4s3-match.webp',
  cap: { en: 'Match each conversation with its answer: 1 It\'s really hot in here. b It often gets hot in here. But I feel OK today, actually. 2 Do you know anyone in this class? c No, um actually. I\'m a little shy. 3 Do you live in this neighborhood? e Actually, no, but I work near here. 4 Do you walk to class? a Yes, most days. It\'s actually only five minutes from work. 5 I like your necklace. d Thanks. It\'s actually from Colombia. 6 Do you like coffee? f Yeah, I do. Actually, there\'s a great coffee shop across the street.', ar: 'بإجابات النص: 1 It\'s really hot in here. مع b. 2 Do you know anyone in this class؟ مع c No, um actually. I\'m a little shy. 3 Do you live in this neighborhood؟ مع e Actually, no, but I work near here. 4 Do you walk to class؟ مع a Yes, most days. It\'s actually only five minutes from work. 5 I like your necklace. مع d Thanks. It\'s actually from Colombia. 6 Do you like coffee؟ مع f Yeah, I do. Actually, there\'s a great coffee shop across the street.' } }
  ],
  },
@@ -61,7 +61,7 @@ window.STUDY = [
  title: { en: 'Eight tips for great social conversations', ar: 'تمانين نصيحة لكلام اجتماعي حلو' },
  lead: { en: 'The reading page. Read the eight tips, then answer the question above them: which of the five statements are good suggestions? Two of them are, three are the opposite of what the tips say.', ar: 'نص القراءة اقرأ التمانين نصيحة، وبعدين جاوب السؤال اللي فوقهم: أنهي خمس جمل نصايح حلوة؟ اتنين منهم صح وتلاتة عكس اللي النصايح بتقوله.' },
  figs: [
- { img: 'img-l4s3-tips.png',
+ { img: 'img-l4s3-tips.webp',
  cap: { en: '1 Have some topics ready to start a conversation. 2 Make the conversation interesting. 3 Be a good listener: eye contact, and say Yes, Hmm, Uh-huh, Right, I know. 4 Don\'t be boring: don\'t just say yes or no. 5 Don\'t talk all the time: ask How about you? 6 Ask information questions: What do you do in your free time? 7 Be positive: negative comments can sound rude, and if you don\'t want to answer, say Oh, I\'m not sure I can answer that, or I\'d rather not say. 8 Smile. The good suggestions are Ask questions that start with what, where, how, or when, and Have some good topics to discuss.', ar: '1 جهّز مواضيع تبدأ بيها الكلام. 2 خلي الكلام ممتع. 3 اسمع كويس: تواصل بالعين وقول Yes و Hmm و Uh-huh و Right و I know. 4 ما تبقاش ممل: ما تجاوبش أيوه أو لأ بس. 5 ما تتكلمش طول الوقت: اسأل How about you؟ 6 اسأل أسئلة معلومات: What do you do in your free time؟ 7 خليك إيجابي: التعليقات السلبية بتبقى قليلة الأدب، ولو ما عايزش تجاوب قول Oh, I\'m not sure I can answer that أو I\'d rather not say. 8 ابتسم. والنصايح الصح هي Ask questions that start with what, where, how, or when و Have some good topics to discuss.' } }
  ],
  },

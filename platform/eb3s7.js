@@ -882,7 +882,7 @@ window.PREP = {
  ],
  "dialoguePending": false,
  "wordsAudio": false,
- "video": {"title":{"en":"The video before the exam","ar":"الفيديو قبل الامتحان"},"file":"eb3s7-prep-exam.mp4","poster":"eb3s7-prep-exam-poster.jpg","minutes":1,
+ "video": {"title":{"en":"The video before the exam","ar":"الفيديو قبل الامتحان"},"file":"eb3s7-prep-exam.mp4","poster":"eb3s7-prep-exam-poster.webp","minutes":1,
   "covers":[{"en":"The phrases you have just reviewed","ar":"العبارات اللي راجعتها"},{"en":"A new conversation, written for this part","ar":"محادثة جديدة مكتوبة للجزء ده"},{"en":"A quick check and a reading question","ar":"سؤال سريع وسؤال قراءة"}]},
  "task": {"en":"Write one sentence with each phrase and bring them to the class.","ar":"اكتب جملة واحدة بكل عبارة وهاتهم معاك للحصة."}
 };

@@ -51,14 +51,14 @@ window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 
 /* ---------- 10. THE STORY: seven painted parts, watched in order ----------
  The seven videos are not in the repository yet. Until they are, the part shows one calm line
  instead of an empty player. When the files land, each entry takes:
- { id: 'p1', file: 'story-p1.mp4', poster: 'story-p1.jpg', line: { en: '.', ar: '.' } }
+ { id: 'p1', file: 'story-p1.mp4', poster: 'story-p1.webp', line: { en: '.', ar: '.' } }
  and the part plays them in order, one at a time, in the same shell as every other part. */
 window.STORY = {
  title: { en: 'The story', ar: 'القصة' },
  pass: 0.6,
  parts: [
  {
- id: 'p1', session: 1, file: 'story-p1.mp4', poster: 'story-p1.jpg',
+ id: 'p1', session: 1, file: 'story-p1.mp4', poster: 'story-p1.webp',
  line: { en: 'The girl with brown eyes', ar: 'البنت ذات العيون البنية' },
  qs: [
  { id: 'p1q1', q: 'What does Mansour come to sell?', o: ['Watermelons', 'Flowers', 'Bread', 'Clothes'], a: 0,
@@ -73,7 +73,7 @@ window.STORY = {
  why: { en: 'The story says "Marissa\'s father opens the door."', ar: 'القصة تقول إن أبا مريسة هو الذي فتح الباب.' } }
  ]
  },
- { id: 'p2', session: 2, file: 'story-p2.mp4', poster: 'story-p2.jpg',
+ { id: 'p2', session: 2, file: 'story-p2.mp4', poster: 'story-p2.webp',
  line: { en: 'Five hundred coins', ar: 'خمسمائة عملة' },
  qs: [
  { id: 'p2q1', q: 'Does Marissa\'s father like Mansour?', o: ['Yes, he does.', 'No, he doesn\'t.', 'He is angry with him.', 'The story does not say.'], a: 0,
@@ -87,7 +87,7 @@ window.STORY = {
  { id: 'p2q5', q: 'Who does Mansour think can give him the money?', o: ['His rich uncle', 'His father', 'Marissa\'s father', 'A friend at the market'], a: 0,
  why: { en: 'He thinks "My rich uncle! Perhaps he can give me some money."', ar: 'يفكر "My rich uncle! Perhaps he can give me some money."' } }
  ] },
- { id: 'p3', session: 3, file: 'story-p3.mp4', poster: 'story-p3.jpg',
+ { id: 'p3', session: 3, file: 'story-p3.mp4', poster: 'story-p3.webp',
  line: { en: 'Poor donkey', ar: 'مسكين يا حمار' },
  qs: [
  { id: 'p3q1', q: 'What does the uncle\'s house look like?', o: ['Old and broken', 'New and big', 'Small and new', 'White and clean'], a: 0,
@@ -101,7 +101,7 @@ window.STORY = {
  { id: 'p3q5', q: 'What does the donkey do after it eats?', o: ['It scratches the ground with one foot', 'It runs away', 'It goes to sleep', 'It eats more hay'], a: 0,
  why: { en: 'The story says "Then it scratches the ground with one foot."', ar: 'القصة تقول "Then it scratches the ground with one foot."' } }
  ] },
- { id: 'p4', session: 4, file: 'story-p4.mp4', poster: 'story-p4.jpg',
+ { id: 'p4', session: 4, file: 'story-p4.mp4', poster: 'story-p4.webp',
  line: { en: 'I can\'t remember', ar: 'لا أتذكر' },
  qs: [
  { id: 'p4q1', q: 'How does Mansour\'s uncle look?', o: ['Thin and sad', 'Big and strong', 'Young and happy', 'Tall and rich'], a: 0,
@@ -115,7 +115,7 @@ window.STORY = {
  { id: 'p4q5', q: 'What does the uncle say he must do tomorrow?', o: ['Sell his donkey', 'Sell his house', 'Find the money', 'Go to town'], a: 0,
  why: { en: 'He says "Tomorrow I must sell my donkey."', ar: 'يقول "Tomorrow I must sell my donkey."' } }
  ] },
- { id: 'p5', session: 5, file: 'story-p5.mp4', poster: 'story-p5.jpg',
+ { id: 'p5', session: 5, file: 'story-p5.mp4', poster: 'story-p5.webp',
  line: { en: 'You are a good boy', ar: 'أنت ولد طيب' },
  qs: [
  { id: 'p5q1', q: 'Where do Mansour and his uncle go the next day?', o: ['Into town', 'To Marissa\'s house', 'To Mansour\'s home', 'To the school'], a: 0,
@@ -129,7 +129,7 @@ window.STORY = {
  { id: 'p5q5', q: 'What do the two men tell Mansour?', o: ['His uncle is dead', 'His uncle is rich', 'His uncle is looking for him', 'The house is sold'], a: 0,
  why: { en: 'They say "Your uncle is dead!"', ar: 'يقولان "Your uncle is dead!"' } }
  ] },
- { id: 'p6', session: 6, file: 'story-p6.mp4', poster: 'story-p6.jpg',
+ { id: 'p6', session: 6, file: 'story-p6.mp4', poster: 'story-p6.webp',
  line: { en: 'Are you telling me something?', ar: 'هل تخبرني بشيء؟' },
  qs: [
  { id: 'p6q1', q: 'Who does Mansour think about on the way?', o: ['Marissa', 'His uncle', 'His mother', 'The farmer'], a: 0,
@@ -143,7 +143,7 @@ window.STORY = {
  { id: 'p6q5', q: 'Where do they stop?', o: ['At the house', 'In town', 'At Marissa\'s house', 'By the river'], a: 0,
  why: { en: 'The story says "At last they come to the house."', ar: 'القصة تقول "At last they come to the house."' } }
  ] },
- { id: 'p7', session: 7, file: 'story-p7.mp4', poster: 'story-p7.jpg',
+ { id: 'p7', session: 7, file: 'story-p7.mp4', poster: 'story-p7.webp',
  line: { en: 'The box in the ground', ar: 'الصندوق في الأرض' },
  qs: [
  { id: 'p7q1', q: 'What does Mansour dig with?', o: ['An old spade', 'His hands', 'A stick', 'A knife'], a: 0,
@@ -229,7 +229,7 @@ window.STUDY = [
   "audio": "fu4s2-story-02.mp3",
   "figs": [
    {
-    "img": "fu4s2-story.jpg",
+    "img": "fu4s2-story.webp",
     "cap": "Hello. My name's Rosy. I've got brown hair. This is my cousin, Tim. He's got green eyes. Hello, everyone! I've got a little brother. His name's Billy. He's two. He's got curly hair. This is Billy's bedroom. He's got lots of teddy bears. Where's Billy? Is he under the bed? No, he isn't. Look! This isn't a teddy bear. It's me! Billy!"
    }
   ]
@@ -340,7 +340,7 @@ window.STUDY = [
   "audio": "fu4s2-number-03.mp3",
   "figs": [
    {
-    "img": "fu4s2-familyphoto.jpg",
+    "img": "fu4s2-familyphoto.webp",
     "cap": "One. This is Rosy's mum. She's got curly hair. It's brown. Two. This is Rosy's dad. He's got short black hair. Three. This is Rosy's brother. His name's Billy. He's got short curly hair and brown eyes. Four. This is Rosy. She's Billy's sister. She's got brown hair. It's straight. Five. This is Rosy's grandma. She's got white hair. Six. This is Rosy's grandpa. He's got short white hair. Seven. This is Rosy's aunt. She's got brown hair and green eyes. Eight. This is Rosy's uncle. He's got black hair and brown eyes. Nine. And this is Rosy and Billy's cousin. His name's Tim. He's got short brown hair and green eyes."
    }
   ]
@@ -502,7 +502,7 @@ window.STUDY = [
    "en": "Seven words for hair. Point at somebody in the photo and say a full sentence with I've got, He's got or She's got.",
    "ar": "سبع كلمات عن الشعر. أشر على حد في الصورة وقول جملة كاملة بـ I've got أو He's got أو She's got."
   },
-  "pic": "fu4s2-point.jpg",
+  "pic": "fu4s2-point.webp",
   "items": [
    {
     "en": "long",
@@ -601,7 +601,7 @@ window.STUDY = [
    "en": "The book's three questions. Tap each one, then ask your partner all three.",
    "ar": "التلات أسئلة بتاعة الكتاب. اضغط على كل واحد، وبعدين اسأل زميلك التلاتة."
   },
-  "pic": "fu4s2-hello.jpg",
+  "pic": "fu4s2-hello.webp",
   "items": [
    {
     "en": "Hello. How are you?",
@@ -641,7 +641,7 @@ window.STUDY = [
    "en": "Look at the two pictures and finish the second one: Her name's ... She's ...",
    "ar": "بص على الصورتين وكمّل التانية: Her name's ... She's ..."
   },
-  "pic": "fu4s2-friend.jpg",
+  "pic": "fu4s2-friend.webp",
   "items": [
    {
     "en": "This is my friend.",
@@ -680,7 +680,7 @@ window.STUDY = [
   "audio": "fu4s2-song-04.mp3",
   "figs": [
    {
-    "img": "fu4s2-song.jpg",
+    "img": "fu4s2-song.webp",
     "cap": "Monday, Tuesday, Wednesday, Jump! Thursday, Friday, Down with a bump! Saturday, Sunday, Let's say 'Hi!' Days of the week. Let's say 'Goodbye!'"
    }
   ]
@@ -883,7 +883,7 @@ window.STUDY = [
    "en": "Seven toys in the picture. Count them: How many cars are there? There are ... cars.",
    "ar": "سبع ألعاب في الصورة. عُدّهم: How many cars are there? There are ... cars."
   },
-  "pic": "fu4s2-toys.jpg",
+  "pic": "fu4s2-toys.webp",
   "items": [
    {
     "en": "ball",
@@ -927,7 +927,7 @@ window.STUDY = [
    "en": "The book's list. Say each number, then write it as a digit in your notebook.",
    "ar": "قائمة الكتاب. قول كل رقم، وبعدين اكتبه بالأرقام في كشكولك."
   },
-  "pic": "fu4s2-write.jpg",
+  "pic": "fu4s2-write.webp",
   "items": [
    {
     "en": "ten",
@@ -987,7 +987,7 @@ window.STUDY = [
    "en": "The book's colour box, all eleven. Look at the racing cars and say the colour of each number.",
    "ar": "صندوق الألوان بتاع الكتاب، كله حداشر. بص على عربيات السباق وقول لون كل رقم."
   },
-  "pic": "fu4s2-cars.jpg",
+  "pic": "fu4s2-cars.webp",
   "items": [
    {
     "en": "red",
@@ -1050,7 +1050,7 @@ window.STUDY = [
   "audio": "fu4s2-numbers-05.mp3",
   "figs": [
    {
-    "img": "fu4s2-cars.jpg",
+    "img": "fu4s2-cars.webp",
     "cap": "ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty"
    }
   ]
@@ -1179,10 +1179,10 @@ window.STUDY = [
  /* One picture per question, keyed by the question's own id, so a shuffled run can never show
  the wrong scene. The two colour pictures open after the answer, because the picture is the answer. */
  window.PRACTICE.pics = {
- g1: 'fu4s2-grammar-1.png', g2: 'fu4s2-grammar-2.png', g3: 'fu4s2-grammar-3.png', g4: 'fu4s2-grammar-4.png',
- g5: 'fu4s2-grammar-5.png', g6: 'fu4s2-grammar-6.png', g7: 'fu4s2-grammar-7.png', g8: 'fu4s2-grammar-8.png'
+ g1: 'fu4s2-grammar-1.webp', g2: 'fu4s2-grammar-2.webp', g3: 'fu4s2-grammar-3.webp', g4: 'fu4s2-grammar-4.webp',
+ g5: 'fu4s2-grammar-5.webp', g6: 'fu4s2-grammar-6.webp', g7: 'fu4s2-grammar-7.webp', g8: 'fu4s2-grammar-8.webp'
  };
- window.PRACTICE.picsAfter = { v6: 'fu4s2-vocab-yellow.png', v7: 'fu4s2-vocab-red.png' };
+ window.PRACTICE.picsAfter = { v6: 'fu4s2-vocab-yellow.webp', v7: 'fu4s2-vocab-red.webp' };
  window.PRACTICE.cues = {
  g2: 'خلي بالك: الجملة دي عنك انت، انت اللي بتتكلم عن نفسك.',
  g4: 'خلي بالك: الجملة دي عنك انت، انت اللي بتتكلم عن نفسك.'

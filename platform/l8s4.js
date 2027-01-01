@@ -978,7 +978,7 @@ window.PREP = {
     "ar": "الكلمات اللي هتحتاجها قبل الجلسة 5"
    }
   ],
-  "poster": "l8s4-prep-poster.jpg"
+  "poster": "l8s4-prep-poster.webp"
  },
  "videoQs": [
   {
