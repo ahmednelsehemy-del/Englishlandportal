@@ -206,16 +206,16 @@ window.STUDY = [
  }
  },
  {
- "q": "this one ___ red and white.",
+ "q": "This one ___ red and white.",
  "o": [
  "am",
  "are",
  "is"
  ],
- "a": 1,
+ "a": 2,
  "why": {
- "en": "Books is plural, so are.",
- "ar": "books جمع، فـ are."
+ "en": "This one is a single thing, so the verb is is.",
+ "ar": "this one حاجة واحدة، فالفعل is."
  }
  }
  ]
