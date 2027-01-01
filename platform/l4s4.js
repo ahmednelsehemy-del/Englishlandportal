@@ -4,8 +4,8 @@ window.SESSION_LEVEL = 4;
 window.SESSION_N = 4;
 /* English Land, Level 4, Session 4.: Jobs.
  There is no Session 4 session. This session is built from the unit's own material in the Level 4
- folder: "Jobs.docx" (the unit plan), "Job Interview.MP3" (the listening) and
- "7 body language tips to impress at your next job interview.mp4" (the video).
+ folder: "Jobs.docx" (the unit plan), the unit's own interview recording (the listening) and
+ "7 body language tips to impress at your next job interview" (the video).
  src: "unit plan" = from the docx, "audio" = the interview recording, "video" = the video file. */
 window.COURSE = {
  student: { name: 'Omar' },
@@ -553,8 +553,8 @@ window.LISTEN = {
   "ar": "مقابلة حقيقية، تلات دقايق وخمسة وخمسين ثانية، بسرعة طبيعية. المحاور بيسأل المتقدم عن خلفيته في التدريس، وليه رجع أمريكا، وتلات أسباب تخليه أفضل واحد للوظيفة. وهي مش محادثة الكافيه اللي في المحاضرة."
  },
  "src": {
-  "en": "The recording is the unit's own interview file, Job Interview.mp3, used whole.",
-  "ar": "التسجيل هو تسجيل المقابلة بتاع الوحدة، Job Interview.mp3، مستخدم كامل."
+  "en": "The recording is the unit's own interview recording, used whole.",
+  "ar": "التسجيل هو تسجيل المقابلة بتاع الوحدة، مستخدم كامل."
  },
  "people": {
   "Interviewer": {
