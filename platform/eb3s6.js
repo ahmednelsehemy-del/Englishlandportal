@@ -519,71 +519,9 @@ window.LISTEN = {
    "w":["","He says two, not one.","He says two, not three.","There are lamps, so none is wrong."]}
  ]
 };
-window.READING = {
- "pass": 0.7,
- "title": {"en": "Reading: This is My World!", "ar": "القراءة: دي دنيتي!"},
- "text": [
-  "Dan is in his apartment in My World. He says: I'm in my apartment. It's really big! There aren't any beds, but there's a big TV.",
-  "These are my two best friends in My World. Sofia is Australian, and Josh is British. Then Sofia asks: Hey! Where's my guitar? Dan answers: It's next to the TV.",
-  "There are games in My World. This is Jewels. It's really addictive and the music is awesome. Here Dan is with Andrei, from Russia. There are players from over 100 countries in My World.",
-  "Dan says: You're good at this game! Andrei answers: It's easy!"
- ],
- "qs": [
-  {"id":"r1","q":"What is in Dan's apartment?","o":["A big TV","A bed","A guitar","A bookcase"],"a":0,
-   "why":{"en":"The text says: There aren't any beds, but there's a big TV.","ar":"النص بيقول مفيش سراير، بس في تلفزيون كبير."},
-   "w":["","The text says there aren't any beds.","The guitar belongs to Sofia, and it is next to the TV.","A bookcase is not in the text."]},
-  {"id":"r2","q":"Where is Sofia from?","o":["Australia","The U.K.","Russia","The U.S."],"a":0,
-   "why":{"en":"The text says: Sofia is Australian.","ar":"النص بيقول إن صوفيا أسترالية."},
-   "w":["","Josh is British, so the U.K. is his country.","Andrei is from Russia.","The U.S. is not in the text."]},
-  {"id":"r3","q":"Where is Sofia's guitar?","o":["Next to the TV","Under the bed","In the closet","On the desk"],"a":0,
-   "why":{"en":"Dan says: It's next to the TV.","ar":"دان بيقول إنها جنب التلفزيون."},
-   "w":["","There are no beds in the apartment.","A closet is not in the text.","A desk is not in the text."]},
-  {"id":"r4","q":"Where is Andrei from?","o":["Russia","Australia","The U.K.","Brazil"],"a":0,
-   "why":{"en":"The text says: Andrei, from Russia.","ar":"النص بيقول إن أندريه من روسيا."},
-   "w":["","Australia is Sofia's country.","The U.K. is Josh's country.","Brazil is not in the text."]},
-  {"id":"r5","q":"How many countries do the players come from?","o":["Over 100","Over 10","Over 1,000","Twenty"],"a":0,
-   "why":{"en":"The text says: players from over 100 countries.","ar":"النص بيقول من أكتر من ١٠٠ بلد."},
-   "w":["","Over 10 is too few.","Over 1,000 is not what the text says.","Twenty is not in the text."]}
- ],
- "personal": {
-  "q": {"en": "Now you: write two sentences about your bedroom, one with there is and one with there are.", "ar": "دورك: اكتب جملتين عن أوضتك، واحدة بـ there is وواحدة بـ there are."},
-  "help": [
-   {"en": "There is a ... in my bedroom.", "ar": "في ... في أوضتي."},
-   {"en": "There are two ... next to my bed.", "ar": "في اتنين ... جنب سريري."}
-  ]
- }
-};
-window.WRITING = {
- "sentences": 5, "minWords": 40, "needPhrases": 2,
- "prompt": {"en": "Write four or five sentences about your bedroom, for your teacher. Start with: My bedroom is ... .", "ar": "اكتب أربع أو خمس جمل عن أوضتك، لمدرسك. ابدأ بـ: My bedroom is ... ."},
- "help": [
-  {"en": "Say what there is: There is a desk. There are two lamps.", "ar": "قول فيه إيه: There is a desk. There are two lamps."},
-  {"en": "Say where it is: It is next to the window. They are under the bed.", "ar": "قول هو فين: It is next to the window. They are under the bed."},
-  {"en": "Say what there is not: There aren't any speakers.", "ar": "قول فيه إيه مش موجود: There aren't any speakers."}
- ],
- "starters": ["My bedroom is ...", "There is a ...", "There are two ..."],
- "model": ["My bedroom is small but nice.", "There is a bed next to the window, and there is a desk under it.", "There are two lamps on the bookcase.", "My guitar is next to the closet, and my sneakers are under the bed.", "There aren't any speakers, but I have a tablet."],
- "modelAr": ["أوضتي صغيرة بس حلوة.","في سرير جنب الشباك، وفي مكتب تحته.","في لمبتين على المكتبة.","جيتاري جنب الدولاب، وجزمي تحت السرير.","مفيش سماعات، بس عندي تابلت."],
- "phrases": ["There is a", "There are", "next to", "under the bed"]
-};
-window.SPEAKING = {
- "minSeconds": 20, "fastSeconds": 12,
- "tips": [
-  {"en": "Use there is for one thing and there are for two or more: There is a desk. There are two lamps.", "ar": "there is لواحد و there are لأكتر من واحد."},
-  {"en": "Say where each thing is: It's on the desk. They're under the bed.", "ar": "قول كل حاجة فين."},
-  {"en": "Use this for something near you and that for something far: This is my tablet. That's my guitar.", "ar": "this للقريب و that للبعيد."}
- ],
- "qs": [
-  {"id":"s1","q":"What is in your bedroom?","qAr":"فيه إيه في أوضتك؟","use":["There is a ...","There are ..."],"model":"There is a bed, a desk and two lamps.","modelAr":"في سرير ومكتب ولمبتين."},
-  {"id":"s2","q":"Where is your bed?","qAr":"سريرك فين؟","use":["It is next to ...","It is under ..."],"model":"It is next to the window.","modelAr":"جنب الشباك."},
-  {"id":"s3","q":"Are there any speakers in your room?","qAr":"في سماعات في أوضتك؟","use":["Yes, there are.","No, there aren't."],"model":"No, there aren't, but there is a tablet.","modelAr":"لأ، بس في تابلت."},
-  {"id":"s4","q":"What is on your desk?","qAr":"على مكتبك إيه؟","use":["There is ... on my desk.","My ... is on the desk."],"model":"There is a lamp and my tablet is on the desk.","modelAr":"في لمبة والتابلت على المكتب."},
-  {"id":"s5","q":"What is in your closet?","qAr":"في دولابك إيه؟","use":["My ... are in the closet.","There are ... in my closet."],"model":"My jeans and my sneakers are in the closet.","modelAr":"الجينز والجزم في الدولاب."},
-  {"id":"s6","q":"Is this your phone?","qAr":"ده موبايلك؟","use":["Yes, it is. This is my phone.","No, it isn't. That's my brother's."],"model":"Yes, it is. This is my phone.","modelAr":"أيوه. ده موبايلي."},
-  {"id":"s7","q":"What are those on the bookcase?","qAr":"إيه ده على المكتبة؟","use":["Those are ...","They are ..."],"model":"Those are my speakers.","modelAr":"دي سماعاتي."},
-  {"id":"s8","q":"Do you like your bedroom? Why?","qAr":"بتحب أوضتك؟ ليه؟","use":["Yes, I do, because ...","It is ..."],"model":"Yes, I do, because it is quiet and my things are there.","modelAr":"أيوه، لأنها هادية وحاجاتي فيها."}
- ]
-};
+window.READING = {"pass": 0.7, "title": {"en": "Reading: The new art room", "ar": "القراءة: غرفة الرسم الجديدة"}, "text": ["Dan is in his apartment in My World. He says: I'm in my apartment. It's really big! There aren't any beds, but there's a big TV.", "These are my two best friends in My World. Sofia is Australian, and Josh is British. Then Sofia asks: Hey! Where's my guitar? Dan answers: It's next to the TV.", "There are games in My World. This is Jewels. It's really addictive and the music is awesome. Here Dan is with Andrei, from Russia. There are players from over 100 countries in My World.", "Dan says: You're good at this game! Andrei answers: It's easy!"], "qs": [{"id": "r1", "q": "Where is the new art room?", "o": ["Next to the library", "Next to the school gate", "Under the stairs", "Next to the cupboard"], "a": 0, "why": {"en": "The first line says the art room is next to the library.", "ar": "أول سطر بيقول غرفة الرسم جنب المكتبة."}, "w": ["", "The text never mentions the school gate.", "The text never mentions stairs.", "The cupboard is inside the art room, and the scissors are next to the paper."]}, {"id": "r2", "q": "How many tables are there in the art room?", "o": ["Six", "Twelve", "Four", "Three"], "a": 0, "why": {"en": "The text says there are six tables and twelve chairs.", "ar": "النص بيقول في ست ترابيزات واتناشر كرسي."}, "w": ["", "Twelve is the number of chairs, not tables.", "Four is the number of plants on the windowsill.", "Three is the number of paintbrushes on Salma's table."]}, {"id": "r3", "q": "Where is Salma's bag?", "o": ["Under the table", "On the shelf", "Next to the whiteboard", "On the windowsill"], "a": 0, "why": {"en": "The text says her bag is under the table.", "ar": "النص بيقول شنطتها تحت الترابيزة."}, "w": ["", "The shelf has Omar's brushes and the scissors.", "The whiteboard is on the wall, and no bag is there.", "The windowsill has four plants on it."]}, {"id": "r4", "q": "Where are the scissors?", "o": ["Next to the paper", "In the cupboard", "Under the table", "On the windowsill"], "a": 0, "why": {"en": "Karim asks about the cupboard, but Mr Hassan says the scissors are next to the paper.", "ar": "كريم بيسأل عن الدولاب، بس مستر حسن بيقول المقصات جنب الورق."}, "w": ["", "Karim asks if there are any scissors in the cupboard, and the answer is that they are next to the paper.", "The bag is under the table, not the scissors.", "The plants are on the windowsill."]}, {"id": "r5", "q": "Are there any computers in the art room?", "o": ["No, there aren't.", "Yes, there are six.", "Yes, but only one.", "The text does not say."], "a": 0, "why": {"en": "The last paragraph says there aren't any computers in the art room.", "ar": "الفقرة الأخيرة بتقول مفيش كمبيوترات في غرفة الرسم."}, "w": ["", "Six is the number of tables, not computers.", "The text says there aren't any computers at all.", "The text does say: there aren't any computers."]}], "personal": {"q": {"en": "Now you: write two sentences about a classroom in your school, one with there is and one with there are.", "ar": "دورك: اكتب جملتين عن فصل في مدرستك، واحدة بـ there is وواحدة بـ there are."}, "help": [{"en": "There is a ... in the classroom.", "ar": "في ... في الفصل."}, {"en": "There are two ... next to the door.", "ar": "في اتنين ... جنب الباب."}]}, "lead": {"en": "A short text about a new room at school. Read it once, slowly, then answer the five questions.", "ar": "نص قصير عن غرفة جديدة في المدرسة. اقرأه مرة بهدوء، وبعدين جاوب على الخمس أسئلة."}, "src": {"en": "Written for this part: a school art room, with new people. Not the deck reading and not the book characters.", "ar": "مكتوب للجزء ده: غرفة رسم في المدرسة بشخصيات جديدة. مش قراءة الكتاب ولا شخصياته."}, "passage": ["Our school has a new art room. It is next to the library, and it is very big. There are six tables and twelve chairs in it. There isn't a TV, but there is a big whiteboard on the wall.", "This is Salma's table. There are three paintbrushes and a box of colours on it. Her bag is under the table. 'These are my paints,' she says. 'Those are Omar's brushes, on the shelf.'", "Omar and Karim are at the window. There are four plants on the windowsill. 'Are there any scissors in the cupboard?' asks Karim. 'Yes, there are,' says Mr Hassan. 'They are next to the paper.'", "There aren't any computers in the art room, but there are a lot of pictures on the walls. We have our art lesson there on Sunday, and it is our favourite room in the school."]};
+window.WRITING = {"sentences": 5, "minWords": 40, "needPhrases": 2, "prompt": {"en": "Write four or five sentences about your friend's new flat, for your teacher. Start with: My friend's flat is ... .", "ar": "اكتب أربع أو خمس جمل عن شقة صاحبك الجديدة، لمدرسك. ابدأ بـ: My friend's flat is ... ."}, "help": [{"en": "Say where it is: It is on the third floor.", "ar": "قول هي فين: It is on the third floor."}, {"en": "Say what there is: There is a kitchen. There are two bedrooms.", "ar": "قول فيه إيه: There is a kitchen. There are two bedrooms."}, {"en": "Say what there is not: There aren't any pictures on the wall.", "ar": "قول فيه إيه مش موجود: There aren't any pictures on the wall."}], "starters": ["My friend's flat is ...", "There is a ...", "There are two ..."], "model": ["My friend's flat is on the third floor of a small building.", "There is a kitchen next to the living room, and there is a balcony in front of it.", "There are two bedrooms and one bathroom.", "There aren't any pictures on the walls, but there is a big TV.", "I like the flat because it is bright and it is near the school."], "modelAr": ["شقة صاحبي في الدور التالت في عمارة صغيرة.", "في مطبخ جنب الصالة، وفي بلكونة قدامه.", "في أوضتين نوم وحمام واحد.", "مفيش صور على الحيطة، بس في تليفزيون كبير.", "بحب الشقة لأنها منورة وقريبة من المدرسة."], "phrases": ["There is a", "There are", "next to", "on the wall"]};
+window.SPEAKING = {"minSeconds": 20, "fastSeconds": 12, "tips": [{"en": "Use there is for one thing and there are for two or more: There is a desk. There are two lamps.", "ar": "there is لواحد و there are لأكتر من واحد."}, {"en": "Say where each thing is: It's on the desk. They're under the bed.", "ar": "قول كل حاجة فين."}, {"en": "Use this for something near you and that for something far: This is my tablet. That's my guitar.", "ar": "this للقريب و that للبعيد."}], "qs": [{"id": "s1", "q": "Is there a balcony in the hotel room?", "qAr": "فيه بلكونة في أوضة الفندق؟", "use": ["Yes, there is.", "No, there isn't."], "model": "Yes, there is. It is small, and you can see the sea.", "modelAr": "أيوه، صغيرة، وتقدر تشوف البحر منها."}, {"id": "s2", "q": "How many beds are there in the room?", "qAr": "فيه كام سرير في الأوضة؟", "use": ["There are two beds.", "There is one bed."], "model": "There are two beds and one big window.", "modelAr": "في سريرين وشباك كبير واحد."}, {"id": "s3", "q": "Where is the bathroom?", "qAr": "الحمام فين؟", "use": ["It is next to ...", "It is on the left."], "model": "It is next to the door, on the left.", "modelAr": "جنب الباب، على الشمال."}, {"id": "s4", "q": "What is on the desk?", "qAr": "فيه إيه على المكتب؟", "use": ["There is a ...", "There are two ..."], "model": "There is a lamp and a map of Alexandria on the desk.", "modelAr": "في لمبة وخريطة إسكندرية على المكتب."}, {"id": "s5", "q": "Are there any towels in the bathroom?", "qAr": "فيه فوط في الحمام؟", "use": ["Yes, there are.", "No, there aren't."], "model": "Yes, there are. There are three towels.", "modelAr": "أيوه، في تلات فوط."}, {"id": "s6", "q": "Is this your bag?", "qAr": "دي شنطتك؟", "use": ["Yes, it is.", "No, it isn't."], "model": "Yes, it is. Those are my shoes under the bed.", "modelAr": "أيوه، وجزمي اللي تحت السرير."}, {"id": "s7", "q": "What are those on the wall?", "qAr": "إيه ده اللي على الحيطة؟", "use": ["Those are ...", "They are ..."], "model": "Those are pictures of the old library and the sea.", "modelAr": "دي صور المكتبة القديمة والبحر."}, {"id": "s8", "q": "Do you like the hotel room? Why?", "qAr": "بتحب أوضة الفندق؟ ليه؟", "use": ["Yes, I do, because ...", "It is ..."], "model": "Yes, I do, because it is clean and it is near the beach.", "modelAr": "أيوه، لأنها نضيفة وقريبة من البحر."}], "title": {"en": "Speaking: a hotel room on a school trip", "ar": "التحدث: أوضة فندق في رحلة مدرسية"}, "lead": {"en": "You are on a school trip to Alexandria. Tell your partner about the hotel room. Answer with there is, there are, this, these and those.", "ar": "انت في رحلة مدرسية في إسكندرية. احكي لزميلك عن أوضة الفندق. جاوب بـ there is و there are و this و these و those."}};
 window.SHADOW = {
  "minTakes": 1,
  "audio": "eb3s6-listen.mp3",
