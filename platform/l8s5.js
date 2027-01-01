@@ -34,29 +34,724 @@ window.COURSE = {
 };
 
 window.STUDY = [
-{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "SESSION 5", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Food &", "b": true, "i": false}], "size": 54.0, "hangs": false}, {"runs": [{"t": "Culture", "b": true, "i": false}], "size": 54.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Exploring flavors, traditions, and the stories behind our meals", "b": false, "i": false}], "size": 15.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "01", "b": true, "i": false}], "size": 12.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "WARM-UP", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Picture This", "b": true, "i": false}], "size": 30.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A busy street food stall with steam rising from the pans", "b": false, "i": false}], "size": 13.5, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A family gathered around a table full of dishes", "b": false, "i": false}], "size": 13.5, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "An empty plate next to a five-star restaurant review on a phone screen", "b": false, "i": false}], "size": 13.5, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What's happening in each situation? What do they have in common? Discuss with a partner.", "b": false, "i": true}], "size": 15.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "02", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [{"file": "deck/l8s5/s02-6.webp"}, {"file": "deck/l8s5/s02-5.webp"}, {"file": "deck/l8s5/s02-4.webp"}], "notes": ""},
-{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "LEAD-IN", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Let's Get Thinking", "b": true, "i": false}], "size": 30.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Do you think food is an important part of a country's identity? Why or why not?", "b": true, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Discuss in pairs or small groups. Be ready to share your ideas with the class.", "b": false, "i": true}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "03", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Read. What does food mean to Noor's family?", "b": true, "i": false}], "size": 18.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A Taste of Home", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Every Sunday, Noor's grandmother cooks a traditional dish that has been in the family for generations. She never writes down the ", "b": false, "i": false}, {"t": "recipe", "b": true, "i": false}, {"t": " — she says the right amount of each ", "b": false, "i": false}, {"t": "ingredient", "b": true, "i": false}, {"t": " is “in her hands.”", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "As she cooks, she ", "b": false, "i": false}, {"t": "seasons", "b": true, "i": false}, {"t": " the food slowly, ", "b": false, "i": false}, {"t": "tasting", "b": true, "i": false}, {"t": " it again and again until the ", "b": false, "i": false}, {"t": "flavor", "b": true, "i": false}, {"t": " is perfect. The kitchen fills with the smell of spices, and Noor always gets a ", "b": false, "i": false}, {"t": "craving", "b": true, "i": false}, {"t": " for it days before Sunday even arrives.", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Her grandmother believes that ", "b": false, "i": false}, {"t": "cuisine", "b": true, "i": false}, {"t": " is more than food — it's a way of keeping culture and memories alive. Last month, Noor tried something new: buying ", "b": false, "i": false}, {"t": "street food", "b": true, "i": false}, {"t": " from a small stall near her university. It wasn't the same as her grandmother's cooking, but it reminded her that food, in any form, brings people together.", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "04", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "VOCABULARY", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Key Vocabulary", "b": true, "i": false}], "size": 30.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Cuisine", "b": true, "i": false}, {"t": "   ", "b": true, "i": false}, {"t": "(noun)", "b": false, "i": true}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Ingredient", "b": true, "i": false}, {"t": "   ", "b": true, "i": false}, {"t": "(noun)", "b": false, "i": true}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "The style of cooking that is typical of a particular country or region.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "One of the foods used to make a particular dish.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Recipe", "b": true, "i": false}, {"t": "   ", "b": true, "i": false}, {"t": "(noun)", "b": false, "i": true}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Flavor", "b": true, "i": false}, {"t": "   ", "b": true, "i": false}, {"t": "(noun)", "b": false, "i": true}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A set of instructions for preparing a particular dish.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "The taste of a particular food.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Street food   ", "b": true, "i": false}, {"t": "(noun)", "b": false, "i": true}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Season", "b": true, "i": false}, {"t": "   ", "b": true, "i": false}, {"t": "(verb)", "b": false, "i": true}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Food sold and eaten in public places, often from a cart or stall.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "To add salt, spices, or herbs to food to improve its taste.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Craving", "b": true, "i": false}, {"t": "   ", "b": true, "i": false}, {"t": "(noun)", "b": false, "i": true}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Taste", "b": true, "i": false}, {"t": "   ", "b": true, "i": false}, {"t": "(verb)", "b": false, "i": true}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A strong desire to eat a particular food.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "To try a small amount of food to check its flavor.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "05", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "VOCABULARY CHECK", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Use It or Lose It", "b": true, "i": false}], "size": 30.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "In pairs, use three new words to describe your favorite meal.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Complete: “I always ___ my food before serving it to guests.” (choose the best word)", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Which word describes a strong desire to eat something specific? Explain your choice to your partner.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Tell your partner about a dish you'd love to taste but never have.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "06", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Read the following passage and answer the questions:", "b": true, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "From Dishwasher to Restaurant Owner", "b": true, "i": false}], "size": 22.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Karim started working as a dishwasher in a small restaurant when he was eighteen. He watched the chefs closely, learning how they created each ", "b": false, "i": false}, {"t": "signature dish", "b": true, "i": false}, {"t": " and how a simple ", "b": false, "i": false}, {"t": "garnish", "b": true, "i": false}, {"t": " could make a plate look far more appetizing.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "After years of hard work, Karim opened his own restaurant. He kept the ", "b": false, "i": false}, {"t": "menu", "b": true, "i": false}, {"t": " small, offering only dishes he could prepare perfectly, and made sure every ", "b": false, "i": false}, {"t": "portion", "b": true, "i": false}, {"t": " was generous enough to satisfy customers. He encouraged guests to make a ", "b": false, "i": false}, {"t": "reservation", "b": true, "i": false}, {"t": " in advance, since tables filled quickly on weekends.", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "When a customer left a bad ", "b": false, "i": false}, {"t": "review", "b": true, "i": false}, {"t": " online, Karim personally called to apologize and fix the problem instead of ignoring it. Slowly, positive reviews and word of mouth brought in more guests than he ever expected, and regulars began leaving a generous ", "b": false, "i": false}, {"t": "tip", "b": true, "i": false}, {"t": " every time.", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "07", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "COMPREHENSION CHECK", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Answer the Questions", "b": true, "i": false}], "size": 30.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1. Why did Karim keep his menu small?", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A) ", "b": true, "i": false}, {"t": "To reduce the size of each portion.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "B) ", "b": true, "i": false}, {"t": "So he could prepare every dish perfectly.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "C) ", "b": true, "i": false}, {"t": "Because customers didn't like garnish.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "D) ", "b": true, "i": false}, {"t": "To avoid taking reservations.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2. What did Karim do when he received a bad review?", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A) ", "b": true, "i": false}, {"t": "He ignored it and focused on new customers.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "B) ", "b": true, "i": false}, {"t": "He removed the dish from the menu.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "C) ", "b": true, "i": false}, {"t": "He personally contacted the customer to fix the problem.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "D) ", "b": true, "i": false}, {"t": "He asked for a bigger tip next time.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3. What most likely helped Karim's restaurant get more guests over time?", "b": true, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A) ", "b": true, "i": false}, {"t": "Reducing portion sizes.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "B) ", "b": true, "i": false}, {"t": "Positive reviews and word of mouth.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "C) ", "b": true, "i": false}, {"t": "Removing the reservation system.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "D) ", "b": true, "i": false}, {"t": "Copying another restaurant's signature dish.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "08", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "USEFUL LANGUAGE", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Guess the Meaning", "b": true, "i": false}], "size": 30.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Try to guess the meaning of the following words. You can look back at the text to help you.", "b": false, "i": true}], "size": 12.5, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1", "b": true, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Signature dish", "b": true, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "The restaurant's signature dish is a spicy lamb stew that customers travel across the city to try.", "b": false, "i": true}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A dish a restaurant or chef is famous for.", "b": true, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Garnish", "b": true, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "The chef added a small garnish of fresh herbs before serving the plate.", "b": false, "i": true}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A small decoration added to food to make it look more attractive.", "b": true, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3", "b": true, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Menu", "b": true, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "The new menu includes several vegetarian options.", "b": false, "i": true}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A list of dishes available to order at a restaurant.", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "09", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "USEFUL LANGUAGE (CONTINUED)", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4", "b": true, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Portion", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "The portion was so large that she couldn't finish her meal.", "b": false, "i": true}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "The amount of food served to one person.", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "5", "b": true, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Reservation", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "We made a reservation for eight o'clock, so our table was ready when we arrived.", "b": false, "i": true}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "An arrangement to have a table, room, or seat kept for you.", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "6", "b": true, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Review", "b": true, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "The restaurant received a great review from a well-known food critic.", "b": false, "i": true}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A written opinion about the quality of something, such as a restaurant.", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "10", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "PRACTICE", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Fill In the Blank", "b": true, "i": false}], "size": 30.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Fill in the blank with the correct word on the next slide. Work alone, then check your answer with a partner.", "b": true, "i": false}], "size": 18.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "12", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "When Sara opened her small café, she designed a simple _______ with only her best dishes. Her ", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "_______ ", "b": false, "i": false}, {"t": "— a creamy mushroom pasta — quickly became famous in the neighborhood. She ", "b": false, "i": false}, {"t": "always", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": " ", "b": false, "i": false}, {"t": "added a fresh _______ of basil before serving, and made sure each _______ was generous. Soon", "b": false, "i": false}, {"t": ",", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": " ", "b": false, "i": false}, {"t": "customers began calling ahead to make a _______, especially on weekends. After a food blogger ", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "wrote ", "b": false, "i": false}, {"t": "a glowing _______, business doubled overnight, and happy customers often left a generous _______.", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "WORD BANK", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "menu", "b": true, "i": false}], "size": 12.5, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "signature dish", "b": true, "i": false}], "size": 12.5, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "garnish", "b": true, "i": false}], "size": 12.5, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "portion", "b": true, "i": false}], "size": 12.5, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "reservation", "b": true, "i": false}], "size": 12.5, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "review", "b": true, "i": false}], "size": 12.5, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "tip", "b": true, "i": false}], "size": 12.5, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "13", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "USEFUL LANGUAGE", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Watch & Note", "b": true, "i": false}], "size": 30.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Watch the video and note down useful expressions and phrases.", "b": false, "i": false}], "size": 15.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "https://", "b": false, "i": false}, {"t": "www.youtube.com/watch?v=PT14tTcGC40", "b": false, "i": false}, {"t": " ", "b": false, "i": false}], "size": 15.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Teacher note: add the session video link before class.", "b": false, "i": true}], "size": 11.5, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "14", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "SUMMARY", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Sum It Up", "b": true, "i": false}], "size": 30.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Sum up what you understood from the video.", "b": false, "i": false}], "size": 15.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Mention the main idea of the video.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Give one example or detail that supported it.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Share your own opinion about it.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "15", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s15", "type": "deck", "src": "deck slide 15", "slide": 15, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "CRITICAL THINKING", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "True or False? Why?", "b": true, "i": false}], "size": 30.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1.  ", "b": true, "i": false}, {"t": "Street food is always less hygienic than restaurant food.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2.  ", "b": true, "i": false}, {"t": "Trying new cuisines can teach you about a country's culture.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3.  ", "b": true, "i": false}, {"t": "Most professional chefs never taste their food while cooking.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4.  ", "b": true, "i": false}, {"t": "Adding too much salt can ruin the flavor of a dish.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "5.  ", "b": true, "i": false}, {"t": "A signature dish is something every restaurant must have by law.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "6.  ", "b": true, "i": false}, {"t": "Food delivery apps have changed the way many people eat.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "7.  ", "b": true, "i": false}, {"t": "Sharing a meal with family is an important tradition in many cultures.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "8.  ", "b": true, "i": false}, {"t": "Reading online reviews before choosing a restaurant is common today.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "9.  ", "b": true, "i": false}, {"t": "All recipes need to be followed exactly, with no changes allowed.", "b": false, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "10.  ", "b": true, "i": false}, {"t": "Fast food is always cheaper than cooking at home.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "16", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s16", "type": "deck", "src": "deck slide 16", "slide": 16, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "CRITICAL THINKING", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Critical Thinking Challenge", "b": true, "i": false}], "size": 30.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "SCENARIO", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Your friend Lina wants to open a small food business. She is deciding between three options: (A) a food truck selling one signature dish, (B) a small sit-down restaurant with a full menu, or (C) selling homemade meals through social media and delivery.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1.  ", "b": true, "i": false}, {"t": "In your group, rank the three options from best to worst for Lina.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2.  ", "b": true, "i": false}, {"t": "What would you need to know about Lina before deciding (budget, skills, free time)?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3.  ", "b": true, "i": false}, {"t": "Is there one “correct” answer, or does it depend on the person? Explain.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "17", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s17", "type": "deck", "src": "deck slide 17", "slide": 17, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "PROBLEM-SOLVING TASK", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Menu Rescue", "b": true, "i": false}], "size": 30.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A small café earns $4,000 a month. Its expenses are: Rent $1,200, Ingredients $1,000, Staff $900, Delivery app fees $500, Marketing $300, Utilities $200 — a total of $4,100, meaning the café loses $100 every month.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1", "b": true, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Step", "b": true, "i": false}, {"t": " 1", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Identify which expenses could be reduced, and by how much.", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Step 2", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Create a new, balanced monthly plan so the café stops losing money.", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3", "b": true, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Step 3", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Prepare to explain and defend your choices to the class.", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "18", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s18", "type": "deck", "src": "deck slide 18", "slide": 18, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "SHARE YOUR WORK", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Presentation Time!", "b": true, "i": false}], "size": 30.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Share your group's ranking or plan with the class.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Explain the reasons behind your decisions.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Be ready to answer questions from your classmates.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "19", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s19", "type": "deck", "src": "deck slide 19", "slide": 19, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "DISCUSSION", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Discussion Questions – Set 1", "b": true, "i": false}], "size": 30.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Walk around the class. Find a partner to discuss these questions with.", "b": false, "i": true}], "size": 12.5, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1.  ", "b": true, "i": false}, {"t": "What's your favorite dish from your own culture?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2.  ", "b": true, "i": false}, {"t": "Do you enjoy cooking, or do you prefer eating out?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3.  ", "b": true, "i": false}, {"t": "What's the most unusual food you've ever tried?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4.  ", "b": true, "i": false}, {"t": "Do you think fast food is really that bad for you?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "5.  ", "b": true, "i": false}, {"t": "What meal reminds you of your childhood?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "6.  ", "b": true, "i": false}, {"t": "Would you rather eat the same favorite meal every day or always try something new?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "7.  ", "b": true, "i": false}, {"t": "How important is presentation when it comes to food?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "8.  ", "b": true, "i": false}, {"t": "Do you usually read reviews before trying a new restaurant?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "9.  ", "b": true, "i": false}, {"t": "What's a food trend you've noticed recently?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "10.  ", "b": true, "i": false}, {"t": "Do you prefer cooking from a recipe or improvising?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "20", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s20", "type": "deck", "src": "deck slide 20", "slide": 20, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "DISCUSSION", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Discussion Questions – Set 2", "b": true, "i": false}], "size": 30.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "In groups, discuss these questions with each other.", "b": false, "i": true}], "size": 12.5, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1.  ", "b": true, "i": false}, {"t": "Should restaurants be required to show calorie counts on menus?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2.  ", "b": true, "i": false}, {"t": "Do you think street food deserves more respect than it usually gets?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3.  ", "b": true, "i": false}, {"t": "Is eating together as a family becoming less common?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4.  ", "b": true, "i": false}, {"t": "Would you ever become a vegetarian or vegan? Why or why not?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "5.  ", "b": true, "i": false}, {"t": "What role does food play in celebrations in your culture?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "6.  ", "b": true, "i": false}, {"t": "Do you think cooking shows have changed how people eat?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "7.  ", "b": true, "i": false}, {"t": "Is it worth paying more for organic or locally grown food?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "8.  ", "b": true, "i": false}, {"t": "Would you rather work as a chef or a food critic?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "9.  ", "b": true, "i": false}, {"t": "How has food delivery changed restaurants, in your opinion?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "10.  ", "b": true, "i": false}, {"t": "What does “comfort food” mean to you?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "21", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s21", "type": "deck", "src": "deck slide 21", "slide": 21, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "FEEDBACK", "b": true, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "How did you find your discussion?\nWhat was best about your discussion?\nWhat did you most struggle with?", "b": true, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "22", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s22", "type": "deck", "src": "deck slide 22", "slide": 22, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "WRAP-UP", "b": true, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Before You Go…", "b": true, "i": false}], "size": 30.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1", "b": true, "i": false}], "size": 18.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": 18.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3", "b": true, "i": false}], "size": 18.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "One new word I learned today is…", "b": false, "i": false}], "size": 14.5, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "One idea that changed how I think about food is…", "b": false, "i": false}], "size": 14.5, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "One new dish or cuisine I want to try this month is…", "b": false, "i": false}], "size": 14.5, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "23", "b": true, "i": false}], "size": 11.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "FOOD & CULTURE", "b": true, "i": false}], "size": 9.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s23", "type": "deck", "src": "deck slide 23", "slide": 23, "of": 23, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Thank you", "b": true, "i": false}], "size": 44.0, "hangs": false}]}], "pics": [], "notes": ""}
+ {
+  "id": "s01",
+  "type": "class",
+  "src": "deck slide 1",
+  "title": {
+   "en": "Session 5: Food and culture",
+   "ar": "الجلسة ٥: الأكل والثقافة"
+  },
+  "lead": {
+   "en": "This session is about food as culture: the words for cooking and eating, two texts about real kitchens, and then a problem to solve with numbers. Everything here is in English and aimed at B1-B2 learners.",
+   "ar": "الجلسة دي عن الأكل كثقافة: كلمات الطبخ والأكل، ونصين عن مطابخ حقيقية، وبعدين مشكلة تحلها بالأرقام. كله إنجليزي لمستوى B1-B2."
+  }
+ },
+ {
+  "id": "s02",
+  "type": "class",
+  "src": "deck slide 2 - picture this",
+  "title": {
+   "en": "Picture this",
+   "ar": "تخيل الصورة"
+  },
+  "lead": {
+   "en": "Look at the three pictures: a busy street food stall with steam rising from the pans, a family around a table full of food, and a market full of spices. For each one, say what you can see, what you can smell, and who is there. Then say which one looks most like your own family's table.",
+   "ar": "بص على التلات صور: عربية أكل شارع والبخار طالع من الحلل، وعيلة حوالين طرابيزة مليانة أكل، وسوق مليان توابل. لكل صورة، قول بتشوف إيه، وبتشم إيه، ومين موجود. وبعدين قول أنهي واحدة أقرب لطرابيزة عيلتك."
+  },
+  "pics": [
+   {
+    "file": "deck/l8s5/s02-4.webp"
+   },
+   {
+    "file": "deck/l8s5/s02-5.webp"
+   },
+   {
+    "file": "deck/l8s5/s02-6.webp"
+   }
+  ]
+ },
+ {
+  "id": "s03",
+  "type": "class",
+  "src": "deck slide 3 - lead-in",
+  "title": {
+   "en": "Food and identity",
+   "ar": "الأكل والهوية"
+  },
+  "lead": {
+   "en": "In pairs: do you think food is an important part of a country's identity? Why or why not? Give one dish that says something about where you are from, and one dish from another country that you think says something about that country.",
+   "ar": "اتنين اتنين: هل الأكل جزء مهم من هوية البلد؟ ليه أو ليه لأ؟ ادّي طبق واحد بيقول حاجة عن مكانك، وطبق من بلد تانية شايف إنه بيقول حاجة عن البلد دي."
+  }
+ },
+ {
+  "id": "s04",
+  "type": "game",
+  "src": "deck slide 4 - A Taste of Home",
+  "title": {
+   "en": "A Taste of Home: Noor's family",
+   "ar": "طعم البيت: عيلة نور"
+  },
+  "lead": {
+   "en": "Read the passage about Noor's grandmother, then answer. Every answer is stated in the passage.",
+   "ar": "اقرا النص عن تيتة نور، وبعدين جاوب. كل إجابة مذكورة في النص."
+  },
+  "rules": {
+   "en": "One answer for each question.",
+   "ar": "إجابة واحدة لكل سؤال."
+  },
+  "qs": [
+   {
+    "q": "What does food mean to Noor's family?",
+    "o": [
+     "A way of keeping culture and memories alive",
+     "A way of saving money",
+     "A business",
+     "A competition"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Her grandmother says cuisine is more than food, it is a way of keeping culture and memories alive.",
+     "ar": "تيتها بتقول إن المطبخ أكتر من أكل، هو طريقة تحفظ الثقافة والذكريات."
+    },
+    "w": [
+     "",
+     "Money is not mentioned in the passage.",
+     "They are not running a business.",
+     "Nothing in the passage is a competition."
+    ]
+   },
+   {
+    "q": "Why does her grandmother never write the recipe down?",
+    "o": [
+     "The right amount is in her hands",
+     "She cannot write",
+     "The recipe is a secret for money",
+     "She forgets it"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The passage says the right amount of each ingredient is in her hands.",
+     "ar": "النص بيقول إن الكمية الصح في إيديها."
+    },
+    "w": [
+     "",
+     "The passage does not say she cannot write.",
+     "Money is not the reason given.",
+     "Forgetting is not the reason given."
+    ]
+   },
+   {
+    "q": "What did Noor try last month?",
+    "o": [
+     "Street food from a small stall",
+     "A new recipe from her grandmother",
+     "A restaurant she owns",
+     "A cooking class"
+    ],
+    "a": 0,
+    "why": {
+     "en": "She bought street food from a small stall near her university.",
+     "ar": "اشترت أكل شارع من عربية صغيرة قريب من جامعتها."
+    },
+    "w": [
+     "",
+     "Her grandmother's recipe is the Sunday dish, not a new trial.",
+     "She does not own a restaurant.",
+     "A cooking class is not mentioned."
+    ]
+   },
+   {
+    "q": "What did the street food remind her?",
+    "o": [
+     "That food brings people together",
+     "That she should cook at home",
+     "That street food is unhealthy",
+     "That her grandmother is a chef"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The passage ends: it reminded her that food, in any form, brings people together.",
+     "ar": "النص بينتهي إنه فكّرها إن الأكل بأي شكل بيجمع الناس."
+    },
+    "w": [
+     "",
+     "The passage does not say that.",
+     "Health is not the point of the passage.",
+     "Her grandmother is not described as a chef."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s05",
+  "type": "game",
+  "src": "deck slide 5 - key vocabulary",
+  "title": {
+   "en": "Eight words about food",
+   "ar": "تمانية كلمات عن الأكل"
+  },
+  "lead": {
+   "en": "Match each word to its meaning. Every definition here is the deck's own.",
+   "ar": "طابق كل كلمة مع معناها. كل تعريف هنا من الديك نفسه."
+  },
+  "rules": {
+   "en": "One word for each definition.",
+   "ar": "كلمة واحدة لكل تعريف."
+  },
+  "qs": [
+   {
+    "q": "The style of cooking typical of a country or region.",
+    "a": "cuisine",
+    "why": {
+     "en": "That is the deck's definition of cuisine.",
+     "ar": "ده تعريف الديك لـ cuisine."
+    }
+   },
+   {
+    "q": "One of the foods used to make a particular dish.",
+    "a": "ingredient",
+    "why": {
+     "en": "That is the deck's definition of ingredient.",
+     "ar": "ده تعريف الديك لـ ingredient."
+    }
+   },
+   {
+    "q": "A set of instructions for preparing a dish.",
+    "a": "recipe",
+    "why": {
+     "en": "That is the deck's definition of recipe.",
+     "ar": "ده تعريف الديك لـ recipe."
+    }
+   },
+   {
+    "q": "The taste of a particular food.",
+    "a": "flavor",
+    "why": {
+     "en": "That is the deck's definition of flavor.",
+     "ar": "ده تعريف الديك لـ flavor."
+    }
+   },
+   {
+    "q": "Food sold and eaten in public places, often from a cart or stall.",
+    "a": "street food",
+    "why": {
+     "en": "That is the deck's definition of street food.",
+     "ar": "ده تعريف الديك لـ street food."
+    }
+   },
+   {
+    "q": "To add salt, spices or herbs to food to improve its taste.",
+    "a": "season",
+    "why": {
+     "en": "That is the deck's definition of season.",
+     "ar": "ده تعريف الديك لـ season."
+    }
+   },
+   {
+    "q": "A strong desire to eat a particular food.",
+    "a": "craving",
+    "why": {
+     "en": "That is the deck's definition of craving.",
+     "ar": "ده تعريف الديك لـ craving."
+    }
+   },
+   {
+    "q": "To try a small amount of food to check its flavor.",
+    "a": "taste",
+    "why": {
+     "en": "That is the deck's definition of taste.",
+     "ar": "ده تعريف الديك لـ taste."
+    }
+   }
+  ]
+ },
+ {
+  "id": "s06",
+  "type": "class",
+  "src": "deck slide 6 - use it or lose it",
+  "title": {
+   "en": "Use three words, right now",
+   "ar": "استخدم تلات كلمات، حالاً"
+  },
+  "lead": {
+   "en": "In pairs, use three of the eight new words to describe your favorite meal, out loud, without writing first. Then complete this sentence in your notebook: I always ___ my food before I eat it, and explain why you chose that verb.",
+   "ar": "اتنين اتنين، استخدموا تلاتة من التمانية كلمات تصفوا أكلكم المفضل بصوت عالي، من غير كتابة. وبعدين كمّل الجملة دي في كراستك: I always ___ my food before I eat it، واشرح ليه اخترت الفعل ده."
+  }
+ },
+ {
+  "id": "s07",
+  "type": "class",
+  "src": "deck slide 7 - Karim's story",
+  "title": {
+   "en": "From dishwasher to restaurant owner",
+   "ar": "من غسيل الأطباق لصاحب مطعم"
+  },
+  "lead": {
+   "en": "Read the passage about Karim. Underline every business decision he makes: what he does with the menu, the portions, the reservations, the bad review and the tips. You will answer questions on it next.",
+   "ar": "اقرا النص عن كريم. حدد كل قرار تجاري بياخده: بيعمل إيه في المنيو، والحصص، والحجز، والتقييم السيئ، والإكراميات. هتجاوب عليه بعد كده."
+  }
+ },
+ {
+  "id": "s08",
+  "type": "game",
+  "src": "deck slide 8 - comprehension",
+  "title": {
+   "en": "Three questions on Karim",
+   "ar": "تلات أسئلة عن كريم"
+  },
+  "lead": {
+   "en": "Answer from the passage you have just read. Each answer is stated in the text.",
+   "ar": "جاوب من النص اللي قريته. كل إجابة مذكورة في النص."
+  },
+  "rules": {
+   "en": "One answer for each question.",
+   "ar": "إجابة واحدة لكل سؤال."
+  },
+  "qs": [
+   {
+    "q": "1 Why did Karim keep his menu small?",
+    "o": [
+     "So he could prepare every dish perfectly",
+     "To reduce the size of each portion",
+     "Because customers didn't like garnish",
+     "To avoid taking reservations"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The passage says he offered only dishes he could prepare perfectly.",
+     "ar": "النص بيقول إنه قدّم بس الأطباق اللي يقدر يعملها بإتقان."
+    },
+    "w": [
+     "",
+     "Portions were generous, not reduced.",
+     "Garnish is mentioned as something he learned, not as a complaint.",
+     "He encouraged reservations."
+    ]
+   },
+   {
+    "q": "2 What did Karim do when he received a bad review?",
+    "o": [
+     "He personally contacted the customer to fix the problem",
+     "He ignored it",
+     "He removed the dish",
+     "He asked for a bigger tip"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The passage says he personally called to apologize and fix the problem.",
+     "ar": "النص بيقول إنه اتصل بنفسه يعتذر ويصلّح المشكلة."
+    },
+    "w": [
+     "",
+     "The passage says the opposite of ignoring it.",
+     "He did not remove a dish.",
+     "He did not ask for tips."
+    ]
+   },
+   {
+    "q": "3 What most likely helped his restaurant get more guests?",
+    "o": [
+     "Positive reviews and word of mouth",
+     "Reducing portion sizes",
+     "Removing the reservation system",
+     "Copying another restaurant's dish"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The passage says positive reviews and word of mouth brought in more guests.",
+     "ar": "النص بيقول التقييمات الإيجابية والكلام بين الناس جابوا زباين أكتر."
+    },
+    "w": [
+     "",
+     "Portions stayed generous.",
+     "Reservations stayed.",
+     "Copying is not mentioned."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s09",
+  "type": "game",
+  "src": "deck slide 9 - guess the meaning",
+  "title": {
+   "en": "Signature dish, garnish, menu",
+   "ar": "الطبق المميز، الزينة، المنيو"
+  },
+  "lead": {
+   "en": "Three words from the passage, with the sentence they came from. Work out the meaning, then answer.",
+   "ar": "تلات كلمات من النص، مع الجملة اللي جت فيها. استنتج المعنى، وبعدين جاوب."
+  },
+  "rules": {
+   "en": "One answer for each word.",
+   "ar": "إجابة واحدة لكل كلمة."
+  },
+  "qs": [
+   {
+    "q": "A signature dish is...",
+    "o": [
+     "A dish a restaurant or chef is famous for",
+     "The cheapest dish",
+     "A dish for children",
+     "The first dish on the menu"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The deck's own gloss: a dish a restaurant or chef is famous for.",
+     "ar": "تعريف الديك: الطبق اللي المطعم أو الشيف مشهور بيه."
+    },
+    "w": [
+     "",
+     "Price is not part of the meaning.",
+     "Nothing about children.",
+     "Being first on the menu is not what signature means."
+    ]
+   },
+   {
+    "q": "A garnish is...",
+    "o": [
+     "A small decoration added to food to make it look more attractive",
+     "A sauce",
+     "A side dish",
+     "A spice"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The deck's gloss: a small decoration added to food to make it look more attractive.",
+     "ar": "تعريف الديك: زينة صغيرة بتتضاف للأكل تخليه أشهى شكلاً."
+    },
+    "w": [
+     "",
+     "A sauce is a liquid, not a decoration.",
+     "A side dish is a separate plate.",
+     "A spice is an ingredient, not a decoration."
+    ]
+   },
+   {
+    "q": "A menu is...",
+    "o": [
+     "A list of dishes available to order",
+     "A recipe book",
+     "A bill",
+     "A review"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The deck's gloss: a list of dishes available to order at a restaurant.",
+     "ar": "تعريف الديك: قايمة الأطباق المتاحة للطلب."
+    },
+    "w": [
+     "",
+     "A recipe book tells you how to cook.",
+     "A bill tells you what to pay.",
+     "A review is someone's opinion."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s10",
+  "type": "class",
+  "src": "deck slide 10 - useful language continued",
+  "title": {
+   "en": "Portion, and three more",
+   "ar": "الحصة، وتلاتة كمان"
+  },
+  "lead": {
+   "en": "The page continues the same exercise with more words from the passage, beginning with portion: the amount of food served to one person. Read each word, its sentence and its gloss aloud, then use portion and one other in a sentence about your own lunch today.",
+   "ar": "الصفحة بتكمل نفس التمرين بكلمات أكتر من النص، وتبدأ بـ portion: كمية الأكل اللي بتتقدم لشخص واحد. اقرا كل كلمة وجملتها وتعريفها بصوت عالي، وبعدين استخدم portion وكلمة تانية في جملة عن غداك النهاردة."
+  }
+ },
+ {
+  "id": "s11",
+  "type": "class",
+  "src": "deck slide 11 - fill in the blank",
+  "title": {
+   "en": "Seven blanks, seven words",
+   "ar": "سبع فراغات، سبع كلمات"
+  },
+  "lead": {
+   "en": "Read the story about Sara's café on the next card. There are seven blanks and a word bank of seven words, so each word is used once. Work alone first, then check with a partner before you answer.",
+   "ar": "اقرا حكاية كافيه سارة في الكارت اللي بعده. فيه سبع فراغات وبنك فيه سبع كلمات، فكل كلمة تتستخدم مرة واحدة. اشتغل لوحدك الأول، وبعدين راجع مع زميلك قبل ما تجاوب."
+  }
+ },
+ {
+  "id": "s12",
+  "type": "game",
+  "src": "deck slide 12 - Sara's cafe",
+  "title": {
+   "en": "Sara's café",
+   "ar": "كافيه سارة"
+  },
+  "lead": {
+   "en": "Fill each blank with one word from the bank: menu, signature dish, garnish, portion, reservation, review, tip. Each word once.",
+   "ar": "كمّل كل فراغ بكلمة من البنك: menu, signature dish, garnish, portion, reservation, review, tip. كل كلمة مرة واحدة."
+  },
+  "rules": {
+   "en": "Type one word for each blank.",
+   "ar": "اكتب كلمة واحدة لكل فراغ."
+  },
+  "qs": [
+   {
+    "q": "When Sara opened her small café, she designed a simple ___.",
+    "a": "menu",
+    "why": {
+     "en": "A café designs a menu of the dishes it serves.",
+     "ar": "الكافيه بيعمل منيو للأطباق اللي بيقدمها."
+    }
+   },
+   {
+    "q": "Her ___ — a creamy mushroom pasta — quickly became famous.",
+    "a": "signature dish",
+    "why": {
+     "en": "The famous dish of a place is its signature dish.",
+     "ar": "الطبق المشهور للمكان هو الـ signature dish."
+    }
+   },
+   {
+    "q": "She always added a fresh ___ of basil before serving.",
+    "a": "garnish",
+    "why": {
+     "en": "A small decoration of herbs is a garnish.",
+     "ar": "زينة صغيرة من الريحان = garnish."
+    }
+   },
+   {
+    "q": "She made sure each ___ was generous.",
+    "a": "portion",
+    "why": {
+     "en": "The amount served to one person is the portion.",
+     "ar": "الكمية للشخص الواحد = portion."
+    }
+   },
+   {
+    "q": "Customers began calling ahead to make a ___.",
+    "a": "reservation",
+    "why": {
+     "en": "Calling ahead books a table, a reservation.",
+     "ar": "الحجز المسبق = reservation."
+    }
+   },
+   {
+    "q": "After a food blogger wrote a glowing ___, business doubled.",
+    "a": "review",
+    "why": {
+     "en": "A blogger's opinion piece is a review.",
+     "ar": "رأي المدون = review."
+    }
+   },
+   {
+    "q": "Happy customers often left a generous ___.",
+    "a": "tip",
+    "why": {
+     "en": "Extra money for the staff is a tip.",
+     "ar": "الفلوس الزيادة للعاملين = tip."
+    }
+   }
+  ]
+ },
+ {
+  "id": "s13",
+  "type": "class",
+  "src": "deck slide 13 - watch and note",
+  "title": {
+   "en": "Watch and note",
+   "ar": "اتفرج وسجّل"
+  },
+  "lead": {
+   "en": "Watch the video and write down the useful expressions and phrases you hear, at least six. Do not try to understand every word: note the phrases you could use yourself when talking about food.",
+   "ar": "اتفرج على الفيديو واكتب التعبيرات والعبارات المفيدة اللي تسمعها، ستة على الأقل. متحاولش تفهم كل كلمة: سجّل العبارات اللي تقدر تستخدمها انت لما تتكلم عن الأكل."
+  },
+  "pics": [
+   {
+    "file": "deck/l8s5/s13-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s14",
+  "type": "class",
+  "src": "deck slide 14 - sum it up",
+  "title": {
+   "en": "Sum up the video",
+   "ar": "لخّص الفيديو"
+  },
+  "lead": {
+   "en": "Sum up what you understood from the video in three sentences: the main idea, one example or detail that supports it, and one thing you did not agree with.",
+   "ar": "لخّص اللي فهمته من الفيديو في تلات جمل: الفكرة الأساسية، ومثال أو تفصيلة بتدعمها، وحاجة واحدة مش متفق معاها."
+  }
+ },
+ {
+  "id": "s15",
+  "type": "class",
+  "src": "deck slide 15 - true or false, why",
+  "title": {
+   "en": "Ten statements, and your reason",
+   "ar": "عشر جمل، وسببك"
+  },
+  "lead": {
+   "en": "These are opinions, not facts, so there is no answer key: the work is the reason. Read all ten and decide true or false, then say why in one sentence. Two of them are false for a language reason - words like always and all are too strong to be true - so start there. The ten: street food is always less hygienic than restaurant food; trying new cuisines can teach you about a country's culture; most professional chefs never taste their food while cooking; adding too much salt can ruin the flavor of a dish; a signature dish is something every restaurant must have by law; food delivery apps have changed the way many people eat; sharing a meal with family is an important tradition in many cultures; reading online reviews before choosing a restaurant is common today; all recipes need to be followed exactly, with no changes allowed; fast food is always cheaper than cooking at home.",
+   "ar": "دي آراء مش حقائق، فمفيش إجابة نموذجية: الشغل هو السبب. اقرا العشرة وقرر صح ولا غلط، وبعدين قول ليه في جملة. اتنين منهم غلط لسبب لغوي - كلمات زي always و all قوية أوي على إنها تكون صح - فابدأ بيهم. العشرة: أكل الشارع دايماً أقل نظافة من المطاعم؛ تجربة مطابخ جديدة بتعلمك عن ثقافة البلد؛ معظم الشيفات المحترفين ما بيدوقوش أكلهم وهما بيطبخوا؛ زيادة الملح بتخرب طعم الأكل؛ الطبق المميز حاجة كل مطعم لازم يكون عنده بالقانون؛ تطبيقات توصيل الأكل غيرت طريقة أكل ناس كتير؛ الأكل مع العيلة تقليد مهم في ثقافات كتير؛ قراية التقييمات قبل اختيار مطعم بقت شائعة؛ كل الوصفات لازم تتنفذ بالحرف من غير أي تغيير؛ الأكل السريع دايماً أرخص من الطبخ في البيت."
+  }
+ },
+ {
+  "id": "s16",
+  "type": "class",
+  "src": "deck slide 16 - the challenge",
+  "title": {
+   "en": "Lina's food business",
+   "ar": "مشروع لينا"
+  },
+  "lead": {
+   "en": "Your friend Lina wants to open a small food business. She is deciding between a food truck and a small café. In pairs, list the costs and the risks of each, decide which one you would choose, and prepare to defend the choice in one minute.",
+   "ar": "صاحبتك لينا عايزة تفتح مشروع أكل صغير. محتارة بين عربية أكل وكافيه صغير. في مجموعات، اكتبوا تكاليف ومخاطر كل واحد، وقرروا تختاروا أنهي واحد، واستعدوا تدافعوا عن الاختيار في دقيقة."
+  }
+ },
+ {
+  "id": "s17",
+  "type": "game",
+  "src": "deck slide 17 - menu rescue",
+  "title": {
+   "en": "Menu rescue: the numbers",
+   "ar": "إنقاذ المنيو: الأرقام"
+  },
+  "lead": {
+   "en": "A small café earns $4,000 a month. Its expenses: rent $1,200, ingredients $1,000, staff $900, delivery app fees $500, marketing $300, utilities $200. Work out the two numbers first, then plan the rescue.",
+   "ar": "كافيه صغير بيكسب ٤٠٠٠ دولار في الشهر. مصاريفه: إيجار ١٢٠٠، مكونات ١٠٠٠، عمالة ٩٠٠، رسوم تطبيقات التوصيل ٥٠٠، تسويق ٣٠٠، مرافق ٢٠٠. احسب الرقمين الأول، وبعدين خطط للإنقاذ."
+  },
+  "rules": {
+   "en": "One number for each question, then the plan.",
+   "ar": "رقم واحد لكل سؤال، وبعدين الخطة."
+  },
+  "qs": [
+   {
+    "q": "What are the café's total monthly expenses?",
+    "o": [
+     "$4,100",
+     "$4,000",
+     "$3,900",
+     "$2,200"
+    ],
+    "a": 0,
+    "why": {
+     "en": "1,200 + 1,000 + 900 + 500 + 300 + 200 = 4,100.",
+     "ar": "١٢٠٠ + ١٠٠٠ + ٩٠٠ + ٥٠٠ + ٣٠٠ + ٢٠٠ = ٤١٠٠."
+    },
+    "w": [
+     "",
+     "4,000 is the income, not the expenses.",
+     "3,900 leaves out the utilities.",
+     "2,200 leaves out the ingredients and staff."
+    ]
+   },
+   {
+    "q": "How much does the café lose every month?",
+    "o": [
+     "$100",
+     "$1,000",
+     "$0",
+     "$4,100"
+    ],
+    "a": 0,
+    "why": {
+     "en": "4,100 of expenses against 4,000 of income is a loss of 100.",
+     "ar": "٤١٠٠ مصاريف قصاد ٤٠٠٠ دخل يعني خسارة ١٠٠."
+    },
+    "w": [
+     "",
+     "1,000 is the ingredients, not the loss.",
+     "There is a loss, so it is not zero.",
+     "4,100 is the total expenses."
+    ]
+   },
+   {
+    "q": "Which single expense is the largest?",
+    "o": [
+     "Rent",
+     "Ingredients",
+     "Staff",
+     "Delivery app fees"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Rent at 1,200 is the largest of the six.",
+     "ar": "الإيجار ١٢٠٠ هو الأكبر من الستة."
+    },
+    "w": [
+     "",
+     "Ingredients are 1,000.",
+     "Staff is 900.",
+     "Delivery fees are 500."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s18",
+  "type": "class",
+  "src": "deck slide 18 - presentation",
+  "title": {
+   "en": "Present your plan",
+   "ar": "اعرض خطتك"
+  },
+  "lead": {
+   "en": "Share your group's plan with the class: what you would cut, what you would keep, and what you would change. Explain the reasons behind each decision, and be ready for one question from another group.",
+   "ar": "اعرضوا خطة مجموعتكم على الفصل: هتقللوا إيه، وهتحافظوا على إيه، وهتغيروا إيه. اشرحوا أسباب كل قرار، واستعدوا لسؤال من مجموعة تانية."
+  }
+ },
+ {
+  "id": "s19",
+  "type": "class",
+  "src": "deck slide 19 - discussion set 1",
+  "title": {
+   "en": "Walk and talk",
+   "ar": "اتكلم وانت ماشي"
+  },
+  "lead": {
+   "en": "Stand up and find a partner for each question. Set one: What's your favorite dish from your childhood? Who cooks it? Is there a food you disliked as a child and like now? What food would you miss most if you left your country? What is the strangest thing you have ever eaten?",
+   "ar": "قوم واقف ولاقي زميل لكل سؤال. المجموعة الأولى: إيه طبقك المفضل من طفولتك؟ مين بيطبخه؟ فيه أكل كنت بتكرهه وانت صغير وبتحبه دلوقتي؟ إيه الأكل اللي هتوحشك أكتر لو سبت بلدك؟ أغرب حاجة أكلتها إيه؟"
+  }
+ },
+ {
+  "id": "s20",
+  "type": "class",
+  "src": "deck slide 20 - discussion set 2",
+  "title": {
+   "en": "In groups: food and rules",
+   "ar": "في مجموعات: الأكل والقواعد"
+  },
+  "lead": {
+   "en": "In groups, discuss: should restaurants be required to show calories on the menu? Should street food be regulated more strictly? Is it right to change a traditional recipe? Should schools teach children to cook? Give a reason for every opinion, and one example.",
+   "ar": "في مجموعات، ناقشوا: لازم المطاعم تعرض السعرات في المنيو؟ لازم أكل الشارع يبقى عليه رقابة أشد؟ صح نغيّر وصفة تقليدية؟ لازم المدارس تعلم الولاد الطبخ؟ ادّي سبب لكل رأي، ومثال واحد."
+  }
+ },
+ {
+  "id": "s21",
+  "type": "class",
+  "src": "deck slide 21 - feedback",
+  "title": {
+   "en": "How did the discussion go?",
+   "ar": "المناقشة مشيت إزاي؟"
+  },
+  "lead": {
+   "en": "Answer three questions for yourself: what was best about your discussion, what did you most struggle with, and one phrase you will use next time. Say them to your partner, not to the class.",
+   "ar": "جاوب تلات أسئلة لنفسك: إيه أحسن حاجة في المناقشة بتاعتك، وإيه أصعب حاجة، وعبارة واحدة هتستخدمها المرة الجاية. قولهم لزميلك، مش للفصل."
+  }
+ },
+ {
+  "id": "s22",
+  "type": "class",
+  "src": "deck slide 22 - wrap-up",
+  "title": {
+   "en": "Before you go",
+   "ar": "قبل ما تمشي"
+  },
+  "lead": {
+   "en": "Three sentences to finish in your notebook: one new word I learned today is..., one idea that changed how I think about food is..., one new dish or food tradition I want to try is...",
+   "ar": "تلات جمل تكمّلهم في كراستك: كلمة جديدة اتعلمتها النهاردة هي...، فكرة غيرت رأيي عن الأكل هي...، طبق أو تقليد أكل جديد عايز أجربه هو..."
+  }
+ }
 ];
 
 window.PRACTICE = {"pass": 0.7, "draw": 15, "gIntro": {"en": "Review of the last session's grammar, in a kitchen", "ar": "مراجعة قواعد الجلسة اللي فاتت، في مطبخ"}, "gBody": {"en": "Every item here is the grammar of Level 8 Session 4 - the past simple for finished time, the simple present for a habit, and used to - set in the stories of Noor, Karim and the cafe. This is review, not a new grammar point.", "ar": "كل سؤال هنا قواعد الجلسة 4 من المستوى 8 - الماضي البسيط للوقت اللي خلص، والمضارع البسيط للعادة، و used to - في حكايات نور وكريم والكافيه. دي مراجعة، مش قاعدة جديدة."}, "vIntro": {"en": "The eight words of the session, in new sentences", "ar": "كلمات الجلسة التمانية، في جمل جديدة"}, "vBody": {"en": "Every item here tests one of the deck's own eight words: cuisine, ingredient, recipe, signature dish, portion, reservation, garnish and flavour, in sentences that are not the lecture's and not the reading's.", "ar": "كل سؤال هنا على كلمة من كلمات الديك التمانية: cuisine و ingredient و recipe و signature dish و portion و reservation و garnish و flavour، في جمل مش بتاعة المحاضرة ولا القراءة."}, "bank": [{"id": "g1", "kind": "mc", "ctx": "The story", "q": "Karim ___ as a dishwasher when he was eighteen.", "o": ["worked", "works", "is working", "has worked"], "a": 0, "why": "When he was eighteen is finished time, so the past simple: worked.", "ar": "لما كان عنده تمنتاشر وقت خلص، فالماضي البسيط: worked.", "w": ["", "Works is present, and eighteen is finished time.", "Is working is now, and the story is over.", "Has worked is present perfect, which does not go with a finished age like eighteen."]}, {"id": "g2", "kind": "mc", "ctx": "The habit", "q": "Noor's grandmother ___ the recipe down. She keeps it in her head.", "o": ["never writes", "is never writing", "never write", "never wrote"], "a": 0, "why": "A habit that is still true takes the simple present: she never writes it down.", "ar": "عادة لسه موجودة بتاخد المضارع البسيط: she never writes it down.", "w": ["", "Is never writing is the continuous, and this is a habit, not an action happening now.", "Write is the bare form, and she needs writes.", "Never wrote would put the habit in the past, but she still cooks every Sunday."]}, {"id": "g3", "kind": "mc", "ctx": "Every Sunday", "q": "Every Sunday she ___ the same dish.", "o": ["cooks", "is cooking", "cook", "cooked"], "a": 0, "why": "Every Sunday marks a habit, so the simple present: cooks.", "ar": "كل يوم حد بيعلّم على عادة، فالمضارع البسيط: cooks.", "w": ["", "Is cooking is happening now, and every Sunday is a habit.", "Cook is the bare form, and she needs cooks.", "Cooked is past, and the sentence is about a habit that continues."]}, {"id": "g4", "kind": "mc", "ctx": "While cooking", "q": "She ___ the food again and again until the flavour is right.", "o": ["tastes", "is tasting", "taste", "tasted"], "a": 0, "why": "The sentence describes what she does each time she cooks, so the simple present: tastes.", "ar": "الجملة بتوصف اللي بتعمله كل مرة تطبخ، فالمضارع البسيط: tastes.", "w": ["", "Is tasting would describe one tasting happening now.", "Taste is the bare form, and she needs tastes.", "Tasted is past, and the sentence describes her habit."]}, {"id": "g5", "kind": "mc", "ctx": "Last month", "q": "Last month Noor ___ street food from a small stall.", "o": ["tried", "tries", "is trying", "has tried"], "a": 0, "why": "Last month is finished time, so the past simple: tried.", "ar": "الشهر اللي فات وقت خلص، فالماضي البسيط: tried.", "w": ["", "Tries is present, and last month is finished.", "Is trying is now.", "Has tried is present perfect, which does not go with last month."]}, {"id": "g6", "kind": "mc", "ctx": "In 2019", "q": "Karim ___ his own restaurant in 2019.", "o": ["opened", "opens", "is opening", "has opened"], "a": 0, "why": "2019 is finished time, so the past simple: opened.", "ar": "2019 وقت خلص، فالماضي البسيط: opened.", "w": ["", "Opens is present, and 2019 is finished.", "Is opening is now.", "Has opened is present perfect, which does not go with a finished year."]}, {"id": "g7", "kind": "mc", "ctx": "The decision", "q": "He ___ the menu small, so he could prepare every dish well.", "o": ["kept", "keeps", "is keeping", "keep"], "a": 0, "why": "Could shows the sentence is in the past, so kept.", "ar": "could بتبين إن الجملة في الماضي، فـ kept.", "w": ["", "Keeps is present, and could shows the sentence is past.", "Is keeping is now.", "Keep is the bare form, and he needs kept."]}, {"id": "g8", "kind": "mc", "ctx": "The review", "q": "He ___ a bad review, so he called the customer.", "o": ["saw", "sees", "is seeing", "see"], "a": 0, "why": "The next verb is called, so the sentence is past: saw.", "ar": "الفعل اللي بعده called، فالجملة في الماضي: saw.", "w": ["", "Sees is present, and the next verb is called.", "Is seeing is now.", "See is the bare form, and he needs saw."]}, {"id": "g9", "kind": "mc", "ctx": "The question", "q": "___ she write the recipe down?", "o": ["Did", "Does", "Is", "Was"], "a": 0, "why": "The story is in the past, so the question takes did and write stays in the base form.", "ar": "الحكاية في الماضي، فالسؤال بـ did و write تفضل في الصيغة الأساسية.", "w": ["", "Does is present, and the story is in the past.", "Is would need the -ing form, not the base form.", "Was would need the -ing form, not the base form."]}, {"id": "g10", "kind": "mc", "ctx": "The cafe", "q": "The cafe ___ a profit last month: it lost a hundred dollars.", "o": ["did not make", "does not make", "is not making", "has not made"], "a": 0, "why": "Last month is finished time, so the negative past: did not make.", "ar": "الشهر اللي فات وقت خلص، فالنفي في الماضي: did not make.", "w": ["", "Does not make is present, and last month is finished.", "Is not making is now.", "Has not made is present perfect, which does not go with last month."]}, {"id": "g11", "kind": "mc", "ctx": "Correcting a sentence", "q": "Which sentence is right?", "o": ["She used to cook every Sunday.", "She is used to cook every Sunday.", "She uses to cook every Sunday.", "She use to cook every Sunday."], "a": 0, "why": "A habit in the past takes used to and the base verb: she used to cook.", "ar": "عادة في الماضي بتاخد used to والفعل الأساسي: she used to cook.", "w": ["", "Is used to means accustomed, and it takes -ing, not the base verb.", "Uses to is not a form.", "Use to is the form after did, not the form with she."]}, {"id": "g12", "kind": "mc", "ctx": "The guests", "q": "Customers ___ a reservation before they came.", "o": ["made", "make", "are making", "makes"], "a": 0, "why": "Came is past, so the first verb is past too: made.", "ar": "came في الماضي، فالفعل الأول ماضي كمان: made.", "w": ["", "Make is present, and came is past.", "Are making is now.", "Makes goes with he, she and it, not with customers."]}, {"id": "v1", "kind": "mc", "ctx": "The words", "q": "The style of cooking that belongs to a country or a region is its ___.", "o": ["cuisine", "menu", "portion", "tip"], "a": 0, "why": "The style of cooking of a country is its cuisine.", "ar": "أسلوب الطبخ بتاع بلد هو cuisine.", "w": ["", "A menu is the list of dishes you can order.", "A portion is the amount for one person.", "A tip is extra money for the waiter."]}, {"id": "v2", "kind": "mc", "ctx": "The words", "q": "One of the foods used to make a dish is an ___.", "o": ["ingredient", "garnish", "portion", "review"], "a": 0, "why": "A food that goes into a dish is an ingredient.", "ar": "أي أكل بيدخل في الأكلة هو ingredient.", "w": ["", "A garnish is a decoration put on the plate.", "A portion is the amount served to one person.", "A review is a written opinion about the restaurant."]}, {"id": "v3", "kind": "mc", "ctx": "The words", "q": "The set of instructions for cooking a dish is the ___.", "o": ["recipe", "menu", "reservation", "tip"], "a": 0, "why": "The instructions for cooking a dish are the recipe.", "ar": "خطوات عمل الأكلة هي recipe.", "w": ["", "A menu is the list of dishes in a restaurant.", "A reservation is a table kept for you.", "A tip is extra money for the waiter."]}, {"id": "v4", "kind": "mc", "ctx": "The words", "q": "The dish a restaurant is famous for is its ___.", "o": ["signature dish", "portion", "garnish", "review"], "a": 0, "why": "The dish the place is known for is its signature dish.", "ar": "الأكلة اللي المكان مشهور بيها هي signature dish.", "w": ["", "A portion is the amount served to one person.", "A garnish is a small decoration on the plate.", "A review is a written opinion about the restaurant."]}, {"id": "v5", "kind": "mc", "ctx": "The words", "q": "The amount of food served to one person is the ___.", "o": ["portion", "garnish", "tip", "menu"], "a": 0, "why": "The amount for one person is the portion.", "ar": "كمية الأكل للشخص الواحد هي portion.", "w": ["", "A garnish is a decoration, not an amount.", "A tip is extra money for the waiter.", "A menu is the list of dishes."]}, {"id": "v6", "kind": "mc", "ctx": "The words", "q": "An arrangement to keep a table for you is a ___.", "o": ["reservation", "review", "tip", "portion"], "a": 0, "why": "A table kept for you is a reservation.", "ar": "الترابيزة المحفوظة لك هي reservation.", "w": ["", "A review is a written opinion about the restaurant.", "A tip is extra money for the waiter.", "A portion is the amount served to one person."]}, {"id": "v7", "kind": "mc", "ctx": "The words", "q": "A small decoration added to a plate to make it look better is a ___.", "o": ["garnish", "portion", "ingredient", "recipe"], "a": 0, "why": "A decoration on the plate is a garnish.", "ar": "الزينة على الطبق هي garnish.", "w": ["", "A portion is the amount served to one person.", "An ingredient is a food used to make the dish.", "A recipe is the set of instructions for cooking it."]}, {"id": "v8", "kind": "mc", "ctx": "The words", "q": "The taste of a dish, sweet or spicy, is its ___.", "o": ["flavour", "garnish", "portion", "menu"], "a": 0, "why": "The taste of a dish is its flavour.", "ar": "طعم الأكلة هو flavour.", "w": ["", "A garnish is a decoration on the plate.", "A portion is the amount served to one person.", "A menu is the list of dishes in a restaurant."]}, {"id": "v9", "kind": "mc", "ctx": "The words", "q": "The list of dishes you can order in a restaurant is the ___.", "o": ["menu", "recipe", "cuisine", "tip"], "a": 0, "why": "The list of dishes is the menu.", "ar": "لستة الأكلات هي menu.", "w": ["", "A recipe is the instructions for one dish.", "Cuisine is the style of cooking of a country.", "A tip is extra money for the waiter."]}, {"id": "v10", "kind": "mc", "ctx": "The words", "q": "A written opinion about the quality of a restaurant is a ___.", "o": ["review", "reservation", "menu", "garnish"], "a": 0, "why": "A written opinion about a restaurant is a review.", "ar": "الرأي المكتوب عن مطعم هو review.", "w": ["", "A reservation is a table kept for you.", "A menu is the list of dishes.", "A garnish is a decoration on the plate."]}, {"id": "v11", "kind": "mc", "ctx": "The words", "q": "Extra money you leave for the waiter is a ___.", "o": ["tip", "portion", "review", "ingredient"], "a": 0, "why": "Extra money for the waiter is a tip.", "ar": "الفلوس الزيادة للويتر هي tip.", "w": ["", "A portion is the amount served to one person.", "A review is a written opinion.", "An ingredient is a food used to make the dish."]}, {"id": "v12", "kind": "mc", "ctx": "The words", "q": "Adding too much salt can ruin the ___ of a dish.", "o": ["flavour", "portion", "menu", "review"], "a": 0, "why": "Salt changes how the dish tastes, so it ruins the flavour.", "ar": "الملح بيغير طعم الأكلة، فبيخرب الـ flavour.", "w": ["", "A portion is the amount served, and salt does not change the amount.", "A menu is the list of dishes, not the taste.", "A review is a written opinion, not the taste."]}]};
