@@ -16,17 +16,345 @@ window.SESSION_N = 6;
 window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep'];
 
 window.STUDY = [
-{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 11, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Welcome to ", "b": false, "i": false}, {"t": "english", "b": false, "i": false}, {"t": " land", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Session 6", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 11, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Match the word with its definition.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l6s6/s02-1.webp"}], "notes": ""},
-{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 11, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- Are they talking about a guy or a girl?", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "2- What did ", "b": false, "i": false}, {"t": "he", "b": false, "i": false}, {"t": "/she", "b": false, "i": false}, {"t": " ", "b": false, "i": false}, {"t": "look like?", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "3- What’s ", "b": false, "i": false}, {"t": "his/her name", "b": false, "i": false}, {"t": "?", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "4- Why did they start talking about ", "b": false, "i": false}, {"t": "him/her?", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listening! Listen and answer the questions.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 11, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen, read, then practice.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l6s6/s04-1.webp"}], "notes": ""},
-{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 11, "blocks": [], "pics": [{"file": "deck/l6s6/s05-1.webp"}], "notes": ""},
-{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 11, "blocks": [], "pics": [{"file": "deck/l6s6/s06-1.webp"}], "notes": ""},
-{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 11, "blocks": [], "pics": [{"file": "deck/l6s6/s07-1.webp"}], "notes": ""},
-{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 11, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "I will send you pictures of famous people and you try to describe them.", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "Other players should get their names.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Let’s play a game", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 11, "blocks": [], "pics": [{"file": "deck/l6s6/s09-1.webp"}], "notes": ""},
-{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 11, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Read, which styles do you know? Which do you like?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}], "pics": [{"file": "deck/l6s6/s10-1.webp"}], "notes": ""},
-{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 11, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Homework", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1- Workbook pages 86 – 87 – 88 – 89", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "2- Shadowing  ", "b": false, "i": false}, {"t": "https://www.esl-lab.com/easy/donating-cars", "b": false, "i": false}, {"t": "/", "b": false, "i": false}, {"t": " ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""}
+ {
+  "id": "s01",
+  "type": "class",
+  "src": "deck slide 1",
+  "title": {
+   "en": "Session 6: describing people",
+   "ar": "الجلسة ٦: وصف الناس"
+  },
+  "lead": {
+   "en": "This session is describing how people look: their hair, their face, their clothes. The conversation strategy is trying to remember a word when it will not come - you know what these things are, but what are they called?",
+   "ar": "الجلسة دي وصف شكل الناس: شعرهم، ووشهم، وهدومهم. استراتيجية المحادثة هي إنك تحاول تفتكر كلمة لما تنسى - انت عارف الحاجة بس اسمها إيه؟"
+  }
+ },
+ {
+  "id": "s02",
+  "type": "game",
+  "src": "deck slide 2 - match the words",
+  "title": {
+   "en": "Match the word and the description",
+   "ar": "طابق الكلمة والوصف"
+  },
+  "lead": {
+   "en": "Four words and four descriptions. Match each word with what it means.",
+   "ar": "أربع كلمات وأربع أوصاف. طابق كل كلمة مع معناها."
+  },
+  "rules": {
+   "en": "One letter for each word.",
+   "ar": "حرف واحد لكل كلمة."
+  },
+  "qs": [
+   {
+    "q": "1 a goatee",
+    "a": "c. a little short beard",
+    "why": {
+     "en": "A goatee is a small beard on the chin.",
+     "ar": "الـ goatee دقن صغيرة على الذقن."
+    }
+   },
+   {
+    "q": "2 a wig",
+    "a": "d. false hair",
+    "why": {
+     "en": "A wig is false hair you wear.",
+     "ar": "الـ wig شعر مستعار بتلبسه."
+    }
+   },
+   {
+    "q": "3 cargo pants",
+    "a": "b. baggy pants with pockets",
+    "why": {
+     "en": "Cargo pants are loose and have big pockets.",
+     "ar": "الـ cargo pants واسع وفيه جيوب كبيرة."
+    }
+   },
+   {
+    "q": "4 platform shoes",
+    "a": "a. shoes with thick soles",
+    "why": {
+     "en": "Platform shoes have very thick soles.",
+     "ar": "الـ platform shoes نعله تخين جداً."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/l6s6/s02-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s03",
+  "type": "class",
+  "src": "deck slide 3 - listening",
+  "title": {
+   "en": "Listening: a person they are talking about",
+   "ar": "سماع: شخص بيتكلموا عنه"
+  },
+  "lead": {
+   "en": "Play the recording and answer four things: are they talking about a man or a woman, what does he or she look like, what is the name, and why did they start talking about that person.",
+   "ar": "شغّل التسجيل وجاوب أربع حاجات: بيتكلموا عن ولد ولا بنت، وشكله إيه، واسمه إيه، وليه بدأوا يتكلموا عنه."
+  },
+  "audio": "l6s6-track1.mp3"
+ },
+ {
+  "id": "s03k",
+  "type": "game",
+  "src": "deck slide 3 - what Gabby tells Jin Ho",
+  "title": {
+   "en": "Max: the old classmate",
+   "ar": "ماكس: زميلنا القديم"
+  },
+  "lead": {
+   "en": "Answer the four questions from the recording.",
+   "ar": "جاوب الأربع أسئلة من التسجيل."
+  },
+  "rules": {
+   "en": "One answer for each question.",
+   "ar": "إجابة واحدة لكل سؤال."
+  },
+  "qs": [
+   {
+    "q": "Are they talking about a man or a woman?",
+    "a": "A man: Max, a guy in their class last year.",
+    "why": {
+     "en": "Gabby says: do you remember that cool guy in our class last year?",
+     "ar": "جابي بتقول: do you remember that cool guy in our class last year?"
+    }
+   },
+   {
+    "q": "What did he look like?",
+    "a": "He wore baggy pants with lots of pockets (cargo pants), had long hair and a funny little beard (a goatee).",
+    "why": {
+     "en": "She describes the cargo pants and the goatee, and Jin Ho supplies both words.",
+     "ar": "بتوصف الـ cargo pants والـ goatee، وچين هو اللي بيقول الكلمتين."
+    }
+   },
+   {
+    "q": "What is his name?",
+    "a": "Max.",
+    "why": {
+     "en": "Jin Ho works it out: oh, I know, you mean Max.",
+     "ar": "چين هو بيوصلها: oh, I know, you mean Max."
+    }
+   },
+   {
+    "q": "Why did they start talking about him?",
+    "a": "Because he is sitting right behind them, wearing a suit and tie with short hair.",
+    "why": {
+     "en": "Gabby says: don't look now, but he's sitting right behind you, and he's wearing a suit and tie.",
+     "ar": "جابي بتقول: don't look now, but he's sitting right behind you, and he's wearing a suit and tie."
+    }
+   }
+  ],
+  "audio": "l6s6-track1.mp3"
+ },
+ {
+  "id": "s04",
+  "type": "class",
+  "src": "deck slide 4 - listen and read",
+  "title": {
+   "en": "Listen, read, then practise",
+   "ar": "اتسمع، اقرا، وبعدين اتمرن"
+  },
+  "lead": {
+   "en": "Play the recording again and read the conversation. Then read it in pairs: one of you describes the person, one of you tries to remember the words, then swap.",
+   "ar": "شغّل التسجيل تاني واقرا المحادثة. وبعدين اقراها في مجموعات اتنين: واحد بيوصف الشخص والتاني بيحاول يفتكر الكلمات، وبعدين اتبادلوا."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s6/s04-1.webp"
+   }
+  ],
+  "audio": "l6s6-track1.mp3"
+ },
+ {
+  "id": "s05",
+  "type": "class",
+  "src": "deck slide 5 - appearance words",
+  "title": {
+   "en": "Words for how people look",
+   "ar": "كلمات لشكل الناس"
+  },
+  "lead": {
+   "en": "Look at the page and say which words you already know, then learn the rest: hair, beard, moustache, glasses, curly, straight, bald. Use each one in a sentence about someone in the room or in your family.",
+   "ar": "بص على الصفحة وقول أنهي كلمات تعرفها، وبعدين اتعلم الباقي: hair و beard و moustache و glasses و curly و straight و bald. استخدم كل واحدة في جملة عن حد في الفصل أو في عيلتك."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s6/s05-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s06",
+  "type": "class",
+  "src": "deck slide 6 - the second listening",
+  "title": {
+   "en": "The second listening",
+   "ar": "السماع التاني"
+  },
+  "lead": {
+   "en": "Play the second recording and answer the questions on the page. Then say which person in it you would recognise if you met them, and why.",
+   "ar": "شغّل التسجيل التاني وجاوب الأسئلة اللي في الصفحة. وبعدين قول أنهي شخص فيه هتعرفه لو قابلته، وليه."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s6/s06-1.webp"
+   }
+  ],
+  "audio": "l6s6-track2.mp3"
+ },
+ {
+  "id": "s06k",
+  "type": "game",
+  "src": "deck slide 6 - the six celebrities",
+  "title": {
+   "en": "Who are they describing?",
+   "ar": "بيوصفوا مين؟"
+  },
+  "lead": {
+   "en": "Each numbered section describes one person. Write the feature that identifies each one.",
+   "ar": "كل جزء مرقم بيوصف شخص واحد. اكتب الميزة اللي بتحدده."
+  },
+  "rules": {
+   "en": "One answer for each number.",
+   "ar": "إجابة واحدة لكل رقم."
+  },
+  "qs": [
+   {
+    "q": "1",
+    "a": "An actress in a little black dress, very dark hair, wearing a ponytail.",
+    "why": {
+     "en": "The first section settles on the one wearing a ponytail.",
+     "ar": "القسم الأول بيستقر على اللي شعره بونيتيل."
+    }
+   },
+   {
+    "q": "2",
+    "a": "Blonde hair worn in a bun. She is American but her father is from Denmark.",
+    "why": {
+     "en": "The second section: you mean a bun? She's got really nice blonde hair.",
+     "ar": "القسم التاني: you mean a bun? She's got really nice blonde hair."
+    }
+   },
+   {
+    "q": "3",
+    "a": "An actress born in China, with bangs.",
+    "why": {
+     "en": "The third section: I'm pretty sure she was born in China... you mean her bangs?",
+     "ar": "القسم التالت: I'm pretty sure she was born in China... you mean her bangs?"
+    }
+   },
+   {
+    "q": "4",
+    "a": "Long brown hair that is neither straight nor curly, with blue or green eyes. She travels the world helping people.",
+    "why": {
+     "en": "The fourth section describes exactly that hair and the eyes nobody can name.",
+     "ar": "القسم الرابع بيوصف الشعر ده والعينين اللي محدش عارف لونهم."
+    }
+   },
+   {
+    "q": "5",
+    "a": "Very curly dark hair, beautiful brown eyes, from Mexico.",
+    "why": {
+     "en": "The fifth section: the one with the very curly hair... I think she's from Mexico.",
+     "ar": "القسم الخامس: the one with the very curly hair... I think she's from Mexico."
+    }
+   },
+   {
+    "q": "6",
+    "a": "A famous Spanish actress who plays in English and Spanish, light brown hair, big brown eyes, a simple light pink dress.",
+    "why": {
+     "en": "The sixth section gives all of that.",
+     "ar": "القسم السادس بيقول كل ده."
+    }
+   }
+  ],
+  "audio": "l6s6-track2.mp3"
+ },
+ {
+  "id": "s07",
+  "type": "class",
+  "src": "deck slide 7 - remember the word",
+  "title": {
+   "en": "When you cannot remember the word",
+   "ar": "لما تنسى الكلمة"
+  },
+  "lead": {
+   "en": "The strategy: when a word will not come, describe it instead. Say what it is made of, where you use it, or what it looks like, and let the other person give you the word. Practise with five words from this page: describe each one without saying it.",
+   "ar": "الاستراتيجية: لما الكلمة ماتجيش، اوصفها بدالها. قول بتتعمل من إيه، أو بتستخدمها فين، أو شكلها إيه، وسيب التاني يقولك الكلمة. اتمرن على خمس كلمات من الصفحة دي: اوصف كل واحدة من غير ما تقولها."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s6/s07-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s08",
+  "type": "class",
+  "src": "deck slide 8 - the game",
+  "title": {
+   "en": "Describe the famous person",
+   "ar": "اوصف المشهور"
+  },
+  "lead": {
+   "en": "The teacher sends pictures of famous people and you describe them without saying the name. The other players guess the name. Use at least three appearance words every time: hair, eyes, glasses, a beard, clothes.",
+   "ar": "المدرس بيبعت صور مشهورين وانت بتوصفهم من غير ما تقول الاسم. اللاعبين التانيين يخمنوا الاسم. استخدم تلات كلمات وصف على الأقل كل مرة: الشعر، والعينين، والنضارة، والدقن، والهدوم."
+  }
+ },
+ {
+  "id": "s09",
+  "type": "class",
+  "src": "deck slide 9",
+  "title": {
+   "en": "Look and describe",
+   "ar": "بص واوصف"
+  },
+  "lead": {
+   "en": "Look at the page and describe the people in pairs: what each one looks like, what they are wearing, and which one you would remember if you met them tomorrow.",
+   "ar": "بص على الصفحة واوصف الناس في مجموعات اتنين: كل واحد شكله إيه، ولبس إيه، وأنهي واحد هتفتكره لو قابلته بكرة."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s6/s09-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s10",
+  "type": "class",
+  "src": "deck slide 10 - fashion statements",
+  "title": {
+   "en": "Reading: fashion statements",
+   "ar": "قراية: تصريحات الموضة"
+  },
+  "lead": {
+   "en": "Read the text about fashion trends: the niece's pink braces, plastic shoes with holes, big glasses, coloured frames, hairstyles that come and go, and jeans that change shape. Then answer the slide's two questions: which styles do you know, and which do you like?",
+   "ar": "اقرا النص عن ترندات الموضة: تقويم بنت أخوه الوردي، والجزمة البلاستيك اللي فيها خرم، والنضارة الكبيرة، والإطارات الملونة، وقصات الشعر اللي بتيجي وتروح، والچينز اللي شكله بيتغير. وبعدين جاوب سؤالين السلايد: أنهي ستايلات تعرفها، وأنهي واحدة بتحبها؟"
+  },
+  "pics": [
+   {
+    "file": "deck/l6s6/s10-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s11",
+  "type": "class",
+  "src": "deck slide 11 - homework",
+  "title": {
+   "en": "Homework",
+   "ar": "الواجب"
+  },
+  "lead": {
+   "en": "Workbook pages 86 to 89, and the shadowing at esl-lab.com/easy/donating-cars.",
+   "ar": "ووركبوك صفحات ٨٦ لـ٨٩، والترديد المتزامن على esl-lab.com/easy/donating-cars."
+  }
+ }
 ];
 
 window.PRACTICE = {"pass": 0.7, "draw": 15, "gIntro": {"en": "Describing words in the right order", "ar": "كلمات الوصف بترتيبها الصح"}, "gBody": {"en": "Every item tests the session's own grammar: the order of describing words, the adjective before the noun, and the comparative forms, in sentences about people.", "ar": "كل سؤال على قواعد الجلسة: ترتيب كلمات الوصف، والصفة قبل الاسم، وصيغ المقارنة، في جمل عن الناس."}, "vIntro": {"en": "The eight describing words", "ar": "كلمات الوصف التمانية"}, "vBody": {"en": "Every item tests one of the session's own words: slim, heavy, curly, straight, middle-aged, a beard, glasses and stylish, in sentences that are not the lecture's.", "ar": "كل سؤال على كلمة من كلمات الجلسة: slim و heavy و curly و straight و middle-aged و a beard و glasses و stylish، في جمل مش بتاعة المحاضرة."}, "bank": [{"id": "g1", "kind": "mc", "ctx": "Order", "q": "Which is the right order?", "o": ["a tall young man", "a young tall man", "a man tall young", "tall a young man"], "a": 0, "why": "Size comes before age.", "ar": "الحجم قبل العمر.", "w": ["", "Age before size is the wrong order.", "The adjectives come before the noun, not after it.", "The article comes first."]}, {"id": "g2", "kind": "mc", "ctx": "Order", "q": "Which is the right order?", "o": ["a short middle-aged woman", "a middle-aged short woman", "a woman short middle-aged", "short a middle-aged woman"], "a": 0, "why": "Size comes before age.", "ar": "الحجم قبل العمر.", "w": ["", "Age before size is the wrong order.", "The adjectives come before the noun.", "The article comes first."]}, {"id": "g3", "kind": "mc", "ctx": "Order", "q": "Which is the right order?", "o": ["a tall young man in a grey jacket", "a tall young man in a jacket grey", "a grey tall young man jacket", "a young tall man in a grey jacket"], "a": 0, "why": "Size, age, then colour with the clothes.", "ar": "الحجم والعمر وبعدين اللون مع اللبس.", "w": ["", "The colour comes before the noun jacket.", "The colour belongs with the jacket, and size comes before age.", "Age before size is the wrong order."]}, {"id": "g4", "kind": "mc", "ctx": "Position", "q": "Which sentence is right?", "o": ["She has curly hair.", "She has hair curly.", "She has a hair curly.", "She has hairs curly."], "a": 0, "why": "The adjective comes before the noun.", "ar": "الصفة قبل الاسم.", "w": ["", "The adjective after the noun is not English.", "Hair is uncountable here, so no a.", "Hairs is not used for the hair on a head."]}, {"id": "g5", "kind": "mc", "ctx": "Position", "q": "Which sentence is right?", "o": ["He is tall and slim.", "He tall and slim is.", "He is tall and slim man.", "He has tall and slim."], "a": 0, "why": "The adjective follows the verb be.", "ar": "الصفة بعد فعل be.", "w": ["", "The verb comes before the adjectives.", "Man is not needed after he is.", "Have is not used with adjectives of build."]}, {"id": "g6", "kind": "mc", "ctx": "Comparing", "q": "She is ___ than her sister.", "o": ["taller", "tallest", "more tall", "tall"], "a": 0, "why": "Two people take the comparative with -er.", "ar": "اتنين بياخدوا المقارنة بـ er.", "w": ["", "Tallest compares three or more.", "More tall is the double form.", "Tall compares nothing."]}, {"id": "g7", "kind": "mc", "ctx": "Comparing", "q": "He is the ___ of the three brothers.", "o": ["tallest", "taller", "tall", "most tall"], "a": 0, "why": "Three take the -est superlative with the.", "ar": "تلاتة بياخدوا est مع the.", "w": ["", "Taller compares only two.", "Tall compares nothing.", "Most tall is not the form for a short adjective."]}, {"id": "g8", "kind": "mc", "ctx": "Comparing", "q": "Her hair is ___ than mine.", "o": ["curlier", "more curly", "curliest", "curly"], "a": 0, "why": "Curly takes -er with the y change: curlier.", "ar": "curly بتاخد er مع تغيير y: curlier.", "w": ["", "More curly is not the form for a two-syllable adjective ending in y.", "Curliest compares three or more.", "Curly compares nothing."]}, {"id": "g9", "kind": "mc", "ctx": "Comparing", "q": "This jacket is ___ than that one.", "o": ["more expensive", "expensiver", "most expensive", "expensive"], "a": 0, "why": "A long adjective takes more.", "ar": "الصفة الطويلة بتاخد more.", "w": ["", "Expensiver is not a form.", "Most expensive compares three or more.", "Expensive compares nothing."]}, {"id": "g10", "kind": "mc", "ctx": "Mistake", "q": "Which sentence has the mistake corrected?", "o": ["He is a middle-aged man with glasses.", "He is a man middle-aged with glasses.", "He is a middle-aged man with a glasses.", "He is middle-aged a man with glasses."], "a": 0, "why": "Adjective before the noun, and glasses takes no article.", "ar": "الصفة قبل الاسم، و glasses من غير أداة.", "w": ["", "The adjective after the noun is not English.", "Glasses is plural and takes no a.", "The article comes before the adjective."]}, {"id": "g11", "kind": "mc", "ctx": "Mistake", "q": "Which sentence is right?", "o": ["The woman in the blue coat is my neighbour.", "The woman in the coat blue is my neighbour.", "The blue woman in the coat is my neighbour.", "The woman blue in the coat is my neighbour."], "a": 0, "why": "The colour belongs to the coat, and it comes before it.", "ar": "اللون تابع للجاكيت وبييجي قبله.", "w": ["", "The colour after the noun is not English.", "Blue describes the coat, not the woman.", "Blue describes the coat, and it comes before it."]}, {"id": "g12", "kind": "mc", "ctx": "Whole sentence", "q": "Which sentence describes somebody correctly?", "o": ["She is a short woman with straight hair and glasses.", "She is a short woman with hair straight and a glasses.", "She is a woman short with straight hair and glasses.", "She is short a woman with straight hair and glasses."], "a": 0, "why": "Adjective before the noun, straight before hair, no a before glasses.", "ar": "الصفة قبل الاسم، و straight قبل hair، وبدون a قبل glasses.", "w": ["", "The adjective after the noun, and a before glasses, are both wrong.", "The adjective after the noun is not English.", "The article comes before the adjective."]}, {"id": "v1", "kind": "mc", "ctx": "Describing", "q": "A person with little fat is ___.", "o": ["slim", "heavy", "tall", "middle-aged"], "a": 0, "why": "Little fat is slim.", "ar": "قليل الدهون هو slim.", "w": ["", "Heavy is the opposite.", "Tall is height.", "Middle-aged is age."]}, {"id": "v2", "kind": "mc", "ctx": "Describing", "q": "A person who weighs a lot is ___.", "o": ["heavy", "slim", "short", "curly"], "a": 0, "why": "A lot of weight is heavy.", "ar": "الوزن الكبير هو heavy.", "w": ["", "Slim is the opposite.", "Short is height.", "Curly is hair."]}, {"id": "v3", "kind": "mc", "ctx": "Describing", "q": "Hair with curls is ___.", "o": ["curly", "straight", "short", "grey"], "a": 0, "why": "Curls make hair curly.", "ar": "اللفات بتخلي الشعر curly.", "w": ["", "Straight is the opposite.", "Short is length.", "Grey is colour."]}, {"id": "v4", "kind": "mc", "ctx": "Describing", "q": "Hair with no curls is ___.", "o": ["straight", "curly", "wavy", "thick"], "a": 0, "why": "No curls is straight.", "ar": "من غير لفات هو straight.", "w": ["", "Curly is the opposite.", "Wavy has soft curves.", "Thick is amount."]}, {"id": "v5", "kind": "mc", "ctx": "Describing", "q": "A man of about fifty is ___.", "o": ["middle-aged", "young", "a teenager", "a child"], "a": 0, "why": "About fifty is middle-aged.", "ar": "حوالي الخمسين هو middle-aged.", "w": ["", "Young is the opposite.", "A teenager is thirteen to nineteen.", "A child is much younger."]}, {"id": "v6", "kind": "mc", "ctx": "Describing", "q": "Hair on a man's chin is ___.", "o": ["a beard", "glasses", "curls", "a fringe"], "a": 0, "why": "Hair on the chin is a beard.", "ar": "الشعر على الدقن هو beard.", "w": ["", "Glasses are worn, not grown.", "Curls are on the head.", "A fringe is over the forehead."]}, {"id": "v7", "kind": "mc", "ctx": "Describing", "q": "Somebody who cannot see well wears ___.", "o": ["glasses", "a beard", "curls", "a fringe"], "a": 0, "why": "Glasses help you see.", "ar": "النظارة بتساعد على الرؤية.", "w": ["", "A beard is hair.", "Curls are hair.", "A fringe is hair."]}, {"id": "v8", "kind": "mc", "ctx": "Describing", "q": "A person who dresses well and follows fashion is ___.", "o": ["stylish", "slim", "curly", "short"], "a": 0, "why": "Following fashion is stylish.", "ar": "متابعة الموضة هو stylish.", "w": ["", "Slim is build.", "Curly is hair.", "Short is height."]}, {"id": "v9", "kind": "mc", "ctx": "The story", "q": "Dalia noticed Hala's ___ before anything else.", "o": ["glasses", "beard", "height", "jacket"], "a": 0, "why": "Sherif says he noticed the glasses first.", "ar": "شريف بيقول إنه لاحظ النظارة الأول.", "w": ["", "Hala has no beard.", "Height came after the glasses in the story.", "The jacket was mentioned by the children, not first."]}, {"id": "v10", "kind": "mc", "ctx": "The story", "q": "Hala is ___ than Dalia.", "o": ["taller", "tallest", "more tall", "tall"], "a": 0, "why": "Two people take the comparative.", "ar": "اتنين بياخدوا المقارنة.", "w": ["", "Tallest compares three or more.", "More tall is the double form.", "Tall compares nothing."]}, {"id": "v11", "kind": "mc", "ctx": "The story", "q": "The two boys started playing at the gate, and that is why the women ___.", "o": ["started talking", "start talking", "were starting talk", "started to talked"], "a": 0, "why": "A finished action in the past takes the past simple.", "ar": "حدث خلص في الماضي بياخد الماضي البسيط.", "w": ["", "Start talking is present.", "Were starting talk is not a form.", "Started to talked mixes two forms."]}, {"id": "v12", "kind": "mc", "ctx": "The story", "q": "Hala moved from Alexandria ___.", "o": ["last week", "the last week", "in last week", "ago a week"], "a": 0, "why": "A finished time takes last week.", "ar": "وقت خلص بياخد last week.", "w": ["", "The last week means the period up to now.", "In last week is not used.", "Ago follows the period: a week ago."]}]};
