@@ -914,7 +914,7 @@ window.LISTEN = {
  "qs": [
   {
    "id": "q1",
-   "q": "Where are Hana and Tarek?",
+   "q": "Where are they?",
    "o": [
     "In the gym in their building",
     "In a cafe",
@@ -928,7 +928,7 @@ window.LISTEN = {
   },
   {
    "id": "q2",
-   "q": "How often does Hana run?",
+   "q": "How often does she run?",
    "o": [
     "Three times a week",
     "Every day",
@@ -942,7 +942,7 @@ window.LISTEN = {
   },
   {
    "id": "q3",
-   "q": "What is Tarek good at?",
+   "q": "What is he good at?",
    "o": [
     "Fixing things",
     "Running races",
@@ -984,7 +984,7 @@ window.LISTEN = {
   },
   {
    "id": "q6",
-   "q": "What does Hana ask him to bring?",
+   "q": "What does she ask him to bring?",
    "o": [
     "A screwdriver",
     "A guitar",
@@ -998,8 +998,6 @@ window.LISTEN = {
   }
  ]
 };
-
-/* ---------- 4. READING ---------- */
 window.READING = {
  pass: 0.6,
  title: { en: 'Sara and Greg at the office fridge', ar: 'سارة وجريج عند تلاجة المكتب' },

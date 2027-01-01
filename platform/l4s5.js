@@ -910,7 +910,7 @@ window.LISTEN = {
  "qs": [
   {
    "id": "q1",
-   "q": "What is Sherif eating?",
+   "q": "What is he eating?",
    "o": [
     "A salad",
     "A sandwich",
@@ -938,7 +938,7 @@ window.LISTEN = {
   },
   {
    "id": "q3",
-   "q": "How often does Sherif go to the gym?",
+   "q": "How often does he go to the gym?",
    "o": [
     "Every other day",
     "Every day",
@@ -952,7 +952,7 @@ window.LISTEN = {
   },
   {
    "id": "q4",
-   "q": "What exercise does Dina do?",
+   "q": "What exercise does she do?",
    "o": [
     "Basketball once in a while",
     "The gym every day",
@@ -966,7 +966,7 @@ window.LISTEN = {
   },
   {
    "id": "q5",
-   "q": "How much coffee is Sherif drinking?",
+   "q": "How much coffee is he drinking?",
    "o": [
     "Eight cups a day",
     "Two cups a day",
@@ -980,7 +980,7 @@ window.LISTEN = {
   },
   {
    "id": "q6",
-   "q": "What does Dina tell him to cut down on?",
+   "q": "What does she tell him to cut down on?",
    "o": [
     "Coffee, not sleep",
     "Sleep, not coffee",
@@ -994,8 +994,6 @@ window.LISTEN = {
   }
  ]
 };
-
-/* ---------- 4. READING ---------- */
 window.READING = {
  pass: 0.6,
  title: { en: 'Six people, one question', ar: 'ست أشخاص وسؤال واحد' },

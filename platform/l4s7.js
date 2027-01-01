@@ -908,7 +908,7 @@ window.LISTEN = {
   },
   {
    "id": "q3",
-   "q": "What is Alicia going to buy her mother?",
+   "q": "What is she going to buy her mother?",
    "o": [
     "Something special, like a necklace.",
     "Some flowers.",
@@ -936,7 +936,7 @@ window.LISTEN = {
   },
   {
    "id": "q5",
-   "q": "Who does the giving, according to Dave and Alicia?",
+   "q": "Who does the giving, according to them?",
    "o": [
     "Alicia says she is the one who does it.",
     "Dave says he always does it.",
@@ -950,7 +950,7 @@ window.LISTEN = {
   },
   {
    "id": "q6",
-   "q": "What is Alicia going to get Dave for his birthday?",
+   "q": "What is she going to get him for his birthday?",
    "o": [
     "Nothing - the same thing he got her.",
     "A necklace.",
@@ -964,7 +964,6 @@ window.LISTEN = {
   }
  ]
 };
-/* ---------- 4. READING ---------- */
 window.READING = {
  pass: 0.6,
  title: { en: 'The Birthday Nobody Planned', ar: 'عيد الميلاد اللي محدش خطط له' },

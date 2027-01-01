@@ -1089,7 +1089,7 @@ window.LISTEN = {
  "qs": [
   {
    "id": "q1",
-   "q": "Why is Hany getting up at five?",
+   "q": "Why is he getting up at five?",
    "o": [
     "He is working two jobs this month.",
     "He has a class at five.",
@@ -1145,7 +1145,7 @@ window.LISTEN = {
   },
   {
    "id": "q5",
-   "q": "What is Nour's advice?",
+   "q": "What is her advice?",
    "o": [
     "Take a nap after work, and no coffee after four.",
     "Give up the second job.",
@@ -1159,7 +1159,7 @@ window.LISTEN = {
   },
   {
    "id": "q6",
-   "q": "Which of these does Nour say?",
+   "q": "Which of these does she say?",
    "o": [
     "No way! That is not healthy.",
     "You should work less.",
@@ -1173,8 +1173,6 @@ window.LISTEN = {
   }
  ]
 };
-
-/* ---------- 4. READING ---------- */
 window.READING = {
  pass: 0.6,
  title: { en: 'Rethink Your Way to Great Health', ar: 'غيّر طريقتك لحياة صحية' },
