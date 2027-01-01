@@ -380,10 +380,14 @@
     if (c.video && x.indexOf('<video') < 0) add += `<div class="vid"><video class="vid-el" controls playsinline preload="metadata"${c.poster ? ` poster="${esc(c.poster)}"` : ''}><source src="${esc(c.video)}" type="video/mp4"></video></div>`;
     if (c.pics && c.pics.length && x.indexOf('<img') < 0) add += picFigs(c);
     if (!add) return x;
-    /* the picture and the recording belong above the questions: a card that asks about a picture
-       must show it before the student starts answering, not below the last box */
-    const q = x.indexOf('<ol class="qrows');
-    return q > 0 ? x.slice(0, q) + add + x.slice(q) : x + add;
+    /* the media goes first, under the card's own heading: the video above the topics it is checked
+       against, the recording above the picture, everything above the questions and above the teacher's
+       disclosure, and all of it visible when the card opens rather than below the fold */
+    const h1 = x.indexOf('</h1>'), h2 = x.indexOf('</h2>');
+    let cut = -1;
+    if (h1 >= 0 && (h2 < 0 || h1 < h2)) cut = h1 + 5;
+    else if (h2 >= 0) cut = h2 + 5;
+    return cut > 0 ? x.slice(0, cut) + add + x.slice(cut) : add + x;
   }
   function studyCard(c) {
     let x;
@@ -504,9 +508,10 @@
         return `<${tag} class="${cls}" style="font-size:${ladder(p.size)}px">${p.hangs ? '<span class="dl-bul" aria-hidden="true"></span>' : ''}${runs(p.runs)}</${tag}>`;
       }).join('');
     }).join('');
-    const pics = (c.pics || []).map((p) => `<figure class="dl-fig"><img src="${esc(p.file)}" alt="" loading="lazy" onerror="EL.imgMissing(this)"></figure>`).join('');
     const notes = c.notes ? `<details class="tr dl-notes"><summary>${t('forTeacher')}</summary><div class="tr-b">${esc(c.notes)}</div></details>` : '';
-    return `${body}${pics}${notes}`;
+    /* the pictures are not drawn here: withMedia puts them, with the recording and the video, above the
+       card's words, so a picture is never left below the questions or below the teacher's disclosure */
+    return `${body}${notes}`;
   }
   function studyCard0(c) {
     if (c.type === 'deck') return deckCard(c);
