@@ -1210,7 +1210,7 @@ window.SHADOW = {
   {
    "id": "s01",
    "who": "Nadia",
-   "slow": "eb4s6-s01-slow.wav",
+   "slow": "eb4s6-s01-slow.mp3",
    "start": 8.03,
    "end": 12.37,
    "ref": "l02",
@@ -1224,7 +1224,7 @@ window.SHADOW = {
   {
    "id": "s02",
    "who": "Youssef",
-   "slow": "eb4s6-s02-slow.wav",
+   "slow": "eb4s6-s02-slow.mp3",
    "start": 13.42,
    "end": 19.09,
    "ref": "l03",
@@ -1238,7 +1238,7 @@ window.SHADOW = {
   {
    "id": "s03",
    "who": "Youssef",
-   "slow": "eb4s6-s03-slow.wav",
+   "slow": "eb4s6-s03-slow.mp3",
    "start": 32.6,
    "end": 36.76,
    "ref": "l07",
@@ -1252,7 +1252,7 @@ window.SHADOW = {
   {
    "id": "s04",
    "who": "Nadia",
-   "slow": "eb4s6-s04-slow.wav",
+   "slow": "eb4s6-s04-slow.mp3",
    "start": 50.66,
    "end": 54.95,
    "ref": "l11",
@@ -1266,7 +1266,7 @@ window.SHADOW = {
   {
    "id": "s05",
    "who": "Karim",
-   "slow": "eb4s6-s05-slow.wav",
+   "slow": "eb4s6-s05-slow.mp3",
    "start": 72.53,
    "end": 75.86,
    "ref": "l16",
@@ -1280,7 +1280,7 @@ window.SHADOW = {
   {
    "id": "s06",
    "who": "Nadia",
-   "slow": "eb4s6-s06-slow.wav",
+   "slow": "eb4s6-s06-slow.mp3",
    "start": 76.98,
    "end": 83.04,
    "ref": "l17",

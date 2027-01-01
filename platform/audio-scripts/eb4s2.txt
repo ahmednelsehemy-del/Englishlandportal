@@ -73,12 +73,12 @@ CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-eb4s2-s01-slow.wav   B: I can play the guitar, but I don't like playing in front of people.
-eb4s2-s02-slow.wav   C: I like sports. I can swim and I can dive, but I can't play tennis.
-eb4s2-s03-slow.wav   C: I can't cook, and I don't like cooking. My sister can cook very well.
-eb4s2-s04-slow.wav   C: I can speak English and a little French. I can't speak Spanish.
-eb4s2-s05-slow.wav   D: I can play tennis and I can swim, but I can't sing.
-eb4s2-s06-slow.wav   D: No, I can't, and I don't like dancing. I like watching.
+eb4s2-s01-slow.mp3   B: I can play the guitar, but I don't like playing in front of people.
+eb4s2-s02-slow.mp3   C: I like sports. I can swim and I can dive, but I can't play tennis.
+eb4s2-s03-slow.mp3   C: I can't cook, and I don't like cooking. My sister can cook very well.
+eb4s2-s04-slow.mp3   C: I can speak English and a little French. I can't speak Spanish.
+eb4s2-s05-slow.mp3   D: I can play tennis and I can swim, but I can't sing.
+eb4s2-s06-slow.mp3   D: No, I can't, and I don't like dancing. I like watching.
 
 =====================================================================
 NOTES FOR THE BUILD

@@ -76,12 +76,12 @@ CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-eb4s4-s01-slow.wav   B: My sunglasses are my favourite possession. They are old and they are not expensive, but I take them everywhere.
-eb4s4-s02-slow.wav   C: I have a laptop and a pair of headphones, and I don't have a wallet. I lose wallets.
-eb4s4-s03-slow.wav   D: I have a wallet and I don't have a laptop. My brother has a laptop and he never uses it.
-eb4s4-s04-slow.wav   D: I collect bus tickets. I have about four hundred, in a box under my bed.
-eb4s4-s05-slow.wav   B: I don't. My sister has one: she has five hundred pencils, and she never writes with any of them.
-eb4s4-s06-slow.wav   A: She doesn't write with one of them. She keeps them in order, and she knows where every one came from.
+eb4s4-s01-slow.mp3   B: My sunglasses are my favourite possession. They are old and they are not expensive, but I take them everywhere.
+eb4s4-s02-slow.mp3   C: I have a laptop and a pair of headphones, and I don't have a wallet. I lose wallets.
+eb4s4-s03-slow.mp3   D: I have a wallet and I don't have a laptop. My brother has a laptop and he never uses it.
+eb4s4-s04-slow.mp3   D: I collect bus tickets. I have about four hundred, in a box under my bed.
+eb4s4-s05-slow.mp3   B: I don't. My sister has one: she has five hundred pencils, and she never writes with any of them.
+eb4s4-s06-slow.mp3   A: She doesn't write with one of them. She keeps them in order, and she knows where every one came from.
 
 =====================================================================
 NOTES FOR THE BUILD

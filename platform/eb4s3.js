@@ -1541,7 +1541,7 @@ window.SHADOW = {
    "id": "s01",
    "who": "Nadia",
    "ref": "l02",
-   "slow": "eb4s3-s01-slow.wav",
+   "slow": "eb4s3-s01-slow.mp3",
    "text": "I can swim, but I cannot dive.",
    "ar": "أنا أعرف أعوم، بس مش أعرف أغوص.",
    "tip": {
@@ -1555,7 +1555,7 @@ window.SHADOW = {
    "id": "s02",
    "who": "Karim",
    "ref": "l04",
-   "slow": "eb4s3-s02-slow.wav",
+   "slow": "eb4s3-s02-slow.mp3",
    "text": "No, I cannot. But I can play the guitar.",
    "ar": "لأ، مش بقدر. بس بعرف أعزف جيتار.",
    "tip": {
@@ -1569,7 +1569,7 @@ window.SHADOW = {
    "id": "s03",
    "who": "Youssef",
    "ref": "l07",
-   "slow": "eb4s3-s03-slow.wav",
+   "slow": "eb4s3-s03-slow.mp3",
    "text": "I cannot play anything, but I can cook.",
    "ar": "أنا مش بعرف أعزف حاجة، بس بعرف أطبخ.",
    "tip": {
@@ -1583,7 +1583,7 @@ window.SHADOW = {
    "id": "s04",
    "who": "Hoda",
    "ref": "l11",
-   "slow": "eb4s3-s04-slow.wav",
+   "slow": "eb4s3-s04-slow.mp3",
    "text": "Yes, there is. There are two cookers in it.",
    "ar": "أيوه، في. وفي بوتاجازتين فيه.",
    "tip": {
@@ -1597,7 +1597,7 @@ window.SHADOW = {
    "id": "s05",
    "who": "Youssef",
    "ref": "l13",
-   "slow": "eb4s3-s05-slow.wav",
+   "slow": "eb4s3-s05-slow.mp3",
    "text": "I love it. But I do not like washing the plates.",
    "ar": "بحبه جداً. بس مش بحب أغسل الأطباق.",
    "tip": {
@@ -1611,7 +1611,7 @@ window.SHADOW = {
    "id": "s06",
    "who": "Nadia",
    "ref": "l15",
-   "slow": "eb4s3-s06-slow.wav",
+   "slow": "eb4s3-s06-slow.mp3",
    "text": "No, I cannot. I can remember faces, but not numbers.",
    "ar": "لأ مش بقدر. بقدر أفتكر الوشوش، بس مش الأرقام.",
    "tip": {

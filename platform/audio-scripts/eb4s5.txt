@@ -43,4 +43,4 @@ Shadow clips: six lines from the listening, slow version, one file each:
   s04 l07 Hoda    "Write the prices on them, please."
   s05 l10 Youssef "I can bring pens from home. I have about forty."
   s06 l13 Hoda    "Yes, but don't sell fizzy drinks. The school asked us not to."
-Files: eb4s5-s01-slow.wav ... eb4s5-s06-slow.wav
+Files: eb4s5-s01-slow.mp3 ... eb4s5-s06-slow.mp3

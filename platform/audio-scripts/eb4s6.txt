@@ -72,12 +72,12 @@ CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-eb4s6-s01-slow.wav   B: At six forty-five. I take a shower, and I have breakfast at seven.
-eb4s6-s02-slow.wav   C: Seven? I don't have breakfast. I get up at seven fifteen and I run to school.
-eb4s6-s03-slow.wav   C: At two thirty, after classes. I go home at two, and I have lunch at home.
-eb4s6-s04-slow.wav   B: I have dinner at seven, and I watch a film after that. I go to bed at ten.
-eb4s6-s05-slow.wav   D: I get up at seven on Saturdays too. I play football at nine.
-eb4s6-s06-slow.wav   B: I don't play football. I draw on Saturday mornings, and I go to my aunt's house in the afternoon.
+eb4s6-s01-slow.mp3   B: At six forty-five. I take a shower, and I have breakfast at seven.
+eb4s6-s02-slow.mp3   C: Seven? I don't have breakfast. I get up at seven fifteen and I run to school.
+eb4s6-s03-slow.mp3   C: At two thirty, after classes. I go home at two, and I have lunch at home.
+eb4s6-s04-slow.mp3   B: I have dinner at seven, and I watch a film after that. I go to bed at ten.
+eb4s6-s05-slow.mp3   D: I get up at seven on Saturdays too. I play football at nine.
+eb4s6-s06-slow.mp3   B: I don't play football. I draw on Saturday mornings, and I go to my aunt's house in the afternoon.
 
 =====================================================================
 NOTES FOR THE BUILD

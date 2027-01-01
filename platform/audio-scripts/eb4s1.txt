@@ -62,12 +62,12 @@ CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-eb4s1-s01-slow.wav   A: My cousin. He plays the guitar too, and he is very good at it.
-eb4s1-s02-slow.wav   A: Yes, I love it. I listen every day, on the bus.
-eb4s1-s03-slow.wav   C: That's awesome. I play football on Fridays with the neighbours.
-eb4s1-s04-slow.wav   C: Not really. But I like it, and I am not the worst.
-eb4s1-s05-slow.wav   E: My brother Sami has hundreds of them. He watches one every night.
-eb4s1-s06-slow.wav   E: A black and white film about a train. Sami says it is boring.
+eb4s1-s01-slow.mp3   A: My cousin. He plays the guitar too, and he is very good at it.
+eb4s1-s02-slow.mp3   A: Yes, I love it. I listen every day, on the bus.
+eb4s1-s03-slow.mp3   C: That's awesome. I play football on Fridays with the neighbours.
+eb4s1-s04-slow.mp3   C: Not really. But I like it, and I am not the worst.
+eb4s1-s05-slow.mp3   E: My brother Sami has hundreds of them. He watches one every night.
+eb4s1-s06-slow.mp3   E: A black and white film about a train. Sami says it is boring.
 
 =====================================================================
 CLIP 3 - the preparation video
