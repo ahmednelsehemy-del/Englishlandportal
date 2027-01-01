@@ -920,7 +920,7 @@ window.LISTEN = {
    "phrase": "Three lunches, three countries.",
    "line": "l01",
    "say": {
-    "start": 2.0,
+    "start": 2,
     "end": 7.4
    }
   },
@@ -1202,7 +1202,7 @@ window.LISTEN = {
   },
   {
    "id": "q6",
-   "q": "What does Hoda say about Thursday at the end?",
+   "q": "What does the teacher say about Thursday at the end?",
    "o": [
     "Thursday is fruit day, not chips day",
     "Thursday is chips day",
@@ -1216,8 +1216,7 @@ window.LISTEN = {
    }
   }
  ]
-};;
-
+};
 window.SHADOW = {
  "audio": "eb5s2-listen.mp3",
  "minTakes": 1,
