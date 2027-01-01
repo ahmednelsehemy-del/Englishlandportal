@@ -20,32 +20,484 @@ window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 
 
 
 window.STUDY = [
-{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "English Land", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Session 1 · Anecdotes in the Past", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A 90-MINUTE SPEAKING CLASS", "b": true, "i": false}], "size": 13.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Learning Objectives", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "By the end of today's class, you will be able to:", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1", "b": true, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Use the past continuous and past simple TOGETHER to tell a true story.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Explain the difference: background action (was/were + -ing) vs. main action (past verb).", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3", "b": true, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Tell and understand real anecdotes with a partner, live and out loud.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Today's Plan — 90 Minutes", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "5", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "6", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Warm-Up", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "& Game", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Speaking", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Lead-In", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listening", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Grammar", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Focus", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Speaking", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Practice", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Wrap-Up", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "18 min", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "17 min", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "10 min", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "22 min", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "20 min", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3 min", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Grammar focus: the past continuous (background) + the past simple (main action) — the two tenses we use to tell a great story!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Warm-Up — Teacher Introduction", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "WHOLE CLASS · 3 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Let's start by getting to know each other!", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Listen to your teacher's introduction, then get ready to introduce yourself too.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "In the Breakout Rooms", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "PAIRS · 5 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1", "b": true, "i": false}], "size": 17.0, "hangs": false}, {"runs": [{"t": "Go to the breakout room with a partner.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": 17.0, "hangs": false}, {"runs": [{"t": "Let them tell you everything about them — 2 minutes.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3", "b": true, "i": false}], "size": 17.0, "hangs": false}, {"runs": [{"t": "Tell them about yourself — 2 minutes.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4", "b": true, "i": false}], "size": 17.0, "hangs": false}, {"runs": [{"t": "Come back and tell the class about your partner!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Let's Play a Game!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "WHOLE CLASS · 8 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Warm up your English with a quick team game:", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "▶  Play on Baamboozle", "b": true, "i": false}], "size": 17.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "https://www.baamboozle.com/game/733361", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Hello, Level 6! Ask a Partner...", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "PAIRS · 5 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1", "b": true, "i": false}], "size": 17.0, "hangs": false}, {"runs": [{"t": "How was your week? What did you do this week?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": 17.0, "hangs": false}, {"runs": [{"t": "Tell me something FUNNY that happened with you this week.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3", "b": true, "i": false}], "size": 17.0, "hangs": false}, {"runs": [{"t": "Tell me something SAD that happened with you this week.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4", "b": true, "i": false}], "size": 17.0, "hangs": false}, {"runs": [{"t": "Tell me something EMBARRASSING that happened with you this week.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "What Can You See in the Pictures?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "WHOLE CLASS · 3 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Describe what you see. What might have happened here?", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l6s1/s08-1.webp"}], "notes": ""},
-{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "In Pairs — Tell About a Time When...", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "PAIRS · 5 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Tell your partner about a time you...", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "•  Broke something", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "•  Lost something", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "•  Forgot something", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "•  Damaged something", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l6s1/s09-1.webp"}], "notes": ""},
-{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "What Situation Happened? Guess!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "WHOLE CLASS · 4 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Look at each person. What do you think happened to them? Guess before we listen!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l6s1/s10-1.webp"}], "notes": ""},
-{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- How many situations happened? ", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "2- Are they good or bad?", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "3- Were your guesses correct?", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listening : listen and answer the questions", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen again: are the statements true?", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l6s1/s12-1.webp"}], "notes": ""},
-{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 26, "blocks": [], "pics": [{"file": "deck/l6s1/s13-1.webp"}], "notes": ""},
-{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 26, "blocks": [], "pics": [{"file": "deck/l6s1/s14-1.webp"}], "notes": ""},
-{"id": "s15", "type": "deck", "src": "deck slide 15", "slide": 15, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Notice the Grammar", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "PAIRS · 4 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Circle the correct verb form. Use the interviews you just heard to help you. Compare with a partner.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1.  Sean missed / was missing his stop because he talked / was talking to a woman on the train.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2.  Julia's friend deleted / was deleting all Julia's music files when she used / was using her computer.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3.  Roberto and his friend tried / were trying to look cool when they walked / were walking into a glass door.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s16", "type": "deck", "src": "deck slide 16", "slide": 16, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Grammar Spotlight — Meaning & Form", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "WHOLE CLASS · 6 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Adam missed the stop when he was talking to a woman on the train.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Past Continuous", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Subject + was/were + verb-ing", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "We use it to set the BACKGROUND of a story — what was already happening when the main action happened.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Past Simple", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Subject + past verb", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "We use it for the MAIN ACTION of the story — the thing that actually happened.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Background (continuous) + Main action (simple) = a great story!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s17", "type": "deck", "src": "deck slide 17", "slide": 17, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Grammar Practice", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "PAIRS · 5 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Examples", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "I was talking to a woman, and I missed my stop.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "We were trying to look cool, and we walked into a glass door.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "A friend of mine deleted all my music files when she was using my computer.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Most common verbs in the past continuous:", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "talk, do, go, say, try, get, tell", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "With your partner: make 2 new sentences using these verbs in the past continuous.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s18", "type": "deck", "src": "deck slide 18", "slide": 18, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Complete the Anecdotes", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "PAIRS · 7 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "CLICK TO REVEAL ANSWERS", "b": true, "i": false}], "size": 9.5, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Complete with the past continuous or simple past, then retell to a partner.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1. I ___ (have) lunch in a café yesterday when the server accidentally ___ (spill) tomato sauce on my shirt. I guess I ___ (not/pay) attention. I was upset, but I ___ (get) my lunch for free.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "was having", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "spilled", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "wasn't paying", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "got", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2. My friend and I were at a barbecue last week. When we ___ (walk) around the yard, I ___ (trip) and ___ (fall) into the pond.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "were walking", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "tripped", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "fell", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3. I ___ (damage) my parents' car last week. I ___ (try) to park, my friend ___ (talk) to me, and I ___ (hit) it. Now I have to pay for the repairs.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "damaged", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "was trying", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "was talking", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "hit", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4. I was in a chemistry class recently, and a classmate and I ___ (do) an experiment when something ___ (burn).", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "were doing", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "burned", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "5. Last week I ___ (talk) to my girlfriend on the bus. Actually, we ___ (have) a long argument. We ___ (not/get along). I ___ (end) the call. How embarrassing!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "was talking", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "had", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "weren't getting along", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "ended", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s19", "type": "deck", "src": "deck slide 19", "slide": 19, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Speaking Time!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "PAIRS · 6 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Tell a partner about TWO anecdotes that happened to you this year.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Use the past continuous for the background and the past simple for the main action!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s20", "type": "deck", "src": "deck slide 20", "slide": 20, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Feedback Time!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "WHOLE CLASS · 4 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What anecdotes did your partner tell you?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Share one with the class!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s21", "type": "deck", "src": "deck slide 21", "slide": 21, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Vocabulary — Body & Injuries", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "WHOLE CLASS · 5 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Which words and expressions do you already know?", "b": true, "i": false}], "size": 16.0, "hangs": false}]}], "pics": [{"file": "deck/l6s1/s21-1.webp"}], "notes": ""},
-{"id": "s22", "type": "deck", "src": "deck slide 22", "slide": 22, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Speaking Time!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "PAIRS · 5 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What accidents happened to you before?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "What happened? Use the new vocabulary!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s23", "type": "deck", "src": "deck slide 23", "slide": 23, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Homework — Choose Two ", "b": false, "i": false}, {"t": "Stories", "b": false, "i": false}, {"t": " to tell next class.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "HOMEWORK", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Prepare TWO of these to tell next session:", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1", "b": true, "i": false}], "size": 14.0, "hangs": false}, {"runs": [{"t": "Have you ever had a “small world” moment where you met someone you knew in a completely unexpected place?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": 14.0, "hangs": false}, {"runs": [{"t": "What is the most embarrassing thing that has happened to you in public?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3", "b": true, "i": false}], "size": 14.0, "hangs": false}, {"runs": [{"t": "Have you ever had a “glitch in the matrix” moment (something unexplainable)?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4", "b": true, "i": false}], "size": 14.0, "hangs": false}, {"runs": [{"t": "What's the best “bad” luck you've ever had? (e.g. missing a flight that ended up being delayed anyway).", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s24", "type": "deck", "src": "deck slide 24", "slide": 24, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Homework — Choose ONE Story to ", "b": false, "i": false}, {"t": "Prepare", "b": false, "i": false}, {"t": " for next session", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "HOMEWORK", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Option A: Travel Mishaps", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Tell a story about a time travel didn't go as planned. Think about lost luggage, language barriers, or getting hopelessly lost.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Option B: “I Can't Believe I Said That”", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Share a time you misunderstood a word in English (or another language) that led to a funny or awkward situation.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Option C: The Animal Encounter", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Have you ever had a strange interaction with an animal? (A bird stealing your food, a dog chasing you, etc.)", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s25", "type": "deck", "src": "deck slide 25", "slide": 25, "of": 26, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Assignments", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1.  Workbook pages 66 – 67 – 68 – 69", "b": false, "i": false}], "size": 16.0, "hangs": false}, {"runs": [{"t": "2.  Watch this video about past simple and continuous:", "b": false, "i": false}], "size": 16.0, "hangs": false}, {"runs": [{"t": "      https://www.youtube.com/watch?v=uTB5I8V9Eog", "b": false, "i": false}], "size": 13.5, "hangs": false}, {"runs": [{"t": "3.  Shadowing — practice with the audio on the next slide", "b": false, "i": false}], "size": 16.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s26", "type": "deck", "src": "deck slide 26", "slide": 26, "of": 26, "blocks": [], "pics": [{"file": "deck/l6s1/s26-1.webp"}], "notes": ""}
+ {
+  "id": "s01",
+  "type": "class",
+  "src": "deck slide 1",
+  "title": {
+   "en": "Session 1: anecdotes in the past",
+   "ar": "الجلسة ١: حكايات في الماضي"
+  },
+  "lead": {
+   "en": "This is a 90-minute speaking class: telling a true story about something that happened to you. The grammar is the past continuous and the past simple used together - what was happening in the background, and what actually happened.",
+   "ar": "الجلسة دي ٩٠ دقيقة كلام: تحكي حكاية حقيقية حصلتلك. القاعدة هي الماضي المستمر والماضي البسيط مع بعض - إيه اللي كان بيحصل في الخلفية، وإيه اللي حصل فعلاً."
+  }
+ },
+ {
+  "id": "s02",
+  "type": "class",
+  "src": "deck slide 2 - objectives",
+  "title": {
+   "en": "What you can do after today",
+   "ar": "هتقدر تعمل إيه بعد النهاردة"
+  },
+  "lead": {
+   "en": "Three goals: use the past continuous and past simple together to tell a true story; explain the difference between a background action (was/were + -ing) and the main action (past verb); and tell and understand real anecdotes with a partner, out loud.",
+   "ar": "تلات أهداف: تستخدم الماضي المستمر والبسيط مع بعض لتحكي حكاية حقيقية؛ وتشرح الفرق بين حدث في الخلفية (was/were + -ing) والحدث الأساسي (فعل في الماضي)؛ وتحكي وتفهم حكايات حقيقية مع زميلك بصوت عالي."
+  }
+ },
+ {
+  "id": "s03",
+  "type": "class",
+  "src": "deck slide 3 - the plan",
+  "title": {
+   "en": "Today's plan, 90 minutes",
+   "ar": "خطة النهاردة، ٩٠ دقيقة"
+  },
+  "lead": {
+   "en": "The class runs in six parts: warm-up and game 18 minutes; speaking lead-in 17; listening 10; grammar focus 22; speaking practice 20; wrap-up 3.",
+   "ar": "الحصة ستة أجزاء: تسخين ولعبة ١٨ دقيقة؛ مقدمة كلام ١٧؛ سماع ١٠؛ قاعدة ٢٢؛ تمرين كلام ٢٠؛ ختام ٣."
+  }
+ },
+ {
+  "id": "s04",
+  "type": "class",
+  "src": "deck slide 4 - teacher introduction",
+  "title": {
+   "en": "The teacher introduces themselves",
+   "ar": "المدرس يعرّف نفسه"
+  },
+  "lead": {
+   "en": "Listen to your teacher's introduction, then get ready to do the same. Note three things they say: where they are from, what they do, and one story from their past.",
+   "ar": "اتسمع تعريف المدرس بنفسه، وبعدين استعد تعمل نفس الحاجة. سجّل تلات حاجات بيقولها: هو منين، وبيشتغل إيه، وحكاية من ماضيه."
+  }
+ },
+ {
+  "id": "s05",
+  "type": "class",
+  "src": "deck slide 5 - breakout rooms",
+  "title": {
+   "en": "In the breakout rooms",
+   "ar": "في غرف المجموعات"
+  },
+  "lead": {
+   "en": "Five minutes in pairs: let your partner tell you everything about them for two minutes, then tell them about yourself for two minutes, then come back and tell the class about your partner.",
+   "ar": "خمس دقايق في مجموعات اتنين: سيب زميلك يحكيلك كل حاجة عنه دقيقتين، وبعدين احكيله عن نفسك دقيقتين، وبعدين ارجعوا احكوا للفصل عن زميلك."
+  }
+ },
+ {
+  "id": "s06",
+  "type": "class",
+  "src": "deck slide 6 - the game",
+  "title": {
+   "en": "A quick team game",
+   "ar": "لعبة سريعة بين فرق"
+  },
+  "lead": {
+   "en": "The deck's game is on Baamboozle: baamboozle.com/game/733361. Make two teams and play it as the warm-up.",
+   "ar": "لعبة الديك على بامبوزل: baamboozle.com/game/733361. اعملوا فريقين والعبوها كتسخين."
+  }
+ },
+ {
+  "id": "s07",
+  "type": "class",
+  "src": "deck slide 7 - ask a partner",
+  "title": {
+   "en": "Ask a partner",
+   "ar": "اسأل زميلك"
+  },
+  "lead": {
+   "en": "Four questions in pairs: How was your week, and what did you do? Tell me something funny that happened to you this week. Something sad. Something embarrassing. Answer each one in three sentences, and use the past simple.",
+   "ar": "أربع أسئلة في مجموعات اتنين: أسبوعك كان إيه، وعملت إيه؟ قوللي حاجة مضحكة حصلتلك الأسبوع ده. حاجة محزنة. حاجة محرجة. جاوب كل واحد في تلات جمل، واستخدم الماضي البسيط."
+  }
+ },
+ {
+  "id": "s08",
+  "type": "class",
+  "src": "deck slide 8 - what can you see",
+  "title": {
+   "en": "What can you see?",
+   "ar": "بتشوف إيه؟"
+  },
+  "lead": {
+   "en": "Look at the pictures and describe what you see, then guess what might have happened. Use He was ... / They were ... for the background and then a past simple verb for the main action.",
+   "ar": "بص على الصور واوصف بتشوف إيه، وبعدين خمّن إيه اللي ممكن يكون حصل. استخدم He was ... / They were ... للخلفية وبعدين فعل ماضي للحدث الأساسي."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s1/s08-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s09",
+  "type": "class",
+  "src": "deck slide 9 - a time when",
+  "title": {
+   "en": "Tell about a time when...",
+   "ar": "احكي عن مرة لما..."
+  },
+  "lead": {
+   "en": "In pairs, tell your partner about a time you broke something, lost something, forgot something, and damaged something. Each story needs one background sentence and one main action.",
+   "ar": "في مجموعات اتنين، احكي لزميلك عن مرة كسرت حاجة، وضيّعت حاجة، ونسيت حاجة، وبوظت حاجة. كل حكاية محتاجة جملة خلفية وجملة حدث أساسي."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s1/s09-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s10",
+  "type": "class",
+  "src": "deck slide 10 - guess",
+  "title": {
+   "en": "What happened to them? Guess",
+   "ar": "إيه اللي حصلهم؟ خمّن"
+  },
+  "lead": {
+   "en": "Look at each person and guess what happened to them before you listen. Say your guess in a full sentence with the past continuous: I think he was walking when...",
+   "ar": "بص على كل شخص وخمّن إيه اللي حصله قبل ما تسمع. قول تخمينك في جملة كاملة بالماضي المستمر: I think he was walking when..."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s1/s10-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s11",
+  "type": "class",
+  "src": "deck slide 11 - listening",
+  "title": {
+   "en": "Listening: three situations",
+   "ar": "سماع: تلات مواقف"
+  },
+  "lead": {
+   "en": "Play the interviews once and answer: how many situations happened, are they good or bad, and were your guesses correct.",
+   "ar": "شغّل المقابلات مرة وجاوب: كام موقف حصل، وهما حلوين ولا وحشين، وتخميناتك كانت صح."
+  },
+  "audio": "l6s1-track1.mp3"
+ },
+ {
+  "id": "s11k",
+  "type": "game",
+  "src": "deck slide 12 - the three stories",
+  "title": {
+   "en": "What went wrong for each person",
+   "ar": "إيه اللي اتقلب لكل واحد"
+  },
+  "lead": {
+   "en": "Play the recording again and say what went wrong for each of the three people, and what was happening in the background when it happened.",
+   "ar": "شغّل التسجيل تاني وقول إيه اللي اتقلب لكل واحد من التلاتة، وإيه اللي كان بيحصل في الخلفية لما حصل."
+  },
+  "rules": {
+   "en": "One answer for each person.",
+   "ar": "إجابة واحدة لكل شخص."
+  },
+  "qs": [
+   {
+    "q": "Sean",
+    "a": "He was going to work on the train, talking to a woman, wasn't paying attention and missed his stop. He was half an hour late for a meeting with his new boss.",
+    "why": {
+     "en": "He says: I was going to work on the train, I was talking to this woman, I wasn't paying attention and I missed my stop.",
+     "ar": "بيقول: I was going to work on the train, I was talking to this woman, I wasn't paying attention and I missed my stop."
+    }
+   },
+   {
+    "q": "Julia",
+    "a": "Her friend accidentally deleted all her music files while she was using Julia's computer. She was trying to help, downloading stuff from Julia's phone, and something went wrong.",
+    "why": {
+     "en": "She says: my friend accidentally deleted all my music files when she was using my computer.",
+     "ar": "بتقول: my friend accidentally deleted all my music files when she was using my computer."
+    }
+   },
+   {
+    "q": "Roberto",
+    "a": "He and a friend were trying to look cool in front of some girls at the mall, weren't looking, and walked into a glass door.",
+    "why": {
+     "en": "He says: we were trying to look cool in front of some girls at the mall, we weren't looking, and we walked right into a glass door.",
+     "ar": "بيقول: we were trying to look cool in front of some girls at the mall, we weren't looking, and we walked right into a glass door."
+    }
+   }
+  ],
+  "audio": "l6s1-track1.mp3"
+ },
+ {
+  "id": "s12",
+  "type": "game",
+  "src": "deck slide 15 - notice the grammar",
+  "title": {
+   "en": "Circle the correct verb form",
+   "ar": "حوّط على صيغة الفعل الصح"
+  },
+  "lead": {
+   "en": "Choose the correct form in each sentence. Use the interviews you have just heard: the long background action is the past continuous, the short thing that happened is the past simple.",
+   "ar": "اختار الصيغة الصح في كل جملة. استخدم المقابلات اللي سمعتها: الحدث الطويل في الخلفية ماضي مستمر، والحاجة القصيرة اللي حصلت ماضي بسيط."
+  },
+  "rules": {
+   "en": "One answer for each sentence.",
+   "ar": "إجابة واحدة لكل جملة."
+  },
+  "qs": [
+   {
+    "q": "1 Sean ___ his stop because he ___ to a woman on the train.",
+    "o": [
+     "missed / was talking",
+     "was missing / talked"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Missing the stop is the main action and talking was the background.",
+     "ar": "تفويت الوقفة هو الحدث الأساسي والكلام كان الخلفية."
+    },
+    "w": [
+     "",
+     "This makes the main action continuous and the background simple, which is backwards."
+    ]
+   },
+   {
+    "q": "2 Julia's friend ___ all Julia's music files when she ___ her computer.",
+    "o": [
+     "deleted / was using",
+     "was deleting / used"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Deleting the files is the main action; using the computer was the background.",
+     "ar": "مسح الملفات هو الحدث الأساسي؛ واستخدام الكمبيوتر كان الخلفية."
+    },
+    "w": [
+     "",
+     "This is backwards: the deletion is the main action."
+    ]
+   },
+   {
+    "q": "3 Roberto and his friend ___ to look cool when they ___ into a glass door.",
+    "o": [
+     "were trying / walked",
+     "tried / were walking"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Trying to look cool was the background; walking into the door is the main action.",
+     "ar": "محاولة الظهور بشكل cool كانت الخلفية؛ والاصطدام بالباب الزجاجي هو الحدث الأساسي."
+    },
+    "w": [
+     "",
+     "This is backwards: walking into the door is the one thing that happened."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s13",
+  "type": "class",
+  "src": "deck slide 16 - grammar spotlight",
+  "title": {
+   "en": "Background and main action",
+   "ar": "الخلفية والحدث الأساسي"
+  },
+  "lead": {
+   "en": "The rule from the slide: the past continuous is subject + was/were + verb-ing, and it sets the background of a story, what was already happening when the main action happened. The past simple is subject + past verb, and it is the main action, the thing that actually happened. Background plus main action makes a story. Example: Adam missed the stop when he was talking to a woman on the train.",
+   "ar": "القاعدة من السلايد: الماضي المستمر هو subject + was/were + verb-ing، وبيحدد خلفية الحكاية، اللي كان بيحصل لما الحدث الأساسي حصل. والماضي البسيط هو subject + فعل ماضي، وهو الحدث الأساسي، اللي حصل فعلاً. الخلفية + الحدث الأساسي = حكاية. مثال: Adam missed the stop when he was talking to a woman on the train."
+  }
+ },
+ {
+  "id": "s14",
+  "type": "class",
+  "src": "deck slide 17 - grammar practice",
+  "title": {
+   "en": "Make two new sentences",
+   "ar": "اعمل جملتين جداد"
+  },
+  "lead": {
+   "en": "The most common verbs in the past continuous are talk, do, go, say, try, get and tell. With your partner, make two new sentences using two of these verbs in the past continuous plus one past simple action.",
+   "ar": "أشهر الأفعال في الماضي المستمر: talk و do و go و say و try و get و tell. مع زميلك، اعمل جملتين جداد باستخدام فعلين منهم في الماضي المستمر مع حدث واحد بالماضي البسيط."
+  }
+ },
+ {
+  "id": "s15",
+  "type": "game",
+  "src": "deck slide 18 - complete the anecdotes",
+  "title": {
+   "en": "Five anecdotes: past continuous or past simple",
+   "ar": "خمس حكايات: ماضي مستمر ولا بسيط"
+  },
+  "lead": {
+   "en": "Complete each anecdote with the past continuous or the past simple, then retell it to a partner. The deck's own answers are the key here.",
+   "ar": "كمّل كل حكاية بالماضي المستمر أو البسيط، وبعدين احكيها لزميلك. إجابات الديك نفسها هي المفتاح هنا."
+  },
+  "rules": {
+   "en": "One verb form for each gap.",
+   "ar": "صيغة فعل واحدة لكل فراغ."
+  },
+  "qs": [
+   {
+    "q": "1 I ___ (have) lunch in a cafe yesterday when the server accidentally ___ (spill) tomato sauce on my shirt.",
+    "a": "was having / spilled",
+    "why": {
+     "en": "Having lunch was the background, the spill is the main action.",
+     "ar": "الأكل كان الخلفية، والكب هو الحدث الأساسي."
+    }
+   },
+   {
+    "q": "1 I guess I ___ (not/pay) attention. I was upset, but I ___ (get) my lunch for free.",
+    "a": "wasn't paying / got",
+    "why": {
+     "en": "Not paying attention was ongoing; getting the lunch free is a single past action.",
+     "ar": "عدم الانتباه كان مستمر؛ والأكل ببلاش حدث ماضي واحد."
+    }
+   },
+   {
+    "q": "2 When we ___ (walk) around the yard, I ___ (trip) and ___ (fall) into the pond.",
+    "a": "were walking / tripped / fell",
+    "why": {
+     "en": "Walking around was the background; tripping and falling are the main actions.",
+     "ar": "المشي كان الخلفية؛ والتعثّر والوقوع هما الحدثان الأساسيان."
+    }
+   },
+   {
+    "q": "3 I ___ (damage) my parents' car last week. I ___ (try) to park, my friend ___ (talk) to me, and I ___ (hit) it.",
+    "a": "damaged / was trying / was talking / hit",
+    "why": {
+     "en": "Damaging and hitting are the main actions; trying to park and the friend talking were the background.",
+     "ar": "التلف والخبط هما الحدثان الأساسيان؛ ومحاولة الركن وكلام صاحبه كانوا الخلفية."
+    }
+   },
+   {
+    "q": "4 A classmate and I ___ (do) an experiment when something ___ (burn).",
+    "a": "were doing / burned",
+    "why": {
+     "en": "Doing the experiment was the background; the burning is the main action.",
+     "ar": "التجربة كانت الخلفية؛ والاحتراق هو الحدث الأساسي."
+    }
+   },
+   {
+    "q": "5 Last week I ___ (talk) to my girlfriend on the bus. Actually, we ___ (have) a long argument. We ___ (not/get along). I ___ (end) the call.",
+    "a": "was talking / had / weren't getting along / ended",
+    "why": {
+     "en": "Talking was the background; having the argument, not getting along and ending the call are the main actions.",
+     "ar": "الكلام كان الخلفية؛ والخناق وعدم التفاهم وإنهاء المكالمة هي الأحداث الأساسية."
+    }
+   }
+  ]
+ },
+ {
+  "id": "s16",
+  "type": "class",
+  "src": "deck slide 19 - speaking time",
+  "title": {
+   "en": "Two anecdotes from this year",
+   "ar": "حكايتين من السنة دي"
+  },
+  "lead": {
+   "en": "Tell your partner about two anecdotes that happened to you this year. Use the past continuous for the background and the past simple for the main action. Six minutes.",
+   "ar": "احكي لزميلك حكايتين حصلوا لك السنة دي. استخدم الماضي المستمر للخلفية والماضي البسيط للحدث الأساسي. ست دقايق."
+  }
+ },
+ {
+  "id": "s17",
+  "type": "class",
+  "src": "deck slide 20 - feedback",
+  "title": {
+   "en": "Share your partner's story",
+   "ar": "احكي حكاية زميلك"
+  },
+  "lead": {
+   "en": "Tell the class one anecdote your partner told you. Keep the same tenses: what was happening, then what happened.",
+   "ar": "احكي للفصل حكاية واحدة زميلك حكاها. حافظ على نفس الأزمنة: إيه اللي كان بيحصل، وبعدين إيه اللي حصل."
+  }
+ },
+ {
+  "id": "s18",
+  "type": "class",
+  "src": "deck slide 21 - vocabulary",
+  "title": {
+   "en": "Body and injuries",
+   "ar": "الجسم والإصابات"
+  },
+  "lead": {
+   "en": "Look at the vocabulary page and say which words you already know, then learn the rest. These words are for the accident stories that follow.",
+   "ar": "بص على صفحة الكلمات وقول أنهي كلمات تعرفها، وبعدين اتعلم الباقي. الكلمات دي لحكايات الحوادث اللي بعدها."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s1/s21-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s19",
+  "type": "class",
+  "src": "deck slide 22 - accidents",
+  "title": {
+   "en": "Accidents that happened to you",
+   "ar": "حوادث حصلتلك"
+  },
+  "lead": {
+   "en": "What accidents happened to you before? What happened? Tell your partner, and use the new body and injury words with the past continuous and past simple.",
+   "ar": "إيه الحوادث اللي حصلتلك قبل كده؟ حصل إيه؟ احكي لزميلك، واستخدم كلمات الجسم والإصابات الجديدة مع الماضي المستمر والبسيط."
+  }
+ },
+ {
+  "id": "s20",
+  "type": "class",
+  "src": "deck slide 23 - homework stories",
+  "title": {
+   "en": "Homework: choose two stories",
+   "ar": "الواجب: اختار حكايتين"
+  },
+  "lead": {
+   "en": "Prepare two of these to tell next session: a small world moment where you met someone you knew in an unexpected place; the most embarrassing thing that has happened to you in public; a glitch in the matrix moment you cannot explain; or the best bad luck you have ever had, like missing a flight that was delayed anyway.",
+   "ar": "حضّر اتنين من دول تحكيهم الجلسة الجاية: موقف دنيا صغيرة إنك قابلت حد تعرفه في مكان غير متوقع؛ أحرج حاجة حصلتلك قدام الناس؛ موقف غريب ماتقدرش تفسره؛ أو أحسن حظ وحش جالك، زي إنك فوت طيارة واتأجلت."
+  }
+ },
+ {
+  "id": "s21",
+  "type": "class",
+  "src": "deck slide 24 - homework options",
+  "title": {
+   "en": "Homework: choose one story",
+   "ar": "الواجب: اختار حكاية واحدة"
+  },
+  "lead": {
+   "en": "Option A: a time travel did not go as planned - lost luggage, a language barrier, or getting hopelessly lost. Option B: I can't believe I said that - a time you misunderstood a word in English and it led to a funny or awkward situation. Option C: the animal encounter - a strange interaction with an animal.",
+   "ar": "اختيار أ: مرة السفر مشي على غير الخطة - شنطة ضايعة، أو حاجز لغة، أو ضياع كامل. اختيار ب: مش مصدق إني قلت كده - مرة فهمت كلمة إنجليزي غلط وحصل موقف مضحك أو محرج. اختيار ج: موقف مع حيوان - تعامل غريب مع حيوان."
+  }
+ },
+ {
+  "id": "s22",
+  "type": "class",
+  "src": "deck slide 25 - assignments",
+  "title": {
+   "en": "Assignments",
+   "ar": "الواجبات"
+  },
+  "lead": {
+   "en": "Workbook pages 66 to 69; watch the video about the past simple and continuous at youtube.com/watch?v=uTB5I8V9Eog; and do the shadowing with the audio on the next slide.",
+   "ar": "ووركبوك صفحات ٦٦ لـ٦٩؛ واتفرج على فيديو الماضي البسيط والمستمر على youtube.com/watch?v=uTB5I8V9Eog؛ واعمل الترديد المتزامن مع الصوت في السلايد اللي بعده."
+  }
+ },
+ {
+  "id": "s23",
+  "type": "class",
+  "src": "deck slide 26 - shadowing",
+  "title": {
+   "en": "Shadowing the listening",
+   "ar": "ترديد السماع"
+  },
+  "lead": {
+   "en": "Play the interviews again and shadow them: say each line at the same time as the speaker, not after. Then retell one of the three stories from memory, using the past continuous for the background.",
+   "ar": "شغّل المقابلات تاني وردد معاها: قول كل سطر في نفس وقت المتحدث، مش بعده. وبعدين احكي واحدة من التلات حكايات من الذاكرة، بالماضي المستمر للخلفية."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s1/s26-1.webp"
+   }
+  ],
+  "audio": "l6s1-track1.mp3"
+ }
 ];
 
 window.PRACTICE = {"pass": 0.7, "draw": 15, "gIntro": {"en": "The past continuous for the background, the past simple for the action", "ar": "الماضي المستمر للخلفية، والماضي البسيط للحدث"}, "gBody": {"en": "Every item here tests the session's own grammar: the past continuous for what was already happening, and the past simple for the thing that happened, in sentences about trains, kitchens and cars.", "ar": "كل سؤال هنا على قواعد الجلسة: الماضي المستمر للحاجة اللي كانت بتحصل، والماضي البسيط للحاجة اللي حصلت، في جمل عن القطر والمطبخ والعربية."}, "vIntro": {"en": "The body and injuries words, in new sentences", "ar": "كلمات الجسم والإصابات، في جمل جديدة"}, "vBody": {"en": "Every item here tests one of the session's own words: sprain, break, cut, hurt, black eye, wrist, ankle and shoulder, in sentences that are not the lecture's.", "ar": "كل سؤال هنا على كلمة من كلمات الجلسة: sprain و break و cut و hurt و black eye و wrist و ankle و shoulder، في جمل مش بتاعة المحاضرة."}, "bank": [{"id": "g1", "kind": "mc", "ctx": "The background", "q": "I ___ to a woman on the train when I missed my stop.", "o": ["was talking", "talked", "am talking", "talk"], "a": 0, "why": "The long action that was already happening takes the past continuous.", "ar": "الفعل الطويل اللي كان بيحصل بياخد الماضي المستمر.", "w": ["", "Talked is the simple form, and the talking was still going on.", "Am talking is present.", "Talk is the bare form."]}, {"id": "g2", "kind": "mc", "ctx": "The main action", "q": "I was having lunch when the server ___ the sauce.", "o": ["spilled", "was spilling", "spills", "is spilling"], "a": 0, "why": "The short action that happened in the middle takes the past simple.", "ar": "الحدث القصير اللي حصل في النص بياخد الماضي البسيط.", "w": ["", "Was spilling would make the spilling the background, and the sentence makes it the event.", "Spills is present.", "Is spilling is present."]}, {"id": "g3", "kind": "mc", "ctx": "The background", "q": "We ___ around the yard when I tripped.", "o": ["were walking", "walked", "are walking", "walk"], "a": 0, "why": "Walking was already happening, so it takes the past continuous.", "ar": "المشي كان بيحصل، فبياخد الماضي المستمر.", "w": ["", "Walked is the simple form, and the walking continued.", "Are walking is present.", "Walk is the bare form."]}, {"id": "g4", "kind": "mc", "ctx": "The main action", "q": "I was trying to park when I ___ the car.", "o": ["hit", "was hitting", "hit am", "hits"], "a": 0, "why": "The hit is the event, so the past simple.", "ar": "الخبطة هي الحدث، فالماضي البسيط.", "w": ["", "Was hitting would make the hitting the background.", "Hit am is not a form.", "Hits is present."]}, {"id": "g5", "kind": "mc", "ctx": "Two at once", "q": "While she ___ on the phone, he was cooking.", "o": ["was talking", "talked", "talks", "talk"], "a": 0, "why": "While marks the action in progress, so it takes the past continuous.", "ar": "while بتعلم على الفعل اللي كان بيحصل، فبياخد الماضي المستمر.", "w": ["", "Talked is the simple form, and while marks the action in progress.", "Talks is present.", "Talk is the bare form."]}, {"id": "g6", "kind": "mc", "ctx": "The interruption", "q": "She was updating the laptop when she ___ the wrong button.", "o": ["pressed", "was pressing", "presses", "press"], "a": 0, "why": "The single action that interrupted takes the past simple.", "ar": "الحدث الواحد اللي قطع بياخد الماضي البسيط.", "w": ["", "Was pressing would make it the background.", "Presses is present.", "Press is the bare form."]}, {"id": "g7", "kind": "mc", "ctx": "The negative", "q": "I ___ where I was going, so I walked into the door.", "o": ["was not looking", "did not look", "am not looking", "not looked"], "a": 0, "why": "Not looking was the background state, so the past continuous negative.", "ar": "عدم التركيز كان حالة الخلفية، فالنفي في الماضي المستمر.", "w": ["", "Did not look is the simple form, and the not looking continued.", "Am not looking is present.", "Not looked is not a form."]}, {"id": "g8", "kind": "mc", "ctx": "The question", "q": "What ___ you doing when the phone rang?", "o": ["were", "did", "are", "was"], "a": 0, "why": "The question about the background takes were with you.", "ar": "السؤال عن الخلفية بياخد were مع you.", "w": ["", "Did would need the base verb, and doing is the -ing form.", "Are is present.", "Was goes with I, he, she and it."]}, {"id": "g9", "kind": "mc", "ctx": "Correcting a sentence", "q": "Which sentence is right?", "o": ["He was talking when the doors closed.", "He talked when the doors were closing.", "He was talking when the doors were closing closed.", "He is talking when the doors closed."], "a": 0, "why": "The talking is the background and the closing is the event: was talking, closed.", "ar": "الكلام هو الخلفية والقفل هو الحدث: was talking و closed.", "w": ["", "This swaps the two: the doors closing is the short event, not the background.", "Were closing closed is not a form.", "Is talking is present, and the story is past."]}, {"id": "g10", "kind": "mc", "ctx": "The result", "q": "I ___ my ankle last year and it still hurts in winter.", "o": ["sprained", "was spraining", "sprain", "am spraining"], "a": 0, "why": "A finished injury at a finished time takes the past simple.", "ar": "إصابة خلصت في وقت معروف بتاخد الماضي البسيط.", "w": ["", "Was spraining would make it a background action.", "Sprain is present.", "Am spraining is present."]}, {"id": "g11", "kind": "mc", "ctx": "The story opener", "q": "It was raining and the street was empty. Then I ___ footsteps behind me.", "o": ["heard", "was hearing", "hear", "am hearing"], "a": 0, "why": "Heard is the event that moves the story on, so the past simple.", "ar": "heard هو الحدث اللي بيمشي الحكاية، فالماضي البسيط.", "w": ["", "Was hearing would make it the background, and the sentence makes it the event.", "Hear is present.", "Am hearing is present."]}, {"id": "g12", "kind": "mc", "ctx": "The time clause", "q": "When I ___ home, my sister was cooking.", "o": ["got", "was getting", "get", "am getting"], "a": 0, "why": "When marks the short event, so the past simple: got.", "ar": "when بتعلم على الحدث القصير، فالماضي البسيط: got.", "w": ["", "Was getting would make the arriving the background, and the cooking is already the background.", "Get is present.", "Am getting is present."]}, {"id": "v1", "kind": "mc", "ctx": "Body and injuries", "q": "To twist a joint and damage it without breaking a bone is to ___ it.", "o": ["sprain", "break", "cut", "hurt"], "a": 0, "why": "Twisting a joint without breaking it is spraining it.", "ar": "لوّي المفصل من غير كسر هو sprain.", "w": ["", "To break is to crack the bone itself.", "To cut is to open the skin.", "To hurt is the general word for pain, not this injury."]}, {"id": "v2", "kind": "mc", "ctx": "Body and injuries", "q": "He fell off his bike and ___ his arm: the bone is cracked.", "o": ["broke", "sprained", "cut", "bruised"], "a": 0, "why": "A cracked bone is a break.", "ar": "العظمة لما تتكسر هو break.", "w": ["", "To sprain is a joint, not a bone.", "To cut is the skin.", "Bruised is a mark on the skin, not a bone."]}, {"id": "v3", "kind": "mc", "ctx": "Body and injuries", "q": "She ___ her finger on the kitchen knife.", "o": ["cut", "broke", "sprained", "hurt"], "a": 0, "why": "A knife opens the skin, so it cuts.", "ar": "السكينة بتفتح الجلد، فبتقطع.", "w": ["", "To break is for a bone.", "To sprain is for a joint.", "To hurt is the general word, and the knife did something specific."]}, {"id": "v4", "kind": "mc", "ctx": "Body and injuries", "q": "My back ___ after I carried the boxes: I can feel the pain.", "o": ["hurts", "breaks", "cuts", "sprains"], "a": 0, "why": "Feeling pain is hurting.", "ar": "الإحساس بالألم هو hurt.", "w": ["", "To break is for a bone.", "To cut is the skin.", "To sprain is a joint."]}, {"id": "v5", "kind": "mc", "ctx": "Body and injuries", "q": "He was hit in the face and got a ___.", "o": ["black eye", "sprained ankle", "broken wrist", "cut finger"], "a": 0, "why": "A bruise around the eye is a black eye.", "ar": "الكدمة حوالين العين هي black eye.", "w": ["", "A sprained ankle is on the foot, not the face.", "A broken wrist is on the arm.", "A cut finger is on the hand."]}, {"id": "v6", "kind": "mc", "ctx": "Body and injuries", "q": "The joint between your hand and your arm is your ___.", "o": ["wrist", "ankle", "shoulder", "elbow"], "a": 0, "why": "The joint at the hand is the wrist.", "ar": "المفصل عند الإيد هو wrist.", "w": ["", "The ankle is at the foot.", "The shoulder is at the top of the arm.", "The elbow is in the middle of the arm."]}, {"id": "v7", "kind": "mc", "ctx": "Body and injuries", "q": "The joint between your foot and your leg is your ___.", "o": ["ankle", "wrist", "knee", "hip"], "a": 0, "why": "The joint at the foot is the ankle.", "ar": "المفصل عند الرجل هو ankle.", "w": ["", "The wrist is at the hand.", "The knee is in the middle of the leg.", "The hip is at the top of the leg."]}, {"id": "v8", "kind": "mc", "ctx": "Body and injuries", "q": "She carried a heavy bag on one ___, so it aches today.", "o": ["shoulder", "wrist", "ankle", "toe"], "a": 0, "why": "The bag hangs from the shoulder.", "ar": "الشنطة بتتعلق على الكتف.", "w": ["", "The wrist is the joint of the hand.", "The ankle is the joint of the foot.", "The toe is on the foot."]}, {"id": "v9", "kind": "mc", "ctx": "The story", "q": "He ___ his stop because he was talking.", "o": ["missed", "lost", "forgot", "left"], "a": 0, "why": "Missing a stop on a journey is missing it.", "ar": "تفويت المحطة هو miss.", "w": ["", "To lose is for an object, not a stop.", "To forget is for information or a thing.", "To leave is to go away from a place."]}, {"id": "v10", "kind": "mc", "ctx": "The story", "q": "She walked into a glass door because she was not looking ___ she was going.", "o": ["where", "what", "who", "which"], "a": 0, "why": "The place she was going takes where.", "ar": "المكان اللي كانت رايحة بياخد where.", "w": ["", "What asks about a thing, not a place.", "Who asks about a person.", "Which asks you to choose from a set."]}, {"id": "v11", "kind": "mc", "ctx": "The story", "q": "The server ___ tomato sauce on my shirt.", "o": ["spilled", "poured out of", "fell", "dropped down"], "a": 0, "why": "Liquid that comes out of a container onto something is spilled.", "ar": "السايل اللي بيقع من حاجة على حاجة هو spilled.", "w": ["", "Poured out of needs a container as its subject.", "Fell needs a person or thing as the subject, not the sauce.", "Dropped down is not used for liquid on clothes."]}, {"id": "v12", "kind": "mc", "ctx": "The story", "q": "I was ___ to look cool, and I walked into the door.", "o": ["trying", "try", "tried", "tries"], "a": 0, "why": "After was the verb takes -ing.", "ar": "بعد was الفعل بياخد ing.", "w": ["", "Try is the base form and cannot follow was.", "Tried is the past simple, and was already carries the tense.", "Tries is present."]}]};
