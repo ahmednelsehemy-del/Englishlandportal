@@ -402,10 +402,12 @@
     if (st.run) {
       const run = st.run, items = R.qs;
       const it = items[run.idx], ans = run.ans[it.id], last = run.idx === items.length - 1;
-      return EL.shell('reading', `<p class="eyebrow">${t('question')} ${run.idx + 1} ${t('ofN')} ${items.length}</p><h1 class="q" dir="ltr" lang="en">${esc(it.q)}</h1>
+      /* the passage stays on the page while the questions are answered: a student who has to remember
+         three paragraphs from a page they have left is being tested on memory, not on reading */
+      const passHtml = `<div class="passage rd-pass" dir="ltr" lang="en">${(R.text || R.passage || []).map((p) => `<div class="pgh">${esc(p)}</div>`).join('')}</div>`;
+      return EL.shell('reading', `<p class="eyebrow">${t('question')} ${run.idx + 1} ${t('ofN')} ${items.length}</p>${passHtml}<h1 class="q" dir="ltr" lang="en">${esc(it.q)}</h1>
         <div class="opts" role="radiogroup">${run.order[it.id].map((oi) => { const picked = ans === it.o[oi], rev = !!(run.rev && run.rev[it.id]); const cls = rev ? (oi === it.a ? 'ok' : picked ? 'no' : 'dim') : (picked ? 'sel' : ''); return `<button type="button" role="radio" aria-checked="${picked}" class="opt ${cls}" data-rans="${oi}" ${rev ? 'disabled' : ''}>${en(esc(it.o[oi]))}${rev && oi === it.a ? icon('check') : rev && picked ? icon('x') : ''}</button>`; }).join('')}</div>
         ${(run.rev && run.rev[it.id]) ? `<div class="qfb ${ans === it.o[it.a] ? 'ok' : 'no'}" role="status">${EL.tutor(ans === it.o[it.a] ? 'celebrating' : 'correcting', ans === it.o[it.a] ? 'rightL' : 'wrongL', null, { size: 56, cls: 'mini', seed: it.id })}<p class="qfb-h">${ans === it.o[it.a] ? t('correct') : t('wrong')}</p>${ans === it.o[it.a] ? '' : `<p class="qfb-a">${t('correctAnswer')}: <b dir="ltr" lang="en">${esc(it.o[it.a])}</b></p>`}<p class="qfb-w"><b>${t('why')}:</b> ${esc(L(it.why))}</p></div>` : ''}
-        <details class="tr"><summary>${t('rTextBack')}</summary><div class="tr-b passage" dir="ltr" lang="en">${(R.text || R.passage || []).map((p) => `<p>${esc(p)}</p>`).join('')}</div></details>
         <div class="dots">${items.map((x, i) => `<i class="${run.ans[x.id] != null ? 'on' : ''} ${i === run.idx ? 'cur' : ''}"></i>`).join('')}</div>`,
         `${run.idx > 0 ? `<button class="btn ghost" type="button" data-rnav="-1">${icon('left', 'flip')}<span>${t('prev')}</span></button>` : '<span></span>'}
          ${last ? `<button class="btn primary" type="button" data-rnav="1" ${Object.keys(run.ans).length < items.length ? `data-act="locked" data-msg="${esc(t('answerAll'))}"` : ''}><span>${t('rPersonal')}</span>${icon('right', 'flip')}</button>` : `<button class="btn primary" type="button" data-rnav="1"><span>${t('next')}</span>${icon('right', 'flip')}</button>`}`, (run.idx + 1) / (items.length + 1));
