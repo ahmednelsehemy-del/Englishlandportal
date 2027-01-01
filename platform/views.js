@@ -367,6 +367,19 @@
       return { q: 'What is this sentence doing? "' + r.q + '"', o: order.map((j) => String(L(rows[j].a))), a: order.indexOf(i), why: { en: '"' + r.q + '" — ' + String(L(r.a)) } };
     });
   }
+  /* A card carries its pictures and its recording wherever they live in it. The per-type renderers
+     above draw the words; this puts back the deck's pictures and the card's audio, so a card that says
+     "look at the picture" always has the picture on it, whatever type the card is. */
+  const picFigs = (c) => `<div class="dl-figs">${(c.pics || []).map((p) => `<figure class="dl-fig"><img src="${esc(p.file)}" alt="" loading="lazy" onerror="EL.imgMissing(this)"></figure>`).join('')}</div>`;
+  function withMedia(c, x) {
+    if (!c || typeof x !== 'string') return x;
+    let add = '';
+    if (c.audio && x.indexOf('class="player') < 0 && x.indexOf('data-src=') < 0) {
+      add += `<div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Listening' })}</div>`;
+    }
+    if (c.pics && c.pics.length && x.indexOf('<img') < 0) add += picFigs(c);
+    return add ? x + add : x;
+  }
   function studyCard(c) {
     let x;
     try { x = studyCard0(c); }
@@ -375,7 +388,7 @@
       try { console.error('[lecture] card render failed', c && c.id, e); } catch (e2) {}
       x = `<h1>${esc(L(c.title))}</h1>${leadLines(c)}`;
     }
-    return finishCard(c, x);
+    return finishCard(c, withMedia(c, x));
   }
   function finishCard(c, x) { const tt = STUTOR[c.type]; return x.replace(/<\/h1>/, '</h1>' + (tt ? EL.tutor(tt[0], tt[1], null, { size: 66, cls: 'mini' }) : '')); }
   /* a review exercise from the book: the student fills the blanks, presses Check, and only after a
