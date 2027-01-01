@@ -33,12 +33,12 @@ Each clip holds one line only, at 75 per cent of natural speed with the
 pitch kept, same voice as the listening. All six are recorded. The natural version is played from the listening file at the
 timings above, so the words must be identical.
 =====================================================================
-l8s5-s01-slow.wav   A: My mother has a recipe she never writes down.
-l8s5-s02-slow.wav   B: She says the ingredients change every time, so a written recipe would be a lie.
-l8s5-s03-slow.wav   A: It is the signature dish of every family wedding.
-l8s5-s04-slow.wav   B: Is the portion big? At weddings here it is enormous.
-l8s5-s05-slow.wav   A: Then you need a reservation book, not a menu.
-l8s5-s06-slow.wav   B: A small room, twelve tables, one cuisine done properly.
+l8s5-s01-slow.mp3   A: My mother has a recipe she never writes down.
+l8s5-s02-slow.mp3   B: She says the ingredients change every time, so a written recipe would be a lie.
+l8s5-s03-slow.mp3   A: It is the signature dish of every family wedding.
+l8s5-s04-slow.mp3   B: Is the portion big? At weddings here it is enormous.
+l8s5-s05-slow.mp3   A: Then you need a reservation book, not a menu.
+l8s5-s06-slow.mp3   B: A small room, twelve tables, one cuisine done properly.
 
 =====================================================================
 CLIP 3 - the preparation video for the next session
