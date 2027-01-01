@@ -499,7 +499,7 @@
          ended event left the questions shut whenever the browser stopped the sound a moment
          early: a phone call, a locked screen, a stalled stream, or a tap on pause at the end. */
       const watched = !!(u.p && u.p.closest && u.p.closest('[data-heard-watch]'));
-      const far = (d && (a.currentTime >= d * 0.8 || a.currentTime >= d - 2)) || a.currentTime >= 20;
+      const far = !!(d && (a.currentTime >= d * 0.8 || a.currentTime >= d - 2));
       if (watched && far) { try { EL.heardNow(); } catch (e) {} } });
     a.addEventListener('ended', () => { const u = a._ui; if (!u) return; u.btn.innerHTML = icon('play'); u.p.classList.remove('on'); u.rg.value = 0; u.p.dispatchEvent(new CustomEvent('plended', { bubbles: true })); });
     a.addEventListener('pause', () => { const u = a._ui; if (!u) return; u.btn.innerHTML = icon('play'); u.p.classList.remove('on'); });
