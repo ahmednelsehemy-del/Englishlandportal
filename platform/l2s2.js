@@ -650,36 +650,38 @@ window.LISTEN = {
    "id": "q3",
    "item": "where",
    "q": {
-    "en": "Where are they?",
-    "ar": "أين هما؟"
+    "en": "When does the woman watch the morning shows?",
+    "ar": "إمتى الست بتتفرج على برامج الصبح؟"
    },
    "o": [
-    "At home",
-    "At a restaurant",
-    "At the cinema"
+    "Sometimes",
+    "Every day",
+    "Never",
+    "Only at night"
    ],
    "a": 0,
    "why": {
-    "en": "They are at home. This page says \"At home\".",
-    "ar": "هما في البيت، والإجابة تقول At home."
+    "en": "She says: sometimes I watch the morning shows.",
+    "ar": "هي بتقول: sometimes I watch the morning shows."
    }
   },
   {
    "id": "q4",
    "item": "relation",
    "q": {
-    "en": "What is the relationship between them?",
-    "ar": "ما العلاقة بينهما؟"
+    "en": "When does the woman talk to the man?",
+    "ar": "إمتى الست بتتكلم مع الراجل؟"
    },
    "o": [
-    "Married",
-    "Teacher and student",
-    "Two colleagues"
+    "During the commercials",
+    "During dinner",
+    "In the morning",
+    "After the late movie"
    ],
    "a": 0,
    "why": {
-    "en": "They are husband and wife. This page says \"Married\".",
-    "ar": "هما زوجان، والإجابة تقول Married."
+    "en": "She says: I talk to you during the commercials.",
+    "ar": "هي بتقول: I talk to you during the commercials."
    }
   },
   {
@@ -702,8 +704,6 @@ window.LISTEN = {
   }
  ]
 };
-
-/* ---------- 4. READING (written for this session) ---------- */
 window.READING = {
  pass: 0.6,
  title: { en: 'One TV, three people', ar: 'تلفاز واحد وثلاثة أشخاص' },

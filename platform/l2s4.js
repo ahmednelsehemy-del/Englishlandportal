@@ -941,18 +941,18 @@ window.LISTEN = {
     "Two people",
     "Four people"
    ],
-   "a": 0,
+   "a": 1,
    "why": {
-    "en": "Three: Amy Johnson, Paul Johnson and Stacy King.",
-    "ar": "ثلاثة: إيمي جونسون وبول جونسون وستايسي كينج."
+    "en": "Two voices: a woman and a man. There is no third speaker.",
+    "ar": "صوتين: ست وراجل. مفيش متكلم تالت."
    }
   },
   {
    "id": "q2",
    "item": "amy",
    "q": {
-    "en": "What does Amy like about Parkview?",
-    "ar": "ما الذي تحبه إيمي في باركفيو؟"
+    "en": "What does the woman like about Parkview?",
+    "ar": "الست بتحب إيه في Parkview؟"
    },
    "o": [
     "It is convenient: a big supermarket and some nice stores",
@@ -969,8 +969,8 @@ window.LISTEN = {
    "id": "q3",
    "item": "paul",
    "q": {
-    "en": "What does Paul say about Parkview?",
-    "ar": "ماذا يقول بول عن باركفيو؟"
+    "en": "What does the man say about Parkview?",
+    "ar": "الراجل بيقول إيه عن Parkview؟"
    },
    "o": [
     "There are two outdoor cafes and a couple of movie theaters",
@@ -987,8 +987,8 @@ window.LISTEN = {
    "id": "q4",
    "item": "stacy",
    "q": {
-    "en": "Why does Stacy think Parkview is boring?",
-    "ar": "لماذا ترى ستايسي أن باركفيو ممل؟"
+    "en": "Why does the woman think Parkview is boring?",
+    "ar": "ليه الست شايفة Parkview مملة؟"
    },
    "o": [
     "There is no mall and no fast food places",
@@ -1009,20 +1009,18 @@ window.LISTEN = {
     "ar": "من يحب باركفيو؟"
    },
    "o": [
-    "Amy and Paul",
-    "Stacy only",
-    "All three of them"
+    "The man likes it; the woman finds it boring",
+    "The woman only",
+    "Both of them"
    ],
    "a": 0,
    "why": {
-    "en": "Amy says it is convenient and Paul says it is nice. Stacy says it is boring.",
-    "ar": "إيمي تقول إنه convenient وبول يقول إنه nice، أما ستايسي فتقول إنه boring."
+    "en": "He lists the cafes, the theaters and the new pool; she says it is boring, with no mall and no fast food.",
+    "ar": "هو بيعد الكافيهات والسينمات والحمام الجديد؛ وهي بتقول مملة، مفيش مول ولا أكل سريع."
    }
   }
  ]
 };
-
-/* ---------- 4. READING (written for this session) ---------- */
 window.READING = {
  pass: 0.6,
  title: { en: 'Two neighborhoods', ar: 'حيّان' },

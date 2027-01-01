@@ -316,25 +316,45 @@ window.LISTEN = {
   {
    "id": "q6",
    "item": "place",
-   "q": {"en": "Where are they?", "ar": "أين هم؟"},
-   "o": ["At Fabio's, a restaurant", "At a gym", "At a school"],
+   "q": {
+    "en": "What do they say about Fabio's?",
+    "ar": "بيقولوا إيه عن Fabio's؟"
+   },
+   "o": [
+    "The food is good and cheap, but the service is terrible",
+    "The food is terrible and expensive",
+    "It is closed on Mondays"
+   ],
    "a": 0,
-   "why": {"en": "The conversation is at Fabio's: Gabby says the food is good and the service is terrible, and the interviewer says he works there as a server.", "ar": "المحادثة في Fabio's: جابي بتقول الأكل حلو والخدمة سيئة، والمذيع بيقول إنه شغال هناك كجرسون."}
+   "why": {
+    "en": "She says: The food is good, and it is cheap, but the service is terrible.",
+    "ar": "هي بتقول: The food is good, and it is cheap, but the service is terrible."
+   }
   },
   {
    "id": "q7",
    "item": "relationship",
-   "q": {"en": "What is the relationship between the two people?", "ar": "إيه علاقة الشخصين ببعض؟"},
-   "o": ["An interviewer and a student", "Two colleagues", "A teacher and a student"],
+   "q": {
+    "en": "Who works at Fabio's?",
+    "ar": "مين بيشتغل في Fabio's؟"
+   },
+   "o": [
+    "The man, as a server",
+    "The woman, as a server",
+    "Neither of them"
+   ],
    "a": 0,
-   "why": {"en": "One asks the questions about life after class and the other answers them: an interviewer and a student.", "ar": "واحد بيسأل عن الحياة بعد الحصة والتاني بيجاوب: مذيع وطالبة."}
+   "why": {
+    "en": "He says: Well, actually, I work there. I am a server.",
+    "ar": "هو بيقول: Well, actually, I work there. I am a server."
+   }
   },
   {
    "id": "q2",
    "item": "usually",
    "q": {
-    "en": "What does Gabby usually do after class?",
-    "ar": "ماذا تفعل جابي عادة بعد الحصة؟"
+    "en": "What does the woman usually do after class?",
+    "ar": "الست بتعمل إيه عادة بعد الحصة؟"
    },
    "o": [
     "She goes straight home",
@@ -343,8 +363,8 @@ window.LISTEN = {
    ],
    "a": 0,
    "why": {
-    "en": "She says \"Well, usually\", answering \"Do you go straight home?\".",
-    "ar": "تقول Well, usually رداً على Do you go straight home?"
+    "en": "She says: Well, usually, answering Do you go straight home?",
+    "ar": "بتقول Well, usually رداً على Do you go straight home?"
    }
   },
   {
@@ -387,8 +407,8 @@ window.LISTEN = {
    "id": "q5",
    "item": "job",
    "q": {
-    "en": "Where does Stan work, and what does he do?",
-    "ar": "أين يعمل ستان، وماذا يعمل؟"
+    "en": "Where does the man work, and what does he do?",
+    "ar": "الراجل بيشتغل فين، وبيعمل إيه؟"
    },
    "o": [
     "At Fabio's, as a server",
@@ -397,15 +417,12 @@ window.LISTEN = {
    ],
    "a": 0,
    "why": {
-    "en": "\"Well, actually, I work there. I'm a server.\"",
-    "ar": "يقول Well, actually, I work there. I'm a server."
+    "en": "He says: I work there. I am a server, at Fabio's.",
+    "ar": "هو بيقول: I work there. I am a server، في Fabio's."
    }
   }
-
  ]
 };
-
-/* ---------- 4. READING (written for this session) ---------- */
 window.READING = {
  pass: 0.6,
  title: { en: 'Three evenings after work', ar: 'ثلاث أمسيات بعد العمل' },
