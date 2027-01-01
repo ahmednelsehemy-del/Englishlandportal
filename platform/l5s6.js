@@ -866,7 +866,7 @@ window.LISTEN = {
    "phrase": "Rita, are you going away this week?",
    "line": "l01",
    "say": {
-    "start": 2.0,
+    "start": 2,
     "end": 6.8
    }
   },
@@ -901,7 +901,7 @@ window.LISTEN = {
    "line": "l04",
    "say": {
     "start": 16.7,
-    "end": 22.0
+    "end": 22
    }
   }
  ],
@@ -911,7 +911,7 @@ window.LISTEN = {
    {
     "id": "l01",
     "who": "Karim",
-    "start": 2.0,
+    "start": 2,
     "end": 6.54,
     "en": "Rita, are you going away this week? You look like you are already at the airport.",
     "ar": "ريتا، مسافرة الأسبوع ده؟ شكلك في المطار خلاص."
@@ -1150,7 +1150,7 @@ window.LISTEN = {
    "id": "q6",
    "q": "How is she getting to the airport at four in the morning?",
    "o": [
-    "Hoda is picking her up at three thirty",
+    "A colleague is picking her up at three thirty",
     "She is taking a taxi",
     "She is walking",
     "Karim is driving her"
@@ -1163,7 +1163,6 @@ window.LISTEN = {
   }
  ]
 };
-
 window.SHADOW = {
  "audio": "l5s6-listen.mp3",
  "minTakes": 1,

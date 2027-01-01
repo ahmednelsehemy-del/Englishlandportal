@@ -893,7 +893,7 @@ window.LISTEN = {
    "phrase": "Three people, three sets of clothes.",
    "line": "l01",
    "say": {
-    "start": 2.0,
+    "start": 2,
     "end": 7.4
    }
   },
@@ -938,7 +938,7 @@ window.LISTEN = {
    {
     "id": "l01",
     "who": "Nadia",
-    "start": 2.0,
+    "start": 2,
     "end": 5.29,
     "en": "Three people, three sets of clothes. Youssef, what do you have to wear at school?",
     "ar": "تلاتة، وتلات مجموعات هدوم. يوسف، لازم تلبس إيه في المدرسة؟"
@@ -1177,7 +1177,7 @@ window.LISTEN = {
    "id": "q6",
    "q": "Why can she not come back for the earrings on Saturday?",
    "o": [
-    "Karim is not working on Saturday; his brother is",
+    "She is not working on Saturday; her brother is",
     "The stall is closed all weekend",
     "The earrings are sold",
     "She is travelling"
@@ -1190,7 +1190,6 @@ window.LISTEN = {
   }
  ]
 };
-
 window.SHADOW = {
  "audio": "l5s7-listen.mp3",
  "minTakes": 1,

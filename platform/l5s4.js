@@ -615,7 +615,7 @@ window.LISTEN = {
    "phrase": "Excuse me, is there a café with free Wi-Fi near here?",
    "line": "l01",
    "say": {
-    "start": 2.0,
+    "start": 2,
     "end": 6.6
    }
   },
@@ -660,7 +660,7 @@ window.LISTEN = {
    {
     "id": "l01",
     "who": "Nadia",
-    "start": 2.0,
+    "start": 2,
     "end": 5.3,
     "en": "Excuse me, is there a café with free Wi-Fi near here?",
     "ar": "لو سمحت، فيه قهوة فيها واي فاي مجاني قريب من هنا؟"
@@ -850,7 +850,7 @@ window.LISTEN = {
   },
   {
    "id": "q5",
-   "q": "How does Youssef tell Hoda to get to the aquarium?",
+   "q": "How does he tell her to get to the aquarium?",
    "o": [
     "Straight ahead two blocks, right at the corner, up one block, on the left",
     "Left at the corner, then two blocks, on the right",
@@ -865,7 +865,7 @@ window.LISTEN = {
   },
   {
    "id": "q6",
-   "q": "How does Hoda get to the museum in the end?",
+   "q": "How does she get to the museum in the end?",
    "o": [
     "She walks, about ten minutes, down the street to the stadium then left",
     "She takes the subway",
@@ -880,7 +880,6 @@ window.LISTEN = {
   }
  ]
 };
-
 window.SHADOW = {
  "audio": "l5s4-listen.mp3",
  "minTakes": 1,

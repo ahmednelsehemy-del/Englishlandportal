@@ -910,7 +910,7 @@ window.LISTEN = {
    {
     "id": "l01",
     "who": "Maria",
-    "start": 2.0,
+    "start": 2,
     "end": 7.36,
     "en": "Excuse me, could you help me? I'd like to eat something near the hotel.",
     "ar": "لو سمحت، تقدر تساعدني؟ عايزة آكل حاجة قريبة من الفندق."
@@ -1087,7 +1087,7 @@ window.LISTEN = {
   },
   {
    "id": "q2",
-   "q": "What does Maria want?",
+   "q": "What does she want?",
    "o": [
     "Something to eat near the hotel",
     "A bank",
@@ -1162,7 +1162,6 @@ window.LISTEN = {
   }
  ]
 };
-
 window.SHADOW = {
  "audio": "l5s5-listen.mp3",
  "minTakes": 1,
