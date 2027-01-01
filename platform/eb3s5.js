@@ -108,51 +108,1131 @@ window.STAGE_KIND = {
  "writing": "write", "speaking": "speak", "shadowing": "shadow", "retrieval": "bank", "prep": "prep"
 };
 window.STUDY = [
- {"id":"warm","type":"class","src":"session",
-  "title":{"en":"Warm-up: where are you now?","ar":"التحضير: انت فين دلوقتي؟"},
-  "lead":{"en":"In pairs, say where you are now and one place you go at the weekend. English only, and name the street if you can.","ar":"في أزواج، قول انت فين دلوقتي ومكان بتروحه في الويكند. إنجليزي بس، وسمّي الشارع لو قدرت."},
-  "ask":["Where are you now?","Where do you go at the weekend?","Is it near your house?"],
-  "tell":["Tell the class one place and one street.","Which place in your street is the best?"]},
- {"id":"places","type":"phrases","src":"book p. 36, exercises 1 to 4: city life",
-  "title":{"en":"Eight places in the city","ar":"تمانية أماكن في المدينة"},
-  "lead":{"en":"The places of the unit, each in a sentence of its own. Say the place, then the sentence.","ar":"أماكن الوحدة، كل واحد في جملة خاصة بيه. قول المكان، وبعدين الجملة."},
-  "items":[
-   {"en":"a park","ar":"حديقة عامة","ex":"The children play in the park."},
-   {"en":"a supermarket","ar":"سوبر ماركت","ex":"My mother buys food at the supermarket."},
-   {"en":"a coffee shop","ar":"قهوة","ex":"We drink coffee at the coffee shop."},
-   {"en":"a mall","ar":"مول","ex":"The mall has 1,200 stores."},
-   {"en":"a movie theater","ar":"سينما","ex":"The movie theater has 22 screens."},
-   {"en":"a restaurant","ar":"مطعم","ex":"There are 200 restaurants in the mall."},
-   {"en":"a gym","ar":"جيم","ex":"My brother goes to the gym on Monday."},
-   {"en":"a bank","ar":"بنك","ex":"The bank is next to the supermarket."}]},
- {"id":"preps","type":"grammar","src":"book p. 37, the Stop box: next to / across from / between",
-  "title":{"en":"Next to, across from, between","ar":"جنب، قصاد، بين"},
-  "lead":{"en":"Next to is at the side: the park is next to the bank. Across from is on the other side of the street: the mall is across from the gym. Between is in the middle of two places: the movie theater is between the restaurant and the supermarket.","ar":"next to يعني جنب: الحديقة جنب البنك. و across from يعني في الناحية التانية من الشارع: المول قصاد الجيم. و between يعني في النص بين مكانين: السينما بين المطعم والسوبر ماركت."},
-  "rows":[
-   {"q":"The park is next to the bank.","a":{"en":"They are side by side.","ar":"هما جنب بعض."}},
-   {"q":"The mall is across from the gym.","a":{"en":"You cross the street to go from one to the other.","ar":"بتعدي الشارع من واحد للتاني."}},
-   {"q":"The movie theater is between the restaurant and the supermarket.","a":{"en":"It has one place on each side.","ar":"فيه مكان على كل ناحية."}}]},
- {"id":"ideal","type":"phrases","src":"book p. 37, exercises 6 and 7: your ideal street",
-  "title":{"en":"My favourite place","ar":"مكاني المفضل"},
-  "lead":{"en":"Five sentences for talking about your own street: what is there, where it is, and why you like it.","ar":"خمس جمل للكلام عن شارعك: فيه إيه، وفين، وليه بتحبه."},
-  "items":[
-   {"en":"My favourite hangout is the coffee shop.","ar":"مكاني المفضل القهوة.","ex":"My favourite hangout is the coffee shop on our street."},
-   {"en":"It is next to the park.","ar":"هو جنب الحديقة.","ex":"It is next to the park, so I go there after school."},
-   {"en":"There is a big mall across from my school.","ar":"في مول كبير قصاد مدرستي.","ex":"There is a big mall across from my school."},
-   {"en":"I go there on Fridays.","ar":"بروح هناك يوم الجمعة.","ex":"I go there on Fridays with my brother."},
-   {"en":"My neighbourhood is quiet.","ar":"حيّي هادي.","ex":"My neighbourhood is quiet, and the people are friendly."}]},
- {"id":"wheregame","type":"game","src":"book p. 37, the Where is it? game",
-  "title":{"en":"Game: where is it?","ar":"لعبة: هو فين؟"},
-  "lead":{"en":"Six riddles about places in the street. Read the riddle, then write the place. One point for the place, one more for the preposition you used.","ar":"ست ألغاز عن أماكن في الشارع. اقرا اللغز، واكتب المكان. نقطة للمكان، ونقطة كمان لحرف الجر اللي استخدمته."},
-  "rules":{"en":"One point for the place, one more for the right preposition. English only.","ar":"نقطة للمكان، ونقطة كمان لحرف الجر الصح. إنجليزي بس."},
-  "qs":[
-   {"q":"You buy food here. It is next to the bank.","a":"supermarket","why":{"en":"You buy food at the supermarket.","ar":"بتشتري الأكل من السوبر ماركت."}},
-   {"q":"You drink coffee here with your friends.","a":"coffee shop","why":{"en":"Coffee is at the coffee shop.","ar":"القهوة في القهوة."}},
-   {"q":"You watch a film here. It has 22 screens.","a":"movie theater","why":{"en":"Films are at the movie theater.","ar":"الأفلام في السينما."}},
-   {"q":"You play football here. It is between the school and the bank.","a":"park","why":{"en":"You play in the park.","ar":"بتلعب في الحديقة."}},
-   {"q":"You keep your money here.","a":"bank","why":{"en":"Money is kept at the bank.","ar":"الفلوس بتتحفظ في البنك."}},
-   {"q":"It has 1,200 stores and 200 restaurants.","a":"mall","why":{"en":"The mall is the big shopping place.","ar":"المول هو مكان التسوق الكبير."}}]}
+ {
+  "id": "s01",
+  "type": "class",
+  "src": "deck slide 1",
+  "title": {
+   "en": "Session 5: My hangouts",
+   "ar": "الجلسة ٥: أماكني"
+  },
+  "lead": {
+   "en": "This session is Unit 3: the places in your city, where they are, and how to say what is next to, across from and between them. Then a reading about the Dubai Mall, where the numbers are the point. Book pages 35 to 38.",
+   "ar": "الجلسة دي الوحدة ٣: أماكن المدينة، وهي فين، وإزاي تقول إن حاجة جنب حاجة أو قصادها أو بين اتنين. وبعدين قراية عن دبي مول، والأرقام هي المهمة فيها. صفحات ٣٥ لـ٣٨."
+  }
+ },
+ {
+  "id": "s02",
+  "type": "class",
+  "src": "deck slide 2 - unit opener",
+  "title": {
+   "en": "Where are you?",
+   "ar": "انت فين؟"
+  },
+  "lead": {
+   "en": "Look at the photo and say where the person is: I'm at the ___. Then think of your own hangout, the place you go when nobody is making you go anywhere.",
+   "ar": "بص على الصورة وقول الشخص فين: I'm at the ___. وبعدين فكر في مكانك انت، المكان اللي بتروحه لما محدش بيجبرك على حاجة."
+  },
+  "pics": [
+   {
+    "file": "deck/eb3s5/s02-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s03",
+  "type": "game",
+  "src": "deck slide 3 - the conversation",
+  "title": {
+   "en": "Morgan and Greg: who hangs out where",
+   "ar": "مورجان وجريج: مين بيروح فين"
+  },
+  "lead": {
+   "en": "Read the conversation on the page. Morgan loves one place and Greg loves another. Answer from what they say.",
+   "ar": "اقرا المحادثة في الصفحة. مورجان بيحب مكان وجريج بيحب مكان تاني. جاوب من كلامهم."
+  },
+  "rules": {
+   "en": "One answer for each question.",
+   "ar": "إجابة واحدة لكل سؤال."
+  },
+  "qs": [
+   {
+    "q": "What is Morgan's favorite hangout?",
+    "o": [
+     "The skatepark",
+     "The coffee shop",
+     "The mall",
+     "The park"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Morgan says the skatepark is awesome and it is his favorite hangout.",
+     "ar": "مورجان بيقول إن السكيت بارك رائع وهو مكانه المفضل."
+    },
+    "w": [
+     "",
+     "Greg is the one who says the coffee shop.",
+     "The mall is not mentioned in this conversation.",
+     "The park comes later in the unit, not here."
+    ]
+   },
+   {
+    "q": "What is Greg's favorite hangout?",
+    "o": [
+     "The coffee shop",
+     "The skatepark",
+     "The movie theater",
+     "The gym"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Greg says: It's the coffee shop, of course!",
+     "ar": "جريج بيقول: الكوفي شوب طبعاً!"
+    },
+    "w": [
+     "",
+     "The skatepark is Morgan's.",
+     "The movie theater is in the listening, not here.",
+     "The gym is a vocabulary word, not Greg's answer."
+    ]
+   },
+   {
+    "q": "What does awesome mean here?",
+    "o": [
+     "Very good",
+     "Very big",
+     "Very old",
+     "Very quiet"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Morgan says the skatepark is awesome because he loves it.",
+     "ar": "مورجان بيقول السكيت بارك awesome لأنه بيحبه."
+    },
+    "w": [
+     "",
+     "Big is a size word, and Morgan is talking about how he feels.",
+     "Old is about age.",
+     "Quiet is about noise."
+    ]
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s5/s03-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s04",
+  "type": "game",
+  "src": "deck slide 4 - the word bank",
+  "title": {
+   "en": "Eight places in the city",
+   "ar": "تمانية أماكن في المدينة"
+  },
+  "lead": {
+   "en": "Listen to track 41, then match each place to what people do there. The eight words are: coffee shop, gym, mall, movie theater, park, restaurant, skatepark, store.",
+   "ar": "اسمع تراك ٤١، وبعدين طابق كل مكان مع اللي الناس بتعمله فيه. التمانية كلمات: coffee shop, gym, mall, movie theater, park, restaurant, skatepark, store."
+  },
+  "rules": {
+   "en": "Type the place for each clue.",
+   "ar": "اكتب المكان لكل تلميح."
+  },
+  "qs": [
+   {
+    "q": "You drink coffee and meet a friend here.",
+    "a": "coffee shop",
+    "why": {
+     "en": "A coffee shop is where you drink coffee.",
+     "ar": "الكوفي شوب بتشرب فيه قهوة."
+    }
+   },
+   {
+    "q": "You lift weights and run on a machine here.",
+    "a": "gym",
+    "why": {
+     "en": "A gym is for exercise.",
+     "ar": "الجيم للتمرين."
+    }
+   },
+   {
+    "q": "A big building with many shops inside.",
+    "a": "mall",
+    "why": {
+     "en": "A mall has many shops under one roof.",
+     "ar": "المول فيه محلات كتير تحت سقف واحد."
+    }
+   },
+   {
+    "q": "You watch a film on a big screen here.",
+    "a": "movie theater",
+    "why": {
+     "en": "A movie theater shows films.",
+     "ar": "السينما بتعرض أفلام."
+    }
+   },
+   {
+    "q": "Grass and trees, and people walk or play here.",
+    "a": "park",
+    "why": {
+     "en": "A park is open ground with grass and trees.",
+     "ar": "البارك أرض مفتوحة فيها نجيلة وشجر."
+    }
+   },
+   {
+    "q": "You sit down and a waiter brings you food.",
+    "a": "restaurant",
+    "why": {
+     "en": "A restaurant serves food at tables.",
+     "ar": "المطعم بيقدم أكل على طرابيزات."
+    }
+   },
+   {
+    "q": "A place with ramps for skateboards.",
+    "a": "skatepark",
+    "why": {
+     "en": "A skatepark is built for skateboards.",
+     "ar": "السكيت بارك مبني للسكيت."
+    }
+   },
+   {
+    "q": "You go here to buy things and take them home.",
+    "a": "store",
+    "why": {
+     "en": "A store sells things.",
+     "ar": "الستور بيبيع حاجات."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s5/s04-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s05",
+  "type": "game",
+  "src": "deck slide 5 - the eight photos",
+  "title": {
+   "en": "Number the eight photos",
+   "ar": "رقّم التمانية صور"
+  },
+  "lead": {
+   "en": "The book gives you number 1: the coffee shop. Number the other seven from the photos.",
+   "ar": "الكتاب إدالك رقم ١: الكوفي شوب. رقّم السبعة الباقيين من الصور."
+  },
+  "rules": {
+   "en": "Type the place for each photo, in the book's order.",
+   "ar": "اكتب المكان لكل صورة، بترتيب الكتاب."
+  },
+  "qs": [
+   {
+    "q": "Photo 1 (given)",
+    "a": "coffee shop",
+    "why": {
+     "en": "The book gives the coffee shop as number 1.",
+     "ar": "الكتاب إدا الكوفي شوب كرقم ١."
+    }
+   },
+   {
+    "q": "Photo 2: a big screen and rows of seats",
+    "a": "movie theater",
+    "why": {
+     "en": "The photo shows a cinema screen and seats.",
+     "ar": "الصورة فيها شاشة كبيرة وكراسي."
+    }
+   },
+   {
+    "q": "Photo 3: ramps and a skateboard",
+    "a": "skatepark",
+    "why": {
+     "en": "The ramps and the board make it a skatepark.",
+     "ar": "المنحدرات والبورد بتخليها سكيت بارك."
+    }
+   },
+   {
+    "q": "Photo 4: grass, trees, people walking",
+    "a": "park",
+    "why": {
+     "en": "Grass and trees with people walking is the park.",
+     "ar": "نجيلة وشجر وناس ماشية = البارك."
+    }
+   },
+   {
+    "q": "Photo 5: shops inside one big building",
+    "a": "mall",
+    "why": {
+     "en": "Many shops inside one building is the mall.",
+     "ar": "محلات كتير في مبنى واحد = المول."
+    }
+   },
+   {
+    "q": "Photo 6: shelves and a checkout",
+    "a": "store",
+    "why": {
+     "en": "Shelves and a checkout make a store.",
+     "ar": "رفوف وكاشير = ستور."
+    }
+   },
+   {
+    "q": "Photo 7: tables, plates, people eating",
+    "a": "restaurant",
+    "why": {
+     "en": "Tables with plates and people eating is a restaurant.",
+     "ar": "طرابيزات وأطباق وناس بتاكل = مطعم."
+    }
+   },
+   {
+    "q": "Photo 8: machines and weights",
+    "a": "gym",
+    "why": {
+     "en": "Machines and weights are the gym.",
+     "ar": "أجهزة وأثقال = جيم."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s5/s05-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s06",
+  "type": "class",
+  "src": "deck slide 6 - five sounds",
+  "title": {
+   "en": "Where are the people? Five sounds",
+   "ar": "الناس فين؟ خمسة أصوات"
+  },
+  "lead": {
+   "en": "Play track 42. There are five sounds and no words. For each one, say where the people are and what you can hear that tells you. The book gives you number 1: the coffee shop. Then compare with your partner: which of the five places in the word bank (coffee shop, gym, mall, movie theater, park) did you both agree on, and which sound could be more than one place?",
+   "ar": "شغّل تراك ٤٢. فيه خمسة أصوات ومفيش كلام. لكل صوت، قول الناس فين وإيه اللي سمعته وقالك. الكتاب إدالك رقم ١: الكوفي شوب. وبعدين قارن مع زميلك: أنهي مكانين في بنك الكلمات اتفقتوا عليهم، وأنهي صوت ممكن يكون أكتر من مكان؟"
+  },
+  "audio": "eb3s5-track42.mp3"
+ },
+ {
+  "id": "s07",
+  "type": "class",
+  "src": "deck slide 7 - my favorite",
+  "title": {
+   "en": "My favorite... three sentences",
+   "ar": "المفضل عندي... تلات جمل"
+  },
+  "lead": {
+   "en": "Choose three of the eight places and write a sentence about each with My favorite. Model: My favorite park is Central Park. Then say them to your partner, and let your partner ask you one question about each.",
+   "ar": "اختار تلاتة من التمانية أماكن واكتب جملة عن كل واحد بـ My favorite. موديل: My favorite park is Central Park. وبعدين قولهم لزميلك، وزميلك يسألك سؤال عن كل واحدة."
+  },
+  "pics": [
+   {
+    "file": "deck/eb3s5/s07-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s08",
+  "type": "game",
+  "src": "deck slide 8 - the three prepositions",
+  "title": {
+   "en": "Next to, across from, between",
+   "ar": "جنب، قصاد، بين"
+  },
+  "lead": {
+   "en": "Three little maps, three prepositions. The movie theater is next to the coffee shop, across from the coffee shop, or between the coffee shop and the skatepark. Read each sentence against its map.",
+   "ar": "تلات خرائط صغيرة وتلات حروف جر. السينما جنب الكوفي شوب، أو قصاده، أو بين الكوفي شوب والسكيت بارك. اقرا كل جملة على خريطتها."
+  },
+  "rules": {
+   "en": "Choose the preposition that matches the picture.",
+   "ar": "اختار حرف الجر اللي يناسب الصورة."
+  },
+  "qs": [
+   {
+    "q": "The movie theater and the coffee shop share a wall. The movie theater is ___ the coffee shop.",
+    "o": [
+     "next to",
+     "across from",
+     "between",
+     "in"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Sharing a wall means next to.",
+     "ar": "الجدار المشترك يعني next to."
+    },
+    "w": [
+     "",
+     "Across from means on the other side of the street.",
+     "Between needs two places on either side.",
+     "In would put it inside the coffee shop."
+    ]
+   },
+   {
+    "q": "The movie theater is on the other side of the street from the coffee shop. It is ___ the coffee shop.",
+    "o": [
+     "across from",
+     "next to",
+     "between",
+     "on"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The other side of the street is across from.",
+     "ar": "الناحية التانية من الشارع = across from."
+    },
+    "w": [
+     "",
+     "Next to means side by side.",
+     "Between needs two places.",
+     "On is for surfaces, not for a building opposite another."
+    ]
+   },
+   {
+    "q": "The coffee shop is on one side, the skatepark on the other, and the movie theater in the middle. It is ___ the coffee shop and the skatepark.",
+    "o": [
+     "between",
+     "next to",
+     "across from",
+     "behind"
+    ],
+    "a": 0,
+    "why": {
+     "en": "In the middle of two places is between.",
+     "ar": "في النص بين مكانين = between."
+    },
+    "w": [
+     "",
+     "Next to needs only one neighbour.",
+     "Across from puts it on the opposite side, not in the middle.",
+     "Behind is about the back, not the middle."
+    ]
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s5/s08-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s09",
+  "type": "game",
+  "src": "deck slide 9 - the street map",
+  "title": {
+   "en": "Four sentences about the street",
+   "ar": "أربع جمل عن الشارع"
+  },
+  "lead": {
+   "en": "Look at the street map on page 37 and complete the four sentences. The book gives you number 1.",
+   "ar": "بص على خريطة الشارع صفحة ٣٧ وكمّل الأربع جمل. الكتاب إدالك رقم ١."
+  },
+  "rules": {
+   "en": "Choose the preposition for each sentence.",
+   "ar": "اختار حرف الجر لكل جملة."
+  },
+  "qs": [
+   {
+    "q": "1 The coffee shop is ___ the park. (given)",
+    "o": [
+     "next to",
+     "across from",
+     "between",
+     "under"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The book gives next to: they are side by side.",
+     "ar": "الكتاب إدا next to: هما جنب بعض."
+    },
+    "w": [
+     "",
+     "Across from would put the coffee shop on the other side of the street.",
+     "Between needs two places on either side.",
+     "Under is for something below another."
+    ]
+   },
+   {
+    "q": "2 The restaurant is ___ the park.",
+    "o": [
+     "across from",
+     "next to",
+     "between",
+     "in"
+    ],
+    "a": 0,
+    "why": {
+     "en": "On the map the restaurant faces the park from the other side of the street.",
+     "ar": "في الخريطة المطعم قصاد البارك من الناحية التانية."
+    },
+    "w": [
+     "",
+     "Next to would put them side by side, and the map shows them facing each other.",
+     "Between needs two places.",
+     "In would put the restaurant inside the park."
+    ]
+   },
+   {
+    "q": "3 The skatepark is ___ the gym and the restaurant.",
+    "o": [
+     "between",
+     "next to",
+     "across from",
+     "behind"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The skatepark sits in the middle of the two.",
+     "ar": "السكيت بارك في النص بين الاتنين."
+    },
+    "w": [
+     "",
+     "Next to needs one neighbour only.",
+     "Across from is the opposite side, not the middle.",
+     "Behind is about the back."
+    ]
+   },
+   {
+    "q": "4 The gym is ___ the skatepark.",
+    "o": [
+     "next to",
+     "between",
+     "across from",
+     "on"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The gym shares a side with the skatepark on the map.",
+     "ar": "الجيم جنب السكيت بارك في الخريطة."
+    },
+    "w": [
+     "",
+     "Between needs two places on either side.",
+     "Across from is the far side of the street.",
+     "On is for surfaces."
+    ]
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s5/s09-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s10",
+  "type": "class",
+  "src": "deck slide 10 - your ideal street",
+  "title": {
+   "en": "Design your ideal street",
+   "ar": "صمّم شارعك المثالي"
+  },
+  "lead": {
+   "en": "In your notebook, draw a street with at least five places from the unit. Then describe it out loud with next to, across from and between: The skatepark is next to the movie theater. My favorite place is the park, across from the mall.",
+   "ar": "في كراستك، ارسم شارع فيه خمس أماكن على الأقل من الوحدة. وبعدين اوصفه بصوت عالي بـ next to وacross from وbetween: السكيت بارك جنب السينما. مكاني المفضل هو البارك، قصاد المول."
+  },
+  "pics": [
+   {
+    "file": "deck/eb3s5/s10-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s11",
+  "type": "game",
+  "src": "deck slide 11 - who talks about what",
+  "title": {
+   "en": "Cara, Nathan or Rafael?",
+   "ar": "كارا ولا نيثان ولا رافاييل؟"
+  },
+  "lead": {
+   "en": "Play track 43 and write C, N or R next to each place, for the person who talks about it. The book gives you the movie theater: C.",
+   "ar": "شغّل تراك ٤٣ واكتب C أو N أو R جنب كل مكان، للشخص اللي بيتكلم عنه. الكتاب إدا السينما: C."
+  },
+  "rules": {
+   "en": "Type one letter for each place.",
+   "ar": "اكتب حرف واحد لكل مكان."
+  },
+  "qs": [
+   {
+    "q": "movie theater (given)",
+    "a": "C",
+    "why": {
+     "en": "Cara says her favorite hangout is the movie theater.",
+     "ar": "كارا بتقول إن مكانها المفضل هو السينما."
+    }
+   },
+   {
+    "q": "mall",
+    "a": "N",
+    "why": {
+     "en": "Nathan says there is a really big mall in his city.",
+     "ar": "نيثان بيقول إن فيه مول كبير في مدينته."
+    }
+   },
+   {
+    "q": "coffee shop",
+    "a": "R",
+    "why": {
+     "en": "Rafael says there is a really good coffee shop in his neighborhood.",
+     "ar": "رافاييل بيقول فيه كوفي شوب كويس في حيّه."
+    }
+   },
+   {
+    "q": "school",
+    "a": "N",
+    "why": {
+     "en": "Nathan says the mall is across from his school, so he is the one who mentions it.",
+     "ar": "نيثان بيقول المول قصاد مدرسته، فهو اللي ذكّرها."
+    }
+   },
+   {
+    "q": "skatepark",
+    "a": "R",
+    "why": {
+     "en": "Rafael says his sister's favorite hangout is the skatepark.",
+     "ar": "رافاييل بيقول إن مكان أخته المفضل هو السكيت بارك."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s5/s11-1.webp"
+   }
+  ],
+  "audio": "eb3s5-track43.mp3"
+ },
+ {
+  "id": "s12",
+  "type": "game",
+  "src": "deck slide 12 - listen again",
+  "title": {
+   "en": "Who says what",
+   "ar": "مين بيقول إيه"
+  },
+  "lead": {
+   "en": "Listen to track 43 again. The book gives you Cara and the movie theater. Answer for the other three.",
+   "ar": "اسمع تراك ٤٣ تاني. الكتاب إدا كارا والسينما. جاوب عن التلاتة الباقيين."
+  },
+  "rules": {
+   "en": "Type the answer for each.",
+   "ar": "اكتب الإجابة لكل واحد."
+  },
+  "qs": [
+   {
+    "q": "1 Cara's favorite hangout (given)",
+    "a": "movie theater",
+    "why": {
+     "en": "Cara: my favorite hangout is the movie theater.",
+     "ar": "كارا: مكاني المفضل هو السينما."
+    }
+   },
+   {
+    "q": "2 Nathan's favorite hangout",
+    "a": "mall",
+    "why": {
+     "en": "Nathan: there is a really big mall in my city, and it is my favorite hangout.",
+     "ar": "نيثان: فيه مول كبير في مدينتي، وهو مكاني المفضل."
+    }
+   },
+   {
+    "q": "3 Rafael's favorite hangout",
+    "a": "coffee shop",
+    "why": {
+     "en": "Rafael: there is a really good coffee shop in my neighborhood, and it is my favorite hangout.",
+     "ar": "رافاييل: فيه كوفي شوب كويس في حيّي، وهو مكاني المفضل."
+    }
+   },
+   {
+    "q": "4 Rafael's sister's favorite hangout",
+    "a": "skatepark",
+    "why": {
+     "en": "Rafael: my sister's favorite hangout is the skatepark.",
+     "ar": "رافاييل: مكان أختي المفضل هو السكيت بارك."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s5/s12-1.webp"
+   }
+  ],
+  "audio": "eb3s5-track43.mp3"
+ },
+ {
+  "id": "s13",
+  "type": "game",
+  "src": "deck slide 13 - choose the correct words",
+  "title": {
+   "en": "Six choices from the recording",
+   "ar": "ست اختيارات من التسجيل"
+  },
+  "lead": {
+   "en": "Listen to track 43 once more and choose the word you hear. The book circles number 1 for you.",
+   "ar": "اسمع تراك ٤٣ مرة كمان واختار الكلمة اللي بتسمعها. الكتاب عامل دايرة على رقم ١."
+  },
+  "rules": {
+   "en": "One word for each gap.",
+   "ar": "كلمة واحدة لكل فراغ."
+  },
+  "qs": [
+   {
+    "q": "1 The movie theater is ___. (given)",
+    "o": [
+     "big",
+     "small",
+     "old",
+     "new"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Cara says it is really big.",
+     "ar": "كارا بتقول إنه كبير جداً."
+    },
+    "w": [
+     "",
+     "Cara says big, not small.",
+     "She does not talk about how old it is.",
+     "She does not say new."
+    ]
+   },
+   {
+    "q": "2 The movie theater is ___ a new restaurant.",
+    "o": [
+     "next to",
+     "across from",
+     "between",
+     "behind"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Cara says it is next to a new restaurant.",
+     "ar": "كارا بتقول إنه جنب مطعم جديد."
+    },
+    "w": [
+     "",
+     "Across from would put it on the other side of the street.",
+     "Between needs two places.",
+     "Behind is about the back."
+    ]
+   },
+   {
+    "q": "3 Nathan's mall is ___ his school.",
+    "o": [
+     "across from",
+     "next to",
+     "between",
+     "in"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Nathan says it is across from my school.",
+     "ar": "نيثان بيقول إنه قصاد مدرسته."
+    },
+    "w": [
+     "",
+     "Next to would mean side by side, and he says across from.",
+     "Between needs two places.",
+     "In would put the mall inside the school."
+    ]
+   },
+   {
+    "q": "4 There are ___ stores in Nathan's mall.",
+    "o": [
+     "150",
+     "115",
+     "200",
+     "1,200"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Nathan says there are 150 stores.",
+     "ar": "نيثان بيقول فيه ١٥٠ محل."
+    },
+    "w": [
+     "",
+     "115 is the other number the book offers, and it is not what he says.",
+     "200 is the restaurants in the Dubai Mall.",
+     "1,200 is the Dubai Mall's stores."
+    ]
+   },
+   {
+    "q": "5 Rafael's sister's favorite hangout is the ___.",
+    "o": [
+     "skatepark",
+     "park",
+     "coffee shop",
+     "mall"
+    ],
+    "a": 0,
+    "why": {
+     "en": "He says his sister's favorite is the skatepark.",
+     "ar": "بيقول إن مكان أخته المفضل هو السكيت بارك."
+    },
+    "w": [
+     "",
+     "Park is a different place, and he says skatepark.",
+     "The coffee shop is Rafael's own.",
+     "The mall belongs to Nathan."
+    ]
+   },
+   {
+    "q": "6 Rafael's coffee shop is ___.",
+    "o": [
+     "small",
+     "big",
+     "new",
+     "old"
+    ],
+    "a": 0,
+    "why": {
+     "en": "He says the coffee shop is small, but it is his favorite.",
+     "ar": "بيقول الكوفي شوب صغير، بس هو المفضل عنده."
+    },
+    "w": [
+     "",
+     "He says small, and the contrast is with the big skatepark.",
+     "He does not call it new.",
+     "He does not call it old."
+    ]
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s5/s13-1.webp"
+   }
+  ],
+  "audio": "eb3s5-track43.mp3"
+ },
+ {
+  "id": "s14",
+  "type": "game",
+  "src": "deck slide 14 - headings",
+  "title": {
+   "en": "The Dubai Mall: four headings",
+   "ar": "دبي مول: أربع عناوين"
+  },
+  "lead": {
+   "en": "Read the page once quickly, then match each heading a-d to its paragraph 1-4. The book gives you number 1: Visitors.",
+   "ar": "اقرا الصفحة مرة بسرعة، وبعدين طابق كل عنوان a-d مع فقرته 1-4. الكتاب إدالك رقم ١: Visitors."
+  },
+  "rules": {
+   "en": "Type the letter for each paragraph.",
+   "ar": "اكتب الحرف لكل فقرة."
+  },
+  "qs": [
+   {
+    "q": "1 Visitors (given)",
+    "a": "c",
+    "why": {
+     "en": "The book gives Visitors for paragraph 1.",
+     "ar": "الكتاب إدا Visitors للفقرة ١."
+    }
+   },
+   {
+    "q": "2 'There are 1,200 stores!'",
+    "a": "a",
+    "why": {
+     "en": "1,200 stores is the Shopping paragraph.",
+     "ar": "١٢٠٠ محل = فقرة Shopping."
+    }
+   },
+   {
+    "q": "3 'There are 200 restaurants and coffee shops'",
+    "a": "d",
+    "why": {
+     "en": "Restaurants and coffee shops is Food and drink.",
+     "ar": "مطاعم وكوفي شوب = Food and drink."
+    }
+   },
+   {
+    "q": "4 the ice-skating rink, the aquarium, the movie theater",
+    "a": "b",
+    "why": {
+     "en": "These are the fun things, so Fun at the mall!",
+     "ar": "دي الحاجات الممتعة، يعني Fun at the mall!"
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s5/s14-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s15",
+  "type": "game",
+  "src": "deck slide 15 - the numbers",
+  "title": {
+   "en": "Match the numbers to the facts",
+   "ar": "طابق الأرقام مع الحقائق"
+  },
+  "lead": {
+   "en": "The numbers box gives you five numbers in words. Match each fact to its number. The book gives you the first one.",
+   "ar": "صندوق الأرقام بيديك خمس أرقام بالكلام. طابق كل حقيقة مع رقمها. الكتاب إدا الأولى."
+  },
+  "rules": {
+   "en": "Type the number in words or figures.",
+   "ar": "اكتب الرقم بالكلام أو بالأرقام."
+  },
+  "qs": [
+   {
+    "q": "1 visitors to the mall every year",
+    "a": "seventy-five million",
+    "why": {
+     "en": "The book gives c, seventy-five million visitors.",
+     "ar": "الكتاب إدا c، ٧٥ مليون زائر."
+    }
+   },
+   {
+    "q": "2 stores in the mall",
+    "a": "one thousand",
+    "why": {
+     "en": "The text says 1,200 stores, and the book gives one thousand for this box.",
+     "ar": "النص بيقول ١٢٠٠ محل، والكتاب إدا one thousand في الصندوق."
+    }
+   },
+   {
+    "q": "3 coffee shops and restaurants",
+    "a": "two hundred",
+    "why": {
+     "en": "The text says 200 restaurants and coffee shops.",
+     "ar": "النص بيقول ٢٠٠ مطعم وكوفي شوب."
+    }
+   },
+   {
+    "q": "4 animals and fish in the aquarium",
+    "a": "thirty-three thousand",
+    "why": {
+     "en": "The aquarium has 33,000 animals and fish.",
+     "ar": "الأكواريوم فيه ٣٣٠٠٠ حيوان وسمكة."
+    }
+   },
+   {
+    "q": "5 movie screens",
+    "a": "twenty-two",
+    "why": {
+     "en": "The cinema has 22 screens.",
+     "ar": "السينما فيها ٢٢ شاشة."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s5/s15-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s16",
+  "type": "game",
+  "src": "deck slide 16 - true or false",
+  "title": {
+   "en": "Five facts: true or false?",
+   "ar": "خمس حقائق: صح ولا غلط؟"
+  },
+  "lead": {
+   "en": "Read the page again and decide. Where a sentence is false, the reason is the true fact.",
+   "ar": "اقرا الصفحة تاني وقرر. لو الجملة غلط، السبب هو الحقيقة الصح."
+  },
+  "rules": {
+   "en": "One answer for each sentence.",
+   "ar": "إجابة واحدة لكل جملة."
+  },
+  "qs": [
+   {
+    "q": "1 The Dubai Mall is in the United States.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "a": 0,
+    "why": {
+     "en": "It is in Dubai, in the United Arab Emirates.",
+     "ar": "هو في دبي، في الإمارات."
+    },
+    "w": [
+     "",
+     "The United States is where Lindsay is, not where the Dubai Mall is."
+    ]
+   },
+   {
+    "q": "2 In August it is cold in Dubai.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "a": 0,
+    "why": {
+     "en": "In August it is over 35 degrees in Dubai.",
+     "ar": "في أغسطس الحرارة فوق ٣٥ في دبي."
+    },
+    "w": [
+     "",
+     "The page says it is over 35 degrees, which is hot, not cold."
+    ]
+   },
+   {
+    "q": "3 The aquarium is across from the ice-skating rink.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The page places them across from each other.",
+     "ar": "الصفحة بتحطهم قصاد بعض."
+    },
+    "w": [
+     "",
+     "The page says the aquarium is across from the ice-skating rink, so this is true."
+    ]
+   },
+   {
+    "q": "4 There is a swimming pool in the mall in Lindsay's city.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Lindsay, in Edmonton, says her mall has a pool.",
+     "ar": "ليندسي من إدمونتون بتقول إن المول بتاعهم فيه حمام سباحة."
+    },
+    "w": [
+     "",
+     "Lindsay's own words say the pool is there, so this is true."
+    ]
+   },
+   {
+    "q": "5 The hotel is in the mall.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Tarek says the hotel is next to the mall.",
+     "ar": "طارق بيقول الفندق جنب المول."
+    },
+    "w": [
+     "",
+     "Next to is not in, so the sentence is false."
+    ]
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s5/s16-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s17",
+  "type": "class",
+  "src": "deck slide 17 - role-play at the mall",
+  "title": {
+   "en": "At the mall, in pairs",
+   "ar": "في المول، اتنين اتنين"
+  },
+  "lead": {
+   "en": "Work in pairs. A is the visitor, B is the friend. A asks Where are you? and B answers I'm at the ___. Then B describes where it is with next to, across from or between, and A guesses the place. Swap roles. Watch Is there (one place) against Are there (more than one).",
+   "ar": "اشتغلوا اتنين. الأول زائر والتاني صاحب. الأول يسأل: انت فين؟ والتاني يجاوب: أنا في ___. وبعدين التاني يوصف المكان بـ next to أو across from أو between، والأول يخمّن. وتبادلوا الأدوار. خد بالك من Is there (مكان واحد) و Are there (أكتر من واحد)."
+  }
+ },
+ {
+  "id": "s18",
+  "type": "game",
+  "src": "deck slide 18 - where is it",
+  "title": {
+   "en": "Where is it? Four answers",
+   "ar": "فين؟ أربع إجابات"
+  },
+  "lead": {
+   "en": "The teacher describes a place on the street map and you name it. These four are the answers from the map, so you can play in teams and check yourselves.",
+   "ar": "المدرس يوصف مكان على خريطة الشارع وانت تسميه. الأربعة دول إجابات الخريطة، فتقدروا تلعبوا فرق وتصححوا لنفسكم."
+  },
+  "rules": {
+   "en": "Type the place for each description.",
+   "ar": "اكتب المكان لكل وصف."
+  },
+  "qs": [
+   {
+    "q": "1 It is next to the park.",
+    "a": "coffee shop",
+    "why": {
+     "en": "The map has the coffee shop next to the park.",
+     "ar": "الخريطة فيها الكوفي شوب جنب البارك."
+    }
+   },
+   {
+    "q": "2 It is across from the park.",
+    "a": "restaurant",
+    "why": {
+     "en": "The restaurant faces the park from the other side.",
+     "ar": "المطعم قصاد البارك من الناحية التانية."
+    }
+   },
+   {
+    "q": "3 It is between the gym and the restaurant.",
+    "a": "skatepark",
+    "why": {
+     "en": "The skatepark sits in the middle of those two.",
+     "ar": "السكيت بارك في النص بين الاتنين."
+    }
+   },
+   {
+    "q": "4 It is next to the skatepark.",
+    "a": "gym",
+    "why": {
+     "en": "The gym shares a side with the skatepark.",
+     "ar": "الجيم جنب السكيت بارك."
+    }
+   }
+  ]
+ },
+ {
+  "id": "s19",
+  "type": "class",
+  "src": "deck slide 19 - let's talk",
+  "title": {
+   "en": "Eight questions about your hangouts",
+   "ar": "تمانية أسئلة عن أماكنك"
+  },
+  "lead": {
+   "en": "Answer each one out loud in a full sentence, then ask your partner: What is your favorite hangout? Where is the coffee shop? Is there a mall in your neighborhood? Are there any restaurants near your school? Where is your favorite park? Is there a gym next to your house? What is between your school and your home? Where do you go on Friday?",
+   "ar": "جاوب كل سؤال بصوت عالي بجملة كاملة، وبعدين اسأل زميلك: إيه مكانك المفضل؟ الكوفي شوب فين؟ فيه مول في حيّك؟ فيه مطاعم قريب من مدرستك؟ البارك المفضل بتاعك فين؟ فيه جيم جنب بيتك؟ إيه اللي بين مدرستك وبيتك؟ بتروح فين يوم الجمعة؟"
+  }
+ },
+ {
+  "id": "s20",
+  "type": "class",
+  "src": "deck slide 20 - how we run it",
+  "title": {
+   "en": "Three minutes, then swap",
+   "ar": "تلات دقايق، وبعدين اتبادلوا"
+  },
+  "lead": {
+   "en": "Pairs, three minutes. The teacher models it first with one pupil. Each pupil asks all the questions, then you swap and ask again. When you report back about your partner, say My partner is... or He is / She is.",
+   "ar": "اتنين، تلات دقايق. المدرس يعملها الأول مع طالب. كل طالب يسأل كل الأسئلة، وبعدين تتبادلوا وتسألوا تاني. ولما تحكي عن زميلك، قول My partner is... أو He is / She is."
+  }
+ },
+ {
+  "id": "s21",
+  "type": "class",
+  "src": "deck slide 21 - writing homework",
+  "title": {
+   "en": "Homework: my favorite hangout",
+   "ar": "الواجب: مكاني المفضل"
+  },
+  "lead": {
+   "en": "Write four or five sentences about your favorite hangout and your neighborhood, like this: My favorite hangout is the coffee shop. It is next to the park. There is a big mall in my neighborhood. There are two restaurants. The skatepark is between the gym and the park. Check the spelling first, then the capital letters and the full stops.",
+   "ar": "اكتب أربع أو خمس جمل عن مكانك المفضل وحيّك، زي كده: My favorite hangout is the coffee shop. It is next to the park. There is a big mall in my neighborhood. There are two restaurants. The skatepark is between the gym and the park. راجع الإملاء الأول، وبعدين الحروف الكبيرة والنقط."
+  }
+ }
 ];
+
 window.PRACTICE = {
  "pass": 0.7, "draw": 15,
  "gIntro": {"en": "Grammar questions", "ar": "أسئلة القواعد"},
