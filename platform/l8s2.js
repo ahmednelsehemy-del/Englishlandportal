@@ -110,7 +110,7 @@ window.LISTEN = {
     "who": "Nadia",
     "start": 0,
     "end": 4.76,
-    "slow": "l8s2-l01-slow.wav",
+    "slow": "l8s2-l01-slow.mp3",
     "en": "Is this your first fair this year? The queue is longer than last time.",
     "ar": "ده أول معرض ليك السنة دي؟ الطابور أطول من المرة اللي فاتت."
    },
@@ -119,7 +119,7 @@ window.LISTEN = {
     "who": "Mostafa",
     "start": 5.01,
     "end": 12.33,
-    "slow": "l8s2-l02-slow.wav",
+    "slow": "l8s2-l02-slow.mp3",
     "en": "It is. I am looking for a role in marketing. I am currently working on two campaigns, so I know the work well.",
     "ar": "أيوه. بدور على وظيفة في التسويق. حاليًا بشتغل على حملتين، فأنا عارف الشغل كويس."
    },
@@ -128,7 +128,7 @@ window.LISTEN = {
     "who": "Nadia",
     "start": 12.58,
     "end": 18.1,
-    "slow": "l8s2-l03-slow.wav",
+    "slow": "l8s2-l03-slow.mp3",
     "en": "Good. I believe the team needs someone like that. What did you do before?",
     "ar": "كويس. أنا شايفة إن الفريق محتاج حد زي كده. عملت إيه قبل كده؟"
    },
@@ -137,7 +137,7 @@ window.LISTEN = {
     "who": "Mostafa",
     "start": 18.35,
     "end": 28.59,
-    "slow": "l8s2-l04-slow.wav",
+    "slow": "l8s2-l04-slow.mp3",
     "en": "Last year I set a goal for myself and faced my fear of a career change. I rose to the challenge and now I run a small project on my own.",
     "ar": "السنة اللي فاتت حددت لنفسي هدف وواجهت خوفي من تغيير المجال. رفعت التحدي ودلوقتي بندير مشروع صغير لوحدي."
    },
@@ -146,7 +146,7 @@ window.LISTEN = {
     "who": "Nadia",
     "start": 28.84,
     "end": 35.24,
-    "slow": "l8s2-l05-slow.wav",
+    "slow": "l8s2-l05-slow.mp3",
     "en": "I am sorry, but I think you are being a bit unrealistic about the salary at this stage.",
     "ar": "آسفة، بس أظنك شوية مش واقعي بخصوص المرتب في المرحلة دي."
    },
@@ -155,7 +155,7 @@ window.LISTEN = {
     "who": "Mostafa",
     "start": 35.49,
     "end": 42.65,
-    "slow": "l8s2-l06-slow.wav",
+    "slow": "l8s2-l06-slow.mp3",
     "en": "Thank you for the really useful information. Can you help me with one thing: what does the training look like?",
     "ar": "شكرًا على المعلومة المفيدة جدًا. ممكن تساعدني في حاجة واحدة: التدريب شكله إيه؟"
    },
@@ -164,7 +164,7 @@ window.LISTEN = {
     "who": "Nadia",
     "start": 42.9,
     "end": 52.26,
-    "slow": "l8s2-l07-slow.wav",
+    "slow": "l8s2-l07-slow.mp3",
     "en": "Six weeks, and you will be working with a senior colleague. I am meeting candidates until four. Do you know the office in Maadi?",
     "ar": "ست أسابيع، وهتشتغل مع زميل أقدم. أنا بمقابل المرشحين لحد أربعة. تعرف المكتب اللي في المعادي؟"
    },
@@ -173,7 +173,7 @@ window.LISTEN = {
     "who": "Mostafa",
     "start": 52.51,
     "end": 58.59,
-    "slow": "l8s2-l08-slow.wav",
+    "slow": "l8s2-l08-slow.mp3",
     "en": "I do. I take pride in arriving early, so I will be there at half past three.",
     "ar": "أعرفه. أنا بفتخر إني بوصل بدري، فهكون هناك تلاتة ونص."
    }
@@ -297,14 +297,14 @@ window.SHADOW = {
  audio: 'l8s2-listen.mp3',
  minTakes: 1,
  lines: [
- {"id":"l01","slow":"l8s2-l01-slow.wav","who":"Nadia","text":"Is this your first fair this year? The queue is longer than last time.","ar":"ده أول معرض ليك السنة دي؟ الطابور أطول من المرة اللي فاتت.","tip":{"en":"\"this year\" with the present perfect idea: the fair is still going on.","ar":"\"this year\" مع فكرة المضارع التام: المعرض لسه شغال."},"start":0,"end":4.76},
- {"id":"l02","slow":"l8s2-l02-slow.wav","who":"Mostafa","text":"It is. I am looking for a role in marketing. I am currently working on two campaigns, so I know the work well.","ar":"أيوه. بدور على وظيفة في التسويق. حاليًا بشتغل على حملتين، فأنا عارف الشغل كويس.","tip":{"en":"\"am looking for\" and \"am working on\": actions happening now, so the continuous form.","ar":"\"am looking for\" و \"am working on\": أفعال بتحصل دلوقتي، فبنستخدم الصيغة المستمرة."},"start":5.01,"end":12.33},
- {"id":"l03","slow":"l8s2-l03-slow.wav","who":"Nadia","text":"Good. I believe the team needs someone like that. What did you do before?","ar":"كويس. أنا شايفة إن الفريق محتاج حد زي كده. عملت إيه قبل كده؟","tip":{"en":"\"I believe\" is stative: no -ing. \"needs\" agrees with \"the team\".","ar":"\"I believe\" فعل حالة: مفيش -ing. و \"needs\" بتاخد s مع \"the team\"."},"start":12.58,"end":18.1},
- {"id":"l04","slow":"l8s2-l04-slow.wav","who":"Mostafa","text":"Last year I set a goal for myself and faced my fear of a career change. I rose to the challenge and now I run a small project on my own.","ar":"السنة اللي فاتت حددت لنفسي هدف وواجهت خوفي من تغيير المجال. رفعت التحدي ودلوقتي بندير مشروع صغير لوحدي.","tip":{"en":"\"set a goal\" and \"faced my fear\" are past simple; \"am running\" is happening now.","ar":"\"set a goal\" و \"faced my fear\" ماضي بسيط؛ و \"am running\" بتحصل دلوقتي."},"start":18.35,"end":28.59},
- {"id":"l05","slow":"l8s2-l05-slow.wav","who":"Nadia","text":"I am sorry, but I think you are being a bit unrealistic about the salary at this stage.","ar":"آسفة، بس أظنك شوية مش واقعي بخصوص المرتب في المرحلة دي.","tip":{"en":"\"I am sorry, but I think...\" is the polite disagreement, then the point itself.","ar":"\"I am sorry, but I think...\" هي الاختلاف المؤدب، وبعدها النقطة نفسها."},"start":28.84,"end":35.24},
- {"id":"l06","slow":"l8s2-l06-slow.wav","who":"Mostafa","text":"Thank you for the really useful information. Can you help me with one thing: what does the training look like?","ar":"شكرًا على المعلومة المفيدة جدًا. ممكن تساعدني في حاجة واحدة: التدريب شكله إيه؟","tip":{"en":"\"Thank you for the really useful information\": thank you for plus the noun.","ar":"\"Thank you for the really useful information\": thank you for وبعدها الاسم."},"start":35.49,"end":42.65},
- {"id":"l07","slow":"l8s2-l07-slow.wav","who":"Nadia","text":"Six weeks, and you will be working with a senior colleague. I am meeting candidates until four. Do you know the office in Maadi?","ar":"ست أسابيع، وهتشتغل مع زميل أقدم. أنا بمقابل المرشحين لحد أربعة. تعرف المكتب اللي في المعادي؟","tip":{"en":"\"will be working\" is the future continuous: in progress at a future time.","ar":"\"will be working\" مستقبل مستمر: شغل جاري في وقت في المستقبل."},"start":42.9,"end":52.26},
- {"id":"l08","slow":"l8s2-l08-slow.wav","who":"Mostafa","text":"I do. I take pride in arriving early, so I will be there at half past three.","ar":"أعرفه. أنا بفتخر إني بوصل بدري، فهكون هناك تلاتة ونص.","tip":{"en":"\"I take pride in arriving\": take pride in plus the -ing form.","ar":"\"I take pride in arriving\": take pride in وبعدها الفعل بـ -ing."},"start":52.51,"end":58.59}
+ {"id":"l01","slow":"l8s2-l01-slow.mp3","who":"Nadia","text":"Is this your first fair this year? The queue is longer than last time.","ar":"ده أول معرض ليك السنة دي؟ الطابور أطول من المرة اللي فاتت.","tip":{"en":"\"this year\" with the present perfect idea: the fair is still going on.","ar":"\"this year\" مع فكرة المضارع التام: المعرض لسه شغال."},"start":0,"end":4.76},
+ {"id":"l02","slow":"l8s2-l02-slow.mp3","who":"Mostafa","text":"It is. I am looking for a role in marketing. I am currently working on two campaigns, so I know the work well.","ar":"أيوه. بدور على وظيفة في التسويق. حاليًا بشتغل على حملتين، فأنا عارف الشغل كويس.","tip":{"en":"\"am looking for\" and \"am working on\": actions happening now, so the continuous form.","ar":"\"am looking for\" و \"am working on\": أفعال بتحصل دلوقتي، فبنستخدم الصيغة المستمرة."},"start":5.01,"end":12.33},
+ {"id":"l03","slow":"l8s2-l03-slow.mp3","who":"Nadia","text":"Good. I believe the team needs someone like that. What did you do before?","ar":"كويس. أنا شايفة إن الفريق محتاج حد زي كده. عملت إيه قبل كده؟","tip":{"en":"\"I believe\" is stative: no -ing. \"needs\" agrees with \"the team\".","ar":"\"I believe\" فعل حالة: مفيش -ing. و \"needs\" بتاخد s مع \"the team\"."},"start":12.58,"end":18.1},
+ {"id":"l04","slow":"l8s2-l04-slow.mp3","who":"Mostafa","text":"Last year I set a goal for myself and faced my fear of a career change. I rose to the challenge and now I run a small project on my own.","ar":"السنة اللي فاتت حددت لنفسي هدف وواجهت خوفي من تغيير المجال. رفعت التحدي ودلوقتي بندير مشروع صغير لوحدي.","tip":{"en":"\"set a goal\" and \"faced my fear\" are past simple; \"am running\" is happening now.","ar":"\"set a goal\" و \"faced my fear\" ماضي بسيط؛ و \"am running\" بتحصل دلوقتي."},"start":18.35,"end":28.59},
+ {"id":"l05","slow":"l8s2-l05-slow.mp3","who":"Nadia","text":"I am sorry, but I think you are being a bit unrealistic about the salary at this stage.","ar":"آسفة، بس أظنك شوية مش واقعي بخصوص المرتب في المرحلة دي.","tip":{"en":"\"I am sorry, but I think...\" is the polite disagreement, then the point itself.","ar":"\"I am sorry, but I think...\" هي الاختلاف المؤدب، وبعدها النقطة نفسها."},"start":28.84,"end":35.24},
+ {"id":"l06","slow":"l8s2-l06-slow.mp3","who":"Mostafa","text":"Thank you for the really useful information. Can you help me with one thing: what does the training look like?","ar":"شكرًا على المعلومة المفيدة جدًا. ممكن تساعدني في حاجة واحدة: التدريب شكله إيه؟","tip":{"en":"\"Thank you for the really useful information\": thank you for plus the noun.","ar":"\"Thank you for the really useful information\": thank you for وبعدها الاسم."},"start":35.49,"end":42.65},
+ {"id":"l07","slow":"l8s2-l07-slow.mp3","who":"Nadia","text":"Six weeks, and you will be working with a senior colleague. I am meeting candidates until four. Do you know the office in Maadi?","ar":"ست أسابيع، وهتشتغل مع زميل أقدم. أنا بمقابل المرشحين لحد أربعة. تعرف المكتب اللي في المعادي؟","tip":{"en":"\"will be working\" is the future continuous: in progress at a future time.","ar":"\"will be working\" مستقبل مستمر: شغل جاري في وقت في المستقبل."},"start":42.9,"end":52.26},
+ {"id":"l08","slow":"l8s2-l08-slow.mp3","who":"Mostafa","text":"I do. I take pride in arriving early, so I will be there at half past three.","ar":"أعرفه. أنا بفتخر إني بوصل بدري، فهكون هناك تلاتة ونص.","tip":{"en":"\"I take pride in arriving\": take pride in plus the -ing form.","ar":"\"I take pride in arriving\": take pride in وبعدها الفعل بـ -ing."},"start":52.51,"end":58.59}
  ],
  src: { en: 'The eight lines of this session\'s own listening conversation, in the order they are spoken. The recording is the conversation itself; there are no gaps left for repeating, so each line also has its own slow file. Play the slow file, say the line with it twice, then play the full conversation and say the line where it falls.', ar: 'تمانية سطور محادثة الاستماع بتاعة الجلسة دي، بالترتيب اللي بيتقالوا بيه. التسجيل هو المحادثة نفسها؛ مفيش فراغات مخصصة للترديد، فكل سطر ليه ملف بطيء لوحده. شغّل الملف البطيء وقول السطر معاه مرتين، وبعدين شغّل المحادثة كاملة وقول السطر في مكانه.' }
 };

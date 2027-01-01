@@ -40,12 +40,12 @@ know anyone here yet" in l04, s03 at "My icebreaker" in l05, s04 stops before "T
 the whole secret" in l07, s05 starts at "My old friends" in l08, s06 at "Trust takes"
 in l11. All six are recorded.
 
-l8s7-s01-slow.wav   A: The rooftop is where everybody ends up on a Thursday.
-l8s7-s02-slow.wav   B: I do not know anyone here yet, and I am not good at starting.
-l8s7-s03-slow.wav   A: My icebreaker is a chess board and a bad cup of tea.
-l8s7-s04-slow.wav   A: Six of us play every Thursday, the same six, the same hour.
-l8s7-s05-slow.wav   B: My old friends and I drifted apart after I moved.
-l8s7-s06-slow.wav   A: Trust takes a few weeks, not one evening.
+l8s7-s01-slow.mp3   A: The rooftop is where everybody ends up on a Thursday.
+l8s7-s02-slow.mp3   B: I do not know anyone here yet, and I am not good at starting.
+l8s7-s03-slow.mp3   A: My icebreaker is a chess board and a bad cup of tea.
+l8s7-s04-slow.mp3   A: Six of us play every Thursday, the same six, the same hour.
+l8s7-s05-slow.mp3   B: My old friends and I drifted apart after I moved.
+l8s7-s06-slow.mp3   A: Trust takes a few weeks, not one evening.
 
 =====================================================================
 CLIP 3 - the preparation video
