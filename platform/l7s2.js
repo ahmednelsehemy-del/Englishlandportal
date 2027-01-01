@@ -474,12 +474,12 @@ window.SHADOW = {
   note: T('Six lines, one per clip, in Nour\'s voice. Each window is that line\'s own measured window in the recording.',
          'ست جمل، واحدة لكل مقطع، بصوت نور. كل نافذة هي نافذة الجملة المقاسة في التسجيل.'),
   lines: [
-    { id: 's01', who: 'Nour', slow: 'l7s2-s01-slow.wav', text: 'Easygoing. She is always laughing at something, and she never complains about the mess.', start: 13.87, end: 18.75, ref: 'l04' },
-    { id: 's02', who: 'Nour', slow: 'l7s2-s02-slow.wav', text: 'Much better. The last one was always leaving her plates in the sink and then saying it was not her.', start: 21.86, end: 26.63, ref: 'l06' },
-    { id: 's03', who: 'Nour', slow: 'l7s2-s03-slow.wav', text: 'Not at all. She\'s always losing her keys, and she\'s always asking me what day it is.', start: 31.39, end: 37.21, ref: 'l08' },
-    { id: 's04', who: 'Nour', slow: 'l7s2-s04-slow.wav', text: 'Exactly. And generous: she is always buying things for the flat and never asking for the money.', start: 41.94, end: 46.45, ref: 'l10' },
-    { id: 's05', who: 'Nour', slow: 'l7s2-s05-slow.wav', text: 'She teaches music. That is why she is always singing in the kitchen, even at seven in the morning.', start: 49.03, end: 54.91, ref: 'l12' },
-    { id: 's06', who: 'Nour', slow: 'l7s2-s06-slow.wav', text: 'You would. You are always complaining about noise.', start: 57.75, end: 60.42, ref: 'l14' }
+    { id: 's01', who: 'Nour', slow: 'l7s2-s01-slow.mp3', text: 'Easygoing. She is always laughing at something, and she never complains about the mess.', start: 13.87, end: 18.75, ref: 'l04' },
+    { id: 's02', who: 'Nour', slow: 'l7s2-s02-slow.mp3', text: 'Much better. The last one was always leaving her plates in the sink and then saying it was not her.', start: 21.86, end: 26.63, ref: 'l06' },
+    { id: 's03', who: 'Nour', slow: 'l7s2-s03-slow.mp3', text: 'Not at all. She\'s always losing her keys, and she\'s always asking me what day it is.', start: 31.39, end: 37.21, ref: 'l08' },
+    { id: 's04', who: 'Nour', slow: 'l7s2-s04-slow.mp3', text: 'Exactly. And generous: she is always buying things for the flat and never asking for the money.', start: 41.94, end: 46.45, ref: 'l10' },
+    { id: 's05', who: 'Nour', slow: 'l7s2-s05-slow.mp3', text: 'She teaches music. That is why she is always singing in the kitchen, even at seven in the morning.', start: 49.03, end: 54.91, ref: 'l12' },
+    { id: 's06', who: 'Nour', slow: 'l7s2-s06-slow.mp3', text: 'You would. You are always complaining about noise.', start: 57.75, end: 60.42, ref: 'l14' }
   ]
 };
 

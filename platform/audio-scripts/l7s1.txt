@@ -49,12 +49,12 @@ CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-l7s1-s01-slow.wav   C: My sister. She is the most reliable person I know. If she says she will come, she comes.
-l7s1-s02-slow.wav   C: Not at all. I am the disorganised one. She plans everything, and she does it properly.
-l7s1-s03-slow.wav   B: My old teacher. He was honest with everybody, even when it was difficult, and he never talked about himself.
-l7s1-s04-slow.wav   B: My father. He is eighty now, and he is the most practical man in the family. He fixes everything himself.
-l7s1-s05-slow.wav   C: My neighbour. She is generous with her time: she looks after the children of the whole building.
-l7s1-s06-slow.wav   C: I would. She is laid-back about everything, and I am impatient about everything.
+l7s1-s01-slow.mp3   C: My sister. She is the most reliable person I know. If she says she will come, she comes.
+l7s1-s02-slow.mp3   C: Not at all. I am the disorganised one. She plans everything, and she does it properly.
+l7s1-s03-slow.mp3   B: My old teacher. He was honest with everybody, even when it was difficult, and he never talked about himself.
+l7s1-s04-slow.mp3   B: My father. He is eighty now, and he is the most practical man in the family. He fixes everything himself.
+l7s1-s05-slow.mp3   C: My neighbour. She is generous with her time: she looks after the children of the whole building.
+l7s1-s06-slow.mp3   C: I would. She is laid-back about everything, and I am impatient about everything.
 
 =====================================================================
 CLIP 3 - the preparation video

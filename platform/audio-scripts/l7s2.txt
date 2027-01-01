@@ -48,12 +48,12 @@ CLIP 2 - shadowing, one slow clip per line
 One line per clip, 1.33 speed, pitch kept, same voice as the listening.
 The words are identical to the listening, including "she's" in s03.
 =====================================================================
-l7s2-s01-slow.wav   6.48 s   source l04   A: Easygoing. She is always laughing at something, and she never complains about the mess.
-l7s2-s02-slow.wav   6.29 s   source l06   A: Much better. The last one was always leaving her plates in the sink and then saying it was not her.
-l7s2-s03-slow.wav   7.75 s   source l08   A: Not at all. She's always losing her keys, and she's always asking me what day it is.
-l7s2-s04-slow.wav   5.78 s   source l10   A: Exactly. And generous: she is always buying things for the flat and never asking for the money.
-l7s2-s05-slow.wav   7.83 s   source l12   A: She teaches music. That is why she is always singing in the kitchen, even at seven in the morning.
-l7s2-s06-slow.wav   3.24 s   source l14   A: You would. You are always complaining about noise.
+l7s2-s01-slow.mp3   6.48 s   source l04   A: Easygoing. She is always laughing at something, and she never complains about the mess.
+l7s2-s02-slow.mp3   6.29 s   source l06   A: Much better. The last one was always leaving her plates in the sink and then saying it was not her.
+l7s2-s03-slow.mp3   7.75 s   source l08   A: Not at all. She's always losing her keys, and she's always asking me what day it is.
+l7s2-s04-slow.mp3   5.78 s   source l10   A: Exactly. And generous: she is always buying things for the flat and never asking for the money.
+l7s2-s05-slow.mp3   7.83 s   source l12   A: She teaches music. That is why she is always singing in the kitchen, even at seven in the morning.
+l7s2-s06-slow.mp3   3.24 s   source l14   A: You would. You are always complaining about noise.
 
 =====================================================================
 CLIP 3 - the preparation video
