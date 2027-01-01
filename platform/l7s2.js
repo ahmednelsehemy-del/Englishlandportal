@@ -26,22 +26,22 @@ const Q = (id, q, o, a, whyEn, whyAr) => ({ id: id, q: q, o: o, a: a, why: T(why
 
 window.STUDY = [
 {"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 17, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Welcome to English land", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Session2", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s02-1.png"}, {"file": "deck/l7s2/s02-2.png"}], "notes": ""},
-{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 17, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen. What’s Jacob’s roommate like?", "b": false, "i": false}], "size": 48.0, "hangs": false}]}], "pics": [{"file": "deck/l7s2/s03-1.png"}], "notes": ""},
-{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 17, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and read, then practice.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l7s2/s04-1.png"}, {"file": "deck/l7s2/s04-2.png"}], "notes": ""},
-{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s05-1.png"}], "notes": ""},
-{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s06-1.png"}], "notes": ""},
-{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 17, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Read the conversation again. Underline ", "b": false, "i": false}, {"t": "at least", "b": true, "i": true}, {"t": ". What do you think the meaning of ", "b": false, "i": false}, {"t": "it is?", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l7s2/s07-1.png"}], "notes": ""},
-{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s08-1.png"}], "notes": ""},
-{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s09-1.png"}], "notes": ""},
-{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s10-1.png"}], "notes": ""},
-{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 17, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Discussion.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l7s2/s11-1.png"}, {"file": "deck/l7s2/s11-4.png"}, {"file": "deck/l7s2/s11-2.png"}, {"file": "deck/l7s2/s11-3.png"}], "notes": ""},
-{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s12-1.png"}], "notes": ""},
-{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s13-1.png"}, {"file": "deck/l7s2/s13-2.png"}], "notes": ""},
-{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s14-1.png"}, {"file": "deck/l7s2/s14-3.png"}, {"file": "deck/l7s2/s14-2.png"}, {"file": "deck/l7s2/s14-5.png"}, {"file": "deck/l7s2/s14-4.png"}], "notes": ""},
-{"id": "s15", "type": "deck", "src": "deck slide 15", "slide": 15, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s15-1.png"}], "notes": ""},
-{"id": "s16", "type": "deck", "src": "deck slide 16", "slide": 16, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s16-1.png"}], "notes": ""},
-{"id": "s17", "type": "deck", "src": "deck slide 17", "slide": 17, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s17-1.png"}], "notes": ""}
+{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s02-1.webp"}, {"file": "deck/l7s2/s02-2.webp"}], "notes": ""},
+{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 17, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen. What’s Jacob’s roommate like?", "b": false, "i": false}], "size": 48.0, "hangs": false}]}], "pics": [{"file": "deck/l7s2/s03-1.webp"}], "notes": ""},
+{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 17, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and read, then practice.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l7s2/s04-1.webp"}, {"file": "deck/l7s2/s04-2.webp"}], "notes": ""},
+{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s05-1.webp"}], "notes": ""},
+{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s06-1.webp"}], "notes": ""},
+{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 17, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Read the conversation again. Underline ", "b": false, "i": false}, {"t": "at least", "b": true, "i": true}, {"t": ". What do you think the meaning of ", "b": false, "i": false}, {"t": "it is?", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l7s2/s07-1.webp"}], "notes": ""},
+{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s08-1.webp"}], "notes": ""},
+{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s09-1.webp"}], "notes": ""},
+{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s10-1.webp"}], "notes": ""},
+{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 17, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Discussion.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l7s2/s11-1.webp"}, {"file": "deck/l7s2/s11-4.webp"}, {"file": "deck/l7s2/s11-2.webp"}, {"file": "deck/l7s2/s11-3.webp"}], "notes": ""},
+{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s12-1.webp"}], "notes": ""},
+{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s13-1.webp"}, {"file": "deck/l7s2/s13-2.webp"}], "notes": ""},
+{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s14-1.webp"}, {"file": "deck/l7s2/s14-3.webp"}, {"file": "deck/l7s2/s14-2.webp"}, {"file": "deck/l7s2/s14-5.webp"}, {"file": "deck/l7s2/s14-4.webp"}], "notes": ""},
+{"id": "s15", "type": "deck", "src": "deck slide 15", "slide": 15, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s15-1.webp"}], "notes": ""},
+{"id": "s16", "type": "deck", "src": "deck slide 16", "slide": 16, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s16-1.webp"}], "notes": ""},
+{"id": "s17", "type": "deck", "src": "deck slide 17", "slide": 17, "of": 17, "blocks": [], "pics": [{"file": "deck/l7s2/s17-1.webp"}], "notes": ""}
 ];
 
 window.PRACTICE = {

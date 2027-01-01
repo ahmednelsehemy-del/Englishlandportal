@@ -36,21 +36,21 @@ window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: '
 /* ---------- 1. THE LECTURE ---------- */
 window.STUDY = [
 {"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 16, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Welcome to ", "b": false, "i": false}, {"t": "english", "b": false, "i": false}, {"t": " land", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "session6", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 16, "blocks": [], "pics": [{"file": "deck/l3s6/s02-1.png"}], "notes": ""},
-{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 16, "blocks": [], "pics": [{"file": "deck/l3s6/s03-1.png"}], "notes": ""},
-{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 16, "blocks": [], "pics": [{"file": "deck/l3s6/s04-1.png"}], "notes": ""},
-{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 16, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Read, then sum- up.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l3s6/s05-1.png"}], "notes": ""},
-{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 16, "blocks": [], "pics": [{"file": "deck/l3s6/s06-1.png"}], "notes": ""},
-{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 16, "blocks": [], "pics": [{"file": "deck/l3s6/s07-1.png"}], "notes": ""},
-{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 16, "blocks": [], "pics": [{"file": "deck/l3s6/s08-1.png"}], "notes": ""},
+{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 16, "blocks": [], "pics": [{"file": "deck/l3s6/s02-1.webp"}], "notes": ""},
+{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 16, "blocks": [], "pics": [{"file": "deck/l3s6/s03-1.webp"}], "notes": ""},
+{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 16, "blocks": [], "pics": [{"file": "deck/l3s6/s04-1.webp"}], "notes": ""},
+{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 16, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Read, then sum- up.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l3s6/s05-1.webp"}], "notes": ""},
+{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 16, "blocks": [], "pics": [{"file": "deck/l3s6/s06-1.webp"}], "notes": ""},
+{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 16, "blocks": [], "pics": [{"file": "deck/l3s6/s07-1.webp"}], "notes": ""},
+{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 16, "blocks": [], "pics": [{"file": "deck/l3s6/s08-1.webp"}], "notes": ""},
 {"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 16, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- What does Ryan remember about his first teacher?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "2- What does Melissa remember about her first job?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "lISTENING", "b": false, "i": false}, {"t": ". Listen and answer these questions.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 16, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and read, then practice.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l3s6/s10-1.png"}], "notes": ""},
-{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 16, "blocks": [], "pics": [{"file": "deck/l3s6/s11-1.png"}], "notes": ""},
-{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 16, "blocks": [], "pics": [{"file": "deck/l3s6/s12-1.png"}], "notes": ""},
-{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 16, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and number. ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l3s6/s13-2.png"}], "notes": ""},
-{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 16, "blocks": [], "pics": [{"file": "deck/l3s6/s14-1.png"}], "notes": ""},
+{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 16, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and read, then practice.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l3s6/s10-1.webp"}], "notes": ""},
+{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 16, "blocks": [], "pics": [{"file": "deck/l3s6/s11-1.webp"}], "notes": ""},
+{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 16, "blocks": [], "pics": [{"file": "deck/l3s6/s12-1.webp"}], "notes": ""},
+{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 16, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and number. ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l3s6/s13-2.webp"}], "notes": ""},
+{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 16, "blocks": [], "pics": [{"file": "deck/l3s6/s14-1.webp"}], "notes": ""},
 {"id": "s15", "type": "deck", "src": "deck slide 15", "slide": 15, "of": 16, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Do you have any similar situations? Tell the class.", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "discussion", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s16", "type": "deck", "src": "deck slide 16", "slide": 16, "of": 16, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Read and summarize. ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l3s6/s16-1.png"}], "notes": ""}
+{"id": "s16", "type": "deck", "src": "deck slide 16", "slide": 16, "of": 16, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Read and summarize. ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l3s6/s16-1.webp"}], "notes": ""}
 ];
 
 /* ---------- 2. PRACTICE BANK ---------- */
