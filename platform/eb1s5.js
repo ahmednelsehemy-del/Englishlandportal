@@ -12,46 +12,1043 @@ window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
 
 window.STUDY = [
-{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Welcome to English land", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Session5", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s01-1.webp"}], "notes": ""},
-{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Complete the conversation using THE ID CARD.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "It’s Mark", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "My middle initial is A", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "It’s mab@cup.org", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "740-555-2968", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Yes, I’m            ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Mrs. Roberts     ", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s02-1.webp"}], "notes": ""},
-{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "What’s your phone number?", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What’s your email address?", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What’s your teacher’s name?", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Page 51", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "   How are you doing?       ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Pretty good          ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Yeah  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "thanks", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s04-1.webp"}], "notes": ""},
-{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Good evening,", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Thank you", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s05-2.webp"}, {"file": "deck/eb1s5/s05-1.webp"}], "notes": ""},
-{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Hello, ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Nice to meet you.   ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Hello, ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Yes   ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "How about you?     ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Good bye.   ", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s06-1.webp"}, {"file": "deck/eb1s5/s06-2.webp"}], "notes": ""},
-{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Page 50", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Pretty good, thanks", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Good.     ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Yeah.", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Yeah", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Thanks. Bye. ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Bye", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s07-1.webp"}], "notes": ""},
-{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "2 ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Hi    ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "7 ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4 ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "How are you doing?   ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "5 ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "OK.", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3 ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Are you here for the concert?", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Yeah, I am. How about you?        ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "6 ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Yeah, me too               ", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s08-1.webp"}], "notes": ""},
-{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 37, "blocks": [], "pics": [{"file": "deck/eb1s5/s09-1.webp"}], "notes": ""},
-{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 37, "blocks": [], "pics": [{"file": "deck/eb1s5/s10-1.webp"}], "notes": ""},
-{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 37, "blocks": [], "pics": [{"file": "deck/eb1s5/s11-1.webp"}], "notes": ""},
-{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "How many people in the conversation?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "Where are they?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listening time!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Where’s Hiroki?", "b": false, "i": true}], "size": 40.0, "hangs": false}, {"runs": [{"t": "Where’s Ellen?", "b": false, "i": true}], "size": 40.0, "hangs": false}, {"runs": [{"t": "Where are Carmen and Susana?", "b": false, "i": true}], "size": 40.0, "hangs": false}, {"runs": [{"t": "Where’s Nick?", "b": false, "i": true}], "size": 40.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listen again!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Shadowing", "b": true, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listen and read, then ", "b": false, "i": false}, {"t": "pactice", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s14-1.webp"}], "notes": ""},
-{"id": "s15", "type": "deck", "src": "deck slide 15", "slide": 15, "of": 37, "blocks": [], "pics": [{"file": "deck/eb1s5/s15-1.webp"}], "notes": ""},
-{"id": "s16", "type": "deck", "src": "deck slide 16", "slide": 16, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "LISTEN AND READ. ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s16-1.webp"}], "notes": ""},
-{"id": "s17", "type": "deck", "src": "deck slide 17", "slide": 17, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Complete with is, are", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "a", "b": true, "i": false}, {"t": "ren’t ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "i", "b": true, "i": false}, {"t": "s  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "are ", "b": true, "i": false}, {"t": "n’t", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "i", "b": true, "i": false}, {"t": "sn’t  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "i", "b": true, "i": false}, {"t": "sn’t ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "are ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "i", "b": true, "i": false}, {"t": "s   ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "i", "b": true, "i": false}, {"t": "sn’t ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "i", "b": true, "i": false}, {"t": "s   ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "i", "b": true, "i": false}, {"t": "s  ", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s17-1.webp"}], "notes": ""},
-{"id": "s18", "type": "deck", "src": "deck slide 18", "slide": 18, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen, who is in class and who is absent?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s18-1.webp"}], "notes": ""},
-{"id": "s19", "type": "deck", "src": "deck slide 19", "slide": 19, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and match", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s19-1.webp"}], "notes": ""},
-{"id": "s20", "type": "deck", "src": "deck slide 20", "slide": 20, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Where are you now?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "Where’s your brother?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "Where’s your best friend now?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "Where are your sister", "b": false, "i": false}, {"t": "s", "b": false, "i": false}, {"t": "? What about your father?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s21", "type": "deck", "src": "deck slide 21", "slide": 21, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "a ", "b": true, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Things in classroom.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s21-1.webp"}], "notes": ""},
-{"id": "s22", "type": "deck", "src": "deck slide 22", "slide": 22, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "a ", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Things in classroom.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s22-1.webp"}], "notes": ""},
-{"id": "s23", "type": "deck", "src": "deck slide 23", "slide": 23, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "an", "b": true, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Things in classroom.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s23-1.webp"}], "notes": ""},
-{"id": "s24", "type": "deck", "src": "deck slide 24", "slide": 24, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "a ", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Things in classroom.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s24-1.webp"}], "notes": ""},
-{"id": "s25", "type": "deck", "src": "deck slide 25", "slide": 25, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "a ", "b": true, "i": false}], "size": 32.0, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s25-1.webp"}], "notes": ""},
-{"id": "s26", "type": "deck", "src": "deck slide 26", "slide": 26, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "a ", "b": true, "i": false}], "size": 28.0, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s26-1.webp"}], "notes": ""},
-{"id": "s27", "type": "deck", "src": "deck slide 27", "slide": 27, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "an ", "b": true, "i": false}], "size": 28.0, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s27-1.webp"}], "notes": ""},
-{"id": "s28", "type": "deck", "src": "deck slide 28", "slide": 28, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "a ", "b": true, "i": false}], "size": 28.0, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s28-1.webp"}], "notes": ""},
-{"id": "s29", "type": "deck", "src": "deck slide 29", "slide": 29, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "an", "b": true, "i": false}], "size": 28.0, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s29-1.webp"}], "notes": ""},
-{"id": "s30", "type": "deck", "src": "deck slide 30", "slide": 30, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "a ", "b": true, "i": false}], "size": 32.0, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s30-1.webp"}], "notes": ""},
-{"id": "s31", "type": "deck", "src": "deck slide 31", "slide": 31, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "a   ", "b": true, "i": false}], "size": 36.0, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s31-1.webp"}], "notes": ""},
-{"id": "s32", "type": "deck", "src": "deck slide 32", "slide": 32, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "a ", "b": true, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "an    ", "b": true, "i": false}], "size": 28.0, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s32-1.webp"}], "notes": ""},
-{"id": "s33", "type": "deck", "src": "deck slide 33", "slide": 33, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "a ", "b": true, "i": false}], "size": 32.0, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s33-1.webp"}], "notes": ""},
-{"id": "s34", "type": "deck", "src": "deck slide 34", "slide": 34, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "a  ", "b": true, "i": false}], "size": 32.0, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s34-1.webp"}], "notes": ""},
-{"id": "s35", "type": "deck", "src": "deck slide 35", "slide": 35, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and repeat", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s5/s35-1.webp"}], "notes": ""},
-{"id": "s36", "type": "deck", "src": "deck slide 36", "slide": 36, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- How many people in the conversation?", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "2- Where are they?", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Now listen to the conversation!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s37", "type": "deck", "src": "deck slide 37", "slide": 37, "of": 37, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "What did Laura forget? Where are her sunglasses?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listen again and answer the questions:", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""}
+ {
+  "id": "s01",
+  "type": "class",
+  "src": "deck slide 1",
+  "title": {
+   "en": "Session 5: in the classroom",
+   "ar": "الجلسة ٥: في الفصل"
+  },
+  "lead": {
+   "en": "This session is the classroom: the things in your bag, a and an, and the question Where is...? / Where are...? Book pages 50 and 51. Everything is said out loud.",
+   "ar": "الجلسة دي الفصل: الحاجات اللي في شنطتك، و a و an، وسؤال Where is...? / Where are...? صفحات ٥٠ و٥١. كله بيتقال بصوت عالي."
+  }
+ },
+ {
+  "id": "s02",
+  "type": "game",
+  "src": "deck slide 2 - Mark's ID card",
+  "title": {
+   "en": "Mark's ID card",
+   "ar": "كارت مارك"
+  },
+  "lead": {
+   "en": "Look at the ID card and answer with what the card says. Then read the whole card out loud: first name, middle initial, phone number, email address.",
+   "ar": "بص على الكارت وجاوب باللي الكارت بيقوله. وبعدين اقرا الكارت كله بصوت عالي: الاسم الأول، الحرف الأوسط، رقم التليفون، الإيميل."
+  },
+  "rules": {
+   "en": "One answer for each question.",
+   "ar": "إجابة واحدة لكل سؤال."
+  },
+  "qs": [
+   {
+    "q": "What's his first name?",
+    "a": "Mark",
+    "why": {
+     "en": "The card gives his first name as Mark.",
+     "ar": "الكارت بيدي اسمه الأول Mark."
+    }
+   },
+   {
+    "q": "What's his middle initial?",
+    "a": "A",
+    "why": {
+     "en": "He says: my middle initial is A.",
+     "ar": "بيقول: my middle initial is A."
+    }
+   },
+   {
+    "q": "What's his phone number?",
+    "a": "740-555-2968",
+    "why": {
+     "en": "The number on the card is 740-555-2968.",
+     "ar": "الرقم على الكارت 740-555-2968."
+    }
+   },
+   {
+    "q": "What's his email address?",
+    "a": "mab@cup.org",
+    "why": {
+     "en": "The email on the card is mab@cup.org.",
+     "ar": "الإيميل على الكارت mab@cup.org."
+    }
+   },
+   {
+    "q": "Who is his teacher?",
+    "a": "Mrs. Roberts",
+    "why": {
+     "en": "He answers the teacher: yes, I'm Mark, and she is Mrs. Roberts.",
+     "ar": "بيجاوب المدرسة: yes, I'm Mark، وهي Mrs. Roberts."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb1s5/s02-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s03",
+  "type": "class",
+  "src": "deck slide 3 - practise the questions",
+  "title": {
+   "en": "Three questions with a partner",
+   "ar": "تلات أسئلة مع زميلك"
+  },
+  "lead": {
+   "en": "Ask your partner the three questions on the slide: What's your phone number? What's your email address? What's your teacher's name? Answer with It's ... , using Mark's card on the last card as the model. Use a made-up number and email, not your real ones.",
+   "ar": "اسأل زميلك التلات أسئلة اللي في السلايد: What's your phone number? What's your email address? What's your teacher's name? وجاوب بـ It's ... ، وخد كارت مارك في الكارت اللي فات كمثال. استخدم رقم وإيميل من عندك مش حقيقيين."
+  }
+ },
+ {
+  "id": "s04",
+  "type": "class",
+  "src": "deck slide 4 - page 51",
+  "title": {
+   "en": "Page 51: How are you doing?",
+   "ar": "صفحة ٥١: How are you doing?"
+  },
+  "lead": {
+   "en": "Book page 51. The pattern: How are you doing? — Pretty good, thanks. — Yeah. Say it three times, each time faster, then use it on three different people in the room.",
+   "ar": "الكتاب صفحة ٥١. النمط: How are you doing? — Pretty good, thanks. — Yeah. قولها تلات مرات، كل مرة أسرع، وبعدين استخدمها مع تلات أشخاص مختلفين في الفصل."
+  }
+ },
+ {
+  "id": "s05",
+  "type": "class",
+  "src": "deck slide 5 - good evening",
+  "title": {
+   "en": "Good evening",
+   "ar": "مسا الخير"
+  },
+  "lead": {
+   "en": "Good evening is what you say when you arrive in the evening. Answer it with Thank you when someone wishes you something. Practise: one of you says Good evening, the other answers Thank you, and then swap.",
+   "ar": "Good evening بتتقال لما تدخل بالليل. ورد عليها بـ Thank you لما حد يتمنالك حاجة. اتمرنوا: واحد يقول Good evening والتاني يرد Thank you، وبعدين اتبادلوا."
+  }
+ },
+ {
+  "id": "s06",
+  "type": "class",
+  "src": "deck slide 6 - the hello conversation",
+  "title": {
+   "en": "Six pieces of a conversation",
+   "ar": "ست قطع من محادثة"
+  },
+  "lead": {
+   "en": "Six pieces: Hello / Hello / Nice to meet you / Yes / How about you? / Good bye. Put them in the order of the conversation and read it in pairs.",
+   "ar": "ست قطع: Hello / Hello / Nice to meet you / Yes / How about you? / Good bye. رتبهم زي المحادثة واقراها في مجموعات اتنين."
+  }
+ },
+ {
+  "id": "s07",
+  "type": "class",
+  "src": "deck slide 7 - page 50",
+  "title": {
+   "en": "Page 50: good, yeah, bye",
+   "ar": "صفحة ٥٠: good و yeah و bye"
+  },
+  "lead": {
+   "en": "Book page 50. Short answers to How are you doing?: Pretty good, thanks. / Good. / Yeah. Then the goodbye: Yeah. Thanks. Bye. / Bye. Read the pair out loud, then do it with three people.",
+   "ar": "الكتاب صفحة ٥٠. إجابات قصيرة على How are you doing?: Pretty good, thanks. / Good. / Yeah. وبعدين الوداع: Yeah. Thanks. Bye. / Bye. اقرا الزوجين بصوت عالي، وبعدين اعملها مع تلات أشخاص."
+  }
+ },
+ {
+  "id": "s08",
+  "type": "game",
+  "src": "deck slide 8 - put the conversation in order",
+  "title": {
+   "en": "Number the conversation 2 to 7",
+   "ar": "رقّم المحادثة من ٢ لـ٧"
+  },
+  "lead": {
+   "en": "The first line is given as number 1. Put the other six lines in order, 2 to 7. The pieces: How are you doing? / OK. / Hi. / Are you here for the concert? / Yeah, I am. How about you? / Yeah, me too.",
+   "ar": "السطر الأول مكتوب رقم ١. رتب الستة الباقيين من ٢ لـ٧. القطع: How are you doing? / OK. / Hi. / Are you here for the concert? / Yeah, I am. How about you? / Yeah, me too."
+  },
+  "rules": {
+   "en": "Type the line that comes in each place.",
+   "ar": "اكتب السطر اللي بييجي في كل مكان."
+  },
+  "qs": [
+   {
+    "q": "Number 2",
+    "a": "Hi.",
+    "why": {
+     "en": "A conversation opens with a greeting, and 'Hi.' is the greeting here.",
+     "ar": "المحادثة بتتفتح بتحية، و'Hi.' هي التحية هنا."
+    }
+   },
+   {
+    "q": "Number 3",
+    "a": "How are you doing?",
+    "why": {
+     "en": "After the greeting you ask how the person is.",
+     "ar": "بعد التحية بتسأل عن حال الشخص."
+    }
+   },
+   {
+    "q": "Number 4",
+    "a": "OK.",
+    "why": {
+     "en": "The answer to 'How are you doing?' is short: OK.",
+     "ar": "الإجابة على 'How are you doing?' قصيرة: OK."
+    }
+   },
+   {
+    "q": "Number 5",
+    "a": "Are you here for the concert?",
+    "why": {
+     "en": "Then the new question about why they are there.",
+     "ar": "بعدها السؤال الجديد عن سبب وجودهم."
+    }
+   },
+   {
+    "q": "Number 6",
+    "a": "Yeah, I am. How about you?",
+    "why": {
+     "en": "The answer, then the same question back.",
+     "ar": "الإجابة، وبعدها نفس السؤال راجع."
+    }
+   },
+   {
+    "q": "Number 7",
+    "a": "Yeah, me too.",
+    "why": {
+     "en": "The conversation closes when the second person agrees.",
+     "ar": "المحادثة بتقفل لما التاني يوافق."
+    }
+   }
+  ]
+ },
+ {
+  "id": "s09",
+  "type": "class",
+  "src": "deck slide 9 - the progress chart",
+  "title": {
+   "en": "Unit 1 progress chart",
+   "ar": "جدول تقدم الوحدة ١"
+  },
+  "lead": {
+   "en": "The chart is a self-check. Read each line in Arabic first, then mark the box honestly: I can ... or I need to review how to ... The lines are: make statements with I'm (not), you're (not), we're (not); ask questions with Are you ...? and What's ...?; give answers with It's ...; say hello and good-bye; talk about names; use numbers 0 to 10; use How about you? and everyday expressions.",
+   "ar": "الجدول تقييم لنفسك. اقرا كل سطر بالعربي الأول، وبعدين علّم المربع بصراحة: I can ... (أقدر) أو I need to review how to ... (محتاج أراجع إزاي). السطور: أعمل جمل بـ I'm (not) و you're (not) و we're (not)؛ أسأل بـ Are you ...? و What's ...?؛ أجاوب بـ It's ...؛ أسلّم وأودّع؛ أتكلم عن الأسماء؛ أستخدم الأرقام من ٠ لـ١٠؛ أستخدم How about you? والتعبيرات اليومية."
+  }
+ },
+ {
+  "id": "s10",
+  "type": "game",
+  "src": "deck slide 11 - where are these people",
+  "title": {
+   "en": "Where are these people?",
+   "ar": "الناس دول فين؟"
+  },
+  "lead": {
+   "en": "Look at the five pictures, numbered 1 to 5, and match each one with its sentence: He's at home. / They're in class. / She's at work. / They're at the library. / She's at the gym.",
+   "ar": "بص على الخمس صور، مرقّمة من ١ لـ٥، وطابق كل واحدة مع جملتها: He's at home. / They're in class. / She's at work. / They're at the library. / She's at the gym."
+  },
+  "rules": {
+   "en": "One sentence for each picture.",
+   "ar": "جملة واحدة لكل صورة."
+  },
+  "qs": [
+   {
+    "q": "Picture 1",
+    "a": "They're in class.",
+    "why": {
+     "en": "Picture 1 shows a class with more than one person.",
+     "ar": "الصورة ١ فيها فصل وأكتر من شخص."
+    }
+   },
+   {
+    "q": "Picture 2",
+    "a": "He's at home.",
+    "why": {
+     "en": "Picture 2 shows one man at home.",
+     "ar": "الصورة ٢ فيها راجل واحد في البيت."
+    }
+   },
+   {
+    "q": "Picture 3",
+    "a": "She's at the gym.",
+    "why": {
+     "en": "Picture 3 shows one woman at the gym.",
+     "ar": "الصورة ٣ فيها ست واحدة في الجيم."
+    }
+   },
+   {
+    "q": "Picture 4",
+    "a": "They're at the library.",
+    "why": {
+     "en": "Picture 4 shows more than one person at the library.",
+     "ar": "الصورة ٤ فيها أكتر من شخص في المكتبة."
+    }
+   },
+   {
+    "q": "Picture 5",
+    "a": "She's at work.",
+    "why": {
+     "en": "Picture 5 shows one woman at work.",
+     "ar": "الصورة ٥ فيها ست واحدة في الشغل."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb1s5/s11-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s11",
+  "type": "class",
+  "src": "deck slide 12 - listening time",
+  "title": {
+   "en": "Listening time",
+   "ar": "وقت السماع"
+  },
+  "lead": {
+   "en": "Play the recording once. Answer two things before anything else: how many people are in the conversation, and where are they. Then say what you heard that told you.",
+   "ar": "شغّل التسجيل مرة. جاوب حاجتين قبل أي حاجة: كام واحد في المحادثة، وهما فين. وبعدين قول إيه اللي سمعته وقالك."
+  },
+  "audio": "eb1s5-track1.mp3"
+ },
+ {
+  "id": "s12",
+  "type": "game",
+  "src": "deck slide 13 - where is everybody",
+  "title": {
+   "en": "Where is everybody?",
+   "ar": "كل واحد فين؟"
+  },
+  "lead": {
+   "en": "Play the recording again and answer the four questions. Every answer is in what you hear.",
+   "ar": "شغّل التسجيل تاني وجاوب الأربع أسئلة. كل إجابة في اللي بتسمعه."
+  },
+  "rules": {
+   "en": "One answer for each question.",
+   "ar": "إجابة واحدة لكل سؤال."
+  },
+  "qs": [
+   {
+    "q": "Where's Hiroki?",
+    "a": "He's not here. Maybe he's at work.",
+    "why": {
+     "en": "The speaker asks if he is here, and the answer is no, maybe he's at work.",
+     "ar": "السؤال هل هو هنا، والإجابة لا، يمكن في الشغل."
+    }
+   },
+   {
+    "q": "Where's Ellen?",
+    "a": "She's sick.",
+    "why": {
+     "en": "The other speaker says: I think she's sick.",
+     "ar": "التاني بيقول: I think she's sick."
+    }
+   },
+   {
+    "q": "Where are Carmen and Susana?",
+    "a": "They're in the cafeteria.",
+    "why": {
+     "en": "The answer is: no, they're in the cafeteria, they're late again.",
+     "ar": "الإجابة: no, they're in the cafeteria, they're late again."
+    }
+   },
+   {
+    "q": "Where's Nick?",
+    "a": "He's over there, asleep.",
+    "why": {
+     "en": "The last line is: he's over there, I think he's asleep.",
+     "ar": "آخر سطر: he's over there, I think he's asleep."
+    }
+   }
+  ],
+  "audio": "eb1s5-track1.mp3"
+ },
+ {
+  "id": "s13",
+  "type": "class",
+  "src": "deck slide 14 - shadowing",
+  "title": {
+   "en": "Shadowing",
+   "ar": "الترديد المتزامن"
+  },
+  "lead": {
+   "en": "Play the recording and shadow it: say each line at the same time as the speaker, not after them. Do it twice, then read the conversation with a partner, one of you each speaker.",
+   "ar": "شغّل التسجيل وردد معاه: قول كل سطر في نفس وقت المتحدث، مش بعده. اعملها مرتين، وبعدين اقرا المحادثة مع زميلك، واحد لكل متحدث."
+  },
+  "audio": "eb1s5-track1.mp3"
+ },
+ {
+  "id": "s14",
+  "type": "class",
+  "src": "deck slide 15 - listen and read",
+  "title": {
+   "en": "Listen and read: four new words",
+   "ar": "اتسمع واقرا: أربع كلمات جديدة"
+  },
+  "lead": {
+   "en": "Four new words before you read: late, a cafeteria, sick, asleep. Read the conversation on the page while the recording plays, then find the four words in it and say who they are about.",
+   "ar": "أربع كلمات جديدة قبل ما تقرا: late (متأخر) و cafeteria (كانتين) و sick (عيان) و asleep (نايم). اقرا المحادثة في الصفحة والتسجيل شغال، وبعدين لاقي الكلمات الأربع فيها وقول عن مين."
+  },
+  "audio": "eb1s5-track1.mp3"
+ },
+ {
+  "id": "s15",
+  "type": "class",
+  "src": "deck slide 16 - listen and read again",
+  "title": {
+   "en": "Listen and read again",
+   "ar": "اتسمع واقرا تاني"
+  },
+  "lead": {
+   "en": "The same conversation, read once more, this time in pairs without the recording: one of you asks, one answers, then swap.",
+   "ar": "نفس المحادثة، اقراها مرة كمان، المرة دي في مجموعات اتنين من غير التسجيل: واحد يسأل وواحد يجاوب، وبعدين اتبادلوا."
+  }
+ },
+ {
+  "id": "s16",
+  "type": "class",
+  "src": "deck slide 17 - is or are",
+  "title": {
+   "en": "is, are, isn't, aren't",
+   "ar": "is و are و isn't و aren't"
+  },
+  "lead": {
+   "en": "Fill the gaps in the book exercise with is, are, isn't or aren't. The rule: he, she, it take is; you, we, they take are; isn't and aren't make it negative. The slide prints the answers split letter by letter with no numbering, so use the book itself for the sentences and check each one against the rule.",
+   "ar": "كمّل الفراغات في تمرين الكتاب بـ is أو are أو isn't أو aren't. القاعدة: he و she و it بياخدوا is؛ و you و we و they بياخدوا are؛ و isn't و aren't للنفي. السلايد كاتب الإجابات حرف حرف من غير ترقيم، فاستخدم الكتاب نفسه للجمل وراجع كل واحدة على القاعدة."
+  }
+ },
+ {
+  "id": "s17",
+  "type": "class",
+  "src": "deck slide 18 - who is in class",
+  "title": {
+   "en": "Who is in class and who is absent?",
+   "ar": "مين في الفصل ومين غايب؟"
+  },
+  "lead": {
+   "en": "It is the next day. Play the recording and decide for each student: in class or absent. Then say where each one is.",
+   "ar": "النهاردة اليوم اللي بعده. شغّل التسجيل وقرر لكل طالب: في الفصل ولا غايب. وبعدين قول كل واحد فين."
+  },
+  "audio": "eb1s5-track2.mp3"
+ },
+ {
+  "id": "s18",
+  "type": "game",
+  "src": "deck slide 18 - in class or absent",
+  "title": {
+   "en": "The next day: where is everybody?",
+   "ar": "اليوم اللي بعده: كل واحد فين؟"
+  },
+  "lead": {
+   "en": "Answer from the recording. Every answer is said out loud in the conversation.",
+   "ar": "جاوب من التسجيل. كل إجابة بتتقال في المحادثة."
+  },
+  "rules": {
+   "en": "One answer for each person.",
+   "ar": "إجابة واحدة لكل شخص."
+  },
+  "qs": [
+   {
+    "q": "Ellen",
+    "a": "She is at the library.",
+    "why": {
+     "en": "Ellen is not here; the answer is: I think she's at the library.",
+     "ar": "إلين مش هنا؛ الإجابة: I think she's at the library."
+    }
+   },
+   {
+    "q": "Carmen",
+    "a": "She is absent today. She is at work.",
+    "why": {
+     "en": "The line is: Carmen's absent today, she's at work.",
+     "ar": "السطر: Carmen's absent today, she's at work."
+    }
+   },
+   {
+    "q": "Hiroki",
+    "a": "He is in class. He is asleep.",
+    "why": {
+     "en": "The line is: no, he's not absent, he's over there, I think he's asleep.",
+     "ar": "السطر: no, he's not absent, he's over there, I think he's asleep."
+    }
+   },
+   {
+    "q": "Allison",
+    "a": "She is in class, and she is sick.",
+    "why": {
+     "en": "Allison answers: I'm right here, miss Nelson. I'm sick today.",
+     "ar": "أليسون بترد: I'm right here, miss Nelson. I'm sick today."
+    }
+   }
+  ],
+  "audio": "eb1s5-track2.mp3"
+ },
+ {
+  "id": "s19",
+  "type": "class",
+  "src": "deck slide 19 - listen and match",
+  "title": {
+   "en": "Listen and match",
+   "ar": "اتسمع وطابق"
+  },
+  "lead": {
+   "en": "Play the recording again and match each name with the place or state the book gives you. Check your matches with your partner before you move on.",
+   "ar": "شغّل التسجيل تاني وطابق كل اسم مع المكان أو الحالة اللي الكتاب بيديها. راجع مطابقاتك مع زميلك قبل ما تكمل."
+  },
+  "audio": "eb1s5-track2.mp3"
+ },
+ {
+  "id": "s20",
+  "type": "class",
+  "src": "deck slide 20 - where are you now",
+  "title": {
+   "en": "Where are you now?",
+   "ar": "انت فين دلوقتي؟"
+  },
+  "lead": {
+   "en": "Answer out loud, one at a time: Where are you now? Where's your brother? Where's your best friend now? Where are your sisters? What about your father? Use He's / She's / They're plus at home, at work, at school, in class.",
+   "ar": "جاوب بصوت عالي، واحد واحد: Where are you now? Where's your brother? Where's your best friend now? Where are your sisters? What about your father? استخدم He's / She's / They're وبعدهم at home أو at work أو at school أو in class."
+  }
+ },
+ {
+  "id": "s21",
+  "type": "class",
+  "src": "deck slides 21 to 34 - things in the classroom",
+  "title": {
+   "en": "Things in the classroom",
+   "ar": "حاجات في الفصل"
+  },
+  "lead": {
+   "en": "Fourteen pictures, each with its word printed under it. Read each word out loud, say its meaning in Arabic, then say it with a or an. The pictures come in the deck's order; the recording on the next card reads the same list, so use it to check the words you are not sure of.",
+   "ar": "أربعتاشر صورة، وكل واحدة مكتوب تحتها اسمها. اقرا كل كلمة بصوت عالي، وقول معناها بالعربي، وبعدين قولها مع a أو an. الصور بترتيب الديك، والتسجيل في الكارت اللي بعده بيقرا نفس القايمة، فاستخدمه تراجع الكلمات اللي مش متأكد منها."
+  },
+  "pics": [
+   {
+    "file": "deck/eb1s5/s21-1.webp"
+   },
+   {
+    "file": "deck/eb1s5/s22-1.webp"
+   },
+   {
+    "file": "deck/eb1s5/s23-1.webp"
+   },
+   {
+    "file": "deck/eb1s5/s24-1.webp"
+   },
+   {
+    "file": "deck/eb1s5/s25-1.webp"
+   },
+   {
+    "file": "deck/eb1s5/s26-1.webp"
+   },
+   {
+    "file": "deck/eb1s5/s27-1.webp"
+   },
+   {
+    "file": "deck/eb1s5/s28-1.webp"
+   },
+   {
+    "file": "deck/eb1s5/s29-1.webp"
+   },
+   {
+    "file": "deck/eb1s5/s30-1.webp"
+   },
+   {
+    "file": "deck/eb1s5/s31-1.webp"
+   },
+   {
+    "file": "deck/eb1s5/s32-1.webp"
+   },
+   {
+    "file": "deck/eb1s5/s33-1.webp"
+   },
+   {
+    "file": "deck/eb1s5/s34-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s22",
+  "type": "game",
+  "src": "deck slide 35 - a or an",
+  "title": {
+   "en": "a or an",
+   "ar": "a ولا an"
+  },
+  "lead": {
+   "en": "The sixteen classroom words, in the order the recording reads them. Type a or an for each one. The rule: a before a consonant sound, an before a vowel sound.",
+   "ar": "الستاشر كلمة بتاعة الفصل، بترتيب ما التسجيل بيقراها. اكتب a أو an لكل واحدة. القاعدة: a قبل الصوت الساكن، و an قبل الصوت المتحرك."
+  },
+  "rules": {
+   "en": "Type a or an.",
+   "ar": "اكتب a أو an."
+  },
+  "qs": [
+   {
+    "q": "___ water bottle",
+    "a": "a",
+    "why": {
+     "en": "W is a consonant sound.",
+     "ar": "W صوت ساكن."
+    }
+   },
+   {
+    "q": "___ notebook",
+    "a": "a",
+    "why": {
+     "en": "N is a consonant sound.",
+     "ar": "N صوت ساكن."
+    }
+   },
+   {
+    "q": "___ English book",
+    "a": "an",
+    "why": {
+     "en": "English starts with the vowel sound E.",
+     "ar": "English بتبدأ بصوت متحرك E."
+    }
+   },
+   {
+    "q": "___ cell phone",
+    "a": "a",
+    "why": {
+     "en": "C is a consonant sound.",
+     "ar": "C صوت ساكن."
+    }
+   },
+   {
+    "q": "___ pen",
+    "a": "a",
+    "why": {
+     "en": "P is a consonant sound.",
+     "ar": "P صوت ساكن."
+    }
+   },
+   {
+    "q": "___ pencil",
+    "a": "a",
+    "why": {
+     "en": "P is a consonant sound.",
+     "ar": "P صوت ساكن."
+    }
+   },
+   {
+    "q": "___ eraser",
+    "a": "an",
+    "why": {
+     "en": "Eraser starts with the vowel sound E.",
+     "ar": "Eraser بتبدأ بصوت متحرك E."
+    }
+   },
+   {
+    "q": "___ watch",
+    "a": "a",
+    "why": {
+     "en": "W is a consonant sound.",
+     "ar": "W صوت ساكن."
+    }
+   },
+   {
+    "q": "___ umbrella",
+    "a": "an",
+    "why": {
+     "en": "Umbrella starts with the vowel sound U.",
+     "ar": "Umbrella بتبدأ بصوت متحرك U."
+    }
+   },
+   {
+    "q": "___ wallet",
+    "a": "a",
+    "why": {
+     "en": "W is a consonant sound.",
+     "ar": "W صوت ساكن."
+    }
+   },
+   {
+    "q": "___ bag",
+    "a": "a",
+    "why": {
+     "en": "B is a consonant sound.",
+     "ar": "B صوت ساكن."
+    }
+   },
+   {
+    "q": "___ laptop",
+    "a": "a",
+    "why": {
+     "en": "L is a consonant sound.",
+     "ar": "L صوت ساكن."
+    }
+   },
+   {
+    "q": "___ online dictionary",
+    "a": "an",
+    "why": {
+     "en": "Online starts with the vowel sound O.",
+     "ar": "Online بتبدأ بصوت متحرك O."
+    }
+   },
+   {
+    "q": "___ highlighter",
+    "a": "a",
+    "why": {
+     "en": "H is a consonant sound.",
+     "ar": "H صوت ساكن."
+    }
+   },
+   {
+    "q": "___ snack",
+    "a": "a",
+    "why": {
+     "en": "S is a consonant sound.",
+     "ar": "S صوت ساكن."
+    }
+   },
+   {
+    "q": "___ book",
+    "a": "a",
+    "why": {
+     "en": "B is a consonant sound.",
+     "ar": "B صوت ساكن."
+    }
+   }
+  ],
+  "audio": "eb1s5-track3.mp3"
+ },
+ {
+  "id": "s23",
+  "type": "class",
+  "src": "deck slide 35 - listen and repeat",
+  "title": {
+   "en": "Listen and repeat the sixteen words",
+   "ar": "اتسمع وكرر الستاشر كلمة"
+  },
+  "lead": {
+   "en": "Play the recording and repeat each word after the speaker. Then close your eyes and say as many as you can from memory, in the same order.",
+   "ar": "شغّل التسجيل وكرر كل كلمة بعد المتحدث. وبعدين اقفل عينك وقول أكتر عدد تقدر عليه من الذاكرة، بنفس الترتيب."
+  },
+  "audio": "eb1s5-track3.mp3"
+ },
+ {
+  "id": "s24",
+  "type": "class",
+  "src": "deck slide 36 - the Laura conversation",
+  "title": {
+   "en": "Now listen to the conversation",
+   "ar": "اتسمع المحادثة"
+  },
+  "lead": {
+   "en": "Play the conversation once and answer two things: how many people are in it, and where are they. The two new words: headphones and keys.",
+   "ar": "شغّل المحادثة مرة وجاوب حاجتين: كام واحد فيها، وهما فين. الكلمتين الجديدتين: headphones (هيدفون) و keys (مفاتيح)."
+  },
+  "audio": "eb1s5-track4.mp3"
+ },
+ {
+  "id": "s25",
+  "type": "game",
+  "src": "deck slide 37 - Laura's sunglasses",
+  "title": {
+   "en": "What did Laura forget?",
+   "ar": "لورا نسيت إيه؟"
+  },
+  "lead": {
+   "en": "Play the conversation again and answer. Then find the line that proves it.",
+   "ar": "شغّل المحادثة تاني وجاوب. وبعدين لاقي السطر اللي بيثبت كده."
+  },
+  "rules": {
+   "en": "One answer for each question.",
+   "ar": "إجابة واحدة لكل سؤال."
+  },
+  "qs": [
+   {
+    "q": "What did Laura forget?",
+    "a": "Her sunglasses",
+    "why": {
+     "en": "She says: wait, my sunglasses.",
+     "ar": "بتقول: wait, my sunglasses."
+    }
+   },
+   {
+    "q": "Where are her sunglasses?",
+    "a": "On her head",
+    "why": {
+     "en": "The answer is: they're on your head.",
+     "ar": "الإجابة: they're on your head."
+    }
+   },
+   {
+    "q": "Which things are Laura's?",
+    "a": "Her cell phone, her headphones, her bag and her keys",
+    "why": {
+     "en": "He asks about the cell phone, the bag and the keys, and she says the headphones are hers.",
+     "ar": "بيسأل عن الموبايل والشنطة والمفاتيح، وهي بتقول إن الهيدفون بتاعها."
+    }
+   }
+  ],
+  "audio": "eb1s5-track4.mp3"
+ },
+ {
+  "id": "s26",
+  "type": "game",
+  "src": "deck slide 38 - group 13",
+  "title": {
+   "en": "Group 13: the ID card conversation",
+   "ar": "المجموعة ١٣: محادثة الكارت"
+  },
+  "lead": {
+   "en": "Seven questions. The phone number and email are fake on purpose: use fake ones too.",
+   "ar": "سبعة أسئلة. رقم التليفون والإيميل مزيفين بالقصد: استخدم انت كمان أرقام مزيفة."
+  },
+  "rules": {
+   "en": "Answer in a full sentence.",
+   "ar": "جاوب بجملة كاملة."
+  },
+  "qs": [
+   {
+    "q": "What is your name?",
+    "a": "My name is Sara.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "What is your phone number?",
+    "a": "My phone number is 0100-123-4567.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "What is your email address?",
+    "a": "My email address is sara@gmail.com.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "What is your teacher's name?",
+    "a": "My teacher's name is Mrs. Roberts.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Are you here for an English class?",
+    "a": "Yes, I am.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "How are you doing?",
+    "a": "Pretty good, thanks.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Are you in class now?",
+    "a": "Yes, I am.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   }
+  ]
+ },
+ {
+  "id": "s27",
+  "type": "game",
+  "src": "deck slide 39 - group 14",
+  "title": {
+   "en": "Group 14: where are you now?",
+   "ar": "المجموعة ١٤: انت فين دلوقتي؟"
+  },
+  "lead": {
+   "en": "Eight questions. Watch the verb: Where is takes one person, Where are takes more than one.",
+   "ar": "تمانية أسئلة. خد بالك من الفعل: Where is لشخص واحد، و Where are لأكتر من واحد."
+  },
+  "rules": {
+   "en": "Answer in a full sentence.",
+   "ar": "جاوب بجملة كاملة."
+  },
+  "qs": [
+   {
+    "q": "Where are you now?",
+    "a": "I am in class now.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Where is your brother now?",
+    "a": "My brother is at home now.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Where is your best friend now?",
+    "a": "My best friend is at home now.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Where is your sister now?",
+    "a": "My sister is at school now.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Where is your father now?",
+    "a": "My father is at work now.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Where is your mother now?",
+    "a": "My mother is at home now.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Where are your friends now?",
+    "a": "My friends are in class now.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Where is your teacher now?",
+    "a": "My teacher is in class now.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   }
+  ]
+ },
+ {
+  "id": "s28",
+  "type": "game",
+  "src": "deck slide 40 - group 15",
+  "title": {
+   "en": "Group 15: Laura's sunglasses",
+   "ar": "المجموعة ١٥: نضارة لورا"
+  },
+  "lead": {
+   "en": "Seven questions about the Laura conversation and your own things. Answer, then ask the question back.",
+   "ar": "سبعة أسئلة عن محادثة لورا وعن حاجاتك انت. جاوب، وبعدين اسأل السؤال راجع."
+  },
+  "rules": {
+   "en": "Answer in a full sentence.",
+   "ar": "جاوب بجملة كاملة."
+  },
+  "qs": [
+   {
+    "q": "Where are her sunglasses?",
+    "a": "Her sunglasses are in the classroom.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Where is Laura now?",
+    "a": "Laura is in class now.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "What is in your bag?",
+    "a": "A book and a pen are in my bag.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Is it a pen?",
+    "a": "Yes, it is. It is a pen.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Where is your pen now?",
+    "a": "My pen is in my bag now.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Where are your books now?",
+    "a": "My books are in my bag now.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Are you in class now?",
+    "a": "Yes, I am.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   }
+  ]
+ },
+ {
+  "id": "s29",
+  "type": "class",
+  "src": "deck slide 41 - how we run the pairs",
+  "title": {
+   "en": "How we run the pairs",
+   "ar": "إزاي بنشتغل في المجموعات"
+  },
+  "lead": {
+   "en": "Three minutes in pairs. The teacher does it first with one pupil as a model. Each pupil asks the questions, then answers, then you swap roles. After the pairs, each pupil tells the class one sentence about the partner: My partner is Sara.",
+   "ar": "تلات دقايق في مجموعات اتنين. المدرس بيعملها الأول مع طالب كمثال. كل طالب بيسأل الأسئلة، وبعدين بيجاوب، وبعدين تتبادلوا الأدوار. بعد المجموعات، كل طالب بيقول للفصل جملة واحدة عن زميله: My partner is Sara."
+  }
+ },
+ {
+  "id": "s30",
+  "type": "class",
+  "src": "deck slide 42 - writing task",
+  "title": {
+   "en": "Writing task: where are you, what is in your bag",
+   "ar": "مهمة كتابة: انت فين، وإيه اللي في شنطتك"
+  },
+  "lead": {
+   "en": "Homework writing: three to five short sentences about where you are and what is in your bag. Start like this: I am at school now. My pen is in my bag. Helpful words: at home, at school, in class, bag, pen, book. Bring it next session.",
+   "ar": "واجب كتابة: تلات لخمس جمل قصيرة عن انت فين وإيه اللي في شنطتك. ابدأ كده: I am at school now. My pen is in my bag. كلمات مساعدة: at home و at school و in class و bag و pen و book. هاتهم الجلسة الجاية."
+  }
+ }
 ];
 
-/* ---------- 2. PRACTICE ---------- */
 window.PRACTICE = {
  pass: 0.7,
  draw: 15,
