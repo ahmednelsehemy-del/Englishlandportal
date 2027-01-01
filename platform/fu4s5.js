@@ -831,6 +831,7 @@ window.PRACTICE = {"pass": 0.7, "draw": 15, "gIntro": {"en": "Grammar questions"
 
 /* ---------- LISTENING: the deck's own chant recording ---------- */
 window.LISTEN = {
+ "people": {"Boy": {"en": "Boy", "ar": "ولد"}, "Sara": {"en": "Sara", "ar": "سارة"}},
  "title": {
   "en": "Listening: photos on my phone",
   "ar": "استماع: صور على تليفوني"
@@ -1126,6 +1127,7 @@ window.SPEAKING = {"minSeconds": 8, "fastSeconds": 4, "qs": [{"en": "Are you tir
 
 /* ---------- SHADOWING: the song, verse by verse, all four read off the recording ---------- */
 window.SHADOW = {
+ "slow": "fu4s5-listen2-slow.mp3",
  "audio": "fu4s5-listen2.mp3",
  "minTakes": 1,
  "note": {

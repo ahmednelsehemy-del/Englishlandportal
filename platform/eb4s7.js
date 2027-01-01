@@ -898,6 +898,7 @@ window.PRACTICE = {
 };
 
 window.LISTEN = {
+ "people": {"Priya": {"en": "Priya", "ar": "بريا"}, "Tom": {"en": "Tom", "ar": "توم"}},
  "title": {
   "en": "Listening: Saturday at the shelter",
   "ar": "استماع: السبت في الملجأ"
@@ -1093,6 +1094,7 @@ window.LISTEN = {
 };
 
 window.SHADOW = {
+ "slow": "eb4s7-listen2-slow.mp3",
  "audio": "eb4s7-listen2.mp3",
  "minTakes": 1,
  "note": {

@@ -589,7 +589,8 @@
         `<a class="btn ghost" href="#/session/${EL.SKEY}/shadowing">${icon('left', 'flip')}<span>${t('back')}</span></a>${n >= min ? (i < total - 1 ? `<a class="btn primary" href="#/session/${EL.SKEY}/shadowing/${lines[i + 1].id}"><span>${t('next')}</span>${icon('right', 'flip')}</a>` : `<a class="btn primary" href="#/session/${EL.SKEY}/shadowing">${t('continue')}</a>`) : '<span></span>'}`);
     }
     return EL.shell('shadowing', `<p class="eyebrow">${EL.stageOf('shadowing')}</p><h1>${t('shIntro')}</h1>${EL.tutor('greeting', 'shadowing', null, { size: 72, cls: 'mini' })}<p class="lead">${t('shIntroBody', { n: min })}</p>
-      ${(window.SHADOW && window.SHADOW.audio) ? `<div class="stick-audio">${EL.player(window.SHADOW.audio, { speed: true, label: 'Song' })}</div>` : ''}
+      ${(window.SHADOW && window.SHADOW.slow) ? `<div class="stick-audio"><p class="muted sm">${t('shSlow')}</p>${EL.player(window.SHADOW.slow, { speed: true, label: 'slow' })}</div>` : ''}
+      ${(window.SHADOW && window.SHADOW.audio) ? `<div class="stick-audio"><p class="muted sm">${t('shNatural')}</p>${EL.player(window.SHADOW.audio, { speed: true, label: 'natural' })}</div>` : ''}
       <ol class="qrows">${lines.map((l, i) => { const n = st.takes[l.id] || 0; const ok = n >= min; return `<li><a class="qrow ${ok ? 'done' : ''}" href="#/session/${EL.SKEY}/shadowing/${l.id}"><span class="sn ${ok ? 'done' : 'ready'}">${ok ? icon('check') : i + 1}</span><span class="sr-main"><b dir="ltr" lang="en">${esc(l.text)}</b><small>${t('shTakes', { a: Math.min(n, min), b: min })}</small></span>${icon('right', 'flip')}</a></li>`; }).join('')}</ol>
       <p class="muted xs">${esc(L(Sh.src))}</p>`,
       `<span class="muted sm">${doneLines}/${total}</span><button class="btn primary" type="button" data-shfinish="1" ${doneLines < total ? `data-act="locked" data-msg="${esc(t('needTakes', { n: min }))}"` : ''}>${t('allLines')}</button>`, doneLines / total);

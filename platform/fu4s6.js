@@ -584,6 +584,7 @@ window.PRACTICE = {"pass": 0.7, "draw": 15, "gIntro": {"en": "Grammar questions"
 
 /* ---------- LISTENING: the deck's own recording of Tim and Grandpa ---------- */
 window.LISTEN = {
+ "people": {"Adam": {"en": "Adam", "ar": "آدم"}, "Mum": {"en": "Mum", "ar": "ماما"}},
  "title": {
   "en": "Listening: at the beach",
   "ar": "استماع: على البحر"
@@ -864,6 +865,7 @@ window.SPEAKING = {"minSeconds": 8, "fastSeconds": 4, "qs": [{"en": "What can yo
 
 /* ---------- SHADOWING: the conversation line by line ---------- */
 window.SHADOW = {
+ "slow": "fu4s6-listen2-slow.mp3",
  "audio": "fu4s6-listen2.mp3",
  "minTakes": 1,
  "note": {

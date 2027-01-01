@@ -58,6 +58,7 @@ window.PRACTICE = {"pass": 0.7, "draw": 15, "gIntro": {"en": "Grammar questions"
 
 /* ---------- LISTENING: listen and number ---------- */
 window.LISTEN = {
+ "people": {"Girl": {"en": "Girl", "ar": "بنت"}, "Dad": {"en": "Dad", "ar": "بابا"}},
  "title": {
   "en": "Listening: in the car",
   "ar": "استماع: في العربية"
@@ -358,6 +359,7 @@ window.SPEAKING = {"minSeconds": 8, "fastSeconds": 4, "qs": [{"en": "What is you
 
 /* ---------- SHADOWING: the phonics chant ---------- */
 window.SHADOW = {
+ "slow": "fu4s7-listen2-slow.mp3",
  "audio": "fu4s7-listen2.mp3",
  "minTakes": 1,
  "note": {

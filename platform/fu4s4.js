@@ -725,6 +725,7 @@ window.PRACTICE = {"pass": 0.7, "draw": 15, "gIntro": {"en": "Grammar questions"
 
 /* ---------- LISTENING: the deck's own recording of the babysitters conversation ---------- */
 window.LISTEN = {
+ "people": {"Boy": {"en": "Boy", "ar": "ولد"}, "Girl": {"en": "Girl", "ar": "بنت"}, "Dad": {"en": "Dad", "ar": "بابا"}},
  "title": {
   "en": "Listening: a rainy football match",
   "ar": "استماع: ماتش كورة في المطر"
@@ -1020,6 +1021,7 @@ window.SPEAKING = {"minSeconds": 12, "fastSeconds": 5, "qs": [{"id": "s1", "q": 
 
 /* ---------- SHADOWING: the conversation line by line ---------- */
 window.SHADOW = {
+ "slow": "fu4s4-listen2-slow.mp3",
  "audio": "fu4s4-listen2.mp3",
  "minTakes": 1,
  "note": {
