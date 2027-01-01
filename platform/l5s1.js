@@ -23,36 +23,858 @@ window.SESSION_N = 1;
 window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep'];
 
 window.STUDY = [
-{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Welcome to English land", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Session2", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s01-1.jpg"}], "notes": ""},
-{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "I will think of an object. Ask me questions to get it first.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Let’s play a quick game", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 30, "blocks": [], "pics": [{"file": "deck/l5s1/s03-1.webp"}], "notes": ""},
-{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Let’s talk  about our childhood memories.", "b": false, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Presentation time.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- Talk about ", "b": false, "i": false}, {"t": "growing up ", "b": false, "i": false}, {"t": "and ", "b": false, "i": false}, {"t": "your family background ", "b": false, "i": false}, {"t": "using past simple.", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "2- Use ", "b": false, "i": false}, {"t": "simple past", "b": false, "i": false}, {"t": ", ", "b": false, "i": false}, {"t": "was and were born ", "b": false, "i": false}, {"t": "and ", "b": false, "i": false}, {"t": "time expressions.", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "3- Learn the right pronunciation of ", "b": false, "i": false}, {"t": "“ did you “", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": " .", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "4- Speak about ", "b": false, "i": false}, {"t": "favorite classes at school.", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "5- Learn and use “ ", "b": false, "i": false}, {"t": "Determiners “.", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "6- Speak about different ", "b": false, "i": false}, {"t": "school subjects.", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Class objectives!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "What can you see?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": " ", "b": false, "i": false}, {"t": "                                                             ", "b": false, "i": false}, {"t": "3", "b": false, "i": false}], "size": 36.0, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s06-1.webp"}], "notes": ""},
-{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 30, "blocks": [], "pics": [{"file": "deck/l5s1/s07-1.webp"}], "notes": ""},
-{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 30, "blocks": [], "pics": [{"file": "deck/l5s1/s08-1.webp"}], "notes": ""},
-{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "WHAT DO YOU THINK THE MEANING OF THIS WORD?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1-Bilingual", "b": false, "i": true}], "size": 20.0, "hangs": false}, {"runs": [{"t": " ", "b": false, "i": false}, {"t": "someone who speaks  ", "b": false, "i": false}, {"t": "( one language – two languages – more than two language s)", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "2-Multilingual", "b": false, "i": true}], "size": 18.0, "hangs": false}, {"runs": [{"t": "someone who speaks  ", "b": false, "i": false}, {"t": "( one language – two languages – more than ", "b": false, "i": false}, {"t": "two languages ", "b": false, "i": false}, {"t": ")", "b": false, "i": false}], "size": 18.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- How many people are there?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "Two people.", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "2- Where are they?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "At a park.", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "3- What’s the relationship between them?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "New friends.", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "4- What are they talking about?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "Their childhood and where they grew up.", "b": false, "i": false}], "size": 22.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listen to the conversation;", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen, and answer the questions. ", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "From Seattle", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "From Hong ", "b": true, "i": false}, {"t": "K", "b": true, "i": false}, {"t": "ong", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "In Sao Paulo     ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "To Seattle in the U.S   ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Yes, she did.", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s11-1.webp"}], "notes": ""},
-{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Practice the conversation  ", "b": false, "i": false}, {"t": "( page 44 )", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s12-1.webp"}], "notes": ""},
-{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Notice!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s13-1.webp"}], "notes": ""},
-{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and read the examples.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s14-1.webp"}], "notes": ""},
-{"id": "s15", "type": "deck", "src": "deck slide 15", "slide": 15, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Complete the sentences ", "b": false, "i": false}, {"t": "(page 45)", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "b", "b": true, "i": false}, {"t": "orn ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Was ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Were born", "b": true, "i": false}], "size": 14.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "d", "b": true, "i": false}, {"t": "id  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "live", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "row up", "b": true, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Did ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "rew up   ", "b": true, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "stayed", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "was  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "were", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "was  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "ere ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "argue  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Did ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "did", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "fight", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "didn’t fight", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Didn’t talk", "b": true, "i": false}], "size": 14.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "were", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Did  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "have", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "worked  ", "b": true, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "was  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "ot  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "went  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Wasn’t", "b": true, "i": false}], "size": 16.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Did  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "et  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "d", "b": true, "i": false}, {"t": "id ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "d", "b": true, "i": false}, {"t": "o ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "ot  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "as ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "made   ", "b": true, "i": false}], "size": 16.0, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s15-1.webp"}], "notes": ""},
-{"id": "s16", "type": "deck", "src": "deck slide 16", "slide": 16, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- Where was your mother born? Was your father born there too?", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "2- Where did you live when you were young? Did you grow up in a big city?", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "3- Who was your best friend in school? How long were you friends?", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "4- Did you and your best friend ever argue? What did you fight about?", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "5- Who took care of you when you were little? Did your mother have a job?", "b": false, "i": false}], "size": 18.0, "hangs": false}, {"runs": [{"t": "6- Did you ever get in trouble? What did you do? ", "b": false, "i": false}], "size": 18.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Discuss these questions with a partner.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s17", "type": "deck", "src": "deck slide 17", "slide": 17, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen, and notice the pronunciation of ", "b": false, "i": false}, {"t": "did you", "b": false, "i": false}], "size": 24.0, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s17-1.webp"}], "notes": ""},
-{"id": "s18", "type": "deck", "src": "deck slide 18", "slide": 18, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and complete!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "o on any special trips", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "o with    ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "u", "b": true, "i": false}, {"t": "sually  go        ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "h", "b": true, "i": false}, {"t": "ave a good time  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "s", "b": true, "i": false}, {"t": "tay there      ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "d", "b": true, "i": false}, {"t": "o there    ", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s18-1.webp"}], "notes": ""},
-{"id": "s19", "type": "deck", "src": "deck slide 19", "slide": 19, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Ask your partner these questions. Tell the class.", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "o on any special trips", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "o with    ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "u", "b": true, "i": false}, {"t": "sually  go        ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "h", "b": true, "i": false}, {"t": "ave a good time  ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "s", "b": true, "i": false}, {"t": "tay there      ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "d", "b": true, "i": false}, {"t": "o there    ", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s19-1.webp"}], "notes": ""},
-{"id": "s20", "type": "deck", "src": "deck slide 20", "slide": 20, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Discuss these questions with a partner.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s20-1.webp"}], "notes": ""},
-{"id": "s21", "type": "deck", "src": "deck slide 21", "slide": 21, "of": 30, "blocks": [], "pics": [{"file": "deck/l5s1/s21-1.webp"}], "notes": ""},
-{"id": "s22", "type": "deck", "src": "deck slide 22", "slide": 22, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "What were your favorite subjects at school?", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Who was your favorite teacher? Why?", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "What subjects were you good at?", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Did you prefer primary school, middle school, or high school? Why?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Discuss these questions with a partner.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s23", "type": "deck", "src": "deck slide 23", "slide": 23, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "What languages did those people learn at school?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listen to the interview;", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s24", "type": "deck", "src": "deck slide 24", "slide": 24, "of": 30, "blocks": [], "pics": [{"file": "deck/l5s1/s24-1.webp"}], "notes": ""},
-{"id": "s25", "type": "deck", "src": "deck slide 25", "slide": 25, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and read ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s25-1.webp"}], "notes": ""},
-{"id": "s26", "type": "deck", "src": "deck slide 26", "slide": 26, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Choose the correct answer.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s26-1.webp"}], "notes": ""},
-{"id": "s27", "type": "deck", "src": "deck slide 27", "slide": 27, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and read the examples", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s27-1.webp"}], "notes": ""},
-{"id": "s28", "type": "deck", "src": "deck slide 28", "slide": 28, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Some people like English      ( General )", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Some of the students in my school like English      ( Specific )", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "Some of his classes are canceled .                            ( Specific)", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Explanation", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s29", "type": "deck", "src": "deck slide 29", "slide": 29, "of": 30, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "MAKE TRUE STATEMENTS:", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s1/s29-1.webp"}], "notes": ""},
-{"id": "s30", "type": "deck", "src": "deck slide 30", "slide": 30, "of": 30, "blocks": [], "pics": [{"file": "deck/l5s1/s30-1.webp"}], "notes": ""}
+ {
+  "id": "s01",
+  "type": "class",
+  "src": "deck slide 1",
+  "title": {
+   "en": "Session 1: growing up",
+   "ar": "الجلسة ١: إزاي كبرنا"
+  },
+  "lead": {
+   "en": "This session is Unit 5: childhood. Where you were born, where you grew up, your first school and your favorite subjects, all in the past simple, with was, were, born and time expressions. Book pages 44 and 45. The deck's own title slide says Session 2, but this is Session 1 of the level, so the cards follow the book, not the title.",
+   "ar": "الجلسة دي الوحدة ٥: الطفولة. اتولدت فين، وكبرت فين، وأول مدرسة، والمواد اللي كنت بتحبها، كله في الماضي البسيط بـ was و were و born وتعبيرات الزمن. صفحات ٤٤ و٤٥. سلايد العنوان في الديك مكتوب عليه Session 2، لكن دي الجلسة ١ في المستوى، فالكروت ماشية على الكتاب مش على العنوان."
+  }
+ },
+ {
+  "id": "s02",
+  "type": "class",
+  "src": "deck slides 2 and 3 - the quick game",
+  "title": {
+   "en": "The guessing game",
+   "ar": "لعبة التخمين"
+  },
+  "lead": {
+   "en": "The teacher thinks of an object in the room and the class asks questions to find it. Every question has to use a past form where it can: Was it in this room? Did we use it yesterday? The first team to name the object wins the round.",
+   "ar": "المدرس بيفكر في حاجة في الفصل والفصل بيسأل أسئلة عشان يلاقيها. كل سؤال يستخدم صيغة الماضي لو يقدر: Was it in this room? Did we use it yesterday? أول فريق يسمّي الحاجة بياخد الجولة."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s1/s03-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s03",
+  "type": "class",
+  "src": "deck slide 4 - presentation",
+  "title": {
+   "en": "Presentation: a childhood memory",
+   "ar": "عرض: ذكرى من الطفولة"
+  },
+  "lead": {
+   "en": "Two minutes each: one memory from your childhood. Say where you were, how old you were, who was with you and what happened. Use was, were and the past simple, and use one time expression: when I was six, in 2005, ten years ago.",
+   "ar": "دقيقتين لكل واحد: ذكرى من طفولتك. قول كنت فين، وكان عندك كام سنة، ومين كان معاك، وإيه اللي حصل. استخدم was و were والماضي البسيط، واستخدم تعبير زمن واحد: when I was six أو in 2005 أو ten years ago."
+  }
+ },
+ {
+  "id": "s04",
+  "type": "class",
+  "src": "deck slide 5 - objectives",
+  "title": {
+   "en": "What we can do after today",
+   "ar": "هنعمل إيه بعد النهاردة"
+  },
+  "lead": {
+   "en": "By the end of the session you can: talk about growing up and your family background in the past simple; use was, were and was born with time expressions; say did you the way English speakers do; talk about your favorite classes at school; and use the determiners most, most of, some, some of and a few.",
+   "ar": "في آخر الجلسة هتقدر: تتكلم عن طفولتك وخلفية عيلتك في الماضي البسيط؛ وتستخدم was و were و was born مع تعبيرات الزمن؛ وتقول did you زي ما أهل اللغة بيقولوها؛ وتتكلم عن موادك المفضلة في المدرسة؛ وتستخدم most و most of و some و some of و a few."
+  }
+ },
+ {
+  "id": "s05",
+  "type": "class",
+  "src": "deck slide 6 - what can you see",
+  "title": {
+   "en": "What can you see?",
+   "ar": "بتشوف إيه؟"
+  },
+  "lead": {
+   "en": "Look at the picture and say what you see, in full sentences. Then answer the three questions the slide numbers: what the place is, what the people are doing, and how old the children look.",
+   "ar": "بص على الصورة وقول بتشوف إيه بجمل كاملة. وبعدين جاوب التلات أسئلة اللي السلايد مرقمها: المكان إيه، والناس بتعمل إيه، والولاد عندهم كام سنة تقريباً."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s1/s06-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s06",
+  "type": "class",
+  "src": "deck slides 7 and 8 - the school pictures",
+  "title": {
+   "en": "Two pictures: then and now",
+   "ar": "صورتين: زمان ودلوقتي"
+  },
+  "lead": {
+   "en": "Two pictures. In pairs, describe the first, then the second, and then say three things that are different between them. Use there was, there were, and the past simple.",
+   "ar": "صورتين. في مجموعات اتنين، اوصفوا الأولى وبعدين التانية، وبعدين قولوا تلات حاجات مختلفة بينهم. استخدم there was و there were والماضي البسيط."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s1/s07-1.webp"
+   },
+   {
+    "file": "deck/l5s1/s08-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s07",
+  "type": "game",
+  "src": "deck slide 9 - bilingual or multilingual",
+  "title": {
+   "en": "Bilingual or multilingual?",
+   "ar": "ثنائي اللغة ولا متعدد اللغات؟"
+  },
+  "lead": {
+   "en": "Two words, two meanings. Choose what each one means.",
+   "ar": "كلمتين، معنيين. اختار معنى كل واحدة."
+  },
+  "rules": {
+   "en": "One answer for each word.",
+   "ar": "إجابة واحدة لكل كلمة."
+  },
+  "qs": [
+   {
+    "q": "Bilingual: someone who speaks...",
+    "o": [
+     "two languages",
+     "one language",
+     "more than two languages"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Bi- means two, so bilingual is two languages.",
+     "ar": "Bi- معناها اتنين، فـ bilingual يعني لغتين."
+    },
+    "w": [
+     "",
+     "One language is monolingual.",
+     "More than two is multilingual."
+    ]
+   },
+   {
+    "q": "Multilingual: someone who speaks...",
+    "o": [
+     "more than two languages",
+     "one language",
+     "exactly two languages"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Multi- means many, so multilingual is more than two.",
+     "ar": "Multi- معناها كتير، فـ multilingual أكتر من لغتين."
+    },
+    "w": [
+     "",
+     "One language is monolingual.",
+     "Exactly two is bilingual."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s08",
+  "type": "class",
+  "src": "deck slide 10 - the conversation",
+  "title": {
+   "en": "Listen: two new friends in a park",
+   "ar": "اتسمع: صاحبين جداد في حديقة"
+  },
+  "lead": {
+   "en": "Play the conversation once and answer the four things the slide asks: how many people, where they are, what the relationship is, and what they are talking about. The answers are on the card, so answer first, then check.",
+   "ar": "شغّل المحادثة مرة وجاوب الأربع حاجات اللي السلايد بيسألها: كام واحد، وهما فين، والعلاقة بينهم إيه، وبيتكلموا في إيه. الإجابات في الكارت، فجاوب الأول وبعدين راجع."
+  },
+  "audio": "l5s1-track1.mp3"
+ },
+ {
+  "id": "s09",
+  "type": "game",
+  "src": "deck slide 10 - the answers",
+  "title": {
+   "en": "Two people, a park, and where Ling is from",
+   "ar": "اتنين، حديقة، ولين منين"
+  },
+  "lead": {
+   "en": "The four answers, then five questions about Ling from the same conversation.",
+   "ar": "الأربع إجابات، وبعدين خمس أسئلة عن لين من نفس المحادثة."
+  },
+  "rules": {
+   "en": "One answer for each question.",
+   "ar": "إجابة واحدة لكل سؤال."
+  },
+  "qs": [
+   {
+    "q": "How many people are there, and where are they?",
+    "a": "Two people, at a park.",
+    "why": {
+     "en": "The slide gives both answers: two people, at a park.",
+     "ar": "السلايد بيقول الاتنين: two people, at a park."
+    }
+   },
+   {
+    "q": "Where does Ling live now?",
+    "a": "In San Francisco.",
+    "why": {
+     "en": "She says: we came here to San Francisco about three years ago.",
+     "ar": "بتقول: we came here to San Francisco about three years ago."
+    }
+   },
+   {
+    "q": "Where were her parents born?",
+    "a": "In Hong Kong.",
+    "why": {
+     "en": "She says: my parents were born in Hong Kong.",
+     "ar": "بتقول: my parents were born in Hong Kong."
+    }
+   },
+   {
+    "q": "Where was she born?",
+    "a": "In Sao Paulo, Brazil.",
+    "why": {
+     "en": "She says: in Sao Paulo, actually.",
+     "ar": "بتقول: in Sao Paulo, actually."
+    }
+   },
+   {
+    "q": "Did she grow up bilingual?",
+    "a": "Yes, she did. She spoke Chinese at home and learned English at school.",
+    "why": {
+     "en": "She says they always spoke Chinese at home and she couldn't speak English until school.",
+     "ar": "بتقول إنهم دايماً اتكلموا صيني في البيت وماكانتش تعرف إنجليزي غير في المدرسة."
+    }
+   }
+  ],
+  "audio": "l5s1-track1.mp3"
+ },
+ {
+  "id": "s10",
+  "type": "class",
+  "src": "deck slide 11 - listen and answer",
+  "title": {
+   "en": "Listen and answer",
+   "ar": "اتسمع وجاوب"
+  },
+  "lead": {
+   "en": "The slide gives five answers: From Seattle / From Hong Kong / In Sao Paulo / To Seattle in the U.S / Yes, she did. Play the recording and find the question for each answer, then say the whole pair out loud.",
+   "ar": "السلايد بيدي خمس إجابات: From Seattle / From Hong Kong / In Sao Paulo / To Seattle in the U.S / Yes, she did. شغّل التسجيل ولاقي السؤال لكل إجابة، وبعدين قول الزوج كامل بصوت عالي."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s1/s11-1.webp"
+   }
+  ],
+  "audio": "l5s1-track1.mp3"
+ },
+ {
+  "id": "s11",
+  "type": "class",
+  "src": "deck slide 12 - practise page 44",
+  "title": {
+   "en": "Practise the conversation, page 44",
+   "ar": "اتمرن على المحادثة، صفحة ٤٤"
+  },
+  "lead": {
+   "en": "Read the conversation in pairs: one of you is Ling, one is the friend. Then swap. Then close the book and tell your partner Ling's story in four sentences: where she was born, where her parents were born, how long she lived in Seattle, and where she lives now.",
+   "ar": "اقرا المحادثة في مجموعات اتنين: واحد لين والتاني صاحبها. وبعدين اتبادلوا. وبعدين اقفل الكتاب واحكي حكاية لين لزميلك في أربع جمل: اتولدت فين، وأهلها اتولدوا فين، وقعدت في سياتل قد إيه، وعايشة فين دلوقتي."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s1/s12-1.webp"
+   }
+  ],
+  "audio": "l5s1-track1.mp3"
+ },
+ {
+  "id": "s12",
+  "type": "class",
+  "src": "deck slide 13 - notice",
+  "title": {
+   "en": "Notice: was born, were born",
+   "ar": "خد بالك: was born و were born"
+  },
+  "lead": {
+   "en": "Read the examples on the page and say the rule yourself: one person takes was born, more than one takes were born, and the year comes after. Say the rule in Arabic to your partner, then give two examples of your own.",
+   "ar": "اقرا الأمثلة في الصفحة وقول القاعدة بنفسك: شخص واحد بياخد was born، وأكتر من واحد بياخد were born، والسنة بتيجي بعدها. قول القاعدة بالعربي لزميلك، وبعدين ادّي مثالين من عندك."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s1/s13-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s13",
+  "type": "class",
+  "src": "deck slide 14 - the examples",
+  "title": {
+   "en": "Listen and read the examples",
+   "ar": "اتسمع واقرا الأمثلة"
+  },
+  "lead": {
+   "en": "Play the recording and read the examples aloud with it. Then cover the page and say three of them from memory.",
+   "ar": "شغّل التسجيل واقرا الأمثلة معاه بصوت عالي. وبعدين غطي الصفحة وقول تلاتة منهم من الذاكرة."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s1/s14-1.webp"
+   }
+  ],
+  "audio": "l5s1-track2.mp3"
+ },
+ {
+  "id": "s14",
+  "type": "game",
+  "src": "deck slide 15 - page 45 gaps",
+  "title": {
+   "en": "Page 45: complete the conversations",
+   "ar": "صفحة ٤٥: كمّل المحادثات"
+  },
+  "lead": {
+   "en": "Six short conversations with gaps. Choose was, were, was born, did, didn't, or the past form of the verb in brackets. Use the page itself for the full sentences: the deck lists the answers on the slide with no numbering, so the key here follows the book's page, checked against it.",
+   "ar": "ست محادثات قصيرة فيها فراغات. اختار was أو were أو was born أو did أو didn't أو تصريف الفعل اللي بين قوسين. استخدم الصفحة نفسها للجمل الكاملة: الديك كاتب الإجابات على السلايد من غير ترقيم، فالمفتاح هنا ماشي على صفحة الكتاب ومتراجع عليها."
+  },
+  "rules": {
+   "en": "One answer for each gap.",
+   "ar": "إجابة واحدة لكل فراغ."
+  },
+  "qs": [
+   {
+    "q": "1 A: Where ___ your mother ___ (be born)? B: ___ your father ___ (be born) there, too?",
+    "a": "was / born / was / born",
+    "why": {
+     "en": "One person takes was born, and the question form puts was before the subject.",
+     "ar": "شخص واحد بياخد was born، وفي السؤال was بتيجي قبل الفاعل."
+    }
+   },
+   {
+    "q": "1 A: My parents ___ (be born) in Vancouver in 1945.",
+    "a": "were born",
+    "why": {
+     "en": "Parents is more than one person, so were born.",
+     "ar": "parents أكتر من واحد، فـ were born."
+    }
+   },
+   {
+    "q": "2 A: Where ___ you ___ (live) when you were young? ___ you ___ (grow up) in a big city?",
+    "a": "did / live / did / grow up",
+    "why": {
+     "en": "Past simple questions take did plus the base verb.",
+     "ar": "أسئلة الماضي البسيط بـ did والفعل الأساسي."
+    }
+   },
+   {
+    "q": "2 B: I ___ (grow up) in Seattle. We ___ (stay) there until I started high school.",
+    "a": "grew up / stayed",
+    "why": {
+     "en": "Both are past simple statements: grew up, stayed.",
+     "ar": "الاتنين ماضي بسيط: grew up و stayed."
+    }
+   },
+   {
+    "q": "3 A: Who ___ (be) your best friend in school? How long ___ (be) you friends?",
+    "a": "was / were",
+    "why": {
+     "en": "One friend takes was; you takes were.",
+     "ar": "صاحب واحد بياخد was، و you بياخد were."
+    }
+   },
+   {
+    "q": "3 B: My best friend ___ (be) Jane. We ___ (be) friends for a long time.",
+    "a": "was / were",
+    "why": {
+     "en": "One person takes was; we takes were.",
+     "ar": "شخص واحد was، و we بتاخد were."
+    }
+   },
+   {
+    "q": "4 A: ___ you and your best friend ever ___ (argue)? What ___ you ___ (fight) about?",
+    "a": "Did / argue / did / fight",
+    "why": {
+     "en": "Did plus the base verb in both questions.",
+     "ar": "did والفعل الأساسي في السؤالين."
+    }
+   },
+   {
+    "q": "4 B: We ___ (not fight) a lot. But one time we ___ (not talk) for three weeks.",
+    "a": "didn't fight / didn't talk",
+    "why": {
+     "en": "Negative past simple: didn't plus the base verb.",
+     "ar": "النفي في الماضي: didn't والفعل الأساسي."
+    }
+   },
+   {
+    "q": "5 A: When ___ you ___ (be) little, ___ your mother ___ (have) a job?",
+    "a": "were / did / have",
+    "why": {
+     "en": "Were for you, did have for the question about your mother.",
+     "ar": "were مع you، و did have في السؤال عن أمك."
+    }
+   },
+   {
+    "q": "5 B: My mother ___ (work), so no one ___ (be) home when I ___ (get) home from school.",
+    "a": "worked / was / got",
+    "why": {
+     "en": "All three are past simple statements.",
+     "ar": "التلاتة ماضي بسيط."
+    }
+   },
+   {
+    "q": "6 A: ___ you ever ___ (get) in trouble? What ___ you ___ (do)?",
+    "a": "Did / get / did / do",
+    "why": {
+     "en": "Did plus the base verb in both questions.",
+     "ar": "did والفعل الأساسي في السؤالين."
+    }
+   },
+   {
+    "q": "6 B: Oh, I ___ (get) in big trouble one time when I was seven. My mom ___ (be) mad at me for days!",
+    "a": "got / was",
+    "why": {
+     "en": "Both are past simple statements.",
+     "ar": "الاتنين ماضي بسيط."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/l5s1/s15-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s15",
+  "type": "class",
+  "src": "deck slide 16 - discuss",
+  "title": {
+   "en": "Six questions about growing up",
+   "ar": "ست أسئلة عن الطفولة"
+  },
+  "lead": {
+   "en": "In pairs, ask and answer all six: where your mother was born and whether your father was born there too; where you lived when you were young and whether you grew up in a big city; who your best friend was and how long you were friends; whether you ever argued and what you fought about; who took care of you and whether your mother had a job; whether you ever got in trouble and what you did.",
+   "ar": "في مجموعات اتنين، اسألوا وجاوبوا الستة كلهم: أمك اتولدت فين وأبوك اتولد هناك كمان؛ عشت فين وانت صغير وكبرت في مدينة كبيرة؛ مين كان أعز أصحابك وقد إيه كنتم أصحاب؛ ختنقتوا مع بعض ولا لأ وعلى إيه؛ مين كان بيعتني بيك وأمك كان عندها شغل؛ عملت مشاكل ولا لأ وعملت إيه."
+  }
+ },
+ {
+  "id": "s16",
+  "type": "class",
+  "src": "deck slide 17 - did you",
+  "title": {
+   "en": "The pronunciation of did you",
+   "ar": "نطق did you"
+  },
+  "lead": {
+   "en": "Play the recording and repeat. In fast speech did you becomes a single sound, like \"didja\": Where didja go on vacation? What didja do? Didja have fun? Say each one three times, then use them to ask your partner about their last vacation.",
+   "ar": "شغّل التسجيل وكرر. في الكلام السريع did you بتبقى صوت واحد زي \"didja\": Where didja go on vacation? What didja do? Didja have fun? قول كل واحدة تلات مرات، وبعدين استخدمهم تسأل زميلك عن آخر أجازة."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s1/s17-1.webp"
+   }
+  ],
+  "audio": "l5s1-track3.mp3"
+ },
+ {
+  "id": "s17",
+  "type": "game",
+  "src": "deck slide 18 - complete the questions",
+  "title": {
+   "en": "Complete the six questions",
+   "ar": "كمّل الست أسئلة"
+  },
+  "lead": {
+   "en": "Listen and complete the questions about childhood vacations, then answer each one about yourself. The six complete questions are the key.",
+   "ar": "اتسمع وكمّل الأسئلة عن أجازات الطفولة، وبعدين جاوب كل واحد عن نفسك. الست أسئلة كاملة هي المفتاح."
+  },
+  "rules": {
+   "en": "Type the missing words.",
+   "ar": "اكتب الكلمات الناقصة."
+  },
+  "qs": [
+   {
+    "q": "1 Did you ___ on any special trips?",
+    "a": "go",
+    "why": {
+     "en": "The full question is: did you go on any special trips?",
+     "ar": "السؤال الكامل: did you go on any special trips?"
+    }
+   },
+   {
+    "q": "2 Where did you usually ___?",
+    "a": "go",
+    "why": {
+     "en": "The full question is: where did you usually go?",
+     "ar": "السؤال الكامل: where did you usually go?"
+    }
+   },
+   {
+    "q": "3 How long did you ___ there?",
+    "a": "stay",
+    "why": {
+     "en": "The full question is: how long did you stay there?",
+     "ar": "السؤال الكامل: how long did you stay there?"
+    }
+   },
+   {
+    "q": "4 Who did you ___ with?",
+    "a": "go",
+    "why": {
+     "en": "The full question is: who did you go with?",
+     "ar": "السؤال الكامل: who did you go with?"
+    }
+   },
+   {
+    "q": "5 Did you ___ a good time?",
+    "a": "have",
+    "why": {
+     "en": "The full question is: did you have a good time?",
+     "ar": "السؤال الكامل: did you have a good time?"
+    }
+   },
+   {
+    "q": "6 What did you ___ there?",
+    "a": "do",
+    "why": {
+     "en": "The full question is: what did you do there?",
+     "ar": "السؤال الكامل: what did you do there?"
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/l5s1/s18-1.webp"
+   }
+  ],
+  "audio": "l5s1-track4.mp3"
+ },
+ {
+  "id": "s18",
+  "type": "class",
+  "src": "deck slide 19 - ask your partner",
+  "title": {
+   "en": "Ask your partner, then tell the class",
+   "ar": "اسأل زميلك، وبعدين احكي للفصل"
+  },
+  "lead": {
+   "en": "Ask your partner the six vacation questions, then tell the class about your partner in three sentences: where they went, how long they stayed and who they went with.",
+   "ar": "اسأل زميلك الست أسئلة بتاعة الأجازة، وبعدين احكي للفصل عن زميلك في تلات جمل: راح فين، وقعد قد إيه، وراح مع مين."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s1/s19-1.webp"
+   }
+  ],
+  "audio": "l5s1-track4.mp3"
+ },
+ {
+  "id": "s19",
+  "type": "class",
+  "src": "deck slide 20 - discuss",
+  "title": {
+   "en": "Discuss with a partner",
+   "ar": "ناقش مع زميلك"
+  },
+  "lead": {
+   "en": "Read the questions on the page and discuss them with your partner, then share one answer with the class.",
+   "ar": "اقرا الأسئلة في الصفحة وناقشها مع زميلك، وبعدين شارك إجابة واحدة مع الفصل."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s1/s20-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s20",
+  "type": "class",
+  "src": "deck slide 21",
+  "title": {
+   "en": "Look and talk",
+   "ar": "بص واتكلم"
+  },
+  "lead": {
+   "en": "Look at the picture and talk about it in pairs: what you see, where it could be, and what the people are doing. Then say one sentence about your own school in the past.",
+   "ar": "بص على الصورة واتكلم عنها في مجموعات اتنين: بتشوف إيه، وممكن تكون فين، والناس بتعمل إيه. وبعدين قول جملة واحدة عن مدرستك انت في الماضي."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s1/s21-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s21",
+  "type": "class",
+  "src": "deck slide 22 - favorite subjects",
+  "title": {
+   "en": "Your favorite subjects",
+   "ar": "موادك المفضلة"
+  },
+  "lead": {
+   "en": "Four questions to answer in pairs: What were your favorite subjects at school? Who was your favorite teacher, and why? What subjects were you good at? Did you prefer primary school, middle school or high school, and why? Use was and were in every answer.",
+   "ar": "أربع أسئلة تجاوبوها في مجموعات اتنين: إيه المواد اللي كنت بتحبها في المدرسة؟ مين مدرسك المفضل وليه؟ كنت شاطر في إيه؟ كنت بتحب الابتدائي ولا الإعدادي ولا الثانوي، وليه؟ استخدم was و were في كل إجابة."
+  }
+ },
+ {
+  "id": "s22",
+  "type": "class",
+  "src": "deck slide 23 - the interview",
+  "title": {
+   "en": "Listen: what languages did they learn?",
+   "ar": "اتسمع: اتعلموا أنهي لغات؟"
+  },
+  "lead": {
+   "en": "Play the interview and note what languages each person learned at school. New words first: bilingual and multilingual.",
+   "ar": "شغّل المقابلة وسجّل كل واحد اتعلم أنهي لغات في المدرسة. كلمات جديدة الأول: bilingual و multilingual."
+  },
+  "audio": "l5s1-track5.mp3"
+ },
+ {
+  "id": "s22k",
+  "type": "game",
+  "src": "deck slide 23 - what the interview says",
+  "title": {
+   "en": "What languages did they study?",
+   "ar": "اتعلموا أنهي لغات؟"
+  },
+  "lead": {
+   "en": "The four answers from the interview, in the order you hear them.",
+   "ar": "الأربع إجابات من المقابلة، بترتيب ما بتسمعهم."
+  },
+  "rules": {
+   "en": "One answer for each person.",
+   "ar": "إجابة واحدة لكل شخص."
+  },
+  "qs": [
+   {
+    "q": "Mi-chung",
+    "a": "English",
+    "why": {
+     "en": "She says all the students in her high school had to take English, and she needed it for university.",
+     "ar": "بتقول إن كل طلبة مدرستها كان لازم ياخدوا إنجليزي، وكانت محتاجاه للجامعة."
+    }
+   },
+   {
+    "q": "Carina",
+    "a": "Russian and English",
+    "why": {
+     "en": "She says most people learned Russian, only a few took English, and she studied both.",
+     "ar": "بتقول إن معظم الناس اتعلموا روسي وقليل خدوا إنجليزي، وهي درست الاتنين."
+    }
+   },
+   {
+    "q": "Brad",
+    "a": "Spanish",
+    "why": {
+     "en": "He says he took Spanish last year and most of his friends did too.",
+     "ar": "بيقول إنه خد إسباني السنة اللي فاتت ومعظم أصحابه كمان."
+    }
+   },
+   {
+    "q": "Femi",
+    "a": "French",
+    "why": {
+     "en": "He says a lot of his classmates dropped French after ninth grade.",
+     "ar": "بيقول إن كتير من زمايله سابوا الفرنساوي بعد تالتة إعدادي."
+    }
+   }
+  ],
+  "audio": "l5s1-track5.mp3"
+ },
+ {
+  "id": "s23",
+  "type": "class",
+  "src": "deck slide 24 - listen again",
+  "title": {
+   "en": "Listen again and check",
+   "ar": "اتسمع تاني وراجع"
+  },
+  "lead": {
+   "en": "Play the interview again and check your notes. Then say one full sentence for each person.",
+   "ar": "شغّل المقابلة تاني وراجع ملاحظاتك. وبعدين قول جملة كاملة لكل شخص."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s1/s24-1.webp"
+   }
+  ],
+  "audio": "l5s1-track5.mp3"
+ },
+ {
+  "id": "s24",
+  "type": "class",
+  "src": "deck slide 25 - listen and read",
+  "title": {
+   "en": "Listen and read",
+   "ar": "اتسمع واقرا"
+  },
+  "lead": {
+   "en": "Read the interview in the book while the recording plays, then read it in pairs.",
+   "ar": "اقرا المقابلة في الكتاب والتسجيل شغال، وبعدين اقراها في مجموعات اتنين."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s1/s25-1.webp"
+   }
+  ],
+  "audio": "l5s1-track5.mp3"
+ },
+ {
+  "id": "s25",
+  "type": "game",
+  "src": "deck slide 26 - choose the correct answer",
+  "title": {
+   "en": "Most, most of, some, a few",
+   "ar": "Most و most of و some و a few"
+  },
+  "lead": {
+   "en": "Circle the correct expression in each sentence. The rule: most and some stand alone before a general noun; most of, some of and a few of need the or a pronoun after them.",
+   "ar": "حوّط على التعبير الصح في كل جملة. القاعدة: most و some بيقفوا لوحدهم قبل اسم عام؛ و most of و some of و a few of لازم بعدهم the أو ضمير."
+  },
+  "rules": {
+   "en": "One answer for each sentence.",
+   "ar": "إجابة واحدة لكل جملة."
+  },
+  "qs": [
+   {
+    "q": "1 ___ people like English.",
+    "o": [
+     "Most",
+     "Most of"
+    ],
+    "a": 0,
+    "why": {
+     "en": "People here is general, so most stands alone.",
+     "ar": "people هنا عامة، فـ most لوحدها."
+    },
+    "w": [
+     "",
+     "Most of needs the or a pronoun after it."
+    ]
+   },
+   {
+    "q": "2 ___ my friends study English.",
+    "o": [
+     "Most of",
+     "Most"
+    ],
+    "a": 0,
+    "why": {
+     "en": "My friends is specific, so most of.",
+     "ar": "my friends محددة، فـ most of."
+    },
+    "w": [
+     "",
+     "Most alone cannot come before my."
+    ]
+   },
+   {
+    "q": "3 ___ them are fluent in English.",
+    "o": [
+     "Some of",
+     "Some"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Them is a pronoun, so some of.",
+     "ar": "them ضمير، فـ some of."
+    },
+    "w": [
+     "",
+     "Some alone cannot come before them."
+    ]
+   },
+   {
+    "q": "4 ___ people study two languages.",
+    "o": [
+     "A few",
+     "A few of"
+    ],
+    "a": 0,
+    "why": {
+     "en": "People here is general, so a few stands alone.",
+     "ar": "people هنا عامة، فـ a few لوحدها."
+    },
+    "w": [
+     "",
+     "A few of needs the or a pronoun after it."
+    ]
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/l5s1/s26-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s26",
+  "type": "class",
+  "src": "deck slide 27 - the examples",
+  "title": {
+   "en": "Listen and read the examples",
+   "ar": "اتسمع واقرا الأمثلة"
+  },
+  "lead": {
+   "en": "Read the examples on the page aloud, then say the difference between some people and some of the students in my school in Arabic.",
+   "ar": "اقرا الأمثلة في الصفحة بصوت عالي، وبعدين قول الفرق بين some people و some of the students in my school بالعربي."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s1/s27-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s27",
+  "type": "class",
+  "src": "deck slide 28 - explanation",
+  "title": {
+   "en": "General or specific?",
+   "ar": "عام ولا محدد؟"
+  },
+  "lead": {
+   "en": "Three lines from the slide, and the difference is the whole lesson: Some people like English is general. Some of the students in my school like English is specific. Some of his classes are cancelled is specific. Say why each one is general or specific, then write one general sentence and one specific sentence of your own.",
+   "ar": "تلات سطور من السلايد، والفرق بينهم هو الدرس كله: Some people like English عامة. و Some of the students in my school like English محددة. و Some of his classes are cancelled محددة. قول ليه كل واحدة عامة أو محددة، وبعدين اكتب جملة عامة وجملة محددة من عندك."
+  }
+ },
+ {
+  "id": "s28",
+  "type": "class",
+  "src": "deck slide 29 - make true sentences",
+  "title": {
+   "en": "Make true sentences",
+   "ar": "اعمل جمل صح"
+  },
+  "lead": {
+   "en": "Five pairs of sentences to complete with determiners so they are true for your country, then compare with a partner. There is no single key: the point is that your sentence must be true and must use the determiner correctly.",
+   "ar": "خمس أزواج جمل تكمّلها بالمحددات بحيث تبقى صح عن بلدك، وبعدين قارن مع زميلك. مفيش مفتاح واحد: المهم إن جملتك تكون صح ومستخدمة المحدد صح."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s1/s29-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s29",
+  "type": "class",
+  "src": "deck slide 30",
+  "title": {
+   "en": "Close",
+   "ar": "قفل"
+  },
+  "lead": {
+   "en": "Close the session: three sentences from each student about childhood, using was, were and the past simple, and one sentence about school subjects with most of or some of.",
+   "ar": "اقفل الجلسة: تلات جمل من كل طالب عن الطفولة، بـ was و were والماضي البسيط، وجملة واحدة عن مواد المدرسة بـ most of أو some of."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s1/s30-1.webp"
+   }
+  ]
+ }
 ];
 
 window.PRACTICE = {
