@@ -806,7 +806,10 @@ window.LISTEN = {
  "qs": [
   {
    "id": "q1",
-   "q": "Where did Tarek go?",
+   "q": {
+    "en": "Where did he go?",
+    "ar": "راح فين؟"
+   },
    "o": [
     "Aswan",
     "Alexandria",
@@ -904,7 +907,10 @@ window.LISTEN = {
   },
   {
    "id": "q8",
-   "q": "What happened to Tarek on the first day?",
+   "q": {
+    "en": "What happened to him on the first day?",
+    "ar": "حصل له إيه أول يوم؟"
+   },
    "o": [
     "He got a bad sunburn",
     "He got lost",
@@ -946,10 +952,6 @@ window.LISTEN = {
   }
  ]
 };
-
-/* ---------- 4. READING ---------- */
-/* Written for this session from the word list and questions: this session carries no recording
- or passage of its own for the session. Every sentence uses only the words this session teaches. */
 window.READING = {
  pass: 0.6,
  title: { en: 'A road trip to remember', ar: 'رحلة على الطريق نفتكرها' },

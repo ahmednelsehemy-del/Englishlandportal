@@ -1091,8 +1091,8 @@ window.LISTEN = {
    "id": "q1",
    "item": "plan",
    "q": {
-    "en": "How many free days does Tom have?",
-    "ar": "توم عنده كام يوم فاضي؟"
+    "en": "How many free days does he have?",
+    "ar": "عنده كام يوم فاضي؟"
    },
    "o": [
     "One",
@@ -1269,8 +1269,6 @@ window.LISTEN = {
   }
  ]
 };
-
-/* ---------- 4. READING (written for this session, from the recording's own sentences) ---------- */
 window.READING = {
  pass: 0.6,
  title: { en: 'A rainy day in New York', ar: 'يوم مطير في نيويورك' },
