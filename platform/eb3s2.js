@@ -1525,57 +1525,381 @@ window.PRACTICE = {
  ]
 };
 window.LISTEN = {
- "title": {"en": "Listening: two pupils and the Olympic Games", "ar": "الاستماع: طالبين والألعاب الأولمبية"},
- "lead": {
-  "en": "One recording, one conversation. Youssef shows Mariam his blog about the Games. Listen once for how often the Games come and where they are in 2020, then again for the player and the country.",
-  "ar": "تسجيل واحد ومحادثة واحدة. يوسف بيوري مريم مدونته عن الألعاب. اسمع مرة تعرف كل قد إيه الألعاب بتيجي وفين في ٢٠٢٠، ومرة تانية للاعب والبلد."
+ "people": {
+  "Adam": {
+   "en": "Adam, a pupil at the school",
+   "ar": "آدم، تلميذ في المدرسة"
+  },
+  "Lina": {
+   "en": "Lina, the new pupil",
+   "ar": "لينا، التلميذة الجديدة"
+  }
  },
- "src": {"en": "The session's own recording, written for this part", "ar": "تسجيل الجلسة نفسه، مكتوب للجزء ده"},
- "people": {"Book": {"en": "The instruction", "ar": "التعليمات"}, "Youssef": {"en": "Youssef", "ar": "يوسف"}, "Mariam": {"en": "Mariam", "ar": "مريم"}},
+ "title": {
+  "en": "Listening: the new pupil in the quiz team",
+  "ar": "الاستماع: التلميذة الجديدة في فريق المسابقة"
+ },
+ "lead": {
+  "en": "A conversation written for this session: Adam meets Lina, the new pupil, and asks where she is from, how old she is, and what her favourite sport is. It uses the lesson's language, be questions with short answers and who, what, where and how old, but it is not the deck's recording and nobody in it is at the Olympic Games.",
+  "ar": "محادثة مكتوبة للجلسة دي: آدم بيقابل لينا، التلميذة الجديدة، وبيسألها منين، وعندها كام سنة، وإيه رياضتها المفضلة. بتستخدم لغة الدرس: أسئلة be بإجابات قصيرة، و who و what و where و how old، لكنها مش تسجيل الديك ومحدش فيها في الألعاب الأولمبية."
+ },
+ "src": {
+  "en": "Recorded for this session.",
+  "ar": "متسجلة للجلسة دي."
+ },
  "points": [
-  {"id": "p1", "head": {"en": "First: how often, and where", "ar": "الأول: كل قد إيه، وفين"},
-   "body": {"en": "The Games come every four years, and in 2020 they are in Tokyo. Say the two answers after you hear them.", "ar": "الألعاب بتيجي كل أربع سنين، وفي ٢٠٢٠ في طوكيو. قول الإجابتين بعد ما تسمعهم."}},
-  {"id": "p2", "head": {"en": "Then: the player and the country", "ar": "بعدين: اللاعب والبلد"},
-   "body": {"en": "Youssef's favourite player is not Usain Bolt. It is Dani Lins, and she is Brazilian. Listen for her sport too.", "ar": "لاعب يوسف المفضل مش أوسين بولت. هو داني لينس، وهي برازيلية. اسمع رياضتها كمان."}},
-  {"id": "p3", "head": {"en": "Last: the short answers", "ar": "الأخير: الإجابات القصيرة"},
-   "body": {"en": "Every yes or no question in the recording gets a short answer: Yes, they are. No, he isn't. Yes, she is.", "ar": "كل سؤال نعم أو لا في التسجيل بياخد إجابة قصيرة: Yes, they are. و No, he isn't. و Yes, she is."}}
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Say the question How old are you? aloud, then listen for Lina's age and her brother's age.",
+    "ar": "قول السؤال How old are you? بصوت عالي، وبعدين اسمع سن لينا وسن أخوها."
+   },
+   "phrase": "How old are you?",
+   "line": "l05",
+   "say": {
+    "start": 12.33,
+    "end": 14.23
+   },
+   "where": {
+    "en": "Adam asks it in the middle of the conversation.",
+    "ar": "آدم بيسأله في وسط المحادثة."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "The short answers",
+    "ar": "الإجابات القصيرة"
+   },
+   "body": {
+    "en": "Listen for three short answers: Yes, I am. No, he isn't. No, it isn't. Each one comes before the reason.",
+    "ar": "اسمع تلات إجابات قصيرة: Yes, I am. و No, he isn't. و No, it isn't. كل واحدة بتيجي قبل السبب."
+   },
+   "phrase": "No, it isn't. Mine is basketball.",
+   "line": "l11",
+   "say": {
+    "start": 31.24,
+    "end": 36.2
+   },
+   "where": {
+    "en": "The last turn, when Adam answers about sport.",
+    "ar": "آخر دور، لما آدم يجاوب عن الرياضة."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "The whole conversation",
+    "ar": "المحادثة كلها"
+   },
+   "body": {
+    "en": "Listen for where Lina is from and which school her brother is at. Neither answer is in one word.",
+    "ar": "اسمع لينا منين، وأخوها في أنهي مدرسة. مفيش إجابة منهم في كلمة واحدة."
+   },
+   "phrase": "He's at the school next to the park.",
+   "line": "l08",
+   "say": {
+    "start": 21.04,
+    "end": 25.12
+   },
+   "where": {
+    "en": "Lina explains it after Adam asks about her brother.",
+    "ar": "لينا بتشرحها بعد ما آدم يسأل عن أخوها."
+   }
+  }
  ],
  "dlg": {
-  "audio": "eb3s2-listen.mp3",
+  "audio": "eb3s2-listen2.mp3",
   "lines": [
-   {"id": "l01", "who": "Book", "text": "Listening. One conversation about the Olympic Games.", "tip": {"en": "the instruction, before the conversation starts.", "ar": "التعليمات قبل ما المحادثة تبدأ."}, "start": 2.0, "end": 5.86},
-   {"id": "l02", "who": "Youssef", "text": "Look, this is my blog about the Olympic Games.", "tip": {"en": "Showing the page, quick and happy.", "ar": "بيوري الصفحة، بسرعة وبفرحة."}, "start": 6.36, "end": 9.61},
-   {"id": "l03", "who": "Mariam", "text": "Are the Games every four years?", "tip": {"en": "A yes or no question: voice up at the end.", "ar": "سؤال نعم أو لا: الصوت بيطلع في الآخر."}, "start": 10.11, "end": 12.63},
-   {"id": "l04", "who": "Youssef", "text": "Yes, they are. In 2020 they are in Tokyo.", "tip": {"en": "Short answer first, then the city.", "ar": "إجابة قصيرة الأول، وبعدها المدينة."}, "start": 13.13, "end": 16.0},
-   {"id": "l05", "who": "Mariam", "text": "Is your favourite player Usain Bolt?", "tip": {"en": "The name carries the stress: Usain Bolt.", "ar": "النبرة على الاسم: Usain Bolt."}, "start": 16.5, "end": 18.73},
-   {"id": "l06", "who": "Youssef", "text": "No, he isn't. My favourite player is Dani Lins. She is Brazilian.", "tip": {"en": "A negative short answer, then the name and the nationality.", "ar": "نفي قصير، وبعدها الاسم والجنسية."}, "start": 19.23, "end": 24.31},
-   {"id": "l07", "who": "Mariam", "text": "Is she a runner?", "tip": {"en": "Short and quick.", "ar": "قصير وسريع."}, "start": 24.81, "end": 26.02},
-   {"id": "l08", "who": "Youssef", "text": "No, she isn't. She is a volleyball player.", "tip": {"en": "The correction comes straight after the no.", "ar": "التصحيح بيجي على طول بعد الـ no."}, "start": 26.52, "end": 29.69},
-   {"id": "l09", "who": "Mariam", "text": "Where is she from?", "tip": {"en": "Where asks about a place.", "ar": "Where بتسأل عن مكان."}, "start": 30.19, "end": 31.46},
-   {"id": "l10", "who": "Youssef", "text": "She is from Brazil. And Kerri Walsh is from the U.S.", "tip": {"en": "Two sentences: Brazil, then the U.S.", "ar": "جملتين: البرازيل، وبعدين أمريكا."}, "start": 31.96, "end": 36.13}
+   {
+    "id": "l01",
+    "who": "Adam",
+    "en": "Hi, I'm Adam. Are you the new pupil?",
+    "ar": "أهلاً، أنا آدم. إنت التلميذ الجديد؟",
+    "tip": {
+     "en": "friendly; the question rises at the end.",
+     "ar": "ودود؛ والسؤال بيطلع في الآخر."
+    },
+    "start": 0.0,
+    "end": 3.47
+   },
+   {
+    "id": "l02",
+    "who": "Lina",
+    "en": "Yes, I am. My name's Lina.",
+    "ar": "أيوه. اسمي لينا.",
+    "tip": {
+     "en": "short answer first, then the name.",
+     "ar": "إجابة قصيرة الأول، وبعدين الاسم."
+    },
+    "start": 3.47,
+    "end": 6.87
+   },
+   {
+    "id": "l03",
+    "who": "Adam",
+    "en": "Where are you from, Lina?",
+    "ar": "إنت منين يا لينا؟",
+    "tip": {
+     "en": "her name carries the stress: Lina.",
+     "ar": "اسمها عليه النبر: Lina."
+    },
+    "start": 6.87,
+    "end": 8.88
+   },
+   {
+    "id": "l04",
+    "who": "Lina",
+    "en": "I'm from Tunis. I'm Tunisian.",
+    "ar": "أنا من تونس. أنا تونسية.",
+    "tip": {
+     "en": "the city, then the nationality.",
+     "ar": "المدينة، وبعدين الجنسية."
+    },
+    "start": 8.88,
+    "end": 12.33
+   },
+   {
+    "id": "l05",
+    "who": "Adam",
+    "en": "How old are you?",
+    "ar": "عندك كام سنة؟",
+    "tip": {
+     "en": "a wh-question: the voice falls at the end.",
+     "ar": "سؤال بـ how old: الصوت بينزل في الآخر."
+    },
+    "start": 12.33,
+    "end": 14.23
+   },
+   {
+    "id": "l06",
+    "who": "Lina",
+    "en": "I'm twelve. And my brother is fourteen.",
+    "ar": "عندي اتناشر سنة. وأخويا عنده أربعتاشر.",
+    "tip": {
+     "en": "twelve, then fourteen: keep the two numbers apart.",
+     "ar": "twelve وبعدها fourteen: فرّق بين الرقمين."
+    },
+    "start": 14.23,
+    "end": 18.5
+   },
+   {
+    "id": "l07",
+    "who": "Adam",
+    "en": "Is he in this school too?",
+    "ar": "هو في المدرسة دي كمان؟",
+    "tip": {
+     "en": "a yes or no question about her brother.",
+     "ar": "سؤال نعم أو لا عن أخوها."
+    },
+    "start": 18.5,
+    "end": 21.04
+   },
+   {
+    "id": "l08",
+    "who": "Lina",
+    "en": "No, he isn't. He's at the school next to the park.",
+    "ar": "لأ. هو في المدرسة اللي جنب الجنينة.",
+    "tip": {
+     "en": "the correction follows the no at once.",
+     "ar": "التصحيح بيجي على طول بعد الـ no."
+    },
+    "start": 21.04,
+    "end": 25.12
+   },
+   {
+    "id": "l09",
+    "who": "Adam",
+    "en": "What's your favourite sport?",
+    "ar": "إيه رياضتك المفضلة؟",
+    "tip": {
+     "en": "the stress falls on sport.",
+     "ar": "النبر على sport."
+    },
+    "start": 25.12,
+    "end": 27.77
+   },
+   {
+    "id": "l10",
+    "who": "Lina",
+    "en": "Volleyball. Is it your favourite too?",
+    "ar": "الكرة الطايرة. هي كمان المفضلة عندك؟",
+    "tip": {
+     "en": "she answers, then asks the question back.",
+     "ar": "بترد، وبعدين بترجع السؤال."
+    },
+    "start": 27.77,
+    "end": 31.24
+   },
+   {
+    "id": "l11",
+    "who": "Adam",
+    "en": "No, it isn't. Mine is basketball. Come and meet the team!",
+    "ar": "لأ. المفضلة عندي كرة السلة. تعالى قابل الفريق!",
+    "tip": {
+     "en": "no, then his own sport, then the invitation.",
+     "ar": "لأ، وبعدين رياضته، وبعدين الدعوة."
+    },
+    "start": 31.24,
+    "end": 36.2
+   }
   ]
  },
  "qs": [
-  {"id": "q1", "item": "how often", "q": {"en": "How often are the Olympic Games?", "ar": "الألعاب الأولمبية بتيجي كل قد إيه؟"},
-   "o": ["Every four years", "Every two years", "Every five years", "Every year"], "a": 0,
-   "why": {"en": "Youssef says: Yes, they are. In 2020 they are in Tokyo.", "ar": "يوسف بيقول إن الألعاب كل أربع سنين."},
-   "w": ["", "Every two years is not in the recording: the answer is four.", "Every five years is the wrong number: it is four.", "Every year is far too often for the Games."]},
-  {"id": "q2", "item": "where", "q": {"en": "Where are the Games in 2020?", "ar": "الألعاب في ٢٠٢٠ فين؟"},
-   "o": ["In Tokyo", "In Beijing", "In London", "In Rio de Janeiro"], "a": 0,
-   "why": {"en": "Youssef says: In 2020 they are in Tokyo.", "ar": "يوسف بيقول: In 2020 they are in Tokyo."},
-   "w": ["", "Beijing had the Games in 2008.", "London had the Games in 2012.", "Rio de Janeiro had the Games in 2016."]},
-  {"id": "q3", "item": "the player", "q": {"en": "Who is Youssef's favourite player?", "ar": "مين لاعب يوسف المفضل؟"},
-   "o": ["Dani Lins", "Usain Bolt", "Kerri Walsh", "Dev Patel"], "a": 0,
-   "why": {"en": "He says: My favourite player is Dani Lins.", "ar": "هو بيقول: My favourite player is Dani Lins."},
-   "w": ["", "Usain Bolt is the name Mariam asks about, and Youssef says no.", "Kerri Walsh is at the end, but she is not his favourite.", "Dev Patel is an actor, not a player in this recording."]},
-  {"id": "q4", "item": "the sport", "q": {"en": "What is Dani Lins's sport?", "ar": "رياضة داني لينس إيه؟"},
-   "o": ["Volleyball", "The 100 meters", "Beach volleyball", "Running"], "a": 0,
-   "why": {"en": "Youssef says: She is a volleyball player.", "ar": "يوسف بيقول: She is a volleyball player."},
-   "w": ["", "The 100 meters is Usain Bolt's race, not her sport.", "Beach volleyball is Kerri Walsh's sport.", "She is not a runner: Youssef says no."]},
-  {"id": "q5", "item": "the country", "q": {"en": "Where is Dani Lins from?", "ar": "داني لينس منين؟"},
-   "o": ["Brazil", "Jamaica", "The U.S.", "Japan"], "a": 0,
-   "why": {"en": "Youssef says: She is from Brazil.", "ar": "يوسف بيقول: She is from Brazil."},
-   "w": ["", "Jamaica is Usain Bolt's country.", "The U.S. is Kerri Walsh's country.", "Japan is the country of the 2020 Games, not her country."]}
+  {
+   "id": "q1",
+   "item": "where",
+   "q": {
+    "en": "Where is Lina from?",
+    "ar": "لينا منين؟"
+   },
+   "o": [
+    "Tunis",
+    "Istanbul",
+    "Brazil",
+    "The park"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: I'm from Tunis. I'm Tunisian.",
+    "ar": "بتقول: I'm from Tunis. I'm Tunisian."
+   },
+   "w": [
+    "",
+    "Istanbul is not in this conversation.",
+    "Brazil belongs to another session's story.",
+    "The park is next to her brother's school, not her city."
+   ]
+  },
+  {
+   "id": "q2",
+   "item": "Lina's age",
+   "q": {
+    "en": "How old is Lina?",
+    "ar": "لينا عندها كام سنة؟"
+   },
+   "o": [
+    "Twelve",
+    "Fourteen",
+    "Ten",
+    "Twenty"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: I'm twelve.",
+    "ar": "بتقول: I'm twelve."
+   },
+   "w": [
+    "",
+    "Fourteen is her brother's age.",
+    "Ten is not said.",
+    "Twenty is an adult, and she is a pupil."
+   ]
+  },
+  {
+   "id": "q3",
+   "item": "the brother's age",
+   "q": {
+    "en": "How old is Lina's brother?",
+    "ar": "أخو لينا عنده كام سنة؟"
+   },
+   "o": [
+    "Fourteen",
+    "Twelve",
+    "Fifteen",
+    "Sixteen"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: And my brother is fourteen.",
+    "ar": "بتقول: And my brother is fourteen."
+   },
+   "w": [
+    "",
+    "Twelve is Lina's age.",
+    "Fifteen is not said.",
+    "Sixteen is not said."
+   ]
+  },
+  {
+   "id": "q4",
+   "item": "the brother's school",
+   "q": {
+    "en": "Is Lina's brother at the same school?",
+    "ar": "أخو لينا في نفس المدرسة؟"
+   },
+   "o": [
+    "No, he isn't",
+    "Yes, he is",
+    "No, she isn't",
+    "Yes, they are"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: No, he isn't. He's at the school next to the park.",
+    "ar": "بتقول: No, he isn't. He's at the school next to the park."
+   },
+   "w": [
+    "",
+    "She says no, then names another school.",
+    "The question is about her brother, not her.",
+    "They would answer about two people."
+   ]
+  },
+  {
+   "id": "q5",
+   "item": "the sport",
+   "q": {
+    "en": "What is Lina's favourite sport?",
+    "ar": "إيه رياضة لينا المفضلة؟"
+   },
+   "o": [
+    "Volleyball",
+    "Basketball",
+    "The 100 meters",
+    "Tennis"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says: Volleyball.",
+    "ar": "بتقول: Volleyball."
+   },
+   "w": [
+    "",
+    "Basketball is Adam's favourite.",
+    "The 100 meters is not in this conversation.",
+    "Tennis is not mentioned."
+   ]
+  },
+  {
+   "id": "q6",
+   "item": "Adam's sport",
+   "q": {
+    "en": "Is volleyball Adam's favourite sport?",
+    "ar": "الكرة الطايرة هي رياضة آدم المفضلة؟"
+   },
+   "o": [
+    "No, it isn't. His is basketball",
+    "Yes, it is",
+    "No, he isn't. He is at another school",
+    "He does not say"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says: No, it isn't. Mine is basketball.",
+    "ar": "بيقول: No, it isn't. Mine is basketball."
+   },
+   "w": [
+    "",
+    "He answers no, then gives his own sport.",
+    "The school is not the question here.",
+    "He answers clearly, so this is wrong."
+   ]
+  }
  ]
 };
 window.READING = {
@@ -1836,22 +2160,27 @@ window.SPEAKING = {
  ]
 };
 window.SHADOW = {
+ "slow": "eb3s2-listen2-slow.mp3",
+ "audio": "eb3s2-listen2.mp3",
  "minTakes": 1,
- "audio": "eb3s2-listen.mp3",
- "src": {"en": "Six lines from the listening, in the order they are spoken.", "ar": "ست سطور من الاستماع، بالترتيب اللي اتقالوا بيه."},
+ "note": {
+  "en": "Our own conversation, shadowed as one take from start to finish while it plays. The slow version is the same conversation at three quarters speed with the pitch kept.",
+  "ar": "محادثتنا، تتظلل مرة واحدة من الأول للآخر وهي شغالة. النسخة البطيئة نفس المحادثة بسرعة تلات ترباع مع الحفاظ على النبرة."
+ },
  "lines": [
-  {"id": "s01", "who": "Mariam", "text": "Are the Games every four years?", "ar": "الألعاب كل أربع سنين؟",
-   "tip": {"en": "A yes or no question: voice up at the end.", "ar": "سؤال نعم أو لا: الصوت بيطلع في الآخر."}, "start": 38.13, "end": 40.65},
-  {"id": "s02", "who": "Youssef", "text": "Yes, they are. In 2020 they are in Tokyo.", "ar": "أيوه. في ٢٠٢٠ في طوكيو.",
-   "tip": {"en": "Short answer, then the city with the stress on Tokyo.", "ar": "إجابة قصيرة، وبعدها المدينة والنبرة على Tokyo."}, "start": 41.15, "end": 44.02},
-  {"id": "s03", "who": "Mariam", "text": "Is your favourite player Usain Bolt?", "ar": "لاعبك المفضل أوسين بولت؟",
-   "tip": {"en": "The name carries the stress.", "ar": "النبرة على الاسم."}, "start": 44.52, "end": 46.75},
-  {"id": "s04", "who": "Youssef", "text": "No, he isn't. My favourite player is Dani Lins.", "ar": "لأ. لاعبی المفضل داني لينس.",
-   "tip": {"en": "A negative short answer, then the name.", "ar": "نفي قصير، وبعدها الاسم."}, "start": 47.25, "end": 50.95},
-  {"id": "s05", "who": "Mariam", "text": "Where is she from?", "ar": "هي منين؟",
-   "tip": {"en": "Where asks about a place: voice down at the end.", "ar": "Where بتسأل عن مكان: الصوت بينزل في الآخر."}, "start": 51.45, "end": 52.72},
-  {"id": "s06", "who": "Youssef", "text": "She is from Brazil. And Kerri Walsh is from the U.S.", "ar": "هي من البرازيل. وكيري والش من أمريكا.",
-   "tip": {"en": "Two sentences, two countries.", "ar": "جملتين وبلدين."}, "start": 53.22, "end": 57.39}
+  {
+   "id": "s01",
+   "who": "Conversation",
+   "slow": "eb3s2-listen2-slow.mp3",
+   "start": 0,
+   "end": 36.2,
+   "text": "The whole conversation, from the first turn to the last.",
+   "ar": "المحادثة كلها، من أول دور لآخر دور.",
+   "tip": {
+    "en": "Play the slow version first, then shadow the natural one.",
+    "ar": "شغّل النسخة البطيئة الأول، وبعدين ظلّل الطبيعية."
+   }
+  }
  ]
 };
 window.PREP = {
@@ -1960,4 +2289,3 @@ window.RETRIEVAL = {
 
 /* The slow model: one clip per shadow line, cut from this session's own recording and slowed with
    the pitch kept, so the pupil hears the same voice at two speeds. The clip is named after the line. */
-window.SHADOW.lines.forEach((l) => { l.slow = 'eb3s2-shadow-slow-' + String(l.id).slice(1) + '.mp3'; });
