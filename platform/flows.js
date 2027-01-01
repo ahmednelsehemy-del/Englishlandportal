@@ -57,7 +57,7 @@
       <p class="qfb-h">${right ? t('correct') : t('wrong')}</p>
       ${pickedWhy ? `<p class="qfb-w"><b dir="ltr" lang="en">${esc(String(ans))}</b>: ${esc(pickedWhy)}</p>` : ''}
       ${right ? '' : `<p class="qfb-a">${t('correctAnswer')}: <b dir="ltr" lang="en">${esc(correctText(it))}</b></p>`}
-      ${whyTxt ? `<p class="qfb-w"><b>${t('why')}.</b> ${esc(whyTxt)}</p>` : ''}</div>` : '';
+      ${whyTxt ? `<p class="qfb-w"><b>${t('why')}:</b> ${esc(whyTxt)}</p>` : ''}</div>` : '';
     const last = run.idx === total - 1;
     const PP = window.PRACTICE || {};
     const picSrc = (PP.pics && PP.pics[it.id]) || (revealed && PP.picsAfter && PP.picsAfter[it.id]) || '';
@@ -112,7 +112,7 @@
       return `<li class="rv ${r.ok ? 'ok' : 'no'}"><div class="rv-h"><span class="rv-i">${r.ok ? icon('check') : icon('x')}</span><span class="muted sm">${it.ctx ? esc(L(it.ctx)) + ' · ' : ''}${r.ok ? t('correct') : t('wrong')}</span></div>
         <p class="rv-q" dir="ltr" lang="en">${blank(it.q)}</p>
         <dl class="rv-a"><div><dt>${t('yourAnswer')}</dt><dd class="${r.ok ? 'ok' : 'no'}" dir="ltr" lang="en">${r.ans ? esc(r.ans) : '<i class="muted">' + t('unanswered') + '</i>'}</dd></div>${r.ok ? '' : `<div><dt>${t('correctAnswer')}</dt><dd class="ok" dir="ltr" lang="en">${esc(correctText(it))}</dd></div>`}</dl>
-        <p class="rv-why"><b>${t('why')}.</b> <span ${EL.S.lang === 'en' ? 'dir="ltr" lang="en"' : ''}>${esc(primary)}</span></p>
+        <p class="rv-why"><b>${t('why')}:</b> <span ${EL.S.lang === 'en' ? 'dir="ltr" lang="en"' : ''}>${esc(primary)}</span></p>
         ${other ? `<details class="alt"><summary>${otherLabel}</summary><p ${EL.S.lang === 'ar' ? 'dir="ltr" lang="en"' : 'dir="rtl" lang="ar"'}>${esc(other)}</p></details>` : ''}
         ${whyEach(it, r)}</li>`;
     }).join('')}</ol>`;
@@ -188,7 +188,7 @@
       <h1 class="q" dir="ltr" lang="en">${esc(it.cue)}</h1>
       ${it.bar != null ? hoBar(it.bar) + `<p class="muted xs" dir="ltr" lang="en">${it.bar}%</p>` : ''}
       <div class="opts" role="radiogroup">${order.map((oi) => { const picked = ans === oi; const cls = rev ? (oi === it.a ? 'right' : picked ? 'wrong' : 'dim') : (picked ? 'sel' : ''); return `<button type="button" class="opt ${cls}" data-hoans="${oi}" ${rev ? 'disabled' : ''}><span dir="ltr" lang="en">${esc(it.o[oi])}</span>${rev && oi === it.a ? icon('check') : rev && picked ? icon('x') : ''}</button>`; }).join('')}</div>
-      ${rev ? `<div class="qfb ${right ? 'ok' : 'no'}" role="status"><p class="qfb-h">${right ? t('correct') : t('wrong')}</p>${right ? '' : `<p class="qfb-a">${t('correctAnswer')}: <b dir="ltr" lang="en">${esc(it.o[it.a])}</b></p>`}<p class="qfb-w"><b>${t('why')}.</b> ${esc(L(it.why))}</p></div>` : ''}`;
+      ${rev ? `<div class="qfb ${right ? 'ok' : 'no'}" role="status"><p class="qfb-h">${right ? t('correct') : t('wrong')}</p>${right ? '' : `<p class="qfb-a">${t('correctAnswer')}: <b dir="ltr" lang="en">${esc(it.o[it.a])}</b></p>`}<p class="qfb-w"><b>${t('why')}:</b> ${esc(L(it.why))}</p></div>` : ''}`;
     const foot = rev
       ? `${back}<button class="btn primary" type="button" data-honext="1"><span>${run.idx === n - 1 ? t('hoDone') : t('nextQ')}</span>${icon('right', 'flip')}</button>`
       : `${back}<span></span>`;
@@ -404,7 +404,7 @@
       const it = items[run.idx], ans = run.ans[it.id], last = run.idx === items.length - 1;
       return EL.shell('reading', `<p class="eyebrow">${t('question')} ${run.idx + 1} ${t('ofN')} ${items.length}</p><h1 class="q" dir="ltr" lang="en">${esc(it.q)}</h1>
         <div class="opts" role="radiogroup">${run.order[it.id].map((oi) => { const picked = ans === it.o[oi], rev = !!(run.rev && run.rev[it.id]); const cls = rev ? (oi === it.a ? 'ok' : picked ? 'no' : 'dim') : (picked ? 'sel' : ''); return `<button type="button" role="radio" aria-checked="${picked}" class="opt ${cls}" data-rans="${oi}" ${rev ? 'disabled' : ''}>${en(esc(it.o[oi]))}${rev && oi === it.a ? icon('check') : rev && picked ? icon('x') : ''}</button>`; }).join('')}</div>
-        ${(run.rev && run.rev[it.id]) ? `<div class="qfb ${ans === it.o[it.a] ? 'ok' : 'no'}" role="status">${EL.tutor(ans === it.o[it.a] ? 'celebrating' : 'correcting', ans === it.o[it.a] ? 'rightL' : 'wrongL', null, { size: 56, cls: 'mini', seed: it.id })}<p class="qfb-h">${ans === it.o[it.a] ? t('correct') : t('wrong')}</p>${ans === it.o[it.a] ? '' : `<p class="qfb-a">${t('correctAnswer')}: <b dir="ltr" lang="en">${esc(it.o[it.a])}</b></p>`}<p class="qfb-w"><b>${t('why')}.</b> ${esc(L(it.why))}</p></div>` : ''}
+        ${(run.rev && run.rev[it.id]) ? `<div class="qfb ${ans === it.o[it.a] ? 'ok' : 'no'}" role="status">${EL.tutor(ans === it.o[it.a] ? 'celebrating' : 'correcting', ans === it.o[it.a] ? 'rightL' : 'wrongL', null, { size: 56, cls: 'mini', seed: it.id })}<p class="qfb-h">${ans === it.o[it.a] ? t('correct') : t('wrong')}</p>${ans === it.o[it.a] ? '' : `<p class="qfb-a">${t('correctAnswer')}: <b dir="ltr" lang="en">${esc(it.o[it.a])}</b></p>`}<p class="qfb-w"><b>${t('why')}:</b> ${esc(L(it.why))}</p></div>` : ''}
         <details class="tr"><summary>${t('rTextBack')}</summary><div class="tr-b passage" dir="ltr" lang="en">${(R.text || R.passage || []).map((p) => `<p>${esc(p)}</p>`).join('')}</div></details>
         <div class="dots">${items.map((x, i) => `<i class="${run.ans[x.id] != null ? 'on' : ''} ${i === run.idx ? 'cur' : ''}"></i>`).join('')}</div>`,
         `${run.idx > 0 ? `<button class="btn ghost" type="button" data-rnav="-1">${icon('left', 'flip')}<span>${t('prev')}</span></button>` : '<span></span>'}
