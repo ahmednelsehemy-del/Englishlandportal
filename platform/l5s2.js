@@ -24,15 +24,458 @@ const MC = (id, ctx, q, o, a, whyEn, whyAr, w) => ({ id: id, kind: 'mc', ctx: ct
 const Q = (id, q, o, a, whyEn, whyAr) => ({ id: id, q: q, o: o, a: a, why: T(whyEn, whyAr) });
 
 window.STUDY = [
-{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 9, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Welcome to English land", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s2/s01-1.webp"}], "notes": ""},
-{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 9, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "How did you get to school when you were little? Did you go alone? ", "b": false, "i": false}], "size": 36.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Discuss the question with a partner;", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 9, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "How many people in the conversation? ", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "What are they talking about? ", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listening", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 9, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- What are the photos ", "b": false, "i": false}, {"t": "of? ", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "2- Who sent the photos to him?", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "3- Does he remember anything about kindergarten?", "b": false, "i": false}], "size": 28.0, "hangs": false}, {"runs": [{"t": "4- What does he remember about the first day of school.", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listen again!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 9, "blocks": [], "pics": [{"file": "deck/l5s2/s05-1.webp"}], "notes": ""},
-{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 9, "blocks": [], "pics": [{"file": "deck/l5s2/s06-1.webp"}, {"file": "deck/l5s2/s06-2.webp"}], "notes": ""},
-{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 9, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "e", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "d", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "b", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "f", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "a", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "c", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s2/s07-1.webp"}], "notes": ""},
-{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 9, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "3", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "7", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "5", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "8", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "6", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s2/s08-1.webp"}, {"file": "deck/l5s2/s08-2.webp"}], "notes": ""},
-{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 9, "blocks": [], "pics": [{"file": "deck/l5s2/s09-1.webp"}], "notes": ""}
+ {
+  "id": "s01",
+  "type": "class",
+  "src": "deck slide 1",
+  "title": {
+   "en": "Session 2: well, actually",
+   "ar": "الجلسة ٢: في الحقيقة"
+  },
+  "lead": {
+   "en": "This session is about the small words English speakers use when they correct themselves: actually, well, no wait, I mean. Book pages 48 and 49. You will hear people correcting a detail in a childhood story, then do it yourself.",
+   "ar": "الجلسة دي عن الكلمات الصغيرة اللي بنستخدمها لما نصلّح كلامنا: actually و well و no wait و I mean. صفحات ٤٨ و٤٩. هتسمع ناس بتصلّح تفصيلة في حكاية من طفولتها، وبعدين تعملها انت."
+  }
+ },
+ {
+  "id": "s02",
+  "type": "class",
+  "src": "deck slide 2 - how did you get to school",
+  "title": {
+   "en": "How did you get to school?",
+   "ar": "كنت بتروح المدرسة إزاي؟"
+  },
+  "lead": {
+   "en": "Discuss with a partner: How did you get to school when you were little? Did you go alone? Two model answers from the page: I always walked to school. / My grandmother usually took me. Use always, usually, sometimes in your answer.",
+   "ar": "ناقش مع زميلك: كنت بتروح المدرسة إزاي وانت صغير؟ كنت بتروح لوحدك؟ إجابتين نموذجيتين من الصفحة: I always walked to school. / My grandmother usually took me. استخدم always أو usually أو sometimes في إجابتك."
+  }
+ },
+ {
+  "id": "s03",
+  "type": "class",
+  "src": "deck slide 3 - listening",
+  "title": {
+   "en": "Listening: two people and old photos",
+   "ar": "سماع: اتنين وصور قديمة"
+  },
+  "lead": {
+   "en": "Play the conversation once and answer two things: how many people are in it, and what are they talking about. New words before you play: kindergarten, a bus stop, to miss the bus.",
+   "ar": "شغّل المحادثة مرة وجاوب حاجتين: كام واحد فيها، وبيتكلموا في إيه. كلمات جديدة قبل ما تشغّل: kindergarten (حضانة) و bus stop (موقف الأتوبيس) و to miss the bus (يفوّت الأتوبيس)."
+  },
+  "audio": "l5s2-track1.mp3"
+ },
+ {
+  "id": "s04",
+  "type": "game",
+  "src": "deck slide 4 - listen again",
+  "title": {
+   "en": "What Tom remembers",
+   "ar": "توم فاكر إيه"
+  },
+  "lead": {
+   "en": "Play the conversation again and answer the four questions. Every answer is in what you hear.",
+   "ar": "شغّل المحادثة تاني وجاوب الأربع أسئلة. كل إجابة في اللي بتسمعه."
+  },
+  "rules": {
+   "en": "One answer for each question.",
+   "ar": "إجابة واحدة لكل سؤال."
+  },
+  "qs": [
+   {
+    "q": "What are the photos of?",
+    "a": "Old childhood photos of Tom, with his best friend in kindergarten.",
+    "why": {
+     "en": "Jessica says: look at these old photos. Tom says: yeah, with my best friend, we were in kindergarten together.",
+     "ar": "چيسيكا بتقول: look at these old photos. وتوم بيقول: yeah, with my best friend, we were in kindergarten together."
+    }
+   },
+   {
+    "q": "Who sent the photos to him?",
+    "a": "His mom.",
+    "why": {
+     "en": "He says: my mom sent them to me.",
+     "ar": "بيقول: my mom sent them to me."
+    }
+   },
+   {
+    "q": "Does he remember much about kindergarten?",
+    "a": "No, not really.",
+    "why": {
+     "en": "Jessica asks and he answers: not really.",
+     "ar": "چيسيكا بتسأل وهو بيجاوب: not really."
+    }
+   },
+   {
+    "q": "What does he remember about the first day of school?",
+    "a": "He does not remember the day, but on the way home he missed his bus stop, kept riding until he was the last kid on the bus, and the bus driver took him home.",
+    "why": {
+     "en": "He says: I don't remember the day, but I remember on the way home I missed my bus stop... the bus driver had to call and find out my address and took me home.",
+     "ar": "بيقول: I don't remember the day, but I remember on the way home I missed my bus stop... وسواق الأتوبيس اتصل وعرف عنوانه ووصّله."
+    }
+   }
+  ],
+  "audio": "l5s2-track1.mp3"
+ },
+ {
+  "id": "s05",
+  "type": "class",
+  "src": "deck slide 5 - the conversation",
+  "title": {
+   "en": "Read the conversation, page 48",
+   "ar": "اقرا المحادثة، صفحة ٤٨"
+  },
+  "lead": {
+   "en": "Read the conversation in pairs: one is Tom, one is Jessica, then swap. Then find the three places where Tom corrects himself and say what he corrects.",
+   "ar": "اقرا المحادثة في مجموعات اتنين: واحد توم وواحد چيسيكا، وبعدين اتبادلوا. وبعدين لاقي التلات أماكن اللي توم صلّح فيها كلامه وقول صلّح إيه."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s2/s05-1.webp"
+   }
+  ],
+  "audio": "l5s2-track1.mp3"
+ },
+ {
+  "id": "s06",
+  "type": "game",
+  "src": "deck slide 6 - notice",
+  "title": {
+   "en": "The words that correct",
+   "ar": "الكلمات اللي بتصلّح"
+  },
+  "lead": {
+   "en": "The page says: notice how Tom corrects the things he says with expressions like these: Actually, Well, No, wait. Find one example of each in the conversation.",
+   "ar": "الصفحة بتقول: خد بالك إزاي توم بيصلّح كلامه بتعبيرات زي: Actually و Well و No, wait. لاقي مثال لكل واحدة في المحادثة."
+  },
+  "rules": {
+   "en": "One answer for each expression.",
+   "ar": "إجابة واحدة لكل تعبير."
+  },
+  "qs": [
+   {
+    "q": "No, wait: what does Tom correct with it?",
+    "a": "He corrects the age: it was not five, he was only four.",
+    "why": {
+     "en": "His line is: yeah, no, wait, I was only four. I started school early.",
+     "ar": "سطره: yeah, no, wait, I was only four. I started school early."
+    }
+   },
+   {
+    "q": "Actually: what does he correct with it?",
+    "a": "He says he remembers his first day of school, then corrects: actually, I don't remember the day, but I remember on the way home.",
+    "why": {
+     "en": "His line is: actually, I don't remember the day, but I remember on the way home I missed my bus stop.",
+     "ar": "سطره: actually, I don't remember the day, but I remember on the way home I missed my bus stop."
+    }
+   },
+   {
+    "q": "I mean: what does he correct with it?",
+    "a": "He corrects the person: not the teacher, the bus driver.",
+    "why": {
+     "en": "His line is: the teacher, I mean, the bus driver.",
+     "ar": "سطره: the teacher, I mean, the bus driver."
+    }
+   }
+  ]
+ },
+ {
+  "id": "s07",
+  "type": "game",
+  "src": "deck slide 7 - match the corrections",
+  "title": {
+   "en": "Match each sentence with its correction",
+   "ar": "طابق كل جملة مع تصحيحها"
+  },
+  "lead": {
+   "en": "Match the six sentences with the corrections a to f, then underline the expression that does the correcting in each one.",
+   "ar": "طابق الست جمل مع التصحيحات من a لـf، وبعدين حوّط على التعبير اللي بيصلّح في كل واحدة."
+  },
+  "rules": {
+   "en": "One letter for each sentence.",
+   "ar": "حرف واحد لكل جملة."
+  },
+  "qs": [
+   {
+    "q": "1 I remember everything from my childhood.",
+    "o": [
+     "e. Well, I don't remember some things.",
+     "b. Well, some of it was OK.",
+     "a. Actually, no, I was 12 when I quit."
+    ],
+    "a": 0,
+    "why": {
+     "en": "Everything is too strong, and the correction takes it back: I don't remember some things.",
+     "ar": "كلمة everything قوية أوي، والتصحيح بيرجعها: I don't remember some things."
+    },
+    "w": [
+     "",
+     "That correction is about homework.",
+     "That correction is about guitar lessons."
+    ]
+   },
+   {
+    "q": "2 I started swimming lessons when I was three.",
+    "o": [
+     "d. No, wait. I was five, maybe.",
+     "f. Well, actually, a few of them lived one or two hours away.",
+     "c. Well, once or twice a year maybe."
+    ],
+    "a": 0,
+    "why": {
+     "en": "The age is corrected: not three, five.",
+     "ar": "السن بيتصلح: مش تلاتة، خمسة."
+    },
+    "w": [
+     "",
+     "That correction is about cousins.",
+     "That correction is about friends."
+    ]
+   },
+   {
+    "q": "3 I hated doing homework.",
+    "o": [
+     "b. Well, some of it was OK. I liked reading.",
+     "a. Actually, no, I was 12 when I quit.",
+     "e. Well, I don't remember some things."
+    ],
+    "a": 0,
+    "why": {
+     "en": "Hated everything is softened: some of it was OK.",
+     "ar": "كلمة hated كله بتتخفف: some of it was OK."
+    },
+    "w": [
+     "",
+     "That correction is about guitar.",
+     "That correction is about memory."
+    ]
+   },
+   {
+    "q": "4 We lived near all of my cousins.",
+    "o": [
+     "f. Well, actually, a few of them lived one or two hours away.",
+     "c. Well, once or twice a year maybe.",
+     "d. No, wait. I was five, maybe."
+    ],
+    "a": 0,
+    "why": {
+     "en": "All is corrected to a few.",
+     "ar": "كلمة all بتتصحح لـ a few."
+    },
+    "w": [
+     "",
+     "That correction is about friends.",
+     "That correction is about an age."
+    ]
+   },
+   {
+    "q": "5 I took guitar lessons until I was 11.",
+    "o": [
+     "a. Actually, no, I was 12 when I quit.",
+     "b. Well, some of it was OK.",
+     "f. Well, actually, a few of them lived one or two hours away."
+    ],
+    "a": 0,
+    "why": {
+     "en": "The age is corrected: 12, not 11.",
+     "ar": "السن بيتصلح: ١٢ مش ١١."
+    },
+    "w": [
+     "",
+     "That correction is about homework.",
+     "That correction is about cousins."
+    ]
+   },
+   {
+    "q": "6 I still see some of my kindergarten friends.",
+    "o": [
+     "c. Well, once or twice a year maybe.",
+     "d. No, wait. I was five, maybe.",
+     "e. Well, I don't remember some things."
+    ],
+    "a": 0,
+    "why": {
+     "en": "Some is made exact: once or twice a year.",
+     "ar": "كلمة some بتتحدد: مرة أو مرتين في السنة."
+    },
+    "w": [
+     "",
+     "That correction is about an age.",
+     "That correction is about memory."
+    ]
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/l5s2/s07-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s08",
+  "type": "game",
+  "src": "deck slide 8 - I mean",
+  "title": {
+   "en": "Correct the underlined word: I mean",
+   "ar": "صلّح الكلمة المسطّرة: I mean"
+  },
+  "lead": {
+   "en": "Use the word box to correct the underlined word in each question. Each word is used once: bicycle, checkers, comic books, fruit, grandparents, sledding, spelling, stuffed animals.",
+   "ar": "استخدم صندوق الكلمات تصحح الكلمة المسطّرة في كل سؤال. كل كلمة تتستخدم مرة: bicycle و checkers و comic books و fruit و grandparents و sledding و spelling و stuffed animals."
+  },
+  "rules": {
+   "en": "One word for each sentence.",
+   "ar": "كلمة واحدة لكل جملة."
+  },
+  "qs": [
+   {
+    "q": "1 Were you good at playing chess, I mean, ___?",
+    "a": "checkers",
+    "why": {
+     "en": "Chess is corrected to checkers, the game given in the box.",
+     "ar": "chess بتتصحح لـ checkers، اللعبة اللي في الصندوق."
+    }
+   },
+   {
+    "q": "2 Did you read a lot of cartoons, I mean, ___?",
+    "a": "comic books",
+    "why": {
+     "en": "You read comic books, not cartoons.",
+     "ar": "بتقرا comic books مش cartoons."
+    }
+   },
+   {
+    "q": "3 Did you have a motorcycle, I mean, a ___?",
+    "a": "bicycle",
+    "why": {
+     "en": "A motorcycle is corrected to a bicycle.",
+     "ar": "motorcycle بتتصحح لـ bicycle."
+    }
+   },
+   {
+    "q": "4 How often did you visit your parents, I mean, your ___?",
+    "a": "grandparents",
+    "why": {
+     "en": "Parents is corrected to grandparents.",
+     "ar": "parents بتتصحح لـ grandparents."
+    }
+   },
+   {
+    "q": "5 Did you go skiing in the winter, I mean, ___?",
+    "a": "sledding",
+    "why": {
+     "en": "Skiing is corrected to sledding.",
+     "ar": "skiing بتتصحح لـ sledding."
+    }
+   },
+   {
+    "q": "6 Did you collect animals, I mean, ___?",
+    "a": "stuffed animals",
+    "why": {
+     "en": "You collect stuffed animals, not animals.",
+     "ar": "بتجمع stuffed animals مش animals."
+    }
+   },
+   {
+    "q": "7 Did you eat much food, I mean, ___?",
+    "a": "fruit",
+    "why": {
+     "en": "Food is corrected to fruit.",
+     "ar": "food بتتصحح لـ fruit."
+    }
+   },
+   {
+    "q": "8 Were you good at speaking, I mean, ___?",
+    "a": "spelling",
+    "why": {
+     "en": "Speaking is corrected to spelling.",
+     "ar": "speaking بتتصحح لـ spelling."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/l5s2/s08-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s09",
+  "type": "game",
+  "src": "deck slide 9 - the corrections you hear",
+  "title": {
+   "en": "Listen: write the correction",
+   "ar": "اتسمع: اكتب التصحيح"
+  },
+  "lead": {
+   "en": "Play the recording. Five people tell a childhood memory and correct one detail each. Write the correction for each number.",
+   "ar": "شغّل التسجيل. خمسة بيحكوا ذكرى من طفولتهم وكل واحد بيصلّح تفصيلة. اكتب التصحيح لكل رقم."
+  },
+  "rules": {
+   "en": "One correction for each number.",
+   "ar": "تصحيح واحد لكل رقم."
+  },
+  "qs": [
+   {
+    "q": "1 I played softball until I was in sixth grade. Actually, ___",
+    "a": "it was until I was in seventh grade",
+    "why": {
+     "en": "The speaker says: actually, it was until I was in seventh grade.",
+     "ar": "المتحدث بيقول: actually, it was until I was in seventh grade."
+    }
+   },
+   {
+    "q": "2 We moved to Canada for a few years when I was seven. No, wait, ___",
+    "a": "I was eight",
+    "why": {
+     "en": "The speaker says: no, wait, I was eight.",
+     "ar": "المتحدث بيقول: no, wait, I was eight."
+    }
+   },
+   {
+    "q": "3 My hardest class was algebra, I mean, ___",
+    "a": "calculus",
+    "why": {
+     "en": "The speaker says: my hardest class was algebra, I mean, calculus.",
+     "ar": "المتحدث بيقول: my hardest class was algebra, I mean, calculus."
+    }
+   },
+   {
+    "q": "4 We were best friends in high school. Well, actually, ___",
+    "a": "it was middle school",
+    "why": {
+     "en": "The speaker says: well, actually, it was middle school.",
+     "ar": "المتحدث بيقول: well, actually, it was middle school."
+    }
+   },
+   {
+    "q": "5 All the kids teased me in school. Well, ___",
+    "a": "not all of them. Some of them.",
+    "why": {
+     "en": "The speaker says: well, not all of them, some of them.",
+     "ar": "المتحدث بيقول: well, not all of them, some of them."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/l5s2/s09-1.webp"
+   }
+  ],
+  "audio": "l5s2-track2.mp3"
+ },
+ {
+  "id": "s10",
+  "type": "class",
+  "src": "deck slide 9 - pair work",
+  "title": {
+   "en": "Pair work: your own memory",
+   "ar": "شغل اتنين: ذكرى من عندك"
+  },
+  "lead": {
+   "en": "Take turns telling a memory of growing up and correcting one detail in it. Use no wait, actually or I mean. Your partner asks a question to find out more. Model from the page: I remember I got into big trouble one time when I was seven. No, wait, I was eight, and I...",
+   "ar": "بالتبادل احكوا ذكرى من طفولتكم وصلّحوا تفصيلة فيها. استخدم no wait أو actually أو I mean. زميلك يسأل سؤال يعرف بيه أكتر. مثال من الصفحة: I remember I got into big trouble one time when I was seven. No, wait, I was eight, and I..."
+  }
+ }
 ];
 
 window.PRACTICE = {
