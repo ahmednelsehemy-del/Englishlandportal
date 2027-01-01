@@ -121,12 +121,12 @@
         <li><b>${t('hbClass')}</b><span>${t('hbClassV')}</span></li>
         <li><b>${t('hbThisWeek')}</b><span>${t('hbThisWeekV', { n })}</span></li>
       </ul>
-      <a class="btn ghost block" href="#/map">${t('toMap')}</a>
+      <a class="btn ghost block" href="#/path">${t('toMap')}</a>
     </main>`;
   };
 
   /* ---------- MAP ---------- */
-  const tabs = (cur) => `<nav class="tabs" aria-label="Map">${['path', 'progress', 'learned'].map((k) => `<a class="tab ${cur === k ? 'on' : ''}" href="#/map/${k}" ${cur === k ? 'aria-current="page"' : ''}>${t(k === 'path' ? 'path' : k === 'progress' ? 'progress' : 'learned')}</a>`).join('')}</nav>`;
+  const tabs = (cur) => `<nav class="tabs" aria-label="Map">${['path', 'progress', 'learned'].map((k) => `<a class="tab ${cur === k ? 'on' : ''}" href="#/path/${k}" ${cur === k ? 'aria-current="page"' : ''}>${t(k === 'path' ? 'path' : k === 'progress' ? 'progress' : 'learned')}</a>`).join('')}</nav>`;
 
   function cefr() {
     return `<ol class="bands" aria-label="CEFR">${C.bands.map((b) => {
@@ -204,7 +204,7 @@
   };
 
   /* ---------- UNRELEASED / SESSION 2 ---------- */
-  V.unreleased = (n) => `${EL.bar({ back: '#/map', title: `<span>${t('session')} ${n}</span>` })}
+  V.unreleased = (n) => `${EL.bar({ back: '#/path', title: `<span>${t('session')} ${n}</span>` })}
     <main class="page narrow center">
       <div class="big-mc">${EL.mascot('waiting', 150)}</div>
       <p class="eyebrow" style="justify-content:center">${t('session')} ${n} · ${t('waiting')}</p>
@@ -215,9 +215,9 @@
     </main>`;
   V.session2 = (n) => {
     const st = EL.sessionState(n);
-    if (n > 2 || st === 'locked') return `${EL.bar({ back: '#/map', title: `<span>${t('session')} ${n}</span>` })}<main class="page narrow center"><div class="big-mc">${EL.mascot('waiting', 150)}</div><h1>${t('session')} ${n}</h1><p class="lead">${n === 2 ? t('s2Locked') : t('opensAfter', { n: n - 1 })}</p></main>`;
+    if (n > 2 || st === 'locked') return `${EL.bar({ back: '#/path', title: `<span>${t('session')} ${n}</span>` })}<main class="page narrow center"><div class="big-mc">${EL.mascot('waiting', 150)}</div><h1>${t('session')} ${n}</h1><p class="lead">${n === 2 ? t('s2Locked') : t('opensAfter', { n: n - 1 })}</p></main>`;
     if (st === 'unreleased') return V.unreleased(2).replace(`<p class="lead">${t('unrelBody')}</p>`, `<p class="lead">${t('s2Pending')}</p><p class="muted">${t('s2Prepared')}</p>`);
-    return `${EL.bar({ back: '#/map', title: `<span>${t('session')} 2</span>` })}<main class="page narrow center"><div class="big-ic ok">${icon('check')}</div><p class="eyebrow">${t('released')}</p><h1>${esc(L(C.sessions[1].title))}</h1><p class="lead">${t('s2Body')}</p><a class="btn primary" href="#/map">${t('toMap')}</a></main>`;
+    return `${EL.bar({ back: '#/path', title: `<span>${t('session')} 2</span>` })}<main class="page narrow center"><div class="big-ic ok">${icon('check')}</div><p class="eyebrow">${t('released')}</p><h1>${esc(L(C.sessions[1].title))}</h1><p class="lead">${t('s2Body')}</p><a class="btn primary" href="#/path">${t('toMap')}</a></main>`;
   };
 
   /* ---------- SESSION OVERVIEW ---------- */
@@ -239,7 +239,7 @@
     let flash = '';
     if (S().flash && EL.stageDone(S().flash)) { flash = EL.tutor('celebrating', 'stageDone', { s: EL.stageNameAr(S().flash) }, { size: 78, cls: 'flash' }); S().flash = null; EL.save(); }
     const nextTxt = EL.sessionDone() ? (EL.released(2) ? t('nextOpen') : t('s2Pending')) : t('nextLocked');
-    return `${EL.bar({ back: '#/map', title: `<span>${t('level2')}</span>` })}
+    return `${EL.bar({ back: '#/path', title: `<span>${t('level2')}</span>` })}
     <main class="page">
       <section class="s-head"><p class="eyebrow">${t('session')} 1 · ${esc(L(C.session.unit))}</p><h1>${esc(L(C.session.title))}</h1>
         <div class="ring-row"><div class="meter big"><i class="now" style="width:${EL.pct(n, STAGES.length)}%"></i></div><small>${t('stagesDone', { n })}</small></div></section>
@@ -251,12 +251,12 @@
       ${EL.sessionDone() ? `<a class="btn primary" href="#/session/${EL.SKEY}/complete">${t('doneTitle')}</a>` : ''}
     </main>`;
   };
-  V.complete = () => `${EL.bar({ back: '#/map', title: '' })}
+  V.complete = () => `${EL.bar({ back: '#/path', title: '' })}
     <main class="page narrow center">
       <div class="seal">${icon('seal')}</div>
       <p class="eyebrow">${t('session')} 1 · ${t('done')}</p><h1>${t('doneTitle')}</h1><p class="lead">${t('doneBody')}</p>${EL.tutor('celebrating', 'readyNext', null, { size: 96, cls: 'left' })}
       <p>${EL.released(2) ? t('doneNext') : t('s2Pending')}</p>
-      <a class="btn primary lg" href="#/map">${t('toMap')}</a>
+      <a class="btn primary lg" href="#/path">${t('toMap')}</a>
       ${EL.released(2) ? `<a class="btn ghost" href="#/session/2">${t('toS2')}</a>` : ''}
     </main>`;
 
@@ -870,7 +870,7 @@
       const k = a.dataset.sheet;
       if (k === 'close') d.close();
       if (k === 'short') { S().demoShort = a.checked; EL.save(); }
-      if (k === 'reset') { EL.reset(); d.close(); location.hash = '#/map'; EL.render(); }
+      if (k === 'reset') { EL.reset(); d.close(); location.hash = '#/path'; EL.render(); }
       if (k === 'ff') {
         const target = document.getElementById('ffSel').value, ti = STAGES.indexOf(target);
         const x = EL.S.stages;
@@ -966,7 +966,7 @@
           return `<li class="${r.live ? 'live' : ''}"><span class="av">${esc(r.n[0])}</span><span class="tr-main"><b>${esc(r.n)}</b><small class="muted">${on ? esc(txt) + (r.last && d < 7 && d > 0 ? ' · ' + t('lastDone', { s: EL.stageName(r.live ? STAGES[Math.max(0, d - 1)] : r.last) }) : '') : t('notOpened')}</small></span>${on ? `<span class="gates">${STAGES.map((s, i) => `<i class="${i < d ? 'on' : ''}"></i>`).join('')}</span>` : ''}</li>`;
         }).join('')}</ul>${n === 1 ? vfTeacher() : ''}</section>`;
     }).join('');
-    return `${EL.bar({ back: '#/map', title: `<span>${t('teacher')}</span>` })}
+    return `${EL.bar({ back: '#/path', title: `<span>${t('teacher')}</span>` })}
     <main class="page"><section class="s-head"><p class="eyebrow">${t('teacher')}</p><h1>${t('teacherSub')}</h1></section>
       <div class="stack">
       <h2 class="h3 sec">${t('release')}</h2><p class="muted sm">${t('releaseSub')}</p>${rel}<p class="muted xs">${t('sampleRoster')}</p>
