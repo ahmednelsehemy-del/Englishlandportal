@@ -119,124 +119,1078 @@ window.STAGE_KIND = {
 };
 window.STUDY = [
  {
-  "id": "warm",
-  "type": "class",
-  "src": "session",
-  "title": {"en": "Warm-up: the sport you watch", "ar": "التحضير: الرياضة اللي بتتفرج عليها"},
-  "lead": {
-   "en": "In pairs, name one sport you watch on television and one sports player you like. Say the name of the player in English only; the class will guess the country.",
-   "ar": "في أزواج، سمّي رياضة بتتفرج عليها في التلفزيون ولاعب بتحبه. قول اسم اللاعب بالإنجليزي بس، والفصل يخمّن البلد."
+  "id": "how",
+  "type": "how",
+  "src": "deck 16 slides, Unit 2 Global Talent, book pp.26-27",
+  "title": {
+   "en": "How this session works",
+   "ar": "كيف تعمل الجلسة"
   },
-  "ask": ["Which sport do you watch on television?", "Who is your favourite player?", "Is your favourite player from Egypt?"],
-  "tell": ["Tell the class one sport and one player.", "Which player in the class is from Brazil?"]
+  "facts": [
+   {
+    "k": {
+     "en": "Level",
+     "ar": "المستوى"
+    },
+    "v": {
+     "en": "A2, English Basics 3",
+     "ar": "A2، إنجليزي أساسيات ٣"
+    }
+   },
+   {
+    "k": {
+     "en": "Deck",
+     "ar": "الديك"
+    },
+    "v": {
+     "en": "Metro, Unit 2 Global Talent, book pp.26-27: the Olympic blog with its three reading exercises, seven grammar exercises on be, the Olympic reporter role-play, the true-or-false quiz, the conversation questions and the homework",
+     "ar": "Metro، وحدة ٢ Global Talent، ص٢٦-٢٧: مدونة الألعاب الأولمبية وتلات تمارين قراءة، وسبع تمارين قواعد على be، ولعب دور مراسل أولمبي، ولعبة صح أو خطأ، وأسئلة المحادثة، والواجب"
+    }
+   },
+   {
+    "k": {
+     "en": "To finish",
+     "ar": "لتنهي"
+    },
+    "v": {
+     "en": "Do every card in the deck's order. Say the answers aloud, and play the two tracks where the book prints them.",
+     "ar": "أنجز كل كارت بترتيب الديك. قول الإجابات بصوت عالٍ، وشغّل التسجيلين اللي الكتاب بيطبعهم."
+    }
+   }
+  ]
  },
  {
-  "id": "blog",
+  "id": "r1",
   "type": "pics",
-  "src": "book p. 26, exercise 1: the blog",
-  "title": {"en": "The blog: Aiko writes about the Olympic Games", "ar": "المدونة: أيكو بتكتب عن الألعاب الأولمبية"},
-  "lead": {
-   "en": "This is a blog, not a news story. Aiko Hisakawa writes it about her favourite sports. Look at the page: the writer's photo, the sports photos and the table of the Games. Read the title first: The Olympic Games.",
-   "ar": "دي مدونة، مش خبر في الجرانة. أيكو هيساكاوا بتكتبها عن رياضتها المفضلة. بص على الصفحة: صورة الكاتبة، وصور الرياضات، وجدول الألعاب. اقرا العنوان الأول: The Olympic Games."
+  "src": "deck p.26 Reading 1 — the Olympic blog, track 31",
+  "title": {
+   "en": "Read about the Olympic Games",
+   "ar": "اقرا عن الألعاب الأولمبية"
   },
-  "ask": ["Is this a news story or a blog?", "Who writes the blog?", "Which sports are in the photos?"],
-  "tell": ["It is a blog. Aiko Hisakawa writes it.", "The photos show running and volleyball."]
- },
- {
-  "id": "table",
-  "type": "phrases",
-  "src": "book p. 26, the table of Olympic Games locations",
-  "title": {"en": "The table: five Games, five cities", "ar": "الجدول: خمس ألعاب وخمس مدن"},
   "lead": {
-   "en": "The blog has a table of the last five Games. Each row has a year, a city and a country. Say the country with the: the U.K., the U.S.",
-   "ar": "المدونة فيها جدول بآخر خمس ألعاب. كل صف فيه السنة والمدينة والبلد. قول البلد بـ the: the U.K. و the U.S."
+   "en": "This is the deck's own blog page. Play track 31 and read at the same time. What is the text: a news story or a blog?",
+   "ar": "دي صفحة المدونة بتاعة الديك. شغّل تراك ٣١ واقرا في نفس الوقت. النص ده إيه: خبر ولا مدونة؟"
   },
-  "items": [
-   {"en": "2004 — Athens, Greece", "ar": "٢٠٠٤ — أثينا، اليونان", "ex": "The Games are in Athens, in Greece."},
-   {"en": "2008 — Beijing, China", "ar": "٢٠٠٨ — بكين، الصين", "ex": "Beijing is a city in China."},
-   {"en": "2012 — London, the U.K.", "ar": "٢٠١٢ — لندن، بريطانيا", "ex": "London is the capital of the U.K."},
-   {"en": "2016 — Rio de Janeiro, Brazil", "ar": "٢٠١٦ — ريو دي جانيرو، البرازيل", "ex": "Rio de Janeiro is in Brazil."},
-   {"en": "2020 — Tokyo, Japan", "ar": "٢٠٢٠ — طوكيو، اليابان", "ex": "In 2020, the Games are in Tokyo, in Japan."}
+  "audio": "eb3s2-aud1.mp3",
+  "figs": [
+   {
+    "img": "eb3s2-x2.png",
+    "cap": "The blog page: Aiko Hisakawa's Sports spot, with the table of host cities."
+   }
   ]
  },
  {
-  "id": "words",
-  "type": "phrases",
-  "src": "book pp. 26-27, the Olympic words of the unit",
-  "title": {"en": "The twelve new words", "ar": "الكلمات الجديدة الاتناشر"},
-  "lead": {
-   "en": "The words of this session, each in a sentence of its own. Say the word, then the sentence.",
-   "ar": "كلمات الجلسة دي، كل واحدة في جملة خاصة بيها. قول الكلمة، وبعدين الجملة."
-  },
-  "items": [
-   {"en": "the Olympic Games", "ar": "الألعاب الأولمبية", "ex": "The Olympic Games are every four years."},
-   {"en": "an athlete", "ar": "رياضي", "ex": "Usain Bolt is a famous athlete."},
-   {"en": "100 meters", "ar": "١٠٠ متر", "ex": "He runs the 100 meters in ten seconds."},
-   {"en": "volleyball", "ar": "الكرة الطائرة", "ex": "Brazil has a very strong volleyball team."},
-   {"en": "beach volleyball", "ar": "الكرة الطائرة الشاطئية", "ex": "Beach volleyball is played on sand."},
-   {"en": "a blog", "ar": "مدونة", "ex": "Aiko writes a blog about sport."},
-   {"en": "a team", "ar": "فريق", "ex": "The U.S. team is the best."},
-   {"en": "a race", "ar": "سباق", "ex": "The 100-meter race is very fast."},
-   {"en": "a player", "ar": "لاعب", "ex": "Dani Lins is my favourite player."},
-   {"en": "sand", "ar": "رمل", "ex": "There is sand on the beach."},
-   {"en": "exciting", "ar": "مثير", "ex": "The Olympic Games are so exciting!"},
-   {"en": "fast", "ar": "سريع", "ex": "Usain Bolt is very fast."}
-  ]
- },
- {
-  "id": "grammar",
-  "type": "grammar",
-  "src": "book p. 27, exercises 1 to 6",
-  "title": {"en": "Grammar: questions with be, and the short answers", "ar": "القواعد: الأسئلة بفعل be والإجابات القصيرة"},
-  "lead": {
-   "en": "To ask a yes or no question, put is or are first: Is he Jamaican? Are they runners? The short answer repeats it: Yes, he is. No, she isn't. Yes, they are. No, they aren't. To ask about a thing, a person, a place or an age, start with the question word: What is your event? Who is your favourite player? Where are you from? How old is she?",
-   "ar": "عشان تسأل سؤال نعم أو لا، قدّم is أو are: Is he Jamaican? و Are they runners? والإجابة القصيرة بتعيدها: Yes, he is. و No, she isn't. و Yes, they are. و No, they aren't. ولو بتسأل عن حاجة أو شخص أو مكان أو سن، ابدأ بأداة السؤال: What is your event? و Who is your favourite player? و Where are you from? و How old is she?"
-  },
-  "rows": [
-   {"q": "Is Dev Patel Indian? — No, he isn't.", "a": {"en": "The question puts is first, and the short answer keeps it with not.", "ar": "السؤال بيقدّم is، والإجابة القصيرة بتحتفظ بيها مع not."}},
-   {"q": "Where is he from? — He's from London.", "a": {"en": "Where asks about a place, so the answer is a city or a country.", "ar": "Where بتسأل عن مكان، فالإجابة مدينة أو بلد."}},
-   {"q": "Are the Olympic Games every four years? — Yes, they are.", "a": {"en": "The Olympic Games is plural, so the question takes are and the answer takes they are.", "ar": "الألعاب الأولمبية جمع، فالسؤال بياخد are والإجابة they are."}},
-   {"q": "Who is your favourite player? — Dani Lins.", "a": {"en": "Who asks about a person, so the answer is a name.", "ar": "Who بتسأل عن شخص، فالإجابة اسم."}},
-   {"q": "How old is your brother? — He is twelve.", "a": {"en": "How old asks about age, so the answer is a number.", "ar": "How old بتسأل عن السن، فالإجابة رقم."}},
-   {"q": "What is your event? — The 100 meters.", "a": {"en": "What asks about a thing, so the answer names it.", "ar": "What بتسأل عن حاجة، فالإجابة بتسميها."}}
-  ]
- },
- {
-  "id": "plural",
-  "type": "grammar",
-  "src": "book p. 26, the Stop box: one man, two men",
-  "title": {"en": "One man, two men", "ar": "راجل واحد، رجالة"},
-  "lead": {
-   "en": "Two words change their vowel in the plural and take no s: one man, two men; one woman, two women. Every other word of the blog takes an s: one player, two players; one athlete, two athletes.",
-   "ar": "كلمتين بيتغيروا في الجمع وبياخدوا من غير s: one man و two men، و one woman و two women. باقي كلمات المدونة بتاخد s: one player و two players، و one athlete و two athletes."
-  },
-  "rows": [
-   {"q": "one man — two men", "a": {"en": "Man becomes men, with no s.", "ar": "man بتبقى men من غير s."}},
-   {"q": "one woman — two women", "a": {"en": "Woman becomes women, with no s.", "ar": "woman بتبقى women من غير s."}},
-   {"q": "one player — two players", "a": {"en": "An ordinary word adds s.", "ar": "الكلمة العادية بتزود s."}},
-   {"q": "one city — two cities", "a": {"en": "A word ending in a consonant and y takes ies.", "ar": "الكلمة اللي بتخلص بحرف ساكن و y بتاخد ies."}}
-  ]
- },
- {
-  "id": "quizgame",
+  "id": "r1q",
   "type": "game",
-  "src": "book p. 27, the True or False Olympic quiz",
-  "title": {"en": "Game: True or False, the Olympic quiz", "ar": "لعبة: صح أو غلط، كويز الأولمبياد"},
+  "src": "deck p.26 Reading 1 — what is the text?",
+  "title": {
+   "en": "What is the text?",
+   "ar": "النص ده إيه؟"
+  },
   "lead": {
-   "en": "Six sentences about the Olympic Games. Read each one and say True or False. When the sentence is false, write the correction in the box: that is the second point. The platform scores both.",
-   "ar": "ست جمل عن الألعاب الأولمبية. اقرا كل جملة وقول صح أو غلط. ولو الجملة غلط، اكتب التصحيح في الخانة: دي النقطة التانية. المنصة بتحسب الاتنين."
+   "en": "Answer from the blog page you have just read.",
+   "ar": "جاوب من صفحة المدونة اللي قريتها."
   },
   "rules": {
-   "en": "One point for True or False, one more for the correction. English only.",
-   "ar": "نقطة لصح أو غلط، ونقطة كمان للتصحيح. إنجليزي بس."
+   "en": "Choose the correct answer.",
+   "ar": "اختار الإجابة الصح."
   },
   "qs": [
-   {"q": "The Olympic Games are every five years.", "a": "every four years", "why": {"en": "They are every four years, not five.", "ar": "بتحصل كل أربع سنين، مش خمسة."}},
-   {"q": "Beijing is in Japan.", "a": "China", "why": {"en": "Beijing is the capital of China.", "ar": "بكين عاصمة الصين."}},
-   {"q": "In 2020, the Olympic Games are in Tokyo.", "a": "true", "why": {"en": "The table says 2020, Tokyo, Japan.", "ar": "الجدول بيقول ٢٠٢٠، طوكيو، اليابان."}},
-   {"q": "Dani Lins is a runner.", "a": "a volleyball player", "why": {"en": "She plays volleyball for Brazil.", "ar": "هي بتلعب كرة طائرة للبرازيل."}},
-   {"q": "Usain Bolt is American.", "a": "Jamaican", "why": {"en": "He is from Jamaica, so he is Jamaican.", "ar": "هو من جامايكا، فهو Jamaican."}},
-   {"q": "Kerri Walsh is from the U.S.", "a": "true", "why": {"en": "The blog says the U.S. team is the best, and Kerri Walsh plays for it.", "ar": "المدونة بتقول إن فريق أمريكا الأفضل، وكيري والش بتلعب فيه."}}
+   {
+    "q": "What is the text?",
+    "o": [
+     "A blog",
+     "A news story",
+     "A letter to a friend",
+     "A dictionary page"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The page is a blog: it has the writer's name, her photo and the word Blog on it.",
+     "ar": "الصفحة مدونة: فيها اسم الكاتبة وصورتها وكلمة Blog."
+    }
+   },
+   {
+    "q": "Where are the Olympic Games in 2020?",
+    "o": [
+     "In Tokyo",
+     "In Beijing",
+     "In London",
+     "In Athens"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Aiko writes: In 2020, they're in my city, Tokyo!",
+     "ar": "أيكو بتكتب: In 2020, they're in my city, Tokyo!"
+    },
+    "w": [
+     "",
+     "Beijing had the Games in 2008.",
+     "London had the Games in 2012.",
+     "Athens had the Games in 2004."
+    ]
+   },
+   {
+    "q": "Who is Aiko's favourite volleyball player?",
+    "o": [
+     "Dani Lins",
+     "Kerri Walsh",
+     "Usain Bolt",
+     "Serena Williams"
+    ],
+    "a": 0,
+    "why": {
+     "en": "She writes: My favourite player is Dani Lins. She's Brazilian.",
+     "ar": "بتكتب: My favourite player is Dani Lins. She's Brazilian."
+    },
+    "w": [
+     "",
+     "Kerri Walsh is her favourite beach volleyball player.",
+     "Usain Bolt is a runner.",
+     "Serena Williams is a tennis player, and she is not in the blog."
+    ]
+   },
+   {
+    "q": "Which runner does Aiko say is the best?",
+    "o": [
+     "Usain Bolt",
+     "Dani Lins",
+     "Kerri Walsh",
+     "Dev Patel"
+    ],
+    "a": 0,
+    "why": {
+     "en": "She writes: But the best is Usain Bolt from Jamaica.",
+     "ar": "بتكتب: But the best is Usain Bolt from Jamaica."
+    },
+    "w": [
+     "",
+     "Dani Lins plays volleyball.",
+     "Kerri Walsh plays beach volleyball.",
+     "Dev Patel is the actor in the grammar exercise, not in the blog."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "r2",
+  "type": "game",
+  "src": "deck p.26 Reading 2 — label the pictures 1-9",
+  "title": {
+   "en": "Label the pictures 1-9",
+   "ar": "سمّي الصور ١-٩"
+  },
+  "lead": {
+   "en": "The word bank is: 100 meters, beach volleyball, Brazil, Dani Lins, Jamaica, Kerri Walsh, the U.S., Usain Bolt, volleyball. Choose the right word for each sentence.",
+   "ar": "بنك الكلمات هو: 100 meters، beach volleyball، Brazil، Dani Lins، Jamaica، Kerri Walsh، the U.S.، Usain Bolt، volleyball. اختار الكلمة الصح لكل جملة."
+  },
+  "rules": {
+   "en": "Choose the word that labels the picture.",
+   "ar": "اختار الكلمة اللي بتسمّي الصورة."
+  },
+  "qs": [
+   {
+    "q": "Usain Bolt is from ___.",
+    "o": [
+     "Jamaica",
+     "Brazil",
+     "the U.S.",
+     "Japan"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Usain Bolt runs for Jamaica.",
+     "ar": "يوسين بولت بيمثل جامايكا."
+    }
+   },
+   {
+    "q": "Dani Lins is from ___.",
+    "o": [
+     "Brazil",
+     "Jamaica",
+     "the U.S.",
+     "China"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Dani Lins is Brazilian.",
+     "ar": "داني لينس برازيلية."
+    }
+   },
+   {
+    "q": "Kerri Walsh is from ___.",
+    "o": [
+     "the U.S.",
+     "Brazil",
+     "Jamaica",
+     "Turkey"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Kerri Walsh plays for the U.S.",
+     "ar": "كيري والش بتلعب لأمريكا."
+    }
+   },
+   {
+    "q": "Usain Bolt's event is the ___.",
+    "o": [
+     "100 meters",
+     "marathon",
+     "high jump",
+     "400 meters"
+    ],
+    "a": 0,
+    "why": {
+     "en": "He runs the 100 meters.",
+     "ar": "هو بيجري ١٠٠ متر."
+    }
+   },
+   {
+    "q": "Dani Lins's sport is ___.",
+    "o": [
+     "volleyball",
+     "beach volleyball",
+     "tennis",
+     "basketball"
+    ],
+    "a": 0,
+    "why": {
+     "en": "She plays volleyball, inside a court.",
+     "ar": "هي بتلعب كرة طايرة داخل ملعب."
+    }
+   },
+   {
+    "q": "Kerri Walsh's sport is ___.",
+    "o": [
+     "beach volleyball",
+     "volleyball",
+     "swimming",
+     "running"
+    ],
+    "a": 0,
+    "why": {
+     "en": "She plays beach volleyball, on sand.",
+     "ar": "هي بتلعب كرة طايرة على الرمل."
+    }
+   },
+   {
+    "q": "The runner from Jamaica is ___.",
+    "o": [
+     "Usain Bolt",
+     "Dani Lins",
+     "Kerri Walsh",
+     "Dev Patel"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Usain Bolt is the runner.",
+     "ar": "يوسين بولت هو الجري."
+    }
+   },
+   {
+    "q": "The volleyball player from Brazil is ___.",
+    "o": [
+     "Dani Lins",
+     "Kerri Walsh",
+     "Usain Bolt",
+     "Aiko"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Dani Lins is the volleyball player from Brazil.",
+     "ar": "داني لينس لاعبة الكرة الطايرة من البرازيل."
+    }
+   },
+   {
+    "q": "The beach volleyball player from the U.S. is ___.",
+    "o": [
+     "Kerri Walsh",
+     "Dani Lins",
+     "Usain Bolt",
+     "Selena Gomez"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Kerri Walsh plays beach volleyball for the U.S.",
+     "ar": "كيري والش بتلعب كرة طايرة على الرمل لأمريكا."
+    }
+   }
+  ]
+ },
+ {
+  "id": "r3",
+  "type": "game",
+  "src": "deck p.26 Reading 3 — correct the green words",
+  "title": {
+   "en": "Correct the green words",
+   "ar": "صحّح الكلمات الخضراء"
+  },
+  "lead": {
+   "en": "In the book these words are printed in green and each one is wrong. Choose the word that makes the sentence true. The Stop box reminds you: one man, two men; one woman, two women.",
+   "ar": "في الكتاب الكلمات دي مطبوعة بالأخضر وكل واحدة غلط. اختار الكلمة اللي تخلي الجملة صح. وصندوق Stop بيفكرك: one man, two men؛ one woman, two women."
+  },
+  "rules": {
+   "en": "Choose the correct word.",
+   "ar": "اختار الكلمة الصح."
+  },
+  "qs": [
+   {
+    "q": "The Olympic Games are every ___.",
+    "o": [
+     "four years",
+     "five years",
+     "two years",
+     "ten years"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Every four years, not five.",
+     "ar": "كل أربع سنين، مش خمسة."
+    }
+   },
+   {
+    "q": "Beijing is in ___.",
+    "o": [
+     "China",
+     "Japan",
+     "Brazil",
+     "Greece"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Beijing is in China, not in Japan.",
+     "ar": "بكين في الصين، مش في اليابان."
+    }
+   },
+   {
+    "q": "In 2020, the Olympic Games are in ___.",
+    "o": [
+     "Tokyo",
+     "Beijing",
+     "London",
+     "Rio de Janeiro"
+    ],
+    "a": 0,
+    "why": {
+     "en": "In 2020 they are in Tokyo, not 2016.",
+     "ar": "في ٢٠٢٠ في طوكيو، مش ٢٠١٦."
+    }
+   },
+   {
+    "q": "Dani Lins is a ___.",
+    "o": [
+     "volleyball player",
+     "runner",
+     "swimmer",
+     "tennis player"
+    ],
+    "a": 0,
+    "why": {
+     "en": "She is a volleyball player, not a runner.",
+     "ar": "هي لاعبة كرة طايرة، مش جري."
+    }
+   },
+   {
+    "q": "Usain Bolt is ___.",
+    "o": [
+     "Jamaican",
+     "American",
+     "Brazilian",
+     "Japanese"
+    ],
+    "a": 0,
+    "why": {
+     "en": "He is Jamaican, not American.",
+     "ar": "هو جامايكي، مش أمريكي."
+    }
+   }
+  ]
+ },
+ {
+  "id": "g1",
+  "type": "pics",
+  "src": "deck p.27 Grammar 1 — the Dev Patel conversation, track 32",
+  "title": {
+   "en": "Read the conversation: Dev Patel",
+   "ar": "اقرا المحادثة: ديف باتيل"
+  },
+  "lead": {
+   "en": "The deck's own conversation. Play track 32 and read at the same time, then answer the questions on the next card.",
+   "ar": "محادثة الديك. شغّل تراك ٣٢ واقرا في نفس الوقت، وبعدين جاوب الأسئلة في الكارت اللي بعده."
+  },
+  "audio": "eb3s2-aud2.mp3",
+  "figs": [
+   {
+    "img": "eb3s2-x5.png",
+    "cap": "The conversation about the actor Dev Patel."
+   }
+  ]
+ },
+ {
+  "id": "g1q",
+  "type": "game",
+  "src": "deck p.27 Grammar 1 — questions and short answers",
+  "title": {
+   "en": "Questions and short answers",
+   "ar": "أسئلة وإجابات قصيرة"
+  },
+  "lead": {
+   "en": "Answer from the conversation you have just heard.",
+   "ar": "جاوب من المحادثة اللي سمعتها."
+  },
+  "rules": {
+   "en": "Choose the correct answer.",
+   "ar": "اختار الإجابة الصح."
+  },
+  "qs": [
+   {
+    "q": "Is Dev Patel Indian?",
+    "o": [
+     "No, he isn't",
+     "Yes, he is",
+     "No, she isn't",
+     "Yes, they are"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The conversation says: No, he isn't.",
+     "ar": "المحادثة بتقول: No, he isn't."
+    }
+   },
+   {
+    "q": "Where is Dev Patel from?",
+    "o": [
+     "London",
+     "India",
+     "America",
+     "Turkey"
+    ],
+    "a": 0,
+    "why": {
+     "en": "He is from London.",
+     "ar": "هو من لندن."
+    }
+   },
+   {
+    "q": "Is he British?",
+    "o": [
+     "Yes, he is",
+     "No, he isn't",
+     "Yes, she is",
+     "No, they aren't"
+    ],
+    "a": 0,
+    "why": {
+     "en": "He is from London, so yes, he is British.",
+     "ar": "هو من لندن، ف أيوه، هو بريطاني."
+    }
+   }
+  ]
+ },
+ {
+  "id": "g2",
+  "type": "grammar",
+  "src": "deck p.27 Grammar 2 — complete the chart",
+  "title": {
+   "en": "Complete the chart: questions and short answers",
+   "ar": "كمّل الجدول: أسئلة وإجابات قصيرة"
+  },
+  "lead": {
+   "en": "The chart has three columns: the question, the affirmative short answer, the negative short answer. Say each row aloud.",
+   "ar": "الجدول فيه تلات أعمدة: السؤال، الإجابة القصيرة المثبتة، الإجابة القصيرة المنفية. قول كل صف بصوت عالٍ."
+  },
+  "rows": [
+   {
+    "q": "Is he Indian?",
+    "a": {
+     "en": "Yes, he is. / No, he isn't.",
+     "ar": "أيوه. / لأ، مش كده."
+    }
+   },
+   {
+    "q": "Is she Spanish?",
+    "a": {
+     "en": "Yes, she is. / No, she isn't.",
+     "ar": "أيوه. / لأ، مش كده."
+    }
+   },
+   {
+    "q": "Are they tennis players?",
+    "a": {
+     "en": "Yes, they are. / No, they aren't.",
+     "ar": "أيوه. / لأ، مش كده."
+    }
+   },
+   {
+    "q": "Are you good at art?",
+    "a": {
+     "en": "Yes, I am. / No, I'm not.",
+     "ar": "أيوه. / لأ، أنا مش كده."
+    }
+   }
+  ],
+  "rules": [
+   {
+    "en": "The question: am / are / is before the person. Is he Indian?",
+    "ar": "السؤال: am / are / is قبل الشخص. Is he Indian؟"
+   },
+   {
+    "en": "The short answer does not repeat the adjective: Yes, he is. Not Yes, he is Indian.",
+    "ar": "الإجابة القصيرة مش بتعيد الصفة: Yes, he is. مش Yes, he is Indian."
+   },
+   {
+    "en": "I take am: Yes, I am. No, I'm not.",
+    "ar": "مع I بنستخدم am: Yes, I am. No, I'm not."
+   }
+  ]
+ },
+ {
+  "id": "g3",
+  "type": "game",
+  "src": "deck p.27 Grammar 3 — complete the questions and answers",
+  "title": {
+   "en": "Complete the questions and answers",
+   "ar": "كمّل الأسئلة والإجابات"
+  },
+  "lead": {
+   "en": "Each sentence is missing one or two words. Choose the words that finish it.",
+   "ar": "كل جملة ناقصة كلمة أو كلمتين. اختار الكلمات اللي تكمّلها."
+  },
+  "rules": {
+   "en": "Choose the missing words.",
+   "ar": "اختار الكلمات الناقصة."
+  },
+  "qs": [
+   {
+    "q": "___ the singer Selena Gomez Spanish?",
+    "o": [
+     "Is",
+     "Are",
+     "Am",
+     "Do"
+    ],
+    "a": 0,
+    "why": {
+     "en": "One person, so Is.",
+     "ar": "شخص واحد، ف Is."
+    }
+   },
+   {
+    "q": "No, ___ ___ . (Selena Gomez)",
+    "o": [
+     "she isn't",
+     "he isn't",
+     "they aren't",
+     "she is"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Selena Gomez is she, and the answer is no.",
+     "ar": "سيلينا جوميز she، والإجابة لأ."
+    }
+   },
+   {
+    "q": "___ Nadal and Djokovic tennis players?",
+    "o": [
+     "Are",
+     "Is",
+     "Am",
+     "Do"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Two people, so Are.",
+     "ar": "اتنين، ف Are."
+    }
+   },
+   {
+    "q": "Yes, ___ ___ . (Nadal and Djokovic)",
+    "o": [
+     "they are",
+     "he is",
+     "she is",
+     "they aren't"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Two people, affirmative: they are.",
+     "ar": "اتنين، مثبتة: they are."
+    }
+   },
+   {
+    "q": "___ Usher a soccer player?",
+    "o": [
+     "Is",
+     "Are",
+     "Am",
+     "Do"
+    ],
+    "a": 0,
+    "why": {
+     "en": "One person, so Is.",
+     "ar": "شخص واحد، ف Is."
+    }
+   },
+   {
+    "q": "___ your cell phone Japanese?",
+    "o": [
+     "Is",
+     "Are",
+     "Am",
+     "Do"
+    ],
+    "a": 0,
+    "why": {
+     "en": "One thing, so Is.",
+     "ar": "حاجة واحدة، ف Is."
+    }
+   },
+   {
+    "q": "___ Serena and Venus Williams Australian?",
+    "o": [
+     "Are",
+     "Is",
+     "Am",
+     "Do"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Two people, so Are.",
+     "ar": "اتنين، ف Are."
+    }
+   }
+  ]
+ },
+ {
+  "id": "g4",
+  "type": "game",
+  "src": "deck p.27 Grammar 4 — write questions and true answers",
+  "title": {
+   "en": "Write the question",
+   "ar": "اكتب السؤال"
+  },
+  "lead": {
+   "en": "Write the question about you with the words in the sentence. Write numbers as numbers, like the book: 12. The answer about you is your own, and the book's model answer is shown after you check.",
+   "ar": "اكتب السؤال عن نفسك بالكلمات اللي في الجملة. اكتب الأرقام أرقام زي الكتاب: 12. الإجابة عن نفسك إجابتك، وإجابة الكتاب النموذجية بتظهر بعد التصحيح."
+  },
+  "rules": {
+   "en": "Type the question.",
+   "ar": "اكتب السؤال."
+  },
+  "qs": [
+   {
+    "q": "your dad / a singer?",
+    "a": "Is your dad a singer?",
+    "why": {
+     "en": "Your dad is one person, so Is your dad ...? Model answer: No, he isn't.",
+     "ar": "باباك شخص واحد، ف Is your dad ...? إجابة نموذجية: No, he isn't."
+    }
+   },
+   {
+    "q": "you / good at art?",
+    "a": "Are you good at art?",
+    "why": {
+     "en": "With you we use Are. Model answer: Yes, I am. / No, I'm not.",
+     "ar": "مع you بنستخدم Are. إجابة نموذجية: Yes, I am. / No, I'm not."
+    }
+   },
+   {
+    "q": "you / in math class?",
+    "a": "Are you in math class?",
+    "why": {
+     "en": "Are you ...? Model answer: Yes, I am.",
+     "ar": "Are you ...? إجابة نموذجية: Yes, I am."
+    }
+   },
+   {
+    "q": "your teacher / American?",
+    "a": "Is your teacher American?",
+    "why": {
+     "en": "Your teacher is one person, so Is.",
+     "ar": "مدرسك شخص واحد، ف Is."
+    }
+   },
+   {
+    "q": "you / 12?",
+    "a": "Are you 12?",
+    "why": {
+     "en": "Are you 12? Model answer: Yes, I am.",
+     "ar": "Are you 12? إجابة نموذجية: Yes, I am."
+    }
+   },
+   {
+    "q": "you and your family / Jamaican?",
+    "a": "Are you and your family Jamaican?",
+    "why": {
+     "en": "More than one person, so Are.",
+     "ar": "أكتر من شخص، ف Are."
+    }
+   }
+  ]
+ },
+ {
+  "id": "g5",
+  "type": "game",
+  "src": "deck p.27 Grammar 5 — information questions, the film Victor Frankenstein",
+  "title": {
+   "en": "Match the questions with the answers",
+   "ar": "وصّل الأسئلة بالإجابات"
+  },
+  "lead": {
+   "en": "The four answers in the book are: a They're from the U.K. b It's from 2015. c It's Victor Frankenstein. d They're Daniel Radcliffe and James McAvoy. Match each question to its answer.",
+   "ar": "الإجابات الأربعة في الكتاب هي: a They're from the U.K. b It's from 2015. c It's Victor Frankenstein. d They're Daniel Radcliffe and James McAvoy. وصّل كل سؤال بإجابته."
+  },
+  "rules": {
+   "en": "Choose the answer that fits the question.",
+   "ar": "اختار الإجابة اللي تناسب السؤال."
+  },
+  "qs": [
+   {
+    "q": "What's your favorite movie?",
+    "o": [
+     "It's Victor Frankenstein.",
+     "It's from 2015.",
+     "They're Daniel Radcliffe and James McAvoy.",
+     "They're from the U.K."
+    ],
+    "a": 0,
+    "why": {
+     "en": "What asks for the name of the film.",
+     "ar": "What بتسأل عن اسم الفيلم."
+    }
+   },
+   {
+    "q": "How old is it?",
+    "o": [
+     "It's from 2015.",
+     "It's Victor Frankenstein.",
+     "They're from the U.K.",
+     "They're Daniel Radcliffe and James McAvoy."
+    ],
+    "a": 0,
+    "why": {
+     "en": "How old asks for the year.",
+     "ar": "How old بتسأل عن السنة."
+    }
+   },
+   {
+    "q": "Who are the actors?",
+    "o": [
+     "They're Daniel Radcliffe and James McAvoy.",
+     "They're from the U.K.",
+     "It's from 2015.",
+     "It's Victor Frankenstein."
+    ],
+    "a": 0,
+    "why": {
+     "en": "Who asks for people.",
+     "ar": "Who بتسأل عن أشخاص."
+    }
+   },
+   {
+    "q": "Where are they from?",
+    "o": [
+     "They're from the U.K.",
+     "They're Daniel Radcliffe and James McAvoy.",
+     "It's Victor Frankenstein.",
+     "It's from 2015."
+    ],
+    "a": 0,
+    "why": {
+     "en": "Where asks for a place.",
+     "ar": "Where بتسأل عن مكان."
+    }
+   }
+  ]
+ },
+ {
+  "id": "g6",
+  "type": "game",
+  "src": "deck p.27 Grammar 6 — order the words",
+  "title": {
+   "en": "Order the words to make questions",
+   "ar": "رتّب الكلمات لتكوين أسئلة"
+  },
+  "lead": {
+   "en": "Type the question with the words in the right order. Start with a capital letter and end with a question mark.",
+   "ar": "اكتب السؤال بالكلمات بترتيب صح. ابدأ بحرف كبير وخلّي في الآخر علامة سؤال."
+  },
+  "rules": {
+   "en": "Type the question.",
+   "ar": "اكتب السؤال."
+  },
+  "qs": [
+   {
+    "q": "are / you / how / old / ?",
+    "a": "How old are you?",
+    "why": {
+     "en": "How old comes first, then are you.",
+     "ar": "How old بتيجي الأول، وبعدها are you."
+    }
+   },
+   {
+    "q": "you / are / where / from / ?",
+    "a": "Where are you from?",
+    "why": {
+     "en": "Where comes first, then are you from.",
+     "ar": "Where بتيجي الأول، وبعدها are you from."
+    }
+   },
+   {
+    "q": "what's / favorite / sport / your / ?",
+    "a": "What's your favorite sport?",
+    "why": {
+     "en": "What's, then your favorite sport.",
+     "ar": "What's، وبعدها your favorite sport."
+    }
+   },
+   {
+    "q": "your / favorite / singer / who's / ?",
+    "a": "Who's your favorite singer?",
+    "why": {
+     "en": "Who's, then your favorite singer.",
+     "ar": "Who's، وبعدها your favorite singer."
+    }
+   }
+  ]
+ },
+ {
+  "id": "g7",
+  "type": "class",
+  "src": "deck p.27 Grammar 7 — your turn",
+  "title": {
+   "en": "Your turn: ask and answer",
+   "ar": "دورك: اسأل وجاوب"
+  },
+  "lead": {
+   "en": "Work with a partner. Ask the four questions from exercise 6 and answer about yourself, then swap.",
+   "ar": "اشتغل مع زميل. اسأل الأسئلة الأربعة من تمرين ٦ وجاوب عن نفسك، وبعدين اتبدلوا."
+  },
+  "ask": [
+   "How old are you?",
+   "Where are you from?",
+   "What's your favorite sport?",
+   "Who's your favorite singer?"
+  ],
+  "tell": [
+   "I'm twelve. / I'm thirteen.",
+   "I'm from Cairo.",
+   "My favorite sport is football.",
+   "My favorite singer is ... ."
+  ]
+ },
+ {
+  "id": "rp1",
+  "type": "roleplay",
+  "src": "deck p.27 Speaking — the Olympic reporter",
+  "title": {
+   "en": "Role-play: the Olympic reporter",
+   "ar": "لعب دور: مراسل أولمبي"
+  },
+  "lead": {
+   "en": "One of you is a reporter, the other is an Olympic star: Usain Bolt, Dani Lins or Kerri Walsh. Ask the questions, answer them, then swap.",
+   "ar": "واحد منكم مراسل، والتاني نجم أولمبي: يوسين بولت أو داني لينس أو كيري والش. اسألوا الإجابات وجاوبوا، وبعدين اتبدلوا."
+  },
+  "rules": {
+   "en": "A asks, B answers, then swap. Use the deck's useful language.",
+   "ar": "A يسأل وB يجاوب، وبعدين اتبدلوا. استخدم لغة الدرس."
+  },
+  "roles": [
+   {
+    "role": "A",
+    "brief": "You are the reporter.",
+    "tasks": [
+     "Ask Are you Jamaican?",
+     "Ask What is your event?",
+     "Ask Are you fast?",
+     "Ask Where are you from?"
+    ],
+    "phrases": [
+     "Are you Jamaican?",
+     "What is your event?",
+     "Are you fast?",
+     "Where are you from?"
+    ]
+   },
+   {
+    "role": "B",
+    "brief": "You are the Olympic star.",
+    "tasks": [
+     "Say Yes, I am. I am Usain Bolt.",
+     "Say The 100-meter race.",
+     "Say Yes, I am. I am very fast!",
+     "Say I'm from Jamaica."
+    ],
+    "phrases": [
+     "Yes, I am. I am Usain Bolt.",
+     "The 100-meter race.",
+     "Yes, I am. I am very fast!",
+     "I'm from Jamaica."
+    ]
+   }
+  ],
+  "done": {
+   "en": "Role-play done",
+   "ar": "خلص اللعب"
+  },
+  "hint": {
+   "en": "Tick each line as you say it.",
+   "ar": "علّم على كل سطر لما تقوله."
+  }
+ },
+ {
+  "id": "gm",
+  "type": "game",
+  "src": "deck p.27 Game — true or false, the Olympic quiz",
+  "title": {
+   "en": "True or false: the Olympic quiz",
+   "ar": "صح أو خطأ: مسابقة الألعاب"
+  },
+  "lead": {
+   "en": "Read each sentence and decide: true or false? Then correct the false ones aloud.",
+   "ar": "اقرا كل جملة وقرر: صح أو خطأ؟ وبعدين صحّح الجمل الغلط بصوت عالٍ."
+  },
+  "rules": {
+   "en": "Choose True or False.",
+   "ar": "اختار صح أو خطأ."
+  },
+  "qs": [
+   {
+    "q": "The Olympic Games are every five years.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "a": 0,
+    "why": {
+     "en": "False: every four years.",
+     "ar": "خطأ: كل أربع سنين."
+    }
+   },
+   {
+    "q": "Beijing is in Japan.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "a": 0,
+    "why": {
+     "en": "False: Beijing is in China.",
+     "ar": "خطأ: بكين في الصين."
+    }
+   },
+   {
+    "q": "In 2020, the Olympic Games are in Tokyo.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "why": {
+     "en": "True: Tokyo, in Japan.",
+     "ar": "صح: طوكيو، في اليابان."
+    }
+   },
+   {
+    "q": "Dani Lins is a runner.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "a": 0,
+    "why": {
+     "en": "False: she is a volleyball player.",
+     "ar": "خطأ: هي لاعبة كرة طايرة."
+    }
+   },
+   {
+    "q": "Usain Bolt is American.",
+    "o": [
+     "False",
+     "True"
+    ],
+    "a": 0,
+    "why": {
+     "en": "False: he is Jamaican.",
+     "ar": "خطأ: هو جامايكي."
+    }
+   },
+   {
+    "q": "Kerri Walsh is from the U.S.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "why": {
+     "en": "True: she plays for the U.S.",
+     "ar": "صح: بتلعب لأمريكا."
+    }
+   }
+  ]
+ },
+ {
+  "id": "cq",
+  "type": "class",
+  "src": "deck p.27 Conversation questions — eight questions",
+  "title": {
+   "en": "Conversation questions",
+   "ar": "أسئلة المحادثة"
+  },
+  "lead": {
+   "en": "The teacher does it first with one pupil, then work in pairs for three minutes: one asks, one answers, then swap. After the pairs, each pupil says one sentence about their partner.",
+   "ar": "المدرس بيعملها الأول مع تلميذ، وبعدين اشتغلوا في أزواج تلات دقايق: واحد يسأل وواحد يجاوب، وبعدين اتبدلوا. وبعد الأزواج، كل تلميذ يقول جملة واحدة عن زميله."
+  },
+  "ask": [
+   "What is your favorite sport?",
+   "Are the Olympic Games every four years?",
+   "Where are the Olympic Games in 2020?",
+   "Is Usain Bolt Jamaican?",
+   "Is Dani Lins Brazilian?",
+   "Who is your favorite player?",
+   "How old are you?",
+   "Is your teacher American?"
+  ],
+  "tell": [
+   "My favorite sport is football.",
+   "Yes, they are. Every four years.",
+   "In Tokyo, in Japan.",
+   "Yes, he is. He is Jamaican.",
+   "Yes, she is. She is Brazilian.",
+   "My favorite player is ... .",
+   "I'm twelve.",
+   "No, he isn't. / Yes, he is."
+  ]
+ },
+ {
+  "id": "hw",
+  "type": "phrases",
+  "src": "deck p.27 Homework — writing task",
+  "title": {
+   "en": "Homework: four or five sentences",
+   "ar": "الواجب: أربع أو خمس جمل"
+  },
+  "lead": {
+   "en": "Write four or five short sentences about the Olympic Games and your favorite player. Start with: The Olympic Games are very exciting. Say when they are, where they are in 2020, your favorite player, where he or she is from, and his or her event. Bring it to the next session.",
+   "ar": "اكتب أربع أو خمس جمل قصيرة عن الألعاب الأولمبية ولاعبك المفضل. ابدأ بـ: The Olympic Games are very exciting. قول كل قد إيه بتيجي، وفين في ٢٠٢٠، ولاعبك المفضل، وهو أو هي منين، ورياضته. هاته الجلسة الجاية."
+  },
+  "items": [
+   {
+    "en": "The Olympic Games are very exciting.",
+    "ar": "الألعاب الأولمبية مثيرة جداً."
+   },
+   {
+    "en": "They are every four years, and in 2020 they are in Tokyo.",
+    "ar": "بتحصل كل أربع سنين، وفي ٢٠٢٠ في طوكيو."
+   },
+   {
+    "en": "My favorite player is Usain Bolt. He is from Jamaica.",
+    "ar": "لاعبي المفضل يوسين بولت. هو من جامايكا."
+   },
+   {
+    "en": "His event is the 100 meters. He is very fast.",
+    "ar": "رياضته ١٠٠ متر. هو سريع جداً."
+   }
   ]
  }
 ];
@@ -571,381 +1525,57 @@ window.PRACTICE = {
  ]
 };
 window.LISTEN = {
- "people": {
-  "Adam": {
-   "en": "Adam, a pupil at the school",
-   "ar": "آدم، تلميذ في المدرسة"
-  },
-  "Lina": {
-   "en": "Lina, the new pupil",
-   "ar": "لينا، التلميذة الجديدة"
-  }
- },
- "title": {
-  "en": "Listening: the new pupil in the quiz team",
-  "ar": "الاستماع: التلميذة الجديدة في فريق المسابقة"
- },
+ "title": {"en": "Listening: two pupils and the Olympic Games", "ar": "الاستماع: طالبين والألعاب الأولمبية"},
  "lead": {
-  "en": "A conversation written for this session: Adam meets Lina, the new pupil, and asks where she is from, how old she is, and what her favourite sport is. It uses the lesson's language, be questions with short answers and who, what, where and how old, but it is not the deck's recording and nobody in it is at the Olympic Games.",
-  "ar": "محادثة مكتوبة للجلسة دي: آدم بيقابل لينا، التلميذة الجديدة، وبيسألها منين، وعندها كام سنة، وإيه رياضتها المفضلة. بتستخدم لغة الدرس: أسئلة be بإجابات قصيرة، و who و what و where و how old، لكنها مش تسجيل الديك ومحدش فيها في الألعاب الأولمبية."
+  "en": "One recording, one conversation. Youssef shows Mariam his blog about the Games. Listen once for how often the Games come and where they are in 2020, then again for the player and the country.",
+  "ar": "تسجيل واحد ومحادثة واحدة. يوسف بيوري مريم مدونته عن الألعاب. اسمع مرة تعرف كل قد إيه الألعاب بتيجي وفين في ٢٠٢٠، ومرة تانية للاعب والبلد."
  },
- "src": {
-  "en": "Recorded for this session.",
-  "ar": "متسجلة للجلسة دي."
- },
+ "src": {"en": "The session's own recording, written for this part", "ar": "تسجيل الجلسة نفسه، مكتوب للجزء ده"},
+ "people": {"Book": {"en": "The instruction", "ar": "التعليمات"}, "Youssef": {"en": "Youssef", "ar": "يوسف"}, "Mariam": {"en": "Mariam", "ar": "مريم"}},
  "points": [
-  {
-   "id": "p1",
-   "head": {
-    "en": "Before you listen",
-    "ar": "قبل ما تسمع"
-   },
-   "body": {
-    "en": "Say the question How old are you? aloud, then listen for Lina's age and her brother's age.",
-    "ar": "قول السؤال How old are you? بصوت عالي، وبعدين اسمع سن لينا وسن أخوها."
-   },
-   "phrase": "How old are you?",
-   "line": "l05",
-   "say": {
-    "start": 12.33,
-    "end": 14.23
-   },
-   "where": {
-    "en": "Adam asks it in the middle of the conversation.",
-    "ar": "آدم بيسأله في وسط المحادثة."
-   }
-  },
-  {
-   "id": "p2",
-   "head": {
-    "en": "The short answers",
-    "ar": "الإجابات القصيرة"
-   },
-   "body": {
-    "en": "Listen for three short answers: Yes, I am. No, he isn't. No, it isn't. Each one comes before the reason.",
-    "ar": "اسمع تلات إجابات قصيرة: Yes, I am. و No, he isn't. و No, it isn't. كل واحدة بتيجي قبل السبب."
-   },
-   "phrase": "No, it isn't. Mine is basketball.",
-   "line": "l11",
-   "say": {
-    "start": 31.24,
-    "end": 36.2
-   },
-   "where": {
-    "en": "The last turn, when Adam answers about sport.",
-    "ar": "آخر دور، لما آدم يجاوب عن الرياضة."
-   }
-  },
-  {
-   "id": "p3",
-   "head": {
-    "en": "The whole conversation",
-    "ar": "المحادثة كلها"
-   },
-   "body": {
-    "en": "Listen for where Lina is from and which school her brother is at. Neither answer is in one word.",
-    "ar": "اسمع لينا منين، وأخوها في أنهي مدرسة. مفيش إجابة منهم في كلمة واحدة."
-   },
-   "phrase": "He's at the school next to the park.",
-   "line": "l08",
-   "say": {
-    "start": 21.04,
-    "end": 25.12
-   },
-   "where": {
-    "en": "Lina explains it after Adam asks about her brother.",
-    "ar": "لينا بتشرحها بعد ما آدم يسأل عن أخوها."
-   }
-  }
+  {"id": "p1", "head": {"en": "First: how often, and where", "ar": "الأول: كل قد إيه، وفين"},
+   "body": {"en": "The Games come every four years, and in 2020 they are in Tokyo. Say the two answers after you hear them.", "ar": "الألعاب بتيجي كل أربع سنين، وفي ٢٠٢٠ في طوكيو. قول الإجابتين بعد ما تسمعهم."}},
+  {"id": "p2", "head": {"en": "Then: the player and the country", "ar": "بعدين: اللاعب والبلد"},
+   "body": {"en": "Youssef's favourite player is not Usain Bolt. It is Dani Lins, and she is Brazilian. Listen for her sport too.", "ar": "لاعب يوسف المفضل مش أوسين بولت. هو داني لينس، وهي برازيلية. اسمع رياضتها كمان."}},
+  {"id": "p3", "head": {"en": "Last: the short answers", "ar": "الأخير: الإجابات القصيرة"},
+   "body": {"en": "Every yes or no question in the recording gets a short answer: Yes, they are. No, he isn't. Yes, she is.", "ar": "كل سؤال نعم أو لا في التسجيل بياخد إجابة قصيرة: Yes, they are. و No, he isn't. و Yes, she is."}}
  ],
  "dlg": {
-  "audio": "eb3s2-listen2.mp3",
+  "audio": "eb3s2-listen.mp3",
   "lines": [
-   {
-    "id": "l01",
-    "who": "Adam",
-    "en": "Hi, I'm Adam. Are you the new pupil?",
-    "ar": "أهلاً، أنا آدم. إنت التلميذ الجديد؟",
-    "tip": {
-     "en": "friendly; the question rises at the end.",
-     "ar": "ودود؛ والسؤال بيطلع في الآخر."
-    },
-    "start": 0.0,
-    "end": 3.47
-   },
-   {
-    "id": "l02",
-    "who": "Lina",
-    "en": "Yes, I am. My name's Lina.",
-    "ar": "أيوه. اسمي لينا.",
-    "tip": {
-     "en": "short answer first, then the name.",
-     "ar": "إجابة قصيرة الأول، وبعدين الاسم."
-    },
-    "start": 3.47,
-    "end": 6.87
-   },
-   {
-    "id": "l03",
-    "who": "Adam",
-    "en": "Where are you from, Lina?",
-    "ar": "إنت منين يا لينا؟",
-    "tip": {
-     "en": "her name carries the stress: Lina.",
-     "ar": "اسمها عليه النبر: Lina."
-    },
-    "start": 6.87,
-    "end": 8.88
-   },
-   {
-    "id": "l04",
-    "who": "Lina",
-    "en": "I'm from Tunis. I'm Tunisian.",
-    "ar": "أنا من تونس. أنا تونسية.",
-    "tip": {
-     "en": "the city, then the nationality.",
-     "ar": "المدينة، وبعدين الجنسية."
-    },
-    "start": 8.88,
-    "end": 12.33
-   },
-   {
-    "id": "l05",
-    "who": "Adam",
-    "en": "How old are you?",
-    "ar": "عندك كام سنة؟",
-    "tip": {
-     "en": "a wh-question: the voice falls at the end.",
-     "ar": "سؤال بـ how old: الصوت بينزل في الآخر."
-    },
-    "start": 12.33,
-    "end": 14.23
-   },
-   {
-    "id": "l06",
-    "who": "Lina",
-    "en": "I'm twelve. And my brother is fourteen.",
-    "ar": "عندي اتناشر سنة. وأخويا عنده أربعتاشر.",
-    "tip": {
-     "en": "twelve, then fourteen: keep the two numbers apart.",
-     "ar": "twelve وبعدها fourteen: فرّق بين الرقمين."
-    },
-    "start": 14.23,
-    "end": 18.5
-   },
-   {
-    "id": "l07",
-    "who": "Adam",
-    "en": "Is he in this school too?",
-    "ar": "هو في المدرسة دي كمان؟",
-    "tip": {
-     "en": "a yes or no question about her brother.",
-     "ar": "سؤال نعم أو لا عن أخوها."
-    },
-    "start": 18.5,
-    "end": 21.04
-   },
-   {
-    "id": "l08",
-    "who": "Lina",
-    "en": "No, he isn't. He's at the school next to the park.",
-    "ar": "لأ. هو في المدرسة اللي جنب الجنينة.",
-    "tip": {
-     "en": "the correction follows the no at once.",
-     "ar": "التصحيح بيجي على طول بعد الـ no."
-    },
-    "start": 21.04,
-    "end": 25.12
-   },
-   {
-    "id": "l09",
-    "who": "Adam",
-    "en": "What's your favourite sport?",
-    "ar": "إيه رياضتك المفضلة؟",
-    "tip": {
-     "en": "the stress falls on sport.",
-     "ar": "النبر على sport."
-    },
-    "start": 25.12,
-    "end": 27.77
-   },
-   {
-    "id": "l10",
-    "who": "Lina",
-    "en": "Volleyball. Is it your favourite too?",
-    "ar": "الكرة الطايرة. هي كمان المفضلة عندك؟",
-    "tip": {
-     "en": "she answers, then asks the question back.",
-     "ar": "بترد، وبعدين بترجع السؤال."
-    },
-    "start": 27.77,
-    "end": 31.24
-   },
-   {
-    "id": "l11",
-    "who": "Adam",
-    "en": "No, it isn't. Mine is basketball. Come and meet the team!",
-    "ar": "لأ. المفضلة عندي كرة السلة. تعالى قابل الفريق!",
-    "tip": {
-     "en": "no, then his own sport, then the invitation.",
-     "ar": "لأ، وبعدين رياضته، وبعدين الدعوة."
-    },
-    "start": 31.24,
-    "end": 36.2
-   }
+   {"id": "l01", "who": "Book", "text": "Listening. One conversation about the Olympic Games.", "tip": {"en": "the instruction, before the conversation starts.", "ar": "التعليمات قبل ما المحادثة تبدأ."}, "start": 2.0, "end": 5.86},
+   {"id": "l02", "who": "Youssef", "text": "Look, this is my blog about the Olympic Games.", "tip": {"en": "Showing the page, quick and happy.", "ar": "بيوري الصفحة، بسرعة وبفرحة."}, "start": 6.36, "end": 9.61},
+   {"id": "l03", "who": "Mariam", "text": "Are the Games every four years?", "tip": {"en": "A yes or no question: voice up at the end.", "ar": "سؤال نعم أو لا: الصوت بيطلع في الآخر."}, "start": 10.11, "end": 12.63},
+   {"id": "l04", "who": "Youssef", "text": "Yes, they are. In 2020 they are in Tokyo.", "tip": {"en": "Short answer first, then the city.", "ar": "إجابة قصيرة الأول، وبعدها المدينة."}, "start": 13.13, "end": 16.0},
+   {"id": "l05", "who": "Mariam", "text": "Is your favourite player Usain Bolt?", "tip": {"en": "The name carries the stress: Usain Bolt.", "ar": "النبرة على الاسم: Usain Bolt."}, "start": 16.5, "end": 18.73},
+   {"id": "l06", "who": "Youssef", "text": "No, he isn't. My favourite player is Dani Lins. She is Brazilian.", "tip": {"en": "A negative short answer, then the name and the nationality.", "ar": "نفي قصير، وبعدها الاسم والجنسية."}, "start": 19.23, "end": 24.31},
+   {"id": "l07", "who": "Mariam", "text": "Is she a runner?", "tip": {"en": "Short and quick.", "ar": "قصير وسريع."}, "start": 24.81, "end": 26.02},
+   {"id": "l08", "who": "Youssef", "text": "No, she isn't. She is a volleyball player.", "tip": {"en": "The correction comes straight after the no.", "ar": "التصحيح بيجي على طول بعد الـ no."}, "start": 26.52, "end": 29.69},
+   {"id": "l09", "who": "Mariam", "text": "Where is she from?", "tip": {"en": "Where asks about a place.", "ar": "Where بتسأل عن مكان."}, "start": 30.19, "end": 31.46},
+   {"id": "l10", "who": "Youssef", "text": "She is from Brazil. And Kerri Walsh is from the U.S.", "tip": {"en": "Two sentences: Brazil, then the U.S.", "ar": "جملتين: البرازيل، وبعدين أمريكا."}, "start": 31.96, "end": 36.13}
   ]
  },
  "qs": [
-  {
-   "id": "q1",
-   "item": "where",
-   "q": {
-    "en": "Where is Lina from?",
-    "ar": "لينا منين؟"
-   },
-   "o": [
-    "Tunis",
-    "Istanbul",
-    "Brazil",
-    "The park"
-   ],
-   "a": 0,
-   "why": {
-    "en": "She says: I'm from Tunis. I'm Tunisian.",
-    "ar": "بتقول: I'm from Tunis. I'm Tunisian."
-   },
-   "w": [
-    "",
-    "Istanbul is not in this conversation.",
-    "Brazil belongs to another session's story.",
-    "The park is next to her brother's school, not her city."
-   ]
-  },
-  {
-   "id": "q2",
-   "item": "Lina's age",
-   "q": {
-    "en": "How old is Lina?",
-    "ar": "لينا عندها كام سنة؟"
-   },
-   "o": [
-    "Twelve",
-    "Fourteen",
-    "Ten",
-    "Twenty"
-   ],
-   "a": 0,
-   "why": {
-    "en": "She says: I'm twelve.",
-    "ar": "بتقول: I'm twelve."
-   },
-   "w": [
-    "",
-    "Fourteen is her brother's age.",
-    "Ten is not said.",
-    "Twenty is an adult, and she is a pupil."
-   ]
-  },
-  {
-   "id": "q3",
-   "item": "the brother's age",
-   "q": {
-    "en": "How old is Lina's brother?",
-    "ar": "أخو لينا عنده كام سنة؟"
-   },
-   "o": [
-    "Fourteen",
-    "Twelve",
-    "Fifteen",
-    "Sixteen"
-   ],
-   "a": 0,
-   "why": {
-    "en": "She says: And my brother is fourteen.",
-    "ar": "بتقول: And my brother is fourteen."
-   },
-   "w": [
-    "",
-    "Twelve is Lina's age.",
-    "Fifteen is not said.",
-    "Sixteen is not said."
-   ]
-  },
-  {
-   "id": "q4",
-   "item": "the brother's school",
-   "q": {
-    "en": "Is Lina's brother at the same school?",
-    "ar": "أخو لينا في نفس المدرسة؟"
-   },
-   "o": [
-    "No, he isn't",
-    "Yes, he is",
-    "No, she isn't",
-    "Yes, they are"
-   ],
-   "a": 0,
-   "why": {
-    "en": "She says: No, he isn't. He's at the school next to the park.",
-    "ar": "بتقول: No, he isn't. He's at the school next to the park."
-   },
-   "w": [
-    "",
-    "She says no, then names another school.",
-    "The question is about her brother, not her.",
-    "They would answer about two people."
-   ]
-  },
-  {
-   "id": "q5",
-   "item": "the sport",
-   "q": {
-    "en": "What is Lina's favourite sport?",
-    "ar": "إيه رياضة لينا المفضلة؟"
-   },
-   "o": [
-    "Volleyball",
-    "Basketball",
-    "The 100 meters",
-    "Tennis"
-   ],
-   "a": 0,
-   "why": {
-    "en": "She says: Volleyball.",
-    "ar": "بتقول: Volleyball."
-   },
-   "w": [
-    "",
-    "Basketball is Adam's favourite.",
-    "The 100 meters is not in this conversation.",
-    "Tennis is not mentioned."
-   ]
-  },
-  {
-   "id": "q6",
-   "item": "Adam's sport",
-   "q": {
-    "en": "Is volleyball Adam's favourite sport?",
-    "ar": "الكرة الطايرة هي رياضة آدم المفضلة؟"
-   },
-   "o": [
-    "No, it isn't. His is basketball",
-    "Yes, it is",
-    "No, he isn't. He is at another school",
-    "He does not say"
-   ],
-   "a": 0,
-   "why": {
-    "en": "He says: No, it isn't. Mine is basketball.",
-    "ar": "بيقول: No, it isn't. Mine is basketball."
-   },
-   "w": [
-    "",
-    "He answers no, then gives his own sport.",
-    "The school is not the question here.",
-    "He answers clearly, so this is wrong."
-   ]
-  }
+  {"id": "q1", "item": "how often", "q": {"en": "How often are the Olympic Games?", "ar": "الألعاب الأولمبية بتيجي كل قد إيه؟"},
+   "o": ["Every four years", "Every two years", "Every five years", "Every year"], "a": 0,
+   "why": {"en": "Youssef says: Yes, they are. In 2020 they are in Tokyo.", "ar": "يوسف بيقول إن الألعاب كل أربع سنين."},
+   "w": ["", "Every two years is not in the recording: the answer is four.", "Every five years is the wrong number: it is four.", "Every year is far too often for the Games."]},
+  {"id": "q2", "item": "where", "q": {"en": "Where are the Games in 2020?", "ar": "الألعاب في ٢٠٢٠ فين؟"},
+   "o": ["In Tokyo", "In Beijing", "In London", "In Rio de Janeiro"], "a": 0,
+   "why": {"en": "Youssef says: In 2020 they are in Tokyo.", "ar": "يوسف بيقول: In 2020 they are in Tokyo."},
+   "w": ["", "Beijing had the Games in 2008.", "London had the Games in 2012.", "Rio de Janeiro had the Games in 2016."]},
+  {"id": "q3", "item": "the player", "q": {"en": "Who is Youssef's favourite player?", "ar": "مين لاعب يوسف المفضل؟"},
+   "o": ["Dani Lins", "Usain Bolt", "Kerri Walsh", "Dev Patel"], "a": 0,
+   "why": {"en": "He says: My favourite player is Dani Lins.", "ar": "هو بيقول: My favourite player is Dani Lins."},
+   "w": ["", "Usain Bolt is the name Mariam asks about, and Youssef says no.", "Kerri Walsh is at the end, but she is not his favourite.", "Dev Patel is an actor, not a player in this recording."]},
+  {"id": "q4", "item": "the sport", "q": {"en": "What is Dani Lins's sport?", "ar": "رياضة داني لينس إيه؟"},
+   "o": ["Volleyball", "The 100 meters", "Beach volleyball", "Running"], "a": 0,
+   "why": {"en": "Youssef says: She is a volleyball player.", "ar": "يوسف بيقول: She is a volleyball player."},
+   "w": ["", "The 100 meters is Usain Bolt's race, not her sport.", "Beach volleyball is Kerri Walsh's sport.", "She is not a runner: Youssef says no."]},
+  {"id": "q5", "item": "the country", "q": {"en": "Where is Dani Lins from?", "ar": "داني لينس منين؟"},
+   "o": ["Brazil", "Jamaica", "The U.S.", "Japan"], "a": 0,
+   "why": {"en": "Youssef says: She is from Brazil.", "ar": "يوسف بيقول: She is from Brazil."},
+   "w": ["", "Jamaica is Usain Bolt's country.", "The U.S. is Kerri Walsh's country.", "Japan is the country of the 2020 Games, not her country."]}
  ]
 };
 window.READING = {
@@ -1029,27 +1659,22 @@ window.SPEAKING = {
  ]
 };
 window.SHADOW = {
- "slow": "eb3s2-listen2-slow.mp3",
- "audio": "eb3s2-listen2.mp3",
  "minTakes": 1,
- "note": {
-  "en": "Our own conversation, shadowed as one take from start to finish while it plays. The slow version is the same conversation at three quarters speed with the pitch kept.",
-  "ar": "محادثتنا، تتظلل مرة واحدة من الأول للآخر وهي شغالة. النسخة البطيئة نفس المحادثة بسرعة تلات ترباع مع الحفاظ على النبرة."
- },
+ "audio": "eb3s2-listen.mp3",
+ "src": {"en": "Six lines from the listening, in the order they are spoken.", "ar": "ست سطور من الاستماع، بالترتيب اللي اتقالوا بيه."},
  "lines": [
-  {
-   "id": "s01",
-   "who": "Conversation",
-   "slow": "eb3s2-listen2-slow.mp3",
-   "start": 0,
-   "end": 36.2,
-   "text": "The whole conversation, from the first turn to the last.",
-   "ar": "المحادثة كلها، من أول دور لآخر دور.",
-   "tip": {
-    "en": "Play the slow version first, then shadow the natural one.",
-    "ar": "شغّل النسخة البطيئة الأول، وبعدين ظلّل الطبيعية."
-   }
-  }
+  {"id": "s01", "who": "Mariam", "text": "Are the Games every four years?", "ar": "الألعاب كل أربع سنين؟",
+   "tip": {"en": "A yes or no question: voice up at the end.", "ar": "سؤال نعم أو لا: الصوت بيطلع في الآخر."}, "start": 38.13, "end": 40.65},
+  {"id": "s02", "who": "Youssef", "text": "Yes, they are. In 2020 they are in Tokyo.", "ar": "أيوه. في ٢٠٢٠ في طوكيو.",
+   "tip": {"en": "Short answer, then the city with the stress on Tokyo.", "ar": "إجابة قصيرة، وبعدها المدينة والنبرة على Tokyo."}, "start": 41.15, "end": 44.02},
+  {"id": "s03", "who": "Mariam", "text": "Is your favourite player Usain Bolt?", "ar": "لاعبك المفضل أوسين بولت؟",
+   "tip": {"en": "The name carries the stress.", "ar": "النبرة على الاسم."}, "start": 44.52, "end": 46.75},
+  {"id": "s04", "who": "Youssef", "text": "No, he isn't. My favourite player is Dani Lins.", "ar": "لأ. لاعبی المفضل داني لينس.",
+   "tip": {"en": "A negative short answer, then the name.", "ar": "نفي قصير، وبعدها الاسم."}, "start": 47.25, "end": 50.95},
+  {"id": "s05", "who": "Mariam", "text": "Where is she from?", "ar": "هي منين؟",
+   "tip": {"en": "Where asks about a place: voice down at the end.", "ar": "Where بتسأل عن مكان: الصوت بينزل في الآخر."}, "start": 51.45, "end": 52.72},
+  {"id": "s06", "who": "Youssef", "text": "She is from Brazil. And Kerri Walsh is from the U.S.", "ar": "هي من البرازيل. وكيري والش من أمريكا.",
+   "tip": {"en": "Two sentences, two countries.", "ar": "جملتين وبلدين."}, "start": 53.22, "end": 57.39}
  ]
 };
 window.PREP = {
