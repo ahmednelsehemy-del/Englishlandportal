@@ -12,29 +12,830 @@ window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 
 window.STAGE_KIND = { lecture: 'read', grammar: 'bank', vocab: 'bank', listen: 'listen', reading: 'passage', writing: 'write', speaking: 'speak', shadowing: 'shadow', prep: 'prep' };
 
 window.STUDY = [
-{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Welcome to ", "b": false, "i": false}, {"t": "english", "b": false, "i": false}, {"t": " land", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "session", "b": false, "i": false}, {"t": "6", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Class objectives", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s6/s02-1.webp"}], "notes": ""},
-{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "what jobs can you see?", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s6/s03-1.webp"}], "notes": ""},
-{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "He is Jonny Depp", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "He is an actor", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "His", "b": false, "i": false}, {"t": " movies are great", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "He is American.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Who is that celebrity? ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s6/s04-1.webp"}], "notes": ""},
-{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "He is Jonny Depp", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "He is an actor", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "His", "b": false, "i": false}, {"t": " movies are great", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "He is American.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Who is that celebrity? ", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s6/s05-1.webp"}], "notes": ""},
-{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Her", "b": true, "i": false}, {"t": " name is Adele.", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "She is a popular singer", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "She is British.", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Her", "b": true, "i": false}, {"t": " voice is awesome", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s6/s06-1.webp"}], "notes": ""},
-{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Her", "b": true, "i": false}, {"t": " name is Adele.", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "She is a popular singer", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "She is British.", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Her", "b": true, "i": false}, {"t": " voice is awesome", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s6/s07-1.webp"}], "notes": ""},
-{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "They are famous tennis players.", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Their", "b": true, "i": false}, {"t": " matches are always exciting", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s6/s08-1.webp"}], "notes": ""},
-{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "They are famous tennis players.", "b": true, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Their", "b": true, "i": false}, {"t": " matches are always exciting", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s6/s09-1.webp"}], "notes": ""},
-{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Discuss with a partner:", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Who is your favorite celebrity? Tell us more about him/her.", "b": false, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Name - Job - age - nationality - Why do you like him/her.", "b": true, "i": false}], "size": 24.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 20, "blocks": [], "pics": [{"file": "deck/eb1s6/s11-1.webp"}], "notes": ""},
-{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "His", "b": true, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Her ", "b": true, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Their ", "b": true, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Our ", "b": true, "i": false}], "size": 24.0, "hangs": false}]}], "pics": [{"file": "deck/eb1s6/s12-1.webp"}], "notes": ""},
-{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and repeat the sentences", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s6/s13-2.webp"}], "notes": ""},
-{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "his", "b": true, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Their", "b": true, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "her", "b": true, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "his", "b": true, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "its", "b": true, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "their", "b": true, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "their", "b": true, "i": false}], "size": 32.0, "hangs": false}]}], "pics": [{"file": "deck/eb1s6/s14-1.webp"}], "notes": ""},
-{"id": "s15", "type": "deck", "src": "deck slide 15", "slide": 15, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "her", "b": true, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Its cave", "b": true, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "her    ", "b": true, "i": false}], "size": 32.0, "hangs": false}]}], "pics": [{"file": "deck/eb1s6/s15-1.webp"}], "notes": ""},
-{"id": "s16", "type": "deck", "src": "deck slide 16", "slide": 16, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Give more details about your favorite celebrities.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb1s6/s16-1.webp"}], "notes": ""},
-{"id": "s17", "type": "deck", "src": "deck slide 17", "slide": 17, "of": 20, "blocks": [], "pics": [{"file": "deck/eb1s6/s17-1.webp"}], "notes": ""},
-{"id": "s18", "type": "deck", "src": "deck slide 18", "slide": 18, "of": 20, "blocks": [], "pics": [{"file": "deck/eb1s6/s18-1.webp"}], "notes": ""},
-{"id": "s19", "type": "deck", "src": "deck slide 19", "slide": 19, "of": 20, "blocks": [], "pics": [{"file": "deck/eb1s6/s19-1.webp"}], "notes": ""},
-{"id": "s20", "type": "deck", "src": "deck slide 20", "slide": 20, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Tell me about your family.", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "Who is your favorite person in your family? Why?", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "Who is the least favorite person in your family? Why? ", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "DISCUSS WITH A PARTNER, THEN TELL THE CLASS ABOUT EACH OTHER.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""}
+ {
+  "id": "s01",
+  "type": "class",
+  "src": "deck slide 1",
+  "title": {
+   "en": "Session 6: famous people",
+   "ar": "الجلسة ٦: المشاهير"
+  },
+  "lead": {
+   "en": "This session is famous people and the little words that say whose something is: my, your, his, her, its, our, their. Book pages 23 and 24. By the end you can describe a person and say what belongs to them.",
+   "ar": "الجلسة دي عن المشاهير والكلمات الصغيرة اللي بتقول حاجة لمين: my و your و his و her و its و our و their. صفحات ٢٣ و٢٤. في الآخر هتقدر توصف شخص وتقول إيه اللي بتاعه."
+  }
+ },
+ {
+  "id": "s02",
+  "type": "class",
+  "src": "deck slide 2 - class objectives",
+  "title": {
+   "en": "What we can do after today",
+   "ar": "هنعمل إيه بعد النهاردة"
+  },
+  "lead": {
+   "en": "Read the objectives aloud before we start. By the end of the session you can: say what job someone does, say what belongs to someone with his, her, their, and describe a person in three sentences. The objectives are printed in the image on the slide; here they are as words.",
+   "ar": "اقرا الأهداف بصوت عالي قبل ما نبدأ. في آخر الجلسة هتقدر: تقول شخص بيشتغل إيه، وتقول حاجة لمين بـ his و her و their، وتوصف شخص في تلات جمل. الأهداف مطبوعة في صورة السلايد، وأهي بالكلمات."
+  }
+ },
+ {
+  "id": "s03",
+  "type": "game",
+  "src": "deck slide 3 - what jobs can you see",
+  "title": {
+   "en": "Six pictures, six jobs",
+   "ar": "ست صور، ست وظايف"
+  },
+  "lead": {
+   "en": "Look at the six pictures on the slide, numbered 1 to 6, and say the job in each one. These six jobs are the ones the rest of the session uses.",
+   "ar": "بص على الست صور في السلايد، مرقّمة من ١ لـ٦، وقول الوظيفة في كل واحدة. الست وظايف دول اللي الجلسة كلها بتستخدمهم."
+  },
+  "rules": {
+   "en": "One job for each picture.",
+   "ar": "وظيفة واحدة لكل صورة."
+  },
+  "qs": [
+   {
+    "q": "Picture 1",
+    "a": "A camera crew and an actress. She is an actress.",
+    "why": {
+     "en": "Picture 1 shows a film set with a camera, a crew and an actress.",
+     "ar": "الصورة ١ فيها موقع تصوير بكاميرا وطاقم وممثلة."
+    }
+   },
+   {
+    "q": "Picture 2",
+    "a": "An artist. He is an artist.",
+    "why": {
+     "en": "Picture 2 shows a man painting a wall, so he is an artist.",
+     "ar": "الصورة ٢ فيها راجل بيرسم على حيطة، فهو فنان."
+    }
+   },
+   {
+    "q": "Picture 3",
+    "a": "A tennis player. He is a tennis player.",
+    "why": {
+     "en": "Picture 3 shows a man playing tennis on a court.",
+     "ar": "الصورة ٣ فيها راجل بيلعب تنس في ملعب."
+    }
+   },
+   {
+    "q": "Picture 4",
+    "a": "A singer. He is a singer.",
+    "why": {
+     "en": "Picture 4 shows a man singing into a microphone.",
+     "ar": "الصورة ٤ فيها راجل بيغني في ميكروفون."
+    }
+   },
+   {
+    "q": "Picture 5",
+    "a": "Football players. They are football players.",
+    "why": {
+     "en": "Picture 5 shows two men in football shirts on a pitch.",
+     "ar": "الصورة ٥ فيها راجلين بقمصان كورة في ملعب."
+    }
+   },
+   {
+    "q": "Picture 6",
+    "a": "A writer. She is a writer.",
+    "why": {
+     "en": "Picture 6 shows a woman signing books, so she is a writer.",
+     "ar": "الصورة ٦ فيها ست بتوقّع كتب، فهي كاتبة."
+    }
+   }
+  ]
+ },
+ {
+  "id": "s04",
+  "type": "game",
+  "src": "deck slide 4 - Johnny Depp",
+  "title": {
+   "en": "Who is that celebrity? He",
+   "ar": "مين المشهور ده؟ هو"
+  },
+  "lead": {
+   "en": "Read the four sentences, then answer. Notice his: his movies, his job. The words he and his both point to a man.",
+   "ar": "اقرا الأربع جمل، وبعدين جاوب. خد بالك من his: أفلامه، وشغله. he و his الاتنين بيرجعوا لراجل."
+  },
+  "rules": {
+   "en": "One answer for each question.",
+   "ar": "إجابة واحدة لكل سؤال."
+  },
+  "qs": [
+   {
+    "q": "Who is the celebrity?",
+    "o": [
+     "Johnny Depp",
+     "Adele",
+     "Serena Williams"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The slide names him: he is Johnny Depp.",
+     "ar": "السلايد بيسميه: he is Johnny Depp."
+    },
+    "w": [
+     "",
+     "Adele is the singer on the next card.",
+     "The tennis players are on another card."
+    ]
+   },
+   {
+    "q": "What is his job?",
+    "o": [
+     "He is an actor",
+     "He is a singer",
+     "He is a tennis player"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The slide says he is an actor.",
+     "ar": "السلايد بيقول he is an actor."
+    },
+    "w": [
+     "",
+     "A singer is Adele.",
+     "A tennis player is on the third card."
+    ]
+   },
+   {
+    "q": "What does the slide say about his movies?",
+    "o": [
+     "His movies are great",
+     "His movies are new",
+     "His movies are Egyptian"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The third sentence is: his movies are great.",
+     "ar": "الجملة التالتة: his movies are great."
+    },
+    "w": [
+     "",
+     "The slide does not say new.",
+     "The slide does not say Egyptian."
+    ]
+   },
+   {
+    "q": "What nationality is he?",
+    "o": [
+     "American",
+     "British",
+     "Egyptian"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The last sentence says he is American.",
+     "ar": "آخر جملة بتقول he is American."
+    },
+    "w": [
+     "",
+     "British is Adele.",
+     "Egyptian is not in the slide."
+    ]
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb1s6/s04-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s05",
+  "type": "game",
+  "src": "deck slide 6 - Adele",
+  "title": {
+   "en": "Who is that celebrity? She",
+   "ar": "مين المشهور ده؟ هي"
+  },
+  "lead": {
+   "en": "Read the four sentences, then answer. Notice her: her name, her voice. She and her both point to a woman.",
+   "ar": "اقرا الأربع جمل، وبعدين جاوب. خد بالك من her: اسمها، وصوتها. she و her الاتنين بيرجعوا لست."
+  },
+  "rules": {
+   "en": "One answer for each question.",
+   "ar": "إجابة واحدة لكل سؤال."
+  },
+  "qs": [
+   {
+    "q": "Who is the celebrity?",
+    "o": [
+     "Adele",
+     "Johnny Depp",
+     "Celine Dion"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The first sentence says her name is Adele.",
+     "ar": "أول جملة بتقول her name is Adele."
+    },
+    "w": [
+     "",
+     "Johnny Depp is the actor.",
+     "Celine Dion is not in the slide."
+    ]
+   },
+   {
+    "q": "What is her job?",
+    "o": [
+     "She is a singer",
+     "She is an actress",
+     "She is a writer"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The slide says she is a popular singer.",
+     "ar": "السلايد بيقول she is a popular singer."
+    },
+    "w": [
+     "",
+     "The actress is on the first picture.",
+     "A writer signs books."
+    ]
+   },
+   {
+    "q": "What nationality is she?",
+    "o": [
+     "British",
+     "American",
+     "French"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The slide says she is British.",
+     "ar": "السلايد بيقول she is British."
+    },
+    "w": [
+     "",
+     "American is Johnny Depp.",
+     "French is not in the slide."
+    ]
+   },
+   {
+    "q": "What does the slide say about her voice?",
+    "o": [
+     "Her voice is awesome",
+     "Her voice is quiet",
+     "Her voice is new"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The last sentence is: her voice is awesome.",
+     "ar": "آخر جملة: her voice is awesome."
+    },
+    "w": [
+     "",
+     "Quiet is used for the neighbour's son later, not here.",
+     "New is not used for her voice."
+    ]
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb1s6/s06-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s06",
+  "type": "game",
+  "src": "deck slide 8 - the tennis players",
+  "title": {
+   "en": "Who are they? They",
+   "ar": "مين دول؟ هم"
+  },
+  "lead": {
+   "en": "Two sentences about two people, so the word is their, not his or her. Read them, then answer.",
+   "ar": "جملتين عن اتنين، فالكلمة their مش his ولا her. اقراهم وبعدين جاوب."
+  },
+  "rules": {
+   "en": "One answer for each question.",
+   "ar": "إجابة واحدة لكل سؤال."
+  },
+  "qs": [
+   {
+    "q": "What is their job?",
+    "o": [
+     "They are famous tennis players",
+     "They are singers",
+     "They are actors"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The slide says they are famous tennis players.",
+     "ar": "السلايد بيقول they are famous tennis players."
+    },
+    "w": [
+     "",
+     "Singers are on another card.",
+     "Actors are on another card."
+    ]
+   },
+   {
+    "q": "What does the slide say about their matches?",
+    "o": [
+     "Their matches are always exciting",
+     "Their matches are short",
+     "Their matches are at home"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The second sentence says their matches are always exciting.",
+     "ar": "الجملة التانية بتقول their matches are always exciting."
+    },
+    "w": [
+     "",
+     "Short is not in the slide.",
+     "At home is not in the slide."
+    ]
+   },
+   {
+    "q": "Which word does the slide use to say the matches belong to them?",
+    "o": [
+     "their",
+     "his",
+     "her"
+    ],
+    "a": 0,
+    "why": {
+     "en": "More than one person takes their.",
+     "ar": "أكتر من شخص بياخد their."
+    },
+    "w": [
+     "",
+     "His is for one man.",
+     "Her is for one woman."
+    ]
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb1s6/s08-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s07",
+  "type": "class",
+  "src": "deck slide 10 - your favorite celebrity",
+  "title": {
+   "en": "Who is your favorite celebrity?",
+   "ar": "مين مشهورك المفضل؟"
+  },
+  "lead": {
+   "en": "Discuss with a partner and cover all five things: name, job, age, nationality, and why you like them. Use he or she, then his or her. Ready-made sentences to copy: My favorite celebrity is Mohamed Salah. He is a football player. He is Egyptian. He is thirty-one. I like him because he is fast and kind.",
+   "ar": "ناقش مع زميلك وغطي الخمس حاجات: الاسم، والوظيفة، والسن، والجنسية، وليه بتحبه. استخدم he أو she، وبعدين his أو her. جمل جاهزة تقلدها: My favorite celebrity is Mohamed Salah. He is a football player. He is Egyptian. He is thirty-one. I like him because he is fast and kind."
+  }
+ },
+ {
+  "id": "s08",
+  "type": "game",
+  "src": "deck slide 14 - possessive adjectives 1",
+  "title": {
+   "en": "His, her, their, its: gaps 1 to 7",
+   "ar": "his و her و their و its: الفراغات ١ لـ٧"
+  },
+  "lead": {
+   "en": "Fill each blank with the possessive adjective that matches the person who owns the thing. The owner is underlined in each sentence: my uncle, my sisters, Mary, my father, the dog, my horses, my brothers.",
+   "ar": "كمّل كل فراغ بصفة الملكية اللي تطابق صاحب الحاجة. الصاحب مكتوب في كل جملة: my uncle و my sisters و Mary و my father و the dog و my horses و my brothers."
+  },
+  "rules": {
+   "en": "Type one word for each gap.",
+   "ar": "اكتب كلمة واحدة لكل فراغ."
+  },
+  "qs": [
+   {
+    "q": "This is my uncle's dog. It is ___ dog.",
+    "a": "his",
+    "why": {
+     "en": "My uncle is one man, so the dog is his dog.",
+     "ar": "عمي راجل واحد، فالكلب بتاعه his dog."
+    }
+   },
+   {
+    "q": "These are my sisters' dolls. These are ___ dolls.",
+    "a": "their",
+    "why": {
+     "en": "My sisters are more than one person, so their dolls.",
+     "ar": "أخواتي أكتر من واحدة، فـ their dolls."
+    }
+   },
+   {
+    "q": "These are Mary's clothes. They are ___ clothes.",
+    "a": "her",
+    "why": {
+     "en": "Mary is one woman, so her clothes.",
+     "ar": "Mary ست واحدة، فـ her clothes."
+    }
+   },
+   {
+    "q": "This is my father's wallet. It is ___ wallet.",
+    "a": "his",
+    "why": {
+     "en": "My father is one man, so his wallet.",
+     "ar": "أبويا راجل واحد، فـ his wallet."
+    }
+   },
+   {
+    "q": "That is the dog's bone. It is ___ bone.",
+    "a": "its",
+    "why": {
+     "en": "An animal takes its.",
+     "ar": "الحيوان بياخد its."
+    }
+   },
+   {
+    "q": "Those are my horses' hay. Those are ___ hay.",
+    "a": "their",
+    "why": {
+     "en": "More than one horse takes their.",
+     "ar": "أكتر من حصان بياخد their."
+    }
+   },
+   {
+    "q": "That is my brothers' room. That is ___ room.",
+    "a": "their",
+    "why": {
+     "en": "More than one brother takes their.",
+     "ar": "أكتر من أخ بياخد their."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb1s6/s14-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s09",
+  "type": "game",
+  "src": "deck slide 15 - possessive adjectives 2",
+  "title": {
+   "en": "Gaps 8 to 10",
+   "ar": "الفراغات ٨ لـ١٠"
+  },
+  "lead": {
+   "en": "The same exercise, three more sentences. Read each one and find the owner first, then choose the word.",
+   "ar": "نفس التمرين، تلات جمل كمان. اقرا كل جملة ولاقي الصاحب الأول، وبعدين اختار الكلمة."
+  },
+  "rules": {
+   "en": "Type one word for each gap.",
+   "ar": "اكتب كلمة واحدة لكل فراغ."
+  },
+  "qs": [
+   {
+    "q": "This is Mary's purse. This is ___ purse.",
+    "a": "her",
+    "why": {
+     "en": "Mary is one woman, so her purse.",
+     "ar": "Mary ست واحدة، فـ her purse."
+    }
+   },
+   {
+    "q": "The monster's cave is on the hill. ___ is on the hill.",
+    "a": "Its cave",
+    "why": {
+     "en": "The cave belongs to the monster, so its cave.",
+     "ar": "الكهف بتاع الوحش، فـ its cave."
+    }
+   },
+   {
+    "q": "These are Cinderella's glass slippers. These are ___ glass slippers.",
+    "a": "her",
+    "why": {
+     "en": "Cinderella is one woman, so her slippers.",
+     "ar": "سندريلا ست واحدة، فـ her glass slippers."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb1s6/s15-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s10",
+  "type": "class",
+  "src": "deck slide 13 - listen and repeat",
+  "title": {
+   "en": "Listen and repeat: my, your, his, her, our, their",
+   "ar": "اتسمع وكرر: my و your و his و her و our و their"
+  },
+  "lead": {
+   "en": "Play the recording and repeat each pair out loud: I'm a Johnny Depp fan, my favorite actor is Johnny Depp; you're a tennis fan, your favorite sport is tennis; he's an actor, his new movie is great; she's a famous singer, her voice is amazing; we're Giants fans, our favorite team is the Giants; they're tennis players, their matches are exciting. Notice that the person changes the little word.",
+   "ar": "شغّل التسجيل وكرر كل زوج بصوت عالي: I'm a Johnny Depp fan, my favorite actor is Johnny Depp؛ you're a tennis fan, your favorite sport is tennis؛ he's an actor, his new movie is great؛ she's a famous singer, her voice is amazing؛ we're Giants fans, our favorite team is the Giants؛ they're tennis players, their matches are exciting. خد بالك إن الشخص هو اللي بيغير الكلمة الصغيرة."
+  },
+  "audio": "eb1s6-track1.mp3"
+ },
+ {
+  "id": "s11",
+  "type": "class",
+  "src": "deck slide 16 - more details",
+  "title": {
+   "en": "Give more details about your celebrity",
+   "ar": "ادّي تفاصيل أكتر عن مشهورك"
+  },
+  "lead": {
+   "en": "Take the celebrity you chose on the earlier card and add three more details: what he or she is famous for, one thing you like, and one thing you do not like. Use his or her in every sentence.",
+   "ar": "خد المشهور اللي اخترته في الكارت اللي فات وزوّد تلات تفاصيل: مشهور بإيه، وحاجة بتحبها، وحاجة مش بتحبها. استخدم his أو her في كل جملة."
+  }
+ },
+ {
+  "id": "s12",
+  "type": "class",
+  "src": "deck slide 17 - people we know",
+  "title": {
+   "en": "People we know: Jason's blog",
+   "ar": "ناس نعرفهم: بلوج چيسون"
+  },
+  "lead": {
+   "en": "Book page 24. Play the recording and follow Jason's sketches: Jen, a friend from high school, who is very interesting and in a band; Ethan, his best friend, who is lazy; his neighbour, who is friendly and outgoing, and the neighbour's son, who is quiet and shy; and his math teacher, who is very smart, really nice and always fun in class. New words: interesting, lazy, friendly, outgoing, quiet, shy, smart.",
+   "ar": "الكتاب صفحة ٢٤. شغّل التسجيل وتابع رسومات چيسون: چين صاحبة من الثانوي، مثيرة للاهتمام وفي باند؛ وإيثان أعز أصحابه، كسول؛ وجاره ودود ومنفتح، وابن جاره هادي وخجول؛ ومدرسة الرياضيات ذكية جداً وطيّبة ودايماً ممتعة في الفصل. كلمات جديدة: interesting (مثير للاهتمام) و lazy (كسول) و friendly (ودود) و outgoing (منفتح) و quiet (هادي) و shy (خجول) و smart (ذكي)."
+  },
+  "pics": [
+   {
+    "file": "deck/eb1s6/s17-1.webp"
+   }
+  ],
+  "audio": "eb1s6-track2.mp3"
+ },
+ {
+  "id": "s13",
+  "type": "class",
+  "src": "deck slide 20 - tell me about your family",
+  "title": {
+   "en": "Tell me about your family",
+   "ar": "احكيلي عن عيلتك"
+  },
+  "lead": {
+   "en": "Discuss with a partner, then tell the class about each other. Two questions: Tell me about your family. Who is your favorite person in your family, and why? Then report one sentence about your partner: His mother is Mona. / Her brother is a student.",
+   "ar": "ناقش مع زميلك، وبعدين احكوا للفصل عن بعض. سؤالين: احكيلي عن عيلتك. ومين أحب شخص في عيلتك، وليه؟ وبعدين قول جملة واحدة عن زميلك: His mother is Mona. / Her brother is a student."
+  }
+ },
+ {
+  "id": "s14",
+  "type": "game",
+  "src": "deck slide 21 - group 16",
+  "title": {
+   "en": "Group 16: your favorite celebrity",
+   "ar": "المجموعة ١٦: مشهورك المفضل"
+  },
+  "lead": {
+   "en": "Seven questions. Watch his and her: his for a man, her for a woman.",
+   "ar": "سبعة أسئلة. خد بالك من his و her: his لراجل و her لست."
+  },
+  "rules": {
+   "en": "Answer in a full sentence.",
+   "ar": "جاوب بجملة كاملة."
+  },
+  "qs": [
+   {
+    "q": "Who is your favorite celebrity?",
+    "a": "My favorite celebrity is Mohamed Salah.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "What is his name?",
+    "a": "His name is Mohamed Salah.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Is he an actor?",
+    "a": "No, he isn't. He is a football player.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Is she a singer?",
+    "a": "Yes, she is. She is Adele.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "What is her name?",
+    "a": "Her name is Adele.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Are his movies good?",
+    "a": "Yes, they are. His movies are great.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Is he American?",
+    "a": "No, he isn't. He is Egyptian.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   }
+  ]
+ },
+ {
+  "id": "s15",
+  "type": "game",
+  "src": "deck slide 22 - group 17",
+  "title": {
+   "en": "Group 17: more about celebrities",
+   "ar": "المجموعة ١٧: أكتر عن المشاهير"
+  },
+  "lead": {
+   "en": "Seven questions about other people's things. Every answer starts with his, her or their.",
+   "ar": "سبعة أسئلة عن حاجات ناس تانية. كل إجابة بتبدأ بـ his أو her أو their."
+  },
+  "rules": {
+   "en": "Answer in a full sentence.",
+   "ar": "جاوب بجملة كاملة."
+  },
+  "qs": [
+   {
+    "q": "What is his favorite movie?",
+    "a": "His favorite movie is Titanic.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "What is her favorite song?",
+    "a": "Her favorite song is Hello.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Are their matches exciting?",
+    "a": "Yes, they are. Their matches are exciting.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Is her voice good?",
+    "a": "Yes, it is. Her voice is great.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "What is their favorite sport?",
+    "a": "Their favorite sport is tennis.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Is his family big?",
+    "a": "Yes, it is. His family is big.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Who is your favorite singer?",
+    "a": "My favorite singer is Adele.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   }
+  ]
+ },
+ {
+  "id": "s16",
+  "type": "game",
+  "src": "deck slide 23 - group 18",
+  "title": {
+   "en": "Group 18: tell me about your family",
+   "ar": "المجموعة ١٨: احكيلي عن عيلتك"
+  },
+  "lead": {
+   "en": "Eight questions about your family. When you answer about your mother use her, about your father use his.",
+   "ar": "تمانية أسئلة عن عيلتك. لما تجاوب عن أمك استخدم her، وعن أبوك استخدم his."
+  },
+  "rules": {
+   "en": "Answer in a full sentence.",
+   "ar": "جاوب بجملة كاملة."
+  },
+  "qs": [
+   {
+    "q": "Tell me about your family.",
+    "a": "I have a big family. There are five people in my family.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Who is your favorite person in your family?",
+    "a": "My favorite person is my mother.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "What is your mother's name?",
+    "a": "Her name is Mona.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "What is your father's name?",
+    "a": "His name is Ahmed.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Is your family big?",
+    "a": "Yes, it is. My family is big.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Is your brother a student?",
+    "a": "Yes, he is. My brother is a student.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "What is your brother's favorite food?",
+    "a": "His favorite food is koshari.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   },
+   {
+    "q": "Are you happy with your family?",
+    "a": "Yes, I am. I am happy with my family.",
+    "why": {
+     "en": "A model answer. Your own answer is different and also correct.",
+     "ar": "إجابة نموذجية. إجابتك مختلفة وصح برضه."
+    }
+   }
+  ]
+ },
+ {
+  "id": "s17",
+  "type": "class",
+  "src": "deck slide 24 - how we run the pairs",
+  "title": {
+   "en": "How we run the pairs",
+   "ar": "إزاي بنشتغل في المجموعات"
+  },
+  "lead": {
+   "en": "Three minutes in pairs. The teacher does it first with one pupil as a model. Each pupil asks the questions, then answers, then you swap roles. After the pairs, each pupil tells the class one sentence about the partner. From this session you can use he is and she is: My partner is Sara. She is a student.",
+   "ar": "تلات دقايق في مجموعات اتنين. المدرس بيعملها الأول مع طالب كمثال. كل طالب بيسأل الأسئلة، وبعدين بيجاوب، وبعدين تتبادلوا الأدوار. بعد المجموعات، كل طالب بيقول للفصل جملة واحدة عن زميله. من الجلسة دي تقدر تستخدم he is و she is: My partner is Sara. She is a student."
+  }
+ },
+ {
+  "id": "s18",
+  "type": "class",
+  "src": "deck slide 25 - writing task",
+  "title": {
+   "en": "Writing task: your family and your celebrity",
+   "ar": "مهمة كتابة: عيلتك ومشهورك"
+  },
+  "lead": {
+   "en": "Homework writing: four or five short sentences about your family and your favorite celebrity. Start like this: My family is big. My favorite celebrity is Mohamed Salah. Helpful words: mother, father, brother, sister, singer, actor, player. Use his or her when you talk about them. Bring it next session.",
+   "ar": "واجب كتابة: أربع لخمس جمل قصيرة عن عيلتك ومشهورك المفضل. ابدأ كده: My family is big. My favorite celebrity is Mohamed Salah. كلمات مساعدة: mother و father و brother و sister و singer و actor و player. استخدم his أو her لما تتكلم عنهم. هاتهم الجلسة الجاية."
+  }
+ }
 ];
 
-/* ---------- 2. PRACTICE ---------- */
 window.PRACTICE = {
  pass: 0.7,
  draw: 15,
