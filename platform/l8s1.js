@@ -389,7 +389,7 @@ window.LISTEN = {
  "qs": [
   {
    "id": "q1",
-   "q": "What is Karim going to do in September?",
+   "q": "What is the man going to do in September?",
    "o": [
     "He is going to leave for a two-year course in Berlin.",
     "He is going to start a new job in Cairo.",
@@ -431,7 +431,7 @@ window.LISTEN = {
   },
   {
    "id": "q4",
-   "q": "What does Salma doubt?",
+   "q": "What does the woman doubt?",
    "o": [
     "That he will come back at all.",
     "That he will pass the exam.",
@@ -445,7 +445,7 @@ window.LISTEN = {
   },
   {
    "id": "q5",
-   "q": "Which join does Karim use to give a purpose?",
+   "q": "Which join does he use to give a purpose?",
    "o": [
     "so that",
     "so",
@@ -473,7 +473,6 @@ window.LISTEN = {
   }
  ]
 };
-/* ---------- 4. READING ---------- */
 window.READING = {
  pass: 0.6,
  title: { en: 'The Future We Were Promised', ar: 'المستقبل اللي وعدونا بيه' },

@@ -147,7 +147,7 @@ window.LISTEN = {
    {
     "id": "l01",
     "who": "Rania",
-    "start": 0.0,
+    "start": 0,
     "end": 3.34,
     "en": "Good morning. Is this your first time at our club?",
     "ar": "صباح الخير. ده أول مرة في النادي بتاعنا؟"
@@ -187,7 +187,7 @@ window.LISTEN = {
    {
     "id": "l06",
     "who": "Tarek",
-    "start": 31.0,
+    "start": 31,
     "end": 36.62,
     "en": "And a trainer? I had an injury in my knee two years ago, so I need to be careful.",
     "ar": "والمدرب؟ عندي إصابة في ركبتي من سنتين، فلازم أكون حريص."
@@ -228,7 +228,9 @@ window.LISTEN = {
   "audio": "l8s4-listen.mp3"
  },
  "qs": [
-  { "id": "q1", "q": "What did Tarek use to do every week?",
+  {
+   "id": "q1",
+   "q": "What did the man use to do every week?",
    "o": [
     "Swim at the club",
     "Play football",
@@ -241,7 +243,9 @@ window.LISTEN = {
     "ar": "بيقول إنه كان بيلعب كورة كل أسبوع."
    }
   },
-  { "id": "q2", "q": "How much is the membership?",
+  {
+   "id": "q2",
+   "q": "How much is the membership?",
    "o": [
     "400 pounds a month",
     "400 pounds a year",
@@ -254,7 +258,9 @@ window.LISTEN = {
     "ar": "رانيا بتقول العضوية ٤٠٠ جنيه في الشهر."
    }
   },
-  { "id": "q3", "q": "Why does Tarek need to be careful?",
+  {
+   "id": "q3",
+   "q": "Why does he need to be careful?",
    "o": [
     "He has no time",
     "He had an injury in his knee",
@@ -267,7 +273,9 @@ window.LISTEN = {
     "ar": "بيقول إن عنده إصابة في ركبتي من سنتين."
    }
   },
-  { "id": "q4", "q": "What is included with the membership?",
+  {
+   "id": "q4",
+   "q": "What is included with the membership?",
    "o": [
     "A new diet plan",
     "A pair of shoes",
@@ -280,7 +288,9 @@ window.LISTEN = {
     "ar": "جلسة واحدة مع مدرب شخصي مشمولة."
    }
   },
-  { "id": "q5", "q": "What is Rania's advice at the end?",
+  {
+   "id": "q5",
+   "q": "What is the woman's advice at the end?",
    "o": [
     "Train hard every day",
     "Start small and let your body recover",
@@ -295,7 +305,6 @@ window.LISTEN = {
   }
  ]
 };
-
 window.READING = {
  "title": {
   "en": "Reading: the swimming coach",

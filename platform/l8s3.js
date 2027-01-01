@@ -89,59 +89,308 @@ window.RETRIEVAL = {"title":{"en":"Spaced retrieval","ar":"الاسترجاع ا
 
 /* ---------- 4. LISTENING ---------- */
 window.LISTEN = {
- title: { en: 'Listening: two colleagues, one payslip', ar: 'الاستماع: زميلين وكشف حساب واحد' },
- lead: { en: 'A new conversation, written for this session: the last class is over and three colleagues are in the staff room of a language school in Cairo. Hana asks Sherif why he looks tired, and the talk turns to his bank account. The transcript stays closed until you answer the questions.', ar: 'محادثة جديدة مكتوبة للجلسة دي: آخر حصة خلصت وتلات زمايل في غرفة المدرسين في مدرسة لغات في القاهرة. هناء بتسأل شريف ليه شكله تعبان، والكلام يروح على حسابه في البنك. النص مقفول لحد ما تجاوب على الأسئلة.' },
- src: { en: 'Recorded for this session: 15 turns, three voices, one continuous file of 1 minute 29 seconds. Hana and Sherif are teachers, and Amira is a third colleague marking papers at the next table.', ar: 'متسجلة للجلسة دي: 15 سطر، تلات أصوات، ملف واحد متواصل مدته دقيقة و29 ثانية. هناء وشريف مدرسين، وأميرة زميلة تالتة بتصحح أوراق على الترابيزة اللي جنبهم.' },
- people: { Hana: { en: 'Hana, a teacher at the school', ar: 'هناء، مدرسة في المدرسة' }, Sherif: { en: 'Sherif, a teacher at the school', ar: 'شريف، مدرس في المدرسة' }, Amira: { en: 'Amira, a third colleague', ar: 'أميرة، زميلة تالتة' } },
- audio: 'l8s3-listen.mp3',
- points: [
-  { id: 'p1', head: { en: 'The money words in this conversation', ar: 'كلمات الفلوس في المحادثة دي' },
-    body: { en: 'Sherif says he splurged on a new phone and now he has a debt on his card. Before you listen, say out loud what splurged means and what a debt is, then say the whole line in your own words.', ar: 'شريف بيقول إنه صرف كتير على تليفون جديد وعليه دين على الكارت. قبل ما تسمع، قول بصوت عالي splurged معناها إيه و debt إيه، وبعدين قول السطر كله بكلامك.' },
-    phrase: "I splurged on a new phone, and now I've got a debt on my card.", say: true,
-    where: { en: 'You hear this line early, when Hana asks what the problem is.', ar: 'هتسمع السطر ده بدري، لما هناء تسأل المشكلة إيه.' } },
-  { id: 'p2', head: { en: 'Two words against each other', ar: 'كلمتين ضد بعض' },
-    body: { en: 'Sherif puts two words against each other: what comes in and what goes out. Say the pair before you listen, then listen for which one he says is worse.', ar: 'شريف بيحط كلمتين ضد بعض: اللي بيدخل واللي بيطلع. قول الاتنين قبل ما تسمع، وبعدين اسمع هو بيقول إن أنهي واحد أوحش.' },
-    phrase: "My income isn't bad, but my expenses are worse.", say: true,
-    where: { en: 'He answers this when Hana asks how much he owes.', ar: 'بيجاوب كده لما هناء تسأله عليك كام.' } },
-  { id: 'p3', head: { en: 'The advice you hear near the end', ar: 'النصيحة اللي هتسمعها قرب الآخر' },
-    body: { en: 'A third colleague joins near the end. She does not say one choice is safer than another; she says what the choice depends on. Say her line before you listen, then check whether you heard it the same way.', ar: 'زميلة تالتة بتنضم قرب الآخر. هي مش بتقول إن اختيار أأمن من التاني؛ بتقول الاختيار بيعتمد على إيه. قول سطرها قبل ما تسمع، وبعدين شوف سمعته بنفس الشكل ولا لأ.' },
-    phrase: 'Different funds carry different levels of risk.', say: true,
-    where: { en: 'Amira says it, after Sherif mentions his cousin\'s advice.', ar: 'أميرة بتقولها، بعد ما شريف يذكر نصيحة ابن عمه.' } }
+ "title": {
+  "en": "Listening: two colleagues, one payslip",
+  "ar": "الاستماع: زميلين وكشف حساب واحد"
+ },
+ "lead": {
+  "en": "A new conversation, written for this session: the last class is over and three colleagues are in the staff room of a language school in Cairo. Hana asks Sherif why he looks tired, and the talk turns to his bank account. The transcript stays closed until you answer the questions.",
+  "ar": "محادثة جديدة مكتوبة للجلسة دي: آخر حصة خلصت وتلات زمايل في غرفة المدرسين في مدرسة لغات في القاهرة. هناء بتسأل شريف ليه شكله تعبان، والكلام يروح على حسابه في البنك. النص مقفول لحد ما تجاوب على الأسئلة."
+ },
+ "src": {
+  "en": "Recorded for this session: 15 turns, three voices, one continuous file of 1 minute 29 seconds. Hana and Sherif are teachers, and Amira is a third colleague marking papers at the next table.",
+  "ar": "متسجلة للجلسة دي: 15 سطر، تلات أصوات، ملف واحد متواصل مدته دقيقة و29 ثانية. هناء وشريف مدرسين، وأميرة زميلة تالتة بتصحح أوراق على الترابيزة اللي جنبهم."
+ },
+ "people": {
+  "Hana": {
+   "en": "Hana, a teacher at the school",
+   "ar": "هناء، مدرسة في المدرسة"
+  },
+  "Sherif": {
+   "en": "Sherif, a teacher at the school",
+   "ar": "شريف، مدرس في المدرسة"
+  },
+  "Amira": {
+   "en": "Amira, a third colleague",
+   "ar": "أميرة، زميلة تالتة"
+  }
+ },
+ "audio": "l8s3-listen.mp3",
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "The money words in this conversation",
+    "ar": "كلمات الفلوس في المحادثة دي"
+   },
+   "body": {
+    "en": "Sherif says he splurged on a new phone and now he has a debt on his card. Before you listen, say out loud what splurged means and what a debt is, then say the whole line in your own words.",
+    "ar": "شريف بيقول إنه صرف كتير على تليفون جديد وعليه دين على الكارت. قبل ما تسمع، قول بصوت عالي splurged معناها إيه و debt إيه، وبعدين قول السطر كله بكلامك."
+   },
+   "phrase": "I splurged on a new phone, and now I've got a debt on my card.",
+   "say": true,
+   "where": {
+    "en": "You hear this line early, when Hana asks what the problem is.",
+    "ar": "هتسمع السطر ده بدري، لما هناء تسأل المشكلة إيه."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "Two words against each other",
+    "ar": "كلمتين ضد بعض"
+   },
+   "body": {
+    "en": "Sherif puts two words against each other: what comes in and what goes out. Say the pair before you listen, then listen for which one he says is worse.",
+    "ar": "شريف بيحط كلمتين ضد بعض: اللي بيدخل واللي بيطلع. قول الاتنين قبل ما تسمع، وبعدين اسمع هو بيقول إن أنهي واحد أوحش."
+   },
+   "phrase": "My income isn't bad, but my expenses are worse.",
+   "say": true,
+   "where": {
+    "en": "He answers this when Hana asks how much he owes.",
+    "ar": "بيجاوب كده لما هناء تسأله عليك كام."
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "The advice you hear near the end",
+    "ar": "النصيحة اللي هتسمعها قرب الآخر"
+   },
+   "body": {
+    "en": "A third colleague joins near the end. She does not say one choice is safer than another; she says what the choice depends on. Say her line before you listen, then check whether you heard it the same way.",
+    "ar": "زميلة تالتة بتنضم قرب الآخر. هي مش بتقول إن اختيار أأمن من التاني؛ بتقول الاختيار بيعتمد على إيه. قول سطرها قبل ما تسمع، وبعدين شوف سمعته بنفس الشكل ولا لأ."
+   },
+   "phrase": "Different funds carry different levels of risk.",
+   "say": true,
+   "where": {
+    "en": "Amira says it, after Sherif mentions his cousin's advice.",
+    "ar": "أميرة بتقولها، بعد ما شريف يذكر نصيحة ابن عمه."
+   }
+  }
  ],
- dlg: { audio: 'l8s3-listen.mp3', note: { en: 'Three colleagues in the staff room after the last class: Hana, Sherif, and Amira at the next table. One continuous recording, one minute twenty-nine.', ar: 'تلات زمايل في غرفة المدرسين بعد آخر حصة: هناء وشريف وأميرة على الترابيزة اللي جنبهم. تسجيل واحد متواصل، دقيقة و29 ثانية.' }, lines: [
-  { id: 'l01', who: 'Hana', start: 0.0, end: 4.32, en: 'You look tired. Was the last class difficult?', ar: 'شكلك تعبان. الحصة اللي فاتت كانت صعبة؟' },
-  { id: 'l02', who: 'Sherif', start: 4.77, end: 9.45, en: 'No, the class was fine. I\'m thinking about my bank account, that\'s all.', ar: 'لأ، الحصة كانت تمام. أنا بس بفكر في حسابي في البنك.' },
-  { id: 'l03', who: 'Hana', start: 9.9, end: 11.26, en: 'What\'s the problem?', ar: 'المشكلة إيه؟' },
-  { id: 'l04', who: 'Sherif', start: 11.71, end: 18.43, en: 'I\'m spending too much. Last month I splurged on a new phone, and now I\'ve got a debt on my card.', ar: 'أنا بصرف كتير. الشهر اللي فات صرفت كتير على تليفون جديد، ودلوقتي عليّا دين على الكارت.' },
-  { id: 'l05', who: 'Hana', start: 18.88, end: 20.84, en: 'How much do you owe?', ar: 'عليك كام؟' },
-  { id: 'l06', who: 'Sherif', start: 21.29, end: 28.13, en: 'Four thousand pounds. My income isn\'t bad, but my expenses are worse.', ar: 'أربع آلاف جنيه. دخلي مش وحش، بس مصاريفي أوحش.' },
-  { id: 'l07', who: 'Hana', start: 28.58, end: 34.46, en: 'Then you need a budget. Write down your income first, then every expense.', ar: 'يبقى انت محتاج ميزانية. اكتب دخلك الأول، وبعدين كل مصروف.' },
-  { id: 'l08', who: 'Sherif', start: 34.91, end: 40.11, en: 'I know, I know. I believe it\'ll be depressing.', ar: 'عارف، عارف. أنا شايف إنها هتكون مكتئبة.' },
-  { id: 'l09', who: 'Hana', start: 40.56, end: 50.16, en: 'It isn\'t depressing, it\'s useful. I\'m saving two thousand pounds a month for a course, and I can still afford a coffee with my friends.', ar: 'مش مكتئبة، دي مفيدة. أنا بوفر ألفين جنيه في الشهر لكورس، ولسه قادرة أدفع قهوة مع صحابي.' },
-  { id: 'l10', who: 'Sherif', start: 50.61, end: 52.69, en: 'Really? How?', ar: 'بجد؟ إزاي؟' },
-  { id: 'l11', who: 'Hana', start: 53.14, end: 57.98, en: 'I save on the small things. I don\'t buy lunch at work, I bring it from home.', ar: 'بوفر في الحاجات الصغيرة. مش بشتري غدا في الشغل، بجيبه من البيت.' },
-  { id: 'l12', who: 'Sherif', start: 58.43, end: 65.87, en: 'That\'s a good idea. But I want to invest some money too. My cousin says a small fund is better than a bank account.', ar: 'دي فكرة حلوة. بس أنا عايز أستثمر شوية فلوس كمان. ابن عمي بيقول إن صندوق صغير أحسن من حساب بنك.' },
-  { id: 'l13', who: 'Amira', start: 66.32, end: 74.88, en: 'Sorry, I couldn\'t help hearing. It depends. Different funds carry different levels of risk. Talk to someone who knows before you put money in.', ar: 'آسفة، مقدرتش ما أسمعش. ده بيعتمد. الصناديق مختلفة وفيها درجات خطر مختلفة. اتكلم مع حد فاهم قبل ما تحط فلوس.' },
-  { id: 'l14', who: 'Hana', start: 75.33, end: 82.81, en: 'She\'s right. Pay off the debt first anyway. Debt is a liability, it takes money out of your pocket every month.', ar: 'هي صح. سدد الدين الأول على أي حال. الدين التزام، بياخد فلوس من جيبك كل شهر.' },
-  { id: 'l15', who: 'Sherif', start: 83.26, end: 89.02, en: 'You both sound like my accountant. All right, I\'ll make a budget tonight.', ar: 'انتوا الاتنين بتتكلموا زي المحاسب بتاعي. ماشي، هعمل ميزانية الليلة.' }
- ]},
- qs: [
-  { id: 'q1', q: 'What is Sherif thinking about?', o: ['His last class', 'His bank account', 'A new course', 'His cousin'], a: 1,
-    why: { en: 'He says "I\'m thinking about my bank account, that\'s all."', ar: 'بيقول "I\'m thinking about my bank account, that\'s all".' } },
-  { id: 'q2', q: 'What did he spend too much on last month?', o: ['A car', 'A new phone', 'A holiday', 'A course'], a: 1,
-    why: { en: 'He says he splurged on a new phone last month.', ar: 'بيقول إنه صرف كتير على تليفون جديد الشهر اللي فات.' } },
-  { id: 'q3', q: 'How much does he owe?', o: ['Two thousand pounds', 'Four thousand pounds', 'Six thousand pounds', 'Nothing'], a: 1,
-    why: { en: 'He answers "Four thousand pounds."', ar: 'بيجاوب "أربع آلاف جنيه".' } },
-  { id: 'q4', q: 'What is Hana saving for?', o: ['A car', 'A course', 'A phone', 'A flat'], a: 1,
-    why: { en: 'She is saving two thousand pounds a month for a course.', ar: 'بتوفر ألفين جنيه في الشهر لكورس.' } },
-  { id: 'q5', q: 'What does Amira say about funds?', o: ['A fund is always safer', 'Different funds carry different levels of risk', 'Nobody should invest', 'A fund is better than a bank account'], a: 1,
-    why: { en: 'She says it depends, and that different funds carry different levels of risk.', ar: 'بتقول ده بيعتمد، والصناديق مختلفة فيها درجات خطر مختلفة.' } },
-  { id: 'q6', q: 'What will Sherif do tonight?', o: ['Open a fund', 'Make a budget', 'Call his accountant', 'Pay off the debt'], a: 1,
-    why: { en: 'His last line is "All right, I\'ll make a budget tonight."', ar: 'آخر سطر ليه: "هعمل ميزانية الليلة".' } }
+ "dlg": {
+  "audio": "l8s3-listen.mp3",
+  "note": {
+   "en": "Three colleagues in the staff room after the last class: Hana, Sherif, and Amira at the next table. One continuous recording, one minute twenty-nine.",
+   "ar": "تلات زمايل في غرفة المدرسين بعد آخر حصة: هناء وشريف وأميرة على الترابيزة اللي جنبهم. تسجيل واحد متواصل، دقيقة و29 ثانية."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "who": "Hana",
+    "start": 0,
+    "end": 4.32,
+    "en": "You look tired. Was the last class difficult?",
+    "ar": "شكلك تعبان. الحصة اللي فاتت كانت صعبة؟"
+   },
+   {
+    "id": "l02",
+    "who": "Sherif",
+    "start": 4.77,
+    "end": 9.45,
+    "en": "No, the class was fine. I'm thinking about my bank account, that's all.",
+    "ar": "لأ، الحصة كانت تمام. أنا بس بفكر في حسابي في البنك."
+   },
+   {
+    "id": "l03",
+    "who": "Hana",
+    "start": 9.9,
+    "end": 11.26,
+    "en": "What's the problem?",
+    "ar": "المشكلة إيه؟"
+   },
+   {
+    "id": "l04",
+    "who": "Sherif",
+    "start": 11.71,
+    "end": 18.43,
+    "en": "I'm spending too much. Last month I splurged on a new phone, and now I've got a debt on my card.",
+    "ar": "أنا بصرف كتير. الشهر اللي فات صرفت كتير على تليفون جديد، ودلوقتي عليّا دين على الكارت."
+   },
+   {
+    "id": "l05",
+    "who": "Hana",
+    "start": 18.88,
+    "end": 20.84,
+    "en": "How much do you owe?",
+    "ar": "عليك كام؟"
+   },
+   {
+    "id": "l06",
+    "who": "Sherif",
+    "start": 21.29,
+    "end": 28.13,
+    "en": "Four thousand pounds. My income isn't bad, but my expenses are worse.",
+    "ar": "أربع آلاف جنيه. دخلي مش وحش، بس مصاريفي أوحش."
+   },
+   {
+    "id": "l07",
+    "who": "Hana",
+    "start": 28.58,
+    "end": 34.46,
+    "en": "Then you need a budget. Write down your income first, then every expense.",
+    "ar": "يبقى انت محتاج ميزانية. اكتب دخلك الأول، وبعدين كل مصروف."
+   },
+   {
+    "id": "l08",
+    "who": "Sherif",
+    "start": 34.91,
+    "end": 40.11,
+    "en": "I know, I know. I believe it'll be depressing.",
+    "ar": "عارف، عارف. أنا شايف إنها هتكون مكتئبة."
+   },
+   {
+    "id": "l09",
+    "who": "Hana",
+    "start": 40.56,
+    "end": 50.16,
+    "en": "It isn't depressing, it's useful. I'm saving two thousand pounds a month for a course, and I can still afford a coffee with my friends.",
+    "ar": "مش مكتئبة، دي مفيدة. أنا بوفر ألفين جنيه في الشهر لكورس، ولسه قادرة أدفع قهوة مع صحابي."
+   },
+   {
+    "id": "l10",
+    "who": "Sherif",
+    "start": 50.61,
+    "end": 52.69,
+    "en": "Really? How?",
+    "ar": "بجد؟ إزاي؟"
+   },
+   {
+    "id": "l11",
+    "who": "Hana",
+    "start": 53.14,
+    "end": 57.98,
+    "en": "I save on the small things. I don't buy lunch at work, I bring it from home.",
+    "ar": "بوفر في الحاجات الصغيرة. مش بشتري غدا في الشغل، بجيبه من البيت."
+   },
+   {
+    "id": "l12",
+    "who": "Sherif",
+    "start": 58.43,
+    "end": 65.87,
+    "en": "That's a good idea. But I want to invest some money too. My cousin says a small fund is better than a bank account.",
+    "ar": "دي فكرة حلوة. بس أنا عايز أستثمر شوية فلوس كمان. ابن عمي بيقول إن صندوق صغير أحسن من حساب بنك."
+   },
+   {
+    "id": "l13",
+    "who": "Amira",
+    "start": 66.32,
+    "end": 74.88,
+    "en": "Sorry, I couldn't help hearing. It depends. Different funds carry different levels of risk. Talk to someone who knows before you put money in.",
+    "ar": "آسفة، مقدرتش ما أسمعش. ده بيعتمد. الصناديق مختلفة وفيها درجات خطر مختلفة. اتكلم مع حد فاهم قبل ما تحط فلوس."
+   },
+   {
+    "id": "l14",
+    "who": "Hana",
+    "start": 75.33,
+    "end": 82.81,
+    "en": "She's right. Pay off the debt first anyway. Debt is a liability, it takes money out of your pocket every month.",
+    "ar": "هي صح. سدد الدين الأول على أي حال. الدين التزام، بياخد فلوس من جيبك كل شهر."
+   },
+   {
+    "id": "l15",
+    "who": "Sherif",
+    "start": 83.26,
+    "end": 89.02,
+    "en": "You both sound like my accountant. All right, I'll make a budget tonight.",
+    "ar": "انتوا الاتنين بتتكلموا زي المحاسب بتاعي. ماشي، هعمل ميزانية الليلة."
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": "What is the man thinking about?",
+   "o": [
+    "His last class",
+    "His bank account",
+    "A new course",
+    "His cousin"
+   ],
+   "a": 1,
+   "why": {
+    "en": "He says \"I'm thinking about my bank account, that's all.\"",
+    "ar": "بيقول \"I'm thinking about my bank account, that's all\"."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "What did he spend too much on last month?",
+   "o": [
+    "A car",
+    "A new phone",
+    "A holiday",
+    "A course"
+   ],
+   "a": 1,
+   "why": {
+    "en": "He says he splurged on a new phone last month.",
+    "ar": "بيقول إنه صرف كتير على تليفون جديد الشهر اللي فات."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "How much does he owe?",
+   "o": [
+    "Two thousand pounds",
+    "Four thousand pounds",
+    "Six thousand pounds",
+    "Nothing"
+   ],
+   "a": 1,
+   "why": {
+    "en": "He answers \"Four thousand pounds.\"",
+    "ar": "بيجاوب \"أربع آلاف جنيه\"."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "What is the woman saving two thousand pounds a month for?",
+   "o": [
+    "A car",
+    "A course",
+    "A phone",
+    "A flat"
+   ],
+   "a": 1,
+   "why": {
+    "en": "She is saving two thousand pounds a month for a course.",
+    "ar": "بتوفر ألفين جنيه في الشهر لكورس."
+   }
+  },
+  {
+   "id": "q5",
+   "q": "What does the second woman say about funds?",
+   "o": [
+    "A fund is always safer",
+    "Different funds carry different levels of risk",
+    "Nobody should invest",
+    "A fund is better than a bank account"
+   ],
+   "a": 1,
+   "why": {
+    "en": "She says it depends, and that different funds carry different levels of risk.",
+    "ar": "بتقول ده بيعتمد، والصناديق مختلفة فيها درجات خطر مختلفة."
+   }
+  },
+  {
+   "id": "q6",
+   "q": "What will he do tonight?",
+   "o": [
+    "Open a fund",
+    "Make a budget",
+    "Call his accountant",
+    "Pay off the debt"
+   ],
+   "a": 1,
+   "why": {
+    "en": "His last line is \"All right, I'll make a budget tonight.\"",
+    "ar": "آخر سطر ليه: \"هعمل ميزانية الليلة\"."
+   }
+  }
  ]
 };
-
-/* ---------- 8. SHADOWING ---------- */
 window.SHADOW = {
  audio: 'l8s3-listen.mp3',
  minTakes: 2,

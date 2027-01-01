@@ -79,34 +79,169 @@ window.STUDY = [
 window.PRACTICE = {"pass":0.7,"draw":15,"gBody":{"en":"Every item here tests the same grammar: dynamic verbs with -ing, stative verbs without it, and the short answers that go with both. They are set in a staff room, a bank, a job fair and a payslip, never in the same sentences as the lecture.","ar":"كل سؤال هنا بيختبر نفس القاعدة: أفعال الحركة بـ ing، وأفعال الحالة من غيرها، والإجابات القصيرة اللي بتمشي مع الاتنين. المواقف في غرفة المدرسين وبنك ومعرض وظايف وكشف راتب، مش نفس جمل المحاضرة."},"vBody":{"en":"Every item here tests the session own words: the five expressions of accomplishment, the three business phrases from the article, and the words the interview adds, in new sentences about work.","ar":"كل سؤال هنا على كلمات الجلسة: خمس عبارات الإنجاز، وتلات عبارات من المقال، والكلمات اللي المقابلة بتضيفها، في جمل جديدة عن الشغل."},"gIntro":{"en":"Dynamic verbs describe an action in progress and take -ing. Stative verbs describe a feeling, a thought or a fact, and rarely take -ing.","ar":"أفعال الحركة بتوصف فعل بيحصل دلوقتي وبتاخد ing. أفعال الحالة بتوصف إحساس أو فكرة أو حقيقة، ونادرًا بتاخد ing."},"vIntro":{"en":"The expressions of accomplishment, the three business phrases from the article, and the words the interview adds: go way back, training opportunities, career path and the softeners.","ar":"عبارات الإنجاز، وتلات عبارات من المقال، والكلمات اللي المقابلة بتضيفها: go way back و training opportunities و career path و softeners."},"bank":[{"id":"g1","kind":"mc","ctx":"In the interview","q":"She ___ in Nile Towers this month, so she is easy to reach.","o":["is working","works always","work","working"],"a":0,"why":"A current project in progress takes the continuous: is working.","ar":"مشروع حالي شغال عليه بياخد المضارع المستمر: is working.","w":["","Works always puts the adverb in the wrong place; the adverb goes before the verb: always works.","Work is the bare form, and she needs is working here.","Working has no auxiliary, so it cannot be the whole verb of the sentence."]},{"id":"g2","kind":"mc","ctx":"Giving an opinion","q":"I ___ she is qualified for the role.","o":["believe","am believing","believing","believes"],"a":0,"why":"Believe is stative, so it stays in the simple form with I.","ar":"believe فعل حالة، فبيفضل في الصيغة البسيطة مع I.","w":["","Believe is stative, so it does not take the continuous: am believing is not English here.","Believing has no auxiliary and cannot stand as the verb.","Believes goes with he, she and it; with I the form is believe."]},{"id":"g3","kind":"mc","ctx":"Correcting a sentence","q":"Which sentence is right?","o":["I am knowing the manager.","I know the manager.","I knowing the manager.","I knows the manager."],"a":1,"why":"Know is stative and does not take -ing.","ar":"know فعل حالة ومش بياخد ing.","w":["I am knowing puts a stative verb in the continuous, which English does not do.","","I knowing has no auxiliary and no tense.","I knows takes the he, she, it ending after I."]},{"id":"g4","kind":"mc","ctx":"Right now","q":"Right now she ___ of accepting the offer.","o":["thinks","is thinking","think","thinking"],"a":1,"why":"Think as a mental process in progress takes the continuous.","ar":"think بمعنى التفكير الجاري بياخد المضارع المستمر.","w":["Thinks is the simple form, and right now asks for the action in progress.","","Think goes with I, you, we and they; with she it needs the -s or the continuous.","Thinking has no auxiliary, so it cannot be the verb."]},{"id":"g5","kind":"mc","ctx":"A fact","q":"The office ___ in Maadi, near the metro.","o":["is","is being","are","be"],"a":0,"why":"A fact about a place takes the simple form.","ar":"حقيقة عن مكان بتاخد الصيغة البسيطة.","w":["","Is being would describe temporary behaviour, not the fact of where the office is.","The office is singular, so it takes is.","Be is the base form and needs is here."]},{"id":"g6","kind":"mc","ctx":"Error correction","q":"Find the mistake: \"She is wanting to start the training in Alexandria.\"","o":["is wanting","to start","the training","in Alexandria"],"a":0,"why":"Want is stative: she wants.","ar":"want فعل حالة: she wants.","w":["","To start is correct: want takes the infinitive.","The training is correct: the definite article names the course already mentioned.","In Alexandria is correct: in is the preposition for a city."]},{"id":"g7","kind":"mc","ctx":"In the interview","q":"I ___ a goal for myself last year and I ___ to the challenge.","o":["set / rose","am setting / am rising","setted / rised","setting / rising"],"a":0,"why":"Both are finished actions in the past, so both take the past form.","ar":"الاتنين أحداث خلصت في الماضي، فبياخدوا صيغة الماضي.","w":["","Last year is finished time, so the continuous of now does not fit.","Set and rise are irregular: setted and rised are not words.","Setting and rising are participles with no auxiliary and no past tense."]},{"id":"g8","kind":"mc","ctx":"Describing a project","q":"He ___ his own business now, and he ___ pride in it.","o":["runs / takes","is running / is taking","run / take","running / taking"],"a":0,"why":"Run a business and take pride are facts about now, in the simple form.","ar":"run a business و take pride حقائق عن دلوقتي، في الصيغة البسيطة.","w":["","Run a business and take pride state a settled fact, not an action in progress, so the simple form fits here.","He takes the -s ending: runs and takes.","Running and taking are participles with no auxiliary."]},{"id":"v1","kind":"mc","ctx":"Business phrases","q":"She worked hard and finally ___ an interview at the bank.","o":["landed","won","caught","took"],"a":0,"why":"Land an interview means to get one successfully.","ar":"land an interview معناها إنك تحصل على مقابلة.","w":["","You win a prize or a competition, not an interview.","Catch is for a bus, a train or an illness, not an interview.","Take an interview is not the phrase; you land an interview."]},{"id":"v2","kind":"mc","ctx":"Business phrases","q":"Before the interview, do your ___ on the company.","o":["homework","housework","work","home"],"a":0,"why":"Do your homework means to prepare and research.","ar":"do your homework معناها تحضّر وتدور.","w":["","Housework is cleaning the house, not preparing for an interview.","Work on its own does not make the phrase; the phrase is do your homework.","Home is a place, and do your home is not a phrase."]},{"id":"v3","kind":"mc","ctx":"Business phrases","q":"An interview should be a ___ street: both sides ask questions.","o":["two-way","one-way","long","short"],"a":0,"why":"A two-way street means both people act together.","ar":"two-way street معناها الطرفين بيعملوا حاجة مع بعض.","w":["","A one-way street is the opposite: only one side acts.","Long describes length, not who acts.","Short describes length, not who acts."]},{"id":"v4","kind":"mc","ctx":"Accomplishment","q":"She ___ her fear of failure and started again.","o":["faced","met","looked","saw"],"a":0,"why":"Face a fear means to confront it.","ar":"face a fear معناها تواجهه.","w":["","Meet a fear is not the phrase; you meet a person or a deadline.","Look at a fear is not the phrase, and looked would need at.","See is noticing something with your eyes, not confronting a fear."]},{"id":"v5","kind":"mc","ctx":"Accomplishment","q":"He ___ a goal for the new year.","o":["set","put","made","did"],"a":0,"why":"Set a goal is the fixed collocation.","ar":"set a goal هي التركيبة الثابتة.","w":["","Put a goal is not the phrase.","Make a goal is not the collocation English uses here; you set a goal.","Do a goal is not a phrase."]},{"id":"v6","kind":"mc","ctx":"Accomplishment","q":"The team ___ to the challenge and finished the project.","o":["rose","raised","rised","lifted"],"a":0,"why":"Rise to the challenge means to meet it well.","ar":"rise to the challenge معناها تقابل التحدي كويس.","w":["","Raise needs an object: you raise something, and nothing is raised here.","Rised is not a word; rise is irregular: rise, rose, risen.","Lift needs an object too, and it is not this phrase."]},{"id":"v7","kind":"mc","ctx":"Accomplishment","q":"She ___ a business in Maadi with her own hands.","o":["runs","works","does","makes"],"a":0,"why":"Run a business means to manage it.","ar":"run a business معناها تديره.","w":["","Work a business is not the phrase.","Do a business is not the phrase.","Make a business is not the phrase; you run a business."]},{"id":"v8","kind":"mc","ctx":"Accomplishment","q":"I ___ pride in the work I do.","o":["take","make","get","do"],"a":0,"why":"Take pride in is the fixed phrase.","ar":"take pride in هي العبارة الثابتة.","w":["","Make pride in is not a phrase.","Get pride in is not a phrase.","Do pride in is not a phrase; the fixed phrase is take pride in."]},{"id":"g9","kind":"mc","ctx":"In the interview","q":"I ___ what you mean, but I see it differently.","o":["understand","am understanding","understanding","understands"],"a":0,"why":"Understand is stative, so it stays in the simple form.","ar":"understand فعل حالة، فبيفضل في الصيغة البسيطة.","w":["","Understand is stative, so it does not take the continuous.","Understanding has no auxiliary and cannot be the verb.","Understands goes with he, she and it, not with I."]},{"id":"g10","kind":"mc","ctx":"Describing a project","q":"He ___ a new job at the moment.","o":["is looking for","looks for","look for","looking for"],"a":0,"why":"At the moment asks for the action in progress, so it takes is looking for.","ar":"at the moment بيطلب الفعل اللي بيحصل دلوقتي، فبياخد is looking for.","w":["","Looks for is the simple form, and at the moment asks for the action in progress.","Look for goes with I, you, we and they; with he it needs looks for or the continuous.","Looking for has no auxiliary, so it cannot be the verb."]},{"id":"g11","kind":"mc","ctx":"Correcting a sentence","q":"Which sentence is right?","o":["She is having two brothers.","She has two brothers.","She having two brothers.","She have two brothers."],"a":1,"why":"Have for possession is stative, so it stays in the simple form: she has.","ar":"have بمعنى الملكية فعل حالة، فبيفضل بسيط: she has.","w":["Have for possession is stative, so it does not take the continuous.","","Having has no auxiliary and no tense.","Have goes with I, you, we and they; she takes has."]},{"id":"g12","kind":"mc","ctx":"Accomplishment","q":"He ___ to the challenge and ___ the project last month.","o":["rose / finished","rises / finishes","rising / finishing","rised / finished"],"a":0,"why":"Last month is finished time, so both verbs take the past form.","ar":"last month وقت خلص، فالفعلين في الماضي.","w":["","Rises and finishes are present forms, and last month is finished time.","Rising and finishing are participles with no auxiliary and no past tense.","Rised is not a word; rise is irregular: rise, rose, risen."]},{"id":"v9","kind":"mc","ctx":"Meeting people","q":"We ___ way back: we studied at the same school.","o":["go","come","get","walk"],"a":0,"why":"Go way back means you have known each other a long time.","ar":"go way back معناها إنكم تعرفوا بعض من زمان.","w":["","Come way back is not the phrase.","Get way back is not the phrase.","Walk way back is about walking, not about knowing someone for years."]},{"id":"v10","kind":"mc","ctx":"The interview","q":"She asked about ___ opportunities, because she wants to learn more in the job.","o":["training","train","trained","trainer"],"a":0,"why":"Training opportunities is the phrase: training comes before the noun.","ar":"training opportunities هي العبارة: training بتيجي قبل الاسم.","w":["","Train is the verb, and the phrase needs the noun before opportunities.","Trained is the past form of the verb.","A trainer is the person who trains, not the opportunities."]},{"id":"v11","kind":"mc","ctx":"The interview","q":"He asked about his ___ path: what he could become in five years.","o":["career","carrier","caring","cars"],"a":0,"why":"Career path is the phrase for the jobs you move through.","ar":"career path هي العبارة للوظايف اللي بتتنقل بينها.","w":["","A carrier is something that carries goods or a signal.","Caring is looking after someone.","Cars is the vehicle, and it does not go with path here."]},{"id":"v12","kind":"mc","ctx":"Disagreeing politely","q":"\"A bit\" and \"a little\" are ___ : they make a disagreement softer.","o":["softeners","softness","soft","softly"],"a":0,"why":"A softener is a word that makes what you say less direct.","ar":"softener هي الكلمة اللي بتخلي كلامك أقل مباشرة.","w":["","Softness is the noun for being soft, not the name for a word that softens.","Soft is the adjective.","Softly is the adverb, and it describes how you speak, not the word itself."]}]};
 
 window.LISTEN = {
- title: { en: 'Listening: a queue at the recruitment fair', ar: 'الاستماع: طابور في معرض الوظايف' },
- lead: { en: 'A new conversation, written for this session: two people meet in the queue at a recruitment fair in Cairo and start talking about the jobs they are looking for. The transcript stays closed until you answer.', ar: 'محادثة جديدة مكتوبة للجلسة دي: شخصين اتقابلوا في الطابور في معرض وظايف في القاهرة وبدأوا يتكلموا عن الشغل اللي بيدوروا عليه. النص مقفول لحد ما تجاوب.' },
- src: { en: 'Written for this session, using the dynamic and stative verbs, the five expressions of accomplishment, and the polite disagreement phrases from the lecture.', ar: 'مكتوبة للجلسة دي، وبتستخدم أفعال الحركة والحالة، وتعبيرات الإنجاز الخمسة، وعبارات الاختلاف المؤدب من المحاضرة.' },
- people: { Nadia: { en: 'Nadia, an HR manager', ar: 'نادية، مديرة موارد بشرية' }, Mostafa: { en: 'Mostafa, a candidate', ar: 'مصطفى، مرشح' } },
- audio: 'l8s2-listen.mp3',
- dlg: { audio: 'l8s2-listen.mp3', lines: [
-  { id: 'l01', who: 'Nadia', start: 0.0, end: 4.76, slow: 'l8s2-l01-slow.wav', en: 'Is this your first fair this year? The queue is longer than last time.', ar: 'ده أول معرض ليك السنة دي؟ الطابور أطول من المرة اللي فاتت.' },
-  { id: 'l02', who: 'Mostafa', start: 5.01, end: 12.33, slow: 'l8s2-l02-slow.wav', en: 'It is. I am looking for a role in marketing. I am currently working on two campaigns, so I know the work well.', ar: 'أيوه. بدور على وظيفة في التسويق. حاليًا بشتغل على حملتين، فأنا عارف الشغل كويس.' },
-  { id: 'l03', who: 'Nadia', start: 12.58, end: 18.1, slow: 'l8s2-l03-slow.wav', en: 'Good. I believe the team needs someone like that. What did you do before?', ar: 'كويس. أنا شايفة إن الفريق محتاج حد زي كده. عملت إيه قبل كده؟' },
-  { id: 'l04', who: 'Mostafa', start: 18.35, end: 28.59, slow: 'l8s2-l04-slow.wav', en: 'Last year I set a goal for myself and faced my fear of a career change. I rose to the challenge and now I run a small project on my own.', ar: 'السنة اللي فاتت حددت لنفسي هدف وواجهت خوفي من تغيير المجال. رفعت التحدي ودلوقتي بندير مشروع صغير لوحدي.' },
-  { id: 'l05', who: 'Nadia', start: 28.84, end: 35.24, slow: 'l8s2-l05-slow.wav', en: 'I am sorry, but I think you are being a bit unrealistic about the salary at this stage.', ar: 'آسفة، بس أظنك شوية مش واقعي بخصوص المرتب في المرحلة دي.' },
-  { id: 'l06', who: 'Mostafa', start: 35.49, end: 42.65, slow: 'l8s2-l06-slow.wav', en: 'Thank you for the really useful information. Can you help me with one thing: what does the training look like?', ar: 'شكرًا على المعلومة المفيدة جدًا. ممكن تساعدني في حاجة واحدة: التدريب شكله إيه؟' },
-  { id: 'l07', who: 'Nadia', start: 42.9, end: 52.26, slow: 'l8s2-l07-slow.wav', en: 'Six weeks, and you will be working with a senior colleague. I am meeting candidates until four. Do you know the office in Maadi?', ar: 'ست أسابيع، وهتشتغل مع زميل أقدم. أنا بمقابل المرشحين لحد أربعة. تعرف المكتب اللي في المعادي؟' },
-  { id: 'l08', who: 'Mostafa', start: 52.51, end: 58.59, slow: 'l8s2-l08-slow.wav', en: 'I do. I take pride in arriving early, so I will be there at half past three.', ar: 'أعرفه. أنا بفتخر إني بوصل بدري، فهكون هناك تلاتة ونص.' }
- ]},
- qs: [
-  { id: 'q1', q: 'What is Mostafa looking for?', o: ['A role in marketing', 'A job in a bank', 'A training course only', 'A job in another country'], a: 0,
-    why: { en: 'He says "I am looking for a role in marketing."', ar: 'هو بيقول "I am looking for a role in marketing".' } },
-  { id: 'q2', q: 'Which expression of accomplishment does Mostafa use first?', o: ['take pride in', 'set a goal', 'rise to the challenge', 'run a business'], a: 1,
-    why: { en: 'He says "I set a goal for myself" before the others.', ar: 'بيقول "I set a goal for myself" قبل الباقي.' } },
-  { id: 'q3', q: 'How does Nadia disagree with him?', o: ['You are wrong.', 'I am sorry, but I think you are being a bit unrealistic.', 'That is not true at all.', 'I do not want to talk about it.'], a: 1,
-    why: { en: 'That is her line, with the softener "a bit".', ar: 'دي جملتها، وفيها التخفيف "a bit".' } },
-  { id: 'q4', q: 'When is Mostafa going to the office?', o: ['At four', 'At half past three', 'At six weeks', 'Tomorrow morning'], a: 1,
-    why: { en: 'He says he will be there at half past three.', ar: 'بيقول هيكون هناك تلاتة ونص.' } }
+ "title": {
+  "en": "Listening: a queue at the recruitment fair",
+  "ar": "الاستماع: طابور في معرض الوظايف"
+ },
+ "lead": {
+  "en": "A new conversation, written for this session: two people meet in the queue at a recruitment fair in Cairo and start talking about the jobs they are looking for. The transcript stays closed until you answer.",
+  "ar": "محادثة جديدة مكتوبة للجلسة دي: شخصين اتقابلوا في الطابور في معرض وظايف في القاهرة وبدأوا يتكلموا عن الشغل اللي بيدوروا عليه. النص مقفول لحد ما تجاوب."
+ },
+ "src": {
+  "en": "Written for this session, using the dynamic and stative verbs, the five expressions of accomplishment, and the polite disagreement phrases from the lecture.",
+  "ar": "مكتوبة للجلسة دي، وبتستخدم أفعال الحركة والحالة، وتعبيرات الإنجاز الخمسة، وعبارات الاختلاف المؤدب من المحاضرة."
+ },
+ "people": {
+  "Nadia": {
+   "en": "Nadia, an HR manager",
+   "ar": "نادية، مديرة موارد بشرية"
+  },
+  "Mostafa": {
+   "en": "Mostafa, a candidate",
+   "ar": "مصطفى، مرشح"
+  }
+ },
+ "audio": "l8s2-listen.mp3",
+ "dlg": {
+  "audio": "l8s2-listen.mp3",
+  "lines": [
+   {
+    "id": "l01",
+    "who": "Nadia",
+    "start": 0,
+    "end": 4.76,
+    "slow": "l8s2-l01-slow.wav",
+    "en": "Is this your first fair this year? The queue is longer than last time.",
+    "ar": "ده أول معرض ليك السنة دي؟ الطابور أطول من المرة اللي فاتت."
+   },
+   {
+    "id": "l02",
+    "who": "Mostafa",
+    "start": 5.01,
+    "end": 12.33,
+    "slow": "l8s2-l02-slow.wav",
+    "en": "It is. I am looking for a role in marketing. I am currently working on two campaigns, so I know the work well.",
+    "ar": "أيوه. بدور على وظيفة في التسويق. حاليًا بشتغل على حملتين، فأنا عارف الشغل كويس."
+   },
+   {
+    "id": "l03",
+    "who": "Nadia",
+    "start": 12.58,
+    "end": 18.1,
+    "slow": "l8s2-l03-slow.wav",
+    "en": "Good. I believe the team needs someone like that. What did you do before?",
+    "ar": "كويس. أنا شايفة إن الفريق محتاج حد زي كده. عملت إيه قبل كده؟"
+   },
+   {
+    "id": "l04",
+    "who": "Mostafa",
+    "start": 18.35,
+    "end": 28.59,
+    "slow": "l8s2-l04-slow.wav",
+    "en": "Last year I set a goal for myself and faced my fear of a career change. I rose to the challenge and now I run a small project on my own.",
+    "ar": "السنة اللي فاتت حددت لنفسي هدف وواجهت خوفي من تغيير المجال. رفعت التحدي ودلوقتي بندير مشروع صغير لوحدي."
+   },
+   {
+    "id": "l05",
+    "who": "Nadia",
+    "start": 28.84,
+    "end": 35.24,
+    "slow": "l8s2-l05-slow.wav",
+    "en": "I am sorry, but I think you are being a bit unrealistic about the salary at this stage.",
+    "ar": "آسفة، بس أظنك شوية مش واقعي بخصوص المرتب في المرحلة دي."
+   },
+   {
+    "id": "l06",
+    "who": "Mostafa",
+    "start": 35.49,
+    "end": 42.65,
+    "slow": "l8s2-l06-slow.wav",
+    "en": "Thank you for the really useful information. Can you help me with one thing: what does the training look like?",
+    "ar": "شكرًا على المعلومة المفيدة جدًا. ممكن تساعدني في حاجة واحدة: التدريب شكله إيه؟"
+   },
+   {
+    "id": "l07",
+    "who": "Nadia",
+    "start": 42.9,
+    "end": 52.26,
+    "slow": "l8s2-l07-slow.wav",
+    "en": "Six weeks, and you will be working with a senior colleague. I am meeting candidates until four. Do you know the office in Maadi?",
+    "ar": "ست أسابيع، وهتشتغل مع زميل أقدم. أنا بمقابل المرشحين لحد أربعة. تعرف المكتب اللي في المعادي؟"
+   },
+   {
+    "id": "l08",
+    "who": "Mostafa",
+    "start": 52.51,
+    "end": 58.59,
+    "slow": "l8s2-l08-slow.wav",
+    "en": "I do. I take pride in arriving early, so I will be there at half past three.",
+    "ar": "أعرفه. أنا بفتخر إني بوصل بدري، فهكون هناك تلاتة ونص."
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": "What is the man looking for?",
+   "o": [
+    "A role in marketing",
+    "A job in a bank",
+    "A training course only",
+    "A job in another country"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says \"I am looking for a role in marketing.\"",
+    "ar": "هو بيقول \"I am looking for a role in marketing\"."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Which expression of accomplishment does he use first?",
+   "o": [
+    "take pride in",
+    "set a goal",
+    "rise to the challenge",
+    "run a business"
+   ],
+   "a": 1,
+   "why": {
+    "en": "He says \"I set a goal for myself\" before the others.",
+    "ar": "بيقول \"I set a goal for myself\" قبل الباقي."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "How does the woman disagree with him?",
+   "o": [
+    "You are wrong.",
+    "I am sorry, but I think you are being a bit unrealistic.",
+    "That is not true at all.",
+    "I do not want to talk about it."
+   ],
+   "a": 1,
+   "why": {
+    "en": "That is her line, with the softener \"a bit\".",
+    "ar": "دي جملتها، وفيها التخفيف \"a bit\"."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "When is he going to the office?",
+   "o": [
+    "At four",
+    "At half past three",
+    "At six weeks",
+    "Tomorrow morning"
+   ],
+   "a": 1,
+   "why": {
+    "en": "He says he will be there at half past three.",
+    "ar": "بيقول هيكون هناك تلاتة ونص."
+   }
+  }
  ]
 };
-
-/* ---------- 4. READING ---------- */
 window.READING = {
  title: { en: 'Reading: the job ad', ar: 'القراءة: إعلان الوظيفة' },
  lead: { en: 'Read the job ad once, then answer the four questions. Every answer is in the ad itself.', ar: 'اقرأ إعلان الوظيفة مرة، وبعدها جاوب على الأسئلة الأربعة. كل إجابة موجودة في الإعلان نفسه.' },

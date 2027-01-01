@@ -161,7 +161,7 @@ window.LISTEN = {
      "en": "light surprise; the stress falls on still.",
      "ar": "مفاجأة خفيفة، والنبر على still."
     },
-    "start": 0.0,
+    "start": 0,
     "end": 6.07
    },
    {
@@ -326,7 +326,7 @@ window.LISTEN = {
   {
    "id": "q2",
    "q": {
-    "en": "What did Mona bring to eat?",
+    "en": "What did the woman bring to eat?",
     "ar": "منى جابت تاكل إيه؟"
    },
    "o": [
@@ -350,7 +350,7 @@ window.LISTEN = {
   {
    "id": "q3",
    "q": {
-    "en": "What is missing from Mona's dish?",
+    "en": "What is missing from her dish?",
     "ar": "إيه الناقص في أكل منى؟"
    },
    "o": [
@@ -422,7 +422,7 @@ window.LISTEN = {
   {
    "id": "q6",
    "q": {
-    "en": "What will Sherif do about the dinner?",
+    "en": "What will the man do about the dinner?",
     "ar": "شريف هيعمل إيه في العشاء؟"
    },
    "o": [

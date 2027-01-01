@@ -266,19 +266,19 @@ window.LISTEN = {
    "id": "q1",
    "item": "where",
    "q": {
-    "en": "Where are they?",
-    "ar": "أين هما؟"
+    "en": "What does the man want?",
+    "ar": "الراجل عايز إيه؟"
    },
    "o": [
-    "At the lost property desk in a station",
-    "At the clinic desk",
-    "At the library desk",
-    "In a classroom"
+    "His bag back",
+    "A new book",
+    "A ticket",
+    "A pen"
    ],
    "a": 0,
    "why": {
-    "en": "The situation: a lost bag, and a desk that keeps lost things.",
-    "ar": "الموقف: شنطة ضايعة، ومكتب بيحفظ المفقودات."
+    "en": "He says \"I lost my bag\" first, and she finds it under the desk.",
+    "ar": "هو بيقول «I lost my bag» في الأول، وهي بتلاقيها تحت المكتب."
    }
   },
   {
@@ -342,25 +342,23 @@ window.LISTEN = {
    "id": "q5",
    "item": "who",
    "q": {
-    "en": "Who is Dina?",
-    "ar": "من هي دينا؟"
+    "en": "What does the man say about the bag?",
+    "ar": "الراجل بيقول إيه عن الشنطة؟"
    },
    "o": [
-    "The woman at the desk",
-    "Hany's sister",
-    "A teacher",
-    "A student"
+    "It is black and very old",
+    "It is new and light",
+    "It is brown and small",
+    "It is blue and heavy"
    ],
    "a": 0,
    "why": {
-    "en": "She works at the desk and finds the bag.",
-    "ar": "هي اللي على المكتب وهي اللي لقيت الشنطة."
+    "en": "He says: \"It is black, and it is very old.\"",
+    "ar": "هو بيقول: «It is black, and it is very old»."
    }
   }
  ]
 };
-
-/* ---------- 4. READING ---------- */
 window.READING = {
  pass: 0.6,
  title: { en: 'Where is my bag?', ar: 'شنطتي فين؟' },
