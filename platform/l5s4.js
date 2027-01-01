@@ -21,26 +21,555 @@ window.SESSION_N = 4;
 window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing', 'retrieval', 'prep'];
 
 window.STUDY = [
-{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Welcome to ", "b": false, "i": false}, {"t": "english", "b": false, "i": false}, {"t": " land", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Session 5", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1- practice checking information.", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "2- learn echo questions.", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "3- practice listening about giving directions.", "b": false, "i": false}], "size": 24.0, "hangs": false}, {"runs": [{"t": "4- Read about Istanbul.", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Session outcomes", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "In pairs, discuss the questions.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s4/s03-1.webp"}], "notes": ""},
-{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "- What is the conversation about? Where are the people?", "b": false, "i": false}], "size": 24.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "listening", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "1 – What does Maria want?", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "2- What does the concierge recommend her?", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "3- How far is the place?", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "4- Where is it located?", "b": false, "i": false}], "size": 20.0, "hangs": false}, {"runs": [{"t": "5- How long does she have to wait to get her order?", "b": false, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listen again and answer the questions.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and complete", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s4/s06-1.webp"}], "notes": ""},
-{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Notice!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s4/s07-1.webp"}], "notes": ""},
-{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Now, practice the conversation together.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s4/s08-1.webp"}], "notes": ""},
-{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "b", "b": true, "i": false}, {"t": "us station", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Indonesian", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "c", "b": true, "i": false}, {"t": "ab company", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "airport", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "g", "b": true, "i": false}, {"t": "ood movies", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s4/s09-1.webp"}], "notes": ""},
-{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "In an echo question, you just repeat the speaker’s phrase and put the suitable question word at the end of the sentence, asking about the word you couldn’t hear.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "w", "b": true, "i": false}, {"t": "here", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "h", "b": true, "i": false}, {"t": "ow much", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What time", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "h", "b": true, "i": false}, {"t": "ow far", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What kind of", "b": true, "i": false}], "size": 16.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listening", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s4/s12-2.webp"}], "notes": ""},
-{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 20, "blocks": [], "pics": [{"file": "deck/l5s4/s13-1.webp"}], "notes": ""},
-{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Practice time.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s4/s14-1.webp"}], "notes": ""},
-{"id": "s15", "type": "deck", "src": "deck slide 15", "slide": 15, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Break! 10 minutes.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s4/s15-1.webp"}], "notes": ""},
-{"id": "s16", "type": "deck", "src": "deck slide 16", "slide": 16, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "reading", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s4/s16-1.webp"}], "notes": ""},
-{"id": "s17", "type": "deck", "src": "deck slide 17", "slide": 17, "of": 20, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Read about Istanbul. WHAT DID YOU LIKE?", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l5s4/s17-1.webp"}], "notes": ""},
-{"id": "s18", "type": "deck", "src": "deck slide 18", "slide": 18, "of": 20, "blocks": [], "pics": [{"file": "deck/l5s4/s18-1.webp"}], "notes": ""},
-{"id": "s19", "type": "deck", "src": "deck slide 19", "slide": 19, "of": 20, "blocks": [], "pics": [{"file": "deck/l5s4/s19-1.webp"}], "notes": ""},
-{"id": "s20", "type": "deck", "src": "deck slide 20", "slide": 20, "of": 20, "blocks": [], "pics": [], "notes": ""}
+ {
+  "id": "s01",
+  "type": "class",
+  "src": "deck slide 1",
+  "title": {
+   "en": "Session 4: checking information",
+   "ar": "الجلسة ٤: التأكد من المعلومة"
+  },
+  "lead": {
+   "en": "This session is about what you say when you did not hear someone properly: I'm sorry? Did you say...? And an echo question: any what? until when? cost how much? Then a listening about directions and a reading about Istanbul. The deck's title slide says Session 5, but this is Session 4 of the level.",
+   "ar": "الجلسة دي عن اللي بتقوله لما ماتسمعش حد كويس: I'm sorry? Did you say...? وسؤال الصدى: any what? و until when? و cost how much? وبعدين سماع عن الاتجاهات وقراية عن إسطنبول. سلايد العنوان مكتوب عليه Session 5، لكن دي الجلسة ٤ في المستوى."
+  }
+ },
+ {
+  "id": "s02",
+  "type": "class",
+  "src": "deck slide 2 - outcomes",
+  "title": {
+   "en": "What we can do after today",
+   "ar": "هنعمل إيه بعد النهاردة"
+  },
+  "lead": {
+   "en": "By the end you can: check information you are not sure about, ask echo questions, follow a listening about giving directions, and read about Istanbul.",
+   "ar": "في الآخر هتقدر: تتأكد من معلومة مش متأكد منها، وتسأل أسئلة الصدى، وتتابع سماع عن الاتجاهات، وتقرا عن إسطنبول."
+  }
+ },
+ {
+  "id": "s03",
+  "type": "class",
+  "src": "deck slide 3 - discuss",
+  "title": {
+   "en": "In pairs: discuss the questions",
+   "ar": "في مجموعات: ناقشوا الأسئلة"
+  },
+  "lead": {
+   "en": "Look at the questions on the page and discuss them in pairs. Answer in full sentences and use because.",
+   "ar": "بص على الأسئلة في الصفحة وناقشها في مجموعات اتنين. جاوب بجمل كاملة واستخدم because."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s4/s03-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s04",
+  "type": "class",
+  "src": "deck slide 4 - listening",
+  "title": {
+   "en": "Listening: where are they?",
+   "ar": "سماع: هما فين؟"
+  },
+  "lead": {
+   "en": "Play the conversation once and answer: what is the conversation about, and where are the people. The new word: a concierge, the person at a hotel desk who helps guests.",
+   "ar": "شغّل المحادثة مرة وجاوب: المحادثة عن إيه، والناس فين. الكلمة الجديدة: concierge، الشخص اللي على استقبال الفندق وبيساعد الضيوف."
+  },
+  "audio": "l5s4-track1.mp3"
+ },
+ {
+  "id": "s05",
+  "type": "game",
+  "src": "deck slide 5 - five answers",
+  "title": {
+   "en": "Maria and the concierge",
+   "ar": "ماريا وموظف الاستقبال"
+  },
+  "lead": {
+   "en": "Play the conversation again and answer the five questions. Every answer is in what you hear.",
+   "ar": "شغّل المحادثة تاني وجاوب الخمس أسئلة. كل إجابة في اللي بتسمعه."
+  },
+  "rules": {
+   "en": "One answer for each question.",
+   "ar": "إجابة واحدة لكل سؤال."
+  },
+  "qs": [
+   {
+    "q": "What does Maria want?",
+    "a": "A nice place to eat around there, but not fast food.",
+    "why": {
+     "en": "She asks: are there any nice places to eat around here? Yes, but not fast food.",
+     "ar": "بتسأل: are there any nice places to eat around here? Yes, but not fast food."
+    }
+   },
+   {
+    "q": "What does the concierge recommend?",
+    "a": "A Mexican restaurant within walking distance, or a Vietnamese place on Park Avenue.",
+    "why": {
+     "en": "He says: there's a Mexican restaurant within walking distance... or there's a Vietnamese place on Park Avenue.",
+     "ar": "بيقول: there's a Mexican restaurant within walking distance... or there's a Vietnamese place on Park Avenue."
+    }
+   },
+   {
+    "q": "How far is the place?",
+    "a": "The Mexican restaurant is within walking distance, right down the street.",
+    "why": {
+     "en": "He says: it's right down the street.",
+     "ar": "بيقول: it's right down the street."
+    }
+   },
+   {
+    "q": "Where is it located?",
+    "a": "The Mexican restaurant is right down the street; the Vietnamese place is on Park Avenue.",
+    "why": {
+     "en": "He gives both: right down the street, and on Park Avenue.",
+     "ar": "بيدّي الاتنين: right down the street و on Park Avenue."
+    }
+   },
+   {
+    "q": "How long does she have to wait?",
+    "a": "About fifteen minutes at the Vietnamese place.",
+    "why": {
+     "en": "He says: there's usually about a 15-minute wait, and confirms fifteen, not fifty.",
+     "ar": "بيقول: there's usually about a 15-minute wait، وأكد fifteen مش fifty."
+    }
+   }
+  ],
+  "audio": "l5s4-track1.mp3"
+ },
+ {
+  "id": "s06",
+  "type": "class",
+  "src": "deck slide 6 - listen and complete",
+  "title": {
+   "en": "Listen and complete the conversation",
+   "ar": "اتسمع وكمّل المحادثة"
+  },
+  "lead": {
+   "en": "Play the conversation and complete it in the book, then check with the printed conversation on this card. The four things Maria has to check: places to eat, within walking distance, a Vietnamese place where, and fifteen or fifty.",
+   "ar": "شغّل المحادثة وكمّلها في الكتاب، وبعدين راجع على المحادثة المطبوعة في الكارت ده. الأربع حاجات اللي ماريا بتتأكد منها: أماكن الأكل، و within walking distance، ومكان الفيتنامي فين، وخمستاشر ولا خمسين."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s4/s06-1.webp"
+   }
+  ],
+  "audio": "l5s4-track1.mp3"
+ },
+ {
+  "id": "s07",
+  "type": "game",
+  "src": "deck slide 7 - notice",
+  "title": {
+   "en": "Notice what Maria says",
+   "ar": "خد بالك ماريا بتقول إيه"
+  },
+  "lead": {
+   "en": "Look at the conversation again. Maria checks information four times. Find her four checking lines and say which word she is checking each time.",
+   "ar": "بص على المحادثة تاني. ماريا بتتأكد من المعلومة أربع مرات. لاقي الأربع سطور بتاعة التأكد وقول بتتأكد من أنهي كلمة كل مرة."
+  },
+  "rules": {
+   "en": "One answer for each line.",
+   "ar": "إجابة واحدة لكل سطر."
+  },
+  "qs": [
+   {
+    "q": "First check: Did you say places to eat?",
+    "a": "She checks places to eat.",
+    "why": {
+     "en": "The concierge says: excuse me? Did you say places to eat?",
+     "ar": "موظف الاستقبال بيقول: excuse me? Did you say places to eat?"
+    }
+   },
+   {
+    "q": "Second check: Within walking distance?",
+    "a": "She repeats the phrase she is not sure about.",
+    "why": {
+     "en": "Maria says: within walking distance?",
+     "ar": "ماريا بتقول: within walking distance?"
+    }
+   },
+   {
+    "q": "Third check: There's a Vietnamese place where?",
+    "a": "She checks the place, Park Avenue.",
+    "why": {
+     "en": "Maria says: I'm sorry? There's a Vietnamese place where?",
+     "ar": "ماريا بتقول: I'm sorry? There's a Vietnamese place where?"
+    }
+   },
+   {
+    "q": "Fourth check: Did you say fifteen or fifty?",
+    "a": "She checks the number of minutes.",
+    "why": {
+     "en": "Maria says: did you say fifteen or fifty?",
+     "ar": "ماريا بتقول: did you say fifteen or fifty?"
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/l5s4/s07-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s08",
+  "type": "class",
+  "src": "deck slide 8 - practise",
+  "title": {
+   "en": "Practise the conversation",
+   "ar": "اتمرن على المحادثة"
+  },
+  "lead": {
+   "en": "Read the conversation in pairs, one concierge and one Maria, then swap. Then cover the page and act it from memory, keeping the four checking lines.",
+   "ar": "اقرا المحادثة في مجموعات اتنين، واحد موظف الاستقبال وواحد ماريا، وبعدين اتبادلوا. وبعدين غطي الصفحة واعملوها من الذاكرة، وحافظوا على الأربع سطور بتاعة التأكد."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s4/s08-1.webp"
+   }
+  ],
+  "audio": "l5s4-track1.mp3"
+ },
+ {
+  "id": "s09",
+  "type": "game",
+  "src": "deck slide 9 - complete the conversations",
+  "title": {
+   "en": "Did you say...?",
+   "ar": "Did you say...?"
+  },
+  "lead": {
+   "en": "Complete each conversation with the missing words. The second speaker is checking what they heard.",
+   "ar": "كمّل كل محادثة بالكلمات الناقصة. المتحدث التاني بيتأكد من اللي سمعه."
+  },
+  "rules": {
+   "en": "Type the missing words.",
+   "ar": "اكتب الكلمات الناقصة."
+  },
+  "qs": [
+   {
+    "q": "1 A: Could you give me directions to the bus station?  B: I'm sorry? Did you say the ___?",
+    "a": "bus station",
+    "why": {
+     "en": "B repeats the place: the bus station.",
+     "ar": "B بيعيد المكان: the bus station."
+    }
+   },
+   {
+    "q": "2 A: Is there an Indonesian restaurant near here?  B: Did you say Indian or ___?",
+    "a": "Indonesian",
+    "why": {
+     "en": "B checks which of the two it is: Indonesian.",
+     "ar": "B بيتأكد أنهي واحدة فيهم: Indonesian."
+    }
+   },
+   {
+    "q": "3 A: Do you have a number for a cab company?  B: Excuse me? Did you say a ___?",
+    "a": "cab company",
+    "why": {
+     "en": "B repeats cab company.",
+     "ar": "B بيعيد cab company."
+    }
+   },
+   {
+    "q": "4 A: How do you get to the airport from here?  B: Sorry, what did you say? The ___?",
+    "a": "airport",
+    "why": {
+     "en": "B checks the place: the airport.",
+     "ar": "B بيتأكد من المكان: the airport."
+    }
+   },
+   {
+    "q": "5 A: Are there any good movies on this week?  B: Any ___, did you say?",
+    "a": "good movies",
+    "why": {
+     "en": "B repeats good movies.",
+     "ar": "B بيعيد good movies."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/l5s4/s09-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s10",
+  "type": "class",
+  "src": "deck slide 10 - the rule",
+  "title": {
+   "en": "The echo question",
+   "ar": "سؤال الصدى"
+  },
+  "lead": {
+   "en": "The slide gives the rule: in an echo question you just repeat the speaker's phrase and put the suitable question word at the end, asking about the word you could not hear. So: There's a Vietnamese place on Park Avenue becomes a Vietnamese place where? and It costs $12 becomes it costs how much?",
+   "ar": "السلايد بيدي القاعدة: في سؤال الصدى بتعيد عبارة المتحدث وتحط أداة الاستفهام المناسبة في الآخر، عشان تسأل عن الكلمة اللي ماسمعتهاش. فـ There's a Vietnamese place on Park Avenue تبقى a Vietnamese place where? و It costs $12 تبقى it costs how much?"
+  }
+ },
+ {
+  "id": "s11",
+  "type": "game",
+  "src": "deck slide 11 - echo questions",
+  "title": {
+   "en": "Complete with the echo question",
+   "ar": "كمّل بسؤال الصدى"
+  },
+  "lead": {
+   "en": "Use the words in the box: how far, how much, what, what kind of, when, where. Each is used once.",
+   "ar": "استخدم كلمات الصندوق: how far و how much و what و what kind of و when و where. كل واحدة مرة."
+  },
+  "rules": {
+   "en": "Type the question word.",
+   "ar": "اكتب أداة الاستفهام."
+  },
+  "qs": [
+   {
+    "q": "1 So, are there any theme parks here?  B: I'm sorry, any ___?",
+    "a": "what",
+    "why": {
+     "en": "The given answer on the page: any what?",
+     "ar": "الإجابة المكتوبة في الصفحة: any what?"
+    }
+   },
+   {
+    "q": "2 It's opposite the park.  A: Excuse me? It's ___?",
+    "a": "where",
+    "why": {
+     "en": "The unknown information is the place, so where.",
+     "ar": "المعلومة الناقصة هي المكان، فـ where."
+    }
+   },
+   {
+    "q": "3 They cost $12.  B: They cost ___?",
+    "a": "how much",
+    "why": {
+     "en": "The unknown information is the price, so how much.",
+     "ar": "المعلومة الناقصة هي السعر، فـ how much."
+    }
+   },
+   {
+    "q": "4 They have concerts every night until 10:00.  B: I'm sorry, until ___?",
+    "a": "when",
+    "why": {
+     "en": "The unknown information is the time, so when.",
+     "ar": "المعلومة الناقصة هي الوقت، فـ when."
+    }
+   },
+   {
+    "q": "5 There's a science museum about 15 minutes away.  A: I'm sorry, it's ___?",
+    "a": "how far",
+    "why": {
+     "en": "The unknown information is the distance, so how far.",
+     "ar": "المعلومة الناقصة هي المسافة، فـ how far."
+    }
+   },
+   {
+    "q": "6 There are some good Thai restaurants here.  B: There are some good ___ restaurants?",
+    "a": "what kind of",
+    "why": {
+     "en": "The unknown information is the type, so what kind of.",
+     "ar": "المعلومة الناقصة هي النوع، فـ what kind of."
+    }
+   }
+  ]
+ },
+ {
+  "id": "s12",
+  "type": "class",
+  "src": "deck slide 12 - listening 2",
+  "title": {
+   "en": "Listening: the second conversation",
+   "ar": "سماع: المحادثة التانية"
+  },
+  "lead": {
+   "en": "Play the second listening and answer the questions on the page. Then say which of the two conversations needed more echo questions, and why.",
+   "ar": "شغّل السماع التاني وجاوب الأسئلة اللي في الصفحة. وبعدين قول أنهي محادثة من الاتنين احتاجت أسئلة صدى أكتر، وليه."
+  },
+  "audio": "l5s4-track2.mp3"
+ },
+ {
+  "id": "s12k",
+  "type": "game",
+  "src": "deck slide 12 - the six visitor-centre conversations",
+  "title": {
+   "en": "Six people at the visitor centre",
+   "ar": "ستة في مركز الزوار"
+  },
+  "lead": {
+   "en": "What each person asks for, in the order you hear them.",
+   "ar": "كل واحد بيطلب إيه، بترتيب ما بتسمعهم."
+  },
+  "rules": {
+   "en": "One answer for each number.",
+   "ar": "إجابة واحدة لكل رقم."
+  },
+  "qs": [
+   {
+    "q": "1",
+    "a": "Good restaurants in the neighbourhood. The clerk recommends a Thai restaurant just up the street.",
+    "why": {
+     "en": "The first visitor asks about good restaurants and is told about a Thai restaurant up the street.",
+     "ar": "الزائر الأول بيسأل عن مطاعم كويسة وبيتقاله عن مطعم تايلندي فوق الشارع."
+    }
+   },
+   {
+    "q": "2",
+    "a": "A nice outdoor cafe to sit outside. There is one next to the park, five or six blocks away.",
+    "why": {
+     "en": "The second visitor wants an outdoor cafe, and the clerk names one next to the park.",
+     "ar": "الزائر التاني عايز كافيه بره، والموظف بيسمّي واحد جنب الحديقة."
+    }
+   },
+   {
+    "q": "3",
+    "a": "What is going on this weekend, a list of events.",
+    "why": {
+     "en": "The third visitor asks if there is anything going on this weekend.",
+     "ar": "الزائر التالت بيسأل لو فيه حاجة في الويك إند."
+    }
+   },
+   {
+    "q": "4",
+    "a": "How to get to the art museum. Take the number 14 bus from across the street.",
+    "why": {
+     "en": "The fourth visitor asks the way to the art museum and is told the number 14 bus.",
+     "ar": "الزائر الرابع بيسأل عن طريق متحف الفن وبيتقاله أتوبيس ١٤."
+    }
+   },
+   {
+    "q": "5",
+    "a": "A good place to go running, a park. The waterfront near the pier has a jogging path.",
+    "why": {
+     "en": "The fifth visitor asks for a place to run and is told about the waterfront near the pier.",
+     "ar": "الزائر الخامس بيسأل عن مكان للجري وبيتقاله عن الكورنيش جنب الرصيف."
+    }
+   },
+   {
+    "q": "6",
+    "a": "Information about boat tours of the harbour. They leave every hour from Pier 9.",
+    "why": {
+     "en": "The sixth visitor asks about boat tours and is told they leave hourly from Pier 9.",
+     "ar": "الزائر السادس بيسأل عن جولات المراكب وبيتقاله إنها بتطلع كل ساعة من رصيف ٩."
+    }
+   }
+  ],
+  "audio": "l5s4-track2.mp3"
+ },
+ {
+  "id": "s13",
+  "type": "class",
+  "src": "deck slide 13",
+  "title": {
+   "en": "Look and talk",
+   "ar": "بص واتكلم"
+  },
+  "lead": {
+   "en": "Look at the page and talk about it in pairs: what you see, and what the people in it need to check. Use at least two echo questions.",
+   "ar": "بص على الصفحة واتكلم عنها في مجموعات اتنين: بتشوف إيه، والناس فيها محتاجة تتأكد من إيه. استخدم سؤالين صدى على الأقل."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s4/s13-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s14",
+  "type": "class",
+  "src": "deck slide 14 - practice time",
+  "title": {
+   "en": "Practice time",
+   "ar": "وقت التمرين"
+  },
+  "lead": {
+   "en": "Work through the practice exercise on the page with your partner, then swap roles and do it again from the top.",
+   "ar": "اشتغل على تمرين الصفحة مع زميلك، وبعدين اتبادلوا الأدوار واعملوه تاني من الأول."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s4/s14-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s15",
+  "type": "class",
+  "src": "deck slide 15 - break",
+  "title": {
+   "en": "Ten-minute break",
+   "ar": "بريك عشر دقايق"
+  },
+  "lead": {
+   "en": "Ten minutes. After the break: the reading about Istanbul.",
+   "ar": "عشر دقايق. بعد البريك: القراية عن إسطنبول."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s4/s15-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s16",
+  "type": "class",
+  "src": "deck slide 16 - reading",
+  "title": {
+   "en": "Reading: before you read",
+   "ar": "قراية: قبل ما تقرا"
+  },
+  "lead": {
+   "en": "Before you read, look at the page and answer: what do you already know about Istanbul, and what would you like to find out? Then read.",
+   "ar": "قبل ما تقرا، بص على الصفحة وجاوب: بتعرف إيه عن إسطنبول، وعايز تعرف إيه؟ وبعدين اقرا."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s4/s16-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s17",
+  "type": "class",
+  "src": "deck slide 17 - Istanbul",
+  "title": {
+   "en": "Read about Istanbul",
+   "ar": "اقرا عن إسطنبول"
+  },
+  "lead": {
+   "en": "Read the text about Istanbul, then answer the question the slide asks: what did you like? Give three things from the text and say why each one interested you.",
+   "ar": "اقرا النص عن إسطنبول، وبعدين جاوب السؤال اللي السلايد بيسأله: إيه اللي عجبك؟ ادّي تلات حاجات من النص وقول ليه كل واحدة شدتك."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s4/s17-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s18",
+  "type": "class",
+  "src": "deck slides 18 and 19 - after reading",
+  "title": {
+   "en": "After you read",
+   "ar": "بعد ما تقرا"
+  },
+  "lead": {
+   "en": "Work through the two pages after the text: the comprehension tasks and the vocabulary. Then tell your partner one thing from the text you would like to see in Istanbul.",
+   "ar": "اشتغل على الصفحتين اللي بعد النص: أسئلة الفهم والكلمات. وبعدين قول لزميلك حاجة واحدة من النص نفسك تشوفها في إسطنبول."
+  },
+  "pics": [
+   {
+    "file": "deck/l5s4/s18-1.webp"
+   },
+   {
+    "file": "deck/l5s4/s19-1.webp"
+   }
+  ]
+ }
 ];
 
 window.PRACTICE = {
