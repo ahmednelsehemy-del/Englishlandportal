@@ -325,7 +325,7 @@ window.LISTEN = {
    "id": "q5",
    "item": "voice",
    "q": {
-    "en": "What does Omar say about Layla's voice?",
+    "en": "What does he say about Layla's voice?",
     "ar": "ماذا يقول عمر عن صوت ليلى؟"
    },
    "o": [
@@ -342,8 +342,6 @@ window.LISTEN = {
   }
  ]
 };
-
-/* ---------- 4. READING ---------- */
 window.READING = {
  pass: 0.6,
  title: { en: 'My favorite person', ar: 'أحب شخص عندي' },

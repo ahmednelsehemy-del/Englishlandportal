@@ -106,64 +106,291 @@ window.PRACTICE = {
 };
 
 window.LISTEN = {
-  title: T('What is the new flatmate like?', 'الشريكة الجديدة في الشقة شكلها إيه؟'),
-  lead: T('Two colleagues in the office kitchen at lunch, with other colleagues in and out of the room. One of them has a new flatmate, and she describes her with always and the continuous.',
-          'زميلين في مطبخ المكتب وقت الغدا، وزملاء تانيين داخلين خارجين. واحدة فيهم عندها شريكة جديدة في الشقة، وبتوصفها بـ always والفعل المستمر.'),
-  src: T('recorded for this session, 62.42 seconds; the script and the measured times are in audio-scripts/l7s2.txt',
-         'متسجلة للجلسة دي، ٦٢٫٤٢ ثانية؛ السكربت والتوقيتات المقيسة في audio-scripts/l7s2.txt'),
-  people: {
-    Hassan: T('Hassan, her colleague, calm, asking the questions', 'حسن، زميلها، هادي، بيسأل الأسئلة'),
-    Nour: T('Nour, talking about the new flatmate', 'نور، بتتكلم عن الشريكة الجديدة')
+ "title": {
+  "en": "What is the new flatmate like?",
+  "ar": "الشريكة الجديدة في الشقة شكلها إيه؟"
+ },
+ "lead": {
+  "en": "Two colleagues in the office kitchen at lunch, with other colleagues in and out of the room. One of them has a new flatmate, and she describes her with always and the continuous.",
+  "ar": "زميلين في مطبخ المكتب وقت الغدا، وزملاء تانيين داخلين خارجين. واحدة فيهم عندها شريكة جديدة في الشقة، وبتوصفها بـ always والفعل المستمر."
+ },
+ "src": {
+  "en": "recorded for this session, 62.42 seconds; the script and the measured times are in audio-scripts/l7s2.txt",
+  "ar": "متسجلة للجلسة دي، ٦٢٫٤٢ ثانية؛ السكربت والتوقيتات المقيسة في audio-scripts/l7s2.txt"
+ },
+ "people": {
+  "Hassan": {
+   "en": "Hassan, her colleague, calm, asking the questions",
+   "ar": "حسن، زميلها، هادي، بيسأل الأسئلة"
   },
-  points: [
-    { id: 'p1', head: T('Before you listen', 'قبل ما تسمع'),
-      body: T('Two colleagues, one new flatmate. Before you hear it, say how you would describe somebody who is easy to live with, and somebody who is difficult.',
-              'زميلين، وشريكة جديدة في الشقة. قبل ما تسمع، قول هتوصف إزاي حد سهل تعيش معاه، وحد صعب.'),
-      phrase: 'so how is the new flat working out?', line: 'l01', say: { start: 2, end: 6.59 } },
-    { id: 'p2', head: T('While you listen', 'وانت بتسمع'),
-      body: T('Count the things the new flatmate is always doing. There are four before the conversation ends.',
-              'عد الحاجات اللي الشريكة الجديدة بتعملها دايمًا. فيه أربعة قبل ما الكلام يخلص.'),
-      phrase: 'she is always laughing at something', line: 'l04', say: { start: 13.87, end: 18.75 } },
-    { id: 'p3', head: T('After you listen', 'بعد ما تسمع'),
-      body: T('The last line turns the pattern round: Hassan is always complaining about noise. Say which of the two of them the recording is harder on.',
-              'آخر جملة بتعكس الشكل: حسن دايمًا بيشتكي من الصوت. قول مين فيهم التسجيل أقسى عليه.'),
-      phrase: 'you are always complaining about noise', line: 'l14', say: { start: 57.75, end: 60.42 } }
-  ],
-  dlg: {
-    audio: 'l7s2-listen.mp3',
-    lines: [
-      { id: 'l01', who: 'Hassan', start: 2, end: 6.59, text: 'So how is the new flat working out? You have three people there now.', ar: 'الشقة الجديدة ماشية إزاي؟ بقى عندك تلاتة هناك دلوقتي.' },
-      { id: 'l02', who: 'Nour', start: 7.09, end: 10.85, text: 'Four, with me. And the new one is a nice surprise, actually.', ar: 'أربعة معايا. والجديدة مفاجأة حلوة، بجد.' },
-      { id: 'l03', who: 'Hassan', start: 11.85, end: 13.37, text: 'What is she like?', ar: 'شكلها إيه؟' },
-      { id: 'l04', who: 'Nour', start: 13.87, end: 18.75, text: 'Easygoing. She is always laughing at something, and she never complains about the mess.', ar: 'هادية. دايمًا بتضحك على حاجة، وعمرها ما اشتكت من الكركبة.' },
-      { id: 'l05', who: 'Hassan', start: 19.25, end: 21.36, text: 'That is better than the last one.', ar: 'ده أحسن من اللي قبلها.' },
-      { id: 'l06', who: 'Nour', start: 21.86, end: 26.63, text: 'Much better. The last one was always leaving her plates in the sink and then saying it was not her.', ar: 'أحسن بكتير. اللي قبلها كانت دايمًا تسيب أطباقها في الحوض وبعدين تقول مش أنا.' },
-      { id: 'l07', who: 'Hassan', start: 27.63, end: 30.89, text: 'And the new one? Is she organised?', ar: 'والجديدة؟ هي منظمة؟' },
-      { id: 'l08', who: 'Nour', start: 31.39, end: 37.21, text: 'Not at all. She\'s always losing her keys, and she\'s always asking me what day it is.', ar: 'خالص لأ. دايمًا بتضيع مفاتيحها، ودايمًا بتسألني النهاردة أنهي يوم.' },
-      { id: 'l09', who: 'Hassan', start: 37.71, end: 41.44, text: 'So she is disorganised, but easygoing.', ar: 'يعني مش منظمة، بس هادية.' },
-      { id: 'l10', who: 'Nour', start: 41.94, end: 46.45, text: 'Exactly. And generous: she is always buying things for the flat and never asking for the money.', ar: 'بالظبط. وكريمة: دايمًا بتشتري حاجات للشقة وعمرها ما طلبت الفلوس.' },
-      { id: 'l11', who: 'Hassan', start: 47.45, end: 48.53, text: 'What does she do?', ar: 'بتعمل إيه؟' },
-      { id: 'l12', who: 'Nour', start: 49.03, end: 54.91, text: 'She teaches music. That is why she is always singing in the kitchen, even at seven in the morning.', ar: 'بتدرّس موسيقى. عشان كده دايمًا بتغني في المطبخ، حتى الساعة سبعة الصبح.' },
-      { id: 'l13', who: 'Hassan', start: 55.41, end: 57.25, text: 'I would find that difficult.', ar: 'أنا هتلاقي ده صعب عليا.' },
-      { id: 'l14', who: 'Nour', start: 57.75, end: 60.42, text: 'You would. You are always complaining about noise.', ar: 'أكيد. انت دايمًا بتشتكي من الصوت.' }
-    ]
+  "Nour": {
+   "en": "Nour, talking about the new flatmate",
+   "ar": "نور، بتتكلم عن الشريكة الجديدة"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Two colleagues, one new flatmate. Before you hear it, say how you would describe somebody who is easy to live with, and somebody who is difficult.",
+    "ar": "زميلين، وشريكة جديدة في الشقة. قبل ما تسمع، قول هتوصف إزاي حد سهل تعيش معاه، وحد صعب."
+   },
+   "phrase": "so how is the new flat working out?",
+   "line": "l01",
+   "say": {
+    "start": 2,
+    "end": 6.59
+   }
   },
-  qs: [
-    Q('q1','How many people speak, and where are they?',['Two colleagues, in the office kitchen at lunch','Three colleagues, in a restaurant','Two flatmates, in their flat','A teacher and a student, in a classroom'],0,
-      'Hassan and Nour speak, in the office kitchen at lunch; the other colleagues come and go but do not speak.','حسن ونور بيتكلموا، في مطبخ المكتب وقت الغدا؛ الزملاء التانيين بيجوا ويروحوا بس مش بيتكلموا.'),
-    Q('q2','What is the new flatmate like?',['Easygoing and generous, but disorganised','Organised and quiet, but unfriendly','Impatient and demanding','Unreliable and unfriendly'],0,
-      'Nour calls her easygoing and generous, and then says she is not organised at all.','نور بتقول عليها هادية وكريمة، وبعدين بتقول إنها مش منظمة خالص.'),
-    Q('q3','What was the flatmate before her always doing?',['Leaving her plates in the sink','Singing in the kitchen','Losing her keys','Buying things for the flat'],0,
-      'The last one was always leaving her plates in the sink and then saying it was not her.','اللي قبلها كانت دايمًا تسيب أطباقها في الحوض وبعدين تقول مش أنا.'),
-    Q('q4','Which two things is the new flatmate always doing?',['Losing her keys and asking what day it is','Singing and dancing','Complaining and arguing','Forgetting names and losing money'],0,
-      'She is always losing her keys, and she is always asking what day it is.','دايمًا بتضيع مفاتيحها، ودايمًا بتسأل النهاردة أنهي يوم.'),
-    Q('q5','What does the new flatmate do for a living?',['She teaches music','She works in the office with them','She studies at the university','She works in a kitchen'],0,
-      'Nour says she teaches music, which is why she is always singing.','نور بتقول إنها بتدرّس موسيقى، وعشان كده دايمًا بتغني.'),
-    Q('q6','What does Nour say about Hassan at the end?',['He is always complaining about noise','He is always singing','He is always late','He is always losing things'],0,
-      'Her last line is: You would. You are always complaining about noise.','آخر جملة ليها: You would. You are always complaining about noise.')
+  {
+   "id": "p2",
+   "head": {
+    "en": "While you listen",
+    "ar": "وانت بتسمع"
+   },
+   "body": {
+    "en": "Count the things the new flatmate is always doing. There are four before the conversation ends.",
+    "ar": "عد الحاجات اللي الشريكة الجديدة بتعملها دايمًا. فيه أربعة قبل ما الكلام يخلص."
+   },
+   "phrase": "she is always laughing at something",
+   "line": "l04",
+   "say": {
+    "start": 13.87,
+    "end": 18.75
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "After you listen",
+    "ar": "بعد ما تسمع"
+   },
+   "body": {
+    "en": "The last line turns the pattern round: Hassan is always complaining about noise. Say which of the two of them the recording is harder on.",
+    "ar": "آخر جملة بتعكس الشكل: حسن دايمًا بيشتكي من الصوت. قول مين فيهم التسجيل أقسى عليه."
+   },
+   "phrase": "you are always complaining about noise",
+   "line": "l14",
+   "say": {
+    "start": 57.75,
+    "end": 60.42
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "l7s2-listen.mp3",
+  "lines": [
+   {
+    "id": "l01",
+    "who": "Hassan",
+    "start": 2,
+    "end": 6.59,
+    "text": "So how is the new flat working out? You have three people there now.",
+    "ar": "الشقة الجديدة ماشية إزاي؟ بقى عندك تلاتة هناك دلوقتي."
+   },
+   {
+    "id": "l02",
+    "who": "Nour",
+    "start": 7.09,
+    "end": 10.85,
+    "text": "Four, with me. And the new one is a nice surprise, actually.",
+    "ar": "أربعة معايا. والجديدة مفاجأة حلوة، بجد."
+   },
+   {
+    "id": "l03",
+    "who": "Hassan",
+    "start": 11.85,
+    "end": 13.37,
+    "text": "What is she like?",
+    "ar": "شكلها إيه؟"
+   },
+   {
+    "id": "l04",
+    "who": "Nour",
+    "start": 13.87,
+    "end": 18.75,
+    "text": "Easygoing. She is always laughing at something, and she never complains about the mess.",
+    "ar": "هادية. دايمًا بتضحك على حاجة، وعمرها ما اشتكت من الكركبة."
+   },
+   {
+    "id": "l05",
+    "who": "Hassan",
+    "start": 19.25,
+    "end": 21.36,
+    "text": "That is better than the last one.",
+    "ar": "ده أحسن من اللي قبلها."
+   },
+   {
+    "id": "l06",
+    "who": "Nour",
+    "start": 21.86,
+    "end": 26.63,
+    "text": "Much better. The last one was always leaving her plates in the sink and then saying it was not her.",
+    "ar": "أحسن بكتير. اللي قبلها كانت دايمًا تسيب أطباقها في الحوض وبعدين تقول مش أنا."
+   },
+   {
+    "id": "l07",
+    "who": "Hassan",
+    "start": 27.63,
+    "end": 30.89,
+    "text": "And the new one? Is she organised?",
+    "ar": "والجديدة؟ هي منظمة؟"
+   },
+   {
+    "id": "l08",
+    "who": "Nour",
+    "start": 31.39,
+    "end": 37.21,
+    "text": "Not at all. She's always losing her keys, and she's always asking me what day it is.",
+    "ar": "خالص لأ. دايمًا بتضيع مفاتيحها، ودايمًا بتسألني النهاردة أنهي يوم."
+   },
+   {
+    "id": "l09",
+    "who": "Hassan",
+    "start": 37.71,
+    "end": 41.44,
+    "text": "So she is disorganised, but easygoing.",
+    "ar": "يعني مش منظمة، بس هادية."
+   },
+   {
+    "id": "l10",
+    "who": "Nour",
+    "start": 41.94,
+    "end": 46.45,
+    "text": "Exactly. And generous: she is always buying things for the flat and never asking for the money.",
+    "ar": "بالظبط. وكريمة: دايمًا بتشتري حاجات للشقة وعمرها ما طلبت الفلوس."
+   },
+   {
+    "id": "l11",
+    "who": "Hassan",
+    "start": 47.45,
+    "end": 48.53,
+    "text": "What does she do?",
+    "ar": "بتعمل إيه؟"
+   },
+   {
+    "id": "l12",
+    "who": "Nour",
+    "start": 49.03,
+    "end": 54.91,
+    "text": "She teaches music. That is why she is always singing in the kitchen, even at seven in the morning.",
+    "ar": "بتدرّس موسيقى. عشان كده دايمًا بتغني في المطبخ، حتى الساعة سبعة الصبح."
+   },
+   {
+    "id": "l13",
+    "who": "Hassan",
+    "start": 55.41,
+    "end": 57.25,
+    "text": "I would find that difficult.",
+    "ar": "أنا هتلاقي ده صعب عليا."
+   },
+   {
+    "id": "l14",
+    "who": "Nour",
+    "start": 57.75,
+    "end": 60.42,
+    "text": "You would. You are always complaining about noise.",
+    "ar": "أكيد. انت دايمًا بتشتكي من الصوت."
+   }
   ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": "How many people speak, and where are they?",
+   "o": [
+    "Two colleagues, in the office kitchen at lunch",
+    "Three colleagues, in a restaurant",
+    "Two flatmates, in their flat",
+    "A teacher and a student, in a classroom"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Hassan and Nour speak, in the office kitchen at lunch; the other colleagues come and go but do not speak.",
+    "ar": "حسن ونور بيتكلموا، في مطبخ المكتب وقت الغدا؛ الزملاء التانيين بيجوا ويروحوا بس مش بيتكلموا."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "What is the new flatmate like?",
+   "o": [
+    "Easygoing and generous, but disorganised",
+    "Organised and quiet, but unfriendly",
+    "Impatient and demanding",
+    "Unreliable and unfriendly"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Nour calls her easygoing and generous, and then says she is not organised at all.",
+    "ar": "نور بتقول عليها هادية وكريمة، وبعدين بتقول إنها مش منظمة خالص."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "What was the flatmate before her always doing?",
+   "o": [
+    "Leaving her plates in the sink",
+    "Singing in the kitchen",
+    "Losing her keys",
+    "Buying things for the flat"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The last one was always leaving her plates in the sink and then saying it was not her.",
+    "ar": "اللي قبلها كانت دايمًا تسيب أطباقها في الحوض وبعدين تقول مش أنا."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which two things is the new flatmate always doing?",
+   "o": [
+    "Losing her keys and asking what day it is",
+    "Singing and dancing",
+    "Complaining and arguing",
+    "Forgetting names and losing money"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She is always losing her keys, and she is always asking what day it is.",
+    "ar": "دايمًا بتضيع مفاتيحها، ودايمًا بتسأل النهاردة أنهي يوم."
+   }
+  },
+  {
+   "id": "q5",
+   "q": "What does the new flatmate do for a living?",
+   "o": [
+    "She teaches music",
+    "She works in the office with them",
+    "She studies at the university",
+    "She works in a kitchen"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Nour says she teaches music, which is why she is always singing.",
+    "ar": "نور بتقول إنها بتدرّس موسيقى، وعشان كده دايمًا بتغني."
+   }
+  },
+  {
+   "id": "q6",
+   "q": "What does Nour say about Hassan at the end?",
+   "o": [
+    "He is always complaining about noise",
+    "He is always singing",
+    "He is always late",
+    "He is always losing things"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Her last line is: You would. You are always complaining about noise.",
+    "ar": "آخر جملة ليها: You would. You are always complaining about noise."
+   }
+  }
+ ]
 };
-
 window.READING = {
   title: T('Reading: the flat on the third floor', 'القراءة: الشقة في الدور التالت'),
   lead: T('A short passage about three people who share a flat, and the habits that make a shared flat work or not. Read it once, then answer.',
