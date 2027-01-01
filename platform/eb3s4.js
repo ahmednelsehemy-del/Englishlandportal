@@ -1524,62 +1524,16 @@ window.STUDY = [
  },
  {
   "id": "r2",
-  "type": "game",
-  "src": "deck slide 19 - right or wrong",
+  "type": "class",
+  "src": "deck slide 19 - the punctuation game",
   "title": {
-   "en": "Right or wrong? Fix the punctuation",
-   "ar": "صح ولا غلط؟ صلّح الترقيم"
+   "en": "Right or Wrong? A spoken team game",
+   "ar": "صح ولا غلط؟ لعبة جماعية بالكلام"
   },
   "lead": {
-   "en": "All five sentences are wrong: they are the writing-page sentences with the punctuation taken out. Say Right or Wrong, then write the sentence correctly.",
-   "ar": "الخمس جمل كلهم غلط: هما جمل صفحة الكتاب من غير علامات. قول صح ولا غلط، وبعدين اكتب الجملة صح."
-  },
-  "rules": {
-   "en": "Type the corrected sentence.",
-   "ar": "اكتب الجملة المصححة."
-  },
-  "qs": [
-   {
-    "q": "1 My grandpa's 87 He's very old",
-    "a": "My grandpa's 87. He's very old!",
-    "why": {
-     "en": "Wrong: it needs a period and an exclamation point.",
-     "ar": "غلط: محتاجة نقطة وعلامة تعجب."
-    }
-   },
-   {
-    "q": "2 Mexico Argentina Colombia and Chile are Spanish-speaking countries",
-    "a": "Mexico, Argentina, Colombia, and Chile are Spanish-speaking countries.",
-    "why": {
-     "en": "Wrong: the list has no commas and the sentence has no period.",
-     "ar": "غلط: القايمة من غير فواصل والجملة من غير نقطة."
-    }
-   },
-   {
-    "q": "3 She's my best friend She's great",
-    "a": "She's my best friend. She's great!",
-    "why": {
-     "en": "Wrong: two sentences run together, and the second is an exclamation.",
-     "ar": "غلط: جملتين ورا بعض، والتانية تعجب."
-    }
-   },
-   {
-    "q": "4 My four cousins are 9 11 12 and 16",
-    "a": "My four cousins are 9, 11, 12, and 16.",
-    "why": {
-     "en": "Wrong: the numbers need commas and the sentence needs a period.",
-     "ar": "غلط: الأرقام محتاجة فواصل والجملة محتاجة نقطة."
-    }
-   },
-   {
-    "q": "5 Your friends are American Brazilian and South African They're really cool",
-    "a": "Your friends are American, Brazilian, and South African. They're really cool!",
-    "why": {
-     "en": "Wrong: commas, a period, then an exclamation point.",
-     "ar": "غلط: فواصل ونقطة وبعدين تعجب."
-    }
-   }
-  ]
+   "en": "All five sentences on the page are wrong: they are the writing-page sentences with the punctuation taken out. In two teams, the teacher reads one aloud and the team says Right or Wrong, then says the same sentence with the punctuation fixed, out loud. A point for the verdict and a point for the correct sentence. The five are the same five you repaired on the writing card, so this time you say them, you do not type them.",
+   "ar": "الخمس جمل في الصفحة كلهم غلط: هما جمل صفحة الكتاب من غير علامات. في فريقين، المدرس يقرا واحدة بصوت عالي والفريق يقول صح ولا غلط، وبعدين يقول نفس الجملة بالعلامات الصح بصوت عالي. نقطة للحكم ونقطة للجملة الصح. الخمسة هما نفس الخمسة اللي صلحتهم في كارت الكتابة، فالمة دي بتقولهم مش بتكتبهم."
+  }
  },
  {
   "id": "t1",
@@ -1616,14 +1570,9 @@ window.STUDY = [
    "ar": "الواجب: اوصف عيلتك"
   },
   "lead": {
-   "en": "Write a description of your family, four or five sentences, like Laura's. Start with: Hello! I'm Sara. I'm 11. Model: My father's name is Omar and he's 40. Useful words: father, mother, brother, sister, grandmother, grandfather, aunt, uncle, cousin, and the numbers. Check the commas, periods and exclamation points before you send it.",
-   "ar": "اكتب وصف عيلتك، أربع أو خمس جمل، زي لورا. ابدأ بـ: Hello! I'm Sara. I'm 11. موديل: My father's name is Omar and he's 40. كلمات مفيدة: father, mother, brother, sister, grandmother, grandfather, aunt, uncle, cousin، والأرقام. راجع الفواصل والنقط وعلامات التعجب قبل ما تبعت."
-  },
-  "pics": [
-   {
-    "file": "deck/eb3s4/s22-1.webp"
-   }
-  ]
+   "en": "Write a description of your family, four or five sentences, like Laura's. Start with: Hello! I'm Sara. I'm 11. Model: My father's name is Omar and he's 40. Useful words: father, mother, brother, sister, grandmother, grandfather, aunt, uncle, cousin, and the numbers. Check the commas, periods and exclamation points before you send it. The deck's last slide is text only: the model sentence is in this card, and the task is written in your notebook.",
+   "ar": "اكتب وصف عيلتك، أربع أو خمس جمل، زي لورا. ابدأ بـ: Hello! I'm Sara. I'm 11. موديل: My father's name is Omar and he's 40. كلمات مفيدة: father, mother, brother, sister, grandmother, grandfather, aunt, uncle, cousin، والأرقام. راجع الفواصل والنقط وعلامات التعجب قبل ما تبعت. آخر سلايد في الديك نص بس: الجملة النموذج في الكارت ده، والمهمة تتكتب في كراستك."
+  }
  }
 ];
 
