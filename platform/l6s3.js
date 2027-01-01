@@ -23,27 +23,488 @@ window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 
 
 
 window.STUDY = [
-{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "English Land", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Session 3 · Communication", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A SPEAKING-FIRST LESSON", "b": true, "i": false}], "size": 13.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Today's Plan", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "5", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "6", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "7", "b": true, "i": false}], "size": 20.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Warm-Up", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Vocab", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listening", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Grammar", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Speaking", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Games", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Debate", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Homework", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Lots of pair work, group games and real conversation today — get ready to talk!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Warm-Up — Mingle & Match", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "STAND UP · PAIRS · 5 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Walk around the room. Talk to THREE different classmates. Tell each one ONE happy thing that happened to you this month — then check if they match a box below!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Find someone who...", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Called a friend this week", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Find someone who...", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Sent a voice note not a text", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Find someone who...", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Prefers texting to calling", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Find someone who...", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Hasn't phoned family in a while", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Write their name in the box. First to fill 3 boxes calls “Bingo!”", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Icebreaker — Two Truths and a Text", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "PAIRS · 4 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Write THREE sentences about how YOU communicate — two true, one false. Read them to your partner. Can they guess the lie?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Example", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "1. I call my mom every single day.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "2. I've never sent a voice note in my life.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "3. I text faster than I talk!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Your turn — write yours:", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "1. ______________________________________________", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "2. ______________________________________________", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "3. ______________________________________________", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Lead-In — Pick a Side!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "WHOLE CLASS · VOTE", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "What's YOUR favorite way to communicate?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Face-to-Face", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Phone Calls", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Texting", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Raise your hand for your favorite — or stand near its sign!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Now turn to a partner:", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Justify your answer. Use because, so, the reason is...", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Vocabulary — Ways We Communicate", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Word bank", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "1. Texting", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "2. Video calling", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "3. Social networking", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "4. Instant messaging", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "5. ", "b": false, "i": false}, {"t": "Calling", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "6- Video conferencing", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Match each picture to a word. Then tell your partner: which ones do YOU use every day?", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l6s3/s06-1.webp"}], "notes": ""},
-{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Speaking Game — Rank It!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "GROUPS OF 3-4 · 6 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "As a group, rank these from MOST personal (1) to LEAST personal (5). Explain your choices — you must politely disagree with someone at least once!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Face-to-face", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Video call", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Phone call", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Voice note", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Text message", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Sentence starter: “I think ___ is more personal than ___ because...”", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "How does each person communicate with others?", "b": false, "i": false}], "size": 28.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Listening!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Listen and ", "b": false, "i": false}, {"t": "read (Shadowing)", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l6s3/s09-1.webp"}], "notes": ""},
-{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Speaking — Answer & Discuss", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "PAIR WORK · 8 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "With your partner, answer the listening questions using comparative language every time!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Sentence starters", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "•  I think texting is quicker than calling because...", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "•  In my opinion, video calls are more personal than emails because...", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "•  ___ is nicer / cheaper / more convenient than ___ because...", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Partner B must respond:", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "“I disagree because...”  or  “I agree, and...”", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Grammar Spotlight — Comparative Adjectives", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Short adjectives", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Long adjectives", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Irregular", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "adjective + -er", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "more + adjective", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "one-off forms", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "nice → nicer", "b": false, "i": false}], "size": 13.0, "hangs": false}, {"runs": [{"t": "quick → quicker", "b": false, "i": false}], "size": 13.0, "hangs": false}, {"runs": [{"t": "big → bigger", "b": false, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "personal → more personal", "b": false, "i": false}], "size": 13.0, "hangs": false}, {"runs": [{"t": "expensive → more expensive", "b": false, "i": false}], "size": 13.0, "hangs": false}, {"runs": [{"t": "convenient → more convenient", "b": false, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "good → better", "b": false, "i": false}], "size": 13.0, "hangs": false}, {"runs": [{"t": "bad → worse", "b": false, "i": false}], "size": 13.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Remember the pattern:  adjective  +  than", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "E.G. TEXTING IS QUICKER THAN CALLING", "b": true, "i": false}], "size": 12.0, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Speaking Game — Comparative Battle!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "PAIRS OR GROUPS · 10 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "How to play", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "1. Draw two communication cards (see below).", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "2. In 20 seconds, say as many comparative sentences as you can about them.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "3. Your partner counts your correct sentences, then you swap roles.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "4. Most correct sentences after 3 rounds wins!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Phone Call", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": " vs ", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Text Message", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Email", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": " vs ", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Voice Note", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Video Call", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": " vs ", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Social Media", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "e.g. “A phone call is more personal than a text message.”", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Complete the conversations.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "easier", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "less ", "b": true, "i": false}, {"t": "personal than", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "nicer    ", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Better than", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "more expensive than", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "bigger", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "more useful than", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "more ", "b": true, "i": false}, {"t": "diffcult", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Lighter than", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "More ", "b": true, "i": false}, {"t": "convinient", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "More fun", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "More efficient than", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "better than", "b": true, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "worse than", "b": true, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/l6s3/s13-1.webp"}], "notes": ""},
-{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Speaking — Would You Rather?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "PAIRS · 6 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Choose one option and explain WHY, using a comparative. Then swap!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Call or text your boss?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Which is more professional?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Video call or voice note a friend?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Which is more personal?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Email or DM a stranger?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Which is more polite?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Handwritten card or e-card?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Which is nicer?", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s15", "type": "deck", "src": "deck slide 15", "slide": 15, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Speaking Naturally — Linking Sounds", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "PAIR WORK · 5 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Watch out for this common error!", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Use  -er  OR  more — never both.   ✗ more easier      ✓ easier", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Native speakers link words smoothly — “easier to” sounds almost like one word. Say each sentence 3 times, faster each time:", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "•  It's easier to keep in touch with people.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "•  Text messages are less expensive than phone calls.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "•  Real cards are nicer than e-cards.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Take turns saying each line to your partner — who sounds the most natural?", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s16", "type": "deck", "src": "deck slide 16", "slide": 16, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Speaking — Ask & Answer", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "PAIRS, THEN GROUPS · 8 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1", "b": true, "i": false}], "size": 15.0, "hangs": false}, {"runs": [{"t": "How do you keep in touch with friends and family?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": 15.0, "hangs": false}, {"runs": [{"t": "Do you talk to your grandparents every day?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3", "b": true, "i": false}], "size": 15.0, "hangs": false}, {"runs": [{"t": "Do you use a social network to communicate with friends?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4", "b": true, "i": false}], "size": 15.0, "hangs": false}, {"runs": [{"t": "Is it easier to text your friends or to call them?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "5", "b": true, "i": false}], "size": 15.0, "hangs": false}, {"runs": [{"t": "Do you think video calls are more fun than phone calls?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Ask your partner, then compare answers in a group of 4.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s17", "type": "deck", "src": "deck slide 17", "slide": 17, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Speed Chat Challenge", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "WHOLE CLASS · TIMED · 60 SEC", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Find a new partner. You have 60 SECONDS to talk about the topic below — don't stop! When the timer buzzes, rotate to a new partner and get a new topic.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "How you keep in touch with family", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Your favorite app for chatting", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A time you sent an important text", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Calls vs. texts — which you prefer & why", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Teacher: set a 60-second timer for each round.", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s18", "type": "deck", "src": "deck slide 18", "slide": 18, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Discussion Circle", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "GROUPS OF 4 · 2 MIN PER QUESTION", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1", "b": true, "i": false}], "size": 14.0, "hangs": false}, {"runs": [{"t": "Why has digital communication made it easier for people to simply stop responding? Is this a “valid” way to end a conversation?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": 14.0, "hangs": false}, {"runs": [{"t": "Do emojis help prevent misunderstandings, or make our language “lazier”?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3", "b": true, "i": false}], "size": 14.0, "hangs": false}, {"runs": [{"t": "Many people under 30 hate answering the phone but love sending 5-minute voice notes. Why the shift?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "4", "b": true, "i": false}], "size": 14.0, "hangs": false}, {"runs": [{"t": "Should people be allowed loud speakerphone calls in public places like cafes or buses?", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s19", "type": "deck", "src": "deck slide 19", "slide": 19, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Debate — This House Believes...", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "“Texting is better than calling.”", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Team FOR", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Prepare 2 minutes of arguments.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Use comparatives: quicker, easier, less awkward...", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Choose one speaker to present.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Team AGAINST", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Prepare 2 minutes of arguments.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Use comparatives: more personal, warmer, clearer...", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Choose one speaker to present.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "After both sides speak, the class votes — which team was more convincing?", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s20", "type": "deck", "src": "deck slide 20", "slide": 20, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Wrap-Up — 3 · 2 · 1 Reflection", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "PAIRS · 4 MIN", "b": true, "i": false}], "size": 12.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "3", "b": true, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "2", "b": true, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1", "b": true, "i": false}], "size": 32.0, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "things you learned today", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "activities you enjoyed most", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "question you still have", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Share your 3-2-1 with a partner before you go!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""},
-{"id": "s21", "type": "deck", "src": "deck slide 21", "slide": 21, "of": 21, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Homework", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1.  Record a 30-second voice note comparing two ways you communicate. Use at least 3 comparative adjectives.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "2.  Write 5 sentences about your own communication habits using comparatives.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "3.  Ask a family member 2 of today's discussion questions and note their answers.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Bring your voice note and sentences to share at the start of next class!", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": ""}
+ {
+  "id": "s01",
+  "type": "class",
+  "src": "deck slide 1",
+  "title": {
+   "en": "Session 3: communication",
+   "ar": "الجلسة ٣: التواصل"
+  },
+  "lead": {
+   "en": "A speaking-first lesson about how we communicate: texting, calling, voice notes, video calls. The grammar is comparative adjectives - quicker than, more personal than, better than - and everything is practised out loud.",
+   "ar": "درس كلام في الأساس عن إزاي بنتواصل: رسايل، مكالمات، فويس نوت، فيديو كول. القاعدة هي صفات المقارنة - quicker than و more personal than و better than - وكل حاجة بتتمرن بصوت عالي."
+  }
+ },
+ {
+  "id": "s02",
+  "type": "class",
+  "src": "deck slide 2 - the plan",
+  "title": {
+   "en": "Today's plan",
+   "ar": "خطة النهاردة"
+  },
+  "lead": {
+   "en": "Seven parts: warm-up, vocabulary, listening, grammar, speaking games, debate, homework. Most of the class is pair work and group games.",
+   "ar": "سبعة أجزاء: تسخين، كلمات، سماع، قاعدة، ألعاب كلام، مناظرة، واجب. معظم الحصة شغل اتنين وألعاب مجموعات."
+  }
+ },
+ {
+  "id": "s03",
+  "type": "class",
+  "src": "deck slide 3 - mingle",
+  "title": {
+   "en": "Mingle and match",
+   "ar": "اتحرك وطابق"
+  },
+  "lead": {
+   "en": "Stand up and talk to three classmates. Tell each one one happy thing that happened to you this month, then find someone who matches a box: called a friend this week, sent a voice note not a text, prefers texting to calling, hasn't phoned family in a while. Write their name in the box, and the first to fill three boxes calls Bingo.",
+   "ar": "قوم اتكلم مع تلات زمايل. قول لكل واحد حاجة حلوة حصلتلك الشهر ده، وبعدين لاقي حد يطابق مربع: اتصل بصاحبه الأسبوع ده، بعت فويس نوت مش رسالة، بيفضل الرسايل على المكالمات، مكالمش أهله من مدة. اكتب اسمه في المربع، وأول واحد يملا تلات مربعات يقول Bingo."
+  }
+ },
+ {
+  "id": "s04",
+  "type": "class",
+  "src": "deck slide 4 - two truths",
+  "title": {
+   "en": "Two truths and a text",
+   "ar": "حقيقتين وكذبة"
+  },
+  "lead": {
+   "en": "Write three sentences about how you communicate: two true, one false. Read them to your partner and let them guess the lie.",
+   "ar": "اكتب تلات جمل عن طريقة تواصلك: اتنين صح وواحدة كذب. اقراهم لزميلك وسيبه يخمن الكذبة."
+  }
+ },
+ {
+  "id": "s05",
+  "type": "class",
+  "src": "deck slide 5 - pick a side",
+  "title": {
+   "en": "Pick a side",
+   "ar": "اختار ناحية"
+  },
+  "lead": {
+   "en": "Vote with your feet: what is your favorite way to communicate, face-to-face, phone calls or texting? Stand near its sign, then turn to a partner and justify your answer with because, so, the reason is.",
+   "ar": "صوّت بوقفتك: إيه طريقتك المفضلة للتواصل، وش في وش ولا مكالمات ولا رسايل؟ قف جنب اللافتة بتاعتها، وبعدين اتكلم مع زميلك وبرر إجابتك بـ because و so و the reason is."
+  }
+ },
+ {
+  "id": "s06",
+  "type": "game",
+  "src": "deck slide 6 - the word bank",
+  "title": {
+   "en": "Match the picture to the word",
+   "ar": "طابق الصورة مع الكلمة"
+  },
+  "lead": {
+   "en": "Five ways we communicate. Match each picture in the slide to its word, then say which ones you use every day.",
+   "ar": "خمس طرق للتواصل. طابق كل صورة في السلايد مع كلمتها، وبعدين قول أنهي فيهم بتستخدمها كل يوم."
+  },
+  "rules": {
+   "en": "One word for each picture.",
+   "ar": "كلمة واحدة لكل صورة."
+  },
+  "qs": [
+   {
+    "q": "Picture 1",
+    "a": "texting",
+    "why": {
+     "en": "The first picture shows someone typing messages on a phone.",
+     "ar": "الصورة الأولى فيها حد بيكتب رسايل على موبايل."
+    }
+   },
+   {
+    "q": "Picture 2",
+    "a": "video calling",
+    "why": {
+     "en": "The second picture shows two people seeing each other on a screen.",
+     "ar": "الصورة التانية فيها اتنين شايفين بعض على شاشة."
+    }
+   },
+   {
+    "q": "Picture 3",
+    "a": "social networking",
+    "why": {
+     "en": "The third picture shows a social network page with friends and posts.",
+     "ar": "الصورة التالتة فيها صفحة سوشيال نتورك بأصحاب وبوستات."
+    }
+   },
+   {
+    "q": "Picture 4",
+    "a": "instant messaging",
+    "why": {
+     "en": "The fourth picture shows a chat with messages arriving immediately.",
+     "ar": "الصورة الرابعة فيها شات ورسايل بتوصل فوراً."
+    }
+   },
+   {
+    "q": "Picture 5",
+    "a": "calling",
+    "why": {
+     "en": "The fifth picture shows someone speaking on the phone.",
+     "ar": "الصورة الخامسة فيها حد بيتكلم في التليفون."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/l6s3/s06-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s07",
+  "type": "class",
+  "src": "deck slide 7 - rank it",
+  "title": {
+   "en": "Rank it: most personal to least",
+   "ar": "رتبهم: الأكثر شخصية للأقل"
+  },
+  "lead": {
+   "en": "In groups of three or four, rank these from most personal (1) to least personal (5): face-to-face, video call, phone call, voice note, text message. Explain your choices, and you must politely disagree with someone at least once. Sentence starter: I think ___ is more personal than ___ because...",
+   "ar": "في مجموعات تلاتة أو أربعة، رتبوا دول من الأكثر شخصية (١) للأقل (٥): وش في وش، فيديو كول، مكالمة، فويس نوت، رسالة. اشرحوا اختياراتكم، ولازم تختلفوا مع حد بأدب مرة على الأقل. بداية جملة: I think ___ is more personal than ___ because..."
+  }
+ },
+ {
+  "id": "s08",
+  "type": "class",
+  "src": "deck slide 8 - listening",
+  "title": {
+   "en": "Listening: how does each person communicate?",
+   "ar": "سماع: كل واحد بيتواصل إزاي؟"
+  },
+  "lead": {
+   "en": "Play the recording and note how each person communicates with others. Then compare with your partner.",
+   "ar": "شغّل التسجيل وسجّل كل واحد بيتواصل إزاي مع الناس. وبعدين قارن مع زميلك."
+  },
+  "audio": "l6s3-track1.mp3"
+ },
+ {
+  "id": "s08k",
+  "type": "game",
+  "src": "deck slide 8 - how the five people keep in touch",
+  "title": {
+   "en": "Five people, five ways",
+   "ar": "خمسة ناس، خمس طرق"
+  },
+  "lead": {
+   "en": "How each person keeps in touch, and the comparative they use to justify it.",
+   "ar": "كل واحد بيتواصل إزاي، والمقارنة اللي بيبرر بيها."
+  },
+  "rules": {
+   "en": "One answer for each person.",
+   "ar": "إجابة واحدة لكل شخص."
+  },
+  "qs": [
+   {
+    "q": "Kayla",
+    "a": "Video conferencing at work for meetings with international offices. She says it is less expensive than a business trip and more convenient, and you don't get jet lag.",
+    "why": {
+     "en": "Kayla says: at work we use video conferencing... it's less expensive than a business trip and more convenient.",
+     "ar": "كايلا بتقول: at work we use video conferencing... it's less expensive than a business trip and more convenient."
+    }
+   },
+   {
+    "q": "Alma",
+    "a": "Email at work, and her social network to keep in touch with friends, because her personal email was full of spam.",
+    "why": {
+     "en": "Alma says she uses email at work but her social network for friends: there's nothing worse than spam in your inbox.",
+     "ar": "ألما بتقول بتستخدم الإيميل في الشغل والسوشيال نتورك مع الأصحاب: there's nothing worse than spam in your inbox."
+    }
+   },
+   {
+    "q": "Mayumi",
+    "a": "She texts her friends all day. Texting is quicker and easier than calling, and more fun.",
+    "why": {
+     "en": "Mayumi says: texting's a lot quicker and easier than calling. It's more fun too.",
+     "ar": "مايومي بتقول: texting's a lot quicker and easier than calling. It's more fun too."
+    }
+   },
+   {
+    "q": "Paco",
+    "a": "He video calls his parents. They think it is better than the phone because they can see him.",
+    "why": {
+     "en": "Paco says: they think it's better than the phone because they can see me.",
+     "ar": "پاكو بيقول: they think it's better than the phone because they can see me."
+    }
+   },
+   {
+    "q": "Tim",
+    "a": "He still sends real cards for birthdays. Regular mail is slower and less reliable than email, but cards are more personal, and he never sends e-cards.",
+    "why": {
+     "en": "Tim says: cards are more personal, and I never send those e-cards. I just think it's nicer to get a real card.",
+     "ar": "تيم بيقول: cards are more personal, and I never send those e-cards."
+    }
+   }
+  ],
+  "audio": "l6s3-track1.mp3"
+ },
+ {
+  "id": "s09",
+  "type": "class",
+  "src": "deck slide 9 - shadowing",
+  "title": {
+   "en": "Listen and read: shadowing",
+   "ar": "اتسمع واقرا: ترديد"
+  },
+  "lead": {
+   "en": "Play the recording again and shadow it: say each line at the same time as the speaker. Then read the text in pairs.",
+   "ar": "شغّل التسجيل تاني وردد معاه: قول كل سطر في نفس وقت المتحدث. وبعدين اقرا النص في مجموعات اتنين."
+  },
+  "pics": [
+   {
+    "file": "deck/l6s3/s09-1.webp"
+   }
+  ],
+  "audio": "l6s3-track1.mp3"
+ },
+ {
+  "id": "s10",
+  "type": "class",
+  "src": "deck slide 10 - answer and discuss",
+  "title": {
+   "en": "Answer and discuss with comparatives",
+   "ar": "جاوب وناقش بالمقارنة"
+  },
+  "lead": {
+   "en": "Answer the listening questions with your partner, and use comparative language every time. Starters: I think texting is quicker than calling because... / In my opinion, video calls are more personal than emails because... Partner B must respond with I disagree because... or I agree, and...",
+   "ar": "جاوب أسئلة السماع مع زميلك، واستخدم المقارنة كل مرة. بدايات: I think texting is quicker than calling because... / In my opinion, video calls are more personal than emails because... وزميلك لازم يرد بـ I disagree because... أو I agree, and..."
+  }
+ },
+ {
+  "id": "s11",
+  "type": "class",
+  "src": "deck slide 11 - grammar spotlight",
+  "title": {
+   "en": "Comparative adjectives",
+   "ar": "صفات المقارنة"
+  },
+  "lead": {
+   "en": "The rule from the slide: short adjectives take -er (nice → nicer, quick → quicker, big → bigger); long adjectives take more (personal → more personal, expensive → more expensive, convenient → more convenient); good → better and bad → worse are irregular. The pattern is adjective + than: Texting is quicker than calling.",
+   "ar": "القاعدة من السلايد: الصفات القصيرة بتاخد -er (nice → nicer و quick → quicker و big → bigger)؛ والصفات الطويلة بتاخد more (personal → more personal و expensive → more expensive و convenient → more convenient)؛ و good → better و bad → worse شواذ. النمط هو صفة + than: Texting is quicker than calling."
+  }
+ },
+ {
+  "id": "s12",
+  "type": "class",
+  "src": "deck slide 12 - comparative battle",
+  "title": {
+   "en": "Comparative battle",
+   "ar": "معركة المقارنة"
+  },
+  "lead": {
+   "en": "In pairs or groups: draw two communication cards (phone call vs text message, email vs voice note, video call vs social media), then in 20 seconds say as many comparative sentences as you can about them. Your partner counts the correct ones, then you swap. Most correct sentences after three rounds wins.",
+   "ar": "في مجموعات اتنين أو أكتر: اسحبوا كارتين (مكالمة قصاد رسالة، إيميل قصاد فويس نوت، فيديو كول قصاد سوشيال ميديا)، وبعدين في ٢٠ ثانية قولوا أكتر جمل مقارنة تقدرون عليها. زميلكم يعد الصح، وبعدين تتبادلوا. الأكتر جمل صح بعد تلات جولات يفوز."
+  }
+ },
+ {
+  "id": "s13",
+  "type": "game",
+  "src": "deck slide 13 - complete the conversations",
+  "title": {
+   "en": "Four conversations with comparatives",
+   "ar": "أربع محادثات بالمقارنة"
+  },
+  "lead": {
+   "en": "Complete each gap with the comparative of the word in brackets. Remember: -er or more, never both.",
+   "ar": "كمّل كل فراغ بمقارنة الكلمة اللي بين قوسين. افتكر: -er أو more، مش الاتنين."
+  },
+  "rules": {
+   "en": "One comparative for each gap.",
+   "ar": "مقارنة واحدة لكل فراغ."
+  },
+  "qs": [
+   {
+    "q": "1 B: And they're ___ (easy) to send, too.",
+    "a": "easier",
+    "why": {
+     "en": "Easy is short, so easier.",
+     "ar": "easy قصيرة، فـ easier."
+    }
+   },
+   {
+    "q": "1 B: Though they're a bit ___ (personal) real cards.",
+    "a": "less personal than",
+    "why": {
+     "en": "E-cards are less personal than real cards.",
+     "ar": "الإيميلات أقل شخصية من الكروت الحقيقية."
+    }
+   },
+   {
+    "q": "2 A: Our grandparents think it's ___ (nice) because they can see us.",
+    "a": "nicer",
+    "why": {
+     "en": "Nice is short, so nicer.",
+     "ar": "nice قصيرة، فـ nicer."
+    }
+   },
+   {
+    "q": "2 A: It's ___ (good) the phone.",
+    "a": "better than",
+    "why": {
+     "en": "Good is irregular: better.",
+     "ar": "good شاذة: better."
+    }
+   },
+   {
+    "q": "2 B: Yeah, and it's ___ (expensive) international phone calls.",
+    "a": "more expensive than",
+    "why": {
+     "en": "Expensive is long, so more expensive.",
+     "ar": "expensive طويلة، فـ more expensive."
+    }
+   },
+   {
+    "q": "3 A: It's ___ (big), but it's ___ (useful) a tablet.",
+    "a": "bigger / more useful than",
+    "why": {
+     "en": "Big doubles its consonant: bigger; useful takes more.",
+     "ar": "big بتضاعف الحرف: bigger؛ و useful بتاخد more."
+    }
+   },
+   {
+    "q": "3 A: Tablets are ___ (difficult) to work on.",
+    "a": "more difficult",
+    "why": {
+     "en": "Difficult is long, so more difficult.",
+     "ar": "difficult طويلة، فـ more difficult."
+    }
+   },
+   {
+    "q": "3 A: She says it's ___ (light) her laptop, so it's ___ (convenient) to carry around.",
+    "a": "lighter than / more convenient",
+    "why": {
+     "en": "Light is short: lighter; convenient takes more.",
+     "ar": "light قصيرة: lighter؛ و convenient بتاخد more."
+    }
+   },
+   {
+    "q": "4 B: It's ___ (efficient) email. And it's ___ (fun).",
+    "a": "more efficient than / more fun",
+    "why": {
+     "en": "Both take more.",
+     "ar": "الاتنين بياخدوا more."
+    }
+   },
+   {
+    "q": "4 B: It's ___ (good) texting, too. Texting's ___ (bad) email.",
+    "a": "better than / worse than",
+    "why": {
+     "en": "Good → better and bad → worse, both irregular.",
+     "ar": "good → better و bad → worse، الاتنين شواذ."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/l6s3/s13-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "s14",
+  "type": "class",
+  "src": "deck slide 14 - would you rather",
+  "title": {
+   "en": "Would you rather?",
+   "ar": "تفضل إيه؟"
+  },
+  "lead": {
+   "en": "Choose one option in each pair and explain why with a comparative: call or text your boss (which is more professional?); video call or voice note a friend (which is more personal?); email or DM a stranger (which is more polite?); handwritten card or e-card (which is nicer?).",
+   "ar": "اختار واحدة من كل زوج واشرح ليه بمقارنة: تكلم مديرك ولا تبعتله رسالة (أنهي أكتر احترافية؟)؛ فيديو كول ولا فويس نوت لصاحبك (أنهي أكتر شخصية؟)؛ إيميل ولا رسالة لحد غريب (أنهي أكتر أدباً؟)؛ كارت بإيدك ولا كارت إلكتروني (أنهي أحلى؟)."
+  }
+ },
+ {
+  "id": "s15",
+  "type": "class",
+  "src": "deck slide 15 - linking sounds",
+  "title": {
+   "en": "The common error and linking",
+   "ar": "الغلطة الشائعة والربط"
+  },
+  "lead": {
+   "en": "Watch out for this error: use -er OR more, never both. More easier is wrong, easier is right. Native speakers link words, so easier to sounds almost like one word. Say each line three times, faster each time: It's easier to keep in touch with people. / Text messages are less expensive than phone calls. / Real cards are nicer than e-cards.",
+   "ar": "خد بالك من الغلطة دي: استخدم -er أو more، مش الاتنين. more easier غلط، و easier صح. أهل اللغة بيربطوا الكلمات، فـ easier to بتبقى زي كلمة واحدة. قول كل سطر تلات مرات، كل مرة أسرع: It's easier to keep in touch with people. / Text messages are less expensive than phone calls. / Real cards are nicer than e-cards."
+  }
+ },
+ {
+  "id": "s16",
+  "type": "class",
+  "src": "deck slide 16 - ask and answer",
+  "title": {
+   "en": "Ask and answer",
+   "ar": "اسأل وجاوب"
+  },
+  "lead": {
+   "en": "Five questions: How do you keep in touch with friends and family? Do you talk to your grandparents every day? Do you use a social network to communicate with friends? Is it easier to text your friends or to call them? Do you think video calls are more fun than phone calls? Ask your partner, then compare answers in a group of four.",
+   "ar": "خمس أسئلة: بتتواصل مع أصحابك وأهلك إزاي؟ بتتكلم مع جدك وجدتك كل يوم؟ بتستخدم سوشيال نتورك للتواصل مع أصحابك؟ الأسهل تبعت رسالة لأصحابك ولا تكلمهم؟ شايف إن الفيديو كول أمتع من المكالمات؟ اسأل زميلك، وبعدين قارنوا الإجابات في مجموعة أربعة."
+  }
+ },
+ {
+  "id": "s17",
+  "type": "class",
+  "src": "deck slide 17 - speed chat",
+  "title": {
+   "en": "Speed chat challenge",
+   "ar": "تحدي الكلام السريع"
+  },
+  "lead": {
+   "en": "Find a new partner. You have 60 seconds on one topic, and you do not stop. When the timer buzzes, rotate. The topics: how you keep in touch with family; your favorite app for chatting; a time you sent an important text; calls versus texts, which you prefer and why.",
+   "ar": "لاقي زميل جديد. عندك ٦٠ ثانية في موضوع واحد، ومتوقفش. لما المؤقت يرن، غيّر الشريك. المواضيع: بتتواصل مع أهلك إزاي؛ تطبيقك المفضل للشات؛ مرة بعت فيها رسالة مهمة؛ المكالمات قصاد الرسايل، تفضل إيه وليه."
+  }
+ },
+ {
+  "id": "s18",
+  "type": "class",
+  "src": "deck slide 18 - discussion circle",
+  "title": {
+   "en": "Discussion circle",
+   "ar": "حلقة نقاش"
+  },
+  "lead": {
+   "en": "Four questions in groups of four, two minutes each: why has digital communication made it easier for people to simply stop responding, and is that a valid way to end a conversation? Do emojis prevent misunderstandings or make our language lazier? Why do many people under 30 hate answering the phone but love five-minute voice notes? Should people be allowed loud speakerphone calls in cafes and on buses?",
+   "ar": "أربع أسئلة في مجموعات أربعة، دقيقتين لكل واحد: ليه التواصل الرقمي سهّل إن الناس تسكتوا خلاص، وهل ده طريقة مقبولة لإنهاء محادثة؟ الإيموجي بيمنع سوء الفهم ولا بيخلي لغتنا أسهل؟ ليه ناس كتير تحت التلاتين بتكره ترد على التليفون وبتعشق فويس نوت خمس دقايق؟ هل المفروض يسمحوا بمكالمات سبيكر بصوت عالي في الكافيهات والأتوبيسات؟"
+  }
+ },
+ {
+  "id": "s19",
+  "type": "class",
+  "src": "deck slide 19 - the debate",
+  "title": {
+   "en": "Debate: texting is better than calling",
+   "ar": "مناظرة: الرسايل أحسن من المكالمات"
+  },
+  "lead": {
+   "en": "Two teams. Team for texting prepares two minutes of arguments with comparatives like quicker, easier, less awkward. Team against prepares two minutes with more personal, warmer, clearer. One speaker presents for each side, then the class votes on which team was more convincing.",
+   "ar": "فريقين. فريق مع الرسايل يحضّر دقيقتين حجج بمقارنات زي quicker و easier و less awkward. والفريق التاني دقيقتين بـ more personal و warmer و clearer. واحد بيتكلم عن كل فريق، وبعدين الفصل يصوّت أنهي فريق كان أقنع."
+  }
+ },
+ {
+  "id": "s20",
+  "type": "class",
+  "src": "deck slide 20 - reflection",
+  "title": {
+   "en": "3-2-1 reflection",
+   "ar": "تأمل ٣-٢-١"
+  },
+  "lead": {
+   "en": "In pairs: three things you learned today, two activities you enjoyed most, and one question you still have. Share it before you go.",
+   "ar": "في مجموعات اتنين: تلات حاجات اتعلمتها النهاردة، ونشاطين استمتعت بيهم أكتر، وسؤال واحد لسه عندك. شاركوه قبل ما تمشوا."
+  }
+ },
+ {
+  "id": "s21",
+  "type": "class",
+  "src": "deck slide 21 - homework",
+  "title": {
+   "en": "Homework",
+   "ar": "الواجب"
+  },
+  "lead": {
+   "en": "Three tasks: record a 30-second voice note comparing two ways you communicate, using at least three comparative adjectives; write five sentences about your own communication habits with comparatives; and ask a family member two of today's discussion questions and note their answers. Bring the voice note and the sentences to the next class.",
+   "ar": "تلات مهام: سجّل فويس نوت ٣٠ ثانية تقارن فيه طريقتين للتواصل، باستخدام تلات صفات مقارنة على الأقل؛ واكتب خمس جمل عن عادات تواصلك بالمقارنة؛ واسأل حد من عيلتك سؤالين من أسئلة النقاش النهاردة واكتب إجاباته. هات الفويس نوت والجمل الحصة الجاية."
+  }
+ }
 ];
 
 window.PRACTICE = {"pass": 0.7, "draw": 15, "gIntro": {"en": "Comparatives: -er, more, and than", "ar": "المقارنة: er و more و than"}, "gBody": {"en": "Every item tests the session's own grammar: the -er form for short adjectives, more for long ones, the two irregulars better and worse, and never both forms at once, in sentences about phones, letters and apps.", "ar": "كل سؤال على قواعد الجلسة: er للصفة القصيرة، و more للطويلة، والشاذين better و worse، ومش الاتنين مع بعض، في جمل عن التليفونات والخطابات والتطبيقات."}, "vIntro": {"en": "The words for ways we communicate", "ar": "كلمات طرق التواصل"}, "vBody": {"en": "Every item tests one of the session's own words: texting, calling, a voice note, video conferencing, instant messaging, social networking, keeping in touch, in sentences that are not the lecture's.", "ar": "كل سؤال على كلمة من كلمات الجلسة: texting و calling و voice note و video conferencing و instant messaging و social networking و keep in touch، في جمل مش بتاعة المحاضرة."}, "bank": [{"id": "g1", "kind": "mc", "ctx": "Short adjectives", "q": "Texting is ___ than calling when I am busy.", "o": ["quicker", "quick", "more quick", "quickest"], "a": 0, "why": "A short adjective takes -er, never more: quicker.", "ar": "الصفة القصيرة بتاخد er ومش more: quicker.", "w": ["", "Quick is the plain adjective, with nothing to compare.", "More quick is the double form, which English does not use.", "Quickest compares three or more, not two."]}, {"id": "g2", "kind": "mc", "ctx": "Long adjectives", "q": "A phone call is ___ than a text.", "o": ["more personal", "personaler", "most personal", "personal"], "a": 0, "why": "A long adjective takes more: more personal.", "ar": "الصفة الطويلة بتاخد more: more personal.", "w": ["", "Personaler is not an English form.", "Most personal compares three or more.", "Personal compares nothing."]}, {"id": "g3", "kind": "mc", "ctx": "The pattern", "q": "Which sentence is right?", "o": ["A voice note is warmer than a text.", "A voice note is warmer that a text.", "A voice note is more warm than a text.", "A voice note is warm than a text."], "a": 0, "why": "The comparative takes -er and the word than.", "ar": "المقارنة بتاخد er وكلمة than.", "w": ["", "That is not the comparing word; the word is than.", "Warm is short, so it takes -er, not more.", "Warm needs the -er ending to compare."]}, {"id": "g4", "kind": "mc", "ctx": "Irregular", "q": "A letter is ___ than an email, my grandmother says.", "o": ["better", "gooder", "more good", "best"], "a": 0, "why": "Good becomes better.", "ar": "good بتبقى better.", "w": ["", "Gooder is not an English form.", "More good is not used; the form is better.", "Best compares three or more."]}, {"id": "g5", "kind": "mc", "ctx": "Irregular", "q": "My old phone is ___ than this one: the battery lasts a day.", "o": ["worse", "badder", "more bad", "worst"], "a": 0, "why": "Bad becomes worse.", "ar": "bad بتبقى worse.", "w": ["", "Badder is not an English form.", "More bad is not used; the form is worse.", "Worst compares three or more."]}, {"id": "g6", "kind": "mc", "ctx": "The double form", "q": "Which sentence is right?", "o": ["Texting is easier than calling.", "Texting is more easier than calling.", "Texting is easyer than calling.", "Texting is more easy than calling."], "a": 0, "why": "Easy becomes easier: never more easier.", "ar": "easy بتبقى easier، ومش more easier.", "w": ["", "More easier uses both forms at once.", "Easyer misses the y to i change: easier.", "More easy is not the form for a two-syllable adjective ending in y."]}, {"id": "g7", "kind": "mc", "ctx": "Spelling", "q": "A big city is ___ than my village.", "o": ["bigger", "biger", "more big", "biggest"], "a": 0, "why": "A short adjective ending in a consonant doubles it: bigger.", "ar": "الصفة القصيرة اللي بتنتهي بحرف ساكن بتضاعفه: bigger.", "w": ["", "Biger has one g, so the vowel would read long.", "More big is not the form for a one-syllable adjective.", "Biggest compares three or more."]}, {"id": "g8", "kind": "mc", "ctx": "Spelling", "q": "This app is ___ than the old one: the letters are easier to read.", "o": ["nicer", "nicerr", "more nice", "nicest"], "a": 0, "why": "Nice takes -r: nicer.", "ar": "nice بتاخد r: nicer.", "w": ["", "Nicerr doubles a letter that is not doubled.", "More nice is not the form for a one-syllable adjective.", "Nicest compares three or more."]}, {"id": "g9", "kind": "mc", "ctx": "Long adjectives", "q": "Video conferencing is ___ than travelling to a meeting.", "o": ["more convenient", "convenienter", "most convenient", "convenient"], "a": 0, "why": "A long adjective takes more: more convenient.", "ar": "الصفة الطويلة بتاخد more: more convenient.", "w": ["", "Convenienter is not an English form.", "Most convenient compares three or more.", "Convenient compares nothing."]}, {"id": "g10", "kind": "mc", "ctx": "The question", "q": "Which question asks you to compare two ways of talking?", "o": ["Is calling more personal than texting?", "Is calling the most personal?", "Is calling personal?", "Do you call?"], "a": 0, "why": "Comparing two things takes more ... than.", "ar": "المقارنة بين حاجتين بتاخد more ... than.", "w": ["", "The most personal compares three or more.", "Personal asks about one thing only.", "Do you call asks about a habit, not a comparison."]}, {"id": "g11", "kind": "mc", "ctx": "Cost", "q": "Voice notes are ___ than phone calls when you are abroad.", "o": ["cheaper", "cheapper", "more cheap", "cheapest"], "a": 0, "why": "Cheap takes -er: cheaper.", "ar": "cheap بتاخد er: cheaper.", "w": ["", "Cheapper doubles a letter that is not doubled.", "More cheap is not the form for a one-syllable adjective.", "Cheapest compares three or more."]}, {"id": "g12", "kind": "mc", "ctx": "Whole sentence", "q": "Which sentence compares two things correctly?", "o": ["Email is slower than instant messaging, but it is more formal.", "Email is slower that instant messaging, but it is formaler.", "Email is more slow than instant messaging, but it is more formal.", "Email is slow than instant messaging, but it is formal."], "a": 0, "why": "Slow takes -er and formal takes more: slower than, more formal.", "ar": "slow بتاخد er و formal بتاخد more: slower than و more formal.", "w": ["", "That is the wrong comparing word, and formaler is not a form.", "Slow is one syllable, so it takes -er, not more.", "Slow needs -er to compare."]}, {"id": "v1", "kind": "mc", "ctx": "Ways we communicate", "q": "Sending short written messages from your phone is ___.", "o": ["texting", "calling", "a voice note", "video conferencing"], "a": 0, "why": "Short written messages are texting.", "ar": "الرسائل المكتوبة القصيرة هي texting.", "w": ["", "Calling is speaking on the phone.", "A voice note is a recording you send.", "Video conferencing is a meeting with cameras."]}, {"id": "v2", "kind": "mc", "ctx": "Ways we communicate", "q": "Speaking to somebody on the phone is ___.", "o": ["calling", "texting", "instant messaging", "social networking"], "a": 0, "why": "Speaking on the phone is calling.", "ar": "الكلام في التليفون هو calling.", "w": ["", "Texting is written.", "Instant messaging is written and instant.", "Social networking is a site, not a call."]}, {"id": "v3", "kind": "mc", "ctx": "Ways we communicate", "q": "A recorded message you send instead of typing is a ___.", "o": ["voice note", "video call", "text", "letter"], "a": 0, "why": "A recording you send is a voice note.", "ar": "التسجيل اللي بتبعته هو voice note.", "w": ["", "A video call is live, with cameras.", "A text is typed.", "A letter is written on paper."]}, {"id": "v4", "kind": "mc", "ctx": "Ways we communicate", "q": "A meeting with cameras and screens, for work, is ___.", "o": ["video conferencing", "texting", "a voice note", "instant messaging"], "a": 0, "why": "A camera meeting is video conferencing.", "ar": "الاجتماع بالكاميرات هو video conferencing.", "w": ["", "Texting is written.", "A voice note is one recording.", "Instant messaging is typed and instant."]}, {"id": "v5", "kind": "mc", "ctx": "Ways we communicate", "q": "WhatsApp messages that arrive at once, typed, are ___.", "o": ["instant messaging", "calling", "video conferencing", "a letter"], "a": 0, "why": "Typed messages that arrive at once are instant messaging.", "ar": "الرسائل المكتوبة اللي بتوصل فوراً هي instant messaging.", "w": ["", "Calling is voice.", "Video conferencing is a meeting.", "A letter is paper."]}, {"id": "v6", "kind": "mc", "ctx": "Ways we communicate", "q": "Keeping a friendship alive over years, by any means, is ___.", "o": ["keeping in touch", "calling", "texting", "networking"], "a": 0, "why": "Staying in contact is keeping in touch.", "ar": "البقاء على تواصل هو keep in touch.", "w": ["", "Calling is one way to do it, not the whole idea.", "Texting is one way to do it.", "Networking is meeting new people for work."]}, {"id": "v7", "kind": "mc", "ctx": "Ways we communicate", "q": "A site where you share photos and posts with friends is ___.", "o": ["social networking", "video calling", "a voice note", "instant messaging"], "a": 0, "why": "Sharing posts with friends is social networking.", "ar": "مشاركة البوستات مع الأصحاب هي social networking.", "w": ["", "Video calling is a live call.", "A voice note is a recording.", "Instant messaging is a private typed chat."]}, {"id": "v8", "kind": "mc", "ctx": "Ways we communicate", "q": "\"Do you two still talk?\" \"Yes, we ___ by phone every week.\"", "o": ["keep in touch", "text", "call on", "network"], "a": 0, "why": "Staying in contact is keeping in touch.", "ar": "البقاء على تواصل هو keep in touch.", "w": ["", "Text needs an object: we text each other.", "Call on is not used this way.", "Network is for meeting new people for work."]}, {"id": "v9", "kind": "mc", "ctx": "The comparison", "q": "\"Which is faster?\" \"Texting is ___ than calling.\"", "o": ["quicker", "quick", "more quick", "quickest"], "a": 0, "why": "Two things take the comparative: quicker than.", "ar": "حاجتين بياخدوا المقارنة: quicker than.", "w": ["", "Quick compares nothing.", "More quick is the double form.", "Quickest compares three or more."]}, {"id": "v10", "kind": "mc", "ctx": "The comparison", "q": "\"Is a letter personal?\" \"Yes, it is ___ than an email.\"", "o": ["more personal", "personaler", "most personal", "personal"], "a": 0, "why": "A long adjective takes more.", "ar": "الصفة الطويلة بتاخد more.", "w": ["", "Personaler is not a form.", "Most personal compares three or more.", "Personal compares nothing."]}, {"id": "v11", "kind": "mc", "ctx": "The comparison", "q": "\"My grandmother writes letters.\" \"That is ___ than a text, I think.\"", "o": ["nicer", "nicest", "more nice", "nice"], "a": 0, "why": "Nice takes -r: nicer than.", "ar": "nice بتاخد r: nicer than.", "w": ["", "Nicest compares three or more.", "More nice is not the form.", "Nice compares nothing."]}, {"id": "v12", "kind": "mc", "ctx": "The comparison", "q": "\"Which is worse for a long talk?\" \"A text is ___ than a call for that.\"", "o": ["worse", "badder", "more bad", "worst"], "a": 0, "why": "Bad becomes worse.", "ar": "bad بتبقى worse.", "w": ["", "Badder is not an English form.", "More bad is not used.", "Worst compares three or more."]}]};
