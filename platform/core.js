@@ -285,7 +285,7 @@
   const VIC = {};
   EL.victory = () => {
     try {
-      if (!VIC.a) { VIC.a = new Audio('au-victory.wav'); VIC.a.preload = 'auto'; VIC.a.volume = 0.9; VIC.a.loop = false; }
+      if (!VIC.a) { VIC.a = new Audio('au-victory.mp3'); VIC.a.preload = 'auto'; VIC.a.volume = 0.9; VIC.a.loop = false; }
       VIC.a.currentTime = 0;
       const p = VIC.a.play(); if (p && p.catch) p.catch(() => {});
     } catch (e) {}
@@ -382,7 +382,7 @@
 
   EL.sfx = (kind) => {
     try {
-      const src = kind === 'correct' ? 'au-fb-correct.wav' : 'au-fb-wrong.wav';
+      const src = kind === 'correct' ? 'au-fb-correct.mp3' : 'au-fb-wrong.mp3';
       let a = SFX[src];
       if (!a) { a = SFX[src] = new Audio(src); a.preload = 'auto'; a.volume = 1; }
       a.currentTime = 0; const p = a.play(); if (p && p.catch) p.catch(() => {});

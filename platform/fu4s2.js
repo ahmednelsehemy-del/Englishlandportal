@@ -1339,7 +1339,7 @@ window.LISTEN = {
   "lines": [
    {
     "id": "l1",
-    "slow": "fu4s2-l1-slow.wav",
+    "slow": "fu4s2-l1-slow.mp3",
     "who": "Yara",
     "text": "Hello! My name's Yara. What's your name?",
     "start": 0.35,
@@ -1347,7 +1347,7 @@ window.LISTEN = {
    },
    {
     "id": "l2",
-    "slow": "fu4s2-l2-slow.wav",
+    "slow": "fu4s2-l2-slow.mp3",
     "who": "Karim",
     "text": "Hi, Yara. I'm Karim.",
     "start": 4.26,
@@ -1355,7 +1355,7 @@ window.LISTEN = {
    },
    {
     "id": "l3",
-    "slow": "fu4s2-l3-slow.wav",
+    "slow": "fu4s2-l3-slow.mp3",
     "who": "Yara",
     "text": "How old are you, Karim?",
     "start": 7.33,
@@ -1363,7 +1363,7 @@ window.LISTEN = {
    },
    {
     "id": "l4",
-    "slow": "fu4s2-l4-slow.wav",
+    "slow": "fu4s2-l4-slow.mp3",
     "who": "Karim",
     "text": "I'm ten. And you?",
     "start": 9.48,
@@ -1371,7 +1371,7 @@ window.LISTEN = {
    },
    {
     "id": "l5",
-    "slow": "fu4s2-l5-slow.wav",
+    "slow": "fu4s2-l5-slow.mp3",
     "who": "Yara",
     "text": "I'm nine. This is my friend. Her name's Lina.",
     "start": 11.59,
@@ -1379,7 +1379,7 @@ window.LISTEN = {
    },
    {
     "id": "l6",
-    "slow": "fu4s2-l6-slow.wav",
+    "slow": "fu4s2-l6-slow.mp3",
     "who": "Karim",
     "text": "Hello, Lina. How are you?",
     "start": 15.82,
@@ -1387,7 +1387,7 @@ window.LISTEN = {
    },
    {
     "id": "l7",
-    "slow": "fu4s2-l7-slow.wav",
+    "slow": "fu4s2-l7-slow.mp3",
     "who": "Lina",
     "text": "I'm fine, thank you. Welcome to our class!",
     "start": 18.61,
@@ -1395,7 +1395,7 @@ window.LISTEN = {
    },
    {
     "id": "l8",
-    "slow": "fu4s2-l8-slow.wav",
+    "slow": "fu4s2-l8-slow.mp3",
     "who": "Karim",
     "text": "Thank you! I've got a new bag. It's blue.",
     "start": 22.84,
