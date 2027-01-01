@@ -445,13 +445,191 @@ window.LISTEN = {
   }
  ]
 };
-window.READING = {"title": {"en": "Reading: A Taste of Home", "ar": "القراءة: طعم البيت"}, "lead": {"en": "The deck's own first reading. Read it once slowly, then answer the questions.", "ar": "أول قراءة في الديك. اقراها مرة ببطء، وبعدين جاوب الأسئلة."}, "src": {"en": "The deck's passage, in its own words.", "ar": "نص الديك، بنفس كلماته."}, "passage": ["Every Sunday, Noor's grandmother cooks a traditional dish that has been in the family for generations. She never writes down the recipe: she says the right amount of each ingredient is in her hands.", "As she cooks, she seasons the food slowly, tasting it again and again until the flavour is perfect. The kitchen fills with the smell of spices, and Noor always gets a craving for it days before Sunday even arrives.", "Her grandmother believes that cuisine is more than food: it is a way of keeping culture and memories alive.", "Last month, Noor tried something new: buying street food from a small stall near her university. It was not the same as her grandmother's cooking, but it reminded her that food, in any form, brings people together."],   pass: 0.7,
-"personal": {"q": {"en": "Write four sentences about a dish in your family: who makes it, how they make it, and why it matters to you.", "ar": "اكتب أربع جمل عن أكلة في عيلتك: مين بيعملها، وبيعملها إزاي، وليه مهمة ليك."}, "help": [{"en": "Start with: In my family, ... makes ...", "ar": "ابدأ بـ: ..."}, {"en": "Use the passive once: it is cooked slowly.", "ar": "استخدم كلمة من كلمات الجلسة."}]}, "qs": [{ "id": "r1", "q": "What does the grandmother say about the amount of each ingredient?", "o": ["That it is in her hands", "That it is in a book", "That it is the same every time", "That Noor decides it"], "a": 0, "why": {"en": "The passage says she says the right amount of each ingredient is in her hands.", "ar": "النص بيقول إنها بتقول الكمية الصح من كل مكوّن في إيديها."}}, { "id": "r2", "q": "What does Noor always get days before Sunday?", "o": ["A craving for the dish", "A new recipe", "A reservation", "A review"], "a": 0, "why": {"en": "The passage says she always gets a craving for it days before Sunday.", "ar": "النص بيقول إنها بتحس بشهية للأكلة قبل الحد بأيام."}}, { "id": "r3", "q": "What does the grandmother believe cuisine is?", "o": ["A way of keeping culture and memories alive", "A business", "A job for young people", "A hobby for Sundays"], "a": 0, "why": {"en": "She believes cuisine is more than food: a way of keeping culture and memories alive.", "ar": "بتشوف إن المطبخ أكتر من أكل: طريقة للحفاظ على الثقافة والذكريات."}}, { "id": "r4", "q": "What did Noor buy last month?", "o": ["Street food from a small stall", "A new pan", "A recipe book", "A reservation for a restaurant"], "a": 0, "why": {"en": "She bought street food from a small stall near her university.", "ar": "اشترت أكل من عربة صغيرة جنب جامعتها."}}, { "id": "r5", "q": "What did that remind her of?", "o": ["That food, in any form, brings people together", "That her grandmother is a chef", "That street food is cheaper", "That she cannot cook"], "a": 0, "why": {"en": "The last line says it reminded her that food, in any form, brings people together.", "ar": "آخر سطر بيقول إنها فكّرتها إن الأكل، بأي شكل، بيجمع الناس."}}]};
-
-window.WRITING = {"title": {"en": "Writing: a dish from your family", "ar": "الكتابة: أكلة من عيلتك"}, "lead": {"en": "Write a paragraph of eight sentences about a dish from your family, 70 to 110 words. Say what the dish is, who taught it to you, what goes into it, and how you would change it. Use at least three of the session's eight words.", "ar": "اكتب فقرة من تمان جمل عن أكلة من عيلتك، من ٧٠ لـ ١١٠ كلمة. قول الأكلة إيه، ومين علّمها لك، وإيه اللي بيدخل فيها، وإزاي كنت هتغيرها. استخدم تلات كلمات على الأقل من كلمات الجلسة التمانية."}, "min": 70, "max": 110, "must": ["three of the eight words", "who taught you the dish", "one change you would make"], "rubric": ["Eight sentences, and the paragraph holds together.", "Three of the eight words, used correctly.", "One sentence on who taught you the dish, one on the ingredients, one on the change."], "model": "The dish I want to write about is my grandmother's rice with chicken. My mother taught it to me when I was fifteen, and she learned it from her mother. The ingredients are simple: rice, chicken, onion, and a spoon of spice I cannot name. The recipe is never written down, so I watched her hands instead of a book. The portion she makes is always too big for four people, and the garnish is only fried nuts. The flavour is the same every time, and that is the point. If I changed one thing, I would use less oil, but she would not agree. When I cook it now, I understand why she says cuisine keeps a family together."};
-
-window.SPEAKING = {"title": {"en": "Speaking: your food, and your family", "ar": "التحدث: أكلك وعيلتك"}, "lead": {"en": "One minute for each question. If you stop, say something else: the point is to keep talking. Use the session's words, and invent the details if you prefer.", "ar": "دقيقة لكل سؤال. لو وقفت، قول أي حاجة تانية: المهم تفضل تتكلم. استخدم كلمات الجلسة، واخترع التفاصيل لو تحب."}, "need": 60, "prompts": ["Describe a dish from your family: what it is, who cooks it, and when you eat it.", "What is the signature dish of your city, and why is it famous?", "Tell me about a meal you will never forget. Where were you, and who was with you?", "Would you open a small restaurant? Say what you would serve and who would cook.", "Is street food in your city good? Give one example and one warning."]};
-
+window.READING = {
+ "title": {
+  "en": "Reading: harvest day in the community garden",
+  "ar": "القراءة: يوم الحصاد في جنينة الحتة"
+ },
+ "lead": {
+  "en": "A new passage, written for this session: a street opens its community garden one Saturday a year and cooks outside. It is not either of the deck's readings, and nobody in it is opening a restaurant. Read it once slowly, then answer the questions.",
+  "ar": "نص جديد، مكتوب للجلسة دي: شارع بيفتح جنينة الحتة يوم سبت في السنة وبيطبخوا بره. وهو مش واحد من قراءات الديك، ومحدش فيه بيفتح مطعم. اقراه مرة ببطء، وبعدين جاوب الأسئلة."
+ },
+ "src": {
+  "en": "Written for this session.",
+  "ar": "مكتوب للجلسة دي."
+ },
+ "passage": [
+  "On the first Saturday of October, the neighbours in our street open the gate of the community garden and cook outside. Nobody sends an invitation. A hand-painted sign on the gate says: Harvest Day, from eleven, bring a plate.",
+  "The ingredients come out of the garden: tomatoes, beans, mint and the last of the peppers. Mrs Farida, who has a plot at the back, brings her spices in an old tin and teaches her recipe for the big rice dish to anyone who stands still long enough. She never measures. She says the amount is in her hands, and the tin is older than I am.",
+  "By one o'clock there is one long table and no menu. There is a single dish, a bowl of yogurt and a plate of bread, and the garnish is mint cut from the corner of the garden a minute before. The portion is whatever fits on your plate; nobody counts and nobody is turned away.",
+  "It is not a restaurant. There is no reservation, no price and no review at the end. But the cuisine of twelve kitchens ends up on one table, and the smell of it is the most appetizing thing in the street all year."
+ ],
+ "pass": 0.7,
+ "personal": {
+  "q": {
+   "en": "Write four sentences about a meal you shared with other people: where it was, what was on the table, and who cooked.",
+   "ar": "اكتب أربع جمل عن أكلة شاركتها مع ناس تانيين: كانت فين، وإيه اللي كان على الترابيزة، ومين طبخ."
+  },
+  "help": [
+   {
+    "en": "Start with: Last year, on ..., we ...",
+    "ar": "ابدأ بـ: السنة اللي فاتت، يوم ...، إحنا ..."
+   },
+   {
+    "en": "Use two of the session's words, for example portion and garnish.",
+    "ar": "استخدم كلمتين من كلمات الجلسة، مثلاً portion و garnish."
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "r1",
+   "q": "When is the harvest day?",
+   "o": [
+    "The first Saturday of October",
+    "Every Sunday",
+    "The last day of the year",
+    "The first day of school"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The passage opens: On the first Saturday of October.",
+    "ar": "النص بيبدأ: On the first Saturday of October."
+   },
+   "w": [
+    "",
+    "Sunday is the day the deck's family cooks, not this garden.",
+    "The passage never says the end of the year.",
+    "School is not mentioned."
+   ]
+  },
+  {
+   "id": "r2",
+   "q": "Where do the ingredients come from?",
+   "o": [
+    "The garden itself",
+    "A supermarket",
+    "A restaurant",
+    "A market in another city"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The passage says the ingredients come out of the garden.",
+    "ar": "النص بيقول إن المكونات بتيجي من الجنينة."
+   },
+   "w": [
+    "",
+    "No shop is mentioned: the vegetables are picked in the garden.",
+    "It is not a restaurant; that is the point of the last paragraph.",
+    "Nobody travels for the food."
+   ]
+  },
+  {
+   "id": "r3",
+   "q": "What does Mrs Farida teach the neighbours?",
+   "o": [
+    "Her recipe for the big rice dish",
+    "How to paint a sign",
+    "How to book a table",
+    "How to grow mint"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She teaches her recipe for the big rice dish to anyone who stands still long enough.",
+    "ar": "بتعلّم وصفتها لأكلة الرز الكبيرة لأي حد يقف كفاية."
+   },
+   "w": [
+    "",
+    "The sign is already painted when the passage starts.",
+    "Nobody books anything: there is no reservation.",
+    "Mint is cut, not taught."
+   ]
+  },
+  {
+   "id": "r4",
+   "q": "What is the garnish?",
+   "o": [
+    "Mint cut from the garden",
+    "Fried nuts",
+    "Parsley from a shop",
+    "Nothing at all"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The garnish is mint cut from the corner of the garden a minute before.",
+    "ar": "الجارنيش نعناع مقطوع من ركن الجنينة قبلها بدقيقة."
+   },
+   "w": [
+    "",
+    "Nuts belong to another story, not this passage.",
+    "The mint is cut in the garden, not bought.",
+    "There is a garnish, so this is wrong."
+   ]
+  },
+  {
+   "id": "r5",
+   "q": "Why is there no reservation?",
+   "o": [
+    "Because it is not a restaurant",
+    "Because the tables are too small",
+    "Because the food is free but the seats are sold",
+    "Because nobody comes"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The passage says: It is not a restaurant. There is no reservation, no price and no review.",
+    "ar": "النص بيقول: It is not a restaurant. مفيش حجز ولا سعر ولا ريفيو."
+   },
+   "w": [
+    "",
+    "The table is long, not too small.",
+    "Nothing is sold: there is no price.",
+    "The whole street comes."
+   ]
+  }
+ ]
+};
+window.WRITING = {
+ "title": {
+  "en": "Writing: a review of a place where you ate",
+  "ar": "الكتابة: ريفيو لمكان أكلت فيه"
+ },
+ "lead": {
+  "en": "Write a review of a place where you ate recently, 70 to 110 words, six to eight sentences. Say what the place is and where it is, what you ordered, how big the portion was, one thing that was very good, one thing you would change, and whether you would go back. Use at least three of the session's eight words.",
+  "ar": "اكتب ريفيو لمكان أكلت فيه قريب، من ٧٠ لـ ١١٠ كلمة، ست لتمان جمل. قول المكان إيه وفين، وطلبت إيه، والحصة كانت قد إيه، وحاجة واحدة كانت حلوة جداً، وحاجة واحدة كنت هتغيرها، وهترجع تاني ولا لأ. استخدم تلات كلمات على الأقل من كلمات الجلسة التمانية."
+ },
+ "min": 70,
+ "max": 110,
+ "must": [
+  "three of the eight words",
+  "the size of the portion",
+  "one thing you would change"
+ ],
+ "rubric": [
+  "Six to eight sentences, and the review holds together as one piece.",
+  "Three of the eight words, used correctly.",
+  "One sentence on the portion, one on what was good, one on what you would change, and a clear answer on going back."
+ ],
+ "model": "I ate at a small place near the station last Friday. It has six tables, one page for a menu, and no reservation after eight o'clock. I ordered the chicken with rice. The portion was enormous, and I could not finish it. The garnish was only parsley, but the sauce was the best thing I have eaten this month. The one thing I would change is the bread: it was cold. The price was fair and the waiter was kind. I will go back with my brother, and next time I will order one portion for two people."
+};
+window.SPEAKING = {
+ "title": {
+  "en": "Speaking: eating out, and the places near you",
+  "ar": "التحدث: الأكل بره، والأماكن اللي جنبك"
+ },
+ "lead": {
+  "en": "One minute for each question. If you stop, say something else: the point is to keep talking. Use the session's words, and invent the details if you prefer.",
+  "ar": "دقيقة لكل سؤال. لو وقفت، قول أي حاجة تانية: المهم تفضل تتكلم. استخدم كلمات الجلسة، واخترع التفاصيل لو تحب."
+ },
+ "need": 60,
+ "prompts": [
+  "Tell me about a place near you where you eat often: what do they serve, and what do you always order?",
+  "Describe a portion that was too small, and one that was too big. What did you do about each?",
+  "What is one food you disliked at first and like now? What changed?",
+  "A friend has one day in your city. What should they eat, and where should they go?",
+  "Tell me about a market or a shop you like: what do they sell, and who goes there?"
+ ]
+};
 window.SHADOW = {
  "slow": "l8s5-listen-slow.mp3",
  "audio": "l8s5-listen.mp3",
