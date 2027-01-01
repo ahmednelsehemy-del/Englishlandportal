@@ -130,7 +130,7 @@
   };
   const icon = (n, cls) => '<svg class="ic ' + (cls || '') + '" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + (P[n] || '') + '</svg>';
   SH.icon = icon;
-  const logo = () => '<img class="logo" src="img-logo.webp" alt="English Land" width="88" height="34">';
+  const logo = () => '<img class="logo" src="img-logo.jpg" alt="English Land" width="88" height="34">';
   const langBtn = () => '<button class="chip-btn" type="button" data-act="lang" aria-label="Language">' + icon('globe') + '<span>' + (L() === 'en' ? 'العربية' : 'English') + '</span></button>';
   const bar = (o) => '<header class="topbar">' +
     (o.back ? '<a class="icon-btn" href="' + o.back + '" aria-label="' + esc(t('back')) + '">' + icon('left', 'flip') + '</a>' : '<span class="brand">' + logo() + '</span>') +
@@ -306,7 +306,7 @@
   /* One file, one load. Two opens in the same moment used to add the same script twice, and the
      second copy threw "Identifier 'mc' has already been declared", which the screen reported as a
      lost connection. The map keeps the first promise and hands it to everyone who asks. */
-  const BUILD = '202612371';
+  const BUILD = '202612372';
   /* A tab opened before a deploy keeps the engine it loaded in memory: the files are versioned, but
      nothing in an old page asks the server whether a newer build exists. This checks the deployed
      build number every few minutes and on every return to the tab, and reloads once when it differs,
