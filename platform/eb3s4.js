@@ -1987,24 +1987,7 @@ window.READING = {
   ]
  }
 };
-window.WRITING = {
- "sentences": 5,
- "minWords": 40,
- "needPhrases": 2,
- "prompt": {
-  "en": "Write four or five sentences about your family, like Laura's description on page 102. Start with: Hello! I'm ... and I'm ... .",
-  "ar": "اكتب أربع أو خمس جمل عن عيلتك، زي وصف لورا في صفحة 102. ابدأ بـ: Hello! I'm ... and I'm ... ."
- },
- "help": [
-  {"en": "Say who is in your family: my father, my mother, my brother, my sister.", "ar": "قول مين في عيلتك: my father, my mother, my brother, my sister."},
-  {"en": "Give a name and an age: My father's name is Omar and he's 40.", "ar": "قول اسم وسن: My father's name is Omar and he's 40."},
-  {"en": "End every sentence with a full stop, and a question with a question mark.", "ar": "اختم كل جملة بنقطة، والسؤال بعلامة سؤال."}
- ],
- "starters": ["Hello! I'm ... and I'm ...", "My father's name is ... and he's ...", "My favourite subject is ..."],
- "model": ["Hello! I'm Sara and I'm eleven.", "My father's name is Omar and he's forty.", "My mother's name is Mona and she's a nurse.", "My brother is six and his favourite subject is art.", "My favourite subject is English, but math is hard for me."],
- "modelAr": ["أهلاً! أنا سارة وعندي حداشر سنة.", "اسم أبويا عمر وعنده أربعين سنة.", "اسم أمي منى وهي ممرضة.", "أخويا عنده ست سنين ومادته المفضلة الفنون.", "مادتي المفضلة الإنجليزي، بس الرياضيات صعبة عليّا."],
- "phrases": ["My father's name is", "My mother's name is", "my favourite subject", "he's / she's"]
-};
+window.WRITING = {"sentences":5,"minWords":40,"needPhrases":2,"prompt":{"en":"Write four or five sentences about a family in a TV series you like, for your teacher. Start with: The family in ... is ... .","ar":"اكتب أربع أو خمس جمل عن عيلة في مسلسل بتحبه، لمدرسك. ابدأ بـ: The family in ... is ... ."},"help":[{"en":"Say who is in it: The family in the series is small. There are three people in it.","ar":"قول مين فيهم: The family in the series is small. There are three people in it."},{"en":"Say whose it is: Her father is a doctor. His name is Hassan.","ar":"قول بتاع مين: Her father is a doctor. His name is Hassan."},{"en":"Say why you like them: I like this family because they help each other.","ar":"قول ليه بتحبهم: I like this family because they help each other."}],"starters":["The family in ... is ...","My favourite person is ...","His name is ..."],"model":["The family in the series is small.","There are three people in it: a father, a mother and a daughter.","My favourite person is the daughter. Her name is Nour, and she is sixteen.","Her father is a doctor, and his name is Hassan.","I like this family because they help each other every day."],"modelAr":["العيلة في المسلسل صغيرة.","فيها تلات أفراد: أب وأم وبنت.","الشخص اللي بحبه أكتر هو البنت. اسمها نور، وعندها ستاشر سنة.","أبوها دكتور، واسمه حسن.","بحب العيلة دي لأنهم بيساعدوا بعض كل يوم."],"phrases":["The family in","My favourite person is","His name is","Her name is"]};
 window.SPEAKING = {
  "minSeconds": 20, "fastSeconds": 12,
  "tips": [

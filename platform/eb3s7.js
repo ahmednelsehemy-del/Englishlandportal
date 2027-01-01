@@ -3716,19 +3716,7 @@ window.READING = {
   ]
  }
 };
-window.WRITING = {
- "sentences": 5, "minWords": 40, "needPhrases": 2,
- "prompt": {"en": "Write four or five sentences about your dream hangout, like Alicia's description on page 103. Start with: This is my dream hangout. There's a really big TV.", "ar": "اكتب أربع أو خمس جمل عن مكانك المفضل المتخيل، زي وصف أليسيا في صفحة 103. ابدأ بـ: This is my dream hangout. There's a really big TV."},
- "help": [
-  {"en": "Say what there is: There's a big TV. There are two guitars.", "ar": "قول فيه إيه: There's a big TV. There are two guitars."},
-  {"en": "Say where each thing is: next to, across from, between, in, on, under.", "ar": "قول كل حاجة فين: next to, across from, between, in, on, under."},
-  {"en": "Say who comes there: my friends come on Fridays.", "ar": "قول مين بييجي هناك: my friends come on Fridays."}
- ],
- "starters": ["This is my dream hangout…", "There's a ...", "There are two ..."],
- "model": ["This is my dream hangout.", "There's a really big TV next to the window, and there are two guitars across from it.", "There's a skatepark between the house and the park.", "There aren't any beds, but there are a lot of speakers.", "My friends come on Fridays and we listen to music."],
- "modelAr": ["ده مكاني المفضل المتخيل.","في تلفزيون كبير جنب الشباك، وجيتارين قصاده.","في سكيتبارك بين البيت والحديقة.","مفيش سراير، بس في سماعات كتير.","أصحابي بييجوا يوم الجمعة وبنسمع موسيقى."],
- "phrases": ["This is my dream hangout", "There's a", "There are", "next to"]
-};
+window.WRITING = {"sentences":5,"minWords":40,"needPhrases":2,"prompt":{"en":"Write four or five sentences about a place your class visited on a school trip, for your teacher. Start with: Last year our class went to ... .","ar":"اكتب أربع أو خمس جمل عن مكان رحتوه في رحلة مدرسية، لمدرسك. ابدأ بـ: Last year our class went to ... ."},"help":[{"en":"Say where you went: Last year our class went to a museum.","ar":"قول رحتوا فين: Last year our class went to a museum."},{"en":"Say what there is: There is a garden. There are two rooms with photographs.","ar":"قول فيه إيه: There is a garden. There are two rooms with photographs."},{"en":"Say where things are: Next to the garden there is a shop. Across from the museum there is a cafe.","ar":"قول الحاجات فين: Next to the garden there is a shop. Across from the museum there is a cafe."}],"starters":["Last year our class went to ...","There is a ...","Next to the ... there is ..."],"model":["Last year our class went to a small museum in the old part of the city.","There is a big garden in front of it, and there are two rooms with old photographs.","Next to the garden there is a shop with books and postcards.","Across from the museum there is a cafe, and we had lunch there.","I liked the trip because we learned about the city and we walked a lot."],"modelAr":["السنة اللي فاتت فصلنا راح متحف صغير في الجزء القديم من المدينة.","قدامه جنينة كبيرة، وفي أوضتين فيهم صور قديمة.","جنب الجنينة في محل كتب وكروت.","قصاد المتحف في كافيه، واتغدينا هناك.","عجبتني الرحلة لأننا اتعلمنا عن المدينة ومشينا كتير."],"phrases":["There is a","There are","next to","across from"]};
 window.SPEAKING = {
  "minSeconds": 20, "fastSeconds": 12,
  "tips": [
