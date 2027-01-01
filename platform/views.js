@@ -73,7 +73,6 @@
       <p class="lead">${t('wlLead')}</p>
       <div class="el-actions">
         <a class="btn primary lg" href="#/login"><span>${t('wlSignin')}</span>${icon('right', 'flip')}</a>
-        <a class="btn ghost lg" href="#/map">${t('wlDemo')}</a>
       </div>
     </section>
     <section class="el-bands" aria-label="${esc(t('wlBands'))}">
