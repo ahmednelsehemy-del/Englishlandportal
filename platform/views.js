@@ -376,6 +376,8 @@
     if (c.audio && x.indexOf('class="player') < 0 && x.indexOf('data-src=') < 0) {
       add += `<div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Listening' })}</div>`;
     }
+    /* a deck whose recording is a video: the clip plays on the card, above its questions */
+    if (c.video && x.indexOf('<video') < 0) add += `<div class="vid"><video class="vid-el" controls playsinline preload="metadata"${c.poster ? ` poster="${esc(c.poster)}"` : ''}><source src="${esc(c.video)}" type="video/mp4"></video></div>`;
     if (c.pics && c.pics.length && x.indexOf('<img') < 0) add += picFigs(c);
     if (!add) return x;
     /* the picture and the recording belong above the questions: a card that asks about a picture
