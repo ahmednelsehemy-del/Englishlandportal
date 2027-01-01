@@ -45,12 +45,12 @@ The words must be identical to the listening.
 =====================================================================
 DELIVERED, one file per line. Every clip is a whole turn, so its window is the
 turn itself:
-l6s4-s01-slow.wav   03.84-07.54,  3.70 s  A: Hi, Mum. It is Karim. Can I speak to Dad, please?
-l6s4-s02-slow.wav   18.50-21.98,  3.48 s  B: He is in the garden. Call me back on my cell in ten minutes.
-l6s4-s03-slow.wav   22.48-26.46,  3.98 s  A: Wait, wait. You are breaking up. Say that again.
-l6s4-s04-slow.wav   31.62-34.84,  3.22 s  A: Sorry, we got cut off. Sarah? Are you there?
-l6s4-s05-slow.wav   40.45-44.77,  4.32 s  A: Mum, I am sorry. I had the wrong number the first time I called.
-l6s4-s06-slow.wav   68.21-75.47,  7.26 s  C: He talks less and listens more. That is why we are still married.
+l6s4-s01-slow.mp3   03.84-07.54,  3.70 s  A: Hi, Mum. It is Karim. Can I speak to Dad, please?
+l6s4-s02-slow.mp3   18.50-21.98,  3.48 s  B: He is in the garden. Call me back on my cell in ten minutes.
+l6s4-s03-slow.mp3   22.48-26.46,  3.98 s  A: Wait, wait. You are breaking up. Say that again.
+l6s4-s04-slow.mp3   31.62-34.84,  3.22 s  A: Sorry, we got cut off. Sarah? Are you there?
+l6s4-s05-slow.mp3   40.45-44.77,  4.32 s  A: Mum, I am sorry. I had the wrong number the first time I called.
+l6s4-s06-slow.mp3   68.21-75.47,  7.26 s  C: He talks less and listens more. That is why we are still married.
 
 =====================================================================
 CLIP 3 - the preparation video

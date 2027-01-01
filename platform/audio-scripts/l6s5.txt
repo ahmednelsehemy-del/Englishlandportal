@@ -42,12 +42,12 @@ The words must be identical to the listening.
 =====================================================================
 DELIVERED, one file per line. Every clip is a whole turn, so its window is the
 turn itself:
-l6s5-s01-slow.wav   10.79-17.50,  6.71 s  A: She is the tallest of the three women on the left. Long dark hair, and glasses.
-l6s5-s02-slow.wav   21.17-27.73,  6.56 s  A: The green dress. She is thinner than the other two, and she is the only one laughing.
-l6s5-s03-slow.wav   49.23-54.39,  5.16 s  B: That is Hayley. She is the one with the shortest hair, and she is wearing my jacket.
-l6s5-s04-slow.wav   55.39-60.84,  5.45 s  C: I am here, you two. Stop looking at photos of me and say hello.
-l6s5-s05-slow.wav   61.34-68.35,  7.01 s  A: Hayley! You are taller than I remembered, and your hair is much shorter.
-l6s5-s06-slow.wav   68.85-73.87,  5.02 s  C: I cut it last month. Everybody says the same thing: you look different.
+l6s5-s01-slow.mp3   10.79-17.50,  6.71 s  A: She is the tallest of the three women on the left. Long dark hair, and glasses.
+l6s5-s02-slow.mp3   21.17-27.73,  6.56 s  A: The green dress. She is thinner than the other two, and she is the only one laughing.
+l6s5-s03-slow.mp3   49.23-54.39,  5.16 s  B: That is Hayley. She is the one with the shortest hair, and she is wearing my jacket.
+l6s5-s04-slow.mp3   55.39-60.84,  5.45 s  C: I am here, you two. Stop looking at photos of me and say hello.
+l6s5-s05-slow.mp3   61.34-68.35,  7.01 s  A: Hayley! You are taller than I remembered, and your hair is much shorter.
+l6s5-s06-slow.mp3   68.85-73.87,  5.02 s  C: I cut it last month. Everybody says the same thing: you look different.
 
 =====================================================================
 CLIP 3 - the preparation video

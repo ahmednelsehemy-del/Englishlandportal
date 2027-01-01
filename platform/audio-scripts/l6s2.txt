@@ -41,12 +41,12 @@ The words must be identical to the listening.
 =====================================================================
 DELIVERED, one file per line, with the measured window inside the listening.
 Three are cut inside a longer turn, so the window is the sentence, not the turn:
-l6s2-s01-slow.wav   08.24-16.16, 10.55 s  A: Last Friday I was cooking curry for the family, in this kitchen, and I was very pleased with myself.
-l6s2-s02-slow.wav   23.99-27.64,  4.84 s  A: I was telling a friend about the recipe, and I was not watching the pan.
-l6s2-s03-slow.wav   33.08-42.51, 12.56 s  A: They were setting the table. Then my mother said she could smell something, and I turned round, and the pan was black.
-l6s2-s04-slow.wav   43.01-48.71,  7.37 s  B: The pan was black, the kitchen was full of smoke, and the curry was gone.
-l6s2-s05-slow.wav   51.30-56.30,  6.43 s  A: I opened every window in the flat, and my brother stood at the door and waved a towel.
-l6s2-s06-slow.wav   61.60-71.43, 13.09 s  A: I ordered pizza. Four of them. We ate pizza at the table with the windows open and the smoke still going out.
+l6s2-s01-slow.mp3   08.24-16.16, 10.55 s  A: Last Friday I was cooking curry for the family, in this kitchen, and I was very pleased with myself.
+l6s2-s02-slow.mp3   23.99-27.64,  4.84 s  A: I was telling a friend about the recipe, and I was not watching the pan.
+l6s2-s03-slow.mp3   33.08-42.51, 12.56 s  A: They were setting the table. Then my mother said she could smell something, and I turned round, and the pan was black.
+l6s2-s04-slow.mp3   43.01-48.71,  7.37 s  B: The pan was black, the kitchen was full of smoke, and the curry was gone.
+l6s2-s05-slow.mp3   51.30-56.30,  6.43 s  A: I opened every window in the flat, and my brother stood at the door and waved a towel.
+l6s2-s06-slow.mp3   61.60-71.43, 13.09 s  A: I ordered pizza. Four of them. We ate pizza at the table with the windows open and the smoke still going out.
 
 =====================================================================
 CLIP 3 - the preparation video

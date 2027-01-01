@@ -38,12 +38,12 @@ The words must be identical to the listening.
 =====================================================================
 DELIVERED, one file per line. Each clip is the SECOND SENTENCE of a longer
 line, so its window inside the listening is not the whole turn:
-l6s1-s01-slow.wav   08.18-13.02, 6.43 s   B: I was talking to a woman on the train and I did not hear the station.
-l6s1-s02-slow.wav   21.93-27.09, 6.63 s   B: I was talking, the doors opened and closed, and I stayed in my seat.
-l6s1-s03-slow.wav   30.13-33.46, 4.42 s   A: Last year I walked into a glass door in front of twenty people.
-l6s1-s04-slow.wav   37.81-41.16, 4.45 s   A: I was trying to look cool, and I was not looking where I was going.
-l6s1-s05-slow.wav   52.88-57.70, 6.39 s   A: A friend of mine deleted all my music files while she was updating my laptop.
-l6s1-s06-slow.wav   69.61-73.48, 5.13 s   B: Next time, tell her to update nothing while you are watching.
+l6s1-s01-slow.mp3   08.18-13.02, 6.43 s   B: I was talking to a woman on the train and I did not hear the station.
+l6s1-s02-slow.mp3   21.93-27.09, 6.63 s   B: I was talking, the doors opened and closed, and I stayed in my seat.
+l6s1-s03-slow.mp3   30.13-33.46, 4.42 s   A: Last year I walked into a glass door in front of twenty people.
+l6s1-s04-slow.mp3   37.81-41.16, 4.45 s   A: I was trying to look cool, and I was not looking where I was going.
+l6s1-s05-slow.mp3   52.88-57.70, 6.39 s   A: A friend of mine deleted all my music files while she was updating my laptop.
+l6s1-s06-slow.mp3   69.61-73.48, 5.13 s   B: Next time, tell her to update nothing while you are watching.
 
 =====================================================================
 CLIP 3 - the preparation video

@@ -46,12 +46,12 @@ CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-l6s7-s01-slow.wav   A: I am going to graduate in June, and then I am going to look for a job.
-l6s7-s02-slow.wav   A: Anything with children. I might teach, but I am not sure yet.
-l6s7-s03-slow.wav   B: I am going to look for a better job, or ask for a promotion. I have not decided.
-l6s7-s04-slow.wav   B: Then I might travel around Europe, if I have the money. Probably I will not have it.
-l6s7-s05-slow.wav   C: Jim and Katy are going to have a baby in March, so they are not going anywhere.
-l6s7-s06-slow.wav   B: Joe will not tell anybody. He says he may move to another city.
+l6s7-s01-slow.mp3   A: I am going to graduate in June, and then I am going to look for a job.
+l6s7-s02-slow.mp3   A: Anything with children. I might teach, but I am not sure yet.
+l6s7-s03-slow.mp3   B: I am going to look for a better job, or ask for a promotion. I have not decided.
+l6s7-s04-slow.mp3   B: Then I might travel around Europe, if I have the money. Probably I will not have it.
+l6s7-s05-slow.mp3   C: Jim and Katy are going to have a baby in March, so they are not going anywhere.
+l6s7-s06-slow.mp3   B: Joe will not tell anybody. He says he may move to another city.
 
 =====================================================================
 CLIP 3 - the preparation video

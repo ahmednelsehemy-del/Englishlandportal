@@ -41,12 +41,12 @@ CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-l6s6-s01-slow.wav   A: Not him. The woman. She was standing at the gate with a small boy.
-l6s6-s02-slow.wav   B: The tall one with the curly hair, in the blue coat?
-l6s6-s03-slow.wav   A: That is her. She is taller than me, and she looks about forty.
-l6s6-s04-slow.wav   A: I asked her name while the children were talking. It is Hala.
-l6s6-s05-slow.wav   A: We started talking because the two boys began playing together at the gate.
-l6s6-s06-slow.wav   A: You will, because she is the only person here who says good morning to everybody.
+l6s6-s01-slow.mp3   A: Not him. The woman. She was standing at the gate with a small boy.
+l6s6-s02-slow.mp3   B: The tall one with the curly hair, in the blue coat?
+l6s6-s03-slow.mp3   A: That is her. She is taller than me, and she looks about forty.
+l6s6-s04-slow.mp3   A: I asked her name while the children were talking. It is Hala.
+l6s6-s05-slow.mp3   A: We started talking because the two boys began playing together at the gate.
+l6s6-s06-slow.mp3   A: You will, because she is the only person here who says good morning to everybody.
 
 =====================================================================
 CLIP 3 - the preparation video

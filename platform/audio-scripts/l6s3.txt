@@ -40,12 +40,12 @@ The words must be identical to the listening.
 =====================================================================
 DELIVERED, one file per line, with the measured window inside the listening.
 Four are cut inside a longer turn, so the window is the sentence, not the turn:
-l6s3-s01-slow.wav   25.88-31.77,  5.89 s  A: It is quicker. And it is easier than calling, because I can answer when I have time.
-l6s3-s02-slow.wav   35.44-39.60,  4.16 s  B: I call our mother every morning, and I call grandmother every evening.
-l6s3-s03-slow.wav   42.71-47.72,  5.01 s  A: A phone call is more personal than a text, he says, and then he talks for an hour.
-l6s3-s04-slow.wav   48.22-54.58,  6.36 s  B: A phone call is more personal. You hear the voice. You hear if somebody is tired or happy.
-l6s3-s05-slow.wav   62.21-67.05,  4.84 s  B: A voice note is warmer than a text and quicker than a call.
-l6s3-s06-slow.wav   76.20-81.49,  5.29 s  B: A letter is slower than everything, and it is nicer than everything.
+l6s3-s01-slow.mp3   25.88-31.77,  5.89 s  A: It is quicker. And it is easier than calling, because I can answer when I have time.
+l6s3-s02-slow.mp3   35.44-39.60,  4.16 s  B: I call our mother every morning, and I call grandmother every evening.
+l6s3-s03-slow.mp3   42.71-47.72,  5.01 s  A: A phone call is more personal than a text, he says, and then he talks for an hour.
+l6s3-s04-slow.mp3   48.22-54.58,  6.36 s  B: A phone call is more personal. You hear the voice. You hear if somebody is tired or happy.
+l6s3-s05-slow.mp3   62.21-67.05,  4.84 s  B: A voice note is warmer than a text and quicker than a call.
+l6s3-s06-slow.mp3   76.20-81.49,  5.29 s  B: A letter is slower than everything, and it is nicer than everything.
 
 =====================================================================
 CLIP 3 - the preparation video
