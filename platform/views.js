@@ -378,7 +378,11 @@
       add += `<div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Listening' })}</div>`;
     }
     if (c.pics && c.pics.length && x.indexOf('<img') < 0) add += picFigs(c);
-    return add ? x + add : x;
+    if (!add) return x;
+    /* the picture and the recording belong above the questions: a card that asks about a picture
+       must show it before the student starts answering, not below the last box */
+    const q = x.indexOf('<ol class="qrows');
+    return q > 0 ? x.slice(0, q) + add + x.slice(q) : x + add;
   }
   function studyCard(c) {
     let x;
