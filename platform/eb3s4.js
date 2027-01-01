@@ -109,29 +109,1524 @@ window.STAGE_KIND = {
  "writing": "write", "speaking": "speak", "shadowing": "shadow", "retrieval": "bank", "prep": "prep"
 };
 window.STUDY = [
-{"id": "s01", "type": "deck", "src": "deck slide 1", "slide": 1, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "EB3  •  Session 4", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Review A + Writing: A Description of a Family", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Book pp. 33–34  •  Vocabulary + Grammar review (be, questions, possessives)", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Consolidation: Camila  •  Writing p. 102: commas, periods, exclamation points", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Model family: Laura, 17 — Antonio, 42; Julia, 39; grandma, 64; Raul, 12; Mario, 8", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": "TEACHER NOTE — EB3 Session 4: Review A (book pp. 33–34) + Writing p. 102. 16 exercise slides, then Role-Play, Game, 8 conversation questions, how-to, and writing homework. All facts from the book pages: Mario is 8 (not 9); Laura is 17; Antonio 42; Julia 39; grandma 64; Raul 12."},
-{"id": "s02", "type": "deck", "src": "deck slide 2", "slide": 2, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Vocabulary  —  1 — School subjects", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Book p. 33", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb3s4/s02-1.webp"}], "notes": "TEACHER NOTE — Find seven more school subjects in the word circle, then write them. P.E. is given. The seven: art, English, geography, history, maths, science, computers. (The word circle is shared with the right-hand column — see the build log.)"},
-{"id": "s03", "type": "deck", "src": "deck slide 3", "slide": 3, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Vocabulary  —  2 — Adjectives", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Book p. 33", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb3s4/s03-1.webp"}], "notes": "TEACHER NOTE — Answers (each adjective used once): 1 new (My bike is new — given), 2 old (My grandparents' car is old), 3 right (The answer is right: 8x = 16, x = 2 ✓), 4 wrong (The answer is wrong: 3x = 12, x = 3 ✗), 5 big (My grandparents' TV is big), 6 small (Our TV is small), 7 hard (My math homework is hard), 8 easy (My math homework is easy). Word bank: big, easy, hard, new, old, right, small, wrong."},
-{"id": "s04", "type": "deck", "src": "deck slide 4", "slide": 4, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Vocabulary  —  3 — Nationalities", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Book p. 33", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb3s4/s04-1.webp"}], "notes": "TEACHER NOTE — Answers: Australia–Australian, Brazil–Brazilian (circled in the book), China–Chinese, India–Indian, Jamaica–Jamaican, Japan–Japanese, Spain–Spanish, the U.K.–British, the U.S.–American."},
-{"id": "s05", "type": "deck", "src": "deck slide 5", "slide": 5, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Vocabulary  —  4 — Family chart", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Book p. 33", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb3s4/s05-1.webp"}], "notes": "TEACHER NOTE — Answers: 1 grandmother (given), 2 grandfather, 3 mother, 4 father, 5 sister, 6 brother, 7 aunt, 8 uncle, 9 cousin, 10 cousin. First letters are given: g, m, s, a, c / g, f, b, u, c."},
-{"id": "s06", "type": "deck", "src": "deck slide 6", "slide": 6, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Grammar  —  1 — Affirmative or negative be", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Book p. 33", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb3s4/s06-1.webp"}], "notes": "TEACHER NOTE — Answers: 1 It's (Peru isn't in Asia. It's in South America.), 2 aren't (We aren't teachers. We're students.), 3 'm (I'm not Spanish. I'm from Colombia.), 4 's (Venus Williams isn't South African. She's American.), 5 're (You are 13. You aren't 14.), 6 aren't (Alex and Carl are my cousins. They aren't my brothers.), 7 isn't (Math is really hard. It isn't my best subject.), 8 's (My brother isn't at my high school. He's in college.)"},
-{"id": "s07", "type": "deck", "src": "deck slide 7", "slide": 7, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Grammar  —  2 — Questions and short answers", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Book p. 34", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb3s4/s07-1.webp"}], "notes": "TEACHER NOTE — Answers: 1 Is / it isn't (given: 'Is the homework hard?' 'No, it isn't.'), 2 Is / she is (Is Maria in your class? Yes, she is.), 3 Are / I am (Are you good at math, Steven? Yes, I am.), 4 Are / they are (Are my answers wrong? Yes, they are.), 5 Am / I'm not (Am I in the wrong class? No, I'm not.), 6 Are / we aren't (Are you and Sara sisters? No, we aren't.)."},
-{"id": "s08", "type": "deck", "src": "deck slide 8", "slide": 8, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Grammar  —  3 — Question words", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Book p. 34", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb3s4/s08-1.webp"}], "notes": "TEACHER NOTE — Answers: 1 What's your favorite subject? ('P.E.'), 2 Where are your books? ('In my backpack.'), 3 How old are your brothers? ('15 and 17.'), 4 Who is he? ('My brother.'), 5 What is your math teacher's name? ('Mrs. Evans.')"},
-{"id": "s09", "type": "deck", "src": "deck slide 9", "slide": 9, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Grammar  —  4 — Possessive adjectives", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Book p. 34", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb3s4/s09-1.webp"}], "notes": "TEACHER NOTE — Answers: 1 your (given), 2 My (My name's Miguel. I'm Spanish.), 3 Their (Maria and Lucas are good at English. Their dad is Australian.), 4 Its (China is in Asia. Its capital is Beijing.), 5 His (Mr. Thomas is my favorite teacher. His classes are fun.), 6 Our (My brother and I are twins. Our birthday is on June 14.), 7 My (I'm a big fan of English soccer. My favorite team is Chelsea.), 8 your / her (What are your names? I'm Jane and her name's Emma.)."},
-{"id": "s10", "type": "deck", "src": "deck slide 10", "slide": 10, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Vocabulary  —  5 — Look at the picture", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Book p. 34", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb3s4/s10-1.webp"}], "notes": "TEACHER NOTE — Look at the picture and complete the sentences with possessive 's. 1 They're Jack's keys (given). 2–6: trace the lines in the picture — the new car, the new phone, the computer, the favorite singer, and the friends belong to Sara, My parents, My teacher, My sisters, and My cousin. Check the lines with the class."},
-{"id": "s11", "type": "deck", "src": "deck slide 11", "slide": 11, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Consolidation  —  Consolidation — Camila", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Book p. 34", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb3s4/s11-1.webp"}], "notes": "TEACHER NOTE — Read the sentences about Camila. Choose the correct answers. Answers: 1 a name's (given: My name's Camila.), 2 b Spanish (I'm Spanish and Brazilian.), 3 c Brazil (My dad is from Spain and my mom is from Brazil.), 4 b brothers' (My brothers' names are Daniel and Gabriel.), 5 c really good (They are really good at art.), 6 a hard (I'm not very good at math. It's hard!), 7 b Her (Her favorite actor is Naomi Watts and her movies are awesome.)."},
-{"id": "s12", "type": "deck", "src": "deck slide 12", "slide": 12, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Writing  —  1 — A description of a family", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Book p. 102", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb3s4/s12-1.webp"}], "notes": "TEACHER NOTE — Read the description of a family. What is the writer's name? Laura (I'm Laura! I'm 17.). The descriptions: He's my father. His name's Antonio and he's 42. She's my mother. Her name's Julia and she's 39. She's my grandma and she's 64. She's fun! They're my brothers, Raul and Mario. Raul's 12 and Mario's 8. Raul is at my school, but Mario is at a different school."},
-{"id": "s13", "type": "deck", "src": "deck slide 13", "slide": 13, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Writing  —  2 — Match A–E with 1–5", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Book p. 102", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb3s4/s13-1.webp"}], "notes": "TEACHER NOTE — Read again and look at the picture. Match the people A–E in the picture with the names 1–5. Answers: 1 Laura–E (given), 2 Julia–B (the mother), 3 father–A (Antonio), 4 grandma–D, 5 Raul–C."},
-{"id": "s14", "type": "deck", "src": "deck slide 14", "slide": 14, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Writing  —  3 — The punctuation tip", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Book p. 102", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb3s4/s14-1.webp"}], "notes": "TEACHER NOTE — Tip: Good writers use commas, periods, and exclamation points. We use a comma (,) to separate information. We use a period (.) at the end of a sentence. We use an exclamation point (!) for emphasis. Then underline two examples of commas, periods, and exclamation points in the descriptions (exercise 1)."},
-{"id": "s15", "type": "deck", "src": "deck slide 15", "slide": 15, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Writing  —  4 — Add the punctuation", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Book p. 102", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb3s4/s15-1.webp"}], "notes": "TEACHER NOTE — Answers: 1 My grandpa's 87. He's very old! 2 Mexico, Argentina, Colombia, and Chile are Spanish-speaking countries. 3 She's my best friend. She's great! 4 My four cousins are 9, 11, 12, and 16. 5 Your friends are American, Brazilian, and South African. They're really cool!"},
-{"id": "s16", "type": "deck", "src": "deck slide 16", "slide": 16, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Writing  —  5 — Complete the chart", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Book p. 102", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb3s4/s16-1.webp"}], "notes": "TEACHER NOTE — Complete the chart for two people in your family, or other people. Columns: Family member (for example, uncle), Name, Age, Extra information."},
-{"id": "s17", "type": "deck", "src": "deck slide 17", "slide": 17, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Writing  —  6 — Write descriptions", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Book p. 102", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [{"file": "deck/eb3s4/s17-1.webp"}], "notes": "TEACHER NOTE — Write descriptions of two people in your family, or other people. Use your chart in exercise 5. Use the descriptions in exercise 1 as a model. Check your use of commas, periods, and exclamation points."},
-{"id": "s18", "type": "deck", "src": "deck slide 18", "slide": 18, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Role-Play — Describe Your Family", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1.  Work in pairs. A asks, B describes his / her family. Then swap roles.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "2.  Use Laura's description (Writing, p. 102) as a model — then use YOUR family.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A: Who is he?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "B: He's my father. His name's Antonio and he's 42.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A: Who is she?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "B: She's my mother. Her name's Julia and she's 39.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "A: Who are they?  •  B: They're my brothers, Raul and Mario. Raul's 12 and Mario's 8.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Useful language:  Who is he / she?  •  Who are they?  •  He's / She's my ...  •  They're my ...  •  His / Her name is ...", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Role-Play • Describe your family", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": "TEACHER NOTE — Role-Play 'Describe Your Family'. The teacher models first with Laura's family from Writing exercise 1 (p. 102): 'Who is he?' — 'He's my father. His name's Antonio and he's 42.' — 'Who is she?' — 'She's my mother. Her name's Julia and she's 39.' — 'Who are they?' — 'They're my brothers, Raul and Mario. Raul's 12 and Mario's 8.' Then pairs (3 minutes) use their OWN family, then swap roles. Remind pupils: commas (,) to separate information, periods (.) at the end of a sentence."},
-{"id": "s19", "type": "deck", "src": "deck slide 19", "slide": 19, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Game — Right or Wrong? Fix the Punctuation!", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Say “Right!” or “Wrong!” — then say the sentence with the punctuation!", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "1.  My grandpa's 87 He's very old", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "2.  Mexico Argentina Colombia and Chile are Spanish-speaking countries", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "3.  She's my best friend She's great", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "4.  My four cousins are 9 11 12 and 16", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "5.  Your friends are American Brazilian and South African They're really cool", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Game • Commas, periods, exclamation points", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": "TEACHER NOTE — Game 'Right or Wrong? Fix the Punctuation!' All five sentences are WRONG — they are the sentences from Writing exercise 4 (p. 102) with the punctuation removed. Pupils say 'Wrong!' and then say the sentence with the punctuation. Answers: 1 My grandpa's 87. He's very old! 2 Mexico, Argentina, Colombia, and Chile are Spanish-speaking countries. 3 She's my best friend. She's great! 4 My four cousins are 9, 11, 12, and 16. 5 Your friends are American, Brazilian, and South African. They're really cool! One point for 'Wrong!' + one point for the correct punctuation."},
-{"id": "s20", "type": "deck", "src": "deck slide 20", "slide": 20, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Let's Talk — Conversation Questions", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "1.  What is your favorite subject?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "2.  Is your math homework hard or easy?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "3.  Is your bike new or old?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "4.  How old are your brothers?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "5.  What is your math teacher's name?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "6.  Who is good at art in your family?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "7.  Where are your books?", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "8.  Who is in your family?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Conversation Questions • 8 questions", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": "1. What is your favorite subject?\n   Model answer: My favorite subject is P.E.\n   Follow-up: Is P.E. your favorite subject? — Yes, it is.\n   Practises: favorite + subject (Review)\n2. Is your math homework hard or easy?\n   Model answer: It is hard.\n   Follow-up: Is English easy? — Yes, it is.\n   Practises: hard / easy + be\n3. Is your bike new or old?\n   Model answer: It is new. My bike is new.\n   Follow-up: Is it big or small? — It is small.\n   Practises: new / old / big / small + be\n4. How old are your brothers?\n   Model answer: They are 15 and 17.\n   Follow-up: Are they 15 and 17? — Yes, they are.\n   Practises: How old + be + they (Review)\n5. What is your math teacher's name?\n   Model answer: Her name is Mrs. Evans.\n   Follow-up: Is Mrs. Evans your math teacher? — Yes, she is.\n   Practises: question word + possessive 's\n6. Who is good at art in your family?\n   Model answer: My brother is good at art.\n   Follow-up: Is your brother good at art? — Yes, he is.\n   Practises: Who + good at\n7. Where are your books?\n   Model answer: They are in my backpack.\n   Follow-up: Are they in your backpack? — Yes, they are.\n   Practises: Where + be + they (Review)\n8. Who is in your family?\n   Model answer: My father, my mother, and my brother are in my family.\n   Follow-up: What is your father's name? — His name is Omar.\n   Practises: family + possessive 's\nTEACHER NOTE — All questions review this session only: favorite subject, adjectives (hard, easy, new, old, big, small), be questions and short answers, question words (What, How old, Who, Where), possessive adjectives and possessive 's. Model pupil is 11, in primary school. After pairs: 'This is Omar. His favorite subject is P.E. His brothers are 15 and 17.'"},
-{"id": "s21", "type": "deck", "src": "deck slide 21", "slide": 21, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "How Do We Run the Conversation?", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "•  Work in pairs — 3 minutes.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "•  The teacher does it FIRST with one pupil, as a model.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "•  Each pupil asks the questions, then they swap roles and ask again.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "•  Report about your partner in one or two sentences: “This is Omar. He is 12 years old.”", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "•  The teacher walks around, listens, and corrects pronunciation only.", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "EB3 • Session 4 • Pairs • 3 minutes • Teacher models first", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": "TEACHER NOTE — Pairs, 3 minutes. Always model first with one pupil in front of the class, then pairs, then swap roles. Reporting about the partner: 'This is Omar. He is 12 years old. His favorite person is his grandmother.' Correct pronunciation only — do not stop the conversation for grammar."},
-{"id": "s22", "type": "deck", "src": "deck slide 22", "slide": 22, "of": 22, "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Writing Task — Homework", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Write a description of your family — 4–5 sentences, like Laura.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Start with: Hello! I'm Sara. I'm 11.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Model: My father's name is Omar and he's 40.", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Helpful words: father • mother • brother • sister • grandma • name • years old • fun • great", "b": false, "i": false}], "size": null, "hangs": false}, {"runs": [{"t": "Remember: commas ( , ) — periods ( . ) — exclamation points ( ! )", "b": false, "i": false}], "size": null, "hangs": false}]}, {"kind": "text", "paras": [{"runs": [{"t": "Write 3–5 short sentences. Bring it to the next session! ✏️", "b": false, "i": false}], "size": null, "hangs": false}]}], "pics": [], "notes": "TEACHER ONLY — Writing Task (Homework)\nWhat to do: read the task aloud, then read the model sentence. Pupils write 4–5 sentences about their own family, using Laura's description (Writing, p. 102) as a model and the chart from exercise 5.\nModel answer (full, Laura's family from the book): Hello! I'm Laura. I'm 17. My father's name is Antonio and he's 42. My mother's name is Julia and she's 39. My grandma is 64. She's fun! My brothers are Raul and Mario. Raul's 12 and Mario's 8.\nCorrect: spelling first, then capital letters, then commas (,) to separate information, periods (.) at the end of every sentence, and exclamation points (!) for emphasis. Check possessive 's (father's / mother's). Praise every correct sentence."}
+ {
+  "id": "s01",
+  "type": "class",
+  "src": "deck slide 1",
+  "title": {
+   "en": "Session 4: Review A and a family description",
+   "ar": "الجلسة ٤: مراجعة A ووصف عيلة"
+  },
+  "lead": {
+   "en": "This session reviews the first three: the verb be, questions and short answers, and possessive adjectives. Then it turns all of it into writing: a description of your own family, with the punctuation that makes it read properly. Book pages 33, 34 and 102.",
+   "ar": "الجلسة دي بتراجع أول تلات جلسات: فعل be، والأسئلة والإجابات القصيرة، وصفات الملكية. وبعدين تحوّل كل ده لكتابة: وصف عيلتك انت، وبعلامات الترقيم اللي تخلي الكلام يتقرا صح. صفحات ٣٣ و٣٤ و١٠٢."
+  }
+ },
+ {
+  "id": "v1",
+  "type": "game",
+  "src": "deck slide 2 - school subjects",
+  "title": {
+   "en": "The seven subjects in the circle",
+   "ar": "السبع مواد في الدايرة"
+  },
+  "lead": {
+   "en": "The book gives you P.E. and hides seven more school subjects in the word circle. Find them and write them.",
+   "ar": "الكتاب إدالك P.E. ومخبي سبع مواد تانية في دايرة الكلمات. لاقيهم واكتبهم."
+  },
+  "rules": {
+   "en": "Type one word for each clue. Spelling counts.",
+   "ar": "اكتب كلمة واحدة لكل تلميح. الإملاء مهم."
+  },
+  "qs": [
+   {
+    "q": "The subject with paint, drawing and colour.",
+    "a": "art",
+    "why": {
+     "en": "Art is where you paint and draw.",
+     "ar": "Art هي المادة اللي بترسم وتلوّن فيها."
+    }
+   },
+   {
+    "q": "The language you are learning in this class.",
+    "a": "English",
+    "why": {
+     "en": "This is the English class.",
+     "ar": "دي حصة إنجليزي."
+    }
+   },
+   {
+    "q": "The subject about countries, rivers and maps.",
+    "a": "geography",
+    "why": {
+     "en": "Geography studies the land, the sea and the countries.",
+     "ar": "الجغرافيا بتدرس الأرض والبحر والبلاد."
+    }
+   },
+   {
+    "q": "The subject about the past.",
+    "a": "history",
+    "why": {
+     "en": "History is about what happened before today.",
+     "ar": "التاريخ عن اللي حصل قبل النهاردة."
+    }
+   },
+   {
+    "q": "The subject with numbers, x and equations.",
+    "a": "maths",
+    "why": {
+     "en": "Maths is the numbers subject.",
+     "ar": "الرياضيات مادة الأرقام."
+    }
+   },
+   {
+    "q": "The subject with experiments and plants.",
+    "a": "science",
+    "why": {
+     "en": "Science is where you test and observe.",
+     "ar": "العلوم هي اللي بتجرّب وتلاحظ."
+    }
+   },
+   {
+    "q": "The subject with computers and screens.",
+    "a": "computers",
+    "why": {
+     "en": "Computers is the subject where you work on machines.",
+     "ar": "الحاسبات مادة الشغل على الأجهزة."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s4/s02-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "v2",
+  "type": "game",
+  "src": "deck slide 3 - adjectives",
+  "title": {
+   "en": "Eight sentences, eight adjectives",
+   "ar": "تمانية جمل، تمانية صفات"
+  },
+  "lead": {
+   "en": "Each adjective is used once: big, easy, hard, new, old, right, small, wrong. Read the sentence and the picture, then choose.",
+   "ar": "كل صفة تتستخدم مرة واحدة: big, easy, hard, new, old, right, small, wrong. اقرا الجملة والصورة وبعدين اختار."
+  },
+  "rules": {
+   "en": "One adjective for each sentence. No adjective is used twice.",
+   "ar": "صفة واحدة لكل جملة. مفيش صفة تتكرر."
+  },
+  "qs": [
+   {
+    "q": "1 My bike is ___.",
+    "o": [
+     "new",
+     "old",
+     "big",
+     "small"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The bike is the new one; the book gives this answer.",
+     "ar": "العجلة هي الجديدة؛ الكتاب إداها."
+    },
+    "w": [
+     "",
+     "An old bike would look worn; this one is shining.",
+     "Big is about size, and the sentence is about age.",
+     "Small is about size, not about how new the bike is."
+    ]
+   },
+   {
+    "q": "2 My grandparents' car is ___.",
+    "o": [
+     "old",
+     "new",
+     "small",
+     "easy"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The car is an old model, and new is already used.",
+     "ar": "العربية موديل قديم، و new اتستخدمت."
+    },
+    "w": [
+     "The car in the picture is an old model.",
+     "New is already used in sentence 1, and each adjective is used once.",
+     "Small is about size; the sentence contrasts its age with the bike.",
+     "Easy describes work, not a car."
+    ]
+   },
+   {
+    "q": "3 The answer is ___ (8x = 16, x = 2).",
+    "o": [
+     "right",
+     "wrong",
+     "hard",
+     "big"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Eight times two is sixteen, so x = 2 is correct.",
+     "ar": "تمانية في اتنين بيساوي ١٦، فـ x = 2 صح."
+    },
+    "w": [
+     "",
+     "Three times two is six, not sixteen, so the answer is correct, not wrong.",
+     "Hard describes the homework, not whether the answer is correct.",
+     "Big is about size; an answer is right or wrong."
+    ]
+   },
+   {
+    "q": "4 The answer is ___ (3x = 12, x = 3).",
+    "o": [
+     "wrong",
+     "right",
+     "easy",
+     "small"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Three times three is nine, not twelve.",
+     "ar": "تلاتة في تلاتة تسعة مش اتناشر."
+    },
+    "w": [
+     "Three times three is nine, so x = 3 does not solve 3x = 12.",
+     "Right would mean 3x = 12 works with x = 3, and it does not.",
+     "Easy describes the homework, not the correctness of an answer.",
+     "Small is about size, not about being correct."
+    ]
+   },
+   {
+    "q": "5 My grandparents' TV is ___.",
+    "o": [
+     "big",
+     "small",
+     "old",
+     "right"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Their TV fills the wall; ours is the small one.",
+     "ar": "تليفزيونهم كبير؛ بتاعنا هو الصغير."
+    },
+    "w": [
+     "",
+     "The picture shows their TV filling the wall, and sentence 6 contrasts it with ours.",
+     "Old would repeat the car sentence, and each adjective is used once.",
+     "Right is about answers, not televisions."
+    ]
+   },
+   {
+    "q": "6 Our TV is ___.",
+    "o": [
+     "small",
+     "big",
+     "new",
+     "wrong"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Compared with the grandparents' set, ours is small.",
+     "ar": "بالنسبة لتليفزيون الجدود، بتاعنا صغير."
+    },
+    "w": [
+     "",
+     "Big is already used for the grandparents' TV, and ours is the smaller set.",
+     "New is used in sentence 1.",
+     "Wrong is about answers."
+    ]
+   },
+   {
+    "q": "7 My math homework is ___.",
+    "o": [
+     "hard",
+     "easy",
+     "right",
+     "old"
+    ],
+    "a": 0,
+    "why": {
+     "en": "He is holding his head: the homework is hard.",
+     "ar": "هو ماسك دماغه: الواجب صعب."
+    },
+    "w": [
+     "",
+     "Easy is used in sentence 8, where the boy is smiling.",
+     "Right is about an answer, not about homework.",
+     "Old is used for the car."
+    ]
+   },
+   {
+    "q": "8 My math homework is ___.",
+    "o": [
+     "easy",
+     "hard",
+     "wrong",
+     "big"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The second boy is smiling and working quickly: easy.",
+     "ar": "الولد التاني بيبتسم وبيكتب بسرعة: سهل."
+    },
+    "w": [
+     "",
+     "Hard is used in sentence 7 for the boy holding his head.",
+     "Wrong is about an answer.",
+     "Big is about size."
+    ]
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s4/s03-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "v3",
+  "type": "game",
+  "src": "deck slide 4 - nationalities",
+  "title": {
+   "en": "Countries and nationalities",
+   "ar": "البلاد والجنسيات"
+  },
+  "lead": {
+   "en": "Write the nationality for each country. Nine pairs; the book circles Brazil as an example.",
+   "ar": "اكتب الجنسية لكل بلد. تسع أزواج؛ والكتاب عامل دايرة على Brazil كمثال."
+  },
+  "rules": {
+   "en": "Type the nationality only.",
+   "ar": "اكتب الجنسية بس."
+  },
+  "qs": [
+   {
+    "q": "Australia - ___",
+    "a": "Australian",
+    "why": {
+     "en": "Australia gives Australian, like India gives Indian.",
+     "ar": "Australia بيدي Australian."
+    }
+   },
+   {
+    "q": "Brazil - ___",
+    "a": "Brazilian",
+    "why": {
+     "en": "The book circles this one: Brazilian.",
+     "ar": "الكتاب عامل عليها دايرة: Brazilian."
+    }
+   },
+   {
+    "q": "China - ___",
+    "a": "Chinese",
+    "why": {
+     "en": "China takes -ese.",
+     "ar": "China بتاخد -ese."
+    }
+   },
+   {
+    "q": "India - ___",
+    "a": "Indian",
+    "why": {
+     "en": "India takes -an.",
+     "ar": "India بتاخد -an."
+    }
+   },
+   {
+    "q": "Jamaica - ___",
+    "a": "Jamaican",
+    "why": {
+     "en": "Jamaica takes -n.",
+     "ar": "Jamaica بتاخد -n."
+    }
+   },
+   {
+    "q": "Japan - ___",
+    "a": "Japanese",
+    "why": {
+     "en": "Japan takes -ese.",
+     "ar": "Japan بتاخد -ese."
+    }
+   },
+   {
+    "q": "Spain - ___",
+    "a": "Spanish",
+    "why": {
+     "en": "Spanish, not Spainish.",
+     "ar": "Spanish مش Spainish."
+    }
+   },
+   {
+    "q": "the U.K. - ___",
+    "a": "British",
+    "why": {
+     "en": "British comes from Britain.",
+     "ar": "British من Britain."
+    }
+   },
+   {
+    "q": "the U.S. - ___",
+    "a": "American",
+    "why": {
+     "en": "American comes from America.",
+     "ar": "American من America."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s4/s04-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "v4",
+  "type": "game",
+  "src": "deck slide 5 - family chart",
+  "title": {
+   "en": "The family chart, ten names",
+   "ar": "جدول العيلة، عشرة أسماء"
+  },
+  "lead": {
+   "en": "The book gives the first letters. Write the ten family words: two rows of five, starting with g, m, s, a, c.",
+   "ar": "الكتاب إداك الحروف الأولى. اكتب العشرة كلمات: صفين كل واحد خمسة، بيبدأوا بـ g, m, s, a, c."
+  },
+  "rules": {
+   "en": "One word for each clue.",
+   "ar": "كلمة واحدة لكل تلميح."
+  },
+  "qs": [
+   {
+    "q": "My father's mother is my ___.",
+    "a": "grandmother",
+    "why": {
+     "en": "The father's mother is the grandmother; the book gives this one.",
+     "ar": "أم الأب هي الجدة؛ الكتاب إداها."
+    }
+   },
+   {
+    "q": "My mother's father is my ___.",
+    "a": "grandfather",
+    "why": {
+     "en": "The mother's father is the grandfather.",
+     "ar": "أب الأم هو الجد."
+    }
+   },
+   {
+    "q": "The woman who is my parent, not my father.",
+    "a": "mother",
+    "why": {
+     "en": "The female parent is the mother.",
+     "ar": "الأم هي الوالدة."
+    }
+   },
+   {
+    "q": "The man who is my parent, not my mother.",
+    "a": "father",
+    "why": {
+     "en": "The male parent is the father.",
+     "ar": "الأب هو الوالد."
+    }
+   },
+   {
+    "q": "The girl with the same parents as me.",
+    "a": "sister",
+    "why": {
+     "en": "A girl with the same parents is a sister.",
+     "ar": "البنت اللي من نفس الأبوين هي الأخت."
+    }
+   },
+   {
+    "q": "The boy with the same parents as me.",
+    "a": "brother",
+    "why": {
+     "en": "A boy with the same parents is a brother.",
+     "ar": "الولد اللي من نفس الأبوين هو الأخ."
+    }
+   },
+   {
+    "q": "My father's sister is my ___.",
+    "a": "aunt",
+    "why": {
+     "en": "The father's sister is the aunt.",
+     "ar": "أخت الأب هي العمة."
+    }
+   },
+   {
+    "q": "My mother's brother is my ___.",
+    "a": "uncle",
+    "why": {
+     "en": "The mother's brother is the uncle.",
+     "ar": "أخ الأم هو الخال."
+    }
+   },
+   {
+    "q": "My aunt's child is my ___.",
+    "a": "cousin",
+    "why": {
+     "en": "A child of an aunt or uncle is a cousin.",
+     "ar": "ابن العمة أو الخال هو ابن العم."
+    }
+   },
+   {
+    "q": "My uncle's child is my ___, too.",
+    "a": "cousin",
+    "why": {
+     "en": "Cousin covers both.",
+     "ar": "cousin بتشمل الاتنين."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s4/s05-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "v5",
+  "type": "game",
+  "src": "deck slide 6 - affirmative and negative be",
+  "title": {
+   "en": "Is it, or isn't it?",
+   "ar": "هي كده، ولا مش كده؟"
+  },
+  "lead": {
+   "en": "Each sentence needs the right form of be, negative where the fact is wrong. Read both halves before you choose.",
+   "ar": "كل جملة محتاجة شكل be الصح، وسالبة لو المعلومة غلط. اقرا النصين قبل ما تختار."
+  },
+  "rules": {
+   "en": "One form for each gap.",
+   "ar": "شكل واحد لكل فراغ."
+  },
+  "qs": [
+   {
+    "q": "1 Peru isn't in Asia. ___ in South America.",
+    "o": [
+     "It's",
+     "It isn't",
+     "They're",
+     "I'm"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Peru is one country: it is in South America.",
+     "ar": "بيرو بلد واحدة: هي في أمريكا الجنوبية."
+    },
+    "w": [
+     "",
+     "The second sentence gives the true fact, so it cannot be negative.",
+     "Peru is one country, so they is wrong.",
+     "The sentence is about Peru, not about the speaker."
+    ]
+   },
+   {
+    "q": "2 We ___ teachers. We're students.",
+    "o": [
+     "aren't",
+     "isn't",
+     "'m not",
+     "not"
+    ],
+    "a": 0,
+    "why": {
+     "en": "We takes are, and students means negative.",
+     "ar": "we بتاخد are، و«طلبة» يعني سالبة."
+    },
+    "w": [
+     "",
+     "Isn't goes with he, she or it, never with we.",
+     "'m not goes with I only.",
+     "Not needs a form of be in front of it."
+    ]
+   },
+   {
+    "q": "3 I ___ Spanish. I'm from Colombia.",
+    "o": [
+     "'m not",
+     "isn't",
+     "aren't",
+     "not"
+    ],
+    "a": 0,
+    "why": {
+     "en": "I takes am; Colombia is not Spain.",
+     "ar": "I بتاخد am؛ كولومبيا مش إسبانيا."
+    },
+    "w": [
+     "",
+     "Isn't never goes with I.",
+     "Aren't never goes with I.",
+     "Not needs am, is or are in front of it."
+    ]
+   },
+   {
+    "q": "4 Venus Williams isn't South African. She ___ American.",
+    "o": [
+     "'s",
+     "'re",
+     "'m",
+     "not"
+    ],
+    "a": 0,
+    "why": {
+     "en": "She takes is: she's American.",
+     "ar": "she بتاخد is."
+    },
+    "w": [
+     "",
+     "'re goes with you, we and they.",
+     "'m goes with I.",
+     "Not would make the sentence negative, and the fact is true."
+    ]
+   },
+   {
+    "q": "5 You are 13. You ___ 14.",
+    "o": [
+     "aren't",
+     "isn't",
+     "'m not",
+     "'s not"
+    ],
+    "a": 0,
+    "why": {
+     "en": "You takes are, and 13 is not 14.",
+     "ar": "you بتاخد are، و١٣ مش ١٤."
+    },
+    "w": [
+     "",
+     "Isn't goes with he, she and it.",
+     "'m not goes with I.",
+     "'s not goes with he, she and it."
+    ]
+   },
+   {
+    "q": "6 Alex and Carl are my cousins. They ___ my brothers.",
+    "o": [
+     "aren't",
+     "isn't",
+     "'m not",
+     "not"
+    ],
+    "a": 0,
+    "why": {
+     "en": "They takes are; cousins are not brothers.",
+     "ar": "they بتاخد are؛ ولاد العم مش إخوات."
+    },
+    "w": [
+     "",
+     "Isn't never goes with they.",
+     "'m not goes with I.",
+     "Not needs a form of be in front of it."
+    ]
+   },
+   {
+    "q": "7 Math is really hard. It ___ my best subject.",
+    "o": [
+     "isn't",
+     "aren't",
+     "'m not",
+     "not"
+    ],
+    "a": 0,
+    "why": {
+     "en": "It takes is, and hard means not the best.",
+     "ar": "it بتاخد is، و«صعب» يعني مش الأحسن."
+    },
+    "w": [
+     "",
+     "Aren't never goes with it.",
+     "'m not goes with I.",
+     "Not needs a form of be in front of it."
+    ]
+   },
+   {
+    "q": "8 My brother isn't at my high school. He ___ in college.",
+    "o": [
+     "'s",
+     "'re",
+     "'m",
+     "not"
+    ],
+    "a": 0,
+    "why": {
+     "en": "He takes is: he's in college.",
+     "ar": "he بتاخد is."
+    },
+    "w": [
+     "",
+     "'re goes with you, we and they.",
+     "'m goes with I.",
+     "Not would make it negative, and college is the true fact."
+    ]
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s4/s06-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "g1",
+  "type": "game",
+  "src": "deck slide 7 - questions and short answers",
+  "title": {
+   "en": "Ask, then answer short",
+   "ar": "اسأل، وبعدين جاوب قصير"
+  },
+  "lead": {
+   "en": "Six questions, each with a short answer. Put the form of be in the question and in the answer.",
+   "ar": "ست أسئلة، كل واحد بإجابة قصيرة. حط شكل be في السؤال وفي الإجابة."
+  },
+  "rules": {
+   "en": "Type the two missing parts, separated by a space.",
+   "ar": "اكتب الجزئين الناقصين بينهم مسافة."
+  },
+  "qs": [
+   {
+    "q": "1 ___ the homework hard? No, it isn't.",
+    "a": "Is",
+    "why": {
+     "en": "The subject is the homework, so it takes is; the answer is already given.",
+     "ar": "الفاعل هو الواجب، فبياخد is؛ والإجابة موجودة."
+    }
+   },
+   {
+    "q": "2 Is Maria in your class? Yes, she ___.",
+    "a": "is",
+    "why": {
+     "en": "The question starts with Is, so the short answer repeats is.",
+     "ar": "السؤال بيبدأ بـ Is، فالإجابة القصيرة بتعيد is."
+    }
+   },
+   {
+    "q": "3 ___ you good at math, Steven? Yes, I am.",
+    "a": "Are",
+    "why": {
+     "en": "You takes are, and the answer I am confirms it.",
+     "ar": "you بتاخد are، والإجابة I am بتأكد."
+    }
+   },
+   {
+    "q": "4 Are my answers wrong? Yes, they ___.",
+    "a": "are",
+    "why": {
+     "en": "My answers is plural, so the short answer is they are.",
+     "ar": "«my answers» جمع، فالإجابة they are."
+    }
+   },
+   {
+    "q": "5 ___ I in the wrong class? No, I'm not.",
+    "a": "Am",
+    "why": {
+     "en": "I takes am in the question, and the answer is I'm not.",
+     "ar": "I بتاخد am في السؤال، والإجابة I'm not."
+    }
+   },
+   {
+    "q": "6 Are you and Sara sisters? No, we ___.",
+    "a": "aren't",
+    "why": {
+     "en": "You and Sara is we, and the answer is negative: we aren't.",
+     "ar": "«you and Sara» يعني we، والإجابة سالبة: we aren't."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s4/s07-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "g2",
+  "type": "game",
+  "src": "deck slide 8 - question words",
+  "title": {
+   "en": "The question word for each answer",
+   "ar": "أداة السؤال لكل إجابة"
+  },
+  "lead": {
+   "en": "Read the answer, then write the question word that asks for it. One word, or a contraction like What's.",
+   "ar": "اقرا الإجابة، وبعدين اكتب أداة السؤال اللي بتسأل عنها. كلمة واحدة، أو اختصار زي What's."
+  },
+  "rules": {
+   "en": "Type the missing question word only.",
+   "ar": "اكتب أداة السؤال الناقصة بس."
+  },
+  "qs": [
+   {
+    "q": "1 ___ your favorite subject? - P.E.",
+    "a": "What's",
+    "why": {
+     "en": "The answer is a thing, and the verb is missing too, so What's.",
+     "ar": "الإجابة حاجة، والفعل ناقص كمان، فـ What's."
+    }
+   },
+   {
+    "q": "2 ___ are your books? - In my backpack.",
+    "a": "Where",
+    "why": {
+     "en": "The answer is a place, so the question word is Where.",
+     "ar": "الإجابة مكان، فأداة السؤال Where."
+    }
+   },
+   {
+    "q": "3 ___ old are your brothers? - 15 and 17.",
+    "a": "How",
+    "why": {
+     "en": "Age takes How old.",
+     "ar": "العمر بياخد How old."
+    }
+   },
+   {
+    "q": "4 ___ is he? - My brother.",
+    "a": "Who",
+    "why": {
+     "en": "The answer is a person, so Who.",
+     "ar": "الإجابة شخص، فـ Who."
+    }
+   },
+   {
+    "q": "5 ___ is your math teacher's name? - Mrs. Evans.",
+    "a": "What",
+    "why": {
+     "en": "A name is a thing, so What.",
+     "ar": "الاسم حاجة، فـ What."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s4/s08-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "g3",
+  "type": "grammar",
+  "src": "deck slide 9 - possessive adjectives",
+  "title": {
+   "en": "Possessive adjectives: whose is it?",
+   "ar": "صفات الملكية: بتاعة مين؟"
+  },
+  "lead": {
+   "en": "The book's chart gives one pronoun and one possessive adjective in each row. Read the row aloud, then use it about your own family.",
+   "ar": "جدول الكتاب بيدي ضمير وصفة ملكية في كل صف. اقرا الصف بصوت عالي، وبعدين استخدمه عن عيلتك."
+  },
+  "rows": [
+   {
+    "q": "I",
+    "a": {
+     "en": "my - My name's Miguel.",
+     "ar": "my - اسمي ميجيل."
+    }
+   },
+   {
+    "q": "you",
+    "a": {
+     "en": "your - Your books are here.",
+     "ar": "your - كتبك هنا."
+    }
+   },
+   {
+    "q": "he",
+    "a": {
+     "en": "his - His classes are fun.",
+     "ar": "his - حصصه ممتعة."
+    }
+   },
+   {
+    "q": "she",
+    "a": {
+     "en": "her - Her name's Emma.",
+     "ar": "her - اسمها إيما."
+    }
+   },
+   {
+    "q": "it",
+    "a": {
+     "en": "its - Its capital is Beijing.",
+     "ar": "its - عاصمتها بكين."
+    }
+   },
+   {
+    "q": "we",
+    "a": {
+     "en": "our - Our birthday is on June 14.",
+     "ar": "our - عيد ميلادنا ١٤ يونيو."
+    }
+   },
+   {
+    "q": "they",
+    "a": {
+     "en": "their - Their dad is Australian.",
+     "ar": "their - أبوهم أسترالي."
+    }
+   }
+  ],
+  "rules": [
+   {
+    "en": "The possessive adjective comes before the noun and never takes an apostrophe.",
+    "ar": "صفة الملكية بتيجي قبل الاسم ومبتاخدش علامة ملكية."
+   },
+   {
+    "en": "Its has no apostrophe. It's means it is.",
+    "ar": "its من غير علامة. it's يعني it is."
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s4/s09-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "g4",
+  "type": "game",
+  "src": "deck slide 9 - the eight possessive gaps",
+  "title": {
+   "en": "Eight gaps, eight possessives",
+   "ar": "تمانية فراغات، تمانية صفات"
+  },
+  "lead": {
+   "en": "The book gives you gap 1. Fill the other seven from the sentence around them.",
+   "ar": "الكتاب إدالك الفراغ الأول. كمّل السبعة الباقيين من الجملة اللي حواليهم."
+  },
+  "rules": {
+   "en": "Type the possessive adjective only.",
+   "ar": "اكتب صفة الملكية بس."
+  },
+  "qs": [
+   {
+    "q": "1 What's ___ name? (given: your)",
+    "a": "your",
+    "why": {
+     "en": "The book gives your.",
+     "ar": "الكتاب إدا your."
+    }
+   },
+   {
+    "q": "2 ___ name's Miguel. I'm Spanish.",
+    "a": "My",
+    "why": {
+     "en": "The speaker is Miguel, so it is his own name: My.",
+     "ar": "المتحدث ميجيل، فاسمه هو: My."
+    }
+   },
+   {
+    "q": "3 Maria and Lucas are good at English. ___ dad is Australian.",
+    "a": "Their",
+    "why": {
+     "en": "Maria and Lucas are two people: Their.",
+     "ar": "ماريا ولوكاس اتنين: Their."
+    }
+   },
+   {
+    "q": "4 China is in Asia. ___ capital is Beijing.",
+    "a": "Its",
+    "why": {
+     "en": "China is a thing, one country: Its.",
+     "ar": "الصين بلد واحدة: Its."
+    }
+   },
+   {
+    "q": "5 Mr. Thomas is my favorite teacher. ___ classes are fun.",
+    "a": "His",
+    "why": {
+     "en": "Mr. Thomas is a man: His.",
+     "ar": "مستر توماس راجل: His."
+    }
+   },
+   {
+    "q": "6 My brother and I are twins. ___ birthday is on June 14.",
+    "a": "Our",
+    "why": {
+     "en": "My brother and I is we: Our.",
+     "ar": "أنا وأخويا يعني we: Our."
+    }
+   },
+   {
+    "q": "7 I'm a big fan of English soccer. ___ favorite team is Chelsea.",
+    "a": "My",
+    "why": {
+     "en": "The speaker is talking about himself: My.",
+     "ar": "المتحدث بيتكلم عن نفسه: My."
+    }
+   },
+   {
+    "q": "8 What are your names? I'm Jane and ___ name's Emma.",
+    "a": "her",
+    "why": {
+     "en": "Jane speaks about Emma, a woman: her.",
+     "ar": "جين بتتكلم عن إيما، ست: her."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s4/s09-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "g5",
+  "type": "game",
+  "src": "deck slide 10 - possessive 's",
+  "title": {
+   "en": "Whose is it? The lines in the picture",
+   "ar": "بتاعة مين؟ الخطوط في الصورة"
+  },
+  "lead": {
+   "en": "Follow the line from each person to the thing, then write it with possessive 's. The book gives you Jack's keys. The six pairings come from tracing the lines on the page.",
+   "ar": "اتبع الخط من كل شخص للحاجة، وبعدين اكتبها بعلامة الملكية. الكتاب إدالك Jack's keys. الأزواج الستة من تتبع الخطوط في الصفحة."
+  },
+  "rules": {
+   "en": "Type the two words, like Jack's keys.",
+   "ar": "اكتب الكلمتين، زي Jack's keys."
+  },
+  "qs": [
+   {
+    "q": "1 They're ___ keys. (given)",
+    "a": "Jack's keys",
+    "why": {
+     "en": "The book gives this one: they belong to Jack.",
+     "ar": "الكتاب إداها: بتاعة چاك."
+    }
+   },
+   {
+    "q": "2 It's the ___ car.",
+    "a": "Sara's new car",
+    "why": {
+     "en": "The line from Sara runs to the white car on the right.",
+     "ar": "الخط من سارة بيروح للعربية البيضا على اليمين."
+    }
+   },
+   {
+    "q": "3 It's the ___ phone.",
+    "a": "parents' new phone",
+    "why": {
+     "en": "The two lines from My parents meet and run down to the phone.",
+     "ar": "الخطين من الوالدين بيتقابلوا وينزلوا للموبايل."
+    }
+   },
+   {
+    "q": "4 It's the ___ computer.",
+    "a": "teacher's computer",
+    "why": {
+     "en": "The line from My teacher runs down to the laptop.",
+     "ar": "الخط من المدرس بينزل للابتوب."
+    }
+   },
+   {
+    "q": "5 It's the ___ singer.",
+    "a": "sisters' favorite singer",
+    "why": {
+     "en": "The purple line from My sisters runs across to the framed singer.",
+     "ar": "الخط البنفسجي من الأخوات بيروح للمغني في البرواز."
+    }
+   },
+   {
+    "q": "6 They're the ___ friends.",
+    "a": "cousin's friends",
+    "why": {
+     "en": "The line from My cousin runs down to the three friends at the bottom right.",
+     "ar": "الخط من ابن العم بينزل للتلات أصحاب تحت على اليمين."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s4/s10-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "g6",
+  "type": "game",
+  "src": "deck slide 11 - Camila",
+  "title": {
+   "en": "Camila: seven choices",
+   "ar": "كاميلا: سبع اختيارات"
+  },
+  "lead": {
+   "en": "Read the sentences about Camila and choose the form that fits. The book gives the first one.",
+   "ar": "اقرا الجمل عن كاميلا واختار الشكل الصح. الكتاب إدا الأولى."
+  },
+  "rules": {
+   "en": "One answer for each gap.",
+   "ar": "إجابة واحدة لكل فراغ."
+  },
+  "qs": [
+   {
+    "q": "1 My ___ Camila.",
+    "o": [
+     "name's",
+     "names",
+     "name",
+     "is name"
+    ],
+    "a": 0,
+    "why": {
+     "en": "My name's Camila: the book gives this one.",
+     "ar": "My name's Camila: الكتاب إداها."
+    },
+    "w": [
+     "",
+     "Names is plural and does not fit my.",
+     "Name alone leaves the sentence without a verb.",
+     "Is name puts the words in the wrong order."
+    ]
+   },
+   {
+    "q": "2 I'm ___ and Brazilian.",
+    "o": [
+     "Spanish",
+     "Spain",
+     "Spaniard",
+     "the Spain"
+    ],
+    "a": 0,
+    "why": {
+     "en": "A nationality adjective: Spanish.",
+     "ar": "صفة الجنسية: Spanish."
+    },
+    "w": [
+     "",
+     "Spain is the country, not the nationality.",
+     "Spaniard is a noun for a person, not used with I'm here.",
+     "The Spain is the country with an article."
+    ]
+   },
+   {
+    "q": "3 My dad is from Spain and my mom is from ___.",
+    "o": [
+     "Brazil",
+     "Brazilian",
+     "Brazils",
+     "the Brazilian"
+    ],
+    "a": 0,
+    "why": {
+     "en": "From takes the country: Brazil.",
+     "ar": "بعد from بيجي البلد: Brazil."
+    },
+    "w": [
+     "",
+     "Brazilian is the nationality, not the country after from.",
+     "Brazils is not a word.",
+     "The Brazilian means a person."
+    ]
+   },
+   {
+    "q": "4 My ___ names are Daniel and Gabriel.",
+    "o": [
+     "brothers'",
+     "brother",
+     "brothers",
+     "brother's"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Two brothers, so the apostrophe goes after the s.",
+     "ar": "اتنين إخوات، فالعلامة بعد الـ s."
+    },
+    "w": [
+     "",
+     "Brother alone cannot show whose names they are.",
+     "Brothers without the apostrophe does not show possession.",
+     "Brother's is one brother, but there are two names."
+    ]
+   },
+   {
+    "q": "5 They are ___ at art.",
+    "o": [
+     "really good",
+     "really well",
+     "real good",
+     "good really"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Good is the adjective after are.",
+     "ar": "good صفة بعد are."
+    },
+    "w": [
+     "",
+     "Well is an adverb, and after are we need the adjective good.",
+     "Real is an adjective meaning true, not a way of saying very.",
+     "Good really is the wrong order."
+    ]
+   },
+   {
+    "q": "6 I'm not very good at math. It's ___!",
+    "o": [
+     "hard",
+     "hardly",
+     "harder",
+     "the hard"
+    ],
+    "a": 0,
+    "why": {
+     "en": "The adjective alone describes the subject.",
+     "ar": "الصفة لوحدها بتوصف المادة."
+    },
+    "w": [
+     "",
+     "Hardly means almost not, which is a different idea.",
+     "Harder compares, but nothing is being compared here.",
+     "The hard is not how we describe a subject."
+    ]
+   },
+   {
+    "q": "7 ___ favorite actor is Naomi Watts.",
+    "o": [
+     "Her",
+     "She",
+     "Hers",
+     "She's"
+    ],
+    "a": 0,
+    "why": {
+     "en": "Before a noun we need the possessive adjective Her.",
+     "ar": "قبل الاسم بنحتاج صفة الملكية Her."
+    },
+    "w": [
+     "",
+     "She is a subject pronoun and cannot come before a noun.",
+     "Hers stands alone and does not take a noun after it.",
+     "She's means she is."
+    ]
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s4/s11-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "w1",
+  "type": "class",
+  "src": "deck slide 12 - read the description",
+  "title": {
+   "en": "Laura's family, page 102",
+   "ar": "عيلة لورا، صفحة ١٠٢"
+  },
+  "lead": {
+   "en": "Read Laura's description on the page. She tells you her father Antonio, 42, her mother Julia, 39, her grandma, 64, and her brothers Raul, 12, and Mario, 8. Read it once for the people, then again for the punctuation.",
+   "ar": "اقرا وصف لورا في الصفحة. بتقولك عن أبوها أنطونيو ٤٢، وأمها جوليا ٣٩، وجدتها ٦٤، وأخوها راؤول ١٢ وماريو ٨. اقراه مرة للأشخاص، ومرة تانية لعلامات الترقيم."
+  },
+  "pics": [
+   {
+    "file": "deck/eb3s4/s12-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "w2",
+  "type": "game",
+  "src": "deck slide 13 - match the people",
+  "title": {
+   "en": "Who is who in the picture",
+   "ar": "مين مين في الصورة"
+  },
+  "lead": {
+   "en": "Look at the picture and read the description again. Match each person A-E with a name. The book gives you Laura-E.",
+   "ar": "بص على الصورة واقرا الوصف تاني. طابق كل شخص A-E مع اسم. الكتاب إدالك Laura-E."
+  },
+  "rules": {
+   "en": "Type the letter for each name.",
+   "ar": "اكتب الحرف لكل اسم."
+  },
+  "qs": [
+   {
+    "q": "1 Laura - ___ (given)",
+    "a": "E",
+    "why": {
+     "en": "The book gives Laura-E.",
+     "ar": "الكتاب إدا Laura-E."
+    }
+   },
+   {
+    "q": "2 Julia - ___",
+    "a": "B",
+    "why": {
+     "en": "Julia is the mother, and B is the mother in the picture.",
+     "ar": "جوليا هي الأم، و B هي الأم في الصورة."
+    }
+   },
+   {
+    "q": "3 the father, Antonio - ___",
+    "a": "A",
+    "why": {
+     "en": "Antonio is the father, and A is the man in the picture.",
+     "ar": "أنطونيو هو الأب، و A هو الراجل في الصورة."
+    }
+   },
+   {
+    "q": "4 the grandma - ___",
+    "a": "D",
+    "why": {
+     "en": "The grandma is 64, and D is the older woman.",
+     "ar": "الجدة عندها ٦٤، و D هي الست الكبيرة."
+    }
+   },
+   {
+    "q": "5 Raul - ___",
+    "a": "C",
+    "why": {
+     "en": "Raul is 12 and at Laura's school, and C is the older boy.",
+     "ar": "راؤول عنده ١٢ وفي مدرسة لورا، و C هو الولد الأكبر."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s4/s13-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "w3",
+  "type": "class",
+  "src": "deck slide 14 - the punctuation tip",
+  "title": {
+   "en": "Three marks: comma, period, exclamation point",
+   "ar": "تلات علامات: فاصلة، نقطة، علامة تعجب"
+  },
+  "lead": {
+   "en": "Good writers use a comma to separate information, a period at the end of a sentence, and an exclamation point for emphasis. Now go back to Laura's description and underline one example of each with your finger.",
+   "ar": "الكتابة الحلوة بتستخدم الفاصلة لفصل المعلومة، والنقطة في آخر الجملة، وعلامة التعجب للتأكيد. ارجع لوصف لورا وحدد مثال لكل واحدة بإيدك."
+  },
+  "pics": [
+   {
+    "file": "deck/eb3s4/s14-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "w4",
+  "type": "game",
+  "src": "deck slide 15 - add the punctuation",
+  "title": {
+   "en": "Put the marks back in",
+   "ar": "رجّع العلامات مكانها"
+  },
+  "lead": {
+   "en": "Each sentence has lost its punctuation. Write it again with commas, periods and exclamation points where they belong.",
+   "ar": "كل جملة ضاعت منها العلامات. اكتبها تاني بالفاصلة والنقطة وعلامة التعجب في مكانهم."
+  },
+  "rules": {
+   "en": "Type the whole sentence with its marks.",
+   "ar": "اكتب الجملة كلها بعلاماتها."
+  },
+  "qs": [
+   {
+    "q": "1 My grandpa's 87 He's very old",
+    "a": "My grandpa's 87. He's very old!",
+    "why": {
+     "en": "Two sentences: a period after 87, and an exclamation point on how old he is.",
+     "ar": "جملتين: نقطة بعد ٨٧، وتعجب على إنه كبير."
+    }
+   },
+   {
+    "q": "2 Mexico Argentina Colombia and Chile are Spanish-speaking countries",
+    "a": "Mexico, Argentina, Colombia, and Chile are Spanish-speaking countries.",
+    "why": {
+     "en": "Four countries in a list need commas, and the sentence ends with a period.",
+     "ar": "أربع بلاد في قايمة محتاجة فواصل، والجملة بتنتهي بنقطة."
+    }
+   },
+   {
+    "q": "3 She's my best friend She's great",
+    "a": "She's my best friend. She's great!",
+    "why": {
+     "en": "Two sentences, and the second is an exclamation.",
+     "ar": "جملتين، والتانية تعجب."
+    }
+   },
+   {
+    "q": "4 My four cousins are 9 11 12 and 16",
+    "a": "My four cousins are 9, 11, 12, and 16.",
+    "why": {
+     "en": "A list of numbers takes commas; the sentence ends with a period.",
+     "ar": "قايمة أرقام بتاخد فواصل؛ والجملة بتنتهي بنقطة."
+    }
+   },
+   {
+    "q": "5 Your friends are American Brazilian and South African They're really cool",
+    "a": "Your friends are American, Brazilian, and South African. They're really cool!",
+    "why": {
+     "en": "Commas between the three nationalities, a period, then an exclamation.",
+     "ar": "فواصل بين التلات جنسيات، ونقطة، وبعدين تعجب."
+    }
+   }
+  ],
+  "pics": [
+   {
+    "file": "deck/eb3s4/s15-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "w5",
+  "type": "class",
+  "src": "deck slide 16 - the chart",
+  "title": {
+   "en": "Fill the chart before you write",
+   "ar": "كمّل الجدول قبل ما تكتب"
+  },
+  "lead": {
+   "en": "On paper, make the book's chart for two people in your family: family member, name, age, and one piece of extra information, such as what they do or what they are good at.",
+   "ar": "على ورقة، اعمل جدول الكتاب لاتنين من عيلتك: صلة القرابة، الاسم، السن، ومعلومة زيادة، زي شغلهم أو اللي هما شاطرين فيه."
+  },
+  "pics": [
+   {
+    "file": "deck/eb3s4/s16-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "w6",
+  "type": "class",
+  "src": "deck slide 17 - write the descriptions",
+  "title": {
+   "en": "Two descriptions, using your chart",
+   "ar": "وصفين، من الجدول بتاعك"
+  },
+  "lead": {
+   "en": "Now write the two descriptions from your chart, using Laura's as the model. Check every sentence has a capital letter and a mark at the end before you show it.",
+   "ar": "اكتب الوصفين من الجدول بتاعك، وخلي وصف لورا هو الموديل. راجع كل جملة فيها حرف كبير وعلامة في الآخر قبل ما تعرضها."
+  },
+  "pics": [
+   {
+    "file": "deck/eb3s4/s17-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "r1",
+  "type": "class",
+  "src": "deck slide 18 - role-play",
+  "title": {
+   "en": "Describe your family, in pairs",
+   "ar": "اوصف عيلتك، في مجموعات اتنين"
+  },
+  "lead": {
+   "en": "Work in pairs. A asks, B describes his or her family. Then swap. Use Laura's description as the model first, then talk about your own family. A: Who is he? B: He's my father. His name's Antonio and he's 42.",
+   "ar": "اشتغلوا اتنين. الأول يسأل والتاني يوصف عيلته. وبعدين اتبادلوا. استخدموا وصف لورا موديل الأول، وبعدين اتكلموا عن عيلتكم. A: مين ده؟ B: ده أبويا، اسمه أنطونيو وعنده ٤٢."
+  }
+ },
+ {
+  "id": "r2",
+  "type": "game",
+  "src": "deck slide 19 - right or wrong",
+  "title": {
+   "en": "Right or wrong? Fix the punctuation",
+   "ar": "صح ولا غلط؟ صلّح الترقيم"
+  },
+  "lead": {
+   "en": "All five sentences are wrong: they are the writing-page sentences with the punctuation taken out. Say Right or Wrong, then write the sentence correctly.",
+   "ar": "الخمس جمل كلهم غلط: هما جمل صفحة الكتاب من غير علامات. قول صح ولا غلط، وبعدين اكتب الجملة صح."
+  },
+  "rules": {
+   "en": "Type the corrected sentence.",
+   "ar": "اكتب الجملة المصححة."
+  },
+  "qs": [
+   {
+    "q": "1 My grandpa's 87 He's very old",
+    "a": "My grandpa's 87. He's very old!",
+    "why": {
+     "en": "Wrong: it needs a period and an exclamation point.",
+     "ar": "غلط: محتاجة نقطة وعلامة تعجب."
+    }
+   },
+   {
+    "q": "2 Mexico Argentina Colombia and Chile are Spanish-speaking countries",
+    "a": "Mexico, Argentina, Colombia, and Chile are Spanish-speaking countries.",
+    "why": {
+     "en": "Wrong: the list has no commas and the sentence has no period.",
+     "ar": "غلط: القايمة من غير فواصل والجملة من غير نقطة."
+    }
+   },
+   {
+    "q": "3 She's my best friend She's great",
+    "a": "She's my best friend. She's great!",
+    "why": {
+     "en": "Wrong: two sentences run together, and the second is an exclamation.",
+     "ar": "غلط: جملتين ورا بعض، والتانية تعجب."
+    }
+   },
+   {
+    "q": "4 My four cousins are 9 11 12 and 16",
+    "a": "My four cousins are 9, 11, 12, and 16.",
+    "why": {
+     "en": "Wrong: the numbers need commas and the sentence needs a period.",
+     "ar": "غلط: الأرقام محتاجة فواصل والجملة محتاجة نقطة."
+    }
+   },
+   {
+    "q": "5 Your friends are American Brazilian and South African They're really cool",
+    "a": "Your friends are American, Brazilian, and South African. They're really cool!",
+    "why": {
+     "en": "Wrong: commas, a period, then an exclamation point.",
+     "ar": "غلط: فواصل ونقطة وبعدين تعجب."
+    }
+   }
+  ]
+ },
+ {
+  "id": "t1",
+  "type": "class",
+  "src": "deck slide 20 - let's talk",
+  "title": {
+   "en": "Eight questions about you",
+   "ar": "تمانية أسئلة عنك"
+  },
+  "lead": {
+   "en": "Answer each one out loud in a full sentence, then ask your partner the same question: What is your favorite subject? Is your math homework hard or easy? Is your bike new or old? How old are your brothers? What is your mother's name? Where are your books? Who is your favorite teacher? Are you good at art?",
+   "ar": "جاوب كل سؤال بصوت عالي بجملة كاملة، وبعدين اسأل زميلك نفس السؤال: إيه مادتك المفضلة؟ واجب الرياضيات صعب ولا سهل؟ عجلتك جديدة ولا قديمة؟ عندك إخوات عندهم كام سنة؟ اسم أمك إيه؟ كتبك فين؟ مين مدرسك المفضل؟ شاطر في الرسم؟"
+  }
+ },
+ {
+  "id": "t2",
+  "type": "class",
+  "src": "deck slide 21 - how we run it",
+  "title": {
+   "en": "Three minutes, then swap",
+   "ar": "تلات دقايق، وبعدين اتبادلوا"
+  },
+  "lead": {
+   "en": "Work in pairs for three minutes. The teacher does it first with one pupil as the model. Each pupil asks all the questions, then you swap roles and ask again, so both of you speak and both of you listen.",
+   "ar": "اشتغلوا اتنين تلات دقايق. المدرس بيعملها الأول مع طالب كموديل. كل طالب يسأل كل الأسئلة، وبعدين تتبادلوا الأدوار وتسألوا تاني، فالاتنين يتكلموا ويتسمعوا."
+  }
+ },
+ {
+  "id": "h1",
+  "type": "class",
+  "src": "deck slide 22 - writing homework",
+  "title": {
+   "en": "Homework: describe your family",
+   "ar": "الواجب: اوصف عيلتك"
+  },
+  "lead": {
+   "en": "Write a description of your family, four or five sentences, like Laura's. Start with: Hello! I'm Sara. I'm 11. Model: My father's name is Omar and he's 40. Useful words: father, mother, brother, sister, grandmother, grandfather, aunt, uncle, cousin, and the numbers. Check the commas, periods and exclamation points before you send it.",
+   "ar": "اكتب وصف عيلتك، أربع أو خمس جمل، زي لورا. ابدأ بـ: Hello! I'm Sara. I'm 11. موديل: My father's name is Omar and he's 40. كلمات مفيدة: father, mother, brother, sister, grandmother, grandfather, aunt, uncle, cousin، والأرقام. راجع الفواصل والنقط وعلامات التعجب قبل ما تبعت."
+  },
+  "pics": [
+   {
+    "file": "deck/eb3s4/s22-1.webp"
+   }
+  ]
+ }
 ];
+
 window.PRACTICE = {
  "pass": 0.7, "draw": 15,
  "gIntro": {"en": "Grammar questions", "ar": "أسئلة القواعد"},
