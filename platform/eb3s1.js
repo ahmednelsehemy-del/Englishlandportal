@@ -1629,279 +1629,335 @@ window.PRACTICE = {
 ]
 };
 window.LISTEN = {
+ "people": {
+  "Teacher": {
+   "en": "The teacher",
+   "ar": "المدرس"
+  },
+  "Pupil": {
+   "en": "The pupil",
+   "ar": "التلميذ"
+  }
+ },
  "title": {
-  "en": "Listening: two stars, two countries",
-  "ar": "الاستماع: نجمتين وبلدين"
+  "en": "Listening: the two exchange students",
+  "ar": "الاستماع: طالبي التبادل"
  },
  "lead": {
-  "en": "One recording, two short conversations. Two pupils talk about the singers on the page: Demi Lovato and Emma Watson. Listen once for the country of each one, then again for the questions.",
-  "ar": "تسجيل واحد فيه محادثتين قصيرتين. طالبين بيتكلموا عن المغنيين اللي في الصفحة: ديمي لوفاتو وإيما واتسون. اسمع مرة تعرف بلد كل واحدة، ومرة تانية للأسئلة."
+  "en": "A conversation written for this session: a teacher tells a pupil about two exchange students who arrive on Monday. It uses the lesson's language, he and she is from, nationalities and Is he ...?, but it is not the deck's recording and the people are not the deck's stars.",
+  "ar": "محادثة مكتوبة للجلسة دي: مدرس بيحكي لتلميذ عن طالبين تبادل بيوصلوا يوم الاتنين. بتستخدم لغة الدرس: he و she is from، والجنسيات، و Is he ...?، لكنها مش تسجيل الديك والناس فيها مش نجوم الديك."
  },
  "src": {
-  "en": "The session's own recording, written for this part",
-  "ar": "تسجيل الجلسة نفسه، مكتوب للجزء ده"
- },
- "people": {
-  "Book": {
-   "en": "The instruction",
-   "ar": "التعليمات"
-  },
-  "Nour": {
-   "en": "Nour",
-   "ar": "نور"
-  },
-  "Hana": {
-   "en": "Hana",
-   "ar": "هنا"
-  }
+  "en": "Recorded for this session.",
+  "ar": "متسجلة للجلسة دي."
  },
  "points": [
   {
    "id": "p1",
    "head": {
-    "en": "First: the two names",
-    "ar": "الأول: الاسمين"
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
    },
    "body": {
-    "en": "Two singers, two countries. Demi Lovato is American, and Emma Watson is British. Say each country after you hear it.",
-    "ar": "مغنتين وبلدين. ديمي لوفاتو أمريكية، وإيما واتسون بريطانية. قول كل بلد بعد ما تسمعها."
+    "en": "Say the question Is she from Brazil? aloud, then listen for the country the girl is from and the country the boy is from.",
+    "ar": "قول السؤال Is she from Brazil? بصوت عالي، وبعدين اسمع البلد اللي البنت منها والبلد اللي الولد منه."
    },
-   "phrase": "Demi Lovato is American.",
+   "phrase": "Is she from Brazil?",
    "line": "l03",
-   "careful": {
-    "label": {
-     "en": "The first conversation",
-     "ar": "المحادثة الأولى"
-    },
-    "audio": "eb3s1-listen.mp3"
-   },
-   "natural": {
-    "label": {
-     "en": "The same recording again",
-     "ar": "نفس التسجيل تاني"
-    },
-    "audio": "eb3s1-listen.mp3"
+   "say": {
+    "start": 9.5,
+    "end": 13.36
    },
    "where": {
-    "en": "\"American\" has four syllables and the stress is on the second: A-ME-ri-can.",
-    "ar": "«American» أربع مقاطع والنبرة على التاني: A-ME-ri-can."
+    "en": "The teacher answers it in the third turn.",
+    "ar": "المدرس بيجاوب عليه في الدور التالت."
    }
   },
   {
    "id": "p2",
    "head": {
-    "en": "Then: the questions",
-    "ar": "بعد كده: الأسئلة"
+    "en": "Two short answers",
+    "ar": "إجابتين قصيرتين"
    },
    "body": {
-    "en": "The second conversation asks where each singer is from and whether she is American. Listen for is she and where is she.",
-    "ar": "المحادثة التانية بتسأل كل مغنية منين وهل هي أمريكية. ركّز على is she و where is she."
+    "en": "Listen for the two short answers: Yes, she is and No, he isn't. The short answer comes before the reason, every time.",
+    "ar": "اسمع الإجابتين القصيرتين: Yes, she is و No, he isn't. الإجابة القصيرة بتيجي قبل السبب، كل مرة."
    },
-   "phrase": "Where is she from?",
-   "line": "l06",
-   "careful": {
-    "label": {
-     "en": "The second conversation",
-     "ar": "المحادثة التانية"
-    },
-    "audio": "eb3s1-listen.mp3"
-   },
-   "natural": {
-    "label": {
-     "en": "The same recording again",
-     "ar": "نفس التسجيل تاني"
-    },
-    "audio": "eb3s1-listen.mp3"
+   "phrase": "No, he isn't American.",
+   "line": "l07",
+   "say": {
+    "start": 25.97,
+    "end": 31.78
    },
    "where": {
-    "en": "In a question the voice rises at the end: Where is she from?",
-    "ar": "في السؤال الصوت بيطلع في الآخر: Where is she from?"
+    "en": "After the pupil asks if the boy is American.",
+    "ar": "بعد ما التلميذ يسأل إذا كان الولد أمريكي."
    }
   }
  ],
  "dlg": {
- "audio": "eb3s1-listen.mp3",
- "lines": [
-  {
-   "id": "l01",
-   "who": "Book",
-   "text": "Listening. Two conversations about two singers.",
-   "tip": {
-    "en": "the instruction, before the conversations start.",
-    "ar": "التعليمات قبل ما المحادثات تبدأ."
+  "audio": "eb3s1-listen2.mp3",
+  "lines": [
+   {
+    "id": "l01",
+    "who": "Teacher",
+    "en": "Two exchange students arrive on Monday. One is a girl and one is a boy.",
+    "ar": "طالبين تبادل بيوصلوا يوم الاتنين. واحدة بنت وواحد ولد.",
+    "tip": {
+     "en": "calm and clear: two new students, then the boy.",
+     "ar": "هادي وواضح: طالبين جداد، وبعدين الولد."
+    },
+    "start": 0.0,
+    "end": 7.0
    },
-   "start": 2.0,
-   "end": 6.82
-  },
-  {
-   "id": "l02",
-   "who": "Nour",
-   "text": "Look, that is Demi Lovato.",
-   "tip": {
-    "en": "Pointing at the page, quick.",
-    "ar": "بيشاور على الصفحة، بسرعة."
+   {
+    "id": "l02",
+    "who": "Pupil",
+    "en": "Where is the girl from?",
+    "ar": "البنت منين؟",
+    "tip": {
+     "en": "a wh-question: the voice falls at the end.",
+     "ar": "سؤال بـ where: الصوت بينزل في الآخر."
+    },
+    "start": 7.0,
+    "end": 9.5
    },
-   "start": 7.32,
-   "end": 10.16
-  },
-  {
-   "id": "l03",
-   "who": "Hana",
-   "text": "Is she British?",
-   "tip": {
-    "en": "A yes or no question: voice up at the end.",
-    "ar": "سؤال نعم أو لا: الصوت بيطلع في الآخر."
+   {
+    "id": "l03",
+    "who": "Teacher",
+    "en": "She's from Brazil. She's Brazilian.",
+    "ar": "هي من البرازيل. هي برازيلية.",
+    "tip": {
+     "en": "the country, then the nationality; stress Brazil and Brazilian.",
+     "ar": "البلد، وبعدين الجنسية؛ النبر على Brazil و Brazilian."
+    },
+    "start": 9.5,
+    "end": 13.36
    },
-   "start": 10.66,
-   "end": 12.23
-  },
-  {
-   "id": "l04",
-   "who": "Nour",
-   "text": "No, she isn't. She is American.",
-   "tip": {
-    "en": "Short answer first, then the country.",
-    "ar": "إجابة قصيرة الأول، وبعدها البلد."
+   {
+    "id": "l04",
+    "who": "Pupil",
+    "en": "Is she from São Paulo?",
+    "ar": "هي من ساو باولو؟",
+    "tip": {
+     "en": "a yes or no question: the voice rises at the end.",
+     "ar": "سؤال نعم أو لا: الصوت بيطلع في الآخر."
+    },
+    "start": 13.36,
+    "end": 15.83
    },
-   "start": 12.73,
-   "end": 16.31
-  },
-  {
-   "id": "l05",
-   "who": "Hana",
-   "text": "And Emma Watson?",
-   "tip": {
-    "en": "A short follow-up question.",
-    "ar": "سؤال متابعة قصير."
+   {
+    "id": "l05",
+    "who": "Teacher",
+    "en": "Yes, she is. And the boy is from Turkey. He's Turkish.",
+    "ar": "أيوه. والولد من تركيا. هو تركي.",
+    "tip": {
+     "en": "short answer first, then the boy's country and nationality.",
+     "ar": "إجابة قصيرة الأول، وبعدين بلد الولد وجنسيته."
+    },
+    "start": 15.83,
+    "end": 22.1
    },
-   "start": 17.31,
-   "end": 19.23
-  },
-  {
-   "id": "l06",
-   "who": "Nour",
-   "text": "She is British. She is from Oxford, in the U.K.",
-   "tip": {
-    "en": "Two sentences: nationality, then the city and the country.",
-    "ar": "جملتين: الجنسية، وبعدها المدينة والبلد."
+   {
+    "id": "l06",
+    "who": "Pupil",
+    "en": "Is he American? I have a friend from America.",
+    "ar": "هو أمريكي؟ عندي صاحب من أمريكا.",
+    "tip": {
+     "en": "the name of the country carries the stress: America.",
+     "ar": "اسم البلد عليه النبر: America."
+    },
+    "start": 22.1,
+    "end": 25.97
    },
-   "start": 19.73,
-   "end": 23.93
-  },
-  {
-   "id": "l07",
-   "who": "Hana",
-   "text": "Is Demi Lovato from London?",
-   "tip": {
-    "en": "Checking, with is at the front.",
-    "ar": "بيتأكد، و is في الأول."
+   {
+    "id": "l07",
+    "who": "Teacher",
+    "en": "No, he isn't American. He's Turkish, from Istanbul.",
+    "ar": "لأ، هو مش أمريكي. هو تركي، من إسطنبول.",
+    "tip": {
+     "en": "the correction comes straight after the no.",
+     "ar": "التصحيح بيجي على طول بعد الـ no."
+    },
+    "start": 25.97,
+    "end": 31.78
    },
-   "start": 24.93,
-   "end": 27.33
-  },
-  {
-   "id": "l08",
-   "who": "Nour",
-   "text": "No, she isn't. She is from Texas, in the U.S.",
-   "tip": {
-    "en": "The negative short answer, then where she is from.",
-    "ar": "إجابة النفي القصيرة، وبعدها منين."
+   {
+    "id": "l08",
+    "who": "Pupil",
+    "en": "Are they good at English?",
+    "ar": "هما كويسين في الإنجليزي؟",
+    "tip": {
+     "en": "a yes or no question about two people: are they.",
+     "ar": "سؤال نعم أو لا عن اتنين: are they."
+    },
+    "start": 31.78,
+    "end": 34.05
    },
-   "start": 27.83,
-   "end": 32.95
-  }
- ]
-},
+   {
+    "id": "l09",
+    "who": "Teacher",
+    "en": "The girl is very good. The boy is learning, like you!",
+    "ar": "البنت كويسة جداً. الولد بيتعلم، زيك!",
+    "tip": {
+     "en": "the last word lands warm: like you.",
+     "ar": "آخر كلمة بحنية: like you."
+    },
+    "start": 34.05,
+    "end": 39.96
+   }
+  ]
+ },
  "qs": [
   {
    "id": "q1",
-   "item": "country",
+   "item": "the girl's country",
    "q": {
-    "en": "Where is Demi Lovato from?",
-    "ar": "ديمي لوفاتو منين؟"
+    "en": "Where is the girl from?",
+    "ar": "البنت منين؟"
    },
    "o": [
-    "The U.S.",
-    "The U.K.",
-    "Brazil"
+    "Brazil",
+    "Turkey",
+    "America",
+    "Istanbul"
    ],
    "a": 0,
    "why": {
-    "en": "Nour says: She is from Texas, in the U.S.",
-    "ar": "نور بتقول: She is from Texas, in the U.S."
-   }
+    "en": "The teacher says: She's from Brazil. She's Brazilian.",
+    "ar": "المدرس بيقول: She's from Brazil. She's Brazilian."
+   },
+   "w": [
+    "",
+    "Turkey is the boy's country.",
+    "America is the country the pupil asks about, and the answer is no.",
+    "Istanbul is a city, and it is the boy's city."
+   ]
   },
   {
    "id": "q2",
-   "item": "country",
+   "item": "the girl's city",
    "q": {
-    "en": "What is Emma Watson's nationality?",
-    "ar": "إيما واتسون جنسيتها إيه؟"
+    "en": "Is the girl from São Paulo?",
+    "ar": "البنت من ساو باولو؟"
    },
    "o": [
-    "British",
-    "American",
-    "Australian"
+    "Yes, she is",
+    "No, she isn't",
+    "Yes, he is",
+    "No, they aren't"
    ],
    "a": 0,
    "why": {
-    "en": "Nour says: She is British.",
-    "ar": "نور بتقول: She is British."
-   }
+    "en": "The teacher answers: Yes, she is.",
+    "ar": "المدرس بيجاوب: Yes, she is."
+   },
+   "w": [
+    "",
+    "The teacher says yes, so this is wrong.",
+    "The question is about the girl, so he is wrong.",
+    "They would answer a question about two people, and this one is about one girl."
+   ]
   },
   {
    "id": "q3",
-   "item": "question",
+   "item": "the boy's country",
    "q": {
-    "en": "Which question does Hana ask first?",
-    "ar": "هنا سألت إيه في الأول؟"
+    "en": "Where is the boy from?",
+    "ar": "الولد منين؟"
    },
    "o": [
-    "Is she British?",
-    "Where is she from?",
-    "Who is she?"
+    "Turkey, from Istanbul",
+    "Brazil, from São Paulo",
+    "America",
+    "England"
    ],
    "a": 0,
    "why": {
-    "en": "Her first question is: Is she British?",
-    "ar": "أول سؤال ليها: Is she British?"
-   }
+    "en": "The teacher says: He's Turkish, from Istanbul.",
+    "ar": "المدرس بيقول: He's Turkish, from Istanbul."
+   },
+   "w": [
+    "",
+    "Brazil is the girl's country.",
+    "America is the guess the pupil makes, and the teacher says no.",
+    "England is not in the conversation."
+   ]
   },
   {
    "id": "q4",
-   "item": "place",
+   "item": "the boy's nationality",
    "q": {
-    "en": "Where is Emma Watson from?",
-    "ar": "إيما واتسون منين؟"
+    "en": "Is the boy American?",
+    "ar": "الولد أمريكي؟"
    },
    "o": [
-    "Oxford, in the U.K.",
-    "London, in the U.K.",
-    "Texas, in the U.S."
+    "No, he isn't",
+    "Yes, he is",
+    "No, she isn't",
+    "Yes, they are"
    ],
    "a": 0,
    "why": {
-    "en": "Nour says: She is from Oxford, in the U.K.",
-    "ar": "نور بتقول: She is from Oxford, in the U.K."
-   }
+    "en": "The teacher says: No, he isn't American. He's Turkish.",
+    "ar": "المدرس بيقول: No, he isn't American. He's Turkish."
+   },
+   "w": [
+    "",
+    "The teacher says no, then gives the right nationality.",
+    "The question is about the boy, not the girl.",
+    "They would answer about two people, and the question is about one boy."
+   ]
   },
   {
    "id": "q5",
-   "item": "negative",
+   "item": "English",
    "q": {
-    "en": "Is Demi Lovato from London?",
-    "ar": "ديمي لوفاتو من لندن؟"
+    "en": "Who is very good at English?",
+    "ar": "مين كويس جداً في الإنجليزي؟"
    },
    "o": [
-    "No, she isn't.",
-    "Yes, she is.",
-    "No, he isn't."
+    "The girl",
+    "The boy",
+    "Both of them",
+    "The teacher"
    ],
    "a": 0,
    "why": {
-    "en": "Nour answers: No, she isn't. She is from Texas.",
-    "ar": "نور بترد: No, she isn't. She is from Texas."
-   }
+    "en": "The teacher says: The girl is very good. The boy is learning.",
+    "ar": "المدرس بيقول: The girl is very good. The boy is learning."
+   },
+   "w": [
+    "",
+    "The boy is learning, so he is not very good yet.",
+    "They are not both very good: the teacher separates them.",
+    "The teacher is the one speaking, not the one being described."
+   ]
+  },
+  {
+   "id": "q6",
+   "item": "the boy",
+   "q": {
+    "en": "What does the teacher say about the boy's English?",
+    "ar": "المدرس بيقول إيه عن إنجليزي الولد؟"
+   },
+   "o": [
+    "He is learning, like the pupil",
+    "He is very good",
+    "He is American",
+    "He is not at school"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The last line: The boy is learning, like you!",
+    "ar": "آخر سطر: The boy is learning, like you!"
+   },
+   "w": [
+    "",
+    "Very good is about the girl.",
+    "The teacher says he is Turkish, not American.",
+    "He arrives on Monday: he is a student."
+   ]
   }
  ]
 };
@@ -2116,86 +2172,28 @@ window.SPEAKING = {
  ]
 };
 window.SHADOW = {
+ "slow": "eb3s1-listen2-slow.mp3",
+ "audio": "eb3s1-listen2.mp3",
  "minTakes": 1,
- "audio": "eb3s1-listen.mp3",
- "src": {
-  "en": "Six lines from the listening, in the order they are spoken.",
-  "ar": "ست سطور من الاستماع، بالترتيب اللي اتقالوا بيه."
+ "note": {
+  "en": "Our own conversation, shadowed as one take from start to finish while it plays. The slow version is the same conversation at three quarters speed with the pitch kept.",
+  "ar": "محادثتنا، تتظلل مرة واحدة من الأول للآخر وهي شغالة. النسخة البطيئة نفس المحادثة بسرعة تلات ترباع مع الحفاظ على النبرة."
  },
  "lines": [
- {
-  "id": "s01",
-  "who": "Hana",
-  "text": "Is she British?",
-  "ar": "هي بريطانية؟",
-  "tip": {
-   "en": "A yes or no question: voice up at the end.",
-   "ar": "سؤال نعم أو لا: الصوت بيطلع في الآخر."
-  },
-  "start": 34.95,
-  "end": 36.52
- },
- {
-  "id": "s02",
-  "who": "Nour",
-  "text": "No, she isn't. She is American.",
-  "ar": "لأ. هي أمريكية.",
-  "tip": {
-   "en": "Short answer, then a full sentence.",
-   "ar": "إجابة قصيرة وبعدها جملة كاملة."
-  },
-  "start": 37.02,
-  "end": 40.6
- },
- {
-  "id": "s03",
-  "who": "Hana",
-  "text": "And Emma Watson?",
-  "ar": "وإيما واتسون؟",
-  "tip": {
-   "en": "Quick, with the stress on Emma.",
-   "ar": "بسرعة، والنبرة على Emma."
-  },
-  "start": 41.6,
-  "end": 43.52
- },
- {
-  "id": "s04",
-  "who": "Nour",
-  "text": "She is British. She is from Oxford, in the U.K.",
-  "ar": "هي بريطانية. هي من أكسفورد في بريطانيا.",
-  "tip": {
-   "en": "Two sentences, one breath each.",
-   "ar": "جملتين، كل واحدة بنفس."
-  },
-  "start": 44.02,
-  "end": 48.22
- },
- {
-  "id": "s05",
-  "who": "Hana",
-  "text": "Is Demi Lovato from London?",
-  "ar": "ديمي لوفاتو من لندن؟",
-  "tip": {
-   "en": "The question word order: Is at the front.",
-   "ar": "ترتيب السؤال: Is في الأول."
-  },
-  "start": 49.22,
-  "end": 51.62
- },
- {
-  "id": "s06",
-  "who": "Nour",
-  "text": "No, she isn't. She is from Texas, in the U.S.",
-  "ar": "لأ. هي من تكساس في أمريكا.",
-  "tip": {
-   "en": "The negative answer is quick; the place is slower.",
-   "ar": "النفي سريع، والمكان أبطأ."
-  },
-  "start": 52.12,
-  "end": 57.25
- }
-]
+  {
+   "id": "s01",
+   "who": "Conversation",
+   "slow": "eb3s1-listen2-slow.mp3",
+   "start": 0,
+   "end": 39.96,
+   "text": "The whole conversation, from the first turn to the last.",
+   "ar": "المحادثة كلها، من أول دور لآخر دور.",
+   "tip": {
+    "en": "Play the slow version first, then shadow the natural one.",
+    "ar": "شغّل النسخة البطيئة الأول، وبعدين ظلّل الطبيعية."
+   }
+  }
+ ]
 };
 window.PREP = {
  "next": "eb3s2",
