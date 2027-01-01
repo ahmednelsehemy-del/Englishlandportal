@@ -70,12 +70,12 @@ CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-eb5s5-s01-slow.wav   A: The tall one, with long, dark, straight hair. She has glasses, and she is wearing a white shirt.
-eb5s5-s02-slow.wav   A: And next is the short one, with short, curly hair. He has glasses too, but his are black.
-eb5s5-s03-slow.wav   A: That is him. He is the shortest in his class, and he is the fastest.
-eb5s5-s04-slow.wav   A: That is Sara. She is not tall and she is not short. She has blond, curly hair, and she has no glasses.
-eb5s5-s05-slow.wav   A: The woman is my sister, and the man is her husband. They are here to help with the coats.
-eb5s5-s06-slow.wav   A: She does. She is the tallest woman in our family, and I am the shortest.
+eb5s5-s01-slow.mp3   A: The tall one, with long, dark, straight hair. She has glasses, and she is wearing a white shirt.
+eb5s5-s02-slow.mp3   A: And next is the short one, with short, curly hair. He has glasses too, but his are black.
+eb5s5-s03-slow.mp3   A: That is him. He is the shortest in his class, and he is the fastest.
+eb5s5-s04-slow.mp3   A: That is Sara. She is not tall and she is not short. She has blond, curly hair, and she has no glasses.
+eb5s5-s05-slow.mp3   A: The woman is my sister, and the man is her husband. They are here to help with the coats.
+eb5s5-s06-slow.mp3   A: She does. She is the tallest woman in our family, and I am the shortest.
 
 =====================================================================
 CLIP 3 - the preparation video

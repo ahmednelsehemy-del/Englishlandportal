@@ -20,4 +20,4 @@ l13 | Nadia   | 50.249-55.991 | Children like small sweets with sugar and nuts, 
 l14 | Karim   | 55.991-60.236 | My cousin has a shop, so he gives us cheese for free.
 l15 | Hoda    | 60.236-70.489 | So we have seafood, roast lamb, bread, aubergines, cheese and sweets. That is a market stall!
 
-Shadow clips (each the same words as its line, recorded separately): eb5s4-s01-slow.wav on l04, s02 on l07, s03 on l11, s04 on l13, s05 on l14, s06 on l15.
+Shadow clips (each the same words as its line, recorded separately): eb5s4-s01-slow.mp3 on l04, s02 on l07, s03 on l11, s04 on l13, s05 on l14, s06 on l15.

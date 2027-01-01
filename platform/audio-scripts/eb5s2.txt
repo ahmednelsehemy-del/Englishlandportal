@@ -64,12 +64,12 @@ CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-eb5s2-s01-slow.wav   B: Rice, beans, and sometimes chicken. I never eat the soup, and I always drink water.
-eb5s2-s02-slow.wav   B: Every day. My mother puts an apple in my bag, and I often eat it on the bus.
-eb5s2-s03-slow.wav   C: Pasta with tomato, and a salad. I sometimes have cheese as well, but not every day.
-eb5s2-s04-slow.wav   C: Always. I never bring food from home, because my mother works in the morning.
-eb5s2-s05-slow.wav   D: Twice a week. I know it is not good, but they are cheap and I am always hungry.
-eb5s2-s06-slow.wav   D: Cola. I never drink water at school, and my mother does not know.
+eb5s2-s01-slow.mp3   B: Rice, beans, and sometimes chicken. I never eat the soup, and I always drink water.
+eb5s2-s02-slow.mp3   B: Every day. My mother puts an apple in my bag, and I often eat it on the bus.
+eb5s2-s03-slow.mp3   C: Pasta with tomato, and a salad. I sometimes have cheese as well, but not every day.
+eb5s2-s04-slow.mp3   C: Always. I never bring food from home, because my mother works in the morning.
+eb5s2-s05-slow.mp3   D: Twice a week. I know it is not good, but they are cheap and I am always hungry.
+eb5s2-s06-slow.mp3   D: Cola. I never drink water at school, and my mother does not know.
 
 =====================================================================
 CLIP 3 - the preparation video

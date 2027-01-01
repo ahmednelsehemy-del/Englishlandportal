@@ -1225,7 +1225,7 @@ window.SHADOW = {
   {
    "id": "s01",
    "who": "Adel",
-   "slow": "eb5s3-s01-slow.wav",
+   "slow": "eb5s3-s01-slow.mp3",
    "start": 16.84,
    "end": 21.95,
    "ref": "l04",
@@ -1239,7 +1239,7 @@ window.SHADOW = {
   {
    "id": "s02",
    "who": "Adel",
-   "slow": "eb5s3-s02-slow.wav",
+   "slow": "eb5s3-s02-slow.mp3",
    "start": 24.98,
    "end": 31.97,
    "ref": "l06",
@@ -1253,7 +1253,7 @@ window.SHADOW = {
   {
    "id": "s03",
    "who": "Adel",
-   "slow": "eb5s3-s03-slow.wav",
+   "slow": "eb5s3-s03-slow.mp3",
    "start": 35.09,
    "end": 42.89,
    "ref": "l08",
@@ -1267,7 +1267,7 @@ window.SHADOW = {
   {
    "id": "s04",
    "who": "Adel",
-   "slow": "eb5s3-s04-slow.wav",
+   "slow": "eb5s3-s04-slow.mp3",
    "start": 45.96,
    "end": 54.63,
    "ref": "l10",
@@ -1281,7 +1281,7 @@ window.SHADOW = {
   {
    "id": "s05",
    "who": "Adel",
-   "slow": "eb5s3-s05-slow.wav",
+   "slow": "eb5s3-s05-slow.mp3",
    "start": 57.52,
    "end": 65.72,
    "ref": "l12",
@@ -1295,7 +1295,7 @@ window.SHADOW = {
   {
    "id": "s06",
    "who": "Adel",
-   "slow": "eb5s3-s06-slow.wav",
+   "slow": "eb5s3-s06-slow.mp3",
    "start": 88.44,
    "end": 96.33,
    "ref": "l18",

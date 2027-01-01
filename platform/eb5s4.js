@@ -1212,7 +1212,7 @@ window.SHADOW = {
     "en": "The reason first, so in the middle, the result last. Stress Alexandria.",
     "ar": "السبب الأول، و so في النص، والنتيجة الآخر. شدد على إسكندرية."
    },
-   "slow": "eb5s4-s01-slow.wav",
+   "slow": "eb5s4-s01-slow.mp3",
    "start": 11.799,
    "end": 17.105
   },
@@ -1226,7 +1226,7 @@ window.SHADOW = {
     "en": "Two sentences. The second is the same shape as the first: reason, so, result.",
     "ar": "جملتين. التانية نفس الشكل: سبب، so، نتيجة."
    },
-   "slow": "eb5s4-s02-slow.wav",
+   "slow": "eb5s4-s02-slow.mp3",
    "start": 25.746,
    "end": 31.512
   },
@@ -1240,7 +1240,7 @@ window.SHADOW = {
     "en": "Aubergines is four syllables: au-ber-gines. Keep the g soft.",
     "ar": "aubergines أربع مقاطع: au-ber-gines. والـ g خفيفة."
    },
-   "slow": "eb5s4-s03-slow.wav",
+   "slow": "eb5s4-s03-slow.mp3",
    "start": 42.153,
    "end": 46.67
   },
@@ -1254,7 +1254,7 @@ window.SHADOW = {
     "en": "Many at the end, not much: sweets can be counted.",
     "ar": "many في الآخر، مش much: الحلويات بتتعد."
    },
-   "slow": "eb5s4-s04-slow.wav",
+   "slow": "eb5s4-s04-slow.mp3",
    "start": 50.249,
    "end": 55.991
   },
@@ -1268,7 +1268,7 @@ window.SHADOW = {
     "en": "Has, not have: one cousin. For free means no money.",
     "ar": "has مش have: ابن عم واحد. و for free معناها ببلاش."
    },
-   "slow": "eb5s4-s05-slow.wav",
+   "slow": "eb5s4-s05-slow.mp3",
    "start": 55.991,
    "end": 60.236
   },
@@ -1282,7 +1282,7 @@ window.SHADOW = {
     "en": "So at the front means so, in the end. A list, then a short sentence with stress on market stall.",
     "ar": "so في الأول معناها يبقى في الآخر. قايمة، وبعدين جملة قصيرة بالتشديد على market stall."
    },
-   "slow": "eb5s4-s06-slow.wav",
+   "slow": "eb5s4-s06-slow.mp3",
    "start": 60.236,
    "end": 70.489
   }

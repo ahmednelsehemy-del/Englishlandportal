@@ -67,12 +67,12 @@ CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-eb5s3-s01-slow.wav   B: I do. I like every kind of cheese, and I eat it every morning with bread.
-eb5s3-s02-slow.wav   B: My wife does, but my son doesn't. He doesn't eat any cheese at all, and he doesn't drink milk.
-eb5s3-s03-slow.wav   B: I do, and I like them. They are cheap, and in some countries they are in the market, next to the fish.
-eb5s3-s04-slow.wav   B: Everybody asks that. No, it doesn't taste like chicken. It tastes like nuts, most of the time.
-eb5s3-s05-slow.wav   B: Six or seven times a year. I usually go for two weeks, and I always eat in the street, never in the hotel.
-eb5s3-s06-slow.wav   B: Try it once. You do not have to like it, but you have to try it once. That is the whole job.
+eb5s3-s01-slow.mp3   B: I do. I like every kind of cheese, and I eat it every morning with bread.
+eb5s3-s02-slow.mp3   B: My wife does, but my son doesn't. He doesn't eat any cheese at all, and he doesn't drink milk.
+eb5s3-s03-slow.mp3   B: I do, and I like them. They are cheap, and in some countries they are in the market, next to the fish.
+eb5s3-s04-slow.mp3   B: Everybody asks that. No, it doesn't taste like chicken. It tastes like nuts, most of the time.
+eb5s3-s05-slow.mp3   B: Six or seven times a year. I usually go for two weeks, and I always eat in the street, never in the hotel.
+eb5s3-s06-slow.mp3   B: Try it once. You do not have to like it, but you have to try it once. That is the whole job.
 
 =====================================================================
 CLIP 3 - the preparation video

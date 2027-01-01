@@ -1210,7 +1210,7 @@ window.SHADOW = {
   {
    "id": "s01",
    "who": "Hoda",
-   "slow": "eb5s5-s01-slow.wav",
+   "slow": "eb5s5-s01-slow.mp3",
    "start": 11.33,
    "end": 18.65,
    "ref": "l03",
@@ -1224,7 +1224,7 @@ window.SHADOW = {
   {
    "id": "s02",
    "who": "Hoda",
-   "slow": "eb5s5-s02-slow.wav",
+   "slow": "eb5s5-s02-slow.mp3",
    "start": 22.68,
    "end": 29.41,
    "ref": "l05",
@@ -1238,7 +1238,7 @@ window.SHADOW = {
   {
    "id": "s03",
    "who": "Hoda",
-   "slow": "eb5s5-s03-slow.wav",
+   "slow": "eb5s5-s03-slow.mp3",
    "start": 32.67,
    "end": 38.23,
    "ref": "l07",
@@ -1252,7 +1252,7 @@ window.SHADOW = {
   {
    "id": "s04",
    "who": "Hoda",
-   "slow": "eb5s5-s04-slow.wav",
+   "slow": "eb5s5-s04-slow.mp3",
    "start": 41.83,
    "end": 51.87,
    "ref": "l09",
@@ -1266,7 +1266,7 @@ window.SHADOW = {
   {
    "id": "s05",
    "who": "Hoda",
-   "slow": "eb5s5-s05-slow.wav",
+   "slow": "eb5s5-s05-slow.mp3",
    "start": 75.49,
    "end": 81.26,
    "ref": "l15",
@@ -1280,7 +1280,7 @@ window.SHADOW = {
   {
    "id": "s06",
    "who": "Hoda",
-   "slow": "eb5s5-s06-slow.wav",
+   "slow": "eb5s5-s06-slow.mp3",
    "start": 84.62,
    "end": 91.2,
    "ref": "l17",

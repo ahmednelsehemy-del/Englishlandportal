@@ -68,12 +68,12 @@ CLIP 2 - shadowing, one slow clip per line
 One line per clip, 75 per cent, pitch kept, same voice as the listening.
 The words must be identical to the listening.
 =====================================================================
-eb5s1-s01-slow.wav   A: I went to bed late. I watched a film until midnight, and then I could not sleep.
-eb5s1-s02-slow.wav   A: I know. I always watch TV all evening, and then I am late for everything in the morning.
-eb5s1-s03-slow.wav   A: No. There was no time. I did my homework on the bus, and I ate nothing at all.
-eb5s1-s04-slow.wav   A: It was terrible. I wrote two sentences about the wrong page, and the teacher is going to see it.
-eb5s1-s05-slow.wav   A: I forgot my gym clothes. I left them at home, on the chair, next to my bed.
-eb5s1-s06-slow.wav   A: No. Tonight I am going to bed at ten, and I am going to eat dinner first. I mean, I am going to eat dinner and then go to bed.
+eb5s1-s01-slow.mp3   A: I went to bed late. I watched a film until midnight, and then I could not sleep.
+eb5s1-s02-slow.mp3   A: I know. I always watch TV all evening, and then I am late for everything in the morning.
+eb5s1-s03-slow.mp3   A: No. There was no time. I did my homework on the bus, and I ate nothing at all.
+eb5s1-s04-slow.mp3   A: It was terrible. I wrote two sentences about the wrong page, and the teacher is going to see it.
+eb5s1-s05-slow.mp3   A: I forgot my gym clothes. I left them at home, on the chair, next to my bed.
+eb5s1-s06-slow.mp3   A: No. Tonight I am going to bed at ten, and I am going to eat dinner first. I mean, I am going to eat dinner and then go to bed.
 
 =====================================================================
 CLIP 3 - the preparation video
