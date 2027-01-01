@@ -742,7 +742,7 @@
         ${vd.length ? `<p class="muted sm">${esc(L(vd.length))}</p>` : vd.minutes ? `<p class="muted sm">${vd.minutes === 1 ? (EL.S.lang === 'ar' ? 'حوالي دقيقة' : 'About a minute') : t('prMin', { n: vd.minutes })}</p>` : ''}
         <h2 class="h3">${t('prCovers')}</h2><ul class="notes">${vd.covers.map((c) => `<li>${esc(LP(c))}</li>`).join('')}</ul>
         <p class="muted sm">${t('prVideoHint')}</p>
-        ${st.videoDone ? `<p class="chip on">${icon('check')}${t('prWatched')}</p>` : `<p class="muted sm">${t('prWatchFirst')} ${st.vidPct ? `(${st.vidPct}%)` : ''}</p>`}
+        ${st.videoDone ? `<p class="chip on">${icon('check')}${t('prWatched')}</p>` : `<p class="callout">${t('prGateNote')} ${t('prCantWatchNote')}</p><p class="muted sm">${t('prWatchFirst')} ${st.vidPct ? `(${st.vidPct}%)` : ''}</p><button class="btn primary" type="button" onclick="EL.prepVidUnlock()">${t('prCantWatch')}</button>`}
         <h2 class="h3 sec">${t('prVideoQs')}</h2>${st.videoDone ? '' : `<p class="muted sm">${t('prWatchFirst')}</p>`}
         ${P.videoQs.map((x, qi) => `<div class="lq"><p class="qn">${en(esc((qi + 1) + '. ' + x.q))}</p><div class="opts">${EL.order('vq-' + x.id, x.o.length).map((i) => { const o = x.o[i];
           const sel = st.vq[x.id]; const cls = sel == null ? '' : i === x.a ? 'right' : i === sel ? 'wrong' : 'dim';
@@ -826,7 +826,7 @@
     const innerLast = last ? inner + `<div class="card-finish">${fwd}${k > 0 ? `<div class="card-back">${back}</div>` : ''}</div>` : inner;
     return EL.shell('story', innerLast, last ? '' : back + fwd, (k + 1) / parts.length);
   };
-  EL.storyTick = (v, id) => { if (v && v.duration && v.currentTime >= v.duration - 0.6) EL.storyEnded(id); };
+  EL.storyTick = (v, id) => { if (v && v.duration && (v.currentTime >= v.duration - 0.6 || v.currentTime >= v.duration * 0.8)) EL.storyEnded(id); };
   EL.storyEnded = (id) => {
     const st = EL.S.stages.story; st.watched = st.watched || [];
     if (st.watched.indexOf(id) < 0) { st.watched.push(id); EL.save(); EL.render(); }
@@ -873,9 +873,10 @@
     v._last = t;
     const pct = Math.min(100, Math.round(((v._seen || 0) / v.duration) * 100));
     if (pct !== st.vidPct) { st.vidPct = pct; EL.save(); }
-    if (pct >= 90 || (v.ended && pct >= 60)) EL.prepVidEnded();
+    if (pct >= 80 || (v.ended && pct >= 60)) EL.prepVidEnded();
   };
   EL.prepVidEnded = () => { const st = EL.S.stages.prep; if (!st.videoDone) { st.videoDone = true; EL.save(); EL.render(); } };
+  EL.prepVidUnlock = () => { const st = EL.S.stages.prep; if (!st.videoDone) { st.videoDone = true; st.videoUnlocked = true; EL.save(); EL.render(); } };
   EL.ffDone = (s) => {
     const x = EL.S.stages;
     if (s === 'lecture') { window.STUDY.forEach((c) => { if (!x.lecture.seen.includes(c.id)) x.lecture.seen.push(c.id); }); }
