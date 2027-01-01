@@ -1580,82 +1580,259 @@ window.LISTEN = {
 };
 window.READING = {
  "pass": 0.7,
- "title": {"en": "Reading: Aiko's blog about the Olympic Games", "ar": "القراءة: مدونة أيكو عن الألعاب الأولمبية"},
+ "title": {
+  "en": "Reading: the new teacher",
+  "ar": "القراءة: المدرس الجديد"
+ },
  "text": [
-  "The Olympic Games. I'm a big fan of the Olympic Games. They're so exciting! The Olympic Games are in a different city every four years. In 2020, they're in my city, Tokyo!",
-  "What are my favourite Olympic sports? Volleyball and the 100-meter race. The best women's volleyball team is Brazil. My favourite player is Dani Lins. She's Brazilian.",
-  "Beach volleyball is cool, too. The U.S. team is the best, and my favourite player is Kerri Walsh.",
-  "The American runners in the 100-meter race are amazing! But the best is Usain Bolt from Jamaica. He's very fast and he's fun."
+  "There is a new teacher at our school. His name is Kenji Tanaka, and he teaches maths. He is from Osaka, in Japan, and he is thirty-two years old.",
+  "Mr Tanaka is also the new baseball coach. \"Baseball is my favourite sport,\" he says. \"In Japan, baseball is very popular, and my favourite player is Japanese too.\"",
+  "On his first day, the pupils in class 3B asked him questions. \"Are you American?\" asked Omar. \"No, I'm not,\" said Mr Tanaka. \"I'm Japanese.\" \"Is your wife a teacher too?\" asked Salma. \"Yes, she is,\" he said. \"She teaches art.\"",
+  "Mr Tanaka speaks Arabic and English. \"I am learning Arabic,\" he says. \"My pupils are very good teachers.\""
  ],
  "qs": [
-  {"id": "r1", "q": "What is the text?", "o": ["A blog", "A news story", "A letter to a friend", "A page from a dictionary"], "a": 0,
-   "why": {"en": "The page is a blog: it has the writer's photo, her name and the menu Blog.", "ar": "الصفحة مدونة: فيها صورة الكاتبة واسمها وكلمة Blog."},
-   "w": ["", "A news story has a newspaper and a reporter, not a writer's blog page.", "A letter has Dear and a name at the end, and this page has neither.", "A dictionary explains words; this page tells a story about sport."]},
-  {"id": "r2", "q": "Where are the Olympic Games in 2020?", "o": ["In Tokyo", "In Beijing", "In Athens", "In London"], "a": 0,
-   "why": {"en": "The blog says: In 2020, they're in my city, Tokyo!", "ar": "المدونة بتقول: In 2020, they're in my city, Tokyo!"},
-   "w": ["", "Beijing had the Games in 2008, not 2020.", "Athens had the Games in 2004.", "London had the Games in 2012."]},
-  {"id": "r3", "q": "Which women's volleyball team is the best?", "o": ["Brazil", "The U.S.", "Japan", "Jamaica"], "a": 0,
-   "why": {"en": "The blog says: The best women's volleyball team is Brazil.", "ar": "المدونة بتقول: The best women's volleyball team is Brazil."},
-   "w": ["", "The U.S. team is the best in beach volleyball, not in volleyball.", "Japan is the country of the 2020 Games, not the best team.", "Jamaica is Usain Bolt's country."]},
-  {"id": "r4", "q": "Where is Usain Bolt from?", "o": ["Jamaica", "The U.S.", "Brazil", "The U.K."], "a": 0,
-   "why": {"en": "The blog says: the best is Usain Bolt from Jamaica.", "ar": "المدونة بتقول إن أوسين بولت من جامايكا."},
-   "w": ["", "The U.S. is the country of the American runners, not of Usain Bolt.", "Brazil is Dani Lins's country.", "The U.K. is not in the blog at all."]},
-  {"id": "r5", "q": "What are Aiko's favourite Olympic sports?", "o": ["Volleyball and the 100-meter race", "Beach volleyball and soccer", "The 100-meter race and swimming", "Volleyball and tennis"], "a": 0,
-   "why": {"en": "She writes: Volleyball and the 100-meter race.", "ar": "هي بتكتب: Volleyball and the 100-meter race."},
-   "w": ["", "She likes beach volleyball too, but soccer is not in the blog.", "Swimming is not in the blog.", "Tennis is not in the blog."]}
- ],
- "personal": {
-  "q": {"en": "Now you: which Olympic sport do you like, and who is your favourite player in it?", "ar": "دورك: بتحب أنهي رياضة أولمبية، ومين لاعبك المفضل فيها؟"},
-  "help": [
-   {"en": "My favourite sport is ...", "ar": "رياضتي المفضلة هي ..."},
-   {"en": "My favourite player is ... He is from ... / She is from ...", "ar": "لاعبي المفضل هو ... هو من ... / هي من ..."},
-   {"en": "The Games are every four years.", "ar": "الألعاب بتيجي كل أربع سنين."}
-  ]
- }
+  {
+   "id": "r1",
+   "q": "Who is the new teacher?",
+   "o": [
+    "Kenji Tanaka",
+    "Omar",
+    "Salma",
+    "Mr Tanaka's wife"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The text opens: His name is Kenji Tanaka.",
+    "ar": "النص بيبدأ: His name is Kenji Tanaka."
+   },
+   "w": [
+    "",
+    "Omar is a pupil who asks a question.",
+    "Salma is a pupil who asks a question.",
+    "His wife is a teacher too, but she is not the new teacher at this school."
+   ]
+  },
+  {
+   "id": "r2",
+   "q": "Where is Mr Tanaka from?",
+   "o": [
+    "Osaka, in Japan",
+    "Tokyo, in Japan",
+    "America",
+    "Egypt"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He is from Osaka, in Japan.",
+    "ar": "هو من أوساكا، في اليابان."
+   },
+   "w": [
+    "",
+    "Tokyo is in the deck's other story, not this text.",
+    "Omar asks if he is American, and the answer is no.",
+    "Egypt is where the school is, not where he is from."
+   ]
+  },
+  {
+   "id": "r3",
+   "q": "How old is he?",
+   "o": [
+    "Thirty-two",
+    "Twenty-three",
+    "Thirty",
+    "Forty-two"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He is thirty-two years old.",
+    "ar": "عنده اتنين وتلاتين سنة."
+   },
+   "w": [
+    "",
+    "Twenty-three is the two numbers the wrong way round.",
+    "Thirty is not what the text says.",
+    "Forty-two is ten years too many."
+   ]
+  },
+  {
+   "id": "r4",
+   "q": "Is Mr Tanaka American?",
+   "o": [
+    "No, he isn't",
+    "Yes, he is",
+    "No, she isn't",
+    "Yes, they are"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says: No, I'm not. I'm Japanese.",
+    "ar": "بيقول: No, I'm not. I'm Japanese."
+   },
+   "w": [
+    "",
+    "He answers no, then says he is Japanese.",
+    "The question is about him, not about a woman.",
+    "They would answer a question about more than one person."
+   ]
+  },
+  {
+   "id": "r5",
+   "q": "What does Mr Tanaka's wife do?",
+   "o": [
+    "She teaches art",
+    "She teaches maths",
+    "She is a pupil",
+    "She is a baseball coach"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says: She teaches art.",
+    "ar": "بيقول: She teaches art."
+   },
+   "w": [
+    "",
+    "Maths is his subject, not hers.",
+    "She is a teacher, not a pupil.",
+    "He is the baseball coach."
+   ]
+  },
+  {
+   "id": "r6",
+   "q": "What sport does he coach?",
+   "o": [
+    "Baseball",
+    "Football",
+    "Volleyball",
+    "Basketball"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Mr Tanaka is the new baseball coach.",
+    "ar": "مستر تاناكا هو مدرب البيسبول الجديد."
+   },
+   "w": [
+    "",
+    "Football is not mentioned.",
+    "Volleyball belongs to the deck's Olympic story.",
+    "Basketball is not mentioned."
+   ]
+  }
+ ]
 };
 window.WRITING = {
- "sentences": 5,
+ "sentences": 6,
  "minWords": 40,
  "needPhrases": 2,
  "prompt": {
-  "en": "Write four or five sentences about the Olympic Games and your favourite player, for your teacher. Start with: The Olympic Games are very exciting.",
-  "ar": "اكتب أربع أو خمس جمل عن الألعاب الأولمبية ولاعبك المفضل، لمدرسك. ابدأ بـ: The Olympic Games are very exciting."
+  "en": "Write an email to a new pen-friend. Five or six sentences, 40 to 70 words. Say your name, how old you are, where you are from, your favourite sport and your favourite player. Then ask your pen-friend two questions.",
+  "ar": "اكتب إيميل لصاحب قلم جديد. خمس أو ست جمل، من ٤٠ لـ ٧٠ كلمة. قول اسمك، وعندك كام سنة، وإنت منين، ورياضتك المفضلة، ولاعبك المفضل. وبعدين اسأله سؤالين."
  },
  "help": [
-  {"en": "Say when they are: every four years.", "ar": "قول بتيجي إمتى: every four years."},
-  {"en": "Say where they are in 2020: in Tokyo.", "ar": "قول فين في ٢٠٢٠: in Tokyo."},
-  {"en": "Say your player, the country and the sport: He is from Jamaica. She is a volleyball player.", "ar": "قول لاعبك وبلده ورياضته: He is from Jamaica. She is a volleyball player."}
+  {
+   "en": "Start with: Hi, my name is ...",
+   "ar": "ابدأ بـ: Hi, my name is ..."
+  },
+  {
+   "en": "Use am, is and are: I am twelve. My favourite player is ...",
+   "ar": "استخدم am و is و are: I am twelve. My favourite player is ..."
+  },
+  {
+   "en": "Ask with a question word: Where are you from? What is your favourite sport?",
+   "ar": "اسأل بكلمة سؤال: Where are you from? What is your favourite sport?"
+  }
  ],
- "starters": ["The Olympic Games are very exciting…", "My favourite player is ...", "He is from ... / She is from ..."],
- "model": ["The Olympic Games are very exciting.", "They are every four years.", "In 2020 they are in Tokyo.", "My favourite player is Dani Lins.", "She is from Brazil and she is a volleyball player."],
- "modelAr": ["الألعاب الأولمبية مثيرة جدًا.", "بتحصل كل أربع سنين.", "في ٢٠٢٠ في طوكيو.", "لاعبي المفضل داني لينس.", "هي من البرازيل ولاعبة كرة طائرة."],
- "phrases": ["every four years", "favourite player", "is from", "in Tokyo"]
+ "starters": [
+  "Hi, my name is ...",
+  "I am ... years old.",
+  "I am from ...",
+  "My favourite sport is ...",
+  "My favourite player is ...",
+  "Where are you from? / What is your favourite sport?"
+ ],
+ "model": [
+  "Hi, my name is Mariam. I am twelve years old and I am from Cairo, in Egypt. My favourite sport is volleyball, and my favourite player is a volleyball player from Brazil. I play volleyball at school every Tuesday. My brother is fourteen and he likes football. Where are you from, and what is your favourite sport? Write soon, Mariam."
+ ]
 };
 window.SPEAKING = {
  "minSeconds": 20,
  "fastSeconds": 12,
  "tips": [
-  {"en": "Answer with a short answer first, then a full sentence: Yes, I am. I am Usain Bolt.", "ar": "ابدأ بإجابة قصيرة وبعدها جملة كاملة: Yes, I am. I am Usain Bolt."},
-  {"en": "Use is for one person and are for two or more: Is she Brazilian? Are they runners?", "ar": "استخدم is لشخص واحد و are لاتنين أو أكتر: Is she Brazilian? و Are they runners?"},
-  {"en": "Start the information question with the word you need: Who for a person, Where for a place, What for a thing, How old for age.", "ar": "ابدأ سؤال المعلومة بالكلمة اللي محتاجها: Who لشخص، Where لمكان، What لحاجة، How old للسن."}
+  {
+   "en": "Answer with a short answer first, then a full sentence: Yes, I am. I am twelve.",
+   "ar": "ابدأ بإجابة قصيرة وبعدها جملة كاملة: Yes, I am. I am twelve."
+  },
+  {
+   "en": "Use is for one person and are for you or for two or more: Is your brother ten? Are you twelve?",
+   "ar": "استخدم is لشخص واحد و are ليك أو لاتنين أو أكتر: Is your brother ten? و Are you twelve?"
+  },
+  {
+   "en": "Start the information question with the word you need: Who for a person, Where for a place, What for a thing, How old for age.",
+   "ar": "ابدأ سؤال المعلومة بالكلمة اللي محتاجها: Who لشخص، Where لمكان، What لحاجة، How old للسن."
+  }
  ],
  "qs": [
-  {"id": "s1", "q": "Are you Jamaican?", "qAr": "انت جامايكي؟",
-   "use": ["Yes, I am.", "No, I'm not."], "model": "Yes, I am. I am Usain Bolt.", "modelAr": "أيوه. أنا أوسين بولت."},
-  {"id": "s2", "q": "Where are you from?", "qAr": "انت منين؟",
-   "use": ["I'm from Jamaica.", "I'm from Brazil.", "I'm from the U.S."], "model": "I'm from Jamaica.", "modelAr": "أنا من جامايكا."},
-  {"id": "s3", "q": "What is your event?", "qAr": "رياضتك إيه؟",
-   "use": ["The 100-meter race.", "Volleyball.", "Beach volleyball."], "model": "The 100-meter race.", "modelAr": "سباق ١٠٠ متر."},
-  {"id": "s4", "q": "Are you fast?", "qAr": "انت سريع؟",
-   "use": ["Yes, I am. I am very fast!", "No, I'm not very fast."], "model": "Yes, I am. I am very fast!", "modelAr": "أيوه. أنا سريع جدًا!"},
-  {"id": "s5", "q": "Is your team the best?", "qAr": "فريقك الأفضل؟",
-   "use": ["Yes, we are.", "No, we aren't."], "model": "Yes, we are. The Brazilian team is the best.", "modelAr": "أيوه. الفريق البرازيلي هو الأفضل."},
-  {"id": "s6", "q": "How old are you?", "qAr": "عندك كام سنة؟",
-   "use": ["I am twelve.", "I am thirty."], "model": "I am thirty.", "modelAr": "عندي تلاتين سنة."},
-  {"id": "s7", "q": "Who is your favourite player?", "qAr": "مين لاعبك المفضل؟",
-   "use": ["My favourite player is ...", "He is from ... / She is from ..."], "model": "My favourite player is Kerri Walsh. She is from the U.S.", "modelAr": "لاعبي المفضل كيري والش. هي من أمريكا."},
-  {"id": "s8", "q": "Are the Games every four years?", "qAr": "الألعاب كل أربع سنين؟",
-   "use": ["Yes, they are.", "No, they aren't."], "model": "Yes, they are. In 2020 they are in Tokyo.", "modelAr": "أيوه. في ٢٠٢٠ في طوكيو."}
+  {
+   "id": "s1",
+   "q": "Are you twelve?",
+   "qAr": "عندك اتناشر سنة؟",
+   "use": [
+    "Yes, I am.",
+    "No, I'm not."
+   ],
+   "model": "Yes, I am. I am twelve.",
+   "modelAr": "أيوه. عندي اتناشر سنة."
+  },
+  {
+   "id": "s2",
+   "q": "Where are you from?",
+   "qAr": "إنت منين؟",
+   "use": [
+    "I'm from ..."
+   ],
+   "model": "I'm from Cairo, in Egypt.",
+   "modelAr": "أنا من القاهرة، في مصر."
+  },
+  {
+   "id": "s3",
+   "q": "What's your favourite sport?",
+   "qAr": "إيه رياضتك المفضلة؟",
+   "use": [
+    "My favourite sport is ..."
+   ],
+   "model": "My favourite sport is volleyball.",
+   "modelAr": "رياضتي المفضلة الكرة الطايرة."
+  },
+  {
+   "id": "s4",
+   "q": "Who's your favourite player?",
+   "qAr": "مين لاعبك المفضل؟",
+   "use": [
+    "My favourite player is ..."
+   ],
+   "model": "My favourite player is a volleyball player from Brazil.",
+   "modelAr": "لاعبي المفضل لاعبة كرة طايرة من البرازيل."
+  },
+  {
+   "id": "s5",
+   "q": "Is basketball your favourite sport?",
+   "qAr": "كرة السلة رياضتك المفضلة؟",
+   "use": [
+    "Yes, it is.",
+    "No, it isn't."
+   ],
+   "model": "No, it isn't. My favourite sport is football.",
+   "modelAr": "لأ. رياضتي المفضلة كورة القدم."
+  },
+  {
+   "id": "s6",
+   "q": "How old is your brother?",
+   "qAr": "أخوك عنده كام سنة؟",
+   "use": [
+    "He is ... years old."
+   ],
+   "model": "He is ten years old.",
+   "modelAr": "عنده عشر سنين."
+  }
  ]
 };
 window.SHADOW = {
