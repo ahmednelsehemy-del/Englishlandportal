@@ -42,8 +42,8 @@ window.COURSE = {
  { n: 7, title: { en: 'Cresskill School: there are, how many and the school day', ar: 'مدرسة كريسكيل: there are و how many ويوم المدرسة' }, src: 'session' }
  ]
 };
-window.STAGES = ["lecture","grammar","vocab","reading","writing","speaking"];
-window.STAGE_KIND = {"lecture":"read","grammar":"bank","vocab":"bank","reading":"passage","writing":"write","speaking":"speak"};
+window.STAGES = ["lecture","grammar","vocab","listen","reading","writing","speaking","shadowing"];
+window.STAGE_KIND = {"lecture":"read","grammar":"bank","vocab":"bank","listen":"listen","reading":"passage","writing":"write","speaking":"speak","shadowing":"shadow"};
 window.STUDY = [
  {
   "id": "s01",
@@ -1820,6 +1820,317 @@ window.SPEAKING = {
    ],
    "model": "How many students are there in your school? What time does your first class start?",
    "modelAr": "كام طالب في مدرستك؟ أول حصة بتبدأ امتى؟"
+  }
+ ]
+};
+window.LISTEN = {
+ "title": {
+  "en": "Listening: a visitor at the school gate",
+  "ar": "الاستماع: زائر عند بوابة المدرسة"
+ },
+ "lead": {
+  "en": "One recording, ninety seconds: six turns, two short points, then the same six turns again. A visitor is shown round a school in Tanta by a pupil. Listen to the whole recording, then answer the five questions.",
+  "ar": "تسجيل واحد، تسعين ثانية: ست أدوار، ونقطتين مختصرتين، وبعدين نفس الست أدوار تاني. زائر بيتفرج على مدرسة في طنطا مع طالب. اسمع التسجيل كله، وبعدين جاوب الخمس أسئلة."
+ },
+ "src": {
+  "en": "Recorded for this session by the platform: a pupil and a visitor at a school in Tanta. Not the deck's video, and not Cresskill.",
+  "ar": "متسجل للجلسة دي على المنصة: طالب وزائر في مدرسة في طنطا. مش فيديو الديك، ولا كريسكيل."
+ },
+ "people": {
+  "YASSIN": {
+   "en": "Yassin, a pupil",
+   "ar": "ياسين، طالب"
+  },
+  "VISITOR": {
+   "en": "A visitor",
+   "ar": "زائر"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "One pupil, one visitor, one school. Listen for four numbers and one time: students, teachers, ages and lunch.",
+    "ar": "طالب وزائر ومدرسة. اسمّع على أربع أرقام ووقت واحد: الطلبة، والمدرسين، والأعمار، والغداء."
+   },
+   "where": {
+    "en": "The whole recording plays on the next step.",
+    "ar": "التسجيل كله بيتشغل في الخطوة اللي بعدها."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "While you listen",
+    "ar": "وانت بتسمع"
+   },
+   "body": {
+    "en": "The visitor asks with how many, how old and what time, and Yassin answers with there are and it starts at. Write nothing on the first listen; the two short points come in the middle.",
+    "ar": "الزائر بيسأل بـ how many و how old و what time، وياسين بيجاوب بـ there are و it starts at. متكتبش حاجة في أول مرة؛ النقطتين المختصرتين في النص."
+   },
+   "where": {
+    "en": "The five questions come after the recording has played to its end.",
+    "ar": "الخمس أسئلة بتيجي بعد ما التسجيل يخلص."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "eb2s7-listen.mp3",
+  "note": {
+   "en": "One conversation at the school gate, six turns, then the two short points, then the same six turns again. Listen to the whole recording, then answer the five questions.",
+   "ar": "محادثة واحدة عند بوابة المدرسة، ست أدوار، وبعدين النقطتين المختصرتين، وبعدين نفس الست أدوار تاني. اسمع التسجيل كله، وبعدين جاوب الخمس أسئلة."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "who": "YASSIN",
+    "text": "Welcome to our school! I'm Yassin.",
+    "ar": "أهلاً بيك في مدرستنا! أنا ياسين."
+   },
+   {
+    "id": "l02",
+    "who": "VISITOR",
+    "text": "Thank you! How many students are there?",
+    "ar": "شكراً! فيه كام طالب؟"
+   },
+   {
+    "id": "l03",
+    "who": "YASSIN",
+    "text": "There are 720 students, and there are 48 teachers.",
+    "ar": "فيه 720 طالب، و48 مدرس."
+   },
+   {
+    "id": "l04",
+    "who": "VISITOR",
+    "text": "How old are the students?",
+    "ar": "الطلبة عندهم كام سنة؟"
+   },
+   {
+    "id": "l05",
+    "who": "YASSIN",
+    "text": "They're 12 to 15 years old. This is a middle school.",
+    "ar": "من 12 لـ 15 سنة. دي مدرسة إعدادية."
+   },
+   {
+    "id": "l06",
+    "who": "VISITOR",
+    "text": "What time does the first class start?",
+    "ar": "أول حصة بتبدأ امتى؟"
+   },
+   {
+    "id": "l07",
+    "who": "YASSIN",
+    "text": "It starts at 8:00. English is from 8:45 to 9:30.",
+    "ar": "بتبدأ 8:00. الإنجليزي من 8:45 لـ 9:30."
+   },
+   {
+    "id": "l08",
+    "who": "VISITOR",
+    "text": "And lunch?",
+    "ar": "والغداء؟"
+   },
+   {
+    "id": "l09",
+    "who": "YASSIN",
+    "text": "Lunch is at 1:00. There's a canteen next to the library.",
+    "ar": "الغداء 1:00. فيه كانتين جنب المكتبة."
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": {
+    "en": "How many students are there?",
+    "ar": "فيه كام طالب؟"
+   },
+   "o": [
+    "720",
+    "48",
+    "7200",
+    "120"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says there are 720 students.",
+    "ar": "بيقول فيه 720 طالب."
+   },
+   "w": [
+    "",
+    "48 is the number of teachers.",
+    "7200 is ten times too many.",
+    "120 is not said."
+   ]
+  },
+  {
+   "id": "q2",
+   "q": {
+    "en": "How many teachers are there?",
+    "ar": "فيه كام مدرس؟"
+   },
+   "o": [
+    "48",
+    "720",
+    "15",
+    "84"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says and there are 48 teachers.",
+    "ar": "بيقول و48 مدرس."
+   },
+   "w": [
+    "",
+    "720 is the number of students.",
+    "15 is the top of the age range.",
+    "84 turns the number round."
+   ]
+  },
+  {
+   "id": "q3",
+   "q": {
+    "en": "How old are the students?",
+    "ar": "الطلبة عندهم كام سنة؟"
+   },
+   "o": [
+    "12 to 15",
+    "12 to 14",
+    "14 to 18",
+    "8 to 12"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says they're 12 to 15 years old.",
+    "ar": "بيقول من 12 لـ 15 سنة."
+   },
+   "w": [
+    "",
+    "12 to 14 is the middle school in the deck's video.",
+    "14 to 18 is the high school in the video.",
+    "8 to 12 is not said."
+   ]
+  },
+  {
+   "id": "q4",
+   "q": {
+    "en": "What time does the first class start?",
+    "ar": "أول حصة بتبدأ امتى؟"
+   },
+   "o": [
+    "8:00",
+    "8:45",
+    "7:40",
+    "9:30"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says it starts at 8:00.",
+    "ar": "بيقول بتبدأ 8:00."
+   },
+   "w": [
+    "",
+    "8:45 is when English starts.",
+    "7:40 is the time in the deck's video.",
+    "9:30 is when English ends."
+   ]
+  },
+  {
+   "id": "q5",
+   "q": {
+    "en": "When is lunch?",
+    "ar": "الغداء امتى؟"
+   },
+   "o": [
+    "At 1:00",
+    "At 11:00",
+    "At 12:00",
+    "At 9:30"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says lunch is at 1:00.",
+    "ar": "بيقول الغداء 1:00."
+   },
+   "w": [
+    "",
+    "11:00 is the time in the deck's video.",
+    "12:00 is not said.",
+    "9:30 is when English ends."
+   ]
+  }
+ ]
+};
+window.SHADOW = {
+ "minTakes": 1,
+ "audio": "eb2s7-shadow.mp3",
+ "src": {
+  "en": "Six lines from this session's own recording: a visitor and a pupil at a school in Tanta. Not the deck's video.",
+  "ar": "ست سطور من تسجيل الجلسة نفسه: زائر وطالب في مدرسة في طنطا. مش فيديو الديك."
+ },
+ "lines": [
+  {
+   "id": "s01",
+   "who": "VISITOR",
+   "text": "How many students are there?",
+   "ar": "فيه كام طالب؟",
+   "tip": {
+    "en": "A question with how many, then there are.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s02",
+   "who": "YASSIN",
+   "text": "There are 720 students.",
+   "ar": "فيه 720 طالب.",
+   "tip": {
+    "en": "Start the answer with there are.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s03",
+   "who": "VISITOR",
+   "text": "How old are the students?",
+   "ar": "الطلبة عندهم كام سنة؟",
+   "tip": {
+    "en": "How old asks about age.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s04",
+   "who": "YASSIN",
+   "text": "They're 12 to 15 years old.",
+   "ar": "من 12 لـ 15 سنة.",
+   "tip": {
+    "en": "They're, then the range, then years old.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s05",
+   "who": "VISITOR",
+   "text": "What time does the first class start?",
+   "ar": "أول حصة بتبدأ امتى؟",
+   "tip": {
+    "en": "What time, then does, then the verb.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s06",
+   "who": "YASSIN",
+   "text": "It starts at 8:00.",
+   "ar": "بتبدأ 8:00.",
+   "tip": {
+    "en": "A clock time takes at.",
+    "ar": ""
+   }
   }
  ]
 };
