@@ -47,7 +47,10 @@ window.STAGE_KIND = {"lecture":"read","grammar":"bank","vocab":"bank","listen":"
 window.STUDY = [
  {
   "id": "s01",
+  "type": "deck",
+  "src": "deck slide 1",
   "slide": 1,
+  "of": 18,
   "blocks": [
    {
     "kind": "text",
@@ -77,7 +80,10 @@ window.STUDY = [
  },
  {
   "id": "s02",
+  "type": "deck",
+  "src": "deck slide 2",
   "slide": 2,
+  "of": 18,
   "blocks": [
    {
     "kind": "text",
@@ -159,7 +165,10 @@ window.STUDY = [
  },
  {
   "id": "s03",
+  "type": "deck",
+  "src": "deck slide 3",
   "slide": 3,
+  "of": 18,
   "blocks": [
    {
     "kind": "text",
@@ -241,7 +250,10 @@ window.STUDY = [
  },
  {
   "id": "s04",
+  "type": "deck",
+  "src": "deck slide 4",
   "slide": 4,
+  "of": 18,
   "blocks": [
    {
     "kind": "text",
@@ -315,7 +327,10 @@ window.STUDY = [
  },
  {
   "id": "s05",
+  "type": "deck",
+  "src": "deck slide 5",
   "slide": 5,
+  "of": 18,
   "blocks": [
    {
     "kind": "text",
@@ -380,7 +395,10 @@ window.STUDY = [
  },
  {
   "id": "s06",
+  "type": "deck",
+  "src": "deck slide 6",
   "slide": 6,
+  "of": 18,
   "blocks": [
    {
     "kind": "text",
@@ -473,7 +491,10 @@ window.STUDY = [
  },
  {
   "id": "s07",
+  "type": "deck",
+  "src": "deck slide 7",
   "slide": 7,
+  "of": 18,
   "blocks": [
    {
     "kind": "text",
@@ -554,7 +575,10 @@ window.STUDY = [
  },
  {
   "id": "s08",
+  "type": "deck",
+  "src": "deck slide 8",
   "slide": 8,
+  "of": 18,
   "blocks": [
    {
     "kind": "text",
@@ -632,7 +656,10 @@ window.STUDY = [
  },
  {
   "id": "s09",
+  "type": "deck",
+  "src": "deck slide 9",
   "slide": 9,
+  "of": 18,
   "blocks": [
    {
     "kind": "text",
@@ -684,7 +711,10 @@ window.STUDY = [
  },
  {
   "id": "s10",
+  "type": "deck",
+  "src": "deck slide 10",
   "slide": 10,
+  "of": 18,
   "blocks": [
    {
     "kind": "text",
@@ -776,7 +806,10 @@ window.STUDY = [
  },
  {
   "id": "s11",
+  "type": "deck",
+  "src": "deck slide 11",
   "slide": 11,
+  "of": 18,
   "blocks": [
    {
     "kind": "text",
@@ -875,7 +908,10 @@ window.STUDY = [
  },
  {
   "id": "s12",
+  "type": "deck",
+  "src": "deck slide 12",
   "slide": 12,
+  "of": 18,
   "blocks": [
    {
     "kind": "text",
@@ -942,7 +978,10 @@ window.STUDY = [
  },
  {
   "id": "s13",
+  "type": "deck",
+  "src": "deck slide 13",
   "slide": 13,
+  "of": 18,
   "blocks": [
    {
     "kind": "text",
@@ -1046,7 +1085,10 @@ window.STUDY = [
  },
  {
   "id": "s14",
+  "type": "deck",
+  "src": "deck slide 14",
   "slide": 14,
+  "of": 18,
   "blocks": [
    {
     "kind": "text",
@@ -1119,7 +1161,10 @@ window.STUDY = [
  },
  {
   "id": "s15",
+  "type": "deck",
+  "src": "deck slide 15",
   "slide": 15,
+  "of": 18,
   "blocks": [
    {
     "kind": "text",
@@ -1216,7 +1261,10 @@ window.STUDY = [
  },
  {
   "id": "s16",
+  "type": "deck",
+  "src": "deck slide 16",
   "slide": 16,
+  "of": 18,
   "blocks": [
    {
     "kind": "text",
@@ -1293,7 +1341,10 @@ window.STUDY = [
  },
  {
   "id": "s17",
+  "type": "deck",
+  "src": "deck slide 17",
   "slide": 17,
+  "of": 18,
   "blocks": [
    {
     "kind": "text",
@@ -1328,7 +1379,10 @@ window.STUDY = [
  },
  {
   "id": "s18",
+  "type": "deck",
+  "src": "deck slide 18",
   "slide": 18,
+  "of": 18,
   "blocks": [
    {
     "kind": "text",
