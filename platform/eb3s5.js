@@ -1647,17 +1647,52 @@ window.READING = {
  }
 };
 window.WRITING = {
- "sentences": 5, "minWords": 40, "needPhrases": 2,
- "prompt": {"en": "Write four or five sentences about your favourite hangout and your neighbourhood, for your teacher. Start with: My favourite hangout is ... .", "ar": "اكتب أربع أو خمس جمل عن مكانك المفضل وحيّك، لمدرسك. ابدأ بـ: My favourite hangout is ... ."},
+ "sentences": 5,
+ "minWords": 40,
+ "needPhrases": 2,
+ "prompt": {
+  "en": "A new student is coming to your area on Saturday and does not know it. Write four or five sentences to help them find you: where you will wait, what is next to it and across from it, and why it is a good place to meet.",
+  "ar": "طالب جديد جاي منطقتك يوم السبت ومش عارفها. اكتب أربع أو خمس جمل تساعدوه يلاقيك: هتستناه فين، وإيه اللي جنبه وقصاده، وليه ده مكان حلو للقاء."
+ },
  "help": [
-  {"en": "Say where it is: It is next to the park. / It is across from the bank.", "ar": "قول هو فين: It is next to the park. / It is across from the bank."},
-  {"en": "Say what is in your neighbourhood: There is a mall. There are two restaurants.", "ar": "قول فيه إيه في حيّك: There is a mall. There are two restaurants."},
-  {"en": "Say why you like it: The coffee is good. The people are friendly.", "ar": "قول ليه بتحبه: The coffee is good. The people are friendly."}
+  {
+   "en": "Say where you will wait: I will wait at the bus stop. / I will wait in front of the bakery.",
+   "ar": "قول هتستناه فين: I will wait at the bus stop. / I will wait in front of the bakery."
+  },
+  {
+   "en": "Say what is next to it and across from it: It is next to the pharmacy. / Across from it there is a bank.",
+   "ar": "قول إيه اللي جنبه وقصاده: It is next to the pharmacy. / Across from it there is a bank."
+  },
+  {
+   "en": "Say why it is easy to find: There is a big sign. / There are two trees in front of it.",
+   "ar": "قول ليه سهل تلاقيه: There is a big sign. / There are two trees in front of it."
+  }
  ],
- "starters": ["My favourite hangout is ...", "It is next to ...", "There is a ... in my neighbourhood…"],
- "model": ["My favourite hangout is the coffee shop on our street.", "It is next to the park, across from the bank.", "There is a big mall in my neighbourhood, and there are two restaurants.", "I go to the coffee shop on Fridays with my brother.", "I like it because the coffee is good and the people are friendly."],
- "modelAr": ["مكاني المفضل القهوة اللي في شارعنا.","هي جنب الحديقة، قصاد البنك.","في مول كبير في حيّي، وفيه مطعمين.","بروح القهوة يوم الجمعة مع أخويا.","بحبها لأن القهوة حلوة والناس ودودة."],
- "phrases": ["My favourite hangout is", "next to", "across from", "There is a"]
+ "starters": [
+  "I will wait ...",
+  "It is next to ...",
+  "Across from it there is ..."
+ ],
+ "model": [
+  "I will wait at the bus stop in front of the bakery.",
+  "The bakery is next to the pharmacy, across from the bank.",
+  "There is a big sign with the name of the street, and there are two trees in front of the bakery.",
+  "It is easy to find because the bus stops right there.",
+  "If you cannot see me, call me and I will come to the corner."
+ ],
+ "modelAr": [
+  "هستناك عند موقف الأتوبيس اللي قدام الفرن.",
+  "الفرن جنب الصيدلية، قصاد البنك.",
+  "في لافتة كبيرة عليها اسم الشارع، وفي شجرتين قدام الفرن.",
+  "سهل تلاقيه لأن الأتوبيس بيقف هناك بالظبط.",
+  "لو مش شايفني كلمني وأنا هاجي على الناصية."
+ ],
+ "phrases": [
+  "I will wait",
+  "next to",
+  "across from",
+  "There is a"
+ ]
 };
 window.SPEAKING = {
  "minSeconds": 20, "fastSeconds": 12,
