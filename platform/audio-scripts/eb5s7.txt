@@ -1,0 +1,35 @@
+EB5 Session 7 - platform recordings
+================================
+
+Recorded for this session by the platform, not from the deck. Two files, both 24 kHz mono.
+
+eb5s7-listen.mp3  93.28 s  1,493,805 bytes. Thirteen turns, 0.30 s lead, 0.60 s between turns, 0.50 s tail.
+eb5s7-shadow.mp3  37.70 s  604,461 bytes. Six lines, 0.80 s lead, 1.20 s between lines, 0.50 s tail.
+
+Place: the lost-property room at a sports club in Alexandria, Friday morning before training.
+People: Coach Hany (the coach), Mariam (a player), Omar (a player).
+
+LISTENING - turn, speaker, start-end
+
+l01  Hany     0.300- 8.820  Come in, both of you. This is the lost-property room. Everything here was left at the club this month. Look for your jacket, Mariam. What does it look like?
+l02  Mariam   9.420-15.540  It's blue, with a white stripe on the arm. It's new. My aunt gave it to me on Sunday.
+l03  Hany    16.140-21.820  Blue with a white stripe. There are three blue jackets on that table. Look at them.
+l04  Mariam  22.420-36.020  Not that one. That one is green, not blue. Not that one either - it has a hood and mine doesn't. This is it! But it isn't mine. It has a name in it: Sara.
+l05  Omar    36.620-42.260  Sara is in my class. That's her jacket. Give it to her, not to me.
+l06  Hany    42.860-49.980  Put it in the box for her, Omar. Her brother can take it to her. Now, your boots. You said you left a pair of boots here too.
+l07  Omar    50.580-55.860  I did. Black boots, size 42. I can't play without them.
+l08  Hany    56.460-58.620  These are black. Are they yours?
+l09  Omar    59.220-67.660  No, those are too small. They're for a child. Mine are big, and they're dirty - I wore them in the rain on Tuesday.
+l10  Hany    68.260-77.900  Then these are yours. Take them, and put them on. And Mariam, your jacket is not here. Ask the office. Somebody takes the new things there.
+l11  Mariam  78.500-81.780  Can you come with me? I don't want to go alone.
+l12  Hany    82.380-87.780  Yes, I can come with you. Omar, we meet you on the field in ten minutes.
+l13  Omar    88.380-92.180  OK. And coach - thank you for helping us.
+
+SHADOWING - the six lines, in order
+
+s01  HANY     0.800- 4.800  Look for your jacket, Mariam. What does it look like?
+s02  MARIAM   6.000-11.360  It's blue, with a white stripe on the arm. My aunt gave it to me.
+s03  HANY    12.560-17.320  There are three blue jackets on that table. Look at them.
+s04  MARIAM  18.520-23.720  This is it! But it isn't mine. It has a name in it.
+s05  OMAR    24.920-29.360  That's her jacket. Give it to her, not to me.
+s06  HANY    30.560-36.000  Yes, I can come with you. We meet Omar on the field.

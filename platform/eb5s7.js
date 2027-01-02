@@ -22,7 +22,7 @@ window.SESSION_KEY = 'eb5s7';
 
 window.SESSION_N = 7;
 
-window.STAGES = ['lecture', 'grammar', 'vocab', 'reading', 'writing', 'speaking'];
+window.STAGES = ['lecture', 'grammar', 'vocab', 'listen', 'reading', 'writing', 'speaking', 'shadowing'];
 
 window.STUDY =[
 {
@@ -7026,5 +7026,344 @@ window.SPEAKING = {
   "Describe the clothes of a person in a photograph you have at home.",
   "Pair work: you lost a bag at the club. Tell the person at the office what is in it, using it and them at least twice.",
   "Pair work: you work at the office. Ask three questions about the lost bag, then tell the owner who to ask for it."
+ ]
+};
+
+window.LISTEN = {
+ "title": {
+  "en": "Listening: the lost jacket",
+  "ar": "الاستماع: الجاكيت الضايع"
+ },
+ "lead": {
+  "en": "Coach Hany, Mariam and Omar in the lost-property room at a sports club in Alexandria, on a Friday morning before training. Thirteen turns, one minute and a half. Listen once for the whole thing, then answer.",
+  "ar": "الكوتش هاني ومريم وعمر في أوضة المفقودات في نادي رياضة في إسكندرية، صباح الجمعة قبل التمرين. تلتاشر دور، دقيقة ونص. اسمع مرة كاملة، وبعدين جاوب."
+ },
+ "src": {
+  "en": "Recorded for this session, 93.28 seconds, 24 kHz mono. The script is in platform/audio-scripts/eb5s7.txt. Not the deck's recording and not the deck's story.",
+  "ar": "متسجلة للجلسة دي، ٩٣٫٢٨ ثانية. السكربت في platform/audio-scripts/eb5s7.txt. مش تسجيل الديك ولا قصة الديك."
+ },
+ "people": {
+  "Hany": {
+   "en": "Coach Hany, the coach",
+   "ar": "الكوتش هاني، المدرب"
+  },
+  "Mariam": {
+   "en": "Mariam, a player",
+   "ar": "مريم، لاعبة"
+  },
+  "Omar": {
+   "en": "Omar, a player",
+   "ar": "عمر، لاعب"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Three people in one room, and one jacket to find. Listen for the colour, the stripe and who gave it to her.",
+    "ar": "تلاتة في أوضة واحدة، وجاكيت واحد مطلوب. اسمع للون والخط ومين جابه لها."
+   },
+   "phrase": "It's blue, with a white stripe on the arm.",
+   "line": "l02",
+   "say": {
+    "start": 9.42,
+    "end": 15.54
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "While you listen",
+    "ar": "وانت بتسمع"
+   },
+   "body": {
+    "en": "The jacket on the table is not hers. There is a name in it, and Omar knows the name.",
+    "ar": "الجاكيت اللي على الطربيزة مش بتاعها. فيه اسم، وعمر يعرف الاسم."
+   },
+   "phrase": "That's her jacket. Give it to her, not to me.",
+   "line": "l05",
+   "say": {
+    "start": 36.62,
+    "end": 42.26
+   }
+  },
+  {
+   "id": "p3",
+   "head": {
+    "en": "At the end",
+    "ar": "في الآخر"
+   },
+   "body": {
+    "en": "The boots are found, and the jacket is not in this room at all: the new things go to the office.",
+    "ar": "البوت اتلاقى، والجاكيت مش في الأوضة دي خالص: الحاجات الجديدة بتروح المكتب."
+   },
+   "phrase": "Your jacket is not here. Ask the office.",
+   "line": "l10",
+   "say": {
+    "start": 68.26,
+    "end": 77.9
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "eb5s7-listen.mp3",
+  "lines": [
+   {
+    "id": "l01",
+    "who": "Hany",
+    "start": 0.3,
+    "end": 8.82,
+    "en": "Come in, both of you. This is the lost-property room. Everything here was left at the club this month. Look for your jacket, Mariam. What does it look like?",
+    "ar": "ادخلوا انتوا الاتنين. دي أوضة المفقودات. كل حاجة هنا اتسابت في النادي الشهر ده. دوّري على الجاكيت بتاعك يا مريم. شكله إيه؟"
+   },
+   {
+    "id": "l02",
+    "who": "Mariam",
+    "start": 9.42,
+    "end": 15.54,
+    "en": "It's blue, with a white stripe on the arm. It's new. My aunt gave it to me on Sunday.",
+    "ar": "أزرق، وفيه خط أبيض على الكم. جديد. خالتي جابته لي يوم الحد."
+   },
+   {
+    "id": "l03",
+    "who": "Hany",
+    "start": 16.14,
+    "end": 21.82,
+    "en": "Blue with a white stripe. There are three blue jackets on that table. Look at them.",
+    "ar": "أزرق وفيه خط أبيض. فيه تلات جاكيتات زرقا على الطربيزة دي. بصّي عليهم."
+   },
+   {
+    "id": "l04",
+    "who": "Mariam",
+    "start": 22.42,
+    "end": 36.02,
+    "en": "Not that one. That one is green, not blue. Not that one either - it has a hood and mine doesn't. This is it! But it isn't mine. It has a name in it: Sara.",
+    "ar": "مش ده. ده أخضر مش أزرق. ولا ده كمان - فيه كابوشة وبتاعي مفيش. ده هو! بس مش بتاعي. مكتوب فيه اسم: سارة."
+   },
+   {
+    "id": "l05",
+    "who": "Omar",
+    "start": 36.62,
+    "end": 42.26,
+    "en": "Sara is in my class. That's her jacket. Give it to her, not to me.",
+    "ar": "سارة في فصلي. ده الجاكيت بتاعها. اديه لها، مش ليّا."
+   },
+   {
+    "id": "l06",
+    "who": "Hany",
+    "start": 42.86,
+    "end": 49.98,
+    "en": "Put it in the box for her, Omar. Her brother can take it to her. Now, your boots. You said you left a pair of boots here too.",
+    "ar": "حطّه في الصندوق بتاعها يا عمر. أخوها يقدر يوصّلهولها. ودلوقتي، البوت بتاعك. قلت إنك سيبت جوز بوت هنا كمان."
+   },
+   {
+    "id": "l07",
+    "who": "Omar",
+    "start": 50.58,
+    "end": 55.86,
+    "en": "I did. Black boots, size 42. I can't play without them.",
+    "ar": "أيوه. بوت أسود، مقاس ٤٢. مش هقدر ألعب من غيرهم."
+   },
+   {
+    "id": "l08",
+    "who": "Hany",
+    "start": 56.46,
+    "end": 58.62,
+    "en": "These are black. Are they yours?",
+    "ar": "دول سودا. دول بتوعك؟"
+   },
+   {
+    "id": "l09",
+    "who": "Omar",
+    "start": 59.22,
+    "end": 67.66,
+    "en": "No, those are too small. They're for a child. Mine are big, and they're dirty - I wore them in the rain on Tuesday.",
+    "ar": "لأ، دول صغيرين. دول بتوع طفل. بتوعي كبار ومكلبشين - لبستهم في المطرة يوم التلات."
+   },
+   {
+    "id": "l10",
+    "who": "Hany",
+    "start": 68.26,
+    "end": 77.9,
+    "en": "Then these are yours. Take them, and put them on. And Mariam, your jacket is not here. Ask the office. Somebody takes the new things there.",
+    "ar": "يبقى دول بتوعك. خدهم والبسهم. ومريم، جاكيتك مش هنا. اسألي المكتب. الحاجات الجديدة حد بياخدها هناك."
+   },
+   {
+    "id": "l11",
+    "who": "Mariam",
+    "start": 78.5,
+    "end": 81.78,
+    "en": "Can you come with me? I don't want to go alone.",
+    "ar": "تقدر تيجي معايا؟ مش عايزة أروح لوحدي."
+   },
+   {
+    "id": "l12",
+    "who": "Hany",
+    "start": 82.38,
+    "end": 87.78,
+    "en": "Yes, I can come with you. Omar, we meet you on the field in ten minutes.",
+    "ar": "أيوه، أقدر أجي معاك. عمر، نتقابل في الملعب بعد عشر دقايق."
+   },
+   {
+    "id": "l13",
+    "who": "Omar",
+    "start": 88.38,
+    "end": 92.18,
+    "en": "OK. And coach - thank you for helping us.",
+    "ar": "ماشي. وكوتش - شكراً إنك ساعدتنا."
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": "What colour is Mariam's jacket, and what is on the arm?",
+   "o": [
+    "Blue, with a white stripe",
+    "Green, with a white stripe",
+    "Blue, with a hood",
+    "Green, with a hood"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She says it's blue with a white stripe on the arm.",
+    "ar": "بتقول أزرق وفيه خط أبيض على الكم."
+   }
+  },
+  {
+   "id": "q2",
+   "q": "Who gave Mariam the jacket?",
+   "o": [
+    "Her mother",
+    "Her aunt, on Sunday",
+    "Her brother",
+    "The coach"
+   ],
+   "a": 1,
+   "why": {
+    "en": "She says it's new and her aunt gave it to her on Sunday.",
+    "ar": "بتقول إنه جديد وخالتها جابته لها يوم الحد."
+   }
+  },
+  {
+   "id": "q3",
+   "q": "Why is the blue jacket on the table not Mariam's?",
+   "o": [
+    "It is too big",
+    "It has a hood",
+    "It has the name Sara in it",
+    "It is green"
+   ],
+   "a": 2,
+   "why": {
+    "en": "She finds a name in it, and Omar says Sara is in his class.",
+    "ar": "بتلاقي اسم فيه، وعمر بيقول إن سارة في فصله."
+   }
+  },
+  {
+   "id": "q4",
+   "q": "Which boots are Omar's?",
+   "o": [
+    "The small black ones",
+    "The big black ones that are dirty",
+    "The brown ones",
+    "The ones with a white stripe"
+   ],
+   "a": 1,
+   "why": {
+    "en": "He says the small ones are for a child, and his own are big and dirty from the rain on Tuesday.",
+    "ar": "بيقول الصغيرين بتوع طفل، وبتوعه كبار ومكلبشين من المطرة يوم التلات."
+   }
+  },
+  {
+   "id": "q5",
+   "q": "Where does the coach tell Mariam to look for her jacket?",
+   "o": [
+    "On the field",
+    "In the box",
+    "At the office",
+    "In the car"
+   ],
+   "a": 2,
+   "why": {
+    "en": "He says her jacket is not here and she should ask the office, because somebody takes the new things there.",
+    "ar": "بيقول جاكيتك مش هنا واسألي المكتب، لأن الحاجات الجديدة حد بياخدها هناك."
+   }
+  }
+ ]
+};
+
+window.SHADOW = {
+ "minTakes": 1,
+ "audio": "eb5s7-shadow.mp3",
+ "src": {
+  "en": "Six lines from this session's own recording: the same lost-property room, the same three people. Not the deck's recording.",
+  "ar": "ست سطور من تسجيل الجلسة نفسه: نفس أوضة المفقودات ونفس التلاتة. مش تسجيل الديك."
+ },
+ "lines": [
+  {
+   "id": "s01",
+   "who": "HANY",
+   "text": "Look for your jacket, Mariam. What does it look like?",
+   "ar": "دوّري على الجاكيت بتاعك يا مريم. شكله إيه؟",
+   "tip": {
+    "en": "Two sentences: the instruction, then the question.",
+    "ar": "جملتين: الأمر وبعده السؤال."
+   }
+  },
+  {
+   "id": "s02",
+   "who": "MARIAM",
+   "text": "It's blue, with a white stripe on the arm. My aunt gave it to me.",
+   "ar": "أزرق، وفيه خط أبيض على الكم. خالتي جابته لي.",
+   "tip": {
+    "en": "Me at the end: she gave it to me.",
+    "ar": "me في الآخر: جابته لي."
+   }
+  },
+  {
+   "id": "s03",
+   "who": "HANY",
+   "text": "There are three blue jackets on that table. Look at them.",
+   "ar": "فيه تلات جاكيتات زرقا على الطربيزة دي. بصّي عليهم.",
+   "tip": {
+    "en": "Three jackets, so them and not it.",
+    "ar": "تلات جاكيتات، فـ them مش it."
+   }
+  },
+  {
+   "id": "s04",
+   "who": "MARIAM",
+   "text": "This is it! But it isn't mine. It has a name in it.",
+   "ar": "ده هو! بس مش بتاعي. مكتوب فيه اسم.",
+   "tip": {
+    "en": "Short sentences, strong stress on it and mine.",
+    "ar": "جمل قصيرة، والتشديد على it و mine."
+   }
+  },
+  {
+   "id": "s05",
+   "who": "OMAR",
+   "text": "That's her jacket. Give it to her, not to me.",
+   "ar": "ده الجاكيت بتاعها. اديه لها، مش ليّا.",
+   "tip": {
+    "en": "Her, her, me: three object pronouns in two sentences.",
+    "ar": "her و her و me: تلات ضمائر مفعول في جملتين."
+   }
+  },
+  {
+   "id": "s06",
+   "who": "HANY",
+   "text": "Yes, I can come with you. We meet Omar on the field.",
+   "ar": "أيوه، أقدر أجي معاك. نتقابل مع عمر في الملعب.",
+   "tip": {
+    "en": "With you, then we: the subject changes in the second sentence.",
+    "ar": "with you وبعدها we: الفاعل بيتغير في الجملة التانية."
+   }
+  }
  ]
 };
