@@ -1224,21 +1224,51 @@ window.READING = {
 };
 
 window.WRITING = {
- sentences: 5, minWords: 25, needPhrases: 2,
- prompt: { en: 'Write five sentences: hello, your name, how old you are, and one friend with his or her name and age.', ar: 'اكتب خمس جمل: أهلاً، اسمك، كم عمرك، وصديق واحد باسمه وعمره.' },
- help: [
- { en: 'Start with Hello and your name.', ar: 'ابدأ بـ Hello واسمك.' },
- { en: 'Say how old you are with I\'m.', ar: 'قل عمرك باستخدام I\'m.' },
- { en: 'Introduce a friend with This is my friend and His or Her name\'s.', ar: 'قدّم صديقك بـ This is my friend وHis أو Her name\'s.' }
+ "sentences": 5,
+ "minWords": 25,
+ "needPhrases": 2,
+ "prompt": {
+  "en": "Write five sentences about a photo of two people in your family. Say who they are, their names, how old they are, and one thing you do together.",
+  "ar": "اكتب خمس جمل عن صورة فيها شخصين من عيلتك. قول هما مين، وأسماؤهم، وعمرهم، وحاجة واحدة بتعملوها مع بعض."
+ },
+ "help": [
+  {
+   "en": "Start with This is a photo of ...",
+   "ar": "ابدأ بـ This is a photo of ..."
+  },
+  {
+   "en": "Give their names and ages: His name's ... He's ten. Her name's ... She's nine.",
+   "ar": "قول أسماءهم وأعمارهم: His name's ... He's ten. Her name's ... She's nine."
+  },
+  {
+   "en": "Say one thing you do together: We play ... together.",
+   "ar": "قول حاجة بتعملوها مع بعض: We play ... together."
+  }
  ],
- starters: ['Hello. My name\'s …', 'I\'m … years old…', 'This is my friend…', 'His name\'s …', 'Her name\'s …'],
- phrases: ['My name\'s', 'I\'m nine', 'I\'m ten', 'This is my friend', 'His name\'s', 'Her name\'s', 'He\'s nine', 'She\'s ten', 'How are you?', 'I\'m fine'],
- model: [
- 'Hello. My name\'s Ali.',
- 'I\'m nine years old.',
- 'This is my friend. His name\'s Omar.',
- 'He\'s ten.',
- 'We play with our cars every Friday.'
+ "starters": [
+  "This is a photo of ...",
+  "His name's ...",
+  "Her name's ...",
+  "He's ...",
+  "She's ..."
+ ],
+ "phrases": [
+  "This is a photo",
+  "His name's",
+  "Her name's",
+  "He's nine",
+  "He's ten",
+  "She's nine",
+  "She's ten",
+  "We play",
+  "together"
+ ],
+ "model": [
+  "This is a photo of my cousins.",
+  "His name's Karim.",
+  "He's ten years old.",
+  "Her name's Nour, and she's nine.",
+  "We play football together on Friday."
  ]
 };
 

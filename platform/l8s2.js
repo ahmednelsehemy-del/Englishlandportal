@@ -266,17 +266,40 @@ qs: [
 
 /* ---------- 5. WRITING ---------- */
 window.WRITING = {
- title: { en: 'Writing: your comment on the article', ar: 'الكتابة: تعليقك على المقال' },
- lead: { en: 'Write a comment of 50 to 75 words under the Flipping your interview article. Use one phrase to agree, one to disagree politely, and one softener. Then check yourself against the rubric.', ar: 'اكتب تعليق من 50 لـ 75 كلمة تحت مقال اقلب مقابلة العمل. استخدم عبارة واحدة للاتفاق، وواحدة للاختلاف المؤدب، وواحدة للتخفيف. وبعدها راجع نفسك على معايير التصحيح.' },
- min: 50, max: 75,
- must: ['one phrase of agreement', 'one phrase of polite disagreement', 'one softener (a bit / a little)'],
- rubric: [
-  { mark: 4, en: 'Outstanding content, perfect tone, no errors.' },
-  { mark: 3, en: 'Clear opinion, minor slips.' },
-  { mark: 2, en: 'Tone too casual, many errors.' },
-  { mark: 1, en: 'Task incomplete.' }
+ "title": {
+  "en": "Writing: your comment on the class blog",
+  "ar": "الكتابة: تعليقك على مدونة الفصل"
+ },
+ "lead": {
+  "en": "The class blog has a post about banning phones in the classroom. Write a comment of 50 to 75 words: agree with one point, disagree politely with another, and use one softener. Then check yourself against the rubric.",
+  "ar": "مدونة الفصل فيها بوست عن منع الموبايل في الفصل. اكتب تعليق من 50 لـ 75 كلمة: اتفق مع نقطة، واختلف بأدب مع نقطة تانية، واستخدم تعبير تخفيف واحد. وبعدها راجع نفسك على معايير التصحيح."
+ },
+ "min": 50,
+ "max": 75,
+ "must": [
+  "one phrase of agreement",
+  "one phrase of polite disagreement",
+  "one softener (a bit / a little)"
  ],
- model: 'I agree with the main idea: an interview is a two-way street, and asking questions shows confidence. I am sorry, but I think the article is a bit optimistic about small companies, because they often have no training plan. Thank you for the useful examples. Next time I will prepare two questions before I go in.'
+ "rubric": [
+  {
+   "mark": 4,
+   "en": "Outstanding content, perfect tone, no errors."
+  },
+  {
+   "mark": 3,
+   "en": "Clear opinion, minor slips."
+  },
+  {
+   "mark": 2,
+   "en": "Tone too casual, many errors."
+  },
+  {
+   "mark": 1,
+   "en": "Task incomplete."
+  }
+ ],
+ "model": "I agree with one point: phones in the lesson are a real problem, and a rule helps the teacher. I am sorry, but I think the post is a bit hard on older students, because they use their phones for the dictionary. Thank you for the clear examples. Next time I will leave my phone in my bag before the lesson starts."
 };
 
 /* ---------- 6. SPEAKING ---------- */

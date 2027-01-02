@@ -1205,19 +1205,19 @@ window.READING = {"title":{"en":"Reading: the circus school","ar":"القراء�
 
 window.WRITING = {
  "title": {
-  "en": "Writing: a survey report",
-  "ar": "الكتابة: تقرير استطلاع"
+  "en": "Writing: a report about the school trip",
+  "ar": "الكتابة: تقرير عن رحلة المدرسة"
  },
  "lead": {
-  "en": "The deck's writing task: a short report about a class survey. Ask five people what they can do, count the answers, and write five sentences with and and but.",
-  "ar": "مهمة الكتابة في الديك: تقرير قصير عن استطلاع في الفصل. اسأل خمسة أشخاص بيعرفوا يعملوا إيه، وعُدّ الإجابات، واكتب خمس جمل بـ and و but."
+  "en": "Your class is going on a trip on Friday. Ask five classmates what they can bring, count the answers, and write five sentences with and and but. This is a report, so give the numbers, not your opinion.",
+  "ar": "فصلك رايح رحلة يوم الجمعة. اسأل خمسة من زمايلك هيجيبوا إيه، وعُدّ الإجابات، واكتب خمس جمل بـ and و but. ده تقرير، فقول الأرقام مش رأيك."
  },
  "min": 35,
  "max": 70,
  "must": [
   "how many people you asked",
-  "two things they can do, with numbers",
-  "one thing nobody can do",
+  "two things they can bring, with numbers",
+  "one thing nobody can bring",
   "and and but used at least once each"
  ],
  "rubric": [
@@ -1226,7 +1226,7 @@ window.WRITING = {
   "And joins, but turns.",
   "Can and can't used correctly."
  ],
- "model": "I asked five people in my class. Three people can swim and two can dive. Four people can cook, but nobody can play the piano. Two people can sing, and one can paint. Nobody can remember long numbers.",
+ "model": "I asked five classmates about the school trip. Three people can bring water and two can bring fruit. Four people can bring a ball, but nobody can bring a tent. Two people can bring a map, and one can bring a football. Nobody can bring a dog on the bus.",
  "checklist": [
   "Five sentences",
   "Numbers in each",
