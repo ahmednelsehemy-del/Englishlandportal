@@ -135,6 +135,7 @@
     'prep:2-6': { state: 'built', key: 'eb2s6', title: { en: 'Basic adjectives and be with he, she and it', ar: 'الصفات الأساسية و be مع he و she و it' } },
     'prep:2-7': { state: 'built', key: 'eb2s7', title: { en: 'Cresskill School: there are, how many and the school day', ar: 'مدرسة كريسكيل: there are و how many ويوم المدرسة' } },
     'prep:5-6': { state: 'built', key: 'eb5s6', title: { en: 'Wh-questions and clothes', ar: 'أسئلة wh والهدوم' } },
+    'prep:5-7': { state: 'built', key: 'eb5s7', title: { en: 'My style: object pronouns, clothes and appearance', ar: 'ستايلي: ضمائر المفعول والهدوم والشكل' } },
     'prep:5-5': { state: 'built', key: 'eb5s5', title: { en: 'My style: describing people', ar: 'ستايلي: وصف الناس' } },
     'prep:5-4': { state: 'built', key: 'eb5s4', title: { en: 'Borough Market, and what you eat', ar: 'سوق بورو، وبتاكل إيه' } },
     'prep:5-3': { state: 'built', key: 'eb5s3', title: { en: 'Do you like cheese?', ar: 'بتحب الجبنة؟' } },

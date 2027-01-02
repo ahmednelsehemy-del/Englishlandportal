@@ -223,9 +223,14 @@
     try {
       /* the token is a level number for the adult and kids tracks, and the course name itself for the
          preparatory track, where the levels are called EB1, EB2, EB3 and so on */
-      const m = /^(kids|prep|adult):([A-Za-z0-9]+)$/.exec(String(localStorage.getItem(FKEY) || ''));
+      const m = /^(kids|prep|adult):([A-Za-z0-9-]+)$/.exec(String(localStorage.getItem(FKEY) || ''));
       if (!m) return null;
-      const token = m[2];
+      let token = m[2];
+      /* a stored preparatory token can arrive as the levels key (2-7) instead of the course name
+         (EB2). The two must open the same session, so the key is read as the course name it stands
+         for; otherwise the prep track is lost and a built session reports that it has no material. */
+      const pair = /^(\d+)-(\d+)$/.exec(token);
+      if (m[1] === 'prep' && pair) token = 'EB' + pair[1];
       return { track: m[1], token: token, level: /^\d+$/.test(token) ? +token : LEVELS.levelOf(token) };
     } catch (e) { return null; }
   };
