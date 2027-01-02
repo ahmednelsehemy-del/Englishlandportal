@@ -71,7 +71,7 @@ window.STUDY = [
      {
       "runs": [
        {
-        "t": "Exercise 1 — Listen and complete. Use the adjectives in the bank.",
+        "t": "Exercise 1 — Look at the pictures and complete the sentences with the adjectives. Then listen, check and repeat.",
         "b": true,
         "i": false
        }
@@ -111,7 +111,7 @@ window.STUDY = [
      {
       "runs": [
        {
-        "t": "2  The phone is ____________________ .",
+        "t": "2  The key is ____________________ .",
         "b": false,
         "i": false
        }
@@ -181,10 +181,10 @@ window.STUDY = [
     ]
    }
   ],
-  "notes": "TEACHER NOTE — deck slide 1, Vocabulary Exercise 1, track 23 (56 seconds). Eight items over one picture of a school bag with eight numbered objects: a backpack, a phone, two maths exercises, a calculator, a cell phone, and two answers, one ticked and one crossed. The deck prints the answer to item 1 on the picture itself (the backpack is big), so item 1 is typed here as a blank like the rest. KEY: 1 big, 2 small, 3 easy, 4 hard, 5 old, 6 new, 7 right, 8 wrong. Items 3 and 4 and items 7 and 8 use the same sentence twice because the deck's picture shows two different exercises and two different answers; the picture on this card shows which is which.",
+  "notes": "TEACHER NOTE — deck slide 1, Vocabulary Exercise 1, track 23 (56 seconds). Eight items over one picture of a school bag with eight numbered objects: a backpack, a key, two maths exercises, a calculator, a cell phone, and two written answers, one ticked and one crossed. The deck prints the answer to item 1 on the page beside the picture (the backpack is big); the card types item 1 as a blank like the rest, and the picture on this card is the collage only, so the printed answer is not on it. KEY, from the track: 1 big, 2 small, 3 easy, 4 hard, 5 old, 6 new, 7 right, 8 wrong. Items 3 and 4 and items 7 and 8 use the same sentence twice because the deck's picture shows two different exercises and two different answers; the numbered objects in the picture show which is which.",
   "pics": [
    {
-    "file": "deck/eb2s6/s01-bag.webp"
+    "file": "deck/eb2s6/s01-collage.webp"
    }
   ],
   "audio": "eb2s6-track23.mp3"
