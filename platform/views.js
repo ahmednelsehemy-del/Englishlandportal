@@ -487,7 +487,7 @@
      The deck's own words in the deck's own order, its own pictures, its own table. Nothing is written
      about them, nothing is summarised, nothing is invented. Teacher notes and a slide's printed answers
      sit behind one tap, so a student is not handed the answers before the attempt. */
-  function deckCard(c) {
+  function deckBody(c) {
     const ladder = (s) => (!s ? 15 : s >= 40 ? 26 : s >= 28 ? 21 : s >= 20 ? 17 : 15);
     const isHead = (s) => !!s && s >= 28;
     const runs = (rs) => (rs || []).map((r) => {
@@ -508,6 +508,10 @@
         return `<${tag} class="${cls}" style="font-size:${ladder(p.size)}px">${p.hangs ? '<span class="dl-bul" aria-hidden="true"></span>' : ''}${runs(p.runs)}</${tag}>`;
       }).join('');
     }).join('');
+    return body;
+  }
+  function deckCard(c) {
+    const body = deckBody(c);
     const notes = c.notes ? `<details class="tr dl-notes"><summary>${t('forTeacher')}</summary><div class="tr-b">${esc(c.notes)}</div></details>` : '';
     /* the pictures are not drawn here: withMedia puts them, with the recording and the video, above the
        card's words, so a picture is never left below the questions or below the teacher's disclosure */
@@ -540,7 +544,7 @@
     if (c.type === 'game') {
       if (!hasArr(c.qs)) return plainCard(c);
       const lec = S().stages.lecture, g = (lec.game || {})[c.id] || {}, gr = !!(lec.gameGraded || {})[c.id];
-      return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}${c.audio ? `<div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Listening' })}</div>` : ''}<p class="rules">${esc(L(c.rules))}</p>
+      return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}${hasArr(c.blocks) ? deckBody(c) : ''}${c.audio ? `<div class="stick-audio">${EL.player(c.audio, { speed: true, label: 'Listening' })}</div>` : ''}<p class="rules">${esc(L(c.rules))}</p>
       ${checkBar(c, 'gm')}
       <ol class="qrows gm">${c.qs.map((q, i) => { const typed = typeof q.a === 'string'; const val = g[i] == null ? '' : String(g[i]); const isRight = typed ? gmRight(val, q.a) : g[i] === q.a; return `<li class="gm-q ${gr ? (isRight ? 'ok' : 'no') : ''}"><b>${i + 1}. ${esc(q.q)}</b>${q.img ? `<img class="gm-img" src="${esc(q.img)}" alt="" loading="lazy">` : ''}${typed ? `<input class="gm-in" type="text" dir="ltr" lang="en" autocomplete="off" spellcheck="false" data-gmin="${c.id}:${i}" value="${esc(val)}" ${gr ? 'disabled' : ''} placeholder="type the missing words">` : `<div class="gm-o">${optsFor('gm:'+c.id+':'+i, q.o, (o, oi) => `<button type="button" class="gm-b ${g[i] === oi ? 'on' : ''} ${gr && oi === q.a ? 'ok' : ''} ${gr && g[i] === oi && !isRight ? 'no' : ''}" data-gm="${c.id}:${i}:${oi}" ${gr ? 'disabled' : ''}>${esc(o)}</button>`)}</div>`}${gr ? `<p class="why ${isRight ? 'ok' : 'no'}">${esc(q.why.en)}</p>` : ''}</li>`; }).join('')}</ol>${checkBar(c, 'gm')}`;
     }
@@ -580,7 +584,7 @@
       <div class="vid"><video class="vid-el" controls playsinline preload="metadata" poster="${esc(c.poster || '')}"><source src="${esc(c.file)}" type="video/mp4"></video></div>
       ${(c.lines || []).map((l) => `<div class="tr-line" dir="ltr" lang="en">${esc(l.en)}${EL.mean(l.ar)}</div>`).join('')}
       ${tickList(c, (c.lines || []).map((l) => l.en), 'Say each line with the video, then tick it')}`;
-    if (c.type === 'class') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}<h2 class="h3">${t('ask1')}</h2>${tickList(c, c.ask, 'Ask each one out loud, then tick it', 'ask')}<h2 class="h3 sec">${t('tell1')}</h2>${tickList(c, c.tell, 'Answer each one out loud, then tick it', 'tell')}`;
+    if (c.type === 'class') return `<h1>${esc(L(c.title))}</h1>${leadLines(c)}${hasArr(c.blocks) ? deckBody(c) : ''}<h2 class="h3">${t('ask1')}</h2>${tickList(c, c.ask, 'Ask each one out loud, then tick it', 'ask')}<h2 class="h3 sec">${t('tell1')}</h2>${tickList(c, c.tell, 'Answer each one out loud, then tick it', 'tell')}`;
     if (c.type === 'home') { if (!hasArr(c.days)) return plainCard(c); return `<h1>${esc(L(c.title))}</h1>${c.days.map((d, di) => `<h2 class="h3 sec">${esc(L(d.d))}</h2>${tickList(c, d.t, 'Tick each task when it is done', 'd' + di)}${d.t.filter((x) => x && x.link).map((x) => `<p><a class="btn small ghost" href="${x.link}" target="_blank" rel="noopener">${icon('link')} ${esc(L(x.linkLabel))}</a></p>`).join('')}`).join('')}`; }
     return '';
   }

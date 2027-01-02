@@ -877,6 +877,7 @@ window.STUDY = [
    "en": "Play the conversation once. Answer three things before you look at anything else: how many people are there, who are they, and where are they. New words first: a gym, a day pass, a member.",
    "ar": "شغّل المحادثة مرة. جاوب تلات حاجات قبل ما تبص على أي حاجة: كام واحد فيهم، ومين هما، وهما فين. كلمات جديدة الأول: gym (جيم) و day pass (تصريح يوم) و member (عضو)."
   },
+  "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "Receptionist: Hi. Are you a member?"}], "size": 15, "hangs": false}, {"runs": [{"t": "Victor: No, I'm just here for the day."}], "size": 15, "hangs": false}, {"runs": [{"t": "Receptionist: Okay. So what's your name, please?"}], "size": 15, "hangs": false}, {"runs": [{"t": "Victor: Victor Lopez."}], "size": 15, "hangs": false}, {"runs": [{"t": "Receptionist: And what's your phone number?"}], "size": 15, "hangs": false}, {"runs": [{"t": "Victor: It's 646-555-3048."}], "size": 15, "hangs": false}, {"runs": [{"t": "Receptionist: And your email address?"}], "size": 15, "hangs": false}, {"runs": [{"t": "Victor: It's vlopez6@cup.org."}], "size": 15, "hangs": false}, {"runs": [{"t": "Receptionist: Okay. So it's $10 for today. Here's your pass."}], "size": 15, "hangs": false}, {"runs": [{"t": "Victor: Thanks."}], "size": 15, "hangs": false}]}],
   "audio": "eb1s4-track2.mp3"
  },
  {
@@ -1343,6 +1344,7 @@ window.STUDY = [
    "en": "Play the conversation once. Answer three things: how many people are there, are they friends or meeting for the first time, and where are they.",
    "ar": "شغّل المحادثة مرة. جاوب تلات حاجات: كام واحد فيهم، وهما أصحاب ولا بيتقابلوا أول مرة، وهما فين."
   },
+  "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "A: Hi. How are you doing?"}], "size": 15, "hangs": false}, {"runs": [{"t": "B: Pretty good. How about you?"}], "size": 15, "hangs": false}, {"runs": [{"t": "A: Good, thanks. It's a beautiful day."}], "size": 15, "hangs": false}, {"runs": [{"t": "B: Yeah, it is. Are you here for the concert?"}], "size": 15, "hangs": false}, {"runs": [{"t": "A: Yes. How about you?"}], "size": 15, "hangs": false}, {"runs": [{"t": "B: Well, yeah. But I'm a student here too."}], "size": 15, "hangs": false}, {"runs": [{"t": "A: So are you on vacation?"}], "size": 15, "hangs": false}, {"runs": [{"t": "B: Yes, I am."}], "size": 15, "hangs": false}, {"runs": [{"t": "A: By the way, I'm Alicia."}], "size": 15, "hangs": false}, {"runs": [{"t": "B: I'm Adam. Nice to meet you."}], "size": 15, "hangs": false}, {"runs": [{"t": "A: Well, have a nice day."}], "size": 15, "hangs": false}, {"runs": [{"t": "B: Thanks. You too."}], "size": 15, "hangs": false}]}],
   "audio": "eb1s4-track5.mp3"
  },
  {

@@ -390,6 +390,7 @@ window.STUDY = [
    "en": "Four new words before you read: late, a cafeteria, sick, asleep. Read the conversation on the page while the recording plays, then find the four words in it and say who they are about.",
    "ar": "أربع كلمات جديدة قبل ما تقرا: late (متأخر) و cafeteria (كانتين) و sick (عيان) و asleep (نايم). اقرا المحادثة في الصفحة والتسجيل شغال، وبعدين لاقي الكلمات الأربع فيها وقول عن مين."
   },
+  "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "A: Where's Hiroki? Is he here today?"}], "size": 15, "hangs": false}, {"runs": [{"t": "B: No, he's not. Maybe he's at work."}], "size": 15, "hangs": false}, {"runs": [{"t": "A: Okay. How about Ellen?"}], "size": 15, "hangs": false}, {"runs": [{"t": "B: I don't know. I think she's sick."}], "size": 15, "hangs": false}, {"runs": [{"t": "A: Oh, okay. Are Carmen and Susanna here?"}], "size": 15, "hangs": false}, {"runs": [{"t": "B: No, they're in the cafeteria. They're late again."}], "size": 15, "hangs": false}, {"runs": [{"t": "A: Okay. And Nick?"}], "size": 15, "hangs": false}, {"runs": [{"t": "B: He's over there. I think he's asleep."}], "size": 15, "hangs": false}]}],
   "audio": "eb1s5-track1.mp3"
  },
  {
@@ -742,6 +743,7 @@ window.STUDY = [
    "en": "Play the conversation once and answer two things: how many people are in it, and where are they. The two new words: headphones and keys.",
    "ar": "شغّل المحادثة مرة وجاوب حاجتين: كام واحد فيها، وهما فين. الكلمتين الجديدتين: headphones (هيدفون) و keys (مفاتيح)."
   },
+  "blocks": [{"kind": "text", "paras": [{"runs": [{"t": "A: What's this? Laura, is this your cell phone?"}], "size": 15, "hangs": false}, {"runs": [{"t": "Laura: Yes, it is. Thanks."}], "size": 15, "hangs": false}, {"runs": [{"t": "Laura: Oh, and these are my headphones."}], "size": 15, "hangs": false}, {"runs": [{"t": "A: They're cool."}], "size": 15, "hangs": false}, {"runs": [{"t": "Laura: Okay. See you tomorrow."}], "size": 15, "hangs": false}, {"runs": [{"t": "A: Wait. Is this your bag?"}], "size": 15, "hangs": false}, {"runs": [{"t": "Laura: Yeah. And are these your keys?"}], "size": 15, "hangs": false}, {"runs": [{"t": "A: Yeah, they are."}], "size": 15, "hangs": false}, {"runs": [{"t": "Laura: Wait. My sunglasses."}], "size": 15, "hangs": false}, {"runs": [{"t": "A: They're on your head."}], "size": 15, "hangs": false}]}],
   "audio": "eb1s5-track4.mp3"
  },
  {
