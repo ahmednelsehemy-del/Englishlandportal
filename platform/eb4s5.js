@@ -1339,19 +1339,19 @@ window.READING = {
 
 window.WRITING = {
  "title": {
-  "en": "Writing: instructions for your room",
-  "ar": "الكتابة: تعليمات لأوضتك"
+  "en": "Writing: a note for your younger brother",
+  "ar": "الكتابة: ورقة لأخوك الصغير"
  },
  "lead": {
-  "en": "The deck's task: write five short sentences. Two instructions for your room or your class, one sign you saw today, one thing you bought in a shop, and one sentence saying what you did not buy and why.",
-  "ar": "مهمة الديك: اكتب خمس جمل قصيرة. اتنين تعليمات لأوضتك أو فصلك، ولافتة شوفتها النهارده، وحاجة اشتريتها من محل، وجملة بتقول اشتريت إيه لأ وليه."
+  "en": "Your younger brother is at home alone this evening. Write five short sentences for him: two instructions, one affirmative and one negative, one sign in your building written as an instruction, one thing you bought for him with its price, and one thing you did not buy and why.",
+  "ar": "أخوك الصغير لوحده في البيت النهاردة بالليل. اكتبله خمس جمل قصيرة: اتنين تعليمات، واحدة إيجابية وواحدة منفية، ولافتة في عمارتكم مكتوبة كتعليمة، وحاجة اشتريتها له بسعرها، وحاجة اشتريتها لأ وليه."
  },
  "min": 35,
  "max": 70,
  "must": [
   "two instructions, one affirmative and one negative",
-  "one sign you saw today, written as an instruction",
-  "one thing you bought, with its price",
+  "one sign in your building, written as an instruction",
+  "one thing you bought for him, with its price",
   "one thing you did not buy, and why"
  ],
  "rubric": [
@@ -1360,7 +1360,7 @@ window.WRITING = {
   "Please somewhere, used correctly.",
   "Every sentence has a capital letter and a full stop."
  ],
- "model": "Sit down, please. Don't run in the corridor. Don't talk in the library. I bought two notebooks for four dollars. I did not buy the blue bag because it was expensive.",
+ "model": "Do your homework before dinner, please. Don't open the door to anybody. Don't use the lift alone. I bought you a sandwich for fifteen pounds. I did not buy the orange juice because the shop was closed.",
  "checklist": [
   "Five sentences",
   "Two imperatives, one negative",
