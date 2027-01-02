@@ -710,6 +710,9 @@ button,.btn,.opt,.chip,.srow{touch-action:manipulation}
 .dl-bul{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--gold);margin-inline-end:8px;vertical-align:middle}
 .dl-fig{margin:0 0 10px}
 .dl-fig img{width:100%;height:auto;border-radius:10px;display:block}
+.dl-figs.many{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:8px;margin:4px 0 10px}
+.dl-figs.many .dl-fig{margin:0}
+.dl-figs.many .dl-fig img{border-radius:8px}
 .deck-t-wrap{overflow-x:auto;margin:0 0 12px;-webkit-overflow-scrolling:touch}
 .deck-t{border-collapse:collapse;width:100%;font-size:13px;min-width:280px}
 .deck-t th,.deck-t td{border:1px solid var(--line);padding:6px 8px;text-align:start;vertical-align:top}

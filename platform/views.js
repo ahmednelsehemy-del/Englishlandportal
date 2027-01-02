@@ -369,7 +369,12 @@
   /* A card carries its pictures and its recording wherever they live in it. The per-type renderers
      above draw the words; this puts back the deck's pictures and the card's audio, so a card that says
      "look at the picture" always has the picture on it, whatever type the card is. */
-  const picFigs = (c) => `<div class="dl-figs">${(c.pics || []).map((p) => `<figure class="dl-fig"><img src="${esc(p.file)}" alt="" loading="lazy" onerror="EL.imgMissing(this)"></figure>`).join('')}</div>`;
+  /* a deck card with one picture shows it large; a card with a run of pictures, like the eighteen
+     number photographs on EB2 slide 7, shows them in a grid so the card stays a card and not a column */
+  const picFigs = (c) => {
+    const many = (c.pics || []).length > 3 ? ' many' : '';
+    return `<div class="dl-figs${many}">${(c.pics || []).map((p) => `<figure class="dl-fig"><img src="${esc(p.file)}" alt="" loading="lazy" onerror="EL.imgMissing(this)"></figure>`).join('')}</div>`;
+  };
   function withMedia(c, x) {
     if (!c || typeof x !== 'string') return x;
     let add = '';
