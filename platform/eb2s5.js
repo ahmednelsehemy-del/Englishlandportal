@@ -42,8 +42,8 @@ window.COURSE = {
  { n: 5, title: { en: 'A world of learning', ar: 'عالم من التعلّم' }, src: 'session' }
  ]
 };
-window.STAGES = ["lecture","grammar","vocab","reading","writing","speaking"];
-window.STAGE_KIND = {"lecture":"read","grammar":"bank","vocab":"bank","reading":"passage","writing":"write","speaking":"speak"};
+window.STAGES = ["lecture","grammar","vocab","listen","reading","writing","speaking","shadowing"];
+window.STAGE_KIND = {"lecture":"read","grammar":"bank","vocab":"bank","listen":"listen","reading":"passage","writing":"write","speaking":"speak","shadowing":"shadow"};
 window.STUDY = [
  {
   "id": "s01",
@@ -2688,6 +2688,317 @@ window.SPEAKING = {
    ],
    "model": "Are you good at sport? Are you from Tanta?",
    "modelAr": "أنت شاطر في الرياضة؟ أنت من طنطا؟"
+  }
+ ]
+};
+window.LISTEN = {
+ "title": {
+  "en": "Listening: first day back",
+  "ar": "الاستماع: أول يوم في السنة"
+ },
+ "lead": {
+  "en": "One recording, nine turns, forty-three seconds. Two pupils meet in the playground on the first day and compare their classes. Listen once from start to finish, then answer the five questions.",
+  "ar": "تسجيل واحد، تسع أدوار، تلاتة وأربعين ثانية. طالبين بيتقابلوا في الفناء أول يوم وبيتكلموا عن فصولهم. اسمع مرة من الأول للآخر، وبعدين جاوب الخمس أسئلة."
+ },
+ "src": {
+  "en": "Recorded for this session by the platform: two pupils in a playground in Mansoura. Not the deck's audio, and not the three students from the reading.",
+  "ar": "متسجل للجلسة دي على المنصة: طالبين في فناء مدرسة في المنصورة. مش صوت الديك، ولا التلات طلبة بتوع القراءة."
+ },
+ "people": {
+  "LEDA": {
+   "en": "Leda, a pupil",
+   "ar": "ليدا، طالبة"
+  },
+  "ACHIRD": {
+   "en": "Achird, a pupil",
+   "ar": "أشيرد، طالب"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Two pupils, one class each. The recording gives one class, one number of students, two subjects, the school days and one art lesson, so listen for the numbers and the days.",
+    "ar": "طالبين، ولكل واحد فصل. التسجيل فيه فصل واحد، وعدد طلاب، ومادتين، وأيام المدرسة، وحصة رسم واحدة، فاسمّع على الأرقام والأيام."
+   },
+   "where": {
+    "en": "The whole recording plays on the next step.",
+    "ar": "التسجيل كله بيتشغل في الخطوة اللي بعدها."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "While you listen",
+    "ar": "وانت بتسمع"
+   },
+   "body": {
+    "en": "Both pupils use we for the class and I for themselves. Write nothing on the first listen; take the five questions on the second.",
+    "ar": "الاتنين بيستخدموا we للفصل و I لنفسهم. متكتبش حاجة في أول مرة، وخد الخمس أسئلة في المرة التانية."
+   },
+   "where": {
+    "en": "The five questions come after the conversation has played to its end.",
+    "ar": "الخمس أسئلة بتيجي بعد ما المحادثة تخلص."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "eb2s5-listen.mp3",
+  "note": {
+   "en": "One conversation in the playground, nine turns. Listen once from start to finish, then answer the five questions.",
+   "ar": "محادثة واحدة في فناء المدرسة، تسع أدوار. اسمع مرة من الأول للآخر، وبعدين جاوب الخمس أسئلة."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "who": "LEDA",
+    "text": "Hi, Achird! Are you in class 3A this year?",
+    "ar": "أهلاً أشيرد! أنت في فصل 3A السنة دي؟"
+   },
+   {
+    "id": "l02",
+    "who": "ACHIRD",
+    "text": "Yes, I am. We're twenty-eight students, and our teacher is Mr Zaki.",
+    "ar": "أيوه. إحنا تمانية وعشرين طالب، ومدرسنا مستر زكي."
+   },
+   {
+    "id": "l03",
+    "who": "LEDA",
+    "text": "Twenty-eight! My class is 3B and we're thirty. What are your favorite subjects?",
+    "ar": "تمانية وعشرين! فصلي 3B وإحنا تلاتين. إيه موادك المفضلة؟"
+   },
+   {
+    "id": "l04",
+    "who": "ACHIRD",
+    "text": "Geography and English. I'm good at English, but I'm not good at maths.",
+    "ar": "الجغرافيا والإنجليزي. أنا شاطر في الإنجليزي، بس مش شاطر في الرياضيات."
+   },
+   {
+    "id": "l05",
+    "who": "LEDA",
+    "text": "When are your classes?",
+    "ar": "حصصك امتى؟"
+   },
+   {
+    "id": "l06",
+    "who": "ACHIRD",
+    "text": "From Sunday to Thursday, from eight o'clock to two thirty.",
+    "ar": "من الحد للخميس، من تمانية لتلاتة إلا تلت."
+   },
+   {
+    "id": "l07",
+    "who": "LEDA",
+    "text": "And when is your art class?",
+    "ar": "وحصة الرسم امتى؟"
+   },
+   {
+    "id": "l08",
+    "who": "ACHIRD",
+    "text": "Art is on Tuesday at ten o'clock, in room 4A. Are you in that class too?",
+    "ar": "الرسم يوم التلات الساعة عشرة، في أوضة 4A. إنت كمان في الفصل ده؟"
+   },
+   {
+    "id": "l09",
+    "who": "LEDA",
+    "text": "Yes! See you on Tuesday.",
+    "ar": "أيوه! أشوفك التلات."
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": {
+    "en": "What class is Achird in?",
+    "ar": "أشيرد في أنهي فصل؟"
+   },
+   "o": [
+    "Class 3A",
+    "Class 3B",
+    "Class 4A",
+    "Class 2A"
+   ],
+   "a": 0,
+   "why": {
+    "en": "His first answer says he is in class 3A.",
+    "ar": "أول جواب بيقول هو في فصل 3A."
+   },
+   "w": [
+    "",
+    "3B is Leda's class.",
+    "4A is the art room.",
+    "2A is not in the recording."
+   ]
+  },
+  {
+   "id": "q2",
+   "q": {
+    "en": "How many students are in his class?",
+    "ar": "كام طالب في فصله؟"
+   },
+   "o": [
+    "Twenty-eight",
+    "Thirty",
+    "Twenty-four",
+    "Thirty-eight"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says we're twenty-eight students.",
+    "ar": "بيقول إحنا تمانية وعشرين طالب."
+   },
+   "w": [
+    "",
+    "thirty is Leda's class.",
+    "twenty-four is not said.",
+    "thirty-eight is not said."
+   ]
+  },
+  {
+   "id": "q3",
+   "q": {
+    "en": "What are his favorite subjects?",
+    "ar": "إيه مواده المفضلة؟"
+   },
+   "o": [
+    "Geography and English",
+    "English and maths",
+    "Art and geography",
+    "Maths and science"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He gives geography and English, and says he is not good at maths.",
+    "ar": "بيقول الجغرافيا والإنجليزي، وبيقول مش شاطر في الرياضيات."
+   },
+   "w": [
+    "",
+    "maths is the subject he is not good at.",
+    "art is a class on Tuesday, not his favorite.",
+    "maths is the one he is not good at."
+   ]
+  },
+  {
+   "id": "q4",
+   "q": {
+    "en": "Which days are his classes?",
+    "ar": "حصصه أنهي أيام؟"
+   },
+   "o": [
+    "Sunday to Thursday",
+    "Monday to Friday",
+    "Sunday to Wednesday",
+    "Tuesday to Thursday"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says from Sunday to Thursday.",
+    "ar": "بيقول من الحد للخميس."
+   },
+   "w": [
+    "",
+    "Monday to Friday is the deck's school week.",
+    "he also goes on Thursday.",
+    "he also goes on Sunday and Monday."
+   ]
+  },
+  {
+   "id": "q5",
+   "q": {
+    "en": "When is his art class?",
+    "ar": "حصة الرسم امتى؟"
+   },
+   "o": [
+    "Tuesday at ten o'clock",
+    "Thursday at ten o'clock",
+    "Tuesday at two thirty",
+    "Sunday at eight o'clock"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says art is on Tuesday at ten o'clock.",
+    "ar": "بيقول الرسم يوم التلات الساعة عشرة."
+   },
+   "w": [
+    "",
+    "Thursday is a school day but not the art day.",
+    "two thirty is when the school day ends.",
+    "Sunday at eight is when classes start."
+   ]
+  }
+ ]
+};
+window.SHADOW = {
+ "minTakes": 1,
+ "audio": "eb2s5-shadow.mp3",
+ "src": {
+  "en": "Six lines from this session's own recording: a pupil asking a teacher about the art room. Not the deck's audio.",
+  "ar": "ست سطور من تسجيل الجلسة نفسه: طالبة بتسأل مدرس عن أوضة الرسم. مش صوت الديك."
+ },
+ "lines": [
+  {
+   "id": "s01",
+   "who": "LEDA",
+   "text": "Excuse me. Where is the art room, please?",
+   "ar": "لو سمحت. أوضة الرسم فين؟",
+   "tip": {
+    "en": "Start with the polite opening, then the question: where is ... ?",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s02",
+   "who": "ZUBENELGENUBI",
+   "text": "It's on the first floor, next to the library.",
+   "ar": "في الدور الأول، جنب المكتبة.",
+   "tip": {
+    "en": "Two places in one line: on the first floor, next to the library.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s03",
+   "who": "LEDA",
+   "text": "Are we in the same room every week?",
+   "ar": "إحنا في نفس الأوضة كل أسبوع؟",
+   "tip": {
+    "en": "A question with be: are before we.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s04",
+   "who": "ZUBENELGENUBI",
+   "text": "No, we aren't. On Tuesday you're in room 4A.",
+   "ar": "لأ، إحنا مش كده. يوم التلات إنت في أوضة 4A.",
+   "tip": {
+    "en": "The short answer keeps the full form: No, we aren't.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s05",
+   "who": "LEDA",
+   "text": "I'm not very good at drawing!",
+   "ar": "أنا مش شاطر قوي في الرسم!",
+   "tip": {
+    "en": "The negative of I am is I'm not.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s06",
+   "who": "ZUBENELGENUBI",
+   "text": "You're fine. Bring a pencil and come at ten o'clock.",
+   "ar": "إنت كويس. هات قلم رصاص وتعالى الساعة عشرة.",
+   "tip": {
+    "en": "Two short commands, both with the plain verb.",
+    "ar": ""
+   }
   }
  ]
 };
