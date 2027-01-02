@@ -131,6 +131,7 @@
     'prep:2-2': { state: 'built', key: 'eb2s2', title: { en: 'Numbers, days and the time', ar: 'الأرقام والأيام والوقت' } },
     'prep:2-3': { state: 'built', key: 'eb2s3', title: { en: 'Hours, days, numbers and new friends', ar: 'الساعات والأيام والأرقام وأصدقاء جداد' } },
     'prep:2-4': { state: 'built', key: 'eb2s4', title: { en: 'School subjects and the school week', ar: 'مواد المدرسة وأسبوع مدرسة' } },
+    'prep:2-5': { state: 'built', key: 'eb2s5', title: { en: 'A world of learning', ar: 'عالم من التعلّم' } },
     'prep:5-6': { state: 'built', key: 'eb5s6', title: { en: 'Wh-questions and clothes', ar: 'أسئلة wh والهدوم' } },
     'prep:5-5': { state: 'built', key: 'eb5s5', title: { en: 'My style: describing people', ar: 'ستايلي: وصف الناس' } },
     'prep:5-4': { state: 'built', key: 'eb5s4', title: { en: 'Borough Market, and what you eat', ar: 'سوق بورو، وبتاكل إيه' } },
