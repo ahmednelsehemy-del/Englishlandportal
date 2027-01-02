@@ -304,14 +304,20 @@ window.WRITING = {
 
 /* ---------- 6. SPEAKING ---------- */
 window.SPEAKING = {
- title: { en: 'Speaking: the interview at the fair', ar: 'التحدث: المقابلة في المعرض' },
- lead: { en: 'Record yourself doing the interview twice: once as the candidate and once as the HR manager. Two minutes each. Use at least three of the five expressions of accomplishment, and keep the polite disagreement phrase for the manager.', ar: 'سجّل نفسك وانت بتعمل المقابلة مرتين: مرة مرشح ومرة مدير موارد بشرية. دقيقتين لكل مرة. استخدم على الأقل تلاتة من تعبيرات الإنجاز الخمسة، وخلي عبارة الاختلاف المؤدب للمدير.' },
- need: 90,
- prompts: [
-  'Candidate: tell me about a project you are working on now.',
-  'Candidate: what did you do last year that you are proud of?',
-  'Manager: what do you believe about this candidate, and what is one concern?',
-  'Manager: disagree politely with one thing the candidate said.'
+ "title": {
+  "en": "Speaking: the club meeting",
+  "ar": "التحدث: اجتماع النادي"
+ },
+ "lead": {
+  "en": "Record yourself twice: once as the team member telling the club what your team finished last term, and once as the club leader who praises one thing and raises one concern politely. Two minutes each. Use at least three of the five expressions of accomplishment, and keep the polite disagreement phrase for the leader.",
+  "ar": "سجّل نفسك مرتين: مرة كعضو فريق بيحكي للنادي هو فريقه خلّص إيه الترم اللي فات، ومرة كقائد النادي اللي بيمدح حاجة وبيطرح قلق واحد بأدب. دقيقتين لكل مرة. استخدم على الأقل تلاتة من تعبيرات الإنجاز الخمسة، وخلي عبارة الاختلاف المؤدب للقائد."
+ },
+ "need": 90,
+ "prompts": [
+  "Team member: tell the club what your team finished last term, and what you are working on now.",
+  "Team member: what did you do that you are proud of, and what did you learn from it?",
+  "Leader: what do you believe about this team, and what is one concern?",
+  "Leader: disagree politely with one thing the team member said."
  ]
 };
 

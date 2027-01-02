@@ -1440,23 +1440,23 @@ window.WRITING = {
 
 window.SPEAKING = {
  "title": {
-  "en": "Speaking: your things",
-  "ar": "التحدث: حاجاتك"
+  "en": "Speaking: the lost-property box",
+  "ar": "التحدث: صندوق المفقودات"
  },
  "lead": {
-  "en": "One minute for each question. The last two are the deck's role-play about a favourite possession and its what-is-in-the-bag game.",
-  "ar": "دقيقة لكل سؤال. آخر اتنين لعب الدور بتاع الديك عن حاجة مفضلة، ولعبة إيه اللي في الشنطة."
+  "en": "One minute for each question. The school office has a box of things students left behind. Describe what is in it, say whose you think each thing is, and use two adjectives for each one.",
+  "ar": "دقيقة لكل سؤال. مكتب المدرسة عنده صندوق فيه حاجات الطلبة نسيوها. اوصف اللي فيه، وقول كل حاجة تخص مين في رأيك، واستخدم صفتين لكل حاجة."
  },
  "need": 60,
  "prompts": [
-  "What is your favourite possession, and why?",
-  "Do you have a bike?",
-  "Do you have headphones?",
-  "Does your partner have a laptop?",
-  "Do you have a collection? What do you collect?",
-  "What do you have in your bag right now?",
-  "Role-play: tell your partner about one possession with two adjectives, and answer their questions about it.",
-  "What is in the bag: mime one possession without talking, and let your partner ask Is it a...? until they get it."
+  "What is in the lost-property box? Name three things you can see.",
+  "Choose one thing and describe it with two adjectives: a small blue bag, a heavy old book.",
+  "Whose do you think it is? Say why you think so.",
+  "Do you have a collection at home? What do you collect, and how many do you have?",
+  "Have you ever lost something at school? Tell me what it was and how you found it.",
+  "What should the school do with the things nobody takes? Give your reason.",
+  "Role-play: you work in the office. Your partner describes a thing they lost, and you ask two questions about it before you look in the box.",
+  "Your partner describes one thing from the box without naming it, and you ask Is it a...? until you guess it."
  ]
 };
 
