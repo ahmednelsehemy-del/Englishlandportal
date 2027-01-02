@@ -2529,8 +2529,8 @@ window.LISTEN = {
   "ar": "تسجيل واحد، تمانية أدوار، تسعة وتلاتين ثانية. أم بتتكلم مع المدرسة عن جدول ابنها. اسمع مرة من الأول للآخر، وبعدين جاوب الخمس أسئلة."
  },
  "src": {
-  "en": "Recorded for this session by the platform: a mother, her son and the school office. Not the deck's audio, not Chris or John, and not the notice board.",
-  "ar": "متسجل للجلسة دي على المنصة: أم وابنها ومكتب المدرسة. مش صوت الديك، ولا كريس ولا جون، ولا لوحة الإعلانات."
+  "en": "Recorded for this session by the platform: a mother and her son on the telephone. Not the deck's audio, not Chris or John, and not the notice board.",
+  "ar": "متسجل للجلسة دي على المنصة: أم وابنها على التليفون. مش صوت الديك، ولا كريس ولا جون، ولا لوحة الإعلانات."
  },
  "people": {
   "SULAFAT": {
@@ -2556,6 +2556,21 @@ window.LISTEN = {
    "where": {
     "en": "The whole recording plays on the next step.",
     "ar": "التسجيل كله بيتشغل في الخطوة اللي بعدها."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "While you listen",
+    "ar": "وانت بتسمع"
+   },
+   "body": {
+    "en": "Two speakers only. The mother asks three questions; the boy answers each one with a class, a day, a room or a time. Write nothing on the first listen, and take the five questions on the second.",
+    "ar": "متكلمين بس. الأم بتسأل تلات أسئلة، والولد بيجاوب على كل واحد بفصل أو يوم أو أوضة أو وقت. متكتبش حاجة في أول مرة، وخد الخمس أسئلة في المرة التانية."
+   },
+   "where": {
+    "en": "The five questions come after the conversation has played to its end.",
+    "ar": "الخمس أسئلة بتيجي بعد ما المحادثة تخلص."
    }
   }
  ],
