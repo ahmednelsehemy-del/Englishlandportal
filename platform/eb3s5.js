@@ -1695,21 +1695,80 @@ window.WRITING = {
  ]
 };
 window.SPEAKING = {
- "minSeconds": 20, "fastSeconds": 12,
+ "minSeconds": 20,
+ "fastSeconds": 12,
  "tips": [
-  {"en": "Answer with a full sentence, then say where it is: I go to the mall. It's next to the park.", "ar": "جاوب بجملة كاملة وبعدين قول هو فين."},
-  {"en": "Use there is for one thing and there are for two or more: There is a bank. There are two restaurants.", "ar": "there is لواحد و there are لأكتر من واحد."},
-  {"en": "Say why you like the place: the coffee is good, the people are friendly.", "ar": "قول ليه بتحب المكان."}
+  {
+   "en": "Answer with a full sentence, then say where it is: I go to the market. It's next to the park.",
+   "ar": "جاوب بجملة كاملة وبعدين قول هو فين: I go to the market. It's next to the park."
+  },
+  {
+   "en": "Use there is for one thing and there are for two or more: There is a bank. There are two restaurants.",
+   "ar": "there is لواحد و there are لأكتر من واحد: There is a bank. There are two restaurants."
+  },
+  {
+   "en": "Say why you go there: the bread is fresh, the man knows my family.",
+   "ar": "قول ليه بتروح هناك: العيش طازة، والراجل يعرف عيلتي."
+  }
  ],
  "qs": [
-  {"id":"s1","q":"What is your favourite hangout?","qAr":"مكانك المفضل إيه؟","use":["My favourite hangout is ...","I like ..."],"model":"My favourite hangout is the coffee shop near my house.","modelAr":"مكاني المفضل القهوة اللي قريبة من بيتي."},
-  {"id":"s2","q":"Where is the coffee shop?","qAr":"القهوة فين؟","use":["It is next to ...","It is across from ..."],"model":"It is next to the park.","modelAr":"هي جنب الحديقة."},
-  {"id":"s3","q":"Is there a mall in your neighbourhood?","qAr":"في مول في حيّك؟","use":["Yes, there is.","No, there isn't."],"model":"Yes, there is. It's across from the gym.","modelAr":"أيوه. قصاد الجيم."},
-  {"id":"s4","q":"Are there any restaurants in your neighbourhood?","qAr":"في مطاعم في حيّك؟","use":["Yes, there are ...","No, there aren't any ..."],"model":"Yes, there are two small restaurants next to the bank.","modelAr":"أيوه، في مطعمين صغيرين جنب البنك."},
-  {"id":"s5","q":"Where are you now?","qAr":"انت فين دلوقتي؟","use":["I'm at ...","I'm in ..."],"model":"I'm at school, in the classroom.","modelAr":"أنا في المدرسة، في الفصل."},
-  {"id":"s6","q":"Do you go to the mall on Fridays?","qAr":"بتروح المول يوم الجمعة؟","use":["Yes, I do.","No, I don't."],"model":"Yes, I do. I go with my brother.","modelAr":"أيوه، بروح مع أخويا."},
-  {"id":"s7","q":"What is in your ideal street?","qAr":"شارعك المثالي فيه إيه؟","use":["There is a ...","There are ..."],"model":"There is a big park and there are three coffee shops.","modelAr":"في حديقة كبيرة وتلات قهاوي."},
-  {"id":"s8","q":"Why do you like your hangout?","qAr":"ليه بتحب مكانك المفضل؟","use":["Because the coffee is good.","Because my friends are there."],"model":"Because the coffee is good and my friends are there.","modelAr":"لأن القهوة حلوة وأصحابي هناك."}
+  {
+   "id": "s1",
+   "q": "Which shop do you go to every week, and what do you buy there?",
+   "qAr": "بتروح أنهي محل كل أسبوع، وبتشتري منه إيه؟",
+   "use": [
+    "I go to ... every week.",
+    "I buy ... there."
+   ],
+   "model": "I go to the bakery in our street every week. I buy bread and cakes there.",
+   "modelAr": "بروح الفرن اللي في شارعنا كل أسبوع. بشتري عيش وكيك من هناك."
+  },
+  {
+   "id": "s2",
+   "q": "Where is that shop? Say what it is next to and what it is across from.",
+   "qAr": "المحل ده فين؟ قول هو جنب إيه وقصاد إيه.",
+   "use": [
+    "It is next to ...",
+    "It is across from ..."
+   ],
+   "model": "It is next to the pharmacy and across from the bank.",
+   "modelAr": "هو جنب الصيدلية وقصاد البنك."
+  },
+  {
+   "id": "s3",
+   "q": "Is there a market near your home? What is there in it?",
+   "qAr": "في سوق قريب من بيتك؟ فيه إيه؟",
+   "use": [
+    "Yes, there is.",
+    "There are ...",
+    "No, there isn't."
+   ],
+   "model": "Yes, there is. There are small shops and a lot of fruit.",
+   "modelAr": "أيوه، في. فيه محلات صغيرة وفاكهة كتير."
+  },
+  {
+   "id": "s4",
+   "q": "Why do you go to that shop and not another one?",
+   "qAr": "ليه بتروح المحل ده مش محل تاني؟",
+   "use": [
+    "I go there because ...",
+    "The ... is ..."
+   ],
+   "model": "I go there because the bread is fresh and the man knows my family.",
+   "modelAr": "بروح هناك لأن العيش طازة والراجل يعرف عيلتي."
+  },
+  {
+   "id": "s5",
+   "q": "Ask your partner three questions about the shops near their home.",
+   "qAr": "اسأل زميلك تلات أسئلة عن المحلات اللي قريب من بيته.",
+   "use": [
+    "Is there a ... near your home?",
+    "Where is it?",
+    "What do you buy there?"
+   ],
+   "model": "Is there a market near your home? Where is it? What do you buy there?",
+   "modelAr": "في سوق قريب من بيتك؟ هو فين؟ بتشتري منه إيه؟"
+  }
  ]
 };
 window.SHADOW = {

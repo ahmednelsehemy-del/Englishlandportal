@@ -1446,19 +1446,19 @@ window.WRITING = {
 
 window.SPEAKING = {
  "title": {
-  "en": "Speaking: your interests and your abilities",
-  "ar": "التحدث: اهتماماتك وقدراتك"
+  "en": "Speaking: the club you want to join",
+  "ar": "التحدث: النادي اللي عايز تنضم له"
  },
  "lead": {
-  "en": "Answer in short sentences, and use interested in, good at, can and can't.",
-  "ar": "جاوب بجمل قصيرة، واستخدم interested in و good at و can و can't."
+  "en": "The school has five clubs this year. Answer in short sentences, and use interested in, good at, can and can't.",
+  "ar": "المدرسة عندها خمس أنشطة السنة دي. جاوب بجمل قصيرة، واستخدم interested in و good at و can و can't."
  },
  "need": 20,
  "prompts": [
-  "Are you interested in music? What kind?",
-  "What are you good at?",
+  "Which club do you want to join this year, and why?",
+  "What are you good at, and what are you not good at yet?",
   "What can you do that your friend cannot?",
-  "What is your favourite movie or game, and why?",
+  "What would you like to learn to do in that club?",
   "Ask your partner three questions with can and interested in."
  ]
 };
