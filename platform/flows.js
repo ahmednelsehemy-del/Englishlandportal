@@ -502,14 +502,26 @@
     const a = analyse(st.text);
     return EL.shell('writing', `<p class="eyebrow">${EL.stageOf('writing')}</p><h1 class="q">${esc(L(W.prompt))}</h1>${EL.pic(W.pic)}
       ${st.text ? '' : EL.tutor('greeting', 'writing', null, { size: 66, cls: 'mini' })}<ul class="hints">${W.help.map((h) => `<li>${esc(L(h))}</li>`).join('')}</ul>
-      <details class="tr"><summary>${t('wStarters')}</summary><ul class="starters" dir="ltr" lang="en">${W.starters.map((s) => `<li>${esc(s)}</li>`).join('')}</ul></details>
-      <p class="callout"><b>${t('wLimits')}</b> ${t('wLimitsBody', { s: W.sentences, w: W.minWords, p: W.needPhrases })}</p>
+      ${(W.starters && W.starters.length) ? `<details class="tr"><summary>${t('wStarters')}</summary><ul class="starters" dir="ltr" lang="en">${W.starters.map((s) => `<li>${esc(s)}</li>`).join('')}</ul></details>` : ''}
+      ${(W.sentences || W.minWords || W.needPhrases) ? `<p class="callout"><b>${t('wLimits')}</b> ${limLine(W)}</p>` : ''}
       <textarea id="writeIn" class="area tall" rows="12" dir="ltr" lang="en" spellcheck="true" placeholder="${esc(t('wPlaceholder'))}">${esc(st.text)}</textarea>
-      <div class="meters"><div><b id="wc1">${a.sents.length}</b>/${W.sentences}<small>${t('wCount')}</small></div><div><b id="wc2">${a.words}</b><small>${t('wWords')}</small></div><div><b id="wc3">${a.used.length}</b>/${W.needPhrases}<small>${t('wPhrases')}</small></div></div>
+      <div class="meters">${W.sentences ? `<div><b id="wc1">${a.sents.length}</b>/${W.sentences}<small>${t('wCount')}</small></div>` : ''}<div><b id="wc2">${a.words}</b><small>${t('wWords')}</small></div>${W.needPhrases ? `<div><b id="wc3">${a.used.length}</b>/${W.needPhrases}<small>${t('wPhrases')}</small></div>` : ''}</div>
       <div id="wIssues">${st.tries && st.lastIssues && st.lastIssues.length ? `<div class="callout bad"><b>${t('wIssues')}</b><ul>${st.lastIssues.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}</div>`,
       `<span></span><button class="btn primary" type="button" data-wsubmit="1">${t('wCheck')}</button>`);
   };
 
+  /* a requirement line lists only what the task actually sets: a zero or an unset count is
+     left out, never printed as zero, because a student reading "at least 0 of the phrases" learns
+     that the page is unfinished. */
+  const limLine = (W) => {
+    const parts = [];
+    if (W.sentences) parts.push(t('wLimSent', { n: W.sentences }));
+    if (W.minWords) parts.push(t('wLimWords', { n: W.minWords }));
+    if (W.needPhrases) parts.push(t('wLimPhr', { n: W.needPhrases }));
+    if (!parts.length) return '';
+    if (parts.length === 1) return parts[0];
+    return parts.slice(0, -1).join(', ') + t('wAnd') + parts[parts.length - 1];
+  };
   /* ================= SPEAKING ================= */
   const RS = { mode: 'idle', err: false, dur: 0, q: null };
   /* A session may list its speaking prompts as plain questions with a time to fill. The view needs an
@@ -810,7 +822,7 @@
     if (e.target.id === 'personalIn') { STG().reading.personal = e.target.value; EL.save(); const n = wc(e.target.value); document.getElementById('pw').textContent = n; document.getElementById('rsubmit').disabled = n < (window.READING.personal.minWords || 10); }
     if (e.target.id === 'writeIn') { const W = window.WRITING; const wst = STG().writing; wst.text = e.target.value;
       /* the previous correction belongs to the previous text: the moment the student edits, it goes */
-      if (wst.lastIssues && wst.lastIssues.length) { wst.lastIssues = []; const box = document.getElementById('wIssues'); if (box) box.innerHTML = ''; } const a = analyse(e.target.value); document.getElementById('wc1').textContent = a.sents.length; document.getElementById('wc2').textContent = a.words; document.getElementById('wc3').textContent = a.used.length; EL.save(); }
+      if (wst.lastIssues && wst.lastIssues.length) { wst.lastIssues = []; const box = document.getElementById('wIssues'); if (box) box.innerHTML = ''; } const a = analyse(e.target.value); const c1 = document.getElementById('wc1'); if (c1) c1.textContent = a.sents.length; const c2 = document.getElementById('wc2'); if (c2) c2.textContent = a.words; const c3 = document.getElementById('wc3'); if (c3) c3.textContent = a.used.length; EL.save(); }
   });
   document.addEventListener('change', async (e) => {
     const inp = e.target.closest('input[type=file][data-up]');
