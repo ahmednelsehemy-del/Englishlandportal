@@ -40,8 +40,8 @@ window.COURSE = {
  { n: 6, title: { en: 'Basic adjectives and be with he, she and it', ar: 'الصفات الأساسية و be مع he و she و it' }, src: 'session' }
  ]
 };
-window.STAGES = ["lecture","grammar","vocab","reading","writing","speaking"];
-window.STAGE_KIND = {"lecture":"read","grammar":"bank","vocab":"bank","reading":"passage","writing":"write","speaking":"speak"};
+window.STAGES = ["lecture","grammar","vocab","listen","reading","writing","speaking","shadowing"];
+window.STAGE_KIND = {"lecture":"read","grammar":"bank","vocab":"bank","listen":"listen","reading":"passage","writing":"write","speaking":"speak","shadowing":"shadow"};
 window.STUDY = [
  {
   "id": "s01",
@@ -3403,6 +3403,311 @@ window.SPEAKING = {
    ],
    "model": "Is she good at maths? Is her flat big?",
    "modelAr": "هي شاطرة في الرياضيات؟ أوضتها كبيرة؟"
+  }
+ ]
+};
+window.LISTEN = {
+ "title": {
+  "en": "Listening: at the lost-property desk",
+  "ar": "الاستماع: على مكتب المفقودات"
+ },
+ "lead": {
+  "en": "One recording, ninety seconds: eight turns, two short points, then the same eight turns again. Two pupils look for a bag at the school lost-property desk. Listen to the whole recording, then answer the five questions.",
+  "ar": "تسجيل واحد، تسعين ثانية: تمانية أدوار، ونقطتين مختصرتين، وبعدين نفس التمانية أدوار تاني. طالبين بيدوروا على شنطة على مكتب المفقودات. اسمع التسجيل كله، وبعدين جاوب الخمس أسئلة."
+ },
+ "src": {
+  "en": "Recorded for this session by the platform: two pupils at the lost-property desk. Not the deck's audio, and not the deck's school bag exercise.",
+  "ar": "متسجل للجلسة دي على المنصة: طالبين على مكتب المفقودات. مش صوت الديك، ولا تمرين الشنطة بتاع الديك."
+ },
+ "people": {
+  "HANA": {
+   "en": "Hana, a pupil",
+   "ar": "هنا، طالبة"
+  },
+  "KARIM": {
+   "en": "Karim, a pupil",
+   "ar": "كريم، طالب"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Two bags and one calculator. One bag is Karim's, one is not. Listen for the colours, the sizes and the ages, because each answer turns on one of them.",
+    "ar": "شنطتين وآلة حاسبة. واحدة بتاعة كريم وواحدة لأ. اسمّع على الألوان والأحجام والأعمار، لأن كل جواب بيعتمد على واحدة منهم."
+   },
+   "where": {
+    "en": "The whole recording plays on the next step.",
+    "ar": "التسجيل كله بيتشغل في الخطوة اللي بعدها."
+   }
+  },
+  {
+   "id": "p2",
+   "head": {
+    "en": "While you listen",
+    "ar": "وانت بتسمع"
+   },
+   "body": {
+    "en": "Both pupils use is and isn't: it isn't blue, the zip isn't good. Write nothing on the first listen; the two short points come in the middle and the conversation repeats after them.",
+    "ar": "الاتنين بيستخدموا is و isn't: it isn't blue، the zip isn't good. متكتبش حاجة في أول مرة؛ النقطتين المختصرتين في النص والمحادثة بتتكرر بعدهم."
+   },
+   "where": {
+    "en": "The five questions come after the recording has played to its end.",
+    "ar": "الخمس أسئلة بتيجي بعد ما التسجيل يخلص."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "eb2s6-listen.mp3",
+  "note": {
+   "en": "One conversation at the school lost-property desk, eight turns, then the two short points, then the same eight turns again. Listen to the whole recording, then answer the five questions.",
+   "ar": "محادثة واحدة على مكتب المفقودات في المدرسة، تمانية أدوار، وبعدين النقطتين المختصرتين، وبعدين نفس التمانية أدوار تاني. اسمع التسجيل كله، وبعدين جاوب الخمس أسئلة."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "who": "HANA",
+    "text": "Is this your bag, Karim?",
+    "ar": "دي شنطتك يا كريم؟"
+   },
+   {
+    "id": "l02",
+    "who": "KARIM",
+    "text": "No, it isn't. My bag is big and blue. This one is small.",
+    "ar": "لأ، مش هي. شنطتي كبيرة وزرقاء. دي صغيرة."
+   },
+   {
+    "id": "l03",
+    "who": "HANA",
+    "text": "And this red one?",
+    "ar": "والتانية الحمرا دي؟"
+   },
+   {
+    "id": "l04",
+    "who": "KARIM",
+    "text": "It's big, but it isn't blue. It's old.",
+    "ar": "هي كبيرة، بس مش زرقاء. هي قديمة."
+   },
+   {
+    "id": "l05",
+    "who": "HANA",
+    "text": "Look! A blue bag, with a calculator in it.",
+    "ar": "بص! شنطة زرقاء، وفيها آلة حاسبة."
+   },
+   {
+    "id": "l06",
+    "who": "KARIM",
+    "text": "That's it! It's big and it's new. But the zip isn't good.",
+    "ar": "دي هي! كبيرة وجديدة. بس السحاب مش كويس."
+   },
+   {
+    "id": "l07",
+    "who": "HANA",
+    "text": "Is your calculator old?",
+    "ar": "الآلة الحاسبة بتاعتك قديمة؟"
+   },
+   {
+    "id": "l08",
+    "who": "KARIM",
+    "text": "Yes, it's very old. But it's good!",
+    "ar": "أيوه، قديمة قوي. بس شغالة كويس!"
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": {
+    "en": "Karim's bag is ______ .",
+    "ar": "شنطة كريم ______ ."
+   },
+   "o": [
+    "big and blue",
+    "small and blue",
+    "big and red",
+    "small and red"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says my bag is big and blue.",
+    "ar": "بيقول شنطتي كبيرة وزرقاء."
+   },
+   "w": [
+    "",
+    "he says the small one is not his.",
+    "red is the other bag, and it is not his.",
+    "the small one is not his, and red is the other bag."
+   ]
+  },
+  {
+   "id": "q2",
+   "q": {
+    "en": "The red bag is ______ .",
+    "ar": "الشنطة الحمرا ______ ."
+   },
+   "o": [
+    "old",
+    "new",
+    "small",
+    "blue"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says it's big, but it isn't blue. It's old.",
+    "ar": "بيقول هي كبيرة بس مش زرقاء. هي قديمة."
+   },
+   "w": [
+    "",
+    "new is his own bag, not the red one.",
+    "the red bag is big, not small.",
+    "he says it isn't blue."
+   ]
+  },
+  {
+   "id": "q3",
+   "q": {
+    "en": "The calculator is ______ .",
+    "ar": "الآلة الحاسبة ______ ."
+   },
+   "o": [
+    "old",
+    "new",
+    "big",
+    "wrong"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He answers yes, it's very old.",
+    "ar": "بيجاوب أيوه، قديمة قوي."
+   },
+   "w": [
+    "",
+    "nothing in the recording calls the calculator new.",
+    "the bag is big; the calculator is not described by size.",
+    "wrong is about an answer, not about the calculator."
+   ]
+  },
+  {
+   "id": "q4",
+   "q": {
+    "en": "Is Karim's bag new?",
+    "ar": "شنطة كريم جديدة؟"
+   },
+   "o": [
+    "Yes, it is.",
+    "No, it isn't.",
+    "Yes, it's.",
+    "No, it not."
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says it's big and it's new, so the short answer is yes, it is.",
+    "ar": "بيقول كبيرة وجديدة، فالجواب المختصر yes, it is."
+   },
+   "w": [
+    "",
+    "he does say it is new.",
+    "a short answer keeps the full form: yes, it is, never yes it's.",
+    "a bare not cannot stand alone."
+   ]
+  },
+  {
+   "id": "q5",
+   "q": {
+    "en": "The zip ______ .",
+    "ar": "السحاب ______ ."
+   },
+   "o": [
+    "isn't good",
+    "is new",
+    "is small",
+    "isn't old"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says but the zip isn't good.",
+    "ar": "بيقول بس السحاب مش كويس."
+   },
+   "w": [
+    "",
+    "the bag is new; the zip is the problem.",
+    "size is not said about the zip.",
+    "old and new are about the calculator, not the zip."
+   ]
+  }
+ ]
+};
+window.SHADOW = {
+ "minTakes": 1,
+ "audio": "eb2s6-shadow.mp3",
+ "src": {
+  "en": "Six lines from this session's own recording: two pupils at the lost-property desk. Not the deck's audio.",
+  "ar": "ست سطور من تسجيل الجلسة نفسه: طالبين على مكتب المفقودات. مش صوت الديك."
+ },
+ "lines": [
+  {
+   "id": "s01",
+   "who": "HANA",
+   "text": "Is this your bag?",
+   "ar": "دي شنطتك؟",
+   "tip": {
+    "en": "A question with be: is before this.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s02",
+   "who": "KARIM",
+   "text": "No, it isn't. My bag is big.",
+   "ar": "لأ، مش هي. شنطتي كبيرة.",
+   "tip": {
+    "en": "The short answer keeps the full form: no, it isn't.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s03",
+   "who": "HANA",
+   "text": "And this red one?",
+   "ar": "والتانية الحمرا دي؟",
+   "tip": {
+    "en": "One short question, and one is enough.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s04",
+   "who": "KARIM",
+   "text": "It's old, but it isn't small.",
+   "ar": "هي قديمة، بس مش صغيرة.",
+   "tip": {
+    "en": "Two opposites in one line: old, but not small.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s05",
+   "who": "HANA",
+   "text": "Is your calculator new?",
+   "ar": "الآلة الحاسبة بتاعتك جديدة؟",
+   "tip": {
+    "en": "A question with your, then the thing.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s06",
+   "who": "KARIM",
+   "text": "It isn't new, but it's good!",
+   "ar": "هي مش جديدة، بس شغالة كويس!",
+   "tip": {
+    "en": "The negative first, then the good news.",
+    "ar": ""
+   }
   }
  ]
 };
