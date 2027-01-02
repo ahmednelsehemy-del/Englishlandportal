@@ -36,11 +36,11 @@ window.COURSE = {
  { n: 2, title: { en: 'Pronouns, days of the week and the time', ar: 'الضمائر وأيام الأسبوع والوقت' }, src: 'session' }
  ]
 };
-/* six stages, not ten: this session has no listening and no shadowing stage of its own, because the
-   only recordings it has are the deck's four, and those belong to the lecture cards. A stage that
-   needs a voice of its own waits for a recording rather than borrowing the deck's. */
-window.STAGES = ["lecture","grammar","vocab","reading","writing","speaking"];
-window.STAGE_KIND = {"lecture":"read","grammar":"bank","vocab":"bank","reading":"passage","writing":"write","speaking":"speak"};
+/* eight stages. The deck's four recordings stay on the lecture cards; the listening and the shadowing
+   have their own recordings, made for this session: a family and a swimming pool for the listening, a
+   brother and sister planning a party for the shadowing. */
+window.STAGES = ["lecture","grammar","vocab","listen","reading","writing","speaking","shadowing"];
+window.STAGE_KIND = {"lecture":"read","grammar":"bank","vocab":"bank","listen":"listen","reading":"passage","writing":"write","speaking":"speak","shadowing":"shadow"};
 window.STUDY = [
  {
   "id": "s01",
@@ -2247,6 +2247,338 @@ window.SPEAKING = {
    ],
    "model": "My birthday is on Tuesday, the fifth of May, and there is a club that day.",
    "modelAr": "عيد ميلادي يوم التلات، خمسة مايو، وفيه نادي اليوم ده."
+  }
+ ]
+};
+
+window.LISTEN = {
+ "title": {
+  "en": "Listening: the swimming pool timetable",
+  "ar": "الاستماع: جدول حمام السباحة"
+ },
+ "lead": {
+  "en": "One recording, fourteen turns, sixty-eight seconds. A mother reads the pool's message aloud to her two children. Listen once from start to finish, then answer the five questions.",
+  "ar": "تسجيل واحد، أربعتاشر دور، ثمانية وستين ثانية. أم بتقرا رسالة الحمام بصوت عالي لولادها. اسمع مرة من الأول للآخر، وبعدين جاوب الخمس أسئلة."
+ },
+ "src": {
+  "en": "Recorded for this session by the platform: a family at home and a swimming pool. Not the deck's audio, and not the library or the club.",
+  "ar": "متسجل للجلسة دي على المنصة: عيلة في البيت وحمام سباحة. مش صوت الديك، ولا المكتبة ولا النادي."
+ },
+ "people": {
+  "SULAFAT": {
+   "en": "Sulafat, the mother",
+   "ar": "سلافات، الأم"
+  },
+  "ACHIRD": {
+   "en": "Achird, the boy",
+   "ar": "أشيرد، الولد"
+  },
+  "LEDA": {
+   "en": "Leda, the girl",
+   "ar": "ليدا، البنت"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Fourteen turns at home. The message gives the days the pool opens, the days it is closed, and two times: when the class starts and when it ends.",
+    "ar": "أربعتاشر دور في البيت. الرسالة بتقول الأيام اللي الحمام بيفتح فيها، والأيام اللي مقفول فيها، ووقتين: الحصة بتبدأ امتى وتخلص امتى."
+   },
+   "where": {
+    "en": "The whole recording plays on the next step.",
+    "ar": "التسجيل كله بيتشغل في الخطوة اللي بعدها."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "eb2s2-listen.mp3",
+  "note": {
+   "en": "One message, one family, fourteen turns. Listen once from start to finish, then answer the five questions.",
+   "ar": "رسالة واحدة وعيلة واحدة وأربعتاشر دور. اسمع مرة من الأول للآخر، وبعدين جاوب الخمس أسئلة."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "who": "SULAFAT",
+    "text": "Achird, listen to this. It is a message from the swimming pool.",
+    "ar": "أشيرد، اسمع ده. دي رسالة من حمام السباحة."
+   },
+   {
+    "id": "l02",
+    "who": "SULAFAT",
+    "text": "The pool opens on Sunday at ten o'clock, and it closes at six thirty.",
+    "ar": "الحمام بيفتح يوم الحد الساعة عشرة، وبيفضل لحد ستة ونص."
+   },
+   {
+    "id": "l03",
+    "who": "ACHIRD",
+    "text": "What about Tuesday?",
+    "ar": "والثلاث؟"
+   },
+   {
+    "id": "l04",
+    "who": "SULAFAT",
+    "text": "On Tuesday it opens at twelve fifteen, because the morning is for the school.",
+    "ar": "يوم التلات بيفتح اتناشر وربع، لأن الصبح للمدرسة."
+   },
+   {
+    "id": "l05",
+    "who": "LEDA",
+    "text": "And Friday?",
+    "ar": "والجمعة؟"
+   },
+   {
+    "id": "l06",
+    "who": "SULAFAT",
+    "text": "On Friday the pool is closed. It is closed on Saturday too.",
+    "ar": "يوم الجمعة الحمام مقفول. والسبت كمان مقفول."
+   },
+   {
+    "id": "l07",
+    "who": "ACHIRD",
+    "text": "So the first day is Sunday, at ten.",
+    "ar": "يبقى أول يوم الحد، الساعة عشرة."
+   },
+   {
+    "id": "l08",
+    "who": "SULAFAT",
+    "text": "Yes. And the class is at four forty on Monday and Wednesday.",
+    "ar": "أيوه. والحصة الساعة أربعة وأربعين يوم الاتنين والأربع."
+   },
+   {
+    "id": "l09",
+    "who": "LEDA",
+    "text": "Four forty? That is late.",
+    "ar": "أربعة وأربعين؟ ده متأخر."
+   },
+   {
+    "id": "l10",
+    "who": "SULAFAT",
+    "text": "It is forty minutes: from four forty to five twenty.",
+    "ar": "دي أربعين دقيقة: من أربعة وأربعين لخمسة وعشرين."
+   },
+   {
+    "id": "l11",
+    "who": "ACHIRD",
+    "text": "How many children are in the class?",
+    "ar": "فيه كام طفل في الحصة؟"
+   },
+   {
+    "id": "l12",
+    "who": "SULAFAT",
+    "text": "Twenty-five. And there are three teachers.",
+    "ar": "خمسة وعشرين. وفيه تلات مدرسين."
+   },
+   {
+    "id": "l13",
+    "who": "LEDA",
+    "text": "I want the Monday class.",
+    "ar": "أنا عايزة حصة الاتنين."
+   },
+   {
+    "id": "l14",
+    "who": "SULAFAT",
+    "text": "Then be ready at four o'clock, not four forty.",
+    "ar": "يبقى استعدي الساعة أربعة، مش أربعة وأربعين."
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": {
+    "en": "What time does the pool open on Sunday?",
+    "ar": "الحمام بيفتح الساعة كام يوم الحد?"
+   },
+   "o": [
+    "At ten o'clock",
+    "At six thirty",
+    "At twelve fifteen",
+    "At four forty"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The message says the pool opens on Sunday at ten o'clock.",
+    "ar": "الرسالة بتقول الحمام بيفتح يوم الحد الساعة عشرة."
+   },
+   "w": [
+    "",
+    "Six thirty is when it closes.",
+    "Twelve fifteen is Tuesday's opening time.",
+    "Four forty is the time of the class."
+   ]
+  },
+  {
+   "id": "q2",
+   "q": {
+    "en": "Which two days is the pool closed?",
+    "ar": "مقفول أنهي يومين؟"
+   },
+   "o": [
+    "Friday and Saturday",
+    "Sunday and Monday",
+    "Tuesday and Wednesday",
+    "Saturday and Sunday"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The message says it is closed on Friday and on Saturday too.",
+    "ar": "الرسالة بتقول مقفول الجمعة والسبت كمان."
+   },
+   "w": [
+    "",
+    "Sunday is the first day it opens.",
+    "Tuesday and Wednesday have the class.",
+    "Saturday is closed but Sunday is open at ten."
+   ]
+  },
+  {
+   "id": "q3",
+   "q": {
+    "en": "What time is the class on Monday?",
+    "ar": "حصة الاتنين الساعة كام?"
+   },
+   "o": [
+    "At four forty",
+    "At five twenty",
+    "At four o'clock",
+    "At twelve fifteen"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The message says the class is at four forty on Monday and Wednesday.",
+    "ar": "الرسالة بتقول الحصة أربعة وأربعين يوم الاتنين والأربع."
+   },
+   "w": [
+    "",
+    "Five twenty is when the class ends.",
+    "Four o'clock is when Leda must be ready, not when the class starts.",
+    "Twelve fifteen is Tuesday's opening time."
+   ]
+  },
+  {
+   "id": "q4",
+   "q": {
+    "en": "How many children are in the class?",
+    "ar": "فيه كام طفل في الحصة?"
+   },
+   "o": [
+    "Twenty-five",
+    "Twenty",
+    "Three",
+    "Forty"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The message says twenty-five children, and three teachers.",
+    "ar": "الرسالة بتقول خمسة وعشرين طفل، وتلات مدرسين."
+   },
+   "w": [
+    "",
+    "Twenty is not the number in the message.",
+    "Three is the number of teachers.",
+    "Forty is part of the time, four forty."
+   ]
+  },
+  {
+   "id": "q5",
+   "q": {
+    "en": "What time must Leda be ready?",
+    "ar": "ليدا لازم تكون جاهزة الساعة كام?"
+   },
+   "o": [
+    "At four o'clock",
+    "At four forty",
+    "At five twenty",
+    "At six thirty"
+   ],
+   "a": 0,
+   "why": {
+    "en": "Her mother says: be ready at four o'clock, not four forty.",
+    "ar": "مامتها بتقول: استعدي الساعة أربعة، مش أربعة وأربعين."
+   },
+   "w": [
+    "",
+    "Four forty is when the class starts.",
+    "Five twenty is when it ends.",
+    "Six thirty is when the pool closes."
+   ]
+  }
+ ]
+};
+
+window.SHADOW = {
+ "minTakes": 1,
+ "audio": "eb2s2-shadow.mp3",
+ "src": {
+  "en": "Six lines from this session's own recording: a brother and sister planning a party. Not the deck's audio.",
+  "ar": "ست سطور من تسجيل الجلسة نفسه: أخ وأخته بيخططوا لحفلة. مش صوت الديك."
+ },
+ "lines": [
+  {
+   "id": "s01",
+   "who": "LEDA",
+   "text": "The party is on Thursday at six thirty.",
+   "ar": "الحفلة يوم الخميس الساعة ستة ونص.",
+   "tip": {
+    "en": "Say the day first, then the time: on Thursday, at six thirty.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s02",
+   "who": "ACHIRD",
+   "text": "Six thirty? I finish school at four forty.",
+   "ar": "ستة ونص؟ أنا بخلص المدرسة أربعة وأربعين.",
+   "tip": {
+    "en": "The question repeats the time, then gives a fact with at.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s03",
+   "who": "LEDA",
+   "text": "That is fine. We have two hours.",
+   "ar": "ده تمام. عندنا ساعتين.",
+   "tip": {
+    "en": "Short sentence, then a second one that explains it.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s04",
+   "who": "ACHIRD",
+   "text": "How many people are coming?",
+   "ar": "كام واحد جاي؟",
+   "tip": {
+    "en": "A question with how many, and the voice falls at the end.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s05",
+   "who": "LEDA",
+   "text": "Nine. And my friend's sister is coming too.",
+   "ar": "تسعة. وأخت صاحبتي جاية كمان.",
+   "tip": {
+    "en": "One word, then a full sentence that adds to it.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s06",
+   "who": "ACHIRD",
+   "text": "Good. I will bring the cake at six fifteen.",
+   "ar": "كويس. أنا هجيب الكيكة ستة وربع.",
+   "tip": {
+    "en": "Will for the plan, then the time with at.",
+    "ar": ""
+   }
   }
  ]
 };
