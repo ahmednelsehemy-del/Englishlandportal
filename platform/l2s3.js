@@ -477,23 +477,7 @@ window.WRITING = {
 };
 
 /* ---------- 6. SPEAKING ---------- */
-window.SPEAKING = {
- minSeconds: 20, fastSeconds: 5,
- qs: [
- { id: 's1', q: 'What do you do after class? Do you go straight home?',
- use: ['After class I usually …', 'I go straight home because …'] },
- { id: 's2', q: 'What do you do for lunch? Do you take a short break?',
- use: ['For lunch I usually …', 'I take a short break and …'] },
- { id: 's3', q: 'How often do you go shopping? I mean, do you go every weekend?',
- use: ['I go shopping …', 'I hardly ever go because …'] },
- { id: 's4', q: 'Who do you hang out with? I mean, do you have friends from work or from class?',
- use: ['I hang out with …', 'I have friends from …'] },
- { id: 's5', q: 'How often do you get home after work? Do you take the subway or bus?',
- use: ['I get home at …', 'I take the …'] },
- { id: 's6', q: 'Do you ever feel tired after class? I mean, do you need coffee?',
- use: ['I sometimes feel tired because …', 'I need …'] }
- ]
-};
+window.SPEAKING = {"minSeconds":20,"fastSeconds":5,"qs":[{"id":"s1","q":"What time does your working day start at the hotel?","use":["My working day starts at …","I start at … because …"]},{"id":"s2","q":"Do you work at night, or only in the day?","use":["I work at night …","I only work in the day …"]},{"id":"s3","q":"How often do you have a day off?","use":["I have a day off …","I usually have …"]},{"id":"s4","q":"What do you do on your break?","use":["On my break I …","I usually …"]},{"id":"s5","q":"Where do you eat lunch?","use":["I eat lunch in …","I usually eat …"]},{"id":"s6","q":"Do you go home straight after work, or do you go out first?","use":["I go home …","After work I …"]}]};
 
 /* ---------- 7. SHADOWING ---------- */
 window.SHADOW = {

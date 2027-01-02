@@ -1179,31 +1179,7 @@ window.READING = {
 };
 
 /* ---------- 5. WRITING ---------- */
-window.WRITING = {
- sentences: 5, minWords: 25, needPhrases: 2,
- prompt: { en: 'Write five sentences about your family and your favorite celebrity.', ar: 'اكتب خمس جمل عن عيلتك ومشهورك المفضل.' },
- help: [
- { en: 'Start with your family: mother, father, brother or sister.', ar: 'ابدأ بعيلتك: الأم، أو الأب، أو الأخ، أو الأخت.' },
- { en: 'Then name your favorite celebrity and the job.', ar: 'ثم اذكر مشهورك المفضل ووظيفته.' },
- { en: 'Finish with why you like them, and use his or her.', ar: 'اختم بليه بتحبه، واستخدم his أو her.' }
- ],
- starters: ['My family is …', 'My mother is a …', 'My favorite celebrity is …', 'He is a …', 'Her … is awesome…'],
- phrases: ['my family is', 'my mother', 'my favorite celebrity is', 'he is a', 'she is a', 'his', 'her'],
- modelAr: [
- 'عيلتي كبيرة.',
- 'أمي مدرّسة.',
- 'مشهوري المفضل محمد صلاح.',
- 'هو لاعب كورة.',
- 'ماتشاته حماسية.'
- ],
- model: [
- 'My family is big.',
- 'My mother is a teacher.',
- 'My favorite celebrity is Mohamed Salah.',
- 'He is a football player.',
- 'His matches are exciting.'
- ]
-};
+window.WRITING = {"sentences":5,"minWords":25,"needPhrases":2,"prompt":{"en":"Write five sentences about a photo in your home: who is in it, and one thing that belongs to each person. Start with: This is a photo of ... .","ar":"اكتب خمس جمل عن صورة في بيتك: مين فيها، وحاجة بتاعة كل واحد. ابدأ بـ: This is a photo of ... ."},"help":[{"en":"Say who they are: This is a photo of my grandfather and my cousins.","ar":"قول مين هما: This is a photo of my grandfather and my cousins."},{"en":"Say whose it is: His chair is next to the window. Her bag is on her knees.","ar":"قول بتاع مين: His chair is next to the window. Her bag is on her knees."},{"en":"Say where they are: Their house is in the village.","ar":"قول هما فين: Their house is in the village."}],"starters":["This is a photo of ...","He is my ...","Her ... is ..."],"phrases":["This is a photo of","His ... is","Her ... is","Their ... are"],"modelAr":["دي صورة جدي وولاد عمي.","جدي هو الراجل اللي على الشمال. اسمه حسن.","كرسيه جنب الشباك، ونظارته على الترابيزة.","بنت عمي سلمى جنبه. شنطتها على ركبها.","بيتهم في القرية، وبنزورهم كل جمعة."],"model":["This is a photo of my grandfather and my two cousins.","My grandfather is the man on the left. His name is Hassan.","His chair is next to the window, and his glasses are on the table.","My cousin Salma is next to him. Her bag is on her knees.","Their house is in the village, and we visit them every Friday."]};
 
 /* ---------- 6. SPEAKING ---------- */
 window.SPEAKING = {
