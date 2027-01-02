@@ -22,7 +22,7 @@ window.SESSION_KEY = 'eb5s7';
 
 window.SESSION_N = 7;
 
-window.STAGES = ['lecture'];
+window.STAGES = ['lecture', 'grammar', 'vocab', 'reading', 'writing', 'speaking'];
 
 window.STUDY =[
 {
@@ -53,7 +53,7 @@ window.STUDY =[
     {
      "runs": [
       {
-       "t": "Unit 8 · My style · Metro Student Book pp. 95-100 · Book pp. 95-100 + Review D",
+       "t": "Book pp. 95-100 + Review D",
        "b": true,
        "i": false
       }
@@ -6402,3 +6402,629 @@ window.STUDY =[
  "notes": "TEACHER NOTE - deck slide 66, the deck's homework. Every instruction, the starting frame and the helpful-words list are printed on the page and are typed here word for word. No key: the student's own writing. It is the same task as Writing 8 exercise 6 on card 53, so a class that started it there only has to finish and illustrate it."
 }
 ];
+
+window.PRACTICE = {
+ "pass": 0.7,
+ "draw": 15,
+ "gIntro": {
+  "en": "Ten questions on object pronouns",
+  "ar": "عشر أسئلة على ضمائر المفعول"
+ },
+ "gBody": {
+  "en": "Every sentence is in the lost-property room or on the club field, not in the deck's story. One option is right and every wrong option has its reason underneath.",
+  "ar": "كل جملة في غرفة المفقودات أو في ملعب النادي، مش في قصة الديك. اختيار واحد صح وكل اختيار غلط تحته سببه."
+ },
+ "vIntro": {
+  "en": "Ten questions on clothes and appearance",
+  "ar": "عشر أسئلة على الهدوم والشكل"
+ },
+ "vBody": {
+  "en": "Meaning first, then the word. One option is right and every wrong option has its reason underneath.",
+  "ar": "المعنى الأول وبعدين الكلمة. اختيار واحد صح وكل اختيار غلط تحته سببه."
+ },
+ "grammarIds": [
+  "g1",
+  "g2",
+  "g3",
+  "g4",
+  "g5",
+  "g6",
+  "g7",
+  "g8",
+  "g9",
+  "g10"
+ ],
+ "vocabIds": [
+  "v1",
+  "v2",
+  "v3",
+  "v4",
+  "v5",
+  "v6",
+  "v7",
+  "v8",
+  "v9",
+  "v10"
+ ],
+ "bank": [
+  {
+   "id": "g1",
+   "kind": "mc",
+   "ctx": "A club bag",
+   "q": "I can't find my boots. Can you help ___ ?",
+   "o": [
+    "me",
+    "I",
+    "my",
+    "mine"
+   ],
+   "a": 0,
+   "why": "After the verb help the pronoun is the object, so it is me.",
+   "ar": "المفعول بعد help بيبقى me.",
+   "w": [
+    "I is a subject pronoun and cannot follow help.",
+    "my needs a noun after it: my boots.",
+    "mine stands alone and is never the object of help."
+   ]
+  },
+  {
+   "id": "g2",
+   "kind": "mc",
+   "ctx": "A club bag",
+   "q": "These gloves are Sara's. Please give them to ___ .",
+   "o": [
+    "she",
+    "her",
+    "hers",
+    "him"
+   ],
+   "a": 1,
+   "why": "After the preposition to the object pronoun is her, for a girl.",
+   "ar": "بعد حرف الجر to بنستخدم her للبنت.",
+   "w": [
+    "she is a subject pronoun and cannot follow to.",
+    "hers is a possessive pronoun: hers alone, not to hers.",
+    "him is for a boy and Sara is a girl."
+   ]
+  },
+  {
+   "id": "g3",
+   "kind": "mc",
+   "ctx": "A club bag",
+   "q": "That jacket is Omar's. Give it to ___ .",
+   "o": [
+    "he",
+    "his",
+    "him",
+    "her"
+   ],
+   "a": 2,
+   "why": "Omar is a boy, and after to the object pronoun is him.",
+   "ar": "عمر ولد، وبعد to بنستخدم him.",
+   "w": [
+    "he is a subject pronoun.",
+    "his needs a noun after it: his jacket.",
+    "her is for a girl."
+   ]
+  },
+  {
+   "id": "g4",
+   "kind": "mc",
+   "ctx": "A club bag",
+   "q": "The boots are dirty. Don't put ___ in the bag.",
+   "o": [
+    "it",
+    "them",
+    "they",
+    "its"
+   ],
+   "a": 1,
+   "why": "The boots are plural, so the object pronoun is them.",
+   "ar": "البوتات جمع، فالمفعول them.",
+   "w": [
+    "it is for one thing.",
+    "they is a subject pronoun and cannot follow put.",
+    "its is possessive and needs a noun."
+   ]
+  },
+  {
+   "id": "g5",
+   "kind": "mc",
+   "ctx": "At the gate",
+   "q": "My sister and I are late. Can you wait for ___ ?",
+   "o": [
+    "we",
+    "our",
+    "us",
+    "ours"
+   ],
+   "a": 2,
+   "why": "My sister and I is we as a subject, and us after the preposition for.",
+   "ar": "أنا وأختي = we في الفاعل، و us بعد for.",
+   "w": [
+    "we is a subject pronoun.",
+    "our needs a noun: our bags.",
+    "ours stands alone and is not used after for."
+   ]
+  },
+  {
+   "id": "g6",
+   "kind": "mc",
+   "ctx": "At the gate",
+   "q": "Is this cap yours? Can I wear ___ ?",
+   "o": [
+    "it",
+    "them",
+    "its",
+    "him"
+   ],
+   "a": 0,
+   "why": "A cap is one thing, so the object pronoun is it.",
+   "ar": "الكاب حاجة واحدة، فالمفعول it.",
+   "w": [
+    "them is for more than one thing.",
+    "its is possessive and needs a noun.",
+    "him is for a boy."
+   ]
+  },
+  {
+   "id": "g7",
+   "kind": "mc",
+   "ctx": "The field",
+   "q": "You're a good player. I like playing with ___ .",
+   "o": [
+    "your",
+    "you",
+    "yours",
+    "yourself"
+   ],
+   "a": 1,
+   "why": "You does not change: the same form is subject and object.",
+   "ar": "you زي ما هي فاعل ومفعول.",
+   "w": [
+    "your needs a noun after it.",
+    "yours stands alone: it is yours.",
+    "yourself is a reflexive pronoun, for the same person as the subject."
+   ]
+  },
+  {
+   "id": "g8",
+   "kind": "mc",
+   "ctx": "The field",
+   "q": "Mariam and Omar are in my class. I sit with ___ .",
+   "o": [
+    "they",
+    "their",
+    "them",
+    "theirs"
+   ],
+   "a": 2,
+   "why": "Two people take them after the preposition with.",
+   "ar": "اتنين = them بعد with.",
+   "w": [
+    "they is a subject pronoun.",
+    "their needs a noun.",
+    "theirs stands alone."
+   ]
+  },
+  {
+   "id": "g9",
+   "kind": "mc",
+   "ctx": "The office",
+   "q": "This is a present for ___ , Mariam. Open it!",
+   "o": [
+    "you",
+    "your",
+    "yours",
+    "her"
+   ],
+   "a": 0,
+   "why": "The speaker is talking to Mariam, so the person is you.",
+   "ar": "المتكلم بيكلم مريم، فالشخص you.",
+   "w": [
+    "your needs a noun: your present.",
+    "yours stands alone.",
+    "her would be a third person, not the person spoken to."
+   ]
+  },
+  {
+   "id": "g10",
+   "kind": "mc",
+   "ctx": "The office",
+   "q": "The coach helps ___ every Friday, Mariam and me.",
+   "o": [
+    "we",
+    "us",
+    "our",
+    "ours"
+   ],
+   "a": 1,
+   "why": "Mariam and me is us as the object of helps.",
+   "ar": "مريم وأنا = us مفعول.",
+   "w": [
+    "we is a subject pronoun.",
+    "our needs a noun.",
+    "ours stands alone."
+   ]
+  },
+  {
+   "id": "v1",
+   "kind": "mc",
+   "ctx": "Clothes",
+   "q": "You wear these on your feet in cold weather, and they come in a pair.",
+   "o": [
+    "gloves",
+    "boots",
+    "a cap",
+    "a belt"
+   ],
+   "a": 1,
+   "why": "Boots are worn on the feet and come in a pair.",
+   "ar": "البوتس بتتلبس في الرجل وبتبقى جوز.",
+   "w": [
+    "gloves are worn on the hands.",
+    "a cap is worn on the head.",
+    "a belt goes round the waist."
+   ]
+  },
+  {
+   "id": "v2",
+   "kind": "mc",
+   "ctx": "Clothes",
+   "q": "You wear these on your hands when it is cold.",
+   "o": [
+    "earrings",
+    "a scarf",
+    "gloves",
+    "a necklace"
+   ],
+   "a": 2,
+   "why": "Gloves cover the hands and come in a pair.",
+   "ar": "الجوانتي في الإيد وجوز.",
+   "w": [
+    "earrings are worn in the ears.",
+    "a scarf goes round the neck.",
+    "a necklace goes round the neck."
+   ]
+  },
+  {
+   "id": "v3",
+   "kind": "mc",
+   "ctx": "Clothes",
+   "q": "A warm top with long sleeves and no buttons, worn over a shirt.",
+   "o": [
+    "a sweatshirt",
+    "a skirt",
+    "a ring",
+    "a cap"
+   ],
+   "a": 0,
+   "why": "A sweatshirt is a warm top with long sleeves and no buttons.",
+   "ar": "السويت شيرت توب دافي بكم ومفيش زراير.",
+   "w": [
+    "a skirt is worn on the legs.",
+    "a ring is jewellery.",
+    "a cap is worn on the head."
+   ]
+  },
+  {
+   "id": "v4",
+   "kind": "mc",
+   "ctx": "Appearance",
+   "q": "His hair is not straight and not curly. It is very ___ .",
+   "o": [
+    "long",
+    "dark",
+    "short",
+    "blond"
+   ],
+   "a": 2,
+   "why": "Short is the opposite of long, and it fits hair here.",
+   "ar": "short عكس long، وبتنفع للشعر.",
+   "w": [
+    "long is not the opposite of straight or curly.",
+    "dark is a colour, not a shape.",
+    "blond is a colour."
+   ]
+  },
+  {
+   "id": "v5",
+   "kind": "mc",
+   "ctx": "Appearance",
+   "q": "She has ___ hair: it goes round and round like a spring.",
+   "o": [
+    "straight",
+    "curly",
+    "short",
+    "dark"
+   ],
+   "a": 1,
+   "why": "Curly hair goes round in curls.",
+   "ar": "curly = شعر مموج.",
+   "w": [
+    "straight hair goes down without curls.",
+    "short is about length.",
+    "dark is a colour."
+   ]
+  },
+  {
+   "id": "v6",
+   "kind": "mc",
+   "ctx": "Appearance",
+   "q": "He can't see well, so he wears ___ .",
+   "o": [
+    "a necklace",
+    "earrings",
+    "glasses",
+    "a belt"
+   ],
+   "a": 2,
+   "why": "Glasses help you see.",
+   "ar": "النضارة بتساعد على الرؤية.",
+   "w": [
+    "a necklace is jewellery.",
+    "earrings are jewellery.",
+    "a belt holds trousers up."
+   ]
+  },
+  {
+   "id": "v7",
+   "kind": "mc",
+   "ctx": "Appearance",
+   "q": "Nate is 1.75 m. He is ___ for his age.",
+   "o": [
+    "tall",
+    "long",
+    "high",
+    "big"
+   ],
+   "a": 0,
+   "why": "For a person, height takes tall.",
+   "ar": "للبني آدم بنقول tall.",
+   "w": [
+    "long is for objects, not people.",
+    "high is for mountains and buildings.",
+    "big is about size, not height."
+   ]
+  },
+  {
+   "id": "v8",
+   "kind": "mc",
+   "ctx": "Clothes",
+   "q": "These come in a pair and you wear them in your ears.",
+   "o": [
+    "a ring",
+    "a belt",
+    "earrings",
+    "a scarf"
+   ],
+   "a": 2,
+   "why": "Earrings are worn in the ears and come in a pair.",
+   "ar": "الحلق في الودن وجوز.",
+   "w": [
+    "a ring is worn on a finger.",
+    "a belt goes round the waist.",
+    "a scarf goes round the neck."
+   ]
+  },
+  {
+   "id": "v9",
+   "kind": "mc",
+   "ctx": "Clothes",
+   "q": "You put this round your neck to keep warm.",
+   "o": [
+    "a cap",
+    "a scarf",
+    "a belt",
+    "gloves"
+   ],
+   "a": 1,
+   "why": "A scarf goes round the neck.",
+   "ar": "السكارف حوالين الرقبة.",
+   "w": [
+    "a cap is worn on the head.",
+    "a belt goes round the waist.",
+    "gloves are worn on the hands."
+   ]
+  },
+  {
+   "id": "v10",
+   "kind": "mc",
+   "ctx": "Clothes",
+   "q": "Black trousers need one of these to stay up.",
+   "o": [
+    "a belt",
+    "a necklace",
+    "a cap",
+    "a ring"
+   ],
+   "a": 0,
+   "why": "A belt holds trousers up.",
+   "ar": "الحزام بيمسك البنطلون.",
+   "w": [
+    "a necklace is jewellery.",
+    "a cap is worn on the head.",
+    "a ring is worn on a finger."
+   ]
+  }
+ ]
+};
+
+window.READING = {
+ "title": {
+  "en": "Reading: two bags for the charity shop",
+  "ar": "القراءة: شكرتين للجمعية"
+ },
+ "lead": {
+  "en": "A new passage, written for this session. A family sorts clothes at home on a Friday night, and every object pronoun in it points at something you can see in the room.",
+  "ar": "نص جديد مكتوب للجلسة دي. عيلة بترتب هدوم في البيت ليلة الجمعة، وكل ضمير مفعول فيه بيرجع لحاجة في الأوضة."
+ },
+ "src": {
+  "en": "Written for this session, not from the deck.",
+  "ar": "مكتوب للجلسة دي، مش من الديك."
+ },
+ "passage": [
+  "On Friday night my mother puts two big bags on the kitchen table. One is for my cousin, and the other one is for the charity shop. She opens the first bag and takes out a red jacket. She holds it up and asks me if I want it. I don't. It's warm, but the sleeves are short for me, so we put it in the bag for my cousin.",
+  "Then she finds a pair of black boots. They're my brother's, and they're too small for him now. My mother calls him and gives them to him to look at. He holds them for a second and says, \"Give them to the charity shop. I can't wear them any more.\" He doesn't want to see them again.",
+  "The last thing in the bag is a grey sweater with a hole in one sleeve. My mother looks at it for a long time. Then she says, \"This was your father's. I can't give it to them, and I can't wear it either. Let's keep it.\" So the sweater stays, and the two bags go out to the car."
+ ],
+ "pass": 0.7,
+ "personal": {
+  "q": {
+   "en": "Now write four sentences about one thing you gave away or kept: what it was, who it was for, and why you did not keep it or did not give it.",
+   "ar": "اكتب أربع جمل عن حاجة واحدة وزعتها أو خبيتها: كانت إيه، وكانت لمين، وليه ما خبيتهاش أو ما وزعتهاش."
+  },
+  "model": {
+   "en": "Last year I gave my old football boots to my cousin. They were black and too small for me. I liked them, but I couldn't wear them, so I gave them to him. He wears them every Friday and he says they are lucky.",
+   "ar": "السنة اللي فاتت وزعت بوت الكورة القديم لابن خالتي. كان أسود وصغير عليّ. كنت بحبه، بس ما كنتش أقدر ألبسه، فوزعته له. بيلبسه كل جمعة وبيقول إنه بيجيب حظ."
+  }
+ },
+ "qs": [
+  {
+   "id": "r1",
+   "q": "Where does the mother put the two bags?",
+   "o": [
+    "On the kitchen table",
+    "In the car",
+    "In the cousin's house",
+    "In the charity shop"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The passage opens with the two big bags on the kitchen table.",
+    "ar": "النص بيبدأ بالشكرتين على طربيزة المطبخ."
+   }
+  },
+  {
+   "id": "r2",
+   "q": "Why does the writer not keep the red jacket?",
+   "o": [
+    "It is too warm",
+    "The sleeves are short for him",
+    "It has a hole in it",
+    "It is his brother's"
+   ],
+   "a": 1,
+   "why": {
+    "en": "He says it is warm but the sleeves are short for him.",
+    "ar": "بيقول إنه دافي بس الكم قصير عليه."
+   }
+  },
+  {
+   "id": "r3",
+   "q": "What does \"them\" in \"gives them to him\" refer to?",
+   "o": [
+    "the two bags",
+    "the boots",
+    "the sleeves",
+    "the clothes"
+   ],
+   "a": 1,
+   "why": {
+    "en": "The sentence before is about a pair of black boots, so them is the boots.",
+    "ar": "الجملة اللي قبلها عن جوز بوت أسود، فـ them هي البوت."
+   }
+  },
+  {
+   "id": "r4",
+   "q": "What does the brother want to do with the boots?",
+   "o": [
+    "Wear them again",
+    "Keep them in his room",
+    "Give them to the charity shop",
+    "Give them to his cousin"
+   ],
+   "a": 2,
+   "why": {
+    "en": "He says Give them to the charity shop. I can't wear them any more.",
+    "ar": "بيقول وديهم الجمعية، مش هقدر ألبسهم تاني."
+   }
+  },
+  {
+   "id": "r5",
+   "q": "Why does the mother keep the grey sweater?",
+   "o": [
+    "It is new",
+    "It was the father's",
+    "It is warm",
+    "Nobody wants it"
+   ],
+   "a": 1,
+   "why": {
+    "en": "She says This was your father's, and she can neither give it away nor wear it.",
+    "ar": "بتقول ده كان بتاع أبوك، وما تقدرش توزعه ولا تلبسه."
+   }
+  },
+  {
+   "id": "r6",
+   "q": "Which pronoun does the writer use for the sweater?",
+   "o": [
+    "it",
+    "them",
+    "him",
+    "her"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The sweater is one thing, so it is it: keep it.",
+    "ar": "السويتر حاجة واحدة، فبنقول it."
+   }
+  }
+ ]
+};
+
+window.WRITING = {
+ "title": {
+  "en": "Writing: a notice for the club board",
+  "ar": "الكتابة: إعلان على لوحة النادي"
+ },
+ "lead": {
+  "en": "Write a short notice about a bag that was lost at the club, and say what is in it and who to give it to. Five sentences. This is not the deck's biography and not its homework.",
+  "ar": "اكتب إعلان قصير عن شنطة اتضاعت في النادي، وقال فيها إيه وتتدي لمين. خمس جمل. ده مش بيوغرافي الديك ولا واجبه."
+ },
+ "min": 40,
+ "max": 70,
+ "must": [
+  "what the bag looks like, with one colour",
+  "two things in the bag",
+  "one object pronoun: it, them, him, her or us",
+  "who should give it back, and to whom"
+ ],
+ "rubric": [
+  "Five sentences, one idea each.",
+  "The bag has a colour and at least one more detail.",
+  "Two things in the bag, named.",
+  "At least one object pronoun used correctly after a verb or a preposition.",
+  "It says who has the bag now and who it belongs to."
+ ],
+ "model": "I lost a blue bag at the club on Friday. It is small, with a white zip. There are two books and a pair of gloves in it. Please give it to Coach Hany at the office, not to my brother. It is mine, and I need it before Saturday.",
+ "checklist": [
+  "Did you write five sentences?",
+  "Does the bag have a colour?",
+  "Are there two things in the bag?",
+  "Is there an object pronoun, and is it right?",
+  "Does the notice say who has the bag and who it belongs to?"
+ ]
+};
+
+window.SPEAKING = {
+ "title": {
+  "en": "Speaking: a photograph and a lost bag",
+  "ar": "التحدث: صورة وشنطة ضايعة"
+ },
+ "lead": {
+  "en": "One minute for each question. Questions 7 and 8 are pair work: one of you lost something at the club, and the other one works at the office.",
+  "ar": "دقيقة لكل سؤال. السؤالين ٧ و٨ شغل ثنائي: واحد ضيّع حاجة في النادي والتاني شغال في المكتب."
+ },
+ "need": 60,
+ "prompts": [
+  "Describe a person in your family: what they look like and what they usually wear.",
+  "What are you wearing today, and why did you choose it?",
+  "You are looking for a lost jacket. Describe it to somebody who has never seen it.",
+  "Which clothes do you keep and never wear, and why do you keep them?",
+  "Somebody gives you a present you don't like. What do you say, and what do you do with it later?",
+  "Describe the clothes of a person in a photograph you have at home.",
+  "Pair work: you lost a bag at the club. Tell the person at the office what is in it, using it and them at least twice.",
+  "Pair work: you work at the office. Ask three questions about the lost bag, then tell the owner who to ask for it."
+ ]
+};
