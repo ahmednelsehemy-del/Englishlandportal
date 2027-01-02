@@ -123,28 +123,48 @@ window.STUDY = [
     ]
    },
    {
-    "kind": "table",
-    "rows": [
-     [
-      "1",
-      "Alvaro",
-      ""
-     ],
-     [
-      "2",
-      "Fundi",
-      ""
-     ],
-     [
-      "3",
-      "Akito",
-      ""
-     ],
-     [
-      "4",
-      "Nacho",
-      ""
-     ]
+    "kind": "text",
+    "paras": [
+     {
+      "runs": [
+       {
+        "t": "1  Alvaro  ______________________",
+        "b": false,
+        "i": false
+       }
+      ],
+      "size": null
+     },
+     {
+      "runs": [
+       {
+        "t": "2  Fundi  ______________________",
+        "b": false,
+        "i": false
+       }
+      ],
+      "size": null
+     },
+     {
+      "runs": [
+       {
+        "t": "3  Akito  ______________________",
+        "b": false,
+        "i": false
+       }
+      ],
+      "size": null
+     },
+     {
+      "runs": [
+       {
+        "t": "4  Nacho  ______________________",
+        "b": false,
+        "i": false
+       }
+      ],
+      "size": null
+     }
     ]
    },
    {
@@ -1212,7 +1232,7 @@ window.STUDY = [
     ]
    }
   ],
-  "notes": "TEACHER NOTE — deck slide 10, Grammar Exercise 4. Answers: 1 'm, 2 are, 3 aren't, 4 are, 5 am not, 6 are / aren't. The word bank on the deck's page crosses out the 'm before the class starts, which leaves the bank one short for item 1; the card prints the bank as the deck wrote it and the key above is the correct set. Metro page 17."
+  "notes": "TEACHER NOTE — deck slide 10, Grammar Exercise 4. The deck prints six forms and strikes the 'm out before the class starts, which leaves item 1 with no form to use; the card restores it, so the bank reads aren't · aren't · 'm · 'm not · 're · 're and every blank has a form. Answers, the short form of each sentence: 1 I'm, 2 We're, 3 You aren't, 4 They're, 5 I'm not, 6 We're / We aren't. Metro page 17."
  },
  {
   "id": "s11",
