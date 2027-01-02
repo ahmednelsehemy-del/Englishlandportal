@@ -1274,25 +1274,63 @@ window.WRITING = {
 
 /* ---------- 4. SPEAKING: say it out loud ---------- */
 window.SPEAKING = {
- minSeconds: 12, fastSeconds: 5,
- qs: [
- { id: 's1', q: 'Say hello and give your name and your age.',
- use: ['Hello. My name\'s …', 'I\'m … years old.'],
- model: 'Hello. My name\'s Ali. I\'m nine years old.' },
- { id: 's2', q: 'Ask somebody their name and their age, then answer for yourself.',
- use: ['What\'s your name?', 'How old are you?', 'My name\'s …', 'I\'m …'],
- model: 'What\'s your name? How old are you? My name\'s Ali and I\'m nine.' },
- { id: 's3', q: 'Introduce a friend: his name or her name, and how old he or she is.',
- use: ['This is my friend.', 'His name\'s …', 'Her name\'s …', 'He\'s …', 'She\'s …'],
- model: 'This is my friend. Her name\'s Ann. She\'s ten.' },
- { id: 's4', q: 'Say four toys you have got and one colour.',
- use: ['I\'ve got a …', 'My … is …'],
- model: 'I\'ve got a ball, a car, a bike and a teddy. My bike is red.' }
+ "minSeconds": 12,
+ "fastSeconds": 5,
+ "qs": [
+  {
+   "id": "s1",
+   "q": "Say hello and say who is in the photo you brought.",
+   "use": [
+    "Hello. In my photo there is …",
+    "This is …"
+   ],
+   "model": "Hello. In my photo there is my cousin."
+  },
+  {
+   "id": "s2",
+   "q": "Ask somebody about the person in their photo: their name and their age.",
+   "use": [
+    "What's his name?",
+    "What's her name?",
+    "How old is he?",
+    "How old is she?"
+   ],
+   "model": "What's her name? How old is she?"
+  },
+  {
+   "id": "s3",
+   "q": "Answer about the person in your photo: the name, and how old he or she is.",
+   "use": [
+    "His name's …",
+    "Her name's …",
+    "He's …",
+    "She's …"
+   ],
+   "model": "Her name's Nour. She's nine years old."
+  },
+  {
+   "id": "s4",
+   "q": "Say three things you have got in your bag and one colour.",
+   "use": [
+    "I've got a …",
+    "My … is …"
+   ],
+   "model": "I've got a book, a pencil and a bottle. My bottle is blue."
+  }
  ],
- tips: [
- { en: 'Say the whole sentence, not one word.', ar: 'قل الجملة كاملة وليس كلمة واحدة.' },
- { en: 'His for a boy, Her for a girl.', ar: 'His للولد وHer للبنت.' },
- { en: 'Speak slowly. The words matter more than the speed.', ar: 'تحدث ببطء. الكلمات أهم من السرعة.' }
+ "tips": [
+  {
+   "en": "Say the whole sentence, not one word.",
+   "ar": "قل الجملة كاملة وليس كلمة واحدة."
+  },
+  {
+   "en": "His for a boy, Her for a girl.",
+   "ar": "His للولد وHer للبنت."
+  },
+  {
+   "en": "He's nine. She's ten. Use the apostrophe.",
+   "ar": "He's nine. She's ten. استخدم علامة الاختصار."
+  }
  ]
 };
 

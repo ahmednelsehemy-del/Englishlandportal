@@ -943,17 +943,22 @@ window.READING = {
 window.WRITING = {"title":{"en":"Writing: a profile of a classmate","ar":"الكتابة: بروفايل زميل"},"lead":{"en":"Write five sentences about a classmate for the class magazine: where they were born and grew up, what they are like, one thing they are always doing, one thing they are good at and one they would like to learn. Forty to seventy words, and one sentence uses always with the continuous.","ar":"اكتب خمس جمل عن زميل لمجلة الفصل: اتولد وكبر فين، شكله إيه، حاجة بيعملها دايماً، حاجة شاطر فيها وحاجة عايز يتعلمها. من أربعين لسبعين كلمة، وجملة واحدة بـ always مع الفعل المستمر."},"min":40,"max":70,"must":["where your classmate was born and where they grew up","what they are like, with one of the unit adjectives","one thing they are always doing, with always and the -ing form","one thing they are good at, and one thing they would like to learn"],"rubric":["Five sentences that make a profile of your classmate and hold together.","Always with the present continuous, correctly formed: is always doing.","At least two adjectives from the unit, used for the right meaning.","One sentence with at least and a number.","The spelling of organised with its s, and of disorganised."],"model":"Hana was born in Tanta, and she grew up in a small town near the river. She is quite organised at work and completely disorganised at home. She is always losing her keys, and her sister is always telling her about it. She is good at fixing things, and she would like to learn to swim. She gets to the pool at least twice a week, and she stays in the shallow end.","checklist":["Five sentences about one classmate, holding together as a profile.","Always with is or are plus the -ing form, once.","Two unit adjectives, each in the right place.","At least with a number, once.","I read it aloud before I sent it."]};
 
 window.SPEAKING = {
-  title: T('Speaking: habits, and the people who live with them', 'التحدث: العادات، والناس اللي عايشة معاها'),
-  lead: T('One minute for each question. Use always with the continuous for the habits that irritate, and the simple for the ones you like.',
-          'دقيقة لكل سؤال. استخدم always مع الفعل المستمر للعادات اللي بتضايق، والمضارع البسيط للعادات اللي بتحبها.'),
-  need: 60,
-  prompts: [
-    'Who do you live with, and what is one habit of theirs you like?',
-    'What is one habit of theirs that irritates you, and how do you say it with always?',
-    'What are you always doing that irritates somebody else?',
-    'Which of the funny little habits on the deck page do you have?',
-    'Describe somebody you know without naming them, using three habits, and let the class guess.'
-  ]
+ "title": {
+  "en": "Speaking: habits in class",
+  "ar": "التحدث: العادات في الفصل"
+ },
+ "lead": {
+  "en": "One minute for each question. Use always with the continuous for the habits that irritate, and the simple for the ones you like.",
+  "ar": "دقيقة لكل سؤال. استخدم always مع الفعل المستمر للعادات اللي بتضايق، والمضارع البسيط للعادات اللي بتحبها."
+ },
+ "need": 60,
+ "prompts": [
+  "Who do you sit next to in class, and what is one habit of theirs you like?",
+  "What is one habit of theirs that irritates you, and how do you say it with always?",
+  "What are you always doing that irritates somebody else?",
+  "Which of the habits you hear today do you have too?",
+  "Describe somebody in your class without naming them, using three habits, and let the class guess."
+ ]
 };
 
 window.SHADOW = {
