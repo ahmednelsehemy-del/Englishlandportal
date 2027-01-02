@@ -1193,7 +1193,7 @@ window.STUDY = [
      {
       "runs": [
        {
-        "t": "aren't  ·  aren't  ·  'm  ·  'm not  ·  're  ·  're",
+        "t": "aren't  ·  aren't  ·  'm  ·  'm not  ·  're  ·  're  ·  're",
         "b": false,
         "i": false
        }
@@ -1232,7 +1232,7 @@ window.STUDY = [
     ]
    }
   ],
-  "notes": "TEACHER NOTE — deck slide 10, Grammar Exercise 4. The deck prints six forms and strikes the 'm out before the class starts, which leaves item 1 with no form to use; the card restores it, so the bank reads aren't · aren't · 'm · 'm not · 're · 're and every blank has a form. Answers, the short form of each sentence: 1 I'm, 2 We're, 3 You aren't, 4 They're, 5 I'm not, 6 We're / We aren't. Metro page 17."
+  "notes": "TEACHER NOTE — deck slide 10, Grammar Exercise 4. The deck prints six forms, strikes the 'm out, and leaves seven blanks, so two of its own blanks have no form to use. The card prints seven forms — aren't · aren't · 'm · 'm not · 're · 're · 're — one for each blank: it restores the 'm the deck struck out and adds the third 're that item 6 needs. Answers, the short form of each sentence: 1 I'm, 2 We're, 3 You aren't, 4 They're, 5 I'm not, 6 We're / We aren't. Metro page 17."
  },
  {
   "id": "s11",
