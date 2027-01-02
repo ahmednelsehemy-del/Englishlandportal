@@ -3684,35 +3684,137 @@ window.LISTEN = {
 };
 window.READING = {
  "pass": 0.7,
- "title": {"en": "Reading: two schools that move", "ar": "القراءة: مدرستين بيتحركوا"},
+ "title": {
+  "en": "Reading: the street that opens on Saturday",
+  "ar": "القراءة: الشارع اللي بيفتح يوم السبت"
+ },
  "text": [
-  "Most schools are in a building. Some schools are not. In Bangladesh, the Floating School is on a boat. The boat travels from village to village, so the children do not walk to school: the school comes to them.",
-  "There are thirty students in the Floating School. They learn to read and write on the boat, and the boat is also a library for the village.",
-  "In some cities, the school is on a bus. It is called the School on Wheels. The bus stops in a street, the children come in, and the lesson starts. When the lesson ends, the bus goes to another street.",
-  "These schools are small, but they are very important: for many children, they are the only school in the village."
+  "Amina lives in a small street in Cairo with her aunt. From Sunday to Thursday the street is quiet. There is a school at the end of the street, and there is a bakery next to it.",
+  "On Saturday morning the street opens. Amina's aunt puts a long table in front of the house and sells bread, eggs and tomatoes. Six families come before nine o'clock, and twelve come before twelve.",
+  "Amina helps her aunt. She puts the eggs in paper bags and she writes the prices on a small board: bread five pounds, eggs thirty, tomatoes twelve. She writes the numbers in English and in Arabic.",
+  "At two o'clock the table goes back inside. The street is quiet again, and Amina does her homework on the same table."
  ],
  "qs": [
-  {"id":"r1","q":"Where is the Floating School?","o":["On a boat","On a bus","In a big building","On a train"],"a":0,
-   "why":{"en":"The text says the Floating School is on a boat.","ar":"النص بيقول إن المدرسة العائمة على مركب."},
-   "w":["","The School on Wheels is on a bus.","It is not in a building; that is the point.","A train is not in the text."]},
-  {"id":"r2","q":"How many students are there in the Floating School?","o":["Thirty","Thirteen","Three hundred","A hundred"],"a":0,
-   "why":{"en":"The text says: There are thirty students.","ar":"النص بيقول إن في تلاتين طالب."},
-   "w":["","Thirteen is not the number.","Three hundred is not the number.","A hundred is not the number."]},
-  {"id":"r3","q":"Why do the children not walk to school?","o":["The school comes to them","They have no shoes","The village is very small","They learn at home"],"a":0,
-   "why":{"en":"The text says the school comes to them.","ar":"النص بيقول إن المدرسة بتيجي لهم."},
-   "w":["","Shoes are not in the text.","The village size is not the reason.","They learn on the boat, not at home."]},
-  {"id":"r4","q":"What is the school on a bus called?","o":["The School on Wheels","The Floating School","The Street School","The Bus Library"],"a":0,
-   "why":{"en":"The text says: It is called the School on Wheels.","ar":"النص بيقول اسمها School on Wheels."},
-   "w":["","The Floating School is on a boat.","The Street School is not in the text.","The Bus Library is not in the text."]},
-  {"id":"r5","q":"Why are these schools important?","o":["For many children they are the only school","They are big and new","They cost a lot of money","They have computers"],"a":0,
-   "why":{"en":"The text says they are the only school in the village for many children.","ar":"النص بيقول إنها المدرسة الوحيدة في القرية لكثير من الأطفال."},
-   "w":["","The text says they are small.","Money is not in the text.","Computers are not in the text."]}
+  {
+   "id": "r1",
+   "q": "Where does Amina live?",
+   "o": [
+    "In a small street in Cairo",
+    "In a big school",
+    "In a bakery",
+    "In a boat"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The first line says Amina lives in a small street in Cairo.",
+    "ar": "أول سطر بيقول إن أمينة عايشة في شارع صغير في القاهرة."
+   },
+   "w": [
+    "",
+    "A school is at the end of her street; she does not live in it.",
+    "A bakery is next to the school, not her home.",
+    "A boat is not in the text."
+   ]
+  },
+  {
+   "id": "r2",
+   "q": "When does the street open?",
+   "o": [
+    "On Saturday morning",
+    "On Sunday morning",
+    "Every morning",
+    "On Thursday evening"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The text says: On Saturday morning the street opens.",
+    "ar": "النص بيقول: يوم السبت الصبح الشارع بيفتح."
+   },
+   "w": [
+    "",
+    "Sunday to Thursday the street is quiet.",
+    "It opens one day, not every day.",
+    "Thursday is one of the quiet days."
+   ]
+  },
+  {
+   "id": "r3",
+   "q": "How many families come before twelve o'clock?",
+   "o": [
+    "Twelve",
+    "Six",
+    "Thirty",
+    "Two"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The text says twelve families come before twelve.",
+    "ar": "النص بيقول إن اتناشر عيلة بييجوا قبل الاتناشر."
+   },
+   "w": [
+    "",
+    "Six families come before nine, not before twelve.",
+    "Thirty is not a number in the text.",
+    "Two o'clock is the time the table goes back inside."
+   ]
+  },
+  {
+   "id": "r4",
+   "q": "What does Amina write on the board?",
+   "o": [
+    "The prices",
+    "The names of the families",
+    "Her homework",
+    "The eggs"
+   ],
+   "a": 0,
+   "why": {
+    "en": "She writes the prices: bread five pounds, eggs thirty, tomatoes twelve.",
+    "ar": "هي بتكتب الأسعار: عيش بخمسة جنيه، بيض بتلاتين، طماطم باتناشر."
+   },
+   "w": [
+    "",
+    "The families are not written on the board.",
+    "Her homework is done at the same table later.",
+    "The eggs go in paper bags, not on the board."
+   ]
+  },
+  {
+   "id": "r5",
+   "q": "Where does Amina do her homework?",
+   "o": [
+    "On the same table",
+    "At school",
+    "In the bakery",
+    "In the street"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The last line says she does her homework on the same table.",
+    "ar": "آخر سطر بيقول إنها بتعمل الواجب على نفس الترابيزة."
+   },
+   "w": [
+    "",
+    "The text does not say she does it at school.",
+    "The bakery is next to the school, not a place for homework.",
+    "She is in the street, but the homework is on the table."
+   ]
+  }
  ],
  "personal": {
-  "q": {"en": "Now you: write two sentences about your school, and say what there is in it.", "ar": "دورك: اكتب جملتين عن مدرستك، وقول فيها إيه."},
+  "q": {
+   "en": "Now you: write two sentences about your street, and say what there is in it.",
+   "ar": "دورك: اكتب جملتين عن شارعك، وقول فيه إيه."
+  },
   "help": [
-   {"en": "There is a ... in my school.", "ar": "في ... في مدرستي."},
-   {"en": "There are ... students in my class.", "ar": "في ... طالب في فصلي."}
+   {
+    "en": "There is a ... in my street.",
+    "ar": "في ... في شارعي."
+   },
+   {
+    "en": "There are ... families in my street.",
+    "ar": "في ... عيلة في شارعي."
+   }
   ]
  }
 };
