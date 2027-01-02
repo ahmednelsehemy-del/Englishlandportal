@@ -1394,30 +1394,7 @@ window.READING = {
  ]
 };
 
-window.WRITING = {
- "title": {
-  "en": "Writing: what you eat, with so",
-  "ar": "الكتابة: بتاكل إيه، مع so"
- },
- "lead": {
-  "en": "The deck's task on page 107: describe what you eat in five or six short sentences, breakfast, snack, lunch and dinner, on a school day and at the weekend, and use so in two of them.",
-  "ar": "مهمة الديك صفحة ١٠٧: اوصف اللي بتاكله في خمس أو ست جمل قصيرة، فطار وسناك وغدا وعشا، في يوم مدرسة وفي الويك إند، واستخدم so في جملتين."
- },
- "min": 35,
- "max": 70,
- "must": [
-  "breakfast, lunch and dinner, at least one of them with a time",
-  "one difference between a school day and the weekend",
-  "two sentences built with so",
-  "one food group named, from the pyramid"
- ],
- "rubric": [
-  "Five or six short sentences, each one a complete sentence with a subject and a verb.",
-  "So joins a reason to a result, and the result really does follow from the reason.",
-  "The words are the session's words: seafood, aubergines, roast lamb, sweets, cheese, bread, grains, dairy, protein.",
-  "Spelling of the food words, and a capital letter at the start of every sentence."
- ]
-};
+window.WRITING = {"title":{"en":"Writing: a lunchbox for a friend","ar":"الكتابة: علبة أكل لصاحبك"},"lead":{"en":"A friend is starting at a new school and wants to take a lunchbox. Write five or six short sentences about what to put in it: breakfast, a snack and lunch, with a time for one of them, and use so in two of them.","ar":"صاحبك هيبدأ في مدرسة جديدة وعايز ياخد علبة أكل. اكتب خمس أو ست جمل قصيرة عن اللي يحطه فيها: فطار وسناك وغدا، ومع واحدة منهم وقت، واستخدم so في جملتين."},"min":35,"max":70,"must":["breakfast, a snack and lunch, at least one of them with a time","one difference between a school day and the weekend","two sentences built with so","one food group named, from the pyramid"],"rubric":["Five or six short sentences, each one a complete sentence with a subject and a verb.","So joins a reason to a result, and the result really does follow from the reason.","The words are the session's words: seafood, aubergines, roast lamb, sweets, cheese, bread, grains, dairy, protein.","Spelling of the food words, and a capital letter at the start of every sentence."]};
 
 window.SPEAKING = {
  "title": {

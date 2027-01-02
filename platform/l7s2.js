@@ -940,33 +940,7 @@ window.READING = {
   ]
 };
 
-window.WRITING = {
-  title: T('Writing: your personal profile', 'الكتابة: بروفايلك الشخصي'),
-  lead: T('The deck\'s last page. Five questions, one sentence each, forty to seventy words, and the third sentence uses always with the continuous.',
-          'آخر صفحة في الديك. خمس أسئلة، جملة لكل واحد، من أربعين لسبعين كلمة، والجملة التالتة بتاخد always مع الفعل المستمر.'),
-  min: 40, max: 70,
-  must: [
-    'where you were born and where you grew up',
-    'what you are like, with one of the unit adjectives',
-    'one thing you are always doing, with always and the -ing form',
-    'one thing you are good at, and one thing you would like to learn'
-  ],
-  rubric: [
-    'Five sentences that answer the five questions, and hold together as a profile.',
-    'Always with the present continuous, correctly formed: is always doing.',
-    'At least two adjectives from the unit, used for the right meaning.',
-    'One sentence with at least and a number.',
-    'The spelling of organised with its s, and of disorganised.'
-  ],
-  model: 'I was born in Tanta, and I grew up in a small town near the river. I am quite organised at work and completely disorganised at home. I am always losing my keys, and my sister is always telling me about it. I am good at fixing things, and I would like to learn to swim. I get to the pool at least twice a week, and I stay in the shallow end.',
-  checklist: [
-    'Five sentences, one for each question on the deck page.',
-    'Always with is or are plus the -ing form, once.',
-    'Two unit adjectives, each in the right place.',
-    'At least with a number, once.',
-    'I read it aloud before I sent it.'
-  ]
-};
+window.WRITING = {"title":{"en":"Writing: a profile of a classmate","ar":"الكتابة: بروفايل زميل"},"lead":{"en":"Write five sentences about a classmate for the class magazine: where they were born and grew up, what they are like, one thing they are always doing, one thing they are good at and one they would like to learn. Forty to seventy words, and one sentence uses always with the continuous.","ar":"اكتب خمس جمل عن زميل لمجلة الفصل: اتولد وكبر فين، شكله إيه، حاجة بيعملها دايماً، حاجة شاطر فيها وحاجة عايز يتعلمها. من أربعين لسبعين كلمة، وجملة واحدة بـ always مع الفعل المستمر."},"min":40,"max":70,"must":["where your classmate was born and where they grew up","what they are like, with one of the unit adjectives","one thing they are always doing, with always and the -ing form","one thing they are good at, and one thing they would like to learn"],"rubric":["Five sentences that make a profile of your classmate and hold together.","Always with the present continuous, correctly formed: is always doing.","At least two adjectives from the unit, used for the right meaning.","One sentence with at least and a number.","The spelling of organised with its s, and of disorganised."],"model":"Hana was born in Tanta, and she grew up in a small town near the river. She is quite organised at work and completely disorganised at home. She is always losing her keys, and her sister is always telling her about it. She is good at fixing things, and she would like to learn to swim. She gets to the pool at least twice a week, and she stays in the shallow end.","checklist":["Five sentences about one classmate, holding together as a profile.","Always with is or are plus the -ing form, once.","Two unit adjectives, each in the right place.","At least with a number, once.","I read it aloud before I sent it."]};
 
 window.SPEAKING = {
   title: T('Speaking: habits, and the people who live with them', 'التحدث: العادات، والناس اللي عايشة معاها'),
