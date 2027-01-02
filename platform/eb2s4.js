@@ -40,8 +40,8 @@ window.COURSE = {
  { n: 4, title: { en: 'School subjects and the school week', ar: 'مواد المدرسة وأسبوع المدرسة' }, src: 'session' }
  ]
 };
-window.STAGES = ["lecture","grammar","vocab","reading","writing","speaking"];
-window.STAGE_KIND = {"lecture":"read","grammar":"bank","vocab":"bank","reading":"passage","writing":"write","speaking":"speak"};
+window.STAGES = ["lecture","grammar","vocab","listen","reading","writing","speaking","shadowing"];
+window.STAGE_KIND = {"lecture":"read","grammar":"bank","vocab":"bank","listen":"listen","reading":"passage","writing":"write","speaking":"speak","shadowing":"shadow"};
 window.STUDY = [
  {
   "id": "s01",
@@ -2516,6 +2516,296 @@ window.SPEAKING = {
    ],
    "model": "I'm good at science, and I like the experiments. I'm not good at history, because there are many dates. My favorite class is science on Monday.",
    "modelAr": "أنا شاطر في العلوم وبحب التجارب. مش شاطر في التاريخ لأن فيه تواريخ كتير. حصتي المفضلة العلوم يوم الاتنين."
+  }
+ ]
+};
+window.LISTEN = {
+ "title": {
+  "en": "Listening: a new school, on the telephone",
+  "ar": "الاستماع: مدرسة جديدة، على التليفون"
+ },
+ "lead": {
+  "en": "One recording, eight turns, thirty-nine seconds. A mother telephones the school about her son's timetable. Listen once from start to finish, then answer the five questions.",
+  "ar": "تسجيل واحد، تمانية أدوار، تسعة وتلاتين ثانية. أم بتتكلم مع المدرسة عن جدول ابنها. اسمع مرة من الأول للآخر، وبعدين جاوب الخمس أسئلة."
+ },
+ "src": {
+  "en": "Recorded for this session by the platform: a mother, her son and the school office. Not the deck's audio, not Chris or John, and not the notice board.",
+  "ar": "متسجل للجلسة دي على المنصة: أم وابنها ومكتب المدرسة. مش صوت الديك، ولا كريس ولا جون، ولا لوحة الإعلانات."
+ },
+ "people": {
+  "SULAFAT": {
+   "en": "Sulafat, the mother",
+   "ar": "سلافات، الأم"
+  },
+  "ACHIRD": {
+   "en": "Achird, the boy",
+   "ar": "أشيرد، الولد"
+  }
+ },
+ "points": [
+  {
+   "id": "p1",
+   "head": {
+    "en": "Before you listen",
+    "ar": "قبل ما تسمع"
+   },
+   "body": {
+    "en": "Eight turns on the telephone. The recording gives one class, one room for English, two days, one favorite subject, a second room and one time, so listen for the numbers and the room names.",
+    "ar": "تمانية أدوار على التليفون. التسجيل فيه فصل واحد، وأوضة للإنجليزي، ويومين، ومادة مفضلة، وأوضة تانية، ووقت واحد، فاسمّع على الأرقام وأسماء الأوض."
+   },
+   "where": {
+    "en": "The whole recording plays on the next step.",
+    "ar": "التسجيل كله بيتشغل في الخطوة اللي بعدها."
+   }
+  }
+ ],
+ "dlg": {
+  "audio": "eb2s4-listen.mp3",
+  "note": {
+   "en": "One telephone call, eight turns. Listen once from start to finish, then answer the five questions.",
+   "ar": "مكالمة واحدة، تمانية أدوار. اسمع مرة من الأول للآخر، وبعدين جاوب الخمس أسئلة."
+  },
+  "lines": [
+   {
+    "id": "l01",
+    "who": "SULAFAT",
+    "text": "Good morning. My son is new at your school, and I have three questions.",
+    "ar": "صباح الخير. ابني جديد في مدرستكم، وعندي تلات أسئلة."
+   },
+   {
+    "id": "l02",
+    "who": "ACHIRD",
+    "text": "My name is Achird. I am in class 2B.",
+    "ar": "اسمي أشيرد. أنا في فصل 2B."
+   },
+   {
+    "id": "l03",
+    "who": "SULAFAT",
+    "text": "When does his English class start?",
+    "ar": "حصة الإنجليزي بتاعتة بتبدأ امتى؟"
+   },
+   {
+    "id": "l04",
+    "who": "ACHIRD",
+    "text": "English is on Sunday and Tuesday, in room 3C, at nine o'clock.",
+    "ar": "الإنجليزي يوم الحد والتلات، في أوضة 3C، الساعة تسعة."
+   },
+   {
+    "id": "l05",
+    "who": "SULAFAT",
+    "text": "And what is his favorite subject?",
+    "ar": "وإيه مادته المفضلة؟"
+   },
+   {
+    "id": "l06",
+    "who": "ACHIRD",
+    "text": "Science. I am good at science, but I am not good at history.",
+    "ar": "العلوم. أنا شاطر في العلوم، بس مش شاطر في التاريخ."
+   },
+   {
+    "id": "l07",
+    "who": "SULAFAT",
+    "text": "Where is the science room?",
+    "ar": "أوضة العلوم فين؟"
+   },
+   {
+    "id": "l08",
+    "who": "ACHIRD",
+    "text": "It is in room 4B, next to the library. The science class is on Monday at eleven fifteen.",
+    "ar": "في أوضة 4B، جنب المكتبة. حصة العلوم يوم الاتنين الساعة حداشر وربع."
+   }
+  ]
+ },
+ "qs": [
+  {
+   "id": "q1",
+   "q": {
+    "en": "What class is Achird in?",
+    "ar": "أشيرد في أنهي فصل؟"
+   },
+   "o": [
+    "Class 2B",
+    "Class 3C",
+    "Class 4B",
+    "Class 2D"
+   ],
+   "a": 0,
+   "why": {
+    "en": "His second turn says he is in class 2B.",
+    "ar": "دوره التاني بيقول هو في فصل 2B."
+   },
+   "w": [
+    "",
+    "3C is the English room.",
+    "4B is the science room.",
+    "2D is not in the recording."
+   ]
+  },
+  {
+   "id": "q2",
+   "q": {
+    "en": "Which days is his English class?",
+    "ar": "حصة الإنجليزي أنهي أيام؟"
+   },
+   "o": [
+    "Sunday and Tuesday",
+    "Monday and Wednesday",
+    "Tuesday and Thursday",
+    "Sunday and Monday"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says English is on Sunday and Tuesday.",
+    "ar": "بيقول الإنجليزي يوم الحد والتلات."
+   },
+   "w": [
+    "",
+    "Monday is the science class.",
+    "Thursday is not in the recording.",
+    "Sunday and Monday mixes the two subjects."
+   ]
+  },
+  {
+   "id": "q3",
+   "q": {
+    "en": "What room is the English class in?",
+    "ar": "حصة الإنجليزي في أنهي أوضة؟"
+   },
+   "o": [
+    "Room 3C",
+    "Room 4B",
+    "Room 2B",
+    "Room 2D"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The same turn gives room 3C for English.",
+    "ar": "نفس الدور بيقول أوضة 3C للإنجليزي."
+   },
+   "w": [
+    "",
+    "4B is the science room.",
+    "2B is his class, not the room.",
+    "2D is not in the recording."
+   ]
+  },
+  {
+   "id": "q4",
+   "q": {
+    "en": "What is his favorite subject?",
+    "ar": "إيه مادته المفضلة؟"
+   },
+   "o": [
+    "Science",
+    "History",
+    "English",
+    "Art"
+   ],
+   "a": 0,
+   "why": {
+    "en": "He says science is his favorite, and that he is good at it.",
+    "ar": "بيقول العلوم هي المفضلة، وهو شاطر فيها."
+   },
+   "w": [
+    "",
+    "History is the subject he is not good at.",
+    "English is a class, not his favorite.",
+    "Art is not in the recording."
+   ]
+  },
+  {
+   "id": "q5",
+   "q": {
+    "en": "When is the science class?",
+    "ar": "حصة العلوم امتى؟"
+   },
+   "o": [
+    "Monday at eleven fifteen",
+    "Sunday at nine o'clock",
+    "Tuesday at eleven fifteen",
+    "Monday at eleven fifty"
+   ],
+   "a": 0,
+   "why": {
+    "en": "The last turn gives Monday at eleven fifteen.",
+    "ar": "آخر دور بيقول الاتنين حداشر وربع."
+   },
+   "w": [
+    "",
+    "Sunday at nine is the English class.",
+    "Tuesday is an English day, not the science day.",
+    "Eleven fifty turns the minutes round."
+   ]
+  }
+ ]
+};
+window.SHADOW = {
+ "minTakes": 1,
+ "audio": "eb2s4-shadow.mp3",
+ "src": {
+  "en": "Six lines from this session's own recording: a girl asking a teacher about the art club. Not the deck's audio.",
+  "ar": "ست سطور من تسجيل الجلسة نفسه: بنت بتسأل مدرس عن نادي الرسم. مش صوت الديك."
+ },
+ "lines": [
+  {
+   "id": "s01",
+   "who": "LEDA",
+   "text": "Excuse me. What day is the art club?",
+   "ar": "لو سمحت. نادي الرسم أنهي يوم؟",
+   "tip": {
+    "en": "Start with the polite opening, then the question: what day ... ?",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s02",
+   "who": "ZUBENELGENUBI",
+   "text": "It is on Tuesday, in room 2A.",
+   "ar": "يوم التلات، في أوضة 2A.",
+   "tip": {
+    "en": "The day takes on: on Tuesday.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s03",
+   "who": "LEDA",
+   "text": "What time does it start?",
+   "ar": "بيبدأ الساعة كام؟",
+   "tip": {
+    "en": "A question with does, and the verb stays plain: does it start.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s04",
+   "who": "ZUBENELGENUBI",
+   "text": "It starts at four o'clock and finishes at five thirty.",
+   "ar": "بيبدأ أربعة وبيخلص خمسة ونص.",
+   "tip": {
+    "en": "Two times in one line: at ... and at ..., with o'clock on the hour.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s05",
+   "who": "LEDA",
+   "text": "Am I good at art? I am not sure!",
+   "ar": "أنا شاطر في الرسم؟ مش متأكد!",
+   "tip": {
+    "en": "A question about yourself takes am, and the voice rises.",
+    "ar": ""
+   }
+  },
+  {
+   "id": "s06",
+   "who": "ZUBENELGENUBI",
+   "text": "Come on Tuesday and see. Bring your paints.",
+   "ar": "تعالى التلات وشوف. هات ألوانك.",
+   "tip": {
+    "en": "Two short commands, both with the plain verb.",
+    "ar": ""
+   }
   }
  ]
 };
